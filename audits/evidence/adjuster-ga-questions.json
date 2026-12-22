@@ -1,0 +1,3524 @@
+{
+  "bank": "data/adjuster-ga-questions.json",
+  "sources": "tools/adjuster/states/adjuster-ga/sources.md",
+  "items": {
+    "ADJGA-LAW-001": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Liability is affirmed or denied within 15 days of the completed proof of loss on a motor vehicle policy, and within 60 days for fire or extended coverage losses.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022, read 2026-12-22",
+          "locator": "Paragraph (3)",
+          "quote": "The insurer shall affirm or deny liability on claims within fifteen (15) days of receiving the completed proof of loss from the insured for losses arising from motor vehicle policies, and sixty (60) days of receiving the completed proof of loss from the insured for losses arising from fire or extended coverage type policies."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09873d00a1fd2a65850dae850d34b5de41036465d9d3c64bbfb39d8ab1aed6a6",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Paragraph (3) of Rule 120-2-52-.03 gives 15 days from the completed proof of loss on motor vehicle policies and 60 days only on fire or extended coverage policies. The 30-day investigation period applies when no proof is required and 10 days is the payment period, so the other options fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03": "9e79d34d5f9b267f8d60720e235c34fae26aafaaa02a381897cb4cb8cc867e2d"
+      }
+    },
+    "ADJGA-LAW-002": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A resident licensed for less than 20 years completes at least 24 hours, 3 in ethics.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-3-.15",
+          "edition": "Ga. Comp. R. & Regs. 120-2-3-.15, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "Each resident licensee licensed for less than 20 years must complete a minimum of twenty four (24) continuing education hours, three (3) of which must be completed in Ethics"
+        },
+        {
+          "claim": "A resident continually licensed for 20 years or longer completes at least 20 hours.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-3-.15",
+          "edition": "Ga. Comp. R. & Regs. 120-2-3-.15, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "For resident licensees continually licensed for 20 years or longer, a minimum of twenty (20) continuing education hours"
+        },
+        {
+          "claim": "The hours are completed during the biennial license period.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-3-.15",
+          "edition": "Ga. Comp. R. & Regs. 120-2-3-.15, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "may be completed at any time during the current biennial license period"
+        },
+        {
+          "claim": "The rule applies to adjuster licensees.",
+          "url": "https://oci.georgia.gov/document/document/120-2-3-25pdf/download",
+          "edition": "Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF, read 2026-12-22",
+          "locator": "Paragraph (1)(e)",
+          "quote": "All continuing education requirements as outlined in Rule 120-2-3-.15"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "39135de9dda57e75d35facb4816e27c074564d51fd95e0ac27f373e12425d4e9",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-3-.15(1) sets 24 hours for a resident licensed under 20 years, and Rule 120-2-3-.25(1)(e) applies it to adjusters. Nine years is under 20, so the 20-hour minimum does not fit, and the rule has no 15 or 40 hour figure for this licensee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-3-.15": "4f52b583e17f9d58c46567231367587f57f5d04c9bb03fb522d4d7c8ce5e2237",
+        "https://oci.georgia.gov/document/document/120-2-3-25pdf/download": "83f4a80f56314ac1040425b4b1a2699b4edbcffe05067232437f857958bb15bc"
+      }
+    },
+    "ADJGA-LAW-003": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The rule applies to a disaster declared by GEMA, the state emergency management agency.",
+          "url": "https://oci.georgia.gov/document/document/120-2-3-25pdf/download",
+          "edition": "Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF, read 2026-12-22",
+          "locator": "Paragraph (5)(a)",
+          "quote": "In the event of a Georgia Emergency Management Authority (GEMA) declared disaster"
+        },
+        {
+          "claim": "A permit is temporarily assigned to each adjuster for no more than 60 days.",
+          "url": "https://oci.georgia.gov/document/document/120-2-3-25pdf/download",
+          "edition": "Georgia Office of Insurance and Safety Fire Commissioner, Rule 120-2-3-.25 PDF, read 2026-12-22",
+          "locator": "Paragraph (5)(a)",
+          "quote": "These re-entry permits are to be temporarily assigned to each adjuster for a period not to exceed 60 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a5ee668a9a9ced2fc22734838a530b2d93c36815c3a1814e65243d2429a2e890",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-3-.25(5)(a), read on the department PDF, says permits after a GEMA-declared disaster are assigned to each adjuster for not more than 60 days. No longer or shorter cap appears in the paragraph, so 30, 90 and 120 days are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://oci.georgia.gov/document/document/120-2-3-25pdf/download": "83f4a80f56314ac1040425b4b1a2699b4edbcffe05067232437f857958bb15bc"
+      }
+    },
+    "ADJGA-LAW-004": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An adjuster may solicit business on a loss only during set hours.",
+          "url": "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download",
+          "edition": "Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021",
+          "locator": "Section 4, O.C.G.A. 33-23-43.8(b), lines 282 to 284",
+          "quote": "An adjuster shall not solicit or attempt to solicit business on a loss or a claim in person,"
+        },
+        {
+          "claim": "The hours are 8 A.M. to 10 P.M. on a weekday or Saturday, and noon to 10 P.M. on a Sunday.",
+          "url": "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download",
+          "edition": "Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021",
+          "locator": "Section 4, O.C.G.A. 33-23-43.8(b), line 284",
+          "quote": "and 10 P.M. on a weekday or a Saturday and between noon and 10 P.M. on a Sunday."
+        },
+        {
+          "claim": "The weekday and Saturday start is 8 A.M.",
+          "url": "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download",
+          "edition": "Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021",
+          "locator": "Section 4, O.C.G.A. 33-23-43.8(b), line 283",
+          "quote": "in any other manner at any time except between the hours of 8 A.M."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12aef2556d766fb0636f414d8e0e114517e607c620947ab0d61b37e426ffaf99",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "O.C.G.A. 33-23-43.8(b), in section 4 of HB 254, allows Sunday soliciting only between noon and 10 P.M. The 8 A.M. start is limited to weekdays and Saturdays, and 10 A.M. and 2 P.M. are not in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download": "f90cdb0246e66218b5c31807852dee217fe520e5f57ef8f861c70849cae42189"
+      }
+    },
+    "ADJGA-LAW-005": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A request for review is valid only if delivered or mailed to the Commissioner within 15 days after the insured receives the notice.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-53-.03",
+          "edition": "Ga. Comp. R. & Regs. 120-2-53-.03, effective October 6, 1997, read 2026-12-22",
+          "locator": "Paragraph (2)",
+          "quote": "No request for a review by the Commissioner shall be valid unless a written request is delivered or mailed with sufficient postage to the Commissioner within fifteen (15) days after receipt by the insured of the notice of cancellation or nonrenewal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c92aafb2e58a6720a32a0c8946276fba63392d20955887fd520be63f3149077b",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-53-.03(2) makes a review request valid only if delivered or mailed within 15 days after the insured receives the cancellation notice. The model notice in paragraph (1)(b) repeats 15 days, so the other periods are excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-53-.03": "ce9a5f69770c5a803e3cf561cf9788e7f3f4b57ee5e016e5bb5c17a7e009ef79"
+      }
+    },
+    "ADJGA-RPT-001": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The NFIP Preliminary Report is due within 15 calendar days of receipt of the assignment.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "Section 1, Claims Journey, Reporting",
+          "quote": "The NFIP Preliminary Report is due within 15 calendar days of receipt of the loss assignment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e955ac53728fe3df04f954907716887501b3df1392c0cab439682547c2901c3f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The NFIP Claims Manual section on Reporting, and its Table 4, make the Preliminary Report due 15 calendar days after receipt of the assignment. The clock does not run from inspection, the flood or the loss.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf": "81feb63f1a2f68d4774e25148a45d7c029a04cd2db3f7f4ebdce19a23b672c6b"
+      }
+    },
+    "ADJGA-RPT-002": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "First contact is due within 48 hours of the assignment.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "Section 1, Claims Journey, First Contact Call",
+          "quote": "The adjuster must contact the policyholder or their chosen representative within 48 hours of receiving the loss assignment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e5dc6003307ce9545f24af65ab7c6fb63b55db905d8e573aaadf121098b966a",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The First Contact Call section of the NFIP Claims Manual requires contact with the policyholder or representative within 48 hours of receiving the assignment. 24 hours, 72 hours and 5 days do not match that sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf": "81feb63f1a2f68d4774e25148a45d7c029a04cd2db3f7f4ebdce19a23b672c6b"
+      }
+    },
+    "ADJGA-ADJ-007": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The policyholder signs a non-waiver agreement.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "Section 1, Claims Journey, Program Rules on delayed reporting",
+          "quote": "The adjuster should have the policyholder sign the non-waiver agreement immediately."
+        },
+        {
+          "claim": "A reservation of rights is sent by the insurer alone when the policyholder will not sign.",
+          "url": "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf",
+          "edition": "FEMA, NFIP Claims Manual, June 2025",
+          "locator": "Section 1, Claims Journey, Program Rules on delayed reporting",
+          "quote": "If the policyholder refuses to sign the non-waiver agreement, the insurer may decide to send a Reservation of Rights."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f458acabf4e411886fb1fd0e07c268d4f9c054bd7f56b6cf3d8069ff29df7a74",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The NFIP manual has the policyholder sign the non-waiver agreement and has the insurer send a reservation of rights if the policyholder refuses. The insured's signature is the difference, so an insurer-only signature, notarizing or admitting coverage is wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf": "81feb63f1a2f68d4774e25148a45d7c029a04cd2db3f7f4ebdce19a23b672c6b"
+      }
+    },
+    "ADJGA-ADJ-020": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The insurer reviews and responds within 15 days to the insured's higher written estimate.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "necessary repairs will exceed the written estimate prepared by or for the insurer, the insurer shall review and respond within fifteen (15) days"
+        },
+        {
+          "claim": "The insurer names a shop that will do the repairs for its estimate or pays the difference.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "The insurer shall either provide the insured with the name of a repair shop that will make the repairs according to the written estimate obtained by the insurer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a214fa12d83f4bb60df19175960b5dd85a62762787ef6c7ec8d9fe93fb3896e3",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-52-.04(1) requires the insurer to review and respond within 15 days once the insured shows a written estimate above the insurer's. The same paragraph supports the shop or difference choice, and no 5, 10 or 30 day period appears there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04": "30f0ad0025ac58dbe0649ff692da6c3e828ceecc069fefa8fe69385a671fe0d7"
+      }
+    },
+    "ADJGA-ADJ-021": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "General damages compensate for losses with no determined monetary value, such as pain and suffering.",
+          "url": "https://www.law.cornell.edu/wex/special_damages",
+          "edition": "Cornell Legal Information Institute, Wex, read 2026-12-22",
+          "locator": "Wex entry: special damages",
+          "quote": "compensate for losses that have no determined monetary value, such as pain and suffering or emotional distress"
+        },
+        {
+          "claim": "Special damages compensate for measurable losses such as medical expenses and lost wages.",
+          "url": "https://www.law.cornell.edu/wex/special_damages",
+          "edition": "Cornell Legal Information Institute, Wex, read 2026-12-22",
+          "locator": "Wex entry: special damages",
+          "quote": "special damages are a remedy that compensate for losses that can be calculated in monetary value; such as vehicle repair costs, medical expenses, or lost wages"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "917ab44c596c1b10817c70683e463382ba0970a4d361077a97b4f536ea280152",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The Wex entry contrasts general damages, with no determined monetary value such as pain and suffering, with special damages such as medical bills and lost wages. Punitive and liquidated damages do not compensate for pain, so only general damages fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/special_damages": "eff6d1029921764acc9b207c306fbdf30537e234e8eaf5977dcdb8cdc099ee67"
+      }
+    },
+    "ADJGA-RPT-003": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Deductions for betterment and depreciation are limited to 20% of the market value before the loss.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994, read 2026-12-22",
+          "locator": "Paragraph (2)(c)",
+          "quote": "shall be limited to 20% of the market value of the vehicle prior to the loss"
+        },
+        {
+          "claim": "The paragraph covers deductions for betterment and depreciation.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.04, effective April 18, 1994, read 2026-12-22",
+          "locator": "Paragraph (2)",
+          "quote": "Deductions for betterment and depreciation shall be allowable only if"
+        },
+        {
+          "claim": "The regulation covers personal private passenger motor vehicle claims.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.02",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.02, effective April 18, 1994, read 2026-12-22",
+          "locator": "Purpose",
+          "quote": "first party property damage claims arising under personal private passenger motor vehicle policies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cdd58cb6b523b260d8fbf19ea392c35630b60eea00bbe33d55d027641abbba85",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-52-.04(2)(c) limits the betterment and depreciation deductions to 20% of the vehicle's market value before the loss. Rule .02 confirms that personal auto claims are covered, and 10%, 25% and 50% do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.04": "30f0ad0025ac58dbe0649ff692da6c3e828ceecc069fefa8fe69385a671fe0d7",
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.02": "5c5d83052f2b4b97f2dbf0dfd8961c32900594eb76a5c15bc8ced4f7fd821eaf"
+      }
+    },
+    "ADJGA-RPT-004": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The local market area is 50 miles from the county seat where the vehicle was principally garaged.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.06",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.06, read 2026-12-22",
+          "locator": "Paragraph (a)1",
+          "quote": "defined in this subsection as fifty (50) miles from the county seat where the insured vehicle was principally garaged"
+        },
+        {
+          "claim": "The 100-mile area is used when no comparable automobiles are available locally.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.06",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.06, read 2026-12-22",
+          "locator": "Paragraph (a)2",
+          "quote": "in areas proximate to the local market area defined in this subsection as 100 miles from the county seat where the insured vehicle was principally garaged"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "592476844105fee36ef17e9fb16a6a2898bce23138d538ac13c4ef06120ce90f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-52-.06(a)1 defines the local market area as 50 miles from the county seat where the car was principally garaged. The 100-mile figure in (a)2 is the wider proximate area for when no local comparables exist, and 25 and 75 are absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.06": "1d49d2276167b09a3a7ed029ee78a7d5208ea605b37974b61ba04e21ede320bd"
+      }
+    },
+    "ADJGA-RPT-005": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Payment is tendered within 10 days after coverage is confirmed and the full amount is determined and undisputed.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022, read 2026-12-22",
+          "locator": "Paragraph (4)",
+          "quote": "Payment shall be tendered within ten (10) days after coverage is confirmed and the full amount of the claim is determined and not in dispute."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e9ab3e6cdccb625a6f204c968ccc5979195305863da39e351123f9bc28be667",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-52-.03(4) requires tender within 10 days after coverage is confirmed and the full amount is determined and undisputed, which are the two facts in the stem. The other periods are not payment periods in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03": "9e79d34d5f9b267f8d60720e235c34fae26aafaaa02a381897cb4cb8cc867e2d"
+      }
+    },
+    "ADJGA-RPT-006": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Notice to the agent is notice to the insurer.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "Notification of a claim given to an agent of an insurer shall be notification to the insurer."
+        },
+        {
+          "claim": "The insurer acknowledges notice within 15 days unless it pays in that time.",
+          "url": "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03",
+          "edition": "Ga. Comp. R. & Regs. 120-2-52-.03, as amended effective July 1, 2022, read 2026-12-22",
+          "locator": "Paragraph (1)",
+          "quote": "Every insurer, upon receiving notification of a claim shall, within fifteen (15) days, acknowledge the receipt of such notice by the insured"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "14d7129b3aea78f22d21faf45a0cda7bfd341e1fb86228b766669dd21a0b2346",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Rule 120-2-52-.03(1) states that notice given to an insurer's agent is notice to the insurer, so telling the agent is the moment. The agent's report, a claim number or a proof of loss is not needed, and the 15-day acknowledgment is in the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-120-2-52-.03": "9e79d34d5f9b267f8d60720e235c34fae26aafaaa02a381897cb4cb8cc867e2d"
+      }
+    },
+    "ADJGA-PRV-014": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A broadening change made without added premium applies automatically to policies in force.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Sections I and II, Condition A, Liberalization Clause",
+          "quote": "If we make a change which broadens coverage under this edition of our policy without additional premium charge, that change will automatically apply to your insurance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf2eab09bca37b45904836b4d943d14fa21f4c86b3e405fa694a2b1df66bf4df",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The HO 00 03 05 11 Liberalization Clause says a broadening change under the same edition without added premium automatically applies. The stem gives a free broadening, so no endorsement, renewal or request is needed, and the program revision exception is not raised.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-PRV-015": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The mortgageholder is still paid when the claim is denied because of the insured's own acts.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 2, Mortgageholders",
+          "quote": "If we deny your claim because of your acts or because you have failed to comply with the terms of this Coverage Part, the mortgageholder will still have the right to receive loss payment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db1f3a394acc41c9a0ee683d20c6212486bcf05b61126609878261ab9ca9d563",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 condition F.2.d keeps the mortgageholder's right to loss payment when the owner's claim is denied for the owner's acts. Condition F.2.c shows foreclosure is irrelevant, and nothing requires the owner's consent, so only possible payment is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-PRV-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The mortgagee submits a sworn statement of loss within 60 days after notice of the owner's failure to do so.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition L, Mortgage Clause",
+          "quote": "Submits a signed, sworn statement of loss within 60 days after receiving notice from us of your failure to do so."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "960175fe36dc6614725c321a55346d6869d5f71ec0d9523c4aec359c73cef03f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition L.2.c requires the mortgagee's sworn statement within 60 days after the insurer's notice that the owner failed to send one. The 20-day appraiser period and the 30-day option period are for other steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-PRV-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The property goes back to the insured at the insured's option.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 5, Recovered Property",
+          "quote": "At your option, the property will be returned to you."
+        },
+        {
+          "claim": "The insured then returns the amount paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 5, Recovered Property",
+          "quote": "You must then return to us the amount we paid to you for the property."
+        },
+        {
+          "claim": "The insurer pays recovery expenses.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 5, Recovered Property",
+          "quote": "We will pay recovery expenses and the expenses to repair the recovered property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f77b652141c9ee047c9ed3648f227440f8f2c11701468c5705547108a730760e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 5 returns the property at the insured's option and says the insured must then return the amount paid. It makes the insurer pay recovery expenses and says nothing of market value or waiving claims.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-PRV-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Appraisal deals with the value of the property or the amount of loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 2, Appraisal",
+          "quote": "If we and you disagree on the value of the property or the amount of loss, either may make written demand for an appraisal of the loss."
+        },
+        {
+          "claim": "The insurer keeps its right to deny the claim.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 2, Appraisal",
+          "quote": "If there is an appraisal, we will still retain our right to deny the claim."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2cacfcb6620f4f3bedfeb3fb165d492f956122ebbb838000bda0c1dd91498fa",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 2 limits appraisal to value and amount and says the insurer still retains the right to deny the claim. The decision agreed to by two is binding, so the amount cannot be cut, redone or put to a new umpire.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-HOM-028": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A decision agreed to by any two of the two appraisers and the umpire sets the amount of loss.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition F, Appraisal",
+          "quote": "If they fail to agree, they will submit their differences to the umpire. A decision agreed to by any two will set the amount of loss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86106665a821147eb7d16e6a2b2353b2ba66db56553baf28333799b94c0c673e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition F sends differences to the umpire and sets the loss by a decision agreed to by any two. Unanimity, the parties' own agreement or the umpire alone is not what the clause requires.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-PRV-104": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The proof of loss is due within 60 days after the insurer's request.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition C, Duties After Loss",
+          "quote": "Send to us, within 60 days after our request, your signed, sworn proof of loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9a33ed80a32f50fd172bce18db9e5c510659ed8eebef3c0687739cf2e77a4d01",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition C.8 requires the sworn proof of loss within 60 days after the insurer's request. The clause does not mention the loss date, the insured's notice or an inspection as the start.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-PRV-105": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Each party chooses an appraiser within 20 days after a written request from the other.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition F, Appraisal",
+          "quote": "each party will choose a competent and impartial appraiser within 20 days after receiving a written request from the other"
+        },
+        {
+          "claim": "If the appraisers cannot agree on an umpire within 15 days, either side may ask a judge to choose.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition F, Appraisal",
+          "quote": "If they cannot agree upon an umpire within 15 days, you or we may request that the choice be made by a judge"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c16d1819e5ed6eb5f08c9db17c3dcdab4b65cd09956d6ff0d65d4dcb05c23887",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition F has each party choose an appraiser within 20 days after the other's written request. The 15 days in the same clause is for agreeing on an umpire, and 10 and 45 days are absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-CPR-002": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Cancellation notice goes to the first named insured.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "We may cancel this policy by mailing or delivering to the first Named Insured written notice of cancellation"
+        },
+        {
+          "claim": "The first named insured is responsible for premium.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "The first Named Insured shown in the Declarations: 1. Is responsible for the payment of all premiums"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "13ae018c8d4769149c6257480368b1ba668d82ff23c2168208167a136b63c2e3",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "IL 00 17 paragraph A.2 lets the insurer cancel by written notice to the first Named Insured, and paragraph E makes that insured responsible for premium. Notice to all insureds, a majority owner or the agent is not what the condition asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf": "b157b4a3d67e763c7c77f1821965fb4eb626319f68fb4ad8f20d61f4eb5d9967"
+      }
+    },
+    "ADJGA-PRV-021": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "When the insured cancels, a short-rate table leaves the insurer with more than the pro rata premium.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Five, Premium",
+          "quote": "If you cancel, final premium will be more than pro rata; it will be based on the time this policy was in force, and increased by our short-rate cancelation table and procedure."
+        },
+        {
+          "claim": "A pro rata refund applies when the insurer cancels, and the insured who cancels may get less.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf",
+          "edition": "ISO Common Policy Conditions, IL 00 17 11 98",
+          "locator": "Common Policy Conditions, paragraphs A and E",
+          "quote": "If we cancel, the refund will be pro rata. If the first Named Insured cancels, the refund may be less than pro rata."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab0b87665e5a36ded330b1f8aa6af4544de0591faa23504381ea273505c516ea",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Part Five of the WC policy says final premium on the insured's cancellation is more than pro rata under the short-rate table, and IL 00 17 A.5 contrasts pro rata refunds when the insurer cancels. Keeping more than pro rata excludes flat and pro rata.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf": "b157b4a3d67e763c7c77f1821965fb4eb626319f68fb4ad8f20d61f4eb5d9967"
+      }
+    },
+    "ADJGA-PRV-007": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A warranty is a stipulation that is part of the contract and must be strictly complied with.",
+          "url": "https://www.law.cornell.edu/wex/warranty",
+          "edition": "Cornell Legal Information Institute, Wex, read 2026-12-22",
+          "locator": "Wex entry: warranty",
+          "quote": "In contracts, a warranty is a stipulation that makes part of the contract. Therefore, the warrantor must strictly comply with the warranty."
+        },
+        {
+          "claim": "An insurance warranty is a strict requirement for coverage to exist.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 9.3, Distinguishing Characteristics of Insurance Contracts",
+          "quote": "they are stringent requirements that insureds must follow for coverage to exist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d43d54356c87957feabc3710fb53a4dd0f4d38775b3afbc924da5e961afb74a",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Wex defines a contract warranty as a stipulation that is part of the contract and must be strictly complied with, and section 9.3 calls insurance warranties stringent requirements for coverage. A representation is only a statement made in negotiation, so strict performance points to a warranty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/warranty": "330a7fc1c3683051ce00312394214d5046b30907e78b508c889b75499a7fc689",
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html": "2bd73787f2cb480e837c792192b96c1dd80cabc0efc59f42c8f867b577872573"
+      }
+    },
+    "ADJGA-PRV-010": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A minor may enter into a contract, but it may be voided.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 9.2, Requirements of a Contract, Competent Parties",
+          "quote": "Minors may enter into contracts, but such contracts may be voided (or terminated)."
+        },
+        {
+          "claim": "On reaching majority the person may ratify or reject the contract.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 9.2, Requirements of a Contract, Competent Parties",
+          "quote": "the young person may ratify or reject the contract"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6bc47b6793e8d1243873000b420e4716bf0bc1db95fdf2206a8bf5c845f983e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 9.2 says minors may enter contracts that may be voided, and that the minor may void or ratify at majority. That makes the contract valid until the minor acts, not void, and the option belongs to the minor alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html": "df2f0a7c1b09964882b428d9343027ed3e504525e15c2777da7754e405405208"
+      }
+    },
+    "ADJGA-PRV-106": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Recovery rights do not apply under Part D against a person using the covered auto with a reasonable belief of entitlement.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part F, General Provisions, Our Right To Recover Payment",
+          "quote": "However, our rights in this Paragraph (A.) do not apply under Part D, against any person using \"your covered auto\" with a reasonable belief that that person is entitled to do so."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2b728fbaa0eaa52bdaea833d873f37ff1d4bdf01784f3b6bc3e6960c0ac8926",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part F says the subrogation right does not apply under Part D against a person using the covered auto with a reasonable belief of entitlement. The friend had permission, so nothing can be recovered, in full or in part.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-PRV-107": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A written waiver is allowed prior to a loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00900788.pdf",
+          "edition": "ISO Commercial Property Conditions, CP 00 90 07 88",
+          "locator": "Condition I, Transfer Of Rights Of Recovery Against Others To Us",
+          "quote": "Prior to a loss to your Covered Property or Covered Income."
+        },
+        {
+          "claim": "A waiver has to be in writing.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00900788.pdf",
+          "edition": "ISO Commercial Property Conditions, CP 00 90 07 88",
+          "locator": "Condition I, Transfer Of Rights Of Recovery Against Others To Us",
+          "quote": "But you may waive your rights against another party in writing:"
+        },
+        {
+          "claim": "After a loss, a waiver is allowed only for listed parties.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00900788.pdf",
+          "edition": "ISO Commercial Property Conditions, CP 00 90 07 88",
+          "locator": "Condition I, Transfer Of Rights Of Recovery Against Others To Us",
+          "quote": "After a loss to your Covered Property or Covered Income only if, at time of loss, that party is one of the following"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18818b71eda567a3f4f626eb40197bbc8b8a6513fa5fd32cbc008c6cff992e45",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 90 condition I allows a written waiver prior to loss, and after loss only for another insured, an affiliated business firm or a tenant. An unrelated contractor is none of these, so only before a loss is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00900788.pdf": "2c290e176ce987816b7ec9fe585a5275b8d270d77f0a005a5759e105c36b3ba9"
+      }
+    },
+    "ADJGA-PRV-108": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "No insured makes a payment or incurs an expense without consent except at its own cost, other than for first aid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section IV, Condition 2, Duties, paragraph d",
+          "quote": "No insured will, except at that insured's own cost, voluntarily make a payment, assume any obligation, or incur any expense, other than for first aid, without our consent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c79cd31b3d972e983afa468f9d143df61c5d1a9ddbf6ce1e4b508c7f3a47f9a4",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 condition 2.d bars voluntary payments, obligations and expenses without consent, except at the insured's own cost, other than for first aid. Repairs, settlements and later doctor visits are all within the bar.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-CON-002": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Morale hazard is carelessness, which often comes from having an insurer to pay.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "Rather, morale hazards involve attitudes of carelessness and lack of concern."
+        },
+        {
+          "claim": "The indifference occurs because an insurer will pay.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "Often, such lack of concern occurs because a third party (such as an insurer) is available to pay for losses."
+        },
+        {
+          "claim": "Moral hazard involves dishonesty, such as causing a loss for gain.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.4, Perils and Hazards",
+          "quote": "They involve dishonesty on the part of people who take out insurance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40327191ec048e0b85a3a37a991c4eb779ff8761f9e19e1ed4334b0b47ef8672",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 1.4 defines morale hazard as carelessness and lack of concern that often arises because an insurer will pay, and gives not locking as an example. It says nothing dishonest is involved, which excludes moral hazard, and an attitude is not a physical condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html": "d0699437e0a97a9253ac491baa2174225e60c35343321105f7dc0f3c1f4bce58"
+      }
+    },
+    "ADJGA-CON-005": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Indirect or consequential losses are nonphysical losses such as lost business.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.3, Types of Risks",
+          "quote": "are nonphysical losses such as loss of business"
+        },
+        {
+          "claim": "The damaged property and ruined stock are the direct loss.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 1.3, Types of Risks",
+          "quote": "If a firm experiences a fire in the warehouse, the direct cost is the cost of rebuilding and replacing inventory."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "655490b8a5324ff656ccbb7618fc9e88e8ea21bde9d9123ff50b87a89304ef74",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 1.3 treats the cost of replacing damaged inventory as a direct loss and defines indirect or consequential loss as nonphysical, such as lost business. The stock is physically ruined, so both indirect labels fail, and no one is claiming against the store.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html": "cdbc6dad21fd6e37f327a7d85ad2c2ef051beeb53253d21610df1679e3b99610"
+      }
+    },
+    "ADJGA-CON-010": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A coinsurance clause requires insurance equal to a set percentage of value, with proportional payment of loss if too little is carried.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 11.1, Property Risks",
+          "quote": "first, it requires you to carry an amount of insurance equal to a specified percentage of the value of the property if you wish to be paid the amount of loss you incur in full, and second, it stipulates a proportional payment of loss for failure to carry sufficient insurance"
+        },
+        {
+          "claim": "The first step multiplies the property's value by the coinsurance percentage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Multiply the value of Covered Property at the time of loss by the Coinsurance percentage"
+        },
+        {
+          "claim": "The limit is then divided by that figure.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Divide the Limit of Insurance of the property by the figure determined in Step (1)"
+        },
+        {
+          "claim": "The loss before the deductible is multiplied by the resulting fraction.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section F, Additional Condition 1, Coinsurance",
+          "quote": "Multiply the total amount of loss, before the application of any"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.80*400000",
+          "result": "320,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "240000/320000*60000",
+          "result": "45,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "36fcdbd12bd0e5a01714f455542cad757d5311cad1111379366c8c80bd11e191",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The coinsurance steps in CP 00 10 F.1 give 0.80 x 400,000 = 320,000, then 240,000 / 320,000 = 0.75, and 0.75 x 60,000 = 45,000, below the limit. I recomputed each step, and the other figures leave out the clause or misuse a ratio.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html": "81181c20545e560131dc6df1aed132e64e2892d2a88db55406046c74f780775c",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-CON-011": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "For a pair or set the insurer may restore the set or pay the difference in its value before and after the loss.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition E, Loss to a Pair or Set",
+          "quote": "In case of loss to a pair or set we may elect to: 1. Repair or replace any part to restore the pair or set to its value before the loss; or 2. Pay the difference between actual cash value of the property before and after the loss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad9af878eda80c76441ca0397667919b836a1efab501727aa3711f5187004ce9",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition E lets the insurer restore the set or pay the difference between actual cash value before and after the loss. If it does not restore, the payment is the drop in value, not the whole pair, a half share or one item's price.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-CON-014": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The commercial property form bars abandonment to the insurer.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 1, Abandonment",
+          "quote": "There can be no abandonment of any property to us."
+        },
+        {
+          "claim": "Taking the property is the insurer's option.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 4, Loss Payment",
+          "quote": "Take all or any part of the property at an agreed or appraised value"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34ebdb629adffe5b8a09a048511e9c03b4b247af8c159b81411ed6f25f06db8f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 1 says there can be no abandonment of any property to the insurer. Loss Condition 4.a(3) makes taking property the insurer's option, so no exception exists for a total loss, a sworn proof or a period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-CON-018": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Estoppel stops an insurer from denying coverage it led the insured to believe existed.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-01-agency-law-application-to-insu.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 9.1, Waiver and Estoppel",
+          "quote": "occurs when the insurer or its agent has led the insured into believing that coverage exists and, as a consequence, the insurer cannot later claim that no coverage existed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8694723076b2d15cad1affdae8a1edd7514bb05c504dfb13572db0f052192b2f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 9.1 says estoppel occurs when the insurer or its agent leads the insured to believe coverage exists, so the insurer cannot later claim there was none. Subrogation, adhesion and rescission do not prevent such a denial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-01-agency-law-application-to-insu.html": "a645d8c8631a93ffd1b8daf3043d5ddb842d26cadfc077b3720060f4c8ac439e"
+      }
+    },
+    "ADJGA-CON-020": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An occurrence is an accident and includes continuous or repeated exposure to the same harmful conditions.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 13, Occurrence",
+          "quote": "\"Occurrence\" means an accident, including continuous or repeated exposure to substantially the same general harmful conditions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79693871a09e2fc879d11b15b051967c711a8eff5ffb4e6eb7c9328941e1106f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 definition 13 says an occurrence is an accident, including continuous or repeated exposure to substantially the same harmful conditions, which describes months of fumes. Peril, aggregate and proximate cause are not defined that way in the form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-CON-021": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Under partial comparative negligence only a person less than 50 percent at fault recovers.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-01-nature-of-the-liability-exposu.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 12.1, Defenses against Liability, Comparative negligence",
+          "quote": "only the individual less than 50 percent at fault in causing harm receives compensation"
+        },
+        {
+          "claim": "Under the complete rule both parties share damages by their level of fault, so a driver mostly at fault still recovers a share.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-01-nature-of-the-liability-exposu.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 12.1, Defenses against Liability, Comparative negligence",
+          "quote": "damages are shared by both parties in relation to their levels of responsibility for fault"
+        },
+        {
+          "claim": "Modified comparative negligence bars a plaintiff at 50% or more, or 51% or more, so 60% at fault recovers nothing under either form.",
+          "url": "https://www.law.cornell.edu/wex/comparative_negligence",
+          "edition": "Cornell Legal Information Institute, Wex, last reviewed July 2022, read 2026-12-22",
+          "locator": "Wex entry: comparative negligence, Modified Comparative Negligence",
+          "quote": "the plaintiff may not recover damages if they are assigned 51% or more of the fault"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b95fec5d70f5365fc78b9f3e69c708aec1a4e44332a4bcbdc084c0dfe8dc33fe",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 12.1 pays only the party less than 50 percent at fault under the partial rule, and Wex bars recovery at 50% or at 51% or more. A driver at 60% is barred under each form. The remaining 40% share in the explanation is right for the pure rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-01-nature-of-the-liability-exposu.html": "2e30a2350a99ff7aa0e12ee83eda278226016e951845853335c0f38165a7ff39",
+        "https://www.law.cornell.edu/wex/comparative_negligence": "c6f55d70598ae5e0a64690b79a99083d7b1bd8042014b0f0a732667e6e898d3f"
+      }
+    },
+    "ADJGA-CON-023": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An employer answers for employees' negligence within the scope of employment, which is vicarious liability.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22",
+          "locator": "Chapter 7, Negligence",
+          "quote": "an employer is responsible for the negligence of his employees if they were acting in the scope of employment. This rule of vicarious liability is often called respondeat superior"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a173e889a00a6e4815d3f19fdf4212bbd475ed1e4247b60ffa8a40bae4c5a98",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The negligence chapter says an employer is responsible for employees' negligence in the scope of employment and names this vicarious liability. The driver was on the route, and the stem rests on negligence, so strict, contractual and contributory do not fit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html": "e71f94a3a25c6b0004a6acfea5090ce01cd7794de8c4f972eba0213c95c0f5f7"
+      }
+    },
+    "ADJGA-TRM-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The law covers a one or two family residential building in Georgia insured against fire and owned by a natural person.",
+          "url": "https://www.legis.ga.gov/api/legislation/document/20152016/160382",
+          "edition": "Georgia S.B. 137 (2016), as passed, O.C.G.A. 33-32-5",
+          "locator": "Section 1, O.C.G.A. 33-32-5(a), lines 11 to 13",
+          "quote": "one or two family residential building or structure located in this state against loss by fire"
+        },
+        {
+          "claim": "The exception is for a loss within 30 days of the original effective date.",
+          "url": "https://www.legis.ga.gov/api/legislation/document/20152016/160382",
+          "edition": "Georgia S.B. 137 (2016), as passed, O.C.G.A. 33-32-5",
+          "locator": "Section 1, O.C.G.A. 33-32-5(a), line 18",
+          "quote": "the date of the policy or its renewal and the loss, provided that, if loss occurs within 30"
+        },
+        {
+          "claim": "The insured is then entitled to the actual loss.",
+          "url": "https://www.legis.ga.gov/api/legislation/document/20152016/160382",
+          "edition": "Georgia S.B. 137 (2016), as passed, O.C.G.A. 33-32-5",
+          "locator": "Section 1, O.C.G.A. 33-32-5(a), line 19",
+          "quote": "days of the original effective date of the policy, the insured shall be entitled to the actual"
+        },
+        {
+          "claim": "Payment does not exceed the sum insured.",
+          "url": "https://www.legis.ga.gov/api/legislation/document/20152016/160382",
+          "edition": "Georgia S.B. 137 (2016), as passed, O.C.G.A. 33-32-5",
+          "locator": "Section 1, O.C.G.A. 33-32-5(a), line 20",
+          "quote": "loss sustained not exceeding the sum insured."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d50db17ef23a9bb05057085d8d5f50cbf8177f7b50403e75d47e60ede241ac46",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "O.C.G.A. 33-32-5(a) as revised by SB 137 replaces the conclusive value with actual loss, not above the sum insured, for a loss within 30 days of the original effective date. Day 20 of a first policy on an individual's burned house falls there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.legis.ga.gov/api/legislation/document/20152016/160382": "9ec4c18380d08f6b9b39f4bd7ed92e6b7be18683f2c4664d75cd9194893b123c"
+      }
+    },
+    "ADJGA-TRM-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Actual cash value is replacement cost at the time of loss less physical depreciation.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 9.3, Actual Cash Value",
+          "quote": "the replacement cost at the time of the loss, less physical depreciation, including obsolescence"
+        },
+        {
+          "claim": "A straight deductible is subtracted from the loss before the insurer pays.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 11.1, Deductibles",
+          "quote": "If you have a loss of $800, therefore, you pay $200 and the insurer pays $600."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000-0.40*20000",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000-0.40*20000-1000",
+          "result": "11,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b46c861f4f50452902c7915568c8e7d24d89af45300902d3f765c1c8d29262bb",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 9.3 defines actual cash value as replacement cost less depreciation and section 11.1 subtracts a straight deductible from the loss. I recomputed 20,000 - 8,000 = 12,000 and 12,000 - 1,000 = 11,000, so the other sums skip or misorder a step.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html": "2bd73787f2cb480e837c792192b96c1dd80cabc0efc59f42c8f867b577872573",
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html": "81181c20545e560131dc6df1aed132e64e2892d2a88db55406046c74f780775c"
+      }
+    },
+    "ADJGA-TRM-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An owner's building is vacant unless at least 31% of its total square footage is rented and used, or used by the owner.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "Such building is vacant unless at least 31% of its total square footage is"
+        },
+        {
+          "claim": "Rented space counts when the tenant uses it for customary operations.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "Rented to a lessee or sub-lessee and used by the lessee or sublessee to conduct its customary operations"
+        },
+        {
+          "claim": "Owner use for customary operations counts.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "Used by the building owner to conduct customary operations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0ce15aefe65ceaf1de1397da29c389502482e3155694e38a0d91db28e378e3a1",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 6.a(1)(b) treats an owner's building as vacant unless at least 31% of its square footage is rented and used, or used by the owner, for customary operations. The other shares are not in the condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-104": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The loss is first reduced as the coinsurance condition requires.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section D, Deductible",
+          "quote": "we will first reduce the amount of loss if required by the Coinsurance Condition or the Agreed Value Optional Coverage"
+        },
+        {
+          "claim": "The deductible is then subtracted from the adjusted amount.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section D, Deductible",
+          "quote": "we will then subtract the Deductible from the adjusted amount of loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e0d03e05e64065ebd4b3bc9af6a298725ca5990ebc6a0bb98ad918e5c63375b",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section D first reduces the loss for coinsurance, then subtracts the deductible, then compares the result with the limit. This order excludes a deductible taken before the penalty, after the limit, or only in a total loss.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-105": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The form pays up to $1,000 for fire department service charges.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.4.c, Fire Department Service Charge",
+          "quote": "we will pay up to $1,000 for your liability for fire department service charges"
+        },
+        {
+          "claim": "No deductible applies.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.4.c, Fire Department Service Charge",
+          "quote": "No Deductible applies to this Additional Coverage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "099dd2a06844164e701ef5df8b42d7e226d631a242ceacd39b8fc657ef0ddfbc",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section A.4.c pays up to $1,000 for fire department service charges and states that no deductible applies. No such sentence appears under debris removal, pollutant cleanup or increased cost of construction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-106": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Coverage ends at the first of policy expiry, 30 days, or the report of values.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.5.a, Newly Acquired Or Constructed Property",
+          "quote": "coverage will end when any of the following first occurs"
+        },
+        {
+          "claim": "The time limit is 30 days after the property is acquired.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.5.a, Newly Acquired Or Constructed Property",
+          "quote": "30 days expire after you acquire the property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91771fb79fc9f89257d131018378773a371cdab3e98ede08a0f77528ddb1eafd",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section A.5.a(3) ends the newly acquired property extension at the first of policy expiry, 30 days after purchase or a report of values. The stem says it is unreported and midterm, so 30 days is the longest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-107": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A student's property is covered at the school residence if the student was there within the 90 days before the loss.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, Coverage C, Theft",
+          "quote": "is covered while at the residence the student occupies to attend school as long as the student has been there at any time during the 90 days immediately before the loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a90f78300a5517dd01e94fe791a60db6302ffda9eb49eb6f560713c440a847c5",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The theft peril in HO 00 03 05 11 covers a student's property at school if the student was there at any time in the 90 days before the loss. The stem names the 2011 edition, so earlier shorter periods do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-TRM-108": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The form does not pay for missing property when the only evidence is a shortage found on inventory.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "Section C, Limitations",
+          "quote": "Property that is missing, where the only evidence of the loss or damage is a shortage disclosed on taking inventory"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0b06d93816e312f61f43eaaba44aff66c28b1b8d1c9ccae87f3fc74d025df11",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 10 30 limitation C.1.e bars payment for missing property when the only evidence is a shortage found on taking inventory or nothing shows what happened. Both facts are in the stem, so no full, partial or reduced payment is due.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf": "4536d8d7b70aa4896c591bcabdd8853950ae8e4285233345b021a7bb8a57763b"
+      }
+    },
+    "ADJGA-TRM-109": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The deductible is subtracted from the amount of loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section D, Deductible",
+          "quote": "we will then subtract the Deductible from the adjusted amount of loss"
+        },
+        {
+          "claim": "The insurer pays the result or the limit, whichever is less.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section D, Deductible",
+          "quote": "will pay the resulting amount or the Limit of Insurance, whichever is less"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "230000-5000",
+          "result": "225,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "0e6c66c14d0f3ce58e6981de8a1fae68a1ee7dac0c77be8ada2f93b8be474a9e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section D subtracts the deductible from the loss and pays the result or the limit, whichever is less. I recomputed 230,000 - 5,000 = 225,000, which is above the 200,000 limit, so the limit is paid.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-110": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "After an actual cash value settlement, the insured may claim replacement cost by notice within 180 days.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section G.3, Replacement Cost",
+          "quote": "if you notify us of your intent to do so within 180 days after the loss or damage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51146ac6e37d592c693003693ac6a5269f11d0323adeff2fa4e3a3969faa5587",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section G.3.c lets an insured paid on actual cash value still claim replacement cost by notice of intent within 180 days after the loss. The proof of loss period of 60 days and the other periods are not in that paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-111": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "With a franchise deductible the entire loss is paid once it equals the deductible.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 11.1, Deductibles",
+          "quote": "once the amount of loss equals the deductible, the entire loss is paid in full"
+        },
+        {
+          "claim": "With a straight deductible the insured pays the deductible amount of every larger loss.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 11.1, Deductibles",
+          "quote": "In addition, you pay $200 of every loss in excess of that amount."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b795a3f050d5078ac632857ffdb3a03bd9f1def4be6b1fdafe1fe4da0fc52b25",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 11.1 says that under a franchise deductible the entire loss is paid in full once it equals the deductible. The 1,500 loss is above 1,000, so all of it is paid, while a straight deductible would leave 500.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html": "81181c20545e560131dc6df1aed132e64e2892d2a88db55406046c74f780775c"
+      }
+    },
+    "ADJGA-TRM-112": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Sold but undelivered stock is valued at selling price less discounts and expenses otherwise incurred.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 7, Valuation",
+          "quote": "you have sold but not delivered at the selling price less discounts and expenses you otherwise would have had"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79462f29e2abaef91b5d241d75d0bc1dae9c2b5fab1c7eebae64a0b9cc3341f8",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 7.c values stock sold but not delivered at selling price less discounts and expenses the insured otherwise would have had. This overrides the general actual cash value rule in 7.a, and cost to make is not the measure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-TRM-113": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Without the insured's knowledge and written consent an adjuster may not acquire an interest in salvage.",
+          "url": "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download",
+          "edition": "Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021",
+          "locator": "Section 4, O.C.G.A. 33-23-43.8(g)(3), line 307",
+          "quote": "Without the knowledge and consent of the insured in writing, acquire an interest in"
+        },
+        {
+          "claim": "The rule covers salvage from a claim the adjuster handled.",
+          "url": "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download",
+          "edition": "Georgia H.B. 254 (2021), as passed House and Senate, Act 185, effective July 1, 2021",
+          "locator": "Section 4, O.C.G.A. 33-23-43.8(g)(3), line 308",
+          "quote": "salvaged property that is the subject of a claim adjusted by such adjuster."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d3a762e8a6361b98a4070c5bb6c5b7d6725517af81e70da12fb69e073b17788",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "O.C.G.A. 33-23-43.8(g)(3) bars an adjuster from acquiring an interest in salvage from a claim the adjuster handled without the insured's knowledge and written consent. The subsection names no insurer, Commissioner or mortgagee consent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://gov.georgia.gov/document/2021-signed-legislation/hb-254/download": "f90cdb0246e66218b5c31807852dee217fe520e5f57ef8f861c70849cae42189"
+      }
+    },
+    "ADJGA-PRV-018": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Pro rata sharing uses the ratio of one policy's limit to all insurance covering the loss.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition G, Other Insurance",
+          "quote": "we will pay only the proportion of the loss that the limit of liability that applies under this policy bears to the total amount of insurance covering the loss"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000+300000",
+          "result": "400,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000/400000*40000",
+          "result": "10,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "08b5b6fb193aa40dcea922e4ed5a58d6cab8cc277ba3157bd396c76d0355be21",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition G.1 pays the proportion that this policy's limit bears to all insurance on the loss. I recomputed 100,000 / 400,000 x 40,000 = 10,000 for Policy A, so an equal split, a ratio of the two limits and Policy B's share are wrong.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-001": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The HO-5 form insures Coverages A, B and C against risk of direct physical loss.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf",
+          "edition": "ISO Homeowners 5 Comprehensive Form, HO 00 05 10 00",
+          "locator": "Section I, Perils Insured Against",
+          "quote": "We insure against risk of direct physical loss to property described in Coverages A, B and C."
+        },
+        {
+          "claim": "The HO-5 covers contents and real property on an open perils basis.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.1, Homeowners forms",
+          "quote": "Form HO-5 provided contents and real property coverage on an open perils basis."
+        },
+        {
+          "claim": "In the HO-3 personal property is insured only for listed perils.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, Coverage C",
+          "quote": "We insure for direct physical loss to the property described in Coverage C caused by any of the following perils unless the loss is excluded"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de941aeafcdb3475c492fb32f39bdce1b477c8f69e137c3e237183d5b1bc6079",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO 00 05 insures Coverages A, B and C against risk of direct physical loss, so contents are open perils. HO-3 Coverage C lists perils, section 13.1 shows HO-2 and HO-8 contents on named perils, and the HO-3 needs an endorsement to match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf": "a477a94ebcc06e4c5a23362dcae0086bf2086afbe40263cf05ed6b8459292fac",
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html": "fc67a970db36399b8e34044ab1998d55d291ab26428d54f8f4ba7958ac019a2d",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-003": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The HO-8 pays no more than the cost of common materials and methods that are functionally equivalent.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/HO00081000.pdf",
+          "edition": "ISO Homeowners 8 Modified Coverage Form, HO 00 08 10 00",
+          "locator": "Section I, Conditions, Loss Settlement",
+          "quote": "no more than the cost of using common construction materials and methods where functionally equivalent to and less costly than obsolete, antique or custom construction materials and methods"
+        },
+        {
+          "claim": "Form 8 is written for older homes and does not value the building at replacement cost new.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.1, Homeowners forms",
+          "quote": "Form 8 is for older homes that may involve special hazards. The valuation provision used in form 8 on the building is actual cash value, not replacement cost new."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4224ccdbcca121e5ae03d37f262afe9efe5534649414414a9452d00e5ecba068",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The HO 00 08 loss settlement condition caps repair at common construction materials and methods that are functionally equivalent to obsolete, antique or custom ones. The HO-3 pays replacement cost with like kind and quality, and the HO-6 is a unit owner's form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/HO00081000.pdf": "759881478d1cea0df374b7bf0c3215202a66d2a3a659083062fbaa162ebcbb05",
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html": "fc67a970db36399b8e34044ab1998d55d291ab26428d54f8f4ba7958ac019a2d"
+      }
+    },
+    "ADJGA-HOM-005": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The Coverage B limit is 10 percent of the Coverage A limit and is additional insurance.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage B, paragraph 3",
+          "quote": "The limit of liability for this coverage will not be more than 10% of the limit of liability that applies to Coverage A. Use of this coverage does not reduce the Coverage A limit of liability."
+        },
+        {
+          "claim": "The 5 percent figure is the trees, shrubs and plants limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverage 3, Trees, Shrubs and Other Plants",
+          "quote": "We will pay up to 5% of the limit of liability that applies to the dwelling for all trees, shrubs, plants or lawns."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c3ee5dbe56be0a541a8b0f36633f62716f7e20d12b173f61442c59184ff0bf9d",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Coverage B paragraph 3 caps other structures at 10% of Coverage A without reducing that limit. The 5% figure in the same form belongs to trees, shrubs and plants, and 20% and 50% are not Coverage B limits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-008": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Civil authority loss of use is limited to two weeks.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 13.1, Homeowners forms",
+          "quote": "additional living expense and fair rental value loss will be paid for a period not exceeding two weeks"
+        },
+        {
+          "claim": "When authorities bar use of the home because of damage next door, loss of use applies for no more than two weeks.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage D, paragraph 3, Civil Authority Prohibits Use",
+          "quote": "If a civil authority prohibits you from use of the \"residence premises\" as a result of direct damage to neighboring premises by a Peril Insured Against, we cover the loss as provided in 1. Additional Living Expense and 2. Fair Rental Value above for no more than two weeks."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "089fba35de2168ff092c3fd898491bae6381d236b78981eed5a1ba73b7369dc7",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Coverage D paragraph 3 pays for no more than two weeks when a civil authority bars use because of damage to neighboring premises by an insured peril. Section 13.1 agrees, and a check of commentary on the 2022 form shows the same two weeks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html": "fc67a970db36399b8e34044ab1998d55d291ab26428d54f8f4ba7958ac019a2d",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-014": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The dwelling exclusions apply to Coverages A and B.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, Coverages A and B, paragraph 2.c",
+          "quote": "We do not insure, however, for loss: a. Excluded under Section I"
+        },
+        {
+          "claim": "Loss caused by animals owned or kept by an insured is excluded from the open perils dwelling coverage.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Perils Insured Against, Coverages A and B, paragraph 2.c",
+          "quote": "Nesting or infestation, or discharge or release of waste products or secretions, by any animals; or (i) Animals owned or kept by an \"insured\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "96c2ab78cac517d66e08a4360eab888f50e5a1be177c92b105dba9108951f310",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Section I exclusion A.2.c(6)(i) removes loss to the dwelling caused by animals owned or kept by an insured. A door frame is part of the dwelling, and the exclusion has no dollar threshold, so accident and vandalism labels do not restore cover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-016": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Debris removal is within the limit, with an additional 5 percent of the limit when damage plus removal exceeds it.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverage 1, Debris Removal",
+          "quote": "This expense is included in the limit of liability that applies to the damaged property. If the amount to be paid for the actual damage to the property plus the debris removal expense is more than the limit of liability for the damaged property, an additional 5% of that limit is available for such expense."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8315b07b42828986338d546929fa8553568005bfcc8c190a750697eaf2ed5fd3",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Additional Coverage 1.a includes debris removal in the limit, and makes an additional 5% of that limit available when damage plus removal exceeds it. The stem has the limit used up, so 5% is the extra amount.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-020": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Coverage F pays necessary medical expenses incurred or medically ascertained within three years of the accident.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Coverage F, Medical Payments to Others",
+          "quote": "We will pay the necessary medical expenses that are incurred or medically ascertained within three years from the date of an accident causing \"bodily injury\"."
+        },
+        {
+          "claim": "The commercial general liability medical payments period is one year.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage C, Medical Payments",
+          "quote": "The expenses are incurred and reported to us within one year of the date of the accident"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f1c6c0d036acab5599c37b528a5122581646034bac89cfafe41d4380828dda37",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Coverage F pays necessary medical expenses incurred or medically ascertained within three years of the accident. CG 00 01 Coverage C confirms that the one-year period is the general liability one, and two and five years are in neither form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-HOM-021": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Section II excludes bodily injury arising out of a business conducted from an insured location.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Exclusions, paragraph E",
+          "quote": "\"Bodily injury\" or \"property damage\" arising out of or in connection with a \"business\" conducted from an \"insured location\" or engaged in by an \"insured\""
+        },
+        {
+          "claim": "The business exclusion applies to both Coverages E and F.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section II, Exclusions, paragraph E",
+          "quote": "Coverages E and F do not apply to the following"
+        },
+        {
+          "claim": "A part-time trade or occupation counts as a business.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Definitions, Business",
+          "quote": "A trade, profession or occupation engaged in on a full-time, part-time or occasional basis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22cef658e136ee5f1272947cb03ad9f09fb907394266cdbeb903c1acc9b1b4fe",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 exclusion E.2 applies to Coverages E and F and removes injury arising out of a business conducted at the insured location. Preparing returns for paying clients is an occupation under definition 3.a even if occasional, and the $2,000 exception modifies only other activities in 3.b.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-HOM-024": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Dwelling policy Coverage D pays the fair rental value of the part of the location rented to others.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions",
+          "locator": "DP 00 01 and DP 00 03, Coverages and Perils Insured Against",
+          "quote": "we cover the fair rental value of that part of the Described Location rented to others or held for rental by you"
+        },
+        {
+          "claim": "Dwelling policy Coverage E is additional living expense.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions",
+          "locator": "DP 00 01 and DP 00 03, Coverages and Perils Insured Against",
+          "quote": "E. Coverage E – Additional Living Expense 1. If a loss to property described in Coverage A, B or C"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9fbb9136052469563788fcf5b61019b4ebc222fb12f3366de872b0ba49f44c33",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "The dwelling policy's Coverage D pays the fair rental value of the part of the location rented to others, less expenses that stop. Coverage E covers additional living expense, and repairs to a garage belong to the building coverages, so lost rent is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0"
+      }
+    },
+    "ADJGA-DWL-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Up to 10% of Coverage A may be used for other structures.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions",
+          "locator": "DP 00 01, Other Coverages 1, Other Structures",
+          "quote": "You may use up to 10% of the Coverage A limit of liability for loss by a Peril Insured Against to other structures described in Coverage B."
+        },
+        {
+          "claim": "The payment reduces Coverage A for the same loss.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions",
+          "locator": "DP 00 01, Other Coverages 1, Other Structures",
+          "quote": "Payment under this coverage reduces the Coverage A limit of liability by the amount paid for the same loss."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "215a4dcb0086e01bc56fd37b637a77638e5c2cd389a93cf3b3f8aef29076d586",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "DP 00 01 Other Coverages 1 lets the insured use up to 10% of Coverage A for other structures and says payment reduces the Coverage A limit for the same loss. The contrasting additional insurance wording is in the broader form, so no effect is wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0"
+      }
+    },
+    "ADJGA-ADJ-024": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "It is built on a permanent chassis.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-sec3280-2.pdf",
+          "edition": "24 CFR 3280.2, April 1, 2024 edition",
+          "locator": "24 CFR 3280.2, Manufactured home",
+          "quote": "which is built on a permanent chassis and designed to be used as a dwelling with or without a permanent foundation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40391625619ed8ebfe1bf686f40283690390b9de38ad6cf72142a5738b939b0e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "24 CFR 3280.2 defines a manufactured home as built on a permanent chassis and usable with or without a permanent foundation. The phrase with or without excludes a required foundation, slab or piers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title24-vol5/pdf/CFR-2024-title24-vol5-sec3280-2.pdf": "d374174132e5bc2fc5e637fb3b3ab56aab3ac41cc4b9170eae932c4b2c9c8b55"
+      }
+    },
+    "ADJGA-DWL-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Money, bank notes and coins have a $200 special limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, Special Limits Of Liability, a",
+          "quote": "$200 on money, bank notes, bullion, gold other than goldware"
+        },
+        {
+          "claim": "Coins are in the same class.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, Special Limits Of Liability, a",
+          "quote": "platinum other than platinumware, coins, medals, scrip, stored value cards and smart cards"
+        },
+        {
+          "claim": "Securities have a $1,500 special limit.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, Special Limits Of Liability, b",
+          "quote": "$1,500 on securities, accounts, deeds, evidences of debt"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ab3b9b1e223e96cbcfbf18d68837a5f1d993dcea7a282d0dc8015f723a91ba8",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO 00 03 05 11 Special Limit a is $200 on money, bank notes and coins as one class. The $1,500 limit in b is for securities and similar papers, and $100 and $500 are not special limits for cash in that form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-DWL-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Property removed from endangered premises is covered against any cause for no more than 30 days.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverage 5, Property Removed",
+          "quote": "We insure covered property against direct loss from any cause while being removed from a premises endangered by a Peril Insured Against and for no more than 30 days while removed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "43014d7de34831243676456d2641230b7304f46996aa9d6555aa14fa13bcd2f3",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Additional Coverage 5 covers property against loss from any cause while removed from a premises endangered by an insured peril for no more than 30 days. The other periods do not appear in that clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-DWL-104": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The homeowners inventory shows quantity, description, actual cash value and amount of loss, with bills and receipts attached.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Conditions, C. Duties After Loss, 6",
+          "quote": "Prepare an inventory of damaged personal property showing the quantity, description, actual cash value and amount of loss. Attach all bills, receipts and related documents"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67d6648121c31f6ebfeaae27c87a56cabe59b44407dca7030699203ebcebf673",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "HO-3 Condition C.6 asks for an inventory showing quantity, description, actual cash value and amount of loss, with bills and receipts attached. It names no other value, so replacement cost, purchase price and resale value are not what the inventory must show.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-AUT-005": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Coverage for a vehicle the insured does not own is excess over other collectible insurance.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Liability Coverage",
+          "quote": "any insurance we provide for a vehicle you do not own, including any vehicle while used as a temporary substitute for \"your covered auto\", shall be excess over any other collectible insurance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fdb1a823b69c39047eb29b9fa7f40c15d390722a431d46fc0cab835d51f251e2",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part A Other Insurance makes cover for a vehicle not owned, including a temporary substitute, excess over other collectible insurance. A car borrowed while the covered auto is repaired is such a substitute, so primary, equal and excluded are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-AUT-006": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An additional newly acquired auto is covered if the insurer is asked to insure it within 14 days.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "for this coverage to apply to a \"newly acquired auto\" which is in addition to any vehicle shown in the Declarations, you must ask us to insure it within 14 days after you become the owner"
+        },
+        {
+          "claim": "A replacement vehicle is covered without asking.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Definitions",
+          "quote": "If a \"newly acquired auto\" replaces a vehicle shown in the Declarations, coverage is provided for this vehicle without your having to ask us to insure it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f67f9623a8ba5a2c3e36bf549c7411640230cd2144d9070baf930a9233da8776",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 01 05 definition K.2.a requires a request within 14 days after ownership for an additional vehicle to have liability cover. The 4-day period is only for physical damage when no auto has that cover, and the stem names liability and the edition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-AUT-008": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "These vehicles are excluded from liability coverage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Liability Coverage",
+          "quote": "We do not provide Liability Coverage for the ownership, maintenance or use of: 1. Any vehicle which: a. Has fewer than four wheels"
+        },
+        {
+          "claim": "Vehicles with fewer than four wheels or built mainly for off-road use are excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Liability Coverage",
+          "quote": "Any vehicle which: a. Has fewer than four wheels; or b. Is designed mainly for use off public roads."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6a9b0f3670993513cce6682740af291f074c352349bc069be08a1998ce771de",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part A exclusion B.1.a removes any vehicle with fewer than four wheels, with exceptions only for a medical emergency, trailers and a non-owned golf cart. The stem says ordinary use, so four is the only threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-AUT-013": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Loss from contact with an animal is classed as other than collision.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Coverage for Damage to Your Auto",
+          "quote": "Loss caused by the following is considered other than \"collision\""
+        },
+        {
+          "claim": "Contact with a bird or animal is other than collision.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Coverage for Damage to Your Auto",
+          "quote": "9. Contact with bird or animal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b766b4fa2fe2005af76f3b62e47633f1cb2c3dbd0438a6959af0e53c4dbc4ce4",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part D lists contact with bird or animal among losses considered other than collision. The liability and uninsured motorists parts do not pay for damage to the insured's own car from a deer, so only this coverage fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-AUT-014": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Upset of the covered auto is collision even without hitting anything.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part D, Coverage for Damage to Your Auto",
+          "quote": "\"Collision\" means the upset of \"your covered auto\" or a \"non-owned auto\" or their impact with another vehicle or object."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a844cd822c4a18c5aa8827dd3a75c6a73d132d4a29f7da02100634b68e789bcc",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part D defines collision as the upset of the covered auto or its impact with another vehicle or object. Overturning on ice is an upset, so contact is not needed, and it is not in the list of other than collision causes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-CAW-003": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Symbol 9 is for autos the business does not own, lease, hire, rent or borrow but which are used in its business.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, Covered Autos, Description Of Covered Auto Designation Symbols",
+          "quote": "Only those \"autos\" you do not own, lease, hire, rent or borrow that are used in connection with your business. This includes \"autos\" owned by your \"employees\""
+        },
+        {
+          "claim": "Symbol 9 is Non-owned Autos Only.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, Covered Autos, Description Of Covered Auto Designation Symbols",
+          "quote": "9 Non-owned \"Autos\" Only"
+        },
+        {
+          "claim": "Hired autos leave out those borrowed from employees.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, Covered Autos, Description Of Covered Auto Designation Symbols",
+          "quote": "This does not include any \"auto\" you lease, hire, rent or borrow from any of your \"employees\""
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a586e3d597fe863eb4c219f4af492f0eb5f25e7a98204b19df4dc22b6a32d0f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CA 00 01 describes symbol 9 as autos not owned or hired but used in the business, including those owned by employees. Symbol 8 leaves out autos hired or borrowed from employees, and symbols 2 and 7 need owned or described autos.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
+      }
+    },
+    "ADJGA-AUT-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Symbol 7 covers a newly acquired auto that replaces one previously owned that had the coverage.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, B. Owned Autos You Acquire After The Policy Begins",
+          "quote": "it replaces an \"auto\" you previously owned that had that coverage"
+        },
+        {
+          "claim": "The insured must also tell the insurer within 30 days.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, B. Owned Autos You Acquire After The Policy Begins",
+          "quote": "You tell us within 30 days after you acquire it that you want us to cover it for that coverage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7dd837888e9979c694ed2a526d94573e9719681341086cf576295ea895bf629c",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CA 00 01 Section I.B.2 covers an acquired auto under symbol 7 if it replaces one that had the cover and the insurer is told within 30 days that cover is wanted. The 14-day period belongs to the personal auto policy.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
+      }
+    },
+    "ADJGA-AUT-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Garagekeepers coverage excludes theft or conversion by the insured, employees or shareholders.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf",
+          "edition": "ISO Garage Coverage Form, CA 00 05 10 01",
+          "locator": "Section III, Garagekeepers Coverage, B.1.b, Theft",
+          "quote": "\"Loss\" due to theft or conversion caused in any way by you, your \"employees\" or by your shareholders."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f39518b29a30db1fd9089c218aa9ab125a6824ca87eb9214625aab50ecd25c0",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CA 00 05 Section III exclusion B.1.b removes loss due to theft or conversion caused in any way by the insured, its employees or shareholders. The mechanic is an employee, so no payment, excess payment or deductible question arises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf": "739e63d47b8ab10299f273cff33e5329a5162007a42f6fa6a62cc41a519c7410"
+      }
+    },
+    "ADJGA-AUT-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A vehicle other than the covered auto that is furnished or available for regular use is excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf",
+          "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
+          "locator": "Part A, Exclusion B.2",
+          "quote": "Any vehicle, other than \"your covered auto\", which is: a. Owned by you; or b. Furnished or available for your regular use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6daac9031d92350e09f9d31c9e1700936afb05acc11581c40a51d0883723e41a",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "PP 00 01 Part A exclusion B.2.b removes liability cover for a vehicle, other than the covered auto, furnished or available for the insured's regular use. A company car for daily use fits, so excess, primary and shared cover are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184"
+      }
+    },
+    "ADJGA-CPR-003": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The tenant's use interest in improvements is insured personal property.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.1.b, Your Business Personal Property",
+          "quote": "Your use interest as tenant in improvements and betterments."
+        },
+        {
+          "claim": "These items are part of the insured's business personal property.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.1.b, Your Business Personal Property",
+          "quote": "Your Business Personal Property located in or on the building described in the Declarations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "689289a739877fb482aae2f306edf7c8c0326bb1b6976547ab0fdcc9ae4d3dbc",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section A.1.b(6) lists the tenant's use interest in improvements it paid for but cannot legally remove under Your Business Personal Property. That places the shelves there, not under building, others' property or a leasehold cover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-CPR-008": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Agreed value turns off the coinsurance condition for the property it applies to.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section G.1, Agreed Value",
+          "quote": "The Additional Condition, Coinsurance, does not apply to Covered Property to which this Optional Coverage applies."
+        },
+        {
+          "claim": "Replacement cost only changes the valuation.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section G.3, Replacement Cost",
+          "quote": "Replacement Cost (without deduction for depreciation) replaces Actual Cash Value in the Loss Condition, Valuation, of this Coverage Form."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0361069aa6410e357bc76bc5ded4648f93b4236351592a32320d92bead919be",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section G.1.a states that coinsurance does not apply to property under the Agreed Value option. Section G.3 only swaps replacement cost for actual cash value, and inflation guard only raises the limit, so neither removes coinsurance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-CPR-010": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "For other covered causes, such as fire, the payment is reduced by 15 percent.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "we will reduce the amount we would otherwise pay for the loss or damage by 15%"
+        },
+        {
+          "claim": "The listed causes that are not paid at all do not include fire.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "(a) Vandalism; (b) Sprinkler leakage, unless you have protected the system against freezing; (c) Building glass breakage; (d) Water damage; (e) Theft"
+        },
+        {
+          "claim": "The vacancy provisions apply after more than 60 consecutive days.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "has been vacant for more than 60 consecutive days before that loss or damage occurs"
+        },
+        {
+          "claim": "Listed causes such as vandalism and theft are not paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 6, Vacancy",
+          "quote": "We will not pay for any loss or damage caused by any of the following even if they are Covered Causes of Loss: (a) Vandalism;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "99e9b925cde75957669e6f9b41fd1f1df85bbbd0ba1b4d31ad99d499531f3457",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Loss Condition 6.b(2) reduces payment by 15% for covered causes other than the six listed ones once a building is vacant over 60 days. Fire is not among the six, and 90 days passes the test, so 15% is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-CPR-012": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Theft coverage is the special form's advantage, since broad and basic do not list theft.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.1, Causes of loss forms",
+          "quote": "coverage against theft. You may recall that theft is not a listed peril in the broad or the basic form"
+        },
+        {
+          "claim": "The special form covers all causes of loss not specifically excluded.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.1, Causes of loss forms",
+          "quote": "the special form provides protection for all causes of loss not specifically excluded"
+        },
+        {
+          "claim": "Theft cover under the special form has limitations.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.1, Causes of loss forms",
+          "quote": "The special form, therefore, includes some limitations on this protection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f75996f758e087a1bf130f5c17b6616c3f060af37ecd68ef420d1c9d85a3ebb",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 15.1 says theft is not a listed peril in the broad or basic form and is the special form's main advantage, with some limits. That excludes every option that includes the basic or broad form.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html": "8efe3610b684071f6b3da4c8b43b50c82cd163933513c5d7207e13ce8f461c76"
+      }
+    },
+    "ADJGA-CPR-022": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Explosion of steam boilers the insured owns or operates is excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "Causes of Loss Special Form, Section B, Exclusions",
+          "quote": "Explosion of steam boilers, steam pipes, steam engines or steam turbines owned or leased by you, or operated under your control."
+        },
+        {
+          "claim": "Resulting fire is paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "Causes of Loss Special Form, Section B, Exclusions",
+          "quote": "results in fire or combustion explosion, we will pay for the loss or damage"
+        },
+        {
+          "claim": "Explosion of gases in a furnace is paid.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "Causes of Loss Special Form, Section B, Exclusions",
+          "quote": "We will also pay for loss or damage caused by or resulting from the explosion of gases or fuel within the furnace of any fired vessel"
+        },
+        {
+          "claim": "The special form covers risks of direct physical loss unless excluded or limited.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf",
+          "edition": "ISO Causes of Loss Special Form, CP 10 30 10 00",
+          "locator": "Section A, Covered Causes Of Loss",
+          "quote": "Covered Causes of Loss means Risks Of Direct Physical Loss unless the loss is"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "988cb775bf051aea13c00a8c580d7f1e2cd81ede6569c04b32d8429c60a4cc43",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 10 30 exclusion B.2.e removes explosion of the insured's steam boilers but pays for resulting fire and for explosion of furnace gases. Theft by a customer is an outsider's act and is not under the dishonesty exclusion, so only the boiler explosion is excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf": "4536d8d7b70aa4896c591bcabdd8853950ae8e4285233345b021a7bb8a57763b"
+      }
+    },
+    "ADJGA-CPR-018": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Inland marine insurance serves businesses that move property between locations or have specialized property.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        },
+        {
+          "claim": "It covers inland transportation and specialized equipment.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "The protection IM provides is for inland transportation and specialized equipment."
+        },
+        {
+          "claim": "The building and personal property form is tied to the described premises.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "the BPP covers personal property while it is located at the described premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3bc345cc8f0557a0c0139ac86b4af633a1161302dde6baceb6113ba7fdb5210",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 15.2 says businesses that move property between locations or have specialized property use inland marine cover, which protects inland transport and specialized equipment. The building form is tied to described premises, and ocean marine is for water transport.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "ADJGA-HOM-030": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The flood policy excludes additional living expenses.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article V.A, Exclusions",
+          "quote": "Any additional living expenses incurred while the insured building is being repaired or is unable to be occupied for any reason"
+        },
+        {
+          "claim": "DEBRIS",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.1, Debris Removal",
+          "quote": "We will pay the expense to remove nonowned debris that is on or in insured property"
+        },
+        {
+          "claim": "Furnaces are insured building property.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.A, Coverage A, Building Property",
+          "quote": "Furnaces and radiators; k. Garbage disposal units"
+        },
+        {
+          "claim": "Sandbags are a covered loss avoidance expense.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.2.a, Sandbags, Supplies, and Labor",
+          "quote": "Your reasonable expenses to buy: (i) Sandbags, including sand to fill them"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37c5fc1eaed1c767dceecc6e280a2b0218cca8115bbf1925b2ef3d586af74446",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "44 CFR part 61 Dwelling Form Article V.A.5 excludes additional living expenses while the building is repaired. Articles III.A and III.C insure furnaces and pay for debris removal and sandbags when a flood is imminent, so only the hotel bills are excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf": "b26193f375e2f1a047076ceed18b9ef73995bc3d60c0af0ffec84c2ec753e350"
+      }
+    },
+    "ADJGA-HOM-031": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Property moved to protect it from flood is covered at the other location for 45 consecutive days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article III.C.2.b, Property Removed to Safety",
+          "quote": "we will cover such property while at that location for a period of 45 consecutive days from the date you begin to move it there"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e9b55c990a3dbf9fcfbfd96523694366ebecdbb1f9e8333c3019961372c224e7",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Dwelling Form Article III.C.2.b(2) covers property moved to protect it from flood for 45 consecutive days from the date the move begins. The homeowners removal period of 30 days is a different contract, and 14 and 90 are absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf": "b26193f375e2f1a047076ceed18b9ef73995bc3d60c0af0ffec84c2ec753e350"
+      }
+    },
+    "ADJGA-HOM-032": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The flood policy requires a signed and sworn proof of loss within 60 days after the loss.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf",
+          "edition": "44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition",
+          "locator": "Article VII, Requirements in Case of Loss",
+          "quote": "Within 60 days after the loss, send us a proof of loss, which is your statement of the amount you are claiming under the policy signed and sworn to by you"
+        },
+        {
+          "claim": "Under the homeowners form the 60 days run from the insurer's request.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Condition C, Duties After Loss",
+          "quote": "Send to us, within 60 days after our request, your signed, sworn proof of loss"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a017e733a9d9b017e50f3074e89c07ce2acebfa7ebcc7bcd28bf19dfd673c2db",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Dwelling Form Article VII.G.4 requires the signed and sworn proof within 60 days after the loss. The HO-3 condition runs 60 days from a request, which shows why that option is wrong, and the flood form uses no 30-day or inspection-based period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf": "b26193f375e2f1a047076ceed18b9ef73995bc3d60c0af0ffec84c2ec753e350",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "ADJGA-COM-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Notice is due within 72 hours of initial discovery of damage, and not later than 15 days after the end of the insurance period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title7-vol6/pdf/CFR-2024-title7-vol6-sec457-8.pdf",
+          "edition": "7 CFR 457.8, January 1, 2024 edition",
+          "locator": "Section 14, Duties in the Event of Damage",
+          "quote": "within 72 hours of your initial discovery of damage or loss of production (but not later than 15 days after the end of the insurance period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61a1f102abe0b7cecbc7095bf0f6a3edb9b43dc2ac26c238e54928a2c7b05836",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "7 CFR 457.8 section 14(b)(1) requires notice within 72 hours of initial discovery of damage to a planted crop and not later than 15 days after the insurance period. A planted crop with hail damage fits, and the other periods are not in that provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title7-vol6/pdf/CFR-2024-title7-vol6-sec457-8.pdf": "8a93409714f81924ea1ddf7db04cfe2a0060f5bdddf9291f1bd8c68923d4d41e"
+      }
+    },
+    "ADJGA-COM-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Civil authority coverage for business income begins 72 hours after the first action.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.5.a, Civil Authority",
+          "quote": "Civil Authority Coverage for Business Income will begin 72 hours after the time of the first action of civil authority"
+        },
+        {
+          "claim": "Coverage for extra expense begins immediately.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf",
+          "edition": "ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07",
+          "locator": "Section A.5.a, Civil Authority",
+          "quote": "Civil Authority Coverage for Extra Expense will begin immediately after the time of the first action of civil authority"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a9fe5405025e1c617afa228881cd79db68c8d34ff8cef417e5885d2cc9d91421",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 30 Section A.5.a starts civil authority cover for business income 72 hours after the first action that bars access, and extra expense immediately. The stem asks for business income, so at once is the wrong half, and 24 hours or a week is absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf": "08443351df1dcda627007e65fc22209d36f00c4ca58b788280188cef7c1c9ac2"
+      }
+    },
+    "ADJGA-COM-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The seasonal fluctuation provision allows recovery up to 125 percent of the declared limit.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Business Owners Policy",
+          "quote": "permits recovery of lost personal property up to 125 percent of the declared limit, as long as the average value of the personal property over the prior twelve months is not greater than the limit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9819fa5e9723bd0025883382e6dbdfde2807e70973ec67024c56da0f18cb1b66",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 15.2 says the seasonal fluctuation provision permits recovery up to 125 percent of the declared limit if the 12-month average value is within the limit. No higher or lower share is given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "ADJGA-COM-104": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The extension covers the cost to restore lost information for which no duplicate exists.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.5.c, Valuable Papers And Records",
+          "quote": "to apply to your costs to research, replace or restore the lost information on lost or damaged valuable papers and records"
+        },
+        {
+          "claim": "The limit is $2,500 at each described premises unless a higher limit is shown.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.5.c, Valuable Papers And Records",
+          "quote": "The most we will pay under this Extension is $2,500 at each described premises, unless a higher limit is shown in the Declarations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e47542ce062b567d50a04fbfea90dfadd6436bf64c0f6e0002119bdf23974fdc",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section A.5.c pays to restore lost information when no duplicates exist, up to $2,500 at each described premises unless a higher limit is shown. Only drawings means no duplicate, and the other sums belong to other provisions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-COM-105": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The coverage pays the increased costs of complying with an ordinance or law.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.4.e, Increased Cost Of Construction",
+          "quote": "we will pay the increased costs incurred to comply with enforcement of an ordinance or law"
+        },
+        {
+          "claim": "The limit is the lesser of $10,000 or 5% of the building limit.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section A.4.e, Increased Cost Of Construction",
+          "quote": "is $10,000 or 5% of the Limit of Insurance applicable to that building, whichever is less"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "0.05*300000",
+          "result": "15,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "89802c9a4c755bc339a411070409b3a9f135abb90f7c5b0aeb8c7d5f0a32d077",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CP 00 10 Section A.4.e(6) caps the cover at $10,000 or 5% of the building limit, whichever is less. I recomputed 5% of 300,000 = 15,000, so 10,000 is the lower figure, and the stem's words at most fit the replacement cost condition.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
+      }
+    },
+    "ADJGA-LIA-009": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The general aggregate covers Coverage C, Coverage B, and Coverage A other than the products-completed operations hazard.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section III, Limits of Insurance",
+          "quote": "Medical expenses under Coverage C; b. Damages under Coverage A, except damages because of \"bodily injury\" or \"property damage\" included in the \"products-completed operations hazard\"; and c. Damages under Coverage B."
+        },
+        {
+          "claim": "Products-completed operations has its own aggregate.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section III, Limits of Insurance",
+          "quote": "The Products-Completed Operations Aggregate Limit is the most we will pay under Coverage A for damages because of \"bodily injury\" and \"property damage\" included in the \"products-completed operations hazard\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "240b59835e9f050c7558285c211a01d5410a9508b248e46dd4859c3dacd48297",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 Section III.2 puts Coverages B and C and other Coverage A damages under the general aggregate but leaves out the products-completed operations hazard, which paragraph 3 gives its own aggregate. The other three options all fall within the general aggregate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-LIA-016": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A lease of premises is an insured contract.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 9, Insured contract",
+          "quote": "\"Insured contract\" means: a. A contract for a lease of premises."
+        },
+        {
+          "claim": "A sidetrack agreement and an easement are too.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 9, Insured contract",
+          "quote": "b. A sidetrack agreement; c. Any easement or license agreement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d6b0292d38f7a19dea063454ad20b579ba0a1579102d547b33c1ada576def44",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 definition 9.a names a contract for a lease of premises as an insured contract, with a carve-out only for fire damage indemnity. Employment contracts, loans and product warranties are not named in the list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-LIA-020": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "An umbrella gives excess coverage over underlying insurance and also covers some losses with no underlying coverage.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.3, Liability policies",
+          "quote": "provides excess coverage over underlying insurance. Except for excluded risks, it also provides excess over a specified amount, such as $25,000, for which there is no underlying coverage."
+        },
+        {
+          "claim": "The insured first pays the retention when nothing underlies the loss.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.3, Liability policies",
+          "quote": "you pay the first $25,000 (or whatever is the specified retention), and the umbrella insurer pays the excess"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2bcd6ab8e935416ee075d8d07597804312ecbd244b2c3064f5bdc0ef15395201",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 15.3 says that when no underlying cover exists for a loss the umbrella covers, the insured pays the specified retention and the umbrella insurer pays the excess. It rules out no payment, a half share and a primary limit that does not exist.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html": "8db472faaf45015cd9987f19ed21e92d1396f5af5dd075217f0670b56e393a28"
+      }
+    },
+    "ADJGA-LIA-007": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Medical expenses must be incurred and reported within one year of the accident.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage C, Medical Payments",
+          "quote": "The expenses are incurred and reported to us within one year of the date of the accident"
+        },
+        {
+          "claim": "They are paid without regard to fault.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage C, Medical Payments",
+          "quote": "We will make these payments regardless of fault."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "431026dede5946181b62cd479fb94faf1e0cd035602afe242bbba99cd3dae7fd",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 Coverage C pays expenses incurred and reported within one year of the accident, without regard to fault. The three-year period is the homeowners one, and 90 days and two years are not in the insuring agreement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-LIA-015": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The form pays damages because of bodily injury or property damage.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, paragraph 1.a",
+          "quote": "We will pay those sums that the insured becomes legally obligated to pay as damages because of \"bodily injury\" or \"property damage\" to which this insurance applies."
+        },
+        {
+          "claim": "Only damage to the insured's own work is excluded.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section I, Coverage A, Exclusion l",
+          "quote": "\"Property damage\" to \"your work\" arising out of it or any part of it and included in the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc4c264b2156eeafc450f4c4c5f36d2e0f29d7ac181c7d122a9b83e6af2ad437",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 Coverage A pays property damage the insured is legally liable for, and exclusion l removes only damage to your work itself once completed. The sofa is the owner's property and not the roofer's work, so it is covered without an endorsement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-LIA-101": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Coverage lasts until the 90th day after acquisition or the end of the policy period.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section II, Who Is An Insured, paragraph 4",
+          "quote": "Coverage under this provision is afforded only until the 90th day after you acquire or form the organization or the end of the policy period, whichever is earlier"
+        },
+        {
+          "claim": "The organization qualifies as a Named Insured if no similar insurance is available.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section II, Who Is An Insured, paragraph 4",
+          "quote": "will qualify as a Named Insured if there is no other similar insurance available to that organization"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "306327b6f6dfe9be08df65963a4d54f2d3fa7ac53bc4de926c37aadbc3736f2e",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "CG 00 01 Section II.4 makes a newly acquired corporation a Named Insured until the 90th day or the end of the policy period, if no similar insurance is available. A partnership is left out, but a corporation is not, so 30, 60 and 180 days are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
+      }
+    },
+    "ADJGA-CAW-007": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Part Two pays damages the employer legally owes.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Two, Employers Liability Insurance, paragraph B",
+          "quote": "We will pay all sums that you legally must pay as damages because of bodily injury to your employees, provided the bodily injury is covered by this Employers Liability Insurance."
+        },
+        {
+          "claim": "Employers liability covers a spouse's care and loss of services claim.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Two, Employers Liability Insurance, paragraph B",
+          "quote": "For care and loss of services; and 3. For consequential bodily injury to a spouse, child, parent, brother or sister of the injured employee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "42ad7b711c1dbf035ca8869b9655eddf357630fe7903df6ef81eff866e60d968",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "WC 00 00 00 C Part Two B.2 pays damages the employer legally owes for care and loss of services from an employee's injury. Part One is statutory benefits, Part Three is other states cover and Part Four lists the employer's duties.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050"
+      }
+    },
+    "ADJGA-LIA-102": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The obligee of a performance bond is the party that contracted with the principal and to whom the surety answers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title13-vol1/pdf/CFR-2024-title13-vol1-sec115-10.pdf",
+          "edition": "13 CFR 115.10, January 1, 2024 edition",
+          "locator": "Definitions, Obligee, (1)(ii)",
+          "quote": "In the case of a Final Bond, the Person who has contracted with a Principal for the completion of the Contract and to whom the primary obligation of the Surety runs in the event of a breach by the Principal."
+        },
+        {
+          "claim": "A performance bond is a final bond.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title13-vol1/pdf/CFR-2024-title13-vol1-sec115-10.pdf",
+          "edition": "13 CFR 115.10, January 1, 2024 edition",
+          "locator": "Definitions, Final Bond",
+          "quote": "Final Bond means a Performance Bond and/or a Payment Bond."
+        },
+        {
+          "claim": "The contractor is the principal.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title13-vol1/pdf/CFR-2024-title13-vol1-sec115-10.pdf",
+          "edition": "13 CFR 115.10, January 1, 2024 edition",
+          "locator": "Definitions, Principal",
+          "quote": "Principal means the Person primarily liable to complete the Contract"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eebf9350f7e3970f5565b3d19806d511cba20dfe32d8b9f71c2f70ff7243d72f",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "13 CFR 115.10 defines the obligee of a final bond as the person who contracted with the principal and to whom the surety's obligation runs, and a performance bond is a final bond. That is the owner, while the contractor is principal and suppliers are only claimants.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title13-vol1/pdf/CFR-2024-title13-vol1-sec115-10.pdf": "cd76013509d6ab66b4e44e7efc55c90b3ed5e749489ae5394c6a815cfc2a9ed1"
+      }
+    },
+    "ADJGA-LIA-103": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "A fidelity bond guarantees an employee's loyalty and gives the employer financial recovery if it is broken.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Commercial Crime and Fidelity Coverage",
+          "quote": "which was a guarantee provided to employers by each employee promising loyalty and faithfulness and stipulating a mechanism for financial recovery should the promise be broken"
+        },
+        {
+          "claim": "Employee dishonesty protection began as a fidelity bond.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Commercial Crime and Fidelity Coverage",
+          "quote": "Employee dishonesty protection began as a bond"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae9cdc3c45ac66f08e7480fb52dbff7a36e04753fe10dabed764afc104f7cb6a",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "Section 15.2 describes a fidelity bond as a guarantee of employees' loyalty with recovery for the employer if it is broken, and ties it to employee dishonesty cover. A stranger, a contractor and a customer are not bonded employees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "ADJGA-LIA-104": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "Work on the effective date in a state not listed in Item 3.A is not covered unless the insurer is notified within thirty days.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Three, Other States Insurance, A.4",
+          "quote": "If you have work on the effective date of this policy in any state not listed in Item 3.A. of the Information Page, coverage will not be afforded for that state unless we are notified within thirty days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30d73d5a9152431e93098be01c98bfa984a04502d541baddd270bbdc08373a56",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "WC 00 00 00 C Part Three A.4 denies cover in a state not listed in Item 3.A where work exists on the effective date unless the insurer is notified within thirty days. The stem gives that situation, so the other periods fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050"
+      }
+    },
+    "ADJGA-LIA-105": {
+      "author": "builder-adjuster-ga",
+      "citations": [
+        {
+          "claim": "The last day of last exposure must occur during the policy period.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf",
+          "edition": "NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15)",
+          "locator": "Part Two, Employers Liability Insurance, A.4",
+          "quote": "last day of last exposure to the conditions causing or aggravating such bodily injury by disease must occur during the policy period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "781f86fe5a23e89a851a2ccaac75cf22bda8acd76d58cf138caeaba09ef382a6",
+        "reviewer": "reader-adjuster-ga",
+        "reason": "WC 00 00 00 C Part Two A.4 requires the employee's last day of last exposure to the harmful conditions to occur during the policy period. The policy does not use first exposure, diagnosis or the date of suit for disease.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf": "859f3b76b855df640165823d0b23014c8393b22c8fe86c943e81718110794050"
+      }
+    }
+  }
+}

@@ -50,7 +50,6 @@ Each rule or section was read on codes.ohio.gov on 2026-12-22. The date after ea
 - The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt
 - Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789 version 1, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt
 - Biological and environmental exposure monitoring of volatile organic compounds among nail technicians in the Greater Boston area, Indoor Air 2019, PMC6565444 version 1, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC6565444.1/PMC6565444.1.txt
-- Colorado Office of Barber and Cosmetology Licensure, 4 CCR 731-1, PDF read 2026-12-22, cited only for the makeup of acrylic nails. https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12209&fileName=4%20CCR%20731-1
 - South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398. https://files.eric.ed.gov/fulltext/ED264398.pdf
 - NIDDK, Diabetes & Foot Problems, last reviewed January 2017. https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
 - HealthLink BC (Healthwise), Paraffin Wax for Arthritis, current as of November 9, 2022. https://www.healthlinkbc.ca/healthwise/paraffin-wax-arthritis
@@ -167,5 +166,5 @@ Where published figures differ between sources (paraffin temperature, foot care 
 | NAILOH-SVC-026 | ED264398 V-TECS 91. Purpose of nail wrapping. |
 | NAILOH-SVC-027 | ED264398 V-TECS 91. Smoothing the patch. |
 | NAILOH-SVC-028 | AAD, Removing gel nail polish. |
-| NAILOH-SVC-029 | 4 CCR 731-1, Rule 1.9(F)(1)(c). Polymer powder. |
+| NAILOH-SVC-029 | ED264398 V-TECS 93. Trimming an artificial nail to fit. |
 | NAILOH-SVC-030 | National NAIL-CHM-008, reworded to ask the acid. https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf; https://www.govinfo.gov/content/pkg/FR-1999-06-18/pdf/99-15580.pdf |

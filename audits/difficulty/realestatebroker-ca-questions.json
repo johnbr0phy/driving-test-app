@@ -201,14 +201,14 @@
     },
     "REBRCA-LAW-016": {
       "mistakes": {
-        "0": "Applies the deadline for depositing trust funds to withdrawing a fee",
-        "1": "Assumes fees must come out within about a week and a half",
-        "3": "Thinks the fee can wait for a second monthly statement"
+        "0": "The candidate applies the deadline for depositing trust funds to the removal of the broker's own share.",
+        "1": "The candidate believes the fee must be cleared within days, understating the time the commingling exception gives.",
+        "3": "The candidate believes undisputed fees may stay through two monthly reconciliations before they count as commingling."
       },
-      "defence": "",
-      "revision": "e5e0af242dc001ea18bbe03ccc39c56abf6e2689bcaff35f93bbb5a0f41b66ff",
+      "defence": "The options-only reader chose 3 business days, a real trust fund deadline. The candidate must know the separate 25-day limit in the commingling exception, which nothing in the stem suggests.",
+      "revision": "6ea18adb9aa1016d3b4499c78b58314250e480b38376bf9c33aa86a319fd3ff0",
       "novice": "knowledge",
-      "rule": "Must know the 25-day limit for removing broker fees from trust.",
+      "rule": "Must know the 25-day limit for removing commingled broker fees from the trust account.",
       "pick": 0,
       "why": "G"
     },
@@ -253,16 +253,16 @@
     },
     "REBRCA-LAW-020": {
       "mistakes": {
-        "0": "Applies the ordinary trust fund deadline to a broker escrow",
-        "1": "Thinks a broker escrow gets extra time beyond three days",
-        "2": "Thinks funds need only be banked by closing"
+        "0": "The candidate applies the general trust fund deadline and misses the stricter rule for a broker who holds the escrow.",
+        "1": "The candidate believes a broker has a working week to bank escrow money, overstating the time allowed.",
+        "2": "The candidate believes the funds only need to be in place when they are paid out at closing."
       },
-      "defence": "",
-      "revision": "7e5d3c6d89939547a11d874c81f26a08548ee4084a695075a212fc546724c930",
+      "defence": "The options-only reader chose the three-day rule. That is the familiar general deadline, so the candidate must know that an unlicensed escrow holder is under a separate, shorter one.",
+      "revision": "2f3d148ef2a4775a1fa58c2cf8aa028b535625e8db96f7b7f9c826cabe360cdf",
       "novice": "knowledge",
-      "rule": "Must know the next-business-day deposit rule for broker escrows, distinct from the three-day rule.",
+      "rule": "Must know the specific deposit deadline for a broker holding escrow without an Escrow Law license (next business day), as distinct from the general 3 business day trust fund rule.",
       "pick": 0,
-      "why": "G"
+      "why": "S"
     },
     "REBRCA-LAW-021": {
       "mistakes": {
@@ -461,16 +461,16 @@
     },
     "REBRCA-PRACT-012": {
       "mistakes": {
-        "0": "Adds the outstanding check when it should be deducted",
-        "1": "Thinks the bank figure needs no adjustment",
-        "2": "Takes the uncleared payment itself as the balance"
+        "0": "The candidate reverses both adjustments, adding the outstanding check and subtracting the deposit in transit.",
+        "1": "The candidate deducts the bank fee again, although the statement balance already reflects it.",
+        "2": "The candidate subtracts the outstanding check but forgets to add the deposit in transit."
       },
-      "defence": "",
-      "revision": "24800fd9f74d23ced1979532ca61ef53d16bcd3a40f91725f1f52d2324269187",
+      "defence": "The options-only pick was right, but $19,200 and $19,300 are both middle figures and nothing in the options separates them. The candidate must know the direction of each adjustment and that a fee already on the statement is corrected in the books.",
+      "revision": "d38ef66f18ec7ce7049ef50e2ac3c59b4c325a814b29617022003a22d4d5739d",
       "novice": "knowledge",
-      "rule": "Must know bank reconciliation deducts outstanding payments from the bank balance.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know bank reconciliation: add deposits in transit, subtract outstanding checks, and ignore the fee the bank has already deducted ($19,300).",
+      "pick": 3,
+      "why": "S"
     },
     "REBRCA-DISC-002": {
       "mistakes": {
@@ -487,14 +487,14 @@
     },
     "REBRCA-DISC-003": {
       "mistakes": {
-        "0": "Thinks the roof over the unit is part of the unit",
-        "1": "Thinks a condominium sale covers the entire structure",
-        "2": "Thinks shared areas owned in common must be inspected too"
+        "0": "The candidate believes the roof belongs to the unit because its leaks affect the buyer, although the duty stops at the unit offered for sale.",
+        "1": "The candidate believes a condominium must be inspected like a detached house, with the entire structure in view.",
+        "2": "The candidate believes the duty follows everything the buyer will share ownership of, so common areas come with the unit."
       },
-      "defence": "",
-      "revision": "45dd4c61d76d037a57ce10e48795666783c5df4e479e6ce5fb7da2fe2b99b470",
+      "defence": "The options-only reader chose the unit and the common areas. The key depends on knowing that delivery of association documents limits the agent's inspection to the unit, which the stem does not say.",
+      "revision": "dec41e3c94b244c4d6a6e9b2fcc01cf37d0d27814877f1a1716e579dbfcee8ba",
       "novice": "knowledge",
-      "rule": "Must know the condo inspection duty is limited to the unit offered.",
+      "rule": "Must know the condo inspection duty is limited to the unit offered when association documents are supplied, excluding common areas.",
       "pick": 2,
       "why": "S"
     },
@@ -630,28 +630,28 @@
     },
     "REBRCA-DISC-012": {
       "mistakes": {
-        "0": "Uses the 90-day notice tied to assisted housing or foreclosure",
-        "1": "Uses the notice for a tenancy under one year",
-        "3": "Thinks a longer tenancy adds only two weeks to the 30-day notice"
+        "0": "The candidate believes a tenant of more than a year earns the 90-day period known from some subsidized tenancies, not the ordinary 60 days.",
+        "1": "The candidate believes one rental period is always enough for a month-to-month tenancy, missing that it only covers tenants of less than one year.",
+        "3": "The candidate believes the notice grows gradually with length of stay and lands between the two statutory periods."
       },
-      "defence": "",
-      "revision": "f10de373fc3e37c1b3bf45d275e3e8c1af474bf2aaeebffb7901bbe86fe31e61",
+      "defence": "All four are ordinary notice lengths, and the options-only reader chose 30 days. A candidate must know that one year of residence moves the owner's notice from 30 to 60 days and that the sale exception is not in play.",
+      "revision": "da17ed9954c19edca8294aeea7b2b49fb8d60fadcf3550e59dc3cfc421a7905c",
       "novice": "knowledge",
-      "rule": "Must know the 60-day notice for tenancies of a year or more.",
-      "pick": 0,
+      "rule": "Must know that a tenancy of one year or more needs 60 days' notice (90 is for other situations, 30 for under a year).",
+      "pick": 1,
       "why": "G"
     },
     "REBRCA-DISC-013": {
       "mistakes": {
-        "0": "Thinks protection starts after half a year",
-        "2": "Uses the 24-month figure that applies when adults are added",
-        "3": "Confuses it with the 18-month resale disclosure period"
+        "0": "The candidate believes protection begins after a short trial tenancy of half a year.",
+        "2": "The candidate applies the test for leases with an added adult tenant to a sole tenant.",
+        "3": "The candidate believes one full year is not enough and places the threshold midway through a second year."
       },
-      "defence": "",
-      "revision": "ecee59e471f89aed89d2c3adf8b55592ed634c29023f8003402a2548cb88fcf5",
+      "defence": "The options-only pick was tagged a guess at a familiar length. The 24-month alternative is a real figure in the same subdivision, so choosing safely needs knowledge of which test applies to a sole tenant.",
+      "revision": "a7b1983afd0461c16b191cea6f5bba9944cf0d26b861d3b2c7f671ab81268e29",
       "novice": "knowledge",
-      "rule": "Must know the 12-month occupancy trigger for just cause.",
-      "pick": 3,
+      "rule": "Must know just cause applies after 12 months of occupancy when no adult has been added (24 months relates to the added-tenant rule).",
+      "pick": 1,
       "why": "G"
     },
     "REBRCA-AGY-001": {
@@ -981,16 +981,16 @@
     },
     "REBRCA-AGENCY-032": {
       "mistakes": {
-        "0": "Applies modern buyer agency to the old rule",
-        "1": "Thinks working with both sides made a dual agency",
-        "2": "Thinks cooperation carried no agency at all"
+        "0": "The learner assumes that the broker who brings the buyer must always have represented the buyer, as is common today.",
+        "1": "The learner thinks that working with the buyer while being paid through the seller's listing makes the cooperating broker an agent of both sides.",
+        "2": "The learner believes that a broker with no direct listing contract with the owner owes no agency and only helps the deal along."
       },
       "defence": "",
       "revision": "2392b8e6ca87c114ec801d8aec5d44653650f380cd7d258c2025b02ddeacf18b",
       "novice": "knowledge",
-      "rule": "Must know cooperating brokers were traditionally subagents of the seller.",
+      "rule": "Must know that under traditional MLS offers of subagency the cooperating broker was the seller's subagent; a beginner would likely assume the broker working with the buyer was the buyer's agent or a dual agent.",
       "pick": 1,
-      "why": "G"
+      "why": "S"
     },
     "REBRCA-AGY-021": {
       "mistakes": {
@@ -1085,15 +1085,15 @@
     },
     "REBRCA-AGY-027": {
       "mistakes": {
-        "0": "Thinks whoever pays the fee is the client",
-        "1": "Thinks payment from the other side makes a dual agency",
-        "3": "Thinks an agent paid by the other side has no client"
+        "0": "The candidate believes the party who pays the fee becomes the principal and is owed fiduciary duties.",
+        "1": "The candidate believes a buyer agreement plus payment by the seller makes the agent a dual agent.",
+        "3": "The candidate believes an agent owes nothing to a party who is not the client, overlooking the duties the statute gives both sides."
       },
-      "defence": "",
-      "revision": "783f6a02ad116df012fd939c15b112f4e6366c3ff9bf2afac918cbfb128b8ab6",
+      "defence": "The options-only reader chose utmost care and loyalty. The candidate must know both that payment does not create agency and that a non-client is still owed reasonable skill and care, so answering none also fails.",
+      "revision": "3eb30a36f1424708c42fce43b351e99d97f2c6cf1e5822fb9b2c009639e8137a",
       "novice": "knowledge",
-      "rule": "Must know payment source does not determine agency; a test-wise reader may suspect it but still has to know it against the seller-only and dual choices.",
-      "pick": 1,
+      "rule": "Must know that a non-client still gets reasonable skill and care and that paying the fee creates no agency; 'None' is a tempting alternative.",
+      "pick": 0,
       "why": "S"
     },
     "REBRCA-CON-001": {
@@ -1215,27 +1215,27 @@
     },
     "REBRCA-AGENCY-008": {
       "mistakes": {
-        "0": "Thinks a promise to wait is binding without payment",
-        "1": "Thinks naming a period creates an option",
-        "2": "Thinks withdrawing an offer makes a new one from the other side"
+        "0": "The candidate believes a promise to keep an offer open binds the offeror even when nothing was paid for it.",
+        "1": "The candidate believes naming an open period creates an option, overlooking the consideration an option needs.",
+        "2": "The candidate believes any change of position is a counteroffer, when that arises from an offeree changing the terms."
       },
-      "defence": "A promise to hold the offer open sounds binding, so the need for consideration must be known.",
-      "revision": "65dc2e0bcf62da2b152cfa31382c046dc8f2f59341c71fe3402fa7a4b45845fa",
+      "defence": "The options-only pick was tagged a guess. The everyday belief that a promise must be kept points to day five or an option, so the key needs knowledge that an unpaid promise to hold an offer open does not bind.",
+      "revision": "3dcaee243fcac8d05555dd917529930be196b28371e9101ea914887906db3883",
       "novice": "knowledge",
-      "rule": "Must know an offer without consideration is revocable despite a promise to hold it open.",
+      "rule": "Must know that a promise to hold an offer open without consideration does not bind, so the offer may be revoked before acceptance.",
       "pick": 3,
-      "why": "K"
+      "why": "G"
     },
     "REBRCA-CON-007": {
       "mistakes": {
-        "0": "Thinks the award equals the deposit",
-        "1": "Takes the statutory minimum for the maximum",
-        "2": "Triples the deposit and misses the cap"
+        "0": "The candidate confuses return of the deposit, a separate liability, with the added damages.",
+        "1": "The candidate takes the statutory minimum for the maximum.",
+        "2": "The candidate triples the deposit and stops, unaware that the statute puts a ceiling on the trebled amount."
       },
-      "defence": "",
-      "revision": "cc2ed7e5ea8aca8a22f80fb431d5efe5769b046b156baf55ae2a182543cd19fc",
+      "defence": "The options-only reader chose $20,000, and the word treble pulls a beginner to $60,000. Only knowledge of the fixed statutory ceiling leads to $1,000.",
+      "revision": "1d7996272a9ff4ea445dbae23c872bc55d6fdf7845e1dd933c42f7eb15d9fe44",
       "novice": "knowledge",
-      "rule": "Need to know the Civil Code cap of $1,000 (floor $100) on the treble amount for refusing to release a deposit. A beginner would likely triple $20,000 and pick $60,000.",
+      "rule": "Must know treble damages for a withheld deposit are limited to a $100 minimum and $1,000 maximum; naive tripling points to $60,000.",
       "pick": 0,
       "why": "G"
     },
@@ -1371,14 +1371,14 @@
     },
     "REBRCA-CON-014": {
       "mistakes": {
-        "1": "Thinks the contract is suspended until adulthood",
-        "2": "Applies the general rule for minors' contracts",
-        "3": "Thinks a parent can approve it afterwards"
+        "1": "The candidate believes the contract exists but is suspended until adulthood, confusing lack of capacity with a bar on enforcement.",
+        "2": "The candidate applies the general rule that minors may disaffirm contracts, missing the California treatment of real property.",
+        "3": "The candidate believes a parent can approve a minor's land contract, when a court-appointed guardian is required."
       },
-      "defence": "",
-      "revision": "9579ef566417f0c125f9583d9fe3444d9f038175fd9e077b6ac0d050612e7ade",
+      "defence": "The options-only reader chose voidable by the minor. The widely taught rule is that minors' contracts are voidable, so a candidate must know the California exception for real property to choose void.",
+      "revision": "9f7b26c95956dc8a2d50d7c2ab42fb6557cde662766b0c597ac99ce643d433ee",
       "novice": "knowledge",
-      "rule": "Must know a minor's contract to sell real property is void in California, not merely voidable.",
+      "rule": "Must know that an unemancipated minor's contract about real property is void, against the common belief that minors' contracts are only voidable.",
       "pick": 2,
       "why": "K"
     },
@@ -1462,14 +1462,14 @@
     },
     "REBRCA-PRP-003": {
       "mistakes": {
-        "0": "Thinks the board limit is ten percent",
-        "1": "Thinks a quarter increase is allowed",
-        "2": "Uses the 5 percent special assessment limit"
+        "0": "The candidate believes a board is generally held to a tenth, a figure the statute uses only as a ceiling for certain deed-restricted affordable units.",
+        "1": "The candidate believes a board may raise dues by a quarter alone, overstating the statutory margin.",
+        "2": "The candidate applies the limit for special assessments to an increase in the regular assessment."
       },
-      "defence": "",
-      "revision": "b80d4439bb6f5ae8b908efbfff0cb3842d249378aec7ea8a4cb97ff3ed445ea6",
+      "defence": "The options-only reader chose 10 percent. All four are round, believable percentages, and 5 percent is a real limit in the same sentence of the statute, so a candidate must know which limit goes with regular assessments.",
+      "revision": "706a60e216dcdff7231caff697cbe6dd280c1a8db75ea7adecb6fc6d2415f229",
       "novice": "knowledge",
-      "rule": "Must know the 20 percent cap on regular assessment increases without a member vote.",
+      "rule": "Must know the 20% annual limit on regular assessment increases without member approval; the listed percentages are all reasonable.",
       "pick": 0,
       "why": "G"
     },
@@ -1488,16 +1488,16 @@
     },
     "REBRCA-PRP-004": {
       "mistakes": {
-        "1": "Uses the 20 percent regular assessment limit",
-        "2": "Uses a 2 percent limit",
-        "3": "Uses a 10 percent limit"
+        "1": "The candidate applies the 20 percent limit for regular assessment increases to the budget for special assessments.",
+        "2": "The candidate remembers the special assessment limit as 2 percent of the budget.",
+        "3": "The candidate assumes the board may levy a tenth of the budget alone."
       },
-      "defence": "",
-      "revision": "e62dc0f17db2fa9b348ee7a926cc5f3150d12d212673ea102566e1e5a6233c48",
+      "defence": "The options-only reader chose $48,000. The stem gives no percentage, so the candidate must know the 5 percent rule and keep it apart from the 20 percent rule for regular assessments.",
+      "revision": "56f3e4015d76f8b6b0428e4e0fe7bbe53f8203c3ddbcf72a623d38f1c9c05d63",
       "novice": "knowledge",
-      "rule": "Must know the 5 percent cap on special assessments without a vote.",
+      "rule": "Must know the no-vote special assessment limit is 5% of budgeted gross expenses ($24,000); 2%, 10% and 20% figures are equally believable.",
       "pick": 3,
-      "why": "G"
+      "why": "S"
     },
     "REBRCA-PROP-018": {
       "mistakes": {
@@ -1800,16 +1800,16 @@
     },
     "REBRCA-TTL-001": {
       "mistakes": {
-        "0": "Thinks co-owners are business partners by default",
-        "1": "Thinks co-owners are treated as spouses",
-        "2": "Thinks a failed joint tenancy splits the land"
+        "0": "The candidate believes people who take title together are partners by default, although no partnership business exists.",
+        "1": "The candidate believes California co-ownership that is not joint tenancy must be community property, overlooking that this belongs to spouses.",
+        "2": "The candidate reads severalty as several owners with separate shares, when it means ownership by one person alone."
       },
-      "defence": "",
-      "revision": "13cf9ceaf24aa4ea881dc13396f2bfab578414acc613fb12932114b49dfecb03",
+      "defence": "The options-only pick was tagged a guess. Every option is a real form of ownership named in the same chapter, so the candidate must know which one the law substitutes when a unity is missing.",
+      "revision": "e826b757bffac2d6d714f7405cb8708b0b0176fa71e5a8171d637a095f02b9ef",
       "novice": "knowledge",
-      "rule": "Must know a failed joint tenancy defaults to a tenancy in common.",
-      "pick": 1,
-      "why": "K"
+      "rule": "Must know that a failed joint tenancy (missing a unity) defaults to a tenancy in common; the other co-ownership forms cannot be ruled out from the stem.",
+      "pick": 3,
+      "why": "G"
     },
     "REBRCA-TITLE-001": {
       "mistakes": {
@@ -2008,15 +2008,15 @@
     },
     "REBRCA-VAL-001": {
       "mistakes": {
-        "0": "Subtracts only the depreciation from the price",
-        "1": "Subtracts the improvements and depreciation together",
-        "2": "Subtracts cost new without depreciation"
+        "0": "The learner takes only the $90,000 depreciation from the sale price and forgets to remove the cost of the improvements themselves.",
+        "1": "The learner takes both the full cost new and the depreciation from the sale price, treating depreciation as a further deduction from land value.",
+        "2": "The learner takes the full $420,000 cost new from the sale price and does not first reduce it for depreciation."
       },
-      "defence": "Each option comes from a real step done wrong, so the method has to be known.",
+      "defence": "",
       "revision": "8471a917d69d18398e1945e82202587921426572d32da9b43bef0053ba8f9bc1",
       "novice": "knowledge",
-      "rule": "Must know abstraction subtracts depreciated improvement cost from price: 640,000 - 330,000.",
-      "pick": 3,
+      "rule": "Must know that abstraction subtracts depreciated improvement cost ($420,000 less $90,000) from the sale price; $220,000 (depreciation ignored) and $130,000 (depreciation subtracted again) are believable slips, though common-sense arithmetic helps.",
+      "pick": 2,
       "why": "G"
     },
     "REBRCA-VALUE-003": {
@@ -2372,27 +2372,27 @@
     },
     "REBRCA-LOAN-001": {
       "mistakes": {
-        "0": "Uses 5 percent",
-        "2": "Uses the 10 percent limit for loans a broker makes or arranges, though the stem says no broker was involved",
-        "3": "Uses 15 percent"
+        "0": "The candidate uses the 5 percent figure common in mortgage notes, not the California statutory maximum.",
+        "2": "The candidate uses the 10 percent limit for broker loans, although no broker is involved.",
+        "3": "The candidate uses 15 percent, confusing late charges with the top commission rate on longer junior broker loans."
       },
-      "defence": "Ten percent is the real limit for broker loans, so the reader must know that a bank loan with no broker has the lower 6 percent cap.",
+      "defence": "The options-only reader chose $250, the broker loan figure. The candidate must know the 6 percent rate and that a bank loan without a broker uses it, because the stem states no percentage.",
       "revision": "c7831aae7173d31512ade36a07de3f882ac4e6cc84f1294813490bd4a2c36be8",
       "novice": "knowledge",
-      "rule": "Must know the California late-charge cap for a non-broker loan on an owner-occupied home (6% of the principal and interest installment, so $150 on $2,500), and not confuse it with the 10% cap ($250) for broker-arranged loans; 5%, 6%, 10% and 15% all look plausible to a beginner.",
+      "rule": "Must know the owner-occupied home late charge cap of 6% of the principal and interest installment ($150); the other percentages look just as plausible.",
       "pick": 2,
-      "why": "G"
+      "why": "S"
     },
     "REBRCA-FIN-002": {
       "mistakes": {
-        "0": "Uses the four-year limit for suing on the note",
-        "2": "Remembers an older or doubled period",
-        "3": "Uses the period for papers with no maturity date"
+        "0": "The candidate applies the time limit for suing on the note or foreclosing in court to the trustee's power of sale.",
+        "2": "The candidate believes a recorded lien lasts for a round two decades, a period not found in this rule.",
+        "3": "The candidate applies the period for documents that do not show a maturity date, although this one does."
       },
-      "defence": "",
-      "revision": "6b19684f1b616d501c0d3fd2ccf31e4e83899bdcd3c3aa0b4863ee6278b6836f",
+      "defence": "The options-only reader chose 4 years. Both 4 and 60 years are real periods in the same passage, so the candidate must know which one fits a power of sale with a recorded maturity date.",
+      "revision": "3be7879c8797e8d5a7431d6027b2c43001f064b907d85b2f00394b7cad1e716d",
       "novice": "knowledge",
-      "rule": "Must know the 10-year limit on the power of sale when maturity is ascertainable from the record, against the 60-year and 4-year figures.",
+      "rule": "Must know the Marketable Record Title period: 10 years after maturity when maturity is shown of record, not 60 years.",
       "pick": 0,
       "why": "G"
     },
@@ -2450,14 +2450,14 @@
     },
     "REBRCA-LOAN-004": {
       "mistakes": {
-        "0": "Uses the floor in place of the cap",
-        "2": "Uses 10 percent",
-        "3": "Stops at 5 percent and misses the cap"
+        "0": "The candidate treats the $390 alternative as the ceiling, when it only raises the allowance for loans whose 5 percent figure is lower.",
+        "2": "The candidate applies a 10 percent broker commission rate to loan costs, confusing the two separate limits.",
+        "3": "The candidate takes 5 percent of the loan and stops, not knowing that a fixed dollar ceiling overrides it."
       },
-      "defence": "",
-      "revision": "8e4861f79a7ad83335d9f7e74f4c2159d427c7ca9d758b10932ea9a0a11b48c5",
+      "defence": "The options-only reader chose $750, the figure the percentage alone gives. Reaching $700 needs knowledge of all three parts of the cost rule, including the fixed ceiling that the stem never mentions.",
+      "revision": "a329b355dd643daf63facf04213d0776358f5729a61ededc3938f80c47c2a9dd",
       "novice": "knowledge",
-      "rule": "Must know the cap on costs for small second trust deed loans (5 percent with a floor and ceiling).",
+      "rule": "Must know the junior-loan cost cap: 5% of principal or $390, whichever is greater, but no more than $700. 5% gives $750, so the $700 ceiling has to be known.",
       "pick": 3,
       "why": "G"
     },
@@ -2515,15 +2515,15 @@
     },
     "REBRCA-LOAN-007": {
       "mistakes": {
-        "0": "Uses the 80 percent owner-occupied limit",
-        "2": "Uses the 65 percent income property limit",
-        "3": "Does not subtract the first loan"
+        "0": "The learner applies the 80% limit for an owner-occupied single-family home to a home that is rented out.",
+        "2": "The learner treats the rented house as general income-producing property and applies the 65% limit for that category.",
+        "3": "The learner finds 75% of value but thinks the limit applies to the second note alone, so the first loan is never subtracted."
       },
-      "defence": "The 80 percent figure for an owner-occupied home gives a tempting option, so both limits must be known.",
+      "defence": "",
       "revision": "f3ed5674454d19071195a4624ab4eb71466cc3fd58dc33f88171caeb56f2937c",
       "novice": "knowledge",
-      "rule": "Must know the combined loan-to-value limit for notes on non-owner-occupied homes (65%, giving 75,000); the arithmetic alone picks nothing.",
-      "pick": 1,
+      "rule": "Must know California's loan-to-value ceiling for a non-owner-occupied single-family home sold to an investor and subtract the $250,000 first from that combined limit; $75,000, $125,000 and $150,000 each follow from a believable percentage.",
+      "pick": 0,
       "why": "G"
     },
     "REBRCA-FIN-020": {

@@ -383,14 +383,14 @@
     },
     "REBRFL-ESC-006": {
       "mistakes": {
-        "0": "Uses the next business day rule for an associate delivering a deposit",
-        "1": "Uses the three business days for a broker to deposit funds",
-        "2": "Assumes a five-business-day follow-up period"
+        "0": "The reader applies the sales associate's next-business-day deadline for handing a deposit to the broker to the broker's request for verification.",
+        "1": "The reader applies the three-business-day limit for a broker to place a deposit in the broker's own escrow account to a deposit held by a title company.",
+        "2": "The reader assumes the request is due within one working week of the deposit's due date, although the rule allows twice that."
       },
       "defence": "",
-      "revision": "f93b62855b14ff02d4517b736336b1b3090093a4203a6c8270722bd50c7e28d3",
+      "revision": "0e91aea74221a2dc2cb6d3be34046609de678ae420281993a9b482af26d4d41f",
       "novice": "knowledge",
-      "rule": "Must know the business-day limit to request written deposit verification.",
+      "rule": "Must know the broker has 10 business days after the deposit is due to request written verification; a beginner would more likely guess a short deadline such as 3 business days.",
       "pick": 1,
       "why": "G"
     },
@@ -773,14 +773,14 @@
     },
     "REBRFL-CON-002": {
       "mistakes": {
-        "1": "Confuses it with a 45-day construction lien notice",
-        "2": "Uses the 90 days for leasing commissions",
-        "3": "Uses the owner's 5 days to dispute the commission"
+        "1": "The reader believes the broker has a month and a half after earning the commission, not knowing the statute sets a 30-day limit.",
+        "2": "The reader applies the 90-day limit for recording a lien notice on a leasing commission to the delivery of a sales commission notice.",
+        "3": "The reader confuses the owner's 5 days after closing to dispute the claimed commission with the broker's time to deliver the notice."
       },
-      "defence": "5, 30 and 90 days are all periods in the commission lien law, so the sales notice rule must be known.",
-      "revision": "913c50441fa8efe94122beb01218b1ea1116627609cfb35aeda55daafb23f206",
+      "defence": "The options-only pick was labelled a guess with no cue, and all four options are ordinary legal periods in the same form. Two of the wrong ones come from the same lien laws, so a candidate must know which period governs delivery of the sales commission notice.",
+      "revision": "6d9504c9dbc3fb7b25e465e094baecdb08df1e75d4ce84a663a1e05b7cf6860b",
       "novice": "knowledge",
-      "rule": "Must know the deadline for delivering the commercial commission lien notice when closing is distant; the day counts are all plausible.",
+      "rule": "Must know the notice is due within 30 days after the commission is earned; 5, 30, 45 and 90 days are all believable and 'closing months away' does not point to any of them.",
       "pick": 0,
       "why": "G"
     },
@@ -968,14 +968,14 @@
     },
     "REBRFL-CLO-002": {
       "mistakes": {
-        "0": "Taxes both mortgages",
-        "2": "Taxes the assumed mortgage instead of the new one",
-        "3": "Uses the 35-cent documentary rate on the new note"
+        "0": "The reader charges 2 mills on both mortgages, believing an assumed debt is taxed again even though the tax was paid and the balance has not changed.",
+        "2": "The reader charges the documentary stamp rate of 35 cents per $100 on both the assumed and the new debt, mistaking the stamp tax on notes for the intangible tax.",
+        "3": "The reader correctly leaves out the assumed debt but uses the 35 cents per $100 documentary stamp rate instead of the 2 mill intangible tax rate."
       },
       "defence": "",
-      "revision": "681ed9392df27727af57da08081c9821c049ba69e944b5d5f90751b49a55274f",
+      "revision": "3d96fcfd7eaa618f2cdfa906e571c5a909e8de012f0f32e0c3cbecf4df9826cf",
       "novice": "knowledge",
-      "rule": "Must know the 2 mills intangible tax rate and that it applies only to the new $60,000 mortgage, not the assumption, giving $120.",
+      "rule": "Must know the nonrecurring intangible tax is 2 mills on the new $60,000 mortgage only ($120); the 'already paid' wording hints at excluding $100,000, but $210 versus $120 still depends on the rate.",
       "pick": 3,
       "why": "G"
     },
@@ -1059,14 +1059,14 @@
     },
     "REBRFL-CLO-009": {
       "mistakes": {
-        "0": "Uses the date bills open for payment",
-        "1": "Uses the date unpaid taxes become delinquent",
-        "2": "Thinks the lien starts when the buyer takes title"
+        "0": "The reader believes the lien begins when the tax bills go out in the autumn rather than at the start of the tax year.",
+        "1": "The reader confuses the date by which taxes must be paid to avoid delinquency with the date the lien begins.",
+        "2": "The reader believes the tax lien attaches when the property changes hands, as if the sale created it."
       },
-      "defence": "November 1, April 1 and the closing date are all real tax or sale dates. The lien date must be known.",
+      "defence": "The options-only pick was labelled a guess with no cue, and January 1 is one of three dates that each matter in the Florida property tax year. Choosing it for the right reason needs the rule that the lien precedes the bill, the delinquency date and the sale.",
       "revision": "e5c8549391131f868881fc758ede04136d0cef7221c26f2e5b0a917612da82e5",
       "novice": "knowledge",
-      "rule": "Must know Florida property tax becomes a lien on January 1, not on the November billing date, the April delinquency date or at closing.",
+      "rule": "Must know the lien attaches January 1 of the tax year, not at the November 1 billing, the April 1 delinquency date or the May closing; January 1 is a tempting default guess but the other dates stay plausible.",
       "pick": 3,
       "why": "G"
     },

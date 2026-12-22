@@ -135,12 +135,12 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   const chosenVariant = !exam.variantOf ? getExamVariant(familyId, chosenState) : undefined;
   const progressLoaded = hydrated && !authLoading && (!user || firestoreLoaded);
   const forwardTo =
-    chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, interfaceLang, { completedTests, currentTests, trainingSets })
+    chosenVariant && progressLoaded && mayForwardToVariant(source, chosenVariant, lang, { completedTests, currentTests, trainingSets })
       ? chosenVariant
       : undefined;
   // Warm only the current exam. Never install a speculative response or
   // block the dashboard on it. The activity retries a failed preload.
-  useQuestionBank(progressLoaded && !forwardTo ? { kind: "v1", exam: source } : undefined, true);
+  useQuestionBank(progressLoaded && !forwardTo ? { kind: "v1", exam: source } : undefined, "preload");
   useEffect(() => {
     if (!hydrated) return;
     if (exam.variantOf && exam.jurisdiction) setExamState(familyId, exam.jurisdiction.code);
@@ -475,8 +475,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             <div className="flex-1 min-w-0">
               <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice?.title ?? ui.heroTitle(completedSteps, totalSteps)}</h1>
               <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {completedRawPractice?.description ?? (justStarted && lang === interfaceLang
-                  ? practiceCopy[interfaceLang].rule
+                {completedRawPractice?.description ?? (justStarted
+                  ? practiceCopy[lang].rule
                   : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, lang === interfaceLang ? heroVariant : 0, interfaceLang, exam.locale))}
               </p>
             </div>
@@ -487,7 +487,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
           </div>
           <ExamStateLine exam={exam} />
           {testLanguages.length > 1 &&
-            (!source.practiceTranslations && (testLanguagePicked || completedPractice > 0) ? (
+            (testLanguagePicked || completedPractice > 0 ? (
               <TestSettingsLine
                 summary={
                   <>
@@ -504,7 +504,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
         </div>
 
         <div className="mb-6 space-y-2">
-          {first === 1 && <FirstQuestionStep lang={interfaceLang} />}
+          {first === 1 && <FirstQuestionStep lang={lang} />}
           {(() => {
             let step = first;
             return stepGroups.map((g, gi) => (

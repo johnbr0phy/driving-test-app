@@ -34,7 +34,7 @@ export const SITE_JSON_LD = {
       url: siteUrl,
       name: "Tigertest",
       publisher: { "@id": ORGANIZATION_ID },
-      inLanguage: ["en", "es", "vi", "ko", "zh-Hans", "pt", "de"],
+      inLanguage: [...new Set(TEST_CATALOG.flatMap(test => test.languages.map(lang => lang === "zh" ? "zh-Hans" : lang)))],
     },
   ],
 };

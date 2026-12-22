@@ -6,6 +6,7 @@ import { ExamConfig, examBaseLanguage, examPracticeLanguages, localizeExam } fro
 import { getExamRoutes } from "@/lib/examRoutes";
 import { regionOfTest } from "@/lib/region";
 import { examUi } from "@/lib/examUi";
+import { useHydration } from "@/hooks/useHydration";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
 
 /**
@@ -17,18 +18,20 @@ import { useTestLanguage } from "@/hooks/useTestLanguage";
  */
 export function useLocalizedExam(source: ExamConfig) {
   const choices = useMemo(() => examPracticeLanguages(source), [source]);
-  const { lang, offered, picked, setLang } = useTestLanguage(source.id, choices, examBaseLanguage(source));
+  const { lang: selected, offered, picked, setLang } = useTestLanguage(source.id, choices, examBaseLanguage(source));
   // A shared practice URL can select a language before the hydrated runner
   // creates its attempt. Consume it once so a later dashboard pick wins.
+  const hydrated = useHydration();
+  const requested = hydrated && offered.length > 1 ? new URLSearchParams(window.location.search).get("lang") : null;
+  const choice = offered.find(code => code === requested);
+  const lang = choice ?? selected;
   useEffect(() => {
-    if (!source.practiceTranslations) return;
-    const url = new URL(window.location.href);
-    const choice = offered.find(code => code === url.searchParams.get("lang"));
     if (!choice) return;
+    const url = new URL(window.location.href);
     url.searchParams.delete("lang");
     window.history.replaceState(window.history.state, "", url);
     setLang(choice);
-  }, [source, offered, setLang]);
+  }, [choice, setLang]);
   const locale = source.locale === "pt-BR" && lang === "pt" ? "pt-BR" : regionOfTest(source.id) === "UK" ? "en-GB" : "en-US";
   return {
     exam: localizeExam(source, lang),

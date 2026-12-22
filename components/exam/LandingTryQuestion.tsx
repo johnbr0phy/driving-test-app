@@ -4,11 +4,10 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import Link from "next/link";
 import { Check, ChevronDown, ChevronRight, MousePointerClick, X, Zap } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
-import { useTranslation } from "@/contexts/LanguageContext";
 import { getExamById } from "@/lib/exams";
 import { fetchQuestionBank, type BankRequest } from "@/lib/fetchQuestionBank";
 import { useIsPremium } from "@/hooks/useIsPremium";
-import { useDmvTestLanguage } from "@/hooks/useTestLanguage";
+import { selectLandingLanguage, useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { useStore } from "@/store/useStore";
 import { useV2Store } from "@/store/useV2Store";
 import { inheritedDrillState } from "@/lib/v2/training";
@@ -17,7 +16,7 @@ import { useStartedTests } from "@/hooks/useStartedTests";
 import { recordClassAnswer, recordClassAnswerById } from "@/lib/classProgress";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 import { answerFirstCopy, landingCopyLanguage, type LandingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import type { Question } from "@/types";
 
 // The playable question in a landing hero (lib/landingTryQuestion.ts). The
@@ -37,6 +36,8 @@ const COPY: Partial<Record<LandingCopyLanguage, { label: string; hint: string; r
   es: { label: "Prueba una ahora", hint: "Elige una respuesta", right: "¡Correcto!", wrong: "No exactamente.", next: "Seguir", saved: "Cuenta para tu práctica.", more: "Desliza para ver todo el texto" },
   vi: { label: "Thử một câu ngay", hint: "Chọn một đáp án", right: "Chính xác!", wrong: "Chưa đúng.", next: "Tiếp tục", saved: "Đã tính vào phần luyện tập của bạn.", more: "Cuộn để đọc hết đoạn văn" },
   ko: { label: "지금 한 문제 풀어 보기", hint: "답을 하나 고르세요", right: "정답입니다!", wrong: "아쉽네요.", next: "계속하기", saved: "연습 기록에 반영됐어요.", more: "스크롤해서 지문 전체를 읽으세요" },
+  ru: { label: "Попробуйте ответить", hint: "Выберите ответ", right: "Верно!", wrong: "Неверно.", next: "Продолжить", saved: "Ответ учтён в тренировке.", more: "Прокрутите, чтобы прочитать весь текст" },
+  bn: { label: "একটি প্রশ্ন চেষ্টা করুন", hint: "একটি উত্তর বেছে নিন", right: "সঠিক!", wrong: "উত্তরটি সঠিক নয়।", next: "এগিয়ে যান", saved: "উত্তরটি অনুশীলনে গণনা করা হয়েছে।", more: "পুরো অনুচ্ছেদটি পড়তে স্ক্রল করুন" },
   zh: { label: "现在试一题", hint: "选一个答案", right: "答对了！", wrong: "不太对。", next: "继续", saved: "已计入你的练习记录。", more: "滚动阅读全文" },
   de: { label: "Probier eine Frage", hint: "Wähle eine Antwort", right: "Richtig!", wrong: "Nicht ganz.", next: "Weiter üben", saved: "Zählt für dein Training.", more: "Scrollen für den ganzen Text" },
   fr: { label: "Essayez une question", hint: "Choisissez une réponse", right: "Correct !", wrong: "Pas tout à fait.", next: "Continuer", saved: "Réponse prise en compte dans votre entraînement.", more: "Faites défiler pour lire tout le texte" },
@@ -71,7 +72,7 @@ export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes 
 export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first, continueHref }: {
   q: TryQuestion;
   rich?: TryRichNodes;
-  lang?: Language;
+  lang?: TestLanguage;
   /** "Keep going" switches the visitor to `lang` (a landing in its URL's language). */
   switchLanguage?: boolean;
   /** Runs before the answer is recorded; returning false shows the result without recording it. */
@@ -82,7 +83,6 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   continueHref?: string;
 }) {
   const { user, loading } = useAuth();
-  const { setLanguage } = useTranslation();
   const isGuest = useStore((s) => s.isGuest);
   const startGuestSession = useStore((s) => s.startGuestSession);
   const answerTrainingSetQuestion = useStore((s) => s.answerTrainingSetQuestion);
@@ -291,8 +291,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
             <Link
               href={continueHref ?? q.practiceHref}
               prefetch={true}
-              // Switching language refreshes the page, so it waits for this tap.
-              onClick={() => lang && switchLanguage && setLanguage(lang)}
+              // Apply the landing language only when continuing into this exam.
+              onClick={() => switchLanguage && selectLandingLanguage(q.examId, lang)}
               className={`inline-flex items-center rounded-full bg-gray-900 dark:bg-white px-6 py-3 text-base font-medium text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 ${continueHref ? "w-full justify-center" : ""}`}
             >
               {copy.next}

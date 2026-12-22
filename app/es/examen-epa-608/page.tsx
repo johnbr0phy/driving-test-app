@@ -1,11 +1,9 @@
-import type { Metadata } from "next";
+import "@/lib/banks/epa608";
 import content from "@/lib/landings/epa608.es.json";
-import { TranslatedExamLanding, translatedLandingMetadata, type TranslatedLandingContent } from "@/components/exam/TranslatedExamLanding";
+import { TranslatedExamLanding, translatedLandingMetadata } from "@/components/exam/TranslatedExamLanding";
 
-const c = content as TranslatedLandingContent;
-
-export const metadata: Metadata = translatedLandingMetadata("epa608", "es", c);
+export const metadata = translatedLandingMetadata("epa608", "es", content);
 
 export default function Page() {
-  return <TranslatedExamLanding examId="epa608" lang="es" content={c} />;
+  return <TranslatedExamLanding examId="epa608" lang="es" content={content} samples />;
 }

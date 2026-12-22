@@ -3,7 +3,7 @@ const assert = require("node:assert/strict");
 const { test } = require("node:test");
 const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
-const { createT, LANGUAGES } = require("../i18n/index.ts");
+const { createT, interfaceForTest, LANGUAGES } = require("../i18n/index.ts");
 const { pageLanguage, testPageLanguage } = require("../lib/pageLanguage.ts");
 const { TEST_CATALOG, getCatalogEntry } = require("../lib/testCatalog.ts");
 const { regionOfTest } = require("../lib/region.ts");
@@ -55,8 +55,8 @@ const { TestCatalogStatic } = require("../components/TestCatalogStatic.tsx");
 
 function header(url, preferred, viewer = "guest") {
   path = url;
-  language = testPageLanguage(url, preferred ?? "en", {}, null) ??
-    pageLanguage(url, preferred ?? "en", !!preferred);
+  language = interfaceForTest(testPageLanguage(url, preferred ?? "en", {}, null) ??
+    pageLanguage(url, preferred ?? "en", !!preferred));
   role = viewer;
   return renderToStaticMarkup(React.createElement(SiteHeader));
 }
@@ -122,6 +122,22 @@ test("Hungarian translated and native exam pages use the right name even with an
   assert.match(header("/horgaszvizsga/dashboard", "en"), /Tesztváltás, jelenlegi teszt: Horgászvizsga/);
   const runner = renderToStaticMarkup(React.createElement(FocusBar, { title: "Teszt", exitHref: "/", confirmExit: true }));
   assert.match(runner, /aria-label="Kilépés"/);
+});
+
+test("header uses the resolved practice copy and renders links for every exam language", () => {
+  const dashboard = header("/nyc-food-protection/dashboard", "es");
+  assert.match(dashboard, /Protección de alimentos de NYC/);
+  assert.match(dashboard, /Iniciar sesión/);
+  assert.doesNotMatch(header("/nyc-food-protection-practice-test", "es"), /Protección de alimentos de NYC|Iniciar sesión/);
+  assert.match(header("/cdl-practice-test", "es"), /href="\/es\/examen-practica-cdl"/);
+  const urls = ["", "/es", "/zh", "/ru", "/bn"].map(prefix => prefix + "/nyc-food-protection-practice-test");
+  for (const url of urls) {
+    const html = header(url, "es");
+    for (const link of urls) assert.ok(html.includes(`href="${link}"`), url + " links to " + link);
+    assert.ok(html.includes("Русский") && html.includes("বাংলা"));
+    assert.ok(html.match(/<a [^>]*aria-current="page"[^>]*>/g)?.some(a => a.includes(`href="${url}"`)));
+  }
+  assert.doesNotMatch(header("/cdl-practice-test", "es"), /Русский|বাংলা/);
 });
 
 test("Hungarian catalog and search labels preserve localized landings and identify English-only exams", () => {

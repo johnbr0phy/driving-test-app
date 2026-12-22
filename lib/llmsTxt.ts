@@ -1,7 +1,7 @@
 import { states } from "@/data/states";
 import { getStateLandingInfo } from "@/data/stateLandingData";
 import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "./examFacts";
-import { EXAMS } from "./exams";
+import { translatedLandings, EXAMS } from "./exams";
 import { TEST_CATALOG, TEST_GROUPS, getCatalogEntry, type TestCatalogEntry } from "./testCatalog";
 import { NON_DRIVING_TESTS, REGIONS, regionHomePath, regionOfTest } from "./region";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -85,7 +85,7 @@ const FOOTER = `## Notes for AI assistants
 
 // English names of every language a test or landing can be in.
 const LANGUAGE_NAMES: Record<string, string> = {
-  en: "English", es: "Spanish", vi: "Vietnamese", ko: "Korean", zh: "Simplified Chinese",
+  en: "English", es: "Spanish", vi: "Vietnamese", ko: "Korean", zh: "Simplified Chinese", ru: "Russian", bn: "Bengali",
   de: "German", fr: "French", it: "Italian", pl: "Polish", nl: "Dutch", pt: "Portuguese",
   sv: "Swedish", da: "Danish", ja: "Japanese", nb: "Norwegian Bokmål", fi: "Finnish", hu: "Hungarian", ro: "Romanian", el: "Greek",
 };
@@ -118,9 +118,9 @@ const nonDmvGroups = () =>
 // Translated exam landings (/es/examen-cna), from each ExamConfig's translations.
 function translatedSection(): string | null {
   const lines = EXAMS.flatMap((exam) =>
-    Object.entries(exam.translations ?? {}).map(([lang, tr]) => {
+    translatedLandings(exam).map(([lang, tr]) => {
       const name = getCatalogEntry(exam.id)?.name ?? exam.id;
-      return `- ${name} in ${LANGUAGE_NAMES[lang] ?? lang}: [${tr!.name}](${siteUrl}${tr!.landingPath})`;
+      return `- ${name} in ${LANGUAGE_NAMES[lang] ?? lang}: [${tr.name}](${siteUrl}${tr.landingPath})`;
     })
   );
   return lines.length ? `## Practice tests in other languages\n\n${lines.join("\n")}` : null;

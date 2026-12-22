@@ -911,7 +911,7 @@ const EXAM_BLURBS: Record<string, string> = {
  *  to a landing goes through this: cards, the country list, About each test
  *  and the JSON-LD ItemList. */
 export function landingIn(test: TestCatalogEntry, lang: string): string {
-  return getExamById(test.id)?.translations?.[lang as Language]?.landingPath ?? test.href;
+  return getExamById(test.id)?.translations?.[lang as TestLanguage]?.landingPath ?? test.href;
 }
 
 // Short issuing-body line for menus; defaults to the exam label.

@@ -428,13 +428,13 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   if (hydrated && forwardTo) return null;
 
   return (
-    <div className="flex-1 bg-gray-50 dark:bg-gray-950" data-first-answer-only={justStarted || undefined}>
+    <div className="flex-1 bg-gray-50 dark:bg-gray-950">
       <div className="relative">
       <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
       <div className="relative container mx-auto px-4 sm:px-6 py-6 pb-10 max-w-lg md:max-w-2xl lg:max-w-4xl">
 
         <CheckoutRetry dashboardExamId={exam.id}>
-          {isGuest && !justStarted && (
+          {isGuest && (
             <GuestSaveCard
               className="mb-4"
               signupHref={routes.signup}

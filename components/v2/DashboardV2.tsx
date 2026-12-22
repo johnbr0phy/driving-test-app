@@ -196,7 +196,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   );
 
   return (
-    <div className="flex-1 bg-gray-50 dark:bg-gray-950" data-first-answer-only={justStarted || undefined}>
+    <div className="flex-1 bg-gray-50 dark:bg-gray-950">
       {exam.fromV1 && <V1ProgressCarryOver exam={exam} />}
       <div className="relative">
         <div className="absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-brand-light to-transparent pointer-events-none" />
@@ -205,7 +205,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
           <ClassBanner examId={exam.id} className="mb-4" />
           <Suspense fallback={null}>
             <CheckoutRetry dashboardExamId={exam.id}>
-              {signedOut && !justStarted && (
+              {signedOut && (
                 <GuestSaveCard
                   className="mb-4"
                   dataTheme={exam.id}

@@ -63,8 +63,8 @@ function ComparisonTable({ label, hybrid, children }: { label: string; hybrid: b
           <tr className={`${ROW} text-xs text-gray-500 dark:text-gray-400`}>
             <th scope="col" className={`w-[34%] text-left font-medium ${STICKY_COL}`}>Outcome</th>
             <th scope="col" className={`${cell} w-[22%]`}>A<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">Start</span></th>
-            <th scope="col" className={`${cell} w-[22%]`}>{hybrid ? "C" : "B"}<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">{hybrid ? "Hybrid" : "Question"}</span></th>
-            <th scope="col" className={`${cell} whitespace-nowrap`}>{hybrid ? "C" : "B"} minus A</th>
+            <th scope="col" className={`${cell} w-[22%]`}>{hybrid ? "D" : "B"}<span className="hidden sm:inline"> ·</span> <span className="block sm:inline">{hybrid ? "Hybrid" : "Question"}</span></th>
+            <th scope="col" className={`${cell} whitespace-nowrap`}>{hybrid ? "D" : "B"} minus A</th>
           </tr>
         </thead>
         <tbody className="divide-y divide-gray-100 dark:divide-gray-800">{children}</tbody>
@@ -75,8 +75,8 @@ function ComparisonTable({ label, hybrid, children }: { label: string; hybrid: b
 
 export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutReport; hybrid?: boolean }) {
   const [screen, setScreen] = useState<Screen>("all");
-  const a = totals(report, hybrid ? "start" : "a", screen);
-  const b = totals(report, hybrid ? "c" : "b", screen);
+  const a = totals(report, hybrid ? "start2" : "a", screen);
+  const b = totals(report, hybrid ? "d" : "b", screen);
   const both = a.shown > 0 && b.shown > 0;
   const trackedA = a.activity;
   const trackedB = b.activity;
@@ -90,7 +90,7 @@ export function LandingLayoutCard({ report, hybrid = false }: { report: LayoutRe
     <div className={`${CARD} mb-3 sm:mb-4 text-sm text-gray-900 dark:text-gray-50`}>
       <h2 className="text-base font-semibold">{hybrid ? "Does going to the dashboard after one answer help people finish a set?" : "Does leading with the question get more first answers?"}</h2>
       <p className="mt-1 text-gray-600 dark:text-gray-300">
-        A puts the start button first. {hybrid ? "C opens with a question. “Keep going” opens the dashboard with step 1 complete." : "B puts the same question first."} Each eligible signed-out browser counts once,
+        A puts the start button first. {hybrid ? "D opens with a question. “Keep going” opens the dashboard with step 1 complete and the same sign-up card as A." : "B puts the same question first."} Each eligible signed-out browser counts once,
         even if the visitor never scrolls to the choices.
         {report.since && ` Counting since ${report.since.slice(0, 10)}.`}
       </p>

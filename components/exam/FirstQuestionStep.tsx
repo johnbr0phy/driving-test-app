@@ -30,7 +30,7 @@ export const practiceCopy: Record<TestLanguage, { first: string; cost: string; r
   el: { first: "Απάντησε στην πρώτη ερώτηση", cost: "Δωρεάν", rule: "Απάντησε σωστά σε όλες τις ερωτήσεις ενός σετ για να γίνει πράσινο." },
 };
 
-// Only C records an opener. The reference identifies an answer in the existing
+// Only the question-first arms (C, then D) record an opener. The reference identifies an answer in the existing
 // progress store, never an extra question, a grade or a mastered practice set.
 type Opener = { step: string | number; question: string };
 type Progress = Record<string, { masteredIds: string[]; wrongQueue: string[] }>;

@@ -340,28 +340,35 @@
       }
     },
     "DBDE-OPT-005": {
-      "author": "writer-0",
+      "author": "citation-refresh-20261222",
       "citations": [
         {
           "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs",
           "edition": "Databricks on AWS documentation",
           "locator": "Lakeflow system tables, scope and access",
           "quote": "The lakeflow system tables record job and pipeline activity in your account. These tables include records from all workspaces in your account deployed in the same cloud region. To see records from another region, you must view the tables from a workspace deployed in that region. Access​ Account admins can query the system tables and see all rows.",
-          "claim": "The table keeps 395 days of job run start and end times. To see records from another region, query from a workspace there."
+          "claim": "The table covers all account workspaces in the same region. To see records from another region, query from a workspace there."
         },
         {
-          "url": "https://docs.databricks.com/aws/en/admin/system-tables/",
+          "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs",
           "edition": "Databricks on AWS documentation",
-          "locator": "Job run timeline, retention and scope",
-          "quote": "Job run timeline Tracks the start and end times of job runs. system.lakeflow.job_run_timeline system.lakeflow_by_principal.job_run_timeline Yes 395 days Regional",
-          "claim": "The table keeps 395 days of job run start and end times. To see records from another region, query from a workspace there."
+          "locator": "Available jobs tables",
+          "quote": "job_run_timeline Tracks the job runs and related metadata Yes 395 days Regional",
+          "claim": "The table keeps 395 days of job run records and is regional."
+        },
+        {
+          "url": "https://docs.databricks.com/aws/en/admin/system-tables/jobs",
+          "edition": "Databricks on AWS documentation",
+          "locator": "Job run timeline table schema",
+          "quote": "period_end_time timestamp The end time for the run or for the time period",
+          "claim": "The table records job run start and end times."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f8c43f096c7b04d0fc32e4d6e077208fd0bfbfb0e75c597b93fe5b16502c3631",
-        "reviewer": "independent-g3-review",
-        "reason": "The timeline retains 395 days and its documented scope includes all workspaces in that account’s cloud region. Neither a shared policy, a single workspace, nor multiple regions defines this grouping.",
+        "revision": "3bdaf2d7b792340ef271970176a4ea1aee264015515eb421fcda8ed6b893f85d",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The page says the lakeflow tables include every workspace in the account deployed in the same cloud region, and marks job_run_timeline as regional with 395 days kept, longer than the year queried. Its schema has period start and end times. Other regions must be queried from a workspace there, and neither the current workspace alone nor a cluster policy sets the scope.",
         "math": "none",
         "official": true,
         "question": true,
@@ -369,10 +376,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://docs.databricks.com/aws/en/admin/system-tables/jobs": "93740e60baf4f1bcc5c86d5001377d98fe568b619d9b0b402731547eeaec1315",
-        "https://docs.databricks.com/aws/en/admin/system-tables/": "e7abf849b750099fd3dbe224326d03d9543f799abb3b3e10c3a58accec88e6dc"
+        "https://docs.databricks.com/aws/en/admin/system-tables/jobs": "93740e60baf4f1bcc5c86d5001377d98fe568b619d9b0b402731547eeaec1315"
       }
     }
   }

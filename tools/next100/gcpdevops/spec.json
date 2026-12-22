@@ -1,0 +1,253 @@
+{
+  "id": "gcpdevops",
+  "stateCode": "GCPDEVOPS",
+  "idBase": "auto",
+  "slug": "/google-cloud-devops-engineer",
+  "landingPath": "/google-cloud-devops-engineer-practice-test",
+  "bankFile": "data/google-cloud-devops-engineer-questions.json",
+  "sourcesDir": "tools/next100/gcpdevops",
+  "name": "Google Cloud Professional Cloud DevOps Engineer Practice Test",
+  "shortName": "Cloud DevOps Engineer",
+  "examLabel": "Google Cloud Professional Cloud DevOps Engineer exam",
+  "fullName": "Google Cloud Professional Cloud DevOps Engineer certification exam",
+  "questionIdPrefix": "GCPDEVOPS-",
+  "icon": "cloud",
+  "passPct": 70,
+  "blueprintComment": "Google Cloud Professional Cloud DevOps Engineer exam guide (the version in force since 2026-11-23, PDF file dated 11/23/26; checked 2026-12-21) and certification page: 50 to 60 multiple choice and multiple select questions in 2 hours, pass or fail with no published passing score, so the practice tests use a 70% line. Sections: 1 Establishing and bootstrapping foundational infrastructure and organizational governance ~18%; 2 Building, implementing and maintaining CI/CD pipelines ~30%; 3 Applying site reliability engineering practices ~18%; 4 Implementing observability practices and troubleshooting issues ~22%; 5 Optimizing performance and cost ~12%. Scaled to 50 (exact, no remainders): 9, 15, 9, 11, 6.",
+  "categories": [
+    {
+      "key": "gcpdevopsOrg",
+      "label": "Organization, Infrastructure & Environments",
+      "perTest": 9,
+      "segment": "ORG"
+    },
+    {
+      "key": "gcpdevopsPipelines",
+      "label": "CI/CD Pipelines & Supply Chain Security",
+      "perTest": 15,
+      "segment": "PIP"
+    },
+    {
+      "key": "gcpdevopsSre",
+      "label": "Site Reliability Engineering",
+      "perTest": 9,
+      "segment": "SRE"
+    },
+    {
+      "key": "gcpdevopsObservability",
+      "label": "Observability & Troubleshooting",
+      "perTest": 11,
+      "segment": "OBS"
+    },
+    {
+      "key": "gcpdevopsCost",
+      "label": "Performance & Cost Optimization",
+      "perTest": 6,
+      "segment": "OPT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Organization, Infrastructure & Environments",
+      "categories": [
+        "gcpdevopsOrg"
+      ]
+    },
+    {
+      "name": "CI/CD Pipelines & Supply Chain Security",
+      "categories": [
+        "gcpdevopsPipelines"
+      ]
+    },
+    {
+      "name": "Site Reliability Engineering",
+      "categories": [
+        "gcpdevopsSre"
+      ]
+    },
+    {
+      "name": "Observability & Troubleshooting",
+      "categories": [
+        "gcpdevopsObservability"
+      ]
+    },
+    {
+      "name": "Performance & Cost Optimization",
+      "categories": [
+        "gcpdevopsCost"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Cloud DevOps Engineer progress and track every question you miss",
+    "trainingSub": "Five sets that follow the five sections of the Professional Cloud DevOps Engineer exam guide, from organization policies, Shared VPC and GKE fleets to Cloud Build, Cloud Deploy, SLOs and error budgets, Cloud Logging and Monitoring, and cost. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the exam guide's section weights, 70% practice line",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Organization, Infrastructure & Environments.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your Professional Cloud DevOps Engineer exam."
+    ],
+    "sourceLine": "Based on the Google Cloud Professional Cloud DevOps Engineer exam guide, Google Cloud documentation and Google's SRE books. Original questions; Google Cloud features, defaults and names change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 131,
+    "saturation": 85,
+    "lightness": 10,
+    "comment": "Google Cloud Professional Cloud DevOps Engineer theme (global): deep pipeline green"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for the Google Cloud Professional Cloud DevOps Engineer exam: organization policies, Shared VPC and GKE fleets, Cloud Build, Cloud Deploy and Artifact Registry, Binary Authorization and secrets, SLOs, error budgets and incident response, Cloud Logging, Monitoring and alerting, and cost optimization, weighted like the five sections of the exam guide.",
+    "org": "Google Cloud · Professional Cloud DevOps Engineer exam guide",
+    "group": "IT certifications",
+    "aliases": "google cloud professional cloud devops engineer professional cloud devops engineer gcp devops engineer gcp professional devops engineer google cloud devops engineer google cloud devops certification pcdoe",
+    "searchCases": [
+      [
+        "professional cloud devops engineer",
+        "GLOBAL"
+      ],
+      [
+        "gcp devops engineer",
+        "GLOBAL"
+      ],
+      [
+        "google cloud devops engineer",
+        "US"
+      ]
+    ],
+    "related": [
+      "gcpace",
+      "gcppca",
+      "gcppde"
+    ]
+  },
+  "shareCard": {
+    "description": "Original Professional Cloud DevOps Engineer practice questions on Cloud Build and Cloud Deploy pipelines, supply chain security, SLOs and error budgets, logging, monitoring and cost, weighted like the five exam guide sections."
+  },
+  "teacherLed": "a Google Cloud DevOps or site reliability engineering course",
+  "facts": {
+    "answer": "The Google Cloud Professional Cloud DevOps Engineer exam has 50 to 60 multiple choice and multiple select questions in 2 hours. Google reports pass or fail and does not publish a passing score. There are no prerequisites, and Google recommends 3 or more years of industry experience, including at least 1 year designing and managing production systems on Google Cloud. The exam guide weights foundational infrastructure and governance about 18%, CI/CD pipelines about 30%, site reliability engineering practices about 18%, observability and troubleshooting about 22%, and performance and cost optimization about 12%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 to 60, multiple choice and multiple select"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Pass or fail; no published cut score"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Japanese"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online proctored or at a test center"
+      },
+      {
+        "label": "Prerequisites",
+        "value": "None"
+      }
+    ],
+    "basedOn": "the Professional Cloud DevOps Engineer certification page and the exam guide in force since November 23, 2026, checked December 2026",
+    "source": {
+      "name": "Google Cloud: Professional Cloud DevOps Engineer certification",
+      "url": "https://cloud.google.com/learn/certification/cloud-devops-engineer"
+    }
+  },
+  "landing": {
+    "title": "Free Google Cloud DevOps Engineer Practice Test 2026 - Professional Exam Prep",
+    "metaDescription": "Google Cloud Professional Cloud DevOps Engineer practice: 200 original questions on CI/CD, SRE, observability, governance and cost. Start free.",
+    "description": "Practice for the Google Cloud Professional Cloud DevOps Engineer exam: 200 original questions across the five sections of the exam guide, from organization policies, Shared VPC, service accounts, Infrastructure Manager and GKE fleets to Cloud Build triggers, Cloud Deploy canaries and approvals, Artifact Registry, Binary Authorization, Secret Manager and Workload Identity Federation, SLOs, error budgets, autoscaling and incident response, log routing, audit logs, alerting and uptime checks, and Spot VMs, committed use discounts and Cloud Run billing. Four 50-question tests in the exam guide's section weights with a 70% practice line and an explanation on every question.",
+    "keywords": "Professional Cloud DevOps Engineer practice test, Google Cloud DevOps Engineer practice exam, GCP DevOps Engineer questions, Cloud DevOps Engineer exam 2026, Google Cloud certification practice, Cloud Build and Cloud Deploy exam questions, Google SRE exam questions",
+    "currency": "USD",
+    "subtitle": "200 Cloud DevOps Engineer questions in the exam guide's section weights. Free to start, no account needed.",
+    "featureList": [
+      "200 Google Cloud Professional Cloud DevOps Engineer practice questions",
+      "4 practice tests of 50 questions with a 70% practice line",
+      "Tests weighted like the five exam guide sections",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Organization, Infrastructure & Environments to Performance & Cost Optimization. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Professional Cloud DevOps Engineer exam guide, with a 70% practice line (Google publishes no passing score) and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Professional Cloud DevOps Engineer Exam Guide",
+    "blueprintIntro": "Google's exam guide gives an approximate weight to each of its five sections, and the practice tests here keep that split in 50 questions. CI/CD pipelines carry the most at about 30%, followed by observability and troubleshooting at about 22%, so 26 of every 50 questions are about building, securing and watching what you ship.",
+    "contentAreas": [
+      {
+        "name": "Establishing and bootstrapping foundational infrastructure and organizational governance",
+        "weight": "~18%"
+      },
+      {
+        "name": "Building, implementing, and maintaining CI/CD pipelines",
+        "weight": "~30%"
+      },
+      {
+        "name": "Applying site reliability engineering practices",
+        "weight": "~18%"
+      },
+      {
+        "name": "Implementing observability practices and troubleshooting issues",
+        "weight": "~22%"
+      },
+      {
+        "name": "Optimizing performance and cost",
+        "weight": "~12%"
+      }
+    ],
+    "studyHeading": "How to Pass the Professional Cloud DevOps Engineer Exam",
+    "studyTips": [
+      {
+        "title": "Learn the pipeline end to end",
+        "body": "Follow one change from a Cloud Build trigger to an image in Artifact Registry, a Cloud Deploy release, an approval and a canary. Know which service account runs each step, where secrets come from, and what Binary Authorization checks before the image is allowed to run."
+      },
+      {
+        "title": "Think in SLOs and error budgets",
+        "body": "Many questions give a reliability target and ask what to do next. Practise turning an SLO into an error budget, choosing where to measure the SLI, and deciding between shipping features and reliability work when the budget is nearly spent."
+      },
+      {
+        "title": "Know where each log and metric goes",
+        "body": "Sinks, exclusion filters, the _Required and _Default buckets, audit log types, log-based metrics and metrics scopes all have rules that are easy to mix up. Trace an entry from the Logging API to its bucket and work out who can read it and what it costs."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before you book, since Google publishes no passing score. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Professional Cloud DevOps Engineer Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the Professional Cloud DevOps Engineer exam?",
+        "a": "Google does not publish a passing score. You get a pass or fail result. The practice tests here use a 70% line as a guide, and aiming for 80% or better gives you room."
+      },
+      {
+        "q": "How many questions are on the Professional Cloud DevOps Engineer exam?",
+        "a": "The exam has 50 to 60 multiple choice and multiple select questions, and you have 2 hours. You can take it online with a remote proctor or at a test center, in English or Japanese. Check the certification page for the current fee before you book."
+      },
+      {
+        "q": "What does the Professional Cloud DevOps Engineer exam cover?",
+        "a": "The exam guide in force since November 23, 2026 has five sections: foundational infrastructure and organizational governance (about 18%), building and maintaining CI/CD pipelines (about 30%), site reliability engineering practices (about 18%), observability and troubleshooting (about 22%), and performance and cost optimization (about 12%). The practice tests here keep those proportions in 50 questions."
+      },
+      {
+        "q": "Do I need another Google Cloud certification first?",
+        "a": "No. Google lists no prerequisites. It recommends 3 or more years of industry experience, including at least 1 year designing and managing production systems on Google Cloud."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Every question here is written by Tigertest from Google's published exam guide, Google Cloud documentation and Google's SRE books, so it covers the same topics without copying the exam or Google's sample questions. Tigertest is not affiliated with Google. Google Cloud features, limits and names change, so check the current documentation for anything you rely on at work."
+      }
+    ],
+    "ctaHeading": "Ready to Become a Professional Cloud DevOps Engineer?",
+    "ctaText": "Start for free. No account required. 200 questions across all five sections of the exam guide.",
+    "teachClass": "a Google Cloud DevOps class",
+    "teachWhat": "DevOps and SRE tasks"
+  }
+}

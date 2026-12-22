@@ -1,0 +1,2608 @@
+{
+  "author": "builder-uscgoiler",
+  "novice": "novice-uscgoiler",
+  "choices": "choices-uscgoiler",
+  "reviewer": "reader-uscgoiler",
+  "items": {
+    "USCGOIL-GEN-001": {
+      "revision": "ac84930b33a21a3608b940d2a9e5f2b56d322cc9aeaa03a1ab5cb05322fc6cec",
+      "novice": "knowledge",
+      "rule": "Must know packing has to keep a slight leak for lubrication and cooling.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Believes a good seal is a dry seal, so any leak looks like a fault to stop",
+        "2": "Reasons that more flow means more cooling, ignoring the water wasted",
+        "3": "Thinks packing should be compressed as hard as the gland allows for a firm seal"
+      },
+      "defence": "Choosing the key needs the knowledge that soft packing is cooled and lubricated by its own leak-off; without it 'until leakage just stops' is the natural tidy-looking choice, so the options do not give it away."
+    },
+    "USCGOIL-GEN-002": {
+      "revision": "41cba3b46e7d9407278da9a3c16af112280664fc5b04b8d565236711eaf28313",
+      "novice": "knowledge",
+      "rule": "Must know a dead-headed centrifugal pump overheats rather than overloading or bursting.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a blocked discharge loads the motor, as it would with a positive-displacement pump",
+        "2": "Thinks pressure keeps climbing as in a positive-displacement pump with no relief",
+        "3": "Confuses a shut discharge with a starved or air-bound suction"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-003": {
+      "revision": "864a97d7602e9d013bf363b0ebd795c14aaee9d930632f9ed06bfb536c1f6cfb",
+      "novice": "knowledge",
+      "rule": "Must know a raised stem leaves the disk free to act as a check.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the two positions and gives the screwed-down function for the raised stem",
+        "1": "Thinks a disk lifted by inlet pressure is acting like a relief valve",
+        "3": "Assumes a raised stem means a partly open globe valve used to regulate flow"
+      },
+      "defence": "'Stop valve' and 'check valve' are both built into the valve's name; the reader must know which stem position frees the disk, so the wording gives no cue."
+    },
+    "USCGOIL-GEN-004": {
+      "revision": "b0a0f000e9ed16353ca8f1cbc6383e4ab07322b4cfbfb0122c31a3a9f4f952c8",
+      "novice": "knowledge",
+      "rule": "Must know two diametrically opposite bolts are left in until last.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks top bolts hold the weight while the joint opens away at the bottom",
+        "1": "Applies the criss-cross tightening pattern to the order of removal",
+        "2": "Wants the lower bolts kept in as a cradle for the pipe"
+      },
+      "defence": "Every option leaves some bolts in place; the reader must know that the two must be opposite so the joint stays restrained evenly while line pressure is checked."
+    },
+    "USCGOIL-GEN-005": {
+      "revision": "e894764c8aadd687acea4834d4fb6482cae19d36255e5386f201d40e26d60ca6",
+      "novice": "knowledge",
+      "rule": "Must know a short gives near zero resistance and so a zero or low RTD reading, unlike an open.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes a broken wire gives no signal and so a zero reading",
+        "2": "Blames the mechanical protection rather than the electrical circuit",
+        "3": "Carries over thermocouple polarity to a resistance element that has none"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-006": {
+      "revision": "917fb0dcda57a8456cbcba1db259371fc7ab87f6bfbfec5ac1b2083477740374",
+      "novice": "knowledge",
+      "rule": "Must know to choose a wrench whose range puts the value near mid-scale.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Matches the wrench maximum to the job torque, working at the very top of the scale",
+        "2": "Picks the closest range just above the torque, thinking snug is most accurate",
+        "3": "Thinks a bigger wrench is always safe, ignoring poor accuracy at an eighth of scale"
+      },
+      "defence": "Choosing 0 to 150 needs the mid-range selection rule; without it the snug 0 to 75 or 0 to 80 ranges look like the natural fit, so the options do not give the key."
+    },
+    "USCGOIL-GEN-007": {
+      "revision": "a160a25ac4b09104dc25a56d33c5661472000258e3f92b920e67a580a7e194d7",
+      "novice": "knowledge",
+      "rule": "Must know pressure is read in the feed line and temperature in the return line.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the two, thinking pressure is checked after the bearings",
+        "1": "Wants both readings taken on the oil going to the bearings",
+        "3": "Thinks both readings describe the oil coming back from the bearings"
+      },
+      "defence": "The options are the four placements of two instruments in two lines; the reader must know supply pressure is read going in and heat picked up is read coming out."
+    },
+    "USCGOIL-GEN-008": {
+      "revision": "0daa8b4c719f5c683ac5698b23c9b18454f686065c847de92b546dcf083bfe4d",
+      "novice": "knowledge",
+      "rule": "Must know which flow pattern is usual for phase-change exchangers such as condensers.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Picks the pattern remembered as most efficient for every duty",
+        "1": "Pictures steam and cooling water running along the tubes the same way",
+        "2": "Confuses reusing condensate heat with a flow pattern"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-009": {
+      "revision": "7357ba17fbbcd1f9cf329d076decaf89f0285e451ee93118f0ffef3251d55f61",
+      "novice": "knowledge",
+      "rule": "Must know the flash point definition as against fire point and ignition temperature.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses flash point with fire point, where burning is sustained",
+        "2": "Confuses flash point with autoignition temperature",
+        "3": "Thinks vapour only appears once the liquid reaches its boiling point"
+      },
+      "defence": "The three distractors are the neighbouring fuel temperatures (fire point, autoignition, boiling point); telling them apart from flash point is exactly the knowledge tested."
+    },
+    "USCGOIL-GEN-010": {
+      "revision": "50c3c7b84d7520fa0359232d0d0e120c1e51e622ca6a00d8d34f5d54f408e134",
+      "novice": "knowledge",
+      "rule": "Must know the pump inlet line cannot tolerate pressure drop, so its filter is coarse.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks high system pressure forces a coarse element in the pressure line",
+        "2": "Assumes the low-pressure return line is the one that cannot stand a pressure drop",
+        "3": "Reasons a bypass filter sees only part of the flow and so must be coarse"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-011": {
+      "revision": "bdb22aa51f670bd57f50940c3092d59bc4abeb6763ecbe1612bea00696cd061b",
+      "novice": "knowledge",
+      "rule": "Must know the course says wetted chalk turns light brown.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Pictures wet chalk as simply darkening, like wet concrete or a wet blackboard",
+        "1": "Assumes white chalk only tints slightly, so picks the mildest colour change",
+        "3": "Confuses chalk with water-finding paste, which many know turns red or pink in water"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-012": {
+      "revision": "d35de1c16694fa710cd8cf55faacd62278c99ea061eea20d671b97a180fd9f67",
+      "novice": "knowledge",
+      "rule": "Must know water-indicating paste does not react to fuel oil.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Carries over the light-brown change of wet chalk to the paste",
+        "1": "Knows the paste changes colour in water and assumes fuel triggers the same change",
+        "2": "Thinks oil acts as a solvent that strips the colour out of the paste"
+      },
+      "defence": "The options do not signal the key: three describe a visible change, and a reader must know the paste reacts to water only, not to fuel, to choose 'unchanged' over the chalk colour or a red change."
+    },
+    "USCGOIL-GEN-013": {
+      "revision": "f9b9a8c8120606562eb9f11e33f553c4e21486e691cbcbe097a9e25c1a142226",
+      "novice": "knowledge",
+      "rule": "Must know outlet oil temperature is held by regulating cooling water flow.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the oil side is throttled, since it is the oil temperature being controlled",
+        "2": "Mixes up oil pressure control with oil temperature control",
+        "3": "Knows colder water cools more but forgets the watch cannot set seawater inlet temperature"
+      },
+      "defence": "All four options are real cooler variables; a reader must know that the water side is the one throttled, so the choice between water flow and oil flow is not given by the wording."
+    },
+    "USCGOIL-GEN-014": {
+      "revision": "aa9701884316e40e69bb2a48a07b93d3f4b014e218e73443e568fe45ec25eb77",
+      "novice": "knowledge",
+      "rule": "Must know a double-suction impeller cancels axial end thrust.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses axial (end) thrust with the sideways radial load on the shaft",
+        "2": "Thinks two inlets are about drawing liquid up more easily",
+        "3": "Assumes splitting the inlet flow is mainly meant to cut pipe friction losses"
+      },
+      "defence": "Radial thrust and end thrust are both real pump loads; the reader must know that opposed inlets cancel the axial force, so the key is not recoverable from the options alone."
+    },
+    "USCGOIL-GEN-015": {
+      "revision": "91d876170e79e70283116f498314258d4cfd82db6cbf449709ed135fbdf958db",
+      "novice": "knowledge",
+      "rule": "Must know the replaceable part at the impeller hub clearance is the wearing ring, not the sleeve or lantern ring.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Knows the shaft sleeve is also a replaceable wear part and places it at the impeller",
+        "1": "Remembers the lantern ring as a ring in the pump but not that it sits in the stuffing box",
+        "3": "Associates any close-fitting pump part with the packing gland assembly"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-016": {
+      "revision": "273a3d9d0bb081aeb2572e61c616fb31195774a26c303419969f65fb8ae3938c",
+      "novice": "knowledge",
+      "rule": "Must know a centrifugal pump is not positive displacement, so output varies with head.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks gear slip makes rotary gear output vary strongly with head",
+        "1": "Pictures the pulsing discharge of a reciprocating pump as a changing volume",
+        "2": "Does not class a screw pump as positive displacement because its flow is smooth"
+      },
+      "defence": "All options are pump types of equal standing; the choice needs the positive versus nonpositive displacement distinction, which the option wording does not reveal."
+    },
+    "USCGOIL-GEN-017": {
+      "revision": "840cd9deb92023caca3fe00a6a03482db2dbbbe961b9fb0536387c653fdf57d1",
+      "novice": "knowledge",
+      "rule": "Must know check valves against backflow go in the pump discharge line.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks of a foot valve on the suction that keeps a pump primed",
+        "2": "Confuses the vent line that releases air with backflow protection",
+        "3": "Mixes up the small recirculation line for overheating with the reverse-flow guard"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-018": {
+      "revision": "85daae3051432f03790185eede03c65e6ce840d45a1412af17a99127bd49f8aa",
+      "novice": "knowledge",
+      "rule": "Must know the vent is used to release air at start-up.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks venting is part of shutting down and depressurising the pump",
+        "2": "Treats venting as a troubleshooting step once output falls, not a starting step",
+        "3": "Confuses opening a vent to let a casing drain with venting air at start"
+      },
+      "defence": "Each option is a plausible moment to open a vent; picking start-up requires knowing a centrifugal pump cannot pump air and must be freed of it before it will deliver."
+    },
+    "USCGOIL-GEN-019": {
+      "revision": "34c70733a9eec8d587b5be253da3c618d5a1b0f7eb2a5ba500f54b2f65e37bcc",
+      "novice": "knowledge",
+      "rule": "Must know the flinger sits outboard of the gland to keep leakoff away from the bearing.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses inboard and outboard, placing it on the liquid side of the gland",
+        "1": "Confuses the flinger with the lantern ring that sits between packing rings",
+        "3": "Mistakes it for an oil slinger ring working inside the bearing housing"
+      },
+      "defence": "Inboard and outboard are mirror options; the reader must know the flinger sits between gland and bearing to throw off leak-off, which the option text does not disclose."
+    },
+    "USCGOIL-GEN-020": {
+      "revision": "61f3afaa3178193b2df1088d4e489bcd7e68e340f2475a926583c4d975de02c6",
+      "novice": "knowledge",
+      "rule": "Must know a new packing gland is taken up gradually while the pump runs.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes no adjustment should be made on rotating machinery, so stops the pump first",
+        "1": "Wants the liberal leakage stopped at once and takes the gland up in one go",
+        "2": "Treats repacking as a cold job finished completely before the pump is started"
+      },
+      "defence": "The four options cross two variables evenly (gradual or full, running or stopped), so nothing in the wording favours one; the run-in procedure for new packing must be known."
+    },
+    "USCGOIL-GEN-021": {
+      "revision": "3323b516321a8f2dc8401dfffe23c2c92fcad7dde451f1bc8e961cecbd34b260",
+      "novice": "knowledge",
+      "rule": "Must know the gate valve is straight-through and unsuited to throttling.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks the most familiar stop valve without recalling that a globe turns the flow",
+        "2": "Notes the straight-through bore of a butterfly but forgets it can be used to throttle",
+        "3": "Reads the fine stem of a needle valve as unrestricted flow rather than fine control"
+      },
+      "defence": "Butterfly and gate valves both pass flow straight through, so the reader needs the fact that only the gate valve is barred from throttling; the options alone do not separate them."
+    },
+    "USCGOIL-GEN-022": {
+      "revision": "bb3f4fc1e46b09cca635762f0a362db026d922d40077c9f4fb61e763cc0156a0",
+      "novice": "knowledge",
+      "rule": "Must know the course's statement on butterfly valves for shut-off and throttling.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Sees it as a quarter-turn on/off valve only, like a plug cock",
+        "2": "Thinks a disk left in the flow can never seal tight, so treats it as a damper only",
+        "3": "Regards it as a crude damper that neither seals nor controls well"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-023": {
+      "revision": "8f187ba8e3b4fb5de5c7c6432d5d4b686debc0f97f79d2211c47653e450800b8",
+      "novice": "knowledge",
+      "rule": "Must know a relief valve reseats slightly below lifting pressure, not at or below working pressure.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the valve stays open until the system is back to its normal working pressure",
+        "1": "Mixes up the reference pressure, tying reseat to working rather than lifting pressure",
+        "3": "Confuses a relief valve with a safety valve that has a large blowdown"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-024": {
+      "revision": "2c643ab278340e3e7931efc1d960aaf5f13a2d89ff92f6c5be3d80d53e6aa43b",
+      "novice": "knowledge",
+      "rule": "Must know the bucket trap cycle: the bucket fills and sinks to open the valve.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks of a ball float, which rises as the liquid level rises",
+        "1": "Gets the sinking right but believes steam empties the bucket first",
+        "2": "Reverses the whole action, thinking of a bucket blown upward when emptied"
+      },
+      "defence": "The options are the four combinations of fill or empty and rise or sink with no cue among them; the reader must know the bucket floats until condensate fills it."
+    },
+    "USCGOIL-GEN-025": {
+      "revision": "d002f5bd96f9139d5f5f7c993e569fdbc5ac7a1776a6fa58b762eb7fb8232266",
+      "novice": "knowledge",
+      "rule": "Must know which trap type the course classes as continuous flow; orifice and ball float both look possible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks the best-known mechanical trap without noting that it discharges intermittently",
+        "2": "Thinks a float follows the level and so gives a continuous discharge",
+        "3": "Assumes a temperature-sensing element modulates smoothly enough to count as continuous"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-026": {
+      "revision": "eb875fd81438e94810fcdcb7f02e20375dd0ddaca320effa82c0b9437048607e",
+      "novice": "knowledge",
+      "rule": "Must know a leaking trap passes steam and pressurizes the drain system.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any blockage shows up as a pressure rise, forgetting it is upstream of the drains",
+        "2": "Believes a trap that will not open backs pressure into the drain system",
+        "3": "Confuses a closed bypass with an open one, which would pass live steam"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-027": {
+      "revision": "89e056c0e75f393425e357d832eeb5f45a4b4f79856ff88601871b21dc3a7b6a",
+      "novice": "knowledge",
+      "rule": "One has to know that a thermowell keeps the RTD out of the fluid, so it determines whether the system must be secured, vented, drained or can stay in service during the change.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the usual rule that a system is isolated and drained before a fitting is removed",
+        "1": "Accepts isolation is needed but thinks draining is unnecessary for a sensor",
+        "3": "Thinks pressure must be bled off before the sensor is drawn"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-028": {
+      "revision": "dd7ecf23a06a385e0c16fa293e929e5d9eb3a1fc9bb0a7fcdfd77196426d4e96",
+      "novice": "knowledge",
+      "rule": "Must know absolute rating refers to the largest opening, not the average.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes 'absolute' means the finest particle the filter could ever stop",
+        "1": "Thinks a rating must be a mean value over all the pores",
+        "2": "Swaps the nominal rating definition for the absolute one"
+      },
+      "defence": "Smallest, average and largest pore are equally plausible on wording; the reader must know that absolute rating is set by the largest hole a particle could pass."
+    },
+    "USCGOIL-GEN-029": {
+      "revision": "fffbc06ec82bc71405c1749a2b86a81c7cb9f14ca97ee1afa0ca29eabd9d7be3",
+      "novice": "knowledge",
+      "rule": "Must know a Bourdon tube tends to straighten under pressure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reverses the motion, expecting pressure to wind the tube tighter",
+        "2": "Thinks of a helical or spiral element and calls its motion twisting",
+        "3": "Believes pressure squeezes the oval section flatter instead of rounding it"
+      },
+      "defence": "'Straighten' and 'curl tighter' are opposite and equally plausible; the reader needs the operating principle of the tube to pick the direction."
+    },
+    "USCGOIL-GEN-030": {
+      "revision": "28b6f4cb18a19157f62009f2c766d4e57c982d50628358ef96726127e5352eb1",
+      "novice": "knowledge",
+      "rule": "Must know a heated thermocouple junction generates a current.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the thermocouple with a resistance temperature detector",
+        "2": "Sees 'two dissimilar metals' and thinks of a bimetallic strip",
+        "3": "Mixes it up with a liquid-in-glass or filled-system thermometer bulb"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-031": {
+      "revision": "0dbd79352ff719e6b36494f508dd7496e5e7bae27c44112943a4b92db3f4d2fa",
+      "novice": "knowledge",
+      "rule": "Must know the term compound gauge.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks 'duplex' (two tubes, two pointers) means two kinds of reading",
+        "1": "Does not know simplex is the plain single-tube pressure gauge",
+        "3": "Thinks reading a difference covers both sides of atmospheric pressure"
+      },
+      "defence": "Duplex and compound both suggest 'two'; the reader must know that duplex means two pressures on one dial and compound means vacuum plus pressure."
+    },
+    "USCGOIL-GEN-032": {
+      "revision": "0773f9ae91ea55b0f0d56faa9abf7ca6f20e2813b0d8a5908e2b2cb1d9945e42",
+      "novice": "knowledge",
+      "rule": "Must know that the higher-expansion metal ends up on the outside of the curve, so the free end bends away from it.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the bend: the longer side is on the outside, so the tip moves away from it",
+        "1": "Thinks the bend is set by the stiffness of a thicker layer",
+        "2": "Believes the thinner layer heats faster and so drives the bend"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-033": {
+      "revision": "93f55d0efd39b35db10211d99a0257b974035465b4b6f1b461bb4915627bcd3d",
+      "novice": "knowledge",
+      "rule": "Must know a micrometer wrench clicks and releases, unlike dial or beam types.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Describes the deflecting-beam wrench instead of the micrometer-setting type",
+        "2": "Describes the dial-indicating wrench instead of the micrometer-setting type",
+        "3": "Thinks the wrench stops you by locking up instead of breaking free"
+      },
+      "defence": "Three options are real indications from real torque wrench types; the reader must connect the micrometer-setting name with the click type and know its handle breaks free."
+    },
+    "USCGOIL-GEN-034": {
+      "revision": "5acfd010927d71881736d64b0538ccc5dafeeeea10ed8cac92c08df7072e37b0",
+      "novice": "knowledge",
+      "rule": "Must know how RTD resistance responds to temperature.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks of a thermistor, whose resistance falls as it warms",
+        "2": "Assumes the element saturates toward the top of its range",
+        "3": "Combines a falling response with a saturation limit"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-035": {
+      "revision": "d7d55b0231d6dab798cc04f02c4da128085c6f4f9cee933b178d07fb18d2d891",
+      "novice": "knowledge",
+      "rule": "Must know the relief valve discharges back to pump suction.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks relieved oil should be cooled before reuse and sends it to the cooler",
+        "1": "Confuses the relief valve with the overflow of a gravity-feed system",
+        "3": "Assumes all surplus oil simply joins the drain back from the bearings"
+      },
+      "defence": "All four destinations exist in a lube oil system; the reader must know that the relief valve short-circuits the pump back to its own suction."
+    },
+    "USCGOIL-GEN-036": {
+      "revision": "1da077e8753bd12d4b507ffaeb757ff68a1cd4d56eb6b7118a1b0e4b2e4e262c",
+      "novice": "knowledge",
+      "rule": "Must know seawater goes through the tubes of the lube oil cooler with oil outside.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the two sides, picturing the fluid being cooled as running in the tubes",
+        "1": "Thinks of a central fresh water cooling system instead of direct seawater cooling",
+        "2": "Gets both the oil side and the cooling medium wrong together"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-037": {
+      "revision": "c249e0db9d95c33ba3e7b4b42df5d690bead1195beed32dc09f5165d1a18bcc2",
+      "novice": "knowledge",
+      "rule": "Must know the hydrodynamic oil wedge is created by journal rotation, not by the pump or temperature.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks oil pressure from the pump alone lifts and carries the shaft",
+        "2": "Believes the film settles into place while the journal is stationary",
+        "3": "Assumes the film depends on the oil thinning to its working viscosity"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-038": {
+      "revision": "728f1ec6fbbab61705f2e4e6479a3a6ff4fcb88bd2ae2de5a182bac466345826",
+      "novice": "knowledge",
+      "rule": "Must know counter flow is the most efficient arrangement.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks fluids travelling together stay in contact longest and exchange most heat",
+        "2": "Associates cross flow with large condensers and assumes it must be most efficient",
+        "3": "Believes efficiency depends only on the fluids and size, not on flow arrangement"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-039": {
+      "revision": "c501971ad2d91e24b317795ff66f006b26e431201783053a06f45d2a76f81c76",
+      "novice": "knowledge",
+      "rule": "Must know the definition of a regenerative heat exchanger.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Gives the definition of counter flow instead",
+        "1": "Gives the two-phase use of a cross flow exchanger instead",
+        "3": "Confuses a multi-pass U-tube layout with regeneration"
+      },
+      "defence": "Each option is a true statement about some heat exchanger; the reader must know that 'regenerative' means one fluid exchanging heat with itself."
+    },
+    "USCGOIL-GEN-040": {
+      "revision": "b8a8227e96e04c17d5275ee5641efebd57507cd367ccb0ff8d78ee2b8f50373b",
+      "novice": "knowledge",
+      "rule": "Must know the DOE reason for plate exchanger performance, area versus fluid speed.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Gets the type right but credits velocity in the narrow passages, not surface area",
+        "1": "Assumes hundreds of tubes must present more surface than a plate pack",
+        "2": "Thinks the long tube passes give higher velocity and so more heat transfer"
+      },
+      "defence": "The options cross two types with two reasons evenly; the reader must know both that the plate type wins and that surface area is the handbook's reason."
+    },
+    "USCGOIL-GEN-041": {
+      "revision": "098387e41605e2e5e87d3ab7e423f010d225ebd0b09a623d6053bf23451a2882",
+      "novice": "knowledge",
+      "rule": "Must know that flexible gates prevent the closed gate binding in its seats when steam temperature changes distort the valve.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks flexibility lets the gate conform to the seats for a tighter shutoff",
+        "2": "Assumes a flexible gate can be left part open, though gate valves never throttle",
+        "3": "Believes the flex cushions the gate against slugs of condensate"
+      },
+      "defence": "A tighter seal is at least as intuitive a purpose as freedom from binding; the reader must know that thermal distortion wedges a solid gate shut, so the options do not give the key away."
+    },
+    "USCGOIL-GEN-042": {
+      "revision": "12007ab61ae3cc27f5fd751b1281dbd10a7850c163d62c04189e7cf0afcdc216",
+      "novice": "knowledge",
+      "rule": "Must know flash point and apply it to a 150 F storage temperature.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the meaning, thinking the higher flash point fuel is the more volatile",
+        "2": "Thinks any warm fuel oil gives off ignitable vapour",
+        "3": "Believes both are safe because 150°F is close to 140°F and nothing is lit"
+      },
+      "defence": ""
+    },
+    "USCGOIL-GEN-043": {
+      "revision": "8416d0208136335f97b2179093880a183cb61ec7363ee1d2a723b8ae3c3ad3e4",
+      "novice": "knowledge",
+      "rule": "One has to know where the manual places the coils in a double-bottom heavy fuel tank; near the suction and across the whole bottom are both sensible guesses for warming oil so it can be pumped.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Pictures cargo-tanker heating coils covering the entire tank bottom",
+        "1": "Thinks coils are run on the tank sides clear of sludge",
+        "3": "Believes the oil is warmed as it enters the tank during bunkering"
+      },
+      "defence": "All four are physically possible coil positions; the reader must know the aim is only to make the oil pumpable where the pump draws it."
+    },
+    "USCGOIL-GEN-044": {
+      "revision": "2c48f7bb4b27f5eaaa0504e78b30a0199d53edf97d50bb22ccf16a7466929633",
+      "novice": "knowledge",
+      "rule": "Must know that diesel oil is light enough to be pumped and burned without preheating, unlike heavy fuel oil.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks all fuel is preheated for atomization even if it pumps cold",
+        "1": "Thinks viscosity matters for pumping but not once at the engine",
+        "2": "Applies the heavy fuel oil rule to diesel oil"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-001": {
+      "revision": "8cbda37b46ea75492d70ae229d268b039ea0806abe329bb3b9f0744d0a2a1052",
+      "novice": "knowledge",
+      "rule": "Must know salinity is measured through electrical resistance.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks of a salinometer or hydrometer, which reads density",
+        "2": "Knows salt raises the boiling point and assumes that is what is sensed",
+        "3": "Confuses salinity with turbidity, as measured by an oil content meter"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-002": {
+      "revision": "80cc69e00066af70028ebeaaccb79af51c01c41950e7191530d53d1a77c2c30f",
+      "novice": "knowledge",
+      "rule": "Must know the low-pressure cutout cycles the compressor in normal operation.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the safety cutout for the normal cycling control",
+        "2": "Thinks the condenser water valve also stops the compressor",
+        "3": "Thinks the expansion valve commands the compressor directly"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-003": {
+      "revision": "c4f5cfac5fa54c7cfc2d969fc57fbeb5b9c8fd563d25144dd7fd2ea5080490ec",
+      "novice": "knowledge",
+      "rule": "Must know the coldest space runs at suction pressure and so needs no pressure regulating valve.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the logic, thinking the warm space needs no restriction",
+        "1": "Thinks pipe distance to the compressor decides which coil needs a valve",
+        "3": "Thinks the biggest load sets the suction pressure for the plant"
+      },
+      "defence": "Warmest and coldest are opposite and equally plausible; the reader must know suction pressure is set for the coldest coil while the others are held higher by their valves."
+    },
+    "USCGOIL-SYS-004": {
+      "revision": "2ac4e3c8afa60ceaec56ff5e6d77de6e1f13fd5d1ec89caa8a6313b2d460a6f2",
+      "novice": "knowledge",
+      "rule": "Must know reactivation uses heated dry air flowing opposite to normal.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Has the heat right but misses that the purge flow is reversed",
+        "1": "Thinks cold air holds less moisture and so dries the bed",
+        "2": "Gets both the temperature and the direction wrong"
+      },
+      "defence": "The options cross heated or chilled with normal or reverse flow evenly; the reader must know heat drives moisture off the desiccant and reverse flow carries it out the wet end."
+    },
+    "USCGOIL-SYS-005": {
+      "revision": "3055de9da520d69692ec04d7541cf635854920d8bad2653d8f658f3c118bc5dd",
+      "novice": "knowledge",
+      "rule": "Must know how feed pressure, rate and temperature affect purification.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks pushing harder cleans faster and better",
+        "2": "Thinks cooler, thicker oil holds its dirt together for removal",
+        "3": "Equates more throughput with more purification"
+      },
+      "defence": "'Reducing' and 'raising' feed pressure are opposite options; the reader must know that longer residence time in the bowl, from slower feed, is what improves separation."
+    },
+    "USCGOIL-SYS-006": {
+      "revision": "9b97146b793bd154f52f38a863a83800d7f18909ff7f2b96825e80adcb4c8a9e",
+      "novice": "knowledge",
+      "rule": "Must know tilt box angle sets the pump piston stroke.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks speed control means varying the electric motor",
+        "2": "Thinks pump output is governed by a relief valve",
+        "3": "Confuses the main pump control with the auxiliary replenishing circuit"
+      },
+      "defence": "All four are real elements of the power unit; the reader must know the motor runs at constant speed and the tilt angle sets pump stroke."
+    },
+    "USCGOIL-SYS-007": {
+      "revision": "174d9d07bf1ca98dcb5b1ff815e337fc71e9f6576316d30432cbcb9cf295ba13",
+      "novice": "knowledge",
+      "rule": "Must know packing leakage is allowed within containment capacity.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks leakage to the bilge is acceptable while the bilge pump can cope",
+        "1": "Applies the leak-free rule for connections to glands as well",
+        "3": "Thinks leakage is tolerated only during start-up"
+      },
+      "defence": "Zero leakage is the intuitive regulatory answer and appears twice; the reader must know the packing gland exception and that its limit is the containment capacity."
+    },
+    "USCGOIL-SYS-008": {
+      "revision": "475502c17d3a581c500a2d00ee1db1b2e9d93998618812015cbd68acb8c061fe",
+      "novice": "knowledge",
+      "rule": "Must know the 19.7 meter figure.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 12 meter length class from small-craft rules.",
+        "1": "Uses the 24 meter length that marks load line and other thresholds.",
+        "2": "Guesses a larger round figure, thinking Type I suits most small ships."
+      },
+      "defence": "12 and 24 meters are real length thresholds elsewhere in vessel rules, so the learner must know the specific 65 foot break for Type I devices."
+    },
+    "USCGOIL-SYS-009": {
+      "revision": "afad1d315223df3c119c2f091af50637f29b98de33f77692ae1665685082a352",
+      "novice": "knowledge",
+      "rule": "Must know which waste heat source the Navy course gives for heat recovery units; steam, blowdown and jacket water are all plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks of steam-heated distilling plants on steam ships",
+        "2": "Assumes small evaporators are electrically heated",
+        "3": "Thinks waste heat on board means boiler blowdown"
+      },
+      "defence": "All four are heat sources found aboard ship; the reader must know that heat recovery units are the diesel-ship type using jacket water."
+    },
+    "USCGOIL-SYS-010": {
+      "revision": "d695c1a5fb8a908fd29b4f9d3bdab09c20129cb24d10e2d8c2a5a944e47214ab",
+      "novice": "knowledge",
+      "rule": "Must know the described plant is a flash type.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes a submerged-tube evaporator instead of a flash plant",
+        "2": "Describes a spray-film evaporator instead of a flash plant",
+        "3": "Describes a vapor compression still instead of a flash plant"
+      },
+      "defence": "Each option is a real method of evaporating seawater; the reader must know that hot water entering a low-pressure chamber flashes with no heating surface."
+    },
+    "USCGOIL-SYS-011": {
+      "revision": "5bc4c3a16809a8a451564e3737febc2ae540728c3bd7315b4114591032f6414a",
+      "novice": "knowledge",
+      "rule": "Must know which device draws the vacuum on a submerged-tube unit.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the steam air ejectors of steam-plant evaporators",
+        "1": "Assumes vacuum is always drawn by a mechanical pump",
+        "3": "Thinks pumping brine out is what lowers the shell pressure"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-012": {
+      "revision": "4a3544d8a58d6099e4e48c7ac3413fe714bf897a0ac85b2e43ddee7fb0b3dfc0",
+      "novice": "knowledge",
+      "rule": "Must know the low side runs from expansion valve to compressor intake.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the stored liquid in the receiver is already at low pressure",
+        "1": "Runs the low side through the compressor to its discharge",
+        "2": "Names the high-pressure side components at both ends"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-013": {
+      "revision": "043c1a69ec77081af32ab7bdb2e0a376a5b9f3e3005f70de29ef8854e0783d4d",
+      "novice": "knowledge",
+      "rule": "Must know the receiver follows the condenser.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Skips the receiver, remembering only the four main cycle components",
+        "2": "Jumps to where the liquid does its cooling",
+        "3": "Runs the cycle backwards from the condenser"
+      },
+      "defence": "All four are real components in the loop; the reader must know that the receiver sits between condenser and expansion valve, which simplified cycle diagrams leave out."
+    },
+    "USCGOIL-SYS-014": {
+      "revision": "3f1b01022e0e0a4fd8bd9d1c558b5cfee6eef74f7eb1a3bd9aaafde9680a58fb",
+      "novice": "knowledge",
+      "rule": "Must know the sensing bulb is clamped at the coil outlet to read superheat.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the bulb senses refrigerant entering the coil, beside the valve it controls",
+        "2": "Puts the bulb on the wrong heat exchanger, thinking it senses liquid leaving",
+        "3": "Gets both the heat exchanger and the end wrong"
+      },
+      "defence": "Inlet and outlet of the coil are symmetrical options; the reader must know the bulb measures superheat of the vapour leaving the evaporator."
+    },
+    "USCGOIL-SYS-015": {
+      "revision": "11484c33da3ac182a6919b26c7da0eb3e2f1c4faba1653ef5235b16cf49fe1a3",
+      "novice": "knowledge",
+      "rule": "Must know a cylinder is unloaded by holding its suction valve open.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reasons that no gas entering means no compression",
+        "1": "Thinks gas is allowed to slosh in and out at the discharge side",
+        "3": "Confuses unloading with blocking the discharge, which would load the cylinder"
+      },
+      "defence": "The options are the four states of two valves; the reader must know the unloader acts on the suction valve and holds it open."
+    },
+    "USCGOIL-SYS-016": {
+      "revision": "87644745894a189936694f31c5641a1d4be67a88486666b6c197e2c621f8a0ac",
+      "novice": "knowledge",
+      "rule": "Must know condenser purging removes noncondensable gases.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses purging with an oil separator or oil drain",
+        "1": "Confuses the purge connection with the job of the dehydrator",
+        "2": "Thinks purging means bleeding off a refrigerant overcharge"
+      },
+      "defence": "Oil, moisture, surplus refrigerant and air are all contaminants removed somewhere in the plant; the reader must know which one collects at the top of the condenser."
+    },
+    "USCGOIL-SYS-017": {
+      "revision": "5ae3044f4131bb54b78da89814d949e8f7675fd713c4471855e73de5c034b11a",
+      "novice": "knowledge",
+      "rule": "Must know the dehydrator sits in the liquid line between receiver and expansion valve.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Has the right line but the wrong side of the receiver",
+        "2": "Thinks moisture is caught before it returns to the compressor",
+        "3": "Thinks hot discharge gas is dried before it condenses"
+      },
+      "defence": "Two options are both liquid-line positions; the reader must know the dryer comes after the receiver and just ahead of the expansion valve."
+    },
+    "USCGOIL-SYS-018": {
+      "revision": "715ab17a04fb8aa6860e1d809807b3086c770ba72adaaa32e4536e5b9ffc816a",
+      "novice": "knowledge",
+      "rule": "Must know the water regulating valve responds to compressor discharge pressure.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Ties it to the load signal on the low side of the plant",
+        "2": "Thinks a water valve must be worked by water pressure",
+        "3": "Confuses it with oil-pressure-operated cylinder unloaders"
+      },
+      "defence": "All four are pressures present at the compressor; the reader must know the valve responds to head pressure because its job is to hold condensing pressure."
+    },
+    "USCGOIL-SYS-019": {
+      "revision": "af35bc60c51ab28c5a825282b0a904142fae6ac3c0a22f0464874f815c7a34ae",
+      "novice": "knowledge",
+      "rule": "Must know compression ignition in air piping is called diesel effect.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls the other named hazard on the same page, which causes icing",
+        "1": "Associates sudden valve opening with pressure shock in liquid lines",
+        "3": "Borrows the gas-welding term for flame travelling back up a hose"
+      },
+      "defence": "All four are named hazards of fluid systems; the reader must connect compression ignition with the diesel engine principle to pick the term."
+    },
+    "USCGOIL-SYS-020": {
+      "revision": "d2ae46fa28fe94e307d2e70dffdd1ad4f9962320ff5939255d8619f8b5226921",
+      "novice": "knowledge",
+      "rule": "Must know the procedure of cracking the valve and waiting for pressures to equalize before opening further.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks hearing flow means the line is charged and it is safe to open fully",
+        "1": "Substitutes a timed warm-up routine of the kind used on steam lines",
+        "2": "Confuses pressurizing a line with a leak test"
+      },
+      "defence": "Every option begins with the same slow crack, so that part is no cue; the reader must know the valve stays at the crack until pressures equalize."
+    },
+    "USCGOIL-SYS-021": {
+      "revision": "cbff26335f1069e5e40d7809804431016f43ea9350cce344d57a814a4ea6dfaf",
+      "novice": "knowledge",
+      "rule": "Must know throttling high pressure air chills it enough to freeze moisture.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses the throttling hazard with the diesel effect of sudden compression",
+        "2": "Thinks the pressure drop makes water boil rather than the air chill",
+        "3": "Thinks cold thickens oil at the valve rather than freezing water"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-022": {
+      "revision": "80341b031175a86339c14fc252fd5af0767ffb280340d54de1605929c372f802",
+      "novice": "knowledge",
+      "rule": "Must know interstage and after cooling still leave moisture in the air.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks cooling between stages wrings out the moisture",
+        "2": "Thinks the aftercooler with its moisture separator is a dryer",
+        "3": "Thinks the two coolers in series complete the drying"
+      },
+      "defence": "Three options credit cooling with drying in some combination; the reader must know cooled air leaves saturated and still needs a dehydrator."
+    },
+    "USCGOIL-SYS-023": {
+      "revision": "9f5dc74c437e543205500a099f1592fa481c41ccfa23bbddf6c4d6d361f69413",
+      "novice": "knowledge",
+      "rule": "Must know a purifier set for solids is called a clarifier, not a separator.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the two terms, applying 'separator' to separating out dirt",
+        "1": "Confuses a centrifuge with a coalescing filter",
+        "3": "Thinks any oil cleaning counts as drying the oil"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-024": {
+      "revision": "23329d3ee5fce1d5871c97b1f0d7e7d6fcfa16150f0468316d52747971bdbf0d",
+      "novice": "knowledge",
+      "rule": "Must know oil pressure loads the unloaded cylinders.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows capacity control responds to suction pressure and takes it as the actuating force",
+        "1": "Thinks gas discharge pressure pushes the unloader",
+        "2": "Confuses the water failure switch with the unloader mechanism"
+      },
+      "defence": "Suction pressure is a strong distractor because it is the control signal; the reader must know the loading force is lube oil pressure, absent at start."
+    },
+    "USCGOIL-SYS-025": {
+      "revision": "792bcb2bef6e36c5409b63093f07230a2833f9449edb0c8804ed5677c2b05748",
+      "novice": "knowledge",
+      "rule": "Must know a separator bowl is primed with fresh water.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a machine that handles oil is primed with oil",
+        "2": "Thinks water must be kept out of an oil purifier",
+        "3": "Uses the handiest water, ignoring salt contamination of the oil"
+      },
+      "defence": "Adding water to an oil purifier is counterintuitive; the reader must know the water seal is what keeps oil from escaping at the water outlet."
+    },
+    "USCGOIL-SYS-026": {
+      "revision": "c77ecca5f134b25e885281e16fa556e88f5cbe0aa258ef6bacf9c3e5744c610d",
+      "novice": "knowledge",
+      "rule": "Must know the receiver's liquid seal keeps vapor out of the liquid line.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the receiver with a suction accumulator on the low side",
+        "2": "Assigns the dehydrator's job to the receiver",
+        "3": "Assigns the condenser purge connection's job to the receiver"
+      },
+      "defence": "A and B are mirror statements (liquid from the vapour line, vapour from the liquid line); the reader must know the receiver is on the high side feeding the liquid line."
+    },
+    "USCGOIL-SYS-027": {
+      "revision": "65c47726ce56adc8e44c804e98fc90ef18dbba7c9ff1a0903667c5e07711c5cc",
+      "novice": "knowledge",
+      "rule": "Must know ring dam size is chosen by oil specific gravity.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Grabs a familiar fuel property unrelated to centrifuging",
+        "1": "Thinks ring size is matched to throughput or feed pressure",
+        "3": "Thinks more water in the oil needs a bigger water outlet ring"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-028": {
+      "revision": "f2bc53cd7978163a65773d4c7b0b4eccc5f819941ef5b54dd1de77fae8627098",
+      "novice": "knowledge",
+      "rule": "Must know discharge rings differ in inside diameter.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks rings are sized by their overall diameter",
+        "1": "Thinks the dam height is set by how thick the ring is",
+        "2": "Thinks different oils need rings of different metals"
+      },
+      "defence": "Inside and outside diameter are symmetrical options; the reader must know the ring seats in a fixed bore and it is the hole that positions the oil-water interface."
+    },
+    "USCGOIL-SYS-029": {
+      "revision": "d311c73b62d39d58d8d0f6a4afc1a7bcdb446e56f3bea17f7ecdbe2d0e947f72",
+      "novice": "knowledge",
+      "rule": "Must know a vertical tilt box is the neutral, zero-stroke position.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a turning pump always delivers, taking vertical as the full-stroke position",
+        "2": "Assumes vertical is a mid setting of the control",
+        "3": "Assumes there is always some minimum stroke left"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-030": {
+      "revision": "d5c4f00b7b877dbfda3c99e5b5f964b254c5aca08d8e53491fa4d633c4c103ea",
+      "novice": "knowledge",
+      "rule": "Must know the steering hydraulic loop returns ram oil to the main pump suction.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the idle pump takes the return flow",
+        "2": "Assumes an open loop that returns oil to a tank",
+        "3": "Thinks return oil always passes a cooler first"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-031": {
+      "revision": "e85531a355c44ffe058d29475be8148832a059d55579e9ed038261cee0d6a8a7",
+      "novice": "knowledge",
+      "rule": "Must know the steering valves that select a pump are called transfer valves.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the hydraulic term for automatic selector valves between two sources",
+        "1": "Thinks isolating a pump means bypassing it",
+        "3": "Thinks a check valve keeps the idle pump out of circuit"
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-032": {
+      "revision": "8306403553f42dc47cbde45901104f7b3c1789a021fde1f6f19087b16d7f7649",
+      "novice": "knowledge",
+      "rule": "Must know 156.120 requires unused parts to be blanked or shut off rather than drained, tested or disconnected.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies maintenance lockout practice to unused transfer piping",
+        "1": "Confuses the unused-parts rule with hose and system testing rules",
+        "2": "Thinks unused parts must be physically removed from the system"
+      },
+      "defence": "All four sound like regulatory actions; the reader must know the specific wording of 156.120(e), which asks only for blanking or shutting off."
+    },
+    "USCGOIL-SYS-033": {
+      "revision": "7df610a897b8ceb5b6ae9778bdb82ca6215bf15ce41da2349b93545daa802473",
+      "novice": "knowledge",
+      "rule": "Must know the rule says sealed or lashed closed.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks watching the valve is as good as securing it",
+        "2": "Thinks an emergency discharge route must be kept ready",
+        "3": "Thinks blanking the outboard side lets the valve stay open"
+      },
+      "defence": "Two options have the valve closed; the reader must know the regulation requires a physical seal or lashing, not a watchstander."
+    },
+    "USCGOIL-SYS-034": {
+      "revision": "c42b00bdcb524bc84fc9f5a4215ce5985f4d7dd8088d155e09e592f87a944afa",
+      "novice": "knowledge",
+      "rule": "Must know 33 CFR 156.120 specifies mechanical means for closing scuppers.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks spill kit pads stuffed in the scupper satisfy the rule",
+        "2": "Thinks a boom or dam around the scupper is enough",
+        "3": "Thinks scuppers are caulked or puttied shut for the transfer"
+      },
+      "defence": "All four are ways a crew might block a scupper; the reader must know the regulation specifies mechanical closure."
+    },
+    "USCGOIL-SYS-035": {
+      "revision": "2da58c80e87b9d6a5a498bf8c73414fa2bb4673a2497b17301d8e748c75d81a2",
+      "novice": "knowledge",
+      "rule": "Must know Type III is the no-discharge holding device.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes Type I as the strictest class because it is numbered first, when it is the flow-through device with the loosest effluent standard of 1,000 coliform per 100 ml.",
+        "1": "Remembers Type II as the tighter treatment standard (200 coliform, 150 mg/l solids) and mistakes tighter treatment for no discharge at all.",
+        "3": "Assumes the numbering runs on past three and that the highest number must be the zero-discharge holding tank, not knowing 159.53 stops at Type III."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SYS-036": {
+      "revision": "374aa7b716bea00a84cf0e9bfaad51f9d4abfdf05154c0a33d5228206048ca34",
+      "novice": "knowledge",
+      "rule": "Must know the 19.7 meter limit for Type I.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks only the holding-tank type is excluded and any flow-through device is accepted.",
+        "1": "Drops Type II, thinking a larger vessel needs either the simplest device or a holding tank.",
+        "2": "Does not know the length limit on Type I and accepts all three."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-001": {
+      "revision": "abefa0a731de05c10a2c86150adc57d4c22df9268c0bb8c72e8fb639cf58ffab",
+      "novice": "knowledge",
+      "rule": "Must know condensate depression is saturation temperature minus condensate temperature.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Subtracts the cooling water outlet from the condensate temperature (96 - 88)",
+        "2": "Gives the cooling water temperature rise (88 - 76)",
+        "3": "Subtracts the cooling water inlet from the saturation temperature (100 - 76)"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-002": {
+      "revision": "5eec5c75be50b4e86621178874011d7391461d44c242934c94a1333b482f58af",
+      "novice": "knowledge",
+      "rule": "Must know the second-stage ejector draws from the first-stage diffuser.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the motive steam inlet with the discharge of the first stage",
+        "2": "Thinks both stages draw from the same low-pressure chamber",
+        "3": "Thinks the second stage draws from the first stage steam supply"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-003": {
+      "revision": "9c82beeb2c26807dba87307c33289c8dda8b6b17b2369151d7051dfc4cccb666",
+      "novice": "knowledge",
+      "rule": "Must know moisture in saturated steam lubricates reciprocating steam ends.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assigns to saturated steam the low-corrosion property of superheated steam",
+        "1": "Thinks saturated steam holds more heat than superheated steam",
+        "3": "Thinks the cooler steam is chosen to protect the rod packing"
+      },
+      "defence": "All four are plausible engineering reasons; the reader must know that the moisture in saturated steam lubricates the cylinders and valves."
+    },
+    "USCGOIL-STM-004": {
+      "revision": "6e3a39dcd2bc8627b8ec853dfff2dec30a11613f6b099ed3de09e5666293af70",
+      "novice": "knowledge",
+      "rule": "Must know thrust bearings control axial position, as against journal bearings.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the functions and thinks the weight-carrying bearing also fixes axial position.",
+        "1": "Does not realize a journal bearing is a radial bearing and cannot take axial load.",
+        "2": "Mistakes line shaft bearings for a turbine bearing that locates the rotor."
+      },
+      "defence": "The learner must connect fore-and-aft travel with axial load and know that journal and radial name the same weight-carrying bearing; without that, three of the four names look equally like turbine bearings."
+    },
+    "USCGOIL-STM-005": {
+      "revision": "a938a1d01d668cbda434ac4cf6eb876c9ff5c7c87261dbd22f1275d8d2819890",
+      "novice": "knowledge",
+      "rule": "Must know turbine nozzles turn thermal energy into velocity.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Gives the nozzles the job of the moving blades, which turn steam velocity into work on the rotor.",
+        "2": "Reverses the direction of the conversion that takes place in a nozzle.",
+        "3": "Treats the nozzle as if it were driven, like a pump or compressor adding velocity from shaft work."
+      },
+      "defence": "All four options are energy conversions in the same wording, and option B is a true statement about the blades, so the learner has to know which conversion belongs to the stationary nozzles and in which direction it runs."
+    },
+    "USCGOIL-STM-006": {
+      "revision": "4caacb84721403c38ccdd3c5496985661e0a8569c1a2e7502fdfa0618090f74a",
+      "novice": "knowledge",
+      "rule": "Must know bottom blowdown is not used while steaming.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses surface blow, which is used on a steaming boiler, with bottom blow",
+        "2": "Thinks blowing down the gauge glass disturbs the boiler",
+        "3": "Thinks soot blowing takes enough steam to upset circulation"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-007": {
+      "revision": "8cc301913ed72312b82f4841731c4962f7c4730ec4611c6fd7ee80c58ea1cec8",
+      "novice": "knowledge",
+      "rule": "Must know the deaerating feed tank divides condensate from feedwater.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the water is feedwater from the moment it leaves the condenser",
+        "1": "Thinks it becomes feedwater only when the feed pump takes it",
+        "3": "Thinks it becomes feedwater only on entering the boiler"
+      },
+      "defence": "All four lie in order along the condensate and feed path; the reader must know the convention that the name changes at the DFT."
+    },
+    "USCGOIL-STM-008": {
+      "revision": "1518dd2ac38b28c2beb42e19bb3107b787f617b94f017849b6149c8bd5ca71d1",
+      "novice": "knowledge",
+      "rule": "Must know hotwell subcooling keeps condensate from flashing at the pump suction.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Links any hotwell condition to the air removal equipment",
+        "1": "Confuses condensate-side temperature with seawater-side fouling",
+        "2": "Thinks subcooling relates to moisture at the turbine exhaust"
+      },
+      "defence": "All four are real condenser or turbine problems; the reader must know that liquid at saturation flashes at the pump suction and that subcooling gives it margin."
+    },
+    "USCGOIL-STM-009": {
+      "revision": "89e5208d4d744b50d229cf9311b6d5a3a0f6829586cf54306e4d6ebd12d22ea5",
+      "novice": "knowledge",
+      "rule": "Must understand noncondensables lower vacuum and so raise condensing temperature.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Gets the vacuum right but thinks the gases cool the steam",
+        "2": "Thinks more gas in the shell means more vacuum",
+        "3": "Reverses both effects"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-010": {
+      "revision": "c4359dfecf4b9934a1a571ca20041644bd95afe64c4718707b0e7bbe1e35cf7c",
+      "novice": "knowledge",
+      "rule": "Must know which air-removal device the DOE says is used first at start-up.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Names the normal running air removal device, which needs steam not yet available",
+        "2": "Confuses the gland seal exhauster with condenser air removal",
+        "3": "Thinks pumping condensate out creates the vacuum"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-011": {
+      "revision": "27d6b3747d1decff31a4d2ee0841035552db1fc9df9d7445b20240c4984c9f52",
+      "novice": "knowledge",
+      "rule": "Must know the diffuser plate holds the flame.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes the air doors meter the air and so hold the flame at the burner.",
+        "1": "Takes the casing that surrounds the burner to be what shelters the flame from the air blast.",
+        "3": "Thinks the part carrying the oil to the tip also anchors the flame."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-012": {
+      "revision": "f521ccbb4fbeaa928e186d1735532ed169c997907a5cdeb350c6bd192d907b9d",
+      "novice": "knowledge",
+      "rule": "Must know condensate collects in the main condenser hot well, where the condensate pump takes suction.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the condensate pump with the feed booster pump drawing from the DFT",
+        "1": "Mistakes a point the condensate passes through for its source",
+        "2": "Confuses makeup feed with the condensate pump suction"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-013": {
+      "revision": "6ace32df2e7c20afcb66efa14bb3e3d30685c89277354d6a9e108e1493a8c384",
+      "novice": "knowledge",
+      "rule": "Must know condensate cools the air ejector condensers.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes seawater cools every condenser on board",
+        "2": "Uses 'feedwater' for water that has not yet reached the DFT",
+        "3": "Thinks steam drives the ejector and so also cools it"
+      },
+      "defence": "Condensate and feedwater are the same water at different points, and seawater is the obvious coolant; the reader must know where the air ejector sits in the cycle."
+    },
+    "USCGOIL-STM-014": {
+      "revision": "39dc53d695f5a17b5dd07beaf909f202cf7f878818570269cd94f263cc83c7ac",
+      "novice": "knowledge",
+      "rule": "Must know the deaerating tank removes gases, preheats and stores but does not remove solids.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks deaeration covers only gases other than oxygen",
+        "2": "Does not connect the steam heating in the tank with preheating",
+        "3": "Sees the DFT as a treatment device only, not a storage tank"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-015": {
+      "revision": "e897639f05c67fccf5699208d0ff01b154df20369827d14c56bd114558d443b6",
+      "novice": "knowledge",
+      "rule": "Must know all feedwater passes through the economizer before the drum.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks feed goes straight to the tubes where steam is made",
+        "1": "Confuses the two tube banks that sit in the gas uptake",
+        "3": "Confuses the path into the drum with the path down from it"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-016": {
+      "revision": "3c694be64200f535a82f3ea1c87e0a6c71196150f85f5bae056224cf37c7ec3d",
+      "novice": "knowledge",
+      "rule": "Must know the economizer is heated by outgoing combustion gases.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the economizer with a DFT or feed heater using exhaust steam",
+        "1": "Thinks boiler steam is bled back to heat the feed",
+        "2": "Places the economizer in the furnace instead of the uptake"
+      },
+      "defence": "All four are real heat sources in a steam plant; the reader must know the economizer sits in the uptake and recovers stack gas heat."
+    },
+    "USCGOIL-STM-017": {
+      "revision": "045787a169da71d32c7744e2b24ea9a61d202ae34eeac9125631642d19d0e12c",
+      "novice": "knowledge",
+      "rule": "Must know superheat is measured from saturation at the steam's own pressure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks 212°F is always the boiling point reference",
+        "2": "Takes the last water temperature before the drum as the baseline",
+        "3": "Confuses superheat above saturation with heat above the hot well temperature"
+      },
+      "defence": "A and B differ only in the pressure at which saturation is taken; the reader must know saturation temperature rises with pressure and superheat is measured at the steam's own pressure."
+    },
+    "USCGOIL-STM-018": {
+      "revision": "4513ab3c1789fe2366356f924d9eb5fae6651dbad66b687021a0bfed6f9cf051",
+      "novice": "knowledge",
+      "rule": "Must know degree of superheat is outlet temperature minus saturation temperature.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the feedwater temperature from the saturation temperature (490 - 250)",
+        "2": "Subtracts the feedwater temperature from the steam temperature (850 - 250)",
+        "3": "Subtracts the atmospheric boiling point from the steam temperature (850 - 212)"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-019": {
+      "revision": "4b3ccf0d32d94aa6c95f9227f860309238dcd08aa81702a03add28664ccfddc0",
+      "novice": "knowledge",
+      "rule": "Must know which steam condition the course credits with little corrosion or erosion.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the cooler steam is gentler on the metal",
+        "1": "Thinks moisture cushions and protects surfaces",
+        "3": "Thinks reducing the superheat makes steam milder on piping"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-020": {
+      "revision": "74e2655470875ef214cf0f88e11d226ebe6186ef1a3c3c3eaea8e7f2569b6b65",
+      "novice": "knowledge",
+      "rule": "Must know steam can be superheated only once out of contact with water.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses raising the saturation temperature with superheating",
+        "1": "Confuses the feedwater economizer with the superheater",
+        "2": "Confuses steam dryness with steam temperature"
+      },
+      "defence": "Raising the pressure is a tempting option because it does raise steam temperature; the reader must know that steam in contact with water stays at saturation."
+    },
+    "USCGOIL-STM-021": {
+      "revision": "88c33bc3caa7086a35666510e7c35a0de882313f79adfa2a0bfe57c70a6c24bc",
+      "novice": "knowledge",
+      "rule": "Must know gland steam keeps air out as well as steam in.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses gland sealing with bearing oil seals and deflectors",
+        "2": "Thinks steam is supplied to carry heat away from the shaft",
+        "3": "Thinks the carbon rings need a lubricating medium"
+      },
+      "defence": "A and B differ only in air versus oil; the reader must know that low-pressure glands are under vacuum and would draw in air."
+    },
+    "USCGOIL-STM-022": {
+      "revision": "fab3c701730abc6654a65e4e3cd27b1fd6aebd9b17b493e65efd7e3c84a1795f",
+      "novice": "knowledge",
+      "rule": "Must know the after end is anchored and the forward end slides.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the end nearest the reduction gear is the one left free to slide.",
+        "2": "Believes a casing must be free at both ends to expand evenly.",
+        "3": "Thinks the casing is rigidly bolted and expansion is taken up only by internal clearances."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-023": {
+      "revision": "08c8acebe46bf15c95ed87d6aabd53fb7f41b7a6c61e2d66ad633d3c3fda4c67",
+      "novice": "knowledge",
+      "rule": "Must know a turbine feeding the auxiliary exhaust system has a back pressure above atmospheric.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes that without a condenser the turbine simply exhausts to the open atmosphere.",
+        "1": "Carries over the idea that every turbine exhaust is at a slight vacuum.",
+        "3": "Describes the exhaust of a condensing turbine, the opposite case."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-024": {
+      "revision": "134194e6e3659b22a267dd125b48136ade9fecf7249f42e877b9b63a4038d1df",
+      "novice": "knowledge",
+      "rule": "Must know radial bearings carry rotor weight while thrust bearings take axial load.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the two turbine bearing types and gives the weight to the bearing that takes axial load.",
+        "1": "Confuses turbine bearings with the line shaft (spring) bearings that carry shafting weight.",
+        "2": "Picks another weight-carrying shaft bearing that is outside the turbine altogether."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-025": {
+      "revision": "c94605d929fd3e87ede18eb7be4b3f9ed24db25c65eceeab65539491d9b4b96a",
+      "novice": "knowledge",
+      "rule": "Must know keepers, not garter springs, hold carbon rings from turning.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the spring that holds the ring segments together also stops them turning with the shaft.",
+        "2": "Mixes carbon packing with the other gland type, labyrinth packing.",
+        "3": "Thinks a sleeve on the shaft separates the ring from the rotating surface."
+      },
+      "defence": "Garter springs are a real part of the same carbon gland and the obvious guess for holding a ring in place; the learner needs to know the spring only binds the segments and a separate lug or stop pin resists rotation."
+    },
+    "USCGOIL-STM-026": {
+      "revision": "33932908f0b4f777672c381c4301c5d518a40a5e215520c50a2ca607dff88d74",
+      "novice": "knowledge",
+      "rule": "Must know labyrinth packing is rows of metal strips.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes carbon packing, the other turbine shaft gland covered beside it.",
+        "2": "Carries over pump stuffing-box packing to a turbine gland.",
+        "3": "Assumes a soft elastomer contact seal is used on the shaft."
+      },
+      "defence": "Carbon ring segments are the other real turbine gland packing, so the learner must know which construction carries the name labyrinth and that it seals by a series of clearances, not by contact."
+    },
+    "USCGOIL-STM-027": {
+      "revision": "5a1a58018ba01336a18ce15515d648b5fb842978fa2da75c386e7c18a94877f8",
+      "novice": "knowledge",
+      "rule": "Must know the desuperheater is submerged in a drum.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks of the desuperheater as a heat-recovery surface like an economizer placed in the uptake gases.",
+        "1": "Places it in the steam path order, reasoning that it must sit next to the superheater in the furnace.",
+        "3": "Assumes steam is cooled by a device in the outgoing steam piping, not by a coil inside a drum."
+      },
+      "defence": "A learner must know the internal desuperheater is a coil cooled by boiler water; the stack, furnace-side and steam-line placements all sound like sensible places to change steam temperature unless that construction is known."
+    },
+    "USCGOIL-STM-028": {
+      "revision": "a2958f2ecdfa00397276a1ad8cac6e5f9bf9797e72c83dc6383d06021629e3c7",
+      "novice": "knowledge",
+      "rule": "Must know density difference drives natural circulation.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a pressure difference between the drums pushes the water round",
+        "1": "Thinks large downcomers and small risers create the flow by their size",
+        "2": "Thinks the head from water level alone drives the flow"
+      },
+      "defence": "Each option is a difference that exists in a boiler; the reader must know natural circulation is a thermosiphon driven by density."
+    },
+    "USCGOIL-STM-029": {
+      "revision": "35423cfeb79e926e64ca02910d0f84e549ebe3359efc7748317662d86edc79a3",
+      "novice": "knowledge",
+      "rule": "Must know downcomers are large tubes outside the furnace.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Has the size right but thinks every boiler tube faces the fire",
+        "2": "Has the location right but pictures them like generating tubes",
+        "3": "Confuses downcomers with the generating tubes"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-030": {
+      "revision": "c37ad037692ffb6acca7a959a8696a9f21593839b2a6c50ebf86e400e9be30cd",
+      "novice": "knowledge",
+      "rule": "Must know the normal steam drum water level.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks most of the drum is left as steam space",
+        "2": "Thinks more water in the drum gives a safety margin",
+        "3": "Thinks the tubes are best protected by a nearly full drum"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-031": {
+      "revision": "462bcf39daeade57c4348fb1dfbadc3f472be83d2647d5e1012424ab34e59c69",
+      "novice": "knowledge",
+      "rule": "Must know the surface blow can also be used to lower the drum level.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the direction, though blowing water out can only lower the level",
+        "1": "Confuses the surface blow with the bottom blow",
+        "3": "Confuses the surface blow pipe with the dry pipe or steam separators"
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-032": {
+      "revision": "079bf927cdc6c1c8d1b97dfafaa782cd28e1df5c8b81cf646bf7f0e64845a8eb",
+      "novice": "knowledge",
+      "rule": "Must know the dry pipe leads steam to the outlet.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows the surface blow pipe sits high in the drum near the steam space and assumes it carries the steam out.",
+        "1": "Confuses the pipe that brings feedwater into the drum with the pipe that takes steam out of it.",
+        "2": "Mixes up the internal fittings and picks the pipe that doses treatment chemicals into the boiler water."
+      },
+      "defence": "All four are real steam drum internals with 'pipe' in the name; the learner must know that the surface blow pipe also sits at the top of the drum yet handles water and scum, and that the collecting pipe after the scrubbers is the one called the dry pipe."
+    },
+    "USCGOIL-STM-033": {
+      "revision": "1b2c87a07332e5db5b500efbe6dd4f133698ef14d795ec2828864b224b22b80d",
+      "novice": "knowledge",
+      "rule": "Must know which furnace wall the course says the water walls protect.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Pictures the burner front as the hottest wall and assumes the water wall protects it.",
+        "2": "Assumes the wall opposite the burners takes the flame and so is the one screened by tubes.",
+        "3": "Confuses water wall tubes with floor or screen tubes lying over the furnace bottom."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-034": {
+      "revision": "e547822cbcb4d8a9f18a2edacb925dd8ceaa6836f9ede6f4714ad933489936be",
+      "novice": "knowledge",
+      "rule": "Must know air register doors are not used to throttle.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes combustion air is trimmed at each register door to follow the firing rate, as a damper would.",
+        "2": "Believes a fixed mid position gives a steady air supply at any load.",
+        "3": "Thinks an idle burner needs a little cooling air through a cracked register."
+      },
+      "defence": "Throttling air to the firing rate is how a learner expects a damper to work, so choosing the two-position answer needs the specific fact that register doors are not the air control and are run fully open or shut."
+    },
+    "USCGOIL-STM-035": {
+      "revision": "86145771bfe61031d41f6fd3e045d3fbcf318616ea2e159a1c3d2d1dfa731b11",
+      "novice": "knowledge",
+      "rule": "Must know returned oil goes back to the service tank.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the service tank that feeds the burners with the bulk storage tanks.",
+        "1": "Assumes oil that has been to the burner front is treated as waste and cannot be reused.",
+        "3": "Thinks surplus oil is burned off through another burner instead of being recirculated."
+      },
+      "defence": ""
+    },
+    "USCGOIL-STM-036": {
+      "revision": "775362056075dbd862d663c60cf3953c41b44888973f22603351ce17b2d3b672",
+      "novice": "knowledge",
+      "rule": "Must know the course says to inspect the atomizer before relighting.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Reasons that a failed light-off points to a fouled atomizer, so that is what must be checked.",
+        "1": "Blames the failure on air supply and assumes the register must be inspected.",
+        "2": "Assumes a fuel supply fault and picks the strainer as the required check."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-001": {
+      "revision": "c5391040fc738b52ccf48912bcf7ac58b733b123b9501203e9d3b027fdc26877",
+      "novice": "knowledge",
+      "rule": "Must know a four-stroke camshaft turns at half crankshaft speed.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Applies the two-stroke 1:1 gearing to a four-stroke engine.",
+        "2": "Inverts the ratio and doubles the crankshaft speed.",
+        "3": "Halves twice, once for the gearing and again for four strokes."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-002": {
+      "revision": "391285cfd624d10c828f0dbbfb4b44fb2812dcf5927b72500e3ca66073fd25f8",
+      "novice": "knowledge",
+      "rule": "Must know mechanical efficiency is brake over indicated horsepower, ignoring the fuel figure.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Reports the loss fraction, (1,000 - 800) / 1,000, instead of the efficiency.",
+        "2": "Divides brake horsepower by the fuel rate, which is overall thermal efficiency.",
+        "3": "Divides indicated horsepower by the fuel rate, which is indicated thermal efficiency."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-003": {
+      "revision": "8ca54d88ee313b30e964805c205100cfde736a273af9ed89fca5b7bbcde8bdf8",
+      "novice": "knowledge",
+      "rule": "Must know top rings are the compression rings.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the top rings the wiper job of the intermediate rings.",
+        "1": "Gives the top rings the job of the bottom oiler rings.",
+        "3": "Thinks the rings, not the piston skirt, carry the side thrust."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-004": {
+      "revision": "ef2c9ffa45fe593c195c85ee913e80c349461edae3754694b9a3c324da1a1bf9",
+      "novice": "knowledge",
+      "rule": "Must know blow-by is the usual cause of crankcase pressure.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks coolant flashing to steam in the sump is the usual source of crankcase pressure.",
+        "1": "Assumes an overfilled, churning sump pressurizes the crankcase.",
+        "2": "Confuses leakage at the valves in the head with leakage past the rings into the crankcase."
+      },
+      "defence": "Each wrong option is a real engine fault a learner could link to the crankcase; the choice needs the knowledge that only combustion gas leaking past the rings delivers pressure into it in the usual case."
+    },
+    "USCGOIL-MOT-005": {
+      "revision": "d4ecce1f1049b1103369b8148eed9992768caf54e269f5e278cb5b8069405f73",
+      "novice": "knowledge",
+      "rule": "Must know the running engine overruns the starter pinion and disengages it.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a lube oil pressure switch ends cranking.",
+        "2": "Links starter release to the governor moving the rack.",
+        "3": "Assumes cranking is ended by a timed relay."
+      },
+      "defence": "Oil pressure switches and timers are real start-circuit features on some engines, so the learner must know the handbook's mechanism: the faster engine overruns the starter drive and throws it out."
+    },
+    "USCGOIL-MOT-006": {
+      "revision": "25b69881a9df05d425cadcb7fdd5d741c6c122fd47d2935f2379734b3806f1b0",
+      "novice": "knowledge",
+      "rule": "One has to know that a supercharger's blower is mechanically driven off the crankshaft through gears, while the exhaust gas turbine belongs to turbocharging; the electric motor stays plausible to a novice.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats supercharger and turbocharger as the same thing and gives the turbocharger's exhaust turbine drive to the blower.",
+        "2": "Pictures the blower as an auxiliary fan like an engine room ventilation fan or an electric auxiliary blower, driven by its own motor.",
+        "3": "Confuses the scavenging air blower with the air starting system and supposes compressed starting air spins it."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-007": {
+      "revision": "ebed1eabb0094e170f88bcc1b6450e3c815a1aa200d085d120ca8f7b345a4559",
+      "novice": "knowledge",
+      "rule": "Must know that the speeder spring opposes the flyweights and that a speed drop lets it push the pilot valve plunger down.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Gets the spring right but reverses the direction the plunger moves.",
+        "1": "Gets the plunger direction right but credits oil pressure for moving the flyweights.",
+        "3": "Has both parts wrong, taking oil pressure as the force and the plunger as rising."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-008": {
+      "revision": "4ca0a716f48f97874d47411b03e964e4078ff6a0c567622ad3063e4902158c04",
+      "novice": "knowledge",
+      "rule": "Must know a directly reversible diesel is stopped, its camshaft shifted and then restarted.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the camshaft can be shifted with the engine still turning at idle.",
+        "1": "Knows the engine stops but picks the wrong component to reverse.",
+        "2": "Has neither the stop nor the camshaft, treating reversal like a clutch shift."
+      },
+      "defence": "Two things must be known together: that the engine has to be stopped, not idled, and that the camshaft is what is shifted; each wrong option keeps one plausible element."
+    },
+    "USCGOIL-MOT-009": {
+      "revision": "65322df844f8ee7476bc8c0890f48ba3f3e249bac53b6373e78d59213a8021ac",
+      "novice": "knowledge",
+      "rule": "Must know clearance volume is what remains at top dead center.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the total cylinder volume at bottom dead center for the clearance volume.",
+        "2": "Confuses clearance volume with displacement volume.",
+        "3": "Reads 'clearance' as the running clearance between piston and liner."
+      },
+      "defence": "The word clearance suggests the piston-to-liner fit, and swept volume is the other term in the compression ratio, so the learner must know the definition and which dead center it refers to."
+    },
+    "USCGOIL-MOT-010": {
+      "revision": "3843c9d91f8097c900eafdfab9aa89ba5874e08eaa7b81896d076971cfb9f177",
+      "novice": "knowledge",
+      "rule": "Must know whether the overspeed device cuts fuel, idles, trips the breaker or only alarms.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Carries over the alarm-only behaviour of the temperature sensors to the overspeed device.",
+        "2": "Assumes the trip only reduces speed to idle instead of stopping fuel entirely.",
+        "3": "Thinks the protection acts on the generator breaker, which would unload the engine and worsen an overspeed."
+      },
+      "defence": "Other protections in the same handbook section are alarm-only, and a cut-back to idle sounds like a gentler safe response, so the learner must know that overspeed specifically trips the fuel off."
+    },
+    "USCGOIL-MOT-011": {
+      "revision": "9b39e77162c29b126f5a6e05bbf63902e1f91670889a74e9ff6abf361aa4e445",
+      "novice": "knowledge",
+      "rule": "Must know the camshaft gears are driven by the crankshaft, not counted as a flywheel job.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Does not see smoothing the power strokes as a flywheel job and thinks it only stores starting energy.",
+        "1": "Does not know the load is bolted to the flywheel and takes this for the odd one out.",
+        "3": "Is unaware the ring gear for the starters is on the flywheel rim."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-012": {
+      "revision": "3200129d723345cc77aed208a454a86f699a33d96c4f60463963a98fba14233f",
+      "novice": "knowledge",
+      "rule": "Must know air start manifolds admit air straight into the cylinders rather than to an air motor.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Describes an air starting motor, the other air start method in the same section.",
+        "1": "Thinks starting air spins the turbocharger to get air into the engine.",
+        "2": "Imagines an air motor acting on the camshaft instead of air acting on the pistons."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-013": {
+      "revision": "3a105128a0522b8a02b804d2d4c0f0b1d57806171da53f124b1cf68358aa7995",
+      "novice": "knowledge",
+      "rule": "Must know where glowplugs are fitted; head and intake manifold are both plausible.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses glowplugs with intake air heaters fitted in the manifold.",
+        "2": "Assumes the heater sits in the hot exhaust side.",
+        "3": "Thinks the glowplug heats the fuel inside the injector."
+      },
+      "defence": "Intake manifold heaters are a real cold-start aid, so the learner must know a glowplug works inside the combustion chamber and therefore screws into the head."
+    },
+    "USCGOIL-MOT-014": {
+      "revision": "d7b12e16916891e7dafa95ecc1d2e31b1d4d2893f24460bcb5fa0914d0bb8af8",
+      "novice": "knowledge",
+      "rule": "Must know a dry sleeve is separated from coolant by the block metal.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Describes the seals of a wet sleeve, the other sleeve type.",
+        "2": "Reads 'dry' as meaning oil, not water, surrounds the sleeve.",
+        "3": "Assumes 'dry' means an insulating air space around the sleeve."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-015": {
+      "revision": "eabf177b007d0143d89826f5a5631f9f59eb5525e0411885e2ed3084be70454d",
+      "novice": "knowledge",
+      "rule": "Must know a controllable-pitch propeller reverses thrust with the shaft still turning the same way.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Overlooks that a reversible engine, direct coupled, turns the shaft the other way.",
+        "1": "Focuses on the engine direction staying the same and misses that the output shaft reverses.",
+        "3": "Does not connect fixed pitch with the need to reverse shaft rotation."
+      },
+      "defence": "The reverse reduction gear is the trap: the engine keeps its direction but the propeller shaft does not, so the learner must separate engine rotation from shaft rotation."
+    },
+    "USCGOIL-MOT-016": {
+      "revision": "21fee437833cc3e49aebb2da52804b88e20557734548d197878a06e39570e651",
+      "novice": "knowledge",
+      "rule": "Must know a hydraulic coupling cushions shock through fluid.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a friction clutch slips enough to protect against shock.",
+        "1": "Confuses a positive jaw clutch with a shock-absorbing coupling.",
+        "2": "Thinks a rigid coupling is the strongest and therefore the safest against shock."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-017": {
+      "revision": "33779930f1aa539b05c68106178e117344cbe455e371d26ca73ad5298218ea4a",
+      "novice": "knowledge",
+      "rule": "Must know poor scavenging raises exhaust temperature.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Attributes to exhaust temperature the cause the handbook gives for high crankcase pressure.",
+        "2": "Assumes any engine fault alarm, such as low oil pressure, shows up as hot exhaust.",
+        "3": "Reasons that loose valves change the exhaust temperature, which the source does not say."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-018": {
+      "revision": "bee27935fbb1d7590e9ac0ed5eb38f96af5e25d12591a28984fa50dd923362f1",
+      "novice": "knowledge",
+      "rule": "Must know scavenging ports sit low in the liner.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Places ports where the valves would be, near the combustion space.",
+        "2": "Assumes the ports sit mid-stroke so they are covered and uncovered evenly.",
+        "3": "Confuses liner ports with openings in the cylinder head."
+      },
+      "defence": "The learner must picture the piston uncovering the ports only near the bottom of its stroke; a learner who thinks of ports as valve replacements would put them near the top."
+    },
+    "USCGOIL-MOT-019": {
+      "revision": "cdb9c55afedcc68517f0d7c77630341c2b08dd2e1af4f1e8487ef987c585b947",
+      "novice": "knowledge",
+      "rule": "One has to know that the surplus fuel circulating through a diesel fuel system carries heat away from the injectors; flushing filters and purging air are also believable uses of extra flow.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses fuel circulation with piston cooling, which is done by lube oil.",
+        "1": "Assumes high flow is there to keep the filters clean.",
+        "3": "Thinks the return flow exists mainly to bleed air from the fuel lines."
+      },
+      "defence": "Purging air is a true side benefit of return flow in many systems and so a tempting answer; the learner must know the stated second purpose is carrying heat away from the injectors."
+    },
+    "USCGOIL-MOT-020": {
+      "revision": "8434c0fbf0e4de78d8451a9f9ac91dea2c20facbc5e08ef6c17682433f507eab",
+      "novice": "knowledge",
+      "rule": "Must know that turbocharged air is heated by compression and then cooled (aftercooler or intercooler) to raise its density.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes hot charge air helps ignition and so improves efficiency.",
+        "1": "Knows cooling helps but puts the cooler before the compressor instead of after it.",
+        "2": "Thinks preheating the intake air aids combustion in a running engine."
+      },
+      "defence": "A learner has to know both the direction (cooling) and the place (after the compressor, where compression has heated the air); cooling before compression is the near miss."
+    },
+    "USCGOIL-MOT-021": {
+      "revision": "ce55b31365ccfcc75fcc4428fa5678b6d657209b6a11a03e61609e7ad990eea8",
+      "novice": "knowledge",
+      "rule": "Must know the DOE ring arrangement in which the intermediate rings wipe the oil film.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes the first ring to meet the wall film does the wiping.",
+        "2": "Confuses the bottom oiler rings, which supply oil, with the rings that wipe it.",
+        "3": "Believes oil control is shared by the outermost rings at both ends of the pack."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-022": {
+      "revision": "b1ca36d5d5726470dcc45ff6ed6ff5a4bbd93ce249850ea295850cefc4882949",
+      "novice": "knowledge",
+      "rule": "Must know boost pressure improves scavenging.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes denser air breaks up the fuel spray better.",
+        "2": "Thinks higher air pressure helps spread oil on the liner.",
+        "3": "Reasons that more pressure above the rings seats them better."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-023": {
+      "revision": "4e46576274798aa9527d7bb0a78393ec3d5f07b2305a5a5e2b0bdc97b6ff466a",
+      "novice": "knowledge",
+      "rule": "Must know the order of screen and oil bath in this filter.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the order, expecting a coarse screen first as a pre-filter.",
+        "1": "Mixes the wet filter with the paper element of a dry filter.",
+        "3": "Combines the two filter types and puts the dry element first."
+      },
+      "defence": "The learner must know why the screen is there, to catch oil carried over from the bath, which fixes its place after the bath; screen-first is the natural pre-filter guess."
+    },
+    "USCGOIL-MOT-024": {
+      "revision": "4124e6cad355e21dadff15308f572f4d36f0e608fbdc3366b290a35252d3eb5b",
+      "novice": "knowledge",
+      "rule": "Must know the governor positions the fuel rack.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the camshaft, which times and drives the injector, also sets the quantity.",
+        "1": "Assumes fuel quantity follows supply pump pressure.",
+        "2": "Confuses the part that strokes the plunger with the control of delivery."
+      },
+      "defence": "The camshaft and rocker arm really do act on the injector, so the learner must separate what drives the plunger from what positions the rack that meters the fuel."
+    },
+    "USCGOIL-MOT-025": {
+      "revision": "8b3b7772c47e989ba0730d4490054670e725fe05d1b238a3ae3bf8260d50be0c",
+      "novice": "knowledge",
+      "rule": "Must know the DOE location of the injector check valve.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Places the valve where the plunger meters the fuel.",
+        "2": "Assumes a non-return valve belongs at the supply connection.",
+        "3": "Thinks the valve sits on the return side to hold pressure in the injector."
+      },
+      "defence": "A non-return valve at the inlet fitting is the usual plumbing guess; the learner must know the backflow being stopped is cylinder gas, which puts the valve at the tip."
+    },
+    "USCGOIL-MOT-026": {
+      "revision": "bc03dd2d6dfe85422c4c88dba5764ada0d1fd5cbded6bf69298f9b8921346660",
+      "novice": "knowledge",
+      "rule": "Must know rotating the plunger changes unit injector output.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes delivery is changed by varying how far the plunger travels.",
+        "2": "Thinks delivery follows the low-pressure supply pressure.",
+        "3": "Confuses a fixed spray tip size with the running control of quantity."
+      },
+      "defence": "A longer plunger stroke is how most pumps deliver more, so the learner must know the cam fixes the stroke and the helix position, set by rotation, changes the effective part of it."
+    },
+    "USCGOIL-MOT-027": {
+      "revision": "939f6cc06acae34494a2388aeceb30de71e5b15121beb4c645be77c4711e5536",
+      "novice": "knowledge",
+      "rule": "Must know the DOE pairing of actions for the two low oil pressure setpoints.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Expects the second stage to slow the engine to idle, not stop it.",
+        "1": "Assumes the first stage starts a standby pump and puts the alarm at the second stage.",
+        "3": "Gets the shutdown stage right but assigns a standby pump start to the first setpoint."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-028": {
+      "revision": "9d3637b444a0d5f784ac20edb0100b6b85f50295cc910abb906eed6d71e7a8d7",
+      "novice": "knowledge",
+      "rule": "Must know the DOE says water jacket temperature sensors usually only alarm.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes overheating is serious enough that the sensor stops the engine directly.",
+        "1": "Carries over the two-setpoint oil pressure arrangement to the jacket water sensors.",
+        "2": "Imagines an automatic slowdown feature that the handbook does not describe."
+      },
+      "defence": "The oil pressure sensors in the same section do alarm and then shut down, so a learner has to know that the jacket water sensors differ and usually only alarm."
+    },
+    "USCGOIL-MOT-029": {
+      "revision": "de897028fa818716898b5ab7b637422a8dcc704c93026199e5204b847ae59163",
+      "novice": "knowledge",
+      "rule": "Must know galling is the metal-to-metal damage bearing material guards against.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Carries over a pump and liner problem to the bearing surfaces.",
+        "2": "Thinks a different metal is inserted to stop galvanic corrosion between the parts.",
+        "3": "Confuses a ring and cylinder fault with a fault at the bearings."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-030": {
+      "revision": "19060b53be65305bf01335d57b3af7e139d52e547d29d85002dcc60215734660",
+      "novice": "knowledge",
+      "rule": "Must know the DOE source of governor oil.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a device controlling fuel is worked by fuel oil.",
+        "2": "Thinks a hydraulic governor draws on a separate hydraulic system.",
+        "3": "Confuses the engine's own oil system with the oil system of the driven gear."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-031": {
+      "revision": "4452325e7027d45287a0ab9642875e44c19b70f4e64b99f440e54697da62b36f",
+      "novice": "knowledge",
+      "rule": "Must know whether the DOE relief valve returns to the pan or the pump suction.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the relief recirculates straight to the pump inlet, as on many pumps.",
+        "1": "Thinks the excess oil is diverted through the cooler.",
+        "3": "Confuses the gallery relief valve with a filter bypass valve."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-032": {
+      "revision": "3431c0773cc735b8226fe529b561f8f8ba19d4df34409969be774576172f9aa5",
+      "novice": "knowledge",
+      "rule": "Must know a four-stroke cycle takes two revolutions.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the crank angle of a single stroke instead of the whole cycle.",
+        "1": "Gives one crankshaft revolution, which is the two-stroke cycle.",
+        "2": "Multiplies a full turn by four strokes, forgetting each stroke is half a turn."
+      },
+      "defence": "The learner must know both that a four-stroke cycle takes two crank revolutions and that a stroke is half a turn; 360 is the correct figure for a two-stroke engine and 1,440 follows from a natural slip."
+    },
+    "USCGOIL-MOT-033": {
+      "revision": "093f176f2a675f92e4247634468828b680b50e7979b5ea2d48da8d78e22d2486",
+      "novice": "knowledge",
+      "rule": "Must know a two-stroke camshaft turns at crankshaft speed.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Applies the four-stroke half-speed rule to a two-stroke engine.",
+        "2": "Thinks the camshaft must turn twice as fast because every downstroke is a power stroke.",
+        "3": "Halves twice, mixing up strokes and gear ratio."
+      },
+      "defence": "Half speed is the rule most learners memorize for camshafts, so keeping the speed equal needs the specific knowledge that a two-stroke engine completes its cycle in one crank revolution."
+    },
+    "USCGOIL-MOT-034": {
+      "revision": "5a3bd025a0d6bf1ea2c82ef3651ff8b16d1167ebc0272aefec4883fecc9f1104",
+      "novice": "knowledge",
+      "rule": "Must know diesel speed is limited only by fuel injected since air is unthrottled.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the throttled gasoline engine, whose speed is limited by the air admitted.",
+        "2": "Assumes the design compression ratio caps how fast the engine can run.",
+        "3": "Thinks breathing through the valves sets the speed limit, as in a spark engine at high rpm."
+      },
+      "defence": "Air control is the correct answer for the gasoline engine most learners know, so the learner must know a diesel takes a full air charge every stroke and is governed by fuel alone."
+    },
+    "USCGOIL-MOT-035": {
+      "revision": "3ac493eec87d221ed83877e9b64df4fa49ab5a01003d22373f2095d6d7c13955",
+      "novice": "knowledge",
+      "rule": "Must know diesel ignition is from compression heat.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the gasoline engine's timed spark ignition.",
+        "1": "Believes the hot cylinder metal, not the compressed air, lights the fuel.",
+        "3": "Thinks residual flame or exhaust from the previous cycle ignites the next charge."
+      },
+      "defence": "Hot cylinder walls and leftover combustion are plausible heat sources to someone who knows only that a diesel has no spark plug; the learner must know the heat comes from compressing the air charge."
+    },
+    "USCGOIL-MOT-036": {
+      "revision": "6d56717db93cc40ddd7486a0f464b85b729b0bd97afe85f049747d68e0b17a36",
+      "novice": "knowledge",
+      "rule": "Must know a diesel compresses air only, so fuel cannot pre-ignite.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Mistakes a consequence of high compression (a heavier engine) for the thing that makes it possible.",
+        "1": "Attributes it to a property of the fuel instead of to when the fuel enters the cylinder.",
+        "2": "Thinks charge cooling prevents pre-ignition and so permits the higher ratio."
+      },
+      "defence": "Diesels really are heavier built and do often cool their charge air, so each wrong option is true-sounding; the learner must know that the absence of fuel during compression is what removes the pre-ignition limit."
+    },
+    "USCGOIL-MOT-037": {
+      "revision": "089dd2cd7b052cfb6310e93ccaac91809e60d03149af5182204bb1c3cd786e98",
+      "novice": "knowledge",
+      "rule": "Must know the crank throw sets stroke, not the connecting rod length.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Believes a longer connecting rod makes the piston travel farther.",
+        "2": "Confuses piston geometry, which affects compression, with piston travel.",
+        "3": "Mixes up valve travel set by the cam with piston travel set by the crank."
+      },
+      "defence": "Connecting rod length is the common wrong belief about stroke; the learner must know that stroke is twice the crank throw and that the rod only links the two without changing the distance."
+    },
+    "USCGOIL-MOT-038": {
+      "revision": "6e5d7eaacb1786dd1b42e77bfa90aecf657809bd8c48a12efd50dbdda236fb6d",
+      "novice": "knowledge",
+      "rule": "Must know lash is clearance left for heat expansion.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the clearance is there to absorb wear of the cam over time.",
+        "2": "Assumes the gap is room for the lubricating oil film between the parts.",
+        "3": "Believes the clearance compensates for valve springs weakening with age."
+      },
+      "defence": "Wear allowance and oil film are both familiar reasons for clearances in machinery; the learner must know this particular gap exists because the valve train grows as the engine warms."
+    },
+    "USCGOIL-MOT-039": {
+      "revision": "7f8f6a290f47852c45a9c1ef2bf6b25447abbf7429d87655427cd2bca98cd227",
+      "novice": "knowledge",
+      "rule": "Must know indicated horsepower is measured at the pistons from gas pressure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the definition of brake horsepower.",
+        "1": "Gives the difference between the two, the friction loss.",
+        "3": "Confuses engine power terms with the electrical output of the driven generator."
+      },
+      "defence": ""
+    },
+    "USCGOIL-MOT-040": {
+      "revision": "e070b8dbfe2253fe843faf5ee21d7c23cf70bc03d70f8a5a759d64869aad8a9f",
+      "novice": "knowledge",
+      "rule": "Must know valve overlap provides the scavenging.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the two valve terms the handbook defines and picks the clearance term.",
+        "1": "Thinks how far the valve opens, not both valves being open together, does the scavenging.",
+        "2": "Thinks how long one valve stays open is the feature, missing that both must be open at once."
+      },
+      "defence": "All four are genuine valve-train terms, and duration is close in meaning; the learner must know that scavenging needs the intake and exhaust open at the same moment and that this has its own name."
+    },
+    "USCGOIL-ELE-001": {
+      "revision": "9889793940a9f22afdd4680bc4b3b92614e13190492e75ac41e68c0a1ec9f980",
+      "novice": "knowledge",
+      "rule": "Must know the breaker is closed just before the pointer reaches the in-phase mark.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks the moment just past the in-phase point, when the phase difference is growing.",
+        "2": "Assumes the pointer must be stationary exactly at the mark before closing.",
+        "3": "Confuses the in-phase mark with the opposite position, 180 degrees out."
+      },
+      "defence": "Stopped exactly on the mark sounds like perfect synchronism, so the learner must know the breaker is closed with the pointer still moving slowly toward the mark."
+    },
+    "USCGOIL-ELE-002": {
+      "revision": "1cbfda220e8bd1bf6b0482517a6969df350c0df413f8887c5de98bae4f70abda",
+      "novice": "knowledge",
+      "rule": "Must know LVP needs a manual restart while LVR restarts itself.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the two abbreviations and gives the type that restarts by itself.",
+        "2": "Confuses loss-of-voltage action with thermal overload protection.",
+        "3": "Carries over a generator breaker protection to a motor controller."
+      },
+      "defence": "LVR and LVP differ by one word and are routinely swapped; the learner must remember that 'protection' is the one that stays off until someone restarts it."
+    },
+    "USCGOIL-ELE-003": {
+      "revision": "78c5c7ec1d1b4c2a031731778b058ca8f25341d9245f74759b9323c6942e2f7e",
+      "novice": "knowledge",
+      "rule": "Must know the DC field needs only two slip rings.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts one ring per phase, as a revolving-armature three-phase machine would need.",
+        "1": "Adds a neutral ring to three phase rings.",
+        "3": "Doubles the three phases, thinking each needs a pair of rings."
+      },
+      "defence": "Three is the tempting number for a three-phase machine; the learner must know the rings carry only DC field current, which needs one positive and one negative ring."
+    },
+    "USCGOIL-ELE-004": {
+      "revision": "87639c634687f9063b104d7eb2da2402420f5dbc857cceca4782f7b854d5fcce",
+      "novice": "knowledge",
+      "rule": "Must know swapped phase sequence reverses a three-phase motor.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes single-phasing, the loss of one phase.",
+        "1": "Thinks a sequence error weakens the rotating field and slows the motor.",
+        "2": "Assumes the overload senses wrong sequence and trips."
+      },
+      "defence": "Humming without starting is the well-known symptom of a lost phase, so the learner must distinguish a swapped phase sequence, which leaves the motor running normally but backwards."
+    },
+    "USCGOIL-ELE-005": {
+      "revision": "c0d08ed810c549ef8939072a06a563a751dcf599899f3b9430f7eef5ed507996",
+      "novice": "knowledge",
+      "rule": "Must know ammeters connect in series.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Swaps the ammeter connection with the voltmeter connection.",
+        "2": "Confuses an ammeter with a ground detector connection.",
+        "3": "Thinks a meter is read across the breaker contacts, as when checking for voltage."
+      },
+      "defence": "Series and parallel are the classic pair that learners swap between ammeters and voltmeters, so the choice needs the knowledge that current must pass through the meter."
+    },
+    "USCGOIL-ELE-006": {
+      "revision": "f45cff4adb2321da4b8664006ee710398692fad5b68649d84348354dffb84833",
+      "novice": "knowledge",
+      "rule": "Must know that a current transformer isolates the meter from line voltage while stepping the current down.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the action of a current transformer, which steps the current down.",
+        "2": "Confuses a transformer with a rectifier.",
+        "3": "Thinks the transformer compensates for power factor."
+      },
+      "defence": "The learner must know a current transformer reduces current and separates the meter from line voltage; boosting is the naive reading of 'transformer' and power factor correction is a familiar switchboard term."
+    },
+    "USCGOIL-ELE-007": {
+      "revision": "5ba14970903411eedd4ca3597c453a171d0caa8db1b9f15aaf5fcd97c9e9bd4a",
+      "novice": "knowledge",
+      "rule": "Must know real load is balanced by kilowatts, not amperes.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks load sharing is judged by matching line current.",
+        "1": "Confuses the voltage matching done before paralleling with load sharing afterwards.",
+        "3": "Confuses matching frequency for synchronizing with balancing the load."
+      },
+      "defence": "Volts and hertz really are matched before closing the breaker, and amperes look like load, so the learner must know real load sharing is read on the kilowatt meters."
+    },
+    "USCGOIL-ELE-008": {
+      "revision": "1afe01245c9561f8a98001c0b02d83a8072f10f7572ff5b515249192005b5e6a",
+      "novice": "knowledge",
+      "rule": "Must know rotation direction depends on phase sequence, not synchronism or frequency.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses checking phase sequence with matching phase angle for paralleling.",
+        "1": "Thinks motor direction depends on supply frequency.",
+        "2": "Picks another switchboard instrument that checks insulation, not rotation."
+      },
+      "defence": ""
+    },
+    "USCGOIL-ELE-009": {
+      "revision": "f876958ba321da3f427925fb4f9e199f4c99a922aa29812a28ca5ee053824ccc",
+      "novice": "knowledge",
+      "rule": "Must know an open current transformer secondary develops dangerous voltage.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes the line-side winding is the dangerous one because it carries the load current.",
+        "2": "Thinks the core, not a winding, becomes live.",
+        "3": "Believes the case is the shock hazard, overlooking that it is grounded."
+      },
+      "defence": "Intuition says the low-current metering side is the safe side, so the learner needs the specific hazard that an open or disturbed secondary develops a dangerous voltage."
+    },
+    "USCGOIL-ELE-010": {
+      "revision": "ff41179079173f4272f6624cf4649d1602609bb8836ba204dfdd9da398ce37cd",
+      "novice": "knowledge",
+      "rule": "Must know charging batteries give off hydrogen.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses charging gas with the chlorine released when salt water reaches the electrolyte.",
+        "2": "Assumes the gas is a common inert combustion product.",
+        "3": "Thinks the gas is simply the main component of air."
+      },
+      "defence": ""
+    },
+    "USCGOIL-ELE-011": {
+      "revision": "30152cd2ef55d8bbd2479a6fa9d4658dd08c7f705ea192fdcdea695729120d94",
+      "novice": "knowledge",
+      "rule": "Must know batteries give off hydrogen on charge.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Has the gas right but ties gassing to drawing current from the battery.",
+        "1": "Has the timing right but names the salt water contamination gas.",
+        "3": "Has both parts wrong, mixing the salt water hazard with discharge."
+      },
+      "defence": "Two separate facts are needed, which gas and in which state of operation; chlorine is a real battery hazard from salt water, so each half must be known."
+    },
+    "USCGOIL-ELE-012": {
+      "revision": "0bac6f8c86c4f45f6882986143ce80bd96ae89800640ce9af01d4f4f274f257d",
+      "novice": "knowledge",
+      "rule": "Must know salt water in a battery releases poisonous gas.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Transfers the charging hazard, hydrogen, to salt water contamination.",
+        "1": "Reasons that conductive sea water shorts the plates.",
+        "2": "Imagines a violent reaction that drives acid out of the vents."
+      },
+      "defence": ""
+    },
+    "USCGOIL-ELE-013": {
+      "revision": "d8c3c507c82fff5103f18edd44345cfde6ab28a2e2baa7e458de6501c3fb9c2a",
+      "novice": "knowledge",
+      "rule": "Must know large alternators have a revolving field and a stationary armature.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Carries over the DC generator or the small AC generator, where the armature revolves.",
+        "2": "Confuses the main generator armature with the exciter.",
+        "3": "Mistakes the slip rings, which pass excitation current, for a winding location."
+      },
+      "defence": ""
+    },
+    "USCGOIL-ELE-014": {
+      "revision": "c7ebd305e8a7ad74ca0c8e7e3a58191b7217991c6be402ccf10ed64bfd787bad",
+      "novice": "knowledge",
+      "rule": "Must know motoring means power flows into the generator, which a reverse power relay detects.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes any generator trip is the overload relay, which the course names alongside it.",
+        "2": "Thinks a falling voltage is what signals a generator being driven.",
+        "3": "Links motoring with a drop in frequency."
+      },
+      "defence": "The learner must know that 'motorized' means power flowing into the machine from the bus, which is what the reverse power relay measures; overload is the relay named in the same sentence."
+    },
+    "USCGOIL-ELE-015": {
+      "revision": "708e7a0c54cde11ee90b6f337c2c6b646be602e3c951f01baff490dd99955e05",
+      "novice": "knowledge",
+      "rule": "Must know generator voltage is regulated through field excitation.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the governor, which controls speed and frequency, with the voltage regulator.",
+        "1": "Thinks the regulator acts on the breaker settings.",
+        "3": "Assumes voltage is held by changing frequency."
+      },
+      "defence": "Prime mover speed is the governor's job and does affect output, so the learner must keep the two controls apart: governor for frequency, regulator for field excitation."
+    },
+    "USCGOIL-ELE-016": {
+      "revision": "d07d0dd24f49a697e31ba532898acf598d241457ceb2d3db2763fe923f82d3fb",
+      "novice": "knowledge",
+      "rule": "Must know a motor controller is also called a starter rather than a contactor or regulator.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Names a component inside the controller instead of the controller's other name.",
+        "1": "Confuses a motor controller with a device that converts AC to DC.",
+        "2": "Carries over the voltage regulator from generator control."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-001": {
+      "revision": "7ac495fdc5181f60a57b2655f0b69a02f0da35e15d273adfebf2794ca5bd69e1",
+      "novice": "knowledge",
+      "rule": "Must know the manual's 16 percent oxygen figure.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Gives the normal oxygen content of air, not the minimum for flame.",
+        "2": "Recalls a lower figure sometimes quoted for inerting.",
+        "3": "Gives the oxygen-deficiency threshold used for safe entry by people."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-002": {
+      "revision": "8ff24cc22b42b1c732459b047113550ebbe01993ff12ae5ad1da8b4d73e7aff3",
+      "novice": "knowledge",
+      "rule": "Must know heat passing through a solid such as steel is conduction.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks of hot gases carrying the heat, which cannot pass through an intact bulkhead.",
+        "2": "Knows the far side is heated without flame and calls that radiation.",
+        "3": "Assumes flame must have reached the paint to ignite it."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-003": {
+      "revision": "a6f1a131edd2765d8955c23f4ac6c3590c4fd858b48603cc06279fcda89a218e",
+      "novice": "knowledge",
+      "rule": "Must know dry powder, not dry chemical, is the metal fire agent.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats dry chemical and dry powder as the same agent.",
+        "1": "Thinks a smothering gas is safe on any fire, including burning metal.",
+        "3": "Assumes a foam blanket will smother a metal fire despite its water content."
+      },
+      "defence": "Dry chemical and dry powder sound interchangeable and the manual warns that many people confuse them; the learner must know they are different agents for different classes."
+    },
+    "USCGOIL-SAF-004": {
+      "revision": "270561ca7f417e3f509d2594f4266f4263c830050c26082de1a8a88acef3ac1f",
+      "novice": "knowledge",
+      "rule": "Must know the 15 ppm alarm requirement.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls a stricter 5 ppm figure used for some special equipment.",
+        "1": "Misremembers the figure by a factor, keeping the digits 5 and 0.",
+        "2": "Recalls the old 100 ppm separator standard."
+      },
+      "defence": "All four are oil-content figures in the right units; the learner must know the regulatory number, and 100 ppm is a real historical limit."
+    },
+    "USCGOIL-SAF-005": {
+      "revision": "f96865004ae435da5ef6b064e4a5f0caa0b474d99f40481a768722e7b60a744c",
+      "novice": "knowledge",
+      "rule": "Must know heatstroke signs as distinct from heat exhaustion.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Describes heat exhaustion, the condition the course contrasts with heatstroke.",
+        "2": "Gets the colour right but expects sweating to continue.",
+        "3": "Gets hot and dry right but expects pallor."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-006": {
+      "revision": "3c17281364c7a0408af818c2714c0cf0bf6307089f47b1017d7d7c8940f0abc0",
+      "novice": "knowledge",
+      "rule": "Must know CO2 works mainly by smothering rather than cooling.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Judges by the cold discharge and the snow it makes.",
+        "2": "Confuses CO2 with dry chemical or Halon, which act on the chain reaction.",
+        "3": "Thinks the gas blows the fuel vapors away from the fire."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-007": {
+      "revision": "f7c2ec3f9d02640ee2dd57e1d9212ad5f63b3ef2bfad27213db7b6190c2eab21",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquid vapors are heavier than air.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes vapors rise like hot gases and smoke.",
+        "1": "Thinks vapor is drawn toward air movement at the vents.",
+        "3": "Believes vapor mixes uniformly with the air in the space."
+      },
+      "defence": "Smoke and heat rise, so overhead is the instinctive answer; the learner must know flammable liquid vapors are denser than air."
+    },
+    "USCGOIL-SAF-008": {
+      "revision": "093c01fb6b882bb4fb7cef0f9459cb57fce98dbf511eb49b99f46b572987f493",
+      "novice": "knowledge",
+      "rule": "Must know LEL is a minimum concentration in air, not a temperature.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the definition of the upper explosive limit.",
+        "1": "Gives the definition of flash point.",
+        "2": "Gives the definition of autoignition temperature."
+      },
+      "defence": "Each wrong option is the correct definition of a neighbouring fire term, so the learner has to tell LEL from UEL, flash point and ignition temperature."
+    },
+    "USCGOIL-SAF-009": {
+      "revision": "6b5004d3fae2e0b5eb1e4082d550bce7d01ddf2276befdb4d74e5425fcb92552",
+      "novice": "knowledge",
+      "rule": "Must know the definition of convection as against conduction and radiation.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Gives the definition of conduction.",
+        "2": "Gives the definition of radiation.",
+        "3": "Describes direct flame contact, the fourth route of fire spread."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-010": {
+      "revision": "3c8477db919d4758c9c1e41132e41a6b26f09705821f8fa0ccc35716fefd5a35",
+      "novice": "knowledge",
+      "rule": "Must know the fire class letters.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives class A, ordinary combustibles.",
+        "2": "Gives class C, energized electrical equipment.",
+        "3": "Gives class D, combustible metals."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-011": {
+      "revision": "f70d92e2579b8b01923c2a177e245db6ff65bb030fd036cadfc3dad36cf73c05",
+      "novice": "knowledge",
+      "rule": "Must know electrical fires are Class C.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Counts the burning insulation as an ordinary combustible, class A.",
+        "1": "Mixes up the letters and gives the liquids and gases class.",
+        "3": "Mixes up the letters and gives the metals class."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-012": {
+      "revision": "c54519985909d6383ef85e53200fc7f405e6915989162c782576c35d4b59e213",
+      "novice": "knowledge",
+      "rule": "Must know Class D means combustible metals.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assigns flammable gases their own letter instead of class B.",
+        "1": "Thinks greases have a separate class, as in newer schemes, and calls it D.",
+        "2": "Swaps the electrical class and the metals class."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-013": {
+      "revision": "635c3fa695ebc2dba60c183943f007f216110b1a1a0e991677df327363080465",
+      "novice": "knowledge",
+      "rule": "Must know that spontaneous heating of oily or paint-soaked rags comes from oxidation of the oil, not bacterial action as in other stowed organic material.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Carries over the heating of damp hay or grain to an oily rag.",
+        "2": "Takes the warm surroundings to be the heat source instead of a condition that speeds the reaction.",
+        "3": "Imagines mechanical rubbing inside a rag that is lying still."
+      },
+      "defence": "Warm trapped air is mentioned in the scenario and bacterial heating is a real cause of spontaneous heating in other materials; the learner must know the oil itself reacts with oxygen and releases the heat."
+    },
+    "USCGOIL-SAF-014": {
+      "revision": "23adfb2c9cd2b0d98b8f52502a0b6ad6b64d4df206a62d8899910ec619e51460",
+      "novice": "knowledge",
+      "rule": "Must know the 16 percent threshold.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reaches 'yes' but with a threshold far below the manual's figure.",
+        "2": "Confuses the 19.5% safe-breathing limit with the limit for flame.",
+        "3": "Thinks any noticeable drop from normal air stops flaming."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-015": {
+      "revision": "c0eabd19de8f50cd6dd75eb36ddf37f567ef20be88c43d9126949373b31155a3",
+      "novice": "knowledge",
+      "rule": "Must know foam is mainly a Class B agent.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Reasons that foam is mostly water and so is chiefly a class A agent.",
+        "1": "Overlooks that foam contains water and conducts electricity.",
+        "3": "Thinks a smothering blanket suits burning metal."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-016": {
+      "revision": "c33f5c0c6ca76ab6fc04da3c0db4c8d2883b7a0b53d6fdd6077f75896470bbac",
+      "novice": "knowledge",
+      "rule": "Must know the MARAD manual's stated limit on water for energized electrical equipment: whether it is barred, any fog, or one velocity of fog.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes fine low-velocity fog does not conduct and is therefore allowed.",
+        "1": "Believes high-velocity fog from a distance is safe on live equipment.",
+        "2": "Knows a solid stream is forbidden and assumes fog is the permitted form."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-017": {
+      "revision": "0ff51cefbdee7910e106f966aadfdeb7379d3a487bbf09d44e00c0703d5c0888",
+      "novice": "knowledge",
+      "rule": "Must know the manual advises a hoseline backup.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a second gaseous agent is the standard backup for a dry chemical attack.",
+        "2": "Assumes more of the same agent is the right reserve.",
+        "3": "Carries over the twinned dry chemical and foam arrangement for fuel fires."
+      },
+      "defence": "All four are firefighting backups that exist on board; the learner must know dry chemical leaves hot material that can reflash, so the backup has to be cooling water from a hose."
+    },
+    "USCGOIL-SAF-018": {
+      "revision": "8d74a83a6ed614c3853425da960addd3a096d3ba210ad47a1c261955be713655",
+      "novice": "knowledge",
+      "rule": "One has to know that dry chemical works mainly by chain breaking and radiation shielding with fast knockdown, and has little cooling ability.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reasons that a powder cannot push flames back the way a water stream does, overlooking that fast flame knockdown is what dry chemical is used for.",
+        "2": "Does not know that interrupting the combustion chain reaction is the agent's main action and assumes a powder cannot act chemically on the flame.",
+        "3": "Doubts that a thin cloud of powder can block heat, not recalling that the manual says the opaque cloud absorbs radiation feedback to the fire."
+      },
+      "defence": "The four options are all real firefighting effects of similar standing and nothing in their wording marks one out. Choosing cooling requires knowing how dry chemical puts a fire out: by breaking the combustion chain, with heat absorption only incidental, which is also why a hoseline is run out as a backup. A learner who believes the powder works like water or CO2 has no reason to single out cooling over shielding or knockdown."
+    },
+    "USCGOIL-SAF-019": {
+      "revision": "1872bc4bacf704ae02797102ed8cc195e4322fcd4a7eac317dbc964301d2e2d4",
+      "novice": "knowledge",
+      "rule": "Must know the manual's alarm requirement is tied to normally accessible spaces.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes every protected space is alarmed, overlooking small lockers nobody occupies.",
+        "1": "Limits the rule to the engine room, the best known CO2 space.",
+        "3": "Thinks the alarm exists to warn the accommodation next door."
+      },
+      "defence": "Every protected space sounds like the safest and most complete rule; the learner must know the requirement turns on whether people can normally be in the space."
+    },
+    "USCGOIL-SAF-020": {
+      "revision": "56433ee50e34db79ff24a243c378f49c4cccbf7d0ea6235b7f7642ae687a7a0e",
+      "novice": "knowledge",
+      "rule": "Must know dry chemical is not for combustible metals.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a powder cannot seal the surface of a burning liquid.",
+        "1": "Assumes a gas fire cannot be knocked down by a powder.",
+        "2": "Worries that the powder conducts electricity."
+      },
+      "defence": "The learner must know dry chemical is suitable for class B and C fires and that metals are the one exclusion, which rests on telling dry chemical from dry powder."
+    },
+    "USCGOIL-SAF-021": {
+      "revision": "32e08f792762a08f870758422b021efecaf6ed629ae68fc22e2698be643b3dc5",
+      "novice": "knowledge",
+      "rule": "Must know the regulatory term segregated ballast.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks a near-synonym, thinking of ballast that has been through the separator.",
+        "2": "Assumes ballast that has been filtered is exempt.",
+        "3": "Confuses a ballast type by duration with the regulatory term."
+      },
+      "defence": "The learner must know the regulatory term for ballast carried in tanks kept apart from the oil systems; 'separated' is the natural near-miss and only the exact word is in the rule."
+    },
+    "USCGOIL-SAF-022": {
+      "revision": "90c73812c92be07b86e08c9fdde8cbfed3fd6937720bc432d12ce3beae18baf6",
+      "novice": "knowledge",
+      "rule": "Must know the 12 nautical mile limit for the bilge alarm requirement in 33 CFR 151.10, as distinct from the other distance limits.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the 3 mile territorial sea limit from the sewage rules.",
+        "2": "Recalls 25 miles from garbage discharge rules.",
+        "3": "Recalls 50 miles from the oil tanker cargo residue rules."
+      },
+      "defence": "Each distance is a real limit in another marine pollution rule, so the learner must attach 12 nautical miles to the machinery space bilge rule."
+    },
+    "USCGOIL-SAF-023": {
+      "revision": "df9aa84d3d6ecd704a43730b98c695b5549b3958a8f8de90ec1705f107fa79b8",
+      "novice": "knowledge",
+      "rule": "Must know the equipment listed in 151.10.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Does not recognize the separator's formal name as an item in the rule.",
+        "1": "Thinks the monitor and the alarm are one device and so one of them is the extra.",
+        "3": "Assumes the alarm is optional and not named in the rule."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-024": {
+      "revision": "100248db2fea2e74914a02bfcd4cd60d92b3c51ed3356e5bf725232e87b01f61",
+      "novice": "knowledge",
+      "rule": "One has to know that the oil discharge limits of 33 CFR 151.10 exclude segregated ballast, so the 5 mile distance and the shut-down separator do not matter; a beginner would be drawn to the three restrictive choices by those details.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes nothing may go overboard inside 12 nautical miles, when paragraph (b) permits conditioned oily discharges there and does not reach ballast at all.",
+        "1": "Carries the (b)(4) rule that separating equipment must be in operation over to ballast, though that condition covers only oil and oily mixtures.",
+        "2": "Applies the 15 ppm effluent ceiling of (b)(3) to every overboard discharge instead of only to oil and oily mixtures."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-025": {
+      "revision": "97c1094b3b257f36a47848dd033fb3abb4d98cb95550efb5af0abc6d1bbceffa",
+      "novice": "knowledge",
+      "rule": "Must know the stated density ratio of fluorocarbon vapor to air.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Knows the vapor is heavier but underestimates by how much.",
+        "2": "Remembers the figure but reverses the direction.",
+        "3": "Thinks refrigerant gas rises like ammonia."
+      },
+      "defence": ""
+    },
+    "USCGOIL-SAF-026": {
+      "revision": "8f76670e33d88ef716df099771d7648a3455e0abc239f3a073146031f00f7547",
+      "novice": "knowledge",
+      "rule": "Must know that refrigerant vapor is heavier than air and settles low in the space.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes leaked gas rises and gathers under the overhead.",
+        "2": "Thinks the breathing zone at head height is where the leak concentrates.",
+        "3": "Believes the vapor mixes evenly in a closed space."
+      },
+      "defence": "Many gases and all smoke rise, so the learner needs the density of refrigerant vapor relative to air to place the hazard near the deck."
+    },
+    "USCGOIL-SAF-027": {
+      "revision": "93107a39cb5bc908db5975557c6a501ecb1a745f16c1694a611002f8521b3625",
+      "novice": "knowledge",
+      "rule": "Must know decomposed fluorocarbons form phosgene and acid vapors.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Imagines the compound breaking down into simple elemental gases.",
+        "1": "Confuses fluorocarbon refrigerants with ammonia.",
+        "3": "Assumes ordinary incomplete-combustion products."
+      },
+      "defence": "Carbon monoxide and soot are the usual products of heating organic material; the learner must know halogenated refrigerants instead yield phosgene and acid gases."
+    },
+    "USCGOIL-SAF-028": {
+      "revision": "797d508dafe83d281aa5dd7acae0a13c29e43f032239638870a8035252c6d373",
+      "novice": "knowledge",
+      "rule": "Must know heat breaks fluorocarbon vapor into toxic gases.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the hot-work ban is about flammability, as with fuel vapors.",
+        "1": "Confuses refrigerant with alcohol or hydrogen flames.",
+        "2": "Thinks the concern is weld quality, not the welder's safety."
+      },
+      "defence": "Explosion is the usual reason for banning hot work, so the learner must know these refrigerants are not the fire risk and the danger is toxic breakdown products."
+    }
+  }
+}

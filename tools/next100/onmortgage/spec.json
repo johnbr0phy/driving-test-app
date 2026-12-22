@@ -1,0 +1,270 @@
+{
+  "id": "onmortgage",
+  "stateCode": "ONMTG",
+  "idBase": "auto",
+  "slug": "/ontario-mortgage-agent",
+  "landingPath": "/ontario-mortgage-agent-practice-test",
+  "bankFile": "data/ontario-mortgage-agent-questions.json",
+  "sourcesDir": "tools/next100/onmortgage",
+  "name": "Ontario Mortgage Agent Level 1 Practice Test",
+  "shortName": "Ontario Mortgage Agent",
+  "examLabel": "Ontario Mortgage Agent Level 1 exam",
+  "fullName": "Ontario Mortgage Agent Level 1 course exam (FSRA-approved licensing course)",
+  "questionIdPrefix": "ONMTG-",
+  "icon": "house",
+  "passPct": 60,
+  "blueprintComment": "FSRA approves every Mortgage Agent Level 1 course against the MBRCC Mortgage Associates Program Competencies and Curriculum (mbrcc.ca, read 2026-12-22), which weights topic areas 1 to 3 (1 and 2 assessed, 3 not) and gives no percentages. Assessed topic areas by competency: framework 11, law 16, relationships 8, transactions 5, fraud 4, individual practice 2, ethics 5 (51). Scaled to 50 by largest remainder that is 11, 16, 8, 5, 4, 2, 4; two questions were moved to processing transactions, the practical core of the job, one from the framework and one from the law. Split: products and loan insurance 10; law 15 as licensing, advertising and records 8 plus property, contract, privacy and anti-money laundering 7; relationships and disclosure 8; qualifying the borrower 7; fraud 4; practice and ethics 6. Format and 60% pass mark are those of the Mortgage Professionals Canada course exam (50 multiple-choice questions); each provider sets its own final exam.",
+  "categories": [
+    {
+      "key": "onmaProducts",
+      "label": "Mortgage Products & Loan Insurance",
+      "perTest": 10,
+      "segment": "MTG"
+    },
+    {
+      "key": "onmaLicensing",
+      "label": "Licensing, Advertising & Records",
+      "perTest": 8,
+      "segment": "LIC"
+    },
+    {
+      "key": "onmaLaw",
+      "label": "Property, Contract, Privacy & Anti-Money Laundering Law",
+      "perTest": 7,
+      "segment": "LAW"
+    },
+    {
+      "key": "onmaDisclosure",
+      "label": "Relationships & Disclosure",
+      "perTest": 8,
+      "segment": "DIS"
+    },
+    {
+      "key": "onmaQualifying",
+      "label": "Qualifying the Borrower",
+      "perTest": 7,
+      "segment": "QUA"
+    },
+    {
+      "key": "onmaFraud",
+      "label": "Mortgage Fraud",
+      "perTest": 4,
+      "segment": "FRD"
+    },
+    {
+      "key": "onmaEthics",
+      "label": "Suitability, Ethics & Complaints",
+      "perTest": 6,
+      "segment": "ETH"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Mortgage Products & Loan Insurance",
+      "categories": [
+        "onmaProducts"
+      ]
+    },
+    {
+      "name": "Licensing & the Law",
+      "categories": [
+        "onmaLicensing",
+        "onmaLaw"
+      ]
+    },
+    {
+      "name": "Disclosure & Qualifying the Borrower",
+      "categories": [
+        "onmaDisclosure",
+        "onmaQualifying"
+      ]
+    },
+    {
+      "name": "Fraud, Suitability & Ethics",
+      "categories": [
+        "onmaFraud",
+        "onmaEthics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Ontario Mortgage Agent progress and track every question you miss",
+    "trainingSub": "Four sets that follow the competencies every FSRA-approved Mortgage Agent Level 1 course is built on, from mortgage products and loan insurance to disclosure, qualifying, fraud and ethics. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions across the course competencies, 60% to pass",
+    "heroSubs": [
+      "Four training sets, four practice tests. Start with Mortgage Products & Loan Insurance.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your course exam."
+    ],
+    "sourceLine": "Based on the MBRCC mortgage associate competencies and on FSRA, CMHC and FINTRAC guidance. Original questions; each course provider sets its own final exam."
+  },
+  "region": "CA",
+  "nonDriving": true,
+  "theme": {
+    "hue": 243,
+    "saturation": 100,
+    "lightness": 8,
+    "comment": "Ontario Mortgage Agent Level 1 theme (Canada): midnight ink blue"
+  },
+  "mascot": "nmls",
+  "catalog": {
+    "blurb": "Practice for the final exam of Ontario's Mortgage Agent Level 1 licensing course: mortgage products and loan insurance, FSRA licensing and advertising rules, disclosure and the two business day rule, debt service ratios and the stress test, anti-money laundering duties, mortgage fraud and suitability, with a 60% pass mark.",
+    "org": "FSRA-approved Mortgage Agent Level 1 course providers · MBRCC competencies",
+    "group": "Canada insurance and finance licences",
+    "aliases": "ontario mortgage agent level 1 mortgage agent exam mortgage agent course mortgage agent licence fsra mortgage agent mortgage professionals canada cmba ontario remic humber mortgage agent mbrcc mblaa",
+    "searchCases": [
+      [
+        "ontario mortgage agent",
+        "CA"
+      ],
+      [
+        "mortgage agent level 1",
+        "CA"
+      ],
+      [
+        "fsra mortgage agent",
+        "CA"
+      ]
+    ],
+    "related": [
+      "llqp",
+      "caribo",
+      "bcrealestate"
+    ]
+  },
+  "shareCard": {
+    "description": "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics."
+  },
+  "teacherLed": "a Mortgage Agent Level 1 licensing course",
+  "facts": {
+    "answer": "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "50 multiple choice (Mortgage Professionals Canada course)"
+      },
+      {
+        "label": "Pass mark",
+        "value": "60% (Mortgage Professionals Canada course)"
+      },
+      {
+        "label": "Who sets it",
+        "value": "Each FSRA-approved course provider"
+      },
+      {
+        "label": "After passing",
+        "value": "Apply for the licence within two years"
+      }
+    ],
+    "basedOn": "FSRA's Become a Mortgage Agent Level 1 page, the MBRCC Mortgage Associates Program Competencies and Curriculum and the Mortgage Professionals Canada course page, checked December 2026",
+    "source": {
+      "name": "FSRA: Become A Mortgage Agent Level 1",
+      "url": "https://www.fsrao.ca/licensing/mortgage-agent-level-1/become-mortgage-agent-level-1"
+    }
+  },
+  "landing": {
+    "title": "Free Ontario Mortgage Agent Level 1 Practice Test 2026 - Course Exam Prep",
+    "metaDescription": "Ontario Mortgage Agent Level 1 practice: 200 original questions on mortgage products, FSRA rules, disclosure, qualifying, fraud and ethics. Start free.",
+    "description": "Practice for the final exam of Ontario's FSRA-approved Mortgage Agent Level 1 course: 200 original questions across the seven competencies of the national mortgage associate curriculum, from mortgage products, lenders and loan insurance to licensing and advertising rules, disclosure, debt service ratios and the stress test, anti-money laundering duties, mortgage fraud, suitability and ethics. Four 50-question tests with a 60% pass mark and an explanation on every question.",
+    "keywords": "Ontario mortgage agent practice test, mortgage agent level 1 exam questions, FSRA mortgage agent exam, mortgage agent course exam Ontario, mortgage agent licence Ontario 2026, Mortgage Professionals Canada exam practice, REMIC mortgage agent exam",
+    "currency": "CAD",
+    "subtitle": "200 Mortgage Agent Level 1 questions with a 60% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Ontario Mortgage Agent Level 1 practice questions",
+      "4 practice tests of 50 questions with a 60% pass mark",
+      "Tests spread across the seven course competencies",
+      "4 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Four training sets by topic, from Mortgage Products & Loan Insurance to Fraud, Suitability & Ethics. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests spread across the course competencies, with a 60% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the Curriculum Behind Every Approved Course",
+    "blueprintIntro": "FSRA approves each Mortgage Agent Level 1 course against the Mortgage Broker Regulators' Council of Canada competencies for mortgage associates. That curriculum has seven competencies and marks each topic as critical, important or supplemental instead of giving percentages. The practice tests here follow the number of assessed topics in each competency.",
+    "contentAreas": [
+      {
+        "name": "1. Know the mortgage brokerage framework",
+        "weight": "11 assessed topic areas"
+      },
+      {
+        "name": "2. Comply with the laws that relate to mortgage brokerage",
+        "weight": "16 assessed topic areas"
+      },
+      {
+        "name": "3. Manage the mortgage brokerage relationships",
+        "weight": "8 assessed topic areas"
+      },
+      {
+        "name": "4. Process mortgage transactions",
+        "weight": "5 assessed topic areas"
+      },
+      {
+        "name": "5. Detect and prevent mortgage fraud",
+        "weight": "4 assessed topic areas"
+      },
+      {
+        "name": "6. Manage an individual mortgage brokerage practice",
+        "weight": "2 assessed topic areas"
+      },
+      {
+        "name": "7. Act ethically and responsibly",
+        "weight": "5 assessed topic areas"
+      }
+    ],
+    "studyHeading": "How to Pass the Ontario Mortgage Agent Level 1 Exam",
+    "studyTips": [
+      {
+        "title": "Learn who may do what",
+        "body": "Many questions turn on a role: what a level 1 agent may arrange and what needs a level 2 agent or a broker, who signs a lender disclosure form, who approves advertising, who must be paid. Pin each duty to the agent, the broker, the principal broker or the brokerage."
+      },
+      {
+        "title": "Know the numbers cold",
+        "body": "Two business days for disclosure, six years for records, the advance fee threshold, the insured debt service limits, the stress test rate, the minimum down payment tiers and the cash reporting threshold all come up as plain recall. Write them on one page and test yourself until none is a guess."
+      },
+      {
+        "title": "Work the qualifying rules as cases",
+        "body": "Practise deciding what goes into gross and total debt service: half of condo fees, all of a site rent, a minimum payment on a credit card balance, part of the rent from a suite. Then decide whether a file needs loan insurance and what down payment it needs."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. Aim for 75% or better on all four practice tests before you sit your course exam, so you have room above the pass mark. After each test, drill the questions you missed and retrain your weakest topic."
+      }
+    ],
+    "faqHeading": "Ontario Mortgage Agent Level 1 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the Ontario Mortgage Agent Level 1 exam?",
+        "a": "It is the final exam of an FSRA-approved Mortgage Agent Level 1 course. FSRA, the Financial Services Regulatory Authority of Ontario, requires everyone who wants a mortgage agent level 1 licence to complete an approved education program, and it says all approved programs include a final examination. There is no separate FSRA-run exam."
+      },
+      {
+        "q": "How many questions are on the exam and what is the pass mark?",
+        "a": "Each approved provider sets its own final exam. Mortgage Professionals Canada says its Ontario Mortgage Agent Course exam has 50 multiple-choice questions and a required passing grade of 60%. The practice tests here use the same 50 questions and 60%. Check the length and pass mark with your own provider."
+      },
+      {
+        "q": "Who offers the Mortgage Agent Level 1 course?",
+        "a": "FSRA lists four providers: Mortgage Professionals Canada, the Canadian Mortgage Brokers Association Ontario, the Real Estate and Mortgage Institute of Canada and Humber Polytechnic. FSRA says the courses were all developed using the same curriculum, though the format differs by provider."
+      },
+      {
+        "q": "What does the exam cover?",
+        "a": "The courses are built on the Mortgage Broker Regulators' Council of Canada competencies for mortgage associates: the mortgage brokerage framework, the law, brokerage relationships and disclosure, processing a mortgage transaction, mortgage fraud, running an individual practice, and ethics. The questions here cover mortgage products and loan insurance, Ontario licensing, advertising and record rules, disclosure, qualifying a borrower, anti-money laundering duties, fraud and suitability."
+      },
+      {
+        "q": "What can a level 1 agent do once licensed?",
+        "a": "A mortgage agent level 1 deals in mortgages for one licensed brokerage, under the supervision of a licensed mortgage broker, and may arrange mortgages only with lenders that are financial institutions or lenders approved under the National Housing Act. Private mortgages need a level 2 agent or a broker."
+      },
+      {
+        "q": "How long after the course do I have to apply for a licence?",
+        "a": "FSRA says you must apply for a mortgage agent level 1 licence within two years of successfully completing an approved program. You must also be 18 or older, a resident of Canada, and authorized by a mortgage brokerage to deal in mortgages."
+      },
+      {
+        "q": "Is this practice test free?",
+        "a": "It is free to start with no account: the first two training sets and the first two practice tests are open. Premium adds the other two training sets, two more practice tests and full statistics. These are original practice questions, not questions from any provider's exam."
+      }
+    ],
+    "ctaHeading": "Ready for Your Mortgage Agent Exam?",
+    "ctaText": "Start with the first training set or go straight to a 50-question practice test.",
+    "teachClass": "a Mortgage Agent Level 1 class",
+    "teachWhat": "course competencies"
+  }
+}

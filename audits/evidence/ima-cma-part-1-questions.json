@@ -3,49 +3,49 @@
   "sources": "tools/next100/imacma1/sources.md",
   "items": {
     "IMACMA1-EXT-015": {
-      "author": "writer-1",
+      "author": "writer-ext015-20261222",
       "citations": [
         {
-          "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/",
-          "edition": "IFRS Foundation, IAS 38 Intangible Assets",
-          "locator": "About, internally generated assets",
-          "quote": "Development expenditure that meets specified criteria is recognised as the cost of an intangible asset.",
-          "claim": "Qualifying development expenditure is capitalized under IFRS."
+          "url": "https://www.legislation.gov.au/F2015L01558/2026-06-30/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html",
+          "edition": "AASB 138 Intangible Assets, compilation of 30 June 2026, incorporating IAS 38",
+          "locator": "Comparison with IAS 38",
+          "quote": "For-profit entities complying with AASB 138 also comply with IAS 38.",
+          "claim": "The AASB 138 paragraphs cited here carry the IAS 38 requirements for for-profit entities."
         },
         {
-          "url": "https://standards.aasb.gov.au/aasb-138-dec-2022",
-          "edition": "AASB 138 incorporating IAS 38",
-          "locator": "Paragraph 57, Development phase",
-          "quote": "57 An intangible asset arising from development (or from the development phase of an internal project) shall be recognised if, and only if, an entity can demonstrate all of the following:",
-          "claim": "Recognition requires the full set of development criteria."
+          "url": "https://www.legislation.gov.au/F2015L01558/2026-06-30/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html",
+          "edition": "AASB 138 Intangible Assets, compilation of 30 June 2026, incorporating IAS 38",
+          "locator": "Paragraph 57",
+          "quote": "An intangible asset arising from development (or from the development phase of an internal project) shall be recognised if, and only if, an entity can demonstrate all of the following:",
+          "claim": "IFRS requires a development asset to be recognized once all the IAS 38 development criteria are met."
         },
         {
-          "url": "https://standards.aasb.gov.au/aasb-138-dec-2022",
-          "edition": "AASB 138 incorporating IAS 38",
-          "locator": "Paragraph 65, cost of an internally generated intangible asset",
-          "quote": "sum of expenditure incurred from the date when the intangible asset first meets the recognition criteria in paragraphs 21, 22 and 57.",
-          "claim": "Include expenditures from the date all the criteria are met."
+          "url": "https://www.legislation.gov.au/F2015L01558/2026-06-30/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html",
+          "edition": "AASB 138 Intangible Assets, compilation of 30 June 2026, incorporating IAS 38",
+          "locator": "Paragraph 65",
+          "quote": "the sum of expenditure incurred from the date when the intangible asset first meets the recognition criteria in paragraphs 21, 22 and 57.",
+          "claim": "IFRS capitalizes the qualifying costs incurred from the date the criteria are first met."
         },
         {
           "url": "https://storage.fasb.org/fas2.pdf",
           "edition": "FASB Statement 2, Accounting for Research and Development Costs",
           "locator": "Paragraph 12",
           "quote": "All research and development costs encompassed by this Statement shall be charged to expense when incurred.",
-          "claim": "Covered research and development costs generally go to expense as incurred under US GAAP."
+          "claim": "US GAAP generally expenses development costs as incurred."
         },
         {
-          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29540-261us-01-21-2026.pdf",
-          "edition": "EY US GAAP versus IFRS Accounting Standards, January 2026",
-          "locator": "Intangible assets, development costs table, PDF p. 20",
-          "quote": "Development costs are expensed as incurred Development costs are capitalized when unless addressed by guidance in another technical and economic feasibility of a ASC Topic. Development costs related to project can be demonstrated in accordance computer software developed for external with specific criteria, including demonstrating use are capitalized once technological technical feasibility, intent to complete the feasibility is established in accordance with asset and ability to sell the asset in the specific criteria in ASC 985-20.",
-          "claim": "IFRS requires capitalization once the project meets the recognition criteria. US GAAP generally expenses these costs unless specific guidance applies."
+          "url": "https://storage.fasb.org/fas2.pdf",
+          "edition": "FASB Statement 2, Accounting for Research and Development Costs",
+          "locator": "Paragraph 3",
+          "quote": "This Statement does not apply to activities that are unique to enterprises in the extractive industries",
+          "claim": "The US GAAP expensing rule is general: some activities fall under other guidance."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e095ec49a53a819d682b54e42956167994796f5942438d581e90846026f42000",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "IAS 38 paragraphs 57 and 65 require recognition from qualification onward. FASB Statement 2 paragraph 12 and the current comparison confirm general US expensing for nonspecialized development. Only the contrasting treatment in C fits.",
+        "revision": "070ea6e86adba2ee263ed8d328fb8853fb98d7587f68470e3eedb4a4a194475b",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "Paragraph 57 says a development asset shall be recognised once all the criteria are shown, and paragraph 65 counts spending from the date they are first met, so IFRS capitalization is required, not optional. The compilation states that for-profit compliance with AASB 138 is compliance with IAS 38. FASB Statement 2 paragraph 12 expenses all covered R&D as incurred with no feasibility exception. That Statement now sits in ASC 730, so I checked currency in the EY January 2026 comparison, which still says US GAAP expenses development costs unless another Topic applies and IFRS capitalizes. Nonsoftware removes the ASC 985-20 and 350-40 exceptions, and generally covers contract, extractive and alternative-use cases. The other three pairings each misstate at least one framework.",
         "math": "none",
         "official": true,
         "question": true,
@@ -53,12 +53,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.ifrs.org/issued-standards/list-of-standards/ias-38-intangible-assets/": "47d327bd09b6e68f860a68b4802a3b0d71362057cd1149c8dd5fd92d5b52c762",
-        "https://standards.aasb.gov.au/aasb-138-dec-2022": "65ecd80691b8db11c8b37c7c6f169b6c4b8ad0dd93388982776ae48bd90e427c",
-        "https://storage.fasb.org/fas2.pdf": "ab5ff744a4478650a4a5175bdd2bc4b55e576baacd38f8b8babe3579cc602551",
-        "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/ey-ifrs29540-261us-01-21-2026.pdf": "b3cec4f276e2c132562ee695c67af410db0bc24b26907d2d3ebf9ca3ef3ca45f"
+        "https://www.legislation.gov.au/F2015L01558/2026-06-30/2026-06-30/text/original/epub/OEBPS/document_1/document_1.html": "ce0fc76f0416708a43da0599b5d1224767cc81cadad637b204ab1964021972fb",
+        "https://storage.fasb.org/fas2.pdf": "ab5ff744a4478650a4a5175bdd2bc4b55e576baacd38f8b8babe3579cc602551"
       }
     },
     "IMACMA1-EXT-017": {
@@ -74,9 +72,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dd8b90377c633ff125f22f986614927b66289fc25e7446aad01d40190c49833d",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "ASC 842-20-25-1 requires both a right-of-use asset and lease liability at commencement. Five years rules out short-term treatment and no option omitting either balance fits.",
+        "revision": "7429883ebe5e6b3e7ea935d34c78832a2e67ae3ffdc30fd81afe14e9e19723ea",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "ASC 842-20-25-1 requires a lessee to recognize both a right-of-use asset and a lease liability at commencement, with no carve-out for operating leases. The only recognition exemption, 842-20-25-2, is for short-term leases, and a five-year term cannot qualify. That rules out rent expense with no balances, and the two one-sided options each drop half of the required entry.",
         "math": "none",
         "official": true,
         "question": true,
@@ -84,7 +82,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://storage.fasb.org/ASU_2016-02_Section_A.pdf": "a62baf6fdc5243fe79cbb582f7e61a359421524c27e3d47ae6eba78c6d5659fe"
       }
@@ -102,9 +100,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a9af88e7940f8c11021ca085f96e874b9e4b0dba26d7621f2c3efc3da4df9f8f",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The textbook identifies engineering for one product as product-level. All runs of one model exclude unit and batch scope, and the change does not cover every product in the factory.",
+        "revision": "76ef7ba0d488452d7a1dd8fcc676223b8d41529ea5f740439db382139b6e7370",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "Section 6.3 lists engineering costs as product-level. The redesign is done for one pump model and serves all its future runs, so it does not recur with each unit or batch, and it is not a plant-wide cost such as rent or the supervisor's salary. The statement that it extends beyond one batch comes directly from the stem.",
         "math": "none",
         "official": true,
         "question": true,
@@ -112,7 +110,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs": "37b1d8ac932089480daa975cefc585dda6dc286790d352dda01ee2073e8112c8"
       }
@@ -130,9 +128,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e0aef23cea48c2340badd586b7e3da99342758ee8f98b9a1a833c47d4fbb3518",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The matrix describes cash cows as strong positions in low-growth markets that finance other opportunities. Further share expansion, price cuts and rapid capacity growth miss this portfolio role.",
+        "revision": "8761b04352a50beabc41e2c04f2d257bc5010e155c1cb83fd3327b3220a2ccfa",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The BCG passage defines a cash cow as high share in a low-growth market whose money can fund other strategic initiatives or emerging opportunities, and says such products are milked for profits. Building capacity for rapid growth contradicts the low-growth premise, and spending the cash on more share or a price war keeps it in the unit instead of releasing it. Generally keeps the stem to the model's standard advice.",
         "math": "none",
         "official": true,
         "question": true,
@@ -140,7 +138,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/principles-marketing/pages/2-2-the-role-of-marketing-in-the-strategic-planning-process": "e26b19506ed9e5620da14e89cd08913e9f56e9bd639fc7f312a5655272bd2e93"
       }
@@ -158,9 +156,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "19c630665845dba419eb9d00fc2ad06dec6f814a07cc6cb306de3acc53ee75e9",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "ACCA measures activity consumption at a cost per driver. Setups meet that definition. Neither changes from a prior budget, justification from zero nor a moving horizon is specified.",
+        "revision": "993c52c9421f0002df03e1f571fdeb2141703bdafea809912406b36d3b3e1dfd",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The ACCA article describes finding a cost per driver and then budgeting from planned consumption of the activity. Planned setups times cost per setup is exactly that. Incremental budgeting would adjust a prior figure, zero-based budgeting would justify each cost from nothing, and rolling budgeting describes adding new periods, none of which is in the stem.",
         "math": "none",
         "official": true,
         "question": true,
@@ -168,7 +166,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/budgeting3.html": "caa411e0c4eeafeed9cd582f651e9ab341941896d8ac37ce58398c15411c6d7e"
       }
@@ -199,9 +197,9 @@
         }
       ],
       "review": {
-        "revision": "37ee932128db6383e46fb6535c4871cfa7a6cd89b80c7eb475ce842742a7b87d",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The schedule omits uncollectible amounts. Adding March 75% and April 20% gives 95%, so 75% omits April, 90% understates it and 100% includes bad debts.",
+        "revision": "9f79e1448be2297731072d39526c7709d7f3f6a1816e403d38274c5361e2926a",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The 7.3 schedule includes cash expected to be received and leaves out receivables estimated as uncollectible. March 75% plus April 20% is 95%, leaving 5% bad debts. 75% omits April, 100% includes the bad debts, and 90% matches no combination of the figures. The book's own example treats 65% plus 30% with 5% uncollectible the same way.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -209,7 +207,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/principles-managerial-accounting/pages/7-3-prepare-financial-budgets": "bbb1bdce008b1ae0a332e439283ef29bfdb6786c308e6fa96d473778cd304f10"
       }
@@ -234,9 +232,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "45d45f75cee8523b1cb86c664de8d58ba5a2801623aa52e0836aa3eeccf4a141",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The revenue center definition fits sales alone. Costs, a margin after costs and returns on investment would each require inputs outside the manager’s stated test.",
+        "revision": "bd296bbf6aab8b7c17a88a9a6761a94433d08089c092f5165409be87c336c75d",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The chapter 9 glossary defines a revenue center as evaluated on generating revenues, with control only over revenues. Solely on the dollar value of sales matches that. A cost center answers for costs only, a profit center for revenues and costs, and an investment center for profits and invested capital, so solely excludes all three. The profit center contrast in the explanation is the glossary definition.",
         "math": "none",
         "official": true,
         "question": true,
@@ -244,7 +242,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/principles-managerial-accounting/pages/9-key-terms": "a3045f5a5dbdd8cbab1ba77a3b05d8630458f3c73aa67315f1375db9981fb3e9"
       }
@@ -262,9 +260,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "24ba636922b7df1be6c59627df94cd5a3905c31b0f05872d48f4da0994159425",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The textbook places both order processing and payroll in day-to-day TPS work. Reporting, decision analysis and executive planning are different functions.",
+        "revision": "591a275d5f2fd78f0fee86c1822f8bbe8fc4f4f58002031e854ecc51434cc7e6",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "Section 1.1 says a transaction processing system handles day-to-day transactions and names order processing and payroll, the two tasks in the stem. The same section gives the management system middle-manager reports, the decision support system interactive analysis and the executive system strategic information, so none of them records orders or issues pay.",
         "math": "none",
         "official": true,
         "question": true,
@@ -272,7 +270,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems": "622e77740d67daedcf4a414742477cd91c0f5d5a1e42f6b8809d7a0318327980"
       }
@@ -290,9 +288,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "972a1e2e56f8cabb4bf13060f9fc19984122db7cad93e6c56cd532ee0e074fdd",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The EIS definition specifies senior strategic goals and the plans to achieve them. The other systems focus on decisions, routine managerial reports and transaction capture.",
+        "revision": "72b78654731880e73e9f716e9da8045f87fe62fd86c135f841799ed4bf1dc633",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "Section 1.1 says an executive information system gives top executives what they need to develop strategic goals and plans for achieving them. The nearest rival is decision support, but the section assigns that to senior managers' tactical, short-term decisions and mentions long-term goals only as something operations stay on track toward. Management systems serve middle managers and transaction systems serve frontline staff.",
         "math": "none",
         "official": true,
         "question": true,
@@ -300,7 +298,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems": "622e77740d67daedcf4a414742477cd91c0f5d5a1e42f6b8809d7a0318327980"
       }
@@ -318,9 +316,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e430a799730cb8a02bc64c653df18d4b2bc8ba169768c58a5a014cb823d9d6f3",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "OpenStax specifically lists the plant supervisor’s salary at factory level. Product redesign, setup and item packaging correspond to product, batch and unit, respectively.",
+        "revision": "890d0e33ffaad33d72a8bf126828fcee6d89f22ef9aa60da2d67d6e7778f5857",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "Section 6.3 names the plant supervisor's salary as a factory-level cost, which is the same level the question calls facility. The same passage puts engineering at the product level, costs recurring with each batch at the batch level, which fits setup labor for a run, and per-unit costs at the unit level, which fits packaging a finished item.",
         "math": "none",
         "official": true,
         "question": true,
@@ -328,7 +326,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://openstax.org/books/principles-managerial-accounting/pages/6-3-calculate-activity-based-product-costs": "37b1d8ac932089480daa975cefc585dda6dc286790d352dda01ee2073e8112c8"
       }
@@ -346,9 +344,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3622590a65ecbb14cc0dd661eadf72fd63fb1bae167f1d7e3b0a6711f0bd2aaa",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The digital.gov guidance links a usability test of a prototype to checking the design concept. It cannot validate the production load, converted balances or access controls.",
+        "revision": "cd17c23102a32c43ddf10a23d3c2b310e5ae6719c286612869d21a24cb30d3ae",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The GSA page says prototypes combined with usability testing help test whether a design concept will work, and that functional ones let you observe how users interact. That supports judging whether the screen suits the task. The page also says a prototype lacks full detail and is an early version of the planned product, so it cannot show production load capacity, reconciled migration totals or permissions in the live database.",
         "math": "none",
         "official": true,
         "question": true,
@@ -356,7 +354,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://digital.gov/guides/research-collaboration/designing/prototyping": "f16ff5fc4b50df47dfc385b352aa39c7532f97eee8c6cacb4a16763b6b3b8183"
       }
@@ -374,9 +372,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9b567a557f403aa176413a4a74361ff5adfde024cf33f7654babf7391e5facd7",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "The federal RPA guide describes recording user actions and replaying them across systems. Process analysis, recognizing text and prediction do not perform those steps.",
+        "revision": "7d79bc5a435378738192182e72723cfe7b429419015dc1c703b69f20c0d1381b",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The federal playbook says RPA can record actions performed on a computer, access systems, perform tasks for users and emulate human actions on repetitive rules-based work, which is the replay in the stem. Optical character recognition only turns images into text, process mining analyzes event logs, and predictive modeling forecasts, so none operates the applications. The explanation repeats the playbook's own two points.",
         "math": "none",
         "official": true,
         "question": true,
@@ -384,7 +382,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://digital.gov/s3/files/m-files/rpa-playbook.pdf": "8ffa2a247d86147613c433601ededf777a7b9701f057d4c8a902d539de6f1c19"
       }
@@ -402,9 +400,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "29ddd79614ecc84b69e0bc7d54a858c051bc0f3b5c7ca9f94def069a5b680c30",
-        "reviewer": "fresh-0-finance-reader",
-        "reason": "Matched invoices allow predefined checks and routine posting under the stated RPA principle. Negotiations, disputed estimates and ambiguous language demand separate judgment.",
+        "revision": "69ba65e3802dcc6fb8e92fe0d0c558afb01a00a2e4363cfb9ea4f85558f14e3e",
+        "reviewer": "reader-refresh-c-20261222",
+        "reason": "The playbook limits RPA to repetitive, rules-based tasks, lists data entry and reconciliation as popular uses, and recommends pilot processes that are standardized and rules-based. Posting invoices already matched to order details fits. Negotiation, estimates of disputed amounts and reading ambiguous terms have no fixed rule by their own wording, which is what the explanation means by judgment, and basic excludes tools with added AI.",
         "math": "none",
         "official": true,
         "question": true,
@@ -412,7 +410,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-21",
+      "verified_on": "2026-12-22",
       "documents": {
         "https://digital.gov/s3/files/m-files/rpa-playbook.pdf": "8ffa2a247d86147613c433601ededf777a7b9701f057d4c8a902d539de6f1c19"
       }

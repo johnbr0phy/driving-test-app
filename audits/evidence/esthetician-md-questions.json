@@ -1,0 +1,2840 @@
+{
+  "bank": "data/esthetician-md-questions.json",
+  "sources": "tools/esthetician/states/esthetician-md/sources.md",
+  "items": {
+    "ESTHMD-INF-005": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Engineering and work practice controls come first; PPE is added where exposure remains.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(i)",
+          "quote": "Engineering and work practice controls shall be used to eliminate or minimize employee exposure. Where occupational exposure remains after institution of these controls, personal protective equipment shall also be used."
+        },
+        {
+          "claim": "Engineering controls include safer sharps devices.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of engineering controls",
+          "quote": "Engineering controls means controls (e.g., sharps disposal containers, selfsheathing needles, safer medical devices, such as sharps with engineered sharps injury protections and needleless systems) that isolate or remove the bloodborne pathogens hazard from the workplace."
+        },
+        {
+          "claim": "Handwashing changes how a task is done, which is a work practice control, not an engineering control.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of work practice controls",
+          "quote": "Work Practice Controls means controls that reduce the likelihood of exposure by altering the manner in which a task is performed"
+        },
+        {
+          "claim": "Gloves are worn by the employee, so they are personal protective equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(b), definition of personal protective equipment",
+          "quote": "Personal Protective Equipment is specialized clothing or equipment worn by an employee for protection against a hazard."
+        },
+        {
+          "claim": "Hepatitis B vaccination is a separate duty of the employer, not an engineering control.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(1)(i)",
+          "quote": "The employer shall make available the hepatitis B vaccine and vaccination series to all employees who have occupational exposure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "46650ca1b16ba1e77cccceaf1258355a295e39a62b1d5d695d6a34686abc4b40",
+        "reviewer": "reader-esthetician-md",
+        "reason": "1910.1030(b) names sharps disposal containers as an engineering control. Gloves fall under the PPE definition, handwashing alters how work is done, and vaccination sits in paragraph (f), so none of the three isolates the hazard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHMD-INF-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "An employer whose staff have occupational exposure must have a written Exposure Control Plan.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(c)(1)(i)",
+          "quote": "Each employer having an employee(s) with occupational exposure as defined by paragraph (b) of this section shall establish a written Exposure Control Plan designed to eliminate or minimize employee exposure."
+        },
+        {
+          "claim": "The plan sets out the schedule and method of carrying out the rule's methods of compliance.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(c)(1)(ii)(B)",
+          "quote": "The schedule and method of implementation for paragraphs (d) Methods of Compliance,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d67b2c87baae939d66438e1b42262e6dce4f68ddcbe5cf81970b472329bd84d1",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Paragraph (c)(1)(i) requires a written Exposure Control Plan by that name, and (c)(1)(ii)(B) puts the methods-of-compliance schedule in it. No register, manual or action log of the other names is in the rule as the required plan.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHMD-INF-009": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Alcohol is used at about 70% and works better in water than at 100%.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "Alcohols are typically used at concentrations of about 70% aqueous solution and, in fact, work better in aqueous solutions than 100% alcohol solutions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb1f7f50546229748a457c7781d352dd60c8c8f7b3137db7dc079d82c5b27808",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Section 13.3 says alcohols are typically used at about 70% in water and that 100% works less well. The stem names the book, so 50%, 90% and 100% do not match its figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "ESTHMD-INF-010": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Autoclaves sterilize with moist heat, above the boiling point of water.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Heat",
+          "quote": "Autoclaves rely on moist-heat sterilization. They are used to raise temperatures above the boiling point of water"
+        },
+        {
+          "claim": "Chemical agents are a separate group of control methods from heat.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, introduction",
+          "quote": "In addition to physical methods of microbial control, chemicals are also used to control microbial growth."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "da9c5ec6cb800f6489b0764d65b9f3217379a821a31982e6901c14f10232332c",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Section 13.2 says autoclaves rely on moist heat above the boiling point of water. Dry heat is treated separately there, and ultraviolet light and chemical solution are different methods.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b",
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "ESTHMD-INF-012": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A pandemic is an epidemic on a worldwide scale.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Patterns of incidence",
+          "quote": "An epidemic that occurs on a worldwide scale is called a pandemic disease."
+        },
+        {
+          "claim": "An endemic disease is constantly present in a region.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Patterns of incidence",
+          "quote": "Diseases that are constantly present (often at a low level) in a population within a particular geographic region are called endemic diseases."
+        },
+        {
+          "claim": "An epidemic is a larger than expected number of cases in a short time within a region.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Patterns of incidence",
+          "quote": "Diseases for which a larger than expected number of cases occurs in a short time within a geographic region are called epidemic diseases."
+        },
+        {
+          "claim": "Sporadic diseases are seen only occasionally, not constantly.",
+          "url": "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.1, Patterns of incidence",
+          "quote": "Diseases that are seen only occasionally, and usually without geographic concentration, are called sporadic diseases."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7183ef01df1e34fe3104d24182524c27161f12736253abb982e358f878e084a",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Section 16.1 defines endemic with the stem's own conditions: constantly present, often low level, one region. Epidemic needs a sudden excess, pandemic a worldwide scale, sporadic only occasional cases.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-1-the-language-of-epidemiologists": "b4d93630a1354006445527e16b682e9b5fc38e269e97a8423b328e9455403d2f"
+      }
+    },
+    "ESTHMD-INF-013": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Disinfection is for surfaces of inanimate items.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Disinfection",
+          "quote": "The process of disinfection inactivates most microbes on the surface of a fomite by using antimicrobial chemicals or heat."
+        },
+        {
+          "claim": "Antiseptics, unlike disinfectants, are safe on living skin.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Antisepsis",
+          "quote": "Unlike disinfectants, antiseptics are antimicrobial chemicals safe for use on living skin or tissues."
+        },
+        {
+          "claim": "Destroying everything, endospores included, is sterilization, not disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Sterilization",
+          "quote": "the complete removal or killing of all vegetative cells, endospores, and viruses from the targeted item or environment."
+        },
+        {
+          "claim": "Reducing microbes by gentle scrubbing of living tissue is degerming, not disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.1, Other Methods of Control",
+          "quote": "degerming, in which microbial numbers are significantly reduced by gently scrubbing living tissue, most commonly skin, with a mild chemical (e.g., soap)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2220dac8d51d7e40e769c8e5bac9fef419242ad81726b8d959848d93e3378e3f",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Section 13.1 says disinfection inactivates most microbes on a fomite and that endospores tend to survive. Killing everything is sterilization, lifting off is cleaning or degerming, and halting growth is not what the passage describes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "ESTHMD-INF-016": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "SDS section 7 is handling and storage, 8 is exposure controls and personal protection, 9 is physical and chemical properties and 10 is stability and reactivity.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection; (ix) Section 9, Physical and chemical properties; (x) Section 10, Stability and reactivity;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5070370171834391a8d75360ed74492dcb91af70f51823a133de99c28a3fb4f7",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The list at 1910.1200(g)(2) puts exposure controls/personal protection at (viii), Section 8, and gives handling, properties and reactivity to 7, 9 and 10, which rules out each other number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHMD-INF-015": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Chemical manufacturers and importers obtain or develop the SDS.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(1)",
+          "quote": "Chemical manufacturers and importers shall obtain or develop a safety data sheet for each hazardous chemical they produce or import."
+        },
+        {
+          "claim": "Distributors pass the information on to employers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(b)(1)",
+          "quote": "In addition, this section requires distributors to transmit the required information to employers."
+        },
+        {
+          "claim": "The employer keeps SDSs accessible to workers.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(8)",
+          "quote": "The employer shall maintain in the workplace copies of the required safety data sheets for each hazardous chemical, and shall ensure that they are readily accessible during each work shift to employees when they are in their work area(s)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "757110d02d96ca7908a2e4a61b143c54557994029cab14198e76ddbb61ad8ac6",
+        "reviewer": "reader-esthetician-md",
+        "reason": "(g)(1) puts the duty to obtain or develop the sheet on manufacturers and importers. (b)(1) has distributors transmit it, (g)(8) has employers keep copies, and no registering agency has a role in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHMD-INF-017": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Labels are revised within six months of becoming aware of significant new information on a chemical's hazards.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(f)(11)",
+          "quote": "Chemical manufacturers, importers, distributors, or employers who become newly aware of any significant information regarding the hazards of a chemical shall revise the labels for the chemical within six months of becoming aware of the new information"
+        },
+        {
+          "claim": "New hazard information is added to the safety data sheet within three months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(5)",
+          "quote": "this new information shall be added to the safety data sheet within three months."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "233cfc7d64bc322c167879801b859c189048eec049c5794cabbebec9f72090ac",
+        "reviewer": "reader-esthetician-md",
+        "reason": "(f)(11) sets six months for revising labels. The three months in (g)(5) is for the data sheet only, and neither 30 days nor 12 months appears for labels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHMD-INF-018": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Hands are washed after gloves come off.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(v)",
+          "quote": "Employers shall ensure that employees wash their hands immediately or as soon as feasible after removal of gloves or other personal protective equipment."
+        },
+        {
+          "claim": "Disposable gloves that are torn, punctured or no longer working as a barrier are replaced as soon as feasible.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(3)(ix)(A)",
+          "quote": "Disposable (single use) gloves such as surgical or examination gloves, shall be replaced as soon as practical when contaminated or as soon as feasible if they are torn, punctured, or when their ability to function as a barrier is compromised."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a242178269c86adfd9038ec410d8d93d8ec20dae549caa6673e17ded578092ed",
+        "reviewer": "reader-esthetician-md",
+        "reason": "(d)(2)(v) requires washing immediately or as soon as feasible after gloves come off. The rule sets no wash before gloving or around each client; the other duty, washing after blood contact, is not offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHMD-INF-019": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Scabies is caused by a mite and spreads by skin contact.",
+          "url": "https://medlineplus.gov/scabies.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Scabies, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Scabies is an itchy skin condition caused by the microscopic mite Sarcoptes scabei."
+        },
+        {
+          "claim": "Scabies burrows are found in the skin.",
+          "url": "https://medlineplus.gov/scabies.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Scabies, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Your health care provider diagnoses scabies by looking at the skin rash and finding burrows in the skin."
+        },
+        {
+          "claim": "Scabies spreads between people.",
+          "url": "https://medlineplus.gov/scabies.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Scabies, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Scabies spreads quickly in crowded conditions where there is frequent skin-to-skin contact between people."
+        },
+        {
+          "claim": "Pediculosis is caused by the louse.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The Hair and Scalp, scalp diseases caused by parasites",
+          "quote": "This disease is caused by an animal parasite called the louse."
+        },
+        {
+          "claim": "Impetigo is bacterial.",
+          "url": "https://medlineplus.gov/impetigo.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Impetigo, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Impetigo is a skin infection caused by bacteria."
+        },
+        {
+          "claim": "Tinea is fungal.",
+          "url": "https://medlineplus.gov/tineainfections.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Tinea Infections, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Tinea is the name of a group of diseases caused by a fungus."
+        },
+        {
+          "claim": "Pediculosis is the disease the louse causes.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit V, The Hair and Scalp, scalp diseases caused by parasites",
+          "quote": "Pediculosis (ped-ik-u-LO-sis) This disease is caused by an animal parasite called the louse."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c38d3ba6804df93e1282e37ffe58018ac7df00522d3dacf1bd2ba0b4f87fd9d",
+        "reviewer": "reader-esthetician-md",
+        "reason": "MedlinePlus ties scabies to the mite Sarcoptes scabiei, impetigo to bacteria and tinea to fungus, and the New Jersey text ties pediculosis to the louse. Only scabies has a mite.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/scabies.html": "796ebfd136312f477fd1be34d9853baa43dcab2fe4fb6fd3578a077e29ece207",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930",
+        "https://medlineplus.gov/impetigo.html": "836056741a88234da11fd518412b7ef6968a3fc928208a6282ff81b850a3008e",
+        "https://medlineplus.gov/tineainfections.html": "a123672acfc57d3f3676546beb4369c07266097daffd355cbc40c3a7c3109cb8"
+      }
+    },
+    "ESTHMD-CHM-004": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The hepatitis B vaccine is made available after training and within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(f)(2)(i)",
+          "quote": "Hepatitis B vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a8866d82789024cee829ae64fcd4a7dafbc62e348f79b0fde78fa324ad2e0ef",
+        "reviewer": "reader-esthetician-md",
+        "reason": "(f)(2)(i) says within 10 working days of initial assignment, after training. The stem's unvaccinated employee avoids the exceptions, which the explanation lists correctly; 5, 30 and 60 are not in the provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHMD-MDSAFE-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The wet sanitizer holds an EPA-registered disinfectant effective against HIV and hepatitis viruses or a hospital-grade tuberculocidal disinfectant.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(12)",
+          "quote": "Implements shall be disinfected in a wet sanitizer containing an EPA-registered disinfectant effective against HIV and hepatitis viruses, or a hospital-grade tuberculocidal disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23d84b53029ad59a726faa539b7abe04c3c085ed7a1c315d5cc302d353226548",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(12) allows an EPA-registered disinfectant effective against HIV and hepatitis viruses or a hospital-grade tuberculocidal one. For the hospital-grade choice the only word used is tuberculocidal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Each work station in use has at least one wet sanitizer.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(13)",
+          "quote": "For each work station being used by a licensee or registrant, a salon shall have: (a) At least one wet sanitizer containing a disinfectant solution"
+        },
+        {
+          "claim": "Each work station in use has at least one closed, dry drawer or cabinet.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(13)(b)",
+          "quote": "(b) At least one closed, dry drawer or cabinet which contains no objects or substances other than those specified"
+        },
+        {
+          "claim": "Disinfected implements are stored in a closed, dry cabinet or drawer that holds nothing else.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(14)",
+          "quote": "Cleaned and disinfected implements and equipment shall be stored in a closed, dry cabinet or drawer which contains no other objects or substances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f655ba1f8f7a3eacf4e48a7281b84263481900924bcff5dd9605f20d4868933",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(13) pairs the wet sanitizer with at least one closed, dry drawer or cabinet per station in use. An ultraviolet cabinet, waste container and sink are not in that per-station list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-003": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Blood-contaminated materials go into a sealed, double-plastic bag at once.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(21)",
+          "quote": "If bleeding occurs, a tissue or cotton shall be used to collect the blood. Blood-contaminated materials shall be disposed of immediately in a sealed, double-plastic bag."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4992f136aa97dfa098e8485088b6bbc48dbdda213e590b1c78707b1490e7211",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(21) covers cotton that collected blood and calls for a sealed, double-plastic bag at once. The closed container in B(6) is for floor waste; red bags and sharps boxes are not named for cotton.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-004": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Surgical latex gloves are worn when the licensee has a cut or open wound.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(10)",
+          "quote": "Surgical latex gloves shall be worn if the licensee or registrant has a cut or open wound."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57e825ac34045a459f00d21a3997ad1ef1d0158711fd55cd96ba42f3a6b4d63f",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(10) reads surgical latex gloves for a licensee with a cut or open wound. The stem asks which glove the rule names, so nitrile, vinyl and rubber are out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-005": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The tray disinfectant for implements that may contact blood is changed after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.05B(7)",
+          "quote": "(a) Kept on the esthetician tray for contact disinfection of implements that may come in contact with blood; and (b) Changed after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb30edc13a6cbaa3fd2bed0823ae435cdd5becbf0c5c654d82bde5330e6fcb20",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".05B(7)(b) says the disinfectant on the esthetician tray for implements that may meet blood is changed after each use, which excludes cloudy, daily and weekly timing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05": "3d9e4e64a412377bbf1898c1196052e6a1e3911bca586b54560bb5fe92083a3d"
+      }
+    },
+    "ESTHMD-MDSAFE-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The disinfectant must cover the parts of the implements that touch the client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(12)",
+          "quote": "in a quantity sufficient to cover those portions of the implements that come in direct contact with a client."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7ad8e7aa3f60effee410b0983b60a799a08753e697e7b02e2bd8ae53ac97e9dd",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(12) needs enough solution to cover the portions that come in direct contact with a client. The stem says at a minimum, so full immersion is more than required and the tip or half length does not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-007": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Implements that cannot be immersed are cleaned and sprayed with an EPA-registered antimicrobial spray after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(33)",
+          "quote": "other implements which cannot be immersed in a disinfectant shall be cleaned and sprayed with an EPA-registered antimicrobial spray after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aeb045108d08f03eca9e3ddd0e8e3fe7aa45450a6f1545aa4b5377dc084eba5b",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(33) requires implements that cannot be immersed to be cleaned and sprayed with an EPA-registered antimicrobial after each use. A soapy cloth, a lamp or a drawer omits the spray.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-008": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Extraction lancets are cleaned and disinfected immediately after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.05B(6)",
+          "quote": "Extraction lancets shall be cleaned and disinfected immediately after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "254099c253658338c06b9c158626f338cfe92260cc5ac8189db6f1a32acf399e",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".05B(6) says extraction lancets are cleaned and disinfected immediately after each use. It asks for no autoclave, and an alcohol wipe or a rinse is not that two-part duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05": "3d9e4e64a412377bbf1898c1196052e6a1e3911bca586b54560bb5fe92083a3d"
+      }
+    },
+    "ESTHMD-MDSAFE-009": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Waste is removed from the floor without delay and put in a closed container.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(6)",
+          "quote": "All hair, nail service debris, cotton, or other waste material shall be removed from the floor without delay and deposited in a closed container and removed from the premises frequently."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7277adb9dfd9606344d68625d906a62193478fd8fcca0268fbae7058e6661a2b",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(6) sends floor waste, cotton included, to a closed container without delay. The double bag belongs to blood in B(21), the hamper to towels in B(19), and an open bin is not closed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-010": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Head rests and foot rests are covered with a new clean towel or disposable paper for each client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(18)",
+          "quote": "Every head rest and foot rest shall be covered with a new clean towel or disposable paper for each client."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1af23f119205cef429ecfa1120b91b1294713b202ac0aca70342d9c584163bb",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(18) names every head rest and foot rest for a fresh towel or paper per client. Chair arms, station tops and stools are not in that provision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-011": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A salon that launders its own towels has both an automatic washer and dryer on the premises.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(19)",
+          "quote": "If the salon does its own laundering, the salon shall have both an automatic washer and dryer on the premises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ffac3dbefe733ae2225b3ebbeecd109cbb52873981fe278412d7f92b695a416",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(19) requires both an automatic washer and dryer on the premises if the salon launders its own towels. A rack, a sink or an outside service does not meet that condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-012": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Laundered towels are stored in a closed cabinet, with a separate bin or hamper for soiled towels.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(19)",
+          "quote": "A salon shall have a closed cabinet in which laundered towels are stored and a separate bin or hamper for the disposal of soiled towels."
+        },
+        {
+          "claim": "The implement drawer holds no other objects.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(14)",
+          "quote": "stored in a closed, dry cabinet or drawer which contains no other objects or substances."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49d8f1a50f1473a1d2a12ca3cff2f78ba17afcb69e28c52e4636507f869f25f7",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(19) stores laundered towels in a closed cabinet and gives the hamper to soiled ones. B(14) keeps other objects out of the implement drawer, and an open shelf is not closed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-013": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Powder puffs, sponges and other items that cannot be sanitized and disinfected may not be used on more than one client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(15)",
+          "quote": "The use of neck dusters, powder puffs, sponges, styptic pencil, and lump alum or any other equipment or implement which cannot be sanitized and disinfected may not be used on more than one client."
+        },
+        {
+          "claim": "Nondisposable drapings are laundered after each client.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.05B(8)",
+          "quote": "Nondisposable drapings shall be laundered after each client."
+        },
+        {
+          "claim": "Lip and eyebrow pencils are sharpened after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.05B(2)",
+          "quote": "Lip and eyebrow pencils shall be sharpened after each use."
+        },
+        {
+          "claim": "Implements used in direct contact with a client are washed and then disinfected.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(11)",
+          "quote": "Implements used in direct contact with a client shall be washed in hot, soapy water before being immersed in a disinfectant solution"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aac2adba7f2112b59e7bfc8ddf9ed69f0a61b7ca0255ff7f33435d163067d615",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(15) names sponges among items barred from a second client. .05B(8) launders nondisposable drapings, .05B(2) sharpens pencils and .04B(11) washes and disinfects implements, so the others may be reused.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90",
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05": "3d9e4e64a412377bbf1898c1196052e6a1e3911bca586b54560bb5fe92083a3d"
+      }
+    },
+    "ESTHMD-MDSAFE-014": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Liquids are poured into a disinfected container or disinfected hand, and the excess is discarded.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(16)",
+          "quote": "Lotions, oils, and any other type liquid shall be poured into a disinfected container or disinfected hand. Any excess remaining after application shall be discarded immediately"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c612da1b69ea9c1017524e1b4d8d6c9a2535dc000315e6cad71a382101eee7a",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(16) says liquids are poured into a disinfected container or disinfected hand. The stem gives the first, leaving the hand; spatula, pledget and applicator are not named there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-015": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Creams are dipped with a clean spatula that may not touch the patron.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(20)",
+          "quote": "Creams shall be dipped from a container with a clean spatula, and this instrument may not come in contact with the patron. Creams may not be removed with the fingers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3aabc04962cbe1c6d897bdd002b64a6c7e8146f8bb2342d52d4870edce72e1a1",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(20) adds that the spatula may not come in contact with the patron. It says nothing of metal, storage in the jar or the wet sanitizer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-016": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Lip and eyebrow pencils are sharpened after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.05B(2)",
+          "quote": "Lip and eyebrow pencils shall be sharpened after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f0d86a5632019f7da6bbd5e67d52fe2c503c9f764c4a07058fdc09f0e9fd5fd",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".05B(2) says lip and eyebrow pencils are sharpened after each use. Before use, daily or when dull are different timings from the stated one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.05": "3d9e4e64a412377bbf1898c1196052e6a1e3911bca586b54560bb5fe92083a3d"
+      }
+    },
+    "ESTHMD-MDSAFE-017": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Rest rooms have a soap dispenser and disposable towels.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.04B(7)",
+          "quote": "Rest rooms shall be kept in a sanitary condition and have a soap dispenser and disposable towels."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8a143229f64d1433b54d4a3c84ce6f106947397912c6b56b81561820c6e63a3",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".04B(7) lists a soap dispenser and disposable towels for rest rooms. An air dryer, hamper or sanitizer pump is not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.04": "c27eceb54d92ed609c90e426177643039ac57592b10b40b25bea831dacc55e90"
+      }
+    },
+    "ESTHMD-MDSAFE-018": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Chairs and beds are made of or covered in a non-porous material that can be disinfected.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.07B(3)",
+          "quote": "Chairs and beds, including headrests, must be cleaned and disinfected after providing services to each client. Chairs and beds must be made of or covered in a non-porous material that can be disinfected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52a691e16e337a47175cce1bb9cbbcc0e4527200429dd9b32ec5f9d66928d6fa",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".07B(3) requires chairs and beds made of or covered in non-porous material that can be disinfected. Cotton, paper and foam are not the material the rule names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07": "005fb34f8d6caa35da0d96a777f3081cb7a7c70b26604b22593d21780933d5c6"
+      }
+    },
+    "ESTHMD-CON-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Type I never tans and type II tans minimally; both always burn easily.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(1) Always burns easily; never tans (sensitive). (2) Always burns easily; tans minimally (sensitive)."
+        },
+        {
+          "claim": "Type III burns moderately and type IV minimally.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(3) Burns moderately; tans gradually (light brown) (normal). (4) Burns minimally; always tans well (moderate brown) (normal)."
+        },
+        {
+          "claim": "The scale has six types and type VI never burns.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(6) Never burns; deeply pigmented (insensitive)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f18e058dcd543fb789df490eda100a932d5f5a26a5722e72ee23f36c749006a6",
+        "reviewer": "reader-esthetician-md",
+        "reason": "201.327(i)(3)(ii)(A) gives type II as always burns easily, tans minimally. Type I never tans, III burns moderately and IV burns minimally, so each fails one half of the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b"
+      }
+    },
+    "ESTHMD-DIS-022": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "NCI lists D for diameter, usually larger than 6 millimeters.",
+          "url": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
+          "edition": "National Cancer Institute, Melanoma Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Signs of melanoma",
+          "quote": "The acronym ABCDE can help you remember the signs of melanoma: Asymmetrical Border Color Diameter (melanoma is usually larger than 6 millimeters)"
+        },
+        {
+          "claim": "Most melanomas are wider than 6 millimeters.",
+          "url": "https://www.cancer.gov/types/skin/moles-fact-sheet",
+          "edition": "National Cancer Institute, Common Moles, Dysplastic Nevi, and Risk of Melanoma, page read 2026-12-22",
+          "locator": "What does melanoma look like?",
+          "quote": "Melanomas can be tiny, but most are larger than 6 millimeters wide (about 1/4 inch wide)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d63d9bd251aaa6ebe88970269b3faf8788d25b91a83012d377df91df57f10707",
+        "reviewer": "reader-esthetician-md",
+        "reason": "NCI's list says diameter is usually larger than 6 millimeters, and its mole fact sheet agrees with 6 mm, about 1/4 inch. The 2, 10 and 15 mm figures are not NCI's.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq": "780f1db765f38b4ab05e508c20bdd0293e11eea744a7d446b52926538f86d353",
+        "https://www.cancer.gov/types/skin/moles-fact-sheet": "e0f11b4459eaa6bb3052b12b26d7ae5773e107c455457fa92603c0448df3c1d6"
+      }
+    },
+    "ESTHMD-DIS-023": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "E stands for evolving: the mole changes in size, shape or color over time.",
+          "url": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
+          "edition": "National Cancer Institute, Melanoma Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Signs of melanoma",
+          "quote": "Diameter (melanoma is usually larger than 6 millimeters) Evolving (the mole changes in size, shape, or color over time"
+        },
+        {
+          "claim": "Such changes should be checked by a doctor.",
+          "url": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
+          "edition": "National Cancer Institute, Melanoma Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Signs of melanoma",
+          "quote": "Check with your doctor if you have: a mole that: changes in size, shape, or color"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab1ad77bbbfb32a0c7a348d266f9771a94d1ac701fc3c0eb83da1bbf4122cc49",
+        "reviewer": "reader-esthetician-md",
+        "reason": "NCI's melanoma page spells E out as Evolving, a change in size, shape or color. Border covers edges, and elevated and erythema are not in that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq": "780f1db765f38b4ab05e508c20bdd0293e11eea744a7d446b52926538f86d353"
+      }
+    },
+    "ESTHMD-DIS-021": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Basal cell carcinoma is the most common cancer in the United States.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Basal Cell Carcinoma",
+          "quote": "It is the most common of all cancers that occur in the United States and is frequently found on the head, neck, arms, and back,"
+        },
+        {
+          "claim": "Basal cell carcinoma rarely spreads.",
+          "url": "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq",
+          "edition": "National Cancer Institute, Skin Cancer Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Stages of skin cancer",
+          "quote": "Basal cell carcinoma of the skin rarely spreads to other parts of the body."
+        },
+        {
+          "claim": "Melanoma spreads readily (it is highly metastatic).",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Melanoma",
+          "quote": "It is the most fatal of all skin cancers, as it is highly metastatic and can be difficult to detect before it has spread to other organs."
+        },
+        {
+          "claim": "Squamous cell carcinoma is second in frequency and more aggressive than basal cell carcinoma.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Squamous Cell Carcinoma",
+          "quote": "It is the second most common skin cancer. The American Cancer Society reports that two of 10 skin cancers are squamous cell carcinomas, and it is more aggressive than basal cell carcinoma."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25e33dcc46add313673398c2f1cf6efe9d269d5475887d32469b288123b16195",
+        "reviewer": "reader-esthetician-md",
+        "reason": "OpenStax 5.4 calls basal cell carcinoma the most common of all US cancers, and the NCI patient PDQ (updated May 1, 2025) says it is the most common skin cancer and rarely spreads. Squamous cell is second in OpenStax and more aggressive; NCI says melanoma is less common than both and more likely to spread; Merkel cell is rare, so it fails 'most common'. The reworded last sentence now claims only that melanoma spreads readily, which 'highly metastatic' in OpenStax and the NCI comparison support; the earlier fatality claim is gone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25",
+        "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq": "e2f80fcb542acb49c99d2eaa2d56d38af76f580c71db156789126e79f22dd7f6"
+      }
+    },
+    "ESTHMD-DIS-007": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A steatoma is a sac of sebaceous matter, usually on the scalp, neck or back.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Diseases and Disorders of the Sebaceous Glands",
+          "quote": "An unsightly condition most often affecting the scalp, neck, and back areas. Symptoms are a growth or several growths, varied in size, resembling closed sacs or cysts. These sacs contain sebaceous matter."
+        },
+        {
+          "claim": "A keratoma is a callus.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, glossary",
+          "quote": "a callous; a thick, hard patch of epidermis"
+        },
+        {
+          "claim": "Steatoma is the name for the fatty tumor or cyst.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, glossary",
+          "quote": "Steatoma a fatty tumor; a cyst"
+        },
+        {
+          "claim": "A comedone is a blackhead, hardened sebum, not a closed sac.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Diseases and Disorders of the Sebaceous Glands",
+          "quote": "These unsightly objects are actually hardened bits of sebum combined with dirt and bacteria."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49b55fdcb3364fbc2fbf5615f25e8f26779aa3ed132482c589ba602c80ae3351",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The New Jersey text describes steatoma as closed sacs of sebaceous matter on scalp, neck and back. It defines keratoma as a callus and comedones as hardened sebum, and verruca is a wart.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHMD-DIS-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Too much sweating is hyperhidrosis; too little is anhidrosis.",
+          "url": "https://medlineplus.gov/sweat.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Sweat, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "If you often sweat too much, it's called hyperhidrosis."
+        },
+        {
+          "claim": "Anhidrosis is too little sweat.",
+          "url": "https://medlineplus.gov/sweat.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Sweat, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Sweating too little, anhidrosis, can be life-threatening because your body can overheat."
+        },
+        {
+          "claim": "Bromidrosis is foul-smelling perspiration.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Diseases of the Sudoriferous Glands",
+          "quote": "Bromidrosis (bro-meh-DRO-sis) Symptom is foul-smelling perspiration."
+        },
+        {
+          "claim": "Asteatosis is too little oil, not too little sweat.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Diseases and Disorders of the Sebaceous Glands",
+          "quote": "Asteatosis is a condition of too little oil."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1fd521448cc5226e985107460f6f56ac8a7ff0827489d4053f6132539c21d2a3",
+        "reviewer": "reader-esthetician-md",
+        "reason": "MedlinePlus defines anhidrosis as sweating too little and warns of overheating. Hyperhidrosis is too much, bromidrosis is odor and asteatosis is too little oil.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/sweat.html": "a730e96d2c4359fecdca5efd6e82f5abd1ad49ac470a6b206a2a9ebfe3e8aaf8",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHMD-DIS-024": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A fissure is a thin crack in the skin, as in chapped lips.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a thin crack in the skin (as in chapped lips or hands)"
+        },
+        {
+          "claim": "An excoriation comes from scraping or scratching.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a sore received from scraping or scratching one's self"
+        },
+        {
+          "claim": "Excoriation is the named lesion from scraping or scratching.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "Excoriation (eks-kor-e-A-shun)--a sore received from scraping or scratching one's self"
+        },
+        {
+          "claim": "A crust is pus and skin material, not a scratch.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a mixture of pus and skin material"
+        },
+        {
+          "claim": "An ulcer is an open sore caused by something other than an injury.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, glossary",
+          "quote": "open sore caused by other than an injury"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9025f56b687af0156c77c89412892b44bc39bc06234734f2071d666a5bc790b8",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The lesion list defines excoriation as a sore from scraping or scratching. Fissure is a thin crack and crust is dried pus; ulcer is broad but its glossary entry excludes injury as the cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHMD-SKN-012": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Apocrine glands are found with hair follicles in the armpits and genital regions.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "An apocrine sweat gland is usually associated with hair follicles in densely hairy areas, such as armpits and genital regions."
+        },
+        {
+          "claim": "Their ducts empty into the hair follicle.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "Apocrine sweat glands are larger than eccrine sweat glands and lie deeper in the dermis, sometimes even reaching the hypodermis, with the duct normally emptying into the hair follicle."
+        },
+        {
+          "claim": "Bacteria break down apocrine sweat, causing odor; the release is hormone controlled.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "In addition to water and salts, apocrine sweat includes organic compounds that make the sweat thicker and subject to bacterial decomposition and subsequent smell. The release of this sweat is under both nervous and hormonal control, and plays a role in the poorly understood human pheromone response."
+        },
+        {
+          "claim": "Eccrine glands are all over the skin, most on palms, soles and forehead.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "These glands are found all over the skin’s surface, but are especially abundant on the palms of the hand, the soles of the feet, and the forehead"
+        },
+        {
+          "claim": "Their ducts open at a pore on the skin surface.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "They are coiled glands lying deep in the dermis, with the duct rising up to a pore on the skin surface, where the sweat is released."
+        },
+        {
+          "claim": "Sebaceous glands are oil glands, not sweat glands.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sebaceous Glands",
+          "quote": "A sebaceous gland is a type of oil gland that is found all over the body and helps to lubricate and waterproof the skin and hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab01ac33a9a4bfbc01b2887a28fea6d58833c01fb5613eba5e209a19a70a5c80",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Section 5.2 places apocrine glands in the armpits with ducts normally emptying into the follicle. Eccrine ducts open at a surface pore, sebaceous glands make oil and ceruminous glands belong to the ear canal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "ESTHMD-SKN-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The reticular layer is the thicker, deeper dermal layer of dense connective tissue.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Reticular Layer",
+          "quote": "Underlying the papillary layer is the much thicker reticular layer, composed of dense, irregular connective tissue."
+        },
+        {
+          "claim": "Its collagen gives strength and its elastin gives elasticity.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Reticular Layer",
+          "quote": "Elastin fibers provide some elasticity to the skin, enabling movement. Collagen fibers provide structure and tensile strength,"
+        },
+        {
+          "claim": "The dense collagen bundles belong to the reticular layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Figure 5.7",
+          "quote": "The dermal papillae extending into the epidermis belong to the papillary layer, whereas the dense collagen fiber bundles below belong to the reticular layer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f47a44da79b67c880bc6190b1c9dc6a42926e2089127ec87ce1282464f21022f",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The Figure 5.7 caption assigns the dense collagen bundles to the reticular layer. The papillary layer is a loose mesh, the hypodermis lies under the dermis and the stratum basale is epidermis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHMD-SKN-017": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Melanocytes produce melanin.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The second is a melanocyte, a cell that produces the pigment melanin."
+        },
+        {
+          "claim": "Melanocytes sit in the basal layer and pass melanin to keratinocytes.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Pigmentation",
+          "quote": "Recall that melanin is produced by cells called melanocytes, which are found scattered throughout the stratum basale of the epidermis. The melanin is transferred into the keratinocytes via a cellular vesicle called a melanosome"
+        },
+        {
+          "claim": "Fibroblasts produce collagen.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Dermis",
+          "quote": "The dermis is made of two layers of connective tissue that compose an interconnected mesh of elastin and collagenous fibers, produced by fibroblasts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0de2d10fab8da08f1e84d7b57cf53fd0de524899119b4cb4757980e8ce8e40e",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The pigmentation passage says melanocytes are scattered throughout the stratum basale and hand melanin to keratinocytes. The corneum, granulosum and spinosum are not their place.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHMD-SKN-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The stratum spinosum looks spiny.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "As the name suggests, the stratum spinosum is spiny in appearance due to the protruding cell processes that join the cells via a structure called a desmosome."
+        },
+        {
+          "claim": "Langerhans cells in this layer engulf bacteria.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "Interspersed among the keratinocytes of this layer is a type of dendritic cell called the Langerhans cell, which functions as a macrophage by engulfing bacteria, foreign particles, and damaged cells that occur in this layer."
+        },
+        {
+          "claim": "The spinosum lies just above the basal layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "From deep to superficial, these layers are the stratum basale, stratum spinosum, stratum granulosum, and stratum corneum."
+        },
+        {
+          "claim": "Making and storing keratin is the work of keratinocytes, not Langerhans cells.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "A keratinocyte is a cell that manufactures and stores the protein keratin."
+        },
+        {
+          "claim": "Making melanin is the work of melanocytes, not Langerhans cells.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The second is a melanocyte, a cell that produces the pigment melanin."
+        },
+        {
+          "claim": "New cells come from the basal cells of the stratum basale.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "All of the keratinocytes are produced from this single layer of cells"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "19d6fb313890c6d9ebe70cc1f56a88325e9a072192a851a65b7c6eb9a1022f81",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The spinosum passage says Langerhans cells act as macrophages engulfing bacteria, particles and damaged cells. Melanin, keratin and cell division are given to melanocytes, keratinocytes and basal cells.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHMD-MDCON-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Services on inflamed or infected skin are prohibited unless authorized by a physician.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03C",
+          "quote": "where the skin, scalp, or nail is inflamed or where a skin infection or eruption is present unless authorized by a physician;"
+        },
+        {
+          "claim": "Services on a client with an infectious or contagious disease that presents a hazard are prohibited.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03A",
+          "quote": "The performance of services of any kind on a client who has an infectious or contagious disease that presents a hazard to others;"
+        },
+        {
+          "claim": "Removing growths such as warts by cutting is prohibited.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03D",
+          "quote": "The removal of corns, calluses, or other growths of the skin, such as warts, by cutting;"
+        },
+        {
+          "claim": "Cosmetic tattooing is prohibited.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03F",
+          "quote": "F. Cosmetic tattooing;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd95ed40f1e24d8b7f313b1527625737b8052539b73ff6fd6a44cd84631ff6e9",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".03C alone ends with unless authorized by a physician, and it covers inflamed skin. A (contagious client), D (wart cutting) and F (tattooing) have no exception; the section J license proviso is a different matter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff"
+      }
+    },
+    "ESTHMD-MDCON-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Redness or swelling after waxing that lasts more than two days should be seen by a dermatologist.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Soothe your skin, closing advice",
+          "quote": "if you experience redness or swelling after waxing that lasts more than two days, see a board-certified dermatologist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c44f9c33d70815cdc290bff961db091adfac8c5806e3391fea332f16221d7ee9",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The closing advice on the waxing page sets the limit at more than two days of redness or swelling. Six hours, one day and one week are not its threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDCON-003": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "No reaction within 24 hours of the test means the depilatory can be used in that area.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Depilatories, Always, test first",
+          "quote": "If within 24 hours of applying the product you don’t have a skin reaction, you can use the product in that area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01b6df54b8d9a608bdf8b120a25a2d8d6163af87d2250cf7598acdd84dd8bb0f",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The depilatory section clears the product if no reaction shows within 24 hours of applying it. The other three periods are not given, and the few minutes of contact time is a separate step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    },
+    "ESTHMD-CHM-009": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Glycolic and lactic acids are the predominant AHAs in cosmetics.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance",
+          "quote": "FDA has no data suggesting that citric acid has less of an effect on the skin than glycolic acid or lactic acid, the predominant AHAs present in cosmetic products"
+        },
+        {
+          "claim": "Citric acid is used to adjust pH in shampoos and other products.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance",
+          "quote": "products containing citric acid when it is used for adjusting the hydrogen-ion concentration (pH) in shampoos and other products"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7bf5fc0d50d3171bab6630dba91ef196c9edab1242085d33448219b9f67d662",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The 2005 FDA notice calls glycolic and lactic acid the predominant AHAs in cosmetics. It discusses citric acid as an AHA also used for pH but does not rank it there, and salicylic acid is a beta hydroxy acid.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHMD-FAC-020": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The label directions call for regular use of a broad spectrum sunscreen of SPF 15 or higher.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(e)(2)",
+          "quote": "regularly use a sunscreen with a Broad Spectrum SPF value of 15 or higher"
+        },
+        {
+          "claim": "Sunscreens under SPF 15 or not broad spectrum carry the alert.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(d)(2)",
+          "quote": "For sunscreen products that are broad spectrum with SPF values of at least 2 but less than 15 according to the SPF test in paragraph (i) of this section or that do not pass the broad spectrum test in paragraph (j) of this section. The first statement under the heading ‘‘Warnings’’ states ‘‘Skin Cancer/Skin Aging Alert"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c9068c8a451c85a4442ab424dfe01b19d9ac4033658dec7498f845267641b260",
+        "reviewer": "reader-esthetician-md",
+        "reason": "201.327(e)(2) prints the direction to regularly use Broad Spectrum SPF 15 or higher. SPF 8 falls below it, and 30 and 50 exceed the minimum asked. The alert in (d)(2) is described correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b"
+      }
+    },
+    "ESTHMD-FAC-021": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "SPF reflects protection against sunburn, which is caused primarily by UVB.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2011-06-17/pdf/2011-14766.pdf",
+          "edition": "FDA, Labeling and Effectiveness Testing; Sunscreen Drug Products for Over-the-Counter Human Use; final rule, Federal Register, June 17, 2011",
+          "locator": "Section I.A, Rulemaking History",
+          "quote": "The SPF test and corresponding labeling reflect the level of protection against sunburn, which is caused primarily by UVB radiation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cc90878eaae8de824f13075088a73cbe2b27bb6f965725790ef82c36e590aa4",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The 2011 final rule says SPF reflects protection against sunburn, caused primarily by UVB. It treats UVA as needing its own test, and infrared and visible light are not what SPF measures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2011-06-17/pdf/2011-14766.pdf": "bfbb5de233231ae7fc2bf899377d469cd2c7f07d8f9ae1c238be0e43f4f73fd8"
+      }
+    },
+    "ESTHMD-FAC-024": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A product that passes the 40 minute test is labeled for 40 minutes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(a)(2)(i)",
+          "quote": "The labeling states ‘‘Water Resistant (40 minutes)’’."
+        },
+        {
+          "claim": "A product that passes the 80 minute test is labeled for 80 minutes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(a)(2)(ii)",
+          "quote": "The labeling states ‘‘Water Resistant (80 minutes)’’."
+        },
+        {
+          "claim": "A waterproof claim is false or misleading on a sunscreen.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(g)",
+          "quote": "There are claims that would be false and/or misleading on sunscreen products. These claims include but are not limited to the following: ‘‘Sunblock,’’ ‘‘sweatproof,’’ and ‘‘waterproof.’’"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de8148871188dff163c5333cd6aa5271831f74b5ec25eb1ed87405925c1393dd",
+        "reviewer": "reader-esthetician-md",
+        "reason": "201.327(a)(2) allows only a 40 minute or an 80 minute statement. The other pairs match neither, and (g) lists waterproof as a false or misleading claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b"
+      }
+    },
+    "ESTHMD-CHM-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Ingredients other than color additives above 1 percent are listed in descending order; those at 1 percent or less follow in any order.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
+          "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 701.3(f)(1) and (2)",
+          "quote": "Ingredients, other than color additives, present at a concentration greater than 1 percent, in descending order of predominance; followed by (2) Ingredients, other than color additives, present at a concentration of not more than 1 percent, without respect to order of predominance;"
+        },
+        {
+          "claim": "Under this grouping, color additives may be listed last, in any order.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
+          "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 701.3(f)(3)",
+          "quote": "Color additives, without respect to order of predominance."
+        },
+        {
+          "claim": "The grouped order is an alternative to listing every ingredient in descending order.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf",
+          "edition": "21 CFR 701.3, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 701.3(f)",
+          "quote": "As an alternative to listing all ingredients in descending order of predominance, ingredients may be grouped and the groups listed in the following manner and order:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "241e7b03585813d0ca4a9e63fd1901b64c4249d15df3f928d287eb84ca3890e9",
+        "reviewer": "reader-esthetician-md",
+        "reason": "701.3(f)(2) frees ingredients at not more than 1 percent from order of predominance. No cutoff of 0.1, 5 or 10 percent is given, and the color additive wording follows (f)(3).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec701-3.pdf": "e276ec8d013c4070215b30781938a125eded64a91cea8453759e564b7f2ac700"
+      }
+    },
+    "ESTHMD-ELE-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Blue LED light kills acne bacteria.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Blue light (BL) light-emitting diodes (LEDs) activate endogenous porphyrins produced by C. acnes which induce free radical production resulting in bacterial cell death"
+        },
+        {
+          "claim": "Red light is anti-inflammatory.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Red light (RL), in contrast, is believed to have an anti-inflammatory effect, attenuating cytokine release by macrophages"
+        },
+        {
+          "claim": "LED light is also used to stimulate collagen and improve texture.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13155720.1/PMC13155720.1.txt",
+          "edition": "Kololgi SP and others, Unlocking the Secrets of Home-Based Dermatology Devices, Indian J Dermatol 71(3):239-242, PMC13155720 version 1",
+          "locator": "Types of home-based devices, LED masks",
+          "quote": "They emit different wavelengths of light to stimulate collagen production, reduce acne, and improve skin texture."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "231684d0671570226b3365d3e2f164acf559a54f155f50a9699820b326c223e5",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The review says blue LEDs activate C. acnes porphyrins and cause bacterial cell death. It gives red light an anti-inflammatory role instead, and green and yellow have no such role in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt": "65083b2655c38342881c6f78711c7f46befc143d0ab82f4c4c7c57f927880982",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13155720.1/PMC13155720.1.txt": "bd9c3524cdeb2451b13590574301b31559867732b6b0efd62375e72db87f7e92"
+      }
+    },
+    "ESTHMD-MDSKIN-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Chemical peels that penetrate beyond the epidermis are prohibited without a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J(3)",
+          "quote": "Chemical peels that penetrate the skin beyond the epidermis;"
+        },
+        {
+          "claim": "The prohibition applies unless the individual holds a health occupation license from the Maryland Department of Health.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J",
+          "quote": "Unless an individual possesses a valid and appropriate health occupation license issued by the Maryland Department of Health:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78d929fa1de6e6132a791c97a18a5d81b0e4a336bfdafd9734380e78aaa0f3bf",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".03J(3) bars peels penetrating beyond the epidermis without a health occupation license. The stratum corneum is only part of the epidermis, and both dermal layers lie past the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff"
+      }
+    },
+    "ESTHMD-MDSKIN-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Microdermabrasion equipment and other devices that remove layers of skin are prohibited without a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J(1)",
+          "quote": "The use of lasers, microdermabrasion equipment, or any other mechanical device used to remove one or more layers of skin;"
+        },
+        {
+          "claim": "The prohibition applies unless the individual holds a health occupation license from the Maryland Department of Health.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J",
+          "quote": "Unless an individual possesses a valid and appropriate health occupation license issued by the Maryland Department of Health:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9cbef879162f3cedca5e92428cf732befe4c5c5680fa67862d45d613d3cbb99",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".03J(1) names microdermabrasion equipment as barred without a health occupation license. Paraffin, lash extensions and waxing are not in the prohibitions, and lash and wax services have their own sanitation rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff"
+      }
+    },
+    "ESTHMD-MDSKIN-003": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Electrical muscle stimulator devices purported to produce nonsurgical face or body lifts are prohibited.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03E",
+          "quote": "The use of electrical muscle stimulator devices purported to produce nonsurgical face or body lifts;"
+        },
+        {
+          "claim": "Electrotherapy is barred separately, as mechanical tissue alteration, without a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J(4)(b)",
+          "quote": "Mechanical tissue alteration, including, but not limited to: (a) Microdermabrasion; and (b) Electrotherapy;"
+        },
+        {
+          "claim": "The section J items apply unless the individual holds a health occupation license.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.03J",
+          "quote": "Unless an individual possesses a valid and appropriate health occupation license issued by the Maryland Department of Health:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58d9be06bec82aedbdd303158ba278216cc48ff9a061b816f3714383447ffee3",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".03E bans electrical muscle stimulator devices purported to produce nonsurgical lifts and names no other. Electrotherapy in J(4)(b) is a separate ban, so the other machines are not the device named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.03": "1c94b1487b739456e68d29849e52f373582beff9ceb37f191e3b2175971b69ff"
+      }
+    },
+    "ESTHMD-MDSKIN-004": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The complete list of acne active ingredients includes sulfur and none of the three other options.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-sec333-310.pdf",
+          "edition": "21 CFR 333.310, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 333.310",
+          "quote": "The active ingredient of the product consists of any of the following: (a) Benzoyl peroxide, 2.5 to 10 percent. (b) Resorcinol, 2 percent, when combined with sulfur in accordance with § 333.320(a). (c) Resorcinol monoacetate, 3 percent, when combined with sulfur in accordance with § 333.320(b). (d) Salicylic acid, 0.5 to 2 percent. (e) Sulfur, 3 to 10 percent. (f) Sulfur, 3 to 8 percent, when combined with resorcinol or resorcinol monoacetate in accordance with § 333.320."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a25e3ca7efdc916b54c11750548a1c8ff2e9d8da644d6dbf1bbccabf8344bc84",
+        "reviewer": "reader-esthetician-md",
+        "reason": "333.310 lists sulfur at 3 to 10 percent, with benzoyl peroxide, salicylic acid and the resorcinols. Glycolic acid, lactic acid and hydroquinone are absent from the whole list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-sec333-310.pdf": "8b69204d84d5bdd925c395cf32d7cfb522207e39237d7a68a76345d73883941b"
+      }
+    },
+    "ESTHMD-MDSKIN-005": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The alert, as first proposed, tells users to use a sunscreen and limit sun exposure during use and for a week afterwards.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, suggested Sunburn Alert statement",
+          "quote": "Use a sunscreen and limit sun exposure while using this product and for a week afterwards."
+        },
+        {
+          "claim": "The final guidance kept that alert and added the words on protective clothing (the quoted sentence ends at a page break, on the word clothing).",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, change to the Sunburn Alert statement",
+          "quote": "the agency has modified the ‘‘Sunburn Alert’’ labeling statement that we recommended in our draft guidance to add the words ‘‘wear protective"
+        },
+        {
+          "claim": "Protective clothing joins limiting sun exposure and using sunscreen in the advice behind the final alert.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, sun protection program",
+          "quote": "a total program to reduce harmful effects from the sun would include limiting sun exposure, wearing protective clothing, and using sunscreens"
+        },
+        {
+          "claim": "The final notice keeps the one-week period: added sensitivity can last up to a week after use stops.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, closing conclusion",
+          "quote": "may increase skin sensitivity to the sun while the products are used and for up to a week after use is stopped"
+        },
+        {
+          "claim": "Studies the FDA reviewed found that the added UV sensitivity diminishes after a week without the product.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
+          "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
+          "locator": "Supplementary information, safety review",
+          "quote": "this increased skin sensitivity to UV radiation diminishes after discontinuing application for a week"
+        },
+        {
+          "claim": "The FDA then issued the final guidance recommending the labeling statement.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Summary",
+          "quote": "The guidance recommends content for a labeling statement for cosmetic products containing alpha hydroxy acids (AHAs) as ingredients."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "313d6fe8dfe49ac7d908ecb6d328fcff4e391ef761684e14993bb3272f992615",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The 2002 notice prints the alert with for a week afterwards. The 2005 notice changes the statement by adding wear protective clothing and concludes sensitivity lasts up to a week after use, so a day, three days and a month fail. The explanation now has the clothing advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf": "69d9b6b4789759379bc83539a3fc6475c7c54f5631825c1543b97c43e4bfac0b",
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHMD-MDSKIN-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The panel found glycolic and lactic acid safe in cosmetics at 10 percent or less, under set conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection"
+        },
+        {
+          "claim": "The 30 percent limit is for salon products.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
+        },
+        {
+          "claim": "The conclusion is that of the Cosmetic Ingredient Review Expert Panel.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "the Cosmetic Ingredient Review (CIR) Expert Panel reported the following conclusion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa0b489ecf826dfbd9271a4652ba070338562ec9ef0e35d5996fa1ac37520aa9",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The panel conclusion quoted by FDA gives 10 percent or less for cosmetic products. The 30 percent figure is for salon products, which the stem sets aside, and 5 and 20 percent do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHMD-MDSKIN-007": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The panel found glycolic and lactic acid safe in cosmetics at a final pH of 3.5 or more.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection"
+        },
+        {
+          "claim": "For salon products the minimum pH is 3.0.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
+        },
+        {
+          "claim": "The conclusion is that of the Cosmetic Ingredient Review Expert Panel.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, CIR Expert Panel conclusion",
+          "quote": "the Cosmetic Ingredient Review (CIR) Expert Panel reported the following conclusion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4c1936d492cef83a103dcc3b1f06fdcb38b0f433f53e46d81a242e807042410",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The same panel conclusion sets a final formulation pH of 3.5 or more for cosmetics. The 3.0 floor is for salon products, which the stem excludes; 2.5, 4.5 and 5.5 are not limits it gives.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHMD-MDMUP-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The lifespan of mascara is three months.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen",
+          "edition": "American Academy of Dermatology, When to toss your makeup and sunscreen, last updated 5/15/24",
+          "locator": "Introduction",
+          "quote": "The lifespan of mascara is three months for good reason"
+        },
+        {
+          "claim": "A study found staph aureus bacteria in mascara after three months of use.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen",
+          "edition": "American Academy of Dermatology, When to toss your makeup and sunscreen, last updated 5/15/24",
+          "locator": "Introduction",
+          "quote": "reported that staph aureus bacteria are found in mascara after three months of use"
+        },
+        {
+          "claim": "It is tossed even if product is left.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen",
+          "edition": "American Academy of Dermatology, When to toss your makeup and sunscreen, last updated 5/15/24",
+          "locator": "Introduction",
+          "quote": "Even if you haven’t used all the product, it’s important to toss it as recommended"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "71d85708b7d1f7ef5baf6eb2d8ad218b6fdf82bd92cf13472d419e8cdeee4e5f",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The Academy page quotes its dermatologist that mascara lasts three months and is tossed even if some is left, citing bacteria found after three months. One, six and twelve months conflict with that.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/replace-makeup-sunscreen": "9e8697f2c53bff5e813f56d1b71a1e6085127d5f4cf85d0e1c35d34e3ba44c21"
+      }
+    },
+    "ESTHMD-MUP-007": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "A tone is a hue with pure gray added.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The‘True tone’ is the combination of any hue with the addition of pure grey."
+        },
+        {
+          "claim": "A tint is a color mixed with white.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The tint is defined as the mixture of a colour with white."
+        },
+        {
+          "claim": "A shade is a color with its lightness reduced, for example with black.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "Shade is the mixture of a colour which reduces lightness. To obtain a deeper, richer red black is added to the bright red."
+        },
+        {
+          "claim": "Undertone describes the skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Glossary",
+          "quote": "Undertone Describes the shade of the skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f21ced8c8e56a96842e3216ac58c9b1443d3c889794ccee51495a47455553911",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The Class XII handbook defines true tone as any hue with pure grey added. It gives white to tint and lowered lightness, with black as the example, to shade; undertone describes skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHMD-MDLASH-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Lash adhesive is dated when opened and disposed of within 30 days of opening.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.07B(5)",
+          "quote": "it must be labeled with the date of opening, and such containers must be disposed of within 30 days of opening."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d63449364b5810f256bba789d430307ed17114a1817e8366d126ca64dcd56025",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".07B(5) requires dating the adhesive on opening and disposal within 30 days. The 14, 60 and 90 day options are not the period set.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07": "005fb34f8d6caa35da0d96a777f3081cb7a7c70b26604b22593d21780933d5c6"
+      }
+    },
+    "ESTHMD-MDLASH-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Tape must be medical grade.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.07B(9)",
+          "quote": "Tape used must be medical grade."
+        },
+        {
+          "claim": "Gel pads and tape for the lower lashes are disposed of after each use.",
+          "url": "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07",
+          "edition": "Code of Maryland Regulations 09.22.02, Library of Maryland Regulations, current through December 21, 2026",
+          "locator": "COMAR 09.22.02.07B(8)",
+          "quote": "Gel pads and tape used to secure lower lashes must be disposed of after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3c38b1e322fb239a897902f24183988e9abbf5e7b7a7a79480643cf5836c7042",
+        "reviewer": "reader-esthetician-md",
+        "reason": ".07B(9) says tape used must be medical grade, and B(8) has it thrown away after each use. Latex free, sterile and paper based are not in the regulation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://regs.maryland.gov/us/md/exec/comar/09.22.02.07": "005fb34f8d6caa35da0d96a777f3081cb7a7c70b26604b22593d21780933d5c6"
+      }
+    },
+    "ESTHMD-HRL-011": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Silver nitrate is allowed in professional-use products that color eyebrows and eyelashes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)",
+          "quote": "The color additive silver nitrate may be safely used in externally applied professional-use only cosmetics intended to impart color to the eyebrows and eyelashes"
+        },
+        {
+          "claim": "It is limited to 4 percent by weight.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(1)",
+          "quote": "The amount of silver nitrate in the cosmetic product shall not be more than 4 percent by weight."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "163a72f953a5804555b2fce66b8e60df2dc442d7d102d6d9a153dd94ad8dcbae",
+        "reviewer": "reader-esthetician-md",
+        "reason": "73.2550(c)(1) caps silver nitrate at 4 percent by weight in professional lash and brow color. The options of 1, 10 and 20 percent are not the cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf": "8c600c2ed3bdb13cf5cf1486c887133961f46a7f90661eba85acccebd863aedd"
+      }
+    },
+    "ESTHMD-MDLASH-003": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Silver nitrate lash and brow color is not intended to stay on longer than 1 minute.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(4)",
+          "quote": "Application of the cosmetic containing silver nitrate is not intended to exceed 1 minute and is intended to be followed by immediate removal."
+        },
+        {
+          "claim": "It is not for persons under 16.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(3)",
+          "quote": "The cosmetic containing silver nitrate is not intended for use on persons under the age of 16."
+        },
+        {
+          "claim": "It is for professional-use products that color eyebrows and eyelashes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)",
+          "quote": "The color additive silver nitrate may be safely used in externally applied professional-use only cosmetics intended to impart color to the eyebrows and eyelashes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9dd2120960193fd2578fabde85dd09db379a697a38878edad4f4a8d6f511121e",
+        "reviewer": "reader-esthetician-md",
+        "reason": "73.2550(c)(4) says application is not intended to exceed 1 minute and is followed by immediate removal, so 3, 5 and 10 minutes are too long. The under-16 limit is in (c)(3).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf": "8c600c2ed3bdb13cf5cf1486c887133961f46a7f90661eba85acccebd863aedd"
+      }
+    },
+    "ESTHMD-MUP-008": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The FDA treats lash extensions and their adhesives as cosmetics.",
+          "url": "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf",
+          "edition": "California Board of Barbering and Cosmetology, Eyelash Extensions Safety Tips, revised 04/25",
+          "locator": "Quoted FDA statement, page 1",
+          "quote": "considers lash extensions and their adhesives to be cosmetic products; as such they must adhere to the safety and labeling requirements for cosmetics."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25142de27f36ce555906d7c22dd72de8f4f6361bf5c662b57834f77e218dc411",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The California board leaflet quotes the FDA as treating lash extensions and their adhesives as cosmetic products under cosmetic safety and labeling rules. That excludes device, drug and color additive classes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.barbercosmo.ca.gov/forms_pubs/eyelash_safetytips.pdf": "07ff1a609140294d0c524be016d3944add977b06422d78e14fa15ccd8fc3e56a"
+      }
+    },
+    "ESTHMD-HRL-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Strip wax goes on in a thin layer and the strip is pulled against hair growth.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 1, Session 2, Beauty Therapy Services, Waxing",
+          "quote": "In strip waxing, a thin layer of wax is applied over the skin and a cloth or a paper strip is applied and pulled against the direction of hair growth."
+        },
+        {
+          "claim": "Wax is brushed on in the direction the hair grows.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Brush on wax in the direction that the hair grows."
+        },
+        {
+          "claim": "The strip comes off against the hair growth.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Pull waxing strip firmly and quickly off against the hair growth."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b06ec4ee895509d9df73312ac41d80f08650d0c49beab28aacd17f42b7da7a3f",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The South Carolina guide brushes wax on with hair growth and pulls the strip off against it, and the Class XI handbook agrees on the pull. The three other pairings each reverse at least one step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHMD-MDREMO-001": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Threading results can last 4 to 5 weeks.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Threading, Fast facts",
+          "quote": "The results can last 4 to 5 weeks."
+        },
+        {
+          "claim": "Threading is as precise as plucking but much faster.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Threading, Fast facts",
+          "quote": "It’s as precise as plucking but much faster."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dde64e762686a59e275c1b7490aa8603027025fdd7792e60cd3fbac600bcb3af",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The threading facts say results can last 4 to 5 weeks. Days, 1 to 2 weeks and 8 to 10 weeks do not match, and the precision and speed remarks are on the same list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    },
+    "ESTHMD-MDREMO-002": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "An astringent is applied after brow tweezing to contract the skin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Appendix E, Written Evaluation, answers, Caring for Skin, Hands, and Feet",
+          "quote": "After tweezing the brows, apply an astringent to contract the skin."
+        },
+        {
+          "claim": "The antiseptic, not the astringent, is applied to avoid infection.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Appendix E, Written Evaluation, answers, Caring for Skin, Hands, and Feet",
+          "quote": "An antiseptic is applied to tweezed areas to avoid infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6da5d30fdeb58adc157d3d8d75f837b4da3844dc91e53c4340451079e27bb62a",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The South Carolina answer key says an astringent is applied after tweezing to contract the skin. It gives infection to the antiseptic, and it does not credit the astringent with numbing or moisturizing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHMD-MDREMO-003": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Hair should be about one-fourth to three-fourths of an inch long.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Ensure optimal hair length",
+          "quote": "Before waxing, make sure your hair is about one-fourth to three-fourths of an inch long."
+        },
+        {
+          "claim": "Longer hair is trimmed first.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Ensure optimal hair length",
+          "quote": "If hair is longer, trim it to a shorter length using safety scissors"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf0c5121a5778c05bcec4bed1d7b66504a48d37ecac115e9f9d6f15c9c6dde5b",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The waxing page asks for hair about one-fourth to three-fourths of an inch and trims longer hair. The 1/16 to 1/8 range is under it and the 1 inch and 2 inch options are over it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-004": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Retinol products and prescription retinoids are avoided two to five days before a facial wax.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Avoid retinoid creams before waxing",
+          "quote": "Avoid using over-the-counter skin care products containing retinol and prescription retinoids two to five days prior to waxing your face to avoid removing skin along with your hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5597169c0c22656f431e5d4839c34ba1090deefe23b4f2448835b39894e7609",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The retinoid step says two to five days before waxing the face, for retinol and prescription retinoids alike. Hours, 7 to 10 days and weeks are not the interval given.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-005": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Waxing is not recommended during isotretinoin treatment or within 6 months after it.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Waxing, How to get the best results",
+          "quote": "Taking isotretinoin (a prescription medication approved to treat severe acne) or have taken it within the past 6 months."
+        },
+        {
+          "claim": "Do not wax if isotretinoin was taken in the last six months.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Introduction",
+          "quote": "don’t wax if you have taken isotretinoin in the last six months"
+        },
+        {
+          "claim": "The listed medications thin the skin.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Waxing, How to get the best results",
+          "quote": "These medications thin your skin. When the wax is removed, your skin could tear."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7455690e667e67a74ccabc6165bf03b4c82ed3674758d87918f4bdb67fe23433",
+        "reviewer": "reader-esthetician-md",
+        "reason": "Both Academy pages use six months after isotretinoin, and the hair removal page adds that it thins skin. One, three and twelve months are not the stated interval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7",
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-006": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Waxing is not recommended for someone using an antibiotic.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Waxing, How to get the best results",
+          "quote": "Using an antibiotic Applying tretinoin (also known as retinoic acid) to your skin. These medications thin your skin. When the wax is removed, your skin could tear."
+        },
+        {
+          "claim": "Ibuprofen before waxing may reduce discomfort.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Reduce discomfort",
+          "quote": "Taking over-the-counter pain medication, such as ibuprofen, or applying cold packs to the skin about 30 minutes before waxing, may help."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6cfd8cf8ffb09585b21b2d575f254b8fcd313e2c3aecbf881f59f50195411d5",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The waxing list holds isotretinoin, an antibiotic and tretinoin; the stem removes the first and third. Ibuprofen is suggested for discomfort, and antihistamines and vitamins are not listed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7",
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-007": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Threading causes little irritation and is an option for sensitive or acne-prone skin.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Threading, Fast facts",
+          "quote": "It causes little irritation, so it’s an option for sensitive or acne-prone skin."
+        },
+        {
+          "claim": "Depilatories can irritate the skin.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Depilatories, Fast facts",
+          "quote": "These products can irritate your skin"
+        },
+        {
+          "claim": "Frequent shaving can irritate the skin.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Shaving, Fast facts",
+          "quote": "Frequent shaving can irritate your skin."
+        },
+        {
+          "claim": "Waxing can leave the skin red and irritated, so it is not the low-irritation method.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Waxing",
+          "quote": "Your newly waxed skin can be red and irritated for a short while after you wax."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc0f1980a0588b345bbc9994105b22a1d15b01d2149ebd3d1c56944f5530c5c0",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The threading facts call it an option for sensitive or acne-prone skin as it irritates little. The page notes irritation for depilatories, frequent shaving and freshly waxed skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    },
+    "ESTHMD-MDREMO-008": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "The cloth strip stays on for two to three seconds.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Apply the cloth strip",
+          "quote": "place the cloth strip over the wax and press down firmly. Leave the cloth on for two to three seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9359eb9c4c74c28cbf6aef2331499965d3171ecb64ceac9dfd1e5c7de82bf39a",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The cloth strip step says to leave it on for two to three seconds. The longer waits of 10 seconds up to minutes contradict that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-009": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Wax temperature is tested on the inside of the wrist.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Warm the wax",
+          "quote": "always test the temperature of the wax by applying a small amount to the inside of your wrist. It should be warm, but not hurt or burn."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd9e5a6b09ce34e7ea0bc3fbf2d0cf8c0978c202f030d8b2e4bd54496abe42f3",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The warm-the-wax step says to put a small amount on the inside of the wrist. The hand, fingertip and treatment edge are not the site it names.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHMD-MDREMO-010": {
+      "author": "builder-esthetician-md",
+      "citations": [
+        {
+          "claim": "Cold packs applied about 30 minutes before waxing may reduce discomfort.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Reduce discomfort",
+          "quote": "or applying cold packs to the skin about 30 minutes before waxing, may help."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5f00649c9873dedb89cdcb731993786c81e70dc545b7d687fa46b416defe1d8",
+        "reviewer": "reader-esthetician-md",
+        "reason": "The discomfort step names cold packs about 30 minutes before waxing. Warm compresses and talc are not suggested for it, and the page tells readers to stop retinol before a facial wax.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    }
+  }
+}

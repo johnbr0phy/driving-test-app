@@ -1,0 +1,2608 @@
+{
+  "author": "builder-faaatp",
+  "novice": "novice-faaatp",
+  "choices": "choices-faaatp",
+  "reviewer": "reader-faaatp",
+  "items": {
+    "FAAATP-REG-001": {
+      "revision": "4074a589efc201717e989bf93f3002503d92d08c0ca733cf00c339158ef2d576",
+      "novice": "knowledge",
+      "rule": "Must know the dispatcher, not the captain or ATC, is assigned flight monitoring.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the captain, being in the airplane, is the one charged with tracking its progress",
+        "2": "Confuses overall operational control management with the per-flight monitoring duty",
+        "3": "Mixes up ATC radar surveillance with the carrier's own flight monitoring duty"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-002": {
+      "revision": "02ff219fc7c457ec620b13cce586a60043587c8c44a50154bcc3fc4ac53debdc",
+      "novice": "knowledge",
+      "rule": "Must know the 6-hour intermediate stop limit for flag redispatch.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the domestic one-hour intermediate stop rule to a flag flight",
+        "2": "Remembers the flag limit is longer than domestic but guesses only double",
+        "3": "Recalls a multi-hour limit but understates the six hours"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-003": {
+      "revision": "7b29321bea49c96542285ea5e4fd29ea5241d51609cf696ed6a1ba72f4905f70",
+      "novice": "knowledge",
+      "rule": "Must know the one-hour departure alternate distance for twins.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the two-hour figure that belongs to airplanes with three or more engines",
+        "1": "Guesses a tighter half-hour limit for a twin",
+        "3": "Picks a value between the one and two hour figures"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-004": {
+      "revision": "3f1d15f90d13e2590ba1436fe3791e0b64a27ae844126bb237d8becb30d1f0c4",
+      "novice": "knowledge",
+      "rule": "Must know the domestic reserve is 45 minutes at normal cruise consumption.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Right basis but uses the 30-minute figure",
+        "1": "Right time but borrows the holding-speed basis of the flag rule",
+        "2": "Uses the flag turbojet final reserve for a domestic flight"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-005": {
+      "revision": "525e9da048444fafa4cbb7e7680746b2b1fdf1cf2d2cabb1e306e0fe235a67cf",
+      "novice": "knowledge",
+      "rule": "Must know the high minimums additions of 100 feet and half a mile.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Adds the 100 feet but forgets the half-mile visibility increase",
+        "2": "Adds the half mile but leaves the DA unchanged",
+        "3": "Assumes the charted minimums apply to every captain"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-006": {
+      "revision": "42ab07edbfe059db223033b8a6937eb0eb83518ae017e483bbd4fbf4037e2b88",
+      "novice": "knowledge",
+      "rule": "Must know the 4,000 RVR threshold.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses 2,400 RVR, the common Category I value",
+        "2": "Rounds up to roughly one statute mile of RVR",
+        "3": "Uses 1,800 RVR, the lower Category I minimum"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-007": {
+      "revision": "c269a335f9ef88999ef9c77587ce35b0432f8e6d7be28355ef007302e21ca654",
+      "novice": "knowledge",
+      "rule": "Must know consolidation is 100 hours within 120 days.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 75-hour crew pairing figure with the right period",
+        "1": "Right hours but the 90-day recency period",
+        "3": "Wrong on both, mixing the pairing and recency figures"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-008": {
+      "revision": "2adc779808752c43e64a44699ed8790d7fab9851072021f0d831850749af1d24",
+      "novice": "knowledge",
+      "rule": "Must know the autopilot takeoff limit: higher or lower of which height and which altitude-loss multiple.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Right values but takes the lower instead of the higher",
+        "1": "Uses 400 feet and a single altitude loss",
+        "2": "Wrong on value, multiple and higher-or-lower"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-009": {
+      "revision": "07e5ca2542fa78d6b44ef17f052af2980ba4d9f1ef225e9ab3f818dde1f0f903",
+      "novice": "knowledge",
+      "rule": "Must know the 200-knot limit under Class B as opposed to 250.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the limit that applies inside Class B below 10,000 feet",
+        "2": "Reads the 230 mph equivalent as knots",
+        "3": "Guesses a lower value"
+      },
+      "defence": "The 250-knot limit inside Class B and the 230 figure in the rule are both tempting; the reader must know the limit underneath it."
+    },
+    "FAAATP-REG-010": {
+      "revision": "03401c305a251db5de282658347e44bb473e42aac75d37d74dbf1bee846509a8",
+      "novice": "knowledge",
+      "rule": "Must know the NTSB accident report is due in 10 days.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the seven days that applies to a missing overdue aircraft",
+        "2": "Guesses a month",
+        "3": "Confuses it with the 60-day motor vehicle action report"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-011": {
+      "revision": "551d15a6adf7e9c1541042c1f2dea477be70af0436abb21436f33e1218bbf924",
+      "novice": "knowledge",
+      "rule": "Must know 121.533 assigns preflight planning and delay jointly to PIC and dispatcher, whereas other duties differ; joint answer is a mild test-wise guess but dispatcher alone is credible.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the Part 91 idea that the pilot in command alone answers for everything about the flight",
+        "1": "Thinks planning is office work, so it belongs to the dispatcher only",
+        "3": "Assumes operational control is shared among ground managers and leaves the captain out"
+      },
+      "defence": "The options do not say the duty is joint; a reader must know that domestic rules split planning between captain and dispatcher instead of leaving it to the captain as in Part 91."
+    },
+    "FAAATP-REG-012": {
+      "revision": "445ac2a820bf7bfa66867b698b95529416b4a852c09407abc8857698197bcfa8",
+      "novice": "knowledge",
+      "rule": "Must know the one-hour intermediate stop limit for domestic flights.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses a short turnaround figure of half an hour as the limit",
+        "1": "Picks a middle value without recalling the one-hour wording",
+        "2": "Doubles the real limit, thinking two hours on the ground is allowed"
+      },
+      "defence": "All four choices are plain durations; only recall of the one-hour figure in the domestic dispatch rule separates them."
+    },
+    "FAAATP-REG-013": {
+      "revision": "640689e1edbdbdfe124a15e4e3a3bec3c375dd73003d8284fa6ba31b642ac586",
+      "novice": "knowledge",
+      "rule": "Must know the flight plan accompanies the manifest and release.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the weather package given at dispatch must be carried as a separate required document",
+        "2": "Confuses carrier record keeping of duty time with documents carried on the airplane",
+        "3": "Assumes NOTAMs supplied before flight form part of the required carried set"
+      },
+      "defence": "Each choice is a real preflight document; knowing which one the rule lists beside the manifest and release takes recall of 121.695(a)."
+    },
+    "FAAATP-REG-014": {
+      "revision": "addee93bb737fe7f06f153d4031ca90c6299625027ef22f173b3bb700e97119c",
+      "novice": "knowledge",
+      "rule": "Must know the domestic deviation report runs 10 days after returning to home base.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the dispatcher's clock, which starts on the date of the emergency",
+        "2": "Right starting point but shortens the period to a week",
+        "3": "Wrong on both parts: a week, counted from the emergency date"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-015": {
+      "revision": "99c485648e398eb51cd24f40cb6eda3799567140f58057a01a9e4aa539506319",
+      "novice": "knowledge",
+      "rule": "Must know the rule measures nearest in point of time rather than distance.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reads nearest literally as the shortest great-circle distance",
+        "1": "Thinks the concern after an engine failure is fuel burn to the field",
+        "3": "Assumes nearest means closest along the cleared route"
+      },
+      "defence": "Distance, fuel and time are all sensible measures of nearest; picking time needs the wording of the engine-failure rule."
+    },
+    "FAAATP-REG-016": {
+      "revision": "fd06a6bf5eb27616bd6f673cae6891ab07cd4ff7d614f24bfce14035444a04af",
+      "novice": "knowledge",
+      "rule": "Must know the 121.565 exception applies to airplanes with three or more engines; 'at least three' versus four or two needs the rule.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes the captain's discretion also covers twins",
+        "1": "Thinks only four-engine airplanes get the relief",
+        "2": "Limits the rule to four-engine types and forgets three-engine airplanes"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-017": {
+      "revision": "ffe132bcd5fbb060a340eaa0c9ab06b7792dfee27aef3512c193ce94fdbd454c",
+      "novice": "knowledge",
+      "rule": "Must know the 60-minute distance uses one-engine-inoperative speed in still air.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Right speed but assumes forecast wind is applied as in fuel planning",
+        "2": "Uses all-engine speed, missing that the rule plans for an engine failure",
+        "3": "Wrong on both speed and wind, treating it as a normal flight plan leg"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-018": {
+      "revision": "fadc859e720d3d952abc924329725278e8a9c2a49a2b70bc40b96a16766e75eb",
+      "novice": "knowledge",
+      "rule": "Must know a departure alternate is triggered by the takeoff airport being below landing minimums, not alternate minimums.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the trigger with alternate airport minimums",
+        "2": "Mixes the departure alternate rule with destination alternate planning",
+        "3": "Applies destination alternate thinking and the wrong set of minimums"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-019": {
+      "revision": "fb34f3979643d1cda4cf098b47a8a09042dc2d30c2de358d7c2b28b9ac328a01",
+      "novice": "knowledge",
+      "rule": "Must know the 1-2-3 rule values of 2,000 feet and 3 miles.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Right ceiling but inflates the visibility to 5 miles",
+        "1": "Uses 1,000 feet, the basic VFR ceiling, with the right visibility",
+        "3": "Wrong on both, pairing a 1,000-foot ceiling with 5 miles"
+      },
+      "defence": "The four pairs differ only in ceiling and visibility numbers, so the reader must recall both figures of the domestic no-alternate rule."
+    },
+    "FAAATP-REG-020": {
+      "revision": "c63d9b429d6c3e87a441ef88d2ead16c50e893258a5d2033878fb187f648718c",
+      "novice": "knowledge",
+      "rule": "Must know 121.619 requires an additional alternate when both destination and first alternate forecasts are marginal; the stem's 'one alternate ... marginal' makes 'one more alternate' intuitive but reserve or redispatch options remain believable.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses this with the takeoff alternate rule in 121.617",
+        "1": "Thinks marginal weather is covered by extra reserve fuel",
+        "2": "Imports the flag redispatch idea into a domestic release"
+      },
+      "defence": "Extra fuel, a takeoff alternate and a redispatch point are all real planning tools; knowing the rule answers marginal weather with a second alternate takes recall of 121.619."
+    },
+    "FAAATP-REG-021": {
+      "revision": "f8878249263577cd7181512a1b19a6685fb2fbc78001fc75f6b254ed95652d52",
+      "novice": "knowledge",
+      "rule": "Must know the flag no-alternate exception applies to flights of 6 hours or less.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Understates the limit at four hours",
+        "2": "Confuses it with an 8-hour flight time figure from crew limits",
+        "3": "Assumes long-haul flights of up to 12 hours qualify"
+      },
+      "defence": "The choices are four bare flight lengths; nothing but memory of the six-hour limit in the flag alternate rule picks one."
+    },
+    "FAAATP-REG-022": {
+      "revision": "cb6280bfb0df26a2aa23acd04c4a6af288b07602dc731f9065a571c6c56da4c1",
+      "novice": "knowledge",
+      "rule": "Must know the flag turbojet 10 percent en route reserve.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls a small percentage and halves the real one",
+        "2": "Overstates the en route reserve at 15 percent",
+        "3": "Doubles the figure, thinking a fifth of the flight time"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-023": {
+      "revision": "1b9fc1c5a7bd8628eb35c2939812fd374141a80efbc50c3b2f76fd4d11c194c3",
+      "novice": "knowledge",
+      "rule": "Must know the flag turbojet reserve of 30 minutes at 1,500 feet.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the domestic 45-minute figure with the right height",
+        "1": "Right time but the wrong holding height",
+        "3": "Wrong on both time and height"
+      },
+      "defence": "The reader has to recall both the time and the holding height; the pairs are symmetric and the 45-minute domestic figure is a live trap."
+    },
+    "FAAATP-REG-024": {
+      "revision": "b9871224b69204cca93be7ed683d111a7b9244d379f3774dc83a0c3eb1365ed9",
+      "novice": "knowledge",
+      "rule": "One has to know that under 121.651(c) a below-minimums report received after the final approach segment has begun still allows the approach to continue to DA/DH or MDA, rather than ending where the report arrives, at 1,000 feet, or at 100 feet above TDZE (a figure tied to descent with visual references).",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Mixes up the approach-light rule in 121.651(c)(3)(i), where 100 feet above touchdown zone elevation is the floor with only approach lights in sight, with the limit for continuing after a below-minimums report.",
+        "1": "Borrows the 1,000 feet above the aerodrome approach-ban gate used in non-US (ICAO and European style) rules or stabilized approach criteria and assumes Part 121 uses the same cut-off.",
+        "2": "Believes the paragraph (b) approach ban keeps applying inside the final approach fix, so a below-minimums report forces an immediate missed approach wherever it arrives."
+      },
+      "defence": "The options do not settle it: each is a real-sounding limit, and two of them are genuine figures from nearby rules (100 feet above touchdown zone elevation from the approach-light provision, 1,000 feet from other approach-ban schemes). Picking D still needs the learner to know that the Part 121 visibility ban applies only before the final approach segment begins and that, once inside it, 121.651(c) lets the approach run to the published minimums rather than to an earlier gate or an immediate go-around."
+    },
+    "FAAATP-REG-025": {
+      "revision": "e6c132bef9ec166c37a81aa2d5a5a9a0a715609f7d2f7b48ed6d336435bcb5bb",
+      "novice": "knowledge",
+      "rule": "Must know the 300 and 1 floor for high minimums captains.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Right height but pairs it with a 3/4-mile visibility",
+        "2": "Raises the floor to 400 feet, as for a nonprecision approach",
+        "3": "Wrong on both height and visibility"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-026": {
+      "revision": "1704f7568729033f0fc1fbb6df438fda76d869edbab97111cc39dede1b634674",
+      "novice": "knowledge",
+      "rule": "Must know the 100-foot rule for descending on approach lights.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks of the 50-foot threshold crossing height",
+        "2": "Guesses a value between the real figure and a Category I DH",
+        "3": "Confuses it with a typical ILS decision height of 200 feet"
+      },
+      "defence": "The choices are four heights; a reader must know the 100-foot figure tied to the red bars."
+    },
+    "FAAATP-REG-027": {
+      "revision": "4c17748d31583e262aa8cdb8af1451cfa19fae429857a9358cc9fb9af95cfef4",
+      "novice": "knowledge",
+      "rule": "Must know the sterile flight deck ceiling of 10,000 feet.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses a lower terminal-area altitude",
+        "1": "Confuses it with the 14,000-foot oxygen or Part 135 altitude figures",
+        "3": "Uses the base of Class A airspace"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-028": {
+      "revision": "243ebd313b0b38ddff6735d2b4fdc77e89e62e55bd33455f1d278b9ef7784e14",
+      "novice": "knowledge",
+      "rule": "Must know three takeoffs and landings within 90 days.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Right count but stretches the period to six months",
+        "1": "Right period but raises the count to five",
+        "2": "Wrong on both count and period"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-029": {
+      "revision": "976f27594291c12da999f49d58f088be52d4795225a7d84bc4f298040d1c4470",
+      "novice": "knowledge",
+      "rule": "Must know the line check interval of 12 calendar months.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the line check with the six-month proficiency interval",
+        "2": "Uses the 24-month interval that applies to other pilots' proficiency checks",
+        "3": "Guesses a three-year cycle"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-030": {
+      "revision": "7252fa2ee39ec65ea78e15b15a776dbef17c8420cbff259444f615f9cd0acd69",
+      "novice": "knowledge",
+      "rule": "Must know the captain's 12 and 6 calendar month check cycle.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Right long period but shortens the second to three months",
+        "2": "Uses the 24-month period that belongs to other pilots",
+        "3": "Wrong on both periods"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-031": {
+      "revision": "97949454127f5867cb39bd8a14063897894146fb782f04d2a8ca27b4d6bb9304",
+      "novice": "knowledge",
+      "rule": "Must know the 15-knot crosswind limit for a low-time second in command.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Understates the threshold at 10 knots",
+        "1": "Overstates it at 20 knots",
+        "3": "Confuses it with a typical demonstrated crosswind value"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-032": {
+      "revision": "097335e61004612112a1124812bf6f4abff58c40c3d2d50c4497e8f8fe136434",
+      "novice": "knowledge",
+      "rule": "Must know the 75-hour pairing requirement.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls a smaller pairing figure",
+        "1": "Overstates the requirement",
+        "2": "Confuses it with initial operating experience hours"
+      },
+      "defence": "Four hour figures with nothing to tell them apart except recall of the 75-hour pairing rule."
+    },
+    "FAAATP-REG-033": {
+      "revision": "d600194cdd21723530f495ee1e0aebc4d40a891624c5889859e49d600fc75c04",
+      "novice": "knowledge",
+      "rule": "Must know the 1,000-hour air carrier experience requirement.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Halves the requirement",
+        "2": "Confuses it with a restricted ATP total-time figure",
+        "3": "Confuses it with the 1,500 hours total time for the ATP certificate"
+      },
+      "defence": "The 1,500-hour ATP total is a strong pull among the choices; the reader must know the separate 1,000-hour experience rule for captains."
+    },
+    "FAAATP-REG-034": {
+      "revision": "696cfdc549e90d8b9eb1cc55e31775c51f19fdbd3e5104e195bf42925320fed0",
+      "novice": "knowledge",
+      "rule": "Must know the seat-count formula for flight attendants, giving five for 180 seats.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Counts only the one full unit of 50 and ignores the part unit",
+        "2": "Counts one attendant per 50 seats rounded up and adds one",
+        "3": "Adds an attendant for every 30 seats or so above 100"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-035": {
+      "revision": "c1ef8e8fe4aa840750c2a731196ef012e6a90e36c000c9f59a66f2623fea9e0d",
+      "novice": "knowledge",
+      "rule": "Must know the current 121.333 threshold is FL410 (raised from FL250); the old value and other levels are tempting.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses it with the start of Class A airspace",
+        "1": "Recalls an older Part 135 style FL350 figure",
+        "3": "Applies the quick-donning relief although no such mask is fitted"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-036": {
+      "revision": "e942d42e0d78e41212e9e41171dc1036c3c4acf7fc5a8e634b61755d0326509c",
+      "novice": "knowledge",
+      "rule": "Must know the 5-second quick-donning standard.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Understates the time allowed",
+        "1": "Doubles the real figure",
+        "2": "Confuses it with times of useful consciousness"
+      },
+      "defence": "Only the five-second figure in the rule separates the four durations."
+    },
+    "FAAATP-REG-037": {
+      "revision": "c6e5f5ee10a0ee046a6be3931ec7cc0604287c0a0d9647150557a31809523149",
+      "novice": "knowledge",
+      "rule": "Must know which flight level the current rule uses for a lone pilot at the controls.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the FL250 figure from paragraph (c)(2) or the pre-2020 rule",
+        "2": "Recalls FL350 from older oxygen rules",
+        "3": "Guesses a level above the airplane's usual ceiling"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-038": {
+      "revision": "ca1e03aeed508b24428ed6a9da18776b133fd2e663fe1d0ceaa0c2a75d927ba3",
+      "novice": "knowledge",
+      "rule": "Must know the recorder runs from before-start checklist to final checklist.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Right start but ends at engine shutdown instead of the final checklist",
+        "2": "Right end but starts at engine start",
+        "3": "Thinks the recorder only covers engine-running time"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-039": {
+      "revision": "86a64c6f70a2c61c4535f1573de0956496e541a236062e79ff929118e7c362e6",
+      "novice": "knowledge",
+      "rule": "Must know the 5-minute pretakeoff contamination check window.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Understates the window",
+        "1": "Doubles the window",
+        "3": "Confuses it with a holdover time value"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-040": {
+      "revision": "e4bf727bd7c3a2d6eb3364aa10b6ddae3337c372e2ce3ac329aea63cdc9b5b5a",
+      "novice": "knowledge",
+      "rule": "Must know 121.575 allows only alcohol served by the certificate holder; a beginner might pick 'at no time' or duty-free. The serving-by-airline answer is fairly guessable from common airline experience but the rule still has to be known.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a sealed duty-free purchase is exempt",
+        "1": "Ties drinking to the seat belt sign",
+        "2": "Reads the rule as a flat ban on passenger-supplied alcohol"
+      },
+      "defence": "A flat ban and a duty-free exemption are both common beliefs; the reader must know the rule is about who serves the drink."
+    },
+    "FAAATP-REG-041": {
+      "revision": "557de1de674b50757049123574df820664cd265abd15e266294e5cb9eac3d621",
+      "novice": "knowledge",
+      "rule": "Must know ATP ages of 23 and 21.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Right first age but uses the commercial pilot age of 18",
+        "2": "Raises the full ATP age to 25",
+        "3": "Wrong on both ages"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-042": {
+      "revision": "14d9971e48ddbe495c2e4c44b06baafbc085f2143caa9e384af97d367bb2b8e1",
+      "novice": "knowledge",
+      "rule": "Must know the ATP minimums of 500 cross-country and 100 night.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Right cross-country but halves the night time",
+        "2": "Understates cross-country with the right night figure",
+        "3": "Wrong on both figures"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-043": {
+      "revision": "e7cdb0db44f5ca006e94dada9cbb7930d28cdf75f1ee7c43011eefd24049c854",
+      "novice": "knowledge",
+      "rule": "Must know the 8-hour and 36-hour instruction limits.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Right daily limit but 30 hours for the week",
+        "1": "Raises the daily limit to 10 hours",
+        "3": "Wrong on both limits"
+      },
+      "defence": "The pairs are symmetric; both the 8 and the 36 must be recalled."
+    },
+    "FAAATP-REG-044": {
+      "revision": "d29f0360a0c7b0dc6a1bab7485875bf3415f361797bb00d57c710f337bfd1e4b",
+      "novice": "knowledge",
+      "rule": "Must know motor vehicle actions are reported within 60 days.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Halves the period",
+        "1": "Stretches it to three months",
+        "2": "Confuses it with the 10-day NTSB or emergency report periods"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-045": {
+      "revision": "a65471ed775b83fb1f231fd77c86ed79ff0cc02412acf3f38b6a6beff372b6e3",
+      "novice": "knowledge",
+      "rule": "Must know the radius is 4 nautical miles.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Guesses a tighter radius",
+        "2": "Confuses it with the 5-mile Class C inner ring or a typical Class D radius",
+        "3": "Uses the Class C outer shelf radius"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-046": {
+      "revision": "cf454f6bb35551af694a8c72f9c0ea5734042dabf193a532f6bb617092135967",
+      "novice": "knowledge",
+      "rule": "Must know lost-comm altitude is the highest of assigned, expected and minimum.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Stays at the last assigned altitude",
+        "2": "Climbs to the expected altitude and ignores the higher minimum IFR altitude",
+        "3": "Adds a margin above the highest figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-047": {
+      "revision": "09e546ecb394bd9d8f458ad0fdf7acf23f1a00c54ecb06a345877c320b2305b1",
+      "novice": "knowledge",
+      "rule": "Must know the 48-hour hospitalization criterion.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any overnight stay counts",
+        "1": "Stretches it to three days",
+        "3": "Understates it at half a day"
+      },
+      "defence": ""
+    },
+    "FAAATP-REG-048": {
+      "revision": "79871e4c151cb46c3210cc5f5347aec490b6a673e2f309e55584b5f6cb9d0293",
+      "novice": "knowledge",
+      "rule": "Must know the NTSB thrust-loss notification threshold of two engines.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Sets the threshold one engine too high",
+        "1": "Thinks any single engine failure is immediately notifiable",
+        "2": "Believes only a total loss of thrust counts"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-001": {
+      "revision": "272c54367674b7329ddc6a1bb860de49faf061d3976fc9e2e55434044e8c1ef4",
+      "novice": "knowledge",
+      "rule": "Must know the 13-hour flight time limit for three pilots.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the limit for a 4-pilot flightcrew",
+        "2": "Uses the unaugmented two-pilot limit from Table A",
+        "3": "Picks a value between the 3-pilot and 4-pilot limits"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-002": {
+      "revision": "477f5221effc1f5015369a58f83126a07e3484a926bd200ecd050356d6c431d9",
+      "novice": "knowledge",
+      "rule": "Must know deadhead is duty but does not count as a flight segment.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Right that it is duty but counts it as a segment",
+        "2": "Thinks riding as a passenger is rest",
+        "3": "Wrong on both points"
+      },
+      "defence": "Knowing it is duty is not enough; the segment half of the answer needs the definition."
+    },
+    "FAAATP-FDT-003": {
+      "revision": "6f79258618eca024fc02ed5707daccecd07803d6757698ef30428cfd57a5adcc",
+      "novice": "knowledge",
+      "rule": "Must know the 14-hour combined split duty limit to get 4.5 hours.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Gives the minimum rest opportunity instead of the longest",
+        "1": "Subtracts from 16 hours instead of 14",
+        "3": "Subtracts from 12 hours"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-004": {
+      "revision": "218f129b6966e75e7d8b7338f2360c3676dfbe44bcfd512c9d2c6f5491b8da58",
+      "novice": "knowledge",
+      "rule": "Must know the 10-hour rest with 8-hour sleep opportunity.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Right rest length but only 7 hours of sleep opportunity",
+        "1": "Uses the older 9-hour rest with the right sleep figure",
+        "2": "Wrong on both figures"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-005": {
+      "revision": "16ce8c82f0561a588e52b4e4128662187b9a4f76ab794adceea191517981e472",
+      "novice": "knowledge",
+      "rule": "Must know the baseline is three consecutive periods without rest opportunity.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the five allowed only when each period has a rest opportunity",
+        "2": "Understates the limit",
+        "3": "Picks a value between the two real limits"
+      },
+      "defence": "Five is the other real limit in the same rule, so the reader must know which condition goes with which number."
+    },
+    "FAAATP-FDT-006": {
+      "revision": "f9a863a27a6a0081eb26d67d7c83a4aa92bf81d77c0e9a96f5ba86fb152b9abe",
+      "novice": "knowledge",
+      "rule": "Must know acclimation takes 72 hours in theater.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 36 hours free from duty, the other route to acclimation",
+        "2": "Guesses two days",
+        "3": "Overstates it at four days"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-007": {
+      "revision": "844fdcde0a623de4d330d6e6762d41433f9343d11b1697bdcf6f7e4908a7e7e9",
+      "novice": "knowledge",
+      "rule": "Must know a theater spans no more than 60 degrees of longitude.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Understates it at two time zones",
+        "1": "Guesses three time zones",
+        "3": "Overstates it at a quarter of the globe"
+      },
+      "defence": "Four longitude values; only the definition gives 60."
+    },
+    "FAAATP-FDT-008": {
+      "revision": "2f03629743a9e0bc56561bdcc1e7e643fa8ee004ec4de62ae36d1ef938f83c17",
+      "novice": "knowledge",
+      "rule": "Must know the window of circadian low is 0200 to 0559.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 0100 to 0700 hours of physiological night rest",
+        "1": "Uses the 2200 to 0500 split duty hours",
+        "2": "Shifts the window to start at midnight"
+      },
+      "defence": "Two of the other ranges are real Part 117 time bands, so the reader must match the right band to the term."
+    },
+    "FAAATP-FDT-009": {
+      "revision": "e516434ba3b5d8bc0af9efbdd7582e834643341905938509137f3d1175018cdd",
+      "novice": "knowledge",
+      "rule": "Must know flight duty period ends at parking after the last flight, not at release from all duty.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the end of the flight duty period with the end of the duty period",
+        "2": "Starts it at block out as for flight time",
+        "3": "Wrong on both start and end"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-010": {
+      "revision": "cd77c935cd8bf0396e047fb39bd4479fbfae2e0edfedca9d7dc139d1d875df6e",
+      "novice": "knowledge",
+      "rule": "Must know the 30-minute reduction when not acclimated.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Understates the reduction",
+        "2": "Doubles the reduction",
+        "3": "Confuses it with the 2-hour extension figure"
+      },
+      "defence": "The 2-hour extension figure is a real Part 117 number sitting among the choices; the reduction itself must be recalled."
+    },
+    "FAAATP-FDT-011": {
+      "revision": "560649ccea9ce983895210032a30ef3a9616ab7a0a59742f4f6b276034167681",
+      "novice": "knowledge",
+      "rule": "Must know split duty rest needs 3 hours between 22:00 and 05:00.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Right length but uses the window of circadian low hours",
+        "1": "Right hours but uses the 2-hour figure from consecutive night operations",
+        "3": "Wrong on both, mixing in 117.27 and the circadian low"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-012": {
+      "revision": "2509e757593e8b599c31f2a199146efb7ebb26496244d093651353c0017c1cc6",
+      "novice": "knowledge",
+      "rule": "Must know the augmented crew in-flight rest of 2 hours and 90 minutes for the two landing pilots.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Right for the pilot flying but only an hour for the monitor",
+        "1": "Raises the pilot flying figure to three hours",
+        "2": "Wrong on both figures"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-013": {
+      "revision": "e41e20f346cd3ccac61e07ebb36a7a18270e4263beea5249d0f9761cfa5fa5d9",
+      "novice": "knowledge",
+      "rule": "Must know augmented operations are limited to three segments.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Understates it at two segments",
+        "2": "Allows one segment too many",
+        "3": "Confuses it with unaugmented Table B segment columns"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-014": {
+      "revision": "5df50e1235bc84b8b3d1aaa7a538f84e2b9f6ad474c10e79c4ea015fc64d2c5a",
+      "novice": "knowledge",
+      "rule": "Must know the extension needs both captain and certificate holder and is limited to 2 hours.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Right parties but uses the 4-hour reserve add-on figure",
+        "2": "Leaves out the pilot in command's agreement",
+        "3": "Wrong on both who and how long"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-015": {
+      "revision": "9e179a4cab71c92859740a6452b48a77ee5488e69a93f980924396f1bb1ecce8",
+      "novice": "knowledge",
+      "rule": "Must know a Part 117 extension beyond 30 minutes is allowed only once before a 30-hour rest.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Allows a second long extension",
+        "1": "Guesses three",
+        "3": "Thinks any extension past 30 minutes is forbidden"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-016": {
+      "revision": "4086681e9d857a916df91d01e3d14b85441ab2ef3bfe1267895aa819226c22c0",
+      "novice": "knowledge",
+      "rule": "Must know the 100-hour and 1,000-hour flight time caps.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Right 672-hour cap but the old 1,200-hour style annual figure",
+        "1": "Understates the 672-hour cap at 90",
+        "2": "Wrong on both caps"
+      },
+      "defence": "The reader must hold both caps; 1,200 hours is a familiar charter-rule figure that makes the wrong pairs plausible."
+    },
+    "FAAATP-FDT-017": {
+      "revision": "0c5337efe91bc1eb61d392e270619f9ff9b1bbf66b274141691fcfa4b545b76e",
+      "novice": "knowledge",
+      "rule": "Must know the 60 and 190 hour duty caps.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Right weekly cap but understates the 672-hour cap",
+        "2": "Raises the weekly cap to 70 hours",
+        "3": "Wrong on both caps"
+      },
+      "defence": "Nothing in the four pairs signals 60 and 190; the cumulative duty table has to be known."
+    },
+    "FAAATP-FDT-018": {
+      "revision": "311af54fc6d597d33ef1c9898c22f6e6c5497ed787b433fda893a54ba86a96c9",
+      "novice": "knowledge",
+      "rule": "Must know the 30 consecutive hours in 168 requirement.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the older 24 hours in 7 days rule",
+        "2": "Uses the 36 hours from the acclimated definition",
+        "3": "Guesses two full days"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-019": {
+      "revision": "80851bc8cb7144c119f526db48b2e7027b21e3909b6c5deebd1acb7911e3f4b1",
+      "novice": "knowledge",
+      "rule": "Must know the 56-hour rest after a long multi-theater trip.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 36 hours from the acclimated definition",
+        "1": "Guesses two days",
+        "3": "Uses the 72-hour acclimation figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-020": {
+      "revision": "b1dba91b95f46d40f848894cbcb94efed205661ee0dc61c27548261cd438e723",
+      "novice": "knowledge",
+      "rule": "Must know the 14-hour reserve availability maximum.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the 10-hour rest period",
+        "1": "Understates the limit",
+        "2": "Uses the 16-hour combined limit from 117.21(c)(3)"
+      },
+      "defence": "The 16-hour combined limit is a real short-call figure among the choices, so the 14-hour period limit must be known."
+    },
+    "FAAATP-FDT-021": {
+      "revision": "33f607961e2ca037e6be6a43ea82fc59c0d14e198c38781e9ebc8b3d94e23eba",
+      "novice": "knowledge",
+      "rule": "Must know the short-call limit of table value plus 4 hours or 16 hours.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Right add-on but uses the 14-hour availability limit as the cap",
+        "2": "Raises the add-on to 6 hours",
+        "3": "Wrong on both the add-on and the cap"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-022": {
+      "revision": "fb84f0d51aaa20dee0749d85607623e3279600deafa93228ff46fce60da74141",
+      "novice": "knowledge",
+      "rule": "Must know airport/standby reserve time counts as flight duty period.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the short-call reserve concept to airport reserve",
+        "2": "Thinks waiting without flying is rest",
+        "3": "Confuses standby with a split duty rest opportunity"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-023": {
+      "revision": "57f53020dbcc39fadf5198b504b4d3ad20dd98a988634722c8c3150baaf19ec1",
+      "novice": "knowledge",
+      "rule": "Must know the 2-hour rest opportunity condition.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Understates it at one hour",
+        "1": "Uses the 3-hour split duty minimum",
+        "3": "Overstates it at four hours"
+      },
+      "defence": ""
+    },
+    "FAAATP-FDT-024": {
+      "revision": "a7af61feb221b42b5532f8cbdb83c051f082c286a89bf8f82885af33a0e22fb2",
+      "novice": "knowledge",
+      "rule": "Must know the night rest must cover 0100 to 0700.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses it with the window of circadian low",
+        "1": "Thinks of the late-evening start of the split duty hours",
+        "2": "Assumes a plain midnight to 0800 night"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-001": {
+      "revision": "2ad59d1c426dca6ec1273c0774e333890242da00881f0f9c946793dde0e52bee",
+      "novice": "knowledge",
+      "rule": "Must know the AIM figure of 90 knots headwind-to-tailwind shear (twice the 45 knot headwind).",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the one-way wind speed instead of the headwind to tailwind change",
+        "2": "Guesses a figure between the wind and the shear",
+        "3": "Overstates the shear"
+      },
+      "defence": "The 45-knot wind figure is itself a choice, so the reader must know the shear is the doubled value."
+    },
+    "FAAATP-WXR-002": {
+      "revision": "44ca911c75b337740181715a5c8c455147504a3df877352f4e619df586d93493",
+      "novice": "knowledge",
+      "rule": "Must know which stage of the storm the hazards peak in and whether early or late.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes the peak comes as precipitation first begins",
+        "2": "Thinks the strongest updraft stage is the most hazardous",
+        "3": "Believes the downdraft-dominated end stage is the peak"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-003": {
+      "revision": "bb4beab712b8352f48440244da22d051aa354a5a37a515dd28cc88d05b73f37f",
+      "novice": "knowledge",
+      "rule": "Must know which named intensity is tied to occasional rather than frequent cycling.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks trace icing needs some deicing use",
+        "1": "Confuses occasional with the frequent cycling of moderate",
+        "3": "Picks the worst category without reading occasional"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-004": {
+      "revision": "64e037680e20048d79241391c0d879dddad1a0daa7a7450386e619cad1522f6c",
+      "novice": "knowledge",
+      "rule": "Must know occasional means less than one third of the time.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the definition of intermittent",
+        "1": "Gives the definition of continuous",
+        "2": "Assumes occasional means rare"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-005": {
+      "revision": "8cff93535f1467b0a798252eb6167f34c0c0e0264319cd90f6e7bb375ab550c8",
+      "novice": "knowledge",
+      "rule": "Must know the fog type names and that moist air moving over a cold surface is advection fog.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses it with fog from overnight cooling of land",
+        "2": "Thinks of moist air cooled by rising terrain",
+        "3": "Reverses it: cold air moving over warm water"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-006": {
+      "revision": "fecdf6bd5d7281c864bb964535c885aec6a15d8b2092b1ceb33b54c2b2312167",
+      "novice": "knowledge",
+      "rule": "Must know to subtract 50 from the direction and add 100 knots.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Subtracts 50 from the direction but forgets to add 100 to the speed",
+        "2": "Adds the 100 knots but miscorrects the direction digits, landing on 230 degrees",
+        "3": "Applies neither correction properly and garbles the direction"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-007": {
+      "revision": "5fe5fba2da8f9cd27d3d1063b1b8112e0771ef4bd844d198c0f5748c15f0c653",
+      "novice": "knowledge",
+      "rule": "Must know volcanic ash SIGMETs are valid 6 hours.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses the validity of an ordinary SIGMET",
+        "1": "Uses the convective SIGMET validity",
+        "3": "Guesses a long validity for a slow-moving hazard"
+      },
+      "defence": "Four hours is the ordinary SIGMET figure and two hours the convective one; the reader must know the ash exception."
+    },
+    "FAAATP-WXR-008": {
+      "revision": "eee15e08759aa9ad911e6f64e9c6421f8ad79d954947d6496d1de9e7567709c8",
+      "novice": "knowledge",
+      "rule": "Must know the 6,000 feet per minute downdraft figure.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Underestimates it as a strong thermal-scale downdraft",
+        "1": "Recalls a large figure but understates it",
+        "2": "Overstates the published figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-009": {
+      "revision": "d965c5c502b8420df485a8ce765cc635e4f9debe91200eb33ad921f575efef83",
+      "novice": "knowledge",
+      "rule": "Must know the 15-minute microburst lifetime.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the 5 minutes during which winds keep increasing",
+        "2": "Confuses it with a thunderstorm cell stage length",
+        "3": "Overstates the life of a single microburst"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-010": {
+      "revision": "734656025a7e48fc2d19ecd6302dcc427b81e1b9dff6ff8fef4aab5bc488ce2c",
+      "novice": "knowledge",
+      "rule": "Must know winds intensify for about 5 minutes.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the low end of the 2 to 4 minute peak period",
+        "2": "Doubles the figure",
+        "3": "Uses the total life of the microburst"
+      },
+      "defence": "Two and fifteen minutes are both real microburst figures; the reader must match five to the period of increasing wind."
+    },
+    "FAAATP-WXR-011": {
+      "revision": "9281614ee18ec523ec3d495a6873ea7b3683b79ca5409a3da95ec06ac64c5251",
+      "novice": "knowledge",
+      "rule": "Must know the downdraft is typically under 1 mile wide.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Understates the shaft width",
+        "1": "Gives roughly the outflow size instead of the downdraft",
+        "3": "Confuses a microburst with a larger macroburst"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-012": {
+      "revision": "3eecddb7ac2b38f1bbab180d621784b20961944e907646c8e98009d3969f6023",
+      "novice": "knowledge",
+      "rule": "Must know the AIM outflow diameter of about 2 1/2 miles.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the downdraft width instead of the outflow",
+        "1": "Doubles the published figure",
+        "2": "Confuses it with a gust front scale"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-013": {
+      "revision": "1b50a00fa0a082247b6c0fde700bf267506dd908e711b0e3ff4db73ac4acda6e",
+      "novice": "knowledge",
+      "rule": "Must know the 20-mile severe thunderstorm avoidance distance.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a few miles of clearance is enough",
+        "2": "Halves the recommended distance",
+        "3": "Overstates the figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-014": {
+      "revision": "b4c11c4c7984d0d1965279e57e7ccf122edd194782f085431cdbd966e8843475",
+      "novice": "knowledge",
+      "rule": "Must know the AIM 6/10 coverage figure.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks even scattered coverage calls for going around the whole area",
+        "2": "Understates the threshold",
+        "3": "Waits for nearly solid coverage"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-015": {
+      "revision": "11db7d126fd4c1fa7ffd910df7ec52a04fe30e449d9e8f81ec6ac82e30a01da3",
+      "novice": "knowledge",
+      "rule": "Must know the dissipating stage is dominated by downdrafts which the Handbook describes as weak there; strong versus weak downdraft needs the source.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reasons that a dying storm must have weak air motion",
+        "1": "Gives the feature of the towering cumulus stage",
+        "3": "Thinks a residual updraft remains as the storm fades"
+      },
+      "defence": "A dying storm suggests weak motion, so strong downdraft is not the intuitive pick; it needs the handbook's stage description."
+    },
+    "FAAATP-WXR-016": {
+      "revision": "585ab93076ce153c8b2032da84cdbea0b4b3cfede206ad673fe2dcee35fae247",
+      "novice": "knowledge",
+      "rule": "Must know squall lines form along or ahead of cold fronts.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Right front but places the line behind it",
+        "1": "Attaches squall lines to a warm front",
+        "2": "Wrong on both front type and position"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-017": {
+      "revision": "967409ade8e57416dd6f2e47450e37ee86fc685c4034236e4910ae44865ba21c",
+      "novice": "knowledge",
+      "rule": "Must know freezing rain needs warm air above cold air, an inversion.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Associates freezing precipitation with unstable, rapidly cooling air",
+        "2": "Thinks constant temperature with height is enough",
+        "3": "Assumes normal cooling with height produces it"
+      },
+      "defence": "The reader must know that rain needs a warm layer above freezing air, which is what makes it an inversion."
+    },
+    "FAAATP-WXR-018": {
+      "revision": "f2cf6aa9464af35853ecfe084f7f91c1cfaf5c120f2fa75458beeb566b925c49",
+      "novice": "knowledge",
+      "rule": "Must know radiation fog forms from night cooling of land.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Right time but confuses it with fog over water",
+        "2": "Thinks daytime heating over land forms it",
+        "3": "Wrong on both, describing sea fog by day"
+      },
+      "defence": "The reader must know that the ground, not water, cools fast at night by radiation."
+    },
+    "FAAATP-WXR-019": {
+      "revision": "ff1956bef4581cff5bb5e8166443fb3722331293c160c80f28dfaa8c3bae92a4",
+      "novice": "knowledge",
+      "rule": "Must know advection fog deepens up to about 15 knots.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the light-wind limit of radiation fog",
+        "1": "Understates the figure",
+        "3": "Overstates the wind fog can withstand"
+      },
+      "defence": "Five knots is the radiation fog figure, so the reader must know the higher advection fog value."
+    },
+    "FAAATP-WXR-020": {
+      "revision": "491a1e18e00c38a2ae8fe99983bc866629e840ba9c387c32120e0e48bd4d789d",
+      "novice": "knowledge",
+      "rule": "Must know the 2 degree C spread limit for fog.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks fog needs a nearly zero spread",
+        "1": "Reads the 4 degrees F figure as Celsius",
+        "2": "Overstates the spread"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-021": {
+      "revision": "4b199b79f6822272e5e3d3f9595754edd9b62f2cd69dde2fe1f1246942d2e0db",
+      "novice": "knowledge",
+      "rule": "Must know rime is small droplets freezing instantly, as distinct from clear ice.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Right droplet size but the freezing rate of clear ice",
+        "2": "Right freezing rate but the droplet size of clear ice",
+        "3": "Describes clear ice"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-022": {
+      "revision": "9213e25548c34ed63de7adbdea08dff5ecd1671177e69cd3a3a8f4c0ddfc2dcd",
+      "novice": "knowledge",
+      "rule": "Must know clear ice comes from large droplets freezing slowly, as distinct from rime.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Swaps the formation of rime and clear ice",
+        "2": "Confuses frost from deposition with droplet icing",
+        "3": "Confuses a precipitation type with structural icing"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-023": {
+      "revision": "c4b0297d8ff36b6ad7ba0f872be939630215a0b81267eee4625db49fc985c658",
+      "novice": "knowledge",
+      "rule": "Must know which temperature and liquid water content favor clear ice.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Right temperature but assumes less water",
+        "1": "Assumes the coldest air gives the worst ice",
+        "3": "Describes conditions closer to rime icing"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-024": {
+      "revision": "ce07a17e9e26d2a31a1001aba0b752ee8b9fc1ee9a0cb40c3aa762f18bf69eb5",
+      "novice": "knowledge",
+      "rule": "Must know the AIM intensity scale: severe is ice building so that deicing/anti-icing cannot remove or control it, including in places not normally prone to it; a beginner could be drawn to the cycling-boots option.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Gives the definition of moderate icing",
+        "1": "Gives the definition of trace icing",
+        "2": "Confuses the type of ice with its intensity"
+      },
+      "defence": "Two of the other choices are real AIM intensity definitions, so the reader must match the right one to severe."
+    },
+    "FAAATP-WXR-025": {
+      "revision": "506d1b85bfeba78a66c6105a8f6b8b0595cb81cbfa73204a9a6eb5db66c2d666",
+      "novice": "knowledge",
+      "rule": "Must know the handbook's 15,000-foot figure for clear air turbulence.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the 10,000-foot speed limit altitude",
+        "2": "Uses the base of Class A airspace",
+        "3": "Thinks CAT is only a jet-cruise-level hazard"
+      },
+      "defence": "FL180 and FL250 are natural guesses for a high-altitude hazard; the 15,000-foot figure must be recalled."
+    },
+    "FAAATP-WXR-026": {
+      "revision": "6d99f135f2e4b6086f9620f52c1e990a36b826a5e43d366109f59ba4c16669d8",
+      "novice": "knowledge",
+      "rule": "Must know CAT concentrates in the shear zone between the jet core and surrounding air, not in the core where a beginner might put it.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes turbulence is worst where the wind is fastest",
+        "2": "Thinks calm air far from the jet hides the turbulence",
+        "3": "Places it at low levels well beneath the jet"
+      },
+      "defence": "The reader must know that shear at the edge of the core, not speed in it, produces the turbulence."
+    },
+    "FAAATP-WXR-027": {
+      "revision": "8cdf909d6317b2fcfe91dd739b883ccc55cc60124b479a92e0e26a6ede4fcaa6",
+      "novice": "knowledge",
+      "rule": "Must know AIM separates chop from turbulence by the absence of altitude or attitude change.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Misses that the table separates chop from turbulence by altitude or attitude change",
+        "1": "Confuses bumpiness with an airspeed-changing shear",
+        "3": "Attributes any rhythmic bumps to mountain wave"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-028": {
+      "revision": "4448cbf675df12bbfa7d337a3c9908eb1df6afd22a257c245514b6eeae1e5f8a",
+      "novice": "knowledge",
+      "rule": "Must know the 50-knot wind criterion.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with a gale-force value",
+        "1": "Understates the threshold",
+        "2": "Overstates the threshold"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-029": {
+      "revision": "e1ad7b365978a42f8ff838abe2dea2d4960545c888abdb2c63b64af0b0b48303",
+      "novice": "knowledge",
+      "rule": "Must know the 3/4 inch hail criterion.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks any small hail qualifies",
+        "2": "Understates the threshold",
+        "3": "Uses the 1-inch public severe thunderstorm warning figure instead of the AIM's"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-030": {
+      "revision": "299032c61202f4016af8535e47092318ebaa7451d3c8a5bf9eb2510d8fbce2c6",
+      "novice": "knowledge",
+      "rule": "Must know the 40 percent of 3,000 square miles criterion.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers the 40 percent share but shrinks the area to 1,000 square miles",
+        "2": "Keeps the 3,000 square miles but inflates the share to a majority, 60 percent",
+        "3": "Has neither figure and picks the pair that looks like a majority of a round area"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-031": {
+      "revision": "9ad7ef9525a8c4f2ca64d01fa33324a3e2cf12baa894138f59ce8c92d01cafc2",
+      "novice": "knowledge",
+      "rule": "Must know the convective SIGMET criteria: embedded thunderstorms qualify by themselves, while hail needs 3/4 inch and wind 50 knots.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any thunderstorm, even an isolated one, triggers a convective SIGMET",
+        "1": "Places the severe surface wind threshold at 40 knots instead of 50",
+        "3": "Places the severe hail threshold at 1/2 inch instead of 3/4 inch"
+      },
+      "defence": "The reader must know the 50 knot and 3/4 inch severe thresholds to reject the two numeric options, and that an isolated cell is not on the list; nothing in the wording marks embedded as the listed one."
+    },
+    "FAAATP-WXR-032": {
+      "revision": "50ea9707cbce122a1f520d88d54cd86c6ebc6571386e2d0cae8e8d3c4bd287eb",
+      "novice": "knowledge",
+      "rule": "Must know AIRMETs are issued every 6 hours.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the AIRMET cycle with 3-hourly graphical snapshot steps",
+        "1": "Carries over the 4-hour validity of a non-convective SIGMET",
+        "2": "Assumes AIRMETs follow a twice-daily forecast cycle"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-033": {
+      "revision": "03713aed28f9bc8f568b2eec1a6ddb870ae0ff5184c3f8b3d13b3a0a021bb06e",
+      "novice": "knowledge",
+      "rule": "Must know the code 9900 means light and variable, below 5 knots.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Reads the 00 speed digits as a forecast of no wind at all",
+        "2": "Mixes 9900 up with the 99 speed digits used for 199 knots or more",
+        "3": "Takes a row of nines as a missing-data filler"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-034": {
+      "revision": "2d741231abd12c9ddff5771cda8aa181a40ada24243595321687384c1f7e6fbb",
+      "novice": "knowledge",
+      "rule": "Must know major airport TAFs run 30 hours.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks large airports get a shorter, more frequently updated 12-hour TAF",
+        "2": "Assumes the extension is a further half day, to 36 hours",
+        "3": "Assumes major airports get a doubled, two-day forecast"
+      },
+      "defence": ""
+    },
+    "FAAATP-WXR-035": {
+      "revision": "7bb7c205730c783875f85832b43b801e6fa414cdee3cdf6fbe7020ea97b71d64",
+      "novice": "knowledge",
+      "rule": "Must know the 60-degree threshold for the variable wind group.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes a 30 degree swing is already enough to report variability",
+        "1": "Assumes a full quadrant, 90 degrees, is needed",
+        "3": "Assumes only very large swings of 120 degrees are reported"
+      },
+      "defence": "All four are plausible round angles; the reader has to recall the 60 degree figure from the METAR key because the example 280V350 spans 70 degrees and fits 30 or 60 equally."
+    },
+    "FAAATP-WXR-036": {
+      "revision": "87dfc81f20efdac52457a2e20c2e9451bd56a9f4a930cc2c68bd1c0517eaa648",
+      "novice": "knowledge",
+      "rule": "Must know outlook briefings are for departures six or more hours away, versus standard.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a full standard briefing is always the first one to ask for",
+        "1": "Thinks an abbreviated briefing suits a flight that is still far off",
+        "2": "Confuses a briefing asked for early with one obtained in flight"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-001": {
+      "revision": "f44a1846a019aef68a997a6a0f4e3cd094c4af3f7d09aedb955b1c1df210df8b",
+      "novice": "knowledge",
+      "rule": "Must know coffin corner is where stall Mach meets critical Mach number, distinguished from MMO and force divergence.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Picks the airspeed limit VMO although it is not the limit that binds at high altitude",
+        "2": "Thinks the upper boundary is the critical Mach number where shocks first form",
+        "3": "Thinks the upper boundary is the drag rise Mach number"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-002": {
+      "revision": "b9c5b289027ba258a7f1b54dcc55fd9c246354b143b1c6b8e0d8e984b9b71792",
+      "novice": "knowledge",
+      "rule": "Must know how indicated and true airspeed each change in a constant Mach climb.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks holding Mach while climbing means going faster on every scale",
+        "2": "Applies the constant-IAS climb rule, where true airspeed rises with altitude",
+        "3": "Reverses the usual IAS and TAS relationship with altitude"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-003": {
+      "revision": "44c7a177a8ffb2990968ece0cdb5107e1cd001e78023ee04b6ca327d8b845bd2",
+      "novice": "knowledge",
+      "rule": "Must know swept wings stall at the tips first and the lift center moves forward.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows the tips stall first but thinks lift shifts aft",
+        "1": "Applies the straight wing root-first stall and guesses the lift moves forward",
+        "3": "Applies straight wing behaviour: root stall with lift moving back"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-004": {
+      "revision": "2bd284ca651c42c048e16a110d9ed3d38530513d2907ac214c02f2becef7b58e",
+      "novice": "knowledge",
+      "rule": "Must know VR is at least 1.05 VMCA.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Recalls a 1.1 margin from other minimum control speed rules",
+        "1": "Uses the 1.2 stall margin associated with takeoff safety speed",
+        "2": "Uses the 1.3 factor that belongs to VREF"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-005": {
+      "revision": "abbef6120a8a178bcc472b5a560d715ad1c45903ebf726dad790d2f892d82caa",
+      "novice": "knowledge",
+      "rule": "Must know the formula of 9 times the square root of tire pressure.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Halves the tire pressure instead of taking the square root",
+        "2": "Takes the speed as equal to the tire pressure",
+        "3": "Recalls the handbook's 36 psi example result of 54 knots"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-006": {
+      "revision": "bb46ef056c375534922ad77109b875c3fcb18afc0158c7cf403f09258f1ecc78",
+      "novice": "knowledge",
+      "rule": "Must know the order: angle of attack is reduced before rolling level.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Places the roll after the power step, reversing steps 3 and 4",
+        "2": "Thinks leveling the wings is the very first action",
+        "3": "Thinks bank must be removed before pushing forward"
+      },
+      "defence": "The reader must know the template order; rolling level before pitching is the instinctive response and is exactly what the handbook warns against, so the options do not hand over the sequence."
+    },
+    "FAAATP-AER-007": {
+      "revision": "ff5129539a5bdfa1af88d2b0fef4073173b63e33ee3357ffd3abb8f0295840e0",
+      "novice": "knowledge",
+      "rule": "Must know wake sinks, so stay at or above the leader's path and land beyond its touchdown.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Stays above the path but lands short, into the sinking vortices",
+        "1": "Lands beyond the touchdown point but flies under the path, through the wake",
+        "3": "Gets both wrong, flying below and landing short"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-008": {
+      "revision": "19bcc7f020a467b1a1a48363425e05b831cfbf919495118783285555c76779fb",
+      "novice": "knowledge",
+      "rule": "Must know critical Mach divides subsonic from transonic flight.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks critical Mach is where the whole aircraft goes supersonic",
+        "1": "Confuses it with the Mach 5 boundary of hypersonic flight",
+        "2": "Forgets the transonic range and treats it as the sound barrier"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-009": {
+      "revision": "f9ce529399d63753fb4754aa1da05cc5286f3eff8bc4cfa8053806a0cc00479c",
+      "novice": "knowledge",
+      "rule": "Must know critical Mach is when local flow first reaches Mach 1.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses the local flow speed with a typical aircraft cruise Mach of 0.8",
+        "2": "Picks a typical free-stream critical Mach value rather than the local flow speed",
+        "3": "Uses the upper limit of the transonic range, Mach 1.2"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-010": {
+      "revision": "b0198063b322daa00c37769cd45ffed055e67b94a36049798ee13f9825a24106",
+      "novice": "knowledge",
+      "rule": "Must know the center of pressure moves aft and causes nose-down pitch.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows the CP moves aft but thinks lift behind the CG raises the nose",
+        "2": "Gets the nose-down result right but has the CP moving forward",
+        "3": "Describes the opposite case, forward CP movement and pitch-up"
+      },
+      "defence": "The four options are the complete two-by-two grid, so nothing in them signals the key; the reader must know both the aft shift and that it produces a diving moment."
+    },
+    "FAAATP-AER-011": {
+      "revision": "70820644bf9463f6a2836af7fb212a63748c82e1f3fdca856461bae8091f8615",
+      "novice": "knowledge",
+      "rule": "Must know sweepback raises critical Mach and delays compressibility.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows critical Mach rises but thinks that brings compressibility sooner",
+        "1": "Thinks sweep lowers critical Mach yet still delays the effects",
+        "3": "Believes sweep is a low-speed aid that hurts high-speed behaviour"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-012": {
+      "revision": "e3dfd88e2d5c99698d5d3289836f894204463c602d6c4f68257e77f301db872b",
+      "novice": "knowledge",
+      "rule": "Must know force divergence is 5 to 10 percent above critical Mach.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes drag rise starts almost immediately above critical Mach",
+        "1": "Overestimates the margin to 15 to 20 percent",
+        "2": "Thinks drag divergence only arrives near Mach 1, a 25 to 30 percent margin"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-013": {
+      "revision": "49734b96d2e92ad3bde943b373587f9c2602efb5a11fb22d69c6f28838a7003c",
+      "novice": "knowledge",
+      "rule": "Must know sea level speed of sound is 661 knots.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls the 40,000 foot figure of 574 knots instead of the sea level one",
+        "2": "Misremembers the value as higher, around 715 knots",
+        "3": "Uses the statute miles per hour figure, about 761, as knots"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-014": {
+      "revision": "bfa619de8e9657cfd3e334196f0489205f86d14454847c7786fb2c4259788d0d",
+      "novice": "knowledge",
+      "rule": "Must know the speed of sound at 40,000 ft (about 574 kt) to divide 459 by it and get 0.80; the four Mach values are all plausible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Divides by the sea level speed of sound, 661 knots, giving 0.69",
+        "2": "Guesses the lower edge of the transonic range instead of calculating",
+        "3": "Divides the two speeds of sound, 574 by 661, giving 0.87"
+      },
+      "defence": "The answer cannot be read off the options: it needs the 574 knot figure at 40,000 feet and the division, and the sea level divisor produces option A."
+    },
+    "FAAATP-AER-015": {
+      "revision": "18654f024420a8616de324002710f059fc7c23e848c9a902a9feefe0e7d642c4",
+      "novice": "knowledge",
+      "rule": "Must know indicated speed limits low down and Mach limits high up.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the two regimes, thinking Mach matters in dense low air",
+        "1": "Thinks the knots limit applies at every altitude",
+        "3": "Thinks a jet is always limited by Mach number"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-016": {
+      "revision": "5698b2acc8bc97b9e9317296c379e1a4e0ce72968ee1cf7d5c2e404f8aeb5e82",
+      "novice": "knowledge",
+      "rule": "Must know vortex generators energize the boundary layer, not the wingtip vortex their name suggests.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Links the word vortex to the wingtip vortex",
+        "1": "Thinks the generators speed up the whole free stream over the wing",
+        "2": "Confuses them with exhaust mixing devices on the engine"
+      },
+      "defence": "The reader has to know that shock-induced separation is a boundary layer event and that vortex generators re-energize that layer; the word vortex in the stem points toward the wrong wingtip option."
+    },
+    "FAAATP-AER-017": {
+      "revision": "1ea5bf1ae8946221d28447c09434fc06ac096f6cf4c2a0ea481958276cfaf2f5",
+      "novice": "knowledge",
+      "rule": "Must know yaw dampers counter Dutch roll.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses Dutch roll with Mach tuck, which Mach trim corrects",
+        "2": "Confuses it with deep stall protection by a stick pusher",
+        "3": "Thinks a roll oscillation must be cured with roll spoilers"
+      },
+      "defence": "Each option is a real system on swept-wing jets, so the reader must know Dutch roll is damped through the yaw axis; the word roll in the name leads toward spoilers."
+    },
+    "FAAATP-AER-018": {
+      "revision": "01ef485c6c18577a7bd64776be89684e87fec9577355e9a609047eb785792eba",
+      "novice": "knowledge",
+      "rule": "Must know T-tails are associated with deep stall.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the V-tail's reduced surface area is what loses authority",
+        "2": "Thinks a mid-set cruciform tail sits in the wake at high angles",
+        "3": "Thinks a low tail is closest to the wing wake and so is blanketed"
+      },
+      "defence": "The reader must know where the wing wake goes at very high angle of attack; a novice reasons that the low-set tail is nearest the wing and picks that."
+    },
+    "FAAATP-AER-019": {
+      "revision": "97cf493ae079927cbc3b017870bf7e99804e37d7581dbefafd3ba214f463be22",
+      "novice": "knowledge",
+      "rule": "Must know V-speed definitions and that V1 is the minimum to continue after VEF.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the go decision is made at rotation speed",
+        "1": "Confuses the decision speed with takeoff safety speed V2",
+        "3": "Thinks the takeoff is committed only at lift-off speed"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-020": {
+      "revision": "f420c81213b5134dcfec14f2a03e13e457e9338ed7b8bbe899c910db7d79c1aa",
+      "novice": "knowledge",
+      "rule": "Must know the AFH definition of V2 as takeoff safety speed giving the required climb gradient, as opposed to VXSE, VYSE or VMC, which all look alike.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Equates V2 with the best single-engine rate of climb speed (VYSE idea)",
+        "1": "Equates V2 with minimum control speed in the air",
+        "2": "Equates V2 with best single-engine angle of climb (VXSE idea)"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-021": {
+      "revision": "0bd3a524353b0f3911c89bd35658427b1582b75d2ced7941227c9a3b4120585c",
+      "novice": "knowledge",
+      "rule": "Must know V2 is reached by 35 feet.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Recalls the 15 foot wet runway screen height",
+        "2": "Uses the 50 foot height from landing distance and light airplane takeoff charts",
+        "3": "Assumes V2 is only reached well into the climb, at 100 feet"
+      },
+      "defence": "All four are real screen heights in performance rules, so the reader must know the 35 foot figure for transport takeoff; 50 feet is the natural guess from landing data."
+    },
+    "FAAATP-AER-022": {
+      "revision": "1a0cc86da27476d877a24a942b174ad2c2635ecd47ccc673c50ddfaa8a3ebf0a",
+      "novice": "knowledge",
+      "rule": "Must know late rotation gives excess speed and a lower flight path.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the extra speed lifts the airplane above the planned path",
+        "2": "Thinks a late rotation leaves the airplane slow as well as low",
+        "3": "Describes an early, slow lift-off rather than a late rotation"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-023": {
+      "revision": "5e03e5cda5535d715b85c113a28582ed83f47ba49d248e9530732b625bc5a311",
+      "novice": "knowledge",
+      "rule": "Must know the 400-foot flap retraction height.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks flaps may come up as low as 200 feet",
+        "1": "Uses a common 800 foot acceleration height",
+        "3": "Uses a common 1,000 foot acceleration or cleanup height"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-024": {
+      "revision": "7f65c5e2f2e91f1a528e86512be7cdeba1786e1aa51e724be023064fd8f900b7",
+      "novice": "knowledge",
+      "rule": "Must know VREF is 1.3 times stall speed.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 1.2 margin associated with takeoff speeds",
+        "1": "Assumes a larger 1.4 margin for approach",
+        "2": "Assumes a 50 percent margin over stall"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-025": {
+      "revision": "85da892b65ce732a834bd5f4a22642c30ea7f681b057668655f3a8c6492e56b0",
+      "novice": "knowledge",
+      "rule": "Must know landing distance starts at 50 feet.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the 35 foot takeoff screen height",
+        "2": "Uses the 15 foot wet runway takeoff screen height",
+        "3": "Assumes a higher threshold crossing height of 75 feet"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-026": {
+      "revision": "51252b929d7a969fefc8ad2629c41485652d3be849451d5ab08bf6598565e766",
+      "novice": "knowledge",
+      "rule": "Must know certification assumes a dry runway and no reverse thrust.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes certification credits the reversers a crew would normally use",
+        "2": "Assumes certification uses the worse, wet surface",
+        "3": "Assumes a wet runway with reversers as the realistic case"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-027": {
+      "revision": "c11949f8b13f6bbe96982064a256ad1b785ae9982e8f387fbd5f23260b231812",
+      "novice": "knowledge",
+      "rule": "Must know the upset pitch limits of 25 up and 10 down.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the nose-up figure right but puts nose-down at 15 degrees",
+        "1": "Has the nose-down figure right but puts nose-up at 20 degrees",
+        "3": "Misremembers both limits, 20 up and 15 down"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-028": {
+      "revision": "777c2d3bad6e2c41162e894e9c07051d9c9d0d7177cde9cce82bb8197ce3bf5a",
+      "novice": "knowledge",
+      "rule": "Must know the upset bank threshold of 45 degrees.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the normal 30 degree airline bank limit as the upset threshold",
+        "1": "Uses the 60 degree steep turn or aerobatic bank figure",
+        "2": "Thinks an upset means the wings are past vertical"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-029": {
+      "revision": "8fe77ad14e2f49b2e0199edabf619a1157771365e72463508e02b3b5da9928f0",
+      "novice": "knowledge",
+      "rule": "Must know the template begins by disconnecting autopilot before pitching down.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Knows reducing angle of attack is the crucial action and assumes it comes first",
+        "2": "Wants to fix the bank before anything else",
+        "3": "Uses older power-first stall recovery training"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-030": {
+      "revision": "697f1d2a2e1ba6ed9c68d9736bee43c9802e590b55a2034da76b78be1cdc6532",
+      "novice": "knowledge",
+      "rule": "Must know the AFH energy model: throttle sets total energy and elevator distributes it between flight path and speed; a beginner might see the two 'nothing else' options drop out but still must choose between distributing and setting total energy.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Assigns the throttle's total energy role to the elevator",
+        "2": "Holds the pitch-controls-airspeed view",
+        "3": "Holds the pitch-controls-altitude view"
+      },
+      "defence": "The reader needs the handbook's energy model; pilots trained on pitch for airspeed or pitch for altitude would choose C or D, and A swaps in the throttle's role."
+    },
+    "FAAATP-AER-031": {
+      "revision": "bb255a22af85f29d5c263a4fe10382bec49ec721a2deac9632a07547157fbf62",
+      "novice": "knowledge",
+      "rule": "Must know reversed command lies below maximum endurance speed and needs more power.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Has the speed right but applies normal command, less power when slower",
+        "1": "Knows more power is needed but puts the boundary at maximum range speed",
+        "3": "Takes maximum range speed as the boundary and applies normal command"
+      },
+      "defence": "The options are a full two-by-two grid; the reader must know that the minimum of the power curve is the endurance speed, not the range speed, and that power demand rises below it."
+    },
+    "FAAATP-AER-032": {
+      "revision": "09270207cc0c7a0e1a17d00938479df2cfbbe8d533b3120d41fd732927473ce3",
+      "novice": "knowledge",
+      "rule": "Must know minimum drag coincides with maximum lift to drag ratio.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks maximum lift coefficient is the most efficient point",
+        "1": "Thinks no lift means no induced drag and so least total drag",
+        "2": "Confuses minimum drag with the angle just before the stall"
+      },
+      "defence": "The reader must know that minimum total drag coincides with the best lift to drag ratio; zero lift is a tempting answer for someone thinking only of induced drag."
+    },
+    "FAAATP-AER-033": {
+      "revision": "61595ebb89c3eb4c33184a77914a6b3eccc560741e53b4ee112c1a48a8dfa0d6",
+      "novice": "knowledge",
+      "rule": "One has to know that maximum range in still air means the most nautical miles per pound of fuel, then divide speed by fuel flow for each setting (430/5,400 is highest); picking the fastest setting (470) or the lowest fuel flow (380 at 5,000, the endurance choice) gives the wrong answer.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Picks the lowest fuel flow, which is the endurance condition",
+        "2": "Picks a middle setting without working out the ratios",
+        "3": "Picks the fastest setting, assuming speed gives range"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-034": {
+      "revision": "029af8846f6619f242e8151d651429f9bc76b0699b5da280979e054aef6156e6",
+      "novice": "knowledge",
+      "rule": "Must know that maximum lift-to-drag ratio corresponds to minimum total drag, not minimum induced or parasite drag.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the best lift to drag point is where induced drag bottoms out",
+        "2": "Thinks the best lift to drag point is where parasite drag bottoms out",
+        "3": "Links an efficient angle of attack with the lowest stall speed"
+      },
+      "defence": ""
+    },
+    "FAAATP-AER-035": {
+      "revision": "74404b7ee41876124fb6d41bf9dd44ccccc14f405d384cc1ea4da608ee898ce5",
+      "novice": "knowledge",
+      "rule": "Must know vortices are strongest heavy, clean and slow.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a faster aircraft throws a stronger vortex",
+        "1": "Thinks extended flaps make the strongest vortices on approach",
+        "3": "Combines both wrong ideas, flaps and high speed"
+      },
+      "defence": "The options are the full grid of configuration and speed; the reader must know both that flaps hasten decay and that strength grows as speed falls, and flaps down and slow is the intuitive approach picture."
+    },
+    "FAAATP-AER-036": {
+      "revision": "cfc850157bcdd15fe6cf45c6a0039c8ea6e46a0c0dfb7a2853e0f85fc9aecf34",
+      "novice": "knowledge",
+      "rule": "Must know a departing aircraft's wake starts at rotation, so touch down well before it.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the rule for following a landing aircraft, touching down beyond its point",
+        "1": "Thinks touching down level with the rotation point is clear of the wake",
+        "2": "Thinks landing long keeps clear of the departure wake"
+      },
+      "defence": "The reader must know that wake starts at rotation, so the vortex-free runway is before that point; the land-beyond rule for a landing aircraft pulls toward option A."
+    },
+    "FAAATP-OPS-001": {
+      "revision": "0679ddb5717950a4955a1bdeef778421c383c7823f250bc3e742753ae4f036bc",
+      "novice": "knowledge",
+      "rule": "Must know EPR is referenced to compressor inlet pressure.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Compares the turbine outlet with the compressor outlet",
+        "2": "Thinks EPR is the pressure drop across the turbine alone",
+        "3": "Thinks the reference is burner pressure"
+      },
+      "defence": "All four are real engine stations, so the reader must know EPR spans the whole engine from inlet to turbine discharge."
+    },
+    "FAAATP-OPS-002": {
+      "revision": "dbc967e3335cacd350d1847e39aa33a2c479c3c8ff2ad58e35895d44a943a1ab",
+      "novice": "knowledge",
+      "rule": "Must know the term false (hung) start: light-off occurs but rpm fails to reach idle, as opposed to hot start or no light-off.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Describes a hot start instead",
+        "2": "Thinks false start means no light-off at all",
+        "3": "Describes a flameout after a normal start"
+      },
+      "defence": "The reader must know that the PHAK treats false start as another name for hung start; the phrase itself suggests no ignition, which is option C."
+    },
+    "FAAATP-OPS-003": {
+      "revision": "23a5457e9e096d06df4b295c48bf6e6614dc644e135c9150bfa42f3d171cd6b9",
+      "novice": "knowledge",
+      "rule": "Must know TCAS II resolutions are vertical only.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks TCAS commands turns like a controller would",
+        "1": "Assumes a modern system gives both vertical and lateral guidance",
+        "3": "Imagines a turn first and a climb or descent second"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-004": {
+      "revision": "0620d3660c5095178d6df4db3459a2d31dd41c32efdc5716686d0c8016a3cf70",
+      "novice": "knowledge",
+      "rule": "Must know alternating centerline lights start 3,000 feet from the end.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the 2,000 foot length of the alternating section as the distance remaining",
+        "1": "Confuses this change with the start of the all-red section",
+        "2": "Assumes an earlier warning point at 4,000 feet"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-005": {
+      "revision": "9636f2be3dbfa9b43370c1358091e69a43869f716c8547473f2d0c4855311997",
+      "novice": "knowledge",
+      "rule": "Must know carbon monoxide blocks hemoglobin and that this is classed hypemic.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks any hypoxia from a gas is the hypoxic type",
+        "2": "Hears poisoning and picks the type with toxic in its name",
+        "3": "Confuses a carrying problem with a circulation problem"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-006": {
+      "revision": "103445f5988d910db8991bec1be93836490c00ec3a7fc20d7b854ac7af0a94ed",
+      "novice": "knowledge",
+      "rule": "Must know the wait after a controlled-ascent dive is 24 hours.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the wait for a dive with no decompression stop",
+        "2": "Underestimates with an overnight wait of 8 hours",
+        "3": "Assumes two days for a decompression dive"
+      },
+      "defence": "The reader must know which of the two AIM waits applies to a controlled-ascent dive; 12 and 24 are both in the rule."
+    },
+    "FAAATP-OPS-007": {
+      "revision": "5d8e9d2dad0ac12a715ccb1c116246fff85b18ba7b89903ef6c5bc7d9ed5b6de",
+      "novice": "knowledge",
+      "rule": "Must know the narrow runway illusion reads as too high and leads to a low approach.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Has the illusion right but thinks the pilot flies high",
+        "1": "Gives the wide runway illusion with the wrong response",
+        "3": "Gives a low illusion with a low approach, which does not follow"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-008": {
+      "revision": "ca4a9afb5c4a166f409e7f7baae8aab0b2e1bfd0248d57d07c956a09aa6c9bfa",
+      "novice": "knowledge",
+      "rule": "Must know the hottest point is the turbine inlet rather than the exhaust.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the hottest gas is the exhaust, because EGT is the gauge pilots watch",
+        "1": "Thinks compression produces the peak temperature",
+        "2": "Does not realise bypass air is unheated fan air"
+      },
+      "defence": "The reader must know where combustion gas is hottest; exhaust temperature is the familiar cockpit reading and draws a guess to option A."
+    },
+    "FAAATP-OPS-009": {
+      "revision": "d436d9f28359dde319c08be895ef484df7cdb5182f19715f21506c8bf7f322a0",
+      "novice": "knowledge",
+      "rule": "Must know N1 is the low pressure spool.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Swaps N1 and N2",
+        "2": "Thinks N1 is a gearbox speed",
+        "3": "Applies turboprop free-turbine naming to N1"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-010": {
+      "revision": "5a9ebabfeca608e542c3006e406371b0c87ed54ffdb07fe836ed0017c39a2c61",
+      "novice": "knowledge",
+      "rule": "Must know a hot start is defined by exhaust gas temperature exceeding limits; other temperatures are plausible gauges, though 'hot start' and EGT is a basic turbine fact.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the overheated section is the compressor",
+        "2": "Thinks a hot start is detected by oil temperature",
+        "3": "Thinks the start bleed air is what overheats"
+      },
+      "defence": "The reader must know which temperature defines a hot start; the other three are real temperature readings on a turbine airplane."
+    },
+    "FAAATP-OPS-011": {
+      "revision": "afff473f238757f86873a863e59b23074ccccfbbfd51f95cae8c9e5fe2d15309",
+      "novice": "knowledge",
+      "rule": "Must know a hot start can also come from insufficient turbine rpm.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a strong starter overheats the engine",
+        "1": "Thinks cold dense air upsets the start and overheats it",
+        "3": "Thinks cutting ignition early leaves fuel to overheat the engine"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-012": {
+      "revision": "82ee19e122ce2f9587771f030e8156d1d85dd76e705a6a60deb6d79b54fe21f4",
+      "novice": "knowledge",
+      "rule": "Must know a compressor stall is an airfoil stall, so the critical value is blade angle of attack; 'stall' may hint at angle of attack to someone who knows wing stalls, which is itself aviation knowledge.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks stall comes from blade tips going too fast",
+        "1": "Thinks excess discharge pressure alone defines the stall",
+        "2": "Thinks hot inlet air alone defines the stall"
+      },
+      "defence": "The reader must know that compressor blades are airfoils that stall like a wing; the pressure and temperature options are things that accompany or provoke a stall and look just as plausible."
+    },
+    "FAAATP-OPS-013": {
+      "revision": "6c54c841f736082c0961af3b3d3792a544190f80b89bb67379f215e3af1f9715",
+      "novice": "knowledge",
+      "rule": "Must know a rich flameout is linked to very rapid acceleration adding excess fuel.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks slow acceleration lets fuel build up",
+        "2": "Gives the cause of the more common, lean-type flameout",
+        "3": "Gives the idle descent case, which sets up a lean flameout"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-014": {
+      "revision": "9df4c5348ac8f2a07fede5e6f86b952dcd64d049426a355e31c8cb04d6a8248b",
+      "novice": "knowledge",
+      "rule": "Must know the common high-altitude flameout is from low fuel pressure at low engine speed.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks high rpm outruns a weak fuel supply",
+        "2": "Thinks excess fuel pressure floods a slow engine, the rich case",
+        "3": "Thinks the engine is simply overdriven at altitude"
+      },
+      "defence": "The options form the full grid; the reader must know the common high-altitude flameout is the lean kind and that it occurs at low engine speed rather than high."
+    },
+    "FAAATP-OPS-015": {
+      "revision": "266bbcdc1c23dbfb808e9924834936d3538296dd347d0ab00daef67dd0b5f585",
+      "novice": "knowledge",
+      "rule": "Must know bypass ratio compares fan bypass flow with core flow.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the divisor is the bypass duct flow itself",
+        "1": "Thinks the ratio is against total inlet flow",
+        "3": "Thinks the ratio is against nozzle flow"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-016": {
+      "revision": "adbab691493c7b389ebb4b0fd003aba0fe53caa7da946af42ce6f9f919dc6253",
+      "novice": "knowledge",
+      "rule": "Must know negative torque sensing drives the blades toward high pitch.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks flat pitch unloads the propeller",
+        "1": "Confuses NTS with reverse or beta operation",
+        "2": "Confuses NTS with the ground start locks"
+      },
+      "defence": "The reader must know that a windmilling propeller's drag falls as blades move toward feather; low pitch is the natural guess for reducing load."
+    },
+    "FAAATP-OPS-017": {
+      "revision": "5ecc49bba5d414acb938d619f5a616d8b694836fd0dd4dcdd76059c4df012289",
+      "novice": "knowledge",
+      "rule": "Must know cold dense air lets torque limit out before temperature.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Gives the hot weather case",
+        "2": "Thinks propeller rpm is the limit that cold air pushes past",
+        "3": "Keeps the hot weather temperature limit and pairs it with rpm"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-018": {
+      "revision": "f122f017694c6a049f65825b9b60b8a5035d407a5eb3390ce015da8526e67990",
+      "novice": "knowledge",
+      "rule": "Must know a TA only calls for visual search while maintaining clearance; maneuvering is reserved for an RA.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats a TA like an RA and maneuvers",
+        "2": "Thinks a TA requires asking ATC for vectors",
+        "3": "Thinks the crew should both get vectors and change altitude"
+      },
+      "defence": "The reader must know the difference between a TA and an RA; maneuvering on a traffic warning feels like the safe choice and two options offer it."
+    },
+    "FAAATP-OPS-019": {
+      "revision": "72176fff3931329aa2a66fb79fdb558b4585dba86512b102b99dd5a0672d8707",
+      "novice": "knowledge",
+      "rule": "Must know the AIM exception requiring definitive visual acquisition of the aircraft causing the RA; a beginner might choose radar or ATC clearance.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks ATC radar separation overrides TCAS",
+        "1": "Thinks a fresh ATC clearance overrides the RA",
+        "3": "Thinks being on an approach exempts the crew"
+      },
+      "defence": "The reader must know the AIM exceptions; deferring to the controller is a common belief and two options appeal to it."
+    },
+    "FAAATP-OPS-020": {
+      "revision": "c48790ddf6d8a08c8ecf145c3f56d029f0ffe5bff0993a5f49b2d02d6a5ff667",
+      "novice": "knowledge",
+      "rule": "Must know a TCAS resolution advisory overrides the ATC clearance.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes the ATC clearance takes priority over the RA",
+        "1": "Thinks holding level is a safe compromise between the two",
+        "2": "Thinks a turn is an acceptable avoiding action before following the RA"
+      },
+      "defence": "The stem sets up a conflict between ATC and TCAS; the reader has to know the RA is followed in that conflict, which is the very point pilots get wrong."
+    },
+    "FAAATP-OPS-021": {
+      "revision": "f2474baf2235468f0b9c61ab789b81ee2b87ec936c250a50876014db15696e95",
+      "novice": "knowledge",
+      "rule": "Must know the all-red centerline segment is the last 1,000 feet.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks all red marks only the final 500 feet",
+        "2": "Uses the 2,000 foot length of the alternating section",
+        "3": "Confuses all red with the start of the alternating section"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-022": {
+      "revision": "07d1290edd014c301bb42f787fbb245311e2b37c4cfb8ddbbaca4c5cc5b4421c",
+      "novice": "knowledge",
+      "rule": "Must know lead-off lights alternate green and yellow.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Mixes taxiway green with runway centerline white",
+        "2": "Mixes taxiway edge blue with the yellow",
+        "3": "Uses the red and white of the runway's last 3,000 feet"
+      },
+      "defence": "Every pair uses real airfield lighting colors; the reader must recall the specific green and yellow coding."
+    },
+    "FAAATP-OPS-023": {
+      "revision": "03ad585a545fd925eec2af42751f53141be01ca8788a5a6e9a6faa8fe98bfdd0",
+      "novice": "knowledge",
+      "rule": "Must know alternating green and yellow lead-off lights mean still within the runway environment or critical area.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Reads the pattern as an all-clear signal",
+        "1": "Thinks the lights only announce a hold line ahead",
+        "3": "Thinks the pattern marks a rapid exit taxiway"
+      },
+      "defence": "The reader must know the meaning of the color coding; a pilot leaving the runway could equally take a special pattern as confirmation of being clear."
+    },
+    "FAAATP-OPS-024": {
+      "revision": "5336dab5727df9e04c9238008a2401346fa9df1f6c0c343e95c8c0ef3880702f",
+      "novice": "knowledge",
+      "rule": "Must know histotoxic means the cells cannot use oxygen, as opposed to the other three hypoxia types.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Describes hypemic hypoxia",
+        "1": "Describes stagnant hypoxia",
+        "2": "Describes hypoxic hypoxia"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-025": {
+      "revision": "6aec82f1751c8980397d41b7751944e12f8a19235870ded6a261867d960009f8",
+      "novice": "knowledge",
+      "rule": "Must know alcohol causes histotoxic hypoxia while the others cause different types.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks carbon monoxide, a poison, causes the toxic type",
+        "2": "Gives the cause of hypoxic hypoxia",
+        "3": "Gives a cause of stagnant hypoxia"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-026": {
+      "revision": "6afdce4759467b278e75bed0ce0bb14c4c1e7037ddee2d5b9f3cdd711cf0ecca",
+      "novice": "knowledge",
+      "rule": "Must know overbreathing expels carbon dioxide, not that it lacks oxygen.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks overbreathing uses up oxygen",
+        "2": "Confuses it with decompression sickness and nitrogen",
+        "3": "Confuses carbon dioxide with carbon monoxide"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-027": {
+      "revision": "4cabe15ea594b481db8c2defa9a63b9d4cc5628813440966d3145068923cd5ca",
+      "novice": "knowledge",
+      "rule": "Must know the useful consciousness figure for 18,000 feet.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 20,000 foot figure",
+        "1": "Assumes a longer tolerance at 18,000 feet",
+        "3": "Greatly overestimates useful time without oxygen"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-028": {
+      "revision": "0bc7f0a79cf081426af28ccb99b3d4bb122e37d5a5bbececf1ab14586f6eff36",
+      "novice": "knowledge",
+      "rule": "Must know the time of useful consciousness figure for 20,000 feet.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a time of useful consciousness from much higher altitudes",
+        "1": "Picks a figure between the two AIM values",
+        "2": "Uses the 18,000 foot figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-029": {
+      "revision": "d20af334de2c9752151a970b5c75d317b958a64a0153e68870c0f269fc90d1f2",
+      "novice": "knowledge",
+      "rule": "Must know the 24-hour scuba wait applies above 8,000 feet.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes a lower threshold of 5,000 feet",
+        "2": "Uses the 10,000 foot oxygen and speed limit altitude",
+        "3": "Uses the 12,500 foot oxygen rule altitude"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-030": {
+      "revision": "9415688e80800d0477ff6d13e1dd7ef9fc9e06b048c9de1897def1773f9d38dd",
+      "novice": "knowledge",
+      "rule": "Must know the 8,000 ft in the AIM scuba guidance refers to pressurized cabin altitude, not MSL or AGL flight altitude.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Reasons that the body only experiences cabin pressure",
+        "2": "Thinks the reference is the dive site elevation",
+        "3": "Confuses MSL with height above ground"
+      },
+      "defence": "Cabin altitude is the physiologically intuitive answer; the reader must know the AIM deliberately uses flight altitude to allow for a decompression."
+    },
+    "FAAATP-OPS-031": {
+      "revision": "89f412d93390b7c978def4993c25e8018e2c26d2a4d4116bd7a1bf3e2c71eee8",
+      "novice": "knowledge",
+      "rule": "Must know the false sensation in the somatogravic illusion and the resulting push.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the sensation right but thinks the pilot pulls",
+        "1": "Describes a false nose-down sense with a push",
+        "3": "Describes the deceleration case, pulling into a nose-up attitude"
+      },
+      "defence": "The options are the full grid; the reader must know both the false nose-up sense and the resulting push."
+    },
+    "FAAATP-OPS-032": {
+      "revision": "7eb78ab38bb62d100e4e1d81ec7c9fb50ac4b5a93bd89314dec474c2e399a764",
+      "novice": "knowledge",
+      "rule": "Must know which named illusion comes from acceleration.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the head-movement illusion in a turn",
+        "1": "Confuses it with the unnoticed-bank illusion",
+        "2": "Confuses it with the climb to level-off illusion"
+      },
+      "defence": "All four are named vestibular illusions; the reader must match the acceleration trigger to its name."
+    },
+    "FAAATP-OPS-033": {
+      "revision": "fa072181dbf42e023b170f76ead1dc353602f18d9f0e5295c4ace817eb37860e",
+      "novice": "knowledge",
+      "rule": "Must know Coriolis illusion comes from moving the head during a prolonged turn, distinct from the acceleration, level-off and updraft illusions.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the somatogravic trigger",
+        "2": "Gives the inversion illusion trigger",
+        "3": "Gives the elevator illusion trigger"
+      },
+      "defence": "Each option is the trigger of a real illusion, so the reader must know which belongs to Coriolis."
+    },
+    "FAAATP-OPS-034": {
+      "revision": "029b2e5daaf7503b1dcc573fdaf5070f40d333d1dd0bab29c3485ce40bff6a67",
+      "novice": "knowledge",
+      "rule": "Must know the 2 degrees per second detection threshold.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Overestimates the threshold at 5 degrees per second",
+        "2": "Overestimates the threshold at 10 degrees per second",
+        "3": "Assumes the canals are far more sensitive"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-035": {
+      "revision": "23737de318f0783c227b8237e0d1a4fc7d8f8ec34000c1a677b2df36bf8d19ef",
+      "novice": "knowledge",
+      "rule": "Must know the named vestibular illusions and that this one is the leans.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the head-movement illusion",
+        "1": "Confuses it with the prolonged-turn descent illusion",
+        "3": "Confuses it with the updraft illusion"
+      },
+      "defence": ""
+    },
+    "FAAATP-OPS-036": {
+      "revision": "2f24146a505c5264c5fe5c8620cb5641816718325952b6e7bfac7051866ce191",
+      "novice": "knowledge",
+      "rule": "Must know which slope creates the too-high illusion.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the slope effect",
+        "1": "Reverses the width effect",
+        "2": "Thinks terrain falling away makes the aircraft look high"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-001": {
+      "revision": "ab24b124b0d68a1e6e9b92c7c1b326a8e93b9afce6e0a2fd433c97a9265084c1",
+      "novice": "knowledge",
+      "rule": "Must know the holding speed band for 6,001 to 14,000 feet is 230 KIAS.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the figure for 6,000 feet and below",
+        "2": "Uses the figure for above 14,000 feet",
+        "3": "Uses the 250 knot limit below 10,000 feet from Part 91"
+      },
+      "defence": "The reader must know the band boundaries; 10,000 feet invites the familiar 250 knot rule, and the other two are the adjacent holding bands."
+    },
+    "FAAATP-NAV-002": {
+      "revision": "8284ee838fd43ed364e5e0b883b87dac689de577577a722ff0fc14dbadb41392",
+      "novice": "knowledge",
+      "rule": "Must know the 5 percent or 10 knot rule, whichever applies, for a true airspeed change.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 10 knot figure without the whichever-is-greater test",
+        "2": "Takes 10 percent instead of 5 percent",
+        "3": "Reads 5 percent as 5 knots"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-003": {
+      "revision": "906c8cdc9f8e8d20de17a816f52a1dbcd0e68a739452d09dbcc1c9475eb6626a",
+      "novice": "knowledge",
+      "rule": "Must know contact approaches need 1 statute mile.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the visual approach requirement",
+        "1": "Picks a figure between the visual and contact values",
+        "3": "Thinks a contact approach works down to typical ILS visibility"
+      },
+      "defence": "The reader must separate contact from visual approach minima; the 3 mile option is correct for the other approach."
+    },
+    "FAAATP-NAV-004": {
+      "revision": "dc99e3624d9f3e3f82dd461240d6787dfa5a812755e5b15ee4a0ac40d3d012a4",
+      "novice": "knowledge",
+      "rule": "Must know RAIM detection needs five satellites.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the baro-aided or 3-D position figure",
+        "1": "Uses the fault detection and exclusion figure",
+        "2": "Uses a two-dimensional fix figure"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-005": {
+      "revision": "e44de1a68b5a5cd816c060b1439f28e2bb5f5386c64c3e595b631d751299aa66",
+      "novice": "knowledge",
+      "rule": "Must know the inbound leg above 14,000 feet is 1 1/2 minutes.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Uses the figure for at or below 14,000 feet",
+        "2": "Rounds the high altitude leg up to 2 minutes",
+        "3": "Assumes much longer legs at altitude"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-006": {
+      "revision": "c34fc1ac9d7d2f7123775f16c6bd94d53f49ef3834c0d69b3ec0acc9daeadb54",
+      "novice": "knowledge",
+      "rule": "Must know speed reduction starts 3 minutes before the fix.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Underestimates the lead time at 2 minutes",
+        "2": "Uses the 5 minutes by which ATC tries to issue onward clearance",
+        "3": "Assumes a long 10 minute lead"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-007": {
+      "revision": "9f40ea25f23f47db85a7a416a87eb855109893dbf859c6c9a5279656c583f813",
+      "novice": "knowledge",
+      "rule": "Must know outbound timing starts over or abeam the fix, whichever is later.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the right positions but picks the earlier one",
+        "1": "Thinks timing starts with the turn outbound",
+        "3": "Thinks timing runs from crossing the fix inbound"
+      },
+      "defence": "A and C differ by one word, so the reader must know whichever occurs later; knowing only over or abeam the fix is not enough."
+    },
+    "FAAATP-NAV-008": {
+      "revision": "1b47edeacc0a713d9b7e246395af2bf8f8bce97f77d4d5c551d0167663014066",
+      "novice": "knowledge",
+      "rule": "Must know the 500 feet per minute reporting threshold.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a lower threshold of 250 feet per minute",
+        "1": "Assumes a higher threshold of 750 feet per minute",
+        "2": "Uses the common 1,000 feet per minute planning rate"
+      },
+      "defence": "The options are evenly spaced rates; the reader must recall the 500 figure."
+    },
+    "FAAATP-NAV-009": {
+      "revision": "5129832f6d6a249bc19d2a790c51fc38a94f174ea29b5df64ed88fa341176c15",
+      "novice": "knowledge",
+      "rule": "Must know the 3-minute tolerance for position estimates when not in radar contact.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes a tighter 1 minute tolerance",
+        "2": "Uses the North Atlantic figure",
+        "3": "Assumes a looser 5 minute tolerance"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-010": {
+      "revision": "8fc4223c0dd7432e3b4216d068576c05a72ed22335c3fd6e951d75743a9d8389",
+      "novice": "knowledge",
+      "rule": "Must know the 35-foot crossing and 400-foot turn assumptions.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses the 200 feet per nautical mile gradient with the turn height",
+        "2": "Uses the 50 foot landing screen height",
+        "3": "Gets both wrong, 50 feet and the gradient number"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-011": {
+      "revision": "318f800002e6f5f409fc50e344f7cf2df2768f5dab865873afede2e66b004488",
+      "novice": "knowledge",
+      "rule": "Must know the standard 200 feet per nautical mile gradient.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the roughly 152 feet per mile obstacle slope",
+        "1": "Assumes a slightly higher standard",
+        "3": "Assumes a 300 foot per mile standard"
+      },
+      "defence": "The options are close round gradients; the reader must recall the 200 figure, and 150 is close to the obstacle surface slope instructors mention."
+    },
+    "FAAATP-NAV-012": {
+      "revision": "34e5a9fc1d3463b6330d7b507315d9c5b469ac61fab8533579650fb130f79f62",
+      "novice": "knowledge",
+      "rule": "Must know visual approaches need 1,000 and 3.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Has the ceiling right but raises visibility to 5 miles",
+        "1": "Has the visibility right but lowers the ceiling to 500 feet",
+        "2": "Gets both wrong, 500 feet and 5 miles"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-013": {
+      "revision": "2f20ef7867f31b645b7a7b4d30221fc01cec927273398371005a0c8befdd7057",
+      "novice": "knowledge",
+      "rule": "Must know the 200-knot procedure turn limit.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes a 180 knot approach speed limit",
+        "2": "Uses the mid-band holding speed of 230",
+        "3": "Uses the 250 knot limit below 10,000 feet"
+      },
+      "defence": "All four are real speed limits a pilot knows; the reader must tie 200 knots to the procedure turn."
+    },
+    "FAAATP-NAV-014": {
+      "revision": "5c9784325e1d0f2225595589622c67936a9d0535ba9a21f5ea40dc1bd435a2de",
+      "novice": "knowledge",
+      "rule": "Must know the normal procedure turn distance is 10 miles.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the Category A minimum",
+        "2": "Uses the high performance maximum",
+        "3": "Confuses it with the 25 mile minimum safe altitude radius"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-015": {
+      "revision": "09cf916021c633aae3349572f18b8bfe6038c413e2a9e59f29793a514f7406e9",
+      "novice": "knowledge",
+      "rule": "Must know the 1,200-foot side-step separation.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses a closely spaced runway figure of 700 feet",
+        "1": "Uses the 2,500 foot wake turbulence parallel runway figure",
+        "3": "Uses the 4,300 foot simultaneous approach spacing"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-016": {
+      "revision": "4bcd8034315ac6be41aee2d5d324c48bf119cb59b5e5fac34f1ea3e4b2099bce",
+      "novice": "knowledge",
+      "rule": "Must know the typical glide path heights at the middle and outer markers.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the middle marker right but puts the outer marker at 1,000 feet",
+        "1": "Has the outer marker right but puts the middle marker at 400 feet",
+        "2": "Gets both wrong, 400 and 1,000 feet"
+      },
+      "defence": "The options are a full grid of two heights per marker; the reader must know both, and geometry alone needs marker distances the stem does not give."
+    },
+    "FAAATP-NAV-017": {
+      "revision": "47a0c9dbcdd8d2b4c7d340cd9cc15b3dae6be7c7de5f3686c1d5687fc4050eea",
+      "novice": "knowledge",
+      "rule": "Must know the glide slope is normally usable to 10 NM.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Assumes a short range like the marker distance",
+        "2": "Uses the 18 NM localizer service range",
+        "3": "Uses a 25 NM figure from other service volumes"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-018": {
+      "revision": "0512484cc952399e9a39f8802dac326c03b22f8e7518f3ebdf6207fbf8c0b1c4",
+      "novice": "knowledge",
+      "rule": "Must know a 3D GPS fix needs four satellites.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Greatly underestimates what a position fix needs",
+        "2": "Assumes three satellites for three dimensions",
+        "3": "Uses the RAIM requirement"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-019": {
+      "revision": "d4d6b313bbe2ba457fb03f092145a8e48955b9dc3cfe03b0af0b450d26e41bfd",
+      "novice": "knowledge",
+      "rule": "Must know the AIM classes LPV and LNAV/VNAV as APV (approaches with vertical guidance), neither precision nor nonprecision.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any approach with a glide path is a precision approach",
+        "1": "Thinks every RNAV approach is nonprecision",
+        "3": "Confuses WAAS with ground-based augmentation"
+      },
+      "defence": ""
+    },
+    "FAAATP-NAV-020": {
+      "revision": "54c3200f8102bbed010613cb93e86b5092c4720ce5bbb970552c99219c38b4af",
+      "novice": "knowledge",
+      "rule": "Must know the 800 feet and 2 miles critical area threshold.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the ceiling right but uses 3 miles",
+        "1": "Has the visibility right but uses a 500 foot ceiling",
+        "2": "Gets both wrong, 500 feet and 3 miles"
+      },
+      "defence": ""
+    }
+  }
+}

@@ -77,6 +77,26 @@ class DifficultyTests(unittest.TestCase):
         d.write(self.folder / 'review.json', review)
         self.assertEqual(d.collect(self.rows, self.folder)['items']['0']['pick'], 0)
 
+    def test_reuses_a_finished_options_only_read(self):
+        for sub in ('', 'rev'):  # options_only.py, then Codex review_bank.py
+            old = self.root / ('old' + sub)
+            shown = dict(A='Delta', B='Charlie', C='Bravo', D='Alpha')
+            d.write(old / 'private-key.json', {'X' + i: dict(key='C', questionId=i) for i in self.rows})
+            d.write(old / sub / 'blind.json', [dict(id='X' + i, options=shown) for i in self.rows])
+            answers = {'X' + i: dict(pick='A', why='K') for i in self.rows}
+            d.write(old / sub / 'answers.json', answers)
+            d.prepare(self.rows, self.root / ('new' + sub), old)
+            for entry in d.read(self.root / ('new' + sub) / 'choices/packet.json').values():
+                self.assertEqual((entry['options'][entry['pick']], entry['why']), ('Delta', 'K'))
+            answers['X3'] = dict(pick='', why='')
+            d.write(old / sub / 'answers.json', answers)
+            with self.assertRaisesRegex(ValueError, 'unfinished'):
+                d.reuse(self.rows, old)
+            self.rows['3']['options'] = ['Other', 'Bravo', 'Charlie', 'Delta']
+            with self.assertRaisesRegex(ValueError, 'changed'):
+                d.reuse(self.rows, old)
+            self.rows = d.questions(self.root, self.bank)
+
     def test_escalation(self):
         for why, hits in [('G', 4), ('K', 6), ('S', 1)]:
             for i, entry in self.log['items'].items():

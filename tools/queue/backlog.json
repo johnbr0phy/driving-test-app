@@ -4301,7 +4301,8 @@
       "sells": 1.0,
       "search": [
         "acca bt"
-      ]
+      ],
+      "note": "Do not build: BT is reported as dropped from the ACCA qualification redesigned for 2027 (checked 2026-12-22). Confirm on accaglobal.com."
     },
     {
       "id": "accama",
@@ -5733,7 +5734,7 @@
         "crt exam",
         "rrt"
       ],
-      "note": "Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
+      "note": "Do not build: NBRC changes its examinations in 2027 and the TMC is reported to be replaced by one Respiratory Therapy Examination from 2027-01-01 (checked 2026-12-22). Confirm the new exam and its outline on nbrc.org and queue that instead. Added 2026-12-07 (John: audience size, likely to pay, low AI use, families that sell)."
     },
     {
       "id": "coa",
@@ -7972,6 +7973,295 @@
         "BC rideshare knowledge test"
       ],
       "notDuplicate": "ICBC's British Columbia Class 4 commercial knowledge test covers passenger vehicles, taxi and bus operation. The BC learner test covers Class 7. Alberta and Saskatchewan each issue their own commercial licences."
+    }
+,
+  {
+   "id": "fortianalyzer",
+   "name": "Fortinet NSE 5 FortiAnalyzer Analyst",
+   "owner": "Fortinet",
+   "region": "GLOBAL",
+   "engine": "v1",
+   "siblings": [
+    "fortigate",
+    "fortinse"
+   ],
+   "sells": 1.0,
+   "search": [
+    "fortianalyzer",
+    "nse 5 fortianalyzer"
+   ],
+   "note": "Build the FortiAnalyzer 7.6 Analyst version. Confirm it is still on the owner's exam list: Fortinet announced a separate NSE 6 FortiAnalyzer 7.6 Administrator exam for late 2026.",
+   "notDuplicate": "FortiAnalyzer Analyst tests log analysis, incidents, reports and playbooks on FortiAnalyzer. FortiGate Administrator tests firewall administration and the FCF tests general security basics. Each is a separate Fortinet exam with its own description."
+  },
+  {
+   "id": "cfer",
+   "name": "CBSPD CFER Certified Flexible Endoscope Reprocessor",
+   "owner": "CBSPD",
+   "region": "US",
+   "engine": "v1",
+   "siblings": [
+    "hspacer",
+    "cbspd",
+    "crcst"
+   ],
+   "sells": 1.0,
+   "search": [
+    "cfer",
+    "flexible endoscope reprocessor"
+   ],
+   "notDuplicate": "CFER is the CBSPD's own exam with its own candidate bulletin and outline. The CER (hspacer) is a different certification from HSPA with a different outline, and cbspd covers the CBSPD's sterile processing technician exam."
+  },
+    {
+      "id": "faaatp",
+      "name": "FAA Airline Transport Pilot Multiengine Airplane (ATM) knowledge test",
+      "owner": "FAA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "faaadx",
+        "faaifr"
+      ],
+      "sells": 1.0,
+      "search": [
+        "airline transport pilot",
+        "atp written"
+      ],
+      "note": "Four-option knowledge questions only; the figure-based performance items are not modelled. Confirm questions and time on the current FAA testing matrix.",
+      "notDuplicate": "The ATM test is for the ATP certificate under 14 CFR 61. The ADX (faaadx) is the dispatcher test under Part 65; the instrument and commercial tests are lower certificates."
+    },
+    {
+      "id": "uscgab",
+      "name": "US Coast Guard Able Seaman deck exam",
+      "owner": "US Coast Guard",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "able seaman",
+        "uscg able seaman"
+      ],
+      "note": "Build from the National Maritime Center exam guide, 46 CFR and the Navigation Rules. Write original questions; do not copy the NMC sample exams."
+    },
+    {
+      "id": "dp700",
+      "name": "Microsoft Fabric Data Engineer Associate (DP-700)",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "pl300"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dp-700",
+        "fabric data engineer"
+      ],
+      "note": "Confirm on Microsoft Learn that DP-700 has no retirement date."
+    },
+    {
+      "id": "awsans",
+      "name": "AWS Certified Advanced Networking - Specialty",
+      "owner": "AWS",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "aws advanced networking",
+        "ans-c01"
+      ],
+      "note": "Confirm on the AWS certification page that the exam is still offered and which guide version applies."
+    },
+    {
+      "id": "awsdop",
+      "name": "AWS Certified DevOps Engineer - Professional",
+      "owner": "AWS",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "aws devops engineer",
+        "dop-c02"
+      ],
+      "note": "Confirm on the AWS certification page that the exam is still offered and which guide version applies."
+    },
+    {
+      "id": "gcpdevops",
+      "name": "Google Cloud Professional Cloud DevOps Engineer",
+      "owner": "Google Cloud",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "gcpace"
+      ],
+      "sells": 1.0,
+      "search": [
+        "google cloud devops engineer"
+      ],
+      "note": "Confirm on the Google Cloud certification page that the exam is still offered."
+    },
+    {
+      "id": "dp600",
+      "name": "Microsoft DP-600: Fabric Analytics Engineer Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "dp700"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dp-600",
+        "fabric analytics engineer"
+      ],
+      "note": "Confirm on Microsoft Learn that the exam is still offered and use the current skills outline. Its skills are semantic models, DAX and analytics; DP-700 covers data engineering."
+    },
+    {
+      "id": "sc401",
+      "name": "Microsoft SC-401: Information Security Administrator Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "sc-401",
+        "information security administrator"
+      ],
+      "notDuplicate": "The match is an Australian security guard licence course. SC-401 is a Microsoft Purview exam on data protection, retention and insider risk.",
+      "note": "Successor of the retired SC-400. Confirm on Microsoft Learn that the exam is still offered and use the current skills outline."
+    },
+    {
+      "id": "faacfii",
+      "name": "FAA Flight Instructor Instrument Airplane (FII) Knowledge Test",
+      "owner": "FAA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "faaifr",
+        "faafoi"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cfii",
+        "flight instructor instrument",
+        "fii"
+      ],
+      "note": "Confirm the test code, question count and standard (FAA-S-8081-9E or its successor) on faa.gov."
+    },
+    {
+      "id": "uscgoiler",
+      "name": "USCG QMED Oiler (Q804 and Q805)",
+      "owner": "US Coast Guard National Maritime Center",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "uscgab"
+      ],
+      "sells": 1.0,
+      "search": [
+        "qmed oiler",
+        "qmed"
+      ],
+      "note": "Confirm the two modules, question counts and pass mark on the National Maritime Center site. Never copy its posted sample questions."
+    },
+    {
+      "id": "az700",
+      "name": "Microsoft AZ-700: Azure Network Engineer Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az104"
+      ],
+      "sells": 1.0,
+      "search": [
+        "az-700",
+        "azure network engineer"
+      ],
+      "note": "Not on Microsoft's retirement list on 2026-12-22. Use the skills outline of July 27, 2026."
+    },
+    {
+      "id": "az140",
+      "name": "Microsoft AZ-140: Azure Virtual Desktop Specialty",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az104"
+      ],
+      "sells": 1.0,
+      "search": [
+        "az-140",
+        "azure virtual desktop"
+      ],
+      "note": "Not on Microsoft's retirement list on 2026-12-22. Use the skills outline of July 20, 2026."
+    },
+    {
+      "id": "dp300",
+      "name": "Microsoft DP-300: Azure Database Administrator Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az104"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dp-300",
+        "azure database administrator"
+      ],
+      "note": "Not on Microsoft's retirement list on 2026-12-22. Use the skills outline of October 27, 2026."
+    },
+    {
+      "id": "ms700",
+      "name": "Microsoft MS-700: Teams Administrator Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "az104"
+      ],
+      "sells": 1.0,
+      "search": [
+        "ms-700",
+        "teams administrator"
+      ],
+      "note": "Not on Microsoft's retirement list on 2026-12-22. Use the skills outline of October 27, 2026."
+    },
+    {
+      "id": "gh900",
+      "name": "GitHub Foundations (GH-900)",
+      "owner": "GitHub",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "terraform"
+      ],
+      "sells": 1.0,
+      "search": [
+        "gh-900",
+        "github foundations"
+      ],
+      "note": "Confirm on GitHub or Microsoft Learn that the exam is still offered and use the current outline."
+    },
+    {
+      "id": "gh200",
+      "name": "GitHub Actions (GH-200)",
+      "owner": "GitHub",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "terraform"
+      ],
+      "sells": 1.0,
+      "search": [
+        "gh-200",
+        "github actions certification"
+      ],
+      "note": "Confirm on GitHub or Microsoft Learn that the exam is still offered and use the current outline."
     }
   ]
 }

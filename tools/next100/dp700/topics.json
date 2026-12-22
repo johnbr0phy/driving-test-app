@@ -1,0 +1,271 @@
+{
+ "_": "Topic plan for the DP-700 bank (2026-12-21). Microsoft's study guide lists skills without subdomain weights, so each category's pool is spread over its skill topics in proportion to the facts on the sheet. Groups follow the spec categories (1 MGT, 2 SEC, 3 ORC, 4 ING, 5 TRN, 6 STR, 7 MON, 8 ERR, 9 OPT). tools/fastbuild/check_facts.py --used enforces min and max questions per topic.",
+ "topics": [
+  {
+   "name": "Spark workspace settings",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "domains, OneLake and Airflow settings",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "version control",
+   "group": 1,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "deployment pipelines and database projects",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "workspace and item access",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "row, column and object-level security",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "dynamic data masking",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "OneLake security",
+   "group": 2,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "labels, endorsement and audit",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "choosing an orchestration tool",
+   "group": 3,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "schedules and event triggers",
+   "group": 3,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "parameters and dynamic expressions",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "full and incremental loads",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "choosing a data store",
+   "group": 4,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "OneLake shortcuts",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "mirroring",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "pipeline and warehouse ingestion",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "dimensional model preparation",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "transform, group and aggregate",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "duplicate, missing and late-arriving data",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Eventstream processing",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "native tables, shortcuts and query acceleration",
+   "group": 6,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Spark structured streaming",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "KQL stream processing",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "windowing functions",
+   "group": 6,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "monitoring ingestion and transformation",
+   "group": 7,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "semantic model refresh",
+   "group": 7,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "alerts",
+   "group": 7,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "notebook and Spark errors",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "T-SQL errors",
+   "group": 8,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "pipeline and Dataflow Gen2 errors",
+   "group": 8,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Eventhouse and Eventstream errors",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "OneLake shortcut errors",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Spark performance",
+   "group": 9,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Eventstream and Eventhouse performance",
+   "group": 9,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "lakehouse table optimization",
+   "group": 9,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "warehouse and query performance",
+   "group": 9,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "pipeline performance",
+   "group": 9,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  }
+ ]
+}

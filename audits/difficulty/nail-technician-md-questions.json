@@ -1,0 +1,788 @@
+{
+  "author": "md-bank-author",
+  "novice": "md-novice-reader",
+  "choices": "md-options-only-reader",
+  "reviewer": "md-subject-reviewer",
+  "items": {
+    "NAILMD-INF-002": {
+      "mistakes": {
+        "0": "Swaps the two best known round bacteria and ties strep to clusters",
+        "2": "Reads diplo- as a cluster and not as two cells",
+        "3": "Uses bacilli as a general word for bacteria and not for rods"
+      },
+      "defence": "The stem rules out chains and pairs by shape, but the reader still has to know which Greek prefix means which grouping.",
+      "revision": "e7d005a293acfd72147daa4ff6ccbb83613eff60bed1eb0f35cdf8871f316e2f",
+      "novice": "knowledge",
+      "rule": "Must know the prefix staphylo- means clusters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMD-INF-010": {
+      "mistakes": {
+        "0": "Confuses bleach with lye, another caustic sodium cleaner",
+        "2": "Takes peroxide for bleach because it lightens hair and fabric",
+        "3": "Mixes up baking soda with bleach because both are sodium compounds used for cleaning"
+      },
+      "defence": "Three options are sodium compounds and all four are household chemicals, so the compound behind the word bleach has to be known.",
+      "revision": "eb428bb41d81ed335692e01946caced69e2ecbf4cfba7b89fb39977a030613db",
+      "novice": "knowledge",
+      "rule": "Must know bleach is sodium hypochlorite.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-CHM-013": {
+      "mistakes": {
+        "1": "Assumes the harsh, drying remover solvent must be the one a safer polish drops",
+        "2": "Assumes the strong smelling main polish solvent is the one the label removes",
+        "3": "Confuses butyl acetate with dibutyl phthalate, which is one of the three"
+      },
+      "defence": "All four are real nail product solvents, so the reader must know the members of the trio and which of them is a solvent.",
+      "revision": "f77cb7fd96d7db7b048cfa1611a8211346fd8810dc7903de61811d6b7b990e3e",
+      "novice": "knowledge",
+      "rule": "One has to know that the 3-free trio is toluene, DBP and formaldehyde. All four options are solvent names, and acetone is as tempting to a beginner as toluene because of its harsh reputation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-CHM-014": {
+      "mistakes": {
+        "0": "Swaps MMA and EMA and names the monomer still accepted in acrylics",
+        "2": "Remembers that a methacrylate was advised against but not which one",
+        "3": "Assumes the least familiar methacrylate must be the dangerous one"
+      },
+      "defence": "The options differ only in the prefix, so knowing that some acrylic monomer was advised against does not reach the answer.",
+      "revision": "9895705d9fc855eef6dbb6902197f335d59e842ba11a8be5cbb8fe8612afdb5a",
+      "novice": "knowledge",
+      "rule": "One has to know that liquid methyl methacrylate (MMA), not ethyl, butyl or isobutyl methacrylate, is the monomer the FDA advised against. The four names are parallel.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-INF-014": {
+      "mistakes": {
+        "0": "Thinks not shaving on the same day is enough",
+        "2": "Assumes the skin needs two full days to close after a shave",
+        "3": "Applies a three day wait like the ones given for some skin treatments"
+      },
+      "defence": "A sensible person can guess that a gap is needed but the length is a published figure.",
+      "revision": "03846b77fdc214a5b50839591504279713f4bb9367831b2d0ef3ff026e1e70ad",
+      "novice": "knowledge",
+      "rule": "Must know the AAD figure of 24 hours; 12, 48 and 72 are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-001": {
+      "mistakes": {
+        "1": "Believes salon tools must meet the spore killing level used for surgical sterilizing",
+        "2": "Thinks nail tools need a fungus claim because nail fungus is the usual worry",
+        "3": "Confuses a product that only slows bacteria with one that disinfects"
+      },
+      "defence": "A guesser who picks the most medical sounding word still has sporicidal and fungicidal to exclude, and only the rule does that.",
+      "revision": "a4cfd42598c15a098e4038d31d5d436cb9ad0a1296345ece34e38551a6d833eb",
+      "novice": "knowledge",
+      "rule": "One has to know which disinfectant claim Maryland's wet sanitizer rule names; Tuberculocidal, Fungicidal and Sporicidal all sound like plausible hospital-grade requirements, and the stem gives no word that points to one.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-002": {
+      "mistakes": {
+        "0": "Thinks the rule targets the illnesses clients most often pass on",
+        "1": "Assumes the label must name the common skin bacteria behind salon infections",
+        "2": "Assumes nail fungus is the target because the rule covers nail services"
+      },
+      "defence": "Each option names a germ a salon has reason to fear, so the bloodborne virus claim has to be learned from the rule.",
+      "revision": "892eab95f47501af516e31949b7dacab96e9f1e9cd1964af8e9f6676f1df328b",
+      "novice": "knowledge",
+      "rule": "One has to know which organisms the Maryland rule names for the wet sanitizer disinfectant's label; viruses, fungi and bacteria are all plausible for a nail salon.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-003": {
+      "mistakes": {
+        "1": "Thinks federal labels must be bilingual because many warning signs are",
+        "2": "Confuses the duty to train workers in a way they understand with the label rule",
+        "3": "Assumes the person responsible for the salon chooses the label language"
+      },
+      "defence": "The fair sounding answer is the worker's own language, so the rule itself has to be known.",
+      "revision": "214ecd8c6f6eacde07a11a52bc14a6880a0cd1959450052d43c824c6d18020c5",
+      "novice": "knowledge",
+      "rule": "Must know OSHA requires labels in English; each worker's language is a plausible choice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-004": {
+      "mistakes": {
+        "0": "Ties the count to the number of licensed staff and not to stations in use",
+        "1": "Thinks a shared central sanitizer satisfies the rule",
+        "3": "Counts the closed dry drawer required at each station as a second sanitizer"
+      },
+      "defence": "Several counting units are reasonable, and only the rule says that stations in use decide.",
+      "revision": "a63b7faa478e5ce4640e37f8cd500373d7f15cfdf366df712cb404a20ba1d066",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's required number of wet sanitizers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-005": {
+      "mistakes": {
+        "0": "Reverses the wound and thinks the rule turns on the client's broken skin",
+        "1": "Assumes pedicures need gloves because feet carry fungus",
+        "2": "Applies the product safety advice on monomer contact to the sanitation rule"
+      },
+      "defence": "The client wound option is the natural guess, so the direction of the rule must be known.",
+      "revision": "a2faa29cb1df75fa8bcf8166d7f88b7cf975d9ccb56a4c37919932666f267ed9",
+      "novice": "knowledge",
+      "rule": "Must know Maryland ties latex gloves to the licensee's own open wound; a client's open wound is an equally reasonable choice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-006": {
+      "mistakes": {
+        "1": "Applies the sharps container rule for needles and blades to soft waste",
+        "2": "Applies hospital regulated waste practice to a salon",
+        "3": "Uses the closed container rule for ordinary floor waste"
+      },
+      "defence": "A sharps box and a red bin are both true answers in other settings, so the salon rule has to be known.",
+      "revision": "452b734e0f0851f3dab9f291c4aa03d7b2694fc3ef441d71b6208c21472a9f85",
+      "novice": "knowledge",
+      "rule": "Must know Maryland calls for a sealed double plastic bag; red biohazard bin is the common-sense choice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-MDSAFE-007": {
+      "mistakes": {
+        "0": "Confuses a washable file with a disposable one or an emery board",
+        "2": "Confuses metal bits with sanding bands, which are single use",
+        "3": "Thinks anything that touches the cuticle must be thrown away"
+      },
+      "defence": "All four touch the client, so the reader must separate what can be disinfected from what cannot.",
+      "revision": "f3abb6b5898fde5e3e52a1e21a11d81f5e0b51daaab810ce25856068772d79af",
+      "novice": "knowledge",
+      "rule": "Must know a styptic pencil cannot be disinfected and is barred from reuse; the other items are stated as washable or metal, which helps but still needs knowing what a styptic pencil is.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-008": {
+      "mistakes": {
+        "0": "Applies the spatula rule for creams to oil",
+        "1": "Thinks a throwaway swab is the approved applicator because it is single use",
+        "3": "Assumes a pump is approved because nothing touches the oil in the bottle"
+      },
+      "defence": "Each option avoids contaminating the oil, so hygiene sense does not choose between them.",
+      "revision": "3ae4b49ad89398b67b7c142aee44c9a8eeb1728b8b73b3b6c6b20e0989e91c3b",
+      "novice": "knowledge",
+      "rule": "Must know the rule names a dropper; a pump bottle is just as sanitary.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-009": {
+      "mistakes": {
+        "0": "Carries the tuberculocidal wording for the wet sanitizer over to a wipe",
+        "1": "Thinks alcohol is the approved finish for tools that cannot get wet",
+        "2": "Believes ultraviolet cabinets disinfect tools"
+      },
+      "defence": "All four are used on tools somewhere, so the named method must be known.",
+      "revision": "db21bbbf244e70e951ea477367171c7f86f4b06de754b7a01d3f8b46b33b2d9d",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's rule for non-immersible implements is an EPA-registered antimicrobial spray; the tuberculocidal wipe and alcohol are very plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-010": {
+      "mistakes": {
+        "1": "Confuses changing the solution with disinfecting basins after each client",
+        "2": "Assumes the daily change on many product labels is the state rule",
+        "3": "Thinks the solution is only part of a weekly cleaning routine"
+      },
+      "defence": "The daily change is widely taught, so a reader has to know that Maryland's wording turns on condition.",
+      "revision": "8fea4e16bc6d857b7af7c514d54374ef0f12db6b3137a57ecef21f9b34d86ad4",
+      "novice": "knowledge",
+      "rule": "One has to know the rule's exact trigger for changing table disinfectant; daily, after every client, and when dirty, cloudy or bloody all sound reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-011": {
+      "mistakes": {
+        "0": "Assumes the corrosive primer is what triggers the rule",
+        "2": "Thinks the trigger is vapor or splash while mixing monomer",
+        "3": "Thinks acetone splash is what the goggles are for"
+      },
+      "defence": "Chemical splash is the obvious eye danger, so the filing trigger is not a common sense pick.",
+      "revision": "db23cd3b312dec9133bbb6e4629ed2d33d520c9101130c1c8abd42171b4a48c1",
+      "novice": "knowledge",
+      "rule": "Must know Maryland names clipping or filing the acrylic; mixing liquid and acid primer are also plausible splash risks.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-MDSAFE-012": {
+      "mistakes": {
+        "0": "Thinks a cover is as good as an air-tight seal",
+        "1": "Confuses hospital style wrapped packs with the salon rule",
+        "3": "Believes an ultraviolet cabinet is an approved store for clean tools"
+      },
+      "defence": "Covered, wrapped and ultraviolet storage all sound clean, so the rule's term has to be recalled.",
+      "revision": "ccc7e338098a5667a990d4c8dd371562b22bf765d2b157e2cbaa13ba65b391d8",
+      "novice": "knowledge",
+      "rule": "One has to know the second storage place the rule names; air-tight container, UV cabinet and covered tray all sound sensible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-013": {
+      "mistakes": {
+        "0": "Uses a short contact time like those on fast acting wipes",
+        "1": "Assumes a five minute soak is the usual default",
+        "2": "Uses the longer soak advised for heavily soiled tools"
+      },
+      "defence": "Any of the four could be a contact time, so the EPA default has to be known.",
+      "revision": "75f46a58b1e9c3688e4772c842594528d69f12efb986f6a3a50786559b8cdcd2",
+      "novice": "knowledge",
+      "rule": "Must know EPA's default contact time of 10 minutes.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILMD-MDSAFE-014": {
+      "mistakes": {
+        "1": "Merges the parts cleaning with the disinfecting done after every client",
+        "2": "Confuses it with the weekly bleach flush that some states require",
+        "3": "Treats the screen like a building air filter on a monthly schedule"
+      },
+      "defence": "A cautious guesser goes for after each client, so the split between client and nightly steps must be known.",
+      "revision": "8de553db70b2ca71a49c32559d1762b1cbd3bc427523e3370299d93f4fe411bc",
+      "novice": "knowledge",
+      "rule": "Must know EPA schedules screen and jet cleaning nightly or at another interval; after each client is equally plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-015": {
+      "mistakes": {
+        "0": "Trusts latex because medical gloves were long made of it",
+        "2": "Thinks vinyl is the safe choice for people avoiding latex and so for chemicals",
+        "3": "Assumes a plastic film glove blocks solvents"
+      },
+      "defence": "All are common disposable gloves, and the difference is chemical resistance, which must be learned.",
+      "revision": "418c7b91397fae5293b60adae9b73688656313fc8f60a5ec99e8498be98f4ac4",
+      "novice": "knowledge",
+      "rule": "Must know nitrile is recommended; it is a familiar glove material but latex and vinyl remain plausible to a novice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-MDSAFE-016": {
+      "mistakes": {
+        "0": "Thinks a surgical mask filters filing dust like a dust mask",
+        "1": "Thinks the mask blocks odors and fumes while fine dust slips by",
+        "3": "Believes any mask over the nose protects from everything in the air"
+      },
+      "defence": "Most people credit the mask with stopping dust, so the correct answer goes against the everyday belief.",
+      "revision": "e3e1c36997914c68227cfdd563c75a94bb1622a6255741e5fc5ed8a1583a50c7",
+      "novice": "knowledge",
+      "rule": "One has to know EPA's statement on whether a surgical mask gives any protection against dust as well as none against vapors; neither versus dust-only is a real choice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-017": {
+      "mistakes": {
+        "0": "Thinks charcoal traps vapor and then releases it again",
+        "1": "Thinks exhaust pulls the vapor past the worker's face",
+        "2": "Assumes a vented table blows dust back at the client"
+      },
+      "defence": "Ozone units are sold as air purifiers, so a reader must know that they add a lung irritant.",
+      "revision": "c0b36bea18b55631cf77f9fe7af5292e5496c03f56b4a7e55ebb2eb6183c699a",
+      "novice": "knowledge",
+      "rule": "Must know ozone generators are the discouraged device; the other three sound helpful but a beginner cannot be certain which is harmful without knowing ozone is a lung irritant.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-018": {
+      "mistakes": {
+        "1": "Thinks it is due within the first working week",
+        "2": "Assumes a one month period like many new hire deadlines",
+        "3": "Assumes it follows a 90 day probation period"
+      },
+      "defence": "All are ordinary workplace deadlines, so the number has to be learned.",
+      "revision": "7eeb1fbf188037a9234047b69f42d20128a7e3427a060ce1b3dbf4bcfac3649a",
+      "novice": "knowledge",
+      "rule": "One has to know that OSHA's deadline for offering the hepatitis B vaccine is 10 working days from initial assignment; 5, 10, 30 and 90 are all believable deadlines and order gives no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-019": {
+      "mistakes": {
+        "0": "Reverses the order and ranks warning above danger",
+        "2": "Uses the caution word from older or pesticide labels",
+        "3": "Thinks of the poison marking on pesticide or household labels"
+      },
+      "defence": "Every option is a word seen on labels, and the standard alone fixes the pair and its order.",
+      "revision": "39528f06394407ae5710fc67ce7b0e796e11f318de4395c12068217b4e1d9e13",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses Danger for the more severe and Warning for the less severe.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-020": {
+      "mistakes": {
+        "0": "Thinks gloves and goggles belong with safe handling instructions",
+        "1": "Looks for protection beside the health effects it prevents",
+        "3": "Confuses protecting the worker beforehand with treating exposure"
+      },
+      "defence": "The shortened heading does not say protective equipment, and handling and storage is a believable home for it.",
+      "revision": "09436d4c7f3defa53da6db0fe55b3fa9b565dd4037872cdeba0265eecd4af641",
+      "novice": "knowledge",
+      "rule": "One has to know the SDS section numbering: Section 7 (handling and storage) is a believable home for protective equipment alongside Section 8, even though 'protective' loosely suggests 'Exposure controls'.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-021": {
+      "mistakes": {
+        "0": "Thinks an even mix with water is the usual dilution",
+        "1": "Assumes the stronger retail alcohol disinfects better",
+        "2": "Believes undiluted alcohol must kill the most germs"
+      },
+      "defence": "Common sense says stronger is better, which leads away from the answer.",
+      "revision": "dd0936cc5b4aec30ff40a18bd973cd80f1c67dd207ded11b2b389855bf133244",
+      "novice": "knowledge",
+      "rule": "Must know about 70% alcohol; it is widely familiar from rubbing alcohol but is still a fact to know.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-022": {
+      "mistakes": {
+        "1": "Thinks that a tool touching the skin makes the contact direct",
+        "2": "Confuses spread on a tool with spread by coughs and sneezes",
+        "3": "Thinks a vector is anything that carries a germ, including a tool"
+      },
+      "defence": "The nipper physically touches the client, so direct contact is a strong wrong pick without the definition.",
+      "revision": "eead2ec911f78dc99556d8410ec7dec5fbf42d367a3ff387c709b50c6654b6ae",
+      "novice": "knowledge",
+      "rule": "Must know that spread via a contaminated object is indirect contact; direct contact is the tempting error.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-023": {
+      "mistakes": {
+        "0": "Extends the ban on taking cream out with the fingers to the technician's hand",
+        "2": "Thinks touching the container is what contaminates the cream",
+        "3": "Thinks the cream may not be set down in any second container"
+      },
+      "defence": "The reader has to know that the client's skin is the contamination source the rule addresses.",
+      "revision": "ffd3c8d0882d53ec4f2a9e6767b48928daf92e55ec8e6ab5aeb6021936b77270",
+      "novice": "knowledge",
+      "rule": "Must know the spatula must not touch the client's skin, or reason about cross-contamination of a dipped spatula; the palm option is a near duplicate of client's skin so some hygiene understanding is needed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-MDSAFE-024": {
+      "mistakes": {
+        "0": "Suspects propylene glycol because it is the glycol most often seen on cosmetic labels and blamed for irritation",
+        "1": "Links the poison in antifreeze with formaldehyde, another known poison",
+        "3": "Assumes any glycol on a label is a form of formaldehyde and cannot tell which"
+      },
+      "defence": "The names differ only in the prefix, so the reader has to know which glycol is formaldehyde in water.",
+      "revision": "8b1f75c09d44f5514e1f9bfd977df069875131955a4adeeb17a9e0222432bf2e",
+      "novice": "knowledge",
+      "rule": "One has to know that methylene glycol is the hydrated form of formaldehyde. All four options are parallel glycols, and ethylene glycol's toxic reputation pulls a guesser away.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDSAFE-025": {
+      "mistakes": {
+        "0": "Thinks soaking the basin is enough and forgets the pipes and jets",
+        "1": "Uses the wipe or spray method suited to a simple basin",
+        "2": "Thinks the jet openings are the only parts that need disinfecting"
+      },
+      "defence": "Option A is almost the same procedure, so the reader must know why the pump has to run.",
+      "revision": "fa02997d22f3b2a1cd83e178d79a9bf00b926f23b32df36845b053bc70bb6573",
+      "novice": "knowledge",
+      "rule": "Must know disinfectant has to circulate through the jets by running the unit; the choice between standing and running takes procedure knowledge, though running a whirlpool is somewhat intuitive.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-DIS-001": {
+      "mistakes": {
+        "1": "Confuses lengthwise ridges and splitting with crosswise grooves",
+        "2": "Confuses cuticle or scar growth over the plate with a groove",
+        "3": "Confuses the spoon shaped dip with a groove across the plate"
+      },
+      "defence": "All four are true nail condition names and the stem holds no word that points to Beau.",
+      "revision": "52448c7706a687336deb4f93599d4a479f8e0eb554f56c47adb9e63b7be6d70e",
+      "novice": "knowledge",
+      "rule": "Must know the name Beau's lines.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-DIS-002": {
+      "mistakes": {
+        "0": "Believes nails are weak or misshapen for want of calcium",
+        "2": "Links biotin supplements for brittle nails with every nail fault",
+        "3": "Links zinc with white spots and other nail changes"
+      },
+      "defence": "Calcium and biotin are the popular nail nutrients, so a guess tends to go wrong.",
+      "revision": "9b2d6eef584bc1621407ec0dd8c6ebbeb38374a6f604ca83d45ac8339274c8ec",
+      "novice": "knowledge",
+      "rule": "Must know koilonychia is linked to iron deficiency.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMD-DIS-012": {
+      "mistakes": {
+        "0": "Blames any uneven nail surface on fungus",
+        "1": "Confuses pits with the spoon shape of low iron",
+        "2": "Thinks poor blood flow starves the plate and leaves dents"
+      },
+      "defence": "Fungus is the first thing most people think of, so the link to a skin disease has to be known.",
+      "revision": "481cd0e3c0f5f697b6824098b085b8843c8c24454e0e87f499e2c24132bb77e7",
+      "novice": "knowledge",
+      "rule": "Must know nail pitting is typical of psoriasis.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-DIS-011": {
+      "mistakes": {
+        "0": "Confuses a plantar wart with athlete's foot",
+        "1": "Thinks a rough sore growth on the foot is a bacterial infection",
+        "3": "Thinks the dark dots in a wart are something living in the skin"
+      },
+      "defence": "Foot problems are commonly put down to fungus, so the viral cause must be known.",
+      "revision": "9ffdd9cd3cac388203d2f1d67f2f4a4fa9ccfac34119c9ec0482cd1a94551b84",
+      "novice": "knowledge",
+      "rule": "Must know that warts, including plantar warts, are viral; fungus is a tempting foot-related choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-STR-016": {
+      "mistakes": {
+        "0": "Picks the outer horny layer because it is thickest on the soles",
+        "1": "Confuses the spinosum with an extra layer that adds strength",
+        "2": "Confuses the granulosum, the layer next to it, with the extra layer"
+      },
+      "defence": "All options are true epidermal layers, and the corneum is tempting because it does thicken on the soles.",
+      "revision": "e329da7c45d6ac3ace0df389499785adc7d0d2fd616b754c88522d832d2c29ad",
+      "novice": "knowledge",
+      "rule": "Must know stratum lucidum is found only in thick skin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDCON-001": {
+      "mistakes": {
+        "1": "Links every nail change with low iron",
+        "2": "Assumes poor absorption of food stops nail growth and yellows the nail",
+        "3": "Confuses the pitted nails of alopecia areata with yellow nails"
+      },
+      "defence": "Lungs seem unrelated to nails, so the link is learned and not guessed.",
+      "revision": "6c609feaa7db8b33c8381aa8afac902a2103a1e7ac5f10147c47cbb6fb9629e8",
+      "novice": "knowledge",
+      "rule": "One has to know the AAD link between yellow, thickened, slow-growing nails and lung disease; the other conditions are equally plausible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-MDCON-002": {
+      "mistakes": {
+        "0": "Uses the 24 hour patch test known from hair color",
+        "2": "Uses the 48 hour patch test known from tints and adhesives",
+        "3": "Doubles the wait or takes the two weeks tied to a lingering reaction"
+      },
+      "defence": "The usual beauty patch test is 24 to 48 hours, which leads a guesser away from 7 days.",
+      "revision": "46968311fcdf65b9900d4dc4df3d2d2106fd111c1d39c9590f2c7826a6f95ffd",
+      "novice": "knowledge",
+      "rule": "Must know the AAD waiting period for dip powder; 24 hours, 48 hours, 7 and 14 days are all plausible patch-test waits.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDCON-003": {
+      "mistakes": {
+        "0": "Confuses shedding of the whole nail from its root with lifting off the bed",
+        "1": "Confuses a thick, claw-like nail with a lifted one",
+        "3": "Confuses lengthwise splitting of the plate with separation from the bed"
+      },
+      "defence": "All options begin with onycho-, so the ending has to be known.",
+      "revision": "165e9676809896053c14442693a5817ea853d71320ebe8482fc376a7fdafb7b8",
+      "novice": "knowledge",
+      "rule": "Must know the term onycholysis among four similar onycho- terms (lysis as loosening is medical vocabulary).",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDCON-004": {
+      "mistakes": {
+        "0": "Thinks bitten nails cannot take an enhancement, though they are often covered this way",
+        "1": "Thinks a short plate leaves nothing for the product to hold",
+        "2": "Assumes staining always means an infection that must not be covered"
+      },
+      "defence": "Enhancements are sold as strength for brittle nails, so the popular belief runs against the answer.",
+      "revision": "539758d13e2b0aabf3627d443aebdfa362c1ff7eece00a3415ef31a5c333cade",
+      "novice": "knowledge",
+      "rule": "Must know the AAD names brittle nails; bitten nails is also believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMD-MDCON-005": {
+      "mistakes": {
+        "1": "Swaps the prefixes and puts the eponychium under the free edge",
+        "2": "Confuses the skin around the nail with the skin under its tip",
+        "3": "Confuses the pale half moon at the base with the free edge area"
+      },
+      "defence": "Three options share the ending -onychium, so the prefix has to be known.",
+      "revision": "94625ac001f0715c2008486f135baf0776b6c51cf713e18bccced8eee085bd20",
+      "novice": "knowledge",
+      "rule": "Must know hyponychium among nail anatomy terms.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-MDCON-006": {
+      "mistakes": {
+        "0": "Believes the old salon name nail mold for a green nail",
+        "2": "Confuses the color with a yeast or fungal nail infection",
+        "3": "Assumes an infection that spreads between clients is viral"
+      },
+      "defence": "Green nails are popularly called mold, so the common belief gives the wrong answer.",
+      "revision": "bf144af0e169cfc1f645a07aea4b952201b9932546d44aef123e2699d4bac946",
+      "novice": "knowledge",
+      "rule": "Must know greenish black nail infection is bacterial (Pseudomonas); mold and yeast are tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-MAN-011": {
+      "mistakes": {
+        "0": "Confuses kneading with gliding",
+        "1": "Thinks rubbing the hand warm is the opening stroke",
+        "3": "Does not know that tapotement means tapping"
+      },
+      "defence": "The French terms do not describe themselves, so the stroke names must be learned.",
+      "revision": "c11fa3fe96b928a275f481fb05e7b377da4d207181660a64cb8dab5a3d531ce9",
+      "novice": "knowledge",
+      "rule": "Must know the massage term effleurage for gliding strokes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMD-MAN-012": {
+      "mistakes": {
+        "0": "Confuses kneading and squeezing with rubbing",
+        "1": "Confuses tapping strokes with rubbing",
+        "2": "Confuses fine shaking with small circular movement"
+      },
+      "defence": "Everyday sense links friction with rubbing, but the reader still has to separate it from petrissage, which is also deep.",
+      "revision": "71649c9dffb2e7e195ee8096787f711cefff4d10ab5e6f1e7278348ff2d3d1e2",
+      "novice": "knowledge",
+      "rule": "Must know the massage term friction, though rubbing and friction are close in everyday meaning; petrissage competes for a novice who has heard the French terms.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILMD-MDSKIN-001": {
+      "mistakes": {
+        "0": "Assumes a tool barred from nail work may not be kept in the salon either",
+        "1": "Thinks medical equipment is banned from the premises altogether",
+        "3": "Assumes a device banned for face lifts may not be owned by a salon"
+      },
+      "defence": "All four are restricted, so knowing that the blade is unsafe is not enough without the possession wording.",
+      "revision": "b4cb5732e977598bbc25cc4e4af97315a072fc1a5d1fe3053155b1afd3f54863",
+      "novice": "knowledge",
+      "rule": "One has to know which restricted item Maryland also bans from being possessed; the Credo blade and the modified hobby drill both sound like things a salon could be forbidden to keep.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMD-MDSKIN-002": {
+      "mistakes": {
+        "0": "Skips the plastic layer and goes straight to the cloth mitt",
+        "1": "Thinks towels go directly over the wax to hold the heat",
+        "2": "Thinks lotion goes over the wax, when it is used on the skin at another stage"
+      },
+      "defence": "Mitts and towels are both used in the service, so the order must be known.",
+      "revision": "93b91245cc855a5a8cfc8a85db36cf13e73433c9962a2c8854b6155e3823dacf",
+      "novice": "knowledge",
+      "rule": "Must know the order of paraffin steps, plastic covering before mitts; cloth mitts is tempting.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILMD-MDSKIN-003": {
+      "mistakes": {
+        "1": "Thinks salon peels may loosen only the dead surface layer",
+        "2": "Puts the limit one layer too deep and thinks salons may work in the dermis",
+        "3": "Thinks only peels that pass all the skin layers are medical"
+      },
+      "defence": "All are skin layers in order of depth, so the legal line has to be known.",
+      "revision": "4703042f3def7d4e60682d37d379955de411aa2bd09a6ce0e14150ca3bcf88ee",
+      "novice": "knowledge",
+      "rule": "Must know Maryland draws the line at the stratum corneum; epidermis is the tempting choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDSKIN-004": {
+      "mistakes": {
+        "0": "Thinks ordinary hand washing satisfies the paraffin rule",
+        "2": "Follows the spa habit of applying lotion first and takes it as the rule",
+        "3": "Thinks skin must be softened by soaking as in a manicure"
+      },
+      "defence": "Washing is the natural guess, and the rule asks for more than that.",
+      "revision": "30d3dc43abb5166b1f4d0442a0f8d1ad80df6e3a28675674dbc1be460421e5b8",
+      "novice": "knowledge",
+      "rule": "One has to know which hand preparation Maryland requires before a paraffin dip: washing with soap and water, soaking and disinfecting all sound like reasonable hygiene steps, so the stem and options do not settle it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILMD-MAN-029": {
+      "mistakes": {
+        "1": "Thinks the massage loosens the hand before the soak",
+        "2": "Thinks the massage is a finishing treat once the polish is dry",
+        "3": "Thinks the service opens with a massage to relax the client"
+      },
+      "defence": "Each position is a believable place for a massage, so the order of the procedure must be known.",
+      "revision": "8fcb98ca9f0ac0f44795b7f0536e920d06c02af6cd8292389339855c73fad05b",
+      "novice": "knowledge",
+      "rule": "Must know where massage sits in the manicure sequence, after cuticle work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MAN-030": {
+      "mistakes": {
+        "0": "Reverses the direction and files outward",
+        "2": "Thinks a sawing motion is fine because it is quicker",
+        "3": "Thinks filing from beneath seals the free edge"
+      },
+      "defence": "Most people saw back and forth at home, so the trade direction has to be learned.",
+      "revision": "6052c12d263b85e93bc317733d59244affbab3292681524fe1222a122e4cd52d",
+      "novice": "knowledge",
+      "rule": "Must know to file from each corner in to the center.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-CHM-019": {
+      "mistakes": {
+        "0": "Confuses nail glue with gel that cures under a lamp",
+        "1": "Confuses the solvent that removes glue with what sets it",
+        "3": "Thinks glue sets by drying out"
+      },
+      "defence": "People expect glue to dry, so moisture as the trigger runs against intuition.",
+      "revision": "30b86574face9bb3eade8319c4066658c4312990810faffa6b4b405652029b98",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures with moisture; UV light is a tempting error.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMD-CHM-012": {
+      "mistakes": {
+        "0": "Knows toluene as one of the toxic trio but mixes up its role as solvent with the hardening one",
+        "1": "Swaps the plasticizer, which keeps polish flexible, with the ingredient that hardens",
+        "2": "Thinks the solvent that lets polish dry hard is what hardens the nail itself"
+      },
+      "defence": "All four are real nail product chemicals and three share the toxic trio reputation, so the reader must know which one reacts with keratin.",
+      "revision": "7cae81e0bf18d7df761c6c787d881cc4c228083327a33b3967f60d8bdf22b455",
+      "novice": "knowledge",
+      "rule": "One has to know that formaldehyde cross-links keratin, while ethyl acetate and toluene are solvents and DBP is a plasticizer. The stem wording does not point to any option.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMD-CON-011": {
+      "mistakes": {
+        "0": "Confuses fills with a weekly polish change",
+        "1": "Thinks a set lasts as long as a haircut before upkeep",
+        "3": "Thinks a fill waits until the nail has nearly grown out"
+      },
+      "defence": "A guess must fit nail growth, and the published interval has to be known to exclude 4 to 6 weeks.",
+      "revision": "ad8ed0e0beba4fd246055e3406d4470ae7d22c1077c0dc9384b5058a3c2f71d4",
+      "novice": "knowledge",
+      "rule": "Must know the AAD touch-up interval is 2 to 3 weeks; 4 to 6 weeks is just as believable.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILMD-CHM-011": {
+      "mistakes": {
+        "0": "Confuses the plasticizer with a fast evaporating solvent such as ethyl acetate",
+        "1": "Takes the phthalate for a pigment or dye",
+        "3": "Confuses a plasticizer, which softens the film, with a thickener that adds body"
+      },
+      "defence": "The stem names the chemical but not its job, and quicker drying is an equally natural wish for a polish, so the plasticizer role must be known.",
+      "revision": "ad6f8f1220bcc2d7ce2c3e88891eb80776201f325dcfa5dc0f5230c9c21035a3",
+      "novice": "knowledge",
+      "rule": "One has to know that DBP is a plasticizer that keeps the film flexible so it does not crack or chip. Thicker film, faster drying and deeper color are also believable polish functions, though chipping is the likeliest blind guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILMD-MDNAIL-001": {
+      "mistakes": {
+        "0": "Thinks a fine band is allowed for smoothing the natural plate",
+        "1": "Thinks a thick toenail is strong enough for the band",
+        "3": "Confuses electric file bands with a foot file for calluses"
+      },
+      "defence": "Bands are in practice used on all four surfaces, so the legal limit has to be known.",
+      "revision": "57590dee4df919ce79675a9dc025603fc042e5c4efd6def91f215c6ef6b5a21c",
+      "novice": "knowledge",
+      "rule": "Must know Maryland limits sanding bands to artificial product; natural nail surfaces are distractors.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILMD-MDNAIL-002": {
+      "mistakes": {
+        "0": "Confuses the 7 day wait after a one nail trial with the recovery wait",
+        "1": "Takes the 2 weeks tied to skin reactions as the recovery wait",
+        "2": "Thinks the thinned part must largely grow out first"
+      },
+      "defence": "One and two weeks appear in nearby advice, so the recovery period must be known on its own.",
+      "revision": "ab68e5f959cbc6bf08a05aa07127469625485cc89e4ab6caee2079fe8e66e3f9",
+      "novice": "knowledge",
+      "rule": "One has to know the specific rest interval in the AAD dip powder guidance; one week, two weeks, one month and three months are all reasonable waits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILMD-MDNAIL-003": {
+      "mistakes": {
+        "1": "Blames the dye because the color is what can be seen",
+        "2": "Applies the usual cause of cosmetic allergy to dip powder",
+        "3": "Assumes preservatives are the allergen, as in lotions"
+      },
+      "defence": "Fragrance and preservatives are the well known cosmetic allergens, so the general rule misleads here.",
+      "revision": "2d75d0c72976dccb829b8403d55b89e3c67416bfd8a30a976d49cf41acb76f2a",
+      "novice": "knowledge",
+      "rule": "One has to know that the AAD blames the adhesives for dip powder allergies; pigments, fragrances and preservatives are all common cosmetic allergens a beginner could equally pick.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMD-MDNAIL-004": {
+      "mistakes": {
+        "0": "Uses the lower figure found in many daily moisturizers",
+        "2": "Thinks lamp exposure calls for the highest common figure",
+        "3": "Thinks a short time under the lamp needs only light protection"
+      },
+      "defence": "All are SPF values sold in shops, so the recommended minimum has to be known.",
+      "revision": "852595ab387a8e0ffcf163a9510d2ea34c6d1bcce84ceb233678e96c0db5426f",
+      "novice": "knowledge",
+      "rule": "Must know the AAD threshold is SPF 30; 15 and 50 are plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILMD-MDNAIL-005": {
+      "mistakes": {
+        "0": "Assumes less UV must mean a slower cure",
+        "1": "Assumes a faster cure must come from more UV",
+        "3": "Reverses both facts and treats the older UV lamp as the milder one"
+      },
+      "defence": "Ordinary reasoning links speed with more radiation, so the pairing has to be learned.",
+      "revision": "d9da7b56aabcb575436ab2882b4e7e8e30b6c324a3e02b342e85bc6cbe1cb698",
+      "novice": "knowledge",
+      "rule": "Must know LED lamps emit less UV and cure faster; LED marketing suggests it but more UV with faster cure is also believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILMD-MDNAIL-006": {
+      "mistakes": {
+        "0": "Thinks acid primer solves the adhesion, as with other acrylics",
+        "1": "Confuses acrylic monomer with lamp cured gel",
+        "2": "Applies gel preparation steps to MMA acrylic"
+      },
+      "defence": "The other options are normal adhesion steps, so the known fault of MMA must be recalled.",
+      "revision": "5b0199d429eb7d07534a1b389d1787dcedd9b2b81d4073c91608c0b42af20735",
+      "novice": "knowledge",
+      "rule": "Must know EPA says MMA needs heavy etching or filing to adhere; acid primer is a very tempting alternative.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILMD-MDNAIL-007": {
+      "mistakes": {
+        "1": "Confuses weeks with months or judges by how soon nails need cutting",
+        "2": "Thinks half the time is enough because fingernails seem to grow fast",
+        "3": "Gives the toenail figure for a fingernail"
+      },
+      "defence": "The spread includes the toenail time, so the reader must know which figure is for which nail.",
+      "revision": "3ba0df5ce743554c7d39564b68c183eb6979285cfbaf0d7fbdd5daa6f82a4119",
+      "novice": "knowledge",
+      "rule": "Must know a fingernail takes about 6 months to grow out; 3 and 12 months are plausible.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

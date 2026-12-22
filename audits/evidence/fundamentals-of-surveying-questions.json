@@ -4095,28 +4095,14 @@
       }
     },
     "NCEESFS-GEO-019": {
-      "author": "surveyor-evidence-collector",
+      "author": "citation-refresh-20261222",
       "citations": [
         {
-          "claim": "A legacy US survey foot converts by exactly 1200/3937 meter per foot, whereas the international foot used for new US work since 2023 equals exactly 0.3048 meter.",
-          "url": "https://www.nist.gov/pml/us-surveyfoot",
-          "edition": "NIST U.S. Survey Foot, 2026-12-18",
-          "locator": "NIST U.S. Survey Foot, historical definitions and Important Dates",
-          "quote": "The definition adopted at that time was the one specified by Congress in 1866, as 1 foot = 1200/3937 meter exactly (or 1 foot = 0.304 800 6 meter approximately). In 1959, the relationship of the foot to the meter was officially refined as 1 foot = 0.304 8 meter exactly."
-        },
-        {
-          "claim": "A legacy US survey foot converts by exactly 1200/3937 meter per foot, whereas the international foot used for new US work since 2023 equals exactly 0.3048 meter.",
-          "url": "https://www.nist.gov/pml/us-surveyfoot",
-          "edition": "NIST U.S. Survey Foot, 2026-12-18",
-          "locator": "NIST U.S. Survey Foot, historical definitions and Important Dates",
-          "quote": "To distinguish between these two versions of the foot, the new one was named the “international foot” and the old one the “U.S. survey foot.”"
-        },
-        {
-          "claim": "A legacy US survey foot converts by exactly 1200/3937 meter per foot, whereas the international foot used for new US work since 2023 equals exactly 0.3048 meter.",
-          "url": "https://www.nist.gov/pml/us-surveyfoot",
-          "edition": "NIST U.S. Survey Foot, 2026-12-18",
-          "locator": "NIST U.S. Survey Foot, historical definitions and Important Dates",
-          "quote": "January 1, 2023 - The U.S. survey foot is deemed obsolete and superseded by the international foot (also known as the foot) equal to 0.304 8 meter exactly for all applications."
+          "url": "https://www.dot.state.mn.us/surveying/pdf/sm-manual-2007.pdf",
+          "edition": "Minnesota DOT, Surveying and Mapping Manual, 2007",
+          "locator": "Section 2-4.02, Units of Measure (Linear), PDF page 66",
+          "quote": "The international (S.I.) foot, based upon a redefinition of the meter in 1959, is equivalent to 0.3048 meter. The U.S. Survey Foot, upon which many years of land tenure information and legislation are based, retains the 1893 definition of 1200/3937 meter.",
+          "claim": "A US survey foot is 1200/3937 meter and an international foot is 0.3048 meter."
         }
       ],
       "calculations": [
@@ -4148,9 +4134,9 @@
         }
       ],
       "review": {
-        "revision": "19b9bf5772daf7159b3c88f082210212acd390fb77db1037901cc17f36913e47",
-        "reviewer": "independent-survey-recheck",
-        "reason": "NIST’s historical and international conversions give 12,000 and 11,999.976 m respectively. The 0.024 m difference rules out alternatives one tenth, ten times and one hundred times as large.",
+        "revision": "b9d34acc7053f7e0190e66db8bf3b4f868d9bfb57b4428d88d1ce30d01999af8",
+        "reviewer": "reader-refresh-b-20261222",
+        "reason": "The manual gives 1200/3937 m for the US survey foot and 0.3048 m for the international foot. I recomputed 12,000 m and 11,999.976 m, so the reading is 0.024 m shorter. The other options are the same digits shifted by one or two decimal places. NIST's page confirms both definitions and the legacy status.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -4158,9 +4144,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-18",
+      "verified_on": "2026-12-22",
       "documents": {
-        "https://www.nist.gov/pml/us-surveyfoot": "3ec3d28f3d8a904a72f59b7f55f0d932d59cd4c5286c4613be05af01a79a358f"
+        "https://www.dot.state.mn.us/surveying/pdf/sm-manual-2007.pdf": "913640e6520571b94550c09a3239ce0252e73a1874b1b42e7d914e62e9dcaa2a"
       }
     },
     "NCEESFS-GEO-020": {

@@ -1,0 +1,137 @@
+{
+ "_": "Topic plan for the FAA ATP Multiengine Airplane (ATM) bank (2026-12-21). FAA-S-ACS-11A Area of Operation I lists knowledge elements with no weights, so this spread is Tigertest's own: topics come from the ACS elements and the handbooks, AIM and CFR parts the ACS names. tools/fastbuild/check_facts.py --used enforces min and max questions per topic. No caseShareMin: the knowledge test is mostly direct rule, number and system questions, and the case pattern in check_facts.py looks for patients, not flights.",
+ "topics": [
+  {
+   "name": "Operational control and dispatch",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Alternates and fuel",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Weather minimums and approaches",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Crew qualifications",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Equipment and flight deck rules",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Certificates, Part 91 and NTSB",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Flight time and duty limits",
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "Rest and reserve",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Thunderstorms and wind shear",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Icing and turbulence",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Fog, fronts and stability",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Reports, forecasts and advisories",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  },
+  {
+   "name": "High-speed and swept-wing flight",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Takeoff and landing performance",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Stalls, upsets and energy",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Range, drag and wake",
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "Turbine engines",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Warning systems and airport surface",
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Altitude physiology",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Illusions, CRM and decision-making",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Holding, departures and en route reports",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Approaches and navigation systems",
+   "target": 11,
+   "min": 9,
+   "max": 13
+  }
+ ]
+}

@@ -10,11 +10,12 @@ the `fast-build` skill (`.claude/skills/fast-build/SKILL.md`).
 | `example.spec.json` | A full spec: Red Seal Truck and Transport (`carstruck`) |
 | `example.native.spec.json` | A full native-language spec: the German Jägerprüfung (`dejagd`) |
 | `build_bank.py` | `spec.json` + `q_<segment>.py` files -> the bank JSON (replaces per-exam build.py) |
-| `check_facts.py` | The fact sheet check (`facts.py`): format, counts per category, definitions share, trivia patterns; with `--used`, every question's tag points at a fact |
+| `check_facts.py` | The fact sheet check (`facts.py`): format, counts per category, definitions share, trivia patterns; with `--used`, every question's tag points at a fact; with `--evidence`, every fact has its passage |
+| `review.py` | Every review step that needs no judgement: quote check, readers' packets, scores, changed questions, evidence ledger, both committed records |
 | `WORKFLOW.md` | The whole flow, its gates, why each step exists, and the run log |
 | `check_bank.py` | Build + validator (+ fact sheet with `--require-facts`) + length rank + stem length + sources, quiet on success; `--category` for one category |
 | `scaffold.ts` | `spec.json` -> all app wiring and generated files, idempotent, validates first |
-| `../../.claude/workflows/fast-build-tests.js` | Build -> review (cheaper model) -> fix -> integrate |
+| `../../.claude/workflows/fast-build-tests.js` | The whole flow, one agent per judgement |
 
 Verified on 2026-11-24 against `carstruck`: on the commit before its wiring, the scaffolder wrote
 the same wrappers (since Dec 2026 it writes none: the shared app/[slug] routes serve every

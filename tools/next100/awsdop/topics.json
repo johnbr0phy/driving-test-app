@@ -1,0 +1,160 @@
+{
+ "_": "Topic plan for awsdop (2026-12-21). The DOP-C02 guide lists tasks by domain, not subject matter, so the topics are the in-scope services grouped by the task statements of each domain. Targets sum to each domain's pool (44, 36, 28, 28, 28, 36). A Professional exam: at least 60% of stems are cases. caseShareMin is 0, as on awsdea and az305: check_facts counts a case only when the stem names a person (patient, student, adult), which an AWS stem never does. The builder still writes at least 60% of stems as short cases.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "Pipelines",
+   "group": "SDL",
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "Builds and tests",
+   "group": "SDL",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "Artifacts and images",
+   "group": "SDL",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Instance deployments",
+   "group": "SDL",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Container and serverless deployments",
+   "group": "SDL",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "CloudFormation stacks",
+   "group": "CFG",
+   "target": 18,
+   "min": 14,
+   "max": 22
+  },
+  {
+   "name": "Multi-account provisioning",
+   "group": "CFG",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Fleet automation",
+   "group": "CFG",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Data layer resilience",
+   "group": "RES",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "Load balancing and DNS failover",
+   "group": "RES",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "Disaster recovery",
+   "group": "RES",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "Scaling",
+   "group": "RES",
+   "target": 6,
+   "min": 4,
+   "max": 9
+  },
+  {
+   "name": "Metrics and alarms",
+   "group": "MON",
+   "target": 13,
+   "min": 10,
+   "max": 16
+  },
+  {
+   "name": "Logs",
+   "group": "MON",
+   "target": 8,
+   "min": 5,
+   "max": 11
+  },
+  {
+   "name": "Tracing and audit events",
+   "group": "MON",
+   "target": 7,
+   "min": 5,
+   "max": 10
+  },
+  {
+   "name": "Event routing and queues",
+   "group": "INC",
+   "target": 10,
+   "min": 7,
+   "max": 13
+  },
+  {
+   "name": "Remediation workflows",
+   "group": "INC",
+   "target": 11,
+   "min": 8,
+   "max": 14
+  },
+  {
+   "name": "Failure analysis",
+   "group": "INC",
+   "target": 7,
+   "min": 4,
+   "max": 10
+  },
+  {
+   "name": "Identity at scale",
+   "group": "SEC",
+   "target": 15,
+   "min": 11,
+   "max": 18
+  },
+  {
+   "name": "Secrets, keys and certificates",
+   "group": "SEC",
+   "target": 9,
+   "min": 6,
+   "max": 12
+  },
+  {
+   "name": "Network and threat detection",
+   "group": "SEC",
+   "target": 5,
+   "min": 3,
+   "max": 8
+  },
+  {
+   "name": "Audit and compliance",
+   "group": "SEC",
+   "target": 7,
+   "min": 4,
+   "max": 9
+  }
+ ]
+}

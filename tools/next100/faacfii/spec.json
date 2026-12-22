@@ -1,0 +1,280 @@
+{
+ "id": "faacfii",
+ "stateCode": "FAACFII",
+ "idBase": "auto",
+ "slug": "/faa-flight-instructor-instrument",
+ "landingPath": "/faa-flight-instructor-instrument-practice-test",
+ "bankFile": "data/faa-flight-instructor-instrument-questions.json",
+ "sourcesDir": "tools/next100/faacfii",
+ "name": "FAA Flight Instructor Instrument Practice Test",
+ "shortName": "FAA CFII",
+ "examLabel": "FII knowledge test",
+ "fullName": "FAA Flight Instructor Instrument Airplane (FII) Knowledge Test",
+ "questionIdPrefix": "FAACFII-",
+ "icon": "plane",
+ "passPct": 70,
+ "testCount": 4,
+ "questionsPerTest": 50,
+ "blueprintComment": "FAA FII knowledge test, Airman Knowledge Testing Matrix revised September 25, 2026: 50 questions, 2.5 hours, 70% to pass. FAA-S-8081-9E (November 2023) Areas of Operation II to X list the tasks (flight instruments and navigation equipment, aeromedical factors, regulations and publications, logbook entries, weather information, ATC clearances and procedures, navigation aids, instrument approach procedures, emergency operations) and give no weights. The split of 50 across seven groups is editorial: REG 13, INS 7, WXR 7, NAV 6, ATC 8, APP 6, HUM 3.",
+ "categories": [
+  {
+   "key": "faacfiiReg",
+   "label": "Regulations, endorsements and instructor duties",
+   "perTest": 13,
+   "segment": "REG"
+  },
+  {
+   "key": "faacfiiIns",
+   "label": "Flight instruments",
+   "perTest": 7,
+   "segment": "INS"
+  },
+  {
+   "key": "faacfiiNav",
+   "label": "Navigation systems",
+   "perTest": 6,
+   "segment": "NAV"
+  },
+  {
+   "key": "faacfiiAtc",
+   "label": "Clearances, departures, en route and holding",
+   "perTest": 8,
+   "segment": "ATC"
+  },
+  {
+   "key": "faacfiiApp",
+   "label": "Arrivals and instrument approaches",
+   "perTest": 6,
+   "segment": "APP"
+  },
+  {
+   "key": "faacfiiWxr",
+   "label": "Weather and weather services",
+   "perTest": 7,
+   "segment": "WXR"
+  },
+  {
+   "key": "faacfiiHum",
+   "label": "Aeromedical factors and emergencies",
+   "perTest": 3,
+   "segment": "HUM"
+  }
+ ],
+ "trainingSets": [
+  {
+   "name": "Regulations and instructor duties",
+   "categories": [
+    "faacfiiReg"
+   ]
+  },
+  {
+   "name": "Instruments and navigation systems",
+   "categories": [
+    "faacfiiIns",
+    "faacfiiNav"
+   ]
+  },
+  {
+   "name": "Clearances, holding and approaches",
+   "categories": [
+    "faacfiiAtc",
+    "faacfiiApp"
+   ]
+  },
+  {
+   "name": "Weather and aeromedical factors",
+   "categories": [
+    "faacfiiWxr",
+    "faacfiiHum"
+   ]
+  }
+ ],
+ "copy": {
+  "guestPrompt": "to save your FAA CFII practice and track every question you miss",
+  "trainingSub": "Four sets that follow the FAA flight instructor instrument standard, from Part 61 instructor rules and Part 91 IFR rules to flight instruments, navigation systems, holding, approaches and weather. Missed questions come back until you master them.",
+  "testsHeading": "Practice tests · 50 questions each, 70% to pass like the FII test",
+  "heroSubs": [
+   "Four training sets, four practice tests. Start with Regulations and instructor duties.",
+   "Master each topic, then test yourself.",
+   "Keep going. Every topic you master shows up on the tests.",
+   "Review your mistakes, then retake any test you have not passed.",
+   "All done. Revisit any topic or retake a test before your FII test."
+  ],
+  "sourceLine": "Original questions based on 14 CFR parts 61 and 91, the Aeronautical Information Manual, FAA advisory circulars and FAA handbooks. For knowledge test practice only, never for flight operations."
+ },
+ "region": "US",
+ "nonDriving": true,
+ "theme": {
+  "hue": 191,
+  "saturation": 80,
+  "lightness": 8,
+  "comment": "FAA Flight Instructor Instrument (FII) theme: deep instrument-panel teal"
+ },
+ "mascot": "faapvt",
+ "catalog": {
+  "blurb": "Practice for the FAA Flight Instructor Instrument Airplane (FII) knowledge test, the CFII written: instructor privileges and endorsements, instrument currency, Part 91 IFR rules, flight instruments, VOR, ILS and GPS, clearances, holding, approaches, weather and aeromedical factors, with the real 70% pass mark.",
+  "org": "Federal Aviation Administration",
+  "group": "Aviation, radio & trade licenses",
+  "aliases": "FAA CFII FII flight instructor instrument airplane knowledge test cfii written cfi-i instrument flight instructor written FAA-S-8081-9",
+  "searchCases": [
+   [
+    "FAA CFII",
+    "US"
+   ],
+   [
+    "cfii written",
+    "US"
+   ],
+   [
+    "flight instructor instrument",
+    "US"
+   ],
+   [
+    "FAA FII knowledge test",
+    "US"
+   ]
+  ],
+  "related": [
+   "faaifr",
+   "faafoi",
+   "faaatp"
+  ]
+ },
+ "shareCard": {
+  "description": "Practice for the FAA Flight Instructor Instrument knowledge test: instructor rules, IFR regulations, instruments, navigation, holding, approaches and weather."
+ },
+ "teacherLed": "a flight instructor instrument ground school",
+ "facts": {
+  "answer": "The FAA Flight Instructor Instrument Airplane knowledge test (test code FII) has 50 questions, a time limit of 2.5 hours and a passing score of 70%. Applicants must be at least 16, and no instructor endorsement is needed to take it. A passed knowledge test counts toward the practical test for 24 calendar months.",
+  "rows": [
+   {
+    "label": "Test code",
+    "value": "FII"
+   },
+   {
+    "label": "Questions",
+    "value": "50"
+   },
+   {
+    "label": "Time",
+    "value": "2.5 hours"
+   },
+   {
+    "label": "Passing score",
+    "value": "70%"
+   },
+   {
+    "label": "Minimum age",
+    "value": "16"
+   },
+   {
+    "label": "Result valid for",
+    "value": "24 calendar months"
+   }
+  ],
+  "basedOn": "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-8081-9E, checked December 2026",
+  "source": {
+   "name": "FAA Airman Knowledge Testing Matrix",
+   "url": "https://www.faa.gov/training_testing/testing/testing_matrix"
+  }
+ },
+ "landing": {
+  "title": "Free FAA Flight Instructor Instrument (CFII) Practice Test 2026 - FII Written Prep",
+  "metaDescription": "FAA CFII (FII) knowledge test practice: 200 original questions on instructor rules, IFR regulations, instruments, navigation, approaches and weather. Start free.",
+  "description": "Practice for the FAA Flight Instructor Instrument Airplane (FII) knowledge test: 200 original questions on instructor privileges, records and endorsements, instrument currency and the instrument proficiency check, Part 91 IFR rules, flight instruments and their errors, VOR, ILS, GPS and WAAS, clearances, departures, holding, instrument approaches, weather and aeromedical factors. Four 50-question tests with the 70% passing score and an explanation on every question.",
+  "keywords": "FAA CFII practice test, flight instructor instrument knowledge test, FII written test, CFII written exam questions, instrument flight instructor practice questions 2026, FAA FII practice test, CFII knowledge test prep",
+  "currency": "USD",
+  "subtitle": "200 flight instructor instrument questions with the real 70% passing score. Free to start, no account needed.",
+  "featureList": [
+   "200 original FAA CFII practice questions",
+   "4 practice tests of 50 questions with the 70% passing score",
+   "4 training sets by knowledge area",
+   "Instructor rules, IFR regulations, instruments, navigation, approaches and weather",
+   "An explanation for every question"
+  ],
+  "howTrain": "Four training sets by topic, from Regulations and instructor duties to Weather and aeromedical factors. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+  "howTest": "Four 50-question tests, the same length as the FII test, with the same 70% passing score. Every question explains the right answer.",
+  "blueprintHeading": "What the FII knowledge test covers",
+  "blueprintIntro": "The FAA standard for instrument flight instructors (FAA-S-8081-9E) lists the subject areas but publishes no percentages, so the split below is Tigertest's own for a 50-question test. Regulations get the largest share because an instrument instructor answers for Part 61 training, currency and endorsement rules as well as the Part 91 IFR rules.",
+  "contentAreas": [
+   {
+    "name": "Regulations, endorsements and instructor duties",
+    "weight": "13 of 50"
+   },
+   {
+    "name": "Flight instruments",
+    "weight": "7 of 50"
+   },
+   {
+    "name": "Navigation systems",
+    "weight": "6 of 50"
+   },
+   {
+    "name": "Clearances, departures, en route and holding",
+    "weight": "8 of 50"
+   },
+   {
+    "name": "Arrivals and instrument approaches",
+    "weight": "6 of 50"
+   },
+   {
+    "name": "Weather and weather services",
+    "weight": "7 of 50"
+   },
+   {
+    "name": "Aeromedical factors and emergencies",
+    "weight": "3 of 50"
+   }
+  ],
+  "studyHeading": "How to study for the FAA CFII knowledge test",
+  "studyTips": [
+   {
+    "title": "Learn the instructor rules as their own subject",
+    "body": "Much of the test repeats instrument rating material, so the points that separate candidates are the instructor ones: what you may teach with which ratings, what you must record and for how long, and what an instrument proficiency check needs."
+   },
+   {
+    "title": "Trace each instrument to its source",
+    "body": "For every pitot-static and gyro instrument, know what feeds it and what it shows when that feed is blocked or fails. A student will ask you why, and so does the test."
+   },
+   {
+    "title": "Keep the paired numbers together",
+    "body": "Alternate minimums, VOR check tolerances, holding speeds and leg times come in pairs or threes. Learn each set together so the values do not swap under time pressure."
+   },
+   {
+    "title": "Read approach and weather wording slowly",
+    "body": "Many questions turn on one condition, such as whether a clearance limit is an approach fix or which line of minima applies. Find that condition before you compare the options."
+   }
+  ],
+  "faqHeading": "FAA CFII knowledge test questions and answers",
+  "faqs": [
+   {
+    "q": "How many questions are on the FAA Flight Instructor Instrument knowledge test?",
+    "a": "The FAA Airman Knowledge Testing Matrix lists 50 questions for the Flight Instructor Instrument Airplane test, code FII. The FAA may add unscored validation questions, which do not count for or against your score."
+   },
+   {
+    "q": "How long is the FII test and what is the passing score?",
+    "a": "The FAA allows 2.5 hours and the passing score is 70%. On a 50-question test that is 35 correct answers."
+   },
+   {
+    "q": "Do I need an endorsement to take the FII test?",
+    "a": "No. The FAA matrix says the FII test requires no instructor endorsement or other written authorization. You must be at least 16 and show acceptable identification. A retest after a failure does need an endorsement from the instructor who gave the additional training."
+   },
+   {
+    "q": "Is the FII test the same as the added rating test?",
+    "a": "No. Code AIF is a shorter 20-question added rating test for instructors who already hold an instrument rating on a flight instructor certificate in another category of aircraft. This practice follows the full 50-question FII test."
+   },
+   {
+    "q": "Are these the real FAA test questions?",
+    "a": "No. Every question is original and written from the regulations, the Aeronautical Information Manual, FAA advisory circulars and FAA handbooks. Figure-based questions that use the FAA testing supplement are not modelled."
+   },
+   {
+    "q": "Is the practice free?",
+    "a": "It is free to start with no account: the first training sets and Test 1 are open. Premium adds the remaining sets and tests, timed mocks and full stats."
+   }
+  ],
+  "ctaHeading": "Try your first FAA CFII question",
+  "ctaText": "Start with Regulations and instructor duties and see how the Part 61 instructor rules fit together.",
+  "teachClass": "a flight instructor instrument ground school",
+  "teachWhat": "knowledge areas"
+ }
+}

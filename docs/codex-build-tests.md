@@ -112,14 +112,18 @@ Pass them just their assigned `rev/` directory. Only the coordinator may see the
    flagged ID's disposition in `decisions` and support for retained keys in
    `blind_resolutions`. If the shortest-choice strategy gains more than four marks per
    50, explain the check in `length_review`. Correct weak distractors without padding.
-5. **Verify the final evidence.** Apply [the evidence protocol](../tools/evidence/README.md)
+5. **Verify the final evidence and difficulty.** Apply [the evidence protocol](../tools/evidence/README.md)
    after all edits and before the final private check. Prepare a ledger for the entire
    rendered bank. The collector reads official documents, records exact passages,
    editions and locations, and adds reproducible calculations. Generate a fresh packet.
    A separate reader checks each claim in context, every alternative and the full
    explanation. Record the verdicts. Repair or replace unsupported items at source,
    rebuild and repeat the affected reviews. Defer any bank with unresolved evidence.
-   Stage the verified file under `audits/evidence/` with the bank. For retrospective
+   For a new bank run the [difficulty review](difficulty.md) on the same final version:
+   `python3 -I tools/evidence/difficulty.py prepare "$bank" "$work/difficulty" --options "$work/run/options"`
+   fills the choices packet from step 1, so only the novice packet needs a fresh reader. The
+   evidence reader writes the mistakes and defences in the same read. Then run `record`.
+   Stage the verified files under `audits/evidence/` and `audits/difficulty/` with the bank. For retrospective
    batches use [verify-banks](../.agents/skills/verify-banks/SKILL.md).
 6. **Verify.** Run the command below. Missing responses, stale content, an unresolved
    flag, a requested reread or a failed score block completion. Rebuild and use fresh

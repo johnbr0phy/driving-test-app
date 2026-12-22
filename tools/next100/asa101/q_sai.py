@@ -78,7 +78,7 @@ Q = [
      "MIT section 16"),
     ('Which adjustment does the mainsheet traveler make on a keelboat such as a J/105?',
      'Boom angle to the centerline', ['Tension along the foot of the main', 'Mast rake fore and aft', 'Height of the mainsail head'],
-     'Moving the traveler changes the boom angle relative to the centerline, adjusting the angle of attack.',
+     'Moving the traveler changes the boom angle relative to the centerline.',
      "CGA11 slide 10 Mainsheet Traveler; MIT section 10"),
     ("What does trimming in the mainsheet do to the mainsail?",
      "Moves it toward the centerline", ["Raises it up the mast", "Rolls part of it away", "Flattens only the luff"],

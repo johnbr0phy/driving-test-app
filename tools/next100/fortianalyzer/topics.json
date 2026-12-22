@@ -1,0 +1,202 @@
+{
+ "_": "Topic plan for the FortiAnalyzer 7.6 Analyst bank (2026-12-21). Topics follow the tasks and detail lines of Fortinet's exam page; group is the exam topic domain (1 Features and components, 2 Log analysis, 3 SOC operation and automation, 4 Reports). Targets sum to each category's pool (perTest x 4). The exam page describes operational and troubleshooting scenarios but it is not a case-per-question exam, so caseShareMin is 0.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "operation modes and Analyzer-Collector collaboration",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Security Fabric integration and Fabric ADOMs",
+   "group": 1,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "log phases, retention and data policy",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "SIEM log parsing and normalization",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "log fetching, forwarding and import",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "FortiAnalyzer in a SOC",
+   "group": 1,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "Log View searches and filters",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Log View display, custom views and Log Browse",
+   "group": 2,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "FortiView dashboards and monitors",
+   "group": 2,
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "Indicators of Compromise",
+   "group": 2,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "Event Monitor and event triage",
+   "group": 2,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "Threat Hunting and outbreak alerts",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "log statistics and storage information",
+   "group": 2,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "basic event handlers",
+   "group": 3,
+   "target": 14,
+   "min": 12,
+   "max": 16
+  },
+  {
+   "name": "correlation event handlers",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "data selectors, notification profiles and subnet filters",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "incidents",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "indicators and enrichment",
+   "group": 3,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "playbooks: triggers, tasks and monitoring",
+   "group": 3,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "connectors and automation stitches",
+   "group": 3,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "FortiAI",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "report building blocks: templates, charts, macros and datasets",
+   "group": 4,
+   "target": 13,
+   "min": 11,
+   "max": 15
+  },
+  {
+   "name": "report settings and filters",
+   "group": 4,
+   "target": 10,
+   "min": 8,
+   "max": 12
+  },
+  {
+   "name": "scheduling, output profiles and delivery",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "auto-cache, hcache and report grouping",
+   "group": 4,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "managing, importing and exporting reports",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "troubleshooting report generation",
+   "group": 4,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "reports and incidents",
+   "group": 4,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  }
+ ]
+}

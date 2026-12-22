@@ -1,0 +1,56 @@
+{
+  "code": "IN",
+  "name": "Indiana",
+  "examLabel": "Indiana Esthetician Written Exam",
+  "fullName": "Indiana Esthetician written exam",
+  "total": 85,
+  "general": 7,
+  "passPct": 75,
+  "blueprint": {
+    "inEstLaw": 10,
+    "inEstSafety": 26,
+    "inEstScience": 11,
+    "inEstFacials": 15,
+    "inEstHairRemoval": 11,
+    "inEstMakeup": 8,
+    "inEstElectricity": 4
+  },
+  "categoryLabels": {
+    "inEstLaw": "Indiana License Law",
+    "inEstSafety": "Rules, Regulations & Safety",
+    "inEstScience": "Esthetic Science & Skin Analysis",
+    "inEstFacials": "Facials",
+    "inEstHairRemoval": "Hair Removal",
+    "inEstMakeup": "Makeup",
+    "inEstElectricity": "Electricity & Electrotherapy"
+  },
+  "vendor": "PSI",
+  "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the esthetician sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+  "trainingCovers": "Indiana law, safety and sanitation, skin science, facials, electrotherapy, hair removal and makeup",
+  "setNames": {
+    "1": "Indiana Law & Safety",
+    "2": "Skin Science & Analysis",
+    "3": "Facials & Electrotherapy",
+    "4": "Hair Removal & Makeup"
+  },
+  "setCategories": {
+    "1": [
+      "inEstLaw",
+      "inEstSafety"
+    ],
+    "2": [
+      "inEstScience"
+    ],
+    "3": [
+      "inEstFacials",
+      "inEstElectricity"
+    ],
+    "4": [
+      "inEstHairRemoval",
+      "inEstMakeup"
+    ]
+  },
+  "heroLead": "Study by topic or take an 85-question practice exam: 75 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+  "testsHeading": "Full practice exam with 85 questions",
+  "note": "Indiana Esthetician, PSI Candidate Information Bulletin, effective May 27, 2025: 75 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Indiana's own outline, not NIC. 7 adapted national items and 78 new items, 19 on Indiana law or rules. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets (36, 11, 19 and 19 questions), three short tests and the full exam (eight steps)."
+}

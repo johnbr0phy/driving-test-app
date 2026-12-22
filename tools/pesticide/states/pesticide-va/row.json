@@ -1,0 +1,73 @@
+{
+ "code": "VA",
+ "name": "Virginia",
+ "examLabel": "Virginia Commercial Core Exam",
+ "fullName": "Virginia commercial pesticide applicator core exam",
+ "total": 100,
+ "general": 71,
+ "passPct": 70,
+ "passIsTarget": true,
+ "blueprint": {
+  "pestVALicense": 14,
+  "pestVARecords": 8,
+  "pestVAUse": 7,
+  "pestLaws": 6,
+  "pestLabel": 11,
+  "pestMgmt": 10,
+  "pestForm": 5,
+  "pestHazard": 9,
+  "pestPpe": 7,
+  "pestEnv": 11,
+  "pestStore": 5,
+  "pestApply": 7
+ },
+ "categoryLabels": {
+  "pestVALicense": "Virginia: Certification & Licensing",
+  "pestVARecords": "Virginia: Records & Accident Reports",
+  "pestVAUse": "Virginia: Containers, Products & Penalties",
+  "pestLaws": "Federal Pesticide Laws",
+  "pestLabel": "Pesticide Labeling",
+  "pestMgmt": "Pest Management & IPM",
+  "pestForm": "Formulations & Adjuvants",
+  "pestHazard": "Hazards & First Aid",
+  "pestPpe": "Personal Protective Equipment",
+  "pestEnv": "Pesticides in the Environment",
+  "pestStore": "Transport, Storage & Spills",
+  "pestApply": "Mixing, Calibration & Application"
+ },
+ "vendor": "VDACS",
+ "sourceLine": "Source-checked practice on the seven areas of 2VAC5-685-90, Virginia pesticide law and the National Pesticide Applicator Certification Core Manual. Not affiliated with the Virginia Department of Agriculture and Consumer Services (VDACS); confirm rules in official VDACS materials.",
+ "passLine": "VDACS materials we checked state no passing score, so aim for 70% as a practice target.",
+ "trainingCovers": "Virginia pesticide law, federal law, labels, pests, safety, the environment and application",
+ "setNames": {
+  "1": "Virginia Pesticide Law",
+  "2": "Federal Laws, Labels & Formulations",
+  "3": "Pests, Hazards & Protective Equipment",
+  "4": "Environment, Storage & Application"
+ },
+ "setCategories": {
+  "1": [
+   "pestVALicense",
+   "pestVARecords",
+   "pestVAUse"
+  ],
+  "2": [
+   "pestLaws",
+   "pestLabel",
+   "pestForm"
+  ],
+  "3": [
+   "pestMgmt",
+   "pestHazard",
+   "pestPpe"
+  ],
+  "4": [
+   "pestEnv",
+   "pestStore",
+   "pestApply"
+  ]
+ },
+ "heroLead": "Virginia pesticide law plus the core safety topics every commercial applicator needs.",
+ "testsHeading": "Full-length practice exam · 100 questions, our choice of length, 71 core and 29 Virginia",
+ "note": "VDACS Office of Pesticide Services Commercial Core examination. The VDACS page and commercial packet (opened 2026-12-22) state no question count, time limit or passing score, so 100 questions, the split by topic and the 70% target are Tigertest's choice. Outline: 2VAC5-685-90 B, seven areas without weights. 18 adapted national items and 82 new items, 29 of them in the Virginia law categories. The Registered Technician and category exams are not modelled. Dashboard: four training sets (29, 22, 26 and 23 questions), three short tests and the full exam (eight steps)."
+}

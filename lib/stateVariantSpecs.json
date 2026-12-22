@@ -8146,6 +8146,72 @@
         "nvNails": "Nails",
         "nvLaw": "Nevada State Law"
       }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 14171700,
+      "examLabel": "Hawaii Cosmetologist Theory",
+      "fullName": "Hawaii cosmetologist theory exam",
+      "total": 100,
+      "general": 23,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the January 2026 PSI Hawaii Cosmetology Test Taker Guide and Hawaii Revised Statutes chapter 439A. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Hawaii Cosmetologist, PSI National Cosmetology Theory, Hawaii Cosmetology Test Taker Guide V1.0 effective 1/15/2026, 100 scored plus 10 unscored in 120 minutes, 75% to pass. No Hawaii law section. Practice matches the scored topic counts and omits unscored items. 23 shared items, all reworded, and 77 items written for this form. 10 items name Hawaii. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Hair, Skin, and Nail Analysis",
+        "psiStyle": "Hairstyling",
+        "psiCut": "Haircutting",
+        "psiColor": "Haircoloring",
+        "psiTexture": "Chemical Texture Services",
+        "psiSkin": "Skin Care",
+        "psiLash": "Eyelash and Eyebrow",
+        "psiRemove": "Hair Removal",
+        "psiNails": "Nail Care"
+      }
     }
   ],
   "esthetician": [

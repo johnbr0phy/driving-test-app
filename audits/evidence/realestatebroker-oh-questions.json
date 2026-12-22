@@ -146,18 +146,18 @@
           "quote": "the owner of the surface of the lands subject to the interest shall do both of the following: (1) Serve notice by certified mail"
         },
         {
-          "claim": "The surface owner must file an affidavit.",
+          "claim": "The surface owner must file an affidavit with the county recorder.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/53/5301/5301.56/1-30-2014/5301.56-1-30-2014.pdf",
           "edition": "Ohio Revised Code 5301.56, effective January 30, 2014",
           "locator": "Division (E)(2)",
-          "quote": "an affidavit of abandonment that contains all of the information specified in division (G) of this section"
+          "quote": "file in the office of the county recorder of each county in which the surface of the land that is subject to the interest is located an affidavit of abandonment that contains all of the information specified in division (G) of this section"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a7452b74aab5ab281a0e64daa5f9fb98aeaf5fc01ff434b5fe372a94c0b38877",
+        "revision": "205278c382f4b7d29a2ab4a72e923c5fecdf1829576991aa1b6f41341e38e5a6",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Division (B)(3) of R.C. 5301.56 looks back twenty years from notice for a saving event, and (E) adds the notice and affidavit the explanation mentions. An oil interest is outside the coal exception in (B)(1). Ten, 21 and 40 years belong to other land statutes.",
+        "reason": "Read ORC 5301.56 in full; codes.ohio.gov still shows the January 30, 2014 version as current. Division (B) deems a severed mineral interest abandoned and vested in the surface owner when division (E) is met and no exception applies, and (B)(3) measures saving events over the twenty years immediately preceding notice. Oil is a mineral under (A)(4). The section has no 5, 10 or 40 year look-back, so those three fail. (B)(3)(a) and (b) name a recorded title transaction and production, and (E)(1) and (2) require the notice and the affidavit, which covers every clause of the explanation. The stem says 'can', which leaves room for the coal and government exceptions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -925,13 +925,34 @@
           "edition": "12 CFR 1026.19, January 1, 2026 edition",
           "locator": "12 CFR 1026.19(f)(1)(ii)(A)",
           "quote": "the creditor shall ensure that the consumer receives the disclosures required under paragraph (f)(1)(i) of this section no later than three business days before consummation."
+        },
+        {
+          "claim": "The (e)(1)(i) disclosures are the Loan Estimate and the (f)(1)(i) disclosures are the Closing Disclosure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(e)(4)(ii)",
+          "quote": "Relationship between revised Loan Estimates and Closing Disclosures. The creditor shall not provide a revised version of the disclosures required under paragraph (e)(1)(i) of this section on or after the date on which the creditor provides the disclosures required under paragraph (f)(1)(i) of this section."
+        },
+        {
+          "claim": "The estimates under (e)(1)(i) are those in section 1026.37, the Loan Estimate.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(e)(1)(i)",
+          "quote": "the creditor shall provide the consumer with good faith estimates of the disclosures in § 1026.37."
+        },
+        {
+          "claim": "The final disclosures under (f)(1)(i) are those in section 1026.38, the Closing Disclosure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(f)(1)(i)",
+          "quote": "the creditor shall provide the consumer with the disclosures required under § 1026.38 reflecting the actual terms of the transaction."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "492a0c35bbdef2d5772e3ea41e3c0639cd397f3e5ca0f94a81ea9f707c4a087e",
+        "revision": "90cc4fc8c1dc9f39f4cd95287a0dae81da870400c3367cd2d1ad1c9792b78ac8",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "12 CFR 1026.19(e)(1)(iii)(B) requires delivery or mailing no later than the seventh business day before consummation. Three business days is the Closing Disclosure limit in (f)(1)(ii)(A) or the after-application limit. Five and ten days are not in the timing rule.",
+        "reason": "Read 12 CFR 1026.19(e) and (f); eCFR shows no later amendment to these timing rules. (e)(1)(iii)(B) requires the (e)(1)(i) disclosures to be delivered or mailed not later than the seventh business day before consummation, which is seven business days. Three business days is the (f)(1)(ii)(A) limit for receipt of the Closing Disclosure, or the (e)(1)(iii)(A) limit counted from application, and the stem counts back from closing. Five and ten business days appear in neither rule. The timeshare exception and the emergency waiver do not change the general rule asked. (e)(4)(ii) names both forms, so the second sentence of the explanation is supported.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1055,7 +1076,7 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "The rule covers small shortages.",
+          "claim": "The rule covers a shortage of less than one month's escrow payment.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf",
           "edition": "12 CFR 1024.17, January 1, 2026 edition",
           "locator": "12 CFR 1024.17(f)(3)(i)",
@@ -1069,18 +1090,18 @@
           "quote": "The servicer may require the borrower to repay the shortage amount within 30 days;"
         },
         {
-          "claim": "A larger shortage is spread over at least 12 months.",
+          "claim": "For a shortage of one month's payment or more, the servicer may require repayment only in equal monthly payments over at least 12 months.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf",
           "edition": "12 CFR 1024.17, January 1, 2026 edition",
-          "locator": "12 CFR 1024.17(f)(3)(ii)",
-          "quote": "The servicer may require the borrower to repay the shortage in equal monthly payments over at least a 12"
+          "locator": "12 CFR 1024.17(f)(3)(ii), printed \"12-month\" with the hyphen at a line break",
+          "quote": "If an escrow account analysis discloses a shortage that is greater than or equal to one month’s escrow account payment, then the servicer has two possible courses of action: (A) The servicer may allow a shortage to exist and do nothing to change it; or (B) The servicer may require the borrower to repay the shortage in equal monthly payments over at least a 12month period."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8eaf4a73cd50275f1f68285463438d4632955b4cfe4976108fff62938f7c77ea",
+        "revision": "b22e2531b3516d6d2e35608e33624809bd4140009423bd3e4ae4972302a2a245",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "12 CFR 1024.17(f)(3)(i)(B) allows a servicer to require repayment of a shortage under one month's payment within 30 days. The 12-month spread is an alternative there and the sole collection route only for larger shortages, so it is not the soonest. Ten and 60 days are not listed.",
+        "reason": "Read 12 CFR 1024.17(f)(3) in context; eCFR shows no later amendment. For a shortage under one month's payment, (i) lists three choices only: do nothing, require repayment within 30 days, or require equal monthly payments over at least 12 months. The soonest demand is therefore 30 days. 10 and 60 days are not among the choices. 'No sooner than 12 months' is false for this shortage because (i)(B) allows the 30-day demand; the installment choice in (i)(C) does not remove it. The explanation says the servicer 'may' use 30 days, and its limit for a shortage of one month or more matches (ii)(A) and (B).",
         "math": "none",
         "official": true,
         "question": true,
@@ -1364,18 +1385,32 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
+          "claim": "This is the parol evidence rule.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 13.2, The Parol Evidence Rule",
+          "quote": "The parol evidence rule will not permit evidence of an oral agreement that is inconsistent with a written term, for as to that term the contract is integrated."
+        },
+        {
           "claim": "A complete written contract displaces earlier oral promises.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 13.2, The Parol Evidence Rule",
-          "quote": "discharges all prior or contemporaneous promises, statements, or agreements that add to, vary, or conflict with it"
+          "quote": "a written contract intended to be the parties’ complete understanding discharges all prior or contemporaneous promises, statements, or agreements that add to, vary, or conflict with it"
         },
         {
-          "claim": "The rule covers written and oral discussions.",
+          "claim": "The rule bars evidence of earlier written and oral discussions.",
           "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html",
           "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
           "locator": "Section 13.2, The Parol Evidence Rule",
-          "quote": "It applies to prior written as well as oral discussions that don’t make it into the final written agreement."
+          "quote": "is a substantive rule of law that operates to bar the introduction of evidence intended to show that the parties had agreed to something different from what they finally arrived at and wrote down. It applies to prior written as well as oral discussions that don’t make it into the final written agreement."
+        },
+        {
+          "claim": "An integrated contract shuts out outside evidence that would change or add to its terms.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-02-the-parol-evidence-rule.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 13.2, The Parol Evidence Rule",
+          "quote": "If the document is fully integrated, no extrinsic evidence will be permitted to modify the terms of the agreement, even if the modification is in addition to the existing terms, rather than a contradiction of them."
         },
         {
           "claim": "The statute of frauds asks a different question.",
@@ -1387,9 +1422,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "076fedbcf65fa96f0f7518a38501834dee991442259acb8dab7a25a3b71e527f",
+        "revision": "a9caf7f86b1fae5f443bbf849d07dd158f919894aa9123aa3f49c88ee959fbba",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "Section 13.2 of the textbook says a complete written contract discharges earlier promises and bars proof of them, oral or written. The stem gives a full agreement and an earlier promise. The statute of frauds asks whether a contract exists, and limitation and novation answer other questions.",
+        "reason": "Read section 13.2 of the law textbook in full. It states the general common-law rule this national-part item tests: a written contract meant as the complete understanding discharges prior promises, and the parol evidence rule bars evidence of them. The stem gives both conditions, a full agreement and an earlier oral promise, and raises no fraud, ambiguity or later change. The text says the Statute of Frauds goes to whether there was a contract at all, and this one is written and signed. A limitations statute sets time to sue and novation substitutes a new contract or party, so neither bars proof of prior terms. The explanation tracks the passages that the rule reaches written and oral discussions and that no extrinsic evidence may modify or add to a fully integrated document.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3304,18 +3339,18 @@
       "author": "builder-realestatebroker-oh",
       "citations": [
         {
-          "claim": "The penalty is 50 percent, within 12 months.",
+          "claim": "A license suspended for a missed renewal may be reactivated within 12 months for the fee plus a 50 percent penalty.",
           "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/47/4735/4735.14/10-3-2023/4735.14-10-3-2023.pdf",
           "edition": "Ohio Revised Code 4735.14, effective October 3, 2023",
           "locator": "Division (C)",
-          "quote": "A suspended license may be reactivated within twelve months of the date of suspension, provided that the renewal fee plus a penalty fee of fifty per cent of the renewal fee is paid to the superintendent."
+          "quote": "the license of any real estate broker, brokerage, or salesperson that fails to file a notice of renewal on or before the filing deadline of each ensuing year shall be suspended automatically without the taking of any action by the superintendent. A suspended license may be reactivated within twelve months of the date of suspension, provided that the renewal fee plus a penalty fee of fifty per cent of the renewal fee is paid to the superintendent."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3139ccd9a847d8aa8379476aca0dd5993ccc7f850ac6619b4be61e5257c3fe4e",
+        "revision": "60c8916f293fb648d6ff37376d510769aec3222c9b48e21960dc55eb81a789c8",
         "reviewer": "reader-realestatebroker-oh",
-        "reason": "R.C. 4735.14(C) reactivates a license suspended for missed renewal within twelve months for the renewal fee plus a penalty of fifty per cent of it. The 10, 25 and 100 percent figures are not in the division.",
+        "reason": "Read ORC 4735.14 in full; codes.ohio.gov still shows the October 3, 2023 version as current. Division (C) suspends a broker's license automatically when the renewal notice is not filed by the deadline and allows reactivation within twelve months of suspension on payment of the renewal fee plus a penalty of fifty per cent of that fee. That rate is fixed, so 10, 25 and 100 percent are wrong. The explanation restates the same sentence, and the stem asks for the rate, not a dollar amount.",
         "math": "none",
         "official": true,
         "question": true,

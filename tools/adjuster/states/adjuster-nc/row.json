@@ -1,0 +1,58 @@
+{
+  "code": "NC",
+  "name": "North Carolina",
+  "examLabel": "North Carolina Adjuster",
+  "fullName": "North Carolina insurance adjuster license exam",
+  "total": 100,
+  "general": 35,
+  "passPct": 70,
+  "passIsTarget": true,
+  "blueprint": {
+    "ncAdjLaw": 15,
+    "ncAdjAuto": 15,
+    "ncAdjPersonal": 30,
+    "ncAdjCommercial": 18,
+    "ncAdjTerms": 7,
+    "ncAdjLoss": 8,
+    "ncAdjValue": 7
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Based on the Pearson VUE North Carolina adjuster outline (#123415, March 2026), North Carolina statutes and rules, Rate Bureau forms and open sources. Not affiliated with NCDOI or Pearson VUE; confirm rules in official NCDOI materials.",
+  "passLine": "Aim for 70% in practice.",
+  "trainingCovers": "North Carolina law, the state personal auto policy, homeowners, commercial coverages and claims valuation",
+  "setNames": {
+    "1": "North Carolina Law & Auto Policy",
+    "2": "Fire, Dwelling, Homeowners & Flood",
+    "3": "Commercial Coverages",
+    "4": "Terms, Loss Reports & Valuation"
+  },
+  "setCategories": {
+    "1": [
+      "ncAdjLaw",
+      "ncAdjAuto"
+    ],
+    "2": [
+      "ncAdjPersonal"
+    ],
+    "3": [
+      "ncAdjCommercial"
+    ],
+    "4": [
+      "ncAdjTerms",
+      "ncAdjLoss",
+      "ncAdjValue"
+    ]
+  },
+  "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 scored questions and allows 2 hours 15 minutes.",
+  "testsHeading": "Full practice exam with 100 questions",
+  "note": "North Carolina Adjusters (exam 26, company, independent or self-employed), Pearson VUE outline #123415 effective March 2, 2026: 100 scored plus up to 20 pretest questions in 2 hours 15 minutes, one part, scaled score of 70 to pass (not a percentage). Outline counts are 7/30/15/18/7-8/7-8/15; the form uses 8 loss report and 7 valuation items. 35 adapted national items and 65 separate items. Public Adjuster and Hail Adjuster are other exams and are not modelled. 4 sets (30, 30, 18, 22), 3 short tests and the full exam make 8 dashboard steps. Recheck homeowners items when the 2027 Rate Bureau homeowners program starts on June 1, 2027.",
+  "categoryLabels": {
+    "ncAdjLaw": "North Carolina: Statutes & Regulations",
+    "ncAdjAuto": "North Carolina: Personal Auto Policy",
+    "ncAdjPersonal": "Fire, Dwelling, Homeowners & Flood",
+    "ncAdjCommercial": "Commercial Insurance Coverages",
+    "ncAdjTerms": "Insurance Terms & Concepts",
+    "ncAdjLoss": "Loss Reports & Liability",
+    "ncAdjValue": "Loss & Damage Valuation"
+  }
+}

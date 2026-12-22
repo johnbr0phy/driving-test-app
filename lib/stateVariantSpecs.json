@@ -10318,6 +10318,80 @@
       "testsHeading": "Full practice exam with 115 questions",
       "note": "Arkansas Nail Technology 2025 written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items. The bulletin states no time limit or passing score for this exam. Practice matches the 115 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 15), split by the NIC nail technology outline. 10 adapted national items and 105 items written for this form. Written practice only.",
       "passLine": "Practice shows raw scores. Arkansas rules require a grade of 70 on the written examination."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 10391600,
+      "examLabel": "Nevada Nail Technologist Theory and Law",
+      "fullName": "Nevada nail technologist theory and state law tests",
+      "total": 75,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "nvNailSafety": 18,
+        "nvNailStructure": 9,
+        "nvNailServices": 16,
+        "nvNailEnhance": 7,
+        "nvLaw": 25
+      },
+      "categoryLabels": {
+        "nvNailSafety": "Rules, Regulations and Safety",
+        "nvNailStructure": "Nail Structure and Analysis",
+        "nvNailServices": "Manicures and Pedicures",
+        "nvNailEnhance": "Nail Enhancements",
+        "nvLaw": "Nevada State Law"
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the February 2026 Pearson VUE Nevada candidate handbook, Nevada law (NRS 644A) and the Nevada State Board of Cosmetology regulations (NAC 644A). Independent practice, unaffiliated with Pearson VUE or the Board.",
+      "trainingCovers": "safety, nail structure, manicures, pedicures, enhancements and Nevada law",
+      "setNames": {
+        "1": "Rules, Regulations & Safety",
+        "2": "Nail Structure & Analysis",
+        "3": "Manicures & Pedicures",
+        "4": "Nail Enhancements",
+        "5": "Nevada State Law"
+      },
+      "setCategories": {
+        "1": [
+          "nvNailSafety"
+        ],
+        "2": [
+          "nvNailStructure"
+        ],
+        "3": [
+          "nvNailServices"
+        ],
+        "4": [
+          "nvNailEnhance"
+        ],
+        "5": [
+          "nvLaw"
+        ]
+      },
+      "heroLead": "Practice the 50-question theory test and the 25-question Nevada law test. The real theory test allows 90 minutes and adds 10 unscored questions. The law test allows 30 minutes.",
+      "testsHeading": "Combined practice with 75 questions",
+      "passLine": "You need 75% on each test, theory and state law.",
+      "statePapers": [
+        {
+          "label": "Theory",
+          "minutes": 90,
+          "categories": [
+            "nvNailSafety",
+            "nvNailStructure",
+            "nvNailServices",
+            "nvNailEnhance"
+          ]
+        },
+        {
+          "label": "Nevada State Law",
+          "minutes": 30,
+          "categories": [
+            "nvLaw"
+          ]
+        }
+      ],
+      "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
     }
   ],
   "realestatebroker": [

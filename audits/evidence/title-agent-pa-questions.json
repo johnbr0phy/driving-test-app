@@ -1,0 +1,2279 @@
+{
+  "bank": "data/title-agent-pa-questions.json",
+  "sources": "tools/titleagent/states/titleagent-pa/sources.md",
+  "items": {
+    "TIAPA-LAW-001": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Minimum per claim and aggregate limits.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(1) (40 P.S. 910-26.1)",
+          "quote": "in no event in an amount less than two hundred fifty thousand dollars ($250,000) per claim and an aggregate limit of five hundred thousand dollars ($500,000)"
+        },
+        {
+          "claim": "Minimum fidelity bond.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(2)",
+          "quote": "Obtain a blanket fidelity bond covering all agency employes in an amount acceptable to the title insurance company appointing the agent, but in no event in an amount less than one hundred fifty thousand dollars ($150,000)"
+        },
+        {
+          "claim": "Minimum surety bond.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(3)",
+          "quote": "Post a surety bond in the form prescribed by the Insurance Department of not less than one hundred thousand dollars ($100,000)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48f85490221b8adc1ded351371ceda0574678fee18de1d78ecf730103270d445",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 726.1(1) sets a floor of $250,000 per claim, so A is right. $500,000 is the aggregate floor in the same sentence, $150,000 the fidelity bond in (2) and $100,000 the surety bond in (3), as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-LAW-002": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Three hours for attorneys.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726(c)(2)(ii) (40 P.S. 910-26)",
+          "quote": "Title insurance agents who are attorneys and by virtue of satisfying their continuing legal education (CLE) requirement need only to complete at least three credit hours of courses of title insurance content approved by the Insurance Department."
+        },
+        {
+          "claim": "24 hours for title agents in general.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726(c)(2)(i)",
+          "quote": "in lieu of forty-eight credit hours, will be required to complete twenty-four credit hours for each licensing period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5a7c8a9b9107ea0da5036dcdddb2a12bf09d440f282fcb2bc78c2cd90d73502",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 726(c)(2)(ii) says title agents who are attorneys meeting CLE need at least three approved title credit hours. Paragraph (i) gives 24 for other title agents, so 24, 12 and none are wrong for this agent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-LAW-003": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "30 days from the charge.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM",
+          "edition": "Insurance Department Act of 1921, Act 285. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 678-A(b) (40 P.S. 310.78)",
+          "quote": "Within 30 days of being charged with criminal conduct, a licensee shall report the charges to the department."
+        },
+        {
+          "claim": "The final disposition is also provided.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM",
+          "edition": "Insurance Department Act of 1921, Act 285. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 678-A(b)",
+          "quote": "The licensee shall provide the department with all of the following within 30 days of their availability to the licensee: (1) A copy of the criminal complaint, information or indictment. (2) A copy of the order resulting from a pretrial hearing, if any. (3) A report of the final disposition of the charges."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09fb10a161d52b4e57c31752f7ce3562aa146ffa1f16f0ce887f33c4f709752e",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 678-A(b) starts the 30 days at being charged with criminal conduct, which rules out waiting for conviction or renewal and gives no 10-day period. Paragraph (b)(3) supports the final disposition sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM": "663063bc5e9886570be324f5929694c9eb527427acb21d528824baee0cb98a5f"
+      }
+    },
+    "TIAPA-LAW-004": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "30-day waiting period.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 737(d) (40 P.S. 910-37)",
+          "quote": "each filing shall be on file for a period of thirty days before it becomes effective"
+        },
+        {
+          "claim": "Extension.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 737(d)",
+          "quote": "The commissioner may, upon written notice given within such period to the person making the filing, extend such waiting period for an additional period, not to exceed thirty days"
+        },
+        {
+          "claim": "Early effect.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 737(d)",
+          "quote": "the commissioner may authorize a filing or any part thereof which he has reviewed, to become effective before the expiration of the waiting period"
+        },
+        {
+          "claim": "Early effect needs a written application by the filer.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 737(d)",
+          "quote": "Upon written application by the title insurance company or rating organization making the filing, the commissioner may authorize a filing or any part thereof which he has reviewed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7c59ac3913b04db64f5233834dc910ce5f2c46d6899b3680756a61cbeb52859",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 737(d) keeps each filing on file for thirty days before it is effective. The stem sets aside the commissioner extension and early approval, and subsections (f) and (g) cover rates used without an ordinary filing, so 10, 60 and 90 days fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-LAW-005": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The charge relates to cost but is never below the minimum policy rate.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf",
+          "edition": "31 Pa. Code Chapter 125, official PDF, page 125-1, as amended June 26, 1999",
+          "locator": "31 Pa. Code 125.2(b)",
+          "quote": "production, but in no event may it be less than the rate for a minimum title"
+        },
+        {
+          "claim": "That rate is the one the insurer filed.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf",
+          "edition": "31 Pa. Code Chapter 125, official PDF, page 125-1, as amended June 26, 1999",
+          "locator": "31 Pa. Code 125.2(b), continued on page 125-2",
+          "quote": "as set forth in the rate schedule of the title insurance company filed with the Insurance Department"
+        },
+        {
+          "claim": "Issuing the report without charge is the prohibited act.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf",
+          "edition": "31 Pa. Code Chapter 125, official PDF, page 125-1, as amended June 26, 1999",
+          "locator": "31 Pa. Code 125.2(a)",
+          "quote": "The issuance without charge of a title report, commitment to insure"
+        },
+        {
+          "claim": "It is an illegal rebate and inducement. The PDF breaks the word \"ille-gal\" across two lines, so the quote starts after the break. The charge must relate reasonably to the cost of production.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf",
+          "edition": "31 Pa. Code Chapter 125, official PDF, page 125-1, as amended June 26, 1999",
+          "locator": "31 Pa. Code 125.2(a) and (b)",
+          "quote": "gal rebate and inducement. (b) The charge for the title report, commitment to insure"
+        },
+        {
+          "claim": "The charge has a reasonable relation to cost.",
+          "url": "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf",
+          "edition": "31 Pa. Code Chapter 125, official PDF, page 125-1, as amended June 26, 1999",
+          "locator": "31 Pa. Code 125.2(b)",
+          "quote": "search or information certificate shall have a reasonable relation to the cost of production"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa93ea81d89a70a42e0b4b94e89cc58478ef89c44b2e8e47ae4739246d36e01a",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "31 Pa. Code 125.2(b) forbids a charge below the filed rate for a minimum title policy, so a cost-only charge and half that rate are too low. Section 125.2(a) makes issuing the report without charge an illegal rebate, and (c) only allows crediting a charge already made.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.pacodeandbulletin.gov/secure/pacode/data/031/chapter125/031_0125.pdf": "c11cfabbf46354cad9d1fc85118ab5120bb6821f8f1dc5f611a79c08d633162b"
+      }
+    },
+    "TIAPA-LAW-006": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "20-year retention.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 707 (40 P.S. 910-7)",
+          "quote": "The abstract of title or the report of the examination thereof shall be in writing and shall be kept on file by the title insurance company or its agent or approved attorney for a period of not less than twenty years after the policy of title insurance has been issued."
+        },
+        {
+          "claim": "Copies in place of originals.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 707",
+          "quote": "establish a system whereby all or part of these writings are recorded, copied or reproduced by any photographic, photostatic, microfilm, micro-card, miniature photographic or other process which accurately reproduces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31efaa6b1a610306b2005b914c9b9144488e946a2dd69b9e26bc034a81cdef6a",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 707 requires the written abstract or examination report to be kept not less than twenty years after the policy is issued, so 5, 7 and 10 years are too short. The next sentence allows accurate reproductions in place of the original.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-FED-041": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "60-day period.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap41-subchapIII-sec1681m.pdf",
+          "edition": "United States Code, 2024 edition, 15 U.S.C. 1681m",
+          "locator": "15 U.S.C. 1681m(a)(4)(A)",
+          "quote": "a free copy of a consumer report on the consumer from the consumer reporting agency referred to in paragraph (3), which notice shall include an indication of the 60day period under that section for obtaining such a copy"
+        },
+        {
+          "claim": "The agency is named.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap41-subchapIII-sec1681m.pdf",
+          "edition": "United States Code, 2024 edition, 15 U.S.C. 1681m",
+          "locator": "15 U.S.C. 1681m(a)(3)(A)",
+          "quote": "the name, address, and telephone number of the consumer reporting agency"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fc647a456164bbde8bebe36b223ac9ddbb233e1b5d0115f40fbbd22e41027b8f",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "15 U.S.C. 1681m(a)(4)(A) requires the adverse action notice to state the 60-day period for a free copy, so 15, 30 and 90 days are wrong. Paragraph (a)(3)(A) requires the name of the reporting agency. A job rejection based on a report is adverse action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap41-subchapIII-sec1681m.pdf": "1fab5e9dea2e7c010bfb3f158d6bebcf477925469404958815ef741a222a8c2c"
+      }
+    },
+    "TIAPA-PRI-008": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Performance depends on a chance event.",
+          "url": "https://www.law.cornell.edu/wex/aleatory",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "An aleatory contract is a contract where performance of the promise is dependent on the occurrence of a fortuitous event."
+        },
+        {
+          "claim": "One-sided drafting describes adhesion instead.",
+          "url": "https://www.law.cornell.edu/wex/adhesion_contract",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "These contracts are prepared by the party with greater bargaining power"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "463030fbb9bc9121a7eca21054757c4bec3d7c36182fa44988e52d9ebac80fcb",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The cited definition makes a contract aleatory when performance depends on a fortuitous event. Drafting by one party is adhesion, one promise is unilateral and payment of actual loss only is indemnity, so each other option names a different trait.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/aleatory": "f552581389c83015b79901af7cf28cbdf19bbed652c3790bd3d7653caa4c00f8",
+        "https://www.law.cornell.edu/wex/adhesion_contract": "79c935b742c98fce741f1bd56a709d2dd81a4c90a6163482eec0b87ed3c62140"
+      }
+    },
+    "TIAPA-PRI-041": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The ceding company keeps primary liability.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 719(c) (40 P.S. 910-19)",
+          "quote": "if the ceding company or companies retain primary liability at least equal to ten percent of the total amount at risk, a title insurance company may issue a policy of reinsurance"
+        },
+        {
+          "claim": "The reinsurer has secondary liability.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 719(c)",
+          "quote": "under which its secondary liability as reinsurer"
+        },
+        {
+          "claim": "Liability assumed jointly.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 719(a)",
+          "quote": "from assuming the liability on a single policy jointly with another such title insurance company or title insurance companies"
+        },
+        {
+          "claim": "The statute calls that insurer a coinsurer.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 719(b)",
+          "quote": "No title insurance company shall issue a policy of title insurance for a single transaction under which its primary liability as coinsurer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f9d2cbac0db42304052d22704670f46a32b31c751d5cb868155e143bc089c4d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 719(c) calls the insurer that keeps primary liability the ceding company and the other the reinsurer with secondary liability. Subsections (a) and (b) use coinsurer for insurers assuming a single policy jointly, and no excess insurer appears in the facts.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-TTL-001": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "21-year limit.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.030.000..HTM",
+          "edition": "42 Pa.C.S. 5530. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 5530(a)(1)",
+          "quote": "The following actions and proceedings must be commenced within 21 years: (1) Except as provided in section 5527.1 (relating to ten year limitation), an action for the possession of real property."
+        },
+        {
+          "claim": "Land covered by the 10-year rule.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.027.001..HTM",
+          "edition": "42 Pa.C.S. 5527.1. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 5527.1(h)",
+          "quote": "Real estate not exceeding one-half acre in area that is: (1) Improved by a single-family dwelling"
+        },
+        {
+          "claim": "10-year rule.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.027.001..HTM",
+          "edition": "42 Pa.C.S. 5527.1. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 5527.1(a)",
+          "quote": "Title to real property may be acquired after no less than 10 years of actual, continuous, exclusive, visible, notorious, distinct and hostile possession"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88abc76c5e7dbe8b8bfe2337a3c1671d5d4eadfdc0a8b9b5f95de6770a3f9295",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "42 Pa.C.S. 5530(a)(1) gives 21 years for an action for possession of real property. Section 5527.1(h) limits the 10-year rule to half an acre or less improved by a single-family dwelling, which a 5-acre field is not. 7 and 15 years have no basis here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.030.000..HTM": "74855aab4983bf46158a72c8f00bfe3195fbf3bbb8092980dc1b48d87af2dc60",
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.027.001..HTM": "b66a91e15808c906995ed4f3aa9ede48abcb2fabd55013db130db20886dbab18"
+      }
+    },
+    "TIAPA-TTL-002": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Effect of divorce.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.035.007.000..HTM",
+          "edition": "23 Pa.C.S. 3507. Current text on palegis.us, read 2026-12-22",
+          "locator": "23 Pa.C.S. 3507(a)",
+          "quote": "they shall, except as otherwise provided by an order made under this chapter, thereafter hold the property as tenants in common of equal one-half shares in value, and either of them may bring an action against the other to have the property sold and the proceeds divided between them"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f699089c20face92123de40b267a113a6c56e9a81300f2c767c85f85317028e",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "23 Pa.C.S. 3507(a) makes divorced spouses tenants in common of equal one-half shares in value unless a court order says otherwise. That excludes shares by contribution, survivorship and a continued entireties estate, and it gives either one the sale action.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.035.007.000..HTM": "c516209cdf52f6aa3e1d27fd1176171ab9bb205189269972fdf40404b7f1952e"
+      }
+    },
+    "TIAPA-TTL-003": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Who may sign.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/15/00.015.006.000..HTM",
+          "edition": "15 Pa.C.S. 1506. Current text on palegis.us, read 2026-12-22",
+          "locator": "15 Pa.C.S. 1506(a)",
+          "quote": "when signed by one or more officers or agents having actual or apparent authority to sign it, or by the president or vice president and secretary or assistant secretary or treasurer or assistant treasurer of the corporation, shall be held to have been properly executed"
+        },
+        {
+          "claim": "Mortgages are covered.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/15/00.015.006.000..HTM",
+          "edition": "15 Pa.C.S. 1506. Current text on palegis.us, read 2026-12-22",
+          "locator": "15 Pa.C.S. 1506(a)",
+          "quote": "any note, mortgage, evidence of indebtedness, contract or other document"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0cdd2ad5bd1dc2cf25b8d3fb4db9b539350ddb973fe74f679e1484315ce9b6e0",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "15 Pa.C.S. 1506(a) pairs the president or vice president with the secretary, treasurer or an assistant of either. Vice president plus treasurer fits. The other pairs come from one side only or are directors, and the stem rules out separate proof of authority.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/15/00.015.006.000..HTM": "e5d54e8767807af6d9195a3a3ff72ccad2a5c4fdfd94b37a9ae4054a9be047c2"
+      }
+    },
+    "TIAPA-TTL-004": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Real estate.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/20/00.003.001.000..HTM",
+          "edition": "20 Pa.C.S. 301. Current text on palegis.us, read 2026-12-22",
+          "locator": "20 Pa.C.S. 301(b)",
+          "quote": "Legal title to all real estate of a decedent shall pass at his death to his heirs or devisees, subject, however, to all the powers granted to the personal representative"
+        },
+        {
+          "claim": "Personal estate.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/20/00.003.001.000..HTM",
+          "edition": "20 Pa.C.S. 301. Current text on palegis.us, read 2026-12-22",
+          "locator": "20 Pa.C.S. 301(a)",
+          "quote": "Legal title to all personal estate of a decedent shall pass at his death to his personal representative"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4521c45bbf0bb949aa59f0384d2af91a74428abcfa698ab4337732d5004dba2",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "20 Pa.C.S. 301(b) passes legal title to real estate at death to heirs or devisees, subject to the powers of the personal representative. Probate, an executor deed and payment of debts are therefore not the moment of passing. Section 301(a) supports the personal property contrast.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/20/00.003.001.000..HTM": "c4c83ab27518127c7c984a954fa70ef4b2f4e0f348085136329e81a4c3ec7de9"
+      }
+    },
+    "TIAPA-DES-006": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "A range is a north-south line of townships.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, RANGE",
+          "quote": "A north-south tier of townships or sections. A range of townships is described by its relationship to the principle meridian."
+        },
+        {
+          "claim": "Ranges are numbered east or west of the principal meridian.",
+          "url": "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf",
+          "edition": "BLM Specifications for Descriptions of Land",
+          "locator": "Rectangular survey system",
+          "quote": "numbered east or west of the principal meridian as necessary"
+        },
+        {
+          "claim": "A tier runs east and west.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, TIER",
+          "quote": "Any series of contiguous townships situated east and west of each other"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d66cf9708f5804041b0c60cde155ffcbbb82c0cdb4b9aad35c76238d358255e",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The glossary defines a range as a north-south tier of townships, and a tier as contiguous townships lying east and west of each other. A section is a part of a township and a base line is a survey line, so only B fits. The BLM specifications support the numbering.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea",
+        "https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf": "dc9549213e25200878fcd1d13ba283abebb1d026b060d85660900906f2263915"
+      }
+    },
+    "TIAPA-PRO-031": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Avulsion usually leaves the boundary in place.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, RIPARIAN BOUNDARIES",
+          "quote": "riparian boundaries shift with changes due to accretion or erosion but retain their original location if brought about by avulsion"
+        },
+        {
+          "claim": "Avulsion is sudden loss, as in a flood.",
+          "url": "https://www.law.cornell.edu/wex/accretion",
+          "edition": "Wex legal encyclopedia, Cornell Legal Information Institute",
+          "locator": "Definition",
+          "quote": "Avulsion occurs when large parts of a person's property suddenly move away due to natural events such as flooding."
+        },
+        {
+          "claim": "Accretion is gradual addition of soil by water.",
+          "url": "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf",
+          "edition": "Glossaries of BLM Surveying and Mapping Terms, PDF version",
+          "locator": "Glossary, ACCRETION",
+          "quote": "it is the gradual and imperceptible addition of soil or other material by the natural processes of water-borne sedimentation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee2de6c0c15f66a8803c8ba79944a41b483e360467ec6c6063bfa9da33b1ac9c",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The glossary says riparian boundaries shift with accretion or erosion but keep their original location after avulsion, and Wex describes avulsion as sudden loss such as in a flood. The boundary stays in the old channel, and D gives a false reason because slow change does move it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ntc.blm.gov/krc/system/files?file=legacy%2Fuploads%2F14265%2FBLM_Glossary.pdf": "b602a6032c15a249ba51083b0b207c673a269afb082813e55655587628b24dea",
+        "https://www.law.cornell.edu/wex/accretion": "64d6a1f07c80a383210e2ca29f2f1929dd3b66829a4d14ee30b2460d31fcbdff"
+      }
+    },
+    "TIAPA-POL-002": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Part I lists requirements.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part I",
+          "quote": "All of the following Requirements must be met:"
+        },
+        {
+          "claim": "Part II lists exceptions.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Schedule B, Part II",
+          "quote": "will include the following Exceptions unless cleared to the satisfaction of the Company:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9777c52d402fef1ec88572c46bac30ea492a20d642439842ec29fe206d73fa29",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Schedule B, Part I is headed Requirements, all of which must be met, and paying off and releasing the seller mortgage is such a requirement. Part II lists policy exceptions, Schedule A the basic facts and the Conditions general terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIAPA-POL-007": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Liability is limited to good faith reliance expense in the interval.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.a.",
+          "quote": "is limited to the Proposed Insured’s actual expense incurred in the interval between the Company’s delivery to the Proposed Insured of the Commitment and the delivery of the amended Commitment, resulting from the Proposed Insured’s good faith reliance to:"
+        },
+        {
+          "claim": "The condition applies to earlier recorded matters added by amendment.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 4",
+          "quote": "recorded in the Public Records prior to the Commitment Date, any liability of the Company is limited by Commitment Condition 5"
+        },
+        {
+          "claim": "The Proposed Amount is only a cap.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.d.",
+          "quote": "the lesser of the Proposed Insured’s actual expense incurred in good faith"
+        },
+        {
+          "claim": "Expense of acquiring title is covered.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.a.iii.",
+          "quote": "acquire the Title or create the Mortgage covered by this Commitment"
+        },
+        {
+          "claim": "The expense must be one the buyer would have avoided.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 5.c.",
+          "quote": "would not have incurred the expense had the Commitment included the added matter when the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11b6ae1112fe0ef6afcb1830be7ebc01518b0f7fa9d064dab450b40617c925fc",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Condition 4 sends an added earlier recorded lien to Condition 5, where liability is the actual good faith expense between the two deliveries, including acquiring the Title, if it would have been avoided. That is the $900. The later $400 is outside the interval and the lien amount is not an expense.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIAPA-POL-018": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The increase is 15% when the insurer fails to establish title.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "Comments, Condition 8.d.",
+          "quote": "The 2021 ALTA Owner’s Policy provides that the Amount of Insurance will be increased by 15% if the Company is unsuccessful in establishing the Title as insured."
+        },
+        {
+          "claim": "The 2006 figure.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "2021 ALTA Owner's Policy, comparison chart, effective 07-01-2021",
+          "locator": "Comments, Condition 8.d.",
+          "quote": "The 2006 ALTA Owner’s Policy provides that the Amount of Insurance will be increased by 10% if the Company is unsuccessful in establishing the Title as insured."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c2d574418908a27e4a6777468ed4979a9ce62cc7dc9d2c7361791350eb34a0ac",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The 2021 text of Condition 8.d. increases the Amount of Insurance by 15% if the Company is unsuccessful in establishing the Title as insured, and the comment gives 10% for the 2006 form. 20% and 25% appear in neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIAPA-POL-020": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "A purchase money mortgage from the buyer keeps it going.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2.b.",
+          "quote": "owns an obligation secured by a purchase money Mortgage given by a purchaser from the Insured; or"
+        },
+        {
+          "claim": "It does not pass to the buyer.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2",
+          "quote": "This policy does not continue in force or effect in favor of any person or entity that is not the Insured and acquires the Title"
+        },
+        {
+          "claim": "The policy ends after the insured conveys the Title.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Condition 2",
+          "quote": "this policy terminates and ceases to have any further force or effect after the Insured conveys the Title"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91de32d13f3d940e8c708a3136c8374f86710a063afc5ff3cb283e2db3541e0a",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "2021 Condition 2.b. continues coverage while the Insured owns an obligation secured by a purchase money mortgage from the purchaser. Otherwise coverage ends on conveyance, does not pass to a buyer, and depends neither on a two-year window nor on what the buyer orders.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIAPA-POL-027": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Only Covered Risks 16, 18, 19 and 21 can carry a deductible.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Owner's Coverage Statement",
+          "quote": "16, 18, 19, and 21, Your Deductible Amount and Our Maximum Dollar Limit of Liability shown in Schedule A"
+        },
+        {
+          "claim": "Covered Risk 18 carries a deductible and a maximum dollar limit.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 18",
+          "quote": "Covered Risk 18 is subject to Your Deductible Amount and Our Maximum Dollar Limit of Liability shown in Schedule A."
+        },
+        {
+          "claim": "Covered Risk 18 is an order to remove or remedy the structure.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 18",
+          "quote": "to remove or remedy any portion of Your existing structures, or any part of them"
+        },
+        {
+          "claim": "Covered Risk 18 is the missing permit.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 18",
+          "quote": "of Your existing structures was built without obtaining a building permit from the proper"
+        },
+        {
+          "claim": "Easement encroachment is Covered Risk 23.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 23",
+          "quote": "encroach onto an Easement or over a building set-back line, even if the Easement"
+        },
+        {
+          "claim": "Damage from easement use is Covered Risk 24.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 24",
+          "quote": "24. Your existing structures are damaged because of the exercise of"
+        },
+        {
+          "claim": "Damage from oil or gas extraction is Covered Risk 25.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 25",
+          "quote": "the surface of the Land for the extraction or development of"
+        },
+        {
+          "claim": "Covered Risk 21 has a condition: the encroaching structures are boundary walls or fences.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 21",
+          "quote": "If the encroaching structures are boundary walls or fences, the"
+        },
+        {
+          "claim": "Under that condition, Covered Risk 21 carries a deductible and a maximum dollar limit.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Covered Risk 21, same sentence",
+          "quote": "Covered Risk 21 is subject to Your Deductible Amount and Our Maximum Dollar Limit of Liability shown in Schedule A."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e02bbb802132c0196612475a1e6cb42f4fcec1dc6010dd627e7fae169f8ad90",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Read Covered Risks 14 to 25, the Owner's Coverage Statement and the Schedule A deductible table in the ALTA redline of the 2021 Homeowner's Policy (v. 01.01), taking the inserted 2021 wording. Coverage Statement and Schedule A both limit the deductible to Covered Risks 16, 18, 19 and 21. A deck ordered removed for lack of a permit is Covered Risk 18 (State or Municipal order, structure built without a building permit), whose own text applies the deductible. The shed on an easement is Covered Risk 23, the garage hurt by an easement holder's work is 24, and the lawn hurt by an oil or gas well is 25, which names lawns. None of those three has deductible wording or is on the list. A shed is not a boundary wall or fence and the encroachment is on an easement, not a neighbor's land, so Covered Risk 21 does not reach it. The explanation's clauses on 16, 19 and the wall or fence condition of 21 match the quoted text. The Covered Risk 25 quotation stops just before the words oil, gas, minerals, which I confirmed follow directly in the document. The risk numbers are labels and nothing is computed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIAPA-POL-034": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The policy needs an existing one-to-four family residence and a natural person or estate planning entity.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline",
+          "locator": "Owner coverage statement",
+          "quote": "This policy covers You only if the Land is improved with an existing one-to-four family residence and each party named in Item 1 of Schedule A is a Natural Person or Estate Planning Entity."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e9fc75ae4c6ea7afc7b7a81bb88d658d2442c158c5d014266109be139f00d87",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The coverage statement limits the policy to land improved with an existing one-to-four family residence, so four families is the maximum. One and two qualify but are not the largest and six is too large. The same sentence covers natural persons and Estate Planning Entities.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIAPA-POL-040": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Under the 2021 ALTA owner's policy, payment is due within 30 days after liability and loss are determined.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "Condition 12",
+          "quote": "When liability and the extent of loss or damage are determined in accordance with the Conditions, the Company will pay the loss or damage within 30 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "617da64bd7e8c37e6add127361721cd2dc6cc616841dba60ad5c939040d22dbc",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Read the ALTA owner's comparison chart, 2021 v. 01.00 column: Condition 12, Payment of Loss, says the Company will pay within 30 days once liability and the extent of loss are determined, so B follows. The stem and explanation now name the 2021 owner's policy, which is the form cited. No other payment period appears in that chart, so 10, 60 and 90 days are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIAPA-POL-041": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "10% of the Schedule A amount each year.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "2021 ALTA Homeowner's Policy",
+          "locator": "Condition 10, Increased Policy Amount",
+          "quote": "will increase by ten percent (10%) of the Policy Amount of Insurance shown in Schedule A each year for the first five years following the"
+        },
+        {
+          "claim": "Cap and timing.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf",
+          "edition": "2021 ALTA Homeowner's Policy",
+          "locator": "Condition 10",
+          "quote": "up to one hundred fifty percent (150%) of the Policy Amount of Insurance shown in Schedule A. The increase each year will happen on the anniversary of the"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000+3*0.10*200000",
+          "result": "260,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "3*0.10*200000",
+          "result": "60,000",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "234f9f283e8c522c4e788cd6325a090c442b9e40c873c21e82c1d90ff2941794",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Condition 10 adds 10% of the Schedule A amount on each of the first five anniversaries, so three anniversaries add $60,000 to $200,000, checked as $260,000. $266,200 compounds the increase, $300,000 is the 150% cap and $200,000 ignores the clause.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf": "979ec286808b26d89c64b3285f077987cd3e7d2218107c9f5933016d038a3dce"
+      }
+    },
+    "TIAPA-DES-011": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Exclusion 7 removes area discrepancies.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "ALTA Owner's Policy comparison chart, 2021 v. 01.00 (07-01-2021) column",
+          "locator": "2021 column, Exclusion 7",
+          "quote": "7. Any discrepancy in the quantity of the area, square footage, or acreage of the Land or of any improvement to the Land."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfab347bd0dea64e34003b85080521da51ddcf666bf8c35795eaebdac82d8d65",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Exclusion 7 of the 2021 owner policy removes any discrepancy in the area, square footage or acreage of the Land. The exclusion has no knowledge test, and the comment says the covered risks never insured acreage, so the covered and knowledge options fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIAPA-PRI-014": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The issuing agent role is limited to commitments and policies.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 7",
+          "quote": "The issuing agent is the Company’s agent only for the limited purpose of issuing title insurance commitments and policies."
+        },
+        {
+          "claim": "It does not cover closing, settlement or escrow.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf",
+          "edition": "ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline",
+          "locator": "Commitment Condition 7",
+          "quote": "The issuing agent is not the Company’s agent for the purpose of providing closing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eda9d6db08415586a20417d6d0bcbdaa53b2d9cbbf53aef0c2471b2ca55a1581",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Condition 7 makes the issuing agent the Company's agent only for issuing commitments and policies and says it is not its agent for closing services. A gives that limit. B gives a false reason, and both yes answers extend the agency to work the condition excludes.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf": "6b5f516a35329759897875aba33eecbe6430161a7f984bb781e1e66b87bc1310"
+      }
+    },
+    "TIAPA-POL-042": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Gap coverage.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "2021 ALTA Owner's Policy, comparison chart, effective 07-01-2021",
+          "locator": "2021 column, Covered Risk 10",
+          "quote": "has been filed or recorded in the Public Records subsequent to the Date of Policy and prior to the recording of the deed or other instrument vesting the Title in the Public Records"
+        },
+        {
+          "claim": "Liens are included.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "2021 ALTA Owner's Policy, comparison chart, effective 07-01-2021",
+          "locator": "2021 column, Covered Risk 10",
+          "quote": "Any defect in or lien or encumbrance on the Title or other matter included in Covered Risks 1 through 9"
+        },
+        {
+          "claim": "The exclusion yields.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf",
+          "edition": "2021 ALTA Owner's Policy, comparison chart, effective 07-01-2021",
+          "locator": "2021 column, Exclusion 3.d.",
+          "quote": "attaching or created subsequent to the Date of Policy (Exclusion 3.d. does not modify or limit the coverage provided under Covered Risk 9 or 10)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca75b96fbc2563971c55dd93a57edab759d4e89cecbbf47f89884c0ee9f89665",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Covered Risk 10 insures liens filed after the Date of Policy and before the vesting deed is recorded, and Exclusion 3.d. states that it does not limit Covered Risks 9 or 10. No endorsement or knowledge of the insurer is needed, so the other three options fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2157&type=pdf": "565f6317dd34f58c11b26bbdeeba8bdb5f281089aa0273c6260d0edb4b7c67af"
+      }
+    },
+    "TIAPA-POL-043": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "How the title is valued.",
+          "url": "https://patitleratingbureau.org/wp-content/uploads/2026/10/TIRBOP-All-Endorsement-Forms-Approved-as-of-11-01-2026-4905-5627-4875-v2.pdf",
+          "edition": "TIRBOP endorsement forms approved as of 11-01-2026, PA Endorsement 1130 (ALTA Endorsement 13-06, revised 04/02/12)",
+          "locator": "PA Endorsement 1130, Section 2, Valuation of Estate or Interest Insured",
+          "quote": "that value shall consist of the value for the Remaining Lease Term of the Leasehold Estate and any Tenant Leasehold Improvements existing on the date of the Eviction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f531e22651c0daf9fe1ed358ad9f22197f6bc9ff05876dce2848942ffbfb2554",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 2 of the ALTA 13-06 leasehold owner endorsement values the title at the Remaining Lease Term of the Leasehold Estate plus Tenant Leasehold Improvements existing at Eviction. Landlord fee value, past rent and the original price are not that measure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://patitleratingbureau.org/wp-content/uploads/2026/10/TIRBOP-All-Endorsement-Forms-Approved-as-of-11-01-2026-4905-5627-4875-v2.pdf": "41672e39347e8ad004c40d56dd171ccf9474882fdc6b89d6a36d1f349c85f278"
+      }
+    },
+    "TIAPA-TTL-005": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Indexing rule.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.035.007.000..HTM",
+          "edition": "23 Pa.C.S. 3507. Current text on palegis.us, read 2026-12-22",
+          "locator": "23 Pa.C.S. 3507(d)",
+          "quote": "The decree shall be indexed in the grantor's index against each of the tenants by the entireties."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35e170259907d820b0c76d7f0d4c8c4c806117b644c62ec9a79c8395996ced66",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "23 Pa.C.S. 3507(d) has the decree indexed in the grantor's index against each of the tenants by the entireties. That fixes both the index and the names, so the grantee index and the single-spouse entries are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.035.007.000..HTM": "c516209cdf52f6aa3e1d27fd1176171ab9bb205189269972fdf40404b7f1952e"
+      }
+    },
+    "TIAPA-TTL-006": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "County of the land.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.043.003.000..HTM",
+          "edition": "42 Pa.C.S. 4303. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 4303(a)",
+          "quote": "when it is entered of record in the office of the clerk of the court of common pleas of the county where the real property is situated"
+        },
+        {
+          "claim": "The prothonotary's office.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM",
+          "edition": "Act of May 12, 1925, P.L. 613, No. 327. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 1 (21 P.S. 351)",
+          "quote": "holder of any judgment, duly entered in the prothonotary's office of the county in which the lands, tenements, or hereditaments are situate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4456da1c140f4f41ef70e393bd37e9dea95b825dc887d619f7518fb0d43e6a34",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "42 Pa.C.S. 4303(a) makes a money judgment a lien when entered with the clerk of the common pleas court of the county where the land is. The 1925 recording act places judgment entries in the prothonotary's office of that county. The debtor's county, the recorder and the register of wills are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.043.003.000..HTM": "d38d8b380778a41cd326a177b6282b91a48b96a3958a4d06de1187560f9cb3f1",
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM": "46bc3dbca2328f5a400a8020fd9e87cd188e7aa7ee62f71e222d1368682038bb"
+      }
+    },
+    "TIAPA-TTL-007": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Filing and service periods.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM",
+          "edition": "Mechanics' Lien Law of 1963, Act 497. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 502(a) (49 P.S. 1502)",
+          "quote": "file a claim with the prothonotary as provided by this act within six (6) months after the completion of his work; and (2) serve written notice of such filing upon the owner within one (1) month after filing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db8698f1be81a12a2cf3cee145c130b099a4f23b5ec0ffb8c35bc00e5c029f3e",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 502(a)(1) requires the claim to be filed within six months after completion of the work, and (a)(2) requires written notice to the owner within one month after filing. 30 days, four months and twelve months do not match the filing period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM": "1e20745b9f7fcd6661e15a12b2ec5810bff29f64813b51682c3ce9c19abb0771"
+      }
+    },
+    "TIAPA-TTL-008": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "New construction.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM",
+          "edition": "Mechanics' Lien Law of 1963, Act 497. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 508(a) (49 P.S. 1508)",
+          "quote": "in the case of the erection or construction of an improvement, as of the date of the visible commencement upon the ground of the work of erecting or constructing the improvement"
+        },
+        {
+          "claim": "Repairs.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM",
+          "edition": "Mechanics' Lien Law of 1963, Act 497. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 508(b)",
+          "quote": "in the case of the alteration or repair of an improvement, as of the date of the filing of the claim"
+        },
+        {
+          "claim": "Mortgages that rank ahead.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM",
+          "edition": "Mechanics' Lien Law of 1963, Act 497. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 508(c)",
+          "quote": "Any lien obtained under this act by a contractor or subcontractor shall be subordinate to the following: (1) A purchase money mortgage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1123345691bff1fbb652d3dc192c90212fb6a93139fa1b605c5e34d0072e1aed",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 508(a) dates a lien for new construction from visible commencement of the work on the ground, and 508(b) dates one for repairs from filing. Contract signing and completion are not used. The stem says general rule, and 508(c) supports the sentence on mortgages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1963/0/0497..HTM": "1e20745b9f7fcd6661e15a12b2ec5810bff29f64813b51682c3ce9c19abb0771"
+      }
+    },
+    "TIAPA-TTL-009": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Five-year limit.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.026.000..HTM",
+          "edition": "42 Pa.C.S. 5526. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 5526(1)",
+          "quote": "The following actions and proceedings must be commenced within five years: (1) An action for revival of a judgment lien on real property."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de6288b345371b0e492e3de8bb0423ddca7aba9fafac9d55a7dde3f15064a2a8",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "42 Pa.C.S. 5526(1) lists an action for revival of a judgment lien on real property among those to be commenced within five years, so 7, 10 and 20 years are too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.026.000..HTM": "ab4858bea9a6d791fbd9a80d63df38438df02eddbc27063d2f7313a95eebc5a4"
+      }
+    },
+    "TIAPA-TTL-010": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Four-year limit.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/68/00.033.015.000..HTM",
+          "edition": "68 Pa.C.S. 3315. Current text on palegis.us, read 2026-12-22",
+          "locator": "68 Pa.C.S. 3315(d)",
+          "quote": "A lien for unpaid assessments is extinguished unless proceedings to enforce the lien or actions or suits to recover sums for which subsection (a) establishes a lien are instituted within four years after the assessments become payable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4a94a4d2ebc278bbfbc8dd1e1cf3f2b70c57635c01ad16840294a5f4939b262c",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "68 Pa.C.S. 3315(d) extinguishes the assessment lien unless enforcement or a suit begins within four years after the assessments become payable. Six months is the priority figure in 3315(b)(2), and one and two years are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/68/00.033.015.000..HTM": "4b98f5d1a6ca190441203d3ba187e5468a60326d69fabe28338a60625cb061a0"
+      }
+    },
+    "TIAPA-TTL-011": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "90 days after payment.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/2002/0/0197..HTM",
+          "edition": "Mortgage Satisfaction Act, Act 197 of 2002. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 7(a)",
+          "quote": "has failed to present for recording to the office where the mortgage was recorded a satisfaction piece 90 days after the mortgagee has received payment of the entire mortgage obligation and all required satisfaction and recording costs in accordance with the payoff statement, a settlement officer may send a written notice to satisfy the mortgage"
+        },
+        {
+          "claim": "60 days after the notice.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/2002/0/0197..HTM",
+          "edition": "Mortgage Satisfaction Act, Act 197 of 2002. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 7(b)(1)",
+          "quote": "If, within 60 days of the mortgagee's receipt of the notice of intent to record satisfaction issued by a settlement officer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "211f0bd6740c5c72cf4193e0bfdc1f7561735bd2c07c824fd19f1262475e6002",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 7(a) lets the settlement officer send the notice when no satisfaction piece has been presented 90 days after full payment. Section 7(b)(1) then gives 60 days from receipt of the notice. So 60 is the later period, and 10 and 30 days are too early.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/2002/0/0197..HTM": "be817efeee401b898d1fe874daebdf8a33430e07d191ffa5700a98d9eae55c43"
+      }
+    },
+    "TIAPA-TTL-012": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "First mortgage survives.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.052.000..HTM",
+          "edition": "42 Pa.C.S. 8152. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 8152(a)",
+          "quote": "a judicial or other sale of real estate shall not affect the lien of a mortgage thereon, if the lien of the mortgage is or shall be prior to all other liens upon the same property"
+        },
+        {
+          "claim": "Later mortgages.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.052.000..HTM",
+          "edition": "42 Pa.C.S. 8152. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 8152(c)",
+          "quote": "A judicial or other sale of real estate in proceedings under a prior judgment or a prior ground rent, or in foreclosure of a prior mortgage, shall discharge a mortgage later in lien."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95e3fac0b8661584f9f624dc79001e52074b835cdc4692885f698207b2102b24",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "42 Pa.C.S. 8152(a) says a judicial sale does not affect a mortgage prior to all other liens, and the sale here is on a junior judgment. Its tax and Commonwealth exceptions are not in the facts. Subsection (c) discharges only a mortgage later than the lien sold on.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.052.000..HTM": "89f94924a12428fd95cb1e14526a44c3027ff18230209b25930ea0c31d87dc89"
+      }
+    },
+    "TIAPA-TTL-013": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Liens that survive.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1947/0/0542..HTM",
+          "edition": "Real Estate Tax Sale Law, Act 542 of 1947. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 609",
+          "quote": "Every such sale shall convey title to the property under and subject to the lien of every recorded obligation, claim, lien, estate, mortgage, ground rent and Commonwealth tax lien not included in the upset price"
+        },
+        {
+          "claim": "No redemption.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1947/0/0542..HTM",
+          "edition": "Real Estate Tax Sale Law, Act 542 of 1947. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 501(c)",
+          "quote": "There shall be no redemption of any property after the actual sale thereof."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c33a8b9b3d4ef658410f3e5bf0c5c621359a439c3fd1f960894eeb7eff1051d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 609 conveys title subject to every recorded lien or mortgage not included in the upset price, which rules out A and C. Section 501(c) says there is no redemption after the actual sale, which rules out B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1947/0/0542..HTM": "28749b9c6e1ae85b812090ee66a220a583d165bd488c89b85940ed42a4fd614b"
+      }
+    },
+    "TIAPA-TTL-014": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The ban.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/57/00.003.004.000..HTM",
+          "edition": "57 Pa.C.S. 304. Current text on palegis.us, read 2026-12-22",
+          "locator": "57 Pa.C.S. 304(b)(1)",
+          "quote": "A notarial officer may not perform a notarial act with respect to a record in which the notarial officer or the notarial officer's spouse has a direct or pecuniary interest."
+        },
+        {
+          "claim": "The effect.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/57/00.003.004.000..HTM",
+          "edition": "57 Pa.C.S. 304. Current text on palegis.us, read 2026-12-22",
+          "locator": "57 Pa.C.S. 304(b)(3)",
+          "quote": "A notarial act performed in violation of this subsection is voidable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ce1b923dc8a3620c9596569e602107e544448e500aa825bcf6e5928d7dfb847",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "57 Pa.C.S. 304(b)(1) bars a notarial act on a record in which the officer's spouse has a direct interest, and a deed to the spouse is one. Section 304(b)(3) makes the act voidable, so void, valid and valid once recorded are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/57/00.003.004.000..HTM": "f813aff0540b77beeb8a8eaf5a608744b32aa685be47e283e597dca6336cdba2"
+      }
+    },
+    "TIAPA-SRC-041": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Redemption period.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap76-subchapB-sec7425.pdf",
+          "edition": "United States Code, 2024 edition, 26 U.S.C. 7425",
+          "locator": "26 U.S.C. 7425(d)(1)",
+          "quote": "the Secretary may redeem such property within the period of 120 days from the date of such sale or the period allowable for redemption under local law, whichever is longer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ee761f98a452215c3cde30291c2bae1f38363f67e377c5e394a9bc865a6fe9d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "26 U.S.C. 7425(d)(1) allows redemption within 120 days from the sale or the local redemption period, whichever is longer. The stem says there is no local period, so 120 days applies and 30 days, 180 days and one year do not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap76-subchapB-sec7425.pdf": "03dc64af4bbd24d9aeb76c5cd7c743a3019e0f4a6dac64408361e078fc76b63a"
+      }
+    },
+    "TIAPA-SRC-042": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Length of the lien.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6324.pdf",
+          "edition": "United States Code, 2024 edition, 26 U.S.C. 6324",
+          "locator": "26 U.S.C. 6324(a)(1)",
+          "quote": "is sooner paid in full, or becomes unenforceable by reason of lapse of time, it shall be a lien upon the gross estate of the decedent for 10 years from the date of death"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a96356b360fe69293a2b1d3b1114274e4708e5a7f0c418a77cd98ea8e3970ce",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "26 U.S.C. 6324(a)(1) makes unpaid estate tax a lien on the gross estate for 10 years from the date of death. Assessment is not the start and five years is not the length. The stem removes the payment and lapse exceptions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6324.pdf": "9f8129c1f138ab310d87dd7a40d65aaf679505479b0617c2d89ebff6095de78d"
+      }
+    },
+    "TIAPA-SRC-043": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Protection of the good faith purchaser.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec549.pdf",
+          "edition": "United States Code, 2024 edition, 11 U.S.C. 549",
+          "locator": "11 U.S.C. 549(c)",
+          "quote": "a transfer of an interest in real property to a good faith purchaser without knowledge of the commencement of the case and for present fair equivalent value unless a copy or notice of the petition was filed, where a transfer of an interest in such real property may be recorded to perfect such transfer, before such transfer is so perfected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "680848ee6f1a26247cb6f649342d5c77ba374082284a1aa05769b53074cf4784",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "11 U.S.C. 549(c) protects a good faith buyer without knowledge for fair value unless the petition or notice was filed in the land records before her transfer was perfected. Recording first does that. Signing first, a 90-day window or later knowledge does not.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title11/pdf/USCODE-2024-title11-chap5-subchapIII-sec549.pdf": "d9afa58a0550b5191e7658050d21251fd9cabfee4d077cd30b617f912c3e4cc6"
+      }
+    },
+    "TIAPA-SRC-020": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "A discharge frees part of the property.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(b)(1)",
+          "quote": "certificate of discharge of any part of the property subject to any lien imposed under this chapter"
+        },
+        {
+          "claim": "The lien stays on the remaining property.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(b)(1)",
+          "quote": "market value of that part of such property remaining subject to the lien"
+        },
+        {
+          "claim": "A release follows payment or unenforceability.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(a)(1)",
+          "quote": "has been fully satisfied or has become legally unenforceable"
+        },
+        {
+          "claim": "A release also follows an accepted bond.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(a)(2)",
+          "quote": "accepted by him a bond that is conditioned upon the payment of the amount assessed"
+        },
+        {
+          "claim": "Subordination ranks the lien behind another interest.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(d)(1)",
+          "quote": "amount equal to the amount of the lien or interest to which the certificate subordinates the lien of the United States"
+        },
+        {
+          "claim": "Nonattachment is for a person confused with the taxpayer.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf",
+          "edition": "United States Code, 2024 edition, Title 26, section 6325",
+          "locator": "26 U.S.C. 6325(e)",
+          "quote": "certificate that the lien does not attach to the property of such person"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f3598ed4b85ecfdee275e0ec1ece71ba5b1c5222a453edf207f6925f0d6096e",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "26 U.S.C. 6325(b)(1) provides a certificate of discharge for any part of the property while the lien stays on the rest. Release in 6325(a) follows full payment, unenforceability or a bond, subordination in (d) changes priority, and nonattachment in (e) is for a person confused with the taxpayer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleF-chap64-subchapC-partII-sec6325.pdf": "9519d4f2ee03ad8ebaad9bbc78820a5fe6f4d78815c7162e632387a7bfe2a560"
+      }
+    },
+    "TIAPA-SRC-014": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "An easement in gross is independent of nearby land.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 33.3",
+          "quote": "An easement in gross is granted independent of the easement holder’s ownership or possession of land."
+        },
+        {
+          "claim": "Pipelines and utility lines are the usual commercial example.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html",
+          "edition": "Business Law and the Legal Environment, v. 1.0, open textbook",
+          "locator": "Section 33.3",
+          "quote": "A commercial easement in gross may be transferred—for instance, easements to construct pipelines, telegraph and telephone lines, and railroad rights of way."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfe1912b4ee60220bd4f09d66d76795495a43b7d3436df79d7257a156f0685f5",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The textbook says an easement in gross is granted independent of the holder's ownership of land and names pipelines as the commercial example. An appurtenant easement benefits other land, and the facts show no landlocked parcel or division of land for necessity or implication.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s36-03-easements-rights-in-the-lands-.html": "f517da5b6165c4e043d35139cce74b10956f201bbe64da483b87d76809d98e6c"
+      }
+    },
+    "TIAPA-ESC-001": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "What the bond secures.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(3) (40 P.S. 910-26.1)",
+          "quote": "The bond shall secure performance by the agent of his fiduciary duties and responsibilities."
+        },
+        {
+          "claim": "Amount of the bond.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(3)",
+          "quote": "Post a surety bond in the form prescribed by the Insurance Department of not less than one hundred thousand dollars ($100,000)"
+        },
+        {
+          "claim": "The separate fidelity bond.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(2)",
+          "quote": "Obtain a blanket fidelity bond covering all agency employes"
+        },
+        {
+          "claim": "Errors and omissions insurance is separate.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM",
+          "edition": "Insurance Company Law of 1921, Act 284. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 726.1(1)",
+          "quote": "Obtain errors and omissions insurance in an amount acceptable to the insurer appointing the agent"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f466a63dd03bc718cdafffc2f6e09823456734069c82a2a51aae26a4602529e0",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 726.1(3) says the surety bond of not less than $100,000 secures performance of the agent's fiduciary duties. Paragraph (2) is a separate fidelity bond covering employees and paragraph (1) separate errors and omissions insurance. A closing protection letter is not among these requirements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0284..HTM": "fe304568d4d4bb722806512f1953b9fff206097eaed81737b5ea05ccdb601854"
+      }
+    },
+    "TIAPA-ESC-002": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Consent is needed.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM",
+          "edition": "Insurance Department Act of 1921, Act 285. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 696-A (40 P.S. 310.96)",
+          "quote": "shall not, without the express consent of the insurance entity on whose behalf the funds were received, mingle the funds with the producer's own funds"
+        },
+        {
+          "claim": "Fiduciary capacity.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM",
+          "edition": "Insurance Department Act of 1921, Act 285. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 696-A",
+          "quote": "An insurance producer shall be responsible in a fiduciary capacity for all funds received or collected as an insurance producer"
+        },
+        {
+          "claim": "What clear books excuse.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM",
+          "edition": "Insurance Department Act of 1921, Act 285. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 696-A",
+          "quote": "to maintain a separate bank deposit for the funds of each insurance entity if and as long as the funds of each insurance entity are reasonably ascertainable from the books of account and records"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f584031cc2d2abfe0a69867a70673126906299dc4e2b06683a6d7a9c85ec6479",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 696-A bars mingling with the producer's own funds without the express consent of the insurance entity. Its last sentence uses clear books only to excuse a separate deposit for each insurer, and it gives no 30-day rule or departmental consent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1921/0/0285..HTM": "663063bc5e9886570be324f5929694c9eb527427acb21d528824baee0cb98a5f"
+      }
+    },
+    "TIAPA-REC-001": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Effect of not recording.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM",
+          "edition": "Act of May 12, 1925, P.L. 613, No. 327. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 1 (21 P.S. 351)",
+          "quote": "shall be adjudged fraudulent and void as to any subsequent bona fide purchaser or mortgagee"
+        },
+        {
+          "claim": "Only those without notice are protected.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM",
+          "edition": "Act of May 12, 1925, P.L. 613, No. 327. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 1",
+          "quote": "without actual or constructive notice unless such deed, conveyance, contract, or instrument of writing shall be recorded"
+        },
+        {
+          "claim": "The protection also covers a judgment holder.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM",
+          "edition": "Act of May 12, 1925, P.L. 613, No. 327. Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 1",
+          "quote": "holder of any judgment, duly entered in the prothonotary's office of the county in which the lands, tenements, or hereditaments are situate, without actual or constructive notice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b2684e3e3efb5594a96078d52ae1098a92b0eb198c47b8a607a94b86f20befc3",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The 1925 act voids an unrecorded deed only as to a later bona fide purchaser, mortgagee or judgment holder without actual or constructive notice. Ben knew, so recording first does not help him and Ann prevails with no 10-day condition. An unrecorded deed is not void in general.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1925/0/0327..HTM": "46bc3dbca2328f5a400a8020fd9e87cd188e7aa7ee62f71e222d1368682038bb"
+      }
+    },
+    "TIAPA-REC-002": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Ten-day rule.",
+          "url": "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.041.000..HTM",
+          "edition": "42 Pa.C.S. 8141. Current text on palegis.us, read 2026-12-22",
+          "locator": "42 Pa.C.S. 8141(1)",
+          "quote": "Purchase money mortgages, from the time they are delivered to the mortgagee, if they are recorded within ten days after their date; otherwise, from the time they are left for record."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fec599f431bbbe0304d20758b62cc12093b3260d32d900b90a5a15fa8dfa23b0",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "42 Pa.C.S. 8141(1) gives purchase money mortgages priority from delivery if recorded within ten days after their date, and otherwise from the time left for record. 20, 30 and 60 days would lose the earlier date.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.041.000..HTM": "750e607490fbb5cf61486ee82d7f103e249fe495aed262b61a7edd09e9ae08fb"
+      }
+    },
+    "TIAPA-DOC-001": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Special warranty.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1909/0/0053..HTM",
+          "edition": "Act of April 1, 1909, P.L. 91, No. 53 (deed format and language). Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 5 (21 P.S. 6)",
+          "quote": "against the lawful claims and demands of the grantor or grantors, and all persons claiming or to claim by, through, or under him or them"
+        },
+        {
+          "claim": "The words used.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1909/0/0053..HTM",
+          "edition": "Act of April 1, 1909, P.L. 91, No. 53 (deed format and language). Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 5",
+          "quote": "\"will warrant specially the property hereby conveyed,\" shall have the same effect as if the grantor or grantors had covenanted"
+        },
+        {
+          "claim": "General warranty.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1909/0/0053..HTM",
+          "edition": "Act of April 1, 1909, P.L. 91, No. 53 (deed format and language). Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 4 (21 P.S. 5)",
+          "quote": "against the lawful claims and demands of all persons whomsoever"
+        },
+        {
+          "claim": "The words \"will warrant generally\" carry the promise against all persons.",
+          "url": "https://www.palegis.us/WU01/LI/LI/US/HTM/1909/0/0053..HTM",
+          "edition": "Act of April 1, 1909, P.L. 91, No. 53 (deed format and language). Current text on palegis.us, read 2026-12-22",
+          "locator": "Section 4 (21 P.S. 5)",
+          "quote": "\"will warrant generally the property hereby conveyed,\" shall have the same effect as if the grantor or grantors had covenanted"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4880d1d90d0dcd850a3ae29eb67515c71c6a46c33ad105674ea76339ef15cda4",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Section 5 of the 1909 act gives \"will warrant specially\" the effect of defending against the grantor and all persons claiming by, through or under him. Section 4 gives the defense against all persons to \"will warrant generally\". The listed-liens and no-defense options match neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.palegis.us/WU01/LI/LI/US/HTM/1909/0/0053..HTM": "cc8f7aa6e3077e73f57369547377f8b3592cb03e9f29efc9b77e21c086bd258b"
+      }
+    },
+    "TIAPA-CLO-006": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The Loan Estimate is due by the third business day after the application.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "12 CFR 1026.19, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(e)(1)(iii)(A)",
+          "quote": "than the third business day after the creditor receives the consumer’s application, as defined in § 1026.2(a)(3)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3606a4c2b62f195371ef17defb6d01a1a0c75324b043aa2a37cafe410f1a0b6c",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "12 CFR 1026.19(e)(1)(iii)(A) requires delivery or mailing not later than the third business day after the creditor receives the application. Five and ten business days are too long, and seven is the separate wait before consummation in (B).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf": "5269019d84cb7c806ba4ed5ba7771bdcedcefcdb3728caffd12416cd6976a15e"
+      }
+    },
+    "TIAPA-CLO-012": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The owner premium is computed from the three figures.",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/",
+          "edition": "Official interpretation of 12 CFR 1026.37",
+          "locator": "Comment 37(g)(4)-2.ii.",
+          "quote": "The owner's title insurance premium is calculated by taking the full owner's title insurance premium, adding the simultaneous issuance premium for the lender's coverage, and then deducting the full premium for lender's coverage."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200+100-700",
+          "result": "600",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "1200+100-700",
+          "result": "600",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "751c9bac3fb176036738cd7739a6b1825f77054dc184566802499aeb9da0adf8",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Comment 37(g)(4)-2.ii. takes the full owner premium, adds the simultaneous lender premium and deducts the full lender premium. I checked $1,200 + $100 - $700 = $600. $500 leaves out the addition, $1,100 subtracts the $100 and $1,200 is the unadjusted premium.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-37/": "60e8f19e86fe3ba48d10befe26d3a07cc3d4bfc10823d0d57713e19a07d36467"
+      }
+    },
+    "TIAPA-CLO-041": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Who pays the wrapped loan.",
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-17/",
+          "edition": "CFPB official interpretation of 12 CFR 1026.17",
+          "locator": "Comment 17(c)(1)-6",
+          "quote": "the consumer makes a single payment to the new creditor, who makes the payments on the pre-existing loan to the original creditor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "02808d816d2a1372ea7561fbbe0c8334530c7d4aa1d0f9b1e76e49ea35e5685d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Comment 17(c)(1)-6 says the consumer makes one payment to the new creditor, who pays the pre-existing loan to the original creditor. So neither the borrower directly, a settlement agent nor a trustee pays the first loan.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.consumerfinance.gov/rules-policy/regulations/1026/interp-17/": "8c0e2a4541aaeca0ac70a8319588a1c0b42fc6f6d195fe5952572a8874b4b7fa"
+      }
+    },
+    "TIAPA-CLO-016": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The statute sets 15 percent of the amount realized.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "26 U.S.C. 1445(a)",
+          "quote": "a tax equal to 15 percent of the amount realized on the disposition"
+        },
+        {
+          "claim": "The rate was 10 percent before the 2015 amendment.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "Amendments, 2015, Subsec. (a)",
+          "quote": "Pub. L. 114–113, § 324(a), substituted ‘‘15 percent’’ for ‘‘10 percent’’."
+        },
+        {
+          "claim": "The 15 percent rate applies from February 17, 2016: the 60th day after December 18, 2015 is February 16, 2016.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf",
+          "edition": "26 U.S.C. 1445, 2024 edition",
+          "locator": "Effective Date of 2015 Amendment note, § 324(c)",
+          "quote": "shall apply to dispositions after the date which is 60 days after the date of the enactment of this Act [Dec. 18, 2015]"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f2e527afee70d4b954cfd889e158241dddac15feac084425d81ab1cbd60b3b8d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "26 U.S.C. 1445(a) sets withholding at 15 percent of the amount realized, and the stem asks for the general rate, which sets aside the reduced residence rate. The amendment notes show 10 percent before, and 60 days after December 18, 2015 is February 16, 2016, so the change starts February 17.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title26/pdf/USCODE-2024-title26-subtitleA-chap3-subchapA-sec1445.pdf": "2b05c0e7952165eed2fd22352646f207a540c953f59a41210dc2e1ef64b6132a"
+      }
+    },
+    "TIAPA-CLO-017": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Identification is due within 45 days.",
+          "url": "https://www.irs.gov/pub/irs-pdf/i8824.pdf",
+          "edition": "2026 Instructions for Form 8824",
+          "locator": "Deferred exchanges",
+          "quote": "must be identified within 45 days after the property being given up is transferred"
+        },
+        {
+          "claim": "Receipt is due within 180 days or the return due date.",
+          "url": "https://www.irs.gov/pub/irs-pdf/i8824.pdf",
+          "edition": "2026 Instructions for Form 8824",
+          "locator": "Deferred exchanges",
+          "quote": "The replacement property must be received within 180 days, or by the due date of your tax return (including extensions), whichever is earlier."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "25b867b208c6182563042f3d7d286a3e458e6ee5c44365d68efc3605ca879c44",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "The Form 8824 instructions require identification within 45 days after the given-up property is transferred, and receipt within 180 days or by the return due date. So 180 days answers a different question, and 60 and 90 days are not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-pdf/i8824.pdf": "f4f7efe4cf14ce01282032c5f5b9866f7f3f11367dfa73024e4ff21469cf5685"
+      }
+    },
+    "TIAPA-CLO-042": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Whichever is earlier.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol13/pdf/CFR-2025-title26-vol13-sec1-1031k-1.pdf",
+          "edition": "26 CFR 1.1031(k)-1, 4-1-25 edition",
+          "locator": "26 CFR 1.1031(k)-1(b)(2)(ii)",
+          "quote": "ends at midnight on the earlier of the 180th day thereafter or the due date (including extensions) for the taxpayer’s return of the tax"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c1a61e6ad2b7a1d0c0db62fecf66bf1f58733b9320928909a6a03c57d71b6e0",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "26 CFR 1.1031(k)-1(b)(2)(ii) ends the exchange period on the earlier of the 180th day after the transfer or the return due date with extensions. The 180th day after December 1 is at the end of May, so April 15 comes first. 45 days is identification and a year is not used.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol13/pdf/CFR-2025-title26-vol13-sec1-1031k-1.pdf": "2ffcc7ab2e962981eb7407492c7ce4f747a5e7364d93553f3f90097a68648ae0"
+      }
+    },
+    "TIAPA-FED-007": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Liability is three times the title charges.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "12 U.S.C. 2608, 2024 edition",
+          "locator": "12 U.S.C. 2608(b)",
+          "quote": "shall be liable to the buyer in an amount equal to three times all charges made for such title insurance"
+        },
+        {
+          "claim": "The rule bars the seller from requiring a particular title company.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf",
+          "edition": "12 U.S.C. 2608, 2024 edition",
+          "locator": "12 U.S.C. 2608(a)",
+          "quote": "that title insurance covering the property be purchased by the buyer from any particular title company"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e33a0a6514f3c46c8b7d701c56139c9a4b4448d79fcfdb37e1c62828afbf227",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "12 U.S.C. 2608(a) bars a seller from requiring title insurance from a particular company, and (b) makes the seller liable for three times all charges made for the title insurance. Double charges, the charges alone and actual loss are not the measure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2608.pdf": "54288cc86606f8ee6743c105e3f975b471136f56fa48b6375d96c0c41df5f8fe"
+      }
+    },
+    "TIAPA-FED-010": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "A lender may require payment for its chosen attorney, credit agency or appraiser representing its interest.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(2)",
+          "quote": "for requiring a buyer, borrower or seller to pay for the services of an attorney, credit reporting agency, or real estate appraiser chosen by the lender to represent the lender’s interest in a real estate transaction"
+        },
+        {
+          "claim": "Requiring any particular provider is barred, apart from the stated exceptions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(2)",
+          "quote": "No person making a referral has required (as defined in § 1024.2, ‘‘required use’’) any person to use any particular provider of settlement services or business incident thereto, except if"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4fa95b82bc023d29e3703b2eeb11f17fbffd87ed05931adeb957d455d8b260a4",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Read 12 CFR 1024.15(b)(2) in full in the January 1, 2026 CFR edition. The condition is that no person making a referral has required use of any particular provider, except that a lender may require a buyer, borrower or seller to pay for an attorney, credit reporting agency or real estate appraiser chosen by the lender to represent its interest. The appraiser is the only option on that list. A title agency, home insurer and escrow company are not on it. The other exception in the paragraph is for an attorney or law firm arranging title insurance for its own client, so it does not let a lender require its title agency. The explanation's first sentence follows the exception and keeps the represent-its-interest condition. Its last sentence is the general bar in the second quotation, and it is read within the affiliated business arrangement the stem sets. No arithmetic is involved. The blind reader also reached the appraiser.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf": "bebd5840a43f60f893e386c2154f258e1c0c39d49ebdf593723df04ed0dbf702"
+      }
+    },
+    "TIAPA-CLO-028": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "One-year notice limit.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 10",
+          "quote": "not liable for a loss if the written notice of a claim is not received by the Company within one year from the date of the transmittal of Funds"
+        },
+        {
+          "claim": "No excuse for lack of prejudice.",
+          "url": "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf",
+          "edition": "ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline",
+          "locator": "Condition and Exclusion 10",
+          "quote": "not be excused by lack of prejudice to the Company"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d6157655a579ff32bdb6c068f20bd3fd6747337e49c204790bc40bad6ef3bf4",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "Condition 10 of the 2021 closing protection letter removes liability if written notice is not received within one year from the transmittal of Funds, and says lack of prejudice does not excuse it. 60 days, 90 days and two years are not the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf": "a0e1c0b079113a51376aa8d3c0db9d2e22ff7c9f2cc1c7f741a01a12c450fc7a"
+      }
+    },
+    "TIAPA-CLO-043": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The waived encroachment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol2/pdf/CFR-2025-title24-vol2-sec203-389.pdf",
+          "edition": "24 CFR 203.389, 4-1-25 edition",
+          "locator": "24 CFR 203.389(e)",
+          "quote": "Encroachments on the subject property by improvements on adjoining property where such encroachments do not exceed 1 foot, provided such encroachments do not touch any buildings or interfere with the use of any improvements on the subject property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "73c8e701c735d10bad5a07b96ea55945a7e8413ad983fce5b29192aa0943738d",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "24 CFR 203.389(e) waives an encroachment on the property by adjoining improvements up to 1 foot if it touches no building and does not interfere with use. So 2, 5 and 10 feet are over the limit. The 10 feet in the section is for utility easements.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol2/pdf/CFR-2025-title24-vol2-sec203-389.pdf": "6aeb8150100480fb24de72f4d90aa101c23bf80640dc613b095d347ea8cf9ec7"
+      }
+    },
+    "TIAPA-CLO-044": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "The 14-year rule.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol2/pdf/CFR-2025-title38-vol2-sec36-4354.pdf",
+          "edition": "38 CFR 36.4354, 7-1-25 edition",
+          "locator": "38 CFR 36.4354(a)(2)",
+          "quote": "A leasehold estate running or renewable at the option of the lessee for a period of not less than 14 years from the maturity of the loan, or to any earlier date at which the fee simple title will vest in the lessee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3baf7476c24b7d1d83fbfa2119c6dd94974c3f83946cda06d516a6c2880c8fd8",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "38 CFR 36.4354(a)(2) requires a leasehold running or renewable at the lessee's option for not less than 14 years from the maturity of the loan, or to an earlier date when the fee vests. One and five years are too short and 30 years is more than is required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title38-vol2/pdf/CFR-2025-title38-vol2-sec36-4354.pdf": "9f8d2f0242ee42314ac638138efafdde31851d49edbb64391482dd417226fbf4"
+      }
+    },
+    "TIAPA-CLO-045": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "Third business day.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "12 CFR 1026.23, 1-1-26 edition",
+          "locator": "12 CFR 1026.23(a)(3)(i)",
+          "quote": "The consumer may exercise the right to rescind until midnight of the third business day following consummation, delivery of the notice required by paragraph (b) of this section, or delivery of all material disclosures, whichever occurs last."
+        },
+        {
+          "claim": "The special definition covers rescission.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf",
+          "edition": "12 CFR 1026.2, 1-1-26 edition",
+          "locator": "12 CFR 1026.2(a)(6)",
+          "quote": "for purposes of rescission under §§ 1026.15 and 1026.23"
+        },
+        {
+          "claim": "Which days count.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf",
+          "edition": "12 CFR 1026.2, 1-1-26 edition",
+          "locator": "12 CFR 1026.2(a)(6)",
+          "quote": "the term means all calendar days except Sundays and the legal public holidays specified in 5 U.S.C. 6103(a)"
+        },
+        {
+          "claim": "The refinancing exemption covers only the same creditor, so a new lender must give the right to rescind.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf",
+          "edition": "12 CFR 1026.23, 1-1-26 edition",
+          "locator": "12 CFR 1026.23(f)(2)",
+          "quote": "A refinancing or consolidation by the same creditor of an extension of credit already secured by the consumer’s principal dwelling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05d6b8b539399e95896d1bd33c660f09d31afefc213363835667262707398b46",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "12 CFR 1026.23(a)(3)(i) runs rescission to midnight of the third business day, and 1026.2(a)(6) counts all days except Sundays and listed holidays. From Thursday that is Friday, Saturday and Monday. The same-creditor exemption in 1026.23(f)(2) does not reach a new lender.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-23.pdf": "6f08941f06a26c1818dd19a4ecfd1cb8bbc435e4d07f49b8d525d63bf7aeb60c",
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-2.pdf": "b620267c6d723372ef93f522ec7dfb91925fde3b26eda7404c880c67945119b8"
+      }
+    },
+    "TIAPA-CLO-046": {
+      "author": "builder-titleagent-pa",
+      "citations": [
+        {
+          "claim": "One-sixth limit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf",
+          "edition": "12 CFR 1024.17, 1-1-26 edition",
+          "locator": "12 CFR 1024.17(c)(1)(i)",
+          "quote": "the servicer may charge the borrower a cushion that shall be no greater than one-sixth"
+        },
+        {
+          "claim": "Base for the limit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf",
+          "edition": "12 CFR 1024.17, 1-1-26 edition",
+          "locator": "12 CFR 1024.17(c)(5)",
+          "quote": "of the estimated total annual disbursements from the escrow account"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4800/6",
+          "result": "800",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "4800/6",
+          "result": "800",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "db0dcf03285350cb6d263c5a00440116c0ba02b18fe6fc4df6942c788c1cd902",
+        "reviewer": "reader-titleagent-pa",
+        "reason": "12 CFR 1024.17(c)(1)(i) and (c)(5) cap the cushion at one-sixth of the estimated annual payments from the escrow account. I checked $4,800 / 6 = $800. $400 is one-twelfth, $1,200 one-quarter and $2,400 one-half, all outside the rule.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-17.pdf": "5ab353ebc6905d734c4d0206dbd8371c3e011b509ed2a3cd6946a88ee9e0ad96"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": "PA",
+  "name": "Pennsylvania",
+  "examLabel": "Pennsylvania Title Insurance Agent",
+  "fullName": "Pennsylvania title insurance agent exam (PSI Series 16-10)",
+  "total": 60,
+  "general": 35,
+  "passPct": 70,
+  "blueprint": {
+    "taPALaw": 6,
+    "taPAClosing": 5,
+    "taPATitle": 14,
+    "taPrinciples": 2,
+    "taProperty": 1,
+    "taDescriptions": 1,
+    "taSearch": 5,
+    "taPolicies": 12,
+    "taClosing": 11,
+    "taFederal": 3
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Pennsylvania title insurance outline (Series 16-10) and current Pennsylvania law. Not affiliated with the Pennsylvania Insurance Department or PSI; confirm rules in official Department materials.",
+  "passLine": "The real exam needs 70% to pass.",
+  "trainingCovers": "Pennsylvania law, title insurance, liens and settlement",
+  "setNames": {
+    "1": "Pennsylvania Law, Title & Liens",
+    "2": "Insurance, Property & Clearing Title",
+    "3": "Commitments, Policies & Endorsements",
+    "4": "Settlement & Federal Rules"
+  },
+  "setCategories": {
+    "1": [
+      "taPALaw",
+      "taPAClosing",
+      "taPATitle"
+    ],
+    "2": [
+      "taPrinciples",
+      "taProperty",
+      "taDescriptions",
+      "taSearch"
+    ],
+    "3": [
+      "taPolicies"
+    ],
+    "4": [
+      "taClosing",
+      "taFederal"
+    ]
+  },
+  "note": "60 items, the count in the PSI bulletin effective 12/3/2026 and the Series 16-10 outline, split 7/2/6/14/13/18 over its six sections. 25 items rest on Pennsylvania law: section 1.0 and the property, lien, recording and escrow topics of sections 3.0 to 6.0. 18 adapted national items and 42 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "taPALaw": "Pennsylvania: Insurance Regulation",
+    "taPAClosing": "Pennsylvania: Escrow, Deeds and Recording",
+    "taPATitle": "Pennsylvania: Ownership and Liens",
+    "taPrinciples": "General Insurance Concepts",
+    "taProperty": "Real Property",
+    "taDescriptions": "Legal Descriptions",
+    "taSearch": "Title Exceptions and Clearing Title",
+    "taPolicies": "Title Insurance Policies",
+    "taClosing": "Real Estate Transactions",
+    "taFederal": "Federal Rules"
+  }
+}

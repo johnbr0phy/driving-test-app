@@ -1,0 +1,76 @@
+{
+  "code": "DC",
+  "name": "District of Columbia",
+  "examLabel": "DC Broker",
+  "fullName": "District of Columbia real estate broker exam",
+  "total": 115,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 6,
+    "rebTitle": 10,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebDCCommission": 5,
+    "rebDCLicense": 6,
+    "rebDCBrokerage": 5,
+    "rebDCConduct": 10,
+    "rebDCAgency": 5,
+    "rebDCProperty": 9
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI District of Columbia broker outlines (bulletin updated Jun 2026) and current DC law. Not affiliated with the DC Real Estate Commission or PSI; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs 75% on the general part and 75% on the District part, each passed on its own.",
+  "trainingCovers": "DC law and national broker topics",
+  "setNames": {
+    "1": "DC License Law, Escrow & Brokerage",
+    "2": "DC Agency, Property Law & Disclosures",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency & Practice"
+  },
+  "setCategories": {
+    "1": [
+      "rebDCCommission",
+      "rebDCLicense",
+      "rebDCBrokerage",
+      "rebDCConduct"
+    ],
+    "2": [
+      "rebDCAgency",
+      "rebDCProperty",
+      "rebEnvironment"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice"
+    ]
+  },
+  "note": "75 general and 40 District items, the question counts in the PSI bulletin (updated 6/3/2026). The general part is worth 80 points because some questions score up to two; that is not modelled. 18 adapted national items and 97 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebDCCommission": "DC: Commission and Guaranty Fund",
+    "rebDCLicense": "DC: Licensing",
+    "rebDCBrokerage": "DC: Offices and Supervision",
+    "rebDCConduct": "DC: Commissions, Escrow and Conduct",
+    "rebDCAgency": "DC: Agency",
+    "rebDCProperty": "DC: Fair Housing, Tenants and Disclosures"
+  }
+}

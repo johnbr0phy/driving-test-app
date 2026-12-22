@@ -58,14 +58,14 @@
     },
     "ADJKY-LAW-005": {
       "mistakes": {
-        "0": "The learner uses the 6% interest that applies to late workers' compensation installments.",
-        "1": "The learner applies the general legal rate of interest to insurance claims.",
-        "2": "The learner thinks a delay without good faith draws a punitive rate well above 12%."
+        "0": "The reader believes a late insurance settlement bears an ordinary low legal rate of 6%, not the higher rate the claims payment statute sets.",
+        "1": "The reader believes the general 8% legal interest rate for debts also governs insurance settlements, missing the specific rate in KRS 304.12-235.",
+        "2": "The reader believes the statute punishes bad faith delay with a credit-card style rate of 18% a year, overstating the penalty."
       },
-      "defence": "All four are believable statutory interest rates, and nothing in the stem points to one.",
-      "revision": "0c75c7adabd018213227bac02369212c2744b011476b90df5eab50f88c89ebd8",
+      "defence": "The options-only reader marked its pick a guess and the novice reader called the item knowledge. All four are believable statutory rates and nothing in the stem points to 12%, so the reader must know KRS 304.12-235(2).",
+      "revision": "bab968ea00601e884312989682b0d230bbfa0e6c98b47277953cb403ac643823",
       "novice": "knowledge",
-      "rule": "Must know the specific Kentucky statutory rate (12% a year) for claims not settled in good faith on time; 6%, 8%, 12% and 18% are all plausible rates and nothing in the stem or the order of the values points to one.",
+      "rule": "Must know the Kentucky unfair claims settlement interest rate of 12% a year. 6%, 8% and 18% are equally believable statutory rates, and the stem gives no clue among them.",
       "pick": 3,
       "why": "G"
     },
@@ -383,14 +383,14 @@
     },
     "ADJKY-HOM-002": {
       "mistakes": {
-        "0": "The learner uses the $1,000 floor and misses \"whichever is greater\".",
-        "2": "The learner uses the 50% share by which Coverage C is set from Coverage A.",
-        "3": "The learner thinks worldwide personal property cover applies in full at a second home."
+        "0": "The candidate believes the flat $1,000 figure caps property at another residence, when it is only a minimum that applies if 10% of Coverage C is less.",
+        "2": "The candidate believes property at a second residence gets half of Coverage C, confusing the 10% limit with a 50% share used elsewhere in the homeowners policy.",
+        "3": "The candidate believes worldwide personal property coverage means the full Coverage C limit follows belongings kept at a second home."
       },
-      "defence": "Each amount comes from a real homeowners figure; the 10% rule for another residence has to be recalled and applied.",
+      "defence": "One has to know that the HO-3 treats property usually kept at an insured's other residence as a special case, capped at 10% of Coverage C or $1,000, whichever is greater, and then see that 10% controls here. The stem names the limit and the cabin but never the percentage, so even a reader who suspects some reduction still has to choose among three lower figures: $1,000 is the form's own minimum misread as the cap, and $50,000 is a believable half share. The full $100,000 attracts a learner who remembers only that Coverage C applies anywhere in the world.",
       "revision": "1055634ea453c5d512ce5c367285a1e75d8e456915447af25c8f2b98a937a2ce",
       "novice": "knowledge",
-      "rule": "Need the 10 percent limit for property usually at another residence.",
+      "rule": "Must know HO-3 limits property usually at another residence to 10% of Coverage C or $1,000, whichever is greater; a beginner could as easily pick the full $100,000, half, or the $1,000 floor.",
       "pick": 1,
       "why": "G"
     },
@@ -552,15 +552,15 @@
     },
     "ADJKY-BOP-001": {
       "mistakes": {
-        "1": "The learner confuses the seasonal increase with the 10% extensions common in property forms.",
-        "2": "The learner thinks the increase should track how much holiday stock can grow rather than a fixed policy figure.",
-        "3": "The learner mixes up the increase with the 80% coinsurance figure."
+        "1": "The candidate believes the 60-day period for ordinary payroll or for extended income after reopening is the limit on all income lost during repairs.",
+        "2": "The candidate believes the built-in income coverage is only a short allowance of about four months that must be extended by endorsement.",
+        "3": "The candidate believes the policy pays for up to two years of repairs, confusing the income period with a longer policy time limit such as the period for bringing suit."
       },
-      "defence": "",
-      "revision": "d0f302423b9ce52229d5948a1a391b3d538cc16c5eb8e6e2b643b4446b32457e",
+      "defence": "The options-only reader picked one year but tagged it a guess, and the novice reader said the stem gives no hint. All four periods are believable policy limits and 60 days is a real figure in the same coverage, so choosing one year takes knowledge of the businessowners income period.",
+      "revision": "f6d932fafe30abb908f31d52617df1d61868204c454cc8192153181ee8504228",
       "novice": "knowledge",
-      "rule": "Need the businessowners seasonal increase percentage.",
-      "pick": 2,
+      "rule": "Must know the unendorsed ISO businessowners form limits business income to 12 consecutive months after the damage; 60 days, 120 days, one year and two years all look like plausible policy limits and the stem gives no hint.",
+      "pick": 0,
       "why": "G"
     },
     "ADJKY-CPR-007": {
@@ -578,14 +578,14 @@
     },
     "ADJKY-CRM-001": {
       "mistakes": {
-        "0": "The learner carries over the 30-day cancellation notice to the discovery period.",
-        "1": "The learner uses the 120-day proof of loss period.",
-        "2": "The learner applies the one-year period kept for ERISA plans."
+        "0": "The reader confuses the 30 days of notice the insurer gives before canceling with the time the insured has to discover a loss afterward.",
+        "1": "The reader confuses the discovery period with the 120 days commonly allowed for filing a proof of loss under a crime policy.",
+        "2": "The reader applies the one-year period to every insured, although the form gives it only to ERISA employee benefit plans."
       },
-      "defence": "The other periods are used in crime forms or are close by, so the 60-day discovery period must be known.",
-      "revision": "168fc1a24847554d046abdddad04d9c1309149fe59c1a4a8556dd36332ab0dca",
+      "defence": "The options-only reader marked its pick a guess and the novice reader called the item knowledge. All four periods look like normal policy deadlines, so the reader must know the 60-day rule and that the one-year period is limited to ERISA plans.",
+      "revision": "b7349fc78cb0a699a069958d9858a7a7a3dbac3b2a70332888fa1fdba6735a63",
       "novice": "knowledge",
-      "rule": "Must know the ISO discovery form's extended discovery period after cancellation; 30, 60, 120 days and one year all sound reasonable.",
+      "rule": "Must know that the ISO discovery form gives 60 days after cancellation to discover earlier losses when the policy is not replaced, and that the one-year period applies to employee benefit plans, not business-owned money. All four durations look plausible.",
       "pick": 3,
       "why": "G"
     },
@@ -604,27 +604,27 @@
     },
     "ADJKY-CRP-001": {
       "mistakes": {
-        "0": "The learner applies the prompt next-day reporting used for theft losses to crop damage.",
-        "1": "The learner thinks a grower may take a week to inspect the field and judge the damage before giving notice.",
-        "3": "The learner uses the outer limit after the insurance period ends as the period from discovery."
+        "0": "The candidate believes a grower must report crop damage by the next day, treating the federal policy like an emergency-report rule.",
+        "1": "The candidate believes the federal policy allows a week after discovery, treating a general idea of prompt notice as the fixed deadline.",
+        "3": "The candidate believes the 15-day outer limit runs from discovery, when it runs from the end of the insurance period."
       },
       "defence": "",
       "revision": "f5f433414f77f377113ef94539b723e342c050cce035a990623735f307c01aae",
       "novice": "knowledge",
-      "rule": "Need the federal crop notice deadline (72 hours).",
-      "pick": 1,
+      "rule": "Must know the federal multi-peril crop notice deadline of 72 hours after discovering damage; 24 hours, 7 days and 15 days are equally believable deadlines.",
+      "pick": 3,
       "why": "G"
     },
     "ADJKY-CRP-002": {
       "mistakes": {
-        "1": "The learner thinks the basic catastrophic level of 50% yield is enough.",
-        "2": "The learner takes a common buy-up coverage level for the minimum the rule requires.",
-        "3": "The learner thinks the maximum coverage level is required."
+        "1": "The candidate believes the lowest buy-up coverage level is already enough to exclude hail from the federal policy.",
+        "2": "The candidate believes hail can be excluded only from a commonly chosen higher level, missing that the policy sets the floor at 65%.",
+        "3": "The candidate believes only a grower at the top federal coverage level can move hail to a separate policy."
       },
       "defence": "",
       "revision": "caa1dabd23e51e89df13ee0f06095a86bb9c820b67e5aff921b81e367ce9b0c4",
       "novice": "knowledge",
-      "rule": "Need the federal minimum coverage level for deleting hail.",
+      "rule": "Must know the 65% minimum additional coverage level for excluding hail from the federal policy; 50%, 75% and 85% are all real-looking coverage levels and order of values does not single out 65%.",
       "pick": 2,
       "why": "G"
     },

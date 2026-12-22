@@ -15,6 +15,7 @@ All 50 questions are original Tigertest practice items: 11 mapped to national so
 - KRS 304.9-200 and KRS 304.9-260, effective July 15, 2026. https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57332 and https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57334
 - 120 KAR 1:240, formerly 803 KAR 25:240, recodified June 29, 2026. https://apps.legislature.ky.gov/law/kar/titles/120/001/240/
 - KRS 304.12-230, effective July 15, 2008. https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17037
+- Federal Crop Insurance Corporation final rule, 91 FR 16151, effective May 1, 2026: takes the crop policy provisions out of the Code of Federal Regulations. https://www.govinfo.gov/content/pkg/FR-2026-04-01/pdf/2026-06277.pdf
 
 ## Documents cited by questions
 
@@ -41,7 +42,7 @@ Each document was opened on 2026-12-22. The quoted passages of the 39 new questi
 - Kentucky Revised Statutes, KRS 342.750, effective July 15, 2010. https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=32550 Used for ADJKY-WC-004.
 - Kentucky Revised Statutes, KRS 411.182, effective July 15, 1988. https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17782 Used for ADJKY-LIA-001.
 - 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition. https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf Used for ADJKY-HOM-030.
-- 7 CFR 457.8, Common Crop Insurance Policy Basic Provisions, January 1, 2026 edition. https://www.govinfo.gov/content/pkg/CFR-2026-title7-vol6/pdf/CFR-2026-title7-vol6-sec457-8.pdf Used for ADJKY-CRP-001, ADJKY-CRP-002.
+- Risk Management Agency, Common Crop Insurance Policy, Basic Provisions, 27-BR, released April 2026. https://www.rma.usda.gov/sites/default/files/2026-06/Basic-Provisions-27-BR.pdf Used for ADJKY-CRP-001, ADJKY-CRP-002.
 - FEMA, NFIP Claims Manual, June 2025. https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf Used for ADJKY-CLM-005, ADJKY-CLM-006.
 - ISO Building and Personal Property Coverage Form, CP 00 10 10 00. https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf Used for ADJKY-CPR-007.
 - ISO Causes of Loss Special Form, CP 10 30 10 00. https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf Used for ADJKY-BLR-001.
@@ -108,7 +109,7 @@ Each document was opened on 2026-12-22. The quoted passages of the 39 new questi
 | ADJKY-CPR-007 | Shared item ADJ-CPR-007. ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 1, Coinsurance. |
 | ADJKY-CRM-001 | CR 00 22 06 22, Extended Period To Discover Loss, paragraph (1); CR 00 22 06 22, Extended Period To Discover Loss, paragraph (2). |
 | ADJKY-BLR-001 | CP 10 30 10 00, B. Exclusions, 2.e. |
-| ADJKY-CRP-001 | 7 CFR 457.8, Section 14, Your Duties, (b)(1). |
-| ADJKY-CRP-002 | 7 CFR 457.8, Section 3(j). |
+| ADJKY-CRP-001 | 27-BR, Section 14, Your Duties, (b)(1). |
+| ADJKY-CRP-002 | 27-BR, Section 3(j). |
 | ADJKY-LIA-009 | Shared item ADJ-LIA-009. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section III, Limits of Insurance. |
 | ADJKY-LIA-015 | Shared item ADJ-LIA-015. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, paragraph 1.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, Exclusion l. |

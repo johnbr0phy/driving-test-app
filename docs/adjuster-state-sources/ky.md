@@ -50,6 +50,7 @@ The outline is old, but it is the file the department links in December 2026. It
 - KRS 304.9-295 (24 hours of continuing education, 3 in ethics) and KRS 304.47-020 (fraud grades) are cited in the text effective July 15, 2026.
 - KRS 304.9-432 (apprentice license) is cited in the text effective April 13, 2026.
 - KRS 342.040 and 342.730 are cited in the text effective July 14, 2018.
+- The federal crop policy is cited in the Risk Management Agency's 27-BR Basic Provisions, released April 2026. They govern the 2027 and later crop years for crops with a contract change date on or after April 30, 2026, and the 2028 and later crop years for the rest. A final rule effective May 1, 2026 (91 FR 16151) took the policy provisions out of the Code of Federal Regulations.
 - 803 KAR 25:240, named in the outline, was recodified as 120 KAR 1:240 on June 29, 2026. It was read and no question cites it.
 - None of the cited sections has a listed version that takes effect on January 1, 2027.
 
@@ -115,7 +116,7 @@ Questions appear in bank order.
 | ADJKY-CPR-007 | Commercial property | Shared item ADJ-CPR-007. ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Section F, Additional Condition 1, Coinsurance. |
 | ADJKY-CRM-001 | Commercial crime | CR 00 22 06 22, Extended Period To Discover Loss, paragraph (1); CR 00 22 06 22, Extended Period To Discover Loss, paragraph (2). |
 | ADJKY-BLR-001 | Miscellaneous commercial | CP 10 30 10 00, B. Exclusions, 2.e. |
-| ADJKY-CRP-001 | Crop-hail and multi-peril crop | 7 CFR 457.8, Section 14, Your Duties, (b)(1). |
-| ADJKY-CRP-002 | Crop-hail and multi-peril crop | 7 CFR 457.8, Section 3(j). |
+| ADJKY-CRP-001 | Crop-hail and multi-peril crop | 27-BR, Section 14, Your Duties, (b)(1). |
+| ADJKY-CRP-002 | Crop-hail and multi-peril crop | 27-BR, Section 3(j). |
 | ADJKY-LIA-009 | Commercial general liability | Shared item ADJ-LIA-009. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section III, Limits of Insurance. |
 | ADJKY-LIA-015 | Commercial general liability | Shared item ADJ-LIA-015. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, paragraph 1.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, Exclusion l. |

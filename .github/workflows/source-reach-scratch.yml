@@ -1,0 +1,27 @@
+name: Source speed (scratch, delete after)
+
+# Temporary: times two large source PDFs from a GitHub runner.
+on:
+  push:
+    branches: [claude/serene-babbage-dgjcw6]
+    paths: [".github/workflows/source-reach-scratch.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        copy: [1, 2, 3]
+    steps:
+      - name: Time each download
+        run: |
+          base="https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203"
+          for i in 1 2 3; do
+            for f in "Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf" "Hairdressing%20Teacher%20Guide%20AFRO%20Y3.pdf" "Hairdressing%20Learner%20Guide%20BARBERING%20Y3.pdf"; do
+              curl -sL -o /dev/null -m 90 -w "RESULT %{http_code} %{size_download} bytes, first byte %{time_starttransfer}s, total %{time_total}s $f\n" "$base/$f" || true
+            done
+          done

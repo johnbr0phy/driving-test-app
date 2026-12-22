@@ -242,6 +242,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    bcFourPas: "Passengers and licences",
+    bcFourDrv: "Driving and braking",
+    bcFourIns: "Vehicle checks and air brakes",
+    bcFourHrs: "Hours and records",
+    bcFourSgn: "Signs and road markings",
     awsscsDetection: "Detection",
     awsscsResponse: "Incident Response",
     awsscsInfrastructure: "Infrastructure Security",
@@ -5954,7 +5959,7 @@ export const es: TranslationKeys = {
     planStep1One: "Corrige el fallo de hoy",
     planStep1Done: "Todos los fallos corregidos",
     planStep2: "Entrena el Set {{n}} — el mismo material, hasta dominarlo",
-    planStep3: "Haz el Examen {{n}} — 50 preguntas nuevas",
+    planStep3: "Haz el Examen {{n}} con preguntas nuevas",
     planStep3Locked: "Desbloquea el Examen 4 — tu ensayo general",
     planStep3AllDone: "Revisa tus estadísticas de los cuatro exámenes",
     drillHeading: "Corrige tus fallos",
@@ -5964,7 +5969,7 @@ export const es: TranslationKeys = {
     drillAllFixed: "Los {{n}} fallos corregidos — así se cierran las brechas. 🎉",
     postDrillHeading: "Acabas de corregir {{fixed}} de tus {{total}} fallos.",
     postDrillUpgradeSub: "El Examen 4 son 50 preguntas nuevas para demostrar que quedó aprendido — lo más parecido al examen real.",
-    postDrillNextSub: "El Examen {{n}} son 50 preguntas nuevas para demostrar que quedó aprendido.",
+    postDrillNextSub: "Comprueba lo que recuerdas con el Examen {{n}}.",
     correctHeading: "Las {{n}} que acertaste",
     correctShow: "Ver",
     correctHide: "Ocultar",

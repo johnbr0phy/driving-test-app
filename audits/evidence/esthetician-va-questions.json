@@ -636,7 +636,7 @@
           "quote": "shall establish a written Exposure Control Plan designed to eliminate or minimize employee exposure."
         },
         {
-          "claim": "The plan covers methods of compliance, hepatitis B vaccination and hazard communication to employees.",
+          "claim": "The plan covers how the methods of compliance in paragraph (d) are carried out.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(c)(1)(ii)(B)",
@@ -648,13 +648,48 @@
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(c)(1)(ii)(B)",
           "quote": "(f) Hepatitis B Vaccination and Post-Exposure Evaluation and Follow-up,"
+        },
+        {
+          "claim": "The plan covers communication of hazards to employees, paragraph (g).",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(c)(1)(ii)(B)",
+          "quote": "(g) Communication of Hazards to Employees, and (h) Recordkeeping, of this standard"
+        },
+        {
+          "claim": "Methods of compliance in paragraph (d) include engineering and work practice controls and personal protective equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(i)",
+          "quote": "Engineering and work practice controls shall be used to eliminate or minimize employee exposure. Where occupational exposure remains after institution of these controls, personal protective equipment shall also be used."
+        },
+        {
+          "claim": "Paragraph (g) requires employee training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(g)(2)(i)",
+          "quote": "The employer shall train each employee with occupational exposure in accordance with the requirements of this section."
+        },
+        {
+          "claim": "Universal precautions are a practice to be observed, not the written document the standard requires.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(1)",
+          "quote": "Universal precautions shall be observed to prevent contact with blood or other potentially infectious materials."
+        },
+        {
+          "claim": "The written hazard communication program belongs to a different standard, on hazardous chemicals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(e)(4)",
+          "quote": "The employer shall make the written hazard communication program available, upon request, to employees"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b16d1f01fa724da86d2d7ce6e9c1933db41868989abf0d69e466e912fd625944",
+        "revision": "16612e60f6f813b5e4ef9a9fc6cc2a6a62908f11f288ad0c31653cae85c6f4c7",
         "reviewer": "reader-esthetician-va",
-        "reason": "Paragraph (c)(1)(i) requires a written Exposure Control Plan, and (c)(1)(ii) brings in methods of compliance, vaccination and employee communication. The hazard communication program is for chemicals, the action plan for emergencies, and the sharps log records injuries after they occur.",
+        "reason": "1910.1030(c)(1)(i) requires a written Exposure Control Plan from each employer with occupationally exposed staff. I searched the section: it names no infection control manual and no written policy on universal precautions, which (d)(1) only says shall be observed. The written hazard communication program is required by 1910.1200(e) for chemicals. The plan must schedule paragraphs (d), (f) and (g), which hold engineering and work practice controls, PPE, hepatitis B vaccination and training, so every item in the explanation is covered.",
         "math": "none",
         "official": true,
         "question": true,
@@ -664,7 +699,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
       }
     },
     "ESTHVA-INF-009": {
@@ -1456,7 +1492,7 @@
       "author": "builder-esthetician-va",
       "citations": [
         {
-          "claim": "Cells of the granular layer make large amounts of keratin.",
+          "claim": "Cells of the granular layer make large amounts of the proteins keratin and keratohyalin.",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "Section 5.1, Stratum Granulosum",
@@ -1472,9 +1508,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e9b5371a225a7177eb2da8cc6850f2e54ca67bbee11099afeb1a4398ed5fce1d",
+        "revision": "4ff189242bc0850dbb4c44379795cf58f2efb747d3d93eff846a71c53ce6d5f5",
         "reviewer": "reader-esthetician-va",
-        "reason": "In the granulosum the cells make large amounts of keratin and their nuclei and organelles disintegrate as they die; the lamellar bodies there hold glycolipids. Spinosum cells only begin keratin synthesis, corneum cells are already dead, and basal cells are dividing.",
+        "reason": "Read against the whole of OpenStax 5.1. The spinosum paragraph says its cells only begin keratin synthesis and are then pushed up alive; it says nothing of death. The granulosum paragraph has the cells generate large amounts of keratin and keratohyalin and their nuclei and organelles disintegrate as the cells die. The stem needs both filling and starting to die, so spinosum fails on the second condition. The corneum is described as already dry and dead, and the germinativum (basale) is where cells divide. The explanation repeats the two granulosum statements.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1702,18 +1738,18 @@
           "quote": "Most sebaceous glands are associated with hair follicles."
         },
         {
-          "claim": "They excrete sebum onto the skin surface.",
+          "claim": "They excrete sebum onto the skin surface, which keeps the outer layer pliable.",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "Section 5.2, Sebaceous Glands",
-          "quote": "They generate and excrete sebum, a mixture of lipids, onto the skin surface,"
+          "quote": "They generate and excrete sebum, a mixture of lipids, onto the skin surface, thereby naturally lubricating the dry and dead layer of keratinized cells of the stratum corneum, keeping it pliable."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b55f61ab9773017652a7c5a627233226b09dbdbfa4695e25dfe375c7c79ce632",
+        "revision": "f1904c626ee4daa0842471113f71020b1ecc315cd2af498b363fe5262bf20ebd",
         "reviewer": "reader-esthetician-va",
-        "reason": "Section 5.2 associates most sebaceous glands with hair follicles, where they release sebum that reaches the surface. It does not join them to sweat pores, vessels or nerve endings.",
+        "reason": "OpenStax 5.2 says most sebaceous glands are associated with hair follicles, and the hirsutism review also describes the sebaceous gland as connected to the hair, so attached is a fair wording. The section treats sweat glands and their pores separately, and never links sebaceous glands to vessels or nerve endings as their attachment. Sebum reaching the skin surface and keeping the stratum corneum pliable is in the second quoted sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1960,9 +1996,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2b7bf15b46e26e15ebc0f8b46033742007cc047acd92d73ae736885122113482",
+        "revision": "eebde449d9fd483335556ee9668530664df5150ed73e2e78bfa196f0dfc52b65",
         "reviewer": "reader-esthetician-va",
-        "reason": "Section 5.4 calls basal cell carcinoma the most common cancer, and the NCI page says it rarely spreads. The same section has squamous cell carcinoma more aggressive and melanoma highly metastatic and most fatal. Merkel cell carcinoma is rare.",
+        "reason": "The NCI page states outright that basal cell carcinoma is the most common type of skin cancer and that it rarely spreads to other parts of the body; OpenStax 5.4 calls it the most common of all US cancers. OpenStax ranks squamous cell second and says it can metastasize, and calls melanoma highly metastatic. NCI says melanoma is less common than both. Merkel cell is not the most common type, so it fails the first condition. The melanoma sentence in the explanation is quoted from OpenStax.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2194,9 +2230,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e5e0974e4283a8c171d795e50c1c8a411343c8e938ef59b89ce557584bb582c0",
+        "revision": "24dc42ac0beb22d5d400fb970f06abc0f08baa8448046fb16f3d7cf14d557d7b",
         "reviewer": "reader-esthetician-va",
-        "reason": "The review describes terminal hair as thick, long and pigmented, found on the eyebrows and scalp and later on the limbs. Vellus and lanugo are fine and unpigmented, and telogen names a growth phase, not a hair type.",
+        "reason": "The review's introduction calls terminal hair coarse and pigmented, and its hair types section places it on the scalp, eyebrows and, after puberty, the axilla, which covers the scalp, brow and underarm examples. It describes vellus as short, fine and light-colored and lanugo as fine, soft, unpigmented fetal hair. Telogen is the resting phase of the growth cycle, so it does not name hair by coarseness or color.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2644,25 +2680,25 @@
       "author": "builder-esthetician-va",
       "citations": [
         {
-          "claim": "AHAs are safe in cosmetic products at 10 percent or less and a final pH of 3.5 or more.",
+          "claim": "Glycolic and lactic acid are safe in cosmetic products at 10 percent or less and a final pH of 3.5 or more, when made to avoid raising sun sensitivity or when directions include daily sun protection.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5"
+          "quote": "Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection."
         },
         {
-          "claim": "The 30 percent limit is for salon products.",
+          "claim": "The 30 percent limit is for brief, rinse-off salon use by trained professionals.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0"
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2ec7c01200278be7327e8282be5bcb137a7aa9424e3585caf312d8b075795720",
+        "revision": "26ee1e044c12206c81ce087d5be3c14cdb525e97f3406955373fa3c0b3a2134d",
         "reviewer": "reader-esthetician-va",
-        "reason": "The panel conclusion quoted by the FDA has glycolic and lactic acid safe in cosmetic products at 10 percent or less and pH 3.5 or more. Its 30 percent figure is confined to salon products, and 5 and 20 percent are not its limits.",
+        "reason": "The CIR conclusion quoted by FDA sets 10 percent or less for cosmetic products at pH 3.5 or higher with sun precautions, the exact conditions in the stem. 30 percent is tied to brief, rinsed-off salon use by trained professionals, so consumer excludes it. 20 percent is over the consumer limit, and 5 percent is allowed but is not the limit. The explanation keeps the source's either-or on sun sensitivity and all the salon conditions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2679,18 +2715,18 @@
       "author": "builder-esthetician-va",
       "citations": [
         {
-          "claim": "The final pH is 3.5 or greater.",
+          "claim": "Glycolic and lactic acid are accepted in cosmetic products at 10 percent or less and a final pH of 3.5 or greater, with sun precautions.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5"
+          "quote": "Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection."
         },
         {
-          "claim": "The 3.0 limit is for salon products.",
+          "claim": "The salon limits are 30 percent or less and a pH of 3.0 or greater.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0"
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
         },
         {
           "claim": "A lower pH is more acidic.",
@@ -2702,9 +2738,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5312cf128359e6396c33529696fbbc8d9ae1ba8adeb8342917fbd8c578a46330",
+        "revision": "3a03b522488f912be2a6dbd95395f919fe7afe2ee36b5ae69e936c49378747da",
         "reviewer": "reader-esthetician-va",
-        "reason": "The panel conclusion sets a final pH of at least 3.5 for cosmetic products and at least 3.0 for salon products, so 3.0 is the wrong setting. 2.5 falls below both and 4.5 is stricter than either. The pH direction is in section 2.4 of the anatomy text.",
+        "reason": "The 2005 FDA notice reprints the 1998 CIR conclusion in full: glycolic and lactic acid in cosmetic products at 10 percent or less and final pH 3.5 or higher. So 3.5 is the floor. 3.0 appears there only for salon products used briefly, rinsed off and applied by trained professionals, which the word consumer rules out. 2.5 is below both floors, and 4.5 is accepted but is not the lowest. The salon figures and the acidity statement in the explanation are both quoted (the latter from OpenStax 2.4).",
         "math": "none",
         "official": true,
         "question": true,
@@ -2938,22 +2974,43 @@
           "claim": "Sun protection continues for a week after AHA use stops.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
           "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
-          "locator": "Supplementary information, draft guidance, Sunburn Alert statement",
+          "locator": "Supplementary information, Sunburn Alert statement as worded in the draft guidance (finalized January 10, 2005)",
           "quote": "Use a sunscreen and limit sun exposure while using this product and for a week afterwards."
         },
         {
           "claim": "The added sun sensitivity lasts up to a week after use is stopped.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf",
           "edition": "FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577)",
-          "locator": "Supplementary information, background",
+          "locator": "Supplementary information, background of the draft guidance notice",
           "quote": "while the products are used and for up to a week after use is stopped"
+        },
+        {
+          "claim": "The final guidance added wearing protective clothing to the Sunburn Alert.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, change to the Sunburn Alert statement",
+          "quote": "the agency has modified the ‘‘Sunburn Alert’’ labeling statement that we recommended in our draft guidance to add the words ‘‘wear protective"
+        },
+        {
+          "claim": "Sun protection means limiting sun exposure, wearing protective clothing and using sunscreen.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, current thinking on sun protection",
+          "quote": "a total program to reduce harmful effects from the sun would include limiting sun exposure, wearing protective clothing, and using sunscreens."
+        },
+        {
+          "claim": "The final notice keeps the period of up to a week after use is stopped.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance, FDA conclusion on sun sensitivity",
+          "quote": "may increase skin sensitivity to the sun while the products are used and for up to a week after use is stopped"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c96c21874dcc74f7bf238e3bb792585533c9f15e03d7004b2f6b75250ea22603",
+        "revision": "1e26966fece2a24a2efdff5b20f7a2c4b527f717bc961d0d4ae2d918a3079b03",
         "reviewer": "reader-esthetician-va",
-        "reason": "The suggested Sunburn Alert text says to use sunscreen and limit exposure during use and for a week afterwards. The final 2005 notice also speaks of up to a week after use stops, so the draft citation is still good. One day, three days and one month conflict.",
+        "reason": "The 2002 notice prints the Sunburn Alert wording: sunscreen and limited sun exposure while using the product and for a week afterwards. The 2005 final notice reports adding wear protective clothing to that statement and repeats that sensitivity lasts up to a week after use stops, so the period still stands. One day and three days fall short of the stated week and one month exceeds it. The three actions and the period in the explanation come from the two notices together.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2963,7 +3020,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf": "69d9b6b4789759379bc83539a3fc6475c7c54f5631825c1543b97c43e4bfac0b"
+        "https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf": "69d9b6b4789759379bc83539a3fc6475c7c54f5631825c1543b97c43e4bfac0b",
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
       }
     },
     "ESTHVA-VAFAC-016": {
@@ -3370,13 +3428,27 @@
           "edition": "Kololgi SP and others, Unlocking the Secrets of Home-Based Dermatology Devices, Indian J Dermatol 71(3):239-242, PMC13155720 version 1",
           "locator": "Types of home-based devices, Electrocurrent devices",
           "quote": "Electrocurrent devices, like microcurrent machines, deliver low-level electrical currents to stimulate facial muscles, tighten the skin, and reduce the appearance of fine lines and wrinkles."
+        },
+        {
+          "claim": "A galvanic device is used to help skin care products penetrate.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class 12 study material, CBSE",
+          "locator": "Unit 2, Session 2, Galvanic Electro-facial skin treatment",
+          "quote": "Use a galvanic positive probe to improve the penetration of skin care products. This step is also called as ‘iontophoresis"
+        },
+        {
+          "claim": "Ultrasonic and radiofrequency devices are used to tighten and rejuvenate the skin, not to stimulate muscles.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13155720.1/PMC13155720.1.txt",
+          "edition": "Kololgi SP and others, Unlocking the Secrets of Home-Based Dermatology Devices, Indian J Dermatol 71(3):239-242, PMC13155720 version 1",
+          "locator": "Types of home-based devices, Ultrasonic and Radiofrequency Devices",
+          "quote": "These devices use ultrasonic or radiofrequency technology to tighten and rejuvenate the skin."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "5fa97da0b438a2e3348738368a73c3f1f747c6481f5a75dace73f5d792b8465b",
+        "revision": "4550c05b40fabba1fb49abb3bcb55f44983c425df7cebb9292efb5c18a15fca9",
         "reviewer": "reader-esthetician-va",
-        "reason": "The article says microcurrent machines deliver low-level current to stimulate facial muscles and tighten skin. Softening sebum, destroying follicles and killing bacteria are the aims of galvanic, epilation and light or high-frequency treatments.",
+        "reason": "The device review says microcurrent machines deliver low-level current to stimulate facial muscles and tighten skin. In the same list ultrasonic and radiofrequency devices are for tightening and rejuvenating skin, with no muscle action. The therapist text uses the galvanic probe to improve product penetration (iontophoresis) and lists microcurrent separately as neuromuscular stimulation, which supports the word mainly. Faradic treatment, the other muscle stimulator, is not an option. Both explanation sentences are in the quotes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3386,7 +3458,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13155720.1/PMC13155720.1.txt": "bd9c3524cdeb2451b13590574301b31559867732b6b0efd62375e72db87f7e92"
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13155720.1/PMC13155720.1.txt": "bd9c3524cdeb2451b13590574301b31559867732b6b0efd62375e72db87f7e92",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
       }
     },
     "ESTHVA-ELE-006": {
@@ -3437,9 +3510,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4cfe30fb57a05d15436d9575860c17dbb6adc5349038d63a4c5b48abb72bd0a1",
+        "revision": "70c40063f096701b692aa8f85866084ab9bf0aa52c1111b4814a0db3e80dc948",
         "reviewer": "reader-esthetician-va",
-        "reason": "The makeup steps call for green cover stick or concealer before foundation on pimples or red areas. The color wheel lesson makes green from yellow and blue, the opposite of red. Orange, lavender and pink are not given for redness.",
+        "reason": "Unit 1 Session 3 of the therapist text, step 4 of applying foundation, puts a green cover stick or concealer on before foundation where there are pimples or red areas, and the practical exercise repeats it. Green is the only color the text gives for redness. Orange, lavender and pink are not given for red areas; orange and pink carry red themselves, and lavender does not oppose red on the color wheel. The one-sentence explanation says no more than the quoted step. A vocational beauty therapy text is suitable for a technique with no legal rule.",
         "math": "none",
         "official": true,
         "question": true,

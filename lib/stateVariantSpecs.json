@@ -8586,6 +8586,57 @@
       "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 10377900,
+      "examLabel": "New Jersey Barber Theory Exam",
+      "fullName": "New Jersey barber theory exam",
+      "total": 105,
+      "general": 19,
+      "passPct": 75,
+      "blueprint": {
+        "njBarLaw": 5,
+        "njBarScience": 35,
+        "njBarTools": 10,
+        "njBarHair": 40,
+        "njBarFacial": 15
+      },
+      "categoryLabels": {
+        "njBarLaw": "New Jersey State Law",
+        "njBarScience": "Scientific Concepts",
+        "njBarTools": "Implements and Equipment",
+        "njBarHair": "Hair Care Services",
+        "njBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey Barber Theory Examination bulletin (effective December 1, 2026), New Jersey law and the rules of the State Board of Cosmetology and Hairstyling. Independent practice, unaffiliated with the board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "New Jersey Law & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "njBarLaw",
+          "njBarTools"
+        ],
+        "2": [
+          "njBarScience"
+        ],
+        "3": [
+          "njBarHair"
+        ],
+        "4": [
+          "njBarFacial"
+        ]
+      },
+      "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "nailtech": [

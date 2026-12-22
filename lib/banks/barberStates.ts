@@ -13,3 +13,4 @@ import "./states/barber-co";
 import "./states/barber-md";
 import "./states/barber-nc";
 import "./states/barber-in";
+import "./states/barber-nj";

@@ -20,7 +20,7 @@
 
 ## Michigan theory exam
 
-- `barber-mi` (`/barber/mi/dashboard`, landing `/barber-practice-test/michigan`): state `BARBER_MI`, block 18719600, prefix `BARBERMI-`, pass at 56 of 85 (`passPct: 65`, which rounds up to 56). Uses the PSI national outline of the [PSI Michigan Barber Test Taker Guide](../barber-state-sources/mi.md) (V1.0, effective May 20, 2026): 85 scored plus 10 unscored questions in 120 minutes, no state law section, the same scored topic counts as `barber-ca`. 47 questions map to the national bank and 38 were written for this form. The Board's rules work group meets on January 11, 2027: check its page after that date.
+- `barber-mi` (`/barber/mi/dashboard`, landing `/barber-practice-test/michigan`): state `BARBER_MI`, block 18719600, prefix `BARBERMI-`, pass at 56 of 85 (`passPct: 65`, which rounds up to 56). Uses the PSI national outline of the [PSI Michigan Barber Test Taker Guide](../barber-state-sources/mi.md) (V1.0, effective May 20, 2026): 85 scored plus 10 unscored questions in 120 minutes, no state law section, the same scored topic counts as `barber-ca`. Shaving is training set 2, a free set, because its question on R 339.6035 is the only one that names Michigan and the landing's try-one-now card needs it. 47 questions map to the national bank and 38 were written for this form. The Board's rules work group meets on January 11, 2027: check its page after that date.
 
 ## Virginia written exam
 

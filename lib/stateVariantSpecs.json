@@ -8182,26 +8182,26 @@
       "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
       "setNames": {
         "1": "Safety and infection control",
-        "2": "Client analysis and skin care",
-        "3": "Cutting, styling and chemical services",
-        "4": "Shaving"
+        "2": "Shaving",
+        "3": "Client analysis and skin care",
+        "4": "Cutting, styling and chemical services"
       },
       "setCategories": {
         "1": [
           "psiSafety"
         ],
         "2": [
+          "psiShave"
+        ],
+        "3": [
           "psiConsult",
           "psiSkin"
         ],
-        "3": [
+        "4": [
           "psiStyle",
           "psiCut",
           "psiColor",
           "psiTexture"
-        ],
-        "4": [
-          "psiShave"
         ]
       },
       "heroLead": "Study by topic or take an 85-question practice exam. The real theory exam allows 120 minutes, adds 10 unscored questions and needs 56 of 85 points to pass.",

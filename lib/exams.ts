@@ -45045,6 +45045,19 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Emergencies, Safety & Terrorism", categories: ["sgEmergency", "sgSafety"] },
     ],
   },
+  // The national broker exam (/real-estate-broker, block 34200) stays as it is and is the
+  // family's "Other state" version. Each state row names its own sets, state licence law
+  // first, because every state's broker outline differs (Dec 22 2026).
+  realestatebroker: {
+    family: realestatebroker, idPrefix: "realestatebroker", stateCodePrefix: "REBROKER", questionPrefix: "REBR", slugBase: "/real-estate-broker",
+    title: "Real Estate Broker", short: "RE Broker", progress: "real estate broker", generalWord: "National",
+    sets: [
+      { name: "Brokerage & Disclosures", categories: ["rebPractice", "rebEnvironment"] },
+      { name: "Property & Title", categories: ["rebProperty", "rebTitle"] },
+      { name: "Valuation & Agency", categories: ["rebValue", "rebAgency"] },
+      { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

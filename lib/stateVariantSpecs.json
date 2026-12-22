@@ -10782,6 +10782,154 @@
         "rebVAFair": "Virginia: Fair Housing",
         "rebVAActs": "Virginia: Specific Acts"
       }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 14001200,
+      "examLabel": "Pennsylvania Broker",
+      "fullName": "Pennsylvania real estate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebPACommission": 4,
+        "rebPALicense": 6,
+        "rebPAAgency": 10,
+        "rebPARegs": 10,
+        "rebPAMisc": 5,
+        "rebPABrokerage": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Pennsylvania broker outlines (March 2026) and current Pennsylvania law. Not affiliated with the Pennsylvania State Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 75% on each part, national and Pennsylvania, each passed on its own.",
+      "trainingCovers": "Pennsylvania law and national broker topics",
+      "setNames": {
+        "1": "Pennsylvania License Law & Brokerage",
+        "2": "Pennsylvania Agency, Disclosure & Acts",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebPACommission",
+          "rebPALicense",
+          "rebPARegs",
+          "rebPABrokerage"
+        ],
+        "2": [
+          "rebPAAgency",
+          "rebPAMisc"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "80 national and 40 Pennsylvania items, the scored counts of the Pearson VUE outlines (#093901, March 2026). Pretest items are not modelled. 2 adapted national items and 118 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebPACommission": "Pennsylvania: Real Estate Commission",
+        "rebPALicense": "Pennsylvania: Licensure",
+        "rebPAAgency": "Pennsylvania: Agency and Disclosure",
+        "rebPARegs": "Pennsylvania: Licensee Regulations",
+        "rebPAMisc": "Pennsylvania: Other Acts and Forms",
+        "rebPABrokerage": "Pennsylvania: Brokerage Management"
+      }
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 16593950,
+      "examLabel": "Washington Managing Broker",
+      "fullName": "Washington real estate managing broker exam",
+      "total": 134,
+      "general": 90,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 11,
+        "rebTitle": 8,
+        "rebValue": 7,
+        "rebAgency": 29,
+        "rebPractice": 16,
+        "rebEnvironment": 6,
+        "rebFinance": 8,
+        "rebMath": 5,
+        "rebWALicense": 15,
+        "rebWAConduct": 11,
+        "rebWATrust": 11,
+        "rebWAAgency": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington managing broker outlines (bulletin dated March 2024) and current Washington law. Not affiliated with the Washington State Department of Licensing or PSI; confirm rules in official Department materials.",
+      "passLine": "The real exam needs a scaled score of 75 on the national part and 75 on the Washington part, each passed on its own.",
+      "trainingCovers": "Washington law and national broker topics",
+      "setNames": {
+        "1": "Washington License Law & Supervision",
+        "2": "Washington Trust Accounts & Agency",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebWALicense",
+          "rebWAConduct"
+        ],
+        "2": [
+          "rebWATrust",
+          "rebWAAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "90 national and 44 Washington items, the question counts in the PSI bulletin (dated 3/28/2024). The parts are worth 100 and 48 points because some questions score up to two; that is not modelled. Broker is the entry license in Washington, so this is the managing broker exam. 26 adapted national items and 108 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebWALicense": "Washington: General Rules and Licensing",
+        "rebWAConduct": "Washington: Supervision, Offices, Pay and Advertising",
+        "rebWATrust": "Washington: Trust Accounts, Records and Property Management",
+        "rebWAAgency": "Washington: Brokerage Relationships"
+      }
     }
   ]
 }

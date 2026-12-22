@@ -1,0 +1,1633 @@
+{
+  "author": "builder-realestatebroker-sc",
+  "novice": "sc-novice-reader",
+  "choices": "sc-options-reader",
+  "reviewer": "reader-realestatebroker-sc-2",
+  "items": {
+    "REBRSC-PROP-011": {
+      "mistakes": {
+        "0": "Believes a range is measured from the edge of the nearest township instead of from the survey's origin line.",
+        "1": "Confuses the rectangular survey with metes and bounds, where calls start from a monument.",
+        "3": "Swaps the two origin lines and thinks ranges are counted from the base line that townships use."
+      },
+      "defence": "",
+      "revision": "32e5401615b200950b69bd27320a2be32d6dc7a2bc3e10d8aff6c383b2b3e51f",
+      "novice": "knowledge",
+      "rule": "Must know ranges are counted east or west of the principal meridian.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-PROP-101": {
+      "mistakes": {
+        "0": "Halves the side three times, as if the description named a quarter of a quarter of a quarter by side.",
+        "2": "Stops at the southeast quarter and gives the side of a quarter section, half a mile.",
+        "3": "Uses the side of the whole section and ignores both quarter calls."
+      },
+      "defence": "",
+      "revision": "967a6a5f59342b3e5247481adbd2c078f5e128be1f3d4f2eb8ff33947b751943",
+      "novice": "knowledge",
+      "rule": "Must know a section is 5,280 feet per side and halve it twice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-PROP-018": {
+      "mistakes": {
+        "0": "Thinks permission to string lines is only a license the owner can withdraw.",
+        "2": "Thinks public need for electricity makes the right an easement by necessity, which actually serves landlocked land.",
+        "3": "Thinks every easement attaches to a neighboring parcel, even when no land benefits."
+      },
+      "defence": "",
+      "revision": "6b2ac5cb6f43f62a3b877ec164fbf236be630f080aa99e61d75fb8d4f47916bd",
+      "novice": "knowledge",
+      "rule": "Must know an easement with no benefited parcel is an easement in gross.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-PROP-024": {
+      "mistakes": {
+        "0": "Believes a merged easement is only suspended and springs back when the parcels separate.",
+        "1": "Believes an appurtenant easement runs with Parcel A forever, whoever owns the burdened land.",
+        "2": "Believes the right becomes personal to the owner once she holds both parcels."
+      },
+      "defence": "",
+      "revision": "e8ac8ff16237c0667c7a9becff37aa974e2811e9b18a93af309369fd7dbb1812",
+      "novice": "knowledge",
+      "rule": "Must know merger of ownership ends an easement and resale does not revive it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-TITLE-105": {
+      "mistakes": {
+        "0": "Recalls a smaller fraction and assumes the elective share is a quarter of the estate.",
+        "1": "Carries over the spouse's half share when a person dies without a will and leaves children.",
+        "3": "Assumes a will that omits a spouse is void, so the spouse takes everything."
+      },
+      "defence": "",
+      "revision": "92943ac06b66b70f84c1285fa48edbacb21ee5cc9d67cb790b5a233432ca595c",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina elective share is one-third of the probate estate.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-TITLE-101": {
+      "mistakes": {
+        "0": "Applies the general rule that each co-owner may mortgage her own undivided share.",
+        "1": "Thinks any joint owner's signature binds the whole property because each owns the whole.",
+        "2": "Applies the common law result that a joint tenant's mortgage lasts until her death."
+      },
+      "defence": "",
+      "revision": "85a6ec5f56cfb0efb2e5c8156a7713b1d0d34301b79398126a203eed4838759d",
+      "novice": "knowledge",
+      "rule": "Must know what one joint tenant's mortgage encumbers under South Carolina survivorship law.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-PROP-102": {
+      "mistakes": {
+        "0": "Recalls a short statutory period used with tax payment or color of title and applies it here.",
+        "2": "Remembers a seven year adverse possession period and assumes it is the general rule.",
+        "3": "Uses the old common law twenty year period, which is also the prescriptive easement period people remember."
+      },
+      "defence": "All four are adverse possession periods in use somewhere. Twenty years is the traditional common law figure and the one general textbooks stress, so ten depends on knowing this state's statute.",
+      "revision": "844cad6f50b03b63e55b96ef3b4f43c37741dd63d5e6898e14f7ad82ff24f374",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's 10-year adverse possession period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-PROP-103": {
+      "mistakes": {
+        "0": "Assumes a lien claimant has only a month, like many short payment notice periods.",
+        "2": "Confuses the deadline to file the statement with the six month deadline to sue on the lien.",
+        "3": "Mixes up the filing deadline with the year for which a recorded lien stays alive in some other states."
+      },
+      "defence": "Six months is a true South Carolina lien deadline, but for suing and not for filing. The learner must match ninety days to service and filing. The wording of the four choices is identical apart from the period.",
+      "revision": "370f4817c17bfe01c620dd58937f78db5b314c64379c019bcb7040586409cb38",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day mechanic's lien filing deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-PROP-104": {
+      "mistakes": {
+        "0": "Confuses the total exemption with the limited exemption for selling twelve or fewer lots in a year.",
+        "1": "Recalls the fifty lot threshold the act used before it was amended to twenty-five.",
+        "3": "Takes the partial exemption from registration and disclosure for a full exemption from the act."
+      },
+      "defence": "Both twelve and one hundred are real numbers in the same act, attached to narrower exemptions. The word wholly helps only a learner who knows that one hundred lots brings a partial exemption and twenty-five a full one.",
+      "revision": "ee60c2333e38aecef973d0fe687b2619c75b16780524c60c7a60722d10c63b1b",
+      "novice": "knowledge",
+      "rule": "Must know the 25-lot full exemption as opposed to the 100-lot partial one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-PROP-105": {
+      "mistakes": {
+        "1": "Equates lost income with the unnecessary hardship a variance requires.",
+        "2": "Thinks neighbor consent is enough to excuse an owner from the zoning ordinance.",
+        "3": "Confuses a variance with a rezoning, which the council decides."
+      },
+      "defence": "",
+      "revision": "1741d3624cf7ebc0b7ae1c5adee8bbbce01e7ccbb8ea32d739bdf23d8ef40be7",
+      "novice": "knowledge",
+      "rule": "Must know economic gain alone is not a hardship supporting a variance.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-PROP-106": {
+      "mistakes": {
+        "0": "Believes an agency never looks at private covenants, whatever it actually knows.",
+        "2": "Thinks telling the applicant about the conflict satisfies the agency's duty.",
+        "3": "Thinks the zoning board can weigh a private covenant as it would a variance."
+      },
+      "defence": "",
+      "revision": "211c45e141a07c619e1585fb08895c6ada1c3ad64dfa8c77581401920868e35f",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina rule that an agency with actual notice of a contrary covenant may not issue the permit until release; the common belief that covenants are private points to issuing it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-PROP-107": {
+      "mistakes": {
+        "0": "Assumes rules are filed at the end of the half year in which they are adopted.",
+        "1": "Assumes the deadline is the close of the calendar year of adoption.",
+        "3": "Assumes a rule must be recorded within a month of the vote."
+      },
+      "defence": "",
+      "revision": "fe2edc49d0c3a1fb42942a0abe83082249d272cb1d5fe17d917c73774a0861b1",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's annual recording deadline for HOA rules.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-VALUE-006": {
+      "mistakes": {
+        "0": "Thinks every loss in value of an improvement is physical wear, even on a new pool.",
+        "2": "Thinks buyers' unwillingness to pay is an outside market force and so external.",
+        "3": "Thinks a pool loses value because of the upkeep it will need."
+      },
+      "defence": "The stem says the pool is new, which removes wear but leaves the main contest. Buyers who will not pay full cost look like an outside market force, so the learner must know that an over-improvement is a fault within the property.",
+      "revision": "139da8f74ea1248121eed9ee13ccd9b85f20b8b8a926779609861adcf81da165",
+      "novice": "knowledge",
+      "rule": "Must know an over-improvement is classed as functional obsolescence.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-VALUE-104": {
+      "mistakes": {
+        "0": "Adds one year of the extra $250 rent to the comparable's price instead of using the multiplier.",
+        "1": "Adds the extra $250 rent at a one percent rule, 100 times rent, instead of the multiplier of 150.",
+        "2": "Capitalizes the extra yearly rent of $3,000 at 6% and adds it, instead of applying the multiplier."
+      },
+      "defence": "",
+      "revision": "a6c01748137d4a4208cd36436e3141903d4c1c30fffd5a46eca8d9176625f646",
+      "novice": "knowledge",
+      "rule": "Must know GRM is price over monthly rent, then multiply by the subject's rent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-VALUE-020": {
+      "mistakes": {
+        "0": "Subtracts both features from the comparable, whichever property has them.",
+        "1": "Reverses both signs, adding the pool and subtracting the garage.",
+        "2": "Adds both features to the comparable's price."
+      },
+      "defence": "The amounts match every sign combination of the two adjustments. $304,000 is the exact reverse and equally tidy, so the learner must know adjustments are made to the comparable and in which direction.",
+      "revision": "8c170a370b5475f1f60948f0e787eea8b632dcf41861f99c8702f33a9b836432",
+      "novice": "knowledge",
+      "rule": "Must know to subtract for features the comparable has and add for those it lacks.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-VALUE-101": {
+      "mistakes": {
+        "1": "Applies the one third rise in the rate directly to the $1,200,000 value.",
+        "2": "Cuts the value by a third because two points is a third of the old 6% rate.",
+        "3": "Subtracts the two values the wrong way round, or thinks a higher cap rate means a higher value."
+      },
+      "defence": "",
+      "revision": "d99dc5a641f0e8309103196093bd36880dab472473f36dc0ed6176af1d01c855",
+      "novice": "knowledge",
+      "rule": "Needs value = net income / cap rate (72,000/0.06 = 1,200,000; 72,000/0.08 = 900,000), so it falls by 300,000. Without the formula, rise or fall and 300,000 or 400,000 cannot be settled from the options.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-VALUE-102": {
+      "mistakes": {
+        "1": "Adds land to cost new and forgets the 15 years of depreciation.",
+        "2": "Depreciates the land along with the building.",
+        "3": "Stops at the depreciated building and leaves out the land."
+      },
+      "defence": "",
+      "revision": "6c6a14578ca4a28b92b3cbad43c18cd47333157b19c0be30a38749ad7b130da2",
+      "novice": "knowledge",
+      "rule": "Must know to depreciate the building by 15/60 of its cost and add the land value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-VALUE-103": {
+      "mistakes": {
+        "0": "Uses the residential threshold that applied before it was raised.",
+        "2": "Uses the commercial real estate threshold for a home loan.",
+        "3": "Uses the level at which every federally related transaction needs a certified appraiser."
+      },
+      "defence": "",
+      "revision": "a0f3add44210c4aa3d59ad20cdecc86bac2d4cd8f99ba349c2cac3b1fcc96e60",
+      "novice": "knowledge",
+      "rule": "Must know the federal residential appraisal threshold is $400,000. $250,000 is the older familiar figure, and the stem and value order do not point to any option.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-FIN-101": {
+      "mistakes": {
+        "0": "Thinks the borrower needs 25% equity before asking.",
+        "1": "Uses the 78% automatic termination point as the first date to ask.",
+        "2": "Thinks 10% equity is enough to ask for cancellation."
+      },
+      "defence": "The stem does not mention any percentage. The dollar figures stand for 75, 78, 80 and 90 percent, and 78 is a real trigger in the same law. The learner has to separate the borrower's request from automatic termination.",
+      "revision": "f268f78394e20149ef0975a8de59080bfc01cdcaaf8d25cbb9006e0f020eda8c",
+      "novice": "knowledge",
+      "rule": "Must know borrower-requested cancellation is at 80 percent of original value.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-FIN-102": {
+      "mistakes": {
+        "0": "Applies the Closing Disclosure's three day rule to the Loan Estimate.",
+        "1": "Assumes one business week is the waiting period.",
+        "3": "Assumes a full two business weeks must pass before closing."
+      },
+      "defence": "",
+      "revision": "15e8363587163d194bbcd90af6657747ea70bfda4fffc8b8e3797f4cdee95322",
+      "novice": "knowledge",
+      "rule": "Must know the Loan Estimate must be delivered 7 business days before consummation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-FIN-103": {
+      "mistakes": {
+        "1": "Thinks a government tax is outside the lender's control and so may rise freely.",
+        "2": "Thinks recording fees have no limit, when their total may rise by only 10 percent.",
+        "3": "Thinks the lender may revise its own fee before closing without a changed circumstance."
+      },
+      "defence": "",
+      "revision": "7ac4ac2f6c5e75abb6d3c758e56e45dab0e157fa16f46745711688d73039f3e1",
+      "novice": "knowledge",
+      "rule": "Must know TRID tolerance categories: prepaid interest has no limit.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-FIN-104": {
+      "mistakes": {
+        "0": "Thinks it is enough for the applicant to have the appraisal the day before closing.",
+        "1": "Carries over the seven business day wait after the Loan Estimate.",
+        "2": "Thinks delivery at closing is allowed without the applicant's waiver."
+      },
+      "defence": "",
+      "revision": "cecce05a64ae641e43253ee23850fc8b608237003798a617b3fba224b02fb066",
+      "novice": "knowledge",
+      "rule": "Must know the appraisal is due no later than 3 business days before closing.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-FIN-105": {
+      "mistakes": {
+        "0": "Thinks every loan on a main home can be cancelled for three days, purchases included.",
+        "1": "Thinks the right covers any home the borrower personally uses.",
+        "2": "Thinks any refinance is rescindable, whatever the property's use."
+      },
+      "defence": "",
+      "revision": "09f264e904f020ea5c9f5de401e734da24c2dee8c0795e313440353b17ed1dfb",
+      "novice": "knowledge",
+      "rule": "Must know rescission excludes purchase loans, non-principal homes and applies to a refinance with a new lender.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-FIN-106": {
+      "mistakes": {
+        "0": "Uses the 3% down payment of some conventional loans.",
+        "2": "Uses the common 5% conventional down payment.",
+        "3": "Uses the 10% down payment tied to low credit scores."
+      },
+      "defence": "",
+      "revision": "7b0801dff44f53301880261eea0c511938dbeefc49fd97a9b75cfe6a84a16b6f",
+      "novice": "knowledge",
+      "rule": "Must know the FHA minimum investment is 3.5 percent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-FIN-107": {
+      "mistakes": {
+        "0": "Assumes a week's warning is enough because payments can be redirected quickly.",
+        "1": "Turns the 30 days allowed after a special transfer into 30 days before an ordinary one.",
+        "3": "Confuses the notice with the 60 day period after transfer when misdirected payments are not late."
+      },
+      "defence": "",
+      "revision": "b4fe548a4d25c9bfd6436725fce03d56b968bf5a776bed3be6ce34f6e5ebd26d",
+      "novice": "knowledge",
+      "rule": "Must know the 15-day servicing transfer notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-007": {
+      "mistakes": {
+        "0": "Thinks a promise to hold an offer open binds even without payment.",
+        "1": "Thinks an offer becomes a commitment that only the seller can release.",
+        "3": "Thinks a buyer may withdraw freely until closing, even after a contract is formed."
+      },
+      "defence": "",
+      "revision": "08a33683371755070327a92e7878fc7eb732563d896ab82af2e890c64a51dd15",
+      "novice": "knowledge",
+      "rule": "Must know a promise to hold an offer open without consideration is not binding; the stem's promise pulls a beginner toward waiting ten days.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-101": {
+      "mistakes": {
+        "1": "Reads \"party to be charged\" as the one who pays the price.",
+        "2": "Thinks one signature makes the contract enforceable against everyone named in it.",
+        "3": "Thinks a land contract without both signatures binds no one."
+      },
+      "defence": "",
+      "revision": "ff2ec4eed028ad7b7b0208de2cc9d410c6ccff9874906b16a31aa5aa1a0a1f82",
+      "novice": "knowledge",
+      "rule": "Must know the statute of frauds binds only the party who signed.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-102": {
+      "mistakes": {
+        "1": "Confuses the contract limit with a shorter injury type limit.",
+        "2": "Uses the six year limit for contracts to sell goods.",
+        "3": "Applies the sealed instrument period to an unsealed contract."
+      },
+      "defence": "The word unsealed hints away from twenty years, but two, three and six years are left in the same bare form. Six is the state's own limit for sale of goods contracts and a common contract limit elsewhere, so three has to be recalled from the state's general contract statute.",
+      "revision": "c188d59cdf7adae67c0900065391b325dff604964a31283cd3f0e567916620b7",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's limitation period for an ordinary unsealed contract is 3 years, as opposed to the 20 years for sealed instruments or periods such as 6 years used elsewhere.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-AGENCY-103": {
+      "mistakes": {
+        "0": "Thinks an option ripens into an interest once part of the price is paid.",
+        "1": "Confuses an option with a signed purchase contract, which gives the buyer equitable title.",
+        "3": "Thinks paying the option fee secures it against the land."
+      },
+      "defence": "",
+      "revision": "71a9cf5c8e9d2cde02e45b56e20fab7eab69dfc405076a5d640ad8499524c559",
+      "novice": "knowledge",
+      "rule": "Must know an unexercised option conveys no equitable or legal interest in the land, only a contract right to buy.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-104": {
+      "mistakes": {
+        "1": "Treats the option as a separate contract with its own life.",
+        "2": "Thinks the lost option leaves the tenant a first chance to buy.",
+        "3": "Treats the lease as rent-to-own, so rent already paid turns the option into a purchase when the lease ends."
+      },
+      "defence": "An option is often taught as a contract of its own, which makes running to its own expiry date a serious rival. The learner must know that an option contained in a lease depends on the lease. The rent-to-own answer is the weakest choice, but dropping it still leaves three outcomes.",
+      "revision": "e50cd3e2793a03f6546314d25bbda63d3a8541cdbc64e901c9baa059d9668f44",
+      "novice": "knowledge",
+      "rule": "Must know an option in a lease normally ends when the lease is terminated; running to its own date is plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-017": {
+      "mistakes": {
+        "1": "Thinks any change of buyer is an assignment, overlooking that Ann is released.",
+        "2": "Thinks swapping a party only edits the existing contract.",
+        "3": "Focuses on Ann's release and overlooks that Cal takes on the contract."
+      },
+      "defence": "Four single legal terms with no cue in length. Assignment also brings in a new buyer, so the learner must know that releasing the first buyer is what turns it into a novation.",
+      "revision": "44adef6736ba24243d7b3f802ef4350a81ae89fd9cc33851f1a44c5305e5023d",
+      "novice": "knowledge",
+      "rule": "Must know that substituting a buyer and releasing the original is a novation, not an assignment.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-036": {
+      "mistakes": {
+        "0": "Thinks the closing date is an essential term whose absence voids the contract.",
+        "1": "Thinks either side may walk away until a date is agreed.",
+        "2": "Thinks the law supplies a fixed 30 day period."
+      },
+      "defence": "",
+      "revision": "794564422285da7ec04b0b8d66472ec80f4ae22ad42c29e9662d6468cd8a5930",
+      "novice": "knowledge",
+      "rule": "Must know a missing closing date is filled by a reasonable time; a beginner could easily think the contract is void.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-105": {
+      "mistakes": {
+        "1": "Thinks a revocation counts only if the other side knows of it, as with a withdrawal.",
+        "2": "Thinks the estate steps into an offer just as it steps into a signed contract.",
+        "3": "Thinks the heirs inherit the offer and may ratify the acceptance."
+      },
+      "defence": "",
+      "revision": "55b20f3cfcf4f64f6adaae19764b2c1911c51252e7103db1d4c01413a50640a4",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death ends an unaccepted offer regardless of notice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-106": {
+      "mistakes": {
+        "1": "Thinks every home foreclosure notice is excluded, whether or not the owner lives there.",
+        "2": "Thinks any document about a main home needs paper.",
+        "3": "Thinks offers for land must be on paper because of the statute of frauds."
+      },
+      "defence": "",
+      "revision": "d418376368bf8e2985c22ecbd4348f013102ddb37a70df87df71ffef1fa36e6d",
+      "novice": "knowledge",
+      "rule": "Must know E-SIGN excludes default or foreclosure notices only for a primary residence.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-107": {
+      "mistakes": {
+        "0": "Relies on the word the tenant used instead of what was transferred.",
+        "2": "Thinks a new occupant automatically replaces the tenant on the lease.",
+        "3": "Thinks someone who did not sign with the landlord only has permission to be there."
+      },
+      "defence": "The quotation marks round sublets warn that the label may be wrong, but they do not say what replaces it. The learner must know that giving up the entire remaining term, with nothing kept back, is an assignment and not a novation or license.",
+      "revision": "eee19a620834ca567e8059a9b20ad5e387fd7c74d2a0158c000e3c744ffb34b5",
+      "novice": "knowledge",
+      "rule": "Must know a transfer of the whole remaining term is an assignment whatever the parties call it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-108": {
+      "mistakes": {
+        "0": "Thinks the person in possession owes the landlord the rent.",
+        "2": "Thinks the tenant is only a guarantor behind the subtenant.",
+        "3": "Thinks both occupants share the rent as co-tenants."
+      },
+      "defence": "",
+      "revision": "06cd61cf81d4d1ced4cbccf0abc8024c9d56a067993ec2e220648b002748e627",
+      "novice": "knowledge",
+      "rule": "Must know that a sublease leaves the original tenant liable to the landlord because the subtenant has no contract with the landlord; subtenant alone and subtenant-first are tempting for a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-109": {
+      "mistakes": {
+        "0": "Thinks acceptance counts only on receipt, so a Tuesday revocation beats it.",
+        "1": "Agrees there is a contract but dates it from delivery of the letter.",
+        "3": "Thinks crossed letters cancel each other and the parties must start again."
+      },
+      "defence": "",
+      "revision": "9360cdaa64da78227aef9e6e3ee73af4862b286027790f5c37f529127adcdaeb",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule: acceptance is effective when mailed, before the revocation arrived.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-AGENCY-110": {
+      "mistakes": {
+        "0": "Thinks accepting rent validates the lease for its whole stated term.",
+        "1": "Thinks an unsigned lease can only create a month-to-month tenancy.",
+        "2": "Reasons that a lease the landlord never signed can only support a short trial term of less than a year."
+      },
+      "defence": "One year is a familiar round term, which can attract a guess, but the stem supports two rivals more directly. Rent accepted without reservation suggests the full two years, and a missing signature suggests month to month. Only the act's cap on leases given effect this way yields one year.",
+      "revision": "b8e3c78744c60c1257569f598b931d0563ca88ec3fda240012c4801ec48e4b34",
+      "novice": "knowledge",
+      "rule": "Must know that in South Carolina a landlord's acceptance of rent gives the unsigned lease effect, but a term over one year is effective for only one year. A guesser leans to the stated two years or month to month.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRSC-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks an assumed assignment frees the first buyer.",
+        "2": "Thinks the assignee owes nothing because the seller never contracted with him.",
+        "3": "Thinks notice to the seller moves the whole liability to the assignee."
+      },
+      "defence": "",
+      "revision": "63522c0d68e5c5bf91990e2d55f9d519aa41a3ac3fdbb89dcc0b18aa2c75447b",
+      "novice": "knowledge",
+      "rule": "Must know assignment with assumption but no release leaves the assignee primary and the assignor a surety.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRSC-AGENCY-020": {
+      "mistakes": {
+        "0": "Applies the usual label for a listing broker to a continuing manager.",
+        "1": "Thinks an agent who deals with the public for the owner is an apparent agent.",
+        "2": "Thinks a manager who hires repair workers is an agent under another agent."
+      },
+      "defence": "",
+      "revision": "66703565c76fa7d8144d4014151f385faf45e097974b36d52836450078e0e56e",
+      "novice": "knowledge",
+      "rule": "Must know the difference between general and special agency.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-PRACT-001": {
+      "mistakes": {
+        "1": "Confuses the two exclusive forms and overlooks that this one pays the broker on any sale.",
+        "2": "Remembers that an owner may sell alone under an open listing but overlooks that other firms may too.",
+        "3": "Thinks \"net\" means the owner nets the whole price on her own sale."
+      },
+      "defence": "",
+      "revision": "d142689910c8fa3e05f8b0c0e83d309a110d5efc65b06d92a80c3b91d90f6b6c",
+      "novice": "knowledge",
+      "rule": "Must know exclusive agency differs from exclusive right-to-sell.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-111": {
+      "mistakes": {
+        "0": "Thinks a commission is earned only when the sale closes.",
+        "1": "Thinks a failed sale limits the broker to his expenses.",
+        "3": "Thinks the loss is split when a seller withdraws."
+      },
+      "defence": "The stem says the seller backs out, which leads a beginner to nothing owed because no sale closed. Awarding the full fee takes the rule that producing a ready, willing and able buyer is the performance the listing asks for.",
+      "revision": "7f21d973e4be2b1d46a01d6403c5ce6df26f6e8894847ebfd53b9d07d2df3a16",
+      "novice": "knowledge",
+      "rule": "Must know the commission is earned on producing a ready, willing and able buyer even without a closing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-025": {
+      "mistakes": {
+        "1": "Thinks a newer power of attorney replaces the older one, as a new will usually does.",
+        "2": "Thinks a second power is void while the first is still in force.",
+        "3": "Thinks two separate powers conflict and cancel each other."
+      },
+      "defence": "The habit learned from wills is that the later document wins, which points to the daughter alone. Choosing both takes the state rule that a new power revokes an old one only by saying so.",
+      "revision": "286b81d88665f23dab4d3ccfe38b8810452ebe48db7af3d3ceb87dc45c19f713",
+      "novice": "knowledge",
+      "rule": "Must know that in South Carolina a later power of attorney does not revoke an earlier one unless it says so, so both agents may act; a beginner would likely assume the later document replaces the earlier.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-AGENCY-112": {
+      "mistakes": {
+        "0": "Thinks incapacity always requires a court to appoint or approve the agent.",
+        "1": "Thinks incapacity ends the first power, so a fresh one is needed.",
+        "3": "Thinks family members must agree before an agent may act."
+      },
+      "defence": "",
+      "revision": "dfefaae819ff40bf3b14b74db9d896d36dd667fc7d241bfa0d9fef27d04287ab",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina requires recording of a durable power of attorney after incapacity.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-023": {
+      "mistakes": {
+        "0": "Thinks an order beyond the secret limit is void against the owner.",
+        "1": "Thinks the owner is bound only up to the actual limit.",
+        "3": "Thinks the owner owes only the part that exceeded the cap."
+      },
+      "defence": "",
+      "revision": "c69e2dce473708e8cf07c93e3df34ad1f8b655648101aae66c62000e721c9db2",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority binds the owner despite a secret limit on the manager.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-115": {
+      "mistakes": {
+        "0": "Thinks apparent authority lasts a fixed month after an agency ends.",
+        "2": "Thinks authority ends for everyone on the expiration date.",
+        "3": "Thinks only a benefit actually kept by the owner can bind her."
+      },
+      "defence": "",
+      "revision": "25deb631129ab2cb208a27b23df01501a85ce0e34b6df4d0f7cdd089fc124450",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority lingers until a third party who dealt with the agent has notice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks an unexpired term removes the power to revoke instead of creating damages.",
+        "1": "Thinks an unpaid fee claim is an interest in the property.",
+        "3": "Thinks two owners cannot revoke what both signed."
+      },
+      "defence": "",
+      "revision": "2ef602c860177c7fd1b25672b275a58cec21af8c456a459f120d1bcb1302fe86",
+      "novice": "knowledge",
+      "rule": "Must know an agency coupled with an interest cannot be revoked, and that co-ownership is such an interest while unpaid fees are not.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-113": {
+      "mistakes": {
+        "0": "Thinks the owner is free until a sale contract is signed.",
+        "1": "Thinks the broker's first marketing effort makes the listing binding.",
+        "3": "Thinks no commission risk exists until the buyer's financing is certain."
+      },
+      "defence": "",
+      "revision": "214d00514f54dc75345fbcca2548e63c743eb7bc4a801a25b65c07930308ce37",
+      "novice": "knowledge",
+      "rule": "Must know an open listing is revocable until a ready, willing and able buyer is produced.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-AGENCY-114": {
+      "mistakes": {
+        "0": "Thinks a full-price offer binds the owner automatically, so the broker may simply sign for her.",
+        "2": "Thinks an exclusive listing makes the broker the owner's representative for signing the sale as well as for finding buyers.",
+        "3": "Thinks an absent owner gives the broker emergency power to accept in her place."
+      },
+      "defence": "",
+      "revision": "26d11d5678942ec011595ad94098dd82059c39c8cc9314136284cd695a40f059",
+      "novice": "knowledge",
+      "rule": "Must know a listing only authorizes the broker to solicit offers, not to accept or bind the owner; a beginner is drawn to 'yes' because the offer is full price or the listing is exclusive.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-ENV-003": {
+      "mistakes": {
+        "0": "Confuses the lead period with a short contract review period.",
+        "1": "Carries over the one week inspection contingency often written into a home sale contract.",
+        "3": "Recalls a common two week home inspection period."
+      },
+      "defence": "The four periods are all common in sale contracts, and fourteen days is a familiar home inspection term. Ten is set by the federal lead rule and cannot be reasoned out from the house's age.",
+      "revision": "cc08ac803738922d4df65f93f06812e809b622f2c431b34c26a61489d7cdfb24",
+      "novice": "knowledge",
+      "rule": "Must know the federal lead-paint inspection period is 10 days by default; 5, 7 and 14 days are equally plausible and position in the order gives nothing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-ENV-004": {
+      "mistakes": {
+        "0": "Thinks the form matters only during the first months of the lease.",
+        "1": "Thinks the form is kept for the length of a typical one year lease.",
+        "2": "Confuses the retention period with a two year limit for bringing a claim."
+      },
+      "defence": "One year matches a normal lease and two years looks like a claim period, so both have a rationale of their own. Three is the longest, but choosing the longest on instinct is not support; the retention rule has to be recalled.",
+      "revision": "18b14fdeaceafb61bbd0942a6aa5fad93242d926c8dbee74e3fcda260b24213f",
+      "novice": "knowledge",
+      "rule": "Must know the three year retention period for lead disclosures.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-ENV-014": {
+      "mistakes": {
+        "0": "Thinks the inspection goes stale after a single quarter, as many short federal notice periods do.",
+        "2": "Applies the one-year limit for the whole inquiry to the visual inspection.",
+        "3": "Thinks an older inspection still counts without any update."
+      },
+      "defence": "",
+      "revision": "17aa931e4402ca449dc13293026b15e1be7cbb172ae89bdfe1fdaab4c3f12cad",
+      "novice": "knowledge",
+      "rule": "Must know the federal All Appropriate Inquiries timing for the site visual inspection (180 days versus the 1 year overall window); all four periods are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-ENV-019": {
+      "mistakes": {
+        "0": "Confuses Zone D with the coastal V zones.",
+        "1": "Thinks the letters rank risk and D sits in the middle.",
+        "3": "Thinks a later letter means almost no risk, as with Zone X."
+      },
+      "defence": "",
+      "revision": "7d21f7d6341d4906c63caa5d419fa45435bfc1aef374fc18d4bdc7dc34a73132",
+      "novice": "knowledge",
+      "rule": "Must know FEMA Zone D means undetermined risk.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-ENV-101": {
+      "mistakes": {
+        "1": "Thinks flood cover starts on payment like a homeowner's policy.",
+        "2": "Thinks a short ten day processing wait applies.",
+        "3": "Confuses the wait for new coverage with the 60 days allowed to send proof of loss after a flood."
+      },
+      "defence": "Many people expect insurance to start when the premium is paid, and that choice stands beside three waiting periods. The absence of a loan matters only to someone who knows a policy bought for a loan closing skips the thirty day wait.",
+      "revision": "e3ea8946e992e1fdb5e5f05df110e7c42d974af457d1d0a51d36782cca178943",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day waiting period for a new NFIP policy.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-PRACT-011": {
+      "mistakes": {
+        "0": "Nets the negative ledger against the other owner's money.",
+        "1": "Adds the $300 shortage to what is owed to owners.",
+        "3": "Nets the ledgers to $7,700, then takes off another $300 to repair the shortage."
+      },
+      "defence": "",
+      "revision": "518053cd740eec38bf742871395fdd3c1e3bd2f4122e813390a8babbcbe953fa",
+      "novice": "knowledge",
+      "rule": "Must know a negative owner ledger cannot be netted against other owners' money.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-PRACT-005": {
+      "mistakes": {
+        "1": "Applies the five day unpaid rent rule to a conduct breach.",
+        "2": "Uses the thirty day notice that ends a month-to-month tenancy.",
+        "3": "Recalls the seven day cure notice some other states use for a lease violation."
+      },
+      "defence": "Five days is South Carolina's own notice for unpaid rent, so it is the likely error of someone who half knows the act. Thirty days belongs to ending a monthly tenancy. The fourteen day cure period has to be recalled.",
+      "revision": "7209fd9d2fc717607942760c16b51aff4335461b9a504257f563e5fb7cc3cd55",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina cure period for a lease-rule breach; 5, 7, 14 and 30 days are all believable notice periods and order gives no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-PRACT-101": {
+      "mistakes": {
+        "0": "Thinks half a day's notice is reasonable for a showing.",
+        "1": "Uses the two day notice familiar from other landlord rules.",
+        "2": "Thinks a showing to a buyer needs longer notice than a repair."
+      },
+      "defence": "A day's notice is a popular guess, but two days is the period in several states' versions of this act and a showing to a buyer can seem to deserve more than a repair visit. The figure for South Carolina is legal recall, with four parallel hour counts.",
+      "revision": "b300a9fba9a0446dd998c24412f271b484af5bba27d6dd1bae111a036dae9544",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's 24-hour notice for landlord entry to show the unit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-PRACT-102": {
+      "mistakes": {
+        "0": "Thinks the tenant must always bring rent to the management office.",
+        "1": "Assumes the common practice of depositing rent to the landlord's account is also the legal default.",
+        "3": "Thinks a debtor must take the money to the person owed."
+      },
+      "defence": "",
+      "revision": "1d6c9802af85b890e5f1c4bc1b2d692d5b51358b2bccfd493d290fbd5f5609d0",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina landlord-tenant default that, absent agreement, rent is payable at the dwelling unit (the tenant's home). A beginner would more likely guess the manager's office or landlord's side, and no option can be ruled out or picked by paraphrasing the stem.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-TITLE-016": {
+      "mistakes": {
+        "0": "Thinks defense costs need a separate endorsement.",
+        "1": "Thinks a crime such as forgery is outside title insurance.",
+        "2": "Thinks a recorded deed that was never delivered is the owner's own risk."
+      },
+      "defence": "",
+      "revision": "841c88dc07f3380292f61e94177be499ce9551b2a7b4849e3593ed0f526ada27",
+      "novice": "knowledge",
+      "rule": "Has to know that a standard owner's policy covers hidden defects such as forgery and non-delivery and pays defense costs, but excludes unrecorded rights like an unrecorded easement. The contrast between 'Unrecorded' and the two 'of record' options is a mild hint, but a beginner could just as easily think forgery, as a crime, is excluded.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-TITLE-102": {
+      "mistakes": {
+        "0": "Thinks notarization replaces witnesses.",
+        "1": "Thinks one witness is enough beside the notary.",
+        "2": "Thinks a deed needs an extra witness beyond the usual pair."
+      },
+      "defence": "One witness beside a notary is how many states and closings work, and a notary alone is enough in most. That two witnesses are needed is a South Carolina deed formality, not something the count reveals.",
+      "revision": "81fce1d93c42198f633bd4266a6785a9189370d34b4e0ff9f1388181a6eb5df0",
+      "novice": "knowledge",
+      "rule": "Must know the witness count for South Carolina's statutory deed form.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-TITLE-103": {
+      "mistakes": {
+        "0": "Assumes a lender must release within a month of payoff.",
+        "2": "Borrows the six month limit for suing on a mechanic's lien and applies it to releasing a mortgage.",
+        "3": "Thinks the lender has a full year to clear the record."
+      },
+      "defence": "",
+      "revision": "f0a92cc0dc4785611ab010f9ce435f93658087f69fea8e468fd257ed4321e6bc",
+      "novice": "knowledge",
+      "rule": "Must know the three-month deadline to enter satisfaction of a mortgage.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-TITLE-104": {
+      "mistakes": {
+        "1": "Applies the ordinary month-to-month termination notice.",
+        "2": "Thinks foreclosure doubles the usual notice to two months.",
+        "3": "Thinks federal law gives a half year to a tenant with a long lease left."
+      },
+      "defence": "The stem mentions a year left on the lease, which could suggest a longer notice such as 180 days, while thirty and sixty are the standard termination notices. Ninety comes from the federal tenant foreclosure law alone.",
+      "revision": "9ab1047edb410ca55a593b916429534335897a1b27e7f58a8425a829ab31ccff",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day notice under the Protecting Tenants at Foreclosure Act.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-PRACT-103": {
+      "mistakes": {
+        "1": "Uses the 180 day period for a state fair housing complaint.",
+        "2": "Uses the two year limit for a private lawsuit.",
+        "3": "Assumes the general three year limit applies to HUD complaints."
+      },
+      "defence": "",
+      "revision": "43168c3dffa81f3495855f232b84cc5335ff06dbacda4934a6a6d6c445b958c0",
+      "novice": "knowledge",
+      "rule": "Must know the one-year HUD complaint period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-PRACT-104": {
+      "mistakes": {
+        "0": "Thinks the list must be refreshed every two weeks.",
+        "2": "Knows the old quarterly update rule was tightened but thinks it became every two months, not monthly.",
+        "3": "Uses the older quarterly update rule."
+      },
+      "defence": "Ninety days was once the federal update rule, and the choices do not give away that it was shortened. Thirty-one is an unusual number, but it reads as an ordinary month beside sixty and ninety and must be tied to the safe harbor.",
+      "revision": "a31f431de00dfb5734af2436fc28462b5aaad7e731991b50617b21628f47d9cd",
+      "novice": "knowledge",
+      "rule": "Must know the Do Not Call safe harbor requires a registry copy no more than 31 days old.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-PRACT-105": {
+      "mistakes": {
+        "1": "Applies the inquiry period to a completed purchase.",
+        "2": "Assumes a past client may be called for one year.",
+        "3": "Assumes a past client may be called for about two years."
+      },
+      "defence": "",
+      "revision": "07b5938d4639607866f9a9f404bc757994b33363684c31b1b1232e14c64214f2",
+      "novice": "knowledge",
+      "rule": "Must know the 18-month (540-day) established business relationship window.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-PRACT-106": {
+      "mistakes": {
+        "0": "Remembers the individual maximum from before Congress raised the act's fines.",
+        "1": "Uses the corporate cap that applied before it was raised.",
+        "2": "Applies the corporate maximum to an individual."
+      },
+      "defence": "The figures rise by tens, and the largest is the genuine maximum for a corporation. The word individual tells the learner to choose a lower one but not which, so the individual cap itself must be known.",
+      "revision": "8461f9921c3eb6bce69d7ed674085a5709d640a979b0ad510f51c2fb1d944e43",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act individual maximum of $1,000,000 as opposed to the corporate $100,000,000.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-PRACT-028": {
+      "mistakes": {
+        "0": "Thinks stating the APR itself triggers more terms.",
+        "1": "Thinks any mention of financing is a trigger.",
+        "2": "Thinks mentioning payments without an amount is enough."
+      },
+      "defence": "",
+      "revision": "6677f2d111f78623deeea10def0d72f2e4a46edce1a42fe5b4d522beffcfb22a",
+      "novice": "knowledge",
+      "rule": "Must know a down payment percentage is a Regulation Z trigger term while the APR alone is not.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-PRACT-107": {
+      "mistakes": {
+        "0": "Thinks the poster rule works like a daily regulatory fine.",
+        "2": "Thinks a first violation only brings a warning.",
+        "3": "Thinks HUD bars the firm from insured sales until it complies."
+      },
+      "defence": "",
+      "revision": "8a0ebb4e487d74644d5d38b42e7de13d61e777c1d53788504bd6283f83743f3c",
+      "novice": "knowledge",
+      "rule": "Must know a missing fair housing poster is prima facie evidence of discrimination.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-PRACT-108": {
+      "mistakes": {
+        "0": "Thinks an opt-out must be honored almost at once.",
+        "1": "Thinks the sender has one business week.",
+        "2": "Uses the thirty day period that the opt-out link must stay working."
+      },
+      "defence": "",
+      "revision": "87f915c88dd2d656c6af896cd44f484de45e7a3a1670f31d7c3727975139149b",
+      "novice": "knowledge",
+      "rule": "Must know the CAN-SPAM 10-business-day opt-out deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-PRACT-109": {
+      "mistakes": {
+        "0": "Thinks large cash must be reported within the business week.",
+        "2": "Thinks the form is due a month after receipt.",
+        "3": "Thinks the firm has two months, as with some suspicious activity filings."
+      },
+      "defence": "",
+      "revision": "e908ee9d28502eaff7f404562a1016dcc4b803300339c32cae4409e0bf57ac6b",
+      "novice": "knowledge",
+      "rule": "Must know the 15-day Form 8300 filing deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-PRACT-110": {
+      "mistakes": {
+        "0": "Thinks a lender may reward an agent for a completed referral.",
+        "1": "Thinks a small gift card is not a thing of value.",
+        "2": "Thinks mortgage brokers count as brokers under the cooperative exemption."
+      },
+      "defence": "",
+      "revision": "e9e9e4cdaea89a83eab6b457b557577dec27a2571948534ec754c328670d6f57",
+      "novice": "knowledge",
+      "rule": "Must know RESPA permits referral fees between real estate brokerages.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRSC-MATH-101": {
+      "mistakes": {
+        "0": "Gives the agent's 65% instead of what the firm keeps.",
+        "1": "Takes 35% of the whole fee and forgets the split with the other firm.",
+        "2": "Stops at the firm's half and forgets to pay the agent."
+      },
+      "defence": "",
+      "revision": "18bed80c168c65a9c8bfc7ec0c2e5c61dfe7cd9980d7aeb37a264f6de4357f7c",
+      "novice": "knowledge",
+      "rule": "Must work the split: 6% of $420,000, half to the firm, of which the firm keeps 35%.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-MATH-102": {
+      "mistakes": {
+        "1": "Counts 20 days by leaving out closing day.",
+        "2": "Counts the seller's ten days, including closing day.",
+        "3": "Gives the seller's nine days instead of the buyer's share."
+      },
+      "defence": "",
+      "revision": "bcdf6bc9ada772b50be9d8831b53fc79dbf76f68ce9f0f4e839a9cbb0965d6b4",
+      "novice": "knowledge",
+      "rule": "Must prorate $1,500 over 30 days with closing day to the buyer, 21 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-MATH-103": {
+      "mistakes": {
+        "1": "Figures the points on the $360,000 price instead of the loan.",
+        "2": "Leaves the loan points out.",
+        "3": "Forgets to credit the $8,000 deposit."
+      },
+      "defence": "",
+      "revision": "64d8066ca6259d1d312d278fd9f474ea2c3af6b1859dd964196ef6936443faa7",
+      "novice": "knowledge",
+      "rule": "Must know points are charged on the loan amount and the deposit is credited.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-MATH-104": {
+      "mistakes": {
+        "0": "Subtracts the loan payments before dividing.",
+        "1": "Divides the operating costs by the price.",
+        "2": "Divides gross rents by the price."
+      },
+      "defence": "The key is a tidy figure but the wrong answers all come from the stem's own numbers: 3.2% after debt service, 14.1% from gross rent. The learner must know that operating costs come off and loan payments do not.",
+      "revision": "4be8542fd5cce2486571fb767d4fb4b6d39da561ced9f5aa338d9c2e59caf1bd",
+      "novice": "knowledge",
+      "rule": "Must know cap rate is rents less operating costs over price, excluding loan payments.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-LIC-001": {
+      "mistakes": {
+        "0": "Remembers a three year requirement within a five year window.",
+        "2": "Has the seven year window right but thinks three active years are enough.",
+        "3": "Has five active years right but thinks they may fall in a ten year window."
+      },
+      "defence": "",
+      "revision": "ff153dc9e775d33b0ce61843a346a995d1c878e5e00a63e5442e3aeaa46e7313",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's broker experience requirement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-LIC-002": {
+      "mistakes": {
+        "0": "Thinks work with boundaries lets a surveyor sell the parcel.",
+        "1": "Thinks accountants share the attorney's exemption for client matters.",
+        "2": "Thinks land is an investment a planner may sell for a client."
+      },
+      "defence": "",
+      "revision": "cb408d1b973c2fdab00135c3748ff2bdd5f0339610c48294c8ea74a5f54668b7",
+      "novice": "knowledge",
+      "rule": "Must know which profession South Carolina's license exemption names.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-LIC-003": {
+      "mistakes": {
+        "0": "Uses the ten day period for a change of office details.",
+        "2": "Thinks the firm gets about two weeks to line up a replacement before anyone has to report.",
+        "3": "Treats the departure as a routine license update that can wait for a monthly deadline."
+      },
+      "defence": "",
+      "revision": "6789ce60ee3845adf86796b1029bbb074883150df474de52c3aeaa4f35213a8d",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina notice period for a change of office.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-LIC-004": {
+      "mistakes": {
+        "1": "Thinks the firm has only a month to find a replacement.",
+        "2": "Thinks a temporary permission lasts one quarter.",
+        "3": "Thinks a substitute may serve for a full year."
+      },
+      "defence": "Thirty days, ninety days, six months and twelve months are all normal lengths for a temporary appointment. A shorter emergency cover is just as sensible, so the six month limit is recall of the license law.",
+      "revision": "4710d8caf636c4ecb139f683db290f0fd1857ab39c32f7b6f7b1ef61e1211737",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina limit for a temporary broker-in-charge.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-LIC-005": {
+      "mistakes": {
+        "0": "Assumes results lapse after three months.",
+        "1": "Confuses it with the six month limit for an expired license from elsewhere.",
+        "3": "Confuses it with the two year wait after a license denial."
+      },
+      "defence": "Six months and two years are both real limits elsewhere in this license law, so partial knowledge misleads. The one year life of a passing result must be known.",
+      "revision": "45bad2ba6dcf56bf41ee70bf577caab98ce63fe03a8cd5eb75d4a8ddd0133c06",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's deadline to apply after passing; four periods are equally plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-LIC-006": {
+      "mistakes": {
+        "0": "Gives the two elective hours left after the mandated and broker-in-charge topics.",
+        "1": "Subtracts four mandated hours and thinks all the rest must be broker-in-charge topics.",
+        "3": "Adds the mandated and broker-in-charge hours together."
+      },
+      "defence": "The hours in the stem divide neatly in more than one way: six remains after the mandated topics and eight is the two required blocks together. The learner must know the broker-in-charge block alone is four.",
+      "revision": "64e42049ee50e50b3333a3efaf17780122efe977556b9a24b9060b9b1af3965b",
+      "novice": "knowledge",
+      "rule": "Must know the number of required broker-in-charge CE hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-LIC-007": {
+      "mistakes": {
+        "1": "Thinks a revocation lasts one year, like a suspension.",
+        "2": "Uses the 24 month wait that follows a denied application.",
+        "3": "Assumes a five year bar for a serious sanction."
+      },
+      "defence": "",
+      "revision": "7c03d0cce7ed71215dd482cfcef396331610e02cb70990f214ad5eb1a8871a88",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina wait to reapply after revocation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-LIC-008": {
+      "mistakes": {
+        "1": "Thinks only a brief lapse, such as a late renewal, keeps the national exam credit alive.",
+        "2": "Confuses it with the one year to apply after passing.",
+        "3": "Confuses it with the 24 months before a lapsed license here is cancelled."
+      },
+      "defence": "",
+      "revision": "39e41ae7563f23f1a16fb34ae92e56bcecf2fc9245632d67c2c08e74df8712e2",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's lapse window for waiving the national exam part.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-LIC-009": {
+      "mistakes": {
+        "0": "Thinks a second office needs separate financial security.",
+        "2": "Thinks each office needs a named second in command.",
+        "3": "Thinks each office must have its own trust account, though a central one is allowed."
+      },
+      "defence": "Naming a deputy and showing a trust account for each office echo the two offices more directly than the key does. A simple written acknowledgment looks too light for a regulator, so the learner must know the statute asks for nothing heavier.",
+      "revision": "416201a72f03d2622beb97fb1f351e5a5596e3893512b1f3d4231d430dfcfd76",
+      "novice": "knowledge",
+      "rule": "Must know the written statement South Carolina requires for one broker-in-charge over two offices.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRSC-LIC-010": {
+      "mistakes": {
+        "0": "Uses the five day period for a broker-in-charge leaving the office.",
+        "1": "Assumes a month to update contact details.",
+        "2": "Thinks contact details are updated only at renewal."
+      },
+      "defence": "Five days is the state's real deadline when a broker-in-charge leaves, and a phone number seems minor enough for thirty days or renewal. Assigning ten days to office details requires keeping the two notice rules apart.",
+      "revision": "7e9f9f513e3c024d12dd8c56795176c007b5369f8b46c0cb30e24e84fed4e16a",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina deadline for mailing notice of a new phone number.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-CON-001": {
+      "mistakes": {
+        "0": "Thinks a phone call to the listing agent is enough.",
+        "1": "Thinks the Commission approves ads for other firms' listings.",
+        "3": "Thinks naming the listing firm satisfies the whole rule."
+      },
+      "defence": "",
+      "revision": "5a8e79e00ef6fc0afafbdd0ab1c814396e0f543b17638b730bac8f1cf7298117",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina requires the listing firm's written authorization to advertise its listing.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-CON-002": {
+      "mistakes": {
+        "1": "Thinks a license number identifies the firm well enough.",
+        "2": "Thinks any link that leads to the agent is enough.",
+        "3": "Thinks a contact number stands in for the firm's name."
+      },
+      "defence": "",
+      "revision": "cabd7f5e998cfb35a9ee676f88366d56dbd95efc64efcace2d1f9452abd6c29a",
+      "novice": "knowledge",
+      "rule": "Must know which substitute South Carolina allows for the full firm name in internet ads.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-CON-003": {
+      "mistakes": {
+        "0": "Thinks the broker-in-charge can waive the rule on who pays her.",
+        "2": "Thinks disclosure cures a direct payment.",
+        "3": "Thinks the seller's contract can permit a direct payment."
+      },
+      "defence": "",
+      "revision": "6f0900f03c332d8f1df7cc3e4886f7a62696eb559eae7b5e6207f5765521f04d",
+      "novice": "knowledge",
+      "rule": "Need to know that a South Carolina associate may receive compensation only through her firm or broker-in-charge; broker-in-charge approval or telling the buyer sound just as reasonable to a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-CON-004": {
+      "mistakes": {
+        "1": "Thinks vacancy alone is the exception, whatever the type of property.",
+        "2": "Thinks hosting an open house is not a licensed activity.",
+        "3": "Thinks any condominium counts as multifamily, even an occupied one."
+      },
+      "defence": "",
+      "revision": "83fcfc5fb4e0beaff5e9b6aadc47729f653d9515566be195d15b37e26305759a",
+      "novice": "knowledge",
+      "rule": "Must know which property types South Carolina lets an unlicensed assistant show.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRSC-CON-005": {
+      "mistakes": {
+        "1": "Thinks the listing's fee clause covers every buyer, including the firm's own agent.",
+        "2": "Thinks the matter is internal and the broker-in-charge can approve it.",
+        "3": "Thinks the associate's written disclosure of her role is enough by itself."
+      },
+      "defence": "The listing's fee clause is the ordinary source of any commission and nothing in the stem says it fails. All four choices are writings. The learner must know that a purchase by the firm's own licensee needs a fresh agreement in which the seller recognizes a right not to pay.",
+      "revision": "25e18b09a62825c030d24b83f1a9d8cae5388ee13e39708f0a9ac58d66898a7b",
+      "novice": "knowledge",
+      "rule": "Must know what lets the firm collect when its own associate buys the listing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-CON-006": {
+      "mistakes": {
+        "0": "Thinks the duty follows the associate to her present supervisor.",
+        "1": "Thinks the old and new supervisors must both appear.",
+        "2": "Thinks only the charged associate has to attend."
+      },
+      "defence": "",
+      "revision": "7eff38962531986fcdafebb20aba5e13624e8d6a9adeb7741a3ed3a208153f6f",
+      "novice": "knowledge",
+      "rule": "Must know which broker-in-charge South Carolina requires at the hearing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRSC-CON-007": {
+      "mistakes": {
+        "0": "Uses the cap for a second violation.",
+        "2": "Remembers that fines can reach thousands of dollars and misses that a first violation has its own low cap.",
+        "3": "Uses the cap for a third or later violation."
+      },
+      "defence": "",
+      "revision": "c77b448536a9b680464d22667408f8f3884f2a1b509108d403eec21618e4e1fe",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina citation maximum for a first violation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-CON-008": {
+      "mistakes": {
+        "0": "Has the method right but assumes a month to report.",
+        "1": "Has the ten days right but thinks email is enough.",
+        "3": "Thinks a conviction is reported like any routine update within a month."
+      },
+      "defence": "Mail or email is crossed evenly with ten or thirty days, so each part appears twice. Certified mail can be guessed for a serious matter, but the thirty day version uses it as well and the deadline must be known.",
+      "revision": "bba20284cb6dae98b81db0b54ff6b76d123e838f50977aefd35e5c6377091053",
+      "novice": "knowledge",
+      "rule": "Must know the method and deadline for reporting a conviction to the Commission.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-CON-009": {
+      "mistakes": {
+        "0": "Thinks the form is due the same day because the buyer needs to move on to another home.",
+        "1": "Assumes the next-day speed expected for presenting an offer also governs the rejection form.",
+        "3": "Treats the form like a three day consumer notice and gives the licensee three days."
+      },
+      "defence": "",
+      "revision": "8b47a2b536378e6cde792a635aa3541c14ea95a64e7a95cebb77b7f9834b7040",
+      "novice": "knowledge",
+      "rule": "Must know the hour limit for delivering the Commission's rejection form.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-TR-001": {
+      "mistakes": {
+        "1": "Counts 48 straight hours through the weekend.",
+        "2": "Skips the weekend but counts only one business day.",
+        "3": "Ignores the hours left on Friday and counts two business days from Monday at 3 p.m."
+      },
+      "defence": "Four consecutive days at the same hour. A plain 48 hour count gives Sunday and starting afresh on Monday gives Wednesday. The learner must know the cash limit is 48 hours and that weekend hours are left out.",
+      "revision": "261a02c12fd8c073ac2ffaa50eb365cb2303f28db0a2be1f838590647e923224",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's deposit deadline for cash and how weekends count.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-TR-002": {
+      "mistakes": {
+        "0": "Thinks the money must be handed over the same day.",
+        "1": "Applies the 48 hour bank deposit rule to the associate's delivery.",
+        "2": "Uses a three business day period that some other states allow for handling deposits."
+      },
+      "defence": "",
+      "revision": "208731d621c49503b82c2dd0de39ced8443803288ef12153836ef31a295121e3",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's deadline for an associate to turn a deposit over to the broker-in-charge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-TR-003": {
+      "mistakes": {
+        "1": "Reverses the two journals because rent comes in more often.",
+        "2": "Thinks every trust record needs a balance after each entry.",
+        "3": "Thinks monthly reconciliation is enough for both journals."
+      },
+      "defence": "",
+      "revision": "35125ee95ca519d0bc860e8aa88cce61789a5a888564e75665565f78c1fa88a2",
+      "novice": "knowledge",
+      "rule": "Must know which South Carolina trust journal requires a running balance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-TR-004": {
+      "mistakes": {
+        "0": "Thinks an idle trust account may serve as the firm's operating account.",
+        "1": "Thinks leaving a client's money in place is harmless if it is recorded.",
+        "3": "Thinks the commingling ban has no exception."
+      },
+      "defence": "",
+      "revision": "b4e10cffc6f28a3212b137a8392244e5a516638555bac235a87fa34f76054a39",
+      "novice": "knowledge",
+      "rule": "Must know firm money may be kept, identified, to hold a trust account open.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRSC-TR-005": {
+      "mistakes": {
+        "1": "Thinks an amendment to the sale contract settles the deposit.",
+        "2": "Thinks both parties telling the broker-in-charge is enough.",
+        "3": "Thinks agents may sign away the deposit for their clients."
+      },
+      "defence": "The first two choices are a close pair, both signed and in writing, and amending the sale contract is what many agents would do by habit. The phone call is easy to drop, but the rule that the settlement stand apart from the contract still decides the item.",
+      "revision": "da523fbd250da88da99c7d8da7f87027ce2b34939a93e00cd452e60cc3c26bdd",
+      "novice": "knowledge",
+      "rule": "Must know the form South Carolina requires for a deposit dispute agreement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-TR-006": {
+      "mistakes": {
+        "0": "Subtracts the deposit in transit as well as the checks.",
+        "2": "Reverses both signs, adding the checks and subtracting the deposit.",
+        "3": "Adds both items to the bank figure."
+      },
+      "defence": "The four totals are the four sign combinations for the same two items and are spread evenly. Only someone who knows checks come off and deposits in transit go on the bank side reaches $39,700 over the reversed $44,300.",
+      "revision": "696dc63fe2af05ab3f16819f3f78d5f4d37817dbe4db48e8011f53d8191d8b2d",
+      "novice": "knowledge",
+      "rule": "Must know to subtract outstanding checks and add deposits in transit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-TR-007": {
+      "mistakes": {
+        "0": "Thinks every deposit a licensee handles belongs in the firm's trust account.",
+        "2": "Thinks her own rental is private and needs no trust account.",
+        "3": "Thinks the firm may hold the money with its operating funds."
+      },
+      "defence": "",
+      "revision": "a6f37a10e8b789908999a103173880a8a2706d7d43c0afa297b70d5d0e3ba444",
+      "novice": "knowledge",
+      "rule": "Must know where South Carolina requires a deposit on a licensee's own rental to be held.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRSC-AGY-001": {
+      "mistakes": {
+        "0": "Thinks designated agency is always available when both sides are clients.",
+        "1": "Thinks the firm drops both clients and becomes neutral.",
+        "3": "Thinks the listing outranks the firm's agreement with the buyer."
+      },
+      "defence": "",
+      "revision": "e95c64ed6773e8fb9697430ecbc067f53337c9d0c2ce70dad3d19f326be5a8d2",
+      "novice": "knowledge",
+      "rule": "Must know a broker-in-charge who personally lists cannot use designated agency and the firm is a dual agent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-AGY-002": {
+      "mistakes": {
+        "0": "Thinks the broker-in-charge stays with the listing side.",
+        "1": "Thinks a supervisor over both sides is a neutral facilitator.",
+        "2": "Thinks designation moves all agency to the two associates."
+      },
+      "defence": "",
+      "revision": "d53216dbd02099efa26a61ccfcecb510c517b7de460a57f05a65e70e4ae47c74",
+      "novice": "knowledge",
+      "rule": "Must know the broker-in-charge acts as a dual agent under designated agency.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-AGY-003": {
+      "mistakes": {
+        "0": "Thinks consent is due before the buyer sees any home.",
+        "1": "Gives the buyer the later point that applies to the seller.",
+        "2": "Thinks consent may be collected any time before title passes."
+      },
+      "defence": "",
+      "revision": "455ea55dbdcb1efb4014fb314ff46523d05c07abed518b0692acd5678a39e7b4",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's latest point for signing a dual agency agreement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRSC-AGY-004": {
+      "mistakes": {
+        "0": "Thinks the separation counts only after reporting it to the Commission.",
+        "2": "Thinks one firm on both sides is always dual agency.",
+        "3": "Thinks the clients can end a dual agency by signing a waiver."
+      },
+      "defence": "",
+      "revision": "e3a83fbd0fb7c36f150b27cdc72060140043d84cf9fb51da5af792bf02b97914",
+      "novice": "knowledge",
+      "rule": "Must know separate branches of one firm are still one agency; the separate-branches answer is tempting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRSC-AGY-005": {
+      "mistakes": {
+        "0": "Thinks prominence near the signature line is what the law asks for.",
+        "1": "Thinks extra compensation must be in its own document.",
+        "2": "Thinks the owner's initials show enough notice."
+      },
+      "defence": "",
+      "revision": "e4ae7b4ee0dc44db693fcb3b39aea4c5aa974cf6539bc60c73282a6e1f8b5e7c",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's specific format rule for renewal commission clauses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-AGY-006": {
+      "mistakes": {
+        "0": "Confuses it with notices that commissions are negotiable.",
+        "2": "Thinks the contract must record each agency option that was offered.",
+        "3": "Thinks the contract must disclose how the firms share pay."
+      },
+      "defence": "Every choice opens with Whether each and is a believable disclosure: two on pay, two on agency. Negotiable pay has had the most publicity. Only the state's sales contract requirement singles out customer or client service.",
+      "revision": "82ee180639e9f0681ced900e9352de37a77649bd8538573468e27f1bff928848",
+      "novice": "knowledge",
+      "rule": "Must know which acknowledgment South Carolina requires in every sales contract; pay split, negotiability, service level and designated agency all sound like plausible disclosures.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRSC-AGY-007": {
+      "mistakes": {
+        "0": "Thinks working with a buyer makes the firm the buyer's agent.",
+        "1": "Applies the older presumption that every licensee works for the seller.",
+        "3": "Thinks a firm with listings owes agency to both sides at once."
+      },
+      "defence": "Four agency roles named in two words each. Buyer's agent fits a person working with a buyer and seller's agent was the older presumption. The transaction broker default is a state statutory choice that nothing in the stem describes.",
+      "revision": "4ff813161583409ec030f4e3c99315e4eb8010f0d01da7d8fddcad0312beca92",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's default role on first substantive contact; transaction broker, seller's agent and buyer's agent are each a believable presumption for someone who signed nothing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-AGY-008": {
+      "mistakes": {
+        "0": "Has both parties right but thinks two months' notice applies.",
+        "1": "Has the notice right but thinks only the owner is protected.",
+        "2": "Thinks only the owner may cancel, on two months' notice."
+      },
+      "defence": "A balanced grid of two parties and two notice periods, so no element repeats more often in the key. Both facts have to be known, and protecting only the owner on longer notice is a sensible guess.",
+      "revision": "f86b31cae7126a4878b02d2722cb37bfc24b142db792ead12960b900faa8de0e",
+      "novice": "knowledge",
+      "rule": "Must know who may cancel an auto-renewing South Carolina management agreement and the notice period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-AGY-009": {
+      "mistakes": {
+        "0": "Thinks recording is the missing step that makes it binding.",
+        "1": "Thinks recording gives later owners notice and so binds them.",
+        "3": "Thinks the law trims the term to one year instead of voiding it."
+      },
+      "defence": "",
+      "revision": "b7141b470ae893b118749576c75b871a85de1f5f17f16360e1453d2d953f9b2c",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina voids long-term listing rights that bind successors even if recorded.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-AGY-010": {
+      "mistakes": {
+        "1": "Thinks an oral promise plus service creates a client relationship.",
+        "2": "Thinks an unsigned buyer belongs to the listing firm by subagency.",
+        "3": "Thinks a person who signs nothing has no status at all."
+      },
+      "defence": "",
+      "revision": "0d3b8ae009d9c270353550651abb0ba4eb737b4c45029d4d90b45bf48da0cbdb",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina requires a written agreement for client status, so an oral one leaves the buyer a customer; a beginner would likely say client.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-AGY-011": {
+      "mistakes": {
+        "0": "Thinks helping both sides makes her a dual agent.",
+        "1": "Thinks drafting the offer makes her the buyer's agent for it.",
+        "2": "Thinks helping the buyer converts her into a neutral facilitator."
+      },
+      "defence": "The key repeats the seller's agent label from the stem, yet the question asks what the act makes her, which suggests a change. Dual agency by helping both sides is a very common belief. Resisting it takes the ministerial act rule.",
+      "revision": "51a9a38758e262a6ce90523f6f638bc1b1ec48ac0e062e6f0da0a80c61066c3b",
+      "novice": "knowledge",
+      "rule": "Must know that writing up and delivering an unrepresented buyer's offer does not by itself create agency or dual agency with the buyer, so she remains the seller's agent. A novice could plausibly pick dual agent or buyer's agent for that offer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-AGY-012": {
+      "mistakes": {
+        "0": "Borrows the underlined capitals rule for lease renewal pay.",
+        "2": "Borrows the 30 day cancellation rule for automatic renewals.",
+        "3": "Thinks commercial owners may agree to it because the ban protects homeowners."
+      },
+      "defence": "",
+      "revision": "39794ec91166de429672d588b114fddb72cc580f8958f0d19b69a6724dfc3e31",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina rule on future listing clauses in management agreements; the flat ban, commercial exception, capitals condition and cancellation condition are all believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRSC-AGY-013": {
+      "mistakes": {
+        "0": "Confuses loyalty with confidentiality, a duty that does outlast the listing.",
+        "2": "Thinks the seller's instructions still bind the firm after the listing ends.",
+        "3": "Thinks the firm must keep working to sell the home after the listing ends."
+      },
+      "defence": "",
+      "revision": "efb161597ff47a500c2960738d89f83360ac976c9a2f1a37db2467012443e1f2",
+      "novice": "knowledge",
+      "rule": "Need to know that the duty to account for money and property survives the end of the listing while obedience and diligence end with it; Loyalty is a tempting guess for a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-ACT-001": {
+      "mistakes": {
+        "0": "Thinks a small percentage penalty is always lawful.",
+        "1": "Applies a common limit on early-year penalties from other mortgage rules.",
+        "3": "Recalls a two months' interest formula and thinks it applies here."
+      },
+      "defence": "",
+      "revision": "eb09073f1ded8e3d5fd0642217048b9c93d26872b52ec4341d5138155e3b2f85",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina bars prepayment penalties on consumer home loans below a threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-ACT-002": {
+      "mistakes": {
+        "1": "Carries over the $25,000 homestead figure familiar from another state's exemption.",
+        "2": "Thinks the proposed increase to one hundred thousand dollars is already law.",
+        "3": "Thinks the larger exemption proposed in the legislature in 2026 has already become law."
+      },
+      "defence": "",
+      "revision": "597299a8195969439451bfe66b4bfc59465922c9ec9121a599bae75217b55b7d",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina homestead exemption amount of $50,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-ACT-003": {
+      "mistakes": {
+        "0": "Thinks the landlord only has to return what was kept, with interest for the delay.",
+        "2": "Thinks the penalty is double damages, as deposit laws are often remembered.",
+        "3": "Thinks the penalty is a fixed sum based on rent instead of a multiple of the amount withheld."
+      },
+      "defence": "All four are remedies some state uses. Double damages is the figure most people carry in mind for deposits, so picking triple takes the South Carolina landlord-tenant act's own multiple. Being the largest sum does not mark it, since one month's rent can exceed it.",
+      "revision": "afea01ceeb8db566c8e0968c7e5bf64395107547b78aaa814e697e71bf713fbd",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's remedy is three times the amount wrongfully withheld; twice, one month's rent and amount plus interest are all believable penalties.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRSC-ACT-004": {
+      "mistakes": {
+        "1": "Uses the three day federal cooling-off period.",
+        "2": "Uses a week, as other time-share rules do.",
+        "3": "Uses a ten day period from other time-share rules."
+      },
+      "defence": "Four small day counts in the same form. Three days is the famous federal cooling-off period and the strongest pull. Only the state's time-share statute points to five.",
+      "revision": "b52621fea168090046a64cccb65a779f46ddf115ac7ac4def949629676a8b98a",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina time-share cancellation period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-ACT-005": {
+      "mistakes": {
+        "0": "Thinks the contract stands but closing cannot happen without the form.",
+        "2": "Thinks a missing required form makes the contract void from the start.",
+        "3": "Thinks the contract is void unless the form arrives before closing."
+      },
+      "defence": "The options split two No and two Yes, and both No answers add a closing consequence of similar length. The learner must know the disclosure law leaves the closing on schedule. Waiting for a mandatory form is the more natural belief, so the reader's surface cue does not settle it.",
+      "revision": "3196c0b10dca492bda9e7c4068f2ee8ef4568a3f395570b15e852af36c26b0c5",
+      "novice": "knowledge",
+      "rule": "Must know the effect of a missing disclosure statement on the contract and closing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRSC-ACT-006": {
+      "mistakes": {
+        "0": "Assumes a three month limit for state complaints.",
+        "1": "Uses the one year limit for a HUD complaint or a state lawsuit.",
+        "3": "Uses the two year limit for a federal lawsuit."
+      },
+      "defence": "",
+      "revision": "cc0705df4767f6b34b578316a8fe202db9d5a674bfa89d8f3cfc320b1bd4fb11",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina Fair Housing Law filing period, which differs from other periods.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRSC-ACT-007": {
+      "mistakes": {
+        "0": "Assumes a safety device must be fixed within days.",
+        "1": "Treats the detector like an ordinary repair request that should be done within a week.",
+        "3": "Uses a general one month repair period."
+      },
+      "defence": "",
+      "revision": "285258bc34b3dfc1370ac07a4199754b00d9eb340477578c4a4437cca9781798",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina repair deadline for a reported smoke detector failure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-CLO-001": {
+      "mistakes": {
+        "0": "Ignores the last $200 because it is less than a full unit.",
+        "1": "Prorates the last partial unit instead of charging it in full.",
+        "2": "Charges only the $1.30 state part and leaves out the county's 55 cents."
+      },
+      "defence": "Three of the four amounts sit within two dollars of each other, so size gives nothing. The learner needs the combined $1.85 rate and must charge the last $200 as a full $500 unit, where prorating gives $1,110.74.",
+      "revision": "732a48cd2968f7137263fd9d5f1a1c5fc966a81e5eb5967c22c8b5f0ba3c0b48",
+      "novice": "knowledge",
+      "rule": "Must know the rate of $1.85 per $500 or fraction thereof.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRSC-CLO-002": {
+      "mistakes": {
+        "0": "Applies the ordinary rule that the grantor owes the fee.",
+        "1": "Thinks the fee is shared as many closing costs are.",
+        "3": "Confuses deeds to the government, which are exempt, with deeds from it."
+      },
+      "defence": "The usual South Carolina rule makes the grantor pay, so HUD is the answer of a student who knows the basics. The exemption is also believable for a federal party. Only the exception for deeds from the government moves the fee to the buyer.",
+      "revision": "a9cd367f6c40b44e5d741033e6629f38f6a3c911f803201905a55142690da895",
+      "novice": "knowledge",
+      "rule": "Must know who pays the recording fee when HUD, an exempt federal grantor, conveys.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRSC-CLO-003": {
+      "mistakes": {
+        "1": "Thinks the person who handles the closing money owes the duty.",
+        "2": "Thinks the seller's agent must hold back the seller's tax.",
+        "3": "Thinks the lender withholds because it funds the purchase."
+      },
+      "defence": "Tax on the seller's gain sounds like a job for whoever handles the money, so the closing attorney is the strongest rival. Placing the duty on the purchaser runs against intuition and must be learned.",
+      "revision": "3e7eab4180781748d3f77e83e052b87c4b38ac439f19e1c0100e80b7ecb4f96e",
+      "novice": "knowledge",
+      "rule": "Must know the buyer is the withholding agent for a nonresident seller.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRSC-CLO-004": {
+      "mistakes": {
+        "0": "Thinks a fire official must inspect before the sale.",
+        "1": "Thinks the seller must guarantee the detectors after closing.",
+        "2": "Thinks the law requires new detectors at each sale."
+      },
+      "defence": "Affidavit has a legal tone, but an official fire inspection before sale is the actual practice in some other states and a receipt for new units is an equally ordinary closing paper. The learner must know South Carolina relies on the seller's own sworn statement.",
+      "revision": "10f96057b47d2ba2dbad95530569547b68c920ba2431ab68683b92e5d3807253",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's smoke detector affidavit requirement for rental sales.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

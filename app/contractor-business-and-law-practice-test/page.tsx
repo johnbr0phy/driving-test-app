@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { Smartphone, Monitor } from "lucide-react";
+import { StateTheoryLinks } from "@/components/exam/StateTheoryLinks";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
@@ -138,6 +139,7 @@ export default function ContractorBusinessLawLandingPage() {
         </div>
       </div>
 
+      <StateTheoryLinks family="contractorlaw" />
       <ExamFacts examId="contractorlaw" />
 
       {/* How it works */}

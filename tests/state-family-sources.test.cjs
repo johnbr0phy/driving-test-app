@@ -17,6 +17,7 @@ const FAMILIES = {
   esthetician: ['esthetician', 'esthetician'],
   barber: ['barber', 'barber'],
   nailtech: ['nailtech', 'nail-technician'],
+  contractorlaw: ['contractorlaw', 'contractor-business-law'],
   realestatebroker: ['realestatebroker', 'realestatebroker'],
 };
 // State banks built elsewhere (notary CA and NY come from tools/fastbuild/build_bank.py).

@@ -7017,6 +7017,267 @@
       "note": "70 items: 44 national security guard items and 26 Texas items (Occupations Code ch. 1702, 37 TAC ch. 35, Code of Criminal Procedure 14.01 and 14.06, Penal Code ch. 9). DPS publishes no Level II question count or pass mark, so the form size fits the 6-hour course and 70% matches the national exam."
     }
   ],
+  "contractorlaw": [
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 12973150,
+      "examLabel": "Florida Business and Finance",
+      "fullName": "Florida Contractor Business and Finance exam",
+      "total": 120,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "cblFLBusiness": 13,
+        "cblFLRules": 18,
+        "cblFLBids": 16,
+        "cblFLContracts": 15,
+        "cblFLTrade": 12,
+        "cblFLAccount": 23,
+        "cblFLTaxes": 16,
+        "cblFLStaff": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the DBPR Business and Finance outline (revised Oct 2009, current candidate booklet Jul 2024) and 2026 Florida law. Not affiliated with DBPR, the Construction Industry Licensing Board, Professional Testing or Pearson VUE; confirm rules in official materials.",
+      "passLine": "The real exam needs 70 percent.",
+      "trainingCovers": "Florida license and lien law, bids and contracts, accounting, taxes and job operations",
+      "setNames": {
+        "1": "Florida License, Lien & Business Law",
+        "2": "Bids, Contracts & Insurance",
+        "3": "Accounting, Taxes & Payroll",
+        "4": "Trade Operations & Hiring"
+      },
+      "setCategories": {
+        "1": [
+          "cblFLBusiness",
+          "cblFLRules"
+        ],
+        "2": [
+          "cblFLBids",
+          "cblFLContracts"
+        ],
+        "3": [
+          "cblFLAccount",
+          "cblFLTaxes"
+        ],
+        "4": [
+          "cblFLTrade",
+          "cblFLStaff"
+        ]
+      },
+      "heroLead": "Florida license and lien law, contracts, accounting and taxes.",
+      "testsHeading": "Full-length practice exam · 120 questions weighted to the DBPR outline",
+      "note": "120 items matching the six area percentages in the DBPR outline (revised Oct 2009; 13/31/12/39/7/18). 27 reused national items and 93 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The 60-question Service Pool form is not modelled.",
+      "categoryLabels": {
+        "cblFLBusiness": "Florida: Establishing the Business",
+        "cblFLRules": "Florida: Government Regulations",
+        "cblFLBids": "Overhead, Bids & Purchasing",
+        "cblFLContracts": "Draws, Insurance & Contracts",
+        "cblFLTrade": "Trade Operations",
+        "cblFLAccount": "Accounting & Cash Flow",
+        "cblFLTaxes": "Tax Returns & Payroll",
+        "cblFLStaff": "Human Resources"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 16481600,
+      "examLabel": "Virginia Class A Business and Law",
+      "fullName": "Virginia Class A contractor business and law exam",
+      "total": 98,
+      "general": 74,
+      "passPct": 71,
+      "passIsTarget": true,
+      "blueprint": {
+        "cblVALicense": 7,
+        "cblVARules": 5,
+        "cblVACode": 5,
+        "cblVAFund": 5,
+        "cblVAErosion": 2,
+        "cblVALien": 2,
+        "cblOrg": 2,
+        "cblEstimate": 11,
+        "cblContract": 14,
+        "cblProject": 8,
+        "cblRisk": 5,
+        "cblSafety": 7,
+        "cblLabor": 7,
+        "cblFinance": 10,
+        "cblTax": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Virginia Class A outlines (bulletin dated June 2024) and current Virginia law. Not affiliated with the Virginia Board for Contractors or PSI; confirm rules in official Board materials.",
+      "passLine": "The real exam needs 18 of 24 Virginia, 35 of 50 General and 17 of 24 Advanced answers, each part passed on its own. 71% is our practice target.",
+      "trainingCovers": "from license, code and lien law to estimating, contracts, finance, taxes and safety",
+      "setNames": {
+        "1": "Virginia License, Code & Lien Law",
+        "2": "Contracts, Projects & Risk",
+        "3": "Estimating, Finance & Organization",
+        "4": "Taxes, Labor & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "cblVALicense",
+          "cblVARules",
+          "cblVACode",
+          "cblVAFund",
+          "cblVAErosion",
+          "cblVALien"
+        ],
+        "2": [
+          "cblContract",
+          "cblProject",
+          "cblRisk"
+        ],
+        "3": [
+          "cblEstimate",
+          "cblFinance",
+          "cblOrg"
+        ],
+        "4": [
+          "cblTax",
+          "cblLabor",
+          "cblSafety"
+        ]
+      },
+      "heroLead": "Virginia contractor law first, then every topic on the Class A outline.",
+      "testsHeading": "Full-length practice exam · 98 questions weighted to the PSI Class A outlines",
+      "note": "24 Virginia, 50 General and 24 Advanced items, the scored counts in the PSI bulletin (6/5/2024). Topics shared by the General and Advanced parts are one category, so the parts are not modelled as separate papers. 24 Virginia part items plus 2 lien items make set 1. 19 adapted national items and 79 new items. The marks for the three parts add up to 70 of 98, so 71% is a practice target. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective January 1, 2027.",
+      "categoryLabels": {
+        "cblVALicense": "Virginia: Regulation of Contractors",
+        "cblVARules": "Virginia: Board Rules and Regulations",
+        "cblVACode": "Virginia: Building Codes",
+        "cblVAFund": "Virginia: Transaction Recovery Fund",
+        "cblVAErosion": "Virginia: Erosion and Sediment Control",
+        "cblVALien": "Virginia: Lien Laws",
+        "cblOrg": "Business Organization",
+        "cblEstimate": "Estimating & Bidding",
+        "cblContract": "Contract Management",
+        "cblProject": "Project Management",
+        "cblRisk": "Risk Management",
+        "cblSafety": "Safety",
+        "cblLabor": "Labor Laws",
+        "cblFinance": "Financial Management",
+        "cblTax": "Federal & State Taxes"
+      }
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 18832650,
+      "examLabel": "Georgia Business & Law Exam",
+      "fullName": "Georgia contractor Business and Law exam",
+      "total": 50,
+      "general": 18,
+      "passPct": 70,
+      "blueprint": {
+        "gaCblLicense": 5,
+        "gaCblEstimate": 7,
+        "gaCblFinance": 7,
+        "gaCblTax": 5,
+        "gaCblLabor": 5,
+        "gaCblProject": 6,
+        "gaCblContract": 6,
+        "gaCblRisk": 4,
+        "gaCblSafety": 5
+      },
+      "categoryLabels": {
+        "gaCblLicense": "Licensing Requirements",
+        "gaCblEstimate": "Estimating and Bidding",
+        "gaCblFinance": "Business Organization and Financial Management",
+        "gaCblTax": "Tax Laws",
+        "gaCblLabor": "Labor Laws",
+        "gaCblProject": "Project Management and Lien Law",
+        "gaCblContract": "Contracts",
+        "gaCblRisk": "Risk Management",
+        "gaCblSafety": "Environmental and Safety"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Georgia contractor bulletin (updated April 28, 2025), Georgia statutes and board rules, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Georgia licensing and lien law, bidding, contracts, finance, taxes, labor, risk and safety",
+      "setNames": {
+        "1": "Georgia Licensing & Lien Law",
+        "2": "Bidding & Contracts",
+        "3": "Business, Finance & Tax",
+        "4": "Labor, Risk & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "gaCblLicense",
+          "gaCblProject"
+        ],
+        "2": [
+          "gaCblEstimate",
+          "gaCblContract"
+        ],
+        "3": [
+          "gaCblFinance",
+          "gaCblTax"
+        ],
+        "4": [
+          "gaCblLabor",
+          "gaCblRisk",
+          "gaCblSafety"
+        ]
+      },
+      "heroLead": "Practice the 50-question Georgia Business & Law exam. The real exam is open book and allows 2 hours.",
+      "testsHeading": "Full practice exam with 50 questions",
+      "passLine": "You need 35 of 50 correct (70%) to pass.",
+      "note": "Georgia Business & Law, PSI bulletin updated 4/28/2025: 50 scored questions, 120 minutes, 70%, open book. Georgia's own outline (5/7/7/5/5/6/6/4/5). One to ten unscored experimental questions and the separate trade exams are not modelled. 18 adapted national items and 32 new items. Dashboard: four training sets (11, 13, 12 and 14 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 13381500,
+      "examLabel": "North Carolina Contractor Business and Law exam",
+      "fullName": "North Carolina general contractor Business and Law exam",
+      "total": 40,
+      "general": 3,
+      "passPct": 70,
+      "blueprint": {
+        "ncErosion": 3,
+        "ncLicense": 21,
+        "ncPay": 3,
+        "ncBond": 8,
+        "ncCall": 5
+      },
+      "categoryLabels": {
+        "ncErosion": "Erosion and Sedimentation Control",
+        "ncLicense": "Licensing",
+        "ncPay": "Subcontractor's Pay Requirements",
+        "ncBond": "Liens and Bonds",
+        "ncCall": "One Call"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the November 2026 PSI bulletin for the North Carolina Licensing Board for General Contractors, North Carolina statutes and board rules. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "North Carolina licensing law, liens and bonds, underground utility notices, erosion control and subcontractor payments",
+      "setNames": {
+        "1": "North Carolina Licensing Law",
+        "2": "Liens & Bonds",
+        "3": "One Call",
+        "4": "Erosion Control & Subcontractor Pay"
+      },
+      "setCategories": {
+        "1": [
+          "ncLicense"
+        ],
+        "2": [
+          "ncBond"
+        ],
+        "3": [
+          "ncCall"
+        ],
+        "4": [
+          "ncErosion",
+          "ncPay"
+        ]
+      },
+      "heroLead": "40 scored questions in the five areas of the North Carolina exam, 21 of them on licensing. The real exam is open book and allows 90 minutes.",
+      "testsHeading": "Full practice exam with 40 questions",
+      "note": "North Carolina general contractor Business and Law, PSI bulletin updated 11/9/2026: 40 scored items, 90 minutes, 70%, open book. Counts are the bulletin outline. 3 adapted national items and 37 new items. Unscored items omitted. The small Business and Law area inside some trade exams is not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+    }
+  ],
   "_order": [
     "realestate-ca",
     "realestate-nj",
@@ -11276,6 +11537,314 @@
         "rebMIConduct": "Michigan: Rules for Licensee Activity",
         "rebMIAgency": "Michigan: Agency & Broker Relationships",
         "rebMIActs": "Michigan: Land, Housing & Other State Laws"
+      }
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 18988150,
+      "examLabel": "Kentucky Broker",
+      "fullName": "Kentucky real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebKYCommission": 7,
+        "rebKYLicense": 8,
+        "rebKYBrokerage": 18,
+        "rebKYContracts": 6,
+        "rebKYAgency": 8,
+        "rebKYManagement": 3
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Kentucky broker outlines (bulletin updated Oct 2023) and current Kentucky law. Not affiliated with the Kentucky Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a score of at least 75%. If you fail one portion you retake only that one, but both must be passed within four months.",
+      "trainingCovers": "Kentucky law and national broker topics",
+      "setNames": {
+        "1": "Kentucky License Law & Brokerage",
+        "2": "Property, Title, Value & Math",
+        "3": "Kentucky Contracts, Disclosure & Agency",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebKYCommission",
+          "rebKYLicense",
+          "rebKYBrokerage"
+        ],
+        "2": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "3": [
+          "rebKYContracts",
+          "rebKYAgency",
+          "rebKYManagement",
+          "rebAgency"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "75 general and 50 state items, the question counts in the PSI bulletin (updated 10/1/2023, still current Dec 2026). The general part is worth 80 points because some questions score up to two; that is not modelled. 24 adapted national items and 101 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The Commission refreshed the PSI questions in 2026 with no new outline found; recheck the bulletin in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebKYCommission": "Kentucky: Real Estate Commission",
+        "rebKYLicense": "Kentucky: License Requirements",
+        "rebKYBrokerage": "Kentucky: Brokerage Activities",
+        "rebKYContracts": "Kentucky: Contracts",
+        "rebKYAgency": "Kentucky: Disclosures and Agency",
+        "rebKYManagement": "Kentucky: Property Management"
+      }
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 19394100,
+      "examLabel": "Maryland Broker",
+      "fullName": "Maryland real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 70,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMDCommission": 5,
+        "rebMDLicense": 8,
+        "rebMDBrokerage": 7,
+        "rebMDSupervision": 6,
+        "rebMDConduct": 9,
+        "rebMDEthics": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Maryland broker outline (bulletin updated Aug 15, 2024) and current Maryland law. Not affiliated with the Maryland Real Estate Commission or PSI; confirm rules in official materials.",
+      "passLine": "The real exam needs 56 of 80 national points and 28 of 40 Maryland answers, each part passed on its own.",
+      "trainingCovers": "Maryland license law, supervision, trust money and national broker topics",
+      "setNames": {
+        "1": "Maryland License Law, Supervision & Ethics",
+        "2": "Contracts & Agency",
+        "3": "Property, Title, Value & Math",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebMDCommission",
+          "rebMDLicense",
+          "rebMDBrokerage",
+          "rebMDSupervision",
+          "rebMDConduct",
+          "rebMDEthics"
+        ],
+        "2": [
+          "rebAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "75 national and 40 Maryland items, the scored counts and topic weights in the PSI Maryland bulletin (updated Aug 15, 2024). National broker questions scored up to two points are not modelled. 14 adapted national items and 101 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The Commission was reviewing its Code of Ethics (COMAR 09.11.02) in late 2026: recheck the ethics items in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMDCommission": "Maryland: Commission Duties and Powers",
+        "rebMDLicense": "Maryland: Licensing",
+        "rebMDBrokerage": "Maryland: Brokerage Relationships",
+        "rebMDSupervision": "Maryland: Supervision",
+        "rebMDConduct": "Maryland: Business Conduct",
+        "rebMDEthics": "Maryland: Ethics"
+      }
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 10584600,
+      "examLabel": "Minnesota Broker",
+      "fullName": "Minnesota real estate broker exam",
+      "total": 135,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 8,
+        "rebTitle": 8,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMNLicense": 14,
+        "rebMNTrust": 6,
+        "rebMNConduct": 10,
+        "rebMNInterests": 12,
+        "rebMNConvey": 11,
+        "rebMNRemedies": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Minnesota broker outlines (bulletin checked Dec 2026) and current Minnesota law. Not affiliated with the Minnesota Department of Commerce or PSI; confirm rules in official Commerce materials.",
+      "passLine": "The real exam needs 60 of 80 general points and 45 of 60 Minnesota answers, each part passed on its own.",
+      "trainingCovers": "Minnesota law and general broker topics",
+      "setNames": {
+        "1": "Minnesota License Law & Trust Accounts",
+        "2": "Minnesota Property, Closing & Foreclosure",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebMNLicense",
+          "rebMNTrust",
+          "rebMNConduct"
+        ],
+        "2": [
+          "rebMNInterests",
+          "rebMNConvey",
+          "rebMNRemedies"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 general and 60 Minnesota items, the counts in the PSI bulletin exam table (no revision date; PDF of Nov 17, 2026). The state outline prints 25, 10, 9 and 6 items, which add up to 50; they are scaled to 30, 12, 11 and 7. The general part is worth 80 points because some questions score up to two; that is not modelled. 21 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMNLicense": "Minnesota: Licensing and the Commissioner",
+        "rebMNTrust": "Minnesota: Trust Accounts",
+        "rebMNConduct": "Minnesota: Conduct, Disclosure and Compensation",
+        "rebMNInterests": "Minnesota: Interests in Real Property",
+        "rebMNConvey": "Minnesota: Conveyance and Buyer Protection",
+        "rebMNRemedies": "Minnesota: Foreclosure, Contracts for Deed and Liens"
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "idBase": 11794050,
+      "examLabel": "South Carolina Broker",
+      "fullName": "South Carolina real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 74,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 6,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebSCLicense": 10,
+        "rebSCConduct": 9,
+        "rebSCTrust": 7,
+        "rebSCAgency": 13,
+        "rebSCActs": 7,
+        "rebSCClosing": 4
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI South Carolina broker outlines (bulletin updated Aug 2026) and current South Carolina law. Not affiliated with the South Carolina Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 36 of 50 South Carolina points, each part passed on its own.",
+      "trainingCovers": "South Carolina law and national broker topics",
+      "setNames": {
+        "1": "South Carolina License Law & Trust Funds",
+        "2": "South Carolina Agency, Statutes & Closing",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebSCLicense",
+          "rebSCConduct",
+          "rebSCTrust"
+        ],
+        "2": [
+          "rebSCAgency",
+          "rebSCActs",
+          "rebSCClosing"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 50 South Carolina items, the question counts in the PSI bulletin (updated 8/27/2026). The national part is worth 80 points because some questions score up to two; that is not modelled. Pass marks are 60 of 80 (75%) and 36 of 50 (72%), or 96 of 130 points (74%) together. 11 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the team rules (S.C. Code 40-57-360) that change on May 15, 2027; no question rests on them.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebSCLicense": "South Carolina: Commission and Licensing",
+        "rebSCConduct": "South Carolina: Licensee Conduct and Supervision",
+        "rebSCTrust": "South Carolina: Trust Accounts and Records",
+        "rebSCAgency": "South Carolina: Agency and Brokerage",
+        "rebSCActs": "South Carolina: Other Statutes",
+        "rebSCClosing": "South Carolina: Closing Details"
       }
     }
   ]

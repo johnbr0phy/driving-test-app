@@ -123,3 +123,23 @@ test("vendor IT certifications are worldwide, not US-only", () => {
   const { regionOfTest } = require("../lib/region.ts");
   for (const id of ["genaileader", "kcna", "ccna", "az900"]) assert.equal(regionOfTest(id), "GLOBAL", id);
 });
+
+test("a contractor search opens the family, except in California, which has its own CSLB test", () => {
+  for (const q of ["california contractor law and business", "ca contractor business and law", "california contractor license", "california business and law", "cslb law"]) {
+    assert.equal(hrefs(q)[0], "/california-contractor-law/dashboard", q);
+  }
+  for (const q of ["california general contractor exam", "california contractor"]) {
+    const keys = searchAllTests(q, "US").hits.map((h) => h.key);
+    assert.ok(keys.some((k) => k === "cslblaw" || k === "cslbb"), `${q}: ${keys.join(", ")}`);
+    assert.ok(!keys.includes("contractorlaw-ca"), q);
+  }
+  assert.equal(hrefs("contractor business and law")[0], "/contractor-business-law/dashboard");
+  // A state with no version yet, or its version once it has one: never another state's test.
+  for (const q of ["florida contractor business and finance", "georgia contractor license", "nevada contractor business and law"]) {
+    const found = hrefs(q);
+    assert.equal(found.length, 1, q);
+    assert.match(found[0], /^\/contractor-business-law\/(?:[a-z]{2}\/)?dashboard$/, q);
+  }
+  // Trade contractor exams keep their own searches.
+  assert.ok(searchAllTests("electrical contractor license florida", "US").hits.every((h) => h.key !== "contractorlaw"));
+});

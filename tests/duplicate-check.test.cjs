@@ -100,3 +100,12 @@ test("a national exam with no state name is not flagged as a state version", () 
   const r = checkDuplicate({ id: "candidate", name: "AWS Certified Welding Inspector exam", region: "US", search: ["cwi practice test"] });
   assert.ok(!r.reasons.some((x) => x.includes("no state family yet")), r.reasons.join("; "));
 });
+
+test("a California contractor business and law exam is the CSLB test, never a row of the contractor family", () => {
+  const ca = checkDuplicate({ id: "contractorlaw-ca", name: "California Contractor Business and Law exam", search: ["california contractor law and business"] });
+  assert.notEqual(ca.verdict, "clear");
+  assert.ok(ca.reasons.some((r) => r.includes("cslblaw")), ca.reasons.join("; "));
+  assert.ok(!ca.reasons.some((r) => r.includes("add California as a row")), ca.reasons.join("; "));
+  const hi = checkDuplicate({ id: "hicontractor", name: "Hawaii Contractor Business and Law exam", search: [] });
+  assert.ok(hi.reasons.some((r) => r.includes("add Hawaii as a row")), hi.reasons.join("; "));
+});

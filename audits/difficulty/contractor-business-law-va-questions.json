@@ -1,0 +1,1282 @@
+{
+  "author": "builder-contractorlaw-va",
+  "novice": "novice-contractorlaw-va",
+  "choices": "choices-contractorlaw-va",
+  "reviewer": "reader-contractorlaw-va",
+  "items": {
+    "CBLVA-LIC-001": {
+      "mistakes": {
+        "0": "The learner relies on the Class A threshold that applied before the 2025 amendment, which still survives only for wells and irrigation.",
+        "1": "The learner confuses the single-contract threshold with the $250,000 twelve-month total that starts Class B.",
+        "3": "The learner assumes the top license starts at the round six-figure contract mark."
+      },
+      "defence": "Three of the four amounts are real figures from Virginia contracting law, including the old Class A threshold; only someone who knows the 2025 change picks $150,000, and the informed blind reader missed it.",
+      "revision": "fb4c452bde999f29ba43bde240a9159c90f51b2ad00b54bf107eb65efbb9319c",
+      "novice": "knowledge",
+      "rule": "The Class A single-contract threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-LIC-002": {
+      "mistakes": {
+        "0": "The learner uses the older twelve-month Class A total, which now applies only to wells and irrigation.",
+        "1": "The learner thinks half a million dollars of yearly work is enough to leave Class B.",
+        "3": "The learner scales up the $150,000 single-contract figure by ten to guess the yearly total."
+      },
+      "defence": "The single-unit wording \"$1 million\" may draw the eye, but $1.5 million is written the same way and $750,000 was the law until 2025. The blind reader chose $750,000, so the current figure has to be known.",
+      "revision": "57299be45d43f130224099a4ca2622c039a68eba2a61b1f1c301410ad395ec25",
+      "novice": "knowledge",
+      "rule": "The Class A 12-month volume threshold.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-LIC-003": {
+      "mistakes": {
+        "0": "The learner applies the general Class A threshold and does not know irrigation work has its own scale.",
+        "2": "The learner uses the general Class B starting point for this trade.",
+        "3": "The learner confuses the point where Class B starts for irrigation work with the point where Class A starts."
+      },
+      "defence": "",
+      "revision": "0d4ac0f855d4becdc1cb57512e3c1ee65189045b0ef3cd23ea5932cc773fdae8",
+      "novice": "knowledge",
+      "rule": "The Class A threshold for a landscape irrigation contract specifically.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-LIC-004": {
+      "mistakes": {
+        "0": "The learner assumes the bond must equal the $45,000 net worth it replaces.",
+        "1": "The learner thinks a bond needs to cover only a fraction, about half, of the net worth it stands in for.",
+        "2": "The learner confuses the license bond with the $100,000 Recovery Fund cap on claims against one contractor."
+      },
+      "defence": "",
+      "revision": "9356e91fe588c98f4d39890954e0b869a29da9e0739d25ca8e12443640484d50",
+      "novice": "knowledge",
+      "rule": "The bond amount that substitutes for Class A net worth.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-LIC-005": {
+      "mistakes": {
+        "0": "The learner remembers a small daily civil fine and does not know the statute sets twice that.",
+        "1": "The learner assumes a serious licensing offense must carry a four-figure daily fine.",
+        "3": "The learner takes the maximum fine for a Class 1 misdemeanor as the daily licensing fine."
+      },
+      "defence": "The guess rested on $500 being a middle value. $1,000 is also a middle value and a common daily fine, and $2,500 is the real misdemeanor maximum, so the statutory daily amount must be known.",
+      "revision": "d7c411c78873ebae2a5af814d2300a02fd40ef837b66fed533855e222d0506b4",
+      "novice": "knowledge",
+      "rule": "The daily fine cap for unlicensed contracting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-LIC-006": {
+      "mistakes": {
+        "0": "The learner believes an owner who knowingly hires an unlicensed firm waives the licensing defense.",
+        "2": "The learner thinks small jobs below the Class B range fall outside the bar on enforcement.",
+        "3": "The learner believes getting licensed during the work cures a contract made without a license."
+      },
+      "defence": "",
+      "revision": "5b79a679b5d44c261b8e4fa5a68f532f83cb69df3c75c68c634f9f8787e179bf",
+      "novice": "knowledge",
+      "rule": "The statutory good-faith test: no actual knowledge a license was required.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLVA-LIC-007": {
+      "mistakes": {
+        "1": "The learner assumes the exemption renews every year like many yearly limits.",
+        "2": "The learner confuses this exemption with a three-year period such as the qualified individual experience for Class B.",
+        "3": "The learner thinks the state blocks repeat owner-builders for five years, as an anti-speculation rule might."
+      },
+      "defence": "",
+      "revision": "988e726640afa5ac42fd8b47bf3ed2611e9caa3dfc0dff12f7753d772eec0382",
+      "novice": "knowledge",
+      "rule": "The period in the owner-builder residence exemption.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-RUL-001": {
+      "mistakes": {
+        "1": "The learner picks the net worth figure for a Class B license.",
+        "2": "The learner confuses the net worth figure with the $50,000 bond that can replace it.",
+        "3": "The learner assumes the top class needs a higher net worth than the bond that replaces it."
+      },
+      "defence": "",
+      "revision": "236106f940dd2b2b9eb845f165c94526601f2d0c0ebfd420a18d4dd89bd6518c",
+      "novice": "knowledge",
+      "rule": "Class A minimum net worth figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-RUL-002": {
+      "mistakes": {
+        "0": "The learner uses the experience required for a Class B license.",
+        "2": "The learner uses the shorter experience of a Class C qualifier for the top class.",
+        "3": "The learner assumes the unlimited class needs a decade in the trade."
+      },
+      "defence": "",
+      "revision": "05dc85890cd6314cc96a2ab83e7081f901b3a691a795784124e0fe7b0dbcb4b0",
+      "novice": "knowledge",
+      "rule": "Years of experience required for a Class A qualified individual.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-RUL-003": {
+      "mistakes": {
+        "0": "The learner thinks a two-week unexplained stop already counts as abandonment.",
+        "2": "The learner confuses the period with the 45 days an owner has to give notice of withholding.",
+        "3": "The learner uses the 60-day payment period or a two-month notion of abandonment."
+      },
+      "defence": "Choosing 30 days as the usual default is only a guess: 14, 45 and 60 days are all periods found in construction rules, and nothing in the stem favors one. The Board definition must be known.",
+      "revision": "85c651423e8a49ccd599e1caa7326f54286f982031fdaab3db479f87f54d7e49",
+      "novice": "knowledge",
+      "rule": "The Board's day count for abandonment.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLVA-RUL-004": {
+      "mistakes": {
+        "0": "The learner assumes the usual one-month duty to report changes, as with an address change.",
+        "1": "The learner confuses the rule with the statutory 90 days for naming a new designated employee.",
+        "2": "The learner applies the Board period for a change of designated employee or principal to the qualified individual."
+      },
+      "defence": "",
+      "revision": "b4e38f877be18534feaeee6449d3bb9ef4d51cc581d6b14ac3b320e555c27606",
+      "novice": "knowledge",
+      "rule": "The reporting deadline for a change of qualified individual.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-RUL-005": {
+      "mistakes": {
+        "0": "The learner does not know ordinary renewal ends 30 days after the expiration date.",
+        "1": "The learner thinks the reinstatement window closes at 12 months instead of 24.",
+        "2": "The learner believes an expired license wipes out the exam result and forces a retake."
+      },
+      "defence": "",
+      "revision": "ad46cc21461bbe4c899b064c6ad8f9caf9d19170e7e1cfe1817ac8a3f323771d",
+      "novice": "knowledge",
+      "rule": "Virginia's renewal and reinstatement time windows for an expired license.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLVA-COD-001": {
+      "mistakes": {
+        "0": "The learner carries over the 120 square foot shed exemption found in other model building codes and does not know Virginia sets its own higher limit.",
+        "1": "The learner applies the 200 square foot shed exemption of the model residential code and does not know Virginia amended it.",
+        "3": "The learner thinks a shed as large as a small two-car garage still counts as minor work that needs no permit."
+      },
+      "defence": "",
+      "revision": "e15e4590204e928fbadc9c5f2a1b454f5b04ff10866ddd0303bd46f03779e1a6",
+      "novice": "knowledge",
+      "rule": "One has to know the Virginia building code's permit exemption limit for a one-story detached accessory structure (256 square feet). 120 and 200 are familiar thresholds from other codes and are just as plausible to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-COD-002": {
+      "mistakes": {
+        "0": "The learner thinks a permit lapses after one idle season.",
+        "2": "The learner confuses the start period with the one-year extension the official may grant.",
+        "3": "The learner assumes the long period allowed for some planning approvals also applies to a building permit."
+      },
+      "defence": "All four periods are ordinary permit lives, and 12 months appears in the same section as an extension, so the guess had no clue; the six-month rule must be known.",
+      "revision": "f976ef4466b6e970e65a5716e17dae58c543dd7daf8f8ab8ee3f1d393949894f",
+      "novice": "knowledge",
+      "rule": "The period after which an unstarted Virginia permit may be revoked.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-COD-003": {
+      "mistakes": {
+        "0": "The learner confuses the appeal period with the 14-day notice of hearing or the shorter maintenance code appeal.",
+        "2": "The learner assumes code appeals follow a short working-day clock like a stop-work response.",
+        "3": "The learner thinks the owner has two months, as in many administrative appeals."
+      },
+      "defence": "",
+      "revision": "2b2c0662453398e1d6e5f4da925a96b1ef7d36fb7bc68fcb72263c899c9cc237",
+      "novice": "knowledge",
+      "rule": "The deadline to appeal a building official's decision.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-COD-004": {
+      "mistakes": {
+        "1": "The learner uses the lead paint cutoff for housing.",
+        "2": "The learner uses the 1980 construction date in the federal asbestos standard for presumed asbestos material.",
+        "3": "The learner assumes the cutoff follows the late 1980s federal asbestos rules."
+      },
+      "defence": "",
+      "revision": "de72c7f35b3dc5567e50e353c2ade91193a9edda7e9f2c7b72f83bdd6cb120ef",
+      "novice": "knowledge",
+      "rule": "The permit-date cutoff year in Virginia's asbestos inspection rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-COD-005": {
+      "mistakes": {
+        "1": "The learner applies the ordinary permit rule and misses the emergency exception.",
+        "2": "The learner believes the clock starts when the emergency repair is finished.",
+        "3": "The learner assumes an emergency earns a full working week for the paperwork."
+      },
+      "defence": "The cue was that the key sounds prompt. Applying before work begins is more prompt still and is the normal rule, so the reader has to know that an exception exists and how long it lasts.",
+      "revision": "bc3f0e366ac6cc77d3e83079401bf47f2d1b2bdcb3fec7560ec8a31405159797",
+      "novice": "knowledge",
+      "rule": "The emergency permit application deadline; five working days and next working day are both plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-FND-001": {
+      "mistakes": {
+        "0": "The learner remembers the lower per-claim limit that applied before the statute was amended.",
+        "1": "The learner confuses the Fund limit with the $50,000 license bond.",
+        "2": "The learner thinks the Fund is meant to cover most of a typical remodeling loss."
+      },
+      "defence": "",
+      "revision": "4be876320729bb332c0ba29542a52fd0f795260213177425412b507216d5805e",
+      "novice": "knowledge",
+      "rule": "The Recovery Fund single-transaction cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FND-002": {
+      "mistakes": {
+        "0": "The learner remembers the older aggregate limit for one contractor.",
+        "1": "The learner confuses the limit with the Class A single-contract threshold.",
+        "3": "The learner confuses the limit with the $400,000 minimum balance of the Fund."
+      },
+      "defence": "",
+      "revision": "e4d28a47e5ee414d4e983ece53f1a8ab33e66a7e70e51365b4dc5e8948a6acb7",
+      "novice": "knowledge",
+      "rule": "The biennial per-contractor cap of the Recovery Fund.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FND-003": {
+      "mistakes": {
+        "1": "The learner confuses the Fund claim with the six-month period to enforce a mechanics lien.",
+        "2": "The learner links the claim period to the two-year biennium used for the Fund cap.",
+        "3": "The learner applies the three-year limit for suing on an unwritten contract."
+      },
+      "defence": "",
+      "revision": "128e5ad4ce233376aed04e6a9c5f1865dd24f0952e62138d8b59f42ce6b2d262",
+      "novice": "knowledge",
+      "rule": "The Recovery Fund filing window after final judgment.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-FND-004": {
+      "mistakes": {
+        "0": "The learner believes the Fund requires an attempt at settlement even after judgment.",
+        "2": "The learner thinks the Board must first try the contractor before the Fund can be asked to pay.",
+        "3": "The learner believes the defects must be confirmed again before the Fund pays."
+      },
+      "defence": "The reader who chose it said it was a known fact. To others, mediation and a Board hearing sound like more natural steps, so the choice needs knowledge that the Fund is a last resort after a search for assets.",
+      "revision": "7749a0fb1ef107d08e8991389720f58f9a008b65da75854895b0419de5eb8fe8",
+      "novice": "knowledge",
+      "rule": "The Fund requires debtor's interrogatories after judgment.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLVA-FND-005": {
+      "mistakes": {
+        "0": "The learner believes the Fund pays the whole judgment, including the part meant to punish.",
+        "1": "The learner assumes interest follows the judgment into the Fund claim as it does in collection.",
+        "3": "The learner thinks the Fund compensates for inconvenience as well as money lost."
+      },
+      "defence": "",
+      "revision": "2c802a974b1b229f793d663cf563ee4df4727e5b031625c9beade5dd79d2e1dd",
+      "novice": "knowledge",
+      "rule": "Which items the Recovery Fund statute lets a claim include; fees against interest.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLVA-ERO-001": {
+      "mistakes": {
+        "0": "The learner assumes bare soil must be covered almost at once, before the next storm.",
+        "2": "The learner confuses the dormancy test of 14 days with the time allowed to stabilize.",
+        "3": "The learner thinks the cover is due only by the end of the idle period."
+      },
+      "defence": "The rule holds both 7 and 14 days, and 14 is the trap a half-remembered rule produces. Nothing in the stem or options shows which number is the deadline.",
+      "revision": "3d957bb7efcdfc257c29ebedd5b47b88c036434b123aebdc58fa4c9e5ddc98e9",
+      "novice": "knowledge",
+      "rule": "Virginia's temporary stabilization deadline for idle bare ground.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-ERO-002": {
+      "mistakes": {
+        "0": "The learner thinks only a single short run of pipe may be open.",
+        "2": "The learner assumes the limit is about one football field of trench.",
+        "3": "The learner believes a production crew may open about a full day of trench."
+      },
+      "defence": "The four lengths are all workable daily trench runs and the stem gives no scale, so 500 feet has to be known from the minimum standards.",
+      "revision": "677617519f36480ee50e225033d8e98129106abe992a2d901a7cdc29f8544ff8",
+      "novice": "knowledge",
+      "rule": "The open utility trench length limit in the erosion standards.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LIE-001": {
+      "mistakes": {
+        "0": "The learner counts the 90 days from May 10 itself, not from the end of May.",
+        "2": "The learner counts 60 days from the end of the month.",
+        "3": "The learner counts 120 days from the end of the month."
+      },
+      "defence": "All four dates come from a real way of counting, so a guess has one chance in four. The reader must know both the 90 days and that they start at the end of the month.",
+      "revision": "3185005dacdad8d37d57a437317a8efef549f61f9a8043dca790e92e9887541c",
+      "novice": "knowledge",
+      "rule": "Lien deadline runs 90 days from the end of the month of last work.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LIE-002": {
+      "mistakes": {
+        "0": "The learner confuses the 90-day period for filing the memorandum after the work with how far back the claimed sums may reach.",
+        "2": "The learner believes the look-back covers four months of work and does not know the statute's own figure.",
+        "3": "The learner confuses the look-back with the six-month period for suing to enforce a recorded lien."
+      },
+      "defence": "",
+      "revision": "531de314ec7b439d15edfeea0889597368fdcea46e486e8e9bd2de73282dd52c",
+      "novice": "knowledge",
+      "rule": "One has to know that a Virginia lien memorandum may only include sums due within 150 days before the last work or furnishing, retainage aside. 90, 120 and 180 are all believable deadlines, and nothing in the stem points to one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-ORG-004": {
+      "mistakes": {
+        "0": "The learner confuses choosing an entity class with choosing S corporation status.",
+        "2": "The learner thinks filing the S corporation return is what makes the election.",
+        "3": "The learner confuses pass-through taxation of an S corporation with a partnership return."
+      },
+      "defence": "Every option is a real IRS form tied to entity taxation, and the one with S in its number is the natural pick from the stem, which is wrong. Knowing the forms is required.",
+      "revision": "ca6400de9c592fed911a8bf47a509bc3ba5fc8fb46df0b62493076d0a7af77ad",
+      "novice": "knowledge",
+      "rule": "Form 2553 is the S election, against 8832 entity classification.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-ORG-007": {
+      "mistakes": {
+        "0": "The learner believes an LLC is taxed as a corporation because it is a separate legal company.",
+        "1": "The learner assumes a small LLC gets pass-through S status automatically.",
+        "2": "The learner applies the default for LLCs with two or more members."
+      },
+      "defence": "The guesser marked it as a known fact. A beginner would find corporation or partnership more familiar than disregarded entity, so the default classification rule is what is tested.",
+      "revision": "32ae4b7bbc76eb6b88eb1e860081a655eceefbcb8f38f3a1f6a5e94643e8dcab",
+      "novice": "knowledge",
+      "rule": "Default classification of a single-member LLC.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLVA-EST-011": {
+      "mistakes": {
+        "0": "The learner adds 10% to the cost instead of making profit 10% of the price.",
+        "2": "The learner adds the 20% and 10% together and applies 30% to direct cost.",
+        "3": "The learner stops after adding overhead and leaves out profit."
+      },
+      "defence": "$198,000 and $200,000 sit side by side and the first follows from the usual habit of adding 10% to cost. Only a learner who works profit as a share of price can tell them apart.",
+      "revision": "ddf00a32d067fbc7c483f636083b7e157d943078b139a52914d86c3cd9301a7d",
+      "novice": "knowledge",
+      "rule": "Must add overhead to get $180,000 and divide by 0.90 rather than add 10% ($198,000).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-EST-041": {
+      "mistakes": {
+        "0": "The learner applies the procedure for bids opened a day after the deadline.",
+        "1": "The learner thinks the bidder has a working week to check its estimate.",
+        "2": "The learner confuses withdrawal with the ten-day period to protest an award."
+      },
+      "defence": "Two hours and two business days are both in the statute, and the stem fact about opening right at the deadline decides between them. That link must be known.",
+      "revision": "54f32fefd3890e521b6c52db31d1d82e5ed3d76f337220b38a9371ab1b01ad10",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's two-business-day withdrawal notice for construction bids; four bare periods give no clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-EST-042": {
+      "mistakes": {
+        "0": "The learner believes the written total on the bid form always controls.",
+        "2": "The learner thinks any arithmetic error is a defect that disqualifies the bid.",
+        "3": "The learner thinks a mistake in the total automatically releases the bidder."
+      },
+      "defence": "",
+      "revision": "9c6e8ad8cfa56d3fd415a427b8d40cf2ba0827e2900e78c49995d1f10bb99527",
+      "novice": "knowledge",
+      "rule": "Unit prices and their sum control over a wrong written total; the written $301,000 is a tempting alternative.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-EST-043": {
+      "mistakes": {
+        "0": "The learner believes all cost-plus pricing is barred, not only a percentage fee.",
+        "2": "The learner thinks a public contract must state one firm total.",
+        "3": "The learner thinks a ceiling with reimbursed costs is an open-ended price."
+      },
+      "defence": "All four are real pricing methods with ordinary names, and a guaranteed maximum or a fixed fee can look just as open-ended. The ban on a fee that grows with cost has to be known.",
+      "revision": "5ec6d2a384a169031b0ada9fc8c644b2c0ed936b543c039b87778b6f97c2ec90",
+      "novice": "knowledge",
+      "rule": "Must know Virginia bars cost-plus-percentage-of-cost public contracts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-EST-044": {
+      "mistakes": {
+        "0": "The learner treats a guaranteed maximum price as a lump sum that is paid whatever the cost.",
+        "1": "The learner assumes a 50-50 savings split exists without a clause.",
+        "3": "The learner confuses this with the fee cap used in target estimate sharing."
+      },
+      "defence": "",
+      "revision": "27e959a30a66a8966adedc3315e3db7c1711f217d3284ff9b860a2928825e668",
+      "novice": "knowledge",
+      "rule": "Must know that under a GMP without a savings clause the owner pays only cost plus fee, so keeps the whole underrun.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLVA-EST-045": {
+      "mistakes": {
+        "0": "The learner thinks a GMP shares overruns, although the contractor bears them alone.",
+        "1": "The learner thinks a fixed fee makes the contractor share cost risk.",
+        "2": "The learner confuses a percentage fee with a percentage split of the overrun."
+      },
+      "defence": "",
+      "revision": "66b4b862c0abf9c873ba44df6b2340837534fd42d77f9b146ed88debce5e29de",
+      "novice": "knowledge",
+      "rule": "Must know a target estimate contract shares both overruns and savings, unlike a guaranteed maximum price where the contractor bears the overrun.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-EST-046": {
+      "mistakes": {
+        "1": "The learner confuses a defect in the bidder with a defect in the bid.",
+        "2": "The learner thinks a low price from a weak firm is what unbalanced means.",
+        "3": "The learner thinks a firm that needs financing has made its bid conditional."
+      },
+      "defence": "The guess used the near pair responsible and responsive, but that pair only narrows it to two. The stem describes a conforming bid from a weak firm, and telling which word covers that is the tested skill.",
+      "revision": "a73cad88800424d9f6bf566ad9f4b4b16eb983dd174024164a2bd730a19a4fb8",
+      "novice": "knowledge",
+      "rule": "Must know the difference between responsibility (ability to perform) and responsiveness (bid conforms); the look-alike terms cannot be separated by wording.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-EST-047": {
+      "mistakes": {
+        "0": "The learner uses a 10% bid security, common in other bidding rules.",
+        "1": "The learner thinks the cap is 2% of the bid.",
+        "2": "The learner thinks the cap is 15% because a default costs more than a small percentage."
+      },
+      "defence": "Each amount is a round percentage of the bid and 10% is a common bid security elsewhere, so the arithmetic does not reveal which rate is the Virginia cap.",
+      "revision": "3084097e8dfa719d3c42257ccafd778c501c78962a29edcac19a44a0a3a38305",
+      "novice": "knowledge",
+      "rule": "The bid bond ceiling as a percentage of the bid.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-EST-048": {
+      "mistakes": {
+        "0": "The learner believes the whole bond is forfeited whenever the low bidder backs out.",
+        "1": "The learner subtracts the bid gap from the bond amount.",
+        "2": "The learner adds the bid gap to the bond amount."
+      },
+      "defence": "The gap, the bond, their difference and their sum are all offered. The stem states the bond amount openly, which draws a beginner to $45,000, so the lesser-of rule must be known.",
+      "revision": "1a93ef2bedf27032787752d62dcdc98ced197ee7e2b8de7eda6a1e7c8fbe9e3d",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia forfeiture cap is the lesser of the gap to the next low bid ($30,000) and the bond face ($45,000); a beginner could as easily take the full $45,000 bond.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-EST-049": {
+      "mistakes": {
+        "0": "The learner adds 20% to the cost, treating a margin on price as a markup on cost.",
+        "1": "The learner divides the cost by 0.20 instead of by the 80% of the price that the cost represents.",
+        "2": "The learner takes 20% off the cost, applying the 80% share as a multiplier instead of a divisor."
+      },
+      "defence": "The options alone give no cost or margin, so the pick was a guess. With the stem, $48,000 is what the common markup method gives, and choosing $50,000 needs the difference between margin and markup.",
+      "revision": "5f08e4fa0929347480375d1e1272fde5652b1fcec4e4d9954d2c8e27b313f851",
+      "novice": "knowledge",
+      "rule": "Must know that gross margin is a share of the selling price, not of cost: price = $40,000 / 0.80 = $50,000. A beginner is likely to add 20% to cost and pick $48,000.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-EST-050": {
+      "mistakes": {
+        "0": "The learner believes a unit price is fixed whatever the final quantity.",
+        "1": "The learner confuses a lower total payment with a lower unit price.",
+        "2": "The learner thinks a large variation cancels unit pricing altogether."
+      },
+      "defence": "",
+      "revision": "da132de3efe5979b12be278961afb36794ea8574b4fa059f645a1bf349168fb3",
+      "novice": "knowledge",
+      "rule": "Must know that an underrun beyond the variation band can raise the unit price because fixed costs are spread over fewer units; intuition suggests it falls or stays.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-CON-003": {
+      "mistakes": {
+        "1": "The learner confuses relying on a promise with being paid for work already done.",
+        "2": "The learner thinks the remedy forces the other party to carry out the deal.",
+        "3": "The learner thinks a party with no contract can recover only a token sum."
+      },
+      "defence": "",
+      "revision": "3701d3440383a5283f48554c388428f7dc2115831478f1c0c3ea8d9a38f2ca4f",
+      "novice": "knowledge",
+      "rule": "The term quantum meruit.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-CON-019": {
+      "mistakes": {
+        "0": "The learner confuses the need for a writing with the effect of a final writing.",
+        "1": "The learner thinks a rule about when an acceptance counts also fixes which terms are in the deal.",
+        "3": "The learner thinks earlier promises drop out because too much time has passed."
+      },
+      "defence": "",
+      "revision": "e085646a3fba79aa1ad05ce9e7e755b60678416c3eb2fd3e17c525a091139c66",
+      "novice": "knowledge",
+      "rule": "The name of the parol evidence rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-CON-022": {
+      "mistakes": {
+        "0": "The learner thinks transferring the contract to another party also releases the first one.",
+        "1": "The learner thinks releasing the first contractor cancels the whole contract.",
+        "3": "The learner confuses agreeing to a substitution with approving an unauthorized act."
+      },
+      "defence": "The guesser knew the term. The stem describes the effect in plain words and does not echo the word novation, and assignment is the common wrong choice, so the legal difference must be known.",
+      "revision": "6d7a0f8b978bd2cce5e4f07dbc1b595cb6a6d8610f4ab7da5ee5c9fa273ea5f0",
+      "novice": "knowledge",
+      "rule": "The term novation as against assignment.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-CON-041": {
+      "mistakes": {
+        "0": "The learner assumes ordinary net 30 invoice terms are the legal limit.",
+        "2": "The learner confuses the payment date with the 45 days an owner has to give notice of withholding.",
+        "3": "The learner confuses the payment date with the 90-day lien filing period."
+      },
+      "defence": "",
+      "revision": "58b0a7a9d8c127d387a9d2631bae53ff4c3399debd19469d234f9522d5ba187f",
+      "novice": "knowledge",
+      "rule": "The owner's statutory payment deadline on private Virginia jobs.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-CON-042": {
+      "mistakes": {
+        "1": "The learner allows ten days after the owner pays instead of seven.",
+        "2": "The learner thinks the contractor has a month after the owner pays.",
+        "3": "The learner uses the 60 days from the invoice and misses that the earlier date controls."
+      },
+      "defence": "",
+      "revision": "e1a4c4cb4beddb17f21222ec5a5aa9e9a96f2461bffb16336fad41b81090bc1a",
+      "novice": "knowledge",
+      "rule": "The number of days a Virginia contractor has to pay a subcontractor after owner payment.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-CON-043": {
+      "mistakes": {
+        "0": "The learner confuses the notice with the seven days to pay after receiving the owner payment.",
+        "1": "The learner assumes a notice must follow in the usual month after an invoice.",
+        "2": "The learner thinks the notice may wait until the payment itself is due."
+      },
+      "defence": "",
+      "revision": "c130d201ec25e0a5e633ba2f512ab3079abd9b2929a786272e8d46db1b47b641",
+      "novice": "knowledge",
+      "rule": "Virginia's deadline for written notice of intent to withhold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-CON-044": {
+      "mistakes": {
+        "0": "The learner believes freedom of contract makes any signed pay-if-paid clause valid.",
+        "1": "The learner thinks a dispute over the work moves the payment risk to the subcontractor.",
+        "2": "The learner misapplies the $500,000 project size that extends the rules to lower-tier subcontracts."
+      },
+      "defence": "",
+      "revision": "588354284b7119ac3ec0ae2a9a397d8e8be0938aa261620fd63b008e113bfd7b",
+      "novice": "knowledge",
+      "rule": "Virginia's limit on pay-if-paid conditions and its owner-insolvency exception.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-CON-045": {
+      "mistakes": {
+        "0": "The learner confuses a contract claim with the two-year limit for personal injury.",
+        "1": "The learner applies the limit for signed written contracts to an oral one.",
+        "3": "The learner assumes the six-year contract period used in many other places."
+      },
+      "defence": "Two, three and five years are all real Virginia limitation periods, so the guess was one in four. The oral versus signed distinction in the stem decides it only for a reader who knows the statute.",
+      "revision": "9b00abec57eea03e5a8c4b7ba57f55fbb02f092ed69b520d7b90f57e997d284f",
+      "novice": "knowledge",
+      "rule": "Limitation period for oral contracts against written ones.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-CON-046": {
+      "mistakes": {
+        "0": "The learner confuses a change the owner denies with one beyond the scope of the contract.",
+        "1": "The learner thinks any unplanned extra work comes from site conditions.",
+        "3": "The learner confuses entitlement to time with entitlement to payment for changed work."
+      },
+      "defence": "",
+      "revision": "a239ab13d3a874f38813796310aa9b34536ca626eb24662be53ca548d37abe6e",
+      "novice": "knowledge",
+      "rule": "The term constructive change as against cardinal change.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-CON-047": {
+      "mistakes": {
+        "0": "The learner thinks bid prices bind the contractor for any quantity or kind of work.",
+        "2": "The learner applies the duty to proceed with a disputed change within scope to one beyond it.",
+        "3": "The learner thinks the right to refuse depends only on the owner being able to pay."
+      },
+      "defence": "",
+      "revision": "8012f45253a65a25116b3ab00171f173c154f8b79bf597f9e51e52adb01c4918",
+      "novice": "knowledge",
+      "rule": "A cardinal change outside the scope may be refused.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-CON-048": {
+      "mistakes": {
+        "0": "The learner charges every late day, including those the owner also caused.",
+        "1": "The learner splits the ten shared days in half between the parties.",
+        "2": "The learner charges only the ten shared days and drops those of the contractor alone."
+      },
+      "defence": "Each amount follows from a different way to treat shared delay, and the half split is an intuitive one. The guess had no cue; the concurrent delay rule must be known.",
+      "revision": "8dc300cd2f23f29f90551621c664400e758e9ed3407c3d6485d853e2945886ca",
+      "novice": "knowledge",
+      "rule": "Must know that concurrent-delay days carry no liquidated damages (15 x $600); a beginner could plausibly split the 10 shared days ($12,000) or charge all 25 ($15,000).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-CON-049": {
+      "mistakes": {
+        "0": "The learner thinks a contractor who builds to a design specification also guarantees that design.",
+        "1": "The learner thinks installing a named product makes the contractor answerable for choosing it.",
+        "3": "The learner thinks citing an industry standard shifts design responsibility to the builder."
+      },
+      "defence": "The word design in the stem points toward the Design option, which is wrong, so a word match misleads. Knowing how the Spearin rule divides risk is required.",
+      "revision": "1d3b210bd57b2747e39a2706614ec5d45110df7d59e088ac260bc4f0a804a5f5",
+      "novice": "knowledge",
+      "rule": "Must know performance specifications shift design risk to the contractor; the word 'design' in the stem lures toward the wrong option.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-CON-050": {
+      "mistakes": {
+        "0": "The learner believes a signed setoff clause is always enforceable.",
+        "1": "The learner confuses cross-withholding with a retainage limit.",
+        "3": "The learner thinks the protection exists only in public procurement law."
+      },
+      "defence": "The guesser knew the rule. The option pair void and void only on public jobs leaves a real choice, and a signed clause being valid is the normal starting point in contract law.",
+      "revision": "de403b2caa4ea4fb53cbdc1b80d96ce3017296ae2c3aaf7c3a09ac16c53a2404",
+      "novice": "knowledge",
+      "rule": "Virginia's treatment of cross-job withholding clauses.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-CON-051": {
+      "mistakes": {
+        "1": "The learner thinks the notice step of a differing site conditions clause creates a right to payment even when the contract has no such clause.",
+        "2": "The learner thinks the law implies extra pay whenever a condition is a genuine surprise.",
+        "3": "The learner thinks a risk the contract does not mention is split evenly as a matter of fairness."
+      },
+      "defence": "The reader who chose it knew the rule. To a beginner the two owner options sound fairer, since surprise and prompt notice are what a changed conditions clause usually turns on, so the learner must know that no such right exists without the clause.",
+      "revision": "f478a3e4b79126002773263a9c75ba66adfdc6ae1a1e57d2ab5afe3f572efd8d",
+      "novice": "knowledge",
+      "rule": "Must know the default rule that, with no differing-site-conditions clause, the contractor bears the risk of unexpected subsurface conditions such as rock; the owner-pays options (unforeseeable, prompt notice) and equal sharing all sound fair to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLVA-PRJ-003": {
+      "mistakes": {
+        "1": "The learner follows path A-B-E because B is the longest single task.",
+        "2": "The learner adds all five durations as if no work overlapped.",
+        "3": "The learner stops at D and leaves out the final task E."
+      },
+      "defence": "Every option is a sum the network can give, and the key is not the extreme value. The reader must trace both paths and know that the longest one governs.",
+      "revision": "e96c3beea7ace0e2c7e8866a14bd946e5f94d5f797f29ab5fc32ba01d11fa299",
+      "novice": "knowledge",
+      "rule": "Must run the network and take the longer path A-C-D-E (3+2+4+2 = 11).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-PRJ-004": {
+      "mistakes": {
+        "0": "The learner gives the duration of W as its float.",
+        "1": "The learner gives the duration of the parallel task as the float.",
+        "2": "The learner thinks W is critical because Z waits for it."
+      },
+      "defence": "",
+      "revision": "392519c9c85da315692cadc4c644f5842e300acc37ce91c3399fa1fb578dfcf5",
+      "novice": "knowledge",
+      "rule": "What float is on parallel paths: the slack against the longer task.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-PRJ-041": {
+      "mistakes": {
+        "0": "The learner treats weather as a compensable delay caused by the owner.",
+        "1": "The learner thinks the remedy for lost days is payment for speeding up.",
+        "3": "The learner thinks all weather is the contractor risk, however severe."
+      },
+      "defence": "The four options are every combination of time and money, so there is no odd one out. Placing weather in the excusable but not compensable class needs the concept.",
+      "revision": "6fe356c74e7d13712bfc6da94bdc6cb2a9af60cc96901a7e2626c60f5a864017",
+      "novice": "knowledge",
+      "rule": "Weather delay is normally excusable but not compensable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-PRJ-042": {
+      "mistakes": {
+        "0": "The learner thinks a quick call-back to the center is enough before digging.",
+        "1": "The learner assumes the operator gets a full day to respond.",
+        "3": "The learner applies the ordinary marking period for a new locate request."
+      },
+      "defence": "",
+      "revision": "c1db8fb0eb077fe4daf1cd065d6558293f37831dbfca839dd59982664102c407",
+      "novice": "knowledge",
+      "rule": "The wait period after reporting an unmarked line.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-PRJ-043": {
+      "mistakes": {
+        "0": "The learner confuses fast-track with accelerating the work by overtime or extra shifts.",
+        "1": "The learner confuses fast-track with a turnkey or design-build arrangement.",
+        "3": "The learner takes one common time saver for the definition of the method."
+      },
+      "defence": "",
+      "revision": "0557c554ffb3df603d42ff3ceb7250f5b7d564fbc4b2e3bd6316908c611fc9a2",
+      "novice": "knowledge",
+      "rule": "Fast-track means construction overlaps design; long-lead buying and double shifts are tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-PRJ-044": {
+      "mistakes": {
+        "1": "The learner remembers a two-week ticket life used elsewhere.",
+        "2": "The learner confuses working days with three calendar weeks.",
+        "3": "The learner assumes a ticket lasts for a month or more."
+      },
+      "defence": "All four are believable ticket lives and the blind guess had no clue. The Virginia period has to be known.",
+      "revision": "f697a4ddf4beb8d387cca339d78fe8dc5d545c642a3174c6a223e44e3690fa47",
+      "novice": "knowledge",
+      "rule": "How long a Virginia locate request remains valid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-PRJ-045": {
+      "mistakes": {
+        "0": "The learner thinks a careful operator may dig to within a foot once the line is visible.",
+        "1": "The learner uses the tolerance zone common in other utility laws.",
+        "2": "The learner thinks gas lines need a wider clearance than the statute sets."
+      },
+      "defence": "",
+      "revision": "4be45a3a2ddff26268d44acc8214816e955a1f1b37be0bd865d1029ae9336ec2",
+      "novice": "knowledge",
+      "rule": "The minimum distance for mechanized digging near an exposed gas line.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-PRJ-046": {
+      "mistakes": {
+        "0": "The learner thinks the longest tasks are always the critical ones.",
+        "1": "The learner confuses a simple logic link with a lack of float.",
+        "3": "The learner reverses the meaning of float."
+      },
+      "defence": "The guesser knew the term. Long duration is the usual beginner idea of a critical task, so linking equal dates with zero float is needed to choose.",
+      "revision": "ffe050593f319d907123cb13d65632e03c017326eb76472a3a2f398961f41126",
+      "novice": "knowledge",
+      "rule": "Must know equal early and late starts means zero float, which defines critical path activities.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLVA-RSK-014": {
+      "mistakes": {
+        "0": "The learner confuses bond notice with a one-month preliminary notice.",
+        "1": "The learner confuses the notice period with the 60-day payment period.",
+        "3": "The learner uses the notice period that applied before the 2011 amendment."
+      },
+      "defence": "The longer value was the law before the amendment and 30 and 60 days are ordinary notice periods, so only knowledge of the current statute separates them.",
+      "revision": "9b79e29d25fefac5277927aee0c07d84ac7de53cb9c7bd9a24bc53b4a50151a9",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day notice period for claimants without a direct contract on Virginia public payment bonds; four bare periods give no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-RSK-041": {
+      "mistakes": {
+        "0": "The learner uses the former threshold, which is also the federal bonding level many remember.",
+        "1": "The learner uses the older threshold for transportation projects.",
+        "3": "The learner uses the transportation threshold for a building."
+      },
+      "defence": "",
+      "revision": "86fc7f30ebb7b0c5594e1abf62d83b265179528afbfdee1f2efe4c254f5f5b4c",
+      "novice": "knowledge",
+      "rule": "Virginia's contract threshold for public performance and payment bonds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-RSK-042": {
+      "mistakes": {
+        "1": "The learner assumes a single employee is enough, as in many other systems.",
+        "2": "The learner thinks very small crews of up to four are exempt.",
+        "3": "The learner confuses coverage with the size that eases some federal recordkeeping."
+      },
+      "defence": "",
+      "revision": "ded56eb87498b890110e1133a30f9af8d2e96cb5ebce3ca85fbfd19539bdd2c2",
+      "novice": "knowledge",
+      "rule": "Virginia's workers' compensation employee-count threshold.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLVA-RSK-043": {
+      "mistakes": {
+        "0": "The learner thinks the surety pays the whole completion cost and forgets the owner still holds money.",
+        "1": "The learner subtracts the amount already paid instead of the unpaid balance.",
+        "2": "The learner subtracts the completion cost from the contract price."
+      },
+      "defence": "",
+      "revision": "31fa1dc78e61e0f0af81af9ec9ccb97d73e632df6da495e053619aad5c09d4a7",
+      "novice": "knowledge",
+      "rule": "Surety owes completion cost less the unpaid contract balance: 310 - 250.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-RSK-044": {
+      "mistakes": {
+        "0": "The learner applies the six-month period for enforcing a mechanics lien.",
+        "2": "The learner assumes the bond claim has a two-year limit.",
+        "3": "The learner applies the limit for unwritten contracts to the bond claim."
+      },
+      "defence": "Six months and three years are real periods for related Virginia claims, so the options do not single out one year. The bond statute must be known.",
+      "revision": "0ba734870d0a7b83bde7269e7268fffbff8596f3d7b3827251cc7652b39b9214",
+      "novice": "knowledge",
+      "rule": "Must know the one-year limit for suit on a Virginia public payment bond; four bare periods give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-SAF-003": {
+      "mistakes": {
+        "0": "The learner confuses logging a case with reporting an amputation or hospital stay.",
+        "2": "The learner thinks the log is updated once a month.",
+        "3": "The learner assumes the log follows a two-week payroll cycle."
+      },
+      "defence": "",
+      "revision": "12667ae9ec12e58552908c46697fcdb040f2ad64e67ba7f64451363c3ed011dd",
+      "novice": "knowledge",
+      "rule": "The OSHA 300 Log entry deadline is 7 calendar days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-SAF-005": {
+      "mistakes": {
+        "0": "The learner uses a one-to-five ratio, or takes the 4 in the rule as the distance.",
+        "1": "The learner sets the base at half the ladder length.",
+        "2": "The learner sets the ladder nearly upright to save floor space."
+      },
+      "defence": "",
+      "revision": "23ace6d2a6bc666f2a055fd35958670f346ca77aac2feaa18dbed6e3ed48b1a0",
+      "novice": "knowledge",
+      "rule": "The 4-to-1 ladder ratio.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-SAF-041": {
+      "mistakes": {
+        "0": "The learner uses the general industry fall protection height.",
+        "1": "The learner uses the general construction fall height for a scaffold.",
+        "2": "The learner uses the steel erection fall protection height."
+      },
+      "defence": "Each height is a real trigger in federal fall rules and 6 feet is the best known in construction, so the scaffold figure must be known.",
+      "revision": "e4b7a10a03980dd02acb0bba8f57f54307ac3ca7f0f912f0e1f4574ebc4ec47f",
+      "novice": "knowledge",
+      "rule": "The scaffold fall protection height is 10 feet, not the general 6.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLVA-SAF-042": {
+      "mistakes": {
+        "1": "The learner thinks an exit must be within a few steps of each worker.",
+        "2": "The learner thinks one ladder may serve 50 feet each way.",
+        "3": "The learner confuses lateral travel with a general exit distance."
+      },
+      "defence": "",
+      "revision": "9a1cad3ac7f79d6ddc777bb6b646e6615364379424af3391ac359d49f3b4628d",
+      "novice": "knowledge",
+      "rule": "The 25 foot lateral travel limit to trench egress.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-SAF-043": {
+      "mistakes": {
+        "1": "The learner thinks the summary is posted for one month only.",
+        "2": "The learner thinks the posting ends with the first quarter.",
+        "3": "The learner thinks the summary stays up until the next one replaces it."
+      },
+      "defence": "",
+      "revision": "f726125703ffa2d236ac361c898c54dc25ff4a74e43f5ddb4c0620aa02dc42ce",
+      "novice": "knowledge",
+      "rule": "Form 300A stays posted through April 30.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-SAF-044": {
+      "mistakes": {
+        "0": "The learner applies the fatality deadline to an amputation.",
+        "2": "The learner thinks the employer gets two days to investigate first.",
+        "3": "The learner confuses reporting to the state with entering the case on the injury log."
+      },
+      "defence": "Eight hours, 24 hours and seven days are all real injury deadlines, so the reader must know which one belongs to an amputation.",
+      "revision": "761df52abee902ca99af13a17e4987a0e163ab4c0c12c7607ee64b1f6fcfbda4",
+      "novice": "knowledge",
+      "rule": "Virginia's reporting deadline for an amputation (8 hours against 24).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-SAF-045": {
+      "mistakes": {
+        "0": "The learner confuses the protective system depth with the 4-foot rule for ladders and exits.",
+        "1": "The learner uses the general fall protection height for trench depth.",
+        "2": "The learner thinks stiff clay stands safely to 8 feet before shoring is needed."
+      },
+      "defence": "",
+      "revision": "2f760d1c24f091a70b19fbd673beeac8d85b5e32ebe94f2fdbf64c7ad77b4ffc",
+      "novice": "knowledge",
+      "rule": "OSHA's 5 foot protective system depth, against the 4 foot egress rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LAB-002": {
+      "mistakes": {
+        "0": "The learner leaves the bonus out of the regular rate and adds it at the end.",
+        "1": "The learner pays straight time and the bonus with no overtime premium.",
+        "2": "The learner pays all 45 hours at the regular rate and then adds full time-and-a-half for five of them."
+      },
+      "defence": "The $5 between $945 and $950 comes only from putting the bonus into the regular rate. The options do not show which is right, so the overtime rule on bonuses must be known.",
+      "revision": "373eb881e7fea6a960fef94b37f5b5c35a90c6c4f56a1a05cfd8aee9036f5a1f",
+      "novice": "knowledge",
+      "rule": "Must know the production bonus goes into the regular rate ($20) before the half-time overtime premium; the naive sums are $900 or $945.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-LAB-007": {
+      "mistakes": {
+        "0": "The learner takes 5 feet, the depth at which adult trench crews generally need cave-in protection, as the limit for minors too.",
+        "1": "The learner uses the general fall protection height as a trench limit.",
+        "2": "The learner thinks shoring lets a minor work in a deeper trench, mixing in the shored-wall allowance that applies to building excavations."
+      },
+      "defence": "",
+      "revision": "19cf32244e4f462960a05729132df832d4648157fa51fbe7bd94b480d7f2cf7a",
+      "novice": "knowledge",
+      "rule": "Must know the federal youth excavation limit: under 18 may not work in trenches deeper than 4 feet. The 4, 5, 6 and 8 foot choices are all plausible depths (5 feet is the familiar adult protective-system trigger), and nothing in the stem or the order of values points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-LAB-010": {
+      "mistakes": {
+        "1": "The learner uses the size that brings a firm under Title VII and the ADA.",
+        "2": "The learner uses the size that brings a firm under the FMLA.",
+        "3": "The learner uses the size that triggers plant closing notice duties."
+      },
+      "defence": "All four numbers are real employee thresholds in federal employment law, so matching 20 to age discrimination needs knowledge.",
+      "revision": "9d3161e99803af2535a1a33354bed4039b5d9ac904f4c3eb53385aad5581baa5",
+      "novice": "knowledge",
+      "rule": "The ADEA applies at 20 employees.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-LAB-014": {
+      "mistakes": {
+        "0": "The learner repeats the employee count as the distance.",
+        "2": "The learner thinks the rule uses a wider regional radius.",
+        "3": "The learner thinks the rule uses an ordinary commuting distance."
+      },
+      "defence": "",
+      "revision": "8b3422793a87cef731faf131f6ff77bea64980b686e8b047549699abf0effa49",
+      "novice": "knowledge",
+      "rule": "The FMLA 75-mile radius.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-LAB-041": {
+      "mistakes": {
+        "1": "The learner confuses the worker notice with the ten days an employer has to file its report.",
+        "2": "The learner thinks the worker has two months to notify.",
+        "3": "The learner confuses the notice with a 90-day period used for other claims."
+      },
+      "defence": "The guess used 30 days as a usual default. Ten days is also a real reporting period in this law and 60 and 90 are common notice periods, so the default is not a reliable route.",
+      "revision": "98b314c7728d594dfda6d7d39877fcea307d73489d9d3acabafc13b0063e564c",
+      "novice": "knowledge",
+      "rule": "Virginia's written notice period for a job accident.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-LAB-042": {
+      "mistakes": {
+        "1": "The learner confuses the Davis-Bacon level with the federal supply contract wage law.",
+        "2": "The learner thinks small federal jobs under $25,000 are exempt.",
+        "3": "The learner confuses the wage law with the overtime or bonding level for federal work."
+      },
+      "defence": "",
+      "revision": "8d730d729e182b137650efbf57f08cc4691886ebd53de700026b96dc581149ef",
+      "novice": "knowledge",
+      "rule": "The Davis-Bacon $2,000 threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-LAB-043": {
+      "mistakes": {
+        "0": "The learner uses three years from hire and misses that the later date controls.",
+        "2": "The learner thinks the form may be discarded once the worker leaves.",
+        "3": "The learner counts the three years from the leaving date."
+      },
+      "defence": "Every date comes from one of the two periods or from mixing them, and the whichever-is-later comparison has to be known. The middle position of the key does not reveal that.",
+      "revision": "371e311e78d6bd6ca5bea6b32ef203402bd08ced90fdf5ef699925b5d2391e49",
+      "novice": "knowledge",
+      "rule": "I-9 retention is the later of 3 years from hire or 1 year from separation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLVA-FIN-004": {
+      "mistakes": {
+        "0": "The learner thinks more cash means more working capital, forgetting the receivable falls equally.",
+        "2": "The learner thinks lower debts raise working capital, forgetting that cash falls equally.",
+        "3": "The learner thinks any asset purchase adds to working capital."
+      },
+      "defence": "Collecting an invoice and paying off bills both sound healthier than borrowing, so intuition points away from the key. The learner must trace each transaction through current assets and current liabilities.",
+      "revision": "c8c425ed8b561ad7308d6d73df8848dccfb3b87cdab6b9f751079aebc42844d1",
+      "novice": "knowledge",
+      "rule": "Must know working capital is current assets minus current liabilities, so only long-term borrowing adds to it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-FIN-005": {
+      "mistakes": {
+        "1": "The learner thinks the quick ratio measures only what can be turned into cash, so cash itself is left out.",
+        "2": "The learner thinks unpaid invoices are too uncertain to count as quick.",
+        "3": "The learner thinks investments are not liquid enough to count."
+      },
+      "defence": "",
+      "revision": "81c8e64700a57829733977cca688bd487a54fad040f5fce531b485e4cfb40300",
+      "novice": "knowledge",
+      "rule": "The quick ratio leaves out inventory.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLVA-FIN-009": {
+      "mistakes": {
+        "1": "The learner leaves out salvage value and depreciates the full cost.",
+        "2": "The learner gives accumulated depreciation instead of book value.",
+        "3": "The learner gives the depreciable base, cost less salvage, as book value."
+      },
+      "defence": "",
+      "revision": "3a8fe42460ec7020ecfe87d17992ee788715daeed8b97f401bbedac27afc0ab7",
+      "novice": "knowledge",
+      "rule": "Straight-line depreciation: (cost - salvage) / life per year, subtracted from cost.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FIN-012": {
+      "mistakes": {
+        "1": "The learner finds the right gap but reverses what underapplied means.",
+        "2": "The learner compares budgeted overhead with actual overhead.",
+        "3": "The learner compares budgeted overhead with applied overhead."
+      },
+      "defence": "",
+      "revision": "e7397cec87dbc17fd47630f3c351661495af540a66c0155d8032a8caf4dca9e0",
+      "novice": "knowledge",
+      "rule": "Must apply the $15 predetermined rate to 15,000 actual hours ($225,000) and compare with $230,000 actual: $5,000 underapplied.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-FIN-013": {
+      "mistakes": {
+        "0": "The learner divides by the 70% variable cost ratio.",
+        "1": "The learner adds 30% to the fixed costs.",
+        "2": "The learner rounds 30% to one third and multiplies the fixed costs by three."
+      },
+      "defence": "",
+      "revision": "f7f56d9fb876166a752cc56ce73c1dd2f2b1a033c9798842fd3e06b4705add41",
+      "novice": "knowledge",
+      "rule": "Break-even is fixed costs divided by contribution margin ratio.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-FIN-014": {
+      "mistakes": {
+        "0": "The learner turns the ratio over and divides equity by debt.",
+        "1": "The learner divides by total assets, which gives debt-to-assets.",
+        "3": "The learner divides total assets by equity."
+      },
+      "defence": "Each value is a real ratio from the same balance sheet and none is out of scale. The learner must derive equity and know which figure is the denominator.",
+      "revision": "940d36ed94bcda39b1fe090aed4bdcf348000c52931a0dafcb84bd816ddf06ac",
+      "novice": "knowledge",
+      "rule": "Must derive equity as assets minus liabilities (250,000) and divide liabilities by it; 200/450 = 0.44 is the natural slip.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-FIN-015": {
+      "mistakes": {
+        "0": "The learner compares billings with cost alone, so the $10,000 billed above cost looks like overbilling.",
+        "1": "The learner finds the right gap but thinks revenue earned and not yet billed is owed to the customer.",
+        "2": "The learner subtracts cost from revenue earned and reports the gross profit to date, ignoring the billings."
+      },
+      "defence": "The repeated $15,000 only narrows the choice to asset or liability, and each of those words appears twice. The learner must compute revenue earned and know that earned but unbilled revenue is an asset.",
+      "revision": "ed2534a68eb397d9c8b6f3a283a49dec7aaf1dc38b4dc8ba541cd0dddc0afc6b",
+      "novice": "knowledge",
+      "rule": "Must know percentage of completion: cost-to-cost gives 25% complete (100,000/400,000), so earned revenue is $125,000; billing only $110,000 is a $15,000 underbilling, which is an asset. The repeated $15,000 only narrows the choice to A or D, and the naive billed-minus-spent $10,000 distractor pulls a beginner away.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLVA-FIN-041": {
+      "mistakes": {
+        "0": "The learner thinks everything the contractor owns backs the firm.",
+        "1": "The learner thinks spouses each own a countable half of entirety property.",
+        "3": "The learner applies the ordinary equity rule and misses the exclusion."
+      },
+      "defence": "",
+      "revision": "a04c4a23b4dae27cf731f4e7c77dc407880295cb50d803574642db6f71af7726",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia net worth rule that excludes property held as tenants by the entirety; the natural guess is half.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLVA-FIN-042": {
+      "mistakes": {
+        "0": "The learner includes inventory, which gives the current ratio.",
+        "2": "The learner counts only receivables.",
+        "3": "The learner counts only cash."
+      },
+      "defence": "",
+      "revision": "d4eb38f00075c2dfb058763fddd390fe84f533569d3ae37c42bb1e81042ce777",
+      "novice": "knowledge",
+      "rule": "Quick ratio excludes inventory: 150 / 100.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-FIN-043": {
+      "mistakes": {
+        "0": "The learner divides by the ending balance only.",
+        "1": "The learner divides by the opening balance only.",
+        "3": "The learner divides by the sum of the balances and forgets to average."
+      },
+      "defence": "",
+      "revision": "1d8cce065a47f2d62e5a4de15f11edd2ae2f7d2945cfe428f93b6c31396da81c",
+      "novice": "knowledge",
+      "rule": "Turnover is credit sales over average receivables.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-TAX-005": {
+      "mistakes": {
+        "0": "The learner thinks even a small balance must be deposited each quarter.",
+        "1": "The learner confuses the deposit level with the $1,000 annual level used for other employment returns.",
+        "3": "The learner uses the Form 941 level for paying with the return."
+      },
+      "defence": "All four are round tax thresholds and $2,500 is the better-known one in payroll, so the FUTA figure must be known.",
+      "revision": "0721edbf89be260a2bc3d100e71a15dd0ad803d979a5d23ab8dacf101fda3854",
+      "novice": "knowledge",
+      "rule": "Must know the $500 FUTA deposit threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-TAX-014": {
+      "mistakes": {
+        "0": "The learner uses the flat rate for supplemental wages.",
+        "2": "The learner uses the backup withholding rate that applied before 2018.",
+        "3": "The learner uses the withholding rate for payments to foreign persons."
+      },
+      "defence": "",
+      "revision": "21a4b10c8e918a8bb068821c7812fde6d6a95a14426b71539a13a115ee5b79f5",
+      "novice": "knowledge",
+      "rule": "The backup withholding rate is 24%.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLVA-TAX-018": {
+      "mistakes": {
+        "1": "The learner applies the monthly depositor date.",
+        "2": "The learner applies the general three-day semiweekly allowance.",
+        "3": "The learner applies the semiweekly rule for paydays from Wednesday to Friday."
+      },
+      "defence": "The other three dates are real deposit rules, and the stem does not name the next-day rule. The reader must know $100,000 is the amount that overrides the usual schedule.",
+      "revision": "6616f1c8aa2b321689d7915d54b72846028acec77f4864c245e1923382643a99",
+      "novice": "knowledge",
+      "rule": "The $100,000 next-day deposit rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-TAX-041": {
+      "mistakes": {
+        "1": "The learner treats a construction job like the retail sale of a finished product.",
+        "2": "The learner thinks the contractor resells the lumber and collects tax on it.",
+        "3": "The learner thinks a resale certificate covers materials built into real estate."
+      },
+      "defence": "",
+      "revision": "ea9e8d797b6d4150b2c297281e1e36c93064f062ca56ceedffbb1b3cb361cfb2",
+      "novice": "knowledge",
+      "rule": "A contractor installing materials is the taxable user in Virginia.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-TAX-042": {
+      "mistakes": {
+        "0": "The learner believes a government owner's own tax exemption passes through to the contractor's purchases for the project.",
+        "1": "The learner believes a contractor resells building materials to the owner, so that it can buy them tax free like a retailer.",
+        "3": "The learner believes the county's exemption is honored afterwards by refunding the tax that the contractor paid."
+      },
+      "defence": "The options-only reader picked the key, but the form does not single it out: two options say exempt and two say taxed, all four have the same shape and length, and each gives a believable reason. Choosing it takes the rule that a contractor is the consumer of the materials it installs, even when a government owns the project, which is subject knowledge.",
+      "revision": "01a0716bd2ad3939b399a46024eb77367abc90621f18b99cb022619fc90a4867",
+      "novice": "knowledge",
+      "rule": "One has to know that Virginia treats a contractor as the user or consumer of materials it buys for real property work, so a government owner's exemption does not pass to the contractor's own purchase. The county-ownership exemption is a tempting wrong pick and two options are 'taxed', so the stem gives no shortcut.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLVA-TAX-043": {
+      "mistakes": {
+        "1": "The learner confuses the penalty with the $500 daily fine for unlicensed contracting.",
+        "2": "The learner uses the second-offense maximum.",
+        "3": "The learner uses the maximum for a third or later offense."
+      },
+      "defence": "",
+      "revision": "4b8769bffc54d7a9f299fcc22adf6590d6cb563c59771639b94a826d165243da",
+      "novice": "knowledge",
+      "rule": "Virginia's first-offense misclassification penalty cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLVA-TAX-044": {
+      "mistakes": {
+        "1": "The learner thinks $62,000 is still under the monthly limit.",
+        "2": "The learner confuses the quarterly Form 941 return with the deposit schedule.",
+        "3": "The learner thinks deposits follow each weekly payroll."
+      },
+      "defence": "Monthly and quarterly are the periods a beginner knows, and the dollar figure means nothing without the $50,000 line, so the rule must be known.",
+      "revision": "aefa6038741832815b90ff4e6a94c319b9b550ca3f53816bf8a3cdf96439dd1e",
+      "novice": "knowledge",
+      "rule": "The $50,000 lookback threshold separating monthly from semiweekly deposits.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLVA-TAX-045": {
+      "mistakes": {
+        "1": "The learner applies 0.6% to all $40,000 of wages.",
+        "2": "The learner uses the 6.0% rate before the state credit.",
+        "3": "The learner gives the 5.4% credit as the tax owed."
+      },
+      "defence": "",
+      "revision": "825aabe9a406cf58219a60836cd4e0f92fd357a5d507288f533c4dfaa3a52488",
+      "novice": "knowledge",
+      "rule": "FUTA net rate of 0.6% on a $7,000 wage base.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

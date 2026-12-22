@@ -405,18 +405,18 @@
       "author": "builder-contractorlaw-va",
       "citations": [
         {
-          "claim": "Sheds up to 256 square feet are exempt.",
+          "claim": "Detached one-story sheds up to 256 square feet are exempt unless classified as Group F-1 or H.",
           "url": "https://register.dls.virginia.gov/vol40/iss09/v40i09.pdf",
           "edition": "Virginia Register, volume 40, issue 9, 2021 Uniform Statewide Building Code, effective January 18, 2024",
           "locator": "13VAC5-63-80, Section 108.2, item 2",
-          "quote": "One story detached structures used as tool and storage sheds, playhouses, or similar uses, provided the building area does not exceed 256 square feet"
+          "quote": "One story detached structures used as tool and storage sheds, playhouses, or similar uses, provided the building area does not exceed 256 square feet (23.78 m2) and the structures are not classified as a Group F-1 or H occupancy"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2f266a0cbfc1237ed6c907899a23089cb96f0fd85adcd344b4c3484ed607b430",
+        "revision": "fe3613cf36ba2ce9bb8698b156ce8eb7fb0a0fa986b95fea2b906ed44bee2fb1",
         "reviewer": "reader-contractorlaw-va",
-        "reason": "Section 108.2 item 2 exempts one-story detached tool and storage sheds up to 256 square feet. The explanation adds the word detached. 120 and 200 are below the Virginia limit and 400 is above it. The current Administrative Code has the same number.",
+        "reason": "Section 108.2 lists work for which no permit application is required, and item 2 covers one-story detached tool and storage sheds whose building area does not exceed 256 square feet. A 256 square foot shed is therefore still exempt and anything larger is not, so 120 and 200 set the limit too low and 400 sets it too high. The Group F-1 and H carve-out does not touch an ordinary tool shed and is stated in the explanation; the same Register issue lists F-1 under Factory and Industrial and H under High Hazard, so the plain names given to the two groups are right. The section on the state code site carries the same figure on 2026-12-22.",
         "math": "none",
         "official": true,
         "question": true,
@@ -804,18 +804,18 @@
           "quote": "no memorandum filed pursuant to this chapter shall include sums due for labor or materials furnished more than 150 days prior to the last day on which labor was performed"
         },
         {
-          "claim": "Retainage may be included separately.",
+          "claim": "Retainage, and sums not yet due because the claimant's customer has not been paid, may be included separately.",
           "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?191+ful+CHAP0243+pdf",
           "edition": "2019 Acts of Assembly, chapter 243",
           "locator": "§ 43-4",
-          "quote": "any memorandum may include (i) sums withheld as retainages with respect to labor performed or materials furnished at any time before it is filed"
+          "quote": "any memorandum may include (i) sums withheld as retainages with respect to labor performed or materials furnished at any time before it is filed, but not to exceed 10 percent of the total contract price and (ii) sums which are not yet due because the party with whom the lien claimant contracted has not yet received such funds from the owner or another third party"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6dfd8fabf7ea6b22dd783e342c584a0e7688e075b615606f95aa61ece36bf2ee",
+        "revision": "a4efadc5703f5693c1f356e270ed17159aeb83f083b773ca1f1a49e8da9801b9",
         "reviewer": "reader-contractorlaw-va",
-        "reason": "§ 43-4 bars sums for labor or materials furnished more than 150 days before the last day of work, and a later sentence treats retainage separately, as the stem says. Ninety days is the filing period, and 120 and 180 are not in the section.",
+        "reason": "Section 43-4 bars a memorandum from including sums for labor or materials furnished more than 150 days before the last day of labor or delivery to the job preceding the filing. That is the only look-back figure in the sentence, so 90, 120 and 180 days cannot be the reach. The two carve-outs that follow are retainage up to 10 percent and sums not yet due because the claimant's customer has not been paid; the stem removes the first by name and the second by asking about overdue sums, so 150 days holds without exception. Both carve-outs are in the second quotation, and the current section on the state code site has the same words.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3509,13 +3509,20 @@
           "edition": "Virginia Register, volume 39, issue 24, regulation effective September 30, 2023",
           "locator": "23VAC10-210-410 A",
           "quote": "No sale to a contractor is exempt on the ground that the other party to the contract is a governmental agency"
+        },
+        {
+          "claim": "The exemption needs the government's own credit and a designated purchasing agent, so a purchase in the contractor's own name is taxed.",
+          "url": "https://register.dls.virginia.gov/vol39/iss24/v39i24.pdf",
+          "edition": "Virginia Register, volume 39, issue 24, regulation effective September 30, 2023",
+          "locator": "23VAC10-210-410 J",
+          "quote": "Only in instances where the credit of a governmental entity is bound directly and the contractor has been officially designated as the purchasing agent for such governmental entity will such purchases be deemed exempt from the tax"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "998ff802aef7a61cfaffea38293dd8285f67a3ec314f032fccbd9665b5fc5432",
+        "revision": "ded36fe37ff4a28188725343b256c29ad34ae3788f708eadffe839537392fae5",
         "reviewer": "reader-contractorlaw-va",
-        "reason": "23VAC10-210-410 A treats the contractor as consumer of the material it furnishes and says no sale is exempt because the other party is a governmental agency. Both exempt options are contradicted, and the rule gives the county no refund. Here the contractor buys the steel itself.",
+        "reason": "Paragraph A of 23VAC10-210-410 makes the contractor the user or consumer of property furnished for real property work, says the sale is not for resale, and denies an exemption because the other party is a governmental agency. That rules out both exempt options for a county school. Paragraph J applies this to political subdivisions and exempts a purchase only when the government's credit is bound directly and the contractor is its designated purchasing agent, which buying in its own name excludes. Paragraph J keeps the contractor taxable even when the county takes title or reimburses the cost, and gives the county no refund, so the refund option has no basis. Paragraph text and section 58.1-610 A are unchanged on the state code site.",
         "math": "none",
         "official": true,
         "question": true,

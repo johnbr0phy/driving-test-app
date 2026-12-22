@@ -162,14 +162,14 @@
     },
     "CBLVA-COD-001": {
       "mistakes": {
-        "0": "The learner uses the shed limit found in the model building code for non-residential buildings.",
-        "1": "The learner uses the shed limit found in the model residential code instead of the Virginia amendment.",
-        "3": "The learner thinks a building of about garage size is still exempt as a shed."
+        "0": "The learner carries over the 120 square foot shed exemption found in other model building codes and does not know Virginia sets its own higher limit.",
+        "1": "The learner applies the 200 square foot shed exemption of the model residential code and does not know Virginia amended it.",
+        "3": "The learner thinks a shed as large as a small two-car garage still counts as minor work that needs no permit."
       },
       "defence": "",
-      "revision": "06102b5b850739c757730346f695871c46cdeff6d1df7d30b65fb755e955aa1f",
+      "revision": "e15e4590204e928fbadc9c5f2a1b454f5b04ff10866ddd0303bd46f03779e1a6",
       "novice": "knowledge",
-      "rule": "The permit-exempt shed area in Virginia's building code.",
+      "rule": "One has to know the Virginia building code's permit exemption limit for a one-story detached accessory structure (256 square feet). 120 and 200 are familiar thresholds from other codes and are just as plausible to a beginner.",
       "pick": 1,
       "why": "G"
     },
@@ -331,14 +331,14 @@
     },
     "CBLVA-LIE-002": {
       "mistakes": {
-        "0": "The learner confuses the look-back limit with the 90-day filing period.",
-        "2": "The learner assumes the look-back is one month longer than the filing period.",
-        "3": "The learner confuses the look-back with the six months allowed to enforce the lien."
+        "0": "The learner confuses the 90-day period for filing the memorandum after the work with how far back the claimed sums may reach.",
+        "2": "The learner believes the look-back covers four months of work and does not know the statute's own figure.",
+        "3": "The learner confuses the look-back with the six-month period for suing to enforce a recorded lien."
       },
       "defence": "",
-      "revision": "8a0890d68f00657733d61742c407aa5cb5ac38a84a276f3e6812f9b24cd748f9",
+      "revision": "531de314ec7b439d15edfeea0889597368fdcea46e486e8e9bd2de73282dd52c",
       "novice": "knowledge",
-      "rule": "The lien memorandum's look-back limit in days.",
+      "rule": "One has to know that a Virginia lien memorandum may only include sums due within 150 days before the last work or furnishing, retainage aside. 90, 120 and 180 are all believable deadlines, and nothing in the stem points to one.",
       "pick": 0,
       "why": "G"
     },
@@ -1228,16 +1228,16 @@
     },
     "CBLVA-TAX-042": {
       "mistakes": {
-        "0": "The learner thinks the exemption of a government owner passes to its contractor.",
-        "1": "The learner thinks the contractor resells the steel to the county.",
-        "3": "The learner thinks the government recovers the tax afterwards."
+        "0": "The learner believes a government owner's own tax exemption passes through to the contractor's purchases for the project.",
+        "1": "The learner believes a contractor resells building materials to the owner, so that it can buy them tax free like a retailer.",
+        "3": "The learner believes the county's exemption is honored afterwards by refunding the tax that the contractor paid."
       },
-      "defence": "The guesser knew the rule. The intuitive choice is that a public school job is exempt, and two options are taxed and two exempt, so form gives nothing away.",
-      "revision": "931151e1fcd463c7a038c595901f59d1764f54a8fd53a7bdc9745443b65ac033",
+      "defence": "The options-only reader picked the key, but the form does not single it out: two options say exempt and two say taxed, all four have the same shape and length, and each gives a believable reason. Choosing it takes the rule that a contractor is the consumer of the materials it installs, even when a government owns the project, which is subject knowledge.",
+      "revision": "01a0716bd2ad3939b399a46024eb77367abc90621f18b99cb022619fc90a4867",
       "novice": "knowledge",
-      "rule": "Government ownership does not pass an exemption to the contractor's purchases.",
+      "rule": "One has to know that Virginia treats a contractor as the user or consumer of materials it buys for real property work, so a government owner's exemption does not pass to the contractor's own purchase. The county-ownership exemption is a tempting wrong pick and two options are 'taxed', so the stem gives no shortcut.",
       "pick": 2,
-      "why": "K"
+      "why": "S"
     },
     "CBLVA-TAX-043": {
       "mistakes": {

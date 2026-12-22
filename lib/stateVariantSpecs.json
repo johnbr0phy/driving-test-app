@@ -7816,6 +7816,241 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 15317500,
+      "examLabel": "Indiana Cosmetologist Written Exam",
+      "fullName": "Indiana Cosmetologist written exam",
+      "total": 110,
+      "general": 13,
+      "passPct": 75,
+      "blueprint": {
+        "inSafety": 30,
+        "inTrichology": 4,
+        "inShampoo": 4,
+        "inStyling": 5,
+        "inCutting": 8,
+        "inColor": 23,
+        "inWaving": 8,
+        "inRelaxing": 8,
+        "inSkin": 5,
+        "inNails": 5,
+        "inLaw": 10
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the cosmetologist sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, hair structure, scalp care, cutting and styling, haircolor, perms and relaxers, skin and nails",
+      "setNames": {
+        "1": "Safety & Sanitation",
+        "2": "Haircolor & Hair Structure",
+        "3": "Cutting, Styling, Skin & Nails",
+        "4": "Perms, Relaxers & Indiana Law"
+      },
+      "setCategories": {
+        "1": [
+          "inSafety"
+        ],
+        "2": [
+          "inColor",
+          "inTrichology"
+        ],
+        "3": [
+          "inShampoo",
+          "inCutting",
+          "inStyling",
+          "inSkin",
+          "inNails"
+        ],
+        "4": [
+          "inWaving",
+          "inRelaxing",
+          "inLaw"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Indiana Cosmetologist, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 13 adapted national items and 97 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Category labels needed: inSafety Rules, regulations and safety, inTrichology Trichology, inShampoo Shampooing and scalp care, inStyling Hairstyling, inCutting Haircutting, inColor Haircoloring, bleaching and tinting, inWaving Permanent waving, inRelaxing Chemical straightening and relaxing, inSkin Esthetics, inNails Nail care, inLaw Indiana license law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "inSafety": "Rules, Regulations & Safety",
+        "inTrichology": "Trichology",
+        "inShampoo": "Shampooing & Scalp Care",
+        "inStyling": "Hairstyling",
+        "inCutting": "Haircutting",
+        "inColor": "Haircoloring, Bleaching & Tinting",
+        "inWaving": "Permanent Waving",
+        "inRelaxing": "Chemical Straightening & Relaxing",
+        "inSkin": "Esthetics",
+        "inNails": "Nail Care",
+        "inLaw": "Indiana License Law"
+      }
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 13559200,
+      "examLabel": "Alabama Cosmetology Theory",
+      "fullName": "Alabama cosmetology theory exam",
+      "total": 100,
+      "general": 33,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Alabama Cosmetology Test Taker Guide and the Alabama Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Alabama Cosmetology, PSI National Cosmetology theory, Alabama test taker guide V1.0 effective 5/1/26, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts and omits unscored items. 33 shared items and 67 items written for this form, 13 of them on Alabama rules. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 17494950,
+      "examLabel": "Kansas Cosmetologist Theory",
+      "fullName": "Kansas cosmetologist written theory exam",
+      "total": 100,
+      "general": 20,
+      "passPct": 75,
+      "blueprint": {
+        "ksLaw": 25,
+        "ksSafety": 40,
+        "ksTools": 2,
+        "ksChem": 4,
+        "ksAnatomy": 2,
+        "ksHair": 19,
+        "ksNails": 4,
+        "ksSkin": 4
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on the National Testing Network Kansas content outline, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
+      "trainingCovers": "Kansas law, safety and infection control, hair care, tools, chemistry, anatomy, nails and skin",
+      "setNames": {
+        "1": "Kansas Law",
+        "2": "Safety & Infection Control",
+        "3": "Hair Care & Tools",
+        "4": "Chemistry, Anatomy, Nails & Skin"
+      },
+      "setCategories": {
+        "1": [
+          "ksLaw"
+        ],
+        "2": [
+          "ksSafety"
+        ],
+        "3": [
+          "ksHair",
+          "ksTools"
+        ],
+        "4": [
+          "ksChem",
+          "ksAnatomy",
+          "ksNails",
+          "ksSkin"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam allows 2 hours and adds 20 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Cosmetology Written Theory, National Testing Network bulletin revised September 2025: 100 scored plus 20 unscored in 2 hours, pass at 75%, 25 of the scored questions on Kansas law. Practice matches the scored topic counts and omits the unscored items and the separate Written Practical exam. 20 shared items and 80 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "ksLaw": "Kansas Laws & Regulations",
+        "ksSafety": "Safety, Sanitation & Infection Control",
+        "ksTools": "Implements, Tools & Equipment",
+        "ksChem": "Product Knowledge & Chemistry",
+        "ksAnatomy": "Anatomy & Physiology",
+        "ksHair": "Hair Care & Services",
+        "ksNails": "Nail Care & Services",
+        "ksSkin": "Skin Care & Services"
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 15797300,
+      "examLabel": "Arkansas Cosmetology Written Exam",
+      "fullName": "Arkansas Cosmetology written exam",
+      "total": 115,
+      "general": 7,
+      "passPct": null,
+      "blueprint": {
+        "arLaw": 15,
+        "arScience": 35,
+        "arHair": 45,
+        "arSkin": 10,
+        "arNails": 10
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, scientific concepts, hair, skin and nails",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Hair Care & Services",
+        "4": "Skin & Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "arLaw"
+        ],
+        "2": [
+          "arScience"
+        ],
+        "3": [
+          "arHair"
+        ],
+        "4": [
+          "arSkin",
+          "arNails"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam allows 100 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Cosmetology written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items, 100 minutes, passing score 70. Practice matches the 115 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 15). 7 national items and 108 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
+      "categoryLabels": {
+        "arLaw": "Arkansas State Law",
+        "arScience": "Scientific Concepts",
+        "arHair": "Hair Care & Services",
+        "arSkin": "Skin Care & Services",
+        "arNails": "Nail Care & Services"
+      }
     }
   ],
   "esthetician": [
@@ -8278,6 +8513,169 @@
       "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 75 questions",
       "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 12533400,
+      "examLabel": "Minnesota Esthetician Written Exams",
+      "fullName": "Minnesota esthetician written exams",
+      "total": 155,
+      "general": 29,
+      "passPct": 75,
+      "blueprint": {
+        "mnEstSafety": 26,
+        "mnEstClient": 7,
+        "mnEstSkin": 11,
+        "mnEstFacials": 17,
+        "mnEstHairRemoval": 8,
+        "mnEstMakeup": 6,
+        "mnEstGeneral": 4,
+        "mnEstLicensing": 8,
+        "mnEstPractice": 14,
+        "mnEstEnforcement": 4,
+        "mnEstpSafety": 12,
+        "mnEstpAnalysis": 8,
+        "mnEstpFacial": 13,
+        "mnEstpMakeup": 6,
+        "mnEstpHairRemoval": 11
+      },
+      "categoryLabels": {
+        "mnEstSafety": "Safety and Infection Control",
+        "mnEstClient": "Client Consultation and Professional Conduct",
+        "mnEstSkin": "Skin Structure and Physiology",
+        "mnEstFacials": "Basic Facials",
+        "mnEstHairRemoval": "Hair Removal",
+        "mnEstMakeup": "Makeup",
+        "mnEstGeneral": "Minnesota Board and Scope",
+        "mnEstLicensing": "Minnesota Licensing",
+        "mnEstPractice": "Minnesota Salon Practice",
+        "mnEstEnforcement": "Minnesota Enforcement",
+        "mnEstpSafety": "Practical: Safety and Infection Control",
+        "mnEstpAnalysis": "Practical: Skin Analysis",
+        "mnEstpFacial": "Practical: Basic Facial",
+        "mnEstpMakeup": "Practical: Makeup",
+        "mnEstpHairRemoval": "Practical: Hair Removal"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "infection control, skin, facials, hair removal, makeup and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Client Care",
+        "3": "Skin & Facials",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "mnEstGeneral",
+          "mnEstLicensing",
+          "mnEstPractice",
+          "mnEstEnforcement"
+        ],
+        "2": [
+          "mnEstSafety",
+          "mnEstpSafety",
+          "mnEstClient"
+        ],
+        "3": [
+          "mnEstSkin",
+          "mnEstpAnalysis",
+          "mnEstFacials",
+          "mnEstpFacial"
+        ],
+        "4": [
+          "mnEstHairRemoval",
+          "mnEstpHairRemoval",
+          "mnEstMakeup",
+          "mnEstpMakeup"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 75, 30 and 50 questions, or take all three together.",
+      "testsHeading": "Combined practice with 155 questions",
+      "note": "Minnesota Esthetician, PSI bulletin effective 12/15/2026. General Theory 75 scored in 1.5 hours, State 30 in 1 hour, Written Practical 50 in 1.5 hours, 75% on each. Practice omits the 20 unscored items. 29 adapted national items and 126 new items. Advanced Practice Esthetician is a separate license and is not covered. Dashboard: four training sets (30, 45, 49 and 31 questions), three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnEstSafety",
+            "mnEstClient",
+            "mnEstSkin",
+            "mnEstFacials",
+            "mnEstHairRemoval",
+            "mnEstMakeup"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnEstGeneral",
+            "mnEstLicensing",
+            "mnEstPractice",
+            "mnEstEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnEstpSafety",
+            "mnEstpAnalysis",
+            "mnEstpFacial",
+            "mnEstpMakeup",
+            "mnEstpHairRemoval"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 11721500,
+      "examLabel": "Alabama Esthetician Theory",
+      "fullName": "Alabama esthetician theory exam",
+      "total": 75,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Alabama Esthetician Test Taker Guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     }
   ],
   "barber": [
@@ -8897,6 +9295,108 @@
       "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 105 questions",
       "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 12737350,
+      "examLabel": "Alabama Barber Styling Theory",
+      "fullName": "Alabama barber styling theory exam",
+      "total": 85,
+      "general": 25,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Barber Styling outline and the rules of the Alabama Board of Cosmetology and Barbering. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Client analysis and skin care",
+        "3": "Cutting, styling, color and texture",
+        "4": "Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "3": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiShave"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Alabama Barber Styling Test Taker Guide, PSI, V1.0 effective 5/1/26, 85 scored plus 10 unscored in 120 minutes. 70% to pass under rule 250-X-6-.01(6). Practice matches the scored topic counts and omits unscored items. 25 adapted national items and 60 new items. The practical exam is separate."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 13286200,
+      "examLabel": "Kansas Barber Written Exam",
+      "fullName": "Kansas barber written exam",
+      "total": 125,
+      "general": 7,
+      "passPct": 80,
+      "blueprint": {
+        "ksBarLaw": 25,
+        "ksBarScience": 35,
+        "ksBarTools": 10,
+        "ksBarHair": 40,
+        "ksBarFacial": 15
+      },
+      "categoryLabels": {
+        "ksBarLaw": "Kansas Rules and Regulations",
+        "ksBarScience": "Scientific Concepts",
+        "ksBarTools": "Implements and Equipment",
+        "ksBarHair": "Hair Care Services",
+        "ksBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Kansas Board of Barbering",
+      "sourceLine": "Based on the Kansas Board of Barbering candidate bulletin and exam information, and the NIC Barber Styling theory outline. Independent practice, unaffiliated with the board or NIC.",
+      "trainingCovers": "Kansas rules, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "Kansas Rules & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "ksBarLaw",
+          "ksBarTools"
+        ],
+        "2": [
+          "ksBarScience"
+        ],
+        "3": [
+          "ksBarHair"
+        ],
+        "4": [
+          "ksBarFacial"
+        ]
+      },
+      "heroLead": "125 scored questions cover 25 on Kansas rules and 100 on barbering. The real exam is two tests: 90 minutes for barbering, with 10 more unscored questions, and 30 minutes for the rules.",
+      "testsHeading": "Full practice exam with 125 questions",
+      "note": "Kansas barber, board bulletin v1.10 effective October 31, 2026 and the board's rules test sheet. 7 adapted national items and 118 new items. Written practice only. 10 unscored theory items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "passLine": "The real exam requires at least 80 percent on each of its two written tests. Practice shows one overall score."
     }
   ],
   "nailtech": [
@@ -9326,6 +9826,381 @@
       "heroLead": "110 scored questions cover scientific concepts, nail procedures, hair removal and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 17919000,
+      "examLabel": "Kentucky Nail Technician Theory",
+      "fullName": "Kentucky nail technician theory exam",
+      "total": 60,
+      "general": 8,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Nail Technician Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Kentucky Nail Technician, PSI National Manicurist (Nail Technician) theory test, Kentucky Nail Technician Test Taker Guide V1.3 effective 9/8/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items and the practical test. 8 shared items and 52 items written for this form, with 21 items citing 201 KAR 12:100 or KRS 317A.020. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 17655950,
+      "examLabel": "Minnesota Nail Technician Exam",
+      "fullName": "Minnesota Nail Technician written exams",
+      "total": 135,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "mnNailSafety": 21,
+        "mnNailClient": 3,
+        "mnNailStructure": 9,
+        "mnNailCare": 15,
+        "mnNailArtificial": 12,
+        "mnNailGeneral": 4,
+        "mnNailLicensing": 8,
+        "mnNailPractice": 14,
+        "mnNailEnforcement": 4,
+        "mnpNailSafety": 13,
+        "mnpNailAnalysis": 7,
+        "mnpNailCare": 13,
+        "mnpNailEnhance": 12
+      },
+      "categoryLabels": {
+        "mnNailSafety": "Safety and Infection Control",
+        "mnNailClient": "Client Consultation",
+        "mnNailStructure": "Nail, Hand and Foot Anatomy",
+        "mnNailCare": "Manicures and Pedicures",
+        "mnNailArtificial": "Artificial Nails",
+        "mnNailGeneral": "Minnesota Board and Scope",
+        "mnNailLicensing": "Minnesota Licensing",
+        "mnNailPractice": "Minnesota Salon Practice",
+        "mnNailEnforcement": "Minnesota Enforcement",
+        "mnpNailSafety": "Practical: Safety",
+        "mnpNailAnalysis": "Practical: Nail Analysis",
+        "mnpNailCare": "Practical: Manicure and Pedicure",
+        "mnpNailEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on Minnesota Statutes chapter 155A, Minnesota Rules chapter 2105 and the PSI Minnesota cosmetology bulletin effective December 15, 2026. Independent practice, unaffiliated with the Minnesota Board of Cosmetology or PSI.",
+      "trainingCovers": "safety and infection control, Minnesota law, nail analysis, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Infection Control",
+        "3": "Nail Analysis, Manicures & Pedicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "mnNailGeneral",
+          "mnNailLicensing",
+          "mnNailPractice",
+          "mnNailEnforcement"
+        ],
+        "2": [
+          "mnNailSafety",
+          "mnpNailSafety"
+        ],
+        "3": [
+          "mnNailClient",
+          "mnNailStructure",
+          "mnNailCare",
+          "mnpNailAnalysis",
+          "mnpNailCare"
+        ],
+        "4": [
+          "mnNailArtificial",
+          "mnpNailEnhance"
+        ]
+      },
+      "heroLead": "135 scored questions cover all three Minnesota written exams: General Theory, State and Written Practical. The real combo exam allows 4 hours and adds 20 unscored questions.",
+      "testsHeading": "Full practice exam with 135 questions",
+      "note": "PSI Minnesota cosmetology bulletin effective December 15, 2026: nail technician combo exam, 135 scored and 20 unscored questions, 4 hours, 75 percent on each part. Parts: General Theory 60 scored (90 minutes), State 30 scored (60 minutes), Written Practical 45 scored (90 minutes). Practice follows the official topic percentages, rounded to whole questions. 6 adapted national items and 129 items written for this form. Dashboard: four training sets, three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnNailSafety",
+            "mnNailClient",
+            "mnNailStructure",
+            "mnNailCare",
+            "mnNailArtificial"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnNailGeneral",
+            "mnNailLicensing",
+            "mnNailPractice",
+            "mnNailEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnpNailSafety",
+            "mnpNailAnalysis",
+            "mnpNailCare",
+            "mnpNailEnhance"
+          ]
+        }
+      ],
+      "passLine": "Each of the three exams requires 75%."
+    }
+  ],
+  "realestatebroker": [
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 13789250,
+      "examLabel": "Florida Broker",
+      "fullName": "Florida real estate broker exam",
+      "total": 100,
+      "general": 3,
+      "passPct": 75,
+      "blueprint": {
+        "rebFLLicense": 8,
+        "rebFLOffice": 10,
+        "rebFLManage": 6,
+        "rebFLEscrow": 10,
+        "rebFLDiscipline": 9,
+        "rebValue": 9,
+        "rebAgency": 6,
+        "rebFLContracts": 11,
+        "rebFinance": 4,
+        "rebFLClosing": 12,
+        "rebFLTax": 5,
+        "rebFLInvest": 4,
+        "rebEnvironment": 2,
+        "rebPractice": 1,
+        "rebProperty": 3
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the DBPR real estate broker outline (candidate booklet Mar 2024) and current Florida law. Not affiliated with DBPR, FREC or Pearson VUE; confirm rules in official materials.",
+      "passLine": "The real exam needs 75 of 100 points.",
+      "trainingCovers": "Florida license law, escrow, contracts, closing and taxes",
+      "setNames": {
+        "1": "Florida License Law & Offices",
+        "2": "Management, Escrow & Agency",
+        "3": "Contracts, Valuation & Market",
+        "4": "Finance, Closing, Tax & Investment"
+      },
+      "setCategories": {
+        "1": [
+          "rebFLLicense",
+          "rebFLOffice",
+          "rebFLDiscipline"
+        ],
+        "2": [
+          "rebFLManage",
+          "rebFLEscrow",
+          "rebAgency"
+        ],
+        "3": [
+          "rebFLContracts",
+          "rebValue",
+          "rebProperty",
+          "rebEnvironment",
+          "rebPractice"
+        ],
+        "4": [
+          "rebFinance",
+          "rebFLClosing",
+          "rebFLTax",
+          "rebFLInvest"
+        ]
+      },
+      "heroLead": "Florida broker law, escrow, closing math and taxes.",
+      "testsHeading": "Full-length practice exam · 100 questions weighted to the DBPR outline",
+      "note": "100 items matching the twelve area percentages in the DBPR broker booklet (Mar 2024). 3 adapted national items and 97 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebFLLicense": "Florida: License Requirements",
+        "rebFLOffice": "Florida: Brokerage Entities and Offices",
+        "rebFLManage": "Florida: Brokerage Management",
+        "rebFLEscrow": "Florida: Escrow Management",
+        "rebFLDiscipline": "Florida: Discipline and Recovery Fund",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebFLContracts": "Florida: Contracts and Disclosures",
+        "rebFinance": "Financing & Settlement",
+        "rebFLClosing": "Florida: Closing Transactions",
+        "rebFLTax": "Florida: Federal Income Tax",
+        "rebFLInvest": "Florida: Investment Analysis",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebPractice": "Real Estate Practice",
+        "rebProperty": "Real Property Characteristics"
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 19554750,
+      "examLabel": "Texas Broker",
+      "fullName": "Texas real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebTXCommission": 3,
+        "rebTXLicensing": 4,
+        "rebTXConduct": 9,
+        "rebTXBrokerage": 10,
+        "rebTXContracts": 8,
+        "rebTXSpecial": 6,
+        "rebTXCases": 10
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Texas broker outlines (national Mar 2025, state Apr 2020) and current Texas law. Not affiliated with TREC or Pearson VUE; confirm rules in official TREC materials.",
+      "passLine": "The real exam needs 60 of 80 national and 38 of 50 Texas answers, each part passed on its own.",
+      "trainingCovers": "Texas law and national broker topics",
+      "setNames": {
+        "1": "Texas License Law & Brokerage",
+        "2": "Texas Contracts, Special Topics & Cases",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebTXCommission",
+          "rebTXLicensing",
+          "rebTXConduct",
+          "rebTXBrokerage"
+        ],
+        "2": [
+          "rebTXContracts",
+          "rebTXSpecial",
+          "rebTXCases"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 50 Texas items, the scored counts in the Pearson VUE Texas handbook (Sept 2026) and outlines (Jan 2026; national broker outline effective Mar 1, 2025, Texas broker state outline effective Apr 15, 2020). 32 adapted national items and 98 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the state outline in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebTXCommission": "Texas: Commission Duties and Powers",
+        "rebTXLicensing": "Texas: Licensing",
+        "rebTXConduct": "Texas: Standards of Conduct",
+        "rebTXBrokerage": "Texas: Agency and Brokerage",
+        "rebTXContracts": "Texas: Contracts",
+        "rebTXSpecial": "Texas: Special Topics",
+        "rebTXCases": "Texas: Case Studies"
+      }
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 11848950,
+      "examLabel": "California Broker",
+      "fullName": "California real estate broker exam",
+      "total": 200,
+      "general": 0,
+      "passPct": 75,
+      "blueprint": {
+        "rebCALaw": 34,
+        "rebCADisclose": 16,
+        "rebCAAgency": 34,
+        "rebCAContracts": 24,
+        "rebProperty": 30,
+        "rebTitle": 16,
+        "rebValue": 28,
+        "rebFinance": 18
+      },
+      "vendor": "DRE",
+      "sourceLine": "Source-checked practice weighted to the California DRE broker outline (checked Dec 2026) and current California law. Not affiliated with the DRE; confirm rules in official DRE materials.",
+      "trainingCovers": "from license law and trust funds to agency, contracts, valuation and financing",
+      "heroLead": "California license law first, then every topic on the DRE broker outline.",
+      "testsHeading": "Full-length practice exam · 200 questions weighted to the DRE broker outline",
+      "setNames": {
+        "1": "California License Law & Disclosures",
+        "2": "California Agency & Contracts",
+        "3": "Property & Transfer",
+        "4": "Valuation & Financing"
+      },
+      "setCategories": {
+        "1": [
+          "rebCALaw",
+          "rebCADisclose"
+        ],
+        "2": [
+          "rebCAAgency",
+          "rebCAContracts"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle"
+        ],
+        "4": [
+          "rebValue",
+          "rebFinance"
+        ]
+      },
+      "note": "200 items at the DRE broker outline weights (property 15%, agency 17%, valuation 14%, financing 9%, transfer 8%, practice and disclosures 25%, contracts 12%). One exam, no separate national part, so general is 0. 43 adapted national items and 157 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective Jan 1, 2027 when the DRE posts its 2027 law book.",
+      "categoryLabels": {
+        "rebCALaw": "California: License Law, Supervision and Trust Funds",
+        "rebCADisclose": "California: Practice and Mandated Disclosures",
+        "rebCAAgency": "California: Agency and Fiduciary Duties",
+        "rebCAContracts": "California: Contracts",
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebFinance": "Financing & Settlement"
+      }
     }
   ]
 }

@@ -1,21 +1,40 @@
 import { Question } from "@/types";
 import type { ExamId } from "./exams";
 import type { TestLanguage } from "@/i18n";
+import { translatedQuestions, type TranslatedSource } from "./translatedQuestions";
 
 // The server registers source banks. The browser registers only its scoped response.
 const BANKS: Partial<Record<ExamId, Question[]>> = {};
 
-// Translated banks: same questionIds, categories and answer keys as the
-// English bank, so tests, sets and progress line up in every language.
-// The dashboard offers these through translations or practiceTranslations.
-const TRANSLATED_BANKS: Partial<Record<ExamId, Partial<Record<TestLanguage, Question[]>>>> = {};
+type Translations<T> = Partial<Record<TestLanguage, T>>;
+const TRANSLATED_BANKS: Partial<Record<ExamId, Translations<Question[]>>> = {};
 
+// Validate the complete source once on registration. A scoped browser
+// response already has canonical rows, some with all their text withheld.
 export function registerExamBanks(
   banks: Partial<Record<ExamId, Question[]>>,
-  translations: Partial<Record<ExamId, Partial<Record<TestLanguage, Question[]>>>> = {},
+  translations: Partial<Record<ExamId, Translations<TranslatedSource>>> = {},
 ) {
+  const localized: typeof TRANSLATED_BANKS = {};
+  for (const id of Object.keys(translations) as ExamId[]) {
+    const base = banks[id];
+    if (!base) throw new Error(`Missing base bank for ${id}`);
+    const sources = translations[id]!;
+    const resolved: Translations<Question[]> = {};
+    for (const lang of Object.keys(sources) as TestLanguage[]) {
+      resolved[lang] = translatedQuestions(base, sources[lang]!, `${id}/${lang}`);
+    }
+    localized[id] = resolved;
+  }
   Object.assign(BANKS, banks);
-  Object.assign(TRANSLATED_BANKS, translations);
+  for (const id of Object.keys(banks) as ExamId[]) TRANSLATED_BANKS[id] = localized[id];
+}
+
+/** A declared translation must have its own bank. Never serve the base under its name. */
+export function getTranslatedExamQuestions(id: ExamId, lang: TestLanguage): Question[] {
+  const bank = TRANSLATED_BANKS[id]?.[lang];
+  if (!bank) throw new Error(`Missing translated bank for ${id}/${lang}`);
+  return bank;
 }
 
 export function getExamQuestions(examId: ExamId, language?: TestLanguage): Question[] {
@@ -47,7 +66,8 @@ export function installExamBank(id: ExamId, bank: ExamBankPayload, fullAccess: b
   });
   const translations: Partial<Record<TestLanguage, Question[]>> = {};
   for (const [lang, rows] of Object.entries(bank.translations)) translations[lang as TestLanguage] = restore(rows);
-  registerExamBanks({ [id]: restore(bank.questions) }, { [id]: translations });
+  BANKS[id] = restore(bank.questions);
+  TRANSLATED_BANKS[id] = translations;
   if (fullAccess) fullBanks.add(id);
   else fullBanks.delete(id);
 }

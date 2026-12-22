@@ -1,1 +1,9 @@
 - **US real estate broker national portion** (`realestatebroker`): `/real-estate-broker`, landing `/real-estate-broker-practice-test`, bank `data/realestatebroker-questions.json` (200 original questions; pools rebProperty 24, rebTitle 20, rebValue 24, rebAgency 36, rebPractice 32, rebEnvironment 24, rebFinance 20, rebMath 20). Test/set IDs 34201–34204, state `REBROKER`, prefix `REBR-`. Four 50-question tests use 6/5/6/9/8/6/5/5 allocation; 70% is a study target. Pearson VUE National/General Broker outline effective March 2025, edition 01/2026; national only, state-law preparation separate. Real estate/finance hub; four topic sets and Premium later steps.
+
+## State versions
+
+The broker test is a state family since Dec 22 2026: rows under `realestatebroker` in `lib/stateVariantSpecs.json`, sources in `tools/realestatebroker/` (rebuild with `python3 -I tools/statefamily/build.py realestatebroker`), official sources in `docs/realestatebroker-state-sources/`. State law is in set 1. Each has four training sets, three short tests and one full exam (eight steps).
+
+- `realestatebroker-fl` (`/real-estate-broker/fl`, landing `/real-estate-broker-practice-test/florida`): block 13789250, prefix `REBRFL-`, 100 questions at the DBPR booklet's area percentages (March 2024), 75 to pass.
+- `realestatebroker-tx` (`/real-estate-broker/tx`, landing `/real-estate-broker-practice-test/texas`): block 19554750, prefix `REBRTX-`, 80 national and 50 Texas questions (Pearson VUE handbook, September 2026). The real exam passes each part on its own (60 of 80 and 38 of 50); practice shows one score. Recheck the state outline in 2027.
+- `realestatebroker-ca` (`/real-estate-broker/ca`, landing `/real-estate-broker-practice-test/california`): block 11848950, prefix `REBRCA-`, 200 questions at the DRE broker outline weights, 75% to pass. Recheck against the DRE's 2027 law book.

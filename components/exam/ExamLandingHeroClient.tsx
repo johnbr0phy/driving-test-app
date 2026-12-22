@@ -17,9 +17,9 @@ import { useStore } from "@/store/useStore";
 import { hasStartedExam, useExamStarted } from "@/hooks/useExamStarted";
 import { LANDING_RESUME_SCRIPT } from "@/lib/landingResume";
 import { getExamByPath } from "@/lib/exams";
-import { useTranslation } from "@/contexts/LanguageContext";
+import { selectLandingLanguage } from "@/hooks/useTestLanguage";
 import { pageEnglishLocale } from "@/lib/pageLanguage";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { LandingTryQuestion, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
 import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion";
 
@@ -34,7 +34,7 @@ import type { LandingTryQuestion as TryQuestion } from "@/lib/landingTryQuestion
 // "Go to Dashboard" only once this exam was started: being a guest is
 // site-wide, so another exam's start must not count here.
 // A translated landing passes `lang`: its copy is in that language and the
-// CTA switches the app to it, so /es/examen-practica-cdl opens CDL in Spanish.
+// CTA selects it for the test, so /es/examen-practica-cdl opens CDL in Spanish.
 const COPY = {
   en: {
     start: "Start practicing",
@@ -67,6 +67,22 @@ const COPY = {
     desktop: "컴퓨터로 시험",
     mobileAlt: (name: string) => `휴대폰에서 보는 Tigertest ${name} 연습 시험 연습 모드`,
     desktopAlt: (name: string) => `컴퓨터에서 보는 Tigertest ${name} 연습 시험`,
+  },
+  ru: {
+    start: "Начать тренировку",
+    dashboard: "Перейти в личный кабинет",
+    mobile: "Тренируйтесь на телефоне",
+    desktop: "Пройдите тест на компьютере",
+    mobileAlt: (name: string) => `Тренировка в Tigertest на телефоне, ${name}`,
+    desktopAlt: (name: string) => `Тест в Tigertest на компьютере, ${name}`,
+  },
+  bn: {
+    start: "অনুশীলন শুরু করুন",
+    dashboard: "ড্যাশবোর্ডে যান",
+    mobile: "ফোনে অনুশীলন করুন",
+    desktop: "কম্পিউটারে পরীক্ষা দিন",
+    mobileAlt: (name: string) => `ফোনে Tigertest-এ ${name} অনুশীলন`,
+    desktopAlt: (name: string) => `কম্পিউটারে Tigertest-এ ${name} পরীক্ষা`,
   },
   zh: {
     start: "开始练习",
@@ -200,9 +216,8 @@ const COPY = {
 type CopyLang = keyof typeof COPY;
 
 // `examId`: the exact exam where the URL resolves to a family (a state version).
-function useStartCta(dashboardHref: string, lang?: Language, examId?: string) {
+function useStartCta(dashboardHref: string, lang?: TestLanguage, examId?: string) {
   const { user, loading } = useAuth();
-  const { setLanguage } = useTranslation();
   const isGuest = useStore((state) => state.isGuest);
   const startGuestSession = useStore((state) => state.startGuestSession);
   const id = examId ?? getExamByPath(dashboardHref)?.id ?? "";
@@ -211,7 +226,7 @@ function useStartCta(dashboardHref: string, lang?: Language, examId?: string) {
   const start = useStartDashboard();
   const onStart = () => {
     start(dashboardHref);
-    if (lang) setLanguage(lang);
+    selectLandingLanguage(id, lang);
     if (!loading && !user && !isGuest) startGuestSession();
   };
   const baseCopy = COPY[landingCopyLanguage(lang, id) as CopyLang] ?? COPY.en;
@@ -234,7 +249,7 @@ export function ExamLandingHeroClient({
   subtitle: string;
   shortName: string;
   shots: { mobile: string; desktop: string };
-  lang?: Language;
+  lang?: TestLanguage;
   /** A playable question under the Start button (lib/landingTryQuestion.ts). */
   tryQuestion?: TryQuestion | null;
   /** Server-drawn rich text for a v2 question with markup or KaTeX. */
@@ -363,7 +378,7 @@ export function ExamLandingHeroClient({
   );
 }
 
-export function ExamLandingCTA({ dashboardHref, lang }: { dashboardHref: string; lang?: Language }) {
+export function ExamLandingCTA({ dashboardHref, lang }: { dashboardHref: string; lang?: TestLanguage }) {
   const { hasSession, onStart, copy } = useStartCta(dashboardHref, lang);
 
   return (

@@ -4,8 +4,8 @@ import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { TEST_CATALOG, landingIn, relatedTests } from "@/lib/testCatalog";
 import { CommunityUpsell } from "@/components/CommunityUpsell";
 import { regionHomePath, regionInfo, regionOfTest } from "@/lib/region";
-import { LANGUAGES, type Language } from "@/i18n";
-import { examBaseLanguage, getExamById } from "@/lib/exams";
+import { TEST_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
+import { translatedLandings, examBaseLanguage, getExamById } from "@/lib/exams";
 import { TOPIC_ALSO, examTopics, hasTopicPages, topicPath } from "@/lib/topicPages";
 import { examTopicsV2, topicExamV2, topicPathV2 } from "@/lib/v2/topicPages";
 import { COUNTRY_NAMES } from "@/components/home/homeCopy";
@@ -184,19 +184,19 @@ function ExamTopicLinks({ examId, lang }: { examId: string; lang: Language }) {
  * (the header switcher is a menu crawlers do not open), so each translated
  * landing has a link from its English twin and back.
  */
-function ExamLanguageLinks({ examId, lang }: { examId: string; lang: Language }) {
+export function ExamLanguageLinks({ examId, lang }: { examId: string; lang: TestLanguage }) {
   const exam = getExamById(examId);
   if (!exam) return null;
   const base = examBaseLanguage(exam);
   const pages = [
     ...(exam.landingPath ? [{ code: base, path: exam.landingPath }] : []),
-    ...Object.entries(exam.translations ?? {}).map(([code, tr]) => ({ code: code as Language, path: tr.landingPath })),
+    ...translatedLandings(exam).map(([code, tr]) => ({ code, path: tr.landingPath })),
   ].filter((p) => p.code !== lang && p.path);
   if (pages.length === 0) return null;
   return (
     <p className="max-w-5xl mx-auto px-6 pt-8 text-center text-sm text-gray-600 dark:text-gray-300">
       {pages.map((p, i) => {
-        const l = LANGUAGES.find((x) => x.code === p.code);
+        const l = TEST_LANGUAGES.find((x) => x.code === p.code);
         return (
           <span key={p.code}>
             {i > 0 && " · "}
@@ -224,7 +224,7 @@ export function ExamRelatedTests({ examId, lang = "en" }: { examId: string; lang
   const country = region === "US" || region === "GLOBAL" ? null : regionInfo(region);
   // An exam in a hub (lib/examHubs.ts: the concealed carry tests) links up to the hub landing.
   const hub = lang === "en" ? hubOfExam(examId) : undefined;
-  if (tests.length === 0) return <><ExamTopicLinks examId={examId} lang={lang} /><CommunityUpsell examId={examId} /></>;
+  if (tests.length === 0) return <><ExamTopicLinks examId={examId} lang={lang} /><ExamLanguageLinks examId={examId} lang={lang} /><CommunityUpsell examId={examId} /></>;
 
   return (
     <>

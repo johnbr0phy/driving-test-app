@@ -13,7 +13,7 @@ const languages = ["en", "es", "zh", "ru", "bn"];
 const options = ["optionA", "optionB", "optionC", "optionD"];
 const base = getExamQuestions(exam.id);
 
-test("NYC practice choices are per exam and do not depend on a translated landing", () => {
+test("NYC practice choices are scoped to the selected exam", () => {
   assert.deepEqual(examPracticeLanguages(exam), languages);
   for (const code of languages) {
     assert.equal(testPageLanguage(exam.slug + "/test/1", "en", {nycfood: code}, null), code);

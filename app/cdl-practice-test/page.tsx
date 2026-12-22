@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -23,11 +23,7 @@ export const metadata: Metadata = {
   keywords: "CDL practice test, commercial driver's license, CDL general knowledge, truck driver test, CDL exam prep, free CDL test",
   alternates: {
     canonical: `${siteUrl}/cdl-practice-test`,
-    languages: {
-      en: `${siteUrl}/cdl-practice-test`,
-      es: `${siteUrl}/es/examen-practica-cdl`,
-      "x-default": `${siteUrl}/cdl-practice-test`,
-    },
+    languages: examLandingAlternates("cdl"),
   },
   openGraph: {
     title: "Free CDL Practice Test 2026 - General Knowledge",

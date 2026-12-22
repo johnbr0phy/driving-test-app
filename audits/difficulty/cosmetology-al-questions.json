@@ -1,0 +1,1308 @@
+{
+  "author": "al-author",
+  "novice": "al-novice-reader",
+  "choices": "al-options-reader",
+  "reviewer": "al-subject-reviewer",
+  "items": {
+    "COSMOAL-INF-002": {
+      "mistakes": {
+        "0": "Thinks any virus is harder to kill than bacteria, although an envelope makes a virus easy to destroy",
+        "2": "Believes molds resist chemicals because they are hard to clean out of a damp room",
+        "3": "Assumes disinfection only slows ordinary growing bacteria"
+      },
+      "defence": "Viruses and molds both have a reputation for toughness; the reader must know that the dormant spore, not the living cell, is what disinfection leaves",
+      "revision": "bb3cf5495ae2639816ccdf6df10e47a51e1d332f8c8a650b7f64ee6c76bb8802",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores resist disinfection; partly guessable from the word 'spores' being famous as tough, but it is the core fact tested.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-INF-005": {
+      "mistakes": {
+        "0": "Thinks a bactericidal claim already covers viruses",
+        "1": "Assumes the HIV claim makes a separate hepatitis B claim unnecessary",
+        "3": "Thinks fungus matters only for foot baths and so is optional"
+      },
+      "defence": "Many salon products advertise the tuberculocidal claim, so only someone who knows the current list can say that it is the one left out",
+      "revision": "5290572a723e722266b4bd464b72e0fb59a5cdc9caaa94b3e8d65cbdce1f704c",
+      "novice": "knowledge",
+      "rule": "Must know Alabama requires bactericidal, virucidal, fungicidal and hepatitis B claims but not tuberculocidal.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-INF-014": {
+      "mistakes": {
+        "0": "Applies the level meant for items that touch only intact skin",
+        "2": "Thinks any contact with a wound calls for a sterile item, as with penetrating instruments",
+        "3": "Thinks an item that does not go into tissue needs washing only"
+      },
+      "defence": "",
+      "revision": "f07099cb49b06d833521fb68bd26d2597333bc9459a21ce0b29c74e8ecad22db",
+      "novice": "knowledge",
+      "rule": "Must know that items contacting non-intact skin are semicritical and need high-level disinfection, not sterilization or low-level.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-INF-015": {
+      "mistakes": {
+        "1": "Picks the staph species known to live on skin and assumes it infects follicles in warm water",
+        "2": "Links any follicle problem with the acne bacterium",
+        "3": "Knows strep as a cause of skin infection and applies it to every rash"
+      },
+      "defence": "",
+      "revision": "3227a3bff30c263a5676a38bd65359e40e8f469fcc558ea0b8726c61960219fe",
+      "novice": "knowledge",
+      "rule": "One has to know that Pseudomonas aeruginosa causes hot tub folliculitis; all four are bacterium names and the stem gives no verbal clue to it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-INF-018": {
+      "mistakes": {
+        "0": "Takes the protein of the dermis for the one found in hair and nails",
+        "2": "Reasons that pigment is shared by skin and hair and so feeds the fungus",
+        "3": "Thinks fungi feed on skin oil, as with the yeast tied to dandruff"
+      },
+      "defence": "Collagen and sebum are both familiar parts of skin; the reader has to know which protein nails and hair share and that dermatophytes digest it",
+      "revision": "10b128a44805bec80907f33a319e8c29df383a95b441a153bb2b69c89b995ee3",
+      "novice": "knowledge",
+      "rule": "Must know hair, skin and nails share keratin and dermatophytes feed on it; a widely known fact but it is the thing tested.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-INF-021": {
+      "mistakes": {
+        "0": "Credits soap with a lasting effect like that of an antiseptic",
+        "1": "Thinks soap is a mild germ killer that only viruses escape",
+        "2": "Confuses scrubbing with soap and full disinfection"
+      },
+      "defence": "",
+      "revision": "7113bc621d1d97b1cfd531927efed9feb0dd62c71788dd44bddc25c3a8be46e5",
+      "novice": "knowledge",
+      "rule": "Must know plain soap removes rather than kills microbes; the other options describe killing or inhibiting.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOAL-INF-022": {
+      "mistakes": {
+        "0": "Knows strep as a skin germ and forgets that it grows in chains",
+        "1": "Recalls spirilla as one of the three main shapes without knowing they are corkscrews",
+        "2": "Thinks any grouping of round bacteria is called diplococci"
+      },
+      "defence": "The Greek prefixes mean nothing to a beginner, and strep is the more familiar name; the cluster arrangement has to be learned",
+      "revision": "30ad5720d426c5b54c59cdcdd3983f546fc4bd7e4d5ed5d0b44eb55b74360217",
+      "novice": "knowledge",
+      "rule": "Must know grape-like clusters means staphylococci.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOAL-INF-023": {
+      "mistakes": {
+        "0": "Mixes up which body fluid carries bloodborne pathogens",
+        "2": "Thinks the precautions protect hospital staff and do not reach salon items",
+        "3": "Thinks universal means every body fluid without exception"
+      },
+      "defence": "",
+      "revision": "fadd264dd873eab7aa41950a40198459fbefe03dff95a0f4416c42d51acd0440",
+      "novice": "knowledge",
+      "rule": "Must know universal precautions cover blood and other potentially infectious materials, excluding sweat without blood.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOAL-INF-026": {
+      "mistakes": {
+        "0": "Assumes protective gear is part of the instructions for handling the product safely, so looks under handling and storage",
+        "1": "Confuses protecting the worker with treating the injured worker in first aid",
+        "3": "Expects protective gear to be listed next to the hazards near the top"
+      },
+      "defence": "The four numbers carry no hint, so the section order has to be known; Section 2 is where many people expect the warning about gloves",
+      "revision": "c8f98069f826bf427716be6503054e23904aca48996afd29b90389b84ea00c21",
+      "novice": "knowledge",
+      "rule": "Must know the SDS section numbering: Section 8 is exposure controls and personal protection; the section numbers give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-INF-033": {
+      "mistakes": {
+        "1": "Thinks sole use removes the need for a label with no time limit",
+        "2": "Takes the word immediate literally as a few minutes",
+        "3": "Thinks of a full day and forgets the limit ends with the shift"
+      },
+      "defence": "",
+      "revision": "86915e904fac5a8fcef84a1edb9c73c8c7b8638a4128b3ebaccabaaa852eff83",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's portable container exemption is limited to immediate use within the work shift.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-INF-035": {
+      "mistakes": {
+        "0": "Thinks anything carried through air is airborne at any distance",
+        "1": "Treats the droplet as a vehicle, though short droplet spread counts as contact",
+        "2": "Thinks contact without touching must be indirect"
+      },
+      "defence": "",
+      "revision": "f98b87b1a322a746db5215a689321ab22fcc0f04db706c42c0ac81242231be88",
+      "novice": "knowledge",
+      "rule": "One has to know that droplet spread over a short distance is classed as direct contact; the cough and the half meter tempt a beginner to pick Airborne.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-INF-036": {
+      "mistakes": {
+        "0": "Links disinfecting tools with hospital equipment and its regulator",
+        "1": "Thinks a product used in a salon must be registered as a cosmetic",
+        "2": "Knows that germ killers for skin are sold as drugs and extends that to surfaces"
+      },
+      "defence": "Few people think of germs as pests, and drug is the more natural guess; one must know the agency registers germ killers under pesticide law",
+      "revision": "5b117f4f9e227247e5d3d3cfc4f6b91e1769253baa0d5e2d47384e12693791be",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants as pesticides; the other options belong to FDA, so agency knowledge is required.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOAL-SAFE-001": {
+      "mistakes": {
+        "0": "Thinks being given a shot means the body receives ready-made antibodies",
+        "1": "Confuses the vaccine with antibodies passed from mother to baby",
+        "3": "Knows the body makes its own antibodies and overlooks that natural means through infection"
+      },
+      "defence": "",
+      "revision": "2d886f93c724b4bdcc26a806cae46937a05b75e44bd73a6222c577267dbbeec1",
+      "novice": "knowledge",
+      "rule": "Must know a vaccine is artificially acquired and makes the body produce its own antibodies (artificial active); 'natural' can be dropped but active versus passive needs knowledge.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-SAFE-002": {
+      "mistakes": {
+        "1": "Carries over the urgency of care after an exposure to the routine offer",
+        "2": "Uses a common probation period as the deadline",
+        "3": "Assumes the usual one month allowed for new-hire paperwork"
+      },
+      "defence": "",
+      "revision": "6c78be1ade997ecac2ebdfcbb8336958cedc6c79a72f9c90b5d28f5c2882a6ac",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day deadline.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SAFE-003": {
+      "mistakes": {
+        "0": "Thinks a metal can is only at risk from oven-like heat, far above a hot car or shelf",
+        "1": "Mixes up a comfortable room limit with the pressure warning",
+        "2": "Takes body heat or a hot day as the danger point"
+      },
+      "defence": "Any of the four round figures could be a storage limit; 100 °F sounds just as reasonable, so the label wording must be known",
+      "revision": "8c6fc1fac822f22e64773dc4cbb38e245e79e33859c218cf04732abe1e50a9d5",
+      "novice": "knowledge",
+      "rule": "Must recall the 120 F aerosol warning; 100 and 150 are close rivals, though the figure is familiar from household cans.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SAFE-004": {
+      "mistakes": {
+        "0": "Sees the metal barrel and picks the class for burning metals",
+        "2": "Thinks of the plastic and cord as ordinary burning material",
+        "3": "Confuses the letter for electricity with the one for flammable liquids"
+      },
+      "defence": "",
+      "revision": "fcad44209e30f11fa0da19f6e13c3e3ab9850e1f014a371b4a2692996981b540",
+      "novice": "knowledge",
+      "rule": "Must know energized electrical equipment is Class C.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOAL-SAFE-005": {
+      "mistakes": {
+        "0": "Groups quats with bleach because both are common disinfectants",
+        "2": "Thinks all liquid disinfectants are based on alcohol",
+        "3": "Confuses quats with the older phenolic salon disinfectants"
+      },
+      "defence": "",
+      "revision": "cad4a1915f5b46d457b40b72b4eb2a63741fa2708e7facdfb65fc244a24372b7",
+      "novice": "knowledge",
+      "rule": "Must know quats are cationic surfactants; phenols, alcohols and halogens are all disinfectant families.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SAFE-006": {
+      "mistakes": {
+        "0": "Believes that a little pressure above boiling is enough to sterilize, as in a low-pressure cooker or canner. Steam at 5 to 10 psi gauge only reaches about 108 to 115 °C, short of 121 °C.",
+        "1": "Counts normal air pressure in the gauge reading, so gives the total (absolute) pressure of the same cycle, about 15 psi too high for a gauge.",
+        "2": "Believes that the pressure itself kills the spores, so the chamber must run at several times normal air pressure. The pressure is only there to raise the steam to 121 °C."
+      },
+      "defence": "The answer depends on knowing the standard steam cycle, 121 °C at about 15 to 20 psi, and that pressure serves only to raise the steam temperature. Nothing in the stem gives the pressure or points to one range, so a correct guess is luck and does not show the item is easy.",
+      "revision": "f6cc91d14cebbc5c5d664b4ccd20ee5142faaa18b648b3fb25080f3fc61dce17",
+      "novice": "knowledge",
+      "rule": "Must know that a 121 °C steam autoclave cycle runs at about 15 to 20 psi; the ranges are evenly plausible to someone without the pressure-temperature fact.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-SAFE-007": {
+      "mistakes": {
+        "0": "Thinks the words are ranked, with the stronger one printed first",
+        "1": "Thinks the milder word covers both hazards",
+        "2": "Believes each hazard statement carries its own signal word"
+      },
+      "defence": "Printing each word beside its hazard is the intuitive layout; the reader must know the precedence rule that removes the weaker word",
+      "revision": "641c64fd9cd50371648dcd45818bc4fad3002a2216e7fb00373f038ec8274e7d",
+      "novice": "knowledge",
+      "rule": "Must know that when Danger applies, Warning is left off the label; listing each word beside its hazard looks just as reasonable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SAFE-008": {
+      "mistakes": {
+        "0": "Equates not being ill with having no symptoms, though that carrier is infected",
+        "2": "Thinks active describes the act of passing the germ on",
+        "3": "Thinks anyone who moves a germ between people is a vector"
+      },
+      "defence": "",
+      "revision": "1fd00fd5781f2868a4bed334bb3d0281253d26239e7fb1d8b20d07dae422f95c",
+      "novice": "knowledge",
+      "rule": "Must distinguish passive (mechanical) carrier from asymptomatic and active carriers, which require infection; uninfected does let a beginner drop two, leaving passive versus vector terminology.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-SAFE-009": {
+      "mistakes": {
+        "1": "Assumes a higher number means a greater hazard, as on some fire diamonds",
+        "2": "Thinks the class alone sets the hazard",
+        "3": "Confuses hazard categories with the lettered fire classes for types of fuel"
+      },
+      "defence": "On the common fire diamond a 4 is the worst rating, so ordinary experience points to the wrong answer; this system runs the other way",
+      "revision": "83206da728789306507cc31499dc7e50a7343e7741d196a76cacc31f0caaeac9",
+      "novice": "knowledge",
+      "rule": "One has to know that in OSHA hazard categories the lower number is the more severe; everyday scales such as hurricane categories suggest the opposite.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-SAFE-010": {
+      "mistakes": {
+        "1": "Thinks a safety trip can wait until a dangerous shock level",
+        "2": "Confuses the trip point with the current of a small fuse",
+        "3": "Thinks the device must react at the first current a person can feel"
+      },
+      "defence": "Few beginners know shock currents in milliamperes, and the other values are plausible powers of ten, so the usual setting must be learned",
+      "revision": "d3fc15c8d7f6117fb11e8c8b29c6ee376387e5b379c5ea7b0f80f28d613e90a0",
+      "novice": "knowledge",
+      "rule": "Must know the usual ground fault trip level is about 5 mA; the values are spaced by factors of ten with no clue.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-SAFE-011": {
+      "mistakes": {
+        "0": "Reads the number like a lot code on a food package",
+        "1": "Expects a registration to end with its date",
+        "2": "Knows that the EPA keeps lettered pathogen lists and assumes the number points to one"
+      },
+      "defence": "",
+      "revision": "ce3edd97d3d8461267f55826daf67fa9639a6e6d41c3d89ddb39c91a713fb856",
+      "novice": "knowledge",
+      "rule": "Must know a third set of digits in an EPA number marks a distributor product.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOAL-SAFE-012": {
+      "mistakes": {
+        "1": "Thinks any harm to skin calls for the symbol with the damaged hand",
+        "2": "Thinks a severe reaction counts as poisoning",
+        "3": "Picks the symbol by its name, though it is used for allergy of the airways"
+      },
+      "defence": "The symbol called health hazard looks right by its name; one must know that allergy through the skin takes the milder mark",
+      "revision": "080665e882e67c6c0551fb859dbf022365d8ecbdb568aeab303a005098248ab6",
+      "novice": "knowledge",
+      "rule": "Must know skin sensitizers take the exclamation mark, not the health hazard pictogram used for respiratory sensitizers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-ALSAFE-001": {
+      "mistakes": {
+        "0": "Assumes the rule separates professional from home tools",
+        "2": "Thinks the rule looks at the place of use",
+        "3": "Thinks nail drills need approval from the FDA and carry its name"
+      },
+      "defence": "",
+      "revision": "c4182a27cba4d432a87e00d851bb3bbdff10158c3714c127058da9d9ce689051",
+      "novice": "knowledge",
+      "rule": "One has to know the exact wording Alabama's rule names; For Professional Use and FDA Approved sound at least as likely as For Human Nails.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-ALSAFE-002": {
+      "mistakes": {
+        "0": "Assumes a round number for a standard form",
+        "1": "Overestimates because real sheets run to many pages",
+        "3": "Stops at Section 8, the last of the sections workers use most in daily work"
+      },
+      "defence": "All four counts are even and unremarkable; the reader has to know the real list ends with Other information as its sixteenth heading",
+      "revision": "2b477d523f0663ff6d1bf1607fdfaff5884a5916dbae7e9f46840c3ba5c9058f",
+      "novice": "knowledge",
+      "rule": "One has to know that OSHA's safety data sheet format has 16 numbered sections; 8, 10, 16 and 20 are all plausible counts and nothing in the stem or option order points to one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-ALSAFE-003": {
+      "mistakes": {
+        "1": "Treats a file like a needle or blade that needs a sharps box",
+        "2": "Thinks a normal lined trash can is enough without a lid",
+        "3": "Applies the biohazard bag to an item without any blood"
+      },
+      "defence": "",
+      "revision": "3577bda1f5e1559e7fe46d67950bfbb52239f59525e8e0b66ad5eaa7f0385dfe",
+      "novice": "knowledge",
+      "rule": "Must know the rule's container for unsoiled single-use items; covered non-porous is a fair hunch since red and sharps-type containers suggest blood, but lined open-topped and others require the rule's wording to separate.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-ALSAFE-004": {
+      "mistakes": {
+        "0": "Thinks the rule sorts chemicals by the salon service they belong to",
+        "1": "Recalls from chemistry class that acids and alkalis must be kept apart",
+        "3": "Thinks the rule separates products by their fire risk or packaging"
+      },
+      "defence": "",
+      "revision": "54625d02dbbaf2be3a216f438f7baa9add4ec3e6017607389c29378f0f0a90ba",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's segregation wording (acids, alkalis, salts or oxidizers, catalysts, solvents); two options are chemical classes and only the rule text decides.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-ALSAFE-005": {
+      "mistakes": {
+        "1": "Thinks chemicals must be locked away from clients",
+        "2": "Confuses cabinet rules with rules on ventilation",
+        "3": "Carries the labeling duty for containers over to the cabinet"
+      },
+      "defence": "Locks are the obvious safeguard for chemicals; a reader has to know that the rule is about doors staying shut while the vehicle moves",
+      "revision": "e17f4873b2c77010a72bc676d2e3bcb7a1cebb2d83bc100f098deb0be93adc3a",
+      "novice": "knowledge",
+      "rule": "One has to know that Alabama's mobile salon rule calls for safety catches on chemical cabinets; key locks, warning labels and vents are all sensible guesses.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-ALSAFE-007": {
+      "mistakes": {
+        "0": "Thinks sealing a cut is medical treatment that a licensee may not give",
+        "2": "Thinks every styptic product is barred and not only the pencil",
+        "3": "Believes only a medical worker may put antiseptic on a client"
+      },
+      "defence": "",
+      "revision": "74b9086a4a33d4d215e3b98e98b45ef3587c7c06e13c61043dc069b1a701ce7f",
+      "novice": "knowledge",
+      "rule": "Must know styptic pencils are banned as reusable contaminants while styptic powder is allowed; a beginner cannot tell these apart by sense.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-ANA-003": {
+      "mistakes": {
+        "1": "Swaps the two forms of melanin",
+        "2": "Thinks of the red pigment of blood",
+        "3": "Links red hair with the orange pigment from food"
+      },
+      "defence": "Hemoglobin is the red pigment most people know, and the two melanin names look alike; which form is red must be learned",
+      "revision": "4eb9114d03b5011ce262f30bdc1177c51824f7c4a5e1ceed0f15a10c51f49c5c",
+      "novice": "knowledge",
+      "rule": "Must know pheomelanin is the red pigment; carotene and hemoglobin drop out as not melanin, leaving a two-way term recall.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-ANA-005": {
+      "mistakes": {
+        "0": "Thinks the dark color of a blackhead is pigment",
+        "1": "Knows collagen as a skin protein and assumes it is shed into the follicle",
+        "3": "Thinks a blocked pore is filled with body fluid"
+      },
+      "defence": "Collagen is the best-known skin protein and a blackhead looks pigmented; the reader must know that dead keratinized cells form the plug",
+      "revision": "8c482a9e9b36a16bbca9ce263d8eee0e968b8a07116712cb82c95c267037b626",
+      "novice": "knowledge",
+      "rule": "Must know comedone-type blockage is sebum plus keratin; keratin is the familiar skin substance but the others need ruling out by knowledge of follicle contents.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-ANA-006": {
+      "mistakes": {
+        "0": "Thinks the sheath around the root holds the vessels that feed it",
+        "1": "Thinks the core of the hair is where the blood runs",
+        "3": "Knows that hair grows from the matrix and assumes the blood supply is part of it"
+      },
+      "defence": "",
+      "revision": "b25a0615279d597361c9fbd96f9e8509c777083b55e0b710bf3d13454db44a6d",
+      "novice": "knowledge",
+      "rule": "Must know the dermal papilla holds the capillaries and nerves.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-ANA-012": {
+      "mistakes": {
+        "0": "Thinks smooth muscle can be moved at will",
+        "1": "Thinks all muscles attached near the skin are like those of the arm",
+        "2": "Knows the reflex is automatic but assumes that a pulling muscle must be striated, like the heart"
+      },
+      "defence": "",
+      "revision": "c0fe8c922489e1cd004c026bba7a6ef416e4563cc49a2b88c546e997da72625c",
+      "novice": "knowledge",
+      "rule": "Must know arrector pili is smooth involuntary muscle; general anatomy is exactly what is tested.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-CON-003": {
+      "mistakes": {
+        "0": "Uses the smaller stretch expected of dry hair",
+        "1": "Thinks healthy hair can double in length like elastic",
+        "2": "Thinks hair hardly stretches at all"
+      },
+      "defence": "Dry hair stretches far less, so a smaller figure feels safer; the wet value is something one has to have been taught",
+      "revision": "c87ce56ee5d269a24c0d04a8738d6733ed748cf126aaed133531e041495a5853",
+      "novice": "knowledge",
+      "rule": "Must recall wet healthy hair stretches up to 50 percent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-CON-010": {
+      "mistakes": {
+        "0": "Thinks sodium hydroxide is the no-lye product",
+        "1": "Thinks the traditional lye relaxer is gentler because it processes quickly",
+        "3": "Picks the right chemical but thinks every hydroxide is a lye"
+      },
+      "defence": "Both the chemical and its lye label have to match; a guesser drawn to no-lye still faces two options with those words",
+      "revision": "74e325f08035489f5913d8b0e5a5d0c93e36c2e2b31fed574ba5bfd9e38d0be6",
+      "novice": "knowledge",
+      "rule": "Must know guanidine hydroxide is the no-lye relaxer and is less irritating than sodium hydroxide.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOAL-CON-013": {
+      "mistakes": {
+        "0": "Uses the everyday meaning of texture as how smooth something feels",
+        "1": "Uses texture as in textured hair, meaning curl",
+        "2": "Confuses texture with density"
+      },
+      "defence": "",
+      "revision": "d7507f8788c1d6c6e4aef5333b1ff9017773058d80cf576e0bf12886900af14b",
+      "novice": "knowledge",
+      "rule": "Must know texture means strand diameter, not curl pattern, density or porosity.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-NAL-002": {
+      "mistakes": {
+        "0": "Sees any white mark as fungus growing in the plate",
+        "2": "Believes the common saying that white spots show a lack of calcium",
+        "3": "Thinks the solvent dries the plate until it turns white"
+      },
+      "defence": "The calcium belief is widespread and wrong, so the knowledge that minor injury leaves such spots is needed",
+      "revision": "7a5e29582d6588d3a84e1a13e2290a6ad6f8e03a760df57765d19d7910af225e",
+      "novice": "knowledge",
+      "rule": "One has to know that small white spots usually come from minor trauma to the nail; the popular calcium-deficiency myth and fungal infection are both plausible to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOAL-NAL-003": {
+      "mistakes": {
+        "0": "Confuses koilonychia with Beau lines",
+        "1": "Confuses koilonychia with leukonychia",
+        "2": "Confuses koilonychia with onycholysis"
+      },
+      "defence": "",
+      "revision": "f39c570bcd4c093e3c39d11a65c1072276450548653f8a8da260dc6079d5a3cc",
+      "novice": "knowledge",
+      "rule": "Must know koilonychia means spoon nails; the term is not decodable by a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-NAL-004": {
+      "mistakes": {
+        "1": "Knows the word for split nails and applies it to torn skin",
+        "2": "Confuses the habit of biting nails with the infection it can lead to",
+        "3": "Uses the term for white spots for any nail trouble"
+      },
+      "defence": "",
+      "revision": "3b7554406723fc480c09f0c7e70dbf1f5ed464a56999de636366cf5c7f10583e",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia among similar onych- words.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-NAL-019": {
+      "mistakes": {
+        "0": "Thinks the water must be cooler than the skin to be safe",
+        "1": "Thinks slightly above body temperature is safe for everyone",
+        "2": "Uses normal warm bath water and overlooks nerve damage"
+      },
+      "defence": "Most people would name a warm bath near or above 100 °F; the lower range for a client who may not feel heat has to be known",
+      "revision": "3fe0832587008792752e56c33daaef8907418b348eddb2fe739a80cf4e4f751f",
+      "novice": "knowledge",
+      "rule": "Must know NIDDK's 90 to 95 F figure; several ranges sound like warm water.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SKN-020": {
+      "mistakes": {
+        "0": "Remembers a round centimeter as the danger size",
+        "1": "Thinks that any mole larger than a pinhead is suspicious",
+        "2": "Thinks only a very large mole matters"
+      },
+      "defence": "A round centimeter is an easy guess; the exact limit belongs to the ABCDE rule and cannot be worked out",
+      "revision": "5ed1e1d75ede1b4fe9714b669645c19219d656f16f6052f4c1129313d4a77b4a",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm ABCDE threshold.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-INF-019": {
+      "mistakes": {
+        "1": "Thinks eggs move outward and collect near the hair tips",
+        "2": "Thinks lice gather where the scalp is easiest to see",
+        "3": "Thinks lice enter at the front, where heads touch"
+      },
+      "defence": "",
+      "revision": "9ec041d01b17566815b6cf1d48c25bcd1600a296307935b795894ed2f7dc5527",
+      "novice": "knowledge",
+      "rule": "Must know MedlinePlus lists top of the neck and ears as usual nit sites.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-ALCONS-001": {
+      "mistakes": {
+        "0": "Thinks gloves make the service acceptable",
+        "2": "Thinks a doctor's word overrides the rule",
+        "3": "Applies the school rule of 24 hours after a fever"
+      },
+      "defence": "A doctor's clearance sounds decisive and the kept note sounds careful; one must know the rule turns on symptoms and not on contagion",
+      "revision": "1e01540af06e10e55129683c15b7da05e50d67d8849085adb722ce2d4e3e0b8e",
+      "novice": "knowledge",
+      "rule": "Must know whether Alabama lets a doctor's clearance override remaining symptoms.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-CONS-001": {
+      "mistakes": {
+        "0": "Thinks such soft hair has no root covering",
+        "1": "Thinks thin hair lacks its main body",
+        "3": "Thinks downy hair feels soft because it has no outer scales"
+      },
+      "defence": "",
+      "revision": "51817f27c06cc2bbbc35d9f378de9924cbf6e55aeca6c82957aa2b295aa8d755",
+      "novice": "knowledge",
+      "rule": "Must know vellus hair lacks the medulla.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-CONS-002": {
+      "mistakes": {
+        "1": "Knows that diabetes affects the feet and nails and extends it to pits",
+        "2": "Thinks fungus from the foot eats small holes in the plate",
+        "3": "Confuses pits with the spoon shape seen in iron deficiency"
+      },
+      "defence": "",
+      "revision": "ac83f3987592e429fa768038c81208c11cf589a3558e7fbdfce703337664a7bc",
+      "novice": "knowledge",
+      "rule": "Must know nail pitting goes with psoriasis.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-CONS-003": {
+      "mistakes": {
+        "0": "Knows it as a hair term but not that it means graying",
+        "2": "Mixes up too much oil and too little oil",
+        "3": "Sees the root for fat and thinks it means a lack of it"
+      },
+      "defence": "",
+      "revision": "6374730b20c6a520df95f9060823685fda02009dc7e51996b4cbc615ce85c239",
+      "novice": "knowledge",
+      "rule": "Must know the term asteatosis; seborrhea means excess oil but the other three terms need vocabulary.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-CONS-004": {
+      "mistakes": {
+        "1": "Thinks the disorder begins with visible hair loss",
+        "2": "Knows that bumps occur but places them before the redness",
+        "3": "Confuses it with alopecia areata"
+      },
+      "defence": "",
+      "revision": "7f3ab38d725cb3b25cb232a7563867a17c3a3fd10f6fbf3c2e1420cfe8e8ea43",
+      "novice": "knowledge",
+      "rule": "Must know follicle redness comes before visible loss in traction alopecia; hairline thinning is the beginner's guess and pustules compete as an early sign.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-CONS-005": {
+      "mistakes": {
+        "0": "Thinks an overnight wait is long enough",
+        "1": "Thinks an allergy shows at once like a sting",
+        "3": "Confuses the test with the time a late rash can last"
+      },
+      "defence": "Twelve hours looks sufficient to anyone unaware that dye allergy is delayed; the figure rests on knowing how slowly it shows",
+      "revision": "859766301502fee9dfc86b47077bff074009774272c9bd50a518a42dddd8065b",
+      "novice": "knowledge",
+      "rule": "Must recall the 48 hour patch test interval; 30 minutes, 12 hours and 7 days are competing figures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-CUT-001": {
+      "mistakes": {
+        "0": "Thinks straight up is the neutral way to keep length",
+        "1": "Thinks length depends on where the hair will lie when worn",
+        "3": "Thinks hair must be pulled toward the place that should stay long"
+      },
+      "defence": "",
+      "revision": "65903f88f216939f11a464cea4580bd0f5b9cd642a69cf7f139899e293fd410d",
+      "novice": "knowledge",
+      "rule": "Must know overdirecting hair away from the area where length is wanted: more front length means directing it back.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOAL-CUT-002": {
+      "mistakes": {
+        "0": "Holds the shears like household scissors, with the longest finger",
+        "1": "Holds them like paper scissors with the pointing finger",
+        "2": "Confuses the finger hole with the tang where the little finger rests"
+      },
+      "defence": "Almost everyone holds household scissors with the middle or index finger, so habit points away from the right grip",
+      "revision": "70d7305c3a3aa70d32c97e4c0845dc4fa8d989ced7041d2d62fd92b4e4299375",
+      "novice": "knowledge",
+      "rule": "Must know the shear grip uses thumb and ring finger.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-CUT-003": {
+      "mistakes": {
+        "0": "Thinks notches affect the finish and make the line blunter",
+        "2": "Reasons that two notched blades cut twice as much",
+        "3": "Thinks the number of notched blades makes no difference"
+      },
+      "defence": "Two cutting blades suggest more removal; the reader must understand that hair falling in either set of notches escapes the cut",
+      "revision": "a8c57b70c73a122951689b4c0a8a48df6a34c803b099d76e1f88a9926f228f35",
+      "novice": "knowledge",
+      "rule": "Must know double-notched thinning shears remove less hair; intuition that more notches remove more points the wrong way.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-STYLE-001": {
+      "mistakes": {
+        "1": "Thinks heat must dry the hair to set it, as with wet rollers",
+        "2": "Thinks heat makes a stronger curl than water",
+        "3": "Combines the wet setting method with the belief that heat adds curl"
+      },
+      "defence": "",
+      "revision": "596324e1d37ac155ff80c92408d9ebda6707617e4bac1a9a2ad5910f79e3534e",
+      "novice": "knowledge",
+      "rule": "Must know electric rollers go on dry hair and give a weaker set than wet setting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-STYLE-002": {
+      "mistakes": {
+        "0": "Uses the base recommended for most of the head",
+        "1": "Thinks even bases leave the fewest gaps",
+        "2": "Thinks a curved base follows the hairline best, as with pin curls"
+      },
+      "defence": "",
+      "revision": "67137723652fcf76190912803f05847a25ed028802f4963060d0f689a837095d",
+      "novice": "knowledge",
+      "rule": "Must know triangular bases are used at the hairline to prevent splits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-COL-012": {
+      "mistakes": {
+        "0": "Thinks its low-volume developer is enough to lift natural color",
+        "2": "Thinks a bright rinse has lightened the hair",
+        "3": "Thinks that color lasting several weeks must have lifted the pigment"
+      },
+      "defence": "",
+      "revision": "02660123a02cff3b796e463c72b8fd1691f99e52cc1c0b7ce88758853878ca23",
+      "novice": "knowledge",
+      "rule": "Basic haircolor fact that only permanent color lifts and deposits; 'permanent' is a tempting strongest-option guess but demipermanent is the rival one must rule out.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-CHM-005": {
+      "mistakes": {
+        "0": "Thinks a few days let the scalp settle and that is enough",
+        "2": "Uses the monthly retouch interval",
+        "3": "Confuses it with the time before the next relaxer"
+      },
+      "defence": "",
+      "revision": "51cf1d3962fcdf853d69df27aed7fb8f85eaa8bab6c87c77dcf8e3bc335128d0",
+      "novice": "knowledge",
+      "rule": "One has to know the waiting interval the review gives between a relaxer and a demipermanent color; 3, 15, 30 and 60 days are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-001": {
+      "mistakes": {
+        "1": "Divides the volume by ten",
+        "2": "Uses the strength of 30 volume",
+        "3": "Reads the volume number as the percentage"
+      },
+      "defence": "",
+      "revision": "ed8b817224d2884cc645f8b401be68f2558259f317fe2861ada306a784f19d49",
+      "novice": "knowledge",
+      "rule": "Must know 10 volume equals 3 percent, so 40 volume is 12 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-002": {
+      "mistakes": {
+        "0": "Remembers it as the classic gradual dye and misses that the FDA ended its listing",
+        "1": "Knows it darkens hair but not that it is listed only for brows and lashes",
+        "3": "Thinks any metal salt used in old dyes is still allowed"
+      },
+      "defence": "",
+      "revision": "290f62e6f37f81034726a9a2641a223566373c201c96fdf37e4b52440e139298",
+      "novice": "knowledge",
+      "rule": "Must know FDA permits bismuth citrate (lead acetate approval was withdrawn) in progressive dyes; lead acetate is the tempting wrong answer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-COLOR-003": {
+      "mistakes": {
+        "0": "Recognizes resorcinol as a dye ingredient but not that it helps form color",
+        "2": "Sees amino in the name and links it with ammonia",
+        "3": "Thinks the developer opens the cuticle by itself"
+      },
+      "defence": "",
+      "revision": "d933f77ec67fc779fdb57a30b5437f45fc2d374948cdc5eaafcc65f158bbdb05",
+      "novice": "knowledge",
+      "rule": "Must know ethanolamine is the ammonia substitute; the amine name is a weak clue but para-aminophenol also looks like one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-004": {
+      "mistakes": {
+        "0": "Confuses the pair for yellow with the pair for red",
+        "2": "Thinks a neighboring warm color blends yellow away",
+        "3": "Uses the toner that cancels orange or brassy tones"
+      },
+      "defence": "Blue toner is well known for brassy hair and is a strong rival; one must tell yellow from orange on the color wheel",
+      "revision": "2c0d87d97d5c318251a0d9f6c8de8b1b74f9d03b1c114a2630f98647169c1c41",
+      "novice": "knowledge",
+      "rule": "Must know the color wheel: violet is complementary to yellow (blue is opposite orange).",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-COLOR-005": {
+      "mistakes": {
+        "0": "Mixes up the dye base with the coupler that shifts the shade",
+        "1": "Thinks any active dye chemical does the oxidizing",
+        "3": "Links amino with ammonia and its job"
+      },
+      "defence": "",
+      "revision": "c85ceff4d3584a12e271cd25e58d949c7cf2ea31dc33c2e6698a33305d646acb",
+      "novice": "knowledge",
+      "rule": "Must know para-aminophenol is a primary intermediate rather than a coupler; the chemical name does not reveal it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-006": {
+      "mistakes": {
+        "0": "Treats virgin hair like a retouch of new growth",
+        "1": "Confuses the distance from the scalp with the 1/8 inch partings",
+        "3": "Thinks the heat zone reaches much farther out"
+      },
+      "defence": "One eighth of an inch is a figure used in the same procedure for the partings, so the two measures have to be told apart",
+      "revision": "f1632918dc1f0dfcbcdd8dd9fc98b3eb8521d8fbe7d8f18841b90534158c4641",
+      "novice": "knowledge",
+      "rule": "Must know the virgin lightener application starts about 1/2 inch from the scalp; 1/8 inch competes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-007": {
+      "mistakes": {
+        "0": "Fears the strand will turn too dark or break within moments, as when watching a fast lightener, so treats color as needing almost constant checks",
+        "2": "Knows color takes about half an hour to develop and assumes a few evenly spaced looks are enough to catch the right shade",
+        "3": "Carries over the first color check in a bleach application, which comes at about 15 minutes, to a haircolor strand test"
+      },
+      "defence": "All four options are plain time intervals of the same form, and the stem gives no figure. The interval has to be known from the strand test procedure.",
+      "revision": "d29d7daef98ed4d3ce83e0c05e05cb7a27d1a4549d51c3806932d8e6c53f336a",
+      "novice": "knowledge",
+      "rule": "Must know the strand-test checking interval is every 5 minutes; 1, 5, 10 and 15 minutes are all plausible intervals and the stem gives no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-COLOR-008": {
+      "mistakes": {
+        "0": "Thinks silver reacts at once because it darkens in air",
+        "2": "Thinks of rust as a quick color change",
+        "3": "Mixes up the color change with the boiling seen with copper"
+      },
+      "defence": "",
+      "revision": "fc3b009db791b5dad26a8afb9668ee03c345d8bf978f88ecb4823f7f84e96ff9",
+      "novice": "knowledge",
+      "rule": "Must know the rapid-reaction result of the metallic salts test means copper.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-TEX-003": {
+      "mistakes": {
+        "0": "Confuses the lotion with the oxidizing neutralizer used afterward",
+        "1": "Thinks the name of the second step describes the lotion",
+        "2": "Thinks the water in the lotion splits the bonds"
+      },
+      "defence": "",
+      "revision": "5bea3eaf1bb19b59b1a4b3dfa5e79d7062cc8a785f3d1a2cb199870483df82ca",
+      "novice": "knowledge",
+      "rule": "Must know waving lotion is a reducing agent (oxidation is the neutralizer's job).",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-TEX-016": {
+      "mistakes": {
+        "0": "Links crosslinks with the forming of plastics",
+        "1": "Knows that lye makes soap and applies that here",
+        "2": "Thinks of the creamy base of the relaxer"
+      },
+      "defence": "Polymerization is the word a beginner would link with crosslinks; the special term is known only from the chemistry of relaxers",
+      "revision": "ed500b2a7fc413157834fb91eab5a77d009f76065127173b1b5311077f29c22c",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization; the other terms name unrelated reactions.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOAL-TEX-019": {
+      "mistakes": {
+        "0": "Confuses it with the cotton used to wipe off the relaxer",
+        "1": "Thinks of the papers used in a perm test curl",
+        "3": "Thinks of a highlighting cap with strands pulled through holes"
+      },
+      "defence": "",
+      "revision": "5a783819e17b8b5c29bbf3d3b03c4f86cd548694d083d7a0032c2d988897784f",
+      "novice": "knowledge",
+      "rule": "Must know the strand is pulled through an end paper, foil or plastic in the taught procedure; no option is excluded by sense.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-TEX-020": {
+      "mistakes": {
+        "0": "Confuses it with temporary thermal pressing",
+        "1": "Links reconditioning with steam treatments",
+        "3": "Thinks general heat is used to speed up the thio"
+      },
+      "defence": "",
+      "revision": "1312082ec50f9ba24b4134abe7b5ffd9a6509581e113a165c8c8abd9322dd4a4",
+      "novice": "knowledge",
+      "rule": "Must know Japanese straightening uses a flat iron; a hot iron is the everyday straightening tool so many will lean that way, but it is the fact tested.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-TEX-001": {
+      "mistakes": {
+        "1": "Thinks any color on the hair must be removed first",
+        "2": "Thinks a color lasting for weeks blocks the lotion",
+        "3": "Thinks the strong permanent dye is the one that reacts"
+      },
+      "defence": "Aniline tint is the stronger-sounding everyday color and a natural pick; only knowledge of metal salts singles out the right one",
+      "revision": "8bbb3e4d6bc2ea2934c559082da2237a6c48d1a674985a5323ebb26932a1bd91",
+      "novice": "knowledge",
+      "rule": "Must know metallic salts react with perm solution; 'metallic' stands out somewhat but aniline tint is a believable contraindication.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOAL-TEX-002": {
+      "mistakes": {
+        "1": "Thinks a second relaxer is barred even on untreated growth",
+        "2": "Thinks no oxidizing color may follow a relaxer",
+        "3": "Thinks even mild color will break relaxed hair"
+      },
+      "defence": "",
+      "revision": "6e6345582683175fbf8e13b9248c1d042ef9fe64e70717a9bb028ddc7bc612c8",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide and thio are incompatible; the trap of another hydroxide retouch and the two mild colors need chemistry to rule out, though 'perm' is a fairly common hunch.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-TEX-004": {
+      "mistakes": {
+        "0": "Thinks the hair must be clean first and only the moisture matters",
+        "2": "Knows not to shampoo but thinks damp hair helps the product spread",
+        "3": "Prepares the hair as for a perm"
+      },
+      "defence": "Most chemical and styling services begin with a shampoo, so ordinary salon habit leads away from the correct preparation",
+      "revision": "a9f60d2a381f48d8025cd9f7a35462ba218a03118b010cfe211c4c63bbd53f37",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on dry, unshampooed hair to keep the scalp protected.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-TEX-005": {
+      "mistakes": {
+        "0": "Thinks the ends break first because they are oldest",
+        "1": "Thinks new growth is weak because it is new",
+        "2": "Thinks the damage is greatest in the middle of the treated part"
+      },
+      "defence": "",
+      "revision": "1c8b9f80afd130f0ff406d3680ed0fd0a19a78bbd3283e3e21756716a9be1854",
+      "novice": "knowledge",
+      "rule": "Must know breakage is usual at the line of demarcation; the heavily treated ends are an equally tempting answer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOAL-TEX-006": {
+      "mistakes": {
+        "0": "Thinks a relaxer must be milder because it is combed through the hair",
+        "2": "Thinks a stronger product must be more acidic",
+        "3": "Thinks the higher pH lets the maker use less of the ingredient"
+      },
+      "defence": "The two properties could move in opposite ways; one must know that straightening needs both more thio and more alkali",
+      "revision": "eed98cbaef8ffc87890aac9ce4df1f57a7fd299c017aa876dab83069a333fa96",
+      "novice": "knowledge",
+      "rule": "Must know the relaxer is stronger and more alkaline than the waving lotion; the both-higher pairing is a reasonable hunch but rests on knowing relaxing needs more strength than waving.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-TEX-007": {
+      "mistakes": {
+        "0": "Thinks every straightening service breaks disulfide bonds like a relaxer",
+        "1": "Thinks smoothness comes from removing the cuticle",
+        "3": "Confuses it with the damage done by strong alkali"
+      },
+      "defence": "",
+      "revision": "77d6393905a748ac5cff23f29b50e78e662c0fb359e7985a262da6ecd2160ff6",
+      "novice": "knowledge",
+      "rule": "Must know formaldehyde crosslinks keratin rather than breaking bonds.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOAL-TEX-008": {
+      "mistakes": {
+        "0": "Uses the neutralizer that belongs to thio relaxers",
+        "1": "Thinks enough water brings the hair back to normal pH",
+        "3": "Thinks deep cleansing is what stops the relaxer"
+      },
+      "defence": "The product actually named neutralizer is the tempting answer; it belongs to thio, and that difference must be known",
+      "revision": "35e10f23a7229c55c5201b31e61470b65e63dd4fd105c7e9372a2a445bd1d225",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers are neutralized by an acid-balanced shampoo, not peroxide as with thio.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOAL-TEX-009": {
+      "mistakes": {
+        "0": "Confuses resistant hair with fragile porous hair",
+        "1": "Thinks compact hair processes faster",
+        "2": "Thinks acid opens the cuticle"
+      },
+      "defence": "Low porosity can sound like weak hair that needs gentle care; the reader must know that it means a tight, resistant cuticle",
+      "revision": "a55f1694e05176ca27c3c3eb1ab2d187670d61e1bc7f9afe6e8fc222e5219811",
+      "novice": "knowledge",
+      "rule": "Must know low-porosity hair resists penetration and needs a more alkaline solution; weaker or shorter can be dropped by a little reasoning, but acidic versus alkaline needs chemistry.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SKN-018": {
+      "mistakes": {
+        "1": "Thinks peeling pulls oil out of the pores",
+        "2": "Thinks a mask that suits one area suits a mixed face best",
+        "3": "Thinks peeling off the mask removes blackheads and clears acne"
+      },
+      "defence": "",
+      "revision": "258a2f64e6e9e6b3b9f4fee2d1aa441b4cff652814686b4383820f273b09207c",
+      "novice": "knowledge",
+      "rule": "Must know peel-off masks are recommended for a particular skin type; a beginner may guess oily or mature.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-ALSKIN-001": {
+      "mistakes": {
+        "0": "Thinks tension is pushed out toward both ends",
+        "2": "Thinks massage starts at the fixed end, as the word origin suggests",
+        "3": "Confuses facial massage with cross-fiber friction in body massage"
+      },
+      "defence": "The word origin suggests a starting point, so a guesser has reason to reverse the direction; the rule itself has to be learned",
+      "revision": "e053e6530f81f858d030938418b1bcec6de1c6fe5660f80bf9f95680feefbce9",
+      "novice": "knowledge",
+      "rule": "Must know facial massage runs from insertion toward origin, not the reverse.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-SKIN-001": {
+      "mistakes": {
+        "0": "Thinks any modern facial machine pushes products in",
+        "1": "Knows that electrolysis uses galvanic current and stops there",
+        "2": "Mixes up the two galvanic facial treatments"
+      },
+      "defence": "",
+      "revision": "8b5c1f4c3a04d635e5b3d73845ae852135c6382a71652dafcd5b7c86e66b43cc",
+      "novice": "knowledge",
+      "rule": "Must know iontophoresis versus desincrustation; 'ionto' needs the term.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-SKIN-002": {
+      "mistakes": {
+        "0": "Knows effleurage as the best-known massage term and the one that opens and closes the routine, and takes it for the general name of the main hands-on working movement, not the light stroking one.",
+        "1": "Knows tapotement is the most vigorous, stimulating movement and assumes the most forceful one must be the deep one, confusing striking the skin (beating, cupping, hacking) with lifting and squeezing it.",
+        "3": "Thinks of kneading as working the fingers round in circles, so mixes up circular finger-pad movement over the skin with kneading the tissue itself."
+      },
+      "defence": "The answer rests on matching a French technical term to its movement. Nothing in the stem or the option wording translates petrissage, and all four options are real movements from the same list. A guesser can only pick by the sound of a word or by knowing French (petrir, to knead), so a lucky pick does not show that the item gives itself away.",
+      "revision": "1e3ca1bd66b7b4cfb22df6a9520521779d313ad5e23ad10700dc063e763f6884",
+      "novice": "knowledge",
+      "rule": "Has to know that petrissage is the French massage term for kneading, while effleurage is stroking and tapotement is tapping. 'Rotary massage' does not restate the stem's kneading, so nothing in the wording points to Petrissage.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-ALLASH-001": {
+      "mistakes": {
+        "0": "Thinks mineral makeup pigments are what the rule restricts",
+        "1": "Knows about silver nitrate tint and assumes the rule bars it",
+        "3": "Thinks henna and other plant dyes are the unapproved group"
+      },
+      "defence": "Silver salts sound harsher and really are used on lashes; the reader has to link the rule with the oxidative hair dye family",
+      "revision": "9ea99569d345ec39504b66b5236ed0c777e0fb92b9dde492a53fc1fe2b65894a",
+      "novice": "knowledge",
+      "rule": "Must know the barred lash dyes are aniline derivatives; silver salts is a plausible rival.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-LASH-001": {
+      "mistakes": {
+        "0": "Uses the age limit for alcohol",
+        "1": "Assumes that the limit is adulthood",
+        "2": "Remembers a child age limit from drug labels"
+      },
+      "defence": "Eighteen is the usual legal age limit and the likeliest guess; the lower age is specific to this color additive rule",
+      "revision": "1c32ec6f8adab02fd0dc1f859f221c3708315f01f50c869173ae8de413ff2fa1",
+      "novice": "knowledge",
+      "rule": "Must recall the age in the FDA silver nitrate brow tint labeling; 16, 18, 12 and 21 are all age lines a beginner cannot choose between.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-LASH-002": {
+      "mistakes": {
+        "1": "Uses pink eye for every red and itchy eye",
+        "2": "Links the flakes with keratin and picks the term that sounds like it",
+        "3": "Knows it only as an eye inflammation and not that it is inside the eye"
+      },
+      "defence": "",
+      "revision": "78687eb9222c93f03f7fcba8cb82233177695c4d8d071050abe6c3861d0748ce",
+      "novice": "knowledge",
+      "rule": "Must know the term blepharitis for eyelid margin inflammation.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOAL-LASH-003": {
+      "mistakes": {
+        "0": "Knows that latex in lash glue causes allergy and takes it for the base",
+        "1": "Confuses lash glue with nail polish",
+        "2": "Thinks of soft medical adhesives or silicone pads"
+      },
+      "defence": "",
+      "revision": "0aac729d26b44899b0c5941b356e524f06b4e54fcba94bdef386b0b3d8e9843e",
+      "novice": "knowledge",
+      "rule": "Must know lash glue is cyanoacrylate; latex and silicone are believable bases.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-SKN-004": {
+      "mistakes": {
+        "0": "Matches the one month used for pregnancy precautions with this drug",
+        "2": "Thinks a short break is enough, as with a retinol cream",
+        "3": "Thinks the drug clears from the skin in one season"
+      },
+      "defence": "",
+      "revision": "488e4931b96db32410e1d9676684abd3d03e3225ad76286d5adc35eec262cbd7",
+      "novice": "knowledge",
+      "rule": "Must recall the 6 month wait after isotretinoin; the longest value is a cautious hunch but not certain.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-SKN-009": {
+      "mistakes": {
+        "1": "Thinks the laser burns the hair itself",
+        "2": "Thinks the hair dies because its blood is cut off",
+        "3": "Thinks the laser works on oil glands as in acne care"
+      },
+      "defence": "",
+      "revision": "3983f5090596df1d7b45e688a07a4a9f8e97d435f552e1d2a84135341185a1cb",
+      "novice": "knowledge",
+      "rule": "Must know laser targets melanin pigment; pigment is popular knowledge but the follicle mechanism is the thing tested.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOAL-ALREMO-001": {
+      "mistakes": {
+        "1": "Thinks facial waxing is kept for estheticians",
+        "2": "Turns the limit upside down",
+        "3": "Thinks the license covers only the areas of a manicure or pedicure"
+      },
+      "defence": "",
+      "revision": "ae16900e23024976bd3566ea6e3f532584cdf11090707dc9b77f7232cbc4bfc8",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's limit on the Manicurist/Waxer license; above the neck and other area limits are all believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-ALREMO-002": {
+      "mistakes": {
+        "0": "Thinks the broad term also takes in permanent removal by needle",
+        "2": "Thinks pulling hair out by any means counts as waxing",
+        "3": "Thinks modern light treatment falls under the same term"
+      },
+      "defence": "",
+      "revision": "d43037f77138523cf1105ae9fb8d51fa1b668d538b01652df3c8c67efd4dc33d",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's definition of waxing takes in tweezing; all four are hair removal methods, though electrolysis and laser sound like separate licensed services, leaving depilatory and tweezing to guess between.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOAL-REMO-001": {
+      "mistakes": {
+        "0": "Confuses the cream with the six-month wait after oral isotretinoin",
+        "1": "Thinks the cream only needs to be off the face that day",
+        "3": "Uses the time skin takes to renew itself"
+      },
+      "defence": "",
+      "revision": "4f7b642ce58acbb4afe82b48ab70dad499e57727acdfa143a3e78073716e1ba2",
+      "novice": "knowledge",
+      "rule": "Must recall the AAD says 2 to 5 days; hours is absurd and months extreme, but days versus weeks needs the figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-REMO-002": {
+      "mistakes": {
+        "1": "Swaps the direction for applying with that for removing and lifts straight up",
+        "2": "Knows the direction but thinks lifting straight up hurts less",
+        "3": "Uses the shallow angle but pulls in the direction of application"
+      },
+      "defence": "Wax goes on with the growth, so both the change in direction and the low angle have to be known; lifting straight up feels natural",
+      "revision": "3ebd8dd16170c412c9f8246e5b3ac5bc780183196428aaff57754a9a128d27df",
+      "novice": "knowledge",
+      "rule": "Must know soft wax applied with growth is pulled against it at a shallow angle, parallel to skin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-REMO-003": {
+      "mistakes": {
+        "0": "Thinks only immediate burning matters",
+        "1": "Thinks a few hours show every reaction",
+        "3": "Applies a long watch like that for repeated allergy tests"
+      },
+      "defence": "Depilatories work in minutes, so a short wait seems logical; the full day must be learned from the advice on testing",
+      "revision": "03d454ff18e349c3120433f112e3ef0450f0a6b7cc08fd6f2798f6ca5eab2ce6",
+      "novice": "knowledge",
+      "rule": "Must recall the AAD waiting period; 24 hours is a natural guess but 2 hours, 30 minutes and 7 days are plausible without it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOAL-REMO-004": {
+      "mistakes": {
+        "0": "Thinks of the bonds that break when hair is wet",
+        "1": "Thinks a high pH does the work through salt bonds only",
+        "3": "Thinks hair must be broken along its main protein chain to dissolve"
+      },
+      "defence": "Peptide bonds sound right for dissolving a protein; one must connect depilatories with the same sulfur bonds as a perm",
+      "revision": "c3ea577b49fa46df4027322422588435c6c170710fa899bf482707b49a9f3732",
+      "novice": "knowledge",
+      "rule": "Must know depilatories break disulfide bonds in keratin.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-NAL-010": {
+      "mistakes": {
+        "0": "Thinks a last spray keeps the tub disinfected",
+        "2": "Thinks the tub must be washed after the chemical",
+        "3": "Thinks the chemical must always be rinsed off"
+      },
+      "defence": "Rinsing off a chemical feels like common sense and is a strong lure; the listed order has to be known",
+      "revision": "b1b66d9d2cdb4bb9bc4282ff8ff4e89c3bc931e577764dab812caf976f4f7c83",
+      "novice": "knowledge",
+      "rule": "Must know whether the Alabama rule follows the drained soak with a clean water rinse or with drying; both are sensible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-ALNAIL-002": {
+      "mistakes": {
+        "0": "Thinks a callus must be treated down to the layer where it forms",
+        "1": "Knows it is an upper layer but not which one is outermost",
+        "2": "Knows this layer is found in thick foot skin and thinks the work ends there"
+      },
+      "defence": "The lucidum is linked with the thick skin of the sole, which makes it tempting; four Latin names give no hint of depth",
+      "revision": "10a66e22bbdf153a3f060a904784f2acf62d40515b9f6c985667ea38557dd7c9",
+      "novice": "knowledge",
+      "rule": "One has to know that the stratum corneum is the outermost dead layer where callus forms; the four stratum names give no clue without the layer order.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-ALNAIL-003": {
+      "mistakes": {
+        "0": "Mixes up the permitted monomer with the banned one",
+        "1": "Thinks flammable alcohol may not be kept in a shop",
+        "3": "Thinks strong nail glue is the banned product"
+      },
+      "defence": "Ethyl and methyl methacrylate differ by one syllable; the reader must know which of the two monomers is prohibited",
+      "revision": "c77030c909937328437032ecb1cded8d95cecdc50d088b809a16d71143cfe02b",
+      "novice": "knowledge",
+      "rule": "Must know MMA is the banned monomer as opposed to EMA.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOAL-ALNAIL-004": {
+      "mistakes": {
+        "0": "Thinks the porous stone is barred by name because it cannot be disinfected",
+        "1": "Confuses the abrasive paddle with a grater type file",
+        "3": "Thinks single-use files are barred rather than thrown away"
+      },
+      "defence": "",
+      "revision": "6ed851c589c4322ea646679e25da333d16876d64d1496d98890aea6d3da23755",
+      "novice": "knowledge",
+      "rule": "Must know Alabama bans rasps; a rasp looks the harshest so a beginner may lean to it, but foot paddle is an equally plausible banned tool.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-NAIL-001": {
+      "mistakes": {
+        "1": "Thinks the raised plate is an overgrown one",
+        "2": "Thinks damage from an extension is always splitting",
+        "3": "Knows only that the word describes a nail problem and not that it means biting"
+      },
+      "defence": "All four names start alike, and onychorrhexis also follows nail damage; the ending that means loosening has to be known",
+      "revision": "567d5199f601cf7c7b71b12b74959c9816c9aca6e75f4865851ad058df76337f",
+      "novice": "knowledge",
+      "rule": "Must know the term onycholysis among onych- words.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOAL-NAIL-002": {
+      "mistakes": {
+        "1": "Confuses it with the plasticizer",
+        "2": "Confuses it with the ultraviolet absorber",
+        "3": "Confuses it with the solvent"
+      },
+      "defence": "",
+      "revision": "3f13cc2aeb5bf862b9aec61a0d80db0a5165e210e3be33e2980dd06e14de215c",
+      "novice": "knowledge",
+      "rule": "Must know nitrocellulose is the film former versus plasticizer or solvent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOAL-NAIL-003": {
+      "mistakes": {
+        "0": "Uses the time for a fingernail",
+        "1": "Thinks that a damaged toenail needs several years",
+        "2": "Thinks nails grow about as fast as hair"
+      },
+      "defence": "Four to six months is right for a fingernail and an easy slip; the slower growth of toenails has to be known",
+      "revision": "73bb864d040cb91463a2c24159d43f270154fa860e93f2b51538573c5c07a6a8",
+      "novice": "knowledge",
+      "rule": "Must know toenails take about 12 to 18 months to regrow.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOAL-NAIL-004": {
+      "mistakes": {
+        "1": "Thinks filing with the growth means along the length of the nail",
+        "2": "Reverses the stroke",
+        "3": "Files as people do at home, back and forth"
+      },
+      "defence": "Sawing back and forth is what most people do, and center to corners sounds equally neat; the reason lies in how nails split",
+      "revision": "d178a620d45b9aa1647808c29ceaab26324ee7616cb61c78480044b900281ad9",
+      "novice": "knowledge",
+      "rule": "Must know nails are filed from the corners to the center; the back-and-forth option can be dropped, leaving the direction to know.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

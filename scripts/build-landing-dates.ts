@@ -25,20 +25,20 @@
 import { execFileSync } from "child_process";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "fs";
 import { join } from "path";
-import { ALL_EXAMS, examLandingPath } from "@/lib/exams";
+import { translatedLandings, ALL_EXAMS, examLandingPath } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 
 const ROOT = join(__dirname, "..");
 const OUT = join(ROOT, "lib/landingDates.json");
 const LAUNCH_OUT = join(ROOT, "lib/examLaunchDates.json");
 
-/** "@/data/x.json" imports of a bank module, by imported identifier. */
+/** Include ID-keyed translation files alongside full banks. */
 function dataImports(modulePath: string): Map<string, string> {
   const out = new Map<string, string>();
   const file = join(ROOT, modulePath);
   if (!existsSync(file)) return out;
   const src = readFileSync(file, "utf8");
-  for (const m of src.matchAll(/import\s+(\w+)\s+from\s+["']@\/(data\/[^"']+)["']/g)) out.set(m[1], m[2]);
+  for (const m of src.matchAll(/import\s+(\w+)\s+from\s+["']@\/((?:data|i18n)\/[^"']+)["']/g)) out.set(m[1], m[2]);
   return out;
 }
 
@@ -85,7 +85,7 @@ sources.dmv = ["app/dmv-practice-test/page.tsx", "data/questions.json"];
 for (const exam of ALL_EXAMS) {
   const files = [
     ...(exam.variantOf ? [] : landingFile(examLandingPath(exam))),
-    ...Object.values(exam.translations ?? {}).flatMap((tr) => landingFile(tr?.landingPath)),
+    ...translatedLandings(exam).flatMap(([, tr]) => landingFile(tr.landingPath)),
     ...translationFiles(exam.id),
     ...(exam.variantOf ? variantBank(exam.id) : [...dataImports(`lib/banks/${exam.id}.ts`).values()]),
   ];

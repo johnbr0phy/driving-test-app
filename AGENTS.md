@@ -12,17 +12,21 @@ repository. They are the same rules Claude Code follows.
    `.claude/skills/exam-bank/references/wiring.md`. A run that builds several tests also follows
    `.claude/skills/build-tests/SKILL.md`, and `docs/codex-build-tests.md` says how you run one
    (own worktree, ids from John, the fresh-session second review).
-3. **New or changed questions:** after the last edit follow
-   [the source evidence guide](tools/evidence/README.md). For backfills use
-   [verify-banks](.agents/skills/verify-banks/SKILL.md). Never approve your own work.
+3. **Use the original private review for new standalone v1 exams.** Follow the
+   [build guide](docs/codex-build-tests.md#independent-review) through `verify --new`.
+   Check official sources, options alone, beginner shortcuts and blind answers. Commit
+   the generated build summary. This replaces the shared per-item evidence and difficulty
+   steps for those builds. Keep the full [evidence protocol](tools/evidence/README.md)
+   for corrections, state copies, translations, other formats and detailed audits.
+   For backfills use [verify-banks](.agents/skills/verify-banks/SKILL.md). Never approve your own work.
 4. **Push PR branches with `bash scripts/automerge-checks.sh --push`.** Run it from a clean,
    committed worktree for each new or updated PR, including revisions to existing banks. It runs
-   strict source evidence first, then the other checks; a failure leaves the commit local. Do not
+   the applicable review checks first. A failure leaves the commit local. Do not
    retry the same commit on a repeat source denial: verify a different official source or leave the
    affected questions unchanged. Use the no-flag command for checks only. It is the same list of checks
    CI runs. Do not lower a threshold or add your bank to a baseline file to make a check pass.
 
-Run the [blind difficulty review](docs/difficulty.md) for new questions. Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
+For new questions outside the private build flow, run the [blind difficulty review](docs/difficulty.md). Require a fresh novice read, a plausible mistake for each wrong option and an independent investigation of unusually successful guesses. Commit the difficulty record with the bank. Expert agreement alone cannot establish difficulty.
 
 ## Question writing: rules that were broken before
 

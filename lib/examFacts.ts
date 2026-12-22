@@ -45,6 +45,43 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  phcpa: {
+    answer:
+      "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",
+    rows: [
+      { label: "Official format", value: "Six papers, 450 multiple-choice questions in total" },
+      { label: "General pass rule", value: "75% general average with no subject below 65%" },
+      { label: "Practice format", value: "Four mixed tests of 50 questions, scored by number correct" },
+    ],
+    basedOn: "PRC Board of Accountancy Resolution 30 of 2022 and section 16 of Republic Act 9298",
+    source: { name: "PRC Board of Accountancy tables of specifications", url: "https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf" },
+  },
+  praxis5205: {
+    answer:
+      "Praxis Teaching Reading: Elementary (5205) tests how beginning teachers support reading and writing in kindergarten through grade six. ETS allows 150 minutes for 90 selected-response questions and 3 constructed responses. The written responses count for about 25% of the score. Tigertest covers the five selected-response areas only.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Time", value: "150 minutes" },
+      { label: "Selected response", value: "90 questions, about 75% of the score" },
+      { label: "Constructed response", value: "3 questions, about 25% of the score" },
+      { label: "Passing score", value: "Set by the state or licensing agency" },
+    ],
+    basedOn: "the ETS Praxis 5205 Study Companion and 2026-27 Praxis Tests Information Bulletin, checked December 2026",
+    source: { name: "ETS Praxis Teaching Reading: Elementary (5205) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf" },
+  },
+  soap: {
+    answer:
+      "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    rows: [
+      { label: "Questions", value: "30, including unscored pilot questions" },
+      { label: "Time", value: "3 hours" },
+      { label: "Choices", value: "5 per question, with 1 correct answer" },
+      { label: "Scoring", value: "SOA scales exam forms and counts unanswered scored questions as incorrect." },
+      { label: "Reference", value: "SOA provides a standard normal table." },
+    ],
+    basedOn: "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam P syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-p-detail/study" },
+  },
   onmortgage: {
     answer:
       "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",

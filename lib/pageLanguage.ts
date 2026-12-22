@@ -8,7 +8,10 @@
 
 import { getExamV2ByPath } from "@/lib/v2/registry";
 import { DMV_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
-import { examBaseLanguage, examLandingPath, examPracticeLanguages, getExamByPath } from "@/lib/exams";
+import {
+  examBaseLanguage, examLandingPath, examPracticeLanguages, getExamByPath,
+  getExamVariants, translatedLandings, type ExamConfig,
+} from "@/lib/exams";
 import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
 import { REGIONS, regionHomePath, regionOfTest, type Region } from "@/lib/region";
 
@@ -39,18 +42,25 @@ export function isDmvLandingPath(pathname: string): boolean {
 
 const HOME_LANG = new Map(REGIONS.map((r) => [regionHomePath(r.code), r.lang]));
 
-/** The language the page at `pathname` shows its interface in. `chosen` says
+/** Only landing URLs determine the page's language independently of a test pick. */
+export function examLandingLanguage(exam: ExamConfig, pathname: string): TestLanguage | undefined {
+  if (pathname === examLandingPath(exam)) return examBaseLanguage(exam);
+  // A state landing has its own URL below the base landing, with no switcher.
+  if (exam.landingPath && pathname.startsWith(`${exam.landingPath}/`)) return examBaseLanguage(exam);
+  return translatedLandings(exam).find(([, tr]) => tr.landingPath === pathname)?.[0];
+}
+
+/** getExamByPath identifies the family for theming, but each state runs its own bank. */
+export function examForAppPath(family: ExamConfig, pathname: string): ExamConfig {
+  return getExamVariants(family.id).find(v => pathname === v.slug || pathname.startsWith(`${v.slug}/`)) ?? family;
+}
+
+/** Content language, including exam-only landings. `chosen` says
  *  whether `preferred` is the person's own pick or only their country's. */
-export function pageLanguage(pathname: string | null | undefined, preferred: Language, chosen = true): Language {
+export function pageLanguage(pathname: string | null | undefined, preferred: Language, chosen = true): TestLanguage {
   if (!pathname) return preferred;
   const exam = getExamByPath(pathname);
-  if (exam) {
-    // A landing is in the language of its URL.
-    if (pathname === examLandingPath(exam)) return examBaseLanguage(exam);
-    const tr = Object.entries(exam.translations ?? {}).find(([, t]) => t?.landingPath === pathname);
-    if (tr) return tr[0] as Language;
-    return preferred;
-  }
+  if (exam) return examLandingLanguage(exam, pathname) ?? preferred;
   // A native-language v2 exam (Högskoleprovet, the Italian A2 test) runs in
   // its own language on its landing and app pages, like a v1 exam's.
   const v2 = getExamV2ByPath(pathname);
@@ -67,11 +77,6 @@ export function pageLanguage(pathname: string | null | undefined, preferred: Lan
  * whole page runs in the test's language, so picking "Questions in Español"
  * turns the cards, buttons and questions Spanish together. Null elsewhere.
  */
-/** True on a test's own pages, which run in the test's language. */
-export function isTestPagePath(pathname: string | null | undefined): boolean {
-  return testPageLanguage(pathname, "en", {}, null) !== null;
-}
-
 export function testPageLanguage(
   pathname: string | null | undefined,
   preferred: Language,
@@ -79,20 +84,24 @@ export function testPageLanguage(
   dmvState: string | null
 ): TestLanguage | null {
   if (!pathname) return null;
-  const exam = getExamByPath(pathname);
-  if (exam) {
-    const onLanding =
-      pathname === examLandingPath(exam) ||
-      Object.values(exam.translations ?? {}).some((t) => t?.landingPath === pathname);
-    if (onLanding) return null;
+  const family = getExamByPath(pathname);
+  if (family) {
+    if (examLandingLanguage(family, pathname)) return null;
+    const exam = examForAppPath(family, pathname);
     return testLanguageFor(testLanguages[exam.id], examPracticeLanguages(exam), preferred, examBaseLanguage(exam));
   }
   const v2 = getExamV2ByPath(pathname);
-  if (v2?.language && pathname !== v2.landingPath) return v2.language;
+  // Match V2Shell, including exams whose default language is English.
+  if (v2 && pathname !== v2.landingPath) return v2.language ?? "en";
   if (DMV_BASES.some((b) => pathname === b || pathname.startsWith(`${b}/`))) {
     return testLanguageFor(testLanguages.dmv, dmvLanguagesFor(dmvState), preferred, "en");
   }
   return null;
+}
+
+/** True on a test's own pages, which run in the test's language. */
+export function isTestPagePath(pathname: string | null | undefined): boolean {
+  return testPageLanguage(pathname, "en", {}, null) !== null;
 }
 
 /** Route identity wins over a saved country. Shared pages use the chosen country.

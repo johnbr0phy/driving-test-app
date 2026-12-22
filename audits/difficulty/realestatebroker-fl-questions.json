@@ -1,0 +1,1308 @@
+{
+  "author": "builder-realestatebroker-fl",
+  "novice": "novice-realestatebroker-fl",
+  "choices": "choices-realestatebroker-fl",
+  "reviewer": "reader-realestatebroker-fl",
+  "items": {
+    "REBRFL-LIC-001": {
+      "mistakes": {
+        "1": "Takes the 4-year outer limit for a recovery fund claim as the exam window",
+        "2": "Takes the 5-year window for counting sales associate experience as the exam window",
+        "3": "Thinks the course expires after one year, like the one-year look-back on unlicensed activity"
+      },
+      "defence": "Four short year counts, all used somewhere in the license law, with no cue in the stem.",
+      "revision": "67df9459c569f1718863fe177cb5b435ad7f28fa16b1c27e027364e72299b8d9",
+      "novice": "knowledge",
+      "rule": "Must know how long course completion stays valid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-LIC-002": {
+      "mistakes": {
+        "0": "Gives the sales associate prelicensing course hours",
+        "2": "Gives the sales associate postlicensing hours",
+        "3": "Gives the broker postlicensing hours"
+      },
+      "defence": "All four are real Florida course lengths, one for each stage of the two licenses.",
+      "revision": "8f48be1a6352cd83e850bace173b86ec599e4a80abac58ff4c5f0bf26e66f790",
+      "novice": "knowledge",
+      "rule": "Must know the broker prelicensing course length; all hour figures look plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRFL-LIC-003": {
+      "mistakes": {
+        "1": "Confuses first-renewal postlicensing with the 14-hour continuing education of later renewals",
+        "2": "Adds two 14-hour continuing education cycles and rounds, missing that postlicensing has its own cap",
+        "3": "Applies the sales associate postlicensing cap to a broker"
+      },
+      "defence": "Every choice is a real Florida education figure or a near one, and 45 is the sales associate cap.",
+      "revision": "e55ffb238deca340990d8cbabac4097c669048bc190f8330eb6d228529b75744",
+      "novice": "knowledge",
+      "rule": "Must know the broker postlicensing hour figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-LIC-004": {
+      "mistakes": {
+        "0": "Thinks late continuing education cures a missed postlicensing requirement",
+        "1": "Thinks the state grants an interim broker license while education is finished",
+        "2": "Thinks a broker associate license is a step below broker, though it needs full broker qualification"
+      },
+      "defence": "",
+      "revision": "4b125244b8844cf5ee899717ac26b545d1602809c6da1f0e4909cab002f2479c",
+      "novice": "knowledge",
+      "rule": "Must know a void broker can return as a sales associate with 14 hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-LIC-005": {
+      "mistakes": {
+        "0": "Thinks the broker must retake the prelicensing course before the license has expired",
+        "2": "Uses the 12 hours a year figure for voluntarily inactive licenses",
+        "3": "Uses the 14 hours that apply to 12 months or less"
+      },
+      "defence": "14 and 28 hours are both real reactivation figures; the 18 months must be matched to the right band.",
+      "revision": "a1408467247c3db35395dc634cab5f99a9a91c51de028db736daaa80ec760fd7",
+      "novice": "knowledge",
+      "rule": "Must know that involuntary inactivity of more than 12 but under 24 months takes 28 hours of reactivation education rather than 14.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-LIC-006": {
+      "mistakes": {
+        "0": "Thinks only the last six months matter, like the hardship reinstatement window",
+        "1": "Assumes a longer multi-year look-back for unlicensed activity",
+        "3": "Assumes a long background check period applies to unlicensed activity"
+      },
+      "defence": "",
+      "revision": "4563ce7435a5bb33c2be04d5446abb5146283281d68e94b32f3a41676169f583",
+      "novice": "knowledge",
+      "rule": "Must know the look-back period for prior unlicensed brokerage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-LIC-007": {
+      "mistakes": {
+        "1": "Assumes the usual apartment referral credit a landlord advertises is lawful",
+        "2": "Thinks any modest finder's fee below a full commission is allowed",
+        "3": "Confuses the cap with the $100 maximum late renewal fee"
+      },
+      "defence": "",
+      "revision": "67e6094123c7a3ff4f20e463fd12c2e9af0e820560fad7e064df116ce6bef875",
+      "novice": "knowledge",
+      "rule": "Must know the dollar cap on tenant referral fees.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-LIC-008": {
+      "mistakes": {
+        "0": "Thinks the exemption covers only transient vacation rentals",
+        "1": "Thinks the exemption is limited to seasonal rentals",
+        "2": "Confuses the rental term with the two-year license period"
+      },
+      "defence": "Four ordinary rental lengths, and the shorter ones fit the idea of a narrow exemption.",
+      "revision": "f6b66825ebd321445b87be693f52d27cce42795d8dc27d43037c49c8cb29dd98",
+      "novice": "knowledge",
+      "rule": "Must know the unlicensed salaried condo manager exemption covers rentals of no more than 1 year; 30 days, 6 months and 2 years are all plausible caps.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-OFF-001": {
+      "mistakes": {
+        "0": "Thinks a Florida broker must always keep an office inside the state",
+        "2": "Confuses the duty with the consent to service of process asked of nonresidents",
+        "3": "Thinks an out-of-state office must be bonded to protect customers"
+      },
+      "defence": "",
+      "revision": "a9005cd4ad3b391db335b18e9b2ce3dcbdae975a982e94c465e25ea98b7d65f2",
+      "novice": "knowledge",
+      "rule": "Must know the out-of-state office registration requires a written agreement to cooperate with investigations; resident agent and bond are equally plausible to a novice.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRFL-OFF-002": {
+      "mistakes": {
+        "0": "Thinks Properties is harmless because it does not say brokerage",
+        "1": "Thinks Associates is allowed because team members are sales associates",
+        "3": "Thinks a team may use Realty when its broker is licensed"
+      },
+      "defence": "",
+      "revision": "b7340ab9e231d668d56129afac64e42b2582bb6846383b4ba557ecabff53851c",
+      "novice": "knowledge",
+      "rule": "Must know which business words are banned in team names; Group is not distinguishable without that list.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRFL-OFF-003": {
+      "mistakes": {
+        "1": "Ties the team record to the two-year license renewal",
+        "2": "Thinks team rosters follow a quarterly business report cycle",
+        "3": "Thinks a yearly roster review is enough"
+      },
+      "defence": "Four standard intervals, and longer ones feel more natural for a roster.",
+      "revision": "b46cf7b1e72fdb4c1f70ff66df68bf87e3e4060128d977268a91a60ff9acee6a",
+      "novice": "knowledge",
+      "rule": "Must know how often team member records must be updated.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-OFF-004": {
+      "mistakes": {
+        "0": "Thinks a branch registration moves with the office",
+        "2": "Confuses a new location with reopening the original branch, which needs no extra fee",
+        "3": "Treats a relocated branch like a licensee's mailing address change"
+      },
+      "defence": "Transfer, no-fee registration and an address change are all common office rules, and the no-fee result exists for reopening the first branch. The rule must be known.",
+      "revision": "f9e934850184a57d4acd7d11752b7e1a31ceac70f52230193295c4e36e67f9a1",
+      "novice": "knowledge",
+      "rule": "Must know whether Florida transfers a branch registration or charges a new fee for the replacement office; 'new fee' and 'address change' are equally tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRFL-OFF-005": {
+      "mistakes": {
+        "0": "Assumes the common 30-day notice period applies",
+        "1": "Uses the 60 days a temporary broker may stay registered",
+        "2": "Uses the 7 days for surrendering a license on taking corporate office"
+      },
+      "defence": "",
+      "revision": "bc0efc9b5e68af21992f67287cb0f85fa290d36ea716732174ce6e14761b785a",
+      "novice": "knowledge",
+      "rule": "Must know the 14 calendar day limit for filling a sole broker vacancy; 7, 30 and 60 are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-OFF-006": {
+      "mistakes": {
+        "0": "Thinks one qualifying broker is enough for a partnership",
+        "1": "Mixes up limited partners, who invest, with the partners who manage",
+        "3": "Applies the general partnership rule to a limited partnership"
+      },
+      "defence": "One managing partner and all partners are both sensible guesses; the answer depends on the limited partnership clause.",
+      "revision": "737d8aec586304c418848f5d1676431f0fb63fc95a63f221e1954deb6796a173",
+      "novice": "knowledge",
+      "rule": "Must know which partners in a brokerage limited partnership need broker licenses; all partners is a live alternative.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRFL-OFF-007": {
+      "mistakes": {
+        "1": "Uses a disclosure-level ownership share as control",
+        "2": "Uses a 25 percent substantial-owner test from other fields",
+        "3": "Thinks control always needs a majority of the stock"
+      },
+      "defence": "",
+      "revision": "7734a5453aa48bd597c17da0584e90419ce8e20a2da38e3fc2b332aeb37d1d31",
+      "novice": "knowledge",
+      "rule": "Must know the Florida control threshold for voting stock (more than 40 percent or the statutory figure); 10, 25 and 50 percent are all familiar thresholds.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-OFF-008": {
+      "mistakes": {
+        "0": "Thinks one mention in the site footer satisfies the advertising rule",
+        "2": "Thinks the firm name must follow each listing picture",
+        "3": "Thinks the name must head every page as a banner"
+      },
+      "defence": "",
+      "revision": "35b8fa629f97c1694c741458b3efae2fb865d9697d7fe0e09233e83ca9eaa9a0",
+      "novice": "knowledge",
+      "rule": "Must know the required placement of the firm name on websites; all placements sound reasonable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRFL-OFF-009": {
+      "mistakes": {
+        "0": "Applies the full refund that is due only for an inaccurate list",
+        "1": "Gives the 25 percent the broker keeps",
+        "3": "Thinks the fee is split evenly"
+      },
+      "defence": "",
+      "revision": "5bc29b46b663578aad1763bb49cc2370d0ef135192fe89b32d274720814dd362",
+      "novice": "knowledge",
+      "rule": "Must know the refund share when the list is accurate but no rental is found.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-OFF-010": {
+      "mistakes": {
+        "1": "Confuses the deadline with a 10-day mailing address notice",
+        "2": "Confuses it with the 21 days allowed to ask for a hearing on an agency action",
+        "3": "Assumes the common 30-day notice period applies"
+      },
+      "defence": "",
+      "revision": "d51232ddce893cad457a37004942dd72f54f607df3082307ea83cc2e43ec883c",
+      "novice": "knowledge",
+      "rule": "Must know the Florida deadline for surrendering the old license on becoming an officer elsewhere; four bare day counts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-MGT-001": {
+      "mistakes": {
+        "0": "Reports in the year earned, which is the accrual method",
+        "1": "Reports only when the check is physically collected",
+        "2": "Thinks income can be split between the year earned and the year collected"
+      },
+      "defence": "Each year in the stem is a choice. Picking 2025 needs the constructive receipt rule, not the earning or collection date.",
+      "revision": "8090ba28f8f33f64be3796085a9f0480e69ffe9194750d818485d3d1281e5331",
+      "novice": "knowledge",
+      "rule": "Must know the constructive receipt rule: a check available in December 2025 is 2025 income for a cash-method taxpayer even if collected in 2026.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-MGT-002": {
+      "mistakes": {
+        "0": "Applies the common law control test to a statutory nonemployee",
+        "2": "Thinks status can be split by activity",
+        "3": "Thinks part-time work decides the status"
+      },
+      "defence": "Set hours point a beginner to employee status. The key needs the statutory test, which ignores schedule control.",
+      "revision": "e825e0fc2fbfa4b86bb6da522b3989fe974a95c843f290a9e4a4d0341a0d478a",
+      "novice": "knowledge",
+      "rule": "Must know the federal statutory nonemployee rule for licensed real estate agents (commission pay plus written contract), which set hours do not override; common sense about control points the other way.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRFL-MGT-003": {
+      "mistakes": {
+        "0": "Gives the associate's 60 percent share",
+        "1": "Takes 40 percent of the whole commission and forgets the buyer's broker",
+        "3": "Stops after paying the buyer's broker"
+      },
+      "defence": "",
+      "revision": "a9c645baba102888ac41b55117b824b22867497b1f5fba307a8f2b4eff51b4a1",
+      "novice": "knowledge",
+      "rule": "Must chain the splits correctly; every amount is a plausible slip.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-MGT-004": {
+      "mistakes": {
+        "0": "Uses the five-year period that applied to start-up costs before the law changed",
+        "1": "Uses the 39-year depreciation period for a commercial building",
+        "2": "Uses the seven-year depreciation class for office furniture"
+      },
+      "defence": "Each period is a real federal tax recovery period and nothing in the stem favors 180. The start-up cost rule must be known.",
+      "revision": "c3b1bc807b1716674364dd8ea9dac400c8deeeeaa1a4aa1dfecea90831d7bcc7",
+      "novice": "knowledge",
+      "rule": "Must know start-up costs above the first-year allowance are amortized over 180 months.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-MGT-005": {
+      "mistakes": {
+        "1": "Restarts the ordinary 5-year period when the lawsuit ends",
+        "2": "Thinks one year after judgment is enough",
+        "3": "Takes the three years between the 5-year minimum and the eight years elapsed as the time left"
+      },
+      "defence": "The general 5-year rule draws anyone who knows only that, and the stem's eight years does not point to 2.",
+      "revision": "6ebc80c4fb1df0a51ef7221b9c9445cc386d88e442fbc477dd1a461d5bd21e9e",
+      "novice": "knowledge",
+      "rule": "Must know Florida's litigation extension: records used in litigation are kept at least 2 years after the case or appeal ends, and never less than 5 years overall. The signing was 8 years ago, so the 5-year floor has passed. The stem and the order of the values give no shortcut, and 5 years tempts anyone who knows only the general rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-MGT-006": {
+      "mistakes": {
+        "0": "Thinks a line on the closing statement is timely disclosure",
+        "2": "Thinks nothing needs disclosing until money is received",
+        "3": "Thinks a post-closing accounting cures the rebate"
+      },
+      "defence": "",
+      "revision": "13ad6aa5336e04a24a9cfe9424a33e8ca3991178388effc6b71fbacf2e0caf41",
+      "novice": "knowledge",
+      "rule": "Must know rebate disclosure is required before the order; at or before closing is tempting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-ESC-001": {
+      "mistakes": {
+        "0": "Gives the limit for a sales escrow account",
+        "1": "Knows management accounts allow more than the $1,000 sales limit but underestimates how much more",
+        "3": "Thinks only a small bank service charge float is allowed"
+      },
+      "defence": "The $1,000 sales account limit is a real and better known figure, so the two account types must be told apart.",
+      "revision": "a701dd64c6af927a55b6883471eec97702256a638435679d0ac8743b103e4d9d",
+      "novice": "knowledge",
+      "rule": "Must know the cap on broker funds in a property management escrow account.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-ESC-002": {
+      "mistakes": {
+        "0": "Thinks the fix may wait until the second monthly reconciliation after the error",
+        "1": "Uses the three business days for depositing funds",
+        "2": "Uses the 15 business days for reporting conflicting demands"
+      },
+      "defence": "",
+      "revision": "9dc1d8d1c4a4ebfcc3c58c8181af1fb0c00d4634a55959fc06d60ea3c0ff6563",
+      "novice": "knowledge",
+      "rule": "Must know the correction window for an escrow reconciliation error with no shortage.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-ESC-003": {
+      "mistakes": {
+        "1": "Uses the 10 business days for reporting that a dispute settled or went to court",
+        "2": "Uses the 15 business days for the first notice of conflicting demands",
+        "3": "Uses the 90-day limit for mediation"
+      },
+      "defence": "",
+      "revision": "956b966493d588bf9eac9a712c2b33fa627d8281294e2110faa913fb53bbd0ed",
+      "novice": "knowledge",
+      "rule": "Must know the business-day limit after the commission declines to issue an order.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-ESC-004": {
+      "mistakes": {
+        "0": "Knows mediation outlasts the 30-day start of a procedure but thinks only one more month is added",
+        "1": "Thinks mediation may run for six months",
+        "3": "Uses the 30 business days for starting a settlement procedure"
+      },
+      "defence": "",
+      "revision": "968d5ea5e646bc7877cca832fd48039ab9a4d91781ce0650c4e7f9425d8ed1b1",
+      "novice": "knowledge",
+      "rule": "Must know how long mediation may run.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-ESC-005": {
+      "mistakes": {
+        "1": "Thinks any good-faith change in the buyer's life excuses notice",
+        "2": "Thinks an unsatisfactory inspection is one of the statutory exceptions",
+        "3": "Thinks a seller's default always frees the broker from the dispute procedure"
+      },
+      "defence": "An inspection complaint and a seller default are also common contract exits, and the stem names all three clauses. Only the statute singles out the financing clause.",
+      "revision": "6890a81c5e42cb084c14f9becc028c5dc6d2ad6a652a21dd806938dd145660ef",
+      "novice": "knowledge",
+      "rule": "Must know that good-faith failure to meet the financing clause allows a refund without notifying the commission. Financing is a mild hunch as the reason outside the buyer's control, but a missed seller repair deadline looks just as fair a ground.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-ESC-006": {
+      "mistakes": {
+        "0": "Uses the next business day rule for an associate delivering a deposit",
+        "1": "Uses the three business days for a broker to deposit funds",
+        "2": "Assumes a five-business-day follow-up period"
+      },
+      "defence": "",
+      "revision": "f93b62855b14ff02d4517b736336b1b3090093a4203a6c8270722bd50c7e28d3",
+      "novice": "knowledge",
+      "rule": "Must know the business-day limit to request written deposit verification.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-ESC-007": {
+      "mistakes": {
+        "0": "Counts the day of receipt as the first business day",
+        "2": "Starts the count when the broker gets the deposit on Tuesday",
+        "3": "Applies the associate's next-business-day deadline to the bank deposit"
+      },
+      "defence": "Counting from the wrong day gives Wednesday, Friday or Tuesday. It needs both the constructive receipt rule and the three-business-day count.",
+      "revision": "7c8d18d6888d8426b3a2c021ee5476fa51f83fd6e719c01ad39d99ba4f99c476",
+      "novice": "knowledge",
+      "rule": "Must know the broker has until the end of the third business day after the associate receives the deposit (Thursday); the Tuesday handoff to the broker does not show it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-ESC-008": {
+      "mistakes": {
+        "0": "Thinks only the owner of a single rental is exempt",
+        "1": "Thinks exemption reaches mid-size landlords",
+        "3": "Confuses it with the four-unit test for residential property"
+      },
+      "defence": "Four similar small thresholds are offered, and the usual four-unit test pulls toward the wrong one.",
+      "revision": "229f9a827fb12704632f13da4b3384f022bea3898af5f7d4205f638950d356f0",
+      "novice": "knowledge",
+      "rule": "Must know the dwelling unit threshold below which landlords are exempt from the deposit holding notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-ESC-009": {
+      "mistakes": {
+        "0": "Gives the share the landlord may keep",
+        "1": "Thinks interest is split evenly",
+        "2": "Thinks the landlord may keep only a small handling share"
+      },
+      "defence": "The choices include the landlord's share and an even split, and nothing in the stem points to 75.",
+      "revision": "2dd327a34e0505c401bb2989146be0693b1775f6ec478c1c4c8d0805c3a0622f",
+      "novice": "knowledge",
+      "rule": "Must know the tenant's minimum share under the average-rate method.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-ESC-010": {
+      "mistakes": {
+        "0": "Subtracts the brokerage money from the deposits",
+        "2": "Adds the brokerage money, giving the bank balance",
+        "3": "Leaves out the last deposit"
+      },
+      "defence": "Adding or subtracting the $600 gives two other choices, so the definition of trust liability is needed.",
+      "revision": "cc0fd65d2ea73fbeeddda3f71b454602cf58b93b15016375f2a09e17aaf278d2",
+      "novice": "knowledge",
+      "rule": "Must know brokerage funds are excluded from trust liability; 26,100 is a live trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-DIS-001": {
+      "mistakes": {
+        "1": "Uses the five-year limit for filing a complaint",
+        "2": "Thinks suspension lasts at most one license period",
+        "3": "Assumes a three-year ceiling before revocation is needed"
+      },
+      "defence": "",
+      "revision": "3b1a4f81c14e4569ae3a19a3c869985faaa5629663e9d710dc134f06289829e9",
+      "novice": "knowledge",
+      "rule": "Must know the maximum suspension length.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRFL-DIS-002": {
+      "mistakes": {
+        "0": "Assumes a ten-day report like other short notices",
+        "1": "Uses the 14-day period for a broker vacancy",
+        "3": "Thinks notice may wait for sentencing about three months later"
+      },
+      "defence": "Four plausible notice periods, with 14 days used elsewhere in the rules. Nothing in the stem favors 30.",
+      "revision": "d52fd0913bcdf6d6d0fc9dd6d3aca8dd1baf9a63f2fe526b149c0d9ab14b83da",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day written notice period for a plea or conviction; 10 and 14 days are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-DIS-003": {
+      "mistakes": {
+        "0": "Uses the two-year limit for a recovery fund claim",
+        "1": "Uses a tax-style seven-year record period",
+        "2": "Uses the one-year look-back for unlicensed activity"
+      },
+      "defence": "Two years and one year are real limits elsewhere in the same chapter, so 5 must be known.",
+      "revision": "69d61a4293754f74d92fbaab233eea3e6bd96d819a2f3df6320f7a4353604291",
+      "novice": "knowledge",
+      "rule": "Must know the 5-year limit for filing an administrative complaint.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-DIS-004": {
+      "mistakes": {
+        "0": "Assumes a longer period of six weeks for a formal defense",
+        "2": "Thinks the reply is due within one business week",
+        "3": "Confuses it with the 10-day wait before notifying an employer"
+      },
+      "defence": "",
+      "revision": "38c7da8db423412b018f7a54f69f077159ec77703ab56daa0d6014e0c144f9c5",
+      "novice": "knowledge",
+      "rule": "Must know the 20-day response period after service of a complaint.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-DIS-005": {
+      "mistakes": {
+        "1": "Confuses a citation with a nondisciplinary letter of guidance",
+        "2": "Thinks silence sends the case to a formal hearing",
+        "3": "Thinks an ignored citation lapses"
+      },
+      "defence": "A formal hearing after silence is just as natural a guess. The final order effect is specific to the citation statute.",
+      "revision": "dec30801880712df767a0c6c336052e148e30a4b81f409c731950c3bdfe87536",
+      "novice": "knowledge",
+      "rule": "Must know an uncontested citation becomes a final order; a formal complaint is a plausible alternative.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-DIS-006": {
+      "mistakes": {
+        "0": "Adds the two judgments and ignores the transaction cap",
+        "1": "Uses the lifetime cap for one licensee",
+        "3": "Thinks only the first judgment is payable"
+      },
+      "defence": "All amounts arise from the facts or the fund law, and $80,000 and $40,000 follow naturally from the stem. The per-transaction cap must be known.",
+      "revision": "a6a958be31e3326f6924303e4f4326df90b3cfa1856ff146a8859b9fdcfc7eed",
+      "novice": "knowledge",
+      "rule": "Must know the per-transaction recovery fund cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-DIS-007": {
+      "mistakes": {
+        "0": "Thinks the fund covers harm by anyone acting in real estate",
+        "1": "Thinks the firm's registration makes its judgments payable",
+        "2": "Thinks an LLC brokerage counts because it is registered"
+      },
+      "defence": "Corporate and LLC brokerages look like the natural defendants, and only the fund statute excludes them.",
+      "revision": "5cfbaa5b2247901c4347758e81cb56963b583819ba8e2e40f11fa3f6aca5a629",
+      "novice": "knowledge",
+      "rule": "Must know recovery fund claims require a judgment against an individual licensee, not an entity.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-DIS-008": {
+      "mistakes": {
+        "0": "Thinks the party paid the deposit must indemnify the broker",
+        "2": "Thinks the closing company insures escrow disputes",
+        "3": "Thinks the court registry that takes interpleaded money covers the loss"
+      },
+      "defence": "",
+      "revision": "1b82685ed886bb77354e6e4af040d9b9e4d1ff79c40814e6ee8ec6907ab9bb88",
+      "novice": "knowledge",
+      "rule": "Must know the recovery fund can reimburse a broker who followed a disbursement order; the deposit recipient is a tempting choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-DIS-009": {
+      "mistakes": {
+        "1": "Uses the first-degree misdemeanor for rental list violations",
+        "2": "Thinks it is only an administrative matter",
+        "3": "Uses the felony for operating with no license"
+      },
+      "defence": "Four penalty grades from the same subject are offered, and first-degree and felony grades apply to nearby offenses.",
+      "revision": "1a2fe898cf8ea3791a52977ced860c829b40b2b9c0f363d77aa84ad9e8b1759e",
+      "novice": "knowledge",
+      "rule": "Must know the penalty level chapter 475 gives this violation; the four penalty classes are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-VAL-001": {
+      "mistakes": {
+        "0": "Divides potential rent by price",
+        "2": "Divides effective gross income by price and skips expenses",
+        "3": "Subtracts expenses but skips vacancy"
+      },
+      "defence": "",
+      "revision": "04cb27ac9c0fdc9585c50589e337d5c6e78d47b36a72ffb94a79b78d064350a5",
+      "novice": "knowledge",
+      "rule": "Must know the overall rate is NOI over price: deduct vacancy and operating expenses from potential rent, then divide; each other figure comes from a plausible skipped step.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRFL-VAL-002": {
+      "mistakes": {
+        "0": "Turns 40 years into a 4 percent recapture rate",
+        "1": "Subtracts recapture from the return",
+        "2": "Leaves out recapture"
+      },
+      "defence": "",
+      "revision": "0f301ae204d060541045f8d675803f4d78180536d8cf7ce12769e3d2fd630598",
+      "novice": "knowledge",
+      "rule": "Must know to add a 2.5 percent recapture rate (100/40) to the 9 percent return.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-VAL-003": {
+      "mistakes": {
+        "0": "Uses the actual age of 20 years over a 60-year life",
+        "1": "Divides effective age by remaining life",
+        "3": "Uses actual age over remaining life"
+      },
+      "defence": "",
+      "revision": "2874ca7960253ce1e4b6dc5ddfc0bf898fc3bb7a64daca1d5624544dee7512fb",
+      "novice": "knowledge",
+      "rule": "Must know straight-line depreciation uses effective age over effective age plus remaining economic life, not actual age.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-VAL-004": {
+      "mistakes": {
+        "0": "Deducts only the depreciation from the sale price",
+        "1": "Deducts cost new without depreciation",
+        "2": "Gives the depreciated value of the improvements"
+      },
+      "defence": "",
+      "revision": "756201f77886a5506894190a23405207e5c6918a15058c2b2b0e4bd81821fc65",
+      "novice": "knowledge",
+      "rule": "Must know abstraction subtracts depreciated building cost (cost new less accrued depreciation) from the sale price to leave land value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-VAL-005": {
+      "mistakes": {
+        "0": "Deducts all three items",
+        "1": "Deducts the mortgage payments as an operating cost",
+        "2": "Deducts tax depreciation as an operating cost"
+      },
+      "defence": "The figures differ only by which items count as operating expenses; knowing that debt service and tax depreciation are excluded is the tested skill.",
+      "revision": "ab2a5efd746301b9f27f8a3dc7fa3fb1e4fecb1a4abedae7a35c5651aacc7e7a",
+      "novice": "knowledge",
+      "rule": "Must know net operating income deducts operating costs only, not mortgage payments or tax depreciation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-VAL-006": {
+      "mistakes": {
+        "1": "Stops at the building value",
+        "2": "Capitalizes all the income at the building rate",
+        "3": "Capitalizes all the income at the land rate"
+      },
+      "defence": "Each figure is a stage or slip in the residual technique; reaching the key takes four ordered steps.",
+      "revision": "05d037dbb35bba6f86423cbaffaaf7a975ff481af64c402f2d360ea58bc47e8e",
+      "novice": "knowledge",
+      "rule": "Must know the building residual steps: take land income out of NOI, capitalize the rest at the building rate, then add land value back.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-VAL-007": {
+      "mistakes": {
+        "0": "Subtracts both differences",
+        "2": "Reverses both signs",
+        "3": "Adds both differences"
+      },
+      "defence": "Every sign combination is offered, so the learner must know to adjust the comparable and in which direction.",
+      "revision": "63c0f64f891ce5a31c820bb0432d7d2b5cec98d833ca52dc07609665c2e9478a",
+      "novice": "knowledge",
+      "rule": "Must know to adjust the comparable down for its better view and up for the missing garage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-VAL-008": {
+      "mistakes": {
+        "1": "Uses rent after expenses for both houses (200 x $1,350)",
+        "2": "Takes the multiplier from rent after expenses, then applies it to gross rent (200 x $1,800)",
+        "3": "Applies the gross multiplier to the subject's rent after expenses (160 x $1,350)"
+      },
+      "defence": "The expense figures are given for both houses and every net-rent route leads to another choice, so the learner must know that the multiplier uses gross rent.",
+      "revision": "5ea6b47760c1be508d138d140193bb6e05a7f7ce56d8b4779cb7a423a6191956",
+      "novice": "knowledge",
+      "rule": "Must know the rent multiplier uses gross monthly rent and ignores costs: 240,000/1,500 = 160, times 1,800 = 288,000; 270,000 is the net-of-costs trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-VAL-009": {
+      "mistakes": {
+        "0": "Adds land to cost new and ignores depreciation",
+        "1": "Subtracts land value from cost new",
+        "3": "Forgets to add the land"
+      },
+      "defence": "The choices are the same data with one step left out or reversed, so the cost approach must be worked.",
+      "revision": "6ed996935fae2d9ec1efafb643d663d02876db5055cfb866195a33b875bac475",
+      "novice": "knowledge",
+      "rule": "Must know age-life depreciation and add land back.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-AGY-001": {
+      "mistakes": {
+        "0": "Forgets the ten-acre limit on farm property",
+        "1": "Thinks any building people live in is residential",
+        "2": "Thinks any small vacant lot counts whatever its use"
+      },
+      "defence": "",
+      "revision": "5324eb352c9e3e92e4dfab56a43c8e07ac231394cbfc141bc4e127864e824941",
+      "novice": "knowledge",
+      "rule": "Must know the residential definition including vacant land zoned or intended for four units or fewer and farms of 10 acres or less.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-AGY-002": {
+      "mistakes": {
+        "0": "Thinks a rental building is always commercial",
+        "2": "Thinks farm land is always outside the residential definition",
+        "3": "Thinks wealthy parties alone are enough"
+      },
+      "defence": "",
+      "revision": "5bac51ff39a1a6ee1b3a20b01df65fea68e4e49354e97f56d95954dadf83144f",
+      "novice": "knowledge",
+      "rule": "Must know designated sales associates are limited to nonresidential deals and that small farms and up to four units are residential.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-AGY-003": {
+      "mistakes": {
+        "0": "Applies the transaction broker duty to present offers",
+        "1": "Applies the transaction broker's limited confidentiality",
+        "3": "Applies the skill, care and diligence duty to everyone"
+      },
+      "defence": "",
+      "revision": "60609b11f4fa77e57c823229bf2dcec18b819d16358efe5cfc166b49f8b3420e",
+      "novice": "knowledge",
+      "rule": "Must know which duties survive with no brokerage relationship.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-AGY-004": {
+      "mistakes": {
+        "1": "Thinks helping a seller creates full fiduciary agency",
+        "2": "Thinks working with both sides makes a lawful dual agent",
+        "3": "Thinks nothing in writing means no relationship"
+      },
+      "defence": "Single agency and no relationship are the usual rules a beginner expects. Only the Florida presumption gives transaction brokerage.",
+      "revision": "4a41a98d43dda364977934318145064e2d11cfc1a52b88d71fc785af70207469",
+      "novice": "knowledge",
+      "rule": "Must know Florida presumes transaction brokerage; 'no brokerage relationship' is a tempting reading of nothing in writing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRFL-AGY-005": {
+      "mistakes": {
+        "0": "Uses the 20-year limit for a mortgage with no recorded maturity",
+        "1": "Assumes a 50-year title search period",
+        "2": "Uses the seven years for adverse possession"
+      },
+      "defence": "",
+      "revision": "3f515a4d9956c2f386c2d80be2cd8ec9f7c4e392ef913be9b68901590950a696",
+      "novice": "knowledge",
+      "rule": "Must know the root-of-title period under the marketable title law.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-AGY-006": {
+      "mistakes": {
+        "0": "Adds the notary to the two witnesses",
+        "2": "Thinks notarizing replaces witnesses",
+        "3": "Thinks one witness besides the notary is enough"
+      },
+      "defence": "",
+      "revision": "9459bed118060f2fb4bea9ce60d340784f9281f76ef42f0bddcbcd44a8d43708",
+      "novice": "knowledge",
+      "rule": "Must know Florida requires two witnesses.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CON-001": {
+      "mistakes": {
+        "0": "Thinks it works like a construction lien on the property sold",
+        "1": "Thinks it reaches other land of the owner",
+        "3": "Thinks the broker can claim the escrowed deposit"
+      },
+      "defence": "",
+      "revision": "a283b2a54aba1573ff86496e62fbc086fe4d9bf4886f9a02a3c530b8634b62a4",
+      "novice": "knowledge",
+      "rule": "Must know the commercial sales lien attaches to net proceeds, not the property.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-CON-002": {
+      "mistakes": {
+        "1": "Confuses it with a 45-day construction lien notice",
+        "2": "Uses the 90 days for leasing commissions",
+        "3": "Uses the owner's 5 days to dispute the commission"
+      },
+      "defence": "5, 30 and 90 days are all periods in the commission lien law, so the sales notice rule must be known.",
+      "revision": "913c50441fa8efe94122beb01218b1ea1116627609cfb35aeda55daafb23f206",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for delivering the commercial commission lien notice when closing is distant; the day counts are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-CON-003": {
+      "mistakes": {
+        "0": "Thinks it is a personal property lien on business assets",
+        "2": "Applies the rule for a landlord who owes the commission",
+        "3": "Thinks it follows the rent stream like the sales lien follows proceeds"
+      },
+      "defence": "The landlord's title is the usual target of a property lien. The tenant-owes rule must be known.",
+      "revision": "dd09e8688a9f78a33b81fcbaf3de55f50f4241e082ea3910b8f7bb30da2a9841",
+      "novice": "knowledge",
+      "rule": "Must know that for an unpaid leasing commission owed by the tenant the lien attaches to the leasehold; the stem's 'tenant owes' narrows it to two choices but equipment versus leasehold still needs the lien rule.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRFL-CON-004": {
+      "mistakes": {
+        "0": "Uses the one-year life of a construction lien",
+        "1": "Uses the five-year general contract limitation period",
+        "2": "Uses the automatic renewal commission period"
+      },
+      "defence": "",
+      "revision": "80b09533924fc8d04f29a8e4896eef2355ee8c8b2b05c75030c648ef58dcb9b4",
+      "novice": "knowledge",
+      "rule": "Must know the expiry of a recorded commission lien notice without foreclosure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-CON-005": {
+      "mistakes": {
+        "0": "Thinks the lien follows the commission split",
+        "1": "Thinks anyone owed part of the commission may lien",
+        "3": "Thinks procuring the buyer creates the lien right"
+      },
+      "defence": "Named in the agreement looks precise, but an associate who found the buyer or a licensee owed a share is an equally natural guess. The lien act has to be known.",
+      "revision": "08046a906ef22a783803ad2e7b8a87fa8957eaa1948b6d1486522e0d66e275f6",
+      "novice": "knowledge",
+      "rule": "Must know only the broker named in the agreement holds the lien, not the procuring associate.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRFL-CON-006": {
+      "mistakes": {
+        "1": "Thinks the broker gets a few months of slack because the listing runs for years",
+        "2": "Treats it like the 30-day notice deadline for a commercial sales commission",
+        "3": "Assumes a 45-day start period like construction notice deadlines"
+      },
+      "defence": "Four round day counts with no cue in the stem; the residential loan alternative agreement statute must be known.",
+      "revision": "7ed6bf23ee18c067c21fe4b7159a91171bb6dd3dbbac23f9cfb0d559c6d91051",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for listing services to begin under the paid listing option rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-CON-007": {
+      "mistakes": {
+        "0": "Uses the condominium resale period",
+        "2": "Assumes a ten-day rescission period",
+        "3": "Uses the 15 days for a developer condominium sale"
+      },
+      "defence": "",
+      "revision": "a1b4ab5a0866ec4544a4b6d7cd6aef7c4708517b3d8c8b8a81844ecb3bf925cd",
+      "novice": "knowledge",
+      "rule": "Must know the cancellation period after late receipt of the HOA summary.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-CON-008": {
+      "mistakes": {
+        "0": "Assumes one business week",
+        "1": "Uses the developer sale period",
+        "3": "Uses the former resale period or the homeowners' association period"
+      },
+      "defence": "3, 7 and 15 days are all real Florida cancellation periods for different sales.",
+      "revision": "9658925dc27b6a3807899a6f71cd7d58bee1d71bdb8cdc352c6e605b8ed13ccf",
+      "novice": "knowledge",
+      "rule": "Must know the resale condominium voidability period.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRFL-CON-009": {
+      "mistakes": {
+        "1": "Thinks the writing rule starts above two years",
+        "2": "Thinks only seasonal leases may be oral",
+        "3": "Thinks six months is the oral lease limit"
+      },
+      "defence": "",
+      "revision": "8d075e8bf57698bb3f039a79eeca280691b2a08c6f20e6f7ddd400f6a27c52f8",
+      "novice": "knowledge",
+      "rule": "Must know the lease length threshold under the statute of frauds.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CON-010": {
+      "mistakes": {
+        "0": "Thinks it must be handed out before any showing",
+        "1": "Confuses it with the three-day association cancellation period",
+        "2": "Thinks it belongs with the closing documents"
+      },
+      "defence": "The other three are normal disclosure moments, and other disclosures use them. The contract signing deadline is statute knowledge.",
+      "revision": "e6bb17f7a77f70660bf4dda743ef7c9147addde1659b83c4b6d509b580486b5f",
+      "novice": "knowledge",
+      "rule": "Must know the flood disclosure is due at or before contract signing.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRFL-CON-011": {
+      "mistakes": {
+        "0": "Thinks a foreign broker must register an office here",
+        "2": "Thinks consent to service in the state is required",
+        "3": "Thinks only a Florida licensee can share the commission"
+      },
+      "defence": "",
+      "revision": "0ce464cd1059018da7f48b1d1b360b1b6d38f6e7ae31ad4acde6003c353163b1",
+      "novice": "knowledge",
+      "rule": "Must know Florida lets a foreign broker share commission if no Florida law is violated; a legal-papers agent or Florida license sound just as likely.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRFL-FIN-001": {
+      "mistakes": {
+        "0": "Uses the limit for loans above $500,000",
+        "1": "Uses a legal interest rate instead of the usury limit",
+        "3": "Uses the felony usury threshold"
+      },
+      "defence": "25 and 45 percent are real statutory usury lines, so the loan size rule must be known.",
+      "revision": "f787c2d442196ab14af93b5d374311988151e2a2d66a83eae1aa76879feca5f3",
+      "novice": "knowledge",
+      "rule": "Must know Florida's civil usury ceiling for loans of this size; 18, 25 and 45 percent are all real thresholds and cannot be sorted by reasoning.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-FIN-002": {
+      "mistakes": {
+        "0": "Stops at the base offense and misses the loan value step",
+        "1": "Thinks fraud on a lender is always the gravest felony",
+        "2": "Thinks false paperwork is only a misdemeanor"
+      },
+      "defence": "The base grade is third degree, so the $100,000 step must be known.",
+      "revision": "d7a1182deff06be4e0b2a4ef920ca58bdfb0d16eb2c8950ccf1b1658c4a517a7",
+      "novice": "knowledge",
+      "rule": "Must know the felony degree for mortgage fraud at this loan amount.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRFL-FIN-003": {
+      "mistakes": {
+        "0": "Thinks a corrected form needs only one day",
+        "2": "Counts the day of receipt as the first day",
+        "3": "Thinks changes can be corrected at the table with no new wait"
+      },
+      "defence": "",
+      "revision": "7d476cab992cd1262afd7b955c0562209838db476ace454e4c11857084ee0949",
+      "novice": "knowledge",
+      "rule": "Must know that adding a prepayment penalty restarts the three business day Closing Disclosure waiting period, so Tuesday delivery allows Friday.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-FIN-004": {
+      "mistakes": {
+        "0": "Charges one point and drops the quarter point",
+        "1": "Moves the decimal one place too far left",
+        "2": "Moves the decimal one place too far right"
+      },
+      "defence": "All figures are products of the loan and a decimal or point error, so the meaning of a point is needed.",
+      "revision": "d58e4b75dfb5d1abda34675bd4fecfb0faf017475f0ca8ea158903abbcfd855a",
+      "novice": "knowledge",
+      "rule": "Must know one point is 1 percent of the loan.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CLO-001": {
+      "mistakes": {
+        "1": "Uses the 35-cent note rate",
+        "2": "Taxes only the cash",
+        "3": "Taxes only the assumed mortgage"
+      },
+      "defence": "",
+      "revision": "b6bf16f1c67331c09d2463f45b0a7f9f67ffb534c7c5f7e93e5716bdd1c60a59",
+      "novice": "knowledge",
+      "rule": "Must know assumed mortgage counts as consideration and compute on 260,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-CLO-002": {
+      "mistakes": {
+        "0": "Taxes both mortgages",
+        "2": "Taxes the assumed mortgage instead of the new one",
+        "3": "Uses the 35-cent documentary rate on the new note"
+      },
+      "defence": "",
+      "revision": "681ed9392df27727af57da08081c9821c049ba69e944b5d5f90751b49a55274f",
+      "novice": "knowledge",
+      "rule": "Must know the 2 mills intangible tax rate and that it applies only to the new $60,000 mortgage, not the assumption, giving $120.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CLO-003": {
+      "mistakes": {
+        "0": "Confuses it with the $1,000 broker funds limit in sales escrow",
+        "1": "Applies the rate to a $1,000,000 note and misses the cap",
+        "3": "Confuses it with the $5,000 maximum administrative fine"
+      },
+      "defence": "",
+      "revision": "4ddb524cf337c4d439c365a9f753bb01ba3d1a815955c6a9e9608a4d891c5a4e",
+      "novice": "knowledge",
+      "rule": "Must know the cap on documentary stamp tax for unsecured notes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CLO-004": {
+      "mistakes": {
+        "0": "Thinks the page 1 closing cost total itemizes commissions",
+        "1": "Thinks seller charges are itemized only in the page 3 summary",
+        "2": "Thinks commissions are a cost of the loan"
+      },
+      "defence": "",
+      "revision": "a4e9b561d99092bf6f2eaa2b023637221311bdb6e2b4956833b4ec0c53b9bd47",
+      "novice": "knowledge",
+      "rule": "Must know the Closing Disclosure page and table where commissions appear.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-CLO-005": {
+      "mistakes": {
+        "0": "Finds the amount but reverses the parties, as if taxes were prepaid",
+        "1": "Prorates the buyer's 225 days",
+        "3": "Uses the buyer's 225 days and reverses the parties"
+      },
+      "defence": "",
+      "revision": "e5c2f1dd568bb8949fa5e35c2a8cf9b1338819c439479cf9d6991435dadfff1d",
+      "novice": "knowledge",
+      "rule": "Must compute 135/360 of 3,600 and know unpaid taxes are a seller debit and buyer credit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-CLO-006": {
+      "mistakes": {
+        "1": "Uses the seller's 10 days and treats dues as unpaid",
+        "2": "Uses the seller's 10 days",
+        "3": "Finds the amount but treats prepaid dues as unpaid"
+      },
+      "defence": "",
+      "revision": "c1a2f741d2ddddfbac4318db2d17fef2656ae51c9d321e039d664be810a1e637",
+      "novice": "knowledge",
+      "rule": "Must prorate 20 days and know a prepaid item credits the seller and debits the buyer.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-CLO-007": {
+      "mistakes": {
+        "0": "Thinks taking a quitclaim deed is itself notice of defects",
+        "1": "Mixes up creditors and purchasers, both named in the recording law",
+        "3": "Thinks a quitclaim gives only color of title"
+      },
+      "defence": "The key runs against the common belief that a quitclaim deed gives notice of defects, so it needs the recording statute.",
+      "revision": "d2c87d1a2e1e32acfa7d2250cc195130778f83fa70c7219d759f81c036943ce1",
+      "novice": "knowledge",
+      "rule": "Must know Florida treats a quitclaim grantee as a bona fide purchaser; the opposite view is very tempting.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRFL-CLO-008": {
+      "mistakes": {
+        "1": "Uses the period for an unascertainable maturity date",
+        "2": "Uses the marketable title period",
+        "3": "Assumes a ten-year lien like some judgment liens"
+      },
+      "defence": "",
+      "revision": "815e84ef6ed1d997ed3666ca9633f8bd42bc0afbb7720f81d28b00f7c26823da",
+      "novice": "knowledge",
+      "rule": "Must know a recorded mortgage with a shown maturity ends 5 years after it; 20, 10 and 30 years are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CLO-009": {
+      "mistakes": {
+        "0": "Uses the date bills open for payment",
+        "1": "Uses the date unpaid taxes become delinquent",
+        "2": "Thinks the lien starts when the buyer takes title"
+      },
+      "defence": "November 1, April 1 and the closing date are all real tax or sale dates. The lien date must be known.",
+      "revision": "e5c8549391131f868881fc758ede04136d0cef7221c26f2e5b0a917612da82e5",
+      "novice": "knowledge",
+      "rule": "Must know Florida property tax becomes a lien on January 1, not on the November billing date, the April delinquency date or at closing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-CLO-010": {
+      "mistakes": {
+        "0": "Applies the rule used when there is no notice of commencement",
+        "2": "Thinks priority starts with visible work",
+        "3": "Thinks the subcontract date sets priority"
+      },
+      "defence": "The claim of lien date is the default most people expect; relation back to the notice must be known.",
+      "revision": "3efce5a0644f86b009dbeeaa77610ecca280f7f0566686680bc12e99344657d8",
+      "novice": "knowledge",
+      "rule": "Must know a subcontractor lien relates back to the notice of commencement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-CLO-011": {
+      "mistakes": {
+        "0": "Assumes a longer redemption period",
+        "1": "Uses the seven-year life of a certificate",
+        "3": "Thinks a certificate holder may act after half a year"
+      },
+      "defence": "Four waiting periods, one of them the real seven-year certificate life. The stem gives no cue.",
+      "revision": "6d1202d995928eb5113aaa2ee050a6d832f1a1de880fc655153907e6bf15b76c",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period for a tax deed application.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-CLO-012": {
+      "mistakes": {
+        "0": "Uses the 1 percent February discount",
+        "1": "Uses the 4 percent November discount",
+        "2": "Uses the 2 percent January discount"
+      },
+      "defence": "",
+      "revision": "c740b1404e8e104e11a0588fb70e2d8c8ec6b519a495a3ec9c48843a57d6c8b0",
+      "novice": "knowledge",
+      "rule": "Must know the discount rule for bills sent late and apply the right percentage.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-TAX-001": {
+      "mistakes": {
+        "0": "Thinks a qualifying main home sale is fully tax free",
+        "2": "Thinks half of the gain is excluded",
+        "3": "Uses the single seller limit of $250,000"
+      },
+      "defence": "",
+      "revision": "b734e2ed479aece911a7235bbd764eb9ceec52168fc0df96f94df4a4e49345e1",
+      "novice": "knowledge",
+      "rule": "Must know the 500,000 joint exclusion and subtract it from the gain.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-TAX-002": {
+      "mistakes": {
+        "1": "Takes the income above $100,000 as the allowance",
+        "2": "Ignores the income phase-out",
+        "3": "Cuts the allowance dollar for dollar"
+      },
+      "defence": "",
+      "revision": "7b73b00fb60e85b4156c407dde296236f2d8269a638c500204ea6c10d1c2849b",
+      "novice": "knowledge",
+      "rule": "Must know the 25,000 allowance phases out by half of AGI above 100,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-TAX-003": {
+      "mistakes": {
+        "0": "Gives the receipt deadline",
+        "1": "Assumes a 30-day identification period",
+        "3": "Halves the 180-day period"
+      },
+      "defence": "180 days is a real limit in the same section, so identification must be told apart from receipt.",
+      "revision": "2ba1abd97d58c34c7dae4376dc258570a6aeff441149eac74c9b6354a7815acb",
+      "novice": "knowledge",
+      "rule": "Must know the 45-day identification period as distinct from the 180-day completion period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-TAX-004": {
+      "mistakes": {
+        "0": "Depreciates the land too",
+        "1": "Uses the 27.5-year residential life",
+        "2": "Uses the residential life and includes the land"
+      },
+      "defence": "",
+      "revision": "de0edbbb8336744bc3dcdc751528d40fd841bc95335c04e69067dab398b037e3",
+      "novice": "knowledge",
+      "rule": "Must know land is not depreciable and nonresidential property uses 39 years: 780,000 / 39 = $20,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-TAX-005": {
+      "mistakes": {
+        "0": "Treats the whole payment as gain",
+        "2": "Recognizes all the profit in the year of sale",
+        "3": "Gives the part of the payment that is return of basis"
+      },
+      "defence": "",
+      "revision": "46d374689db17efc6bae85be345065610b5e648c4e8e6576dac8a97bf2fc3b49",
+      "novice": "knowledge",
+      "rule": "Must compute the gross profit ratio 80,000/200,000 = 40 percent and apply it to the 60,000 received, giving 24,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-INV-001": {
+      "mistakes": {
+        "1": "Capitalizes potential rent",
+        "2": "Skips the vacancy allowance",
+        "3": "Skips operating expenses"
+      },
+      "defence": "",
+      "revision": "6fc22e0599f50a8984e60a60205236ce0ac1c219fb07bead380c2d8b5cc4427a",
+      "novice": "knowledge",
+      "rule": "Must know to deduct vacancy and expenses from potential rent for NOI ($88,000) and divide by the cap rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-INV-002": {
+      "mistakes": {
+        "0": "Thinks the change equals the annual income",
+        "1": "Thinks a higher rate raises value and that the change equals income",
+        "3": "Finds the amount but thinks value rises with the rate"
+      },
+      "defence": "",
+      "revision": "a6798514343c4bdfbb12ac1e5ec7247293b53c94606ffe741fd0c5ad237b2cdb",
+      "novice": "knowledge",
+      "rule": "Must know value is income divided by rate and compute both values.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRFL-INV-003": {
+      "mistakes": {
+        "0": "Counts one month's rent and the refundable deposit",
+        "1": "Counts all the cash received",
+        "2": "Counts only the first month's rent and defers the last"
+      },
+      "defence": "",
+      "revision": "20495e3e5aed201249dcbc803216eee3a129a21f33d701d922c4e1369ac7ebd5",
+      "novice": "knowledge",
+      "rule": "Must know advance last month's rent is income and a refundable deposit is not.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRFL-INV-004": {
+      "mistakes": {
+        "0": "Remembers the share as 20 percent of rented days",
+        "2": "Uses the 14-day figure without comparing the 10 percent figure",
+        "3": "Thinks one month of personal use is allowed"
+      },
+      "defence": "",
+      "revision": "d16bbea31e3ee1722a0d46e9465a877d86e6ccac955a5b431c84bf2fe2a767da",
+      "novice": "knowledge",
+      "rule": "Must know the greater of 14 days or 10 percent of rented days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-ENV-001": {
+      "mistakes": {
+        "1": "Thinks school concurrency is still mandatory",
+        "2": "Thinks park levels of service are required statewide",
+        "3": "Thinks road concurrency is still mandatory statewide"
+      },
+      "defence": "Schools, parks and roads are common local concurrency items; only the statute shows which are statewide.",
+      "revision": "1ad556bd405fcd6a6c93de7b7ee64f10361d3b14e71cc7796e7a5737263664d3",
+      "novice": "knowledge",
+      "rule": "Must know which facility is mandatory statewide for concurrency; schools and transportation both look plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRFL-ENV-002": {
+      "mistakes": {
+        "0": "Applies the one-year life of the report to every part",
+        "1": "Assumes a 90-day limit for site visits",
+        "3": "Assumes a pre-closing inspection within a month"
+      },
+      "defence": "All four are ordinary periods, and one year is the report's own life in the stem. The 180-day update rule must be known.",
+      "revision": "8ccc343dd57f635a08966c0d0de47e9c22c5e71ffa4e673b3ced7edfd70b22b5",
+      "novice": "knowledge",
+      "rule": "Must know the all appropriate inquiries rule that the site visual inspection is recent within 180 days; 90 days, 1 year and 30 days are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-PRA-001": {
+      "mistakes": {
+        "0": "Uses the former 15-day month-to-month notice",
+        "1": "Uses the year-to-year notice",
+        "2": "Uses the week-to-week notice"
+      },
+      "defence": "Each choice is a real notice period, including the former 15-day one. Nothing in the stem favors 30.",
+      "revision": "1652d455db630cb586ee3fdbde89741d1ac64243e1a82b3eef9c6e1dd7ecc9c1",
+      "novice": "knowledge",
+      "rule": "Must know the current notice period for month-to-month tenancies.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRFL-MKT-001": {
+      "mistakes": {
+        "0": "Thinks fewer homes for sale only pushes people into renting",
+        "2": "Looks only at the drop in demand",
+        "3": "Thinks declines on both sides cancel out"
+      },
+      "defence": "",
+      "revision": "177e8d56a79c3d123de0a5d6a82e290a6547f6a3730dafb9f3e849e8d3a9404d",
+      "novice": "knowledge",
+      "rule": "Must reason that supply falling faster than demand raises prices; net direction needs that market principle.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-MKT-002": {
+      "mistakes": {
+        "1": "Uses 80 acres, half of a quarter-section",
+        "2": "Uses 160 acres, a quarter-section",
+        "3": "Uses 640 acres, the whole section"
+      },
+      "defence": "",
+      "revision": "c65712a470985f6cf835936417fdb4a87512f46203aee848412052b13777e326",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRFL-MKT-003": {
+      "mistakes": {
+        "0": "Subtracts the five street acres from 80 lots",
+        "1": "Ignores the land given up for streets",
+        "3": "Takes the 25 percent off twice"
+      },
+      "defence": "",
+      "revision": "53a72ee931618cd281de70565fb8646eb1fc2e22ea174fe1a53aa7e01942ef55",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet, then take 75% and divide by 10,890.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

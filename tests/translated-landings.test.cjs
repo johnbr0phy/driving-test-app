@@ -1,0 +1,105 @@
+require("tsx/cjs");
+const { test } = require("node:test");
+const assert = require("node:assert/strict");
+const { EXAMS, examPracticeLanguages, examLandingPath, getExamByPath, localizeExam } = require("../lib/exams.ts");
+const { getExamRoutes } = require("../lib/examRoutes.ts");
+const { getCatalogEntry, landingIn } = require("../lib/testCatalog.ts");
+const { examLandingAlternates } = require("../lib/examSeo.ts");
+const { buildSegment, SITE_URL } = require("../lib/sitemaps.ts");
+const { pageLanguage } = require("../lib/pageLanguage.ts");
+const { dmvLanguagesFor } = require("../lib/testLanguage.ts");
+const { HELD_FROM_INDEX, isHeld } = require("../lib/indexHold.ts");
+const { pickLandingTryQuestion } = require("../lib/landingTryQuestion.ts");
+const { getExamQuestions } = require("../lib/examData.ts");
+const { SAMPLE_COPY } = require("../components/exam/ExamSampleQuestions.tsx");
+const { EXAM_FACTS } = require("../lib/examFacts.ts");
+const { states } = require("../data/states.ts");
+
+// Read the actual page exports, so a route left off disk or wired to another
+// exam or language fails even when the registry itself is consistent.
+test("each selectable registry translation has a matching, reciprocal landing", async t => {
+  const css = require.extensions[".css"];
+  require.extensions[".css"] = () => {};
+  t.after(() => {
+    if (css) require.extensions[".css"] = css;
+    else delete require.extensions[".css"];
+  });
+  global.React = require("react");
+  t.after(() => { delete global.React; });
+  const sitemap = (await buildSegment("exams")).map(entry => entry.url);
+  for (const exam of EXAMS.filter(e => e.translations)) {
+    const choices = examPracticeLanguages(exam);
+    const catalog = getCatalogEntry(exam.id);
+    assert.deepEqual(catalog.languages, choices);
+    const alternates = examLandingAlternates(exam.id);
+    const urls = choices.map(lang => SITE_URL + landingIn(catalog, lang));
+    assert.equal(new Set(urls).size, choices.length, exam.id);
+    const live = urls.filter(url => !isHeld(url));
+    const { ["x-default"]: fallback, ...languages } = alternates;
+    assert.ok(live.includes(fallback), exam.id);
+    assert.deepEqual(Object.values(languages).sort(), live.sort(), exam.id);
+    for (const [i, lang] of choices.entries()) {
+      const path = landingIn(catalog, lang);
+      const url = urls[i];
+      assert.equal(path, i ? exam.translations[lang].landingPath : examLandingPath(exam));
+      assert.equal(getExamByPath(path)?.id, exam.id, path);
+      assert.equal(pageLanguage(path, "en"), lang, path);
+      const { metadata, default: Page } = require("../app" + path + "/page.tsx");
+      assert.equal(metadata.alternates.canonical, url, path);
+      assert.equal(sitemap.filter(link => link === url).length, isHeld(path) ? 0 : 1, path);
+      if (isHeld(path)) {
+        assert.equal(metadata.robots?.index, false, path);
+        continue;
+      }
+      assert.deepEqual(metadata.alternates.languages, alternates, path);
+      assert.notEqual(metadata.robots?.index, false, path);
+      assert.ok(metadata.title && metadata.description, path);
+      assert.equal(getExamRoutes(exam.id, lang).examLabel, localizeExam(exam, lang).examLabel, path);
+      if (i) {
+        const { props } = Page();
+        const content = require("../lib/landings/" + exam.id + "." + lang + ".json");
+        assert.equal(props.examId, exam.id, path);
+        assert.equal(props.lang, lang, path);
+        assert.deepEqual(props.content, content, path);
+        assert.equal(metadata.title, content.metaTitle, path);
+        assert.equal(metadata.description, content.metaDescription, path);
+        assert.ok(content.facts.source?.url || EXAM_FACTS[exam.id]?.source?.url, path);
+        assert.ok(props.samples && SAMPLE_COPY[lang], "missing localized examples at " + path);
+        const first = pickLandingTryQuestion(catalog.dashboardHref, lang);
+        assert.ok(first, "missing practice question at " + path);
+        const row = getExamQuestions(exam.id, lang).find(q => q.questionId === first.questionId);
+        assert.equal(first.stem, row.question, path);
+        assert.equal(first.explanation, row.explanation, path);
+        const copy = require("../lib/examTranslations/" + exam.id + "." + lang + ".json");
+        assert.deepEqual(copy, exam.translations[lang]);
+        assert.deepEqual(Object.keys(copy.categoryLabels).sort(), Object.keys(exam.categoryLabels).sort(), path);
+      }
+    }
+  }
+  // An unpublished translation may be usable while it is held out of search.
+  const held = "/bn/nyc-food-protection-practice-test";
+  HELD_FROM_INDEX.push(held);
+  try {
+    const { translatedLandingMetadata } = require("../components/exam/TranslatedExamLanding.tsx");
+    const content = require("../lib/landings/nycfood.bn.json");
+    const metadata = translatedLandingMetadata("nycfood", "bn", content);
+    assert.equal(metadata.robots.index, false);
+    assert.equal(metadata.alternates.languages, undefined);
+    assert.equal(examLandingAlternates("nycfood").bn, undefined);
+    assert.equal((await buildSegment("exams")).some(e => e.url === SITE_URL + held), false);
+  } finally {
+    HELD_FROM_INDEX.pop();
+  }
+});
+
+test("DMV has a localized landing for exactly the languages available in each state", async () => {
+  const localized = (await buildSegment("dmv-es-vi-ko")).map(e => e.url);
+  const endings = { es: "examen-practica-dmv", vi: "thi-thu-dmv", ko: "dmv-pilgi-siheom", zh: "dmv-bishi-lianxi" };
+  for (const state of states) {
+    const available = dmvLanguagesFor(state.code);
+    for (const [lang, ending] of Object.entries(endings)) {
+      const url = SITE_URL + "/" + lang + "/" + state.slug + "-" + ending;
+      assert.equal(localized.includes(url), available.includes(lang), url);
+    }
+  }
+});

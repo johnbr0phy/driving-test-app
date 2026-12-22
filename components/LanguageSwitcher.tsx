@@ -7,7 +7,17 @@ import { Check, ChevronDown, Globe } from "lucide-react";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { footerLabels } from "@/i18n/footerLabels";
-import { LANGUAGES, type Language } from "@/i18n";
+import { isLanguage, LANGUAGES, TEST_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
+
+type LanguageSwitcherProps = { className?: string; menuId?: string } & (
+  | { languages?: Language[]; current?: never; hrefs?: never; onSelect?: never }
+  | {
+      languages: TestLanguage[];
+      current: TestLanguage;
+      hrefs: Partial<Record<TestLanguage, string>>;
+      onSelect: (lang: TestLanguage) => void;
+    }
+);
 
 // Six touch targets or eight desktop rows, less when space is tight.
 const menuClass =
@@ -23,16 +33,13 @@ function focusCurrentLanguage(list: HTMLUListElement | null) {
  * languages, so this collapses to a single trigger and lists the options in a
  * popover — the width stays constant no matter how many languages we add.
  *
- * `onSelect` lets SEO pages navigate to their localized URL instead of only
- * flipping the in-app language. `languages` limits the list to the ones a
- * page is offered in (an exam translated into Spanish only); when the chosen
- * language is not among them the page reads English, so English shows as current.
- * `current` overrides the shown language on a page whose language is fixed by
- * its URL (the English and Spanish CDL landings).
- * `hrefs` gives each language its own URL (translated exam landings): the
- * options become real links, rendered into the server HTML even while the
- * popover is closed so crawlers find every translated landing. A click still
- * runs `onSelect` (or sets the app language) on the way.
+ * The site picker updates the interface preference. Exam landings provide
+ * crawlable links and an exam-specific selection handler, including when
+ * the choice is only available for tests.
+ *
+ * The menu has a fixed id (`menuId`, one per place on a page). Radix makes one with
+ * useId, which can differ between the server and a browser that is still loading the
+ * page's scripts, and then the button points at a menu id that does not exist.
  */
 export function LanguageSwitcher({
   onSelect,
@@ -40,26 +47,23 @@ export function LanguageSwitcher({
   current: currentOverride,
   hrefs,
   className = "",
-}: {
-  onSelect?: (lang: Language) => void;
-  languages?: Language[];
-  current?: Language;
-  hrefs?: Partial<Record<Language, string>>;
-  className?: string;
-}) {
+  menuId = "language-menu",
+}: LanguageSwitcherProps) {
   const { language, setLanguage } = useTranslation();
   const [open, setOpen] = useState(false);
 
-  const options = languages ? LANGUAGES.filter((l) => languages.includes(l.code)) : LANGUAGES;
+  const options = hrefs
+    ? TEST_LANGUAGES.filter(l => languages.includes(l.code))
+    : LANGUAGES.filter(l => !languages || languages.includes(l.code));
   const current = options.find((l) => l.code === (currentOverride ?? language)) ?? options[0];
 
-  const handleSelect = (lang: Language) => {
+  const handleSelect = (lang: TestLanguage) => {
     setOpen(false);
     if (onSelect) {
       onSelect(lang);
       return;
     }
-    setLanguage(lang);
+    if (isLanguage(lang)) setLanguage(lang);
   };
 
   const list = (
@@ -114,6 +118,7 @@ export function LanguageSwitcher({
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger
+        aria-controls={menuId}
         aria-label={footerLabels[language].language(current.label, current.englishName)}
         className={`flex items-center gap-1.5 rounded-full bg-gray-100 dark:bg-gray-800 px-2.5 py-1.5 text-sm text-gray-700 dark:text-gray-200 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 ${className}`}
       >
@@ -132,6 +137,7 @@ export function LanguageSwitcher({
         // No portal and always mounted (hidden while closed), so the links are
         // in the server-rendered HTML. Same look as PopoverContent.
         <PopoverPrimitive.Content
+          id={menuId}
           forceMount
           align="end"
           sideOffset={4}
@@ -141,7 +147,7 @@ export function LanguageSwitcher({
           {list}
         </PopoverPrimitive.Content>
       ) : (
-        <PopoverContent align="end" collisionPadding={8} className={menuClass}>
+        <PopoverContent id={menuId} align="end" collisionPadding={8} className={menuClass}>
           {list}
         </PopoverContent>
       )}

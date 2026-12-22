@@ -33,3 +33,11 @@ All three states use the PSI national outline: 75 scored plus 10 unscored questi
 ## Kentucky Esthetician theory exam
 
 - `esthetician-ky` (`/esthetician/ky/dashboard`, landing `/esthetician-practice-test/kentucky`): state `ESTH_KY`, block 10936950, prefix `ESTHKY-`, pass at 70%. The PSI exam has 75 scored plus 10 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective September 8, 2026](../esthetician-state-sources/ky.md): safety and infection control 30, client consultation 14, skin care 13, makeup 2, lashes and brows 5, hair removal 11. The outline has no state law section, so Kentucky's infection control rules sit under safety. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Minnesota esthetician written exams
+
+- `esthetician-mn` (`/esthetician/mn/dashboard`, landing `/esthetician-practice-test/minnesota`): state `ESTH_MN`, block 12533400, prefix `ESTHMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (75 scored, 90 minutes), State Exam (30 scored, 60 minutes) and Written Practical (50 scored, 90 minutes). The practice forms follow the [bulletin effective December 15, 2026](../esthetician-state-sources/mn.md) and omit the 20 unscored questions. Four training sets, with Minnesota law first, three short tests, three timed papers and the combined test (eleven steps). The advanced practice esthetician license is separate and is not covered.
+
+## Alabama Esthetician theory exam
+
+- `esthetician-al` (`/esthetician/al/dashboard`, landing `/esthetician-practice-test/alabama`): state `ESTH_AL`, block 11721500, prefix `ESTHAL-`, pass at 70%. The PSI exam has 75 scored plus 10 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective June 18, 2026](../esthetician-state-sources/al.md): safety and infection control 30, client consultation 14, skin care 13, makeup 2, lashes and brows 5, hair removal 11. The outline has no state law section, so Alabama's sanitation rules sit under safety. The practical test is omitted.

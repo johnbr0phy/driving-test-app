@@ -20,15 +20,14 @@ from the global ranking and apply the same quality checks to the replacement.
 3. Check choices alone, verify the sources and collect independent keyless answers.
    Resolve every disagreement using the primary references. Repair flawed items at
    source. Rebuild and review changed items again.
-4. After the last edit, apply [the evidence protocol](../../../tools/evidence/README.md)
-   to every bank, including inherited questions. Collect exact primary passages and
-   calculations. Generate a packet and use a fresh independent reader for the verdicts.
-   Record the verdicts and verify the whole bank. Replace unsupported items from
-   approved facts, rebuild and repeat the affected reviews, or defer the exam.
-   Commit the verified evidence file with each passing bank.
-   A new bank also needs the [difficulty record](../../../docs/difficulty.md). Reuse the
-   finished choices-only answers with `--options` and let the evidence reader write the
-   mistakes and defences in the same read. Only the novice read is extra.
+4. For a new standalone v1 bank, use the original review. Have an independent
+   reader check each question against its fact and flag beginner shortcuts. Group
+   findings into one repair pass and use `--previous` for changed items only.
+   Finish with `verify <bank> <run> --new <id>`. Commit the generated summary under
+   `audits/build/`. This is the default for these builds.
+   For corrections, state copies, translations and banks with detailed records, use
+   the [full protocol](../../../tools/evidence/README.md) and plain `verify`. Follow
+   the [difficulty guide](../../../docs/difficulty.md) for new questions on that path.
 5. Require a successful `verify` for every final bank, run the repository checks
    and report the results and remaining limitations in the PR. If a reader or source
    is unavailable, report the gap and leave the review incomplete.

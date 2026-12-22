@@ -274,7 +274,7 @@ def verify(bank, folder, options_only=False):
     rows = load_bank(bank)
     require(read(folder / "audit.json")["revision"] == fingerprint(rows), "Bank changed. Prepare a fresh review")
     review = read(folder / "review.json")
-    surface, _ = verify_packets(rows, folder, "options")
+    surface, missed = verify_packets(rows, folder, "options")
     # Only justified false positives may remain. A genuine giveaway needs new choices.
     reasons = review["surface_resolutions"]
     missing = [qid for qid in surface
@@ -292,6 +292,18 @@ def verify(bank, folder, options_only=False):
     missing = [qid for qid in flags if not explained(review["blind_resolutions"].get(qid))]
     require(not missing, f"Unresolved blind findings: {missing}")
     print(f"Private review for {bank.name} at {fingerprint(rows)[:12]}")
+    return rows, dict(blind=len(rows) - wrong, options=len(rows) - missed)
+
+
+def new_build(bank, exam, rows, scores):
+    sys.path.insert(0, str(TOOLS / "evidence"))
+    import build_review
+
+    root = TOOLS.parent
+    path = bank.resolve().relative_to(root).as_posix()
+    require(path not in build_review.base_banks(root, path), "Use the full review for an existing bank")
+    run_tool("check_sources.py", exam)
+    build_review.record(root, path, exam, rows, scores)
 
 
 def main():
@@ -301,18 +313,24 @@ def main():
     parser.add_argument("folder", type=Path)
     parser.add_argument("--before", type=Path, help="Prior bank for a wording correction")
     parser.add_argument("--previous", type=Path, help="Prior packet directory for unchanged items")
+    parser.add_argument("--new", metavar="EXAM", help="Use the original review for a new standalone v1 exam")
     args = parser.parse_args()
     try:
+        if args.new is not None and args.action != "verify":
+            parser.error("--new is used at final verification")
         if args.action == "prepare":
             prepare(args.bank, args.folder, args.before, args.previous)
         else:
             if args.before or args.previous:
                 parser.error("--before and --previous are used at preparation")
-            verify(args.bank, args.folder, args.action == "check-options")
+            result = verify(args.bank, args.folder, args.action == "check-options")
             if args.action == "verify":
-                run_tool("evidence/verify.py", "verify", args.bank)
+                if args.new is not None:
+                    new_build(args.bank, args.new, *result)
+                else:
+                    run_tool("evidence/verify.py", "verify", args.bank)
                 print(f"Complete review for {args.bank.name}")
-    except (OSError, ValueError, KeyError, TypeError, AttributeError) as err:
+    except (OSError, ValueError, KeyError, TypeError, AttributeError, subprocess.CalledProcessError) as err:
         sys.exit(f"Review blocked: {err}")
 
 

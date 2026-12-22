@@ -798,7 +798,7 @@ function docsNote(idBase: number): string {
 validate();
 if (!DRY) {
   // Check the exact rendered bank again before making the first wiring change.
-  execFileSync("python3", ["-I", "tools/evidence/verify.py", "verify", spec.bankFile], { stdio: "inherit" });
+  execFileSync("python3", ["-I", "tools/evidence/verify.py", "scaffold", spec.bankFile], { stdio: "inherit" });
 }
 let idBase: number;
 if (spec.idBase === "auto") {

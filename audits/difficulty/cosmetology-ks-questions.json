@@ -1,0 +1,1308 @@
+{
+  "author": "builder-cosmetology-ks",
+  "novice": "novice-cosmetology-ks",
+  "choices": "choices-cosmetology-ks",
+  "reviewer": "subject-cosmetology-ks",
+  "items": {
+    "COSMOKS-LAW-001": {
+      "mistakes": {
+        "0": "Counts two years from the issue date itself.",
+        "1": "Thinks all licenses lapse at the end of the calendar year.",
+        "3": "Assumes a three-year license term."
+      },
+      "defence": "The month-end rule and the two-year term must both be known; an exact two-year anniversary is the natural guess.",
+      "revision": "9d938174d8f0961c780867fc112aa20aa665d9788d17288e3e1206015bd779d8",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas license term and whether expiry follows the issue date, a month end or a calendar year end.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-LAW-002": {
+      "mistakes": {
+        "1": "Carries the instructor continuing education duty over to every licensee.",
+        "2": "Thinks renewal repeats the hands-on licensing exam.",
+        "3": "Believes the employer must vouch for current practice."
+      },
+      "defence": "Most trades renew with continuing education, so a renewal exam is the less expected answer.",
+      "revision": "3fef532391bfdd0fa5fd535dbf8bbdc607733963589cddabdcb372d4b2e216a3",
+      "novice": "knowledge",
+      "rule": "Must know what Kansas requires with renewal; continuing education is a plausible wrong guess.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-LAW-003": {
+      "mistakes": {
+        "0": "Uses the 30-day grace period that applies to school licenses.",
+        "2": "Assumes a common 90-day grace period.",
+        "3": "Applies the practitioner window to the salon license."
+      },
+      "defence": "Four ordinary grace periods are shown and two of the wrong ones are real Kansas periods for other licenses.",
+      "revision": "09bb8e6ae99439a4a97529b2c7cda4aa986c75ca1a3de931a0869b1cb4ac7555",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas late renewal window for salons.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-LAW-004": {
+      "mistakes": {
+        "0": "Mistakes the delinquent renewal fee for the separate penalty.",
+        "2": "Takes the license application fee as the penalty.",
+        "3": "Confuses the late penalty with the maximum disciplinary fine."
+      },
+      "defence": "Each amount is a real figure in the Kansas act, so the reader has to know which one attaches after six months.",
+      "revision": "2680296a22e63543708d4238f8cfe058de49b85457cdd3510aa8b2a069b48a58",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas late renewal penalty amount.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-LAW-005": {
+      "mistakes": {
+        "0": "Remembers the age but doubles the required years.",
+        "1": "Assumes the usual retirement age of 65.",
+        "3": "Pairs the retirement age with a 20-year career."
+      },
+      "defence": "The two figures vary independently, so both must be known, and 65 is the age most people expect.",
+      "revision": "22ac14378f9e54796269fc34c275b5d1cc5da78f45f330cea1683695448b21cb",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas senior status figures; the choices are a full grid of age 60/65 by 10/20 years, so order and elimination give nothing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-LAW-006": {
+      "mistakes": {
+        "0": "Thinks one third of the week in a salon is enough.",
+        "1": "Believes a two-thirds majority is required.",
+        "2": "Believes three quarters of the hours must be in the salon."
+      },
+      "defence": "The share is a bare statutory number and nothing in the stem hints that a simple majority is enough.",
+      "revision": "1922cdb6d01b8ac59d7fd267238c83ae5bd385912b8a58996094ece57084c208",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas minimum share of weekly hours in a salon or home; 51 and the other percentages are all plausible cutoffs.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-LAW-007": {
+      "mistakes": {
+        "0": "Assumes the health care exemption is the only off-site permission.",
+        "1": "Thinks client consent makes any private place lawful.",
+        "2": "Thinks salon approval extends the license to event venues."
+      },
+      "defence": "Event and on-location styling is common, so the residence or office limit has to be learned.",
+      "revision": "d109f5d2d85709d0c0a918196bd03295cff4c20fea21ec67a548e2686f61f442",
+      "novice": "knowledge",
+      "rule": "Must know Kansas limits off-site service for non-disabled clients to specific places.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-008": {
+      "mistakes": {
+        "0": "Assumes any exemption is earned by a board test.",
+        "2": "Expects a short course like the manicuring student hours.",
+        "3": "Thinks braiders are inspected like licensed salons."
+      },
+      "defence": "A self-graded brochure test is an unusual condition that ordinary licensing sense would not predict.",
+      "revision": "0ab6a727bd2dc802efabe753e19871babdbc555869a5c99d1b0b103b7824f355",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas braider exemption requirement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-LAW-009": {
+      "mistakes": {
+        "0": "Thinks proof of insurance is a posted licensing document.",
+        "1": "Believes consumer law puts prices on the required wall display.",
+        "3": "Confuses record keeping with public posting."
+      },
+      "defence": "All four papers are plausible wall postings, and only the statute separates them.",
+      "revision": "470fdae1d97f61a4813741a5ebaf29f5c9d942a7fff67a156113da458c4df445",
+      "novice": "knowledge",
+      "rule": "Must know which extra document Kansas requires to be displayed.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-LAW-010": {
+      "mistakes": {
+        "0": "Uses the 15-day limit for a change of ownership.",
+        "1": "Assumes a standard one-month notice.",
+        "3": "Uses the 60-day late renewal period."
+      },
+      "defence": "The nearby 15-day and 60-day Kansas limits are both offered, so the closing limit must be known exactly.",
+      "revision": "5bf2b503b8574069557eb3c4a5707f4d1adbc1b06e93be4475fd9b9afcc50823",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas license surrender deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-LAW-011": {
+      "mistakes": {
+        "1": "Uses the limit for a salon that closes for good.",
+        "2": "Confuses the sale notice with a longer school filing period.",
+        "3": "Thinks the change can wait for renewal paperwork."
+      },
+      "defence": "The sale and closing limits are easily swapped, and the stem does not say which number goes with which event.",
+      "revision": "fd72dc5f5fde646b256e93c011706d1e4ec594099d5ad36dc863682ac1d02f9e",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas notice period for a salon sale.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-012": {
+      "mistakes": {
+        "0": "Mistakes the late renewal period for a moving grace period.",
+        "1": "Thinks an inspector transfers the license on the next visit.",
+        "3": "Thinks the unexpired term follows the business."
+      },
+      "defence": "The stem invites a grace-period answer; knowing that the license attaches to the premises is what defeats it.",
+      "revision": "e35c152db96d8525c48949000729122f770cee125a80fd277d7c6d69e569aa21",
+      "novice": "knowledge",
+      "rule": "Must know whether a Kansas salon license transfers to a new address.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-LAW-013": {
+      "mistakes": {
+        "0": "Assumes twice-yearly visits like some food inspections.",
+        "1": "Ties inspection to the one-year salon license.",
+        "3": "Believes inspections are rarer than the rule requires."
+      },
+      "defence": "The salon license is annual, which pulls a reader without the rule toward one year.",
+      "revision": "e7e20ea0dfc629cbded392801a87f3fcae6db241eb1c87cbdb532043a4d6a743",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas routine inspection frequency.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-014": {
+      "mistakes": {
+        "1": "Thinks only a complaint justifies an evening visit.",
+        "2": "Knows the 8 to 6 hours but not the exception for ongoing services.",
+        "3": "Believes routine inspections need advance notice."
+      },
+      "defence": "A reader who knows only the clock hours picks the wrong option; the anytime-services clause decides it.",
+      "revision": "0f12beabf205c0f0f570ac0ddd37fd04355d2c660317a2e745836428d655f149",
+      "novice": "knowledge",
+      "rule": "Must know Kansas allows routine inspection whenever services are being given.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-LAW-015": {
+      "mistakes": {
+        "1": "Confuses the fine with the $100 late renewal penalty.",
+        "2": "Guesses a middle figure for a small-business fine.",
+        "3": "Uses the cap for practicing without a license."
+      },
+      "defence": "Three of the amounts are easy to mix up within the same act.",
+      "revision": "f6307dd2d541b53e50f09b5fae9cdfd4142b2459d9ec8d79370425641a49c6a9",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas maximum fine per ground.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-LAW-016": {
+      "mistakes": {
+        "0": "Assumes the most serious misdemeanor class applies.",
+        "2": "Thinks licensing breaches are only civil matters.",
+        "3": "Thinks working without a license is a felony."
+      },
+      "defence": "Class of offence cannot be reasoned out from the act described; it is a stated classification.",
+      "revision": "d45d72a67a9ad64d4ec62de9583cdada59d1dc9f438bab20d2d05fdc12ea75a2",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas offense class for unlicensed practice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-017": {
+      "mistakes": {
+        "0": "Thinks the person who finds the violation can shut the salon for good.",
+        "2": "Thinks the director acts alone for the board.",
+        "3": "Assumes only a court can close a business."
+      },
+      "defence": "Inspectors and directors do much of the board's visible work, so their lack of this power must be learned.",
+      "revision": "956d60796d3b4c03f78a18990a49cf730325c6507901cb4ab97367ed24bb0259",
+      "novice": "knowledge",
+      "rule": "Must know whether the Board, a court or staff holds permanent closure authority in Kansas.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-LAW-018": {
+      "mistakes": {
+        "0": "Uses the manicuring student figure.",
+        "1": "Uses the esthetics student figure.",
+        "2": "Uses the hours completed before the written exam."
+      },
+      "defence": "All the wrong figures are real Kansas hour counts for another course or step.",
+      "revision": "70306a587a5a7868267dacddfc277d94cd788dc7429986cb0db55d0481e6972b",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas training hours before working on the public.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-LAW-019": {
+      "mistakes": {
+        "1": "Expects near-immediate filing in the first school week.",
+        "2": "Uses the transfer verification period for the apprentice form.",
+        "3": "Uses the longer period linked to school refund agreements."
+      },
+      "defence": "The 30-day transfer rule sits beside this one, so the shorter limit has to be recalled.",
+      "revision": "e5c0d3889234cfda46665f3306d13b3a253382d461fc7086cc7a9c3667a3b27e",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas deadline for the apprentice application.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-LAW-020": {
+      "mistakes": {
+        "0": "Thinks the person who does the work collects the fee.",
+        "1": "Thinks the apprentice license allows both to bill.",
+        "3": "Thinks student services must always be free."
+      },
+      "defence": "The two halves of the rule point in opposite directions, so both must be known.",
+      "revision": "97e4d72f7ad06051314089add29ce341842fc56125c9a952e3608301996ac746",
+      "novice": "knowledge",
+      "rule": "Must know Kansas rules on charging for apprentice services at a school.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-LAW-021": {
+      "mistakes": {
+        "0": "Assumes credit must be proved before admission.",
+        "2": "Doubles the period by analogy with late salon renewal.",
+        "3": "Thinks the paperwork matters only when hours are certified."
+      },
+      "defence": "Checking transcripts before admission is the common-sense choice, and the rule does not require it.",
+      "revision": "e8093e2083ca764c8710627cd25d7ea2058c3da8000457232c13cdceb39cb01e",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas deadline for verifying transfer training.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-022": {
+      "mistakes": {
+        "0": "Uses the hours that apply only with a year of practice.",
+        "1": "Doubles the 300 hours to replace the missing year.",
+        "3": "Borrows the 1,000-hour esthetics course length."
+      },
+      "defence": "The 300-hour figure is right for a different applicant, so the condition in the stem must be matched to the route.",
+      "revision": "6c77f554e486e632578fe98b9dc789bc4841a6e39ebb5d0c836fdce29beb8086",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas instructor training hours for a licensee without a year of practice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-LAW-023": {
+      "mistakes": {
+        "0": "Thinks a newcomer to the state must retake the entry theory exam.",
+        "1": "Thinks an experienced transfer is tested at instructor level.",
+        "2": "Thinks a shorter related exam can stand in for the full one."
+      },
+      "defence": "The first-license exam is the natural expectation; using the renewal exam for a person who has never held a license here is specific to this rule.",
+      "revision": "9405ca954be886ae81b32829c138018654096d0316c734292cdf59cc4ede7904",
+      "novice": "knowledge",
+      "rule": "Must know Kansas asks a qualifying reciprocity applicant for the first-license written exam; the renewal exam is just as tempting to a beginner and nothing in the stem picks between them.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-LAW-024": {
+      "mistakes": {
+        "0": "Uses a ratio of one to 20.",
+        "1": "Uses a ratio of one to 10.",
+        "3": "Uses a ratio of one to 50."
+      },
+      "defence": "The arithmetic is easy, but the ratio is not given and each option fits a believable ratio.",
+      "revision": "2a900bb507db902ee1e4840b11ab55e6223d5190607f126bc00e5764bbbb5967",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas instructor-to-student ratio to compute the minimum.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-LAW-025": {
+      "mistakes": {
+        "0": "Uses the manicurist requirement.",
+        "1": "Uses the esthetics requirement from before July 2009.",
+        "2": "Uses the cosmetologist requirement."
+      },
+      "defence": "Every option is a figure in the same statute, so guessing by size does not work.",
+      "revision": "3e891598cadf25444b624e3889d9c7586e2e2e0f75d8af61b09b370f39cec4b7",
+      "novice": "knowledge",
+      "rule": "Must know Kansas esthetician training hours.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-INF-014": {
+      "mistakes": {
+        "0": "Treats the wound before protecting the worker's hands.",
+        "1": "Covers the wound without gloves or cleaning.",
+        "3": "Turns to the tool before the injured client."
+      },
+      "defence": "All four are real steps from the same procedure, so the order itself must be known.",
+      "revision": "3e350841d5d419dbf9446e17d350a418c77f3dea4d0b0a7cbcb8bd7973a12071",
+      "novice": "knowledge",
+      "rule": "Must know gloves come before cleaning, disinfecting or bandaging.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-001": {
+      "mistakes": {
+        "0": "Thinks sealing a single bag is enough containment.",
+        "1": "Applies hospital red-bag practice to salon waste.",
+        "2": "Thinks different materials must be separated."
+      },
+      "defence": "Red biohazard bags are widely associated with blood, which makes the plain double bag a learned rule.",
+      "revision": "6db30db7935a3f9cea00acefb8454bdf90a94d725bb5f4d6539182d1554fdee1",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas bagging method after a blood exposure; a red biohazard bag and double bagging both look at least as likely to a beginner as the other choices.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-002": {
+      "mistakes": {
+        "0": "Pictures a portable jug as enough water.",
+        "2": "Halves the required tank size.",
+        "3": "Assumes a day of shampooing sets a larger minimum."
+      },
+      "defence": "Tank size is an arbitrary regulatory figure with no clue in the wording.",
+      "revision": "725274fd8fb5e74aea1c60f7cf3849d9fefb74ea582225de7e98e0db1b0e86b8",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas mobile salon minimum water tank size.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-003": {
+      "mistakes": {
+        "0": "Thinks slight pressure like a kitchen cooker's low setting is enough.",
+        "2": "Thinks 250 degree steam needs about twice the pressure.",
+        "3": "Confuses autoclave pressure with tire-like high pressure."
+      },
+      "defence": "The four ranges are evenly built; matching steam at 250 degrees to its pressure takes training or recall of the rule.",
+      "revision": "713801eb802340010f2f408bf11107ead7029228940eb13300feae1a5916cbae",
+      "novice": "knowledge",
+      "rule": "One has to know the autoclave pressure (15 to 20 psi). The stem gives no cue, and all four options are parallel, evenly spaced psi ranges, so neither paraphrase nor value order picks one out.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-INF-030": {
+      "mistakes": {
+        "0": "Thinks an ultraviolet cabinet sterilizes the tools it stores.",
+        "1": "Believes a hot glass bead unit is an approved sterilizer.",
+        "3": "Treats two small salon devices as sterilizers because they are sold that way."
+      },
+      "defence": "Bead units and ultraviolet cabinets are sold as sterilizers, so product names mislead anyone without the definition.",
+      "revision": "20baa7a9f5a5eade3d67a6c83166a66555bdbf51c8dcdebda48b8ed9f2861c6d",
+      "novice": "knowledge",
+      "rule": "Must know which devices Kansas accepts; steam autoclave and dry heat must be told apart from glass bead and UV.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-004": {
+      "mistakes": {
+        "0": "Uses a quick flash cycle.",
+        "2": "Adds warm-up and drying time to the exposure time.",
+        "3": "Uses the 60-minute dry-heat time for steam."
+      },
+      "defence": "Steam and dry-heat times are both in the rule and are easy to exchange.",
+      "revision": "db06f44fcdc59d4f027c002cd1e5aa37707cd943a6f7f200aff948c7c51d2f20",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas autoclave time at 250 F.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-005": {
+      "mistakes": {
+        "0": "Uses the steam autoclave time.",
+        "1": "Uses the time for 340 degrees.",
+        "3": "Averages the two dry-heat times."
+      },
+      "defence": "The lower temperature needs the longer time, and the pairing must be recalled rather than either number alone.",
+      "revision": "c8c6664105416b195c5d37c29e4f93245b4cd100cfbd755d6e7293ff6be65094",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas dry-heat time at 320 F.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-006": {
+      "mistakes": {
+        "0": "Applies the weekly testing habit of medical offices.",
+        "2": "Thinks quarterly checks are enough.",
+        "3": "Thinks testing goes with annual license renewal."
+      },
+      "defence": "Health offices often test weekly, so the Kansas minimum is a specific fact.",
+      "revision": "43d6d2917b511c2a345e78db71d63543506a9be7baa27b808ccc502e52663b9c",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas spore test interval.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-NAL-010": {
+      "mistakes": {
+        "0": "Uses the contact time of a quick wipe product.",
+        "1": "Halves the time because the basin has no jets.",
+        "2": "Thinks standing solution needs far longer than circulating solution."
+      },
+      "defence": "A reader may expect a basin without jets to need a different time from a whirlpool; the rule sets the same 10 minutes.",
+      "revision": "70f61fb6ba975496ecf2282eaa84da3b9228a387624e02cefb3a39b0207991da",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas contact time for a non-jetted basin.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-007": {
+      "mistakes": {
+        "0": "Thinks a lined basin holds no water to drain.",
+        "1": "Thinks the liner keeps the walls clean enough to skip washing.",
+        "3": "Thinks a lined basin stays dry."
+      },
+      "defence": "Many assume a liner removes all cleaning, while the rule drops only one conditional step.",
+      "revision": "f7acc3827ddb4ddc93e9388129ed4aedc38f13711f65b74fc51afa0dbf251af9",
+      "novice": "knowledge",
+      "rule": "Must know which cleaning step a liner waives in Kansas.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-008": {
+      "mistakes": {
+        "0": "Thinks each client needs a fresh soak.",
+        "1": "Thinks clear solution lasts an extra day.",
+        "2": "Trusts clear appearance for a whole week."
+      },
+      "defence": "The clear appearance tempts a longer interval, and the daily rule applies regardless.",
+      "revision": "5f8917afd0285a70cac9ee28b9588d093775102e5e8fa82f81124e1da0dbf5b6",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas change interval for soak disinfectant.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-009": {
+      "mistakes": {
+        "0": "Thinks spray cannot reach into brush hair.",
+        "1": "Thinks foam is only for metal tools.",
+        "3": "Thinks brushes may not be put in liquid."
+      },
+      "defence": "The answer comes from comparing two nearly identical lists, which wording alone does not reveal.",
+      "revision": "68e94321ce38941f4c1d1acf6fa8cef0f9071412d6bffda00e1492f83e6c9d0d",
+      "novice": "knowledge",
+      "rule": "Must know the disinfectant forms Kansas lists for shears versus brushes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-010": {
+      "mistakes": {
+        "1": "Adds alcohol as a second disinfectant.",
+        "2": "Thinks rinsing would undo the disinfection.",
+        "3": "Reverses the cleaning and disinfecting steps."
+      },
+      "defence": "Leaving disinfectant to air dry sounds more hygienic, so the rinse is not the obvious choice.",
+      "revision": "dc655ee6d9fdee478a79c974cb1b72af05e32fac8940312ecb26aa2ab7e4a305",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires a potable water rinse, not air drying or wiping.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-030": {
+      "mistakes": {
+        "0": "Thinks a few recent tests are enough.",
+        "1": "Ties the log to the one-year salon license.",
+        "3": "Applies a longer tax-style retention period."
+      },
+      "defence": "Retention periods vary widely and nothing in the stem points to three years.",
+      "revision": "e136066956de7d147b6b3e516f67a14296728e1bfb25191e4b0af7bde5aefe64",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas retention period for spore test logs.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-011": {
+      "mistakes": {
+        "1": "Assumes the tool rule of cleaning after each client covers bowls.",
+        "2": "Thinks periodic disinfecting is enough for fixtures.",
+        "3": "Treats the bowl like general weekly housekeeping."
+      },
+      "defence": "Tools are disinfected after every client, so the separate daily minimum for surfaces must be known.",
+      "revision": "b4fd8cb935dfc3b884739a7dae56645f4a146a6b22054cea006488784ff2feb1",
+      "novice": "knowledge",
+      "rule": "Must know whether Kansas's surface rule says daily or before each client for shampoo bowls.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-012": {
+      "mistakes": {
+        "0": "Uses the bleach method for combs on electrolysis tools.",
+        "1": "Thinks ultraviolet storage prepares tools for sterilizing.",
+        "2": "Thinks alcohol is the usual pre-clean for metal probes."
+      },
+      "defence": "Bleach and alcohol are familiar salon steps, while the enzyme bath is specific to electrolysis instruments.",
+      "revision": "937a74011bffb7b3eed3e4e1f1b226c29d8ac41122071824014df50b23ae4ffb",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas pre-sterilization step for electrolysis instruments.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-013": {
+      "mistakes": {
+        "0": "Thinks cutting cuticles is banned outright.",
+        "1": "Extends the callus razor ban to every razor.",
+        "2": "Thinks electric files are banned as unsafe."
+      },
+      "defence": "The sharp tools look riskier than a soft brush, so instinct leads away from the answer.",
+      "revision": "4f17db1f806b5559dd08a119b1e3bf13528aeaaec62bce0f6cee99ca2ba9f4aa",
+      "novice": "knowledge",
+      "rule": "Must know Kansas bans the neck duster.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-014": {
+      "mistakes": {
+        "1": "Thinks a reserve supply is required.",
+        "2": "Thinks solution strength must be proved with strips.",
+        "3": "Thinks mixing tools are part of the required record."
+      },
+      "defence": "Test strips and measuring cups are sensible salon items, but the rule asks for the original labeled container.",
+      "revision": "79f96d0d3567895ec14f3daf5f323327911df9d4df7202d2f6f23c0e2ab72cfc",
+      "novice": "knowledge",
+      "rule": "Must know that Kansas requires the manufacturer-labeled container to be available with the SDS; test strips and a measuring cup are equally plausible companions for a soaking disinfectant.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-015": {
+      "mistakes": {
+        "0": "Relies on the maker's disposable label.",
+        "1": "Thinks plastic items are always thrown away.",
+        "3": "Bases the category on blood risk instead of material."
+      },
+      "defence": "The everyday meaning of single-use is the label, which the Kansas definition expressly sets aside.",
+      "revision": "de335136ef01fd49c7216332caed67d0acb04495ec371ce2cd4aaf1b1ada5eb9",
+      "novice": "knowledge",
+      "rule": "Must know Kansas defines single-use by porosity, not by labeling or material.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-016": {
+      "mistakes": {
+        "0": "Applies the immersion rule for combs to an electric tool.",
+        "1": "Cleans the part the stylist held, not the part that touched the client.",
+        "3": "Mistakes lubrication for disinfection."
+      },
+      "defence": "The choice depends on knowing that electrical tools have their own contact-part rule.",
+      "revision": "3ee7fc56978791619dfdbcbd88d71f5c8a40917bca3f3a8414696583788d25d1",
+      "novice": "knowledge",
+      "rule": "Must know Kansas's specific clipper disinfection method.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-017": {
+      "mistakes": {
+        "0": "Thinks an alcohol wipe cleans a cosmetic tip.",
+        "1": "Treats the pencil like a nonporous tool.",
+        "2": "Thinks hot water removes germs from the tip."
+      },
+      "defence": "Wiping with alcohol is a common habit, so removing the used surface by sharpening has to be known.",
+      "revision": "f9e868cbdeb26cab94c602ea42e46a175229dceb659099f5a8e9f1cd799917ee",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires sharpening, not dipping or alcohol wiping, which are equally plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-018": {
+      "mistakes": {
+        "1": "Believes a home salon may have no door to the living area.",
+        "2": "Thinks any visual barrier separates the rooms.",
+        "3": "Thinks a set distance is required instead of a wall."
+      },
+      "defence": "The door allowance is the tested detail, and a total ban on doors sounds equally official.",
+      "revision": "563bec974178b15ee5c175268e4aab389c3bea63a35e2e575b1ef30bfa431d84",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires a solid partition and whether a door is permitted.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-INF-005": {
+      "mistakes": {
+        "0": "Adds spores and forgets viruses.",
+        "1": "Adds spores and forgets fungi.",
+        "2": "Adds spores and forgets bacteria."
+      },
+      "defence": "Spores belong to sterilization, and a reader who does not separate the two levels finds each trio plausible.",
+      "revision": "b02179eb2d64221117f286915e7f3ff6093ce8555a48276f8ed398d69bfcc1dc",
+      "novice": "knowledge",
+      "rule": "Must know Kansas's definition covers bacteria, viruses and fungi but not spores.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOKS-INF-022": {
+      "mistakes": {
+        "0": "Swaps the chain-forming and cluster-forming cocci.",
+        "1": "Thinks paired cocci make up a cluster.",
+        "2": "Confuses spiral bacteria with grouped cocci."
+      },
+      "defence": "The prefixes must be linked to arrangements, and strep is as familiar as staph in skin infections.",
+      "revision": "7ebd991cb82c92da9a0c01e9125a283aaf7f5a93b2ec7e2f4ee8f87c2bc4da0e",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci form grape-like clusters and cause boils.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-019": {
+      "mistakes": {
+        "0": "Mixes up the round and rod-shaped names.",
+        "2": "Pictures a spiral as a twisted rod.",
+        "3": "Reads a pair of cocci as one long rod."
+      },
+      "defence": "The Latin names do not reveal their shapes to someone who has not learned them.",
+      "revision": "77cd536416c251fef0685752191af379e1835c094a3def9244448cec3406cfe9",
+      "novice": "knowledge",
+      "rule": "Must know bacilli are the rod-shaped bacteria.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-INF-018": {
+      "mistakes": {
+        "0": "Takes the word ringworm literally.",
+        "2": "Confuses ringworm with scabies.",
+        "3": "Assumes contagious skin patches are bacterial."
+      },
+      "defence": "The common name points to the wrong organism, so subject knowledge is needed to reject it.",
+      "revision": "22cb2221a549b8bb6e70fee1bd0960aa4b24b9671eaad45999edb7a855ab3bb3",
+      "novice": "knowledge",
+      "rule": "Must know ringworm is a fungus despite its name.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-020": {
+      "mistakes": {
+        "0": "Thinks a vaccine supplies ready-made antibodies.",
+        "1": "Thinks the body's own response makes the immunity natural.",
+        "3": "Confuses vaccination with immunity passed from the mother."
+      },
+      "defence": "Two separate distinctions must both be applied to a vaccine to reach the answer.",
+      "revision": "b622607623d7f63dda6760e011536434be9ea632d8a4ef3d285b380576a7dc3e",
+      "novice": "knowledge",
+      "rule": "Must know a vaccine gives artificial immunity that is active (body makes antibodies) rather than passive.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-021": {
+      "mistakes": {
+        "1": "Thinks anyone spreading germs is an active carrier.",
+        "2": "Reads not infected as infected without symptoms.",
+        "3": "Uses the vector term for a person's hands."
+      },
+      "defence": "No symptoms and no infection are easy to confuse, and that difference decides the item.",
+      "revision": "fb7e8d7099dd91e17efb729a472de6d6dd2c12aeb43b45c38b9977240755b619",
+      "novice": "knowledge",
+      "rule": "Must know the term passive carrier versus asymptomatic, active and vector.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-INF-035": {
+      "mistakes": {
+        "0": "Uses the animal term for an object.",
+        "1": "Uses the term for a person who spreads germs.",
+        "2": "Names the germ instead of the object carrying it."
+      },
+      "defence": "Vector and carrier both sound right for something that carries germs.",
+      "revision": "8767627bf186018dfdd647ab22639ca0c1bab6561f34b3c8bae2ef91b2b4adff",
+      "novice": "knowledge",
+      "rule": "Must know the term fomite as distinct from vector, carrier and pathogen.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-022": {
+      "mistakes": {
+        "1": "Thinks the virus dies once blood dries.",
+        "2": "Thinks it lasts only a working day.",
+        "3": "Thinks it behaves like short-lived cold viruses."
+      },
+      "defence": "Most people underestimate survival outside the body, so the true figure runs against intuition.",
+      "revision": "180bdbf04dd6b936e9f97830681d9efd5c918ad5b012cf045a8d4030b594ec28",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives a week or more on surfaces.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-INF-026": {
+      "mistakes": {
+        "0": "Expects first aid beside the hazard statement.",
+        "2": "Groups first aid with safe handling advice.",
+        "3": "Thinks first aid follows the technical properties."
+      },
+      "defence": "The section order is fixed by regulation and cannot be inferred from the topic.",
+      "revision": "8e32602f0c70ef14cb3d59fe43e237b49bcb307c2557e2634bf0114881c7fd00",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 4 is first aid.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-INF-002": {
+      "mistakes": {
+        "0": "Thinks ordinary growing bacteria resist disinfectant.",
+        "2": "Thinks an envelope protects a virus from chemicals.",
+        "3": "Thinks yeast has a spore-like resistant wall."
+      },
+      "defence": "The word enveloped suggests protection, although the envelope makes a virus easier to inactivate.",
+      "revision": "f2d2eaa6b24b64f4f61c56a47a9b06bf01945de57e2ef3e77a9b3c830b096836",
+      "novice": "knowledge",
+      "rule": "Must know endospores resist ordinary disinfection.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-023": {
+      "mistakes": {
+        "1": "Looks where the hairline is easiest to see.",
+        "2": "Thinks the warm top of the head holds most eggs.",
+        "3": "Checks only where the scalp already shows."
+      },
+      "defence": "Every option is part of a normal scalp check, so the usual egg site must be known.",
+      "revision": "5f9ec6193f69a290c81a4774ee4b8feb9ff910069fb87b8eb11916374762d47e",
+      "novice": "knowledge",
+      "rule": "Must know lice eggs concentrate at the nape and behind the ears.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-024": {
+      "mistakes": {
+        "0": "Thinks any pustule comes from a hair follicle.",
+        "1": "Confuses crusted sores with ringworm.",
+        "2": "Mistakes the lesions for facial acne."
+      },
+      "defence": "Facial pustules suggest acne or folliculitis, and the yellow crust is the learned sign.",
+      "revision": "f3f2945bf02f952386a6c02675a4477b1241301a0eaa2e2428e40f4c20c776b5",
+      "novice": "knowledge",
+      "rule": "Must know impetigo gives rupturing blisters with yellow crusts around nose and mouth.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SAFE-025": {
+      "mistakes": {
+        "0": "Uses the urgent timing expected after an exposure.",
+        "1": "Assumes a one-month new-hire period.",
+        "3": "Assumes a typical 90-day probation period."
+      },
+      "defence": "Hiring and benefits periods make 30 or 90 days believable, and the regulation sets a shorter one.",
+      "revision": "8f148d459dd846b3fcf7f6bf8b8b4987098b111337f8c23827c0b2bee4aacec0",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day deadline for offering the vaccine.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-026": {
+      "mistakes": {
+        "0": "Thinks the traditional medical glove is best.",
+        "2": "Thinks any plastic-based glove blocks chemicals.",
+        "3": "Thinks thin food-service gloves resist solvents."
+      },
+      "defence": "Latex and vinyl are common salon gloves, so their poor resistance to nail chemicals must be known.",
+      "revision": "c39ff139887a2f95fb081388ce33c4d5dcb9d5ea6265ebedbd56d8eeb874d0b0",
+      "novice": "knowledge",
+      "rule": "Must know EPA recommends nitrile over latex or vinyl for nail products.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-SAFE-027": {
+      "mistakes": {
+        "0": "Confuses cold sores with the virus of chickenpox and shingles.",
+        "1": "Confuses mouth blisters with warts.",
+        "3": "Picks the virus most stressed in salon safety lessons."
+      },
+      "defence": "Varicella-zoster is also a herpes virus that causes blisters, so the exact virus must be known.",
+      "revision": "f41d21aeba1d63ce74dc7226145963d4a2acb6abb68350752be70bb9f15e3991",
+      "novice": "knowledge",
+      "rule": "Must know herpes simplex causes cold sores rather than varicella-zoster or HPV.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-028": {
+      "mistakes": {
+        "1": "Thinks a quick rinse removes an alkaline relaxer.",
+        "2": "Stops when the stinging eases.",
+        "3": "Thinks alkali needs three times the stated time."
+      },
+      "defence": "People tend to underestimate flushing time, and no option is ruled out by the stem.",
+      "revision": "dea9e1db1341cd2b99d88bb081576384d1a6400d4ee3a051169818599e7d36b1",
+      "novice": "knowledge",
+      "rule": "Must know the recommended flush time among several plausible durations.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-SAFE-029": {
+      "mistakes": {
+        "0": "Confuses scabies with head lice.",
+        "2": "Confuses scabies with ringworm.",
+        "3": "Assumes an itchy contagious rash is viral."
+      },
+      "defence": "Lice and ringworm are taught alongside scabies, and the three causes are often mixed up.",
+      "revision": "c7de3c72e33cb549ccce6f1e89577ab18a6a1034dc81ba5968486b5b6040d42a",
+      "novice": "knowledge",
+      "rule": "Must know scabies is caused by a mite, not a louse or fungus.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-INF-036": {
+      "mistakes": {
+        "1": "Thinks of the product by its chemical makeup.",
+        "2": "Thinks of the product by its cleaning use.",
+        "3": "Confuses registration with hazard labeling."
+      },
+      "defence": "Pesticide suggests insects to most people, so the legal category is unexpected.",
+      "revision": "0a6096a98c5cd702972b4539b47140851cf55ef2af5c9de1c4732c37417a454f",
+      "novice": "knowledge",
+      "rule": "Must know that EPA registers disinfectants as pesticides, which is counterintuitive for a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-TOOL-001": {
+      "mistakes": {
+        "0": "Holds the shears like household scissors.",
+        "1": "Uses the middle finger as with paper scissors.",
+        "3": "Puts the thumb in the still blade instead of the moving one."
+      },
+      "defence": "Household scissors are held with the index or middle finger, so the professional grip has to be taught.",
+      "revision": "72be3485aa294075e72f209ce02fc133f3a3355889dcc136578d9e07707e708d",
+      "novice": "knowledge",
+      "rule": "Must know the ring finger goes in the still blade grip.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-TOOL-002": {
+      "mistakes": {
+        "0": "Uses the storage allowed for clippers.",
+        "2": "Uses the towel storage allowed for electrical instruments.",
+        "3": "Uses electrolysis tool packaging for a nail bit."
+      },
+      "defence": "The same regulation gives other storage choices for the file itself, so bit and machine must be separated.",
+      "revision": "177d55ebb2515a9f40b73204cb67f3fc840328c0120c9500c01cae5dc1631fbe",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas storage rule for a disinfected bit; sealed pouch, clean towels and stand are competing choices to a closed labeled container.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-CHM-003": {
+      "mistakes": {
+        "0": "Reads the two-unit gap as two times.",
+        "2": "Counts only one tenfold step.",
+        "3": "Multiplies ten by two instead of by ten."
+      },
+      "defence": "The scale must be known to be logarithmic, and 20 catches a reader who half remembers it.",
+      "revision": "03562868c330a35d368132e6a81963f1caf8b14dfed7acfd1b1a8b5335c812d4",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, so two units is 100 times.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-CHEM-001": {
+      "mistakes": {
+        "0": "Uses the drugstore 10 volume strength.",
+        "1": "Uses the 30 volume strength.",
+        "2": "Reads the volume number as a percentage."
+      },
+      "defence": "Volume and percent use different numbers; 3 and 9 percent are real strengths of other volumes and 20 percent catches a reader who equates the two.",
+      "revision": "cf9bef3c6be84611c990eb4cf65ac5360a98e74613aeed078bd665c1911a54ca",
+      "novice": "knowledge",
+      "rule": "Must know the volume to percent conversion (10 volume = 3 percent, so 20 volume = 6 percent); 3, 9 and 20 percent all look plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-CHEM-002": {
+      "mistakes": {
+        "0": "Thinks anything mixed in liquid is a solution.",
+        "1": "Thinks a creamy pink lotion is an emulsion.",
+        "3": "Thinks a mixed product is a chemical compound."
+      },
+      "defence": "Lotions are often emulsions, so the settling powder has to be linked with the right term.",
+      "revision": "b79054e9738fc5d8b7273ee32868cff0d60da3d989f497dbe09d6cf3b1d0c4c3",
+      "novice": "knowledge",
+      "rule": "Must know a settling powder mixture is called a suspension, not emulsion or solution.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-CHEM-003": {
+      "mistakes": {
+        "0": "Confuses cleansers with conditioning agents.",
+        "1": "Thinks baby shampoo surfactants are the main type.",
+        "3": "Thinks the mild uncharged type does most cleansing."
+      },
+      "defence": "All four types occur in shampoo, so the reader must know which one does the main job.",
+      "revision": "4221d145b8c2acfb3809914c7b29a86950c78d2c2da7810fb10bf2e73fb53c08",
+      "novice": "knowledge",
+      "rule": "Must know anionic surfactants are the primary cleansers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-ANA-002": {
+      "mistakes": {
+        "0": "Thinks new skin forms at the visible surface.",
+        "1": "Confuses the layer just above with the dividing layer.",
+        "2": "Thinks grainy cells are the newly made ones."
+      },
+      "defence": "The layer names must be matched to function, and three of the four are living layers.",
+      "revision": "11c01d280ed80feab6fd72974861c37bbd425ed6b680b6b286b83798548bf8c0",
+      "novice": "knowledge",
+      "rule": "Must know that the stratum basale is the dividing layer of the epidermis.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-ANA-013": {
+      "mistakes": {
+        "0": "Thinks the nail grows up from the bed beneath it.",
+        "1": "Thinks the cuticle produces the nail.",
+        "3": "Thinks growth starts at the free edge."
+      },
+      "defence": "The nail bed is the intuitive choice because the plate rests on it.",
+      "revision": "9853725b7bd7c3c86658fda0e5f0458dfe9634640bfc05a9381abc369657e36b",
+      "novice": "knowledge",
+      "rule": "Must know the matrix produces the nail plate, not the nail bed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-TEX-003": {
+      "mistakes": {
+        "1": "Assigns the neutralizer reaction to waving lotion.",
+        "2": "Thinks water in the lotion splits the strong bonds.",
+        "3": "Thinks neutralizer is what opens the bonds."
+      },
+      "defence": "Reduction and oxidation are easily swapped, and the everyday sense of reduction gives no help.",
+      "revision": "088efce35706a7f26ef2c14a6224135a8c4347b346c06845c6a0c615b8b947e2",
+      "novice": "knowledge",
+      "rule": "Must know waving lotion acts by reduction, not oxidation or hydrolysis.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-TEX-016": {
+      "mistakes": {
+        "1": "Recalls that alkali turns fat into soap.",
+        "2": "Thinks relaxer links hair into new polymers.",
+        "3": "Confuses the bond change with the cream base."
+      },
+      "defence": "Every option is a real chemistry term, and saponification also involves hydroxide.",
+      "revision": "5424a8a1e737714dd9e284ab61825359dab0b7e03201dacebde154252bae0bd5",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-001": {
+      "mistakes": {
+        "0": "Thinks no color can follow a relaxer.",
+        "1": "Thinks wetting reverses or harms relaxed hair.",
+        "2": "Thinks conditioner reacts with relaxed hair."
+      },
+      "defence": "A reader has to know that two straightening and waving chemistries clash on the same hair.",
+      "revision": "a2af749034e1fab6cefb00432fb49be0fb5e8cbdd31183de689ed6f7cef7a667",
+      "novice": "knowledge",
+      "rule": "Must know thio perms are incompatible with hydroxide relaxed hair.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-002": {
+      "mistakes": {
+        "0": "Thinks relaxer damage is worst at the scalp.",
+        "2": "Thinks the oldest hair always breaks first.",
+        "3": "Thinks tension peaks in the middle of the strand."
+      },
+      "defence": "Dry old ends are the common assumption, so the overlap point must be learned.",
+      "revision": "2ae66efaa286e57f26940b4ded7b6f93f0e4e3f05c2903115a30dc12558bf519",
+      "novice": "knowledge",
+      "rule": "Must know breakage clusters at the line between new growth and relaxed hair.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-003": {
+      "mistakes": {
+        "1": "Places the porous area at the scalp instead of the ends.",
+        "2": "Thinks hair at the scalp is naturally lighter.",
+        "3": "Thinks scalp oil blocks the lightener."
+      },
+      "defence": "Porosity is a real part of the same rule but belongs to the ends, which makes it a strong wrong choice.",
+      "revision": "72e08eef09b62f4897171bc45963cccac1a4047a193e6c73fd12c899119f5332",
+      "novice": "knowledge",
+      "rule": "Must know scalp body heat speeds lightener; porosity, pigment and oil are all plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-004": {
+      "mistakes": {
+        "1": "Thinks thick cream works hardest.",
+        "2": "Thinks oil drives lightener deeper.",
+        "3": "Thinks a lathering product acts more strongly."
+      },
+      "defence": "The relative strengths are product facts that the names alone do not show.",
+      "revision": "7b1398ad2d4a7d8b8f24f1a62e6ab6875182cbe6f83bc9801914e7987752f84d",
+      "novice": "knowledge",
+      "rule": "Must know powder lightener is strongest compared with cream and oil.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-005": {
+      "mistakes": {
+        "0": "Confuses a strand test with a skin test.",
+        "2": "Thinks the peroxide shows the natural level.",
+        "3": "Thinks soaking shows whether hair is weak."
+      },
+      "defence": "Several strand and skin tests are taught, and the reagents must be matched to the right one.",
+      "revision": "1fa81052ca95d7484e9855380d0ffeadd77e0037569d3cdb75f65f7435003722",
+      "novice": "knowledge",
+      "rule": "Must know peroxide with ammonia is the metallic salt strand test.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOKS-HAIR-006": {
+      "mistakes": {
+        "1": "Confuses demipermanent with semipermanent color.",
+        "2": "Thinks both dyes use the same developer.",
+        "3": "Thinks weaker color needs stronger peroxide."
+      },
+      "defence": "Semipermanent color needs no developer, so the two similar names must be told apart.",
+      "revision": "ade942ca3c562783b3d91541c2af17148b2fd4bc966031c7ed8ad591cdc22b13",
+      "novice": "knowledge",
+      "rule": "Must know demipermanent developer is about 2 percent; 'none' remains a plausible choice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-HAIR-007": {
+      "mistakes": {
+        "0": "Expects an instant reaction.",
+        "1": "Thinks a same-day check is enough.",
+        "2": "Thinks the test is done when booking weeks ahead."
+      },
+      "defence": "A delayed reaction is the reason for the wait, and same-day testing seems reasonable without that knowledge.",
+      "revision": "c16937e6c7668f8c4ccfbc7d55eb2be5e3266cc9593871dcda5b29811d5e6916",
+      "novice": "knowledge",
+      "rule": "Must know the 48 hour patch test interval.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-008": {
+      "mistakes": {
+        "1": "Blames the developer that stings the scalp.",
+        "2": "Takes ammonia irritation for allergy.",
+        "3": "Takes the ammonia substitute for the allergen."
+      },
+      "defence": "Peroxide and ammonia are better known to clients, so irritation has to be separated from allergy.",
+      "revision": "cdbe3bd2f57cc5c31d21a0a97dc26744b8f467a044a37cec037171728fafd5fc",
+      "novice": "knowledge",
+      "rule": "Must know paraphenylenediamine is the dye allergen among the listed chemicals.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-009": {
+      "mistakes": {
+        "1": "Removes the rods before the new curl is fixed.",
+        "2": "Thinks drying sets the curl before neutralizing.",
+        "3": "Thinks blotting ends the chemical service."
+      },
+      "defence": "The timing of rod removal is the learned point, since rinsed hair can seem finished.",
+      "revision": "9cdf0b697af88d9e4e2950abc136a8d40708401c0f542a01ee76222760bb1b3d",
+      "novice": "knowledge",
+      "rule": "Must know neutralizer goes on after rinsing and blotting with rods still in.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-CON-003": {
+      "mistakes": {
+        "0": "Thinks wet hair barely stretches.",
+        "2": "Uses the figure for dry hair.",
+        "3": "Thinks wet hair stretches almost without limit."
+      },
+      "defence": "The dry figure of 20 percent is a true value for the other condition.",
+      "revision": "0ba1ce8331cb71d248805dd72776832c80e35711c7da4b79cda9fbcd370815cc",
+      "novice": "knowledge",
+      "rule": "Must know healthy wet hair stretches up to about 50 percent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-HAIR-010": {
+      "mistakes": {
+        "0": "Thinks a wave starts where the shaping curves shut.",
+        "2": "Thinks waves are worked outward from the middle.",
+        "3": "Borrows a pin curl part for finger waving."
+      },
+      "defence": "Open and closed ends sound equally valid without practice in shaping hair.",
+      "revision": "a112f50396a324c57ad9a36a12aa940e944fbb7970dac43dc627da8a34d835c9",
+      "novice": "knowledge",
+      "rule": "Must know a finger wave shaping starts at the open end.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-HAIR-011": {
+      "mistakes": {
+        "0": "Uses the general best shape at the hairline.",
+        "1": "Thinks even squares hide partings best.",
+        "2": "Thinks a pointed four-sided base is the staggered one."
+      },
+      "defence": "Rectangular is right for the rest of the head, so the hairline exception must be known.",
+      "revision": "c68a9fdde7805fc8b46945427566d265b15b8bcab73ee2bc2a39aff76ba605b2",
+      "novice": "knowledge",
+      "rule": "Must know which base shape is used on the front hairline to avoid splits.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOKS-HAIR-012": {
+      "mistakes": {
+        "0": "Thins as close as possible to remove bulk.",
+        "1": "Uses the fine hair distance.",
+        "2": "Thinks coarse hair should be thinned only near the ends."
+      },
+      "defence": "The distance depends on texture and the fine hair figure is offered.",
+      "revision": "5c6620a013e7c00812ca116add50972dfe06c61f60eb482e8a96daa83695abb9",
+      "novice": "knowledge",
+      "rule": "Must know the starting distance for thinning coarse hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOKS-HAIR-013": {
+      "mistakes": {
+        "0": "Confuses a thinning motion with a nape cut.",
+        "2": "Uses the general word for graduated lengths.",
+        "3": "Thinks a very short nape means one straight line."
+      },
+      "defence": "Layering is a familiar word that nearly fits, so the exact term must be known.",
+      "revision": "aea9c0b1121f9f5e19426fc7ba835e81a66fc3d7330bb8cb43fb07da9e4b4802",
+      "novice": "knowledge",
+      "rule": "Must know the term shingling.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOKS-HAIR-014": {
+      "mistakes": {
+        "1": "Thinks dry hair shows the true length for razor work.",
+        "2": "Thinks light damp is enough slip.",
+        "3": "Thinks partly dried hair is easier to control."
+      },
+      "defence": "Shears can be used on dry hair, so the razor requirement is not obvious.",
+      "revision": "c26f17086ecf43d742df0f088f4369c910c03854058aa22887cf349275a3c158",
+      "novice": "knowledge",
+      "rule": "Must know that razor cutting is done on thoroughly wet hair rather than misted, dry or partly dried hair.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-HAIR-015": {
+      "mistakes": {
+        "0": "Thinks fine hair will not hold a press because it is limp.",
+        "1": "Thinks the average texture needs the most passes.",
+        "2": "Equates a large diameter with the greatest resistance."
+      },
+      "defence": "Coarse hair is the common guess because it is thick; knowing that wiry hair resists most takes pressing instruction.",
+      "revision": "06b97b3a4aca6aa705cce7b134a238ec628c9ec52a0c16b77fa671c7fe00aa88",
+      "novice": "knowledge",
+      "rule": "One has to know that wiry hair, with its hard, smooth, tightly packed cuticle, resists pressing most; a beginner would be drawn to coarse hair as the toughest-sounding choice, and nothing in the stem separates coarse from wiry.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-HAIR-016": {
+      "mistakes": {
+        "1": "Confuses a wet set with a perm.",
+        "2": "Thinks water breaks the protein chain.",
+        "3": "Thinks the relaxer bond is present in every wet set."
+      },
+      "defence": "Disulfide bonds get most attention in training, so the temporary bond must be separated from them.",
+      "revision": "4ec8429b846ed74fadb44bdce56a64c41905c5722c37792998101f66735ec0f6",
+      "novice": "knowledge",
+      "rule": "Must know water breaks hydrogen bonds, not disulfide, peptide or lanthionine bonds.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-NAIL-001": {
+      "mistakes": {
+        "0": "Confuses the allowed monomer with the banned one.",
+        "1": "Thinks strong nail glue is banned.",
+        "3": "Thinks flammable remover is banned."
+      },
+      "defence": "The two methacrylate names differ by one word, so only the reader who knows which is banned is safe.",
+      "revision": "887082b3632dd5a1f3e2826220a04af36cb40e1ca615d263b6462ce8bc2f7903",
+      "novice": "knowledge",
+      "rule": "Must know methyl rather than ethyl methacrylate is the banned monomer.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOKS-NAIL-002": {
+      "mistakes": {
+        "1": "Reverses the direction.",
+        "2": "Thinks one-way filing across the tip is enough.",
+        "3": "Uses the common home sawing motion."
+      },
+      "defence": "Back and forth filing is the everyday habit, and the reverse direction sounds just as professional.",
+      "revision": "0ce66c0e7e94c712b775d63c9bc46e4f55d0c1c6fdd332cbb412a765c01ed78c",
+      "novice": "knowledge",
+      "rule": "Must know nails are filed from corners to center.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOKS-NAL-019": {
+      "mistakes": {
+        "0": "Thinks warm washing is as risky as soaking.",
+        "2": "Thinks rubbing between the toes harms the skin.",
+        "3": "Extends the between-toes lotion warning to the soles."
+      },
+      "defence": "Soaking is part of an ordinary pedicure and seems gentle, so the diabetes advice must be known.",
+      "revision": "ae9818b0c435b251276d42b8f5b898cae7995e44f3dd7487163c30829e4ba378",
+      "novice": "knowledge",
+      "rule": "Must know diabetics should not soak feet, as opposed to merely washing them.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOKS-NAL-002": {
+      "mistakes": {
+        "0": "Does not know this is the fungal nail infection.",
+        "1": "Thinks swelling at the nail fold is only irritation.",
+        "2": "Thinks warts are callus-like growths and not a viral infection."
+      },
+      "defence": "The Greek names must be decoded, and many people do not think of warts as an infection.",
+      "revision": "7c14bfd017c4a04227588e8bee21744486d31ff1fd4f2db401ab7033e764c97e",
+      "novice": "knowledge",
+      "rule": "Must know onychorrhexis is brittle, split nails; warts can be ruled out, but paronychia and onychomycosis cannot be sorted from it without the terms.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOKS-SKN-018": {
+      "mistakes": {
+        "0": "Reverses the two attachment names.",
+        "2": "Thinks massage spreads out from the muscle belly.",
+        "3": "Thinks friction across the fibers is the standard stroke."
+      },
+      "defence": "Both attachment terms and the direction are needed, and origin to insertion sounds more natural.",
+      "revision": "0ed28d4f4bfaf6047d9b4a6182148ffbdb355a3f31d7cbc6c6caca2bb94583bf",
+      "novice": "knowledge",
+      "rule": "Must know that facial massage is usually directed from a muscle's insertion toward its origin; the reverse option (origin to insertion) sounds more natural to a beginner, so wording and elimination do not settle it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOKS-SKN-004": {
+      "mistakes": {
+        "0": "Uses the short break for topical products.",
+        "1": "Thinks the month-long contraception period applies to waxing.",
+        "2": "Thinks two skin renewal cycles are enough."
+      },
+      "defence": "The one-month figure is well known for other isotretinoin precautions, so the longer wait must be learned.",
+      "revision": "3db9a0ca6d43f2a973f65de34aaa38765dab95ad07cec5c01699f711d5e15208",
+      "novice": "knowledge",
+      "rule": "Must know the six month wait after oral isotretinoin.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOKS-SKIN-002": {
+      "mistakes": {
+        "0": "Reverses both steps.",
+        "1": "Thinks pulling with growth is gentler and still works.",
+        "2": "Applies sugaring direction to the spreading step."
+      },
+      "defence": "Both directions must be right, and pulling with growth sounds kinder to skin.",
+      "revision": "817aa9995d8547bfd97a953d7080f30b70f4cd12041d8e9b8fcd0f8de58d8be1",
+      "novice": "knowledge",
+      "rule": "Must know strip wax is applied with growth and pulled against it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOKS-SKIN-003": {
+      "mistakes": {
+        "1": "Thinks the grainy layer is still dead skin.",
+        "2": "Thinks only the growing layer is protected.",
+        "3": "Thinks the limit is where bleeding starts."
+      },
+      "defence": "The other limits all sound protective, so the exact boundary must be known.",
+      "revision": "7592937e55e82493d4a952a8f826c801ddbc3a32adc847997f559655b2e4d9a5",
+      "novice": "knowledge",
+      "rule": "Must know which skin layer Kansas sets as the limit.",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

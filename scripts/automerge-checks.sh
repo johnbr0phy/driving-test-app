@@ -29,12 +29,33 @@ if $push; then
   fi
 fi
 
+fetch_base() {
+  git fetch --no-tags "$@" origin "+refs/heads/$base:refs/remotes/origin/$base"
+  base_sha="$(git rev-parse "refs/remotes/origin/$base")"
+}
+
+check_banks_against_base() {
+  python3 -I tools/evidence/verify.py changed --base "$base_sha"
+  python3 -I tools/evidence/difficulty.py changed --base "$base_sha"
+}
+
+require_same_checkout() {
+  if [[ "$(git symbolic-ref --quiet HEAD)" != "refs/heads/$branch" ||
+        "$(git rev-parse HEAD)" != "$head" ||
+        -n "$(git status --porcelain --untracked-files=all)" ]]; then
+    echo "Checkout changed during checks. Not pushing. Rerun on the final commit." >&2
+    exit 2
+  fi
+}
+
+remote_base() {
+  git ls-remote --exit-code origin "refs/heads/$base" | cut -f1
+}
+
 # Match the PR evidence gate first: don't spend a full build on unverified sources.
-git fetch --no-tags origin "+refs/heads/$base:refs/remotes/origin/$base"
-base_sha="$(git rev-parse "refs/remotes/origin/$base")"
+fetch_base
 python3 -I -m unittest discover -s tools/evidence
-python3 -I tools/evidence/verify.py changed --base "$base_sha"
-python3 -I tools/evidence/difficulty.py changed --base "$base_sha"
+check_banks_against_base
 
 npm run typecheck
 npm run lint
@@ -53,15 +74,35 @@ python3 -I tools/check_freshness.py
 python3 -I tools/build_exam_sources.py --check
 
 if $push; then
-  if [[ "$(git symbolic-ref --quiet HEAD)" != "refs/heads/$branch" ||
-        "$(git rev-parse HEAD)" != "$head" ||
-        -n "$(git status --porcelain --untracked-files=all)" ]]; then
-    echo "Checkout changed during checks. Not pushing; rerun on the final commit." >&2
-    exit 2
+  # A final exam build can run the page checks here in the same checked checkout.
+  if [[ -n "${EXAMS:-}" ]]; then
+    npm run verify:exams
   fi
-  if [[ "$(git ls-remote --exit-code origin "refs/heads/$base" | cut -f1)" != "$base_sha" ]]; then
-    echo "PR base moved during checks. Not pushing; rerun against the current base." >&2
-    exit 2
+  require_same_checkout
+  latest="$(remote_base)"
+  if [[ "$latest" != "$base_sha" ]]; then
+    # Only these three checks compare the unchanged checkout to the PR base.
+    echo "PR base moved. Checking the new base once."
+    previous="$base_sha"
+    if [[ "$(git rev-parse --is-shallow-repository)" == true ]]; then
+      # The open PR check may have fetched the new tip at depth one.
+      fetch_base --deepen=32
+    else
+      fetch_base
+    fi
+    if ! git merge-base --is-ancestor "$previous" "$base_sha" ||
+       ! git merge-tree --write-tree "$head" "$base_sha" >/dev/null; then
+      echo "Cannot confirm a clean merge with the updated base. Update your branch before pushing." >&2
+      exit 2
+    fi
+    check_banks_against_base
+    npx tsx scripts/check-open-pr-ids.ts
+    require_same_checkout
+    latest="$(remote_base)"
+    if [[ "$latest" != "$base_sha" ]]; then
+      echo "PR base moved again. Rerun against the current base." >&2
+      exit 2
+    fi
   fi
   git push origin "$head:refs/heads/$branch"
 fi

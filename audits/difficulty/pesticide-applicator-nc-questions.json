@@ -1,0 +1,1308 @@
+{
+  "author": "builder-pesticide-nc",
+  "novice": "novice-pesticide-nc",
+  "choices": "choices-pesticide-nc",
+  "reviewer": "reader-pesticide-nc",
+  "items": {
+    "PESTNC-LIC-001": {
+      "mistakes": {
+        "1": "The license is thought to belong to the company, so one holder covers every office.",
+        "2": "Anyone who sprays is thought to need a personal license, with no room for supervised workers.",
+        "3": "The license is assumed to follow rank in the company instead of location."
+      },
+      "defence": "",
+      "revision": "8494092cf2682eb6dd489b1c82723d0b58c9fe209e6c76e89958cd95a6dc6c4c",
+      "novice": "knowledge",
+      "rule": "Must know NC requires a licensee at each business location",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTNC-LIC-002": {
+      "mistakes": {
+        "0": "Everyone who sprays for a business is thought to need a license, so the employee exclusion is missed.",
+        "2": "Farm spraying is assumed to need the same license as spraying for hire.",
+        "3": "Treating someone else's property is taken as the trigger even when no pay is involved."
+      },
+      "defence": "",
+      "revision": "0a962e054079e01a445b258b0bfddbf968c5cd3d18fd8fdb2e15ef4523c50303",
+      "novice": "knowledge",
+      "rule": "Must know NC exemptions for growers, volunteers and supervised employees",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LIC-003": {
+      "mistakes": {
+        "0": "The license year is assumed to match the state fiscal year.",
+        "1": "An annual license is assumed to run twelve months from the day it was issued.",
+        "3": "The five-year recertification period is confused with the length of the license."
+      },
+      "defence": "An anniversary date is just as natural for an annual license, and the other two are real government cycles, so picking the calendar year takes 143-452(f).",
+      "revision": "b6890f8ae2b26f69a5fc0d450619835bddb5cb40c56bf0bb8f409b676b895281",
+      "novice": "knowledge",
+      "rule": "Must know the NC license expiry date",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LIC-004": {
+      "mistakes": {
+        "0": "A license is thought to be sold along with the business.",
+        "1": "The Board is assumed to bridge a sale with a temporary permit.",
+        "2": "The consultant license, which covers giving pest advice, is taken for a business manager's license."
+      },
+      "defence": "A temporary permit is what many licensing systems offer after a sale; only the statute shows that North Carolina asks for a licensed supervisor instead.",
+      "revision": "396b29d9f258df552f3ddcf9669f95867bd5fe7a0f62e7ac69f79cf3acc3fddd",
+      "novice": "knowledge",
+      "rule": "Must know a new owner needs a licensed applicator supervising; temporary permit is plausible",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTNC-LIC-005": {
+      "mistakes": {
+        "1": "Because the sprayer is a paid contractor, the commercial category looks right even though the program is the county's.",
+        "2": "A government program is taken to mean regulatory pest control.",
+        "3": "Mosquito larvae live in water, so the work is taken for aquatic pest control."
+      },
+      "defence": "The word contractor pulls toward the commercial category; the split by who sponsors the program has to be known from .0504(6) and (7).",
+      "revision": "3dd01b7e664ddb4bd0b76572fd3c2f25fe2e99b2b9c63b758156db76b7842268",
+      "novice": "knowledge",
+      "rule": "Must know the NC category name; \"Public health\" and \"Commercial public health\" both look right",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-LIC-006": {
+      "mistakes": {
+        "0": "The right-of-way or aerial figure of 4 credits is applied to turf.",
+        "2": "The 6 credits most categories need are assumed to apply to all of them.",
+        "3": "Three credits a year over five years is assumed."
+      },
+      "defence": "",
+      "revision": "fcc09fc3b375cc85fc759ebfc29663d1ffe8f04f255c44e28083c8ad5d103308",
+      "novice": "knowledge",
+      "rule": "Must know the NC ornamental and turf credit total",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-LIC-007": {
+      "mistakes": {
+        "0": "A short familiarization amount of flying is thought to be enough once the year is served.",
+        "1": "The 250 hours linked with a commercial pilot certificate are carried over to the spray license.",
+        "3": "The hours are assumed to be set very high because spraying from the air is risky."
+      },
+      "defence": "All four are normal flight hour thresholds and 250 is a familiar aviation number, so 125 has to be known from 143-453(a).",
+      "revision": "a6cc52ab90b5c02d070c6076857ba7c1cb4b6d4911b63171887d981af0ba0789",
+      "novice": "knowledge",
+      "rule": "Must know the NC pilot flying-hour requirement",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LIC-008": {
+      "mistakes": {
+        "0": "Direct supervision is taken literally as sitting in the cockpit with the apprentice.",
+        "1": "The supervisor is thought to have to watch the spray land.",
+        "2": "The contact rule for ground workers, where a means to communicate is enough, is applied to pilots."
+      },
+      "defence": "Radio contact and presence at the field are both real supervision models elsewhere; the airstrip rule is found only in 143-453(a).",
+      "revision": "7dc83e3b97bb013c06665c8a5354732cd983412d324d0995038052b66ae38d3d",
+      "novice": "knowledge",
+      "rule": "Must know NC's direct supervision rule for aerial apprentices; same airstrip, same aircraft and radio contact are all believable, the stem does not point to one.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-LIC-009": {
+      "mistakes": {
+        "1": "The reader thinks treating seed is a processing step and not pesticide application, so the law would leave it out.",
+        "2": "The reader thinks research and demonstration work is exempt because it is not an ordinary commercial spray service.",
+        "3": "The reader thinks lawn care is routine yard maintenance that the pesticide applicator definition does not reach."
+      },
+      "defence": "The options-only reader picked structural pest control as a guess, with no cue marked. The four options are all pest control services, and the answer depends on knowing that North Carolina regulates structural pest control under a separate law while its Pesticide Law names seed treaters and research pest control.",
+      "revision": "10566fb85c632059d47164ada0e96e7f2d3bb4187f0b9032baa604494bbd2316",
+      "novice": "knowledge",
+      "rule": "Must know which activity the North Carolina definition leaves out; lawn and structural work look clearly covered, but choosing between seed treatment and research pest control takes knowledge of the statute.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-SUP-001": {
+      "mistakes": {
+        "0": "The yearly training cycle is taken for the record period.",
+        "2": "The two-year federal period for other pesticide records is applied.",
+        "3": "The five-year recertification cycle is taken for the record period."
+      },
+      "defence": "",
+      "revision": "78a601b2ed33c01463e33e9aac677b12a9b00741b615066d6666d55501e96048",
+      "novice": "knowledge",
+      "rule": "Must know the NC retention period for qualification records",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-SUP-002": {
+      "mistakes": {
+        "0": "A training record is assumed to age from the training date written on it.",
+        "1": "The record is treated like a personnel file that starts at hiring.",
+        "3": "Employment papers are often kept from the date a worker leaves, and that is applied here."
+      },
+      "defence": "The training date is the natural start for a training record; that the period follows the pesticide use has to be learned from .0503(h).",
+      "revision": "c7d7ed687be71998767ecca614a80fdeb3637a9384bc1903bcc369c1e7be2df1",
+      "novice": "knowledge",
+      "rule": "Must know NC counts retention from the pesticide use date; training date is the natural trap",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTNC-SUP-003": {
+      "mistakes": {
+        "0": "The reader thinks noncertified workers must be retrained twice a year, at the start of each spray season.",
+        "1": "The reader assumes the training stays valid for two years, as many workplace safety courses do.",
+        "2": "The reader assumes worker training runs on a multi-year cycle like an applicator's recertification period."
+      },
+      "defence": "",
+      "revision": "e3f1d88502be7edf55d7e45e19f436d601bf01330437a52a6ecff3962f6645dc",
+      "novice": "knowledge",
+      "rule": "Must know the recency window the North Carolina rule sets for noncertified applicator training; 6, 12, 24 and 36 months are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-SUP-004": {
+      "mistakes": {
+        "1": "Training is assumed to need proof of learning by a test.",
+        "2": "The supervisor's duty to be certified in the category is applied to the trainer.",
+        "3": "Wallet cards from other safety programs are assumed to be required proof."
+      },
+      "defence": "",
+      "revision": "7d4b9a33d99ed41cf369ef76bcb6ffdc359a1aa25acfd50701f281d9f03fccb3",
+      "novice": "knowledge",
+      "rule": "Must know the NC rule that the trainer stays for the whole video program; a written test or matching license sound equally likely.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-SUP-005": {
+      "mistakes": {
+        "0": "Restricted use is thought to mean the certified person must always be on site.",
+        "2": "Close watch is assumed to matter only until the worker is broken in.",
+        "3": "A drift condition is confused with a supervision rule."
+      },
+      "defence": "Presence for every restricted use product is what most beginners believe direct supervision means; the label test must be known.",
+      "revision": "05f8c82a16ad91aee2112396f2dfb5747d022fd8455307abc76db1776785d052",
+      "novice": "knowledge",
+      "rule": "Must know NC requires presence only when labeling says so; \"every restricted use product\" is very tempting",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTNC-SUP-006": {
+      "mistakes": {
+        "0": "The check is tied to mixing, so it is thought to repeat with each load.",
+        "1": "A weekly maintenance routine is assumed to satisfy the rule.",
+        "3": "Seasonal calibration is confused with the condition check."
+      },
+      "defence": "Before each tank load sounds even safer and is a common habit, so the daily interval has to be known from .0503(d)(8).",
+      "revision": "69582bf719d668e716c6295049a21797a20e3cd18ef8418b412b3b96184ad45c",
+      "novice": "knowledge",
+      "rule": "Must know NC requires the check before each day of use; before each tank load is plausible",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTNC-SUP-007": {
+      "mistakes": {
+        "0": "The federal supervision rule covers restricted use pesticides, and the state rule is assumed to match.",
+        "1": "Training is thought to be needed only for the most toxic products.",
+        "2": "Special training for fumigants is confused with the general rule."
+      },
+      "defence": "A person who knows only the federal rule will choose restricted use pesticides; the wider North Carolina scope is the fact tested.",
+      "revision": "e1e0daba01efa2a4a23574661a695be750549dc5a8076707c4ac0124a6a95869",
+      "novice": "knowledge",
+      "rule": "Must know whether NC noncertified rules cover any pesticide or only restricted use",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTNC-SUP-008": {
+      "mistakes": {
+        "1": "Age 18 must be met, so the record is assumed to show a birth date.",
+        "2": "The training record is confused with a personnel form.",
+        "3": "A trainer who may be a certified applicator is assumed to have to record that number."
+      },
+      "defence": "The trainer's license number looks like the more official item; only the list in the rule shows it is the worker's signature that is needed.",
+      "revision": "c3e6728b0a7bca40314e6bec322994f561e83db1fec06f494a114512fe541935",
+      "novice": "knowledge",
+      "rule": "Must know which item the NC training record requires; signature and license number are plausible",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-SUP-009": {
+      "mistakes": {
+        "0": "Certification in another category is thought not to count, so the worker is treated as untrained.",
+        "2": "The handler training route is taken as required for anyone new to a kind of work.",
+        "3": "Working under supervision is confused with being certified in the turf category."
+      },
+      "defence": "",
+      "revision": "1dd98c5dd32ad51e5307b8ba5f780e285136bab675e8b9c71e097802769cab14",
+      "novice": "knowledge",
+      "rule": "Must know NC's rule on whether certification in another category exempts a supervised worker from noncertified training; 'none, current certification counts' is just as believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-RUL-001": {
+      "mistakes": {
+        "0": "The 24-hour notice for an accidental release is applied to the record.",
+        "1": "A weekly paperwork routine is assumed to be allowed.",
+        "3": "The 14-day federal period for private applicators' records is applied."
+      },
+      "defence": "",
+      "revision": "dce9373cd40646c43b96a744e723d62781c973097496aef5bbe182a78a7db4b0",
+      "novice": "knowledge",
+      "rule": "Must know the NC record completion deadline",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-RUL-002": {
+      "mistakes": {
+        "0": "Records are thought to be needed only for the license year.",
+        "1": "The two-year federal record period is applied in place of the state one.",
+        "2": "A tax style record period is assumed."
+      },
+      "defence": "",
+      "revision": "11e2247bac7e04488dbcdb6936a0b9dbb9e1c8d55863f359a494ef4b33b3201c",
+      "novice": "knowledge",
+      "rule": "Must know the NC three-year record period",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-RUL-003": {
+      "mistakes": {
+        "1": "A log is assumed to record when the job began.",
+        "2": "The mixing time is thought to matter because the product starts to break down in the tank.",
+        "3": "The record is confused with the notice that tells workers when they may go back in."
+      },
+      "defence": "Start time is just as sensible for a log; that the rule asks for completion time has to be known.",
+      "revision": "dbe8da5db61bba5ef3e4e265187f8ef7d213d5bf69bff34d9643ade6d9f959da",
+      "novice": "knowledge",
+      "rule": "Must know NC records the completion time; start time is just as believable",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-RUL-004": {
+      "mistakes": {
+        "0": "A short setback like the one for ordinary buildings is assumed.",
+        "2": "Half the real distance is assumed because the well serves only one home.",
+        "3": "The 300-foot figure from the aerial rules is applied to storage."
+      },
+      "defence": "",
+      "revision": "c9383320a437dda9caafe7d41863f76d310fd0e1177c8beb8aae3ca4d04e1fc3",
+      "novice": "knowledge",
+      "rule": "Must know the NC storage distance from a private well",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-RUL-005": {
+      "mistakes": {
+        "0": "The reader thinks anything the size of a standard drum already counts as bulk storage.",
+        "1": "The reader takes the size of a small refillable tank as the point where bulk storage rules begin.",
+        "3": "The reader thinks only very large tanks are regulated and so sets the minimum at twice the real figure."
+      },
+      "defence": "",
+      "revision": "55aa5cc0e0b7f26833ab6cb7e97c223108936a99369f4769c9068bd01df2cb71",
+      "novice": "knowledge",
+      "rule": "Must know the North Carolina minimum capacity for a stationary liquid tank to count as bulk storage; 55, 120, 500 and 1,000 gallons are all recognisable container sizes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-RUL-006": {
+      "mistakes": {
+        "0": "Any visible gap is thought to stop backflow, so half the pipe size looks like enough.",
+        "1": "A gap as wide as the pipe is assumed to be enough because the water stream is that wide.",
+        "2": "Backflow is seen as so dangerous that a very large gap is assumed."
+      },
+      "defence": "Equal to the pipe diameter is the simplest guess; the factor of two has to be known from the chemigation rule.",
+      "revision": "337950a46b50eccd8a3a7a4072eb39907ff3acd12c4b304c0b405c2aef2eac42",
+      "novice": "knowledge",
+      "rule": "Must know the required air gap is twice the fill pipe's inside diameter; equal or half are also believable to a beginner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-RUL-007": {
+      "mistakes": {
+        "1": "The person flying is assumed to carry every safety duty.",
+        "2": "The seller of a bee-toxic product is thought to have to warn beekeepers.",
+        "3": "The label's bee warning is thought to make the manufacturer responsible for notice."
+      },
+      "defence": "The pilot is the obvious choice because the pilot applies the product; the statute puts the duty on the customer.",
+      "revision": "f9cd44c4e7e3e86ce7c5606b2dcaef8467310cccec1092c242b8bb84bb55d6b6",
+      "novice": "knowledge",
+      "rule": "Must know NC puts the apiary notice on whoever contracts the spraying; the pilot is tempting",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-RUL-008": {
+      "mistakes": {
+        "0": "Two days is assumed to allow time to assess the spill first.",
+        "2": "The 72-hour record deadline is applied to the release notice.",
+        "3": "A written accident report period is taken for the first notice."
+      },
+      "defence": "The 72-hour limit from the same rule is a direct rival, so the learner must separate the record deadline from the notice.",
+      "revision": "78e916b4608509a39e3ba19e45af2e6f16d466dd3eb26d07907cd29a393c3fac",
+      "novice": "knowledge",
+      "rule": "Must know the NC 48-hour notice for accidental aircraft release",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-RUL-009": {
+      "mistakes": {
+        "0": "The $500 cap for growers is applied to everyone.",
+        "1": "The $5,000 figure written into the federal act is taken for the state cap.",
+        "3": "A larger cap is assumed because the work is commercial."
+      },
+      "defence": "",
+      "revision": "7fb8a9548e4c2c635b52f2e8e81d6cb0dd89c99e2191d9ef8751a23ebb568156",
+      "novice": "knowledge",
+      "rule": "Must know the NC 2,000 dollar civil penalty cap",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-RUL-010": {
+      "mistakes": {
+        "0": "A city is thought to be free to be stricter than the state on a product.",
+        "1": "Setting hours is seen as an ordinary noise style ordinance and not as a rule on application.",
+        "2": "Local warnings on labels are assumed to be allowed because they add protection."
+      },
+      "defence": "",
+      "revision": "1dd746a511d1d8fedb872fcdb6afc14ba2b4deb6f9530e7f8391785f5e73d494",
+      "novice": "knowledge",
+      "rule": "Must know state preemption leaves cities their zoning power; spraying hours sounds allowed too",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-RUL-011": {
+      "mistakes": {
+        "1": "Following the label is thought to mean the pest and the crop must both be printed there.",
+        "2": "Any use the label does not name is thought to need the Board's permission.",
+        "3": "A special local need registration, which adds a use to the label, is thought to be the only route."
+      },
+      "defence": "The strict reading that both must be listed is the common belief; the exception runs against intuition and must be known.",
+      "revision": "2f81808f9a9c97e945f1f2e391bdd9ed4cb0f43e0f20cae890520e79337abb5d",
+      "novice": "knowledge",
+      "rule": "Must know the unlisted-pest rule (use allowed if the crop is listed and the label does not prohibit it) as NC applies it; a cautious beginner would choose illegal or approval required.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-RUL-012": {
+      "mistakes": {
+        "0": "Any drift off the target is thought to be a violation in itself.",
+        "2": "The 300-foot figure in the aerial rules is thought to be a drift limit.",
+        "3": "Drift rules are assumed to apply only to restricted use products."
+      },
+      "defence": "Leaving the target area is what most people expect a drift rule to forbid, so the adverse effect test has to be known.",
+      "revision": "cc856407ab96a3cfe2afbf003725cd6a19869515c02ca8eeb4c39da678ef22af",
+      "novice": "knowledge",
+      "rule": "Must know NC aerial drift rule turns on adverse effect; leaving the target is very tempting",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTNC-LAW-001": {
+      "mistakes": {
+        "0": "All added uses are thought to go through ordinary federal registration.",
+        "1": "An emergency exemption is confused with a special local need.",
+        "3": "The minimum-risk exemption is thought to be the state route."
+      },
+      "defence": "The options are bare section numbers and all four are real; nothing in the stem points to 24(c) without knowing the sections.",
+      "revision": "959e9b66c00bbf3fc107eb383f2718a6fd525a158604fc0b33298829e26e2bce",
+      "novice": "knowledge",
+      "rule": "Must know special local need is Section 24(c)",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-LAW-002": {
+      "mistakes": {
+        "0": "Coarser droplets are thought to need only a token distance.",
+        "1": "A midpoint is assumed for sprays that are neither fine nor low.",
+        "2": "The 100-foot zone for aerial or fine sprays is applied to every application."
+      },
+      "defence": "",
+      "revision": "c2d88490db3835963926127079b036aa4da8390e8e9b1fc474dd1728276f26fd",
+      "novice": "knowledge",
+      "rule": "Must know the 25-foot exclusion zone for this ground boom setup",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LAW-003": {
+      "mistakes": {
+        "1": "The reader applies the enclosed-space posting threshold, such as for greenhouses, to an outdoor area.",
+        "2": "The reader takes the shortest toxicity-based restricted-entry interval as the point where signs become mandatory.",
+        "3": "The reader takes the Category II restricted-entry interval, or a one-day rule of thumb, as the posting threshold."
+      },
+      "defence": "",
+      "revision": "5add2ef6393746eade42254aa0d8eb79876969895c5be5d41f8a885cfe79e9bf",
+      "novice": "knowledge",
+      "rule": "Must know the Worker Protection Standard threshold (outdoor REI over 48 hours requires posted signs); 4, 12, 24 and 48 hours are all familiar REI values.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-LAW-004": {
+      "mistakes": {
+        "0": "Chemigation is assumed to need its own certificate because it can pollute water.",
+        "2": "Granular application is thought to need special certification because of its equipment.",
+        "3": "Both are seen as specialized methods, so each is thought to need its own certificate."
+      },
+      "defence": "",
+      "revision": "694457743d7abbf083836619d4003887cf04d255ef642b5cc74a2271a08b7a04",
+      "novice": "knowledge",
+      "rule": "Must know the federal added certification categories include aerial and fumigation; chemigation is a believable alternative and each method appears twice in the options.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-LAW-005": {
+      "mistakes": {
+        "0": "FIFRA is thought to cover everything about pesticides, food residues included.",
+        "1": "Residue limits are confused with limits on pollutants in water.",
+        "3": "A limit that protects living things is assumed to come from the species law."
+      },
+      "defence": "",
+      "revision": "69183a8298018e626bd756c65c28f8bf2368ce243d5803a14b0cc66409e1c4ab",
+      "novice": "knowledge",
+      "rule": "Must know tolerances come from FFDCA; FIFRA is the obvious trap",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-LBL-001": {
+      "mistakes": {
+        "0": "300 is taken as a high, safe looking number that needs only CAUTION.",
+        "1": "An LD50 under 500 is thought to be highly toxic.",
+        "2": "Any rating based on swallowing is thought to call for POISON."
+      },
+      "defence": "",
+      "revision": "ca2c0e6e0e929c4650a9b71590434c93d021ec88cf84c9e0cba83754815cbfe3",
+      "novice": "knowledge",
+      "rule": "Must know oral LD50 of 300 falls in Category II, WARNING",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-LBL-002": {
+      "mistakes": {
+        "1": "The reader confuses the toxicity-based interval with the very short interval seen on some low-risk product labels.",
+        "2": "The reader gives a Category II ingredient the interval that belongs to Categories III and IV.",
+        "3": "The reader gives a Category II ingredient the interval that belongs to Category I."
+      },
+      "defence": "The options-only reader picked 24 hours as a guess, with no cue marked. All four options are real restricted-entry intervals in the same form, so choosing 24 takes knowing which toxicity category goes with which interval.",
+      "revision": "7793474d3d513769dbfb17d7a604d36bad9e226475555358ae7d897975d6e555",
+      "novice": "knowledge",
+      "rule": "Must know the federal interval for Toxicity Category II (24 hours, against 48 for Category I and 12 for III and IV); nothing in the stem points to it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-LBL-003": {
+      "mistakes": {
+        "0": "Only desert conditions are thought to be dry enough for the longer interval.",
+        "2": "Average rainfall for much of the country is taken as the line.",
+        "3": "More rain is thought to raise exposure, so a high figure looks right."
+      },
+      "defence": "",
+      "revision": "cd330f00064303e7e189213d775c0d71465b15c269384d13500ad0456e63268c",
+      "novice": "knowledge",
+      "rule": "Must know the 25-inch rainfall cutoff",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-LBL-004": {
+      "mistakes": {
+        "0": "DANGER is always linked with swallowing a poison.",
+        "1": "The missing skull is taken to mean the hazard is a vapor and not a poison.",
+        "3": "A warning without the poison sign is thought to flag a slow, long-term hazard."
+      },
+      "defence": "The stem does not say what the missing symbol means; the learner must know that POISON tracks systemic toxicity.",
+      "revision": "79c3a49db84f8f743a91de36397d03d70d2780c80a7e2035271a4b1899c183ca",
+      "novice": "knowledge",
+      "rule": "Must know DANGER without skull reflects skin or eye damage",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LBL-005": {
+      "mistakes": {
+        "0": "The company number is thought to come last.",
+        "1": "The last and longest part is taken for the individual product.",
+        "2": "The last digits are read as a lot or batch code."
+      },
+      "defence": "",
+      "revision": "9eb506b2f73df5a331cc3cdf5e6dda1f17a283a11f934ff5427d59efcce07ab1",
+      "novice": "knowledge",
+      "rule": "Must know a third number set is the distributor; \"specific product\" is the trap",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTNC-LBL-006": {
+      "mistakes": {
+        "1": "NOTICE, a word from general safety signs, is thought to be the mildest pesticide word.",
+        "2": "WARNING is thought to be the lowest level.",
+        "3": "ATTENTION is thought to be a softer word for nearly harmless products."
+      },
+      "defence": "NOTICE and ATTENTION sound milder than CAUTION, so a guesser is drawn away from the key unless the three legal words are known.",
+      "revision": "334c69577754594b549448b655cfc3eced0d57513dd742ccc9e238ac8da1ffc1",
+      "novice": "knowledge",
+      "rule": "Must know Category IV uses CAUTION; NOTICE and ATTENTION sound mild too",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-LBL-007": {
+      "mistakes": {
+        "0": "The person with the pest problem is thought to apply directly to EPA.",
+        "2": "The manufacturer, who applies for ordinary registration, is thought to apply here too.",
+        "3": "The local office growers call for advice is thought to file the request."
+      },
+      "defence": "The manufacturer files normal registrations and the grower has the need, so both are fair picks for anyone who has not learned Section 18.",
+      "revision": "f7cc508be2ee52225453e33cad373986c8ecf25a8a0deac61e30a7cbd66cad98",
+      "novice": "knowledge",
+      "rule": "Must know Section 18 requests come from state or federal agencies, not growers or manufacturers; a beginner would likely pick grower or manufacturer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTNC-LBL-008": {
+      "mistakes": {
+        "0": "The word is thought to describe what the applicator actually sprays.",
+        "1": "Toxicity is thought to be set by the active ingredient alone.",
+        "3": "The word is thought to protect people who touch treated surfaces later."
+      },
+      "defence": "The pure active ingredient and the spray mix are both reasonable ideas of what is tested, so the as sold rule has to be known.",
+      "revision": "a0bcf4b4ba6fa2bf620be315b2202e1b4ed5e19a8fafa539379469927b74c07d",
+      "novice": "knowledge",
+      "rule": "Must know the signal word reflects the formulated product, not the pure active",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-LBL-009": {
+      "mistakes": {
+        "0": "The rule for active ingredients is applied to the inerts.",
+        "1": "A food style ingredient list, with names but no amounts, is expected.",
+        "2": "Inerts are thought to be a trade secret that the label can leave out."
+      },
+      "defence": "Consumer labels normally name ingredients, so the pattern of no names with one total must be learned.",
+      "revision": "7354083db62ad4efdd6772dd2693e270861ada81add65255ce6b0901cf691463",
+      "novice": "knowledge",
+      "rule": "Must know labels give a single total percentage for inerts without naming them; all four naming/percentage combinations are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-LBL-010": {
+      "mistakes": {
+        "1": "Overnight is assumed to be the safe default.",
+        "2": "The 12-hour minimum for low toxicity farm products is applied by default.",
+        "3": "A one-day default is assumed when the label is silent."
+      },
+      "defence": "12 and 24 hours are real restricted-entry intervals and look safer, so the until-dry default has to be known.",
+      "revision": "cfc67da4055d274a97df2a804812ea3fa8156282a4f5ae2225971f67d1414e1e",
+      "novice": "knowledge",
+      "rule": "Must know the default is until spray has dried; 12 or 24 hours are just as believable",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-MGT-001": {
+      "mistakes": {
+        "0": "The two terms are thought to be names for one level.",
+        "2": "Treatment is thought to pay only after losses pass the cost of control.",
+        "3": "The threshold is thought to be personal judgment."
+      },
+      "defence": "The higher and equal choices follow from thinking you treat once losses appear; the reason for acting earlier must be known.",
+      "revision": "3bc81809322f896c6afb229291c0923e8323b87d8578b6141afc816e9ce65190",
+      "novice": "knowledge",
+      "rule": "Must know the economic threshold sits below the injury level so action comes in time",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-MGT-002": {
+      "mistakes": {
+        "0": "The threshold where control should start is confused with the break-even level.",
+        "1": "Any level that calls for action is thought to be the break-even level.",
+        "3": "An acceptable amount of residue is confused with an acceptable number of pests."
+      },
+      "defence": "",
+      "revision": "5a6f2d9c80fc8479a18eb3e6faef6b881414bb9ab2f1a38a7563ef23682ccb30",
+      "novice": "knowledge",
+      "rule": "Must tell economic injury level from economic threshold",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-MGT-003": {
+      "mistakes": {
+        "0": "The number 4 is read as Toxicity Category IV.",
+        "1": "The letter and number are read like the formulation code 4F.",
+        "2": "The code is thought to say whether the product is restricted or general use."
+      },
+      "defence": "Toxicity Categories also run to IV and formulations also use a number and letter, so the code misleads anyone who has not learned it.",
+      "revision": "a764592c1341e9b967d7f5a60e35de6a5c87bcc38cb324edcf02228f77a9c3f3",
+      "novice": "knowledge",
+      "rule": "Must know group numbers code mode of action, not toxicity category",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-MGT-004": {
+      "mistakes": {
+        "1": "A short-lived product is thought to leave survivors that then become resistant.",
+        "2": "A stronger poison for people is thought to push pests harder to adapt.",
+        "3": "A new product is thought to provoke new resistance."
+      },
+      "defence": "Long-lasting control sounds like a benefit, so a learner may pick quick breakdown as the cause; the link with persistence has to be known.",
+      "revision": "7341d4471861681b820a0c7901c9eb0046d2735062a22036a23dbfd122071cd2",
+      "novice": "knowledge",
+      "rule": "Must know persistence keeps selecting the pest population and favors resistance; breaking down quickly or new mode of action need that concept to reject.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-MGT-005": {
+      "mistakes": {
+        "0": "The name armyworm is thought to mean a worm or grub and not a caterpillar.",
+        "2": "Cutworms hide in soil by day, so they are thought not to be caterpillars.",
+        "3": "Loopers move in an unusual way, so they are thought to be a different kind of larva."
+      },
+      "defence": "Two of the wrong names end in worm and none says caterpillar; the learner must know which larvae are true caterpillars.",
+      "revision": "c6a765eaf54e396d1cdec05073b8675d4cb2fcfe444156acc19977c7cbdf2d72",
+      "novice": "knowledge",
+      "rule": "Must know sawfly larvae are not Lepidoptera so Bt does not work",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-MGT-006": {
+      "mistakes": {
+        "0": "Biting that starts only once is thought to make fleas an occasional pest.",
+        "1": "Fleas brought in by a dog are thought to be introduced.",
+        "3": "Fleas are a well known problem, so they are thought to be a key pest."
+      },
+      "defence": "",
+      "revision": "2d6d593b1ee94f72b970372cedc74347139d17cac04944ce6469d654c83a3168",
+      "novice": "knowledge",
+      "rule": "Must know the manual's category definitions; occasional and secondary both sound like they could describe fleas that bite once the dog is gone.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-MGT-007": {
+      "mistakes": {
+        "0": "The unfamiliar word is linked with garden snails.",
+        "1": "The word is thought to be another name for a worm killer.",
+        "2": "The word is thought to come from aquatic pest control."
+      },
+      "defence": "Nothing in the options shares a root with the English word acaricide, so the term itself has to be known.",
+      "revision": "99c17cb13c0ca18af3d39049accb7e8a77c95df3fd76703fce5039f25b17b680",
+      "novice": "knowledge",
+      "rule": "Must know that the term acaricide means a mite killer; nothing in the stem hints at it and roundworms, fish and snails are all plausible -cide targets to a novice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-MGT-008": {
+      "mistakes": {
+        "1": "Spraying is thought to aim at killing every pest.",
+        "2": "Good pest management is thought to mean spraying before pests arrive.",
+        "3": "Keeping pests out is confused with reducing those already there."
+      },
+      "defence": "",
+      "revision": "d26bcebbda5a68dda880058a73974acb2fbcfc2ff82cd5d645f4d876f6b7c457",
+      "novice": "knowledge",
+      "rule": "Must know suppression is the usual goal; prevention is a strong rival",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-FRM-001": {
+      "mistakes": {
+        "0": "The inert share is given instead of the active share.",
+        "2": "10 is divided by 0.80 instead of multiplied.",
+        "3": "The number 80 is read as ounces of active ingredient."
+      },
+      "defence": "",
+      "revision": "d8675296769f53d7399837c5a25af013aeb1c75408d5e85e1282eb9f246f1c7a",
+      "novice": "knowledge",
+      "rule": "Must know 80 WDG means 80 percent active, so 8 lb of 10 lb",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-FRM-002": {
+      "mistakes": {
+        "0": "The number is read as ounces because the package is small.",
+        "1": "The percent rule for dry products is applied to a liquid.",
+        "3": "A liquid is assumed to be measured by volume."
+      },
+      "defence": "Percent by weight is right for dry products, so the learner must know the number means something else for liquids.",
+      "revision": "070866bd48a5962bce746d7f00dc33482110946a1842829179022a6d936b8a54",
+      "novice": "knowledge",
+      "rule": "Must know 4F means 4 pounds active per gallon",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-FRM-003": {
+      "mistakes": {
+        "0": "The ordinary oil-in-water emulsion is confused with the inverted kind.",
+        "1": "A common solvent is assumed to be the carrier.",
+        "2": "Liquid fertilizer, a real carrier in some tank mixes, is thought to be the usual one."
+      },
+      "defence": "",
+      "revision": "23dd26b29a73185c86b6d9ddf2f2cef0d8b5b7431868da9c6fce80183b07b926",
+      "novice": "knowledge",
+      "rule": "Must know an invert emulsion has oil, not water, as the carrier",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-FRM-004": {
+      "mistakes": {
+        "1": "A liquid product is assumed to be an emulsifiable concentrate.",
+        "2": "Anything that pours is thought to be a true solution.",
+        "3": "A flowable is confused with an emulsion."
+      },
+      "defence": "",
+      "revision": "5372d017fb0e49f5ae582014f83daac01d6c8463dd83a8c66976f0777aed326f",
+      "novice": "knowledge",
+      "rule": "Must know a flowable is finely ground solid suspended in liquid; 'liquid' in the name makes the dissolved or oil-droplet options tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-FRM-005": {
+      "mistakes": {
+        "0": "Granules are assumed to be of middle strength, like liquid concentrates.",
+        "2": "The usual strength of wettable powders is applied to granules.",
+        "3": "A dry product is thought to be nearly pure active ingredient."
+      },
+      "defence": "Dry products such as 80 WDG are strong, which pulls toward the high ranges; the low strength of granules has to be known.",
+      "revision": "2169195efa4b7be8e82a34d4d20497e802e767ab069b7f337191e8c760c2d055",
+      "novice": "knowledge",
+      "rule": "Must know granules carry a low percentage of active ingredient (about 1-15%); ordered ranges give no reliable cue without that fact.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-FRM-006": {
+      "mistakes": {
+        "0": "Any liquid is thought to soak in, and water-soluble ones most of all.",
+        "1": "Powder that clings to damp skin is thought to be absorbed best.",
+        "3": "The finest particles are thought to pass through skin most easily."
+      },
+      "defence": "",
+      "revision": "6aa236225c2b3dfed432c31e01c7acc7e239c4e820f949ea7aa6834c53955bea",
+      "novice": "knowledge",
+      "rule": "Must know EC solvents penetrate skin; water-soluble liquid is also plausible",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-FRM-007": {
+      "mistakes": {
+        "0": "Dry air is thought to crack the coating and let the pesticide out sooner.",
+        "1": "Light, dry capsules are thought to blow away more easily.",
+        "2": "Cold water is thought to make the capsules stick together."
+      },
+      "defence": "Dry weather cracking the capsules is a reasonable idea, so the direction of the effect has to be known.",
+      "revision": "a23dbafe5e639e9fc127d2a5ad821ef892e79a0ff0b7bdeb80344b7f63283223",
+      "novice": "knowledge",
+      "rule": "Must know microcapsule release depends on moisture and temperature, so dry or cool conditions slow it; speed versus slow is an open guess without that.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-FRM-008": {
+      "mistakes": {
+        "1": "Such a concentrated product is thought to clog small nozzles.",
+        "2": "Nearly pure product is thought to leave a visible deposit.",
+        "3": "A strong concentrate is thought to settle out like a powder."
+      },
+      "defence": "Clogging and visible residue are natural worries with a nearly pure product; the learner must know it goes out as very fine droplets.",
+      "revision": "6fa240b66b91bf3d668e1cb76121a53dc94dcf51594ea6b50aab381302038c79",
+      "novice": "knowledge",
+      "rule": "Must know ultra-low-volume products are applied nearly undiluted as fine droplets that drift; clogging or residue are plausible to someone unfamiliar.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTNC-HAZ-001": {
+      "mistakes": {
+        "0": "450 is chosen because it falls in the moderate band, which is thought to be the most dangerous range on a label.",
+        "2": "Only the leading digits 45 are compared and the size of the number is ignored.",
+        "3": "The largest number is thought to mean the most poison."
+      },
+      "defence": "",
+      "revision": "d6bba7cfa64d6273336b1c5e506a1d2318e68911c2935b178b4269f60732f1fd",
+      "novice": "knowledge",
+      "rule": "Must know a lower LD50 means more toxic",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-HAZ-002": {
+      "mistakes": {
+        "0": "Hands get the most exposure, so the palm is thought to absorb the most.",
+        "1": "Forearms are often splashed, so they are thought to absorb fastest.",
+        "3": "Thin, soft skin on the abdomen is thought to absorb the most."
+      },
+      "defence": "",
+      "revision": "df61e54bfd50c91d733498647b0331b230db802245c334b484d60113b2308dd9",
+      "novice": "knowledge",
+      "rule": "Must know the absorption figure ranks the ear canal above abdomen, palm and forearm",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-HAZ-003": {
+      "mistakes": {
+        "0": "Poisoning is thought to widen the pupils.",
+        "1": "A dry mouth is thought to be a general sign of being poisoned.",
+        "2": "The signs of heatstroke are confused with those of organophosphates."
+      },
+      "defence": "The three wrong signs all fit together as another real poisoning pattern, so the learner must know which way this group pushes the body.",
+      "revision": "c6e3e75214261e892b72872af289c20e3d5e11cbe89ca7f93a200fe70dd4ade6",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates cause pinpoint pupils",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-HAZ-004": {
+      "mistakes": {
+        "1": "The 72-hour gap between the two baseline tests is taken for the wait.",
+        "2": "One week off is assumed to clear the effect.",
+        "3": "The 14-day upper limit between baseline tests is taken for the wait."
+      },
+      "defence": "",
+      "revision": "b05fa10048c836c5a7c639311590ed31db409b94bf738475aceb9bf30beddda6",
+      "novice": "knowledge",
+      "rule": "Must know a baseline test needs 30 days without exposure in spray season",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-HAZ-005": {
+      "mistakes": {
+        "0": "A quick rinse until the stinging stops is thought to be enough.",
+        "2": "A rounded, shorter time is assumed.",
+        "3": "Longer is assumed to be the official figure because the eye is delicate."
+      },
+      "defence": "Ten and thirty minutes are common first aid times, so the 15-minute figure has to be known.",
+      "revision": "5b7825fdcfde8dbef97b2d510fc047ae5aba15ab49b5d0f57f1886c5cb989a36",
+      "novice": "knowledge",
+      "rule": "Must know the 15-minute eye rinse",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-HAZ-006": {
+      "mistakes": {
+        "0": "Being conscious is thought to mean the person can walk with help.",
+        "1": "Advice for escaping smoke is applied to pesticide vapor.",
+        "3": "An injured person is thought never to be moved by coworkers."
+      },
+      "defence": "Walking a conscious person out with support is the common sense choice; that the manual forbids walking has to be known.",
+      "revision": "5092ff991d738ad8b5c4ea7873004c46ede5c216f819cb3f61f6e0afa5d80b87",
+      "novice": "knowledge",
+      "rule": "Must know the manual says not to let an inhalation victim walk, so carry them; a beginner would likely choose walking with support.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-HAZ-007": {
+      "mistakes": {
+        "0": "A widely used and well studied herbicide group is assumed to have an antidote.",
+        "1": "All common insecticides are thought to share the antidote used for organophosphates.",
+        "2": "A fungicide that protects plants is thought to have a matching protective drug."
+      },
+      "defence": "",
+      "revision": "9d2226a34da473af71216c7b0c4b3a0a71d29793941c8200500e9b2bd01ada9a",
+      "novice": "knowledge",
+      "rule": "Must know anticoagulant rodenticides have an antidote (vitamin K1)",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-HAZ-008": {
+      "mistakes": {
+        "1": "Three days is assumed to cover the usual onset.",
+        "2": "Symptoms are thought to build up over a week.",
+        "3": "Slow, long-term effects are confused with acute ones."
+      },
+      "defence": "",
+      "revision": "c5bbcb992e26a06ec3d750c67ff72320a16acaba624f0f6bd901fd76b0506f46",
+      "novice": "knowledge",
+      "rule": "Must know acute effects mean within 24 hours; 72 hours is just as believable",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-HAZ-009": {
+      "mistakes": {
+        "0": "The liver's job is confused with that of the kidneys.",
+        "2": "Storage is thought to be how the body makes a poison harmless.",
+        "3": "The blood is thought to trap poisons on its cells."
+      },
+      "defence": "Filtering into urine is the familiar idea of cleaning the blood, so the learner must separate the liver's role from the kidneys'.",
+      "revision": "30f62cc7e7054f29a9f4255c3723f365af08032e4c343ed7601213fb922aebff",
+      "novice": "knowledge",
+      "rule": "Must know the liver converts toxicants into water-soluble forms for excretion; 'filters into urine' is a strong lure (that is the kidney).",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-HAZ-010": {
+      "mistakes": {
+        "0": "Pyrethroids also act on nerves, so they are thought to block the same enzyme.",
+        "1": "Neonicotinoids also act on nerves, so they are thought to block the enzyme.",
+        "3": "The two groups most often seen in stores are thought to be the ones that need monitoring."
+      },
+      "defence": "All four groups are nerve poisons, so knowing that they affect nerves does not pick the pair.",
+      "revision": "4909a38039df92a9c869491320bd6b16bb284494111cb5eeedec291cd521debf",
+      "novice": "knowledge",
+      "rule": "Must know organophosphates and carbamates inhibit cholinesterase",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-PPE-001": {
+      "mistakes": {
+        "0": "A stronger signal word is thought to call for a stronger glove material.",
+        "1": "A more toxic ingredient is thought to need a different material.",
+        "2": "Using more product per acre is thought to need tougher gloves."
+      },
+      "defence": "The toxicity of the active ingredient is the intuitive answer, so the role of the solvent has to be known.",
+      "revision": "853bd9b23485cf50a2429141bf6cac1cab4353716d737c9a04d40c5ad565e10f",
+      "novice": "knowledge",
+      "rule": "Must know glove material depends on the solvent, not toxicity",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-PPE-002": {
+      "mistakes": {
+        "1": "Large dry particles are thought not to soak through cloth.",
+        "2": "A dry product is thought to be safe with cloth because there is no liquid.",
+        "3": "Solid blocks are thought to leave nothing on the glove."
+      },
+      "defence": "The three dry products all look safer with cloth than a poisonous gas does, so the real exception runs against intuition.",
+      "revision": "0c8b97d91e6b829fa7739af4a68f63311d491c30d9f8d2940ea8e795d7f4c3bd",
+      "novice": "knowledge",
+      "rule": "Must know the cloth glove exception is fumigants",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-PPE-003": {
+      "mistakes": {
+        "0": "The thickness of a thin disposable glove is taken as enough.",
+        "2": "Protection is thought to need a much thicker glove.",
+        "3": "The thickest choice is thought to be the safe standard."
+      },
+      "defence": "The mil is an unfamiliar unit, so a learner has no feel for which figure is thin or thick without knowing the rule of thumb.",
+      "revision": "5d04b4b57f2c24bc3f8d2920ab4195d00e15b5d2df160ef99508c88e046c26f9",
+      "novice": "knowledge",
+      "rule": "Must know the 14 mil rule of thumb; a beginner has no feel for mils and cannot reliably rule out 4 or 40.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-PPE-004": {
+      "mistakes": {
+        "0": "The cuff is folded down to look neat, which lets liquid run off toward the sleeve.",
+        "1": "Tape is thought to make the lowered-hands method safe overhead.",
+        "3": "The method for work with lowered hands is used for every job."
+      },
+      "defence": "",
+      "revision": "60dd5c743e08520a53d03b8e8cb4d5f69559295b84d3551e657e6d8eefd066ea",
+      "novice": "knowledge",
+      "rule": "Must know overhead work puts gloves outside sleeves with cuffs turned up; folded down is an easy slip",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-PPE-005": {
+      "mistakes": {
+        "0": "The eight-hour limit is thought to mean R-series cannot be used with oil at all.",
+        "1": "The letter P is thought to stand for particles only, with no oil protection.",
+        "2": "A high efficiency filter is thought to be harmed by oil."
+      },
+      "defence": "",
+      "revision": "815192a08dcfd31ef39883ddebe708b4274e7a2ea28dec65891c44634d3274ed",
+      "novice": "knowledge",
+      "rule": "Must know N-series filters are not oil resistant",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTNC-PPE-006": {
+      "mistakes": {
+        "1": "A filter is thought to last for a full day of actual wear.",
+        "2": "A filter is thought to last one work week.",
+        "3": "A filter is thought to last a two-week pay period of work."
+      },
+      "defence": "",
+      "revision": "77cec5e16f90573b68d896bbeec80d9a8a8e4be1e032b9b3bb32900115de2049",
+      "novice": "knowledge",
+      "rule": "Must know the 8-hour cumulative particulate filter rule",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-PPE-007": {
+      "mistakes": {
+        "0": "A small cup is thought to be enough to rinse an eye.",
+        "2": "The one gallon per worker figure for washing water is applied to eyeflush.",
+        "3": "The six gallons required at a mixing and loading site is applied to a handler who is applying."
+      },
+      "defence": "",
+      "revision": "371cc3506f6a229e6b512f011ae6185d5c2f67b71298c836765d83c84b54ba6b",
+      "novice": "knowledge",
+      "rule": "Must know the WPS figure of one pint immediately available per handler and not confuse it with the gallon amounts kept at mixing and loading or decontamination sites.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-ENV-001": {
+      "mistakes": {
+        "0": "No wind is thought to mean no drift.",
+        "1": "A steady breeze is thought to push the spray down onto the crop.",
+        "3": "Strong wind is thought to mix and thin the spray until it is harmless."
+      },
+      "defence": "Calm air looks safest, so the learner has to know why 0 to 2 mph is not advised.",
+      "revision": "b0c69b328a4e88c25632fb86d6994fff09a5622aee2aee2e31947d7d6419f093",
+      "novice": "knowledge",
+      "rule": "Must know 3 to 10 mph; 0 to 2 mph tempts a beginner as safest",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-ENV-002": {
+      "mistakes": {
+        "0": "The time inversions may break up is taken for the time they form.",
+        "1": "The hottest part of the day is thought to trap air.",
+        "2": "Rising afternoon heat is thought to create the layer."
+      },
+      "defence": "Hot, still afternoons feel like trapped air, so the link to evening cooling has to be known.",
+      "revision": "419de8a79b71d1d9f603fed9022265dade260b80d459d4ffb7e5d83e42d35122",
+      "novice": "knowledge",
+      "rule": "Must know inversions start forming in early evening",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-ENV-003": {
+      "mistakes": {
+        "1": "The strongest wind is thought to carry spray the farthest.",
+        "2": "Droplets that shrink in dry air are thought to be the main cause of distant drift.",
+        "3": "Releasing spray higher is thought to explain drift over a mile."
+      },
+      "defence": "All four conditions really do increase drift; only knowing the long-distance case separates them.",
+      "revision": "718fea2cbe3cb4f0c74b7008398453a1698c7c2dc59fd6edfc290aebb80c8cab",
+      "novice": "knowledge",
+      "rule": "Must know inversions carry drift for miles; gusty wind is the intuitive trap",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-ENV-004": {
+      "mistakes": {
+        "0": "Loose, rich soil is thought to let water and pesticide run through.",
+        "2": "Soil that holds more water is thought to carry more pesticide down.",
+        "3": "Only clay is thought to bind pesticides."
+      },
+      "defence": "Organic matter does hold water, which makes the wrong direction plausible; the binding effect has to be known.",
+      "revision": "5b8a04842a46de98f3de2bcdfc2cd4b777dfefda2e85bb2ab067e14907001890",
+      "novice": "knowledge",
+      "rule": "Must know organic matter adsorbs pesticide and so reduces leaching; 'holds water' and 'loosens soil' are plausible mechanisms for the opposite answer.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-ENV-005": {
+      "mistakes": {
+        "0": "Absorption and adsorption are treated as the same word.",
+        "1": "Loss of pesticide from the soil surface as a gas is confused with binding.",
+        "3": "Pesticide that no longer moves is thought to have broken down."
+      },
+      "defence": "Absorption is a more familiar word one letter away, so the learner must know which one means binding to a surface.",
+      "revision": "d150196a20a32f142b6db4852fb1537b276bd2b5c43bec2257a167e72edff415",
+      "novice": "knowledge",
+      "rule": "Must know adsorption, not absorption, means binding to surfaces",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-ENV-006": {
+      "mistakes": {
+        "0": "Only two halvings are counted in 60 days.",
+        "1": "The half-life is divided by the time passed, 20 / 60.",
+        "2": "Half is taken once, whatever the number of half-lives."
+      },
+      "defence": "",
+      "revision": "7e6ee60c639a207ca034f9ad2b610c4b2acfb0108d520721ce1847af35ab2c7c",
+      "novice": "knowledge",
+      "rule": "Must know half-life and halve three times",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-ENV-007": {
+      "mistakes": {
+        "1": "A few steps from the well is thought to be enough on level ground.",
+        "2": "Half the real distance is assumed.",
+        "3": "A very large setback is assumed because groundwater is hard to clean."
+      },
+      "defence": "25 and 500 feet are also real style setbacks, so the 50-foot minimum has to be known.",
+      "revision": "3c30d3256a0f2f6995f90b59a84257fb05a147cd40821d82209913ac4020027e",
+      "novice": "knowledge",
+      "rule": "Must know the manual 50-foot well distance",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTNC-ENV-008": {
+      "mistakes": {
+        "0": "The lowest possible boom is thought to be the advice.",
+        "2": "About waist height is assumed to give good overlap.",
+        "3": "A high boom is thought to give even coverage without added drift."
+      },
+      "defence": "The stem asks for low drift, which pulls toward the lowest range; the advised 20 to 24 inches has to be known.",
+      "revision": "c47c1eeb677cd218ee109f3270555f135f5d4d462d8929b9a0561d54ab303084",
+      "novice": "knowledge",
+      "rule": "Must know the manual figure of 20 to 24 inches",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-ENV-009": {
+      "mistakes": {
+        "0": "The Bulletin is thought to come out shortly before use, like a forecast.",
+        "1": "A Bulletin for one month is thought to open only a month ahead.",
+        "3": "Bulletins are thought to be issued for the whole year."
+      },
+      "defence": "",
+      "revision": "3a4c5ddb8b2cce626286f1747286139b8b9d3845eed31aa09c809fbe8c770669",
+      "novice": "knowledge",
+      "rule": "Must know bulletins are available up to six months ahead",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-STO-001": {
+      "mistakes": {
+        "0": "A small drum is thought to be large enough to need a sign.",
+        "1": "The ordinary 55-gallon drum is taken as the line.",
+        "2": "The bulk storage tank threshold is applied to transport."
+      },
+      "defence": "55 and 500 gallons are both real pesticide thresholds elsewhere; 119 has to be known.",
+      "revision": "664c9ab97e9c03f4d3090ee38a0862be38f8d568530d8f3fb78fde0eafa9a997",
+      "novice": "knowledge",
+      "rule": "Must know the 119-gallon placard size",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTNC-STO-002": {
+      "mistakes": {
+        "1": "Keeping the spill from spreading is thought to come before stopping the leak.",
+        "2": "Removing the pesticide at once is thought to be the most urgent step.",
+        "3": "Cleaning is thought to be how the leak is brought under control."
+      },
+      "defence": "Control and contain sound alike and are easy to swap, so their order has to be known.",
+      "revision": "1f3d032f0fd9364f3edff7cefaa88fde4160ed7d7cb7f3bb881ba096da057343",
+      "novice": "knowledge",
+      "rule": "Must know the order control, contain, clean up; control and contain are easy to swap",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-STO-003": {
+      "mistakes": {
+        "0": "The 10-second drain or shake time is taken for the rinse time.",
+        "2": "A longer rinse is assumed because the container held concentrate.",
+        "3": "Thorough cleaning is thought to need several minutes under pressure."
+      },
+      "defence": "Ten seconds appears in the same rinsing steps and longer times sound safer, so 30 seconds has to be known.",
+      "revision": "7248d200193f0e6656a05d9978a532f7c6679f30757c0a395aad90ce6407cf96",
+      "novice": "knowledge",
+      "rule": "Must know the 30-second pressure rinse",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTNC-STO-004": {
+      "mistakes": {
+        "0": "Fire is thought to come first when reading from the left.",
+        "1": "The left and right boxes are swapped.",
+        "3": "The special hazard box is thought to be at the side."
+      },
+      "defence": "",
+      "revision": "8670834a6c6bdf4bd062d5ec7c42cbb4014f126f9e0e6471ade2145e9920851b",
+      "novice": "knowledge",
+      "rule": "Must know the NFPA left (blue) box is health",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTNC-STO-005": {
+      "mistakes": {
+        "0": "A small splash of water is thought to be enough because the rinse is repeated.",
+        "1": "Half full is assumed to rinse better while leaving room to shake.",
+        "2": "Nearly full is thought to be needed to reach every surface."
+      },
+      "defence": "",
+      "revision": "b70a1bff37b683b0f247231d3562f486470a4aa53e11d3837ba836792de40751",
+      "novice": "knowledge",
+      "rule": "Must know each rinse fills one-quarter full",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-APP-001": {
+      "mistakes": {
+        "1": "The reader assumes flow rises in direct proportion to pressure, so doubling one doubles the other.",
+        "2": "The reader knows flow lags behind pressure but guesses the size of the gap instead of using the square relationship.",
+        "3": "The reader mixes up the pressure rule with a cube relationship and cubes the factor of two instead of squaring it."
+      },
+      "defence": "",
+      "revision": "d2d966d2967b4c26fc26ae62dbf057cfed74f99245916e89bbe879e04eba2d02",
+      "novice": "knowledge",
+      "rule": "Must know that nozzle flow varies with the square root of pressure, so doubling flow takes four times the pressure; the intuitive guess of two times is the trap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTNC-APP-002": {
+      "mistakes": {
+        "0": "The effect of speed is squared, so the rate is halved twice.",
+        "2": "Output from the nozzles does not change, so the rate per acre is thought to stay the same.",
+        "3": "Going twice as fast is thought to put out twice as much per acre."
+      },
+      "defence": "Unchanged nozzle output makes 20 look right and a direct relation gives 40, so the inverse relation has to be known.",
+      "revision": "0d440974e721bfa3a1aff2defd945b577be54cbe9a89f58ded60575e5732097a",
+      "novice": "knowledge",
+      "rule": "Must know output per acre is inversely proportional to ground speed",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-APP-003": {
+      "mistakes": {
+        "0": "3 is multiplied by 0.75 instead of divided.",
+        "1": "25% is added to 3 pounds to make up for the inert part.",
+        "3": "3 is divided by the 25% inert share instead of the 75% active share."
+      },
+      "defence": "",
+      "revision": "74008684fdd3f5b6e0b421ad3836615ad64bee63c1a45da68e0c75923040c676",
+      "novice": "knowledge",
+      "rule": "Must know 75WP means 75 percent active ingredient and divide 3 by 0.75 to get 4, not multiply to 2.25.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-APP-004": {
+      "mistakes": {
+        "0": "A quarter gallon is converted as if a gallon held four pints.",
+        "1": "Half a gallon is used, as if the product held 2 pounds per gallon.",
+        "2": "The 4 on the label is read as the number of quarts to use."
+      },
+      "defence": "",
+      "revision": "6ed51c0454741d05b739df4f62b9af7784b56666963d67536c505d0d3a686b2d",
+      "novice": "knowledge",
+      "rule": "Must convert a quarter gallon to 1 quart",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-APP-005": {
+      "mistakes": {
+        "1": "The formula for the distance around the circle is used.",
+        "2": "The radius is squared but pi is left out.",
+        "3": "The 2 from the circumference formula is carried into the area formula."
+      },
+      "defence": "Each wrong value is the result of a real formula slip, so the numbers do not reveal the key without working it out.",
+      "revision": "2b9b3aa26783dcaa86e71374b3b968341cc4d964cc5e8e6bdcd1c6ee4b547ef2",
+      "novice": "knowledge",
+      "rule": "Must apply pi times radius squared",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTNC-APP-006": {
+      "mistakes": {
+        "0": "Plastic is thought to be softer than any metal and so to wear first.",
+        "2": "Ceramic is thought to chip or wear quickly.",
+        "3": "Steel is thought to be scratched by gritty powder."
+      },
+      "defence": "",
+      "revision": "e387ac778cbd1d32a6e5f2cd86fbb7b024b1a5b45a2718d29b307c9c6cfcdf41",
+      "novice": "knowledge",
+      "rule": "Must know brass wears quickly with abrasive powders",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTNC-APP-007": {
+      "mistakes": {
+        "0": "0.25 is read as 25 gallons per acre, and 200 is divided by 25.",
+        "1": "200 is divided by the 10 gallons as if they had covered a full acre.",
+        "3": "200 is multiplied by 0.25."
+      },
+      "defence": "",
+      "revision": "b9e61f63e7486b7199b5562dcbfd770b9e2ed1f43947b6dfcece0b22430f5d0d",
+      "novice": "knowledge",
+      "rule": "Must work 40 gal/acre from the test strip and divide 200 by it",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTNC-APP-008": {
+      "mistakes": {
+        "0": "A powder is thought to go in last so it does not settle.",
+        "1": "A thick liquid is thought to go in after the thin ones.",
+        "2": "A product that dissolves easily is thought to be safe to leave until the end."
+      },
+      "defence": "Easy-mixing solutions are a natural choice for last, so the order of the three groups has to be known.",
+      "revision": "06d9e00c070faa3de03426036fba3979a075d94579ec6b283c1d3f19aeeb45a6",
+      "novice": "knowledge",
+      "rule": "Must know the core manual's mixing order (powders, flowables, solutions, then emulsifiable concentrates); no option stands out.",
+      "pick": 3,
+      "why": "S"
+    }
+  }
+}

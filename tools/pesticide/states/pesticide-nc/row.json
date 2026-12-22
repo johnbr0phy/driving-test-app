@@ -1,0 +1,72 @@
+{
+ "code": "NC",
+ "name": "North Carolina",
+ "examLabel": "North Carolina Pesticide Core Exam",
+ "fullName": "North Carolina pesticide applicator core exam",
+ "total": 100,
+ "general": 70,
+ "passPct": 70,
+ "blueprint": {
+  "pestNCLicense": 9,
+  "pestNCSupervise": 9,
+  "pestNCRules": 12,
+  "pestLaws": 5,
+  "pestLabel": 10,
+  "pestMgmt": 8,
+  "pestForm": 8,
+  "pestHazard": 10,
+  "pestPpe": 7,
+  "pestEnv": 9,
+  "pestStore": 5,
+  "pestApply": 8
+ },
+ "vendor": "NCDA&CS",
+ "sourceLine": "Based on the federal core standards North Carolina adopts (40 CFR 171.103), the North Carolina Pesticide Law of 1971 and the state rules amended November 1, 2024. Independent practice, unaffiliated with NCDA&CS.",
+ "trainingCovers": "North Carolina licensing, supervision and records, federal law and labels, pests, hazards and PPE, the environment, storage and application",
+ "setNames": {
+  "1": "North Carolina Pesticide Law",
+  "2": "Federal Law, Labels & Formulations",
+  "3": "Pests, Hazards & PPE",
+  "4": "Environment, Storage & Application"
+ },
+ "setCategories": {
+  "1": [
+   "pestNCLicense",
+   "pestNCSupervise",
+   "pestNCRules"
+  ],
+  "2": [
+   "pestLaws",
+   "pestLabel",
+   "pestForm"
+  ],
+  "3": [
+   "pestMgmt",
+   "pestHazard",
+   "pestPpe"
+  ],
+  "4": [
+   "pestEnv",
+   "pestStore",
+   "pestApply"
+  ]
+ },
+ "heroLead": "Study by topic or take a 100-question practice exam. The real core exam is closed book and includes North Carolina's updated rules. The state publishes no question count.",
+ "testsHeading": "Full practice exam with 100 questions, our choice of length",
+ "passLine": "The passing grade is 70. The 100-question length and topic split are our practice choices.",
+ "note": "North Carolina pesticide Core exam, given by NCDA&CS in person or online with Everblue proctoring, closed book (exam page and online guidelines checked 2026-12-22). Passing grade 70 (02 NCAC 09L .0517). NCDA&CS publishes no question count, no core time limit, no topic weights and no state-law share, so 100 questions, the topic split and the 30 North Carolina items are Tigertest's practice choices, not official figures. The outline is 02 NCAC 09L .0531(a)-(b), which adopts the core standards of 40 CFR 171.103. The exam page says all Core exams after 7/1/2025 include questions on the state's updated rules. 31 adapted national items and 69 new items. Written core exam only; category exams are not modelled. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+ "categoryLabels": {
+  "pestNCLicense": "North Carolina Licensing & Certification",
+  "pestNCSupervise": "North Carolina Supervision of Noncertified Applicators",
+  "pestNCRules": "North Carolina Records, Storage & Application Rules",
+  "pestLaws": "Federal Pesticide Laws",
+  "pestLabel": "Labels & Labeling",
+  "pestMgmt": "Pests & Pest Management",
+  "pestForm": "Pesticides & Formulations",
+  "pestHazard": "Pesticide Hazards & First Aid",
+  "pestPpe": "Personal Protective Equipment",
+  "pestEnv": "Pesticides in the Environment",
+  "pestStore": "Transport, Storage, Disposal & Spills",
+  "pestApply": "Equipment, Calibration & Application"
+ }
+}

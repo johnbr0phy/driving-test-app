@@ -7470,6 +7470,70 @@
         "adjCommAutoWc": "Commercial Auto & Workers' Comp Policy",
         "adjPractice": "Adjuster Duties & Loss Valuation"
       }
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 12869800,
+      "examLabel": "Kentucky Property and Casualty Adjuster",
+      "fullName": "Kentucky property and casualty adjuster exam",
+      "total": 50,
+      "general": 37,
+      "passPct": 70,
+      "blueprint": {
+        "adjRegulation": 8,
+        "adjCommAutoWc": 6,
+        "adjPractice": 7,
+        "adjConcepts": 3,
+        "adjContracts": 3,
+        "adjHomeowners": 9,
+        "adjPersonalAuto": 5,
+        "adjCommProperty": 7,
+        "adjLiability": 2
+      },
+      "categoryLabels": {
+        "adjRegulation": "Kentucky Insurance Law",
+        "adjCommAutoWc": "Workers' Compensation & KRS 342",
+        "adjPractice": "Adjuster Claims",
+        "adjConcepts": "Insurance Principles & Liability Basics",
+        "adjContracts": "Insurance Contract & Property Basics",
+        "adjHomeowners": "Dwelling, Homeowners & Personal Lines",
+        "adjPersonalAuto": "Personal Auto",
+        "adjCommProperty": "Commercial Property, Crime & Crop",
+        "adjLiability": "Commercial General Liability"
+      },
+      "vendor": "Kentucky DOI",
+      "sourceLine": "Source-checked practice on the Kentucky Department of Insurance adjuster study outline (Mar 2012) and current Kentucky law. Not affiliated with the Kentucky Department of Insurance; confirm rules in official materials.",
+      "passLine": "The real exam needs 70% correct.",
+      "trainingCovers": "insurance law, workers' compensation, claims, personal lines, commercial lines and crop",
+      "setNames": {
+        "1": "Kentucky Law & Workers' Comp",
+        "2": "Claims & Insurance Basics",
+        "3": "Homeowners & Personal Auto",
+        "4": "Commercial Lines & Crop"
+      },
+      "setCategories": {
+        "1": [
+          "adjRegulation",
+          "adjCommAutoWc"
+        ],
+        "2": [
+          "adjPractice",
+          "adjConcepts",
+          "adjContracts"
+        ],
+        "3": [
+          "adjHomeowners",
+          "adjPersonalAuto"
+        ],
+        "4": [
+          "adjCommProperty",
+          "adjLiability"
+        ]
+      },
+      "heroLead": "Kentucky adjuster law, workers' comp, claims and policy forms.",
+      "testsHeading": "Full-length practice exam · 50 questions in the Kentucky outline's proportions",
+      "note": "Kentucky DOI property and casualty adjuster exam (independent or staff), given by the department itself, no vendor. Adjuster Examination Study Outline, March 2012, 50 items, still the file the department links in December 2026; 70% to pass (806 KAR 9:025, Section 3(4)). No exam time is published. The 20 outline areas are grouped into nine categories with their question counts kept. Kentucky law is 8 items and KRS 342 is 5, using the law in force in December 2026. 11 shared items and 39 written for this form. 4 sets (14, 13, 14 and 9 questions), 3 short tests and the full exam make 8 dashboard steps."
     }
   ],
   "_order": [
@@ -12426,6 +12490,540 @@
         "rebIAOffice": "Iowa: Broker Responsibilities",
         "rebIAAgency": "Iowa: Contracts and Agency",
         "rebIADisclosure": "Iowa: Disclosures and Civil Rights"
+      }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 13147600,
+      "examLabel": "Hawaii Broker",
+      "fullName": "Hawaii real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebHIConduct": 13,
+        "rebHIEscrow": 4,
+        "rebHIManage": 5,
+        "rebHIFacts": 7,
+        "rebHIContracts": 7,
+        "rebHITitle": 6,
+        "rebHIOwnership": 3,
+        "rebHILand": 3,
+        "rebHIFinance": 2
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Hawaii broker outlines (bulletin effective Jan 2026) and current Hawaii law. Not affiliated with the Hawaii Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 75% on the uniform part and 75% on the Hawaii part, each passed on its own.",
+      "trainingCovers": "Hawaii law and national broker topics",
+      "setNames": {
+        "1": "Hawaii License Law, Escrow & Management",
+        "2": "Hawaii Disclosure, Contracts, Title & Land",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebHIConduct",
+          "rebHIEscrow",
+          "rebHIManage"
+        ],
+        "2": [
+          "rebHIFacts",
+          "rebHIContracts",
+          "rebHITitle",
+          "rebHIOwnership",
+          "rebHILand",
+          "rebHIFinance"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 uniform and 50 Hawaii items, the question counts in the PSI bulletin (effective 1/16/2026). The uniform part is worth 80 points because some questions score up to two; that is not modelled. Uniform topic counts are the bulletin percentages of 75. 18 adapted national items and 107 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck HRS 521-68 in 2028 (L 2025, c 278 sunset).",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebHIConduct": "Hawaii: Professional Practices and Conduct",
+        "rebHIEscrow": "Hawaii: Escrow and Closing Statements",
+        "rebHIManage": "Hawaii: Property Management",
+        "rebHIFacts": "Hawaii: Material Facts and Disclosure",
+        "rebHIContracts": "Hawaii: Contracts",
+        "rebHITitle": "Hawaii: Title and Conveyances",
+        "rebHIOwnership": "Hawaii: Types of Ownership",
+        "rebHILand": "Hawaii: Land Utilization",
+        "rebHIFinance": "Hawaii: Financing"
+      }
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "idBase": 19007100,
+      "examLabel": "Idaho Broker",
+      "fullName": "Idaho real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebIDCommission": 2,
+        "rebIDLicense": 2,
+        "rebIDLaw": 15,
+        "rebIDAgency": 10,
+        "rebIDCalc": 5,
+        "rebIDPrinciples": 6,
+        "rebIDManage": 10
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Idaho broker outlines (April 2025) and current Idaho law. Not affiliated with the Idaho Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a scaled score of 75, which is not a percentage of correct answers.",
+      "trainingCovers": "Idaho law and national broker topics",
+      "setNames": {
+        "1": "Idaho License Law & Brokerage Management",
+        "2": "Idaho Agency, Practice & Closing Costs",
+        "3": "Property, Title, Value & Math",
+        "4": "Contracts, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebIDLaw",
+          "rebIDManage"
+        ],
+        "2": [
+          "rebIDAgency",
+          "rebIDPrinciples",
+          "rebIDCalc",
+          "rebIDCommission",
+          "rebIDLicense"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 50 Idaho items. National counts are those of the broker outline effective April 1, 2025; Idaho counts are the broker percentages of the July 15, 2017 outline times 50. The pass mark is a scaled 75, modelled as 75%. 27 adapted national items and 103 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebIDCommission": "Idaho: Commission Powers",
+        "rebIDLicense": "Idaho: Licensing",
+        "rebIDLaw": "Idaho: License Law and Trust Accounts",
+        "rebIDAgency": "Idaho: Agency",
+        "rebIDCalc": "Idaho: Closing Costs and Taxes",
+        "rebIDPrinciples": "Idaho: Principles and Practices",
+        "rebIDManage": "Idaho: Brokerage Management"
+      }
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "idBase": 17857100,
+      "examLabel": "Nebraska Broker",
+      "fullName": "Nebraska real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebNECommission": 5,
+        "rebNELicensing": 7,
+        "rebNEConduct": 18,
+        "rebNEAgency": 15,
+        "rebNETopics": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Nebraska broker outlines (April 2025 handbook) and current Nebraska law. Not affiliated with the Nebraska Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 60 of 80 national and 38 of 50 Nebraska answers. A broker candidate who fails either part retakes both.",
+      "trainingCovers": "Nebraska law and national broker topics",
+      "setNames": {
+        "1": "Nebraska License Law & Trust Accounts",
+        "2": "Nebraska Agency, Subdivisions & Fair Housing",
+        "3": "Property, Title, Value & Math",
+        "4": "Contracts, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebNECommission",
+          "rebNELicensing",
+          "rebNEConduct"
+        ],
+        "2": [
+          "rebNEAgency",
+          "rebNETopics"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 50 Nebraska items, the scored counts in the Pearson VUE Nebraska handbook #092800 and outlines #092801 (April 2025; national broker outline effective April 1, 2025, Nebraska broker outline effective September 1, 2023). The state outline gives licensing 7 to 8 and licensee conduct 17 to 18; this form uses 7 and 18. 16 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebNECommission": "Nebraska: Real Estate Commission",
+        "rebNELicensing": "Nebraska: Licensing",
+        "rebNEConduct": "Nebraska: Licensee Conduct and Trust Accounts",
+        "rebNEAgency": "Nebraska: Agency",
+        "rebNETopics": "Nebraska: Subdivisions, Fair Housing and Equitable Interests"
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "idBase": 14014400,
+      "examLabel": "Delaware Broker",
+      "fullName": "Delaware real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 70,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebDECommission": 4,
+        "rebDELicense": 3,
+        "rebDEConduct": 17,
+        "rebDETopics": 16,
+        "rebDEBroker": 10
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Delaware broker outlines (national Apr 2025, state Jun 2020) and current Delaware law. Not affiliated with the Delaware Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a scaled score of 70, which is not the same as 70% correct.",
+      "trainingCovers": "Delaware law and national broker topics",
+      "setNames": {
+        "1": "Delaware License Law & Broker Duties",
+        "2": "Delaware Property Law, Disclosures & Finance",
+        "3": "Property, Title, Value & Math",
+        "4": "Contracts, Agency & Practice"
+      },
+      "setCategories": {
+        "1": [
+          "rebDECommission",
+          "rebDELicense",
+          "rebDEConduct",
+          "rebDEBroker"
+        ],
+        "2": [
+          "rebDETopics",
+          "rebEnvironment",
+          "rebFinance"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice"
+        ]
+      },
+      "note": "80 national and 50 Delaware items, the scored counts in the Pearson VUE Delaware outlines (#090802, national broker outline effective Apr 1, 2025, state outline effective Jun 1, 2020; handbook #090800, Jan 2026). The pass mark is a scaled 70, not a percentage. 10 adapted national items and 120 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck 24 Del. C. 2902 after Feb 26, 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebDECommission": "Delaware: Commission Duties and Powers",
+        "rebDELicense": "Delaware: Licensing",
+        "rebDEConduct": "Delaware: Duties of Licensees",
+        "rebDETopics": "Delaware: Property and Housing Law",
+        "rebDEBroker": "Delaware: Broker Topics"
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 18478600,
+      "examLabel": "Ohio Broker",
+      "fullName": "Ohio real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebOHGovern": 4,
+        "rebOHLicense": 6,
+        "rebOHRules": 16,
+        "rebOHAgency": 14
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio broker outlines (bulletin dated Jul 2026) and current Ohio law. Not affiliated with the Ohio Division of Real Estate and Professional Licensing or PSI; confirm rules in official materials.",
+      "passLine": "The real exam needs 75% on the national part and 75% on the Ohio part, each passed on its own.",
+      "trainingCovers": "Ohio law and national broker topics",
+      "setNames": {
+        "1": "Ohio License Law & Agency",
+        "2": "Contracts & Agency",
+        "3": "Property, Title, Value & Math",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebOHGovern",
+          "rebOHLicense",
+          "rebOHRules",
+          "rebOHAgency"
+        ],
+        "2": [
+          "rebAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "75 national and 40 Ohio items, the question counts in the PSI bulletin (dated 7/1/2026). National topic counts are the published percentages of 75 items. The national part is worth 80 points because some questions score up to two; that is not modelled. 5 adapted national items and 110 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebOHGovern": "Ohio: State Governance and Discipline",
+        "rebOHLicense": "Ohio: Licensing Requirements",
+        "rebOHRules": "Ohio: License Law and Rules",
+        "rebOHAgency": "Ohio: Brokerage Relationships"
+      }
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "idBase": 10587000,
+      "examLabel": "Connecticut Broker",
+      "fullName": "Connecticut real estate broker exam",
+      "total": 120,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebCTLicense": 7,
+        "rebCTConduct": 12,
+        "rebCTAgency": 10,
+        "rebCTLaws": 8,
+        "rebCTBroker": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Connecticut broker outlines (bulletin updated Nov 2025) and current Connecticut law. Not affiliated with the Connecticut Department of Consumer Protection or PSI; confirm rules in official materials.",
+      "passLine": "The real exam needs 75% to pass, with a general portion of 75 questions and a Connecticut portion of 45.",
+      "trainingCovers": "Connecticut law and national broker topics",
+      "setNames": {
+        "1": "Connecticut License Law & Brokerage",
+        "2": "Connecticut Agency & Property Laws",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebCTLicense",
+          "rebCTConduct",
+          "rebCTBroker"
+        ],
+        "2": [
+          "rebCTAgency",
+          "rebCTLaws"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 general and 45 Connecticut items, the question counts in the PSI bulletin (updated 11/13/2025). The general part is worth 80 points because some questions score up to two; that is not modelled. 22 adapted national items and 98 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. PA 26-23 renames the salesperson a real estate agent on January 1, 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebCTLicense": "Connecticut: Licensing",
+        "rebCTConduct": "Connecticut: Rules for Licensees",
+        "rebCTAgency": "Connecticut: Agency",
+        "rebCTLaws": "Connecticut: Property Laws",
+        "rebCTBroker": "Connecticut: Broker Duties"
+      }
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "idBase": 19820200,
+      "examLabel": "Louisiana Broker",
+      "fullName": "Louisiana real estate broker exam",
+      "total": 135,
+      "general": 80,
+      "passPct": 75,
+      "passIsTarget": true,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebLACommission": 5,
+        "rebLALicensing": 8,
+        "rebLABroker": 14,
+        "rebLACivil": 14,
+        "rebLAAgency": 14
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Louisiana broker outlines (national Apr 2025, state Sept 2021) and current Louisiana law. Not affiliated with LREC or Pearson VUE; confirm rules in official LREC materials.",
+      "passLine": "The real exam needs a scaled score of 75 on each part, which is not a percentage. 75% is our practice target.",
+      "trainingCovers": "Louisiana license law, civil law and agency, and national broker topics",
+      "setNames": {
+        "1": "Louisiana License Law & Broker Duties",
+        "2": "Louisiana Civil Law & Agency",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebLACommission",
+          "rebLALicensing",
+          "rebLABroker"
+        ],
+        "2": [
+          "rebLACivil",
+          "rebLAAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 55 Louisiana items, the scored counts in the Pearson VUE Louisiana handbook (July 2024) and outlines (Apr 2025; national broker outline effective Apr 1, 2025, state outline effective Sept 1, 2021, middle of each published range). 17 adapted national items and 118 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Rules follow the December 2026 LREC rule (LR 52:2224). Recheck the outlines in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebLACommission": "Louisiana: Commission Duties and Powers",
+        "rebLALicensing": "Louisiana: Licensing",
+        "rebLABroker": "Louisiana: Broker Duties, Escrow and Records",
+        "rebLACivil": "Louisiana: Civil Law",
+        "rebLAAgency": "Louisiana: Law of Agency"
       }
     }
   ]

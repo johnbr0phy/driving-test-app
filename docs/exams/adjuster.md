@@ -8,3 +8,4 @@ State versions:
 - `adjuster-ga` (`/adjuster/ga/dashboard`): block 17447200, prefix `ADJGA-`, 100 questions on the Pearson VUE outline effective October 22, 2024, 70% to pass. Public and workers' compensation adjuster licences are separate and not modelled.
 - `adjuster-nc` (`/adjuster/nc/dashboard`): block 15556750, prefix `ADJNC-`, 100 questions on the March 2026 outline, scaled 70. Recheck the homeowners questions when the Rate Bureau forms change on June 1, 2027.
 - `adjuster-sc` (`/adjuster/sc/dashboard`): block 16731700, prefix `ADJSC-`, 100 questions on the outline effective September 15, 2026, scaled 70. Licensing questions use Title 38, Chapter 91 (2026), because the outline still cites the repealed Chapter 47.
+- `adjuster-ky` (`/adjuster/ky/dashboard`): block 12869800, prefix `ADJKY-`, 50 questions in the proportions of the Department of Insurance study outline (March 2012, still current), 70% to pass. No exam time is published.

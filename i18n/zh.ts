@@ -244,10 +244,6 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
-    mpjePractice: "Pharmacy & Pharmacist Practice",
-    mpjeMedicationUse: "Medication Use Process",
-    mpjeRegulatory: "Regulatory Authority & Legal Obligations",
-    mpjeOperations: "Pharmacy Operations",
     phcpaFar: "Financial Accounting and Reporting",
     phcpaAdv: "Advanced Financial Accounting and Reporting",
     phcpaMgt: "Management Services",

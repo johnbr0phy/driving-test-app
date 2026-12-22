@@ -9,6 +9,15 @@ import { useTranslation } from "@/contexts/LanguageContext";
 import { footerLabels } from "@/i18n/footerLabels";
 import { LANGUAGES, type Language } from "@/i18n";
 
+// Six touch targets or eight desktop rows, less when space is tight.
+const menuClass =
+  "w-44 max-h-[min(18.5rem,45dvh,var(--radix-popover-content-available-height,45dvh))] overflow-y-auto overscroll-contain rounded-xl p-1 shadow-lg";
+
+// Attach on open even for landing links that stay mounted while hidden.
+function focusCurrentLanguage(list: HTMLUListElement | null) {
+  list?.querySelector<HTMLElement>("[aria-current]")?.focus();
+}
+
 /**
  * Language picker. A row of flags stopped scaling once we passed three
  * languages, so this collapses to a single trigger and lists the options in a
@@ -54,12 +63,14 @@ export function LanguageSwitcher({
   };
 
   const list = (
-    <ul>
+    <ul ref={open ? focusCurrentLanguage : null}>
       {options.map((lang) => {
         const isActive = lang.code === current.code;
         const href = hrefs?.[lang.code];
-        const optionClass = `flex w-full items-center gap-2.5 rounded-sm px-2 py-2 text-left text-sm transition-colors hover:bg-gray-100 dark:hover:bg-gray-800 ${
-          isActive ? "font-semibold text-gray-900 dark:text-gray-50" : "text-gray-700 dark:text-gray-200"
+        const optionClass = `flex min-h-12 sm:min-h-9 w-full items-center gap-1.5 rounded-lg px-1.5 py-2 text-left text-sm transition-colors focus-visible:-outline-offset-2 ${
+          isActive
+            ? "bg-brand-light font-semibold text-brand-darker"
+            : "text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800"
         }`;
         const inner = (
           <>
@@ -124,12 +135,13 @@ export function LanguageSwitcher({
           forceMount
           align="end"
           sideOffset={4}
-          className="z-50 w-44 rounded-md border bg-popover p-1 text-popover-foreground shadow-md outline-none data-[state=closed]:hidden"
+          collisionPadding={8}
+          className={`${menuClass} z-50 border bg-popover text-popover-foreground outline-none data-[state=closed]:hidden`}
         >
           {list}
         </PopoverPrimitive.Content>
       ) : (
-        <PopoverContent align="end" className="w-44 p-1">
+        <PopoverContent align="end" collisionPadding={8} className={menuClass}>
           {list}
         </PopoverContent>
       )}

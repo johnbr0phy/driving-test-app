@@ -1,0 +1,457 @@
+{
+  "PESTFL-LIC-006": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-LIC-006",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-LIC-006",
+        "category": "pestFLLicense",
+        "question": "An unlicensed Florida employee tries to buy a restricted-use pesticide with a copy of the employer's license. Is this lawful?",
+        "optionA": "Yes, the license copy covers any employee",
+        "optionB": "No, a purchase authorization card is needed",
+        "optionC": "No, only the licensee in person may buy it",
+        "optionD": "Yes, if the employer also signs the invoice",
+        "correctAnswer": "B",
+        "correctIndex": 1,
+        "explanation": "In Florida, a person who buys a restricted-use pesticide must hold a dealer's license, an applicator's license or a purchase authorization card. Another person's license does not cover the buyer.",
+        "sourceQuestionId": "PESTFL-LIC-006"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "A license or a purchase authorization card is needed to buy",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter487/All",
+          "edition": "2026 Florida Statutes, chapter 487",
+          "locator": "s. 487.047(3)",
+          "quote": "Restricted-use pesticides may be purchased by a person who holds a valid applicator’s license or who holds a valid purchase authorization card issued by the department",
+          "sha256": "7e46501f122d737baa859de02fa711ea4e53322e71eb722f80627f18efad5098"
+        },
+        {
+          "claim": "No one may buy without a license or card of their own",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter487/All",
+          "edition": "2026 Florida Statutes, chapter 487",
+          "locator": "s. 487.031(9)",
+          "quote": "For any person to purchase any restricted-use pesticide unless the person is the holder of a valid dealer’s license, applicator’s license, or purchase authorization card",
+          "sha256": "7e46501f122d737baa859de02fa711ea4e53322e71eb722f80627f18efad5098"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "8836b7cdbfde4cd37746212b6deff1d2f18f18ac53f79d45c7ea92c391779901",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "s. 487.031(9) makes it unlawful to purchase a restricted-use pesticide unless the buyer is the holder of a dealer's license, applicator's license or purchase authorization card, and s. 487.047(3) repeats the card route. The unlicensed employee therefore needs a card: a copy of someone else's license or a signed invoice is not listed, and card holders disprove 'only the licensee in person'. The key and explanation are sound and no other option is legally right. Objection: the distractor set gives the key away. Read without the stem, the two Yes options sound like loopholes and the remaining No option is absolute, while the key names a specific official document. The options-only reader found it as a surface clue and I agree, so the options need a rewrite.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": false,
+      "explanation": true
+    }
+  },
+  "PESTFL-LAW-003": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-LAW-003",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-LAW-003",
+        "category": "pestLaws",
+        "question": "Which hired handlers are exempt from handler training under the Worker Protection Standard?",
+        "optionA": "Certified applicators and no one else",
+        "optionB": "Certified applicators and the handlers they supervise",
+        "optionC": "Certified applicators and qualifying crop advisors",
+        "optionD": "Certified applicators and qualifying pesticide dealers",
+        "correctAnswer": "C",
+        "correctIndex": 2,
+        "explanation": "40 CFR 170.501 exempts currently certified applicators and crop advisors from recognized programs whose training covers the handler topics. Other hired handlers must have been trained within the last 12 months.",
+        "sourceQuestionId": "PESTICIDE-LAW-019"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "Handler training must be within the last 12 months.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.501(a)",
+          "quote": "has been trained in accordance with this section within the last 12 months, except as provided in paragraph (b) of this section. (b) Exceptions. The following handlers",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "Certified applicators are exempt",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.501(b)(1)",
+          "quote": "(1) A handler who is currently certified as an applicator of restricted use pesticides under part 171 of this chapter.",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "Qualifying crop advisors are exempt when their program training covers the handler topics",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.501(b)(2)",
+          "quote": "(2) A handler who is certified or licensed as a crop advisor by a program acknowledged as appropriate in writing by EPA or the State or Tribal agency responsible for pesticide enforcement, provided that a requirement for such certification or licensing is pesticide safety training that includes all the topics set out in",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "74f8132348823cc6b407d70ebd27acca23d058b209eff3c108f7bd8b35a4dd99",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "170.501(b) lists exactly two handlers who need not be trained: one currently certified under part 171, and a crop advisor certified or licensed by an acknowledged program whose required training covers the handler topics. The second entry defeats 'no one else'; supervised handlers and pesticide dealers are not in the list, so the 12-month rule of (a) applies to them. The separate family exemption in 170.601(a) is kept out by the word 'hired'.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  },
+  "PESTFL-FRM-002": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-FRM-002",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-FRM-002",
+        "category": "pestForm",
+        "question": "In the core manual's jar test, how long should the finished mixture stand before you check it?",
+        "optionA": "3 to 5 minutes",
+        "optionB": "45 to 60 minutes",
+        "optionC": "20 to 30 minutes",
+        "optionD": "10 to 15 minutes",
+        "correctAnswer": "D",
+        "correctIndex": 3,
+        "explanation": "The core manual says to let the jar stand for 10 to 15 minutes. Solids, separate layers or heat mean the products cannot be safely tank-mixed.",
+        "sourceQuestionId": "PESTFL-FRM-002"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "Standing time",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 160",
+          "quote": "Allow the mixture to stand for 10 to 15 minutes.",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        },
+        {
+          "claim": "Solids are a sign of failure",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 160",
+          "quote": "If flakes, sludge, gel, precipitates, or other solids form; the products",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        },
+        {
+          "claim": "Signs of failure",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 10, PDF page 161",
+          "quote": "separate into layers; or heat is given off, the products cannot be safely tankmixed",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "51f8ec3774c79c0d7383835ccb70096e898a3b77b549c31ea99d91a0044b1f13",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "PDF page 160, 'Conducting a Compatibility Test', describes the jar test and says to let the mixture stand for 10 to 15 minutes after the last product is shaken in. The stem names this manual, so other published waiting times do not compete, and 3 to 5, 20 to 30 and 45 to 60 minutes do not overlap the range. The failure signs (solids, layers, heat) run from page 160 onto page 161 as the explanation states.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  },
+  "PESTFL-FRM-009": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-FRM-009",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-FRM-009",
+        "category": "pestForm",
+        "question": "Rodents walk through a tracking powder and are poisoned. What type of pesticide does the dust hold?",
+        "optionA": "A stomach poison",
+        "optionB": "A contact poison",
+        "optionC": "A fumigant",
+        "optionD": "A desiccant",
+        "correctAnswer": "A",
+        "correctIndex": 0,
+        "explanation": "A tracking powder is a finely ground dust with a stomach poison. Rodents pick it up on their feet and fur and ingest it when grooming.",
+        "sourceQuestionId": "PESTFL-FRM-009"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "Ingested when grooming",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 72",
+          "quote": "Insects and rodents walk through the dust, pick it up on their legs and bodies or feet and fur, and ingest the poisonous dust when grooming.",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        },
+        {
+          "claim": "It holds a stomach poison",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 72",
+          "quote": "These products are finely ground dusts with an adsorbed stomach poison.",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "08354196a569577c1400e76830e06fbc1ec23df99bd414460555c8afc53b06b9",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "PDF page 72 defines tracking powders as finely ground dusts with an adsorbed stomach poison that rodents carry on feet and fur and ingest when grooming. Because the poison works after being swallowed it is not a contact poison, even though the animal first touches it; the passage gives no fumigant gas or drying action. The explanation follows the same two sentences.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  },
+  "PESTFL-STO-002": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-STO-002",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-STO-002",
+        "category": "pestStore",
+        "question": "At least how large should the air gap be between a fill pipe and the spray mix?",
+        "optionA": "Half the pipe's diameter",
+        "optionB": "Equal to the pipe's diameter",
+        "optionC": "Twice the pipe's diameter",
+        "optionD": "Six times the pipe's diameter",
+        "correctAnswer": "C",
+        "correctIndex": 2,
+        "explanation": "The core manual says to keep the air gap at least twice the diameter of the discharge pipe. The gap keeps pesticides from back-siphoning into the water source.",
+        "sourceQuestionId": "PESTFL-STO-002"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "Twice the diameter",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 131",
+          "quote": "Keep the air gap at least twice the diameter of the discharge pipe.",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        },
+        {
+          "claim": "Purpose of the gap",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 7, PDF page 131",
+          "quote": "keeps pesticides from back-siphoning into the water source if a drop or loss of water pressure occurs",
+          "sha256": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "c3981e94c0a41ef976a538e2a25cde648b97244d01d8d8f7b2a43b76e7dc0dd1",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "PDF page 131, in the back-siphoning section, sets the minimum air gap at twice the diameter of the discharge pipe. Half and one diameter fall short of that minimum, and six diameters is more than the least gap the stem asks for. The neighbouring sentence supports the explanation's purpose, keeping pesticides out of the water source. The multiple is stated, not computed.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  },
+  "PESTFL-LAW-002": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-LAW-002",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-LAW-002",
+        "category": "pestLaws",
+        "question": "Under the Worker Protection Standard, how far does the application exclusion zone extend around an air blast sprayer?",
+        "optionA": "25 feet",
+        "optionB": "100 feet",
+        "optionC": "50 feet",
+        "optionD": "150 feet",
+        "correctAnswer": "B",
+        "correctIndex": 1,
+        "explanation": "For air blast applications the zone extends 100 feet from the point of discharge in all directions. With limited exceptions, such as trained and equipped handlers involved in the application, the handler must suspend the application if a worker or other person is in it.",
+        "sourceQuestionId": "PESTICIDE-LAW-020"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "The handler must suspend when anyone is in the zone.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.505(b)",
+          "quote": "performing a pesticide application must immediately suspend the pesticide application if any worker or other person is in an application exclusion zone",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "Trained and equipped handlers in the application are an exception.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.505(b)(1)(i)",
+          "quote": "except for: (i) Appropriately trained and equipped handlers involved in the application",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "The zone is 100 feet for aerial, airblast, fumigant and fine sprays.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.405(a)(1)(i)",
+          "quote": "The application exclusion zone is the area that extends 100 feet horizontally from the point(s) of pesticide discharge from the application equipment in all directions during application when the pesticide is applied by any of the following methods: (A) Aerially. (B) Air blast or air-propelled applications. (C) As a fumigant, smoke, mist, or fog.",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "Finer than medium sprays also get 100 feet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.405(a)(1)(i)(D)",
+          "quote": "As a spray using nozzles or nozzle configurations which produce a droplet size of smaller than medium",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        },
+        {
+          "claim": "The zone is 25 feet for medium or larger droplets above 12 inches.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol26/pdf/CFR-2025-title40-vol26-part170.pdf",
+          "edition": "40 CFR part 170, revised as of July 1, 2025",
+          "locator": "170.405(a)(1)(ii)",
+          "quote": "The application exclusion zone is the area that extends 25 feet horizontally from the point(s) of pesticide discharge from the application equipment in all directions during application when the pesticide is sprayed from a height of greater than 12 inches",
+          "sha256": "d685314833bee8bd8c867af2fe05f1bb6f780b228583918e1f6a001117f4d616"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "0a3883003cbfc7c852397eb49d2b6345d58d25d1737bb20e49c2cd562542f7d6",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "170.405(a)(1)(i)(B) puts air blast applications in the 100 foot zone, measured from the discharge point in all directions. The 25 foot zone in (a)(1)(ii) is for medium or larger droplets sprayed from above 12 inches and expressly not for methods in (i); 50 and 150 feet appear in neither. 170.505(b)(1) supports the duty to suspend, and its two exceptions match the explanation's 'limited exceptions'.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  },
+  "PESTFL-MGT-002": {
+    "evidence": {
+      "bank": "data/pesticide-applicator-fl-questions.json",
+      "id": "PESTFL-MGT-002",
+      "item": {
+        "type": "PESTICIDE",
+        "state": "FL",
+        "questionId": "PESTFL-MGT-002",
+        "category": "pestMgmt",
+        "question": "Fungal spores are visible on a diseased leaf. What is this evidence called?",
+        "optionA": "Symptom",
+        "optionB": "Lesion",
+        "optionC": "Sign",
+        "optionD": "Inoculation",
+        "correctAnswer": "C",
+        "correctIndex": 2,
+        "explanation": "A sign is the pathogen itself, or part of it, seen on the plant. A symptom is the plant's own reaction, such as yellowing or wilting.",
+        "sourceQuestionId": "PESTFL-MGT-002"
+      },
+      "inputs": {
+        "sources": "tools/pesticide/states/pesticide-fl/sources.md",
+        "list_hash": "d413dd2dd3f165eccd3603cc13f832263c40458c28606722175c745d14e6fd9b"
+      },
+      "fact": null,
+      "author": "builder-pesticide-fl",
+      "citations": [
+        {
+          "claim": "A sign is the pathogen observed",
+          "url": "https://ohioline.osu.edu/factsheet/plpath-gen-1",
+          "edition": "Ohio State University Extension, Plants Get Sick Too! An Introduction to Plant Diseases (PLPATH-GEN-1), February 1, 2017",
+          "locator": "What Do Sick Plants Look Like?",
+          "quote": "The term sign is used when the pathogen or part of the pathogen is observed. Examples include fungal hyphae, mycelium, spores, fruiting bodies, bacterial ooze and nematodes.",
+          "sha256": "3044b2efe048749e1c012a8209630eccd24f2de827e44ab4f190f139e9a35fc5"
+        },
+        {
+          "claim": "A symptom is the plant's reaction",
+          "url": "https://ohioline.osu.edu/factsheet/plpath-gen-1",
+          "edition": "Ohio State University Extension, Plants Get Sick Too! An Introduction to Plant Diseases (PLPATH-GEN-1), February 1, 2017",
+          "locator": "What Do Sick Plants Look Like?",
+          "quote": "symptoms are visual or otherwise detectable alterations in a plant that result from the plant being sick or injured",
+          "sha256": "3044b2efe048749e1c012a8209630eccd24f2de827e44ab4f190f139e9a35fc5"
+        },
+        {
+          "claim": "Yellowing is a symptom",
+          "url": "https://ohioline.osu.edu/factsheet/plpath-gen-1",
+          "edition": "Ohio State University Extension, Plants Get Sick Too! An Introduction to Plant Diseases (PLPATH-GEN-1), February 1, 2017",
+          "locator": "What Do Sick Plants Look Like?",
+          "quote": "Examples include: chlorosis (yellowing), necrosis (browning), purpling, bronzing and reddening.",
+          "sha256": "3044b2efe048749e1c012a8209630eccd24f2de827e44ab4f190f139e9a35fc5"
+        },
+        {
+          "claim": "Wilting is a symptom",
+          "url": "https://ohioline.osu.edu/factsheet/plpath-gen-1",
+          "edition": "Ohio State University Extension, Plants Get Sick Too! An Introduction to Plant Diseases (PLPATH-GEN-1), February 1, 2017",
+          "locator": "Glossary, Symptom",
+          "quote": "indication of disease by reaction of the host, e.g., canker, leaf spot, wilt",
+          "sha256": "3044b2efe048749e1c012a8209630eccd24f2de827e44ab4f190f139e9a35fc5"
+        }
+      ],
+      "calculations": []
+    },
+    "review": {
+      "revision": "9e1237eee4e1be76d82b416f912013797ad7e60662eddc087e5bcd6623621c62",
+      "reviewer": "reader-pesticide-fl",
+      "reason": "The Ohio State sheet uses 'sign' when the pathogen or a part of it is observed and lists spores as an example, which is the stem's case. It defines a symptom as a change in the plant itself; a lesion is such damaged tissue, and inoculation is the pathogen's contact with the host, not evidence seen. Yellowing (chlorosis) and wilt are both given as symptoms, supporting the explanation.",
+      "math": "none",
+      "official": true,
+      "question": true,
+      "answer": true,
+      "alternatives": true,
+      "explanation": true
+    }
+  }
+}

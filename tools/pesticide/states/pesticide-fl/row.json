@@ -1,0 +1,76 @@
+{
+  "code": "FL",
+  "name": "Florida",
+  "examLabel": "Florida Pesticide Applicator Core",
+  "fullName": "Florida pesticide applicator general standards (core) exam",
+  "total": 100,
+  "general": 76,
+  "passPct": 70,
+  "passIsTarget": true,
+  "blueprint": {
+    "pestFLLicense": 7,
+    "pestFLUse": 7,
+    "pestFLRecords": 5,
+    "pestFLDrift": 5,
+    "pestLaws": 3,
+    "pestLabel": 11,
+    "pestMgmt": 8,
+    "pestForm": 10,
+    "pestHazard": 9,
+    "pestPpe": 6,
+    "pestStore": 7,
+    "pestEnv": 10,
+    "pestApply": 12
+  },
+  "vendor": "FDACS",
+  "sourceLine": "Source-checked practice on the FDACS core competency standards (Rule 5E-9.023), Chapter 487, Florida Statutes, and the EPA-hosted national core manual. Not affiliated with FDACS or EPA; confirm rules in official materials.",
+  "passLine": "Florida sets the passing score and does not publish it in the rule. 70% is a practice target.",
+  "trainingCovers": "Florida pesticide law, labels, safety, formulations, the environment and calibration",
+  "setNames": {
+    "1": "Florida & Federal Pesticide Law",
+    "2": "Labels, Pests & Formulations",
+    "3": "Hazards, PPE, Storage & Spills",
+    "4": "Environment, Drift & Calibration"
+  },
+  "setCategories": {
+    "1": [
+      "pestFLLicense",
+      "pestFLUse",
+      "pestFLRecords",
+      "pestFLDrift",
+      "pestLaws"
+    ],
+    "2": [
+      "pestLabel",
+      "pestMgmt",
+      "pestForm"
+    ],
+    "3": [
+      "pestHazard",
+      "pestPpe",
+      "pestStore"
+    ],
+    "4": [
+      "pestEnv",
+      "pestApply"
+    ]
+  },
+  "heroLead": "Florida pesticide law, labels, safety, drift and spray math.",
+  "testsHeading": "Full practice exam · 100 questions across the eight FDACS core areas",
+  "note": "FDACS General Standards (core) exam, Chapter 487, F.S., on the eight areas of Rule 5E-9.023, F.A.C. The state publishes no question count, time limit, area weights or numeric passing score. The 100-question length, the split across areas and the 70% target are practice choices. 31 adapted national items and 69 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "pestFLLicense": "Florida: Licenses",
+    "pestFLUse": "Florida: Use and Supervision",
+    "pestFLRecords": "Florida: Records and Information",
+    "pestFLDrift": "Florida: Organo-Auxin Drift Rule",
+    "pestLaws": "Federal Pesticide Laws",
+    "pestLabel": "Labels & Labeling",
+    "pestMgmt": "Pest Identification & Management",
+    "pestForm": "Formulations & Mixing Chemistry",
+    "pestHazard": "Hazards & First Aid",
+    "pestPpe": "Protective Equipment",
+    "pestStore": "Storage, Disposal & Spills",
+    "pestEnv": "Environment & Drift",
+    "pestApply": "Equipment, Calibration & Application"
+  }
+}

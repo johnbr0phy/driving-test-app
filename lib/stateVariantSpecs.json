@@ -7762,6 +7762,60 @@
           ]
         }
       ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 12574050,
+      "examLabel": "Kentucky Cosmetology Theory",
+      "fullName": "Kentucky cosmetology theory exam",
+      "total": 100,
+      "general": 42,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Cosmetology Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
     }
   ],
   "esthetician": [

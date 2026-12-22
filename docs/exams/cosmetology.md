@@ -42,3 +42,7 @@ Both states use the PSI national outline: 100 scored plus 10 unscored questions 
 ## Minnesota cosmetologist written exams
 
 - `cosmetology-mn` (`/cosmetology/mn/dashboard`, landing `/cosmetology-practice-test/minnesota`): state `COSMO_MN`, block 10072900, prefix `COSMOMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (100 scored, 2 hours), State Exam (30 scored, 1 hour) and Written Practical (60 scored, 2 hours). The practice forms follow the [bulletin effective December 15, 2026](../cosmetology-state-sources/mn.md) and omit the 20 unscored questions. 20 questions map to the national bank and 170 were written for this form. Five training sets, with Minnesota law first, three short tests, three timed papers and the combined test (twelve steps).
+
+## Kentucky cosmetology theory exam
+
+- `cosmetology-ky` (`/cosmetology/ky/dashboard`, landing `/cosmetology-practice-test/kentucky`): state `COSMO_KY`, block 12574050, prefix `COSMOKY-`, pass at 70%. The PSI master cosmetology theory exam has 100 scored plus 10 unscored questions in 120 minutes. The practice exam follows the topic weights of the [test taker guide effective September 8, 2026](../cosmetology-state-sources/ky.md). The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.

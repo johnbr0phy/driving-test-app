@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  soap: { title: "SOA Exam P Probability Practice Test", description: "Practice with 120 original problems on probability, random variables and insurance payments. Each answer comes with an explanation." },
   onmortgage: { description: "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics." },
   uscgoiler: { description: "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules." },
   uscgab: { description: "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules." },

@@ -1,0 +1,1568 @@
+{
+  "author": "builder-soap",
+  "novice": "novice-probability-final",
+  "choices": "probability-options-final",
+  "reviewer": "probability-subject-reviewers",
+  "items": {
+    "SOAP-GEN-001": {
+      "mistakes": {
+        "1": "Count just the first event alone, 0.62 minus 0.34, then treat every outcome outside the first event as neither.",
+        "2": "Assign the entire 0.38 outside the first event to exactly one and put the 0.28 unique to the first event in the neither region.",
+        "3": "After assigning 0.53, the full second event, to exactly one, remove this share and the 0.34 overlap from one to get 0.13. This counts the overlap twice."
+      },
+      "defence": "Every pair sums to 0.66, the mass outside the intersection. Separating the two exclusive regions gives 0.28 and 0.19, so exactly one has mass 0.47 and neither has mass 0.19.",
+      "revision": "f29fd7d7efc1f0873fd997285935ecbd340fc2609c0eeef9c63a2693022e9221",
+      "novice": "knowledge",
+      "rule": "Exactly one excludes the overlap twice from the marginal sum, while neither complements the union.",
+      "pick": 2,
+      "why": "S"
+    },
+    "SOAP-GEN-002": {
+      "mistakes": {
+        "0": "Reserve a seat for the lead broker instead of excluding that person. Choosing the other two brokers from seven gives 15 times 21.",
+        "2": "Remove one person from each profession, leaving five analysts and seven brokers. The resulting 10 analyst pairs and 35 broker triples give 350.",
+        "3": "Keep the lead in the pool of eight brokers, giving 56 possible broker triples for each of the 15 analyst pairs."
+      },
+      "defence": "The restrictions affect different pools. A solver must choose two of six analysts and then three of seven eligible brokers, giving 15 times 35 distinct committees.",
+      "revision": "1389e43cc3aab1dbb56ccb6c89673a085401058a11b4da6076d9ff7fa59f136a",
+      "novice": "knowledge",
+      "rule": "Counting committees requires choosing two of six analysts and three of seven eligible brokers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-003": {
+      "mistakes": {
+        "0": "Multiply all three pass rates, which gives the fraction completing every stage successfully.",
+        "1": "Use the 40% failure rate at the second stage as well as the 25% final failure rate, although an earlier failure prevents reaching stage three.",
+        "3": "Put the first failure at the second stage and then apply the third stage pass rate to entrants already eliminated."
+      },
+      "defence": "The rates apply to entrants who reach each screen. The first two passes leave 48% of the original group, and a quarter of that group first fails at the last screen.",
+      "revision": "448d61d212513c7b6f90dbc8abbd0c648727e9a13804d6cc4ae4c199888d604c",
+      "novice": "knowledge",
+      "rule": "Reaching the final screen requires two passes before applying the conditional failure rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-GEN-004": {
+      "mistakes": {
+        "0": "Computes both groups’ claim probabilities correctly but reports the nonfleet share of claims, 0.06/0.15.",
+        "1": "Gives the two groups equal weight and divides the fleet claim rate by the sum of the rates, 36/(36 + 8).",
+        "2": "Assumes equal numbers of fleet and nonfleet policies and reports the nonfleet fraction of the resulting claims, 8/(36 + 8)."
+      },
+      "defence": "In 100 policies the expected claim counts are 9 from fleets and 6 from other policies. The question conditions on a claim, so the fleet share is 9/15 = 3/5. The alternatives distinguish weighting the groups from identifying the requested group.",
+      "revision": "22822e11ad88c95f0fa7ac7ed22f19ea8ad6e37df67dee000c8f3979a77fc277",
+      "novice": "knowledge",
+      "rule": "Bayes' rule divides the fleet claim mass by the combined fleet and nonfleet claim mass.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-005": {
+      "mistakes": {
+        "1": "Subtract the one-flag share from the zero-flag share as if the former were contained in the latter, giving 0.56 minus 0.29.",
+        "2": "Remove only files with no flags, so the 0.44 result includes files with exactly one flag.",
+        "3": "Complement the probability of exactly one flag, which leaves all unflagged files in the 0.71 result."
+      },
+      "defence": "The count is a nonnegative integer. The zero and one counts are disjoint and exhaust the possibilities below two, so the required remainder is one minus 0.85.",
+      "revision": "40be2c68ea9ad7d7d0a296bfcff5fb6741484cba7a48a555852cea9e5f87a34b",
+      "novice": "knowledge",
+      "rule": "Counts zero and one are disjoint and together complement the event of at least two flags.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-GEN-006": {
+      "mistakes": {
+        "0": "Allow the pair to start in fourth place, which puts one twin outside the top four.",
+        "2": "After placing the twins, offer six choices for both remaining places so the same runner can finish twice.",
+        "3": "Count four starting positions for the twins and allow the other two places to be filled with replacement."
+      },
+      "defence": "The twins can occupy places one and two, two and three, or three and four. Swapping the twins and filling the other places with distinct runners gives 3 × 2 × 6 × 5 = 180.",
+      "revision": "df654328385fb078e167b210e8b40b14e574c16b147903ac9d2b2b91a8889ae1",
+      "novice": "knowledge",
+      "rule": "The twins can occupy three adjacent pairs in either order, leaving two distinct places for other runners.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-007": {
+      "mistakes": {
+        "0": "Square the known 0.30 to estimate the overlap as 0.09, then add the 0.28 unique to the second event.",
+        "1": "Multiply 0.30 by its own complement 0.70 for the overlap, then add that 0.21 to the second event's exclusive mass.",
+        "3": "After finding the second event's complement as 0.42 divided by 0.70, use 0.30 times 0.60 as the overlap. Adding 0.28 then gives 0.46."
+      },
+      "defence": "Each proposed marginal less its overlap equals 0.28 and therefore fits the union. Only an overlap equal to 30% of the proposed second marginal satisfies independence.",
+      "revision": "332e62cfa0d4f7c1267c3c38b8e2b508245bf92140436df0484454636bf28fb5",
+      "novice": "knowledge",
+      "rule": "All pairs fit the union equation, so the intersection must also equal the product of the marginals.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-GEN-008": {
+      "mistakes": {
+        "0": "Swap the group shares, using 60% for members and 40% for nonmembers. This gives 0.54 member renewals and 0.24 divided by 0.40 for the other rate.",
+        "1": "Compute the member contribution correctly but report the 60% nonmember share as the renewal rate within that group.",
+        "2": "Apply the member renewal rate to the 60% nonmember share for the first answer while retaining the correctly weighted nonmember renewal rate."
+      },
+      "defence": "The joint member contribution and the rate within nonmembers have different denominators. Out of 100 clients, 36 members renew and the other 42 renewals occur among 60 nonmembers.",
+      "revision": "fc20cdd546db2989a224b6318803f21b31dea21fa7659644de54d83cbbd6dc51",
+      "novice": "knowledge",
+      "rule": "The member renewal mass must be removed from total renewals before conditioning on nonmembership.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-009": {
+      "mistakes": {
+        "1": "Add six doubles and five pairs totaling eight without removing the duplicate pair of fours.",
+        "2": "Interpret the union as exclusive and remove the pair of fours from both event counts, leaving nine outcomes.",
+        "3": "Treat each unequal pair totaling eight as one outcome regardless of order. This adds only two cases to the six doubles while retaining 36 in the denominator."
+      },
+      "defence": "Counting ordered dice outcomes gives five pairs totaling eight and six doubles. Their common pair, two fours, must contribute exactly once among the 36 equally probable results.",
+      "revision": "9d8130cdc300061699b65a1fb5cddfac281f447b3b1edad73073303ce7460303",
+      "novice": "knowledge",
+      "rule": "Counting doubles and sums of eight requires removing the duplicate outcome (4,4).",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-010": {
+      "mistakes": {
+        "0": "Multiply the no-hail and no-theft shares, 0.60 and 0.85, as if the two causes were independent among paid claims.",
+        "2": "Count every paid claim without hail, including those involving theft alone.",
+        "3": "Exclude the 15% theft share alone, leaving all hail claims in the result."
+      },
+      "defence": "The paid claims form the entire comparison group. Within that group the causes have no overlap, so they occupy 55% and leave 45% for neither.",
+      "revision": "630dabefcf499cc08fa026c175e6d7095f9bcda406528cf145b0392f4d6cc1cb",
+      "novice": "knowledge",
+      "rule": "Disjoint hail and theft shares can be added before taking the complement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-GEN-011": {
+      "mistakes": {
+        "0": "Stop after subtracting the three pairwise intersections from 0.90, leaving no contribution from the triple intersection.",
+        "1": "Subtract the triple intersection again from 0.54, treating every overlap as a term to remove.",
+        "3": "Add back two copies of the triple intersection to 0.54 as if the pair corrections had left a negative copy."
+      },
+      "defence": "Each triple occurrence enters the initial sum three times and leaves it three times through the pair corrections. Restoring it once gives 0.54 plus 0.05.",
+      "revision": "147c2b7f24e8c3f1edd0fa19b0f3b3d962241e8dc530196ebb4bd678cecad32e",
+      "novice": "knowledge",
+      "rule": "Inclusion-exclusion subtracts the three pairwise overlaps and restores the triple overlap once.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-GEN-012": {
+      "mistakes": {
+        "0": "Assign failure to the last pump and survival to the other two, calculating the probability of only the last pump failing.",
+        "1": "Use the first pump's failure rate and the other two survival rates, selecting a failure in the first position.",
+        "2": "Multiply the three failure rates directly, giving the probability of simultaneous failure of all three pumps."
+      },
+      "defence": "The middle pump alone must fail. Its 0.2 failure probability appears in two products, so the solver must also select survival for both outside pumps to get 0.126.",
+      "revision": "9d13ceb69731abc759312aeb680f388f1945a6f356b948467582eac7c12264ca",
+      "novice": "knowledge",
+      "rule": "Only B failing requires the failure rate for B and the survival rates for A and C.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-013": {
+      "mistakes": {
+        "1": "Fix a new claim first. The remaining counts are three new, three reopened and two appealed, giving 8! / (3! × 3! × 2!) = 560.",
+        "2": "Fix an appealed claim in the first slot, giving 8! divided by the product of 4!, 3! and 1! for the remaining statuses.",
+        "3": "Count the complementary starts, either new or appealed, by removing the 420 reopened starts from all 1,260 unrestricted sequences."
+      },
+      "defence": "The first position consumes one reopened claim. Among the remaining eight positions, choose four for new claims and two of the remaining four for reopened claims, giving 70 times 6 sequences.",
+      "revision": "cc7031900f91a674d7883b3da79f9ee0446ff417325edc4bbcc08fa1598a8e03",
+      "novice": "knowledge",
+      "rule": "Fixing one reopened claim leaves a multiset of four new, two reopened and two appealed claims to arrange.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-014": {
+      "mistakes": {
+        "0": "Updates the odds to 6 to 8 but selects the no-fraud weight of 8 as the numerator.",
+        "2": "Multiplies the prior fraud probability of 1/9 by 6 as though the likelihood ratio acted directly on probabilities, keeping the old total of 9.",
+        "3": "Takes the eight no-fraud cases out of the original nine as the answer, ignoring both the flag and which event is requested."
+      },
+      "defence": "The direction of the likelihood ratio is explicit. The flag multiplies the fraud odds by 6, giving 6 to 8. The conditional probability is therefore 6/(6 + 8).",
+      "revision": "e428c76a9b291eaf447e26c3fac93cbf9ada5b4ece70a40976a803546c9c77a4",
+      "novice": "knowledge",
+      "rule": "Updating prior odds by the likelihood ratio and normalizing gives the fraud probability.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-015": {
+      "mistakes": {
+        "0": "Multiply 0.80 by 0.65, which fixes an independent overlap even though dependence is unrestricted.",
+        "1": "Put every rental buyer inside the roadside group, giving the maximum feasible overlap of 0.65.",
+        "3": "Take the 35% without rental as the common share. At the minimum overlap that group buys roadside alone."
+      },
+      "defence": "At most 20% can buy rental without roadside. At least 45% therefore buy both, and placing all 20% outside roadside in the rental group attains this bound.",
+      "revision": "3c9327ba72e33fa11cfe2e4d7200aee01939cc5cbe2474c466d04c1a63073e26",
+      "novice": "knowledge",
+      "rule": "The minimum overlap follows from capping the union of the two take-up rates at one.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-GEN-016": {
+      "mistakes": {
+        "0": "Use the correct single-trial probability but count only a win followed by a loss, missing the reverse order.",
+        "1": "Treat the two-win probability of 0.49 as the chance of winning a single trial while counting both possible orders.",
+        "2": "Use 0.49 for an individual win and multiply by its complement just once, allowing a single specified order."
+      },
+      "defence": "Two opening wins determine the square of the single-trial rate. Recover 0.7, preserve it after the known losses and count both orders of a single win to get 0.42.",
+      "revision": "e434ddda89482d5f3ee6505dd1c92ca17ac6d416eb02d4840bb79ebe7adbf518",
+      "novice": "knowledge",
+      "rule": "The two-win probability determines the single-trial rate, and either upcoming trial can supply the win.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-GEN-017": {
+      "mistakes": {
+        "1": "Treats dental, vision and both as three disjoint groups and adds 90 + 80 + 30 to obtain 200.",
+        "2": "Subtracts both enrollment counts from all renewals, 240 − 90 − 80 = 70, and uses this remainder as the conditioning group. This removes dual additions twice.",
+        "3": "Reads 'at least one' as 'exactly one' and uses only the 60 dental-only and 50 vision-only renewals."
+      },
+      "defence": "The conditioning group includes the 60 dental-only, 50 vision-only and 30 dual renewals. The dual renewals therefore account for 30/140. The 70 denominator requires a less direct error than the other distractors, but it follows from a specific misuse of the total.",
+      "revision": "54e2fd61c00b2f3a0d28e826a2678bce2ec6f586f0d25ae9235e30506346ca75",
+      "novice": "knowledge",
+      "rule": "Conditioning on either add-on requires counting the 30 dual enrollments only once in the denominator.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-GEN-018": {
+      "mistakes": {
+        "0": "Assume mutual independence throughout, splitting the pair equally by the third event and retaining its unconditional probability of 0.50.",
+        "2": "Subtract the triple mass correctly but assume the third event remains equally likely given the pair because it is independent of each member separately.",
+        "3": "Divide the triple mass by the pair probability correctly but use three independent half-probabilities for the intersection excluding the third event."
+      },
+      "defence": "Pairwise independence fixes the first pair's intersection at 0.25. The given triple mass of 0.10 must be subtracted for the first result and divided by 0.25 for the second.",
+      "revision": "c59bcdde0ab2625ce3f9fbde02c4de00b17d82921375646b225874db5bee71e7",
+      "novice": "knowledge",
+      "rule": "Pairwise independence gives the A and B overlap, which serves as both the total to split and the conditioning denominator.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-019": {
+      "mistakes": {
+        "0": "Count all subsets of the five optional riders, retaining the package with no optional rider.",
+        "1": "Let the forbidden rider vary with the other five optional riders, then remove only the empty subset from 64.",
+        "3": "Treat every rider outside the two required ones as optional and retain the empty choice as well, giving six unrestricted binary decisions."
+      },
+      "defence": "Two required riders and one forbidden rider leave five independent choices of inclusion or exclusion. Their 32 subsets include one package with only the required riders, so 31 qualify.",
+      "revision": "d91ec833c84abeb8ffc4f69219ed1126016132b504366162f29645ce6714fced",
+      "novice": "knowledge",
+      "rule": "Five riders are optional and the empty subset must be removed from all their possible subsets.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-020": {
+      "mistakes": {
+        "0": "Assign denials the smaller single share of the remaining three parts, returning the withdrawal probability.",
+        "1": "Divide the residual equally between the two outcomes because there are two categories, ignoring their unequal frequencies.",
+        "2": "Read two to one as two additional denials beyond one withdrawal, turning the specified ratio into three denials per withdrawal."
+      },
+      "defence": "Payment leaves 27% for the two other terminal outcomes. Two denials per withdrawal split that residual into three equal parts, of which two belong to denial.",
+      "revision": "c28fb8f22c474529ce70473a4eb8a8684cbe41edd453c70809b90a3c2e8fc454",
+      "novice": "knowledge",
+      "rule": "Dividing the unpaid share in a two-to-one ratio determines the denial fraction.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-GEN-021": {
+      "mistakes": {
+        "1": "Multiply the original and conditional masses of the second outcome, 0.20 times 0.35, instead of using their ratio to rescale the first outcome.",
+        "2": "Preserve the absolute gap of 0.08 between the original masses, subtracting that gap from 0.35 after conditioning.",
+        "3": "Assume the conditioning event contains only the two named outcomes. Dividing 0.12 by their sum of 0.32 gives 0.375 and contradicts the supplied conditional mass of the second outcome."
+      },
+      "defence": "Both retained outcomes receive the same multiplier when conditioning. The second mass rises from 0.20 to 0.35, a factor of 1.75, which takes the first mass to 0.21.",
+      "revision": "4b692b96d1029c546e5dde59c1196aa8c5e32c02e4f09b54f9b868044f351150",
+      "novice": "knowledge",
+      "rule": "Conditioning on the same event preserves the ratio of the two outcome masses.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-GEN-022": {
+      "mistakes": {
+        "0": "Divide the triple overlap by the first marginal alone, obtaining the probability of both later events given the first.",
+        "2": "Treat the conditional 0.80 as the joint probability of the first pair and divide 0.54 by it, dropping the factor 0.90.",
+        "3": "Stop after computing the first pair's joint probability of 0.72, before using the triple overlap."
+      },
+      "defence": "The first two stages give joint mass 0.90 times 0.80. The triple mass of 0.54 is three quarters of that 0.72, so both prior stages enter the denominator.",
+      "revision": "f0a47c44f75311e224f9a979d14a3f18305edf701889471b8ce23b9a2c8384b7",
+      "novice": "knowledge",
+      "rule": "The denominator for conditioning on both A and B is the product of P(A) and P(B given A).",
+      "pick": 2,
+      "why": "S"
+    },
+    "SOAP-GEN-023": {
+      "mistakes": {
+        "0": "Prohibit zero in the units place as well as the tens place, losing the nine valid multiples of ten.",
+        "1": "Keep all 26 choices for the second letter, allowing a repeated letter even though the two must differ.",
+        "3": "Allow the same letter twice while restricting the final digit to the same nine nonzero choices as the first digit."
+      },
+      "defence": "The letters are distinct and ordered, while the numeric suffix ranges over 90 integers. Combining 26 times 25 letter pairs with 90 suffixes yields 58,500 codes.",
+      "revision": "4da22b075c475f12790047b8fc45f7b733b1d59bb56a5f9f77422cc0968ab7d0",
+      "novice": "knowledge",
+      "rule": "Counting codes requires distinct ordered letters and allows zero only in the units digit of the number.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-024": {
+      "mistakes": {
+        "0": "Place the entire third event inside the first pair's union so it adds nothing, producing the minimum of 0.51.",
+        "1": "Subtract the known 0.09 overlap twice from the three marginal probabilities, retaining just the outcomes unique to each of the first two events plus the third event.",
+        "2": "Add all three marginals as if the events could be disjoint, ignoring the required 0.09 intersection."
+      },
+      "defence": "The known overlap cuts the first pair's union to 0.51. The remaining 0.49 has space for the entire third event, so its full 0.18 can contribute to the maximum.",
+      "revision": "827532a5e3dddc9e4c6b40c7a1f25de36bae3d74f0555f66621115857eb4a02d",
+      "novice": "knowledge",
+      "rule": "The maximum union deducts the known overlap and places C outside the union of A and B.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-GEN-025": {
+      "mistakes": {
+        "1": "Exclude the case in which both later components work, so the retained cases include their simultaneous failure.",
+        "2": "Exclude a failed second component together with a working third component, although the third component alone satisfies the required alternative.",
+        "3": "Remove the case in which the second component works and the third fails, losing one of the permitted single-success patterns."
+      },
+      "defence": "The first reliability is common to all products. The other two components both fail with probability 0.20 times 0.30, so the chance at least one works is 0.94. Multiplying by 0.90 gives 0.846.",
+      "revision": "55457defaf3c298a056953b0e03ca28446a486f0dd0748a5e5ad8f4c90e46ad1",
+      "novice": "knowledge",
+      "rule": "The event requires A to work and excludes simultaneous failure of B and C using independence.",
+      "pick": 0,
+      "why": "K"
+    },
+    "SOAP-GEN-026": {
+      "mistakes": {
+        "0": "Fix one particular sibling and choose three nonsiblings, subtracting a group of teams with exactly one sibling that should be allowed.",
+        "2": "Remove the teams composed entirely of nonsiblings, which imposes a requirement of at least one sibling.",
+        "3": "Exclude every team containing a particular sibling by choosing the other three from nine, even if the second sibling stays out."
+      },
+      "defence": "Only teams containing both siblings violate the limit. Fixing that pair leaves two seats to fill from eight other applicants, removing 28 of the 210 teams.",
+      "revision": "4c3ff5f2f11e1930869a883b5c1405b2d5636c95db490eb844598503bd002cc1",
+      "novice": "knowledge",
+      "rule": "The forbidden teams contain both siblings and two of the eight other applicants.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-GEN-027": {
+      "mistakes": {
+        "0": "Keep all of the 0.04 baseline and add the full 0.16p contribution without reducing the baseline group's weight to one minus p.",
+        "1": "Assign the 0.16 rate to the complement group and 0.04 to the group of mass p, reversing the direction of the mixture.",
+        "3": "Start with the full higher rate and deduct the lower rate times p, using a difference of rates in place of a weighted sum."
+      },
+      "defence": "Across all interior values of p, the overall rate starts from the 0.04 baseline and increases by the difference of the two conditional rates per unit of p. Its slope is 0.12.",
+      "revision": "a60f6c12b673379930840934fa60f43a928e5da367c38bb3e24f4f3244172066",
+      "novice": "knowledge",
+      "rule": "The total probability of B weights the two conditional rates by p and its complement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-GEN-028": {
+      "mistakes": {
+        "0": "Remove two triple contributions and retain one, which calculates the probability of at least two perils.",
+        "1": "Subtract the triple intersection once from the sum of pairs, leaving two copies of each triple occurrence.",
+        "2": "Treat the stated pairwise total as already exclusive and leave all three triple contributions in the sum."
+      },
+      "defence": "Three perils produce three pairwise intersections. A triple outcome contributes to every pair while an exact pair contributes once, so the required total is 0.31 minus three copies of 0.06.",
+      "revision": "4d00b9099718514e4660cc55907d807aa2780289fd3549df4a21e9b15a9cfc6a",
+      "novice": "knowledge",
+      "rule": "Exactly two perils requires removing all three contributions of the triple overlap from the pairwise sum.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-029": {
+      "mistakes": {
+        "1": "Multiply 0.40 by the second event's complement for the joint cell, effectively reversing the two column labels.",
+        "2": "Square the second marginal of 0.60 for the joint cell, then subtract 0.36 from the first marginal to fill the other cell.",
+        "3": "Put the square of the 0.60 marginal in the complement cell, leaving 0.04 as the remainder of the 0.40 row."
+      },
+      "defence": "All four rows add to 0.40. Independence also requires 60% of that row to fall in the joint cell, giving 0.24 and leaving 0.16 in the complement cell.",
+      "revision": "6ded68eee5a49a45916b0d9395e3758e69668d7a6451bff0ce7347057e132e72",
+      "novice": "knowledge",
+      "rule": "Independence splits the mass of A in proportion to the probabilities of B and its complement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-030": {
+      "mistakes": {
+        "0": "Return the deputy to the ordinary member pool, so eight people appear available after assigning both officers.",
+        "2": "Treat chair and deputy as interchangeable by choosing an unordered officer pair, cutting the panel count in half.",
+        "3": "Choose officers as an unranked pair and remove only one person from the pool for ordinary membership, combining an omitted role assignment with a possible duplicate."
+      },
+      "defence": "Assigning two named roles gives 72 ordered officer pairs. For each pair the remaining seven people supply 21 unordered pairs, giving 1,512 panels.",
+      "revision": "85c96384ad1447183856f91696bffa4efd7dbc5171d4fba3aaf6149486056bab",
+      "novice": "knowledge",
+      "rule": "The officer roles are distinct and the ordinary members form an unordered pair from those remaining.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-GEN-031": {
+      "mistakes": {
+        "0": "Use the contribution of the largest region, 0.50 times 0.02, for the numerator while correctly weighting the total lapse probability.",
+        "1": "Normalize the middle region's 4% rate by the sum of the three rates, treating all regions as equally large.",
+        "3": "Select the last region's 2% rate and normalize by the unweighted rate total, assigning equal regional shares as well as selecting the wrong region."
+      },
+      "defence": "The three lapse contributions per thousand policies are 12, 12 and 10. Selecting the second contribution and dividing by all 34 lapses yields 6/17.",
+      "revision": "f96342f0665a060110bd3b767e92eb025e81c3866dfacb5757ffaf7d8db58432",
+      "novice": "knowledge",
+      "rule": "Bayes' rule weights each regional lapse rate by that region's share of policies.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-GEN-032": {
+      "mistakes": {
+        "0": "Find the overlap by subtracting the 78% union from the 92% sum of marginals and report that overlap as auto alone.",
+        "1": "Subtract the 22% who buy neither from the auto share, treating the neither group as though it were included among auto buyers.",
+        "2": "Complement the 54% auto share, obtaining all clients without auto insurance, including those who buy neither policy."
+      },
+      "defence": "The 62% outside home insurance divides into buyers of auto alone and those with neither policy. Removing the latter 22% leaves 40% in the requested group.",
+      "revision": "fcbdfefc8b7ee2ec872b79249d21cceaf22e54c8831427ec133e1b8596768f63",
+      "novice": "knowledge",
+      "rule": "Removing both home buyers and clients who buy neither from the whole leaves auto-only buyers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-DSC-001": {
+      "mistakes": {
+        "1": "Use the right normalizing constant but read the threshold as strictly above two, keeping only the weight of four at the last value.",
+        "2": "Drop the added one in every weight. The resulting weights sum to six and the last two sum to five.",
+        "3": "Normalize weights proportional to x alone, then exclude the value two from the requested tail, leaving only three of six weight units."
+      },
+      "defence": "The support starts at zero but the weights start at one. Normalizing the four weights gives 1/10, and including both values at or above two collects seven of the ten weight units.",
+      "revision": "8c98e6556d3aeca3879450f25c9535bbf4f71edca192c4caa15936a73589a075",
+      "novice": "knowledge",
+      "rule": "The masses are proportional to one through four, and the upper event includes weights three and four.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-DSC-002": {
+      "mistakes": {
+        "0": "Take 9/12 as the claim probability and divide the mean by that rate. The resulting 16 trials would give variance three.",
+        "2": "Identify 0.25 as the rate needed to obtain 48 trials but report the 0.75 no-claim probability as the claim probability.",
+        "3": "Find the claim probability of 0.25 correctly but divide the mean by the complementary probability of 0.75, producing only 16 trials."
+      },
+      "defence": "Both 16 trials at 0.75 and 48 at 0.25 have mean 12. The variance-to-mean ratio of 0.75 equals the no-claim probability, selecting the latter combination.",
+      "revision": "259c21991beca026a28201980a34cd2c2a23818e06fd82f5ca2e18ee6fbf6823",
+      "novice": "knowledge",
+      "rule": "The binomial variance divided by the mean gives the failure probability, then the mean determines trial count.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-DSC-003": {
+      "mistakes": {
+        "0": "Divide the standard deviation of six by the original mean of 20, ignoring the change in mean caused by the charge.",
+        "1": "Report the proportional increase in cost, 4/20, in place of the ratio of standard deviation to the new mean.",
+        "3": "Treat the fixed charge as a deduction from every loss, reducing the mean to 16 and giving a coefficient of 6/16."
+      },
+      "defence": "A fixed addition raises the mean to 24 while the standard deviation remains the square root of 36. The requested relative spread is therefore 6/24.",
+      "revision": "02b49538f0edf44fe7e3aa6f7924eb0d0e4866915bcffb82d5780702a727d475",
+      "novice": "knowledge",
+      "rule": "The fixed charge increases the mean while leaving the SD in the coefficient of variation unchanged.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-DSC-004": {
+      "mistakes": {
+        "0": "Use four failures before the first possible win, shifting the two eligible winning bids from four and five to five and six.",
+        "1": "Start with the correct fourth-bid probability but multiply it by another success probability to form the fifth-bid term.",
+        "2": "Count four initial losses and then use the win rate as the extra factor, shifting the first term one bid late and adding the wrong next event."
+      },
+      "defence": "The fourth-bid win requires three preceding failures. The disjoint fifth-bid event contributes 0.8 times that first term because only one more failure is needed.",
+      "revision": "277be1f0aade17dc9603f942f7a1e3f7d6291270ced24ad87a0a5937c2ebc79f",
+      "novice": "knowledge",
+      "rule": "The two possible waiting times contribute three or four consecutive losses followed by a win.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-DSC-005": {
+      "mistakes": {
+        "1": "Weight the deviations of one and three without squaring them, computing the first moment about one.",
+        "2": "Square each duration and then subtract one, producing three and fifteen in place of the squared deviations.",
+        "3": "Reverse the masses attached to the nonzero squared deviations, assigning the larger deviation to the more likely two-unit repair."
+      },
+      "defence": "The value one contributes zero. The two remaining durations have squared deviations one and nine, with respective weights 0.5 and 0.3, giving 3.2.",
+      "revision": "7db4837f8711321805bfe24be67cb75d5e74ed5c73b226ce53fc3943c35382cb",
+      "novice": "knowledge",
+      "rule": "Each repair time is reduced by one and squared before weighting by its probability.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-DSC-006": {
+      "mistakes": {
+        "0": "Select three flagged files and two unflagged files, reversing the required counts for the two categories.",
+        "2": "After choosing two flagged files, select the remaining three from all ten unused files, including the two unused flags.",
+        "3": "Reserve three flagged positions and choose two more files from all nine left, so the supposed event already exceeds two flags and can even contain four."
+      },
+      "defence": "Selecting exactly two flagged files requires three unflagged files. The separate pools give six choices for the flagged pair and 56 for the other three, among 792 five-file samples.",
+      "revision": "17e1feb160faf2eac433e2344003cc29ce201083e028794b0bfd8f4d322b5834",
+      "novice": "knowledge",
+      "rule": "Sampling without replacement requires choosing two flagged and three unflagged files from distinct pools.",
+      "pick": 1,
+      "why": "K"
+    },
+    "SOAP-DSC-007": {
+      "mistakes": {
+        "0": "Measure the jump correctly but subtract the left limit from one, including the mass at five in the upper tail.",
+        "1": "Report the 0.46 cumulative mass strictly below five as the probability of exactly five while calculating the upper tail correctly.",
+        "3": "Split the distribution at the left limit alone, returning the masses below five and at least five without isolating the jump."
+      },
+      "defence": "The two CDF values have different roles. Their difference isolates the probability of 0.17 at five, while the complement of the inclusive value 0.63 leaves a strict upper tail of 0.37.",
+      "revision": "6c9b6187d87de8ec9c6be9d5b71b89bae404982f1014ea5741de4c73db957b10",
+      "novice": "knowledge",
+      "rule": "The CDF jump gives the atom at five and the complement of F(5) gives the strict upper tail.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-DSC-008": {
+      "mistakes": {
+        "0": "Read the factorial moment of 18 as the second raw moment and then subtract four squared, producing variance two.",
+        "1": "Recover the raw moment of 22 but subtract the mean of four in place of its square, leaving the original factorial moment as the proposed variance.",
+        "2": "Use 18 directly as the raw second moment and subtract the unsquared mean of four to get 14."
+      },
+      "defence": "The factorial moment omits one copy of the count, so adding the mean of four gives a raw second moment of 22. Subtracting four squared then leaves variance six.",
+      "revision": "3cace9203d946c877383a45e50b0f3365a7b5366b45fee2ceb132068d61b1323",
+      "novice": "knowledge",
+      "rule": "Adding E[X] converts the factorial moment to a raw moment, from which the squared mean is removed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-DSC-009": {
+      "mistakes": {
+        "1": "Stop at the tail of 0.50 for counts at least two, which still contains the outcomes with three.",
+        "2": "Subtract only the 0.80 first tail from the mean. The remaining 0.70 combines the second and third tails and counts threes twice.",
+        "3": "Complement the 0.80 chance of at least one and label the residual as the missing mass at two. That residual is the probability of zero."
+      },
+      "defence": "The three positive tail probabilities sum to 1.5. The unknown tail is 0.50 and includes the mass 0.20 at three, leaving exactly 0.30 at two.",
+      "revision": "6e7650647cd38d9376bd8e01c6e68224ecec03cc8262991f637a0d167d235261",
+      "novice": "knowledge",
+      "rule": "Splitting the positive mass across counts one through three lets the given mean determine the mass at two.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-DSC-010": {
+      "mistakes": {
+        "0": "Recover the mean of six, then reverse the requested ratio by dividing the mass at four by the mass at five.",
+        "2": "Multiply the first ratio by the lower index two, estimating the mean as four. Dividing this by the correct next index five gives four fifths.",
+        "3": "Use the lower index two to infer a mean of four and then invert the requested consecutive-mass ratio to get five fourths."
+      },
+      "defence": "A positive Poisson mean makes both ratios well defined. Adjacent factorials leave the larger count in the denominator, giving a mean of six from the first ratio and six fifths for the second.",
+      "revision": "fa56dba4c15bb0e3f1a16169957b5f9092fb6ddabc20e6c233e67898ab89ba24",
+      "novice": "knowledge",
+      "rule": "Successive Poisson mass ratios determine the mean and then the ratio at count five.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-DSC-011": {
+      "mistakes": {
+        "0": "Count every arrangement of four successes in seven applications, including arrangements in which the fourth success comes before the last application.",
+        "1": "Choose three earlier successes correctly but assign a failure to the seventh application, yielding three success factors and four failure factors.",
+        "3": "Arrange four failures anywhere among seven applications. This counts all sequences with three successes and leaves the last outcome unrestricted."
+      },
+      "defence": "The seventh application is fixed as a success. The first six need exactly three successes, giving 20 placements with four success factors and three failure factors in every full sequence.",
+      "revision": "30120ef9674b8e4da2a4a2494e01ce2937b6c4f6a66684a1ce0ab0fad133547c",
+      "novice": "knowledge",
+      "rule": "The last application must succeed and the preceding six must contain exactly three successes.",
+      "pick": 2,
+      "why": "K"
+    },
+    "SOAP-DSC-012": {
+      "mistakes": {
+        "0": "Divide the entire 135 by 1.2, treating the fixed 15 as if it belonged to the scaled repair cost.",
+        "1": "Add the fixed fee to the invoice mean before dividing by 1.2, so the fee enters twice and the result is 125.",
+        "2": "Subtract the fee correctly, then apply the markup to the remaining 120 a second time, producing 144."
+      },
+      "defence": "The mean invoice consists of a scaled repair mean plus one fixed fee. Removing the fee first leaves 120. Dividing by 1.2 gives a repair mean of 100, which reproduces the 135 invoice mean.",
+      "revision": "24f218e7e39ea7438787cdfe50150dd5309bdf4d070701c0952c77d0c91f4ca6",
+      "novice": "knowledge",
+      "rule": "Recovering the repair mean requires removing the fixed fee and undoing the multiplier.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-DSC-013": {
+      "mistakes": {
+        "1": "Use the midpoint of the tied counts as the target for 25p. Dividing 8.5 by 25 gives 0.34.",
+        "2": "Assume the mean must be halfway between the mode counts. Dividing 8.5 by 24 and rounding to two decimal places gives 0.35.",
+        "3": "Assume the higher of the tied modes is the mean. Dividing nine by 24 gives 0.375, which rounds to 0.38."
+      },
+      "defence": "An adjacent tie requires the ratio of the mass at nine to that at eight to equal one. Here that ratio is 16p divided by 9(1-p), fixing p at 9/25.",
+      "revision": "63fcc8e2587716afe1b5329a955f4b2cdb3c57af2dcbbbd4377e180ecd9394da",
+      "novice": "knowledge",
+      "rule": "The tie between binomial modes eight and nine requires (24+1)p to equal nine.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-DSC-014": {
+      "mistakes": {
+        "0": "Count the six known failures as fresh opportunities, calculating an unconditional chance of success over nine searches.",
+        "2": "Remove the probability of three successes instead of three failures. The result measures at least one failure among the next three.",
+        "3": "Combine nine trials with the success rate in the excluded power, computing the unconditional probability of at least one failure in nine searches."
+      },
+      "defence": "The earlier failures are known and the trials are independent. The next three searches must all fail to avoid a success in that window, giving a success probability of 1 minus 0.343.",
+      "revision": "fd6e91502dfec054abcb0dff7c1fee76ac55498baf9b0bb4e2acd3c7fa70d07e",
+      "novice": "knowledge",
+      "rule": "Independence removes the earlier failures, leaving the complement of three new failures.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-DSC-015": {
+      "mistakes": {
+        "0": "Include ticket twelve among the favorable integers, increasing the numerator to seven.",
+        "1": "Subtract four from eighteen without adding one for the included starting ticket, counting gaps in place of the fifteen tickets.",
+        "3": "Include the upper event endpoint twelve while counting only fourteen tickets in the full range, combining two different endpoint errors."
+      },
+      "defence": "For discrete uniform tickets the denominator counts both endpoints, while the event excludes twelve. The eligible tickets are the six integers from six through eleven out of fifteen.",
+      "revision": "bdea035983857d5786605ae38d6052a85f3fe16e96d65a2ffc3c836daa8fab15",
+      "novice": "knowledge",
+      "rule": "Counting equally likely tickets requires including both support endpoints and excluding twelve from the event.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-DSC-016": {
+      "mistakes": {
+        "0": "Scale the indicator variance of 0.21 by ten as though the variable were the sum of ten independent indicators.",
+        "1": "Assign the value ten to the no-claim event, moving the mean to seven. Swapping the binary outcomes happens to preserve the variance.",
+        "2": "Use the 0.70 no-claim rate for the mean and scale the binary variance by ten only, giving seven and 2.1."
+      },
+      "defence": "The scaled indicator takes the value ten with probability 0.30 and zero otherwise. Its second moment is 30 and its mean is three, giving variance 30 minus nine, or 21.",
+      "revision": "3d79653a5c13dd684d04a52eed1a6588913c33ac1b8530714135b3d89cd9d478",
+      "novice": "knowledge",
+      "rule": "Scaling an indicator by ten multiplies its mean by ten and its Bernoulli variance by one hundred.",
+      "pick": 0,
+      "why": "K"
+    },
+    "SOAP-DSC-017": {
+      "mistakes": {
+        "1": "Take four as the Poisson mean and variance, giving a second moment of four squared plus four.",
+        "2": "Find the correct mean of 16 but equate the raw second moment to its square alone, dropping the variance contribution.",
+        "3": "Use the standard deviation as the mean and square it to obtain 16, omitting the extra variance term needed for a raw moment."
+      },
+      "defence": "The standard deviation must first be squared to obtain the Poisson mean and variance of 16. The raw second moment adds this variance to 256, the square of the mean.",
+      "revision": "116b847ba6ccbad2b88497bc2a09806895b75fb7609501cd08f6ecab05537169",
+      "novice": "knowledge",
+      "rule": "Poisson variance equals the mean, and the raw second moment adds variance to the squared mean.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-DSC-018": {
+      "mistakes": {
+        "0": "Use the waiting-time variance formula, which divides six times the failure probability by the square of the success probability.",
+        "2": "Return the expected total of 15 calls, including all six sales in the unsuccessful-call count.",
+        "3": "Change the target to six failures and use the reciprocal failure rate for each wait, counting ten total calls through that different stopping event."
+      },
+      "defence": "The waiting time through the sixth sale has mean 15 calls. Six of those calls are successful by definition, so the requested count has mean nine.",
+      "revision": "896b3eae54381b107c36edde48f0150658d8d21db4be02553531cf3f0b7703f3",
+      "novice": "knowledge",
+      "rule": "The expected failure count scales six successes by the ratio of failure to success probabilities.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-DSC-019": {
+      "mistakes": {
+        "0": "Keep the mass at eight by using the cumulative probability through eight as the upper term.",
+        "1": "Subtract the cumulative probability through three, removing the permitted lower boundary together with all smaller losses.",
+        "3": "Insert both stated endpoints directly into the CDF difference, excluding three and including eight in the resulting interval."
+      },
+      "defence": "For integer losses, the event consists precisely of three through seven. An inclusive CDF keeps seven at the upper boundary and must remove only outcomes through two.",
+      "revision": "7e773d505371be9a044df0801d36b9a47ea2a39bf836e30590581ea90c1e6687",
+      "novice": "knowledge",
+      "rule": "Integer support moves the strict upper cutoff to seven and excludes only values through two below the interval.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-DSC-020": {
+      "mistakes": {
+        "0": "Cube absolute deviations, turning the negative 0.7 contribution into a positive term and increasing the result to 8.8.",
+        "1": "Square the deviations from two, giving 0.7 times one plus 0.3 times nine, the second moment about two.",
+        "2": "Cube the original values of one and five without shifting the center, obtaining the third raw moment of 38.2."
+      },
+      "defence": "The center is two, so the cubed deviations are negative one and positive 27. Their unequal masses weight these terms as negative 0.7 and positive 8.1, giving 7.4.",
+      "revision": "5b5dc8471d3c62b001ba02fcb12163b50f7e5ddaf59fec835d78e830e81ebcfb",
+      "novice": "knowledge",
+      "rule": "The moment about two averages signed cubes of deviations from two.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-DSC-021": {
+      "mistakes": {
+        "1": "Count five possible lone defaults but retain five performing factors in each case, assigning six outcomes to a five-loan portfolio.",
+        "2": "Use four performing factors correctly but subtract the lone-default probability for only one specified loan, missing the four alternative positions.",
+        "3": "Subtract a single default pattern with five performing loans, both omitting the choice of defaulting loan and including one extra performing factor."
+      },
+      "defence": "The complement combines no defaults and exactly one. There are five possible defaulting loans, each leaving four performing loans, so subtracting those two masses gives 0.08146.",
+      "revision": "3a1fa0dcb14a16539eaec1460dbdeb1306b36392a01e67dad9521ade54cc9a26",
+      "novice": "knowledge",
+      "rule": "The complement includes zero defaults and all five placements of a single default.",
+      "pick": 0,
+      "why": "K"
+    },
+    "SOAP-DSC-022": {
+      "mistakes": {
+        "0": "Attach the integer-mean tie to the next higher count, six and seven, while correctly taking the lower integer for 6.8.",
+        "2": "Identify the integer-mean tie correctly but round 6.8 to its nearest integer, selecting seven as the second mode.",
+        "3": "Shift the tied pair above the integer mean and round the noninteger mean upward, selecting seven in both cases."
+      },
+      "defence": "For consecutive Poisson masses the ratio at count k is the mean divided by k. At mean six, counts five and six tie. At 6.8, the masses rise to six and fall at seven.",
+      "revision": "e79c51d18a6e4f7e9e6f38618c392e68cba1db41be560ff095274a14d47de1b6",
+      "novice": "knowledge",
+      "rule": "Poisson modes follow the integer tie rule at six and the floor rule at a noninteger mean.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-DSC-023": {
+      "mistakes": {
+        "0": "Use the upper bound from the mass at one alone, permitting a negative mass at two whenever the parameter exceeds 0.4.",
+        "1": "Enforce the correct limiting values but demand a strictly positive probability at every listed point, discarding both valid endpoints.",
+        "3": "Demand strict positivity for the first two masses and overlook the third, thereby dropping zero and allowing values above 0.4."
+      },
+      "defence": "The parameter terms cancel in the sum of the masses. Nonnegativity of twice the parameter and of 0.4 minus the parameter supplies the tight bounds, with zero mass allowed at either end.",
+      "revision": "d7617aef722d768ad5e5a9bc03c4768e90093072991d4b69aca82d44a69799f4",
+      "novice": "knowledge",
+      "rule": "Nonnegative masses permit zero at the endpoints and the smaller upper bound controls t.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-DSC-024": {
+      "mistakes": {
+        "0": "Apply the squared scale to the reserve variance in the forward direction, shrinking 144 again instead of undoing the transformation.",
+        "1": "Undo a scale factor of 0.6 as if the given quantity were a standard deviation, leaving the factor unsquared.",
+        "2": "Multiply the known reserve variance by the absolute coefficient once, both using a linear scale and reversing which variance is supplied."
+      },
+      "defence": "The reserve shift of 500 has no effect on spread. The variance of the reserve is 0.36 times the loss variance, so recovering the latter requires division and gives 400.",
+      "revision": "529497577e7fe0f15056a6b651383a9e1148b9cb1945226287e9f9d2d8313ea3",
+      "novice": "knowledge",
+      "rule": "The constant shift leaves variance unchanged and the squared loss multiplier must be divided out.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-DSC-025": {
+      "mistakes": {
+        "1": "Allow exactly three successes among the first eight trials, admitting sequences that have already reached the third success by the cutoff.",
+        "2": "Inspect only the first seven trials for at most two successes, allowing the third success to occur exactly on trial eight.",
+        "3": "Check just seven trials and admit three successes in that prefix, permitting the target to have been reached even before the eighth trial."
+      },
+      "defence": "A third success on or before trial eight violates the strict waiting-time condition. Thus all eight trials must be inspected and the allowed success counts are zero, one and two.",
+      "revision": "1bdaf11e156a9605239df37915c6c2fa9eea3f54e5695a8c276fcbf6189eddae",
+      "novice": "knowledge",
+      "rule": "A waiting time above eight means fewer than three successes through eight trials.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-DSC-026": {
+      "mistakes": {
+        "0": "Subtract the five all-green samples from the 35 all-blue samples before taking the complement. This removes only 30 of the 40 single-color samples.",
+        "2": "Add the two monochromatic sample counts and divide by the total without taking the complement, returning the probability of seeing only one color.",
+        "3": "Return the excess of all-blue samples over all-green samples as a fraction of all draws, confusing a difference of monochromatic probabilities with the mixed event."
+      },
+      "defence": "Among 495 equally likely four-token samples, the 35 all-blue and five all-green samples are disjoint. Removing both leaves 455 mixed samples.",
+      "revision": "f00ecfb00631a4957007e71ef4a499fc2fbb291be5c75122dc1ff0e01d9061e9",
+      "novice": "knowledge",
+      "rule": "Both colors appear unless all four sampled tokens belong to one of the two single-color groups.",
+      "pick": 1,
+      "why": "K"
+    },
+    "SOAP-DSC-027": {
+      "mistakes": {
+        "0": "Subtract the squared distance between the mean and five from the variance, reversing the correction for moving away from the mean.",
+        "1": "Replace the square of the difference by a difference of squares, subtracting 25 directly from the second raw moment of 61.",
+        "3": "Add 25 to the second raw moment without including the negative cross term of ten times the original mean."
+      },
+      "defence": "The shifted loss has variance 12 and mean two. Adding that mean squared to the variance gives 16, the second raw moment of the shifted loss.",
+      "revision": "936bc2b523a08adbf010af801c9b6ff8637ccd6ce34e1b2c6722c5545f6b9d23",
+      "novice": "knowledge",
+      "rule": "Expected squared distance from five equals variance plus the squared offset of the mean.",
+      "pick": 2,
+      "why": "K"
+    },
+    "SOAP-DSC-028": {
+      "mistakes": {
+        "0": "Reverse the odds to obtain a success probability of 0.75 and multiply it by 20, producing 15 successes but failing the variance condition.",
+        "1": "Solve correctly for a success probability of 0.25 but multiply 20 by the failure probability, reporting the 15 expected failures as the target.",
+        "2": "Keep the correct target of five while reporting the complementary 0.75 as the success probability, which makes the mean wait shorter than 20."
+      },
+      "defence": "For trials through a target number of successes, variance divided by mean equals the failure-to-success odds. The observed ratio of three implies a success probability of one quarter and a target of five for a mean wait of 20.",
+      "revision": "4f10cce7feca3c036dec03bb18a8084698134860624f9ff855e569f220e80685",
+      "novice": "knowledge",
+      "rule": "The negative binomial variance-to-mean ratio determines p, and the waiting-time mean then determines r.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-CON-001": {
+      "mistakes": {
+        "1": "Treats the two density heights as masses, so c + 3c = 1 and the higher interval gets 3/4.",
+        "2": "Uses the correct total area but returns the area 2c to the left of 2.",
+        "3": "Normalizes the heights without widths, then assigns the first height 1/4 to the upper tail."
+      },
+      "defence": "The two rectangles have widths 2 and 3. Unit total area requires 2c + 9c = 1, fixing c at 1/11. Only the second rectangle contributes to the upper tail, with area 9/11.",
+      "revision": "73ec638c1e50b395284496b98b744084256710d40053f2a2653d46f4d369d02e",
+      "novice": "knowledge",
+      "rule": "Normalization uses both interval widths, and the tail is the area under the taller segment.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-002": {
+      "mistakes": {
+        "0": "Uses the variance 16 as the mean lifetime, dividing both time bounds by 16.",
+        "2": "Treats taking a square root as dividing by two, so the assumed mean is 8 years and the exponents are -2/8 and -6/8.",
+        "3": "Takes the square root twice, using 2 years as the scale and producing exponents -1 and -3."
+      },
+      "defence": "For a lifetime starting at zero with constant hazard, the mean equals the standard deviation, here 4 years. Subtracting survival at 6 from survival at 2 gives exp(-2/4) - exp(-6/4).",
+      "revision": "f5684e8d195b088cab2d49bdfa6d970d82f3e17842be54a0432bcd796d697129",
+      "novice": "knowledge",
+      "rule": "The exponential variance determines the mean lifetime used to scale both survival times.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-CON-003": {
+      "mistakes": {
+        "0": "Drops the negative sign on the lower score, counting only the section between one and two standard deviations above 50.",
+        "1": "Divides both centered endpoints by the variance 16, producing scores -0.25 and 0.5.",
+        "3": "Divides by 16 and uses the absolute lower distance, moving the entire interval above the mean."
+      },
+      "defence": "The scale is √16 = 4. The offsets -4 and 8 lie on opposite sides of 50, so the interval runs from score -1 to 2 and its mass is the difference of those cumulative probabilities.",
+      "revision": "e3aef70436b7bc34ac4bb39b8e44ac43915254ec238072bc187a708871fc9537",
+      "novice": "knowledge",
+      "rule": "The interval spans the mean, and each endpoint must be standardized with the square root of 16.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-CON-004": {
+      "mistakes": {
+        "0": "Divides $450 by the original $1,200 upper limit and leaves the loss distribution unchanged.",
+        "1": "Reports the 25% price increase as the fraction of claims absorbed by the deductible.",
+        "2": "Uses the inflated scale correctly but counts the $1,050 interval producing a positive payment."
+      },
+      "defence": "Each original loss up to $450/1.25 = $360 remains within the fixed deductible. Equal density over the original $1,200 range makes the no-payment probability 360/1,200 = 0.300.",
+      "revision": "e583aad4bcaff7e41ecd03ad3bc67ee3f7af6fbc8c8ee415dc4fe9dd431de80d",
+      "novice": "knowledge",
+      "rule": "The deductible must be compared with the upper endpoint after the uniform loss increases.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-CON-005": {
+      "mistakes": {
+        "1": "Squares the expected distance 1 - 2/3, omitting variability in the distance.",
+        "2": "Computes the mean of 1-X, which is 1/3, without squaring the distance.",
+        "3": "Integrates the square of X against 2x and measures distance from zero instead of one."
+      },
+      "defence": "The square must be applied before averaging. Integrating x and x² against 2x gives moments 2/3 and 1/2, so expanding the squared distance gives 1 - 2(2/3) + 1/2 = 1/6.",
+      "revision": "b89237880c2f6702eb7da8d4668f442697b8a9db26f10d5184617f5d66e9c7a9",
+      "novice": "knowledge",
+      "rule": "The squared distance must be averaged against the density 2x over the unit interval.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-006": {
+      "mistakes": {
+        "0": "Keeps the five stages but takes 2 minutes per wait as a rate of 2 per minute.",
+        "2": "Treats the expected duration of 10 minutes as the number of stages while keeping the individual rate 0.5 per minute.",
+        "3": "Uses the total mean 10 as the shape and the individual mean 2 as the rate, confusing both units."
+      },
+      "defence": "Independence and a common rate allow the stage counts to add. Five waits give shape 5, and a mean of 2 minutes fixes the rate at 1/2 per minute. The total then has mean 10 minutes.",
+      "revision": "6e415082d292eae8cc650cd39a71687d2053e077466bc10eee6ddb1a2fc3f5af",
+      "novice": "knowledge",
+      "rule": "Summing equal-rate exponentials gives a gamma shape equal to the count and a rate reciprocal to the individual mean.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-007": {
+      "mistakes": {
+        "0": "Restores the deductible before dividing by 0.80, as if the policy deducted $200 after calculating its percentage of the whole loss.",
+        "1": "Takes 80% of the $600 already paid and adds $200, applying the reimbursement factor a second time.",
+        "3": "Adds the deductible to the payment and then discounts the entire $800 by 20%, applying the forward percentage to both amounts."
+      },
+      "defence": "The insurer covers only the excess over $200. Recovering that excess requires $600/0.80 = $750, after which restoring the deductible gives the original $950 loss.",
+      "revision": "42a824acb1f214018ccbd708d767e17cebf3397695478451215919fde953ab89",
+      "novice": "knowledge",
+      "rule": "The payment rate must be undone on the excess before restoring the deductible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-008": {
+      "mistakes": {
+        "0": "Reports the unconditional upper tail 0.12 = 3/25, with no adjustment for exceeding 32.",
+        "1": "Divides 0.12 by the central probability 1 - 2(0.12) = 0.76, excluding the upper tail from the conditioning group.",
+        "2": "Combines both tails of size 0.12 to obtain 6/25, including the lower tail ruled out by the condition."
+      },
+      "defence": "Symmetry around 40 makes the tail above 48 equal to 0.12. Its intersection with the event above 32 is the entire upper tail, so the required fraction is 0.12/0.88 = 3/22.",
+      "revision": "7eb4cc751dbc7a7d102de580468d2917b3b771840369bd4f92d0d4875d8d0a5e",
+      "novice": "knowledge",
+      "rule": "Normal symmetry gives the upper tail at 48, which is divided by the larger tail above 32.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-CON-009": {
+      "mistakes": {
+        "1": "Assumes the reimbursement grows by the same 12% as the loss, effectively indexing the fixed deductible as well.",
+        "2": "Applies 12% to the old $1,000 payment and divides the resulting $120 by the original $1,500 loss.",
+        "3": "Divides the $180 increase by the $500 deductible, using the retained amount as the percentage base."
+      },
+      "defence": "Both losses exceed the unchanged $500 threshold. The insurer therefore pays the full $180 increase, and its old payment of $1,000 sets the denominator for 18%.",
+      "revision": "8680a0558736dc29a48a02b5c5c8618df053842a7f17a68ff76840bbef9639e8",
+      "novice": "knowledge",
+      "rule": "The dollar increase in loss must be divided by the original payment after the fixed deductible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-010": {
+      "mistakes": {
+        "0": "Integrates x²/16, the cumulative probability, and reports its area 4³/48 as the mean.",
+        "2": "Integrates the constant part but substitutes the endpoint into x²/16 without integrating that term.",
+        "3": "Evaluates the cumulative probability at 4, obtaining 1 and omitting the area under the survival curve."
+      },
+      "defence": "The mean of a nonnegative continuous loss equals the area under the survival curve. This curve vanishes beyond 4. Integrating the constant and quadratic terms gives 4 - 64/48 = 8/3.",
+      "revision": "7c2757556a69bdee44bb5d8c4bab032afa66a6465e42ee8b338a37a320739f58",
+      "novice": "knowledge",
+      "rule": "The mean is the integral of the survival function from zero to four.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-011": {
+      "mistakes": {
+        "0": "Uses the correct shape sum 5 but allocates the complement 0.6 to the first shape, giving a mean of 0.6.",
+        "1": "Reads 0.4 as 4 out of 10 and selects the corresponding shape ratio without testing its variance 0.24/11.",
+        "3": "Builds the shapes from ten tenths and places the six complementary tenths first, missing both moments."
+      },
+      "defence": "The mean sets the first shape's share at 0.4. The variance fixes the sum because 0.24/0.04 = 6 is one more than that sum. Allocating five units in the required proportion gives 2 and 3.",
+      "revision": "d78d3154b6a42af736bd6d83853329d6cf1d2fe31f8f6d911ebea41fc01374b2",
+      "novice": "knowledge",
+      "rule": "The beta mean fixes the shape ratio and its variance fixes the sum of the shapes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-012": {
+      "mistakes": {
+        "0": "Confuses the lower payment of $300 with the change between payment levels, calculating $300 × √(0.2 × 0.8) = $120.",
+        "1": "Assumes the two distinct payments are equally likely, so their standard deviation is half their $400 separation.",
+        "2": "Reports $700 - $620 = $80, the deviation of the capped payment alone, omitting the lower payment's contribution."
+      },
+      "defence": "The two larger losses both pay $700, combining their probabilities to 0.8. A fixed $300 plus a $400 increment with probability 0.8 has standard deviation $400√(0.8 × 0.2) = $160.",
+      "revision": "e2f08eb23603738dd3e915b22c20bbf45fd38e5cef307cb0337c4ec1a27ff48a",
+      "novice": "knowledge",
+      "rule": "The cap combines two losses into the same payment before computing the payment standard deviation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-013": {
+      "mistakes": {
+        "1": "Solves x²/25 = 0.36, treating the exceedance probability as the lower cumulative probability.",
+        "2": "Converts the tail to 0.64 but multiplies by the endpoint 5 as though probability grew linearly with loss.",
+        "3": "Uses both the wrong tail and linear interpolation by taking 0.36 × 5."
+      },
+      "defence": "An exceedance of 0.36 puts 0.64 of the mass below the cutoff. Inverting the increasing quadratic on [0,5] requires the nonnegative root of 25 × 0.64, which is 4.",
+      "revision": "960a257fb0a2ed31d6d09877e6a26f69bd60c1c9b386112e47c8d70d5bb4612b",
+      "novice": "knowledge",
+      "rule": "The exceedance probability must be complemented before solving the quadratic CDF equation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-CON-014": {
+      "mistakes": {
+        "0": "Compounds the three-unit failure probability 0.4 for all four intervals since time zero, ignoring the elapsed wait.",
+        "2": "Raises 0.6 to the fourth power for survival through 12 from time zero, leaving the condition unused.",
+        "3": "Counts the two remaining intervals correctly but uses the 0.4 probability of failure in each."
+      },
+      "defence": "Memorylessness resets the remaining duration at time 6. Surviving the next six units requires two successive three-unit intervals, each with conditional survival probability 0.6, giving 0.6².",
+      "revision": "afdc466c5c3b1f3e4194782a77668ef26695e159c865e5db88a47addcc15c142",
+      "novice": "knowledge",
+      "rule": "Memorylessness turns the conditional wait into survival over two additional three-unit intervals.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-CON-015": {
+      "mistakes": {
+        "0": "Uses $900 as the loss threshold for hitting the cap, omitting the $300 deductible and counting $1,100 of the loss range.",
+        "1": "Counts the $900 interval strictly between $300 and $1,200 where payment is positive and still below the cap.",
+        "3": "Finds the correct threshold of $1,200 but counts the 60% of losses below it."
+      },
+      "defence": "The cap applies to the excess over $300. Every loss from $1,200 to $2,000 creates the same $900 payment, so the $800 interval gives probability 800/2,000 = 0.40.",
+      "revision": "7fdc6ebf9b3cf8cbdaa1039841b87c1540b4ec1276092dadd3e1c8af8b132285",
+      "novice": "knowledge",
+      "rule": "A capped payment requires a loss at least as large as the deductible plus the cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-016": {
+      "mistakes": {
+        "0": "Copies the survival probability as the density, leaving both the coefficient and power unchanged.",
+        "1": "Brings down the magnitude 2 when differentiating but leaves the denominator squared.",
+        "2": "Raises the denominator power to 3 but drops the factor 2 from the power rule."
+      },
+      "defence": "The density is the derivative of one minus survival. Differentiating (1+t) raised to -2 produces a factor of -2 and power -3, and the outer minus sign makes the density positive.",
+      "revision": "e1b793ba40e530960973472209403774c557a102d353abe974bdfde2acb6a118",
+      "novice": "knowledge",
+      "rule": "The density is the negative derivative of the given survival function.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-CON-017": {
+      "mistakes": {
+        "1": "Takes 25 as the mean in minutes and inverts it to obtain 0.04 per minute, overlooking that 25 is a variance.",
+        "2": "Computes √25 = 5 but assigns that value to the rate and its reciprocal to the mean.",
+        "3": "Treats the given numerical variance as a rate of 25 per minute, then uses its reciprocal as the mean."
+      },
+      "defence": "For a wait starting at zero with constant hazard, the mean and standard deviation coincide. A variance of 25 minutes squared therefore gives 5 minutes, whose reciprocal is 0.2 per minute.",
+      "revision": "1e186ac1cc38dc42fe92fbcf85bf00667e4ebd00d492a0b69e2fb5d2c94910f8",
+      "novice": "knowledge",
+      "rule": "An exponential mean equals its standard deviation, and the rate is the reciprocal of that mean.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-018": {
+      "mistakes": {
+        "0": "Squares the difference of the two scores, giving -(2 - 1)²/2 in place of a difference of squares.",
+        "2": "Uses the difference of squared scores 4 - 1 but omits the factor 1/2 in the exponent.",
+        "3": "Keeps only the numerator's exponential term, effectively evaluating the denominator at the mean."
+      },
+      "defence": "The common density scale cancels in the ratio. The scores 2 and 1 enter the two exponents separately, so division subtracts the exponents to give -2 - (-0.5) = -1.5.",
+      "revision": "1da462c7658e6ac2a2560ec8cc956a97ed71952382b5b0dc90b3b73e30822c0f",
+      "novice": "knowledge",
+      "rule": "The normal density ratio depends on the difference of the squared standardized distances from the mean.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-019": {
+      "mistakes": {
+        "0": "Starts at the positive minimum $100 but weights the $400 increment by the unconditional 0.1 chance of a large payment, obtaining $140.",
+        "1": "Averages $100 and $500 equally, though the smaller positive payment occurs three times as often.",
+        "3": "Assigns the larger payment the smaller payment's conditional weight 0.75, giving 0.75 × $500 + 0.25 × $100."
+      },
+      "defence": "Restricting to positive payments requires dividing each positive mass by 0.4. The weights become 0.75 at $100 and 0.25 at $500, so the conditional mean is $200.",
+      "revision": "93d2008e8ab732cd6019b3a8f34007825d5a4e8daa9ceeec0fa1ecdf3afc1861",
+      "novice": "knowledge",
+      "rule": "The mean among positive payments divides the unconditional mean by the probability of payment.",
+      "pick": 0,
+      "why": "S"
+    },
+    "SOAP-CON-020": {
+      "mistakes": {
+        "0": "Adds one to each power but assigns the power on 1-x to the first shape and the power on x to the second.",
+        "1": "Takes 2 and 5 directly as the shapes, forgetting the one-unit offset in each exponent.",
+        "2": "Reads the exponents as shapes and also reverses their order, putting 5 before 2."
+      },
+      "defence": "The factor involving x carries the first shape minus one and the factor involving 1-x carries the second shape minus one. Powers 2 and 5 thus specify the ordered shapes 3 and 6.",
+      "revision": "da34fc2f6a46feff18f8b9608c1a75ff4f68c728cdefd81149d9428ff67e1b83",
+      "novice": "knowledge",
+      "rule": "Each beta shape is one greater than the exponent of its corresponding density factor.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-021": {
+      "mistakes": {
+        "1": "Uses the computed width 12 as the distance from the mean to each endpoint, doubling the interval length.",
+        "2": "Treats the variance as the full width squared divided by 3, obtaining width 6 and extending 3 on each side.",
+        "3": "Treats the variance as three times the half-width, giving 12/3 = 4 on either side of the midpoint."
+      },
+      "defence": "Constant density gives variance equal to the squared full width divided by 12. A variance of 12 fixes width 12, so the endpoints sit 6 units below and above 14.",
+      "revision": "22cb26b310d36b19e1218ade1c39061d291d8d4540beaf3825bd8893ccb2e784",
+      "novice": "knowledge",
+      "rule": "All intervals center on 14, so the uniform variance formula must determine the width.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-022": {
+      "mistakes": {
+        "0": "Sets the mean 4/(4+b) equal to 0.25 and obtains 12, substituting a different measure of center.",
+        "2": "Reduces the numerator to 3 but subtracts only one unit from the sum of shapes, giving 3/(b+3) = 0.25.",
+        "3": "Reduces only the second shape to b-1, leaving the first at 4 and solving 4/(b+3) = 0.25."
+      },
+      "defence": "Both shapes exceed one, so the density has an interior maximum. The adjusted first shape is 3 and the total adjusted shape is b+2, giving 3/(b+2) = 1/4 and b = 10.",
+      "revision": "04447ae7cbbbac28443da60d9efcec2cef1f84650509be69269c35294b01a91b",
+      "novice": "knowledge",
+      "rule": "Finding the missing shape requires solving the interior beta mode equation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-CON-023": {
+      "mistakes": {
+        "0": "Weights the shortfall d-x on losses below d, calculating the unused deductible instead of an insurance payment.",
+        "1": "Pays the full loss whenever x exceeds d, reimbursing the part of each qualifying loss that the insured must absorb.",
+        "3": "Weights the full loss below d and gives zero weight to losses above it, reversing the payment region."
+      },
+      "defence": "Only the excess x-d for x>d generates payment. Its expectation must weight that excess by the density 2x over the interval from d to 1 for every admissible deductible.",
+      "revision": "7aba4869bba1cba38c3543e90c5d89e50fbc2f77ec642e6f5b297990a6e4917d",
+      "novice": "knowledge",
+      "rule": "An ordinary deductible pays only the excess over d, which must be weighted by the density.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-CON-024": {
+      "mistakes": {
+        "0": "Squares the interval length and computes (2 - 1)²/16 instead of subtracting the two squared endpoints over 16.",
+        "1": "Adds the cumulative values 4/16 and 1/16, counting the mass below 1 twice.",
+        "2": "Uses x²/8 as the antiderivative of x/8, neglecting the division by two required by the power rule."
+      },
+      "defence": "Integrating x/8 from zero to an endpoint x gives cumulative mass x²/16. Subtracting the mass through 1 from the mass through 2 leaves (4 - 1)/16 = 3/16.",
+      "revision": "fa76589bcb9cf07565025e42980209f4688cacc81a04cfdc463e095f6423b05b",
+      "novice": "knowledge",
+      "rule": "The event probability is the area under the linear density between one and two.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-025": {
+      "mistakes": {
+        "1": "Finds the midpoint 27 but adds half the original span, (39 - 15)/2 = 12, to 20 instead of reflecting 20 across 27.",
+        "2": "Takes the span 39 - 15 = 24 as the mean and consistently reflects 20 about this incorrect center to get 28.",
+        "3": "Uses the span 24 as the center and shifts 20 by half that span to get 32, without requiring equal distances from the center."
+      },
+      "defence": "Strictly increasing cumulative probabilities and symmetry force 15 and 39 to be mirror points about 27. The point 20 is seven below 27, so its counterpart is seven above, at 34.",
+      "revision": "fd584a01f7617fde59b7bae1f045d12c31fe5dd3742fbb6ac39304489bb11396",
+      "novice": "knowledge",
+      "rule": "Normal symmetry identifies the common midpoint and the reflection of 20 about that midpoint.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-CON-026": {
+      "mistakes": {
+        "0": "Uses the variance 9 as the standard deviation and divides it by the mean 9, obtaining a ratio of 1.",
+        "2": "Takes the square root correctly but divides the variance by the mean, producing 9/9 rather than a relative standard deviation.",
+        "3": "Reports variance 9 as the standard deviation while separately using the correct reciprocal square root of shape for the coefficient."
+      },
+      "defence": "At unit scale and zero location, both the mean and variance equal the shape 9. Only the variance needs a square root. The resulting standard deviation 3 divided by the mean 9 gives 1/3.",
+      "revision": "35ab53a0d67675484550ddec96399441107dbab9f682c05e4fc9835a45e01e2a",
+      "novice": "knowledge",
+      "rule": "The gamma shape and scale determine both the standard deviation and its ratio to the mean.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-CON-027": {
+      "mistakes": {
+        "0": "Adds the $400 deductible and 25% of the full $2,000, charging the insured a further percentage on the deductible.",
+        "1": "Uses the insurer's 75% share of the excess as the insured's share, then adds the deductible.",
+        "3": "Applies the insurer's 75% to the entire $2,000 and adds the deductible, reversing the share and using the wrong base."
+      },
+      "defence": "The insured bears the first $400 in full and the remaining 25% of the $1,600 excess. Equivalently, the $2,000 loss less the $1,200 reimbursement leaves $800.",
+      "revision": "cfd42721c710fef57541783c95b520fdf2bb5ade9cce06c7e340b9ce50644ceb",
+      "novice": "knowledge",
+      "rule": "The insured retains the deductible plus the unpaid percentage of the excess loss.",
+      "pick": 2,
+      "why": "K"
+    },
+    "SOAP-CON-028": {
+      "mistakes": {
+        "0": "Divides the mass between 135 and 150 by the tail above 135, giving the conditional chance of staying below 150.",
+        "1": "Uses the correct tail above 150 but normalizes it by the probability of being at or below 135.",
+        "2": "Counts only the interval from 135 to 150 and divides by the lower tail through 135, misreading both inequalities."
+      },
+      "defence": "The cutoffs 150 and 135 are two and one standard deviations above 120. The more restrictive upper tail lies inside the other, so conditioning requires their upper-tail ratio.",
+      "revision": "eed440890ddd0ceb06b8ee9affdaf7bbe458142abd182105d2f61b28aa10221e",
+      "novice": "knowledge",
+      "rule": "The event above 150 lies inside the event above 135, so conditioning divides their standardized upper tails.",
+      "pick": 3,
+      "why": "K"
+    },
+    "SOAP-MUL-001": {
+      "mistakes": {
+        "1": "Selects three paid claims in ten ways but fixes the order of denial and withdrawal among the remaining claims.",
+        "2": "Counts the twenty arrangements correctly but uses the denial probability twice, assigning 0.3 to the required withdrawal.",
+        "3": "Treats both remaining claims as denials, so it uses 0.3² and counts only the ten choices of payment positions."
+      },
+      "defence": "Exactly one claim must be withdrawn. Three payments, one denial and one withdrawal allow 5!/(3! × 1! × 1!) = 20 arrangements, each with probability 0.5³ × 0.3 × 0.2.",
+      "revision": "7b63c1b5a0b0afb4c4c06f864f3bd676872901f7466a352653cef6d634ab9e9d",
+      "novice": "knowledge",
+      "rule": "The counts force a withdrawal and the multinomial coefficient counts placements of the denial and withdrawal.",
+      "pick": 0,
+      "why": "K"
+    },
+    "SOAP-MUL-002": {
+      "mistakes": {
+        "0": "Reverses the weights on the nonzero products, calculating 0.5 × 6 + 0.3 × 3 = 3.90.",
+        "2": "Adds each pair's coordinates and averages the sums, obtaining 0.2 × 4 + 0.5 × 4 + 0.3 × 5 = 4.30.",
+        "3": "Multiplies the marginal means 1.4 and 2.9 to get 4.06, assuming independence despite the paired support."
+      },
+      "defence": "Each outcome supplies its own coordinate product. The first is zero and the other two are 3 and 6 with masses 0.5 and 0.3, so the weighted product mean is 3.30.",
+      "revision": "69570e4d23d19152f3b061d2f4d7fed3e6d6d1579ce020ef2e215d4faacabb36",
+      "novice": "knowledge",
+      "rule": "The expectation weights each coordinate product by the given mass of that pair.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-MUL-003": {
+      "mistakes": {
+        "0": "Computes joint survival correctly but uses 0.2 × 0.7 for the maximum, counting one lifetime that still exceeds 10.",
+        "1": "Takes the complement of joint survival, 1 - 0.56, for the minimum while correctly requiring both lifetimes to end by 10 for the maximum.",
+        "3": "Uses the chance that at least one lifetime ends by 10 for the minimum and the mixed outcome of only the first ending by 10 for the maximum."
+      },
+      "defence": "An exceedance by the minimum requires both exceedances. A maximum at most 10 requires both complementary events, including equality. Independence therefore gives 0.8 × 0.7 and 0.2 × 0.3.",
+      "revision": "9e3f5a348ecfb8d6737741fd023be533dd40e37996820bf7c0bbbe7a9d5490cf",
+      "novice": "knowledge",
+      "rule": "The minimum requires both lifetimes to exceed ten and the maximum condition requires both to end by ten.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-004": {
+      "mistakes": {
+        "0": "Pairs X values 0 and 1 with Y values 1 and 2 in ascending order, counting sums 1 and 3.",
+        "1": "Uses Y = 1-X, matching the two pairs whose sum is 1.",
+        "2": "Includes the valid pair (0,2) but matches X=1 with Y=0, allowing a sum of 1 into the total."
+      },
+      "defence": "For each possible first coordinate, the second must be 2-X. Independence gives 0.6 × 0.2 for (0,2) and 0.4 × 0.5 for (1,1), disjoint contributions totaling 0.32.",
+      "revision": "f3bd3742b7832697741f3c742359dde7c76df67b212b254de564bce7c13bdf9d",
+      "novice": "knowledge",
+      "rule": "Only (0,2) and (1,1) contribute products of independent masses to a sum of two.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-005": {
+      "mistakes": {
+        "1": "Subtracts the shared corner 0.15 a third time after both lower strips have already removed it.",
+        "2": "Subtracts the low-X strip, then adds the low-Y part outside that strip, 0.31 - 0.15, retaining extra mass below the desired rectangle.",
+        "3": "Subtracts the low-Y strip, then adds the low-X part outside it, 0.35 - 0.15, retaining extra mass to the left."
+      },
+      "defence": "The rectangle includes the upper boundaries and excludes the lower ones. Removing both lower strips from 0.82 removes their 0.15 corner twice, so restoring it once gives 0.31.",
+      "revision": "b5a6e6edcca6d69d40ebeb38ab4f3a6d693652dca0ca0de30d7178cebf4f70e8",
+      "novice": "knowledge",
+      "rule": "The rectangle probability subtracts both lower strips and restores their shared corner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "SOAP-MUL-006": {
+      "mistakes": {
+        "0": "Divides the covariance by the product 9 × 16 of variances, skipping both square roots.",
+        "2": "Finds the standard deviations 3 and 4 but adds them to form the denominator 7.",
+        "3": "Adds the variances to get 25, confusing the scale for correlation with a variance sum."
+      },
+      "defence": "Correlation standardizes each variable separately. The covariance must therefore be divided by √9 × √16 = 12, preserving its negative sign and giving -0.5.",
+      "revision": "adb6ef08f9fecfcbfc62a60456d3f1b04a2e14a782283eb99cab32281d4c773a",
+      "novice": "knowledge",
+      "rule": "Correlation divides covariance by the product of standard deviations derived from the variances.",
+      "pick": 1,
+      "why": "K"
+    },
+    "SOAP-MUL-007": {
+      "mistakes": {
+        "0": "Counts only the three choices for the smallest observation and overlooks the two orders of the other draws.",
+        "1": "Allows all six permutations but multiplies only two density factors, overlooking the third specified coordinate.",
+        "3": "Counts three choices for the smallest and uses a two-coordinate product, omitting both the remaining order and one density factor."
+      },
+      "defence": "All three values are distinct and inside [0,3]. Each labeled ordering contributes the product (1/3)³, and sorting maps six such orderings to this triple, producing density 2/9.",
+      "revision": "f2a6e032e69b588fa81c37f8956c25a0db4c736c93c9a4281c6c28050160b8b6",
+      "novice": "knowledge",
+      "rule": "Sorting combines all six permutations of three distinct draws with the product of their uniform densities.",
+      "pick": 2,
+      "why": "K"
+    },
+    "SOAP-MUL-008": {
+      "mistakes": {
+        "0": "Squares the two coefficients but carries the subtraction into the variance, subtracting the contribution 4 × 2.",
+        "1": "Adds the variance contributions after scaling by 3 and 2 only once, as though variances scaled like standard deviations.",
+        "2": "Applies the original signed coefficients directly to the variances, treating variance as a linear expectation."
+      },
+      "defence": "Scaling multiplies each variance by the coefficient squared. Independence removes the covariance term, so both contributions are positive and 9 × 5 + 4 × 2 = 53.",
+      "revision": "f36e990c6cfe53ca50b544e07b5130cabef932fc924aa098c827918dcdad1d7b",
+      "novice": "knowledge",
+      "rule": "The variance of the independent difference adds both variances after squaring their coefficients.",
+      "pick": 3,
+      "why": "K"
+    },
+    "SOAP-MUL-009": {
+      "mistakes": {
+        "1": "Adds the two standard deviations directly, using 3 + 4 = 7 as the total scale.",
+        "2": "Adds the variances correctly but divides the centered cutoff by 25 without taking its square root.",
+        "3": "Adds standard deviations and squares their sum to get 49, then uses that variance as a standardizing divisor."
+      },
+      "defence": "Independence preserves normality of the sum and makes the variances add. With mean 50 and variance 25, the cutoff lies 10/5 standard deviations above the mean, so the upper tail complements the cumulative probability.",
+      "revision": "33aaaa6d8a41c1dc07b8ee3a02cafda53a59231a0f5692e38a2e8a68095b59a5",
+      "novice": "knowledge",
+      "rule": "The normal total uses the square root of the sum of the independent variances for standardization.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-MUL-010": {
+      "mistakes": {
+        "0": "Starts the allowed first coordinate at 1, summing only the numerators 4 and 5 and losing the mass at (0,2).",
+        "2": "Starts at 1 and extends to 3, summing 4 + 5 + 6 and replacing the permitted zero with an out-of-support value.",
+        "3": "Sums over the full range 0 through 3, adding the numerator 6 from the prohibited pair (3,2)."
+      },
+      "defence": "Fixing the second coordinate at 2 restricts the first to 0, 1 or 2. Summing the resulting masses (3 + 4 + 5)/40 yields 12/40, with no conditional rescaling.",
+      "revision": "35d60a5366c1f3b7b33a619a537b299bd47b8e0bfbad1962dbc1041eb89070ff",
+      "novice": "knowledge",
+      "rule": "The triangular support restricts the marginal sum at Y=2 to X values zero through two.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-011": {
+      "mistakes": {
+        "0": "Weights the original values 1, 2 and 4 and divides by 0.4, calculating the conditional first moment.",
+        "1": "Weights the squared values correctly but divides by 0.6, the probability outside the specified row.",
+        "3": "Uses unsquared values for the numerator and the complement of the row mass for the denominator, giving 0.9/0.6."
+      },
+      "defence": "The row has probability 0.4, yielding conditional weights 1/4, 1/2 and 1/4. Applying them to 1, 4 and 16 gives the required second raw moment 6.25.",
+      "revision": "bc3d637199cb5e4f47d13f4ba61b8b09ae2c26f63e6c55a0cb745b779eac0932",
+      "novice": "knowledge",
+      "rule": "The conditional second moment weights squared values and divides by the total mass at Y=1.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-MUL-012": {
+      "mistakes": {
+        "0": "Requires at most one bid above 50, reversing the threshold count and effectively testing whether at least three bids are at or below 50.",
+        "1": "Includes all bids above 50 but counts just one possible position for a lone bid at or below the cutoff.",
+        "2": "Reverses the tail and fixes the position of the single high bid, counting just one of four possible arrangements."
+      },
+      "defence": "The second smallest exceeds 50 precisely when zero or one bid is at most 50. With four independent bids, those disjoint cases contribute 0.7⁴ and 4 × 0.3 × 0.7³, totaling 0.6517.",
+      "revision": "52d9516182b9f442cb83a47185656bddc82dc19826cc88268ee8a526ed4fc1d7",
+      "novice": "knowledge",
+      "rule": "The order statistic exceeds 50 when at most one bid is at or below 50.",
+      "pick": 3,
+      "why": "K"
+    },
+    "SOAP-MUL-013": {
+      "mistakes": {
+        "1": "Rearranges 24 - 2E[Y] = 10 as 2E[Y] = 24 + 10 and adds the known mean 8 to the resulting 17.",
+        "2": "Solves for the mean of Y as 7 but stops without adding the mean of X.",
+        "3": "Adds 10 to 24 when isolating twice the mean of Y, then reports 17 as the entire sum's mean."
+      },
+      "defence": "Linearity converts the given expectation to 24 - 2E[Y] = 10. The missing mean is 7 and adding the known 8 gives 15. Independence is unnecessary for these mean calculations.",
+      "revision": "e648a762ab16adabc5e8c02e50d046e1bb9bc059471b05e3b80e61d780afd15f",
+      "novice": "knowledge",
+      "rule": "Linearity lets the given equation determine the mean of Y before adding the mean of X.",
+      "pick": 0,
+      "why": "G"
+    },
+    "SOAP-MUL-014": {
+      "mistakes": {
+        "0": "Copies the marginal probabilities into the matching cells, forcing the indicators always to agree.",
+        "2": "Uses 0.4 × 0.6 for the two-ones cell, confusing a mixed outcome with a match, then preserves the margins by assigning 0.44 to two zeros.",
+        "3": "Splits the 0.4 success mass evenly across the two possible values of the other indicator, leaving 0.40 in the two-zero cell."
+      },
+      "defence": "For indicators, each mean is its probability of one. Independence makes the matching masses 0.4² and 0.6². The fixed margins then force both remaining cells to equal 0.4 × 0.6.",
+      "revision": "1efec64516f4f3ce853abbdc227377a8b7de8994f6d1075ab9d23417aa0c7d1d",
+      "novice": "knowledge",
+      "rule": "Under independence each diagonal mass is the product of the corresponding indicator probabilities.",
+      "pick": 3,
+      "why": "S"
+    },
+    "SOAP-MUL-015": {
+      "mistakes": {
+        "0": "Replaces the second moment by the squared mean, obtaining 3² × 5 = 45 and losing the variability in X.",
+        "1": "Multiplies only the squared mean by 5 and adds the variance afterward, giving 3² × 5 + 4 = 49.",
+        "3": "Squares the mean of the second variable and multiplies by the first mean, giving 3 × 5² = 75."
+      },
+      "defence": "Independence also holds for X² and Y. This allows the whole second moment of X, 4 + 3² = 13, to be multiplied by the mean of Y, giving 13 × 5 = 65.",
+      "revision": "73d455077b8008e5123b6781b8928c5159ee33adf32b952d4d147e4b8b1764d8",
+      "novice": "knowledge",
+      "rule": "Independence factors the expectation after the variance and mean yield the second moment of X.",
+      "pick": 1,
+      "why": "S"
+    },
+    "SOAP-MUL-016": {
+      "mistakes": {
+        "0": "Uses 100 × 3 as the standard deviation of the total, making the standardized gap 45/300 = 0.15.",
+        "1": "Standardizes with the correct 30-unit scale but takes the lower cumulative probability, estimating a total at most 845.",
+        "2": "Adds standard deviations to get 300 and keeps the lower tail at 0.15, making errors in both scale and direction."
+      },
+      "defence": "The central limit theorem applies to the sum of 100 independent identically distributed losses with finite variance. Its mean is 800 and its standard deviation is 3√100 = 30, so the upper-tail estimate uses the complement at 1.5.",
+      "revision": "2e9f607e00333523db59c4f2b19fbdf7eb82aac5f9176573487b7b21c5481f34",
+      "novice": "knowledge",
+      "rule": "The total has mean 800 and SD 30, and the CLT estimate needs the upper normal tail.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-MUL-017": {
+      "mistakes": {
+        "1": "Adds the mean 2 to 9 when isolating the product moment, even though the extra term already contributes 2.",
+        "2": "Subtracts the mean of Y from 9, expanding the given product as XY + Y instead of XY + X.",
+        "3": "Adds the mean of Y to 9, both selecting the wrong extra term and moving it with the wrong sign."
+      },
+      "defence": "Expanding X(Y+1) produces XY + X. Its expectation determines E[XY] = 9 - 2 = 7, and subtracting the product of the means leaves covariance -3.",
+      "revision": "7cb98b4105fe50753be125aaccf33c3da78e885ca4aaf1036c718d7d741facb2",
+      "novice": "knowledge",
+      "rule": "Expanding X(Y+1) identifies the mean to remove before subtracting the product of means.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-018": {
+      "mistakes": {
+        "0": "Counts the endpoint labels correctly but raises the interior probability to the third power, treating the maximum as an additional interior draw.",
+        "2": "Uses the two interior draws as the number of available maximum labels, even though three labels remain after fixing the minimum.",
+        "3": "Uses only two candidate labels for the maximum and imposes the interior restriction on three observations, mixing up the roles of the endpoints and interior draws."
+      },
+      "defence": "There are 4 × 3 distinct assignments of the two endpoints, each with unit density at both endpoints. Only the other two observations must land in the middle half, so the joint density is 12 × 0.5² = 3.",
+      "revision": "4fb2fea2e89547fe7b7deb71b3637932ad14e430c566f2340a2aaae51e530a6a",
+      "novice": "knowledge",
+      "rule": "Assigning the two extremes gives the multiplicity, while the other two draws must fall between them.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-019": {
+      "mistakes": {
+        "0": "Allows the success in any of twelve positions but counts twelve failures as well, using thirteen trial outcomes.",
+        "1": "Restricts the successful trial to the seven-trial count, omitting cases where it occurs among the first five trials.",
+        "3": "Allows success only in the seven-trial group and still includes a failure factor for every one of the twelve trials."
+      },
+      "defence": "Independence and the common success probability permit pooling the trials. Exactly one success has twelve possible positions, and the remaining eleven contribute factors of 0.8.",
+      "revision": "e525ae5ea3f1dd95e4374c4e0afc583962fbb13b6665b8f37b2d6fe7c219d038",
+      "novice": "knowledge",
+      "rule": "Pooling the binomials gives twelve possible placements of one success and eleven failures.",
+      "pick": 2,
+      "why": "K"
+    },
+    "SOAP-MUL-020": {
+      "mistakes": {
+        "0": "Swaps the two coordinate bounds, reporting the mass through (2,1) first and through (1,2) second.",
+        "1": "Treats the two bounds in (1,2) as separate marginal requests, giving 0.75 for X≤1 and 0.70 for Y≤2.",
+        "2": "Reports the individual bounds in (1,2) in reverse order, giving the marginal probability 0.70 for Y≤2 and 0.75 for X≤1."
+      },
+      "defence": "Each cumulative probability imposes both bounds together. The first includes the masses 0.10 and 0.35, while the second includes 0.35 and 0.25, yielding 0.45 and 0.60.",
+      "revision": "7640d90a8062a1f0727878b3b5b2f689b3dfc2454d4675401259781b53a5b66e",
+      "novice": "knowledge",
+      "rule": "Each joint CDF sums masses satisfying both coordinate bounds, including equality.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-MUL-021": {
+      "mistakes": {
+        "1": "Subtracts the conditional mean 3 without squaring it, producing variance 10 and its square root.",
+        "2": "Treats the raw second moment 13 as the variance, which overlooks centering around the conditional mean.",
+        "3": "Uses the squared conditional mean 9 as the variance, then identifies the standard deviation with the mean 3."
+      },
+      "defence": "Both supplied moments describe the distribution given Y=2. Its centered second moment is 13 - 3² = 4, so the positive square root gives a conditional standard deviation of 2.",
+      "revision": "17061b1ab0910252e0cf86381b2d4f09d90f5510ee219a89e011097856719720",
+      "novice": "knowledge",
+      "rule": "Conditional variance subtracts the squared conditional mean from the conditional second moment.",
+      "pick": 2,
+      "why": "S"
+    },
+    "SOAP-MUL-022": {
+      "mistakes": {
+        "0": "Divides 48 by 4 and reports 12 as the sample size, overlooking that the standard deviation decreases with the square root of sample size.",
+        "2": "Treats a $4 standard deviation as a tolerance of $4 in either direction and uses the full $8 span, obtaining (48/8)² = 36.",
+        "3": "Applies the numerical threshold 4 to the variance of the mean, solving 48²/n = 4 and obtaining 576."
+      },
+      "defence": "For independent payments with common variance, the mean has standard deviation 48/√n. The bound requires √n ≥ 12, and 144 is the first whole sample size meeting it.",
+      "revision": "8a21a66d2a1ffd798763944936088d909b0c0d9d1f56c851b3b03e59e54370f3",
+      "novice": "knowledge",
+      "rule": "The sample mean has SD 48 divided by the square root of the sample size.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-023": {
+      "mistakes": {
+        "0": "Selects the cells with X≤1, counting 0.12 and 0.18 instead of the upper two values in the conditioning row.",
+        "1": "Sums the two correct cells but divides by the probability 0.60 of being outside the row Y=0.",
+        "3": "Combines the cells for X≤1 and normalizes by the complement of the conditioning event, producing 0.30/0.60."
+      },
+      "defence": "All three masses belong to the condition Y=0 and sum to 0.40. Only the cells at 1 and 2 qualify for the event, giving a conditional fraction of 0.28/0.40 = 0.70.",
+      "revision": "39a069b65361083f8b44805a25b282af408cf8631b7d7812249e3d31aa4dc26d",
+      "novice": "knowledge",
+      "rule": "The conditional numerator includes the masses for X=1 and X=2 and the denominator includes all mass at Y=0.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-MUL-024": {
+      "mistakes": {
+        "0": "Uses n-r for the second shape, missing the one-unit offset and obtaining the sample fraction 3/8 as the mean.",
+        "1": "Counts rank three from the top, selecting the sixth smallest with shapes 6 and 3 and mean 6/9.",
+        "2": "Reverses the shape order and drops the offset, using five observations above the rank as the first shape and 8 as the total."
+      },
+      "defence": "The third smallest has two observations below it and five above it. These are the powers in the density on [0,1], giving shapes 3 and 6. The first shape divided by their sum gives the mean 3/9.",
+      "revision": "f7adfdc5abf94702684e0cde27d9128b50c1f80c67ebb0220d1c1a9a88897113",
+      "novice": "knowledge",
+      "rule": "The uniform order statistic has beta shapes given by its rank and the sample size plus one minus its rank.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-025": {
+      "mistakes": {
+        "1": "Reverses the requested ratio after accounting for arrangements, dividing the probability of counts (2,2,2) by that of (3,2,1).",
+        "2": "Uses only the one-trial probability ratio 0.5/0.2 and assumes the two count vectors have equal numbers of arrangements.",
+        "3": "Uses the reversed one-trial ratio 0.2/0.5, omitting the differing arrangement counts as well."
+      },
+      "defence": "The counts (3,2,1) allow 60 arrangements, compared with 90 for (2,2,2). Replacing one outcome of probability 0.2 with one of probability 0.5 gives a per-arrangement ratio of 5/2. The combined ratio is (60/90) × (5/2) = 5/3.",
+      "revision": "78a0514f780956b8bd8a5398e849596b95853410a729139fbeb21223abf62139",
+      "novice": "knowledge",
+      "rule": "The ratio requires both the change in multinomial multiplicity and the swap from C to A.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-MUL-026": {
+      "mistakes": {
+        "0": "Takes √(45 - 9) = 6 as the multiplier, overlooking that this is the required standard deviation of the scaled first term.",
+        "2": "Solves for k² = (45 - 9)/4 = 9 and stops before taking the positive square root.",
+        "3": "Obtains the required standard deviation 6 but divides it by the original variance 4, mixing two different measures of spread."
+      },
+      "defence": "The independent second term accounts for 3² = 9 of the target variance. The scaled first term must therefore have standard deviation √36 = 6, which requires a positive multiplier 6/2 = 3.",
+      "revision": "761d71ed3fe49fc1c038215d93328fc161996976e1321afc23dd05745f1ad776",
+      "novice": "knowledge",
+      "rule": "Independence makes the variances additive, with the coefficient on X squared.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-027": {
+      "mistakes": {
+        "0": "Solves for the lower-rate class share, (2.8 − 1.8)/(2.8 − 1.2) = 0.625, and assigns it to the second class.",
+        "1": "Uses the ratio of second-class to first-class counts, (1.8 − 1.2)/(2.8 − 1.8) = 0.600, as the fraction of all policies in the second class.",
+        "3": "Measures the shift from the equal-weight mean in units of the half-range, (2.0 − 1.8)/0.8 = 0.250, and mistakes the difference between the two class shares for the second-class share."
+      },
+      "defence": "The second-class share is (1.8 − 1.2)/(2.8 − 1.2) = 0.375. The complementary pair and its ratio of 0.600 can narrow a guess, but neither relationship assigns the smaller share to class two. Asking for the first-class share would leave those numerical clues unchanged and reverse the answer. Recognizing that the higher-rate class must be smaller because 1.8 is below the midpoint of 2.0 demonstrates the weighted-mean concept.",
+      "revision": "cbc3e3fc091ab13cfd5512828b088df5c402275644595c9e4bd32dffacd3e93c",
+      "novice": "knowledge",
+      "rule": "Solving the weighted mean for the higher-rate class gives its required share.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-MUL-028": {
+      "mistakes": {
+        "0": "Correctly counts at least two draws at or below 2 but subtracts only the case of all three strictly below 2, missing cases with exactly two below.",
+        "1": "Uses the probability that all three are at or below 2 minus the probability that all three are below 2, finding the mass of the maximum at 2.",
+        "2": "Subtracts the probability that all three are at or below 2 from the probability that at least two are, leaving exactly two at or below the cutoff."
+      },
+      "defence": "The median is the second observation in sorted order. For three draws the probability at least two satisfy a bound is 3p²(1-p) + p³. Evaluating at 0.7 and then subtracting the result at 0.4 isolates the mass 0.432 at 2.",
+      "revision": "3e46b17bfd5b6cc1a0efec18c905fee35db5fc2b9439f21fb39a196689975dc6",
+      "novice": "knowledge",
+      "rule": "The median CDF jump at two requires two binomial tails, one using 0.7 and one using 0.4.",
+      "pick": 3,
+      "why": "G"
+    },
+    "SOAP-MUL-029": {
+      "mistakes": {
+        "1": "Uses the magnitudes of both standardized distances and orders them as 1 and 2, moving the interval entirely above the mean.",
+        "2": "Centers the endpoints to obtain -1 and 0.5 but skips division by the sample mean's standard deviation 0.5.",
+        "3": "Uses only the absolute raw distances 0.5 and 1 as positive scores, dropping the lower sign and omitting the standard error."
+      },
+      "defence": "The standard deviation of the mean is 6/√144 = 0.5. Under the central limit approximation, the bounds are two such units below 30 and one above, so the cumulative probability at -2 must be subtracted from that at 1.",
+      "revision": "b78c906ab970bc1455a7673f5ccedcbbbf47e866fe3712d59b602dac65bed123",
+      "novice": "knowledge",
+      "rule": "The CLT interval requires centering both endpoints and scaling by the sample mean's standard error.",
+      "pick": 2,
+      "why": "G"
+    },
+    "SOAP-MUL-030": {
+      "mistakes": {
+        "0": "Reverses the conditional probability ratio, multiplying the known mass by 0.3/0.5 instead of scaling toward the larger cell.",
+        "2": "Pairs the known joint mass with the conditional probability 0.2 for X=0, inflating the inferred row mass to 0.6.",
+        "3": "Treats the known mass as the X=1 cell and scales to X=0, using 0.2/0.5 for the wrong pair of cells."
+      },
+      "defence": "All joint masses in this row are the corresponding conditional probabilities multiplied by the same row mass. The X=2 cell gives 0.12/0.3 = 0.4 for that mass, and X=1 therefore contributes 0.5 × 0.4 = 0.2.",
+      "revision": "01593d9a426b370bd4031e157a77b2396381304318e661cb1a2fd9f4972f27bc",
+      "novice": "knowledge",
+      "rule": "The two joint masses share the same conditioning factor, so their ratio equals that of the conditional probabilities.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-031": {
+      "mistakes": {
+        "0": "Subtracts the positive covariance 6 from the product of the means when reversing the covariance identity.",
+        "1": "Uses 3 × 4 as the baseline product and scales the means 2 × 7 by the correlation, interchanging the roles of means and standard deviations.",
+        "3": "Uses the standard deviations as the baseline and subtracts the correlation times the product of means, making both a scale and a sign error."
+      },
+      "defence": "The correlation sets covariance at 0.5 × 3 × 4 = 6. Since covariance is the product moment less the product of means, restoring 2 × 7 gives a product moment of 20.",
+      "revision": "af7bd99d15274ef04e4b31d8be6647a52433e26483add99b5ad491039c8480ed",
+      "novice": "knowledge",
+      "rule": "The mixed moment adds the product of means to correlation times both standard deviations.",
+      "pick": 1,
+      "why": "G"
+    },
+    "SOAP-MUL-032": {
+      "mistakes": {
+        "0": "Counts (2,0) correctly but, when Y = 1, subtracts only 1 from the target and counts (1,1). This gives 0.20 × 0.50 + 0.30 × 0.30 = 0.19.",
+        "1": "Assumes the two ways to reach 2 have equal probabilities because X and Y are identically distributed. Doubling the probability of (2,0) gives 2 × 0.20 × 0.50 = 0.20, even though the other valid pair is (0,1).",
+        "2": "Treats the target as one two-unit contribution from Y with any remainder below 2 from X. Counting Y = 1 and X in {0,1} gives 0.30 × (0.50 + 0.30) = 0.24. This admits (1,1) and misses (2,0)."
+      },
+      "defence": "The only solutions are (2,0) and (0,1), with independent probability products of 0.10 and 0.15. Their sum is 0.25. The wording fixes the support and the coefficient of Y. The 0.24 distractor is weaker because it requires misreading equality as allowing a remainder.",
+      "revision": "1f6cda6304b2d43a943ca845eca93599a7ee8087a6168866b3c80e4d7f69f1d5",
+      "novice": "knowledge",
+      "rule": "The feasible pairs are (2,0) and (0,1), whose independent joint masses must be summed.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

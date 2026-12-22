@@ -65,6 +65,31 @@ Use further four-exam batches as needed. In cloud do not run
    changed rows, disagreements and their resolutions. Keep a missing review visible in a
    draft PR. Never mark a partial review complete.
 
+### First draft checks from the December 2026 reviews
+
+Before handing off a bank, try to answer each item with the intended skill removed.
+Record the error behind each competing choice as you write it. The independent
+reviewers still make their own judgments.
+
+- On timing questions, distinguish the preferred time from the last permissible
+  time. State whether the preferred time is possible. Give competing dates on both
+  sides of the boundary. A date unavailable under the stem cannot be a credible
+  alternative. See the corrections in #1393 and #1404.
+- For applied decisions, keep the same job, stage and task in all four choices.
+  An answer can stand out through one matching unit or noun, or by being the only
+  action that uses both pieces of evidence. Check the options again with that noun
+  hidden. See #1405.
+- For probability questions, test whether ordering, an obvious bound, the sum of
+  the weights, matching factors or the repeated parts of a pair reveal the answer.
+  A learner who knows one intermediate value should still need the remaining step.
+  Check that wrong expressions represent distinct results with the given inputs.
+  When two endpoints occur in a subtraction, associate each endpoint explicitly
+  with its value before explaining the subtraction. Found in Exam P, December 2026.
+- Read each saved passage on its own before writing. A section title, an incomplete
+  formula or a sentence that stops just before the exception cannot establish a key.
+  Check the complete provision and retain the operative language with the claim.
+  Recheck the document after extraction to catch unstable source links early.
+
 ### Independent review
 
 Prepare the packets from a finished v1 bank. Use a new directory on each attempt.

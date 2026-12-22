@@ -1,0 +1,1698 @@
+{
+  "author": "builder-realestatebroker-tx",
+  "novice": "novice-realestatebroker-tx",
+  "choices": "choices-realestatebroker-tx",
+  "reviewer": "reader-realestatebroker-tx",
+  "items": {
+    "REBRTX-COM-001": {
+      "mistakes": {
+        "1": "Thinks the account pays proven judgments in full",
+        "2": "Uses the cap for all claims against one license holder",
+        "3": "Recalls the older, lower per-transaction cap"
+      },
+      "defence": "",
+      "revision": "ee672afdd664ff2d77e85bf1fdca69b307e253e4bb1edb13108867b60ea5b7c2",
+      "novice": "knowledge",
+      "rule": "Must know the per-transaction recovery account cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-COM-002": {
+      "mistakes": {
+        "0": "Borrows the two-year limit for tort suits",
+        "1": "Borrows the one-year period for a federal housing complaint",
+        "2": "Thinks a longer record or contract period sets the limit"
+      },
+      "defence": "",
+      "revision": "27c426f8f3a8558adc0f9b4b55e46fecaf46898246a32ed1572deda74c5585fb",
+      "novice": "knowledge",
+      "rule": "Must know TREC's complaint limitation period.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-COM-003": {
+      "mistakes": {
+        "0": "Counts six days as one violation at the statutory top figure",
+        "1": "Uses $1,000 a day, the bottom of the most serious tier in the schedule",
+        "3": "Uses the $5,000 statutory ceiling for every day instead of the schedule range for advertising"
+      },
+      "defence": "Each figure is a real limit used in the wrong place, so the tier for advertising must be known",
+      "revision": "9172bb794784f371cd34b84dbcda530a44646f511ebd24249ea07dfbac4750dd",
+      "novice": "knowledge",
+      "rule": "Must know the per-violation maximum TREC's schedule sets for an advertising violation ($1,500) and multiply by six days; $30,000, $5,000 and $6,000 reflect other tiers or caps a beginner cannot rule out.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-LIC-001": {
+      "mistakes": {
+        "1": "Takes the minimum to be 600 points",
+        "2": "Mistakes the 900 classroom hours of education for the points minimum",
+        "3": "Takes the minimum to be a round 1,000 points"
+      },
+      "defence": "",
+      "revision": "b3dabfe486b74c2ebaca647d00d072640cdd725857da95329e5cd01eb1f1cd6c",
+      "novice": "knowledge",
+      "rule": "Must know the total experience points required for a Texas broker.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-LIC-002": {
+      "mistakes": {
+        "0": "Thinks brokers are bonded to protect clients",
+        "1": "Confuses premises and injury cover with professional cover",
+        "3": "Thinks an entity must self-fund the recovery account limit"
+      },
+      "defence": "All three $1 million options look alike, so only the insurance named in 1101.355 separates them",
+      "revision": "c414ce1951d837eba93acad74b5adbb56fc405ac29951087774901a4d2a8df37",
+      "novice": "knowledge",
+      "rule": "Must know the E&O requirement for an entity whose designated broker owns under 10 percent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-LIC-003": {
+      "mistakes": {
+        "1": "Applies the rule for an individual broker, whose agents go inactive at once",
+        "2": "Uses the 30-day notice period for a broker ending sponsorship",
+        "3": "Assumes a business quarter is allowed to find a successor"
+      },
+      "defence": "All four periods are believable; the pick was marked a guess and only 535.124 gives 14 days",
+      "revision": "792bcccc9a7046813a9f0cd3e4106eaf5de7617ee2feefc0337fc2a6d8d884ba",
+      "novice": "knowledge",
+      "rule": "Must know the Texas grace period after a designated broker's death.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-LIC-004": {
+      "mistakes": {
+        "1": "Uses the 10 percent ownership line for designated broker insurance",
+        "2": "Thinks a substantial minority stake is enough",
+        "3": "Thinks the agent must be the sole owner"
+      },
+      "defence": "",
+      "revision": "3f0ec566677dd5eaac8c3aa187dfb61d7f3e6474603519ddd8112133f2c3ccaf",
+      "novice": "knowledge",
+      "rule": "Must know the ownership share required for a license holder's business entity.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRTX-CND-001": {
+      "mistakes": {
+        "0": "Uses the deadline for depositing trust money",
+        "1": "Uses the 10-day change of address deadline",
+        "3": "Assumes a quarterly clean-up of the account"
+      },
+      "defence": "",
+      "revision": "09de51bbc9298f4bd811ab11f777d6ae2924e792617091c4178146ae8f84cece",
+      "novice": "knowledge",
+      "rule": "Must know the time limit for removing earned fees from a trust account.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-CND-002": {
+      "mistakes": {
+        "0": "Thinks employment by the broker is enough authority",
+        "2": "Thinks a professional accountant may handle the money",
+        "3": "Thinks owning the money gives account access"
+      },
+      "defence": "",
+      "revision": "2b291c899769fc1886d48ce9de25efdeb8582ebc4c12d3a4bc3d6fb25593a4b0",
+      "novice": "knowledge",
+      "rule": "Must know who Texas lets a broker authorize on a trust account.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-CND-003": {
+      "mistakes": {
+        "0": "Thinks accountings follow a quarterly bank cycle",
+        "2": "Confuses the accounting with a yearly tax statement",
+        "3": "Thinks only a closing statement is owed"
+      },
+      "defence": "The reader named the rule as known; four intervals are all in normal business use",
+      "revision": "4239d3170605c8466a71b70d2985453bad567e5db9f77f7b2df29f405d30a780",
+      "novice": "knowledge",
+      "rule": "Must know the Texas rule's minimum frequency for accountings (yearly versus monthly or quarterly).",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-CND-004": {
+      "mistakes": {
+        "1": "Uses the three-day period for passing on TREC mail",
+        "2": "Uses the 30-day period for other TREC notices",
+        "3": "Assumes a two-month carry-over like a protection period"
+      },
+      "defence": "",
+      "revision": "d5a68b5569af28250b81e4c8838a06dcb8f5a1d965ecf366a7b01ad89e6c69bf",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for removing advertising after a listing ends.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-CND-005": {
+      "mistakes": {
+        "0": "Thinks the duty is next-day",
+        "1": "Counts three business days as for a loan disclosure",
+        "2": "Thinks a working week is reasonable"
+      },
+      "defence": "",
+      "revision": "5598ef2fefe6e6cd4b1fe7e84557f635a62993cc60c3dbb300b470ab5348b2d2",
+      "novice": "knowledge",
+      "rule": "Must recall the Texas time limit for a listing broker to respond; calendar versus business days and the counts are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-CND-006": {
+      "mistakes": {
+        "0": "Thinks a temporary registration cures the lack of a license",
+        "1": "Thinks client consent replaces the licensing rule",
+        "3": "Thinks where the buyer lives decides the matter"
+      },
+      "defence": "",
+      "revision": "a416b0567be492be4824c1c8a8f4b8c3f54382c363ad7b710c84e01789ce62eb",
+      "novice": "knowledge",
+      "rule": "Must know a foreign broker may share a Texas fee only if not negotiating in Texas; other conditions could be guessed as requirements.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-CND-007": {
+      "mistakes": {
+        "0": "Thinks the broker's pay needs a floor",
+        "1": "Confuses a net listing with an appraised-value listing",
+        "2": "Thinks the price must fit the buyer's loan"
+      },
+      "defence": "",
+      "revision": "50584ff8b457ec7d8a5dae5937cb0a1d70bd5792db917d9c09f4340d433eeab3",
+      "novice": "knowledge",
+      "rule": "Must know a Texas net listing must state a minimum commission; maximum is a tempting alternative.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-CND-008": {
+      "mistakes": {
+        "0": "Thinks a first offence brings only a warning",
+        "1": "Thinks education is the standard sanction",
+        "2": "Thinks only the bar polices unauthorized law practice"
+      },
+      "defence": "The other sanctions are all ones regulators use; that this one is mandatory comes from the statute",
+      "revision": "765d2be26dc1ef90b215be9c640340081cbfa4d163c8e62428a4e1f260d6dbbd",
+      "novice": "knowledge",
+      "rule": "Must know the mandatory sanction for unauthorized practice of law by a license holder.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-CND-009": {
+      "mistakes": {
+        "1": "Thinks an open listing is too informal to need an end date",
+        "2": "Thinks an owner's right to sell removes the need",
+        "3": "Thinks the rule covers only sellers' listings"
+      },
+      "defence": "",
+      "revision": "af9ea5f1453ac98e368ba08f5e5e855bd3f349c192a5610452baf820a5e7346e",
+      "novice": "knowledge",
+      "rule": "Must know a property management agreement is excepted from the definite termination date rule.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-BRK-001": {
+      "mistakes": {
+        "0": "Uses the 10-day change of address deadline",
+        "2": "Reads the three-month threshold as the deadline",
+        "3": "Thinks renewal is when supervisors are listed"
+      },
+      "defence": "",
+      "revision": "97c18e0276ccebe2e3dd5f3eeecac21892e081a4ded5228ec9809cc1851f50be",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for reporting a supervisor to TREC.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-BRK-002": {
+      "mistakes": {
+        "1": "Recalls the rule before the 2023 change",
+        "2": "Assumes a larger training minimum",
+        "3": "Assumes a ten-deal apprenticeship"
+      },
+      "defence": "",
+      "revision": "99e703703d5708556cf82292e24b384df8529c5f3651d76c4363aca47e97fca2",
+      "novice": "knowledge",
+      "rule": "Must know the required number of coached transactions in a new property type.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-BRK-003": {
+      "mistakes": {
+        "0": "Thinks next-day delivery is required",
+        "2": "Uses the 10-day period of other license duties",
+        "3": "Uses the 14-day period for answering TREC requests"
+      },
+      "defence": "",
+      "revision": "b8bc70e75744c8b4b7fe8018606a97907c392080500bc9f917dda597ea1e998d",
+      "novice": "knowledge",
+      "rule": "Must know the Texas deadline for forwarding TREC mail.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-BRK-004": {
+      "mistakes": {
+        "1": "Thinks only the broker of the deal may ever pay",
+        "2": "Thinks an agent may be paid only by her present sponsor",
+        "3": "Thinks a move forfeits the commission"
+      },
+      "defence": "The surface pick was only a hunch; two choices state common one-broker rules, and a full-question reader chose one of them",
+      "revision": "15dc57dee568ebd92af2e4efbd285331bb3e3bf3089dc5273c4c6fd11a9c41b3",
+      "novice": "knowledge",
+      "rule": "Must know a commission earned under a former broker is paid by that broker; the current sponsor is a tempting trap.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-BRK-005": {
+      "mistakes": {
+        "1": "Mixes up the duty to state the pay source with the print duty",
+        "2": "Thinks appointed agents must be named in the listing",
+        "3": "Thinks a cancellation notice is required as in door-to-door sales"
+      },
+      "defence": "The pay source is also required by the same section, so telling the two apart needs the rule",
+      "revision": "7945f61d5cafe3b2a50f8363798e4e2835bcc018ed40dbe2f26e73a0c6156348",
+      "novice": "knowledge",
+      "rule": "Must know the Texas intermediary statute requires the prohibited conduct to be set out in bold or underlined print.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-BRK-006": {
+      "mistakes": {
+        "0": "Uses the three-day mail delivery period",
+        "2": "Uses the 30-day notice period for supervisors",
+        "3": "Assumes two months to update records"
+      },
+      "defence": "Four ordinary deadlines and a guess; only 1101.552(b) picks 10 days",
+      "revision": "288dbb50f6a052ce65622be2e56fc4d02c5fe0b0cc8bd2ada2cc66c61247a1f8",
+      "novice": "knowledge",
+      "rule": "Must recall the Texas deadline for applying for a license showing a new office address (10 days); 3, 30 and 60 are all believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-BRK-007": {
+      "mistakes": {
+        "1": "Thinks a lawyer must protect a party contacted directly",
+        "2": "Thinks direct contact makes her a dual agent",
+        "3": "Confuses this with the two-day response duty"
+      },
+      "defence": "A guess; each alternative is a real-sounding safeguard and only the statute names the copy",
+      "revision": "28619fb6029a9cb22ff8b16b29cd4d4da51f773a0974c1038c1d3efcbeb8e5cf",
+      "novice": "knowledge",
+      "rule": "Must know Texas requires a copy to the listing broker when an offer goes directly to the seller.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-BRK-008": {
+      "mistakes": {
+        "0": "Confuses this with the written information notice given to parties",
+        "2": "Thinks notice must come before any contact",
+        "3": "Thinks disclosure can wait until an offer"
+      },
+      "defence": "",
+      "revision": "6d9cf8c3a0c1a96c1f06802d94752b9ee9272abecce8a4f787371c6ef154fe64",
+      "novice": "knowledge",
+      "rule": "Must know disclosure of representation may be oral or written at first contact.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-BRK-009": {
+      "mistakes": {
+        "0": "Thinks the lien relates back to the agreement",
+        "2": "Confuses earning the commission with the lien",
+        "3": "Thinks the lien arises only at payment time"
+      },
+      "defence": "",
+      "revision": "1a985373b998f20995482dab6cc8774725c727e3becc0fac7b6ad212c4fd41ea",
+      "novice": "knowledge",
+      "rule": "Must know when a Texas commercial broker's lien attaches.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-BRK-010": {
+      "mistakes": {
+        "0": "Thinks listing promises may be oral",
+        "1": "Thinks the rule protects only sellers",
+        "3": "Thinks business parties are outside the rule"
+      },
+      "defence": "A guess among four parallel promises; the exclusion is stated only in the statute",
+      "revision": "e4fc81939b49a67903421d0d29ab37c55b99d0b16e78361a2276674162afc9ae",
+      "novice": "knowledge",
+      "rule": "Must know broker-to-broker fee splits are outside the written-agreement requirement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-CON-001": {
+      "mistakes": {
+        "0": "Thinks only sales need a writing",
+        "1": "Thinks bare land without a building is exempt",
+        "3": "Thinks a commission is only a service agreement"
+      },
+      "defence": "The length clue works only for someone who knows the one-year line and the mineral commission rule",
+      "revision": "b4aa9ca43bc80ec0242ea4e870b093370e8ce8110524cc4b00057fc11964336c",
+      "novice": "knowledge",
+      "rule": "Must know mineral-interest commissions or short leases fall differently under the statute of frauds.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-CON-002": {
+      "mistakes": {
+        "1": "Thinks any occupancy without a term is month to month",
+        "2": "Thinks occupancy until closing is a fixed term",
+        "3": "Confuses possession with the seller's financing lien"
+      },
+      "defence": "A guess among real estate terms of the same kind; the form decides it",
+      "revision": "ee696b1bda283508e543e0353ba661e2f420bf2f6c7cbcb6dc46f4abbdb82e67",
+      "novice": "knowledge",
+      "rule": "Must know the TREC contract calls unauthorized early possession a tenancy at sufferance.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-CON-003": {
+      "mistakes": {
+        "1": "Thinks the fee buys the inspection",
+        "2": "Thinks title objections depend on the fee",
+        "3": "Confuses the option with the financing contingency"
+      },
+      "defence": "",
+      "revision": "5c9af47672a5c0765ca542ee9ce562db97a9483878d8532b67e44e8e821a76f7",
+      "novice": "knowledge",
+      "rule": "Must know failure to pay the option fee forfeits the unrestricted termination right.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-CON-004": {
+      "mistakes": {
+        "0": "Counts Thursday as the first day",
+        "1": "Forgets the weekend extension",
+        "2": "Counts three business days"
+      },
+      "defence": "A guess; reaching Monday takes both the 3-day count and the extension rule",
+      "revision": "300a053779dee64e37e12e3c547b7c1c0f65c45aa8fcb95eaabb2542edf12d4d",
+      "novice": "knowledge",
+      "rule": "Must know the three-day earnest money deadline and weekend extension rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-CON-005": {
+      "mistakes": {
+        "0": "Thinks all the money is earnest money",
+        "1": "Adds the option fee instead of taking it out",
+        "3": "Takes the fee off the $3,000 due"
+      },
+      "defence": "",
+      "revision": "5ec70d6344559b940641e9023988d46a968702874655b0be02d437545bbacb76",
+      "novice": "knowledge",
+      "rule": "Must know the payment is applied to the option fee first.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-CON-006": {
+      "mistakes": {
+        "0": "Thinks the first contract's end starts the clock by itself",
+        "1": "Thinks the original signing date still governs",
+        "3": "Adds the 3-day earnest money period"
+      },
+      "defence": "A guess; the end date and notice date are both natural, and only paragraph H chooses",
+      "revision": "514653b08e1fb12fbba9a5f05badc1deeea6ebc3e37fe53ac62f5cdd4abeda73",
+      "novice": "knowledge",
+      "rule": "Must know the back-up addendum resets the effective date to when the buyer gets notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-CON-007": {
+      "mistakes": {
+        "1": "Confuses it with the 5-day title termination period",
+        "2": "Confuses it with a week-long option period",
+        "3": "Assumes the lead inspection period applies"
+      },
+      "defence": "",
+      "revision": "2c6c84401abae1812d5da7f0724cff4c6d03c22667a3b47a4ff74d06312d0046",
+      "novice": "knowledge",
+      "rule": "Must know the termination period in the TREC subdivision addendum.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-CON-008": {
+      "mistakes": {
+        "1": "Assumes a one-month holdover limit",
+        "2": "Confuses it with the lender's 60-day move-in term",
+        "3": "Assumes a six-month short lease"
+      },
+      "defence": "A guess among four usual lease lengths; the limit is only on the form",
+      "revision": "03be571f9e91444e1ef2337859de5f0fb2ccb58fc18900509a77d6b22ac2c337",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day limit of the temporary lease form.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-SPC-001": {
+      "mistakes": {
+        "0": "Thinks separate property needs one signature",
+        "1": "Thinks heirs must agree",
+        "2": "Thinks a court must approve every homestead sale"
+      },
+      "defence": "A guess; the stem's separate property fact points a beginner to the owner alone",
+      "revision": "98556e57da537be4d9595c108ca729ca308efdf4fe64f68833ec01f0d59437a6",
+      "novice": "knowledge",
+      "rule": "Must know Texas requires spousal joinder to sell even a separate-property homestead.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-SPC-002": {
+      "mistakes": {
+        "0": "Assumes a short grace period",
+        "1": "Assumes one year to buy another home",
+        "3": "Borrows the two-year tax redemption period"
+      },
+      "defence": "",
+      "revision": "1c2ad92e898771f9cedeb3124c0ed9e8b7f269cd6748cd9f1089d97c549a194b",
+      "novice": "knowledge",
+      "rule": "Must know the Texas protection period for homestead sale proceeds.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-SPC-003": {
+      "mistakes": {
+        "0": "Thinks a brief demand period is enough",
+        "2": "Uses the usual 30-day cure clause in home loans",
+        "3": "Uses the contract-for-deed 60-day cure period"
+      },
+      "defence": "",
+      "revision": "03d9b840d2eb26f1d73fe82a4327286ed73c100ab9e6ba17d8d2dd015a854db8",
+      "novice": "knowledge",
+      "rule": "Must know the Texas 20-day cure period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-SPC-004": {
+      "mistakes": {
+        "0": "Uses the lienholder's waiting period",
+        "2": "Uses a common notice period",
+        "3": "Uses the two-year tax sale redemption period"
+      },
+      "defence": "",
+      "revision": "3475547952bfa45c3b29f676a6aff9b90129bb6247979d16fb5e370c497ff42c",
+      "novice": "knowledge",
+      "rule": "Must know the Texas 180-day redemption period after an association foreclosure notice versus the other periods offered.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-SPC-005": {
+      "mistakes": {
+        "0": "Applies the rule for children of another relationship too widely",
+        "1": "Thinks spouse and children always divide it",
+        "2": "Confuses it with the separate property life estate"
+      },
+      "defence": "",
+      "revision": "4ed59537b32a9b5da2fe750ae4889be7b5d04176e077a5e3e8661ce53e1c2679",
+      "novice": "knowledge",
+      "rule": "Must know Texas intestacy gives all community property to the spouse when all children are shared.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-SPC-006": {
+      "mistakes": {
+        "0": "Uses a standard 30-day demand letter",
+        "1": "Uses a short cure notice",
+        "3": "Assumes a full quarter is required"
+      },
+      "defence": "",
+      "revision": "c15a4a9bf073e7c540b9c50dd5a9f1e67ac8219869df73dbae71bd861bb94172",
+      "novice": "knowledge",
+      "rule": "Must know the DTPA 60-day presuit notice period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-CAS-001": {
+      "mistakes": {
+        "1": "Thinks arranging repairs is brokerage",
+        "2": "Thinks only selling or leasing takes a license",
+        "3": "Thinks the owner's control of rents exempts the manager"
+      },
+      "defence": "A guess; two Yes options give different reasons and only the rent-control rule picks one",
+      "revision": "567685177d9d3efe02a880745c74bf96a338e1708b79a0726da6898745f667cd",
+      "novice": "knowledge",
+      "rule": "Must know that in Texas controlling the deposit of rents is the property management act that requires a license, not repairs or bookkeeping.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-CAS-002": {
+      "mistakes": {
+        "0": "Subtracts seven days",
+        "2": "Uses the five-day title period",
+        "3": "Thinks any day before closing works"
+      },
+      "defence": "",
+      "revision": "f410a6e915ee53847b7eaedbff958b4a138570a412938e1ccf48b0d5f462bf0a",
+      "novice": "knowledge",
+      "rule": "Must know the addendum's three days before closing deadline for property approval.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-CAS-003": {
+      "mistakes": {
+        "1": "Thinks leaving after a full repair offer is a default",
+        "2": "Thinks repair cost becomes a price credit",
+        "3": "Thinks the buyer must be given time to change lenders"
+      },
+      "defence": "",
+      "revision": "9c1840118f5ea01f8dc3469b59036121547fe45c93f6b311873f36f6b0bb769f",
+      "novice": "knowledge",
+      "rule": "Must know the TREC contract's rule when lender repairs exceed 5 percent of price.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-CAS-004": {
+      "mistakes": {
+        "0": "Skips the cure period",
+        "1": "Stops at the end of the cure period",
+        "3": "Doubles the 15-day period instead of adding 5"
+      },
+      "defence": "",
+      "revision": "146b39e5cc27e4ab93b84459306056f4e9b38bb30d2d3e67dc99a5e19aa31f3f",
+      "novice": "knowledge",
+      "rule": "Must know the cure period and the termination window under the TREC title objection clause.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-CAS-005": {
+      "mistakes": {
+        "0": "Thinks proof of the condo sale is what matters",
+        "1": "Thinks she must beat the new offer",
+        "2": "Thinks she must prove she can finance without the sale"
+      },
+      "defence": "",
+      "revision": "9974cbb8b4dca1249a2921656c32f0fed4ad0774feee03ac34213dcf59a0ede9",
+      "novice": "knowledge",
+      "rule": "Must know the sale-of-other-property addendum requires additional earnest money with the waiver.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-CAS-006": {
+      "mistakes": {
+        "0": "Takes 80 percent of the equity",
+        "2": "Lends the whole equity",
+        "3": "Forgets to subtract the existing debt"
+      },
+      "defence": "",
+      "revision": "9f10f580228cc6d95de7cf20f7708b5722f361f10516e31e63e2a5b8127df13d",
+      "novice": "knowledge",
+      "rule": "Must know the Texas 80 percent combined loan-to-value cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-CAS-007": {
+      "mistakes": {
+        "0": "Adds $100 to the deposit with no multiple",
+        "2": "Doubles instead of trebling",
+        "3": "Forgets the $100"
+      },
+      "defence": "The reader named the formula as known; each wrong figure is one step of it done wrongly",
+      "revision": "374fe5d83101962f7ac3ff6bb095d034f855648f83a979e7e117defd3618e7ec",
+      "novice": "knowledge",
+      "rule": "Must know the penalty is $100 plus three times the amount withheld.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-CAS-008": {
+      "mistakes": {
+        "0": "Applies the forfeiture remedy open before 48 payments",
+        "1": "Thinks title still held by the seller allows a plain eviction",
+        "3": "Thinks acceleration and rescission can be combined at any stage"
+      },
+      "defence": "",
+      "revision": "30139ca206ac827a4b6c5a8acbc64ade707bc83b94532fece8bcec3618c36f58",
+      "novice": "knowledge",
+      "rule": "Must know that after 48 payments a Texas contract for deed requires a trustee sale.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-CAS-009": {
+      "mistakes": {
+        "0": "Thinks the first to record always wins",
+        "2": "Thinks payment alone gives protection",
+        "3": "Thinks the earlier date alone decides, whatever a later buyer knew"
+      },
+      "defence": "",
+      "revision": "7c0fe141f5c65b7ab298c0f6f5ff31d2fc2d9f4f8cc28d6fd176674704f427e1",
+      "novice": "knowledge",
+      "rule": "Must know a notice recording rule protects only a buyer without notice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-CAS-010": {
+      "mistakes": {
+        "0": "Thinks a contract holder sells as an owner",
+        "2": "Confuses an assignable contract with a lien",
+        "3": "Confuses her profit spread with a net listing"
+      },
+      "defence": "",
+      "revision": "fa36122066d8eaf4a8770d780b19b2557273c3b06662d3798fce944342f85fc2",
+      "novice": "knowledge",
+      "rule": "Must know that marketing a contract interest without disclosure is treated as brokerage in Texas.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-PROP-010": {
+      "mistakes": {
+        "0": "Gives the near edge of the township",
+        "2": "Reads the township number as miles",
+        "3": "Uses the 36 sections as miles"
+      },
+      "defence": "A guess; the near edge of 18 miles is a natural wrong answer without the tier geometry",
+      "revision": "916c2d0f4f069d7de00ec97d83b13bc54ccef74de5da76a2c26a10c47a7a959e",
+      "novice": "knowledge",
+      "rule": "Must know townships are six miles square, so the north edge of Township 4 is 24 miles from the base line.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-PROP-011": {
+      "mistakes": {
+        "0": "Thinks a range is measured from its own township",
+        "1": "Confuses it with metes and bounds",
+        "3": "Swaps the lines used for townships and ranges"
+      },
+      "defence": "",
+      "revision": "779813f37fc1db05fa1945bdfa6015e032145abc21a950c1696c1e477c68b078",
+      "novice": "knowledge",
+      "rule": "Must know ranges are numbered from the principal meridian.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-PROP-014": {
+      "mistakes": {
+        "0": "Applies the real property rule for growing trees",
+        "2": "Thinks attachment makes it a fixture",
+        "3": "Confuses the sale with the right to enter"
+      },
+      "defence": "",
+      "revision": "7445176fda4f1b88ee34d84d1b00728167491badf2ccc6ccd9e726ffe3a88911",
+      "novice": "knowledge",
+      "rule": "Must know UCC Article 2 treats timber to be cut as goods even before severance, whoever cuts it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-PROP-017": {
+      "mistakes": {
+        "1": "Reverses the two tenements",
+        "2": "Thinks access is a landlord's leftover interest",
+        "3": "Confuses an easement with a loan's security"
+      },
+      "defence": "The reader named the term as known; the two tenement terms are easily reversed",
+      "revision": "7d7afdf9060117902425f25af8058aa32dd319b1a84fe19de72d87cdf054f637",
+      "novice": "knowledge",
+      "rule": "Must know the benefited estate is the dominant tenement.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-PROP-018": {
+      "mistakes": {
+        "0": "Confuses it with a future interest",
+        "2": "Thinks sole holding describes the right",
+        "3": "Thinks every easement is appurtenant"
+      },
+      "defence": "",
+      "revision": "885ceb54a015af5543aabe5fdca7aad1ddb54d5fc3511d01a8610812faec3317",
+      "novice": "knowledge",
+      "rule": "Must know the term easement in gross.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-PROP-019": {
+      "mistakes": {
+        "0": "Thinks long nonuse ends a granted easement",
+        "1": "Thinks nonuse downgrades it to a permission",
+        "3": "Thinks it lapses and must be renewed"
+      },
+      "defence": "The reader knew the rule; the 20 years in the stem leads a beginner toward an ending",
+      "revision": "4420af5b9f5a1fb33c091064809594c8fe1e98f9b05eab7684569bab9a5af6d0",
+      "novice": "knowledge",
+      "rule": "Must know a deeded easement is not lost by mere nonuse.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-PROP-020": {
+      "mistakes": {
+        "0": "Ranks every lien by date",
+        "1": "Reads \"first and prior lien\" as beating property taxes too",
+        "2": "Knows taxes come first but ranks the assessment after the earlier mortgage"
+      },
+      "defence": "A beginner may place property tax first, but two choices do that, and date order points to the wrong one. Only the rule that a later district assessment outranks an earlier mortgage separates them",
+      "revision": "78ca0685e4264693cb62610673e59eb52812efa0bbe0acf6856770a15f0e07f9",
+      "novice": "knowledge",
+      "rule": "A beginner may guess property tax ranks first, leaving C or D, but must know that a Texas public improvement district assessment lien outranks a mortgage recorded years earlier; first-in-time reasoning leads to D.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-PROP-024": {
+      "mistakes": {
+        "0": "Thinks losing a separate benefited owner makes it personal",
+        "1": "Thinks an easement always runs with the land",
+        "2": "Thinks an owner's use of her own land is a license"
+      },
+      "defence": "",
+      "revision": "760724ee28c1159f2685613c3ca76c95d35a389b4d79947c9b6453c0880c1497",
+      "novice": "knowledge",
+      "rule": "Must know the doctrine of merger ends an easement when one owner holds both parcels.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-PROP-025": {
+      "mistakes": {
+        "0": "Takes a quarter of the quarter",
+        "1": "Stops at the quarter section",
+        "3": "Takes half of the section"
+      },
+      "defence": "",
+      "revision": "08d47050fd86432ad9f4c7eb8e29a92ac1c9411316fd611f2e915afd6ffcb9bc",
+      "novice": "knowledge",
+      "rule": "Must know a section has 640 acres.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-PROP-026": {
+      "mistakes": {
+        "0": "Thinks numbers run down the column",
+        "1": "Knows each row has six sections and takes 6 to be below 1, but it ends the same row",
+        "3": "Restarts each row at the east side"
+      },
+      "defence": "A guess; section 7 is the natural pick without the alternating pattern",
+      "revision": "464f93e53c0caf62edf2f1755a4b3dcd00f3d32d2035bf72df6350dd2dc7a42f",
+      "novice": "knowledge",
+      "rule": "Must know the serpentine section numbering.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-TITLE-001": {
+      "mistakes": {
+        "1": "Thinks delivery binds all later buyers",
+        "2": "Thinks a mortgage lender gets no recording protection",
+        "3": "Thinks creditors stand in the seller's shoes"
+      },
+      "defence": "",
+      "revision": "d5f60bd571f959917a75a3fd7824ab6082c0da2eac98fbce7f11b9ff844a60d9",
+      "novice": "knowledge",
+      "rule": "Must know the recording act protects creditors and later purchasers or lenders for value without notice, but not the seller's heirs.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks a share equals a piece of the land",
+        "1": "Thinks a cotenant is only an investor",
+        "2": "Thinks possession waits for a division"
+      },
+      "defence": "The surface pick is countered by the stem's 40 percent fence, which leads a beginner to the matching share",
+      "revision": "97f685de9ac79b445d9d07c279dc559afdff30cf5df0c7c7c47d13843cd1038e",
+      "novice": "knowledge",
+      "rule": "Must know each tenant in common may use the whole property regardless of share.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRTX-TITLE-005": {
+      "mistakes": {
+        "1": "Thinks two remaining owners always split evenly",
+        "2": "Thinks survivorship still covers Ann's conveyed share",
+        "3": "Thinks the deed ended survivorship for all three"
+      },
+      "defence": "",
+      "revision": "903a4b33c453e99b6d147b99b452bd478dd01be1934340c138818f275c52eb58",
+      "novice": "knowledge",
+      "rule": "Must know Ann's deed severs only her third into a tenancy in common while Ben and Cal keep survivorship between themselves.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-TITLE-006": {
+      "mistakes": {
+        "0": "Thinks the landlord holds only security for rent",
+        "2": "Thinks the landlord keeps a right over the tenant's goods",
+        "3": "Confuses a reversion with a third party's remainder"
+      },
+      "defence": "The reader knew the term; reversion and remainder are commonly confused",
+      "revision": "ad825ca8befb4cb26e6046237f8a47a4784b89f698e008ee352e1152639b58ee",
+      "novice": "knowledge",
+      "rule": "Must know the landlord's retained interest is called a reversion.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-TITLE-008": {
+      "mistakes": {
+        "0": "Thinks any interest in land is real property",
+        "1": "Thinks a long fixed term is a freehold",
+        "2": "Confuses a term that ends with a defeasible fee"
+      },
+      "defence": "A guess; real property is the intuitive answer and the common law rule is the opposite",
+      "revision": "7cea03fa5bc74083e5137731d2f8a55495cd679fd2b43e5ffed77f5087ce22ba",
+      "novice": "knowledge",
+      "rule": "Must know a leasehold is a nonfreehold estate classed as personal property, although it concerns land.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-TITLE-010": {
+      "mistakes": {
+        "0": "Applies the after-acquired title rule for warranty deeds",
+        "2": "Thinks the deed shares what he later buys",
+        "3": "Thinks a quitclaim promises good title"
+      },
+      "defence": "Two choices state the after-acquired title doctrine in some form, so the exception must be known",
+      "revision": "02869c7ce26c877df4d24d20d399ce47625442b5ebac104faffcea6ffa567cf7",
+      "novice": "knowledge",
+      "rule": "Must know a quitclaim passes only the grantor's present interest, so after-acquired title does not reach Rita.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-TITLE-019": {
+      "mistakes": {
+        "0": "Confuses a fight over money with a title suit",
+        "1": "Thinks dividing the money is a partition",
+        "3": "Thinks the escrow holder can force the sale to close"
+      },
+      "defence": "",
+      "revision": "d1627f66f3751cd6cf37bb8ab3426d3a001a108a29c7b34a285966666805e500",
+      "novice": "knowledge",
+      "rule": "Must know the term interpleader.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-TITLE-021": {
+      "mistakes": {
+        "1": "Thinks the purchaser steps into the joint tenancy",
+        "2": "Thinks co-owners of a home hold by the entirety",
+        "3": "Thinks the purchaser takes only for the debtor's life"
+      },
+      "defence": "",
+      "revision": "d6bf8e47aae2026dfbfca4aeccbdc9f0c6da68d083fc7ef80eabc83b60f56e56",
+      "novice": "knowledge",
+      "rule": "Must know a forced sale severs a joint tenancy into tenancy in common.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-VALUE-001": {
+      "mistakes": {
+        "1": "Thinks value follows expected future benefits",
+        "2": "Thinks rival homes explain the gap",
+        "3": "Thinks better nearby property explains value"
+      },
+      "defence": "",
+      "revision": "3b5b1b548663c71c040d050e62a00f0a6bf1e569bbc49816890f6bf2a9a8a414",
+      "novice": "knowledge",
+      "rule": "Must know the appraisal principle of contribution.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-VALUE-003": {
+      "mistakes": {
+        "0": "Treats the inspection day as always the value date",
+        "1": "Thinks the report's date is the value date",
+        "3": "Thinks value is tied to the contract"
+      },
+      "defence": "",
+      "revision": "bcb219a7e4b9ba479a6e61afc3a32c6937b59227f01315079f0b177cbc5c7d9a",
+      "novice": "knowledge",
+      "rule": "Must know the appraisal term effective date as distinct from report and inspection dates.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-VALUE-006": {
+      "mistakes": {
+        "0": "Divides effective age by remaining life",
+        "2": "Divides actual age by actual age plus remaining life",
+        "3": "Divides actual age by remaining life"
+      },
+      "defence": "A guess; each other figure comes from putting the wrong age or life in the formula",
+      "revision": "97b3a390b34c8d792fa42614e0ec4c5ef4a707dfccc0451c75c046d60ff8a8b8",
+      "novice": "knowledge",
+      "rule": "Must know age-life depreciation is effective age divided by effective age plus remaining life (15/60), not actual age or 15/45.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-VALUE-007": {
+      "mistakes": {
+        "0": "Reverses the direction",
+        "1": "Adjusts the subject downward",
+        "3": "Adjusts the subject to match the view"
+      },
+      "defence": "The reader knew the rule; both the direction and the property adjusted can be reversed",
+      "revision": "b4151b6d0a73d3ec4971e95e4468ebaea2854cff795b456e3850a650a25c4360",
+      "novice": "knowledge",
+      "rule": "Must know adjustments are made to the comparable, downward when it is superior.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-VALUE-009": {
+      "mistakes": {
+        "1": "Confuses added land value with a component's contribution",
+        "2": "Thinks a better neighbour lifts value",
+        "3": "Thinks uniform use explains the gain"
+      },
+      "defence": "The reader knew the term; the other three are real value principles",
+      "revision": "1f9eee65cc257da291aee714d8e5827a2fd00acad9b942e28ff88b9a6fe61f3f",
+      "novice": "knowledge",
+      "rule": "Must know the term plottage as against the other appraisal principles.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-VALUE-015": {
+      "mistakes": {
+        "0": "Thinks anything that can be rebuilt is curable",
+        "1": "Treats a poor layout as wear",
+        "3": "Confuses a flaw inside the property with an outside cause"
+      },
+      "defence": "",
+      "revision": "b613000ce34ec9990ec30e027ecf7b2420bff3f00d8ca30e865668df762fc02a",
+      "novice": "knowledge",
+      "rule": "Must know layout is functional obsolescence and cost above value makes it incurable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-VALUE-017": {
+      "mistakes": {
+        "1": "Thinks reserves are not real spending",
+        "2": "Thinks property tax is excluded like income tax",
+        "3": "Thinks an owner-manager's fee is not a cost"
+      },
+      "defence": "",
+      "revision": "aaf5bc5490d480324c88cd8a27a727933c291e5c3bcfff16ad33957d6ed90211",
+      "novice": "knowledge",
+      "rule": "Must know debt service is excluded from net operating income.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-VALUE-019": {
+      "mistakes": {
+        "0": "Thinks a higher rate means a better investment",
+        "1": "Thinks value follows income alone",
+        "3": "Thinks the cap rate is only a loan rate"
+      },
+      "defence": "",
+      "revision": "d045991ca53a67b03c6fd1a99bbdab9cc4d85a4e35a546e6461a1bb816503ca0",
+      "novice": "knowledge",
+      "rule": "Must know value moves inversely to the capitalization rate.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-VALUE-020": {
+      "mistakes": {
+        "0": "Reverses the direction",
+        "1": "Thinks the period does not matter",
+        "2": "Thinks the slip adds only a month"
+      },
+      "defence": "",
+      "revision": "ea90449735c5181061eb7fbb74c6267dd9d1bcb3496a239ea404fb2cc1a47de3",
+      "novice": "knowledge",
+      "rule": "Must know a GRM multiplies rent for the same period, to choose twelve times over one-twelfth.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-VALUE-016": {
+      "mistakes": {
+        "0": "Computes net operating income",
+        "1": "Computes cash flow after debt service",
+        "2": "Subtracts vacancy and debt service"
+      },
+      "defence": "",
+      "revision": "b93654cbf55f885a3f1eb6ecdb9c4896f074308065d77607c39fe53a79cd39f7",
+      "novice": "knowledge",
+      "rule": "Must know effective gross income subtracts only vacancy and collection loss, not operating expenses or mortgage payments.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-005": {
+      "mistakes": {
+        "1": "Thinks a right to cancel is a condition",
+        "2": "Confuses no promise with small payment",
+        "3": "Confuses it with an act already done"
+      },
+      "defence": "",
+      "revision": "34472aceab9479c4f6a5f24d956f0606ef705da7ef2bd6142251309844078bd7",
+      "novice": "knowledge",
+      "rule": "Must know the term illusory promise; other choices are also consideration labels.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-007": {
+      "mistakes": {
+        "0": "Thinks the estate is bound by a pending offer",
+        "1": "Thinks death makes the contract voidable",
+        "3": "Thinks an unaware acceptance still counts"
+      },
+      "defence": "The reader knew the rule; the seller's ignorance makes a contract look fair to a beginner",
+      "revision": "848eabe634d58f6e7d10c1afec3d6502ea2df0e632d5783c8d6f5b64685c87d0",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death ends the offer even if the offeree has not heard of it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks the promise to hold open is binding",
+        "1": "Thinks the stated period creates an option",
+        "2": "Confuses a revocation with new terms"
+      },
+      "defence": "",
+      "revision": "ba0468590f499355cb83ec2d97e24a3488658375093076e8bfaa8432da687fbd",
+      "novice": "knowledge",
+      "rule": "Must know an offer without consideration stays revocable and ends when revocation is received.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks a withdrawal works on mailing",
+        "2": "Thinks acceptance works only on arrival",
+        "3": "Dates the contract from the seller's letter"
+      },
+      "defence": "A guess; each day matches a step in the story and only the mailing rule picks Tuesday",
+      "revision": "e139f882321250ce169b22e418b821249b5aa2ed8f9337dcf546aca6a6c8098a",
+      "novice": "knowledge",
+      "rule": "Must know a mailed revocation works only on receipt while a mailed acceptance works on dispatch, so the answer is Tuesday.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-011": {
+      "mistakes": {
+        "0": "Thinks handing over duties frees the first party",
+        "1": "Confuses changing parties with changing lien rank",
+        "3": "Confuses it with approving an unauthorized act"
+      },
+      "defence": "The reader knew the term; delegation looks right until the discharge is weighed",
+      "revision": "7223961c164458614dd84ecf6633c1bf2b957ea769609548aa4a98e37daf9d87",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as opposed to delegation.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-AGENCY-016": {
+      "mistakes": {
+        "0": "Thinks a fixed term binds the estate",
+        "1": "Thinks the executor inherits the agency",
+        "2": "Thinks a commission is an interest in the property"
+      },
+      "defence": "",
+      "revision": "c8539204ff0b4100b083bc1fd373ece419164a386a95bbfc47500aed9a037265",
+      "novice": "knowledge",
+      "rule": "Must know death of the principal terminates a listing agency by law.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-AGENCY-017": {
+      "mistakes": {
+        "1": "Thinks pay depends on a closing",
+        "2": "Thinks a failed sale splits the fee",
+        "3": "Thinks a refusal limits her to costs"
+      },
+      "defence": "The obvious pick for a beginner is nothing without a closing; the earned-on-production rule must be known",
+      "revision": "fb90f2a9be51132925b25ce7b033f56f3eed8d474aa51ae8887c6bdecff8017b",
+      "novice": "knowledge",
+      "rule": "Must know that a broker earns the whole commission on producing a ready, willing and able buyer on the listing terms, even if the seller then refuses and nothing closes; a lay reader can easily pick 'Nothing, since no sale closed'.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-AGENCY-018": {
+      "mistakes": {
+        "0": "Thinks a barred contract never existed",
+        "2": "Confuses a time bar with a right to cancel",
+        "3": "Thinks an old contract is a finished one"
+      },
+      "defence": "The reader knew the class; void and voidable are the usual confusions",
+      "revision": "05d14b1f3ca23282820a203f47c918eddb54e1a55e69b86549ff6fe9ff5b62b6",
+      "novice": "knowledge",
+      "rule": "Must know a limitation-barred contract is unenforceable rather than void or voidable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-AGENCY-021": {
+      "mistakes": {
+        "1": "Thinks any misplacement is conversion",
+        "2": "Thinks holding the money is a hidden gain",
+        "3": "Thinks any use of the broker's account is self-dealing"
+      },
+      "defence": "",
+      "revision": "2169bcbbcedb5a982c38fa4f2478723acd7d3ac6158d1ddc2097def1f38a3772",
+      "novice": "knowledge",
+      "rule": "Must distinguish commingling from conversion.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-022": {
+      "mistakes": {
+        "0": "Thinks two parties make it bilateral",
+        "2": "Thinks an open listing is unwritten",
+        "3": "Thinks a right to end the listing makes it voidable"
+      },
+      "defence": "A guess; the first-pass reader called bilateral the tempting pick",
+      "revision": "d1fd20cee4ebd450c4569238e8e2acd782d6d4f62b1c0a3c75fba816220b3971",
+      "novice": "knowledge",
+      "rule": "Must know an open listing is unilateral: the owner promises to pay, but no broker promises to perform. Bilateral is a tempting pick.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-025": {
+      "mistakes": {
+        "1": "Thinks later approval is prior authority",
+        "2": "Thinks dealing with the act ends the agency",
+        "3": "Thinks accepting a deal undoes it"
+      },
+      "defence": "The reader knew the term; delegation differs only in timing",
+      "revision": "369d89e8cc4052793dabfcf8bfdd0769d9b63f7858b2e2e59a8d9b4736765b5d",
+      "novice": "knowledge",
+      "rule": "Must know adoption of an unauthorized act is called ratification.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-AGENCY-030": {
+      "mistakes": {
+        "0": "Thinks the company is a second client",
+        "2": "Thinks using a company makes it a subagent",
+        "3": "Thinks any hidden dealing is commingling"
+      },
+      "defence": "Undisclosed dual agency has the same shape and is a real violation, so the two must be told apart",
+      "revision": "16170de1584c7baab0c9c998d0f0736788cb519c6cc87cf14b4c519906c7751a",
+      "novice": "knowledge",
+      "rule": "Must distinguish self-dealing from undisclosed dual agency.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a continuing role blocks revocation",
+        "1": "Thinks a single task blocks revocation",
+        "3": "Thinks how the agency arose limits its end"
+      },
+      "defence": "",
+      "revision": "3cab501c833d30ced547c495114b0fe6cf2589fa620fca715c51ea0d42a19aac",
+      "novice": "knowledge",
+      "rule": "Must know the term agency coupled with an interest and that it limits revocation.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-AGENCY-036": {
+      "mistakes": {
+        "0": "Uses the two-year injury limit",
+        "1": "Uses the one-year limit for a few torts",
+        "2": "Uses the ten-year adverse possession period"
+      },
+      "defence": "A guess among real limitation periods; only the statute fixes four",
+      "revision": "8c96cdc5e7abbce4cf45d913c77fbbc0dac0be6fee7816911b3f12935356a2e6",
+      "novice": "knowledge",
+      "rule": "Must know the Texas limitations period for specific performance of a land contract (four years); one and two years are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-AGENCY-037": {
+      "mistakes": {
+        "0": "Thinks an oral land sale is a nullity",
+        "1": "Thinks the seller can still undo it",
+        "2": "Thinks a later writing is always needed"
+      },
+      "defence": "",
+      "revision": "3a0f65e4ab97efdfa6be5fb221aa8ad92d0c4888ff6c521a11784ce1f4401625",
+      "novice": "knowledge",
+      "rule": "Must know full performance takes a contract outside the statute of frauds.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-PRACT-007": {
+      "mistakes": {
+        "0": "Thinks the list must be checked weekly",
+        "1": "Recalls the older three-month refresh",
+        "3": "Assumes a half-yearly update"
+      },
+      "defence": "A guess; 90 days was once the rule, so the current figure must be known",
+      "revision": "ae1b5598c1309f7de6d10218bc1b58f771e535048c70d6f44b0c2e873e4506e8",
+      "novice": "knowledge",
+      "rule": "Must know the telemarketing rule's 31-day scrub interval for the registry.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-PRACT-001": {
+      "mistakes": {
+        "1": "Thinks every exclusive listing allows the owner's sale",
+        "2": "Overlooks that only one brokerage is appointed",
+        "3": "Thinks a net price is the feature described"
+      },
+      "defence": "The two exclusive listings differ only in the owner's sale, which must be known",
+      "revision": "ddc3af9d687a85ded1921cf4346852d4fb2b1071d9c775248dca73c52fe98c56",
+      "novice": "knowledge",
+      "rule": "Must know exclusive agency versus exclusive right to sell.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRTX-PRACT-012": {
+      "mistakes": {
+        "0": "Adds the check as if it were a deposit in transit",
+        "1": "Thinks the bank balance needs no adjustment",
+        "2": "Takes the uncleared check for the balance"
+      },
+      "defence": "",
+      "revision": "e9965103f323ea2916131422001041b1c1cb5850f175cdb66b1a5055b558bfa7",
+      "novice": "knowledge",
+      "rule": "Must know an outstanding check is deducted from the bank balance in reconciliation (19,800 - 1,200 = 18,600) rather than added or ignored.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-PRACT-023": {
+      "mistakes": {
+        "0": "Thinks only a duplex qualifies",
+        "1": "Mixes it with the three-house limit for single-family owners",
+        "3": "Thinks any small building qualifies when the owner lives there"
+      },
+      "defence": "A guess; three is a number from the same subsection, so the two limits must be told apart",
+      "revision": "6e17c98053665c65efc78a547eb172b51c97ba4c0d30a845ac0de40623122da2",
+      "novice": "knowledge",
+      "rule": "Must know the owner-occupied exemption limit of four units.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-PRACT-032": {
+      "mistakes": {
+        "0": "Deducts the negative balance",
+        "1": "Adds the negative balance as if owed",
+        "2": "Takes the shortage off Owner A only"
+      },
+      "defence": "",
+      "revision": "0e183383e92196ddd6cd2c87775ddb6686a81d17ad409df074176391233d491b",
+      "novice": "knowledge",
+      "rule": "Must know a negative owner ledger cannot offset other owners' money, so the account needs $10,000; simple netting gives the tempting $9,700.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-PRACT-033": {
+      "mistakes": {
+        "0": "Thinks it is a misdemeanor",
+        "1": "Recalls the older three-year maximum",
+        "2": "Uses the five-year term for conspiracy"
+      },
+      "defence": "",
+      "revision": "21c2fdc72cab1937f2507c3987b0b2c775b93c9e55e1f795be0c8eac3d59028b",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act's 10-year maximum for individuals.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-PRACT-034": {
+      "mistakes": {
+        "1": "Subtracts the three hours",
+        "2": "Uses her own local time",
+        "3": "Thinks calls start at business hours"
+      },
+      "defence": "A guess; the stem asks for her clock, and both the 8:00 a.m. rule and direction matter",
+      "revision": "e73956606edd96afabfe9389cebb3af52ff254bd5ac6833d53b590c5e9a7061e",
+      "novice": "knowledge",
+      "rule": "Must know calls may not start before 8 a.m. at the called party's location.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-PRACT-035": {
+      "mistakes": {
+        "1": "Thinks a majority is enough",
+        "2": "Uses 90 percent",
+        "3": "Applies the 62-and-over rule for all residents"
+      },
+      "defence": "A guess; the all-units rule for age 62 housing is a real rival",
+      "revision": "b23379bc7c8cd8fa905c377a2d03ccc2c7e21e506a86224a7d00e17d71dc40fb",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent occupancy requirement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRTX-PRACT-036": {
+      "mistakes": {
+        "0": "Applies the known-conduct rule of direct liability",
+        "1": "Thinks profit is the test",
+        "2": "Thinks ignorance is a defense"
+      },
+      "defence": "",
+      "revision": "a174a91c1d616bd1ad2015c189fab1ed501f23b407778eba80c0fa442b4504f1",
+      "novice": "knowledge",
+      "rule": "Must know brokers are vicariously liable for agents' discrimination.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-PRACT-037": {
+      "mistakes": {
+        "0": "Thinks any professional ends it",
+        "1": "Thinks title work ends it",
+        "3": "Thinks an escrow agent counts as a broker"
+      },
+      "defence": "",
+      "revision": "5015d385d0cf004e1edae6409af9f4585fece18abd9ab4b17322bbbc98799bcf",
+      "novice": "knowledge",
+      "rule": "Must know using a broker removes the single-family owner exemption.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-PRACT-038": {
+      "mistakes": {
+        "0": "Thinks reporting starts at exactly $10,000",
+        "2": "Thinks a large single payment is enough",
+        "3": "Thinks any large payment counts as cash"
+      },
+      "defence": "",
+      "revision": "77018d33bac7f436ab9f6890c91ed9908ea3555abae96be5d6cc9e91a7108b1b",
+      "novice": "knowledge",
+      "rule": "Must know the over-$10,000 threshold and that related cash payments are added together.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-PRACT-039": {
+      "mistakes": {
+        "0": "Uses the 180-day job complaint period",
+        "1": "Uses the one-year administrative complaint period",
+        "2": "Uses the four-year contract limit"
+      },
+      "defence": "",
+      "revision": "5d1f40b9cbac1b85e4935e5ba62527f416ac858c35eea9bbebc0c90b5e0bba9d",
+      "novice": "knowledge",
+      "rule": "Must know the two-year limit for private fair housing suits.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-ENV-010": {
+      "mistakes": {
+        "0": "Thinks mold needs most of a week",
+        "2": "Thinks a week or more is safe",
+        "3": "Thinks mold follows only long dampness"
+      },
+      "defence": "",
+      "revision": "3354e20d0cf165385c162a296d646e74fccaa2f8df8bf488da73c1beb77da4b1",
+      "novice": "knowledge",
+      "rule": "Must know EPA's 24 to 48 hour drying window.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-ENV-006": {
+      "mistakes": {
+        "0": "Thinks one year matches a lease term",
+        "2": "Uses the five-year Closing Disclosure period",
+        "3": "Uses a seven-year tax habit"
+      },
+      "defence": "",
+      "revision": "ba9ee8936feedc0c1b93326a3dc9d02a25f71f88ff731e10bb598980f95f3150",
+      "novice": "knowledge",
+      "rule": "Must know the three-year lead disclosure retention period.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-ENV-014": {
+      "mistakes": {
+        "0": "Thinks a quarter is the line",
+        "2": "Thinks most of the tank must be buried",
+        "3": "Reverses the figure to 90 percent"
+      },
+      "defence": "",
+      "revision": "5a43340f1d4a1dd2f577eddfc20a290dbae1d7d3fd8c53b3e271b89ef1a676a9",
+      "novice": "knowledge",
+      "rule": "Must know the federal underground storage tank threshold of 10 percent of volume, including piping; intuition about 'underground' points to a higher figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-ENV-015": {
+      "mistakes": {
+        "0": "Thinks old photographs go stale",
+        "1": "Thinks the buyer's knowledge must be renewed",
+        "3": "Thinks directories need updating"
+      },
+      "defence": "The reader knew the list; every option is a real part of the inquiry",
+      "revision": "ee74673c066251195b54fa783e55950ccf0e2c37c7cd13283c5d4b8b7beb69d0",
+      "novice": "knowledge",
+      "rule": "Must know which inquiry components must be updated within 180 days.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRTX-ENV-008": {
+      "mistakes": {
+        "0": "Uses the level where EPA says only to consider it",
+        "1": "Doubles the action level",
+        "2": "Uses the level tied to urgent action"
+      },
+      "defence": "The reader knew the level; 2 pCi/L is also in the EPA advice",
+      "revision": "d0e7af564ce2b7bf9c6cb49481245bd185081df97cd40ff723ea948366fd8067",
+      "novice": "knowledge",
+      "rule": "Must know EPA's 4 pCi/L action level.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-ENV-017": {
+      "mistakes": {
+        "1": "Thinks the duty rests only on agents",
+        "2": "Thinks no knowledge means no duty",
+        "3": "Thinks an as is term waives disclosure"
+      },
+      "defence": "The reader knew the exception; the others are common seller beliefs",
+      "revision": "98e57cb8e323b98bcff7a32e4881ddb768304084ee0853c567b0935aa0e1c208",
+      "novice": "knowledge",
+      "rule": "Must know foreclosure sales are exempt from federal lead disclosure while as-is, owner-direct and no-known-paint sales are not.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-ENV-019": {
+      "mistakes": {
+        "0": "Confuses D with coastal V zones",
+        "1": "Confuses D with shaded X or B zones",
+        "3": "Confuses D with minimal-risk C or X zones"
+      },
+      "defence": "",
+      "revision": "50e79aa37fc790e25ffeea7abf67493d29bf130618b0e60533556f1db15ec6e4",
+      "novice": "knowledge",
+      "rule": "Must know Zone D means undetermined flood hazard.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRTX-ENV-024": {
+      "mistakes": {
+        "0": "Uses the 110-gallon exclusion for any tank",
+        "1": "Halves the real figure",
+        "2": "Assumes a larger farm allowance"
+      },
+      "defence": "A guess; 110 gallons is another figure in the tank rules",
+      "revision": "3a5ce13431bf41cf36f76104907fe78c1e629ba590cc434c142798997ba6a039",
+      "novice": "knowledge",
+      "rule": "Must know the 1,100-gallon exclusion for farm or residential noncommercial motor fuel tanks.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-ENV-025": {
+      "mistakes": {
+        "0": "Thinks only vacation-length stays count",
+        "1": "Thinks two months is the limit",
+        "3": "Thinks anything under six months counts"
+      },
+      "defence": "",
+      "revision": "fa4edb0ccdb8c83240321aae7cdc7a7d1fff81c6f87cbbeb8419e290c72ca8c5",
+      "novice": "knowledge",
+      "rule": "Must know the short-term lease exemption is 100 days or less.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-FIN-002": {
+      "mistakes": {
+        "0": "Confuses it with a loan covering personal property",
+        "2": "Confuses it with a loan around an existing one",
+        "3": "Thinks repeated releases are later advances"
+      },
+      "defence": "The reader knew the term; the others are real loan types",
+      "revision": "cbe4234b1d2a6b068683c447393a4830e832a7abe8a3f403a4ed1186f837acc2",
+      "novice": "knowledge",
+      "rule": "Must know a blanket mortgage with partial releases versus package or wraparound loans.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-FIN-014": {
+      "mistakes": {
+        "0": "Thinks half a point is minor",
+        "2": "Uses the irregular transaction tolerance",
+        "3": "Thinks rounding to a point is fine"
+      },
+      "defence": "The reader knew it; one-fourth is a real tolerance in the same section",
+      "revision": "0da32d7488d612b5b6fbfc865aa14dff85b185027c2a2b16a8f7a50c340c1f13",
+      "novice": "knowledge",
+      "rule": "Must know the Regulation Z tolerance of one-eighth point for regular transactions, against the one-fourth figure for irregular ones.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-FIN-019": {
+      "mistakes": {
+        "0": "Uses the Closing Disclosure wait",
+        "1": "Thinks a working week is required",
+        "3": "Adds mailing time to the seven days"
+      },
+      "defence": "",
+      "revision": "c2b0a4380a80ba97d3c8033d405957a609cd60bf44e02bf47c5992e1202ad067",
+      "novice": "knowledge",
+      "rule": "Must know the seven-business-day wait after the Loan Estimate, not confused with the three-day Closing Disclosure wait.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-FIN-020": {
+      "mistakes": {
+        "0": "Applies the choice for surpluses under $50",
+        "1": "Thinks extra escrow lowers the loan",
+        "2": "Thinks a surplus can stay in the cushion"
+      },
+      "defence": "The reader knew it; crediting is allowed below $50, so the threshold matters",
+      "revision": "7bc578395957ff972f2bd62720e9e5f7f371201972b85208546d28849789cc0b",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA 50-dollar threshold requiring a surplus refund within 30 days for a current borrower.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRTX-FIN-021": {
+      "mistakes": {
+        "0": "Uses 75 percent",
+        "1": "Uses the 80 percent point for a borrower's request",
+        "3": "Uses 90 percent"
+      },
+      "defence": "A guess; the 80 percent request point is a close rival",
+      "revision": "b80a200e3c067d0a426d89ead9f5bcb3264777f6f8756cbf7e94c23527a5d244",
+      "novice": "knowledge",
+      "rule": "Must know automatic PMI termination at 78 percent of original value.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-FIN-022": {
+      "mistakes": {
+        "0": "Allows one month of payments",
+        "1": "Takes ten percent",
+        "2": "Allows three months of payments"
+      },
+      "defence": "",
+      "revision": "1ee7c0fa347326133a84ff678799f59dcde54561db062b824505606c6f35aebe",
+      "novice": "knowledge",
+      "rule": "Must know the two-month (one-sixth) escrow cushion limit.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRTX-FIN-023": {
+      "mistakes": {
+        "1": "Thinks escrow opening is the start",
+        "2": "Uses the Closing Disclosure timing",
+        "3": "Uses the Loan Estimate timing"
+      },
+      "defence": "The reader knew it; the other times belong to real disclosures",
+      "revision": "b1da8d8053552c1482fd4619b7e2ce28014f861c7a97fe31c54a3f2b1be0c84d",
+      "novice": "knowledge",
+      "rule": "Must know RESPA requires the affiliated business disclosure no later than the referral, not at a closing or application milestone.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRTX-FIN-024": {
+      "mistakes": {
+        "1": "Uses the Loan Estimate timing",
+        "2": "Assumes a quick decision rule",
+        "3": "Uses the period for asking for a reason"
+      },
+      "defence": "",
+      "revision": "349b645dc02b6e8432418c330940769892b380369d6c50a61fd430188a0cd633",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day Regulation B notification period.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRTX-MATH-015": {
+      "mistakes": {
+        "0": "Treats the taxes as prepaid",
+        "1": "Charges the seller for the rest of the year",
+        "3": "Makes both errors at once"
+      },
+      "defence": "A guess; amount and direction must both be worked out",
+      "revision": "8863f430104d59529d312af96f9c49a5680e510e2b5ff6a2c5142c560d49c54a",
+      "novice": "knowledge",
+      "rule": "Must know taxes in arrears are a seller debit and buyer credit, and compute 135 days at 10 dollars.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-MATH-016": {
+      "mistakes": {
+        "0": "Uses the 29 percent test only",
+        "1": "Forgets to take off the other debts",
+        "2": "Takes the debts off the 29 percent figure"
+      },
+      "defence": "A guess; every other number is a real step in the work",
+      "revision": "a16af8d1e5da75e3c3f9f12ca51a2af03301fc9b2f33a4bcc518d4824a722f81",
+      "novice": "knowledge",
+      "rule": "Must apply both ratios and take the lower: 1,740 versus 2,460 minus 900, giving 1,560.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-MATH-021": {
+      "mistakes": {
+        "0": "Forgets the land",
+        "2": "Depreciates the land too",
+        "3": "Forgets depreciation"
+      },
+      "defence": "A guess; each other number is the work with one step missed",
+      "revision": "045bc9de95d0ab6125e2d63707b08176d55f1422cdf403635a419c2042b01d8b",
+      "novice": "knowledge",
+      "rule": "Must know to depreciate only the building and then add land.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-MATH-022": {
+      "mistakes": {
+        "0": "Takes 6 percent off the net the seller must receive",
+        "2": "Adds 6 percent of the net instead of 6 percent of the price",
+        "3": "Finds the right price and then adds 6 percent again"
+      },
+      "defence": "",
+      "revision": "943b0d1c8f0618753e92e26fe49787483682bcdf2d919e899293f413001f8cc5",
+      "novice": "knowledge",
+      "rule": "Must know commission is taken from the sales price, so divide net by 0.94 (250,000); adding 6% to the net gives the tempting 249,100.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRTX-MATH-023": {
+      "mistakes": {
+        "0": "Thinks the loss is one year of income",
+        "1": "Uses a rule of thumb that a one-point rise takes ten percent off value",
+        "2": "Applies the one-eighth rise in the rate to the first value"
+      },
+      "defence": "A guess; the other figures are near and follow from shortcut percentages",
+      "revision": "4e14b0e1317f69e3717293d9d0eeed1e6d1d48fd4eef25c08f73726c680bfd2b",
+      "novice": "knowledge",
+      "rule": "Must know value equals income divided by capitalization rate.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRTX-MATH-024": {
+      "mistakes": {
+        "0": "Uses the rent in place",
+        "1": "Uses the average of the two rents",
+        "2": "Divides by yearly rent"
+      },
+      "defence": "A guess; the figures come from different rents or periods",
+      "revision": "986825be046a7bdbceee7586ae975dd4f2fb0aa69ad2ce3d86dda3c283c02208",
+      "novice": "knowledge",
+      "rule": "Must know the multiplier has to be derived on the same rent basis it will be applied to (market rent: 360,000/2,400 = 150); using the actual rent gives the plausible 180.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-MATH-025": {
+      "mistakes": {
+        "0": "Takes points on the price",
+        "2": "Takes points on the down payment",
+        "3": "Charges only one point"
+      },
+      "defence": "A guess; each other figure uses the wrong base or rate",
+      "revision": "77713f9fe4c2ff3344a8b8ac756ffdec4e4459a12b53a6ef96c8730dbafeb539",
+      "novice": "knowledge",
+      "rule": "Must know a point is 1% of the loan amount (320,000), not of the price.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRTX-MATH-026": {
+      "mistakes": {
+        "0": "Prices one acre only",
+        "1": "Rounds down to four acres",
+        "2": "Rounds up to five acres"
+      },
+      "defence": "",
+      "revision": "2381a38efead34a339edd21cf9d41602d1a7223ab53f8036af76c157963247cc",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet.",
+      "pick": 1,
+      "why": "S"
+    }
+  }
+}

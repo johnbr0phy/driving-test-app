@@ -7939,6 +7939,118 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Alabama Cosmetology, PSI National Cosmetology theory, Alabama test taker guide V1.0 effective 5/1/26, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts and omits unscored items. 33 shared items and 67 items written for this form, 13 of them on Alabama rules. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 17494950,
+      "examLabel": "Kansas Cosmetologist Theory",
+      "fullName": "Kansas cosmetologist written theory exam",
+      "total": 100,
+      "general": 20,
+      "passPct": 75,
+      "blueprint": {
+        "ksLaw": 25,
+        "ksSafety": 40,
+        "ksTools": 2,
+        "ksChem": 4,
+        "ksAnatomy": 2,
+        "ksHair": 19,
+        "ksNails": 4,
+        "ksSkin": 4
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on the National Testing Network Kansas content outline, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
+      "trainingCovers": "Kansas law, safety and infection control, hair care, tools, chemistry, anatomy, nails and skin",
+      "setNames": {
+        "1": "Kansas Law",
+        "2": "Safety & Infection Control",
+        "3": "Hair Care & Tools",
+        "4": "Chemistry, Anatomy, Nails & Skin"
+      },
+      "setCategories": {
+        "1": [
+          "ksLaw"
+        ],
+        "2": [
+          "ksSafety"
+        ],
+        "3": [
+          "ksHair",
+          "ksTools"
+        ],
+        "4": [
+          "ksChem",
+          "ksAnatomy",
+          "ksNails",
+          "ksSkin"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam allows 2 hours and adds 20 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Cosmetology Written Theory, National Testing Network bulletin revised September 2025: 100 scored plus 20 unscored in 2 hours, pass at 75%, 25 of the scored questions on Kansas law. Practice matches the scored topic counts and omits the unscored items and the separate Written Practical exam. 20 shared items and 80 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "ksLaw": "Kansas Laws & Regulations",
+        "ksSafety": "Safety, Sanitation & Infection Control",
+        "ksTools": "Implements, Tools & Equipment",
+        "ksChem": "Product Knowledge & Chemistry",
+        "ksAnatomy": "Anatomy & Physiology",
+        "ksHair": "Hair Care & Services",
+        "ksNails": "Nail Care & Services",
+        "ksSkin": "Skin Care & Services"
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "idBase": 15797300,
+      "examLabel": "Arkansas Cosmetology Written Exam",
+      "fullName": "Arkansas Cosmetology written exam",
+      "total": 115,
+      "general": 7,
+      "passPct": null,
+      "blueprint": {
+        "arLaw": 15,
+        "arScience": 35,
+        "arHair": 45,
+        "arSkin": 10,
+        "arNails": 10
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Arkansas cosmetology law (Ark. Code Title 17, Chapter 26), the Rules for Cosmetology and Body Art in Arkansas (17 CAR Part 54) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Arkansas Department of Health, NIC or Prov.",
+      "trainingCovers": "Arkansas law, scientific concepts, hair, skin and nails",
+      "setNames": {
+        "1": "Arkansas State Law",
+        "2": "Scientific Concepts",
+        "3": "Hair Care & Services",
+        "4": "Skin & Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "arLaw"
+        ],
+        "2": [
+          "arScience"
+        ],
+        "3": [
+          "arHair"
+        ],
+        "4": [
+          "arSkin",
+          "arNails"
+        ]
+      },
+      "heroLead": "115 scored questions cover 100 national theory questions and 15 Arkansas law questions. The real exam allows 100 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 115 questions",
+      "note": "Arkansas Cosmetology written exam, Prov Candidate Information Bulletin AR CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 125 questions, 10 unscored pilot items, 100 minutes, passing score 70. Practice matches the 115 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 15). 7 national items and 108 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 70.",
+      "categoryLabels": {
+        "arLaw": "Arkansas State Law",
+        "arScience": "Scientific Concepts",
+        "arHair": "Hair Care & Services",
+        "arSkin": "Skin Care & Services",
+        "arNails": "Nail Care & Services"
+      }
     }
   ],
   "esthetician": [
@@ -9865,6 +9977,230 @@
         }
       ],
       "passLine": "Each of the three exams requires 75%."
+    }
+  ],
+  "realestatebroker": [
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 13789250,
+      "examLabel": "Florida Broker",
+      "fullName": "Florida real estate broker exam",
+      "total": 100,
+      "general": 3,
+      "passPct": 75,
+      "blueprint": {
+        "rebFLLicense": 8,
+        "rebFLOffice": 10,
+        "rebFLManage": 6,
+        "rebFLEscrow": 10,
+        "rebFLDiscipline": 9,
+        "rebValue": 9,
+        "rebAgency": 6,
+        "rebFLContracts": 11,
+        "rebFinance": 4,
+        "rebFLClosing": 12,
+        "rebFLTax": 5,
+        "rebFLInvest": 4,
+        "rebEnvironment": 2,
+        "rebPractice": 1,
+        "rebProperty": 3
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the DBPR real estate broker outline (candidate booklet Mar 2024) and current Florida law. Not affiliated with DBPR, FREC or Pearson VUE; confirm rules in official materials.",
+      "passLine": "The real exam needs 75 of 100 points.",
+      "trainingCovers": "Florida license law, escrow, contracts, closing and taxes",
+      "setNames": {
+        "1": "Florida License Law & Offices",
+        "2": "Management, Escrow & Agency",
+        "3": "Contracts, Valuation & Market",
+        "4": "Finance, Closing, Tax & Investment"
+      },
+      "setCategories": {
+        "1": [
+          "rebFLLicense",
+          "rebFLOffice",
+          "rebFLDiscipline"
+        ],
+        "2": [
+          "rebFLManage",
+          "rebFLEscrow",
+          "rebAgency"
+        ],
+        "3": [
+          "rebFLContracts",
+          "rebValue",
+          "rebProperty",
+          "rebEnvironment",
+          "rebPractice"
+        ],
+        "4": [
+          "rebFinance",
+          "rebFLClosing",
+          "rebFLTax",
+          "rebFLInvest"
+        ]
+      },
+      "heroLead": "Florida broker law, escrow, closing math and taxes.",
+      "testsHeading": "Full-length practice exam · 100 questions weighted to the DBPR outline",
+      "note": "100 items matching the twelve area percentages in the DBPR broker booklet (Mar 2024). 3 adapted national items and 97 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebFLLicense": "Florida: License Requirements",
+        "rebFLOffice": "Florida: Brokerage Entities and Offices",
+        "rebFLManage": "Florida: Brokerage Management",
+        "rebFLEscrow": "Florida: Escrow Management",
+        "rebFLDiscipline": "Florida: Discipline and Recovery Fund",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebFLContracts": "Florida: Contracts and Disclosures",
+        "rebFinance": "Financing & Settlement",
+        "rebFLClosing": "Florida: Closing Transactions",
+        "rebFLTax": "Florida: Federal Income Tax",
+        "rebFLInvest": "Florida: Investment Analysis",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebPractice": "Real Estate Practice",
+        "rebProperty": "Real Property Characteristics"
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "idBase": 19554750,
+      "examLabel": "Texas Broker",
+      "fullName": "Texas real estate broker exam",
+      "total": 130,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebTXCommission": 3,
+        "rebTXLicensing": 4,
+        "rebTXConduct": 9,
+        "rebTXBrokerage": 10,
+        "rebTXContracts": 8,
+        "rebTXSpecial": 6,
+        "rebTXCases": 10
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Texas broker outlines (national Mar 2025, state Apr 2020) and current Texas law. Not affiliated with TREC or Pearson VUE; confirm rules in official TREC materials.",
+      "passLine": "The real exam needs 60 of 80 national and 38 of 50 Texas answers, each part passed on its own.",
+      "trainingCovers": "Texas law and national broker topics",
+      "setNames": {
+        "1": "Texas License Law & Brokerage",
+        "2": "Texas Contracts, Special Topics & Cases",
+        "3": "Property, Title, Value & Math",
+        "4": "Agency, Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebTXCommission",
+          "rebTXLicensing",
+          "rebTXConduct",
+          "rebTXBrokerage"
+        ],
+        "2": [
+          "rebTXContracts",
+          "rebTXSpecial",
+          "rebTXCases"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "80 national and 50 Texas items, the scored counts in the Pearson VUE Texas handbook (Sept 2026) and outlines (Jan 2026; national broker outline effective Mar 1, 2025, Texas broker state outline effective Apr 15, 2020). 32 adapted national items and 98 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the state outline in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebTXCommission": "Texas: Commission Duties and Powers",
+        "rebTXLicensing": "Texas: Licensing",
+        "rebTXConduct": "Texas: Standards of Conduct",
+        "rebTXBrokerage": "Texas: Agency and Brokerage",
+        "rebTXContracts": "Texas: Contracts",
+        "rebTXSpecial": "Texas: Special Topics",
+        "rebTXCases": "Texas: Case Studies"
+      }
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "idBase": 11848950,
+      "examLabel": "California Broker",
+      "fullName": "California real estate broker exam",
+      "total": 200,
+      "general": 0,
+      "passPct": 75,
+      "blueprint": {
+        "rebCALaw": 34,
+        "rebCADisclose": 16,
+        "rebCAAgency": 34,
+        "rebCAContracts": 24,
+        "rebProperty": 30,
+        "rebTitle": 16,
+        "rebValue": 28,
+        "rebFinance": 18
+      },
+      "vendor": "DRE",
+      "sourceLine": "Source-checked practice weighted to the California DRE broker outline (checked Dec 2026) and current California law. Not affiliated with the DRE; confirm rules in official DRE materials.",
+      "trainingCovers": "from license law and trust funds to agency, contracts, valuation and financing",
+      "heroLead": "California license law first, then every topic on the DRE broker outline.",
+      "testsHeading": "Full-length practice exam · 200 questions weighted to the DRE broker outline",
+      "setNames": {
+        "1": "California License Law & Disclosures",
+        "2": "California Agency & Contracts",
+        "3": "Property & Transfer",
+        "4": "Valuation & Financing"
+      },
+      "setCategories": {
+        "1": [
+          "rebCALaw",
+          "rebCADisclose"
+        ],
+        "2": [
+          "rebCAAgency",
+          "rebCAContracts"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle"
+        ],
+        "4": [
+          "rebValue",
+          "rebFinance"
+        ]
+      },
+      "note": "200 items at the DRE broker outline weights (property 15%, agency 17%, valuation 14%, financing 9%, transfer 8%, practice and disclosures 25%, contracts 12%). One exam, no separate national part, so general is 0. 43 adapted national items and 157 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective Jan 1, 2027 when the DRE posts its 2027 law book.",
+      "categoryLabels": {
+        "rebCALaw": "California: License Law, Supervision and Trust Funds",
+        "rebCADisclose": "California: Practice and Mandated Disclosures",
+        "rebCAAgency": "California: Agency and Fiduciary Duties",
+        "rebCAContracts": "California: Contracts",
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebFinance": "Financing & Settlement"
+      }
     }
   ]
 }

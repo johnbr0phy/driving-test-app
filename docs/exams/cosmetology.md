@@ -54,3 +54,11 @@ Both states use the PSI national outline: 100 scored plus 10 unscored questions 
 ## Alabama cosmetology theory exam
 
 - `cosmetology-al` (`/cosmetology/al/dashboard`, landing `/cosmetology-practice-test/alabama`): state `COSMO_AL`, block 13559200, prefix `COSMOAL-`, pass at 70%. The practice exam follows the [PSI Alabama guide effective May 1, 2026](../cosmetology-state-sources/al.md): 100 scored questions in 120 minutes; the 10 unscored ones are omitted. The outline has no state law section, so Alabama's safety rules sit in set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Kansas cosmetology written theory exam
+
+- `cosmetology-ks` (`/cosmetology/ks/dashboard`, landing `/cosmetology-practice-test/kansas`): state `COSMO_KS`, block 17494950, prefix `COSMOKS-`, pass at 75%. The practice exam follows the [National Testing Network bulletin revised September 2025](../cosmetology-state-sources/ks.md): 100 scored questions in 2 hours, 25 of them on Kansas law; the 20 unscored ones are omitted. Kansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The separate Written Practical exam is not modelled.
+
+## Arkansas cosmetology written exam
+
+- `cosmetology-ar` (`/cosmetology/ar/dashboard`, landing `/cosmetology-practice-test/arkansas`): state `COSMO_AR`, block 15797300, prefix `COSMOAR-`. The practice exam follows the [Prov bulletin revised December 21, 2026](../cosmetology-state-sources/ar.md): 115 scored questions in 100 minutes, 15 of them on Arkansas law; the 10 pilot ones are omitted. The passing score of 70 is scaled, so `passPct` is null and practice shows raw scores. Arkansas law is set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.

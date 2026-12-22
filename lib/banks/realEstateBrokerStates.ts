@@ -2,3 +2,6 @@
 // Every state version of the real estate broker family, for the state landings, tests and
 // lib/banks/all.ts. App pages never import this: they load one state's chunk
 // on demand through lib/stateBankLoader.ts.
+import "./states/realestatebroker-fl";
+import "./states/realestatebroker-tx";
+import "./states/realestatebroker-ca";

@@ -695,15 +695,15 @@
     },
     "REBRDE-PRACT-049": {
       "mistakes": {
-        "0": "Uses the period for a person who only made an inquiry.",
-        "1": "Thinks the relationship lasts about half a year.",
-        "3": "Thinks a purchase gives one year of permission."
+        "0": "The reader gives a purchase the 90-day window that belongs to an inquiry.",
+        "1": "The reader believes a past customer may be called for only six months after buying.",
+        "3": "The reader believes the business relationship made by a purchase lasts exactly one year."
       },
       "defence": "",
-      "revision": "3ba84e9b5624143d90e6ff97bb468c6679f3b6a25bfe12322be522d47bcec7c4",
+      "revision": "2897a526aec4dacb95885dd3f53aea41f53d795a3cdf9606e12eb5d9eddc4144",
       "novice": "knowledge",
-      "rule": "Must know the 18-month established business relationship window after a purchase.",
-      "pick": 1,
+      "rule": "Must know the Telemarketing Sales Rule established business relationship lasts 18 months after a purchase (540 days); 90, 180 and 365 days are equally tempting.",
+      "pick": 3,
       "why": "G"
     },
     "REBRDE-PRACT-050": {
@@ -799,16 +799,16 @@
     },
     "REBRDE-ENV-015": {
       "mistakes": {
-        "0": "Thinks every part of an old report goes stale, historical photographs included.",
-        "1": "Thinks the buyer must certify her knowledge anew under the 180-day rule.",
-        "3": "Thinks historical maps must be fetched again for each purchase."
+        "0": "The reader believes a site visit goes stale after a single quarter, half the time the rule allows.",
+        "1": "The reader applies the one-year limit for the inquiry as a whole to its visual inspection.",
+        "3": "The reader believes a site inspection stays good for two years as long as nothing on the land has changed."
       },
       "defence": "",
-      "revision": "0040fc7ca71fb2cbcce39260baa7f60677f6bf8e9306c49074d7529c3231fbca",
+      "revision": "f1de6cb8e7031da2fc3101646a621b6a6d172a9494403e2225df5b3610c6fddc",
       "novice": "knowledge",
-      "rule": "Must know which environmental inquiry components must be updated within 180 days.",
+      "rule": "Must know the federal all appropriate inquiries age limit for the visual site inspection; 90 days, 180 days, 1 year and 2 years are all reasonable.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "REBRDE-ENV-046": {
       "mistakes": {
@@ -1072,16 +1072,16 @@
     },
     "REBRDE-COM-003": {
       "mistakes": {
-        "0": "Uses the time for requesting an expedited hearing.",
-        "2": "Expects the longer notice given before an ordinary hearing.",
-        "3": "Uses the 72-hour escrow deposit period."
+        "0": "The reader confuses the notice before suspension with the time to request an expedited hearing after it.",
+        "2": "The reader believes an emergency suspension needs about the same two weeks of notice as an ordinary hearing.",
+        "3": "The reader believes emergency notice to a licensee runs three days rather than one."
       },
       "defence": "",
       "revision": "806a17d47e83f28d82d642bfca724438a618b42f01a8e3157d8aaad414ad90a0",
       "novice": "knowledge",
-      "rule": "Must know the notice period before a Delaware temporary suspension.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Must know the notice Delaware requires before a temporary license suspension pending hearing; 24 hours, 72 hours, 5 days and 15 days are all believable for an urgent action.",
+      "pick": 0,
+      "why": "S"
     },
     "REBRDE-COM-004": {
       "mistakes": {
@@ -1098,16 +1098,16 @@
     },
     "REBRDE-LIC-001": {
       "mistakes": {
-        "0": "Thinks only sales count.",
-        "1": "Counts sales and management deals and leaves out the leases.",
-        "2": "Counts every kind of transaction."
+        "0": "The reader believes only closed sales count toward the thirty, so the leases are left out.",
+        "1": "The reader believes sales and management deals count while leases do not, or that the total is capped at the number required.",
+        "2": "The reader believes every closed deal counts, property management included."
       },
-      "defence": "30 matches the number in the stem and 40 is the plain total, so both attract a guess. Knowing which deals are eligible is required.",
-      "revision": "fb8fe9ab52b10428488f7911454675eb901d302a6c540d15facdf933d13a5336",
+      "defence": "The options-only reader marked its correct pick as a guess, and the four numbers alone do not show which deals are eligible. Picking 32 for a reason needs the rule that leases count and property management deals do not.",
+      "revision": "c8e5e8780f77c4600da4fc82ab5e9c3d1ef7a3e13c2b726e7cfc9e1a6d946799",
       "novice": "knowledge",
-      "rule": "Must know which of sales, leases and management deals count toward Delaware's 30.",
+      "rule": "Must know whether leases and management agreements count toward the 30 transactions; 22 (sales only), 32 (sales plus leases), 40 (all) and 30 (capped) each follow a believable rule.",
       "pick": 3,
-      "why": "K"
+      "why": "G"
     },
     "REBRDE-LIC-002": {
       "mistakes": {
@@ -1241,16 +1241,16 @@
     },
     "REBRDE-CON-009": {
       "mistakes": {
-        "0": "Thinks a safety question must be answered from the agent's own knowledge.",
-        "1": "Thinks it belongs on the seller's disclosure form.",
-        "3": "Thinks a written request lifts the confidentiality."
+        "0": "The reader believes a written request makes the agent reveal everything she knows about the house and the neighborhood.",
+        "1": "The reader believes stigma facts are never disclosed, and misses that a written request about a suicide must be answered.",
+        "3": "The reader believes a safety risk nearby must be disclosed while a past suicide is private."
       },
-      "defence": "Answering honestly looks like the ethical course and makes A attractive. That the information is confidential is a specific statutory rule.",
-      "revision": "3daae315ddc81ea71b546f80d23c02d10c2e153909b9361af6b4bcf18fface6c",
+      "defence": "",
+      "revision": "15e8f52e703807640ce27f1f341352e2df38412437be4c0c2b5321445b67532d",
       "novice": "knowledge",
-      "rule": "Must know Delaware directs such questions to the State Police.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know Delaware's rules on psychologically impacted property and sex offender information when a buyer asks in writing; disclosing one, both or neither are all defensible to a novice.",
+      "pick": 1,
+      "why": "G"
     },
     "REBRDE-CON-010": {
       "mistakes": {
@@ -1345,29 +1345,29 @@
     },
     "REBRDE-CON-017": {
       "mistakes": {
-        "0": "Thinks checking set standards is clerical and involves no approval.",
-        "1": "Thinks explaining a printed clause is only giving information.",
-        "3": "Thinks a small discount is part of showing a unit."
+        "0": "The reader believes applying the owner's fixed standards is clerical work, so approval needs no license.",
+        "1": "The reader believes explaining a printed clause is only passing on information, not interpreting the lease.",
+        "3": "The reader believes a manager's employee may adjust the rent as part of filling a vacancy."
       },
       "defence": "",
-      "revision": "f58b2b8204ab6f35371b1b3cbc8f3e6d7e94f054d4cf0a0a4dec05db66fbbada",
+      "revision": "ee8e8bbc6a92a4ac9d5e990db0fd945d4d531740c7fa1d91b3952f757503d4b3",
       "novice": "knowledge",
-      "rule": "Must know the licensing line: unlicensed staff may show units but not approve, negotiate or explain lease terms. A test-wise guess of showing is possible, but approving by set standards also looks clerical.",
-      "pick": 3,
-      "why": "K"
+      "rule": "Must know which leasing tasks Delaware lets a property manager's unlicensed employee do and how brokerage advertising affects it; showing, approving to set standards, explaining a clause and cutting rent cannot be ranked by common sense alone.",
+      "pick": 0,
+      "why": "S"
     },
     "REBRDE-TOP-001": {
       "mistakes": {
-        "0": "Thinks the buyer owes the part the statement left out.",
-        "1": "Thinks unpaid assessments follow the unit in full.",
-        "2": "Adds the stated and the true figure."
+        "0": "The reader believes unpaid assessments follow the unit, so the new owner owes them whatever the treasurer certified.",
+        "1": "The reader believes the officer who wrote the wrong statement must personally make up the shortfall.",
+        "2": "The reader believes the buyer's protection under the statement also spares her a share of the reassessed common expense."
       },
-      "defence": "",
-      "revision": "569654108cccad09aa8d7beea5f032c31767e177ed824acfadfa517e41c95d5a",
+      "defence": "The options-only reader marked its correct pick as a guess. Common fairness points to leaving the buyer out, so choosing the key needs the rule that the uncollected sum becomes a common expense shared by all owners, the purchaser included.",
+      "revision": "5b2cdd8a41b02aac305df9f162ca990d35913ec6ad20940f2e6c6a738fc03235",
       "novice": "knowledge",
-      "rule": "Must know the Delaware resale certificate caps the buyer's liability at the amount it states.",
-      "pick": 0,
-      "why": "S"
+      "rule": "Must know how the Unit Property Act treats assessments left off the treasurer's statement; fairness suggests excluding the buyer, but whether the sum is spread to all owners including the buyer is a legal rule.",
+      "pick": 3,
+      "why": "G"
     },
     "REBRDE-TOP-002": {
       "mistakes": {
@@ -1436,28 +1436,28 @@
     },
     "REBRDE-TOP-007": {
       "mistakes": {
-        "0": "Uses the federal answer period, which is also the Division's time to serve notice.",
-        "2": "Expects the usual period for answering a lawsuit.",
-        "3": "Uses the time the Division has for its investigation."
+        "0": "The reader applies the federal ten-day answer period, or the Division's ten days to serve notice, to the brokerage's answer.",
+        "2": "The reader believes a respondent gets a full month to answer, as with many agency letters.",
+        "3": "The reader takes the Division's time to finish investigating as the brokerage's time to answer."
       },
       "defence": "",
       "revision": "4bd14d5f86c610006f4e11e94e052bc9e8c9acbc1db2e07cc6178452fa324a24",
       "novice": "knowledge",
-      "rule": "Must know the answer period set for a Delaware fair housing complaint.",
+      "rule": "Must know the deadline to answer a Delaware fair housing complaint; 10, 20, 30 and 100 days give no shortcut.",
       "pick": 2,
       "why": "G"
     },
     "REBRDE-TOP-008": {
       "mistakes": {
-        "0": "Thinks an undisputed deposit is due almost at once.",
-        "1": "Uses the fourteen-day period known from other places.",
-        "3": "Thinks the landlord has a month and a half to settle accounts."
+        "0": "The reader takes the tenant's ten days to object to deductions as the landlord's time to pay.",
+        "1": "The reader believes Delaware uses the two-week deposit deadline found in some other states.",
+        "3": "The reader believes the landlord has a month and a half to return a deposit, as some other states allow."
       },
       "defence": "",
-      "revision": "b350fc9fc3050541555ae64f28c53d5cd94d914741e002c44e12a08f50dd6cd0",
+      "revision": "eb36f19cb507777b5d9a59071e0bf9598adaf5ad7c2e7875305da0e2357fe044",
       "novice": "knowledge",
-      "rule": "Must know Delaware's deposit return deadline of 20 days.",
-      "pick": 0,
+      "rule": "Must know Delaware's security deposit return period; 10, 14, 20 and 45 days are all believable landlord deadlines.",
+      "pick": 1,
       "why": "G"
     },
     "REBRDE-TOP-009": {
@@ -1501,16 +1501,16 @@
     },
     "REBRDE-TOP-012": {
       "mistakes": {
-        "0": "Uses the 30 days for turning the agreed price into a contract.",
-        "1": "Adds the two 30-day negotiation steps together.",
-        "3": "Thinks a community sale has four months to close."
+        "0": "The reader takes the 30 days for turning agreed terms into a contract as the time to close after signing.",
+        "1": "The reader believes the sale closes on an ordinary 60-day settlement schedule.",
+        "3": "The reader adds a 30-day period to the 90 days even though no days were added."
       },
       "defence": "",
-      "revision": "94b876d3db06742e34674fc01ddf9141d08f3198e4d4499a6e8633e9c80659e1",
+      "revision": "43c81937808823033f5929ad9ac6411c1134de2360cd74826c93c671b11fed62",
       "novice": "knowledge",
-      "rule": "Must know the Delaware deadline to close after an association signs to buy its community.",
+      "rule": "Must know the closing deadline for a homeowners' association buying its manufactured home community; 30, 60, 90 and 120 days are evenly plausible.",
       "pick": 1,
-      "why": "K"
+      "why": "G"
     },
     "REBRDE-TOP-013": {
       "mistakes": {
@@ -1605,16 +1605,16 @@
     },
     "REBRDE-BRK-004": {
       "mistakes": {
-        "0": "Thinks a higher license makes up for a missing year.",
-        "1": "Thinks a broker may supervise with little experience if it is local.",
-        "3": "Adds up separate stretches and overlooks that the years must be continuous."
+        "0": "The reader believes two years in the business is enough to run a branch office.",
+        "1": "The reader believes the branch supervisor needs only three years, a common experience requirement for brokers in other states.",
+        "3": "The reader believes supervising a branch calls for a decade of experience, twice what the statute asks."
       },
       "defence": "",
-      "revision": "0188cd92a45e97bc479ce1d02c1aacab8f19ebc1d9d7462dd88eb6d467d288e5",
+      "revision": "79917546e319e3a5ac5e662d1b9e9e53bfb59bf5da3bab3adb614065d239b88c",
       "novice": "knowledge",
-      "rule": "Must know Delaware's license level and experience requirement for a branch supervisor.",
+      "rule": "Must know the statutory years of continuous experience for a branch office on-site supervisor; 2, 3, 5 and 10 are all plausible.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "REBRDE-BRK-005": {
       "mistakes": {
@@ -1683,14 +1683,14 @@
     },
     "REBRDE-BRK-010": {
       "mistakes": {
-        "1": "Uses the three-day period for cancelling a consumer contract.",
-        "2": "Uses a five-day review period known from condominium papers.",
-        "3": "Uses the ten-day period of the lead paint inspection."
+        "1": "The reader carries over the familiar three-day right to cancel a consumer credit contract as the review time before signing.",
+        "2": "The reader believes the law gives the homeowner a working week to study the contract before signing.",
+        "3": "The reader believes a homeowner in distress gets a ten-day review period before signing."
       },
       "defence": "",
       "revision": "788c5217433f27a695ce3dfb44cdc40b7925acd3c490b75c3b7d308ffd9b58a3",
       "novice": "knowledge",
-      "rule": "Must know Delaware's review period for a loan modification contract; the four short periods are all plausible.",
+      "rule": "Must know the Delaware advance-delivery period for a loan modification help contract; 24 hours, 3, 5 and 10 days are all believable cooling periods and the stem favors none.",
       "pick": 2,
       "why": "G"
     }

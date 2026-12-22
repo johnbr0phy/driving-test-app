@@ -1934,18 +1934,25 @@
           "quote": "inquiry or application regarding a good or service offered by the seller, within the 90 days immediately preceding the date of a telemarketing call."
         },
         {
-          "claim": "The registry rule excepts an established business relationship.",
+          "claim": "The registry rule excepts an established business relationship, unless the person has asked the seller not to call.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
           "edition": "16 CFR 310.4, January 1, 2026 edition",
           "locator": "16 CFR 310.4(b)(1)(iii)(B)",
           "quote": "established business relationship with such person, and that person has not stated that he or she does not wish to receive outbound telephone calls"
+        },
+        {
+          "claim": "The rule covers campaigns with more than one interstate call.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-2.pdf",
+          "edition": "16 CFR 310.2, January 1, 2026 edition",
+          "locator": "16 CFR 310.2, definition of telemarketing",
+          "quote": "which involves more than one interstate telephone call."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "704eb24edb3cfd3ecf78f5f61565b52a643b7ab51bff6c0f7884be348bf263da",
+        "revision": "b9dbefc13bb65ea764abae4dd8dfe1c5c96f139a28d62558d087285be70aa77f",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 310.2(q)(1) sets 540 days from a purchase and (q)(2) 90 days from an inquiry, and 310.4(b)(1)(iii)(B) carries this into the registry rule. The stem says purchase, so A is the wrong branch, and 180 and 365 appear in neither.",
+        "reason": "16 CFR 310.4(b)(1)(iii)(B)(2) lets a seller call a registered number where there is an established business relationship and the person has not asked it to stop. 310.2(q)(1) dates that relationship from a purchase or transaction within 540 days before the call. The 90 days in 310.2(q)(2) belongs to an inquiry or application, and neither 180 nor 365 days appears in the definition. The stem names the FTC rule and rules out an objection. The interstate-campaign clause matches the definition of telemarketing.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2232,25 +2239,32 @@
       "author": "builder-realestatebroker-de",
       "citations": [
         {
-          "claim": "Interviews and other components must be updated within 180 days before acquisition.",
+          "claim": "Listed components must be done or updated within 180 days before acquisition.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
           "edition": "40 CFR 312.20, July 1, 2025 edition",
           "locator": "Paragraph (b)",
-          "quote": "the following components of the all appropriate inquiries must be conducted or updated within 180 days of and prior to the date of acquisition of the subject property: (1) Interviews with past and present owners, operators, and occupants"
+          "quote": "the following components of the all appropriate inquiries must be conducted or updated within 180 days of and prior to the date of acquisition of the subject property:"
         },
         {
           "claim": "Visual inspection is one of the 180-day components.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
           "edition": "40 CFR 312.20, July 1, 2025 edition",
-          "locator": "Paragraph (b)",
+          "locator": "Paragraph (b)(4)",
           "quote": "Visual inspections of the facility and of adjoining properties"
+        },
+        {
+          "claim": "The inquiry as a whole must be done within one year before acquisition.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol30/pdf/CFR-2025-title40-vol30-sec312-20.pdf",
+          "edition": "40 CFR 312.20, July 1, 2025 edition",
+          "locator": "Paragraph (a)",
+          "quote": "pursuant to CERCLA section 101(35)(B) must be conducted within one year prior to the date of acquisition of the subject property"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1e9f76df4d55800146aba9cb3481b943a2448e5a5b722c52a996a3fa9d68beca",
+        "revision": "1a5c82ed650d9f41a4f61f69595342506b6ce1e92f149b1322051801dd64f04a",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Visual inspections are item (4) of the parts that must be done or updated within 180 days, and eight months is longer. Photographs, maps and the buyer's own knowledge are not among the five listed parts.",
+        "reason": "40 CFR 312.20(b)(4) puts visual inspections of the facility and adjoining properties among the components to be conducted or updated within 180 days of and before acquisition. Paragraph (a) sets one year for the inquiry as a whole, which is why 1 year fails for this component. Paragraph (c)(3)(iv) keeps the 180-day limit even when earlier results are reused, so 2 years fails too, and 90 days is shorter than the allowed maximum. The explanation states only these two limits.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3220,18 +3234,18 @@
           "quote": "at least 24 hours’ written or oral notice before the temporary suspension so that the licensee or the licensee’s attorney can file a written response to the proposed suspension."
         },
         {
-          "claim": "An expedited hearing is requested within 5 calendar days.",
+          "claim": "The Commission must receive the expedited hearing request within 5 calendar days after the licensee is notified.",
           "url": "https://delcode.delaware.gov/title24/Title24.pdf",
           "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
           "locator": "24 Del. C. § 2915(c)",
-          "quote": "provided that the Commission receives the request within 5 calendar days from the date on which the licensee received notification of the decision to temporarily suspend the license."
+          "quote": "The Commission shall schedule the hearing on an expedited basis, provided that the Commission receives the request within 5 calendar days from the date on which the licensee received notification of the decision to temporarily suspend the license."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "f5a7a790b1a6711c6c613a871a879f7950642f2e47fa5efedb7820db00d2c2ec",
+        "revision": "b2f028eaa88728a707e5adb6ac14cc4529da18842ed96258d1343402c3e371eb",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 2915(a) forbids the order unless the licensee got at least 24 hours' written or oral notice. Five calendar days in (c) is for asking for the expedited hearing after suspension. 15 days and 72 hours are not in the section.",
+        "reason": "24 Del. C. 2915(a), the Real Estate Commission's own section, bars a temporary suspension order unless the licensee or attorney had at least 24 hours' written or oral notice, so that a written response can be filed. The 5 calendar days in 2915(c) run after notification and limit the request for an expedited hearing, so that option answers a different step. Neither 72 hours nor 15 days is the notice in (a). The explanation keeps the before and after periods apart as the section does.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3276,7 +3290,7 @@
       "author": "builder-realestatebroker-de",
       "citations": [
         {
-          "claim": "At least thirty sale or lease transactions in 5 years are listed.",
+          "claim": "At least thirty sale or lease transactions, completed while licensed in the 5 years before applying, are listed.",
           "url": "https://regulations.delaware.gov/api/AdminCode/title24/2900/b4fb95e6-7f65-47f6-8e7b-94ab176f3d1c",
           "edition": "24 DE Admin. Code 2900, Real Estate Commission, as last amended at 25 DE Reg. 1151 (06/01/22)",
           "locator": "Rule 3.2.4",
@@ -3305,9 +3319,9 @@
         }
       ],
       "review": {
-        "revision": "e302a8d46e9d9734ed2bc7f5a9772dd6011639fc9a13297475a40ccfab7a3b77",
+        "revision": "63267a75aaef63786a06892dd75a5ee441a8fdd3c77750372397b7562fc68ade",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "I recomputed 22 + 10 = 32. Rule 3.2.4 counts sale or lease transactions and 3.2.4.2 excludes property management, so the eight do not count. A drops the leases, B counts the wrong pair and C counts all. The five-year window is not put in question by the stem.",
+        "reason": "Rule 3.2.4, in the section on obtaining an associate broker's license, asks for at least thirty 'sale or lease transactions' done while licensed in the 5 years before applying, so leases do count. Rule 3.2.4.2 says property management transactions are not eligible. 22 sales plus 10 leases is 32, recomputed by hand. 22 drops eligible leases, 30 is the threshold or sales plus management, and 40 adds the 8 excluded management deals. The blind reader's 22 rested only on doubt about leases, which the rule's words settle.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -3702,6 +3716,27 @@
       "author": "builder-realestatebroker-de",
       "citations": [
         {
+          "claim": "A licensee asked in writing about psychological impacts must answer truthfully.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2927(c)",
+          "quote": "if a customer or client makes a specific written request to the owner, landlord or licensee about the psychological impacts regarding a specific property, the owner, landlord or licensee shall answer the questions truthfully, to the best of such owner’s, landlord’s or licensee’s knowledge."
+        },
+        {
+          "claim": "A past suicide at the property is a psychological impact.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2902(a)(19)",
+          "quote": "“Psychologically impacted” and “psychological impacts” mean that the property was, or was at any time suspected to have been the site of a homicide, suicide or other felony except arson"
+        },
+        {
+          "claim": "The confidentiality duty yields where section 2927 requires disclosure.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2936(c)(6)",
+          "quote": "Any facts or suspicions regarding circumstances which may psychologically impact or stigmatize any real property pursuant to § 2927 of this title unless required to be disclosed by § 2927 of this title"
+        },
+        {
           "claim": "The agent refers the asker to the State Police.",
           "url": "https://delcode.delaware.gov/title24/Title24.pdf",
           "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
@@ -3709,18 +3744,46 @@
           "quote": "but if asked shall refer the person to the Delaware State Police to seek this information."
         },
         {
+          "claim": "Facts or suspicions about a registered sex offender are among the items a licensee may not disclose.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2936(c)(7)",
+          "quote": "Any facts or suspicions that any party or someone in the community is a registered sex offender"
+        },
+        {
           "claim": "The information may not be disclosed without consent.",
           "url": "https://delcode.delaware.gov/title24/Title24.pdf",
           "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
           "locator": "24 Del. C. § 2936(c)",
           "quote": "The following information shall not be disclosed by a licensee without the informed consent of the affected party:"
+        },
+        {
+          "claim": "Transactions of property other than homes of one to four units are treated separately.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2936(d)",
+          "quote": "For transactions of properties other than those marketed as:"
+        },
+        {
+          "claim": "Homes of one to four units are the first kind kept under the subsection (c) duty.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2936(d)(1)",
+          "quote": "One-to-4 family residences; or"
+        },
+        {
+          "claim": "In those other transactions, designated agents who are not dual agents are exempt from the subsection (c) duty.",
+          "url": "https://delcode.delaware.gov/title24/Title24.pdf",
+          "edition": "Delaware Code, Title 24, Professions and Occupations, including acts enacted as of October 1, 2026",
+          "locator": "24 Del. C. § 2936(d)",
+          "quote": "designated agents who are not dual agents are exempt from subsection (c) of this section"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b33bb5de877c7cac2ff5d4584459416fb0c70fe0a2208afdb59d9b67fe1fdc71",
+        "revision": "7ce6b83ff47a1161b629e89c35152a66def154a0f1d21b679a693a4b9244002e",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 2936(c)(7) makes such facts or suspicions confidential and says that, if asked, the licensee shall refer the person to the Delaware State Police. Telling, answering a written request or asking the seller is not what the provision directs.",
+        "reason": "24 Del. C. 2927(c) makes a licensee answer truthfully a specific written request about psychological impacts, and 2902(a)(19) counts a past suicide on the property. The bar in 2927(d) reaches only HIV, AIDS and similar disease. 2936(c)(7) forbids disclosing registered sex offender facts without consent and sends the asker to the State Police, even when asked, so 'both' and 'the sex offender only' fail and 'neither' ignores the written request. A house falls in the 1-to-4 family class that 2936(d) keeps under that duty.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3989,11 +4052,18 @@
       "author": "builder-realestatebroker-de",
       "citations": [
         {
-          "claim": "Showing rental units is exempt.",
+          "claim": "Showing rental units is exempt, unless a brokerage advertised the unit and the person is neither its employee nor a licensee.",
           "url": "https://regulations.delaware.gov/api/AdminCode/title24/2900/b4fb95e6-7f65-47f6-8e7b-94ab176f3d1c",
           "edition": "24 DE Admin. Code 2900, Real Estate Commission, as last amended at 25 DE Reg. 1151 (06/01/22)",
           "locator": "Rule 9.1.4",
           "quote": "Exhibits or shows residential rental units to prospective tenants, except that if the unit has been advertised to the public by a brokerage, only a brokerage employee or real estate licensee may show the unit."
+        },
+        {
+          "claim": "The tasks listed in rule 9.2 are barred to an exempt employee.",
+          "url": "https://regulations.delaware.gov/api/AdminCode/title24/2900/b4fb95e6-7f65-47f6-8e7b-94ab176f3d1c",
+          "edition": "24 DE Admin. Code 2900, Real Estate Commission, as last amended at 25 DE Reg. 1151 (06/01/22)",
+          "locator": "Rule 9.2",
+          "quote": "To be exempt from the licensure requirement, as provided in subsection 9.1, the individual performing property management services may not perform the following activities:"
         },
         {
           "claim": "Varying the set rent is barred.",
@@ -4019,9 +4089,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ef42c72debc92305a62c8709e55ec82bea802946a049b4eb2c67501c452a825f",
+        "revision": "9b2530e31ea98ae01aa7fe5630841809a9c1044580a11033a5bd4322780ca79a",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Rule 9.1.4 lists showing rental units among the tasks of an unlicensed person. Rule 9.2 bars approving applications (9.2.3), interpreting a lease (9.2.5) and varying the rent (9.2.2). The limit on advertised units still lets a brokerage's own employee show them.",
+        "reason": "Rule 9.1.4 lets an unlicensed person doing property management show residential rental units, except a unit a brokerage has advertised to the public, and the stem removes that exception. Rule 9.2.3 bars approving applications with no carve-out for preset standards, 9.2.5 bars interpreting or giving an opinion on lease terms, and 9.2.2 bars departing from the set rent. Each wrong option therefore meets an express bar. The explanation lists the same permission, exception and three prohibitions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4045,18 +4115,25 @@
           "quote": "neither the purchaser nor the unit shall be liable for the payment of an amount in excess of the unpaid assessments shown thereon."
         },
         {
-          "claim": "A purchaser may get the treasurer's statement.",
+          "claim": "A buyer under contract may get the treasurer's written statement.",
           "url": "https://delcode.delaware.gov/title25/Title25.pdf",
           "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
           "locator": "25 Del. C. § 2237",
-          "quote": "shall be entitled to obtain a written statement from the treasurer setting forth the amount of unpaid assessments charged against the unit"
+          "quote": "any person who shall have entered into a written agreement to purchase a unit shall be entitled to obtain a written statement from the treasurer setting forth the amount of unpaid assessments charged against the unit"
+        },
+        {
+          "claim": "What cannot be collected from the former owner may be reassessed to all unit owners, the buyer included.",
+          "url": "https://delcode.delaware.gov/title25/Title25.pdf",
+          "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
+          "locator": "25 Del. C. § 2237",
+          "quote": "Any such excess which cannot be promptly collected from the former unit owner may be reassessed by the council as a common expense to be collected from all of the unit owners including the purchaser"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "729f74ee73cead269004ae4581a207178659aaf0d86226c85eec2505e2e3340d",
+        "revision": "d025acc2cc692e7f089b69068cbe7a92b2976e8c9398e8439ceceef8c05efdd8",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 2237 says that where the treasurer's statement is short, neither purchaser nor unit is liable beyond the amount shown, so $600. The council may spread the rest. I also read section 81-409(d), which gives the same result. The other figures make her pay the omitted part.",
+        "reason": "25 Del. C. 2237 frees the purchaser and the unit from any sum above the treasurer's statement, then lets the council reassess what cannot be promptly collected from the former owner as a common expense 'from all of the unit owners including the purchaser'. That wording defeats 'except the buyer' directly, and the protection above the statement defeats 'the buyer alone'. Nothing in the section charges the treasurer. The stem names the Act and the uncollectible former owner, and both explanation sentences track the section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4283,7 +4360,7 @@
           "quote": "Each respondent may file, not later than 20 days after receipt of notice from the Division, an answer to such complaint;"
         },
         {
-          "claim": "The investigation is completed within 100 days.",
+          "claim": "The investigation is completed within 100 days of the filing, unless impracticable.",
           "url": "https://delcode.delaware.gov/title6/Title6.pdf",
           "edition": "Delaware Code, Title 6, Commerce and Trade, including acts enacted as of October 1, 2026",
           "locator": "6 Del. C. § 4610(a)(1)b.4",
@@ -4292,9 +4369,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "2f101b9a18e838a2f8570423d60fa74bdbf48ae7fb0a5316470467b1f045ac7f",
+        "revision": "ab9277afa939a48b8c14b18341302a895fd831385d32082e1b348abc19bfabf5",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 4610(a)(1)b.3 gives the respondent not later than 20 days after receipt of the Division's notice. Ten days is the Division's time to serve that notice and 100 days is for its investigation. 30 is not in the paragraph.",
+        "reason": "6 Del. C. 4610(a)(1)b.3 allows each respondent to file an answer not later than 20 days after receiving the Division's notice, and the chapter defines the Division as Human and Civil Rights. The 10 days in b.2 is the Division's time to serve the respondent, not the time to answer, and 100 days in b.4 is the investigation period. No 30-day answer period appears. The blind pick of 10 days fits the federal process or b.2, not the state rule the stem asks about.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4316,13 +4393,20 @@
           "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
           "locator": "25 Del. C. § 5514(e)",
           "quote": "the landlord shall remit the security deposit within 20 days of the expiration or termination of the rental agreement."
+        },
+        {
+          "claim": "Commercial leases are outside the Residential Landlord-Tenant Code.",
+          "url": "https://delcode.delaware.gov/title25/Title25.pdf",
+          "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
+          "locator": "25 Del. C. § 5101(b)",
+          "quote": "Any rental agreement for a commercial rental unit is excluded from this Code."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "2daa03496d55258519e000192abe188adb327e6ba63261563f7a997fc3b0f463",
+        "revision": "1df00f71e8e5a596146f44b16edb608a3d161ebe115c1018986cfdded1a62375",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 5514(e) requires the deposit to be sent within 20 days of the agreement's end where the landlord is not entitled to it, which no damage and no unpaid rent establish. The other periods do not appear there for a return.",
+        "reason": "25 Del. C. 5514(e) tells a landlord with no claim on the deposit to remit it within 20 days of the expiration or termination of the rental agreement, exactly the stem's no-damage, no-arrears case. Subsections (f) and (g) use the same 20 days for itemized deductions and the double penalty. The 10 days in (f) is the tenant's time to object, and 14 and 45 days are not in the section. 5101(b) excludes commercial units from the Code, as the explanation says.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4482,13 +4566,20 @@
           "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
           "locator": "25 Del. C. § 7033(d)(2)",
           "quote": "An agreement to extend the settlement date must be in writing and signed by both parties to the transaction."
+        },
+        {
+          "claim": "Either party may add unused days from the earlier 30-day periods by written notice.",
+          "url": "https://delcode.delaware.gov/title25/Title25.pdf",
+          "edition": "Delaware Code, Title 25, Property, including acts enacted as of October 1, 2026",
+          "locator": "25 Del. C. § 7033(d)(3)",
+          "quote": "If the parties did not fully exhaust the 30-day periods under subsections (a) or (b) of this section or § 7029(a) of this title, any unused days may be added to the 90-day period in subsection (c) of this section by either party by providing written notification to all other parties within 5 business days prior to the end of the 90-day period."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bf467d676fa32fd5807e097ca001309c235f4344a22ca14e5a200bc8348392ca",
+        "revision": "697832c1d84ec8d72d06ed3c6d1cebac271663969a20fe89d7d0aee29ca118e7",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 7033(c) requires the change of ownership within 90 days of the contract signed by both sides, and (d) allows a written extension, which the stem excludes. 30 days is for turning the terms into a contract, and 60 and 120 are not stated.",
+        "reason": "25 Del. C. 7033(c) requires the change of ownership within 90 days once both parties sign the formal contract of sale. The 30 days in 7033(a) comes earlier, for turning agreed terms into that contract. Longer dates arise only under (d), by signed agreement or by adding unused days, and the stem shuts that out with 'if no days are added', so 120 days fails and 60 has no basis. The explanation's extension and unused-days sentence follows (d)(2) and (d)(3).",
         "math": "none",
         "official": true,
         "question": true,
@@ -4772,9 +4863,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "7fb9be9959c0e629eebc69e2f307d0e222349e5c1112a280a42306cb19cee3f9",
+        "revision": "fa00d11a2ec47795cd766b78c3e893a9988d2e208258cd9f8b9758a9bf01be84",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 2919(d) accepts a licensee with at least 5 years of continuous experience. Six straight years meets it whatever the license. Four years and two years are too short, and two separate stretches are not continuous.",
+        "reason": "24 Del. C. 2919(d) says the designated on-site supervisor of a branch shall be a licensee with a minimum of 5 years of continuous real estate services experience, documented on the application. Rule 1.3 on branch offices asks only that the supervisor be a Delaware licensee managing full time and sets no different number. 2 and 3 years fall short, and 10 is above the minimum the stem asks for. The blind reader's low-confidence 3 years has no support in the section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4974,18 +5065,18 @@
           "quote": "without changes, alterations, or modification, for review at least 24 hours before it is signed by the homeowner."
         },
         {
-          "claim": "The broker exemption needs a listed dwelling and no additional fee.",
+          "claim": "The licensee exemption covers negotiating with the lender on a dwelling listed by the broker or brokerage, with no additional fee.",
           "url": "https://delcode.delaware.gov/title6/Title6.pdf",
           "edition": "Delaware Code, Title 6, Commerce and Trade, including acts enacted as of October 1, 2026",
           "locator": "6 Del. C. § 2403C(4)",
-          "quote": "while negotiating with the mortgage loan holder on a dwelling that is listed for sale by the broker or brokerage organization as long as no additional fee is charged for the negotiation;"
+          "quote": "A person licensed as a real estate broker or real estate salesperson under Title 24 while negotiating with the mortgage loan holder on a dwelling that is listed for sale by the broker or brokerage organization as long as no additional fee is charged for the negotiation;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "e92d10ccb584656741a0313924e56a59695add8163b994c6ba0da94341b600cf",
+        "revision": "a3d6a68bd36635f24c062926c2b2734fddff1829df9ce086cb83f42558ef725c",
         "reviewer": "reader-realestatebroker-de",
-        "reason": "Section 2406C(a) requires the unchanged contract to be provided for review at least 24 hours before signing. The broker's exemption in 2403C(4) needs a listed dwelling and no added fee, and here she charges. The other periods are not in the section.",
+        "reason": "6 Del. C. 2406C(a) requires the written loan modification contract to be given unchanged for review at least 24 hours before the homeowner signs, so 3, 5 and 10 days overstate the minimum. The stem's fee takes the broker out of the licensee exemption in 2403C(4), which covers only lender negotiation on a dwelling listed by the broker or brokerage with no additional fee. I read the whole exemption list and found no other branch the stem triggers. The explanation repeats those conditions correctly.",
         "math": "none",
         "official": true,
         "question": true,

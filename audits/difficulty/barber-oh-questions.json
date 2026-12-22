@@ -175,16 +175,16 @@
     },
     "BARBEROH-TBC": {
       "mistakes": {
-        "0": "Picks the common skin germ in barber shops",
-        "2": "Links blood and sharp tools with tetanus",
-        "3": "Picks strep because it infects cuts"
+        "0": "Takes the familiar fecal germ used as a general hygiene indicator to be the one the rule names",
+        "2": "Links blood and sharp tools with tetanus and assumes the rule targets it",
+        "3": "Knows strep infects cuts and assumes a blood rule must name a wound germ"
       },
-      "defence": "",
-      "revision": "51cd4ffa92a5c62810787e35f0348fa5891b84b97c3ab5e4fe23e0e60327cc9a",
+      "defence": "All four are real disease-causing bacteria, and tetanus or strep fits a cut better than a lung infection does. The learner must know that Ohio's rule pairs tuberculosis with the two bloodborne viruses.",
+      "revision": "5f753c9dbd0595d31857063af61077c12d2fc5da67495185e07eb8ec94043365",
       "novice": "knowledge",
-      "rule": "Must know hospital-level blood disinfection is keyed to tuberculosis.",
-      "pick": 0,
-      "why": "K"
+      "rule": "One has to know that Ohio's rule requires a tuberculocidal disinfectant for blood-contacted tools (Mycobacterium tuberculosis). The stem gives no cue: all four are real bacteria, and Clostridium tetani or Streptococcus pyogenes are plausible blood or wound guesses.",
+      "pick": 1,
+      "why": "G"
     },
     "BARBEROH-WAS": {
       "mistakes": {

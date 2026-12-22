@@ -5,7 +5,7 @@ All 100 questions are original Tigertest practice items. The [Ohio form](../oh.j
 ## Exam outline and format
 
 - [Ohio State Cosmetology and Barber Board, Testing Information Packet, Barber Theory, 9/2025 Revision](https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Barber%20Theory%20Testing%20Information%20Packet.pdf). 100 multiple choice questions, 90 minutes, seven subject areas, references and rules of conduct. The packet names no outside vendor, mentions no unscored questions and states no passing score.
-- [Ohio Revised Code 4709.05](https://codes.ohio.gov/ohio-revised-code/section-4709.05). The board conducts the examination or has it conducted. It leaves the passing score to board rule. No current figure was found in Chapter 4713-7 of the Administrative Code, so none is stated.
+- [Ohio Revised Code 4709.05](https://codes.ohio.gov/ohio-revised-code/chapter-4709). The board conducts the examination or has it conducted. It leaves the passing score to board rule. No current figure was found in Chapter 4713-7 of the Administrative Code, so none is stated.
 
 | Packet subject area | Category | Weight | Questions |
 |---|---|---:|---:|
@@ -25,22 +25,22 @@ The packet puts shaving, haircutting, chemical services and wigs and hairpieces 
 The packet cites Ohio Administrative Code Chapter 4709. Those addresses return number not found on codes.ohio.gov. The barber rules now sit in Chapter 4713 with the cosmetology rules, and the questions cite them there.
 
 - [Ohio Revised Code Chapter 4709, Barbers](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
-- [Ohio Administrative Code rule 4713-1-01, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01)
-- [Ohio Administrative Code rule 4713-11-03, effective February 21, 2019](https://codes.ohio.gov/ohio-administrative-code/rule-4713-11-03)
-- [Ohio Administrative Code rule 4713-15-03, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03)
-- [Ohio Administrative Code rule 4713-15-05, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05)
-- [Ohio Administrative Code rule 4713-15-07, effective February 16, 2018](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07)
-- [Ohio Administrative Code rule 4713-15-09, effective February 12, 2024](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09)
-- [Ohio Administrative Code rule 4713-15-10, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10)
-- [Ohio Administrative Code rule 4713-15-11, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11)
-- [Ohio Administrative Code rule 4713-21-03, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03)
-- [Ohio Administrative Code rule 4713-8-08, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08)
-- [Ohio Revised Code section 4709.01, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.01)
-- [Ohio Revised Code section 4709.02, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.02)
-- [Ohio Revised Code section 4709.07, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.07)
-- [Ohio Revised Code section 4709.072, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.072)
-- [Ohio Revised Code section 4709.073, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.073)
-- [Ohio Revised Code section 4709.11, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4709.11)
+- [Ohio Administrative Code rule 4713-1-01, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1)
+- [Ohio Administrative Code rule 4713-11-03, effective February 21, 2019](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-11)
+- [Ohio Administrative Code rule 4713-15-03, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-15-05, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-15-07, effective February 16, 2018](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-15-09, effective February 12, 2024](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-15-10, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-15-11, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15)
+- [Ohio Administrative Code rule 4713-21-03, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-21)
+- [Ohio Administrative Code rule 4713-8-08, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8)
+- [Ohio Revised Code section 4709.01, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
+- [Ohio Revised Code section 4709.02, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
+- [Ohio Revised Code section 4709.07, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
+- [Ohio Revised Code section 4709.072, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
+- [Ohio Revised Code section 4709.073, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
+- [Ohio Revised Code section 4709.11, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/chapter-4709)
 
 Fees and fine amounts are left out because they change often.
 
@@ -81,21 +81,21 @@ The textbooks on the packet's reference list are commercial and were not used. O
 
 | ID | Source |
 |---|---|
-| BARBEROH-BLE | [Paragraph (E)(1)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01) |
-| BARBEROH-BLT | [Paragraph (E)(1)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01) |
-| BARBEROH-STA | [Paragraph (A)(3)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-FRE | [Rule text](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11) |
-| BARBEROH-BRI | [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-STR | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-TOW | [Paragraph (D)(2)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-MOP | [Paragraph (D)(4)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-STY | [Rule text](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07) |
-| BARBEROH-CAP | [Rule text](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05) |
-| BARBEROH-TAL | [Paragraph (A)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09); [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03) |
-| BARBEROH-FLO | [Rule text](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10) |
+| BARBEROH-BLE | [Paragraph (E)(1)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1) |
+| BARBEROH-BLT | [Paragraph (E)(1)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1) |
+| BARBEROH-STA | [Paragraph (A)(3)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-FRE | [Rule text](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-BRI | [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-STR | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-TOW | [Paragraph (D)(2)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-MOP | [Paragraph (D)(4)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-STY | [Rule text](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-CAP | [Rule text](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-TAL | [Paragraph (A)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15); [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
+| BARBEROH-FLO | [Rule text](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) |
 | BARBEROH-BOI | [Section 13.2, Autoclaves](https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms); [Section 13.2, Boiling](https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms) |
-| BARBEROH-TBC | [Paragraph (E)(2)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01) |
-| BARBEROH-WAS | [Paragraph (E)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-11-03) |
+| BARBEROH-TBC | [Paragraph (E)(2)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1) |
+| BARBEROH-WAS | [Paragraph (E)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-11) |
 | BARBEROH-HEP | [29 CFR 1910.1030(f)(2)(i)](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf) |
 | BARBEROH-SDS | [29 CFR 1910.1200(g)(2)(iv)](https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf) |
 | BARBEROH-QUA | [Section 13.3, Quaternary ammonium salts](https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms) |
@@ -166,18 +166,18 @@ The textbooks on the packet's reference list are commercial and were not used. O
 | BARBEROH-NOT | [Section 4.1, How to hone and strop the razor](https://opentextbc.ca/barberingtechniquesforhairstylists/chapter/introduction-to-the-straight-razor-shave/) |
 | BARBEROH-GAL | [Unit X, Types of current](https://files.eric.ed.gov/fulltext/ED072245.pdf) |
 | BARBEROH-VOL | [Unit X, Electricity, voltage](https://files.eric.ed.gov/fulltext/ED072245.pdf) |
-| BARBEROH-LAN | [Paragraph (G)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08) |
-| BARBEROH-PEE | [Paragraph (J)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08) |
+| BARBEROH-LAN | [Paragraph (G)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8) |
+| BARBEROH-PEE | [Paragraph (J)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8) |
 | BARBEROH-DIR | [Student information sheet E, Massage, item 6](https://files.eric.ed.gov/fulltext/ED112217.pdf) |
 | BARBEROH-PET | [Intervention, massage techniques](https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt) |
-| BARBEROH-EXF | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-08) |
-| BARBEROH-EXP | [Paragraph 1](https://codes.ohio.gov/ohio-revised-code/section-4709.11) |
-| BARBEROH-CEH | [Paragraph (B)(1)(a)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03) |
-| BARBEROH-CEA | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03) |
-| BARBEROH-HRS | [Division (A)(5)](https://codes.ohio.gov/ohio-revised-code/section-4709.07) |
-| BARBEROH-AGE | [Division (A)(2)](https://codes.ohio.gov/ohio-revised-code/section-4709.07) |
-| BARBEROH-INS | [Division (A)(2)(a)](https://codes.ohio.gov/ohio-revised-code/section-4709.072) |
-| BARBEROH-POL | [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/rule-4713-21-03); [Section text](https://codes.ohio.gov/ohio-revised-code/section-4709.11) |
-| BARBEROH-NAT | [Division (A)(2)](https://codes.ohio.gov/ohio-revised-code/section-4709.01); [Division (A)(1)](https://codes.ohio.gov/ohio-revised-code/section-4709.01) |
-| BARBEROH-MED | [Division (H)(1)](https://codes.ohio.gov/ohio-revised-code/section-4709.02) |
-| BARBEROH-DAY | [Section text](https://codes.ohio.gov/ohio-revised-code/section-4709.073) |
+| BARBEROH-EXF | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8) |
+| BARBEROH-EXP | [Paragraph 1](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-CEH | [Paragraph (B)(1)(a)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-21) |
+| BARBEROH-CEA | [Paragraph (F)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-21) |
+| BARBEROH-HRS | [Division (A)(5)](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-AGE | [Division (A)(2)](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-INS | [Division (A)(2)(a)](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-POL | [Paragraph (B)](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-21); [Section text](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-NAT | [Division (A)(2)](https://codes.ohio.gov/ohio-revised-code/chapter-4709); [Division (A)(1)](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-MED | [Division (H)(1)](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |
+| BARBEROH-DAY | [Section text](https://codes.ohio.gov/ohio-revised-code/chapter-4709) |

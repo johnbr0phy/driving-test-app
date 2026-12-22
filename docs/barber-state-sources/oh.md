@@ -6,12 +6,12 @@ This practice covers the written Barber Theory examination. The separate practic
 
 | Fact | Value | Source |
 |---|---|---|
-| Regulator | Ohio State Cosmetology and Barber Board | https://codes.ohio.gov/ohio-revised-code/section-4709.05 |
+| Regulator | Ohio State Cosmetology and Barber Board | https://codes.ohio.gov/ohio-revised-code/chapter-4709 |
 | Exam name | Barber Theory | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Barber%20Theory%20Testing%20Information%20Packet.pdf |
 | Questions | 100 multiple choice questions | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Barber%20Theory%20Testing%20Information%20Packet.pdf |
 | Time | 90 minutes | https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Barber%20Theory%20Testing%20Information%20Packet.pdf |
-| Passing score | Not stated in the packet; the law leaves it to board rule and no current figure was found | https://codes.ohio.gov/ohio-revised-code/section-4709.05 |
-| Vendor | None named; the board conducts the exam or has it conducted | https://codes.ohio.gov/ohio-revised-code/section-4709.05 |
+| Passing score | Not stated in the packet; the law leaves it to board rule and no current figure was found | https://codes.ohio.gov/ohio-revised-code/chapter-4709 |
+| Vendor | None named; the board conducts the exam or has it conducted | https://codes.ohio.gov/ohio-revised-code/chapter-4709 |
 
 Practice shows raw scores and no pass mark.
 

@@ -4,7 +4,7 @@ All 100 questions are original Tigertest practice material. This state form reus
 
 ## Exam format
 
-The Ohio State Cosmetology and Barber Board writes and gives its own theory exam. No outside vendor is named. The board's [Testing Information Packet (TIP), Cosmetology Theory](https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Cosmetology%20Theory%20Testing%20Information%20Packet.pdf), marked "9/2025 Revision", states 100 multiple choice questions in 90 minutes and gives the share of each subject area. The packet mentions no unscored questions. The board's [exam index](https://cos.ohio.gov/pathway-to-licensure/exams) and [Cosmetology Theory page](https://cos.ohio.gov/pathway-to-licensure/exams/cosmetology-theory) link the packet. Those two pages returned 404 to this build's client, so only the packet PDF was read. [ORC 4713.24](https://codes.ohio.gov/ohio-revised-code/section-4713.24) lets the board develop and administer the examination itself, and [OAC 4713-7-04](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-7) requires the examinations to be approved by the board and consistent with the board-approved curricula. Neither the packet nor OAC Chapter 4713-7 states a numeric pass mark, so practice shows raw scores.
+The Ohio State Cosmetology and Barber Board writes and gives its own theory exam. No outside vendor is named. The board's [Testing Information Packet (TIP), Cosmetology Theory](https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Cosmetology%20Theory%20Testing%20Information%20Packet.pdf), marked "9/2025 Revision", states 100 multiple choice questions in 90 minutes and gives the share of each subject area. The packet mentions no unscored questions. The board's [exam index](https://cos.ohio.gov/pathway-to-licensure/exams) and [Cosmetology Theory page](https://cos.ohio.gov/pathway-to-licensure/exams/cosmetology-theory) link the packet. Those two pages returned 404 to this build's client, so only the packet PDF was read. [ORC 4713.24](https://codes.ohio.gov/ohio-revised-code/chapter-4713) lets the board develop and administer the examination itself, and [OAC 4713-7-04](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-7) requires the examinations to be approved by the board and consistent with the board-approved curricula. Neither the packet nor OAC Chapter 4713-7 states a numeric pass mark, so practice shows raw scores.
 
 | Subject area in packet order | Official share | Practice count |
 | --- | ---: | ---: |
@@ -22,21 +22,11 @@ The shares sum to 100%, so each percentage is the question count. The packet has
 
 - [Ohio Revised Code Chapter 4713](https://codes.ohio.gov/ohio-revised-code/chapter-4713): sections 4713.081 (posting the infection control standards), 4713.14 (prohibited acts), 4713.56 (license display) and 4713.57 (expiration).
 - [Ohio Administrative Code 4713](https://codes.ohio.gov/ohio-administrative-code/4713): rule 4713-1-01 (definitions, appropriate disinfectant), [Chapter 4713-15](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) (sanitation and communicable diseases, rules 03, 04, 05, 07, 09, 10, 11 and 15) and rule 4713-8-03 (standards of practice for a cosmetologist). Rule 4713-15-03, 4713-15-05 and 4713-15-11 are the versions effective January 1, 2026.
-- The evidence file quotes each rule and section at its own page, each read 2026-12-22:
-  - [Ohio Administrative Code rule 4713-1-01, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01)
-  - [Ohio Administrative Code rule 4713-15-03, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03)
-  - [Ohio Administrative Code rule 4713-15-04, effective February 16, 2018](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-04)
-  - [Ohio Administrative Code rule 4713-15-05, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05)
-  - [Ohio Administrative Code rule 4713-15-07, effective February 16, 2018](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07)
-  - [Ohio Administrative Code rule 4713-15-09, effective February 12, 2024](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09)
-  - [Ohio Administrative Code rule 4713-15-10, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10)
-  - [Ohio Administrative Code rule 4713-15-11, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11)
-  - [Ohio Administrative Code rule 4713-15-15, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15)
-  - [Ohio Administrative Code rule 4713-8-03, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-03)
-  - [Ohio Revised Code section 4713.081, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.081)
-  - [Ohio Revised Code section 4713.14, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.14)
-  - [Ohio Revised Code section 4713.56, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.56)
-  - [Ohio Revised Code section 4713.57, effective January 21, 2018](https://codes.ohio.gov/ohio-revised-code/section-4713.57)
+- The evidence file quotes the rules and sections from the full-text chapter pages, each read 2026-12-22:
+  - [Ohio Administrative Code Chapter 4713-1](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1): rule 4713-1-01, effective January 2, 2025.
+  - Ohio Administrative Code Chapter 4713-15, linked above: rules 4713-15-03, 4713-15-05 and 4713-15-11, effective January 1, 2026; 4713-15-04 and 4713-15-07, effective February 16, 2018; 4713-15-09, effective February 12, 2024; 4713-15-10 and 4713-15-15, effective May 30, 2022.
+  - [Ohio Administrative Code Chapter 4713-8](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8): rule 4713-8-03, effective January 2, 2025.
+  - Ohio Revised Code Chapter 4713, linked above: sections 4713.081, 4713.14 and 4713.56, effective October 24, 2024; 4713.57, effective January 21, 2018.
 - Each national item was reused only where its answer holds under these rules. Left out for that reason: the national items on hospital-grade disinfectant for every implement (Ohio requires hospital level only after blood or body fluid contact) and on labeled storage containers (Ohio requires a closed, dustproof cabinet, drawer or container).
 
 ## Technical references

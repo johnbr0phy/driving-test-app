@@ -6,7 +6,7 @@ All 100 questions are original Tigertest material. Of these, 44 adapt [national 
 
 - Ohio State Cosmetology and Barber Board, Testing Information Packet (TIP), Manicure Theory, 9/2025 Revision. https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Manicure%20Theory%20Testing%20Information%20Packet.pdf
 - Ohio State Cosmetology and Barber Board, Manicure Theory exam page. https://cos.ohio.gov/pathway-to-licensure/exams/manicure-theory
-- Ohio Revised Code section 4713.24. The board may write and give its own examination. https://codes.ohio.gov/ohio-revised-code/section-4713.24
+- Ohio Revised Code section 4713.24. The board may write and give its own examination. https://codes.ohio.gov/ohio-revised-code/chapter-4713
 
 The exam has 100 multiple choice questions in 90 minutes. The packet mentions no unscored questions and states no pass mark, so practice shows raw scores. The packet lists "Ohio Revised Code and Ohio Administrative Rules" among its references and places state regulations inside Infection Control. The separate Manicuring Practical is not part of this bank.
 
@@ -22,19 +22,19 @@ The exam has 100 multiple choice questions in 90 minutes. The packet mentions no
 
 Each rule or section was read on codes.ohio.gov on 2026-12-22. The date after each is the effective date shown on the page.
 
-- Ohio Administrative Code rule 4713-1-01, effective January 2, 2025. https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01
-- Ohio Administrative Code rule 4713-1-07, effective February 12, 2024. https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07
-- Ohio Administrative Code rule 4713-15-03, effective January 1, 2026. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03
-- Ohio Administrative Code rule 4713-15-07, effective February 16, 2018. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07
-- Ohio Administrative Code rule 4713-15-10, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10
-- Ohio Administrative Code rule 4713-15-11, effective January 1, 2026. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11
-- Ohio Administrative Code rule 4713-15-13, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-13
-- Ohio Administrative Code rule 4713-15-15, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15
-- Ohio Revised Code section 4713.01, effective April 9, 2025. https://codes.ohio.gov/ohio-revised-code/section-4713.01
-- Ohio Revised Code section 4713.081, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/section-4713.081
-- Ohio Revised Code section 4713.14, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/section-4713.14
-- Ohio Revised Code section 4713.56, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/section-4713.56
-- Ohio Revised Code section 4713.57, effective January 21, 2018. https://codes.ohio.gov/ohio-revised-code/section-4713.57
+- Ohio Administrative Code rule 4713-1-01, effective January 2, 2025. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1
+- Ohio Administrative Code rule 4713-1-07, effective February 12, 2024. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1
+- Ohio Administrative Code rule 4713-15-03, effective January 1, 2026. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Administrative Code rule 4713-15-07, effective February 16, 2018. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Administrative Code rule 4713-15-10, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Administrative Code rule 4713-15-11, effective January 1, 2026. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Administrative Code rule 4713-15-13, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Administrative Code rule 4713-15-15, effective May 30, 2022. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15
+- Ohio Revised Code section 4713.01, effective April 9, 2025. https://codes.ohio.gov/ohio-revised-code/chapter-4713
+- Ohio Revised Code section 4713.081, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/chapter-4713
+- Ohio Revised Code section 4713.14, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/chapter-4713
+- Ohio Revised Code section 4713.56, effective October 24, 2024. https://codes.ohio.gov/ohio-revised-code/chapter-4713
+- Ohio Revised Code section 4713.57, effective January 21, 2018. https://codes.ohio.gov/ohio-revised-code/chapter-4713
 
 ## Technical references
 
@@ -137,7 +137,7 @@ Where published figures differ between sources (paraffin temperature, foot care 
 | NAILOH-TLS-002 | OAC 4713-15-15(A). Equipment manual. |
 | NAILOH-TLS-003 | ED072245 Unit X. Sixty-cycle current. |
 | NAILOH-TLS-004 | ED072245 Unit X. Best conductor. |
-| NAILOH-TLS-005 | National NAIL-TOO-007, reworded. https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01; https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf; https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf; https://dlr.sd.gov/cosmetology/resources/electric_files_handout.pdf |
+| NAILOH-TLS-005 | National NAIL-TOO-007, reworded. https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1; https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf; https://www.barbercosmo.ca.gov/schools/healthsafety_textbook.pdf; https://dlr.sd.gov/cosmetology/resources/electric_files_handout.pdf |
 | NAILOH-SVC-001 | ED072245 Unit VI. Agnail. |
 | NAILOH-SVC-002 | National NAIL-CON-003, reworded to ask the medicine. https://medlineplus.gov/ency/patientinstructions/000292.htm |
 | NAILOH-SVC-003 | NIDDK, Diabetes and Foot Problems. Pumice stone on calluses. |

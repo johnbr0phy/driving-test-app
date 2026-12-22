@@ -4,7 +4,7 @@ All 100 questions are original Tigertest practice material. This state form reus
 
 ## Exam format
 
-The Ohio State Cosmetology and Barber Board writes and gives its own theory exam. No outside vendor is named. The board's [Testing Information Packet (TIP), Esthetics Theory](https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Esthetics%20Theory%20Testing%20Information%20Packet.pdf), marked "9/2025 Revision", states 100 multiple choice questions in 90 minutes and gives the share of each subject area. The packet is one page, mentions no unscored questions and announces no replacement outline. [ORC 4713.24](https://codes.ohio.gov/ohio-revised-code/section-4713.24) lets the board develop and administer the examination itself. Neither the packet nor [OAC Chapter 4713-7](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-7) states a numeric pass mark, so practice shows raw scores.
+The Ohio State Cosmetology and Barber Board writes and gives its own theory exam. No outside vendor is named. The board's [Testing Information Packet (TIP), Esthetics Theory](https://dam.assets.ohio.gov/image/upload/cos.ohio.gov/exams/Esthetics%20Theory%20Testing%20Information%20Packet.pdf), marked "9/2025 Revision", states 100 multiple choice questions in 90 minutes and gives the share of each subject area. The packet is one page, mentions no unscored questions and announces no replacement outline. [ORC 4713.24](https://codes.ohio.gov/ohio-revised-code/chapter-4713) lets the board develop and administer the examination itself. Neither the packet nor [OAC Chapter 4713-7](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-7) states a numeric pass mark, so practice shows raw scores.
 
 | Subject area in packet order | Official share | Practice count | National items | New items | Category |
 | --- | ---: | ---: | ---: | ---: | --- |
@@ -20,23 +20,11 @@ The shares sum to 100%, so each percentage is the question count. The packet has
 
 - [Ohio Revised Code Chapter 4713](https://codes.ohio.gov/ohio-revised-code/chapter-4713): sections 4713.01 (definitions of esthetics and hair removal), 4713.081 (posting the infection control standards), 4713.28 (training hours and age for a practicing license), 4713.56 (license and photo identification) and 4713.57 (expiration).
 - [Ohio Administrative Code 4713](https://codes.ohio.gov/ohio-administrative-code/4713): rule 4713-1-01 (definitions, appropriate disinfectant), rule 4713-1-07 (prohibited acts), rule 4713-8-04 (standards of practice for an esthetician) and [Chapter 4713-15](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15) (sanitation and communicable diseases, rules 03, 05, 07, 09, 10, 11, 13 and 15). Rules 4713-15-03, 4713-15-05 and 4713-15-11 are the versions effective January 1, 2026.
-- The evidence file quotes each rule and section at its own page, each read 2026-12-22:
-  - [Ohio Administrative Code rule 4713-1-01, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-01)
-  - [Ohio Administrative Code rule 4713-1-07, effective February 12, 2024](https://codes.ohio.gov/ohio-administrative-code/rule-4713-1-07)
-  - [Ohio Administrative Code rule 4713-8-04, effective January 2, 2025](https://codes.ohio.gov/ohio-administrative-code/rule-4713-8-04)
-  - [Ohio Administrative Code rule 4713-15-03, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-03)
-  - [Ohio Administrative Code rule 4713-15-05, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-05)
-  - [Ohio Administrative Code rule 4713-15-07, effective February 16, 2018](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-07)
-  - [Ohio Administrative Code rule 4713-15-09, effective February 12, 2024](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-09)
-  - [Ohio Administrative Code rule 4713-15-10, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-10)
-  - [Ohio Administrative Code rule 4713-15-11, effective January 1, 2026](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-11)
-  - [Ohio Administrative Code rule 4713-15-13, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-13)
-  - [Ohio Administrative Code rule 4713-15-15, effective May 30, 2022](https://codes.ohio.gov/ohio-administrative-code/rule-4713-15-15)
-  - [Ohio Revised Code section 4713.01, effective April 9, 2025](https://codes.ohio.gov/ohio-revised-code/section-4713.01)
-  - [Ohio Revised Code section 4713.081, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.081)
-  - [Ohio Revised Code section 4713.28, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.28)
-  - [Ohio Revised Code section 4713.56, effective October 24, 2024](https://codes.ohio.gov/ohio-revised-code/section-4713.56)
-  - [Ohio Revised Code section 4713.57, effective January 21, 2018](https://codes.ohio.gov/ohio-revised-code/section-4713.57)
+- The evidence file quotes each rule and section from its chapter page, each read 2026-12-22:
+  - [Ohio Administrative Code Chapter 4713-1](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-1): rules 4713-1-01 (effective January 2, 2025), 4713-1-07 (effective February 12, 2024)
+  - [Ohio Administrative Code Chapter 4713-8](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-8): rule 4713-8-04 (effective January 2, 2025)
+  - [Ohio Administrative Code Chapter 4713-15](https://codes.ohio.gov/ohio-administrative-code/chapter-4713-15): rules 4713-15-03 (effective January 1, 2026), 4713-15-05 (effective January 1, 2026), 4713-15-07 (effective February 16, 2018), 4713-15-09 (effective February 12, 2024), 4713-15-10 (effective May 30, 2022), 4713-15-11 (effective January 1, 2026), 4713-15-13 (effective May 30, 2022), 4713-15-15 (effective May 30, 2022)
+  - [Ohio Revised Code Chapter 4713](https://codes.ohio.gov/ohio-revised-code/chapter-4713): sections 4713.01 (effective April 9, 2025), 4713.081 (effective October 24, 2024), 4713.28 (effective October 24, 2024), 4713.56 (effective October 24, 2024), 4713.57 (effective January 21, 2018)
 - Each national item was reused only where its answer holds under these rules. Left out for that reason: the national items on labeling a decanted product and on cleaning a pencil liner by sharpening, which Ohio's own implement rules cover differently, and the national item on laser hair removal, which is outside Ohio esthetics.
 
 ## Technical references

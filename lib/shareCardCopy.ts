@@ -1,5 +1,4 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
-  personallines: { description: "Homeowners, personal auto, dwelling, flood and umbrella questions for the personal lines producer exam." },
   praxis5205: { description: "Practice the five selected-response areas of Praxis Teaching Reading: Elementary (5205) with classroom examples and explanations." },
   soap: { title: "SOA Exam P Probability Practice Test", description: "Practice with 120 original problems on probability, random variables and insurance payments. Each answer comes with an explanation." },
   onmortgage: { description: "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics." },

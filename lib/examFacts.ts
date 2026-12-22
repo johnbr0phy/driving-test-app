@@ -45,17 +45,6 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
-  personallines: {
-    answer:
-      "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
-    rows: [
-      { label: "Questions", value: "Varies by state; 100 in Ohio, Indiana and Alabama" },
-      { label: "Time", value: "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana" },
-      { label: "Pass mark", value: "Set by each state; 70% in Ohio and Alabama" },
-    ],
-    basedOn: "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
-    source: { name: "PSI: Ohio Insurance License Examination bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/5493" },
-  },
   phcpa: {
     answer:
       "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",

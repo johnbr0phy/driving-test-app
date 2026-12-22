@@ -11569,6 +11569,48 @@
     --brand-gradient-to: 133 40% 96%;
   }
 
+  /* Ontario real estate salesperson theme: deep plum, apart from BC's sea green */
+  [data-theme="careco"] {
+    --brand: 300 55% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 300 40% 96%;
+    --brand-hover: 300 55% 5%;
+    --brand-dark: 300 55% 5%;
+    --brand-darker: 300 50% 4%;
+    --brand-muted: 300 30% 68%;
+    --brand-border: 300 30% 80%;
+    --brand-border-light: 300 25% 90%;
+    --brand-gradient-to: 290 40% 96%;
+  }
+
+  /* Hungarian state hunting exam (vadászvizsga) theme: dark loden green */
+  [data-theme="huvadasz"] {
+    --brand: 90 10% 16%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 90 40% 96%;
+    --brand-hover: 90 10% 12%;
+    --brand-dark: 90 10% 10%;
+    --brand-darker: 90 5% 7%;
+    --brand-muted: 90 30% 68%;
+    --brand-border: 90 30% 80%;
+    --brand-border-light: 90 25% 90%;
+    --brand-gradient-to: 80 40% 96%;
+  }
+
+  /* CBSPD CFER theme: deep endoscopy blue ink */
+  [data-theme="cfer"] {
+    --brand: 201 85% 8%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 201 40% 96%;
+    --brand-hover: 201 85% 5%;
+    --brand-dark: 201 85% 5%;
+    --brand-darker: 201 80% 4%;
+    --brand-muted: 201 30% 68%;
+    --brand-border: 201 30% 80%;
+    --brand-border-light: 201 25% 90%;
+    --brand-gradient-to: 191 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11615,6 +11657,42 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="cfer"] {
+    --brand: 201 85% 38.6%;
+    --brand-hover: 201 85% 30.6%;
+    --brand-light: 201 40% 13%;
+    --brand-gradient-to: 191 40% 11%;
+    --brand-border-light: 201 25% 24%;
+    --brand-border: 201 30% 34%;
+    --brand-muted: 201 30% 45%;
+    --brand-dark: 201 85% 65%;
+    --brand-darker: 201 80% 78%;
+  }
+
+  .dark [data-theme="huvadasz"] {
+    --brand: 90 10% 43%;
+    --brand-hover: 90 10% 35%;
+    --brand-light: 90 40% 13%;
+    --brand-gradient-to: 80 40% 11%;
+    --brand-border-light: 90 25% 24%;
+    --brand-border: 90 30% 34%;
+    --brand-muted: 90 30% 45%;
+    --brand-dark: 90 10% 65%;
+    --brand-darker: 90 5% 78%;
+  }
+
+  .dark [data-theme="careco"] {
+    --brand: 300 55% 48.5%;
+    --brand-hover: 300 55% 40.5%;
+    --brand-light: 300 40% 13%;
+    --brand-gradient-to: 290 40% 11%;
+    --brand-border-light: 300 25% 24%;
+    --brand-border: 300 30% 34%;
+    --brand-muted: 300 30% 45%;
+    --brand-dark: 300 55% 65%;
+    --brand-darker: 300 50% 78%;
   }
 
   .dark [data-theme="onmortgage"] {

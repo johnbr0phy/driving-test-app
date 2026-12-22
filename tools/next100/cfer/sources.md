@@ -96,13 +96,6 @@ commercial review book or prep site.
   https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol8/pdf/CFR-2024-title21-vol8-sec803-30.pdf
   A user facility reports a device-related death to FDA and the manufacturer, and a serious
   injury to the manufacturer, within 10 work days.
-- FDA, Mandatory Reporting Requirements: Manufacturers, Importers and Device User Facilities,
-  fetched 2026-12-21:
-  https://www.fda.gov/medical-devices/postmarket-requirements-devices/mandatory-reporting-requirements-manufacturers-importers-and-device-user-facilities
-  A user facility need not report malfunctions but may do so voluntarily through MedWatch.
-- FDA, Infections Associated with Reprocessed Duodenoscopes, fetched 2026-12-21:
-  https://www.fda.gov/medical-devices/reprocessing-reusable-medical-devices/infections-associated-reprocessed-duodenoscopes
-  What ERCP is and the path the duodenoscope takes; why duodenoscopes are hard to reprocess.
 - ASGE Technology Committee, status evaluation report on single-use duodenoscopes and
   duodenoscopes with disposable end caps (Gastrointestinal Endoscopy), fetched 2026-12-21:
   https://www.asge.org/docs/default-source/default-document-library/piis0016510720351129.pdf
@@ -157,6 +150,44 @@ The fact gate later the same day (2026-12-21) cut F191, F192 and F195, then F194
 sense or off level. They were dropped without replacement: the topic keeps 3 facts (F150, F152,
 F193) and check_facts still passes.
 
+## Third run (2026-12-22): owner page checked again
+
+- https://www.cbspd.net/gi-scope/ fetched 2026-12-22: still offered, no retirement or replacement
+  notice, 2027 exam dates listed (next February 1 to 6, 2027), 120 questions with 20 unscored,
+  and it still links the 2026 bulletin (GI-Scope-CB-wo-App-Master-2026-A.pdf) this bank follows.
+- The deferral was about question options only, so no fact was added or changed. Every quote was
+  matched against its page again the same day.
+- Three topics have no unused-fact margin: inspection and cleaning verification (3 facts, min 6),
+  training and competency records (3, min 6), compliance and reporting of breaches (5, min 10).
+  Rewrite a failing question there; it cannot be swapped for one on another fact.
+
+## Read fixes (2026-12-22)
+
+- F138 now also carries the guideline's "ideally simultaneously" for drying air, from the passage
+  already quoted in its evidence. F003 and F052 came into use; F171 went out of use.
+
+- Third read: F112, F126 and F064 went out of use (their questions could be answered by common
+  sense), and F116, F143 and F049 now carry a second question each. The wrong choices of the F186
+  question rest on the EEOC Harassment page's own definition, seen again in a search on 2026-12-22:
+  harassment is unwelcome conduct based on a protected trait, judged by how offensive it is.
+
+- Fourth read (2026-12-22): the F133 question went out of use (giveaway in two reads) and F123 now
+  carries a second question. Its reason, that purging "preserves the concentration and volume of the
+  chemical", was read again in the SGNA 2018 standard, step 6A.e, the same day and added to EVIDENCE.
+  The EEOC facts (F183 to F186) were asked anew; the professional behavior topic has one unused
+  approved fact left (F187), so a further giveaway there needs new facts through the fact gate.
+
+- Fifth read (2026-12-22): the second F123 question (why channels are purged) was a giveaway and was
+  replaced by one on F125 (disinfection should be done in an automated reprocessor). The F185
+  question now asks whether a single incident can be illegal harassment.
+
+- Sixth read (2026-12-22): the F185 question was still a giveaway. It now asks how many of a manager's
+  four reasons for rejecting a complaint are valid, resting on F185 with F183 and F186.
+
+- Tenth read (2026-12-22): the F023 question (malfunction reports) rested only on an FDA web page that
+  answers 404 to the source check. F023 and both FDA web pages were removed. CFER-RUL-022 now asks
+  which events go to the manufacturer, from 21 CFR 803.30(a)(1) and (a)(2) (F021 and F022).
+
 ## Could not be confirmed, so not used
 
 - CDC (cdc.gov and stacks.cdc.gov), OSHA (osha.gov), HHS (hhs.gov), the Joint Commission and AHRQ
@@ -170,7 +201,7 @@ F193) and check_facts still passes.
   no free official source read. No facts.
 - Endoscope anatomy in detail (insertion tube layers, angulation wires, light guide): the ASGE
   2011 "GI endoscopes" report returned 404 for the checker. Scope facts are limited to what the
-  SGNA standard, the multisociety guideline, the ASGE duodenoscope report and FDA state.
+  SGNA standard, the multisociety guideline and the ASGE duodenoscope report state.
 - Public Health Agency of Canada endoscope guideline: timed out twice. Not used.
 - AAMI ST91 and ST58, the AORN guideline, the CBSPD study guide and The Basics of Flexible
   Endoscope Reprocessing are sold, and were not read. Nothing is attributed to them.

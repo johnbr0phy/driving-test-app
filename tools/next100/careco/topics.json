@@ -1,195 +1,230 @@
 {
- "_": "Topic plan for careco (2026-12-12). RECO and Humber publish course and module titles but no weights, so these topics are Tigertest's own spread of the shared legal and practice content the sources in sources.md cover. group is the category segment; targets sum to each category's pool. Rebalanced 2026-12-12 after the fact gate: trust records and reconciliation and condo governance dropped (no salesperson-level facts left); targets resized to the new pools (TRU 12, ETH 24, LND 24) and kept at or under two questions per fact. Rebalanced again 2026-12-12 after gate round 2: trust pool 8 (2 per test) and condominium pool 24 (6 per test); new advertising, self-represented party, disclosure, sale of a business and Bank Act facts placed in existing topics.",
+ "_": "Topic plan for careco, rebuilt 2026-12-22 on RECO's Learner Exam Handbook v1.2 (December 2025). The handbook lists what Exams 1 to 4 cover but no weights, so the split is Tigertest's own. New against the 2026-12-12 plan: residential leasing (Exam 3) and commercial leases with income valuation (Exam 4) are groups of their own, trust money sits with agreements, and the client and representation group went from 6 to 5 per test. That group's shortfall (14 facts, 15 needed) deferred the exam on December 12; it now has 29 facts for a pool of 20. The sale of a business is left out: no official page the evidence checker can read states its rules. group is the category segment; targets sum to each category's pool. Every category has more facts than its pool.",
  "caseShareMin": 0,
  "topics": [
   {
-   "name": "employment and remuneration",
+   "name": "employment and pay",
    "group": "REG",
-   "target": 7,
-   "min": 5,
-   "max": 8
+   "target": 4,
+   "min": 2,
+   "max": 6
   },
   {
-   "name": "registration and education",
+   "name": "registration",
+   "group": "REG",
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "advertising",
    "group": "REG",
    "target": 8,
    "min": 6,
    "max": 10
   },
   {
-   "name": "advertising and names",
-   "group": "REG",
-   "target": 9,
-   "min": 7,
-   "max": 11
-  },
-  {
-   "name": "access, offices and certificates",
+   "name": "access to a property",
    "group": "REG",
    "target": 4,
    "min": 2,
-   "max": 4
+   "max": 6
   },
   {
    "name": "Code of Ethics duties",
    "group": "ETH",
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "target": 5,
+   "min": 3,
+   "max": 7
   },
   {
    "name": "registrant's own interest",
    "group": "ETH",
-   "target": 8,
-   "min": 6,
-   "max": 10
+   "target": 7,
+   "min": 5,
+   "max": 9
   },
   {
-   "name": "inducements and benefits",
+   "name": "financial benefits and third parties",
    "group": "ETH",
-   "target": 6,
-   "min": 4,
-   "max": 8
+   "target": 4,
+   "min": 2,
+   "max": 6
   },
   {
    "name": "clients and self-represented parties",
    "group": "REP",
-   "target": 7,
-   "min": 5,
+   "target": 6,
+   "min": 4,
    "max": 8
   },
   {
    "name": "information guide and disclosure form",
    "group": "REP",
-   "target": 5,
-   "min": 3,
-   "max": 6
-  },
-  {
-   "name": "multiple and designated representation",
-   "group": "REP",
-   "target": 12,
-   "min": 10,
-   "max": 14
-  },
-  {
-   "name": "material facts and seller disclosure",
-   "group": "DIS",
-   "target": 8,
-   "min": 6,
-   "max": 10
-  },
-  {
-   "name": "presenting offers",
-   "group": "DIS",
-   "target": 7,
-   "min": 5,
-   "max": 8
-  },
-  {
-   "name": "competing offers",
-   "group": "DIS",
-   "target": 7,
-   "min": 5,
-   "max": 8
-  },
-  {
-   "name": "sale of a business",
-   "group": "DIS",
-   "target": 6,
-   "min": 4,
-   "max": 8
-  },
-  {
-   "name": "representation agreement contents",
-   "group": "AGR",
-   "target": 6,
-   "min": 4,
-   "max": 8
-  },
-  {
-   "name": "putting agreements in writing",
-   "group": "AGR",
    "target": 4,
    "min": 2,
    "max": 6
   },
   {
-   "name": "remuneration rules",
-   "group": "AGR",
-   "target": 10,
-   "min": 8,
-   "max": 12
-  },
-  {
-   "name": "trust account set-up",
-   "group": "TRU",
-   "target": 3,
-   "min": 2,
-   "max": 4
-  },
-  {
-   "name": "handling deposits",
-   "group": "TRU",
-   "target": 5,
-   "min": 4,
-   "max": 6
-  },
-  {
-   "name": "land titles: interests off the register",
-   "group": "LND",
-   "target": 9,
-   "min": 7,
-   "max": 11
-  },
-  {
-   "name": "land titles: possession and fraud",
-   "group": "LND",
+   "name": "multiple representation",
+   "group": "REP",
    "target": 6,
    "min": 4,
    "max": 8
   },
   {
-   "name": "condominium ownership",
-   "group": "LND",
+   "name": "designated representation",
+   "group": "REP",
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "material facts and defects",
+   "group": "DIS",
    "target": 9,
    "min": 7,
    "max": 11
   },
   {
-   "name": "status certificates",
-   "group": "CON",
-   "target": 5,
-   "min": 3,
+   "name": "presenting offers",
+   "group": "DIS",
+   "target": 4,
+   "min": 2,
    "max": 6
   },
   {
-   "name": "new condo purchases",
-   "group": "CON",
+   "name": "competing and pre-emptive offers",
+   "group": "DIS",
    "target": 11,
    "min": 9,
    "max": 13
   },
   {
-   "name": "common expenses, liens and reserves",
+   "name": "representation agreements",
+   "group": "AGR",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "remuneration and trust money",
+   "group": "AGR",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "expiry, holdover and termination",
+   "group": "AGR",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "land titles registration",
+   "group": "LND",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "matrimonial and family home",
+   "group": "LND",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "planning and severance",
+   "group": "LND",
+   "target": 12,
+   "min": 10,
+   "max": 14
+  },
+  {
+   "name": "new condominiums",
+   "group": "CON",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "condominium ownership",
+   "group": "CON",
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "status certificates and common expenses",
    "group": "CON",
    "target": 8,
    "min": 6,
    "max": 10
   },
   {
-   "name": "Interest Act rules",
-   "group": "FIN",
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "name": "tenancy agreements and deposits",
+   "group": "LEA",
+   "target": 5,
+   "min": 3,
+   "max": 7
   },
   {
-   "name": "mortgage and condo calculations",
+   "name": "rent rules",
+   "group": "LEA",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "entry and showings",
+   "group": "LEA",
+   "target": 3,
+   "min": 2,
+   "max": 5
+  },
+  {
+   "name": "ending or transferring a tenancy",
+   "group": "LEA",
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "commercial lease terms",
+   "group": "COM",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "unpaid commercial rent",
+   "group": "COM",
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "income valuation",
+   "group": "COM",
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "mortgage financing",
    "group": "FIN",
-   "target": 10,
-   "min": 8,
-   "max": 12
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "money laundering and tax rules",
+   "group": "FIN",
+   "target": 8,
+   "min": 6,
+   "max": 10
   }
  ]
 }

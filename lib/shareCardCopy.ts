@@ -1,4 +1,6 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  huvadasz: { title: "Hungarian State Hunting Exam", description: "Practise hunting law and seasons, weapons, hunting safety, species and game handling in Hungarian for the written vadászvizsga." },
+  careco: { description: "Practice for the Ontario real estate salesperson course exams: TRESA, the Code of Ethics, offers, land titles, condos and leasing." },
   onmortgage: { description: "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics." },
   uscgoiler: { description: "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules." },
   uscgab: { description: "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules." },

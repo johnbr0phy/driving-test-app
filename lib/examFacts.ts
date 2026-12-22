@@ -45,6 +45,48 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cfer: {
+    answer:
+      "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",
+    rows: [
+      { label: "Questions", value: "100 scored multiple choice, plus 20 unscored pretest" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Scaled score of 70" },
+      { label: "Delivery", value: "Computer, at PSI test centers" },
+    ],
+    basedOn: "the CBSPD GI Scope Candidate Bulletin (2026 Version) and the CBSPD GI Scope exam page, checked December 2026",
+    source: { name: "CBSPD: GI Scope (C.F.E.R.) exam", url: "https://www.cbspd.net/gi-scope/" },
+  },
+  huvadasz: {
+    answer:
+      "A first Hungarian hunting card (vadászjegy) needs a passed state hunting exam after a course of at least 100 hours, finished within two years before the exam. The exam is run by the territorial organisations of the Országos Magyar Vadászkamara. The practical part comes first: three rifle shots at 50 m with at least 21 ring points and a skeet round of 15 targets with at least 6 hits. The theory part follows: a written test of 50 multiple-choice questions in 50 minutes, passed with at least 40 right, a written task naming the seasons of 10 huntable species (at least 9 right), and an oral part with 15 species and trophy pictures and one drawn topic. A failed theory part can be retaken twice within a year. Candidates must be at least 16.",
+    rows: [
+      { label: "Run by", value: "Országos Magyar Vadászkamara territorial organisations" },
+      { label: "Course", value: "At least 100 hours, within 2 years before the exam" },
+      { label: "Written test", value: "50 multiple-choice questions in 50 minutes" },
+      { label: "Pass mark", value: "At least 40 correct answers" },
+      { label: "Also in the theory part", value: "Seasons of 10 species in writing, oral part" },
+      { label: "Language", value: "Hungarian" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in Hungarian, 40 to pass" },
+    ],
+    basedOn: "19/2022. (VII. 29.) AM rendelet on the hunting exam, the hunting act (1996. évi LV. törvény) and its implementing decree 79/2004. (V. 4.) FVM rendelet, checked December 2026",
+    source: { name: "Nemzeti Jogszabálytár: 19/2022. (VII. 29.) AM rendelet (in Hungarian)", url: "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R" },
+  },
+  careco: {
+    answer:
+      "To register as a real estate salesperson in Ontario you first pass six RECO exams: four course exams and two simulation exams. Exam 1 has 75 multiple-choice questions in 2 hours, and Exams 2, 3 and 4 have 115 each in 3 hours. Results are pass or fail, and RECO does not publish the pass mark.",
+    rows: [
+      { label: "Exam 1", value: "75 multiple-choice questions, 2 hours" },
+      { label: "Exams 2, 3 and 4", value: "115 multiple-choice questions each, 3 hours each" },
+      { label: "Simulation exams", value: "50 and 46 case questions, 3 hours each" },
+      { label: "Result", value: "Pass or fail, no numeric score" },
+      { label: "Second attempt", value: "One can be bought; after a second failure you repeat the course" },
+      { label: "Deadline", value: "24 months to finish pre-registration, then one year to apply" },
+      { label: "Run by", value: "Meazure Learning for RECO" },
+    ],
+    basedOn: "the RECO Learner Exam Handbook, version 1.2 (December 2025), and RECO's Examinations and Becoming a real estate agent pages, checked December 2026",
+    source: { name: "RECO: Examinations", url: "https://www.reco.on.ca/learners/examinations" },
+  },
   onmortgage: {
     answer:
       "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",

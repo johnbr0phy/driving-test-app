@@ -1,0 +1,2608 @@
+{
+  "author": "builder-careco",
+  "novice": "novice-careco",
+  "choices": "choices-careco",
+  "reviewer": "reader-careco",
+  "items": {
+    "ONRE-REG-001": {
+      "revision": "e222ca240094fc51a979f6173912930d5e69c212ab267e8700ab175d2470fb4e",
+      "novice": "knowledge",
+      "rule": "Must know whose consent is needed to advertise a sale without price after closing.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "1": "Keeps using the rule that applies before closing",
+        "2": "Thinks the other brokerage gives consent for its client",
+        "3": "Applies the rule for ads that show the price"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-002": {
+      "revision": "edaa2c17b958b9b97a8e38316516c01d3ba973e037180e1e6af9b39452a29eea",
+      "novice": "knowledge",
+      "rule": "Need to know the reinstatement window before an assessment is required.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a one-year limit for returning without assessment",
+        "2": "Uses the 60-day point that triggers a record check",
+        "3": "Overestimates how long the original education stays current"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-003": {
+      "revision": "d9d6d2cb38e8c4152ca62cb127cdd4cf14bb16b6652818c94d4a33be502966e1",
+      "novice": "knowledge",
+      "rule": "Need to know the five or ten day period and what it runs from.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Has the right starting point but remembers ten days instead of five",
+        "1": "Has five days but counts from the day the notice was handed in",
+        "3": "Gets both the number of days and the starting event wrong"
+      },
+      "defence": "The options cross two periods with two starting events, so the reader has to know both five days and that it runs from the effective date."
+    },
+    "ONRE-REG-004": {
+      "revision": "1760834f2356c6024b0c889a6efb1316fb957eed48c90afe2e118b0213755f9e",
+      "novice": "knowledge",
+      "rule": "Need to know each agent must use their own issued access and may not let another in with the open lockbox; 'code already held' is a guess that still rests on that rule.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a direct handover between agents is a harmless courtesy",
+        "1": "Thinks agents may share the code with each other",
+        "2": "Assumes access is arranged through keys at the listing office"
+      },
+      "defence": "Needs the ban on handing keys to the next agent; the handover is the everyday shortcut and looks sensible."
+    },
+    "ONRE-REG-005": {
+      "revision": "6d8cdc880217cb4a9e79d004feda5c091179dac9d7d18c92a408664e1cc82112",
+      "novice": "knowledge",
+      "rule": "Need to know the cooperating salesperson is paid only by their own brokerage, which a beginner may not separate from the listing brokerage that shares the commission.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks whoever hands out the shared commission pays every agent involved",
+        "2": "Assumes the closing lawyer pays the agents out of the sale proceeds",
+        "3": "Thinks the client who hired the agent pays that agent personally"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-006": {
+      "revision": "f569a287affe49ffb3358604a102a85ed487a19f599af3a8c2d12eaa3a7cd8b2",
+      "novice": "knowledge",
+      "rule": "Need to know a salesperson may be paid only through the employing brokerage; this is the standard rule and a beginner may guess it but needs to know it.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes money that passes through a lawyer at closing is always proper",
+        "2": "Thinks the client's written agreement lifts the ban on direct payment",
+        "3": "Confuses a report to the regulator with permission to take the money"
+      },
+      "defence": "Two options offer plausible safeguards for a direct gift; the reader has to know that the ban on outside payment covers a voluntary bonus and has no exception."
+    },
+    "ONRE-REG-007": {
+      "revision": "c23035d2ff118d0e5a987c206892233778bf354a1b3d114c27387235a149d84c",
+      "novice": "knowledge",
+      "rule": "Need to know who files a salesperson transfer with RECO.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the termination process, which the old brokerage files",
+        "1": "Thinks agents file their own transfer through MyWeb",
+        "3": "Thinks both brokerages must sign off on one filing"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-008": {
+      "revision": "7e0d6e479b956f9192312e07af1a5548b061aafbc5fdb6470d5c2fd830fb7468",
+      "novice": "knowledge",
+      "rule": "Need to know the RECO deadline for reporting a change of address.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the period with other ten-day rules in Ontario",
+        "1": "Thinks the agent gets about two weeks to update records",
+        "2": "Assumes a month, as with many change of address rules"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-009": {
+      "revision": "2030658b814e214d30d6f6fe797f17f2c378c5078955b573574868fec7d24e1f",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for a renewal application relative to the expiry date.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes RECO needs a month of processing time beforehand",
+        "2": "Uses an early filing window as if it were the deadline",
+        "3": "Assumes there is a grace period after expiry"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-010": {
+      "revision": "2a67a5800122a1ea40a9fefd58c718ebf77be292011a755b85b5ad23953525be",
+      "novice": "knowledge",
+      "rule": "Need to know which program must be completed before the first renewal.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks agents must move up to broker after two years",
+        "2": "Thinks practical skills are tested again at renewal",
+        "3": "Confuses renewal with returning after a long termination"
+      },
+      "defence": "Needs the name and timing of the program; the equivalency assessment is a real RECO requirement for a different case."
+    },
+    "ONRE-REG-011": {
+      "revision": "077eff76b1e0485df9dabd6b428ff38893c7ecf0470dd15347f9641c0ece1c84",
+      "novice": "knowledge",
+      "rule": "Need to know whose consent a buyer's brokerage needs before closing; seller, listing brokerage and buyer are all plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks each brokerage needs the consent of its own client",
+        "1": "Thinks the two brokerages clear advertising between themselves",
+        "3": "Applies the rule for ads that show the price"
+      },
+      "defence": "The buyer's brokerage placing the ad points to the buyer; the reader has to know that before closing the seller is the one who consents."
+    },
+    "ONRE-REG-012": {
+      "revision": "c6656de305f6d2cfc636d7c3b12a949e471e0aed42f10334efcff36080ddff94",
+      "novice": "knowledge",
+      "rule": "Need to know the buyer's consent is also required to publish price; a beginner could guess the buyer as the other party, but brokerage or no one remain candidates.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the buyer's brokerage speaks for the buyer on this",
+        "1": "Thinks the lender has a say in showing the financed price",
+        "2": "Thinks the price is the seller's alone to reveal"
+      },
+      "defence": "The seller's agreement looks sufficient for her own sale; the reader has to know that showing the price also needs the buyer."
+    },
+    "ONRE-REG-013": {
+      "revision": "b4d5918d71595dbd1ddb87fc67feb86d196b93e287fd51f41fd8f6e0cdf5cb51",
+      "novice": "knowledge",
+      "rule": "One must know what a pre-closing sold ad may show (bare sold, photo, closing date) with only the seller's consent and which details also need the buyer's consent.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a buyer's brokerage always needs its own client's consent too",
+        "2": "Thinks adding a photo of the home calls for further consent",
+        "3": "Thinks only the price counts as a term of the deal"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-014": {
+      "revision": "bbbf277854cb929fb11b60821e36ee7f6068581bb133a40c3b47af6cc6028dad",
+      "novice": "knowledge",
+      "rule": "Must know whether trading may continue past expiry depends on RECO receiving the fee as well as the application and documents by June 30, and that no earlier deadline such as May 31 applies.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the application date alone preserves the registration",
+        "2": "Thinks completing the file late restores the right to trade",
+        "3": "Invents a filing deadline one month before expiry"
+      },
+      "defence": "Both a yes and a no have two reasons; the learner needs to know the fee must also arrive before expiry."
+    },
+    "ONRE-REG-015": {
+      "revision": "936d18517961451a76d2b8b8f27484437f5fc283bc5fc0bfddfab9c2ea04a1a0",
+      "novice": "knowledge",
+      "rule": "Must know REALTOR is a CREA trademark tied to CREA membership rather than RECO registration.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats REALTOR as a synonym for any registered real estate agent",
+        "1": "Thinks the brokerage's control over advertising covers who may use the title",
+        "3": "Assumes the title is a seniority mark earned with years in practice"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-016": {
+      "revision": "5cfda0efa675ffb6ab662faee70eeba2c0d07873da04c235bb30229a6356b501",
+      "novice": "knowledge",
+      "rule": "Need to know advertising must use the name as registered with RECO; a test-wise reader may pick it from the stem's mention of registration, but that is the rule itself.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the passport's legal name overrides the registration",
+        "1": "Thinks an initial is a safe neutral form of the name",
+        "2": "Thinks showing both names together satisfies the rule"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-017": {
+      "revision": "b96d06668a2fb28f87e5bdea9c63e2a34e153c2e94877237cf61cab31e5f6d98",
+      "novice": "knowledge",
+      "rule": "Must know a personal real estate corporation is not a registrant and cannot advertise that it trades.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Applies the brokerage-name rule for agents' advertising to the corporation",
+        "2": "Thinks identifying the registered owner cures the problem",
+        "3": "Thinks the brokerage can authorise what the rules forbid"
+      },
+      "defence": "Needs to know the corporation is unregistered and banned from advertising; conditions like naming the brokerage are normal advertising rules."
+    },
+    "ONRE-REG-018": {
+      "revision": "ea52ade479e2da3a2bbf762a657aee7133efaf1a0c2b6bcc9aedb9698540577a",
+      "novice": "knowledge",
+      "rule": "Need to know that each lockbox entry needs its own seller written consent or what RECO requires for a return visit.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses an accompanied return visit with unaccompanied access",
+        "2": "Thinks having the lockbox code means having permission",
+        "3": "Thinks notice to the seller is enough without approval"
+      },
+      "defence": ""
+    },
+    "ONRE-REG-019": {
+      "revision": "be73de9aaf6eb2f3989405c1b34ab795ed47c5a41d13bfcdced5c5306c74aa69",
+      "novice": "knowledge",
+      "rule": "Need to know the seller's written consent is what permits unaccompanied entry; the seller is a natural guess for consent to enter the home, being the owner, and the others are agents.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the buyer's own agent can vouch for a client visiting alone",
+        "1": "Assumes the listing agent who controls the lockbox can approve it alone",
+        "3": "Assumes the brokerage's senior broker signs off on exceptions"
+      },
+      "defence": "All four people have some role in showings; the choice needs the rule that unaccompanied access rests on the seller's own written consent."
+    },
+    "ONRE-REG-020": {
+      "revision": "95099edabcf363bfd615a21b8fae8c09941c398e1904f28df289a77e852dae84",
+      "novice": "knowledge",
+      "rule": "Need to know a registrant must accompany visitors unless the seller agrees otherwise.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the owner being at home replaces the need for an agent",
+        "1": "Thinks the buyer who hired the contractor can supervise him",
+        "2": "Assumes a second worker as a witness is enough protection"
+      },
+      "defence": ""
+    },
+    "ONRE-ETH-001": {
+      "revision": "1050b39a98cf1247ede4e320fa00fc46b97970ddab792a82fcdec77367898e3c",
+      "novice": "knowledge",
+      "rule": "Need to know the exception requires the other agent's written consent; the agent's consent is a sensible guess but buyer consent is equally tempting.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Believes the client can waive the rule that protects the relationship",
+        "2": "Thinks the rule only stops the agent from starting the conversation",
+        "3": "Assumes urgency allows direct contact when the other agent is away"
+      },
+      "defence": "Consent from the buyer looks just as natural as consent from the agent; the reader must know whose written consent the rule names."
+    },
+    "ONRE-ETH-002": {
+      "revision": "96f2ad15f728b7f45da4647fa72c03a04f18074355a2d4e47f871f95a5d534b5",
+      "novice": "knowledge",
+      "rule": "Need to know the required step is a written acknowledgement rather than a waiver, release or consent.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses acknowledging the notice with giving permission for the trade",
+        "2": "Imports the independent legal advice waiver used in other conflicts",
+        "3": "Thinks the agent must be protected from claims before buying"
+      },
+      "defence": "All four are signed papers a cautious buyer might want; the reader has to know the step asks only for acknowledgement that the notice was received."
+    },
+    "ONRE-ETH-003": {
+      "revision": "72532bd6b912a9346de81e0f82468365f9439b333c430059c9baff39b0bcebb8",
+      "novice": "knowledge",
+      "rule": "One has to know the deadline Ontario sets for disclosing a related person's interest in the property; before an offer is made, before acceptance and before closing all look defensible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes it is enough for the buyer to know before the contract binds, so acceptance is the cut-off",
+        "1": "Believes the buyer can still walk away during the conditional period, so disclosure then is in time",
+        "3": "Treats it like a title or closing matter that only has to be cleared before ownership transfers"
+      },
+      "defence": "All four options are real milestones in a sale. The reader has to know that TRESA disclosure of a relative's interest is tied to the making of an offer rather than to acceptance, when the parties become bound."
+    },
+    "ONRE-ETH-004": {
+      "revision": "c5bfb1053c359029f2238889e5d051437790ff6f91dfa034f185684dd2edc843",
+      "novice": "knowledge",
+      "rule": "Need to know the recipients of a property interest disclosure; RECO pairs may be doubted but seller alone versus offerors needs the rule.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes conflicts have to be reported to the regulator as well as the client",
+        "1": "Forgets the seller client and adds the regulator in her place",
+        "2": "Thinks the duty is owed only to the agent's own client"
+      },
+      "defence": "The options mix clients, offerors and the regulator; the reader needs to know that the duty reaches beyond the client but not to RECO."
+    },
+    "ONRE-ETH-005": {
+      "revision": "65151adc31ed5904a6a52248b5b9133eeae131d34fd2033fb2a32e39fe0d7e8d",
+      "novice": "knowledge",
+      "rule": "Need to know whether Bulletin 1.1 bars opinions to a self-represented party even with seller consent.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the seller client can authorize advice to the other side",
+        "2": "Thinks a written request from the buyer makes the advice proper",
+        "3": "Thinks the signed disclosure form opens the door to giving advice"
+      },
+      "defence": "Each other option attaches a believable permission; the reader has to know that the ban on opinions to a self-represented party has no such exception."
+    },
+    "ONRE-ETH-006": {
+      "revision": "6f4278bc855f1db591dd7eb11f873bc0ffbf953c7ad48f9d9d02d5d82a2aa84d",
+      "novice": "knowledge",
+      "rule": "Need to know the agent may not advise whether the client should continue using the services; the others are factual disclosures, so a test-wise reader could spot the advice question, but it needs the conflict rule.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks admitting when it was learned is off limits",
+        "2": "Thinks the other party's involvement must stay secret",
+        "3": "Thinks describing the consent step counts as advice"
+      },
+      "defence": "Needs the line between disclosing facts and advising on whether to stay; all four are natural client questions."
+    },
+    "ONRE-ETH-007": {
+      "revision": "e514d65220c9783acdf59d41d512be165630e69194c91413c470ba8d420168d0",
+      "novice": "knowledge",
+      "rule": "Must know the point Bulletin 3.4 sets for a registrant's written self-disclosure; before the viewing, before receiving the offer and before accepting it are all plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the duty is triggered as soon as the agent puts the home up for sale",
+        "1": "Thinks the buyer must know before setting foot in the house",
+        "3": "Thinks disclosure is in time as long as no contract has been formed"
+      },
+      "defence": "Four stages of the same sale are offered; the reader needs to know that the cut-off is receiving an offer and not accepting one."
+    },
+    "ONRE-ETH-008": {
+      "revision": "35cf46ede9b433910ff1248b02d30d943e9b7a897ddc8fe493d1f1fd0a37f219",
+      "novice": "knowledge",
+      "rule": "Need to know a registrant buying for himself cannot represent the seller even with written consent.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks RECO can approve an exception in such a case",
+        "1": "Thinks informed written consent cures every conflict",
+        "2": "Thinks limiting the service to one topic removes the conflict"
+      },
+      "defence": "Written consent solves many conflicts elsewhere; the reader has to know that a personal trade is a flat prohibition."
+    },
+    "ONRE-ETH-009": {
+      "revision": "7ab5a9b1bbf71b984aa531bffc9405d01796dc51bc862297af92e1aff280dc38",
+      "novice": "knowledge",
+      "rule": "One has to know that a resale still under negotiation must be detailed in the notice just like a signed lease, while a mere hope of finding a tenant does not; 'Omar alone' stays plausible without that.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the rule targets flipping only, so a resale counts but a lease to a tenant does not",
+        "2": "Thinks only a signed deal has to be disclosed, so talks that are still under way can be left out",
+        "3": "Thinks any plan to rent or resell must be disclosed, even with no tenant or talks yet"
+      },
+      "defence": "The reader must know that the notice covers leases as well as resales, and reaches back to mere negotiations but not to private intentions. Each other option fits a plausible narrower or wider version of that rule."
+    },
+    "ONRE-ETH-010": {
+      "revision": "b6c9b3556f8c6443f6c4a1203eed08d86a55658da3123e5d41a75e6ce5615b15",
+      "novice": "knowledge",
+      "rule": "One must know that a registrant buying for personal use gives the seller written notice of status however the registrant is represented.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a representing brokerage takes over the disclosure",
+        "2": "Thinks the duty arises only through a brokerage agreement",
+        "3": "Thinks an agent's own brokerage already covers the notice"
+      },
+      "defence": "Needs the rule that representation is irrelevant; each partial list follows a plausible theory about who represents whom."
+    },
+    "ONRE-ETH-011": {
+      "revision": "aafad92b23d1c9669a69ed31b7af6ac8d8c84d4e0cb7e3e4f4875da6b729b8f4",
+      "novice": "knowledge",
+      "rule": "Must know whether a relative's interest triggers disclosure regardless of size or only from a percentage threshold.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Imports a 10% ownership threshold that the bulletin does not contain",
+        "1": "Thinks only the agent's own ownership counts as a property interest",
+        "3": "Thinks the owner's side alone is responsible for revealing co-owners"
+      },
+      "defence": ""
+    },
+    "ONRE-ETH-012": {
+      "revision": "ece0ac7eb10938c947d2585d2743f69b42427f3540fcc676211be7cff0d31e91",
+      "novice": "knowledge",
+      "rule": "Need to know which buyers must receive the disclosure and at what stage.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the duty begins once a written offer exists",
+        "1": "Thinks only the final contracting buyer needs to know",
+        "2": "Thinks disclosure is due only when someone asks"
+      },
+      "defence": "Needs the timing of a property interest disclosure; making or accepting an offer are the usual triggers for other notices."
+    },
+    "ONRE-ETH-013": {
+      "revision": "f479bda0a3c50585750012cb5107d9bc2c14e3c5fc03be44c0f90a43128919a8",
+      "novice": "knowledge",
+      "rule": "Need to know the disclosure must state whether a benefit is direct or indirect.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the client needs to know the tax treatment of the benefit",
+        "2": "Assumes the disclosure must say how often the payment recurs",
+        "3": "Thinks the internal split with the brokerage has to be shown"
+      },
+      "defence": ""
+    },
+    "ONRE-ETH-014": {
+      "revision": "f9ca7ec75b398d7f68cac9fd293d0c74ecaa85a18e9d2dc228250b416cee71d7",
+      "novice": "knowledge",
+      "rule": "Each agent omits a different one of three details (conditions, payment date, direct or indirect), so one has to know which of these RECO Bulletin 3.3 requires and whether any of them is optional. Nothing in the stem or choices settles that.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes the client must be told when the bonus is paid and overlooks the direct or indirect statement",
+        "2": "Treats payment timing as required and does not realise the conditions for earning the bonus must be described",
+        "3": "Assumes all four details are compulsory, so each agent is missing one of them"
+      },
+      "defence": ""
+    },
+    "ONRE-ETH-015": {
+      "revision": "f57a628377e75a0265efffbf159c702967b945b48d6380f3e6560e696b5900c8",
+      "novice": "knowledge",
+      "rule": "Need to know the required contents of a third-party service disclosure; recommender, payer and insurer are all plausible.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Confuses this disclosure with one about referrals and conflicts",
+        "1": "Thinks liability cover for work in the home must be stated",
+        "3": "Assumes the agent must say who oversees the work on site"
+      },
+      "defence": "All options name a sensible detail about a contractor; the reader has to recall that the two required items are the subject and the payer."
+    },
+    "ONRE-ETH-016": {
+      "revision": "49b341d7748e8a3c2a3745c9a3ef9ca1154c0f9e6c4e4ee6fab5a31dc3585945",
+      "novice": "knowledge",
+      "rule": "Need to know the client's consent is still required after disclosure before contracting on their behalf; 'the client's' is a likely guess but brokerage approval is also plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks contracts for a client need sign-off by the brokerage",
+        "1": "Assumes the broker of record approves every outside contract",
+        "2": "Thinks telling the client in writing is all that is needed"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-001": {
+      "revision": "d0a7d5b12e5eaec8fce170fe22691c0ff9a3e70bee18d10feb8b19b071b340ca",
+      "novice": "knowledge",
+      "rule": "Need to know brokerages cannot enter a non-representation agreement to trade with a buyer.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a representation agreement must cover the whole purchase",
+        "2": "Thinks there is a minimum length for these agreements",
+        "3": "Thinks holdover clauses are banned as unfair to clients"
+      },
+      "defence": "The other options describe unusual but lawful terms; the reader has to know that representation itself is the compulsory part."
+    },
+    "ONRE-REP-002": {
+      "revision": "abc34cb0ce3f9a7233e2e47a03636ecdcbf87d257e35f17550ce3515526db94f",
+      "novice": "knowledge",
+      "rule": "One has to know that the seller's agent owes a self-represented buyer no confidentiality and must pass her ceiling to the seller; the words 'in confidence' pull a beginner toward keeping it.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an agent owes confidentiality to anyone who speaks to them in confidence, client or not",
+        "2": "Applies the client consent rule for confidential information to a person who is not a client",
+        "3": "Thinks the buyer's information stays protected during negotiations and opens up only once there is a deal"
+      },
+      "defence": "The options set secrecy and two conditional versions against plain sharing. The reader must know that confidentiality is owed to clients only and that the agent's duty to the seller overrides the buyer's request."
+    },
+    "ONRE-REP-003": {
+      "revision": "d7005fac2afa65cb993cad904f73d92ee2895cff76a7adda44b7475f99b3b198",
+      "novice": "knowledge",
+      "rule": "Need to know the latest time for disclosing multiple representation to other offerors.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the other buyers must know before the seller looks at offers",
+        "1": "Thinks the duty is owed to everyone who visits the property",
+        "3": "Thinks disclosure is in time if made before title transfers"
+      },
+      "defence": "The options are four points on one timeline; the reader has to know that acceptance by the seller is the cut-off."
+    },
+    "ONRE-REP-004": {
+      "revision": "28db0b8ada7f0ccbf50aa427a2eb1aacc9818c288f47b0a64614df45c5a211af",
+      "novice": "knowledge",
+      "rule": "One has to know that under brokerage representation every agent in the brokerage represents that client and may share in the file, while a designated representative's client information is closed to other agents without consent. The stem does not reveal this, and a cautious beginner would lean to 'Neither'.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the two models, thinking the designated agent's file is open and the brokerage client's file is closed",
+        "1": "Assumes everyone working at one brokerage may always see all of its client files",
+        "2": "Assumes each agent's client file is private from colleagues whichever agreement was signed"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-005": {
+      "revision": "49e65b26af0dde4160c0a42849d9c90d496ab95bc2e0acdba937da08519c4fca",
+      "novice": "knowledge",
+      "rule": "Must know representation can arise from conduct such as giving offer advice without anything written.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks unwritten advice creates only a service arrangement",
+        "2": "Thinks nothing exists until the buyer signs a document",
+        "3": "Thinks the relationship begins with the first offer"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-006": {
+      "revision": "ac47a02c00d3193dc6e5490099791c83d1bd2f61eba095da4cd03de4ecacb8a7",
+      "novice": "knowledge",
+      "rule": "Need to know the representation agreement is with the brokerage, not the salesperson.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the client contracts with the agent she deals with",
+        "2": "Thinks the broker of record is personally the contracting party",
+        "3": "Confuses it with the agent's employment agreement"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-007": {
+      "revision": "cc347bce3194a2d35f97006eabef592b14d9cc0ce85b9a9ab385c232819eee3b",
+      "novice": "knowledge",
+      "rule": "Need to know a separate RECO disclosure form is required before assisting; a disclosure form is a fair guess but must be known.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an agent can help only someone who has signed up as a client",
+        "1": "Thinks the seller's permission has to be shown to the buyer",
+        "3": "Believes the information guide alone covers self-represented buyers"
+      },
+      "defence": "One option says the guide is enough and others name real documents; the reader has to know that a second RECO form goes with the guide."
+    },
+    "ONRE-REP-008": {
+      "revision": "25e3fbf40aaf03560bbac84d0069142008482335d67d7c833d3956bb2af6c4ee",
+      "novice": "knowledge",
+      "rule": "Need to know whether specific advice as opposed to general explanation creates implied representation; a careful reader may guess the specific suggestion, but the four combinations still need the rule.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any explanation given to a visitor creates a relationship",
+        "1": "Treats general information and advice as the same thing",
+        "2": "Thinks no agreement can exist without a signature"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-009": {
+      "revision": "d5656ca93f8cd3166914f8bd1c742c813a5571ee0d7b9a9fed466599ac415377",
+      "novice": "knowledge",
+      "rule": "Need to know assistance to a self-represented party must still serve the client's interests; though guessable from whose agent this is, the seller's agent owes duties only to the seller, which is basic agency and nearly stated.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the person being helped is the one to be served",
+        "2": "Applies the impartiality of multiple representation",
+        "3": "Thinks the agent acts first for the employer"
+      },
+      "defence": "Needs the rule on self-represented parties; helping the buyer suggests serving the buyer."
+    },
+    "ONRE-REP-010": {
+      "revision": "c43413f6789c31739c5e7faf9c0192c0f85bc40f9d94fffd06fdb19ce422b538",
+      "novice": "knowledge",
+      "rule": "Need to know the guide requirement applies to all prospective clients including lessees.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the guide is only for people buying or selling",
+        "2": "Includes residential renters but leaves out commercial tenants",
+        "3": "Thinks the duty begins only when an agreement is signed"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-011": {
+      "revision": "5536421f23fffb5c30707158f0960a51433ca904d9a3c00e152eef41a3c60f8f",
+      "novice": "knowledge",
+      "rule": "Need to know that both clients need designated representation to avoid multiple representation; 'designated for both' is a reasonable guess but mixed pairs need the rule.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks having different agents is enough by itself",
+        "1": "Thinks a designated agreement on the seller's side is enough",
+        "3": "Thinks a designated agreement on the buyer's side is enough"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-012": {
+      "revision": "9159a25e4f2abd2545c5728254e753c87417e3d2881691cbd54b5f7b4ed621ed",
+      "novice": "knowledge",
+      "rule": "One must know where RECO Bulletin 3.1 says multiple representation consent belongs, including whether either named document is acceptable for it.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks consent belongs with the terms of the client relationship",
+        "1": "Thinks consent belongs in the document for the trade",
+        "2": "Thinks placement is free as long as consent is in writing"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-013": {
+      "revision": "ac646305cfc600467eab179a11d84771113751cc2b0bf32f80d50b82b15e48c5",
+      "novice": "knowledge",
+      "rule": "Need to know the trigger for multiple representation under brokerage representation is competing interest in the property, not offer acceptance or signature.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the conflict begins only with a binding contract",
+        "2": "Thinks it needs the same agent to act for both clients",
+        "3": "Confuses consent to the situation with what creates it"
+      },
+      "defence": "Different agents and later stages suggest there is no conflict yet; the reader has to know that mere interest is enough."
+    },
+    "ONRE-REP-014": {
+      "revision": "4d278b08b5bb8f66b11b8311daa10e7220d946876265338dbe07591ea039a81d",
+      "novice": "knowledge",
+      "rule": "Need to know the definition of multiple representation when the listing belongs to another brokerage.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts the seller although another brokerage represents her",
+        "2": "Thinks it always means a seller and a buyer together",
+        "3": "Thinks it needs the brokerage to hold the listing"
+      },
+      "defence": "The outside listing suggests that there is no conflict; the reader has to know that competing buyers alone are enough."
+    },
+    "ONRE-REP-015": {
+      "revision": "7cafca46d38f53283d3a936fb9a2afd144d310995ac145fe861ccff14a71228f",
+      "novice": "knowledge",
+      "rule": "Need to know that in multiple representation neither side may be advised on price; a test-wise reader may lean to neutrality, but it is the tested rule.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the seller who signed first keeps full service",
+        "1": "Thinks the buyer still gets help with the amount of an offer",
+        "3": "Thinks consent restores full advice to both clients"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-016": {
+      "revision": "60fc3f45f326be6610784e1ad16542650b2192d9d99253c49b8b52708e3b337d",
+      "novice": "knowledge",
+      "rule": "Need to know the remedy when one client refuses is release to another brokerage, not a designated agent or self-represented status.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a different agent in the same office removes the conflict",
+        "1": "Thinks the client must carry on without any agent",
+        "2": "Thinks reduced services make the consent unnecessary"
+      },
+      "defence": "A transfer within the office looks like a natural cure; the reader has to know that the whole brokerage is in conflict."
+    },
+    "ONRE-REP-017": {
+      "revision": "fe2dd283b4c59cea0a21ddecb3225a6faf723dc8ec14f190108dbeecdd7ddac1",
+      "novice": "knowledge",
+      "rule": "Must know which recipient RECO Bulletin 3.2 names for the written multiple representation notice when the offeror is another brokerage's client: her agent, broker of record, lawyer or herself are all plausible to a beginner ('must be told' points to Maya, agent-to-agent etiquette points to her agent).",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks a notice about her offer must reach her personally",
+        "2": "Thinks legal notices go to a lawyer",
+        "3": "Thinks brokerage-to-brokerage notices go to the broker of record"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-018": {
+      "revision": "f57ccfde6cb6904a0914989c66adc6859ddeec0e0eac1bdb1e2590aab4bba856",
+      "novice": "knowledge",
+      "rule": "Need to know designated representation avoids multiple representation; 'brokerage alone' is a live alternative.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks two agents of one office always share the conflict",
+        "2": "Applies the brokerage representation rule to designated agreements",
+        "3": "Thinks everyone connected with the trade is in conflict"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-019": {
+      "revision": "2e0f4e2c3b89287518881d2f41e02507ec5ca4ac896dffe60c6b377a8d30f32a",
+      "novice": "knowledge",
+      "rule": "Need to know brokerage representation means all agents represent Lee while designated representation limits Kim to Ana.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the two types of agreement and who is covered by each",
+        "1": "Thinks every agent represents every client of the brokerage",
+        "3": "Thinks an agent represents only clients he signed up himself"
+      },
+      "defence": ""
+    },
+    "ONRE-REP-020": {
+      "revision": "12950dc40817366bf3f8ef8ce3348e69b0bd5621851a04c95b8aafd614632ae3",
+      "novice": "knowledge",
+      "rule": "Need to know a designated representative needs the client's authorization to share confidential information; the buyer's is guessable since it is the buyer's information, and the others have no say over it, making it close to obvious.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the senior broker controls all client information",
+        "1": "Thinks the brokerage as contract party can approve internal sharing",
+        "2": "Mixes up whose information is being protected"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-001": {
+      "revision": "68206eae4ba2d4393fb3b328dfa1b1574884a81d9c3dd96792f8e3c4191a492d",
+      "novice": "knowledge",
+      "rule": "Need to know the agent's duty regarding a seller information statement when a buyer only shows interest.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Merges the duty to mention the statement with the duty to supply it",
+        "2": "Thinks the agent must explain the statement to the buyer",
+        "3": "Thinks nothing is owed until the buyer makes an offer"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-002": {
+      "revision": "26c1b50991c609c2df3bee7d498cc5d36b4f88d8cab813702b597b7578a3321e",
+      "novice": "knowledge",
+      "rule": "Need to know latent defects require danger or unfitness, so the costly safe boiler does not count.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a problem known to the seller is not a latent defect",
+        "2": "Leaves out a hazard that is only potentially dangerous",
+        "3": "Thinks every hidden and costly problem is a latent defect"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-003": {
+      "revision": "078101791edca671590c6ca416fbd4cf055f54cb4cbc79fda3d35bb70766aece",
+      "novice": "knowledge",
+      "rule": "Need to know the bulletin requires the direction to deal with pre-emptive offers; a beginner might guess it but tie handling is also plausible.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the direction must plan for equal competing bids",
+        "1": "Thinks the seller must record a reserve price",
+        "3": "Thinks expected interest must be estimated in writing"
+      },
+      "defence": "Needs the link between a delayed offer date and pre-emptive offers; tie-breaks and a price floor also sound like prudent instructions."
+    },
+    "ONRE-DIS-004": {
+      "revision": "00eb3b74481052557a1826dc0f1d8681cee6b15a359316ee57c4baf73e26a279",
+      "novice": "knowledge",
+      "rule": "One has to know that only a written direction lets the agent hold back an offer, so Ana's phone limit does not count, while Ben's written limit does and Cy asked to hear of every early offer.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Treats Ana's phone instruction as binding on the agent in the same way as Ben's written one",
+        "1": "Thinks every offer must always reach the seller and that no written direction can change this",
+        "2": "Thinks a set review date holds back all early offers, whatever the seller asked for"
+      },
+      "defence": "The reader must know that only a clear written direction can suspend the duty to convey offers. Otherwise Ana and Ben look alike, having set the same limit, and Cy alone is the natural answer."
+    },
+    "ONRE-DIS-005": {
+      "revision": "06ba0797a87ab94dfa8379c1704bd00a1b71e79b4b051ba35d9a57556f0a22d6",
+      "novice": "knowledge",
+      "rule": "One has to know that only written offers count as competing offers, so the verbal and unfinished ones are excluded.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Treats the first written offer as the main one and counts only the other as competing with it",
+        "2": "Counts the verbal offer too, thinking an offer spoken to the agent has been made",
+        "3": "Counts every interested buyer, including the one whose offer is still being drafted"
+      },
+      "defence": "The stem describes four buyers at different stages and does not say who counts. The reader must know that an offer needs to be both in writing and submitted; without that, three or four are natural counts."
+    },
+    "ONRE-DIS-006": {
+      "revision": "48b4f6ff65d325c409ed0a9232056850fd471085f54de3ea500b9fc7b2643935",
+      "novice": "knowledge",
+      "rule": "Must know a patent (readily visible) defect carries no duty to disclose, against the pull of 'she knew about it'.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any dangerous defect must be disclosed even if visible",
+        "2": "Thinks the size of the repair decides the duty",
+        "3": "Thinks the seller must disclose every defect she knows about"
+      },
+      "defence": "Two options say no for different reasons and danger pulls to yes; the reader has to know the patent and latent test."
+    },
+    "ONRE-DIS-007": {
+      "revision": "e4ae783cd326a7e54c359b728e8642b9fa1860c927b5acc968988226750c367b",
+      "novice": "knowledge",
+      "rule": "Need to know patent defects are the buyer's risk under caveat emptor even if the inspector misses them.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the seller answers for any defect found after the sale",
+        "1": "Thinks the seller's agent had to point out visible defects",
+        "3": "Thinks the loss is shared when nobody mentioned the defect"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-008": {
+      "revision": "bac9416d6b77aeaeb1f9dd84612090b2ca0899af8457f7112da4c4e30e685e2a",
+      "novice": "knowledge",
+      "rule": "One must know that wilful blindness to a hidden defect can create liability like actual knowledge, while a visible defect does not.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks liability needs actual knowledge of the defect",
+        "1": "Thinks a known visible defect counts and a mere suspicion does not",
+        "2": "Thinks every seller who stays silent may be liable"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-009": {
+      "revision": "cbc461de91ef41510853d8f3e382768f05fd210a48004aae7f8251cbb0bb9bb7",
+      "novice": "knowledge",
+      "rule": "Need to know the latest time to disclose such fee terms to an offeror.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the terms must be known before the seller looks at offers",
+        "2": "Thinks disclosure is in time while the deal is still conditional",
+        "3": "Thinks any time before the money changes hands is soon enough"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-010": {
+      "revision": "e4c2eb3cb2b321cf83f2e1d7bbe037feb153a0d414b49848196f5e36f6515ef0",
+      "novice": "knowledge",
+      "rule": "Must know a sharing direction has to specify what contents of the offers may be shared; consent of bidders is a tempting alternative.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the seller may choose which bidders get the information",
+        "2": "Thinks the bidders have to agree before anything is shared",
+        "3": "Thinks the seller must justify the decision in writing"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-011": {
+      "revision": "5d870250d75b4704c9dccaffa24a24bc9719c8f5533e01738960869ec457ff0a",
+      "novice": "knowledge",
+      "rule": "Need to know the duty extends to every buyer who expresses interest rather than only offerors.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks disclosure is made through other agents in the area",
+        "1": "Thinks the fact has to be published to all who see the listing",
+        "3": "Thinks the duty begins only when a buyer puts in an offer"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-012": {
+      "revision": "7c1f190985652b89ff7363aa00cccaa40d5a015d441ce99f5e05471c8e6291a6",
+      "novice": "knowledge",
+      "rule": "Need to know the test is whether the seller intended buyers to see the statement; intent is a sensible guess but dating and defects are plausible.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the separate duty to disclose material facts",
+        "1": "Assumes statements expire like some certificates",
+        "2": "Thinks only a formally executed document counts"
+      },
+      "defence": "Needs the intention test; signing, age and defects are all sensible-sounding conditions."
+    },
+    "ONRE-DIS-013": {
+      "revision": "f6e87aa7021662162fa7e7bc16828d5c2cba3f934fa876aa421f50b5dc04a5bc",
+      "novice": "knowledge",
+      "rule": "Need to know that a seller's direction to hold offers must be in writing, so a phoned one does not suspend the duty to convey promptly.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks a spoken instruction from the client is binding on this point",
+        "2": "Thinks the agent may judge which offers are worth passing on",
+        "3": "Thinks the buyer's position decides if an offer can be held"
+      },
+      "defence": "Following the client's instruction looks right; the reader has to know that only a written direction can delay an offer."
+    },
+    "ONRE-DIS-014": {
+      "revision": "d6dfd63866c7fd98fda7e11559cdf273b799e9c3ea25bf8203148a6201bf8b38",
+      "novice": "knowledge",
+      "rule": "Must know which categories (booked showing, open house visitor, offeror) are owed notice of a changed offer date.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only the person who has already made an offer",
+        "2": "Leaves out the open house visitor as too casual",
+        "3": "Counts a neighbour who might be curious about the price"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-015": {
+      "revision": "bd98e66ee92450b4170f7f8c1b689f40e3377272f4e2d3d6580c5aa3e6b6b412",
+      "novice": "knowledge",
+      "rule": "Must know whether a text message satisfies the written notice requirement.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks delivery must be confirmed by a reply",
+        "1": "Thinks only email is formal enough to count",
+        "3": "Thinks written notice means a paper document"
+      },
+      "defence": "Needs the bulletin's list of acceptable written forms; doubt about texts makes email or letter attractive."
+    },
+    "ONRE-DIS-016": {
+      "revision": "da30ce32ed79f72d194102f542294abe4d29b3d42e1b6a57fe36875e08dfa572",
+      "novice": "knowledge",
+      "rule": "Must know the seller alone can authorise sharing price terms; a beginner would likely think bidders must also consent.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks each bidder's price is private until that bidder agrees",
+        "1": "Thinks the brokerage's senior broker authorizes disclosure",
+        "2": "Thinks the offer belongs to the bidder who must release it"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-017": {
+      "revision": "8440220be1832ff1a653a0f85ca2ced406db4a34d92c1326282a853cd2e4818b",
+      "novice": "knowledge",
+      "rule": "Need to know which offer details (identifying information) may not be shared.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Withholds the money terms as well as the personal details",
+        "2": "Holds back the name but overlooks that the employer identifies the buyer",
+        "3": "Thinks the seller's written direction covers every item in an offer"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-018": {
+      "revision": "d6957dd6d3f9b4641e2a34a300a3305c9a0e3dae0cb226e7eb7f202c992fe060",
+      "novice": "knowledge",
+      "rule": "Need to know whether a seller may direct partial sharing of offer contents.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks sharing any term means the price must be shared too",
+        "2": "Thinks each bidder has to approve the release of a date",
+        "3": "Thinks a partial direction is invalid under the rules"
+      },
+      "defence": "The reader has to know that partial sharing is allowed and that neither bidder consent nor an all or none rule stands in the way."
+    },
+    "ONRE-DIS-019": {
+      "revision": "06b8e852cc5599feff1c9fcb27133d7bfd7ba3a581f8bde06af5f3e35868cfb4",
+      "novice": "knowledge",
+      "rule": "Need to know the trigger is the seller's wish to review the pre-emptive offer.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks receipt of the offer alone changes the offer date",
+        "1": "Thinks others are told only once the offer is accepted",
+        "3": "Thinks the buyer's deadline sets the process in motion"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-020": {
+      "revision": "7842214287a2c0dbce544c8cfcaabc2eb31304b7740aad715454a4d244f48175",
+      "novice": "knowledge",
+      "rule": "Need to know that only the number of competing offers must be disclosed, although a beginner could lean to it as the least sensitive fact; price, rank and brokerages are confidential-looking, so the number is the single safe disclosure.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks bidders are entitled to know how they compare with others",
+        "1": "Thinks the leading price must be revealed for fair bidding",
+        "2": "Thinks naming the brokerages involved is part of the notice"
+      },
+      "defence": "All four are things a bidder wants to know; the reader has to know that only the number is compulsory."
+    },
+    "ONRE-DIS-021": {
+      "revision": "dd1cca4e7550b0acd0721fdc4a9bad5e51e6bdf50a48c9a143e6ab32e78d4a87",
+      "novice": "knowledge",
+      "rule": "Need to know that shared offer information must go to all competing bidders equally, not only preferred ones.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Follows the seller's choice of favoured bidders",
+        "2": "Shares only with the bidders the seller did not prefer",
+        "3": "Thinks offer prices can never be shared"
+      },
+      "defence": ""
+    },
+    "ONRE-DIS-022": {
+      "revision": "f0789bf5bb8f4b7f20728f3fe275d1079f86846e92d65ea711c919d1d5bd5c63",
+      "novice": "knowledge",
+      "rule": "Must know the term is disclosed to everyone who makes a written offer, not only unrepresented bidders or those who ask.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Extends the duty to every visitor and not only to those who offer",
+        "2": "Thinks only the bidders who benefit from the lower fee must be told",
+        "3": "Thinks the brokerage may stay silent until someone asks"
+      },
+      "defence": "The fee turns on having no agent, which pulls the reader to that group; the reader must know the duty covers every written offer."
+    },
+    "ONRE-DIS-023": {
+      "revision": "738889675e9d802f9cb1914a8d504b91a916f709c9b0c5ccccfee3202bd21245",
+      "novice": "knowledge",
+      "rule": "Need to know that no advance notice to buyers is required before sharing offer contents.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a buyer's question creates a notice duty",
+        "1": "Thinks the listing must carry a warning about sharing",
+        "3": "Thinks buyers must be warned before they submit"
+      },
+      "defence": "Fairness suggests some warning is due; the learner needs the bulletin's statement that none is required."
+    },
+    "ONRE-DIS-024": {
+      "revision": "a5bb7eb098045d6a52740e0285b1e4a3890c2f70e7bbc298530cef25cb5b1e61",
+      "novice": "knowledge",
+      "rule": "Need to know when a written offer counts as competing (receipt by the brokerage).",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the buyer's signature makes the offer count",
+        "1": "Thinks a promise that an offer is coming is enough",
+        "2": "Thinks the offer counts only after the seller has read it"
+      },
+      "defence": "Signing, announcing, receiving and reading all happen close together; the reader has to know that receipt by the brokerage decides."
+    },
+    "ONRE-AGR-001": {
+      "revision": "d5b4542a25f26e96bc909ee8d464a6381237bbe8ae1a45f8c970bd2a244cd32a",
+      "novice": "knowledge",
+      "rule": "Need to know the expiry date is the item that requires initials.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the price of the service is the term that needs initials",
+        "2": "Thinks the clause that causes most complaints must be initialled",
+        "3": "Thinks the client initials the services to confirm the scope"
+      },
+      "defence": "Rate, holdover and services are all terms worth initialling; the reader has to know the rule singles out the expiry date."
+    },
+    "ONRE-AGR-002": {
+      "revision": "0ee06b5de20032cab5783d780798ed5d32063d938562592c37b3b6f8ac585dc9",
+      "novice": "knowledge",
+      "rule": "Must know that a fee equal to the excess over list price is a banned arrangement; 'yes if list price is in the agreement' is otherwise believable.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks writing the list price down makes the arrangement transparent enough",
+        "2": "Thinks the ban protects only sellers who did not propose the fee",
+        "3": "Thinks combining it with a flat fee makes it a permitted mix"
+      },
+      "defence": "Consent and disclosure cure many problems in this field; the reader has to know that this type of fee is banned outright."
+    },
+    "ONRE-AGR-003": {
+      "revision": "fc17231793a6935a68fa484db9b3dab8cd38d56485766f3098d3daccdf0d70e7",
+      "novice": "knowledge",
+      "rule": "One has to know that the fee clause in the purchase agreement binds only seller and buyer, even though the money relates to the buyer's brokerage, which makes seller and buyer's brokerage tempting.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the seller contracts with whoever is paid, so the buyer's brokerage must be a party",
+        "1": "Assumes the seller's brokerage promises the money because it may handle the payment to the buyer's side",
+        "3": "Pictures the older commission split in which the listing brokerage pays the co-operating brokerage"
+      },
+      "defence": "The clause concerns brokerage fees, which points a learner toward a brokerage as a party. The reader must know that it sits inside the seller and buyer's own contract and that the brokerage is at most the payee."
+    },
+    "ONRE-AGR-004": {
+      "revision": "fea65aaf89c9df967f145c41437684115cec4d84c56b3ab64daf9cabf6a8297f",
+      "novice": "knowledge",
+      "rule": "Must know what a holdover clause is: commission can be owed for a purchase after expiry.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Reads holdover as automatic renewal of the agreement",
+        "1": "Reads it as a ban on switching brokerages",
+        "2": "Reads it as holding the commission rate steady"
+      },
+      "defence": "Needs the meaning of holdover; renewal and exclusivity are common misreadings of the word."
+    },
+    "ONRE-AGR-005": {
+      "revision": "2ce7c8860d61d78da5eb901eea3446e2a750baa572d124f9f95e6ea26f0d93e8",
+      "novice": "knowledge",
+      "rule": "Need to know the expiry date must be prominent on the first page; a beginner may guess first page but 'above the signatures' is equally sensible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the date belongs where the client signs the agreement",
+        "2": "Thinks the date is shown with the main financial term",
+        "3": "Thinks key dates are gathered at the end of the form"
+      },
+      "defence": "Each option is a believable spot on a form; the choice needs the specific rule that the date goes on the first page."
+    },
+    "ONRE-AGR-006": {
+      "revision": "bede92e30d2acdb645fd109748ca34ab6bd18115b7a66c901655dc9cd7c2e134",
+      "novice": "knowledge",
+      "rule": "Must know the seller's contribution to buyer brokerage fees is shown separately from her own brokerage's fee; 'portion of own fee' is plausible.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Follows the old practice of splitting one listing commission",
+        "2": "Thinks the money is a reward paid to the buyer's agent",
+        "3": "Confuses paying toward fees with lowering the price"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-007": {
+      "revision": "ce13178dd6d3e17404edd2b79b11bb896d8d4acb70e9b966debd6091058bfc18",
+      "novice": "knowledge",
+      "rule": "Need to know an agreement may be limited to a single service rather than a property or a transaction.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an agreement must cover all work on a property",
+        "1": "Thinks representation must run from start to closing",
+        "3": "Thinks scope is set by a minimum period"
+      },
+      "defence": "Needs to know a single-service agreement is allowed; many learners think representation must cover the whole deal."
+    },
+    "ONRE-AGR-008": {
+      "revision": "90ecb0fa90dfc3f371b8c2313618d0bd5ba32a5241be958ac073845b5edd84e4",
+      "novice": "knowledge",
+      "rule": "Need to know the expiry date must be on the first page and that initials are correct.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a full signature is needed beside the expiry date",
+        "1": "Finds the page wrong but also doubts that initials are allowed",
+        "2": "Thinks initialling the date makes up for where it appears"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-009": {
+      "revision": "fe88ee9bff369e9fb0635d0876f62f0fe5b647718fbc665fd503361414a46f8b",
+      "novice": "knowledge",
+      "rule": "Must know initials beside the expiry date are needed only for terms over six months.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks short agreements get a special protective rule",
+        "2": "Remembers an older rule tied to agreements longer than six months",
+        "3": "Thinks the signature at the end covers every term"
+      },
+      "defence": "Two options say yes and two say no, each with a reason; the reader has to know that the duration is irrelevant."
+    },
+    "ONRE-AGR-010": {
+      "revision": "1bf5a1e0ee5bd18032ecf5628cdf8e109eb49e77b73d8d042444ab09b3c7d213",
+      "novice": "knowledge",
+      "rule": "Need to know a buyer's brokerage cannot charge a self-represented seller it does not represent; the only non-client, non-buyer in the list stands out only if one knows the no-fee rule.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a buyer's brokerage may never charge a seller client",
+        "2": "Thinks one showing is too small a service to charge for",
+        "3": "Thinks the charge depends on being a first-time buyer"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-011": {
+      "revision": "dd81dccc41291de66cf8c2d777dd4384f8e51a2df6648e79aae89130133954b2",
+      "novice": "knowledge",
+      "rule": "Need to know which fee structures are prohibited.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Accepts only a percentage or only a flat fee",
+        "1": "Leaves out the combined flat and percentage plan",
+        "3": "Treats a share of profit as another percentage"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-012": {
+      "revision": "6ba4c46db0c296ae630e6386bd094332f1a8ff042af83c586e222376201b4e5f",
+      "novice": "knowledge",
+      "rule": "Need to know the bulletin allows tiers that rise or fall; a test-wise reader may pick the broadest option but it depends on the rule.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a rising rate is allowed as an incentive for a higher price",
+        "1": "Thinks any stepped scale is acceptable once agreed",
+        "2": "Thinks a commission percentage has to be one fixed figure"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-013": {
+      "revision": "411996cec54bf6267e9da7188558c9e2ae9899b7fb00f787e77193001d393f30",
+      "novice": "knowledge",
+      "rule": "Must know the consequence Bulletin 3.3 sets for failing to disclose the other client's fee: one, none, half or both.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks acting for both clients always entitles it to both fees",
+        "2": "Thinks the penalty is a sharing of both fees between the clients",
+        "3": "Thinks the missing disclosure forfeits all remuneration"
+      },
+      "defence": "The reader has to know that the penalty is a limit to one agreement and not a loss of everything or a half reduction."
+    },
+    "ONRE-AGR-014": {
+      "revision": "9a28e181459c4d26cd6548bb61fd739028fb772fdb600155fc1b7e0f2cfd9432",
+      "novice": "knowledge",
+      "rule": "Need to know the multiple representation disclosure requires the rate the other side agreed to pay.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the internal split with the salesperson is part of the terms",
+        "2": "Thinks the buyer is entitled to the brokerage's bottom line",
+        "3": "Confuses remuneration terms with an account of expenses"
+      },
+      "defence": "Telling one client what the other pays looks like a breach of confidence; the reader has to know this disclosure is compulsory."
+    },
+    "ONRE-AGR-015": {
+      "revision": "a45e3ea987c44d430531aa0b60989e9c9797b38ada8d925ae501fc8298b3794c",
+      "novice": "knowledge",
+      "rule": "Need to know net-price commission (excess over list price) is prohibited; a test-wise reader may notice the odd excess-over-list option, but it is the fact being tested.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Sees the same $30,000 and misses that it does not depend on the list price",
+        "1": "Thinks a percentage may not be worked out on the higher sale price",
+        "3": "Thinks a flat amount and a percentage cannot be combined"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-016": {
+      "revision": "04ffad436633ffa97b062947705c6ddd8b48d55d8e9845228a800a0d392185e1",
+      "novice": "knowledge",
+      "rule": "One has to know that the effective date and the fee payment method are mandatory contents of an Ontario listing agreement while a holdover clause is optional; a beginner cannot tell this from the list, since all three sound like standard contract terms.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only the date is a required term",
+        "1": "Thinks a holdover clause is compulsory because it is common",
+        "2": "Thinks content is left to the parties to choose"
+      },
+      "defence": "Needs to know which contents are required; a holdover clause is so common that three is tempting."
+    },
+    "ONRE-AGR-017": {
+      "revision": "fcc0c703112d057cb29bd79a465e99f09f6fae1527c136c105a760713033c6c9",
+      "novice": "knowledge",
+      "rule": "One must know that RECO Bulletin 2.3 sets how many expiry dates an agreement covering several services states.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks each service can run on its own timetable with its own expiry",
+        "2": "Thinks a fallback date protects the client if the sale is delayed",
+        "3": "Thinks the advice needs no expiry since it ends by itself"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-018": {
+      "revision": "dbb9bcea80023cd9f39a42c6cfc6b51a391bb66ce37bd24c8a1d1954f5dda055",
+      "novice": "knowledge",
+      "rule": "Need to know there is no required holdover length; 'each client agreed' hints at both, but the legality of 120 days needs the rule.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes a cap that rules out longer periods",
+        "2": "Assumes a minimum that rules out short periods",
+        "3": "Assumes one standard length fixed by regulation"
+      },
+      "defence": "Needs to know there is no set period; a learner may expect a cap or a minimum."
+    },
+    "ONRE-AGR-019": {
+      "revision": "9754742f332bd49da815c2b984bbdbd891833ca472758062039514973eaed007",
+      "novice": "knowledge",
+      "rule": "One has to know that Ontario sets no minimum term or minimum scope, so both a one-day agreement and a single-showing agreement are allowed.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes a representation agreement has a minimum or standard term of weeks or months",
+        "1": "Believes signing commits the brokerage to its full range of services, so one showing cannot be split off",
+        "3": "Believes a short, one-task arrangement is not real representation and so cannot be a representation agreement"
+      },
+      "defence": ""
+    },
+    "ONRE-AGR-020": {
+      "revision": "e139cb3013a07a97a14858fd4e547c2e47ad9041d8d821d86340ce9386d29997",
+      "novice": "knowledge",
+      "rule": "Need to know the holdover period is counted from expiry; simple date arithmetic only works once one knows that a holdover clause extends commission for that period, which the stem hands over, leaving 60 days after June 1 as July 31 so only July 25 or June 25 fit and the latest within is July 25.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only about 30 days and stops at the June date",
+        "1": "Counts loosely as over two months from expiry",
+        "2": "Counts three month ends instead of 60 days"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-001": {
+      "revision": "d79e3af01f0ec01903ae8d3231bd0188e2e99897e33170c2a1239f5ded61c53d",
+      "novice": "knowledge",
+      "rule": "Need to know the 10 years must be complete before conversion, so subtract from 1999.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks time goes on running for some years after conversion",
+        "2": "Counts the ten years forward from the date of conversion",
+        "3": "Thinks conversion does not affect later possession at all"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-002": {
+      "revision": "dae37faeb3d2ac818b1fa556690e670130605b3c4153010409c171f712b4803a",
+      "novice": "knowledge",
+      "rule": "Need to know the matrimonial home gets no premarriage deduction so its full value is shared.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the growth-only rule for other pre-marriage property",
+        "2": "Shares only the value brought into the marriage",
+        "3": "Averages the values at the start and end of the marriage"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-003": {
+      "revision": "a88b2af54106340a2b064a6e0d0bf72befeed1861e712703fee71adad30d81e7",
+      "novice": "knowledge",
+      "rule": "Must know which step (provisional consent, last condition, certificate or registration) makes a severance effective.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats approval in principle as the final decision",
+        "1": "Treats the certificate as creating the new parcel",
+        "3": "Thinks meeting the conditions completes the process"
+      },
+      "defence": "All options are real steps in the process; the learner must know which is the last to give legal effect."
+    },
+    "ONRE-LND-004": {
+      "revision": "7f9a919347bfac6b229b9f6529b33526fe20b6e40e2c029d38f1b1e5fddd36b4",
+      "novice": "knowledge",
+      "rule": "Need to know the 21 year lease threshold for consent.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the threshold with the ten-year possession period",
+        "1": "Guesses a medium length for a long-term lease",
+        "2": "Thinks only leases as long as a mortgage term need consent"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-005": {
+      "revision": "cae99f881358d3cc24e863391843155ebb676da4e3af0f2f987a0822779e0eb7",
+      "novice": "knowledge",
+      "rule": "Need to know that zoning changes must conform to the official plan; the current zoning bylaw is self-defeating, but the plan documents still need knowing, though 'official plan' stands out to some.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the use must already fit the bylaw being changed",
+        "2": "Thinks subdivision plans set permitted uses",
+        "3": "Thinks a survey-type plan controls land use"
+      },
+      "defence": "Needs the hierarchy of plan over bylaw; the zoning bylaw is the document learners associate with permitted use."
+    },
+    "ONRE-LND-006": {
+      "revision": "0f2adda73fb2b2d6a24188a2ceab487e3ad66192a9ead7353905ecc289ce5264",
+      "novice": "knowledge",
+      "rule": "Need to know that LTCQ titles remain subject to possessory claims matured before conversion.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks possession can keep building up after conversion",
+        "2": "Thinks the qualifier is about old planning approvals",
+        "3": "Thinks past leases remain as claims on the title"
+      },
+      "defence": "Two options differ only in the timing of possession; the reader has to know that the conversion stops new claims."
+    },
+    "ONRE-LND-007": {
+      "revision": "cbeb441f3ee23dd46fb0afcfa5327f45f4edc382cb73874dd1946567e19368e2",
+      "novice": "knowledge",
+      "rule": "Need to know the Property Index Map is conclusive of neither shape nor extent.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks mapped outlines are exact but areas are not",
+        "1": "Thinks areas are exact but outlines are sketched",
+        "3": "Treats the official map like a survey"
+      },
+      "defence": "Needs to know the map's legal limits; an official government map naturally seems authoritative."
+    },
+    "ONRE-LND-008": {
+      "revision": "3c21c3b1849f416886c94e253bceb37201565639dde4ff8dc9d51dca17bfc038",
+      "novice": "knowledge",
+      "rule": "Need to know administrative conversion did not review Planning Act compliance.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks titles were converted without any record search",
+        "1": "Thinks planning compliance was left for later",
+        "2": "Thinks converted parcels were not yet put on the register"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-009": {
+      "revision": "1e59fe73d38018b3edfc1b656d94e65091860df38104ae88e5a0033ae947a69b",
+      "novice": "knowledge",
+      "rule": "Need to know the LTCQ Planning Act guarantee runs up to conversion.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks each registered sale renews the guarantee",
+        "2": "Links the guarantee to survey evidence",
+        "3": "Thinks the guarantee runs up to the present search"
+      },
+      "defence": "Needs the cut-off for LTCQ parcels; a sale, survey or search date all look like natural reference points."
+    },
+    "ONRE-LND-010": {
+      "revision": "b3ecd2290cf8fb5bcca537e3f3e320a57bda39616c41978471bd6052de4a8874",
+      "novice": "knowledge",
+      "rule": "Need to know that LTCQ can be upgraded to Absolute title; the name is guessable only for someone who knows land titles classes.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses a class of interest with a quality of title",
+        "2": "Mixes up possession claims with the upgraded title",
+        "3": "Thinks the upgrade returns the land to the older system"
+      },
+      "defence": "Needs the classes of land titles; possessory and leasehold are real terms that compete with absolute."
+    },
+    "ONRE-LND-011": {
+      "revision": "783449c0f58f3f89769acc351e6f33db63587dcf458292dc666c26d77a18746b",
+      "novice": "knowledge",
+      "rule": "Need to know adverse possession requires exclusivity; residential, registered and profitable are all implausible qualities for possession, so it can be picked by elimination.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a possession claim must already be registered",
+        "1": "Thinks only someone living on the land can claim",
+        "3": "Thinks the land must have earned income"
+      },
+      "defence": "Needs the list of required qualities; registration and living on the land sound like natural proof."
+    },
+    "ONRE-LND-012": {
+      "revision": "294f8ba87ac90958f18dff2d23fe51447cf5f91269eabb3bc4ad872b355950f1",
+      "novice": "knowledge",
+      "rule": "One has to know that a non-owner spouse may register a matrimonial home designation without the owner spouse's consent or a court order.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes nothing can be registered against a property without the registered owner's signature",
+        "1": "Assumes living together makes the husband's agreement necessary and only separation frees her to act alone",
+        "2": "Assumes a judge must stand in for the missing owner's consent, as with a court order dispensing with consent"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-013": {
+      "revision": "05c30083232b40d6d519dcb430e439fe120d0931fa84830892537e3579130db3",
+      "novice": "knowledge",
+      "rule": "Need to know common law spouses have no statutory property division.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the equal split that applies to married couples",
+        "2": "Applies the growth-sharing rule for married spouses",
+        "3": "Thinks long cohabitation builds up a share"
+      },
+      "defence": "Twelve years together suggests marriage-like rights; the learner needs to know the division rules do not extend to common law couples."
+    },
+    "ONRE-LND-014": {
+      "revision": "7b09ae0fba90d552c8eac5ebf1ef3835b1d7091c636d5b47951020744f49c2f6",
+      "novice": "knowledge",
+      "rule": "Need to know only the portion reasonably needed for residential enjoyment counts as matrimonial home.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Includes working buildings because they are close to the house",
+        "2": "Thinks land is always kept separate from the home",
+        "3": "Treats the whole registered parcel as the home"
+      },
+      "defence": "Needs the exception for large mixed-use land; including all of the land is the natural first thought."
+    },
+    "ONRE-LND-015": {
+      "revision": "9b5e5584cd2070f3cd4bf4d76b98a027a9f4b00452fae5b7c916aa5552b88fe1",
+      "novice": "knowledge",
+      "rule": "Need to know that mortgaging part of a lot requires a severance consent.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses dealing with part of a lot with a small zoning exception",
+        "1": "Thinks a separate mortgage changes the use of the land",
+        "3": "Thinks any division of land needs a full subdivision plan"
+      },
+      "defence": "All four are planning approvals, and a mortgage does not sound like one; the reader has to know that it counts as dividing land."
+    },
+    "ONRE-LND-016": {
+      "revision": "519c21e6cfbc4f0712ebd49a0155b3341232e73271b404d7e4b031186bd96c19",
+      "novice": "knowledge",
+      "rule": "Need to know a public road already dividing the land counts as natural severance.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a physical barrier creates two parcels",
+        "1": "Thinks any road divides the land, even a private one",
+        "2": "Thinks a sale to an adjoining owner is exempt"
+      },
+      "defence": "Needs to know which features legally divide land; fences and lanes look like splits too."
+    },
+    "ONRE-LND-017": {
+      "revision": "25748da506f3b53f07543eae3e18547052db738d27a9e52940606257256823bf",
+      "novice": "knowledge",
+      "rule": "Need to know that granting an easement or right-of-way needs consent; the other choices are building or renting matters, but a novice may still not know which.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses a building permit with a severance consent",
+        "2": "Applies the 21-year part-lot rule to a short whole-lot lease",
+        "3": "Confuses a zoning approval with a severance consent"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-018": {
+      "revision": "751379ed84627c917fd7dcdacd962d134e9be5c8d37cf96c11e124818e5b5406",
+      "novice": "knowledge",
+      "rule": "Need to know the period to fulfil severance conditions.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers the former one-year limit",
+        "2": "Assumes a three-year period as for a subdivision approval",
+        "3": "Assumes a quick six-month clearance"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-019": {
+      "revision": "b88a1e7d014c07b05abf9f59ac92f77e882affa9460c248f47e941226b66ed5e",
+      "novice": "knowledge",
+      "rule": "Need to know the two year period for carrying out a transaction after the certificate.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes a six-month closing window",
+        "1": "Assumes the certificate lasts one year",
+        "3": "Assumes a five-year life for the approval"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-020": {
+      "revision": "bfd87ace98ad64b17a82f0491f5261a29581cc6a6fbc28542581c74ddf790e8f",
+      "novice": "knowledge",
+      "rule": "Need to know cancelling a consent can let adjoining lots merge; merger is the only sensible severance reversal but requires knowing what cancellation does.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks cancellation restarts the time for conditions",
+        "1": "Confuses severance with zoning changes",
+        "2": "Thinks undoing a consent alters road access"
+      },
+      "defence": "Needs the effect of undoing a consent on adjoining land; a new deadline is plausible to anyone who recalls the two-year periods."
+    },
+    "ONRE-LND-021": {
+      "revision": "b87ad00f21d16b8e6e55ecc63842dd5250d7eee91b6edb4d4b30bfc944891996",
+      "novice": "knowledge",
+      "rule": "One must know that a minor variance from a zoning bylaw goes to the committee of adjustment, not council, the building official or the Tribunal.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the council that passed the bylaw grants exceptions to it",
+        "2": "Thinks the official who issues building permits can waive zoning",
+        "3": "Confuses the body that hears appeals with the first decision"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-022": {
+      "revision": "bfae999ea17937283ee053b53fdda4462c16ccaed7567dc34c1a9e5d798048bb",
+      "novice": "knowledge",
+      "rule": "Must know a minor variance grants relief without amending the bylaw; 'changes for her lot' is tempting.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the variance rewrites the limit for that property",
+        "2": "Thinks an approval sets a precedent for neighbours",
+        "3": "Confuses a variance with a rezoning"
+      },
+      "defence": "Needs the difference between being excused and amending the bylaw; changing the limit for her lot is a tempting description."
+    },
+    "ONRE-LND-023": {
+      "revision": "d492805bf4f9f654ba83ee28e0d036f15e79fca21c6b1af820904e543e489062",
+      "novice": "knowledge",
+      "rule": "Need to know the number of units permitted as of right (three).",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only a main home and one secondary suite",
+        "1": "Uses the fourplex rule of some municipalities",
+        "3": "Uses a sixplex rule adopted in parts of some cities"
+      },
+      "defence": ""
+    },
+    "ONRE-LND-024": {
+      "revision": "59a9cfd2a866e96da8430a2d3261e62bbdc8ff887549e97339d7a82751183352",
+      "novice": "knowledge",
+      "rule": "Need to know that only a registered plan of subdivision creates lots.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks every plan needs a separate severance consent",
+        "1": "Adds the reference plan because it is deposited on title",
+        "2": "Thinks any plan showing parcels can create lots"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-001": {
+      "revision": "7c3a24bce67b20eaea9857043d297aaf71d7f66070fa9ba5804926876a68a45a",
+      "novice": "knowledge",
+      "rule": "Need to know which of the documents start the cooling-off period and that payment of deposit does not; latest-of-required-documents must be known.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Starts the period with the disclosure statement alone",
+        "2": "Starts the period when the signed agreement arrives",
+        "3": "Thinks the period runs from paying the deposit"
+      },
+      "defence": "Each date matches a real step in the purchase; the reader has to know that the last of three documents starts the period."
+    },
+    "ONRE-CON-002": {
+      "revision": "93f78c165d9d338c7890d1ebcdb84755ce3fe0bc5d5ae2fd514a7116ada204d6",
+      "novice": "knowledge",
+      "rule": "One has to know the occupancy fee is capped at interest, estimated taxes and projected common expenses, leaving out mortgage principal ($2,300).",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Adds interest and taxes but leaves out common expenses because the condo corporation does not exist yet",
+        "2": "Adds interest and common expenses but leaves out taxes, thinking they start only at closing",
+        "3": "Adds all four figures, treating the fee like a full mortgage payment that includes principal"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-003": {
+      "revision": "ff49d05fa5bbb2d12cda5d28075e38c601de441a18e7ba32a9a420bfbdae1f15",
+      "novice": "knowledge",
+      "rule": "Need to know special assessments follow the common expense proportion; a beginner might guess it since that figure is the one about expenses, but floor area and value are tempting.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Allocates the charge by the unit's floor area",
+        "1": "Splits the cost equally among 40 units",
+        "3": "Allocates the charge by the unit's market value"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-004": {
+      "revision": "3ae265898ebf9028aa515165749a9e4b9b57c2384f6637578dd3540113b9541a",
+      "novice": "knowledge",
+      "rule": "Need to know that a condo common expense lien has priority over the mortgage.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a mortgage always comes first on a home",
+        "1": "Applies the usual rule that the earlier registration wins",
+        "2": "Thinks secured claims on one unit are paid in proportion"
+      },
+      "defence": "First in time is the usual rule for land; the reader has to know that a common expense lien is an exception to it."
+    },
+    "ONRE-CON-005": {
+      "revision": "edcf6af9f1f7a5ea8bc7b66ff610441d7cc7c7dd6c3db47dcfa2de5213fa35e6",
+      "novice": "knowledge",
+      "rule": "Need to know common elements condos consist of parcels of tied land; the stem signals no units, but the term must be known.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Assumes that every condominium owner owns a unit",
+        "2": "Confuses the condominium with a co-operative that issues shares",
+        "3": "Confuses it with a leasehold condominium on rented land"
+      },
+      "defence": "The options describe other forms of shared housing; the reader has to know that this type has no units but tied parcels."
+    },
+    "ONRE-CON-006": {
+      "revision": "3e438bc659152a7f18d1b4b59fc2a605f8e1375ae34a70a9721389521a182e85",
+      "novice": "knowledge",
+      "rule": "Need to know the CAO guide is required before cooling-off starts.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only the business days since the agreement arrived",
+        "2": "Counts the calendar days from June 1 to June 8",
+        "3": "Counts both June 1 and June 8 as days of the period"
+      },
+      "defence": "Three options are ways of counting from June 1; the reader has to know that the period cannot start without the guide."
+    },
+    "ONRE-CON-007": {
+      "revision": "838b71cd345f8ef0670a051bdf6a1cb2d10d7dfc6d5785579bfb05b7c68d91e0",
+      "novice": "knowledge",
+      "rule": "Need to know the length of the condo cooling-off period (10 days) to choose among the dates.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the cooling-off period is only about five days",
+        "1": "Counts ten business days and not calendar days",
+        "3": "Thinks the buyer has a month to change her mind"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-008": {
+      "revision": "ce31988a3d140bdbf4c46f4104b5d13f2e72a97df4467c5a57694d296715865a",
+      "novice": "knowledge",
+      "rule": "Need to know a material change gives a new 10 day rescission period.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a material change brings a longer cancellation period",
+        "1": "Thinks the buyer is compensated through a lower price",
+        "2": "Thinks the remedy is a partial return of the deposit"
+      },
+      "defence": "The options include a rival period and money remedies; the reader has to know that the change reopens the 10-day right."
+    },
+    "ONRE-CON-009": {
+      "revision": "df9003c5b3d91a57eb36b4a86e14fda63b86d8e19f03d14cbe7fbf1fc8afa018",
+      "novice": "knowledge",
+      "rule": "Need to know the occupancy fee is payable even if the buyer does not move in; full fee is guessable but the other amounts need ruling out by the rule.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks an empty unit earns a reduced fee",
+        "2": "Thinks she owes only the upkeep of the building",
+        "3": "Thinks the fee is rent for actually living there"
+      },
+      "defence": "Paying nothing for an unused home seems fair; the reader has to know that the fee does not depend on moving in."
+    },
+    "ONRE-CON-010": {
+      "revision": "7b61458aaf8fb0e859918921d1599be8e12a3e5c8a6c891c8ad951c5d23ca68b",
+      "novice": "knowledge",
+      "rule": "Need to know Tarion coverage transfers with the home; a beginner may guess it, but it is the specific warranty rule being tested.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the warranty is a personal contract that ends on resale",
+        "2": "Thinks each new owner gets a fresh set of warranty periods",
+        "3": "Thinks the original buyer keeps the right to claim"
+      },
+      "defence": "Warranties on goods often stop or stay with the first buyer; the reader has to know that this one follows the unit."
+    },
+    "ONRE-CON-011": {
+      "revision": "64f0aae5dfed9ab5ff2a30e7818b2a10d6fb2431c91e8725b249b8a2601c8812",
+      "novice": "knowledge",
+      "rule": "Need to know the mortgage cannot begin before title transfers at final closing.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the occupancy fee with a payment due after closing",
+        "1": "Thinks the developer must carry all utilities until closing",
+        "3": "Thinks deposits are no longer possible once she has moved in"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-012": {
+      "revision": "3a871000c775e4f15b657825833c4602c97ae6301211585fdec078c7310aacc1",
+      "novice": "knowledge",
+      "rule": "One must know that only a material change revives a right to rescind after cooling-off, and that materiality is judged by the reasonable buyer.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes minor changes give a shortened period",
+        "1": "Applies the 10-day period to any change that upsets the buyer",
+        "2": "Confuses it with a longer notice period"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-013": {
+      "revision": "cba24ffdf82828d72437f3d84d23844c40491cc0d94066fc8bf99b19dff1be0d",
+      "novice": "knowledge",
+      "rule": "Need to know that the declaration, not bylaws, fixes common expense proportions.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the rules on living in the building also set the charges",
+        "2": "Thinks bylaws on running the corporation fix each unit's share",
+        "3": "Thinks the study that plans repairs also divides the cost"
+      },
+      "defence": "Four real condominium documents are offered; the reader has to know which one fixes each unit's share."
+    },
+    "ONRE-CON-014": {
+      "revision": "8afba5236251586e697e1a4158dac5256c1bee9b863b3fe65e4916ea0768247c",
+      "novice": "knowledge",
+      "rule": "Need to know the 10-day deadline for notifying a condo corporation of a lease.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a five-day period like the RECO notice rules",
+        "2": "Uses a period of 15 days from the lease",
+        "3": "Allows a full month to tell the corporation"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-015": {
+      "revision": "fb786fc4518247dbde603a61a3818381d91bb5edc0688f9047cad2711c0484f5",
+      "novice": "knowledge",
+      "rule": "Need to know the types of condominium and that tied parcels mean common elements.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks houses on separate lots make it a vacant land condominium",
+        "1": "Thinks sharing a road means the land itself is leased",
+        "3": "Thinks any corporation with shared parts is the standard type"
+      },
+      "defence": "Vacant land condominiums also look like houses on lots; the reader has to know that the absence of units decides the type."
+    },
+    "ONRE-CON-016": {
+      "revision": "9516bdbd29ddec318a38381cbe6f4c1f4982147f0cdc4542c6f15af0d09f8cad",
+      "novice": "knowledge",
+      "rule": "Need to know which document a condo owner-landlord must hand a tenant; several condo documents are plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses a tenant's needs with a buyer's due diligence",
+        "1": "Thinks tenants must see the building's repair funding",
+        "2": "Thinks tenants are owed the corporation's accounts"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-017": {
+      "revision": "20d57a82ad39eca3ea36ca05d4f049aafba8914a2be1de863d29961ecf710a91",
+      "novice": "knowledge",
+      "rule": "Need to know an exclusive-use balcony is a common element rather than a unit.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks sole use must come from a lease",
+        "2": "Thinks sole use means it is owned as its own unit",
+        "3": "Confuses it with freehold land tied to a common elements condo"
+      },
+      "defence": "Needs the idea of an exclusive-use common element; sole use suggests something other than shared property."
+    },
+    "ONRE-CON-018": {
+      "revision": "e89878273d8049105edf5db9d8ce4bc6cd80ef25c12f49620721f791e10676b1",
+      "novice": "knowledge",
+      "rule": "Need to know improvements beyond the standard unit are insured by the owner; the stem signals it but a beginner must know what standard unit coverage means.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a shared pipe makes the corporation's policy pay",
+        "2": "Thinks the manager's insurance covers building failures",
+        "3": "Thinks fault and improvement lead to an equal split"
+      },
+      "defence": ""
+    },
+    "ONRE-CON-019": {
+      "revision": "7ee5d109a25651d5de7c40fc675b25dfa90627e28d36d0a11b73084b6d9c0199",
+      "novice": "knowledge",
+      "rule": "Need to know the 10 day status certificate period.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses it with the five-day periods in RECO notices",
+        "1": "Thinks the corporation gets about two weeks to prepare it",
+        "3": "Assumes a month, as with many corporate records"
+      },
+      "defence": "All four are ordinary legal periods; the choice needs the specific 10-day figure for status certificates."
+    },
+    "ONRE-CON-020": {
+      "revision": "ece66c85c4a98ff453549377e1918b4c8f4e4b62f180bc2c7d0e631c1b46e4a4",
+      "novice": "knowledge",
+      "rule": "Need to know status certificate contents; a beginner might pick lawsuits as most material.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the certificate works as a record of market values",
+        "1": "Thinks the corporation tracks which units are for sale",
+        "2": "Thinks other owners' debts are named to a buyer"
+      },
+      "defence": "Arrears and sale prices would interest any buyer; the reader needs to know what the certificate covers about the corporation."
+    },
+    "ONRE-CON-021": {
+      "revision": "91c6e889d8a2cd00c8c1af7a2362cfae28c1a2b7ba74b4b8e325bcf6d30f8752",
+      "novice": "knowledge",
+      "rule": "Need to know which budget a status certificate carries; current year is a likely guess but next or last year are plausible.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks only a completed and audited year can be shown",
+        "2": "Thinks a buyer is given the budget for the year ahead",
+        "3": "Thinks a run of past years is included to show the trend"
+      },
+      "defence": "Any of the four would help a buyer judge costs; the reader has to know that the current fiscal year is the one included."
+    },
+    "ONRE-CON-022": {
+      "revision": "97782df60fb45f3290b7af0f77a41c83f0c8148cffa4371542bf6116036112cf",
+      "novice": "knowledge",
+      "rule": "Need to know the reserve fund covers major repair or replacement of common elements only; a test-wise reader could find the pipes, but the other three each test the rule.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the fund may pay for improvements to shared areas",
+        "2": "Thinks any work on the elevators comes from the fund",
+        "3": "Thinks replacing worn items is covered wherever they are"
+      },
+      "defence": "All four are building work that costs money; the reader has to know the fund is limited to major repair or replacement of shared parts."
+    },
+    "ONRE-CON-023": {
+      "revision": "30d694f6f584fef8e4334923b8570901fec756ff15ce2193b9f5fd908478d677",
+      "novice": "knowledge",
+      "rule": "Need to know a chargeback is collected like unpaid common expenses; a beginner may guess condo fees but special assessment is a plausible mistake.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses a one-owner cost with a levy on all owners",
+        "1": "Thinks owners who bore the cost are the creditors",
+        "3": "Thinks the reserve fund advances the money"
+      },
+      "defence": "Needs the legal effect of a chargeback default; special assessment is a similar extra charge and an easy confusion."
+    },
+    "ONRE-CON-024": {
+      "revision": "b2756f7ee19a561c9648da6d989c38f88e0300b7e1cde5912ba391196c688a36",
+      "novice": "knowledge",
+      "rule": "Need to know the 10-day period and that it runs from payment.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts the ten days from the request and not from payment",
+        "1": "Uses 15 days from the payment date",
+        "2": "Allows 30 days from the date of the request"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-001": {
+      "revision": "6e9d749d9c4a8c69a09570a259b735984b435ae8a99f07b17dac7a32cb577b5a",
+      "novice": "knowledge",
+      "rule": "Need to know a weekly tenancy deposit is capped at one week's rent.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks two rental periods may be collected in advance",
+        "2": "Thinks a deposit of three weeks' rent is allowed",
+        "3": "Uses about a month's rent (four weeks) in a weekly tenancy"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-002": {
+      "revision": "b13ca46d8ae0060413f55f915a9ce9709836d781989223109fcfd3cbf78152d3",
+      "novice": "knowledge",
+      "rule": "Need to know exempt units still require 90 days written notice.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the 60-day period for ending a tenancy",
+        "2": "Thinks an exempt increase must be negotiated",
+        "3": "Applies the approval needed for above-guideline increases"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-003": {
+      "revision": "99fad89993520266dffe3bdcf48268ba687476f98c1c4938ca1f6d63c0c4da8b",
+      "novice": "knowledge",
+      "rule": "Must know the exception to 24-hour written notice for showings after the tenant has given notice; a beginner would pick the 24-hour option.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Generalises the tenant-showing exception to buyer showings too, which need 24 hours in writing",
+        "1": "Applies the 24-hour written notice for repairs and buyers to a showing for new tenants",
+        "3": "Thinks consent is required, though it is only one of several separate grounds for entry"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-004": {
+      "revision": "d141dc9355d00bb59477ca1a467b4ea53536f46d022ea0c474fc742657c124ba",
+      "novice": "knowledge",
+      "rule": "Need to know the three unit limit for purchaser's own use notices.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Pictures only a duplex or a house with a basement unit",
+        "1": "Reads the rule as fewer than five units, as in small-building lending limits",
+        "2": "Mixes it up with another small-building threshold such as a sixplex"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-005": {
+      "revision": "66925937fee8d0b60efae3ff5d425da5b4ba55b8924b8e3e6eb2ba66af25f4df",
+      "novice": "knowledge",
+      "rule": "Need to know the compensation is owed by the landlord even though the buyer moves in.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reasons that whoever benefits from the vacancy should pay for it",
+        "2": "Assumes the cost is shared because both sides gain from the sale",
+        "3": "Thinks the brokerage takes on tenant costs as part of arranging the closing"
+      },
+      "defence": "The buyer is the one benefiting, so intuition points to B; the learner needs the rule that serving the notice carries the payment."
+    },
+    "ONRE-LEA-006": {
+      "revision": "e8bffa0b969e4034a6a7846c60644d117e538ff1c213bd776a599e28b20fbaa9",
+      "novice": "knowledge",
+      "rule": "Need to know only refundable key deposits are allowed besides last month's rent.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks a landlord may ask pet owners for extra security",
+        "2": "Thinks the damage deposit used elsewhere applies in Ontario",
+        "3": "Thinks cleaning costs can be secured if the money is refundable"
+      },
+      "defence": "All four are called refundable and damage deposits are common elsewhere; the reader has to know the one that Ontario allows."
+    },
+    "ONRE-LEA-007": {
+      "revision": "dbcc68e3440f21f37b5736e8cb56ea59ac9796f072fea7311a43e1ae693c9807",
+      "novice": "knowledge",
+      "rule": "Need to know that a tenancy no-pet clause is void but condo rules bind.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a signed no-pets clause is binding",
+        "1": "Thinks both apply because the tenant agreed to both",
+        "3": "Thinks tenant protection defeats every pet restriction"
+      },
+      "defence": "Needs both halves, void lease term and valid condo rule; a learner knowing only the first picks neither."
+    },
+    "ONRE-LEA-008": {
+      "revision": "8f8217306c53e43a4ebb684453c6b395f1c8248c6f874579c93961e80de70076",
+      "novice": "knowledge",
+      "rule": "One must know that sharing a kitchen or bathroom with the owner is exempt from the Act while sharing a laundry room is not.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Remembers the kitchen half of the rule but not the bathroom",
+        "1": "Thinks any shared room with the landlord removes the protection",
+        "2": "Believes the Act covers every tenant who shares a home with the landlord"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-009": {
+      "revision": "c2b7393c7870348321df8fa0f78d6b6c670a6df367adc04e0723facfeddf55c9",
+      "novice": "knowledge",
+      "rule": "Need to know that deposit interest is paid annually.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Links interest to the monthly rent payment",
+        "2": "Thinks interest is settled when the deposit is used",
+        "3": "Confuses interest with topping up the deposit"
+      },
+      "defence": "Needs the yearly rule; paying at the end with the deposit is what many would expect."
+    },
+    "ONRE-LEA-010": {
+      "revision": "2aad1108a2d75b389fbe2386f0cd6b820b1b5075d2dfc325b156882ec8c92022",
+      "novice": "knowledge",
+      "rule": "Need to know the 12 month rule for rent increases; a beginner may guess one year but it is the fact itself.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks rent can be raised after six months",
+        "2": "Thinks increases take effect at the start of a calendar year",
+        "3": "Adds the 90-day notice on top of the 12 months"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-011": {
+      "revision": "ee0c97f38be563a3389d9451595d66d3610a3cd0fb49fdf279dc62e13541aafb",
+      "novice": "knowledge",
+      "rule": "Need to know that Ontario has vacancy decontrol, so rent is set by agreement.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the yearly guideline also limits rent for a new tenant",
+        "1": "Thinks the unit's rent carries over to the next tenant",
+        "3": "Thinks the Board approves the rent for each new lease"
+      },
+      "defence": "The guideline is the best-known rent rule; the reader has to know that it does not carry over to a new tenancy."
+    },
+    "ONRE-LEA-012": {
+      "revision": "e2ebdb3d25adb3e7ec6bf5ab62a9f22b8b87bc4888c4ad672fcd18a61b9e36a8",
+      "novice": "knowledge",
+      "rule": "Need to know the tenant can authorise short notice entry in writing; need the rule that 24 hours notice and written authorization come from the landlord under the Act, which a beginner cannot settle.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Confuses giving the tenant notice with needing consent",
+        "1": "Thinks the buyer has to authorize a visit in writing",
+        "2": "Thinks entry to a tenanted unit needs a Board order"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-013": {
+      "revision": "faf4508b40b13fa2e487ba01608e2f163388cdaa1f63f5ed139dc5e04484a207",
+      "novice": "knowledge",
+      "rule": "Need to know 24 hours written notice is the requirement, so 12 hours fails; a beginner may spot short notice as the only substantive reason.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks entry requires the tenant to be present",
+        "2": "Thinks the tenant can insist on a convenient time",
+        "3": "Thinks the notice must identify the visitor"
+      },
+      "defence": "Needs the 24-hour rule and what is not a ground; being at work or inconvenience feels like a fair reason."
+    },
+    "ONRE-LEA-014": {
+      "revision": "c411021e86d038f93518003803ff4d731d7559d6a126e78b7e63388ea48ec51f",
+      "novice": "knowledge",
+      "rule": "Need to know a fixed term tenancy converts to monthly; automatic annual renewal is a plausible mistake.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the lease renews for the same length as before",
+        "2": "Thinks the tenancy ends on the date in the lease",
+        "3": "Confuses the 60-day notice period with an extension"
+      },
+      "defence": "Automatic renewal and automatic ending are both common beliefs; the reader has to know that it becomes a monthly tenancy."
+    },
+    "ONRE-LEA-015": {
+      "revision": "1a876d313533e2c192d7aaddcce1828c35018428feb9883d7a1348fd7f3ac31f",
+      "novice": "knowledge",
+      "rule": "Need to know 60 days notice is needed even at the end of a fixed term.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a fixed-term lease simply ends on its date",
+        "1": "Thinks one month's notice is enough",
+        "3": "Uses the rent increase notice period"
+      },
+      "defence": ""
+    },
+    "ONRE-LEA-016": {
+      "revision": "73c3f7a1cf5c4b25fe55a7b0170edefab8393fcc0650c17c054dffe72e0588ce",
+      "novice": "knowledge",
+      "rule": "Need to know 60 days notice ending on the last day of a rental period.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts one full rental month plus the rest of March instead of 60 days",
+        "1": "Stops at the 60th day and forgets the last-day-of-a-rental-month rule",
+        "2": "Counts two full months starting from April 30 and so overshoots"
+      },
+      "defence": "Needs both the 60-day minimum and the month-end rule applied to the dates; May 9 and April 30 each satisfy one of them."
+    },
+    "ONRE-LEA-017": {
+      "revision": "dbe7abbe5f1f22159e5ff67b71269c967860b7e8db6f093dcf48137f15988979",
+      "novice": "knowledge",
+      "rule": "Need to know the compensation amount for purchaser's own use termination.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Halves the payment by treating it like a short-notice top-up",
+        "2": "Carries over the three-month sum used for some demolition or renovation notices",
+        "3": "Assumes compensation reimburses actual moving expenses"
+      },
+      "defence": "Needs the fixed statutory sum for a purchaser's-use notice, and that the 120-day exemption is not met; every option is a plausible payment."
+    },
+    "ONRE-LEA-018": {
+      "revision": "b30a051ea07a6abf79dfaba5a619d707612e7c3f52ae160019c542279a2c2192",
+      "novice": "knowledge",
+      "rule": "Need to know the seven day non-response rule for assignment requests.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses a short business-style reply deadline of three days",
+        "2": "Assumes a two-week reply period, common in other notices",
+        "3": "Confuses it with the 30-day limit for giving the N9 after the request"
+      },
+      "defence": "Needs the specific seven-day reply period; 30 days is a real number in the same rule and equally inviting."
+    },
+    "ONRE-LEA-019": {
+      "revision": "804f5295a735d3f4b64c696fdb6762961e4e942a40ec749c8ef6a8b15c5493c6",
+      "novice": "knowledge",
+      "rule": "Must know the difference between an assignment and a sublet.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses sublet for any replacement of the tenant",
+        "1": "Thinks the new person joins the lease with her",
+        "3": "Thinks leaving for good ends the lease"
+      },
+      "defence": "Needs the sublet-assignment distinction; sublet is the everyday word for this."
+    },
+    "ONRE-LEA-020": {
+      "revision": "b611e5dd2183e8b06f2a3a2874e9b597669fb6694dabfd2e263a790930dc2e26",
+      "novice": "knowledge",
+      "rule": "Need to know the form and timing rules for an agreement to terminate a tenancy.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an agreement to end must be on a form",
+        "1": "Thinks the tenant's notice period applies to agreements",
+        "2": "Combines a writing requirement with the notice period"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-001": {
+      "revision": "b59eedd2957a0d1ea4e6b0640d3c3020feea0ccb2e706a1716b76c22dda58516",
+      "novice": "knowledge",
+      "rule": "Need to know distress and lease termination cannot both be used for the same arrears.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks the landlord may hold goods but not sell them",
+        "2": "Thinks appraisal is a rival remedy, not a step in the sale",
+        "3": "Thinks holding goods for days is unlawful"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-002": {
+      "revision": "bf0bd46089a3e381053c6949eec0617b5ccba251c3aea27c231b39cdf7626241",
+      "novice": "knowledge",
+      "rule": "Need to know mortgage payments are excluded from operating expenses.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Deducts the mortgage payments along with tax and insurance",
+        "2": "Deducts only the mortgage payments and ignores the real expenses",
+        "3": "Deducts property tax but overlooks the insurance"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-003": {
+      "revision": "0aae3906fa485d2127fb4d9bedf46329f26acc4f3c2be1696a88d3150d71f49e",
+      "novice": "knowledge",
+      "rule": "Need to know the overholding penalty amount under commercial tenancy law.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Imagines a reduced surcharge on top of normal rent",
+        "1": "Thinks the tenant simply keeps paying ordinary monthly rent",
+        "3": "Overstates the double-rent penalty as triple rent"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-004": {
+      "revision": "053d7b23930bdfbb5727b2bc6b8b4ceb287775850017e75f06a661939d049769",
+      "novice": "knowledge",
+      "rule": "Need to know the notice period for a monthly commercial tenancy.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Matches notice to a shorter rent period such as biweekly payment",
+        "1": "Carries over the residential 60-day notice rule",
+        "2": "Assumes businesses get a longer quarter-year notice"
+      },
+      "defence": "Needs to separate the commercial one-month rule from the well-known residential 60 days."
+    },
+    "ONRE-COM-005": {
+      "revision": "d885767249552d570fc57d713d68b3f94c901b94b4229a98683a0981ca04e16e",
+      "novice": "knowledge",
+      "rule": "Need to know a fixed term commercial lease ends on its date without notice.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the month-to-month commercial notice",
+        "2": "Uses the residential 60-day notice",
+        "3": "Uses the residential rent increase notice period"
+      },
+      "defence": "Needs to separate fixed-term from month-to-month and residential rules; every period offered is real elsewhere."
+    },
+    "ONRE-COM-006": {
+      "revision": "ac8a9f3e90b6c153635f06cd4eb62311e1e2364339eda925daa516c556830c23",
+      "novice": "knowledge",
+      "rule": "Need to know the common law default that a silent commercial lease allows both subletting and assignment.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a full transfer needs an express clause but a temporary one does not",
+        "2": "Thinks subletting is barred by default because the tenant stays liable",
+        "3": "Assumes that silence in the lease means no permission"
+      },
+      "defence": "Needs the default rule for a silent commercial lease; a cautious learner assumes silence forbids transfer."
+    },
+    "ONRE-COM-007": {
+      "revision": "e7d92ff217a1a9c8bb12b771ba475b2498bad59a1888fdd175add8b191580474",
+      "novice": "knowledge",
+      "rule": "Need to know commercial rents are not controlled and the timing for tenancies with no agreement.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Carries over the residential once-a-year limit",
+        "1": "Carries over the residential guideline cap",
+        "3": "Applies both residential limits to a commercial tenancy"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-008": {
+      "revision": "3b2517b2b310ee81892ec2a30a8641533bd24038366030810ebdc1b90d19bebb",
+      "novice": "knowledge",
+      "rule": "Need to know the double-rent overholding penalty and apply it to three months.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the double-rent penalty once rather than for every month",
+        "1": "Multiplies by three months but at single rent",
+        "2": "Uses three months' rent for each month instead of two"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-009": {
+      "revision": "166b0a8bf5d0df48fa9f9c39fdd0fd503947437addb8ada2d83e474c2010711e",
+      "novice": "knowledge",
+      "rule": "Need to know commercial re-entry is allowed on the sixteenth day after rent is due.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a missed due date allows a lockout the very next day",
+        "2": "Uses a ten-day grace period that the commercial rule does not have",
+        "3": "Assumes a landlord must wait a full 30 days of arrears"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-010": {
+      "revision": "a7c9d8c96ae4d7d02a54af7666809c2935f965de85261b99ede6160adddf2483",
+      "novice": "knowledge",
+      "rule": "Need to know no notice is required before a commercial lockout.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the notice of arrears owed after goods are seized",
+        "2": "Thinks a lockout date must be announced",
+        "3": "Applies the residential hearing process"
+      },
+      "defence": "Fairness and residential rules suggest some warning; the learner needs the commercial rule that none is required."
+    },
+    "ONRE-COM-011": {
+      "revision": "9b84ff949fa087c6bf9507baa4546e12e65176012b184ca76b17d68d0a56f8e5",
+      "novice": "knowledge",
+      "rule": "Must know the five-day holding period after seizure and how to count it.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a sale can follow after one day",
+        "1": "Counts the day of seizure as the first of five",
+        "3": "Uses a ten-day holding period"
+      },
+      "defence": "Needs both the five-day period and the exclusion of the seizure day; May 7 is the counting trap."
+    },
+    "ONRE-COM-012": {
+      "revision": "9e1b9557dd6d8d0d1a27194eec7136601877352c49ffbbf02865f26e2bc2da62",
+      "novice": "knowledge",
+      "rule": "Need to know the number of appraisers required for distrained goods.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the landlord may set the price alone",
+        "1": "Thinks a single independent valuation is enough",
+        "2": "Thinks each side must appoint two appraisers"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-013": {
+      "revision": "1c759065ab310d0832ad80865bae2fc5220ed64e08fc2e71525aa5c4511bf951",
+      "novice": "knowledge",
+      "rule": "Need to know effective gross income is potential gross income less vacancy and collection loss.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Jumps a step to the deduction that leads to net operating income",
+        "2": "Treats an accounting charge as a reduction in the income collected",
+        "3": "Confuses property income with the owner's cash flow after financing"
+      },
+      "defence": "Needs the order of the income statement; operating expenses are also a genuine deduction, just one step later."
+    },
+    "ONRE-COM-014": {
+      "revision": "ad122243157fcb13d9e4de485d18357a66a89a1ccde4adfa86ddb952fa0ccf37",
+      "novice": "knowledge",
+      "rule": "Need to know value equals net operating income divided by cap rate.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Multiplies the income by six instead of dividing by 6%",
+        "2": "Subtracts the first year's income after capitalising it",
+        "3": "Adds a year's income on top of the capitalised value"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-015": {
+      "revision": "923a694811806b28373f3d0eb8d33f8f40b5dd549f195236bad1c7f57e021178",
+      "novice": "knowledge",
+      "rule": "Need to know the cost approach is replacement cost less depreciation plus land.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Stops at the depreciated building and leaves out the land",
+        "1": "Applies the building's 25% depreciation to the land as well",
+        "3": "Adds land to replacement cost without taking off depreciation"
+      },
+      "defence": ""
+    },
+    "ONRE-COM-016": {
+      "revision": "0a3853168bab34449c622091380aee9afc77de37f11942e4750ea38cefc9213d",
+      "novice": "knowledge",
+      "rule": "Must know that under a net lease the tenant pays property tax and heating on top of rent, but not the landlord's mortgage.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats the lease as gross, with rent covering all costs",
+        "1": "Passes property tax to the tenant but forgets the heating",
+        "2": "Passes the landlord's mortgage payment to the tenant as well"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-001": {
+      "revision": "1428772387856391a441fd089c41fa2739320aa50a6f5b1f467ea9160fcd9353",
+      "novice": "knowledge",
+      "rule": "One has to know the tiered minimum: 5% of the first $500,000 plus 10% of the remainder, giving $45,000.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the 5% minimum to the whole $700,000 price",
+        "2": "Takes 10% of the first $500,000 and stops, mixing up which slice carries which rate",
+        "3": "Thinks 10% applies to the whole price once it goes above $500,000"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-002": {
+      "revision": "6648182e9015e59cb634af73794f84d8b449f6833e2ba479d182ba6f58746247",
+      "novice": "knowledge",
+      "rule": "Need to know which agent holds the FINTRAC verification duty when the other side is represented.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes whoever receives the money must check identity",
+        "2": "Thinks each agent has a separate duty for one deposit",
+        "3": "Relies on the lender's own identity checks for its loan"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-003": {
+      "revision": "8677f061419d1e7e0b8fc9464d6e55a46a25d60f4113551360b59850d624a6da",
+      "novice": "knowledge",
+      "rule": "Need to know the FINTRAC large cash reporting deadline.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the five-day period from other urgent reports",
+        "1": "Confuses the $10,000 threshold with ten days",
+        "3": "Uses the 30-day corporate identity period"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-004": {
+      "revision": "1ca8a3c9fe87d3226fd8c621c20ab243e657beebb950cc9f2107bc182a9315cb",
+      "novice": "knowledge",
+      "rule": "Need to know a conventional mortgage is at most 80 percent of lending value.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a 70% limit, taking the down payment to be 30%",
+        "1": "Uses 90%, thinking of a 10% down payment",
+        "2": "Uses 95%, the ceiling for a minimum-down insured loan"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-005": {
+      "revision": "6961acc6a4d1acb1c91b1ca29828d3e807e06067bd578da068e93f81d01b706a",
+      "novice": "knowledge",
+      "rule": "Must know the large cash report starts at $10,000, so $9,500 does not trigger it, while reasonable grounds to suspect require a suspicious transaction report at any amount.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks any sizeable cash payment calls for the cash report",
+        "2": "Thinks suspicion triggers a cash report whatever the amount",
+        "3": "Thinks no report is due on anything below $10,000"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-006": {
+      "revision": "ed06e26f9e13d07d4a7c15acbbeb7eb26c9ada4ae9808dd9060479071dc6284a",
+      "novice": "knowledge",
+      "rule": "Need to know the insured mortgage price ceiling of 1.5 million.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers the former $1 million price cap",
+        "2": "Guesses a figure between the old and current caps",
+        "3": "Overestimates how far the cap was raised"
+      },
+      "defence": "Needs the current cap; the older $1,000,000 figure is still widely quoted and is offered."
+    },
+    "ONRE-FIN-007": {
+      "revision": "aaf27c302a812cdc479eea16ced8351d9c4ae1fabad3a96ce3f76dba56400cad",
+      "novice": "knowledge",
+      "rule": "Need to know the CMHC gross debt service limit of 39 percent.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the older 32% rule of thumb for housing costs",
+        "1": "Uses a 36% limit taken from other lending guidance",
+        "3": "Uses the 44% total debt service limit by mistake"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-008": {
+      "revision": "3e26e727162a8c6cf2e40dc0758a5b7cf4d14131d7695ef0e492abbe75ccd0a4",
+      "novice": "knowledge",
+      "rule": "Need to know CMHC counts half of condo fees in GDS.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts a quarter of the fees instead of half",
+        "1": "Counts three quarters, assuming some covers utilities",
+        "2": "Counts the full fee as a housing cost"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-009": {
+      "revision": "79dec4a09698a5d7694f0d7c9743ac7ab712701f46b4207791cca8b117e81229",
+      "novice": "knowledge",
+      "rule": "Need to know the CMHC total debt service limit of 44 percent.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses the 39% gross debt service limit instead of the total one",
+        "2": "Uses the older 40% rule of thumb for total debt",
+        "3": "Uses 42%, a figure quoted for some other lenders"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-010": {
+      "revision": "cf34f9450c7da6f6d29badc7ed3ed61a06e7d4b6ac9f497ba43c07f87a684538",
+      "novice": "knowledge",
+      "rule": "One must know that the term, not the amortization, is when the balance falls due or is renewed, giving 2031 rather than 2051.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the term from the amortization and uses 20 years",
+        "2": "Treats the 25-year amortization as the contract length",
+        "3": "Adds the term and amortization to make 30 years"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-011": {
+      "revision": "a15a589b7cbd903b4455c5a357bc9a0438c7b8bb7f586105d85cfaf86b7d2a95",
+      "novice": "knowledge",
+      "rule": "Need to know the FINTRAC timing for verifying an individual on a deposit.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Borrows the 15-day deadline for filing a large cash report",
+        "1": "Uses the 30-day period that applies to corporations",
+        "3": "Thinks identity only has to be settled by closing"
+      },
+      "defence": "Needs the person-versus-corporation distinction; 15 and 30 days are real FINTRAC periods for other duties."
+    },
+    "ONRE-FIN-012": {
+      "revision": "21f8a0a33be223a47a62220c694b295313fef8b9a719f5a107965e5eae1a2f79",
+      "novice": "knowledge",
+      "rule": "Need to know the FINTRAC timeline for verifying a corporation's identity (30 days versus other periods).",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a one-week limit for quick anti-laundering checks",
+        "1": "Uses the deadline for a large cash transaction report",
+        "2": "Doubles the period, thinking corporate searches take longer"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-013": {
+      "revision": "ba068a925ad83861653b1d5ab98a97b5149e7c9430ae47c62952941ba697ce97",
+      "novice": "knowledge",
+      "rule": "Need to know the 24-hour rule combining cash amounts and the 10,000 threshold.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Reports only the largest single payment",
+        "2": "Adds the two later payments and leaves out the first",
+        "3": "Adds every payment made in the same week"
+      },
+      "defence": "Needs the 24-hour aggregation rule; the options are sums of different payments, all equally plausible."
+    },
+    "ONRE-FIN-014": {
+      "revision": "b7886f506f8c7b51ecbf2204ff94acbcbc4677aff03ed94a4db0b2bfa6ab149f",
+      "novice": "knowledge",
+      "rule": "Must know FINTRAC requires an information record on an unrepresented party to the trade.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Links the record to the payment of funds, a separate duty",
+        "2": "Thinks records are kept only on the agent's own clients",
+        "3": "Confuses the record with the large cash transaction rules"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-015": {
+      "revision": "0b08e2fc1cd09aed2b7655732bfef116b435b5756d5d10511e2f012825460fd1",
+      "novice": "knowledge",
+      "rule": "Must know the tax falls due at registration on closing and not 30 days later or at acceptance or condition removal.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the tax arises once a binding contract is made",
+        "1": "Thinks the tax arises when the deal becomes firm",
+        "3": "Applies the 30-day return period for unregistered transfers"
+      },
+      "defence": ""
+    },
+    "ONRE-FIN-016": {
+      "revision": "d1aeefbe94fc7904ed4454a9434fb69ea17e2767f1ce398655dd19fcfe5013cb",
+      "novice": "knowledge",
+      "rule": "Need to know HST applies to substantially renovated but not used resale homes.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the rule and taxes the used home",
+        "1": "Thinks HST applies to every home purchase",
+        "2": "Thinks only newly built homes are taxed"
+      },
+      "defence": ""
+    }
+  }
+}

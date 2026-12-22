@@ -1,273 +1,232 @@
 # Sources: Ontario real estate salesperson pre-registration exams (`careco`)
 
-Every question is original, written from the primary law and the owner's own pages below. No RECO,
-Humber or other provider course, exam, practice or sample question was read or used. Prep sites
-that showed up in searches (practice question sites) were not opened.
+Rebuilt 2026-12-22. Every question is original, written from the official pages below. No RECO,
+provider or commercial course, exam, practice or sample question was read or used. Prep sites
+that showed up in searches were not opened. Every page listed
+was opened and read on 2026-12-22 and was the current version on that day.
 
 ## Exam owner, outline and format
-- RECO, "Real Estate Salesperson Program":
-  https://reco.on.ca/education/real-estate-salesperson-program
-  Fetched 2026-12-12 (stored copy). Gave: admission needs a Canadian secondary school diploma, GED or
-  equivalent; the program has a Pre-Registration Phase that must be completed before registering as a
-  salesperson; delivered with RECO, Humber Polytechnic and NIIT Canada; eLearning modules,
-  examinations and practical simulation sessions; 12 months from completion of the Pre-Registration
-  Phase to apply for registration. No statement that the program is retired or being replaced.
-- RECO, "Becoming a real estate agent":
-  https://reco.on.ca/learners/becoming-a-real-estate-agent
-  Fetched 2026-12-12; page last modified 2026-07-06. Gave: pre-registration is five courses, two
-  simulation sessions and their exams (Course 5 has no exam); complete pre-registration within 24
-  months of starting the first course; apply within one year of completing it; post-registration within
-  two years of registration. Providers now listed: Algonquin College, Career College Group, Fleming
-  College and Humber Polytechnic, on a standardized curriculum. No program change, retirement or
-  replacement announced. Retirement check: CLEAR.
-- Humber, "Real Estate Salesperson Program Learning Path" (PDF):
-  https://humber.ca/realestate/assets/files/Real_Estate_Salesperson_Program_Learning_Path.pdf
-  Fetched 2026-12-12 (stored copy, undated; still names REBBA). Gave the outline used for the
-  categories: Course 1 Real Estate Essentials (exam 2 hours; modules: the profession, fundamentals,
-  property ownership rights and limitations, land description and land registration, the Act, key
-  legislation and regulations, other relevant legislation); Course 2 Residential Real Estate
-  Transactions (exam 3 hours; services to sellers and buyers, documenting relationships, property types
-  ownership and planning, negotiation factors, financial aspects and third-party professionals,
-  construction (structure, mechanical, finishes), property conditions and disclosure, value and listing
-  price, listing and marketing, showing, offer process and regulatory obligations, the agreement of
-  purchase and sale, conditions, counter-offers and competing offers, other legal obligations,
-  completing transactions); Course 3 Additional Residential Real Estate Transactions (exam 3 hours;
-  condominiums, new construction, rural properties, multi-unit dwellings, residential leasing);
-  Course 4 Commercial Real Estate Transactions (exam 3 hours; office, retail, industrial, commercial
-  condominiums, commercial leasing, development land and farms, sale of a business); Course 5 Getting
-  Started (no exam). No question counts, pass mark or weights are published.
-- Humber, "Pre-Registration Phase":
-  https://humber.ca/realestate/registration/pre-registration-phase.html
-  Fetched 2026-12-12 (stored copy). Gave: exam durations (Exam 1 two hours, Exams 2 to 4 three hours);
-  24 months to finish pre-registration from Course 1 access; simulation assessments need 75; Course 5
-  covers the TRESA Phase 2 reforms. Fees on that page are deliberately not used.
-- Humber, Examination Policy (October 30, 2023 PDF):
-  https://humber.ca/realestate/assets/files/program-policies/Examination_Policy_Oct2023_AODA.pdf
-  Fetched 2026-12-12. Gave: course exams 2 to 3 hours; one rewrite, a second failure means retaking
-  the course; a no-show counts as an attempt. Pass mark not stated ("the established passing grade").
-- Humber news page: https://humber.ca/realestate/news.html
-  Fetched 2026-12-12. No retirement or replacement of the salesperson program announced.
+- RECO Learner Exam Handbook, version 1.2, December 2025 (PDF, 57 pages), the current owner document:
+  https://www.reco.on.ca/wp-content/uploads/RECO-Learner-Exam-Handbook.pdf
+  Fetched 2026-12-22. Gave: Meazure Learning runs the exams for all approved providers; Exam 1 Real Estate
+  Essentials 75 multiple-choice questions, 2 hours; Exams 2, 3 and 4 115 questions, 3 hours each;
+  Simulation Exam 1 50 case-scenario questions, 3 hours; Simulation Exam 2 46, 3 hours; a second attempt can
+  be bought, after a second failure the course is repeated; results are pass or fail only, no numeric score,
+  and the pass mark is set by standard setting and not published. Content (pp. 5 and 6): Exam 1 the profession,
+  ownership rights, land description and registration, TRESA and other legislation; Exam 2 residential
+  transactions, representation agreements, value and pricing, viewings and offers; Exam 3 condominiums, new
+  construction, rural and multi-unit property and residential leasing; Exam 4 commercial property, leasing,
+  land and farms, and the sale of a business. No topic weights are given.
+- RECO, "Examinations": https://www.reco.on.ca/learners/examinations
+  Fetched 2026-12-22. Gave: Meazure Learning has administered the exams since August 1, 2025; everyone writes the
+  same exam whatever the provider.
+- RECO, "Becoming a real estate agent": https://www.reco.on.ca/learners/becoming-a-real-estate-agent/
+  Fetched 2026-12-22. Gave: five courses, two simulation sessions and their exams; 24 months to finish
+  pre-registration, one year to apply, two years for post-registration; providers Algonquin College, Career
+  College Group, Fleming College and Humber Polytechnic.
+- Retirement check 2026-12-22: clear. None of these pages announces a retirement or replacement.
 
-## Format not confirmed
-- Number of questions per exam and the pass mark are not on any owner page that could be read. The
-  spec states durations only and gives the pass mark as Tigertest's practice line, labelled so.
+## Blueprint
+RECO gives content but no weights, so the split per 50-question test is Tigertest's own: registration 5, ethics 4,
+representation 5, disclosure and offers 6, agreements and remuneration 5, land 6, condominiums 6,
+residential leasing 5, commercial 4, finance 4. Against the December 12 plan, residential leasing (Exam 3) and
+commercial leases with income valuation (Exam 4) are new. Trust money lost its own category because
+most trust duties fall on the brokerage, not the salesperson. The pass mark is not published, so the practice
+tests show raw scores.
 
-## Law (Ontario e-Laws; e-Laws pages read through the fetch tool; direct downloads from ontario.ca are refused by this environment's network, so each page was read through the fetch tool's summaries and section-by-section paraphrases)
-- [S1] Trust in Real Estate Services Act, 2002, S.O. 2002, c. 30, Sched. C (TRESA), consolidation current
-  from December 1, 2023: https://ontario.ca/laws/statute/02r30
-  Fetched 2026-12-12. Gave: s. 1 definitions (trade, brokerage, salesperson, self-represented party);
-  s. 4 registration required; s. 9 no action for remuneration unless registered or exempt when the
-  services were provided; s. 14(2) 15 days after service of a notice of proposal to request a Tribunal
-  hearing; s. 21 appeal of a discipline order within 30 days, fines within 60 days if no date set;
-  s. 27 trust account in Ontario (bank, authorized foreign bank, loan or trust corporation, credit
-  union), all trust money deposited and kept separate, written disclosure of deposit terms and interest
-  before taking trust money, interest to the beneficial owner unless a contract says otherwise, unclaimed
-  money after two years paid to the administrative authority; s. 30 brokerage may not employ another
-  brokerage's registrant or pay an unregistered person; s. 31 broker or salesperson trades only for the
-  employing brokerage and takes remuneration only from it; s. 32 registrant acquiring or disposing of an
-  interest gives written notice first (that they are a registrant, all known facts affecting value, and
-  for an acquisition any plan to resell) and gets written acknowledgement; s. 33 no inducing breach of an
-  agreement, best efforts to have signers date signatures, no commission claim against a seller with
-  another brokerage's unexpired listing unless the seller agrees in writing; s. 35.1 offers presented in
-  writing only, no claim that a written offer exists unless it does, registrar may tell an offeror the
-  number of written offers; s. 36 remuneration an agreed amount or percentage of price or both, sliding
-  percentages allowed, no remuneration based on the difference between listing and sale price;
-  second read 2026-12-12: s. 27(1)(c), (d) trust money kept separate from the brokerage's own money at
-  all times and disbursed only in accordance with the terms of the trust; s. 28(1) every registrant
-  notifies the registrar within five days of a change in address for service or in the information in
-  their application; s. 32(1)(b) the same written notice and acknowledgement before a registrant
-  disposes of (sells) an interest in real estate or offers to;
-  s. 37 no false, misleading or deceptive advertising.
-- [S2] O. Reg. 365/22, Code of Ethics (under TRESA), current from December 1, 2023:
-  https://www.ontario.ca/laws/regulation/220365
-  Fetched 2026-12-12. Replaces the former Code of Ethics, O. Reg. 580/05. Gave ss. 1 to 16: courtesy,
-  honesty, good faith and integrity; no conduct a reasonable person would find disgraceful or
-  unprofessional; no counselling breaches; no fraud; best efforts that representations are accurate;
-  Human Rights Code; no intimidation or undue pressure; s. 8 promote and protect a client's best
-  interests, extra steps where a client's understanding may be impaired; s. 9 service standards;
-  s. 10 no services, opinions or advice to a self-represented party; s. 11 refer out work the registrant
-  cannot competently do; s. 12 confidential information disclosed only with the client's written consent
-  or as law requires; s. 13 conflict of interest needs disclosure, advice to get independent advice,
-  reasonable understanding and written consent; s. 14 contact another registrant's client only through
-  that registrant unless they consent in writing; s. 15 no obstruction, settlements cannot require a
-  complaint to be withdrawn; s. 16 brokerage and broker of record ensure compliance.
-- [S3] O. Reg. 567/05, General (under TRESA), current from December 1, 2023:
-  https://www.ontario.ca/laws/regulation/050567
-  Fetched 2026-12-12. Gave: s. 1(5) self-represented party is a party that is not a client;
-  s. 2(1) material fact, designated representation; s. 2.2 disclosures in plain language, marked with the
-  word "disclosure", in writing; s. 8(6) trade only under the registered name; s. 12.1 advertising
-  (registered name, employing brokerage identified, permitted titles, REALTOR only for CREA members, no
-  identifying a party, property or price without written consent); ss. 13 and 13.1 RECO information
-  guide given and explained before services, and what a brokerage gives a self-represented party;
-  ss. 13.2 to 13.7 written agreements, one expiry date on the first page initialled by the client,
-  unwritten representation agreements put in writing before any offer, copies; ss. 14 to 20 trust money
-  (one trust account unless the registrar consents, designated "Real Estate Trust Account", deposit within
-  five business days, broker of record authorizes trust transactions); s. 22 multiple representation by
-  disclosure and written consent; ss. 22.0.1 to 22.0.5 designated representation; s. 22.1 material facts;
-  ss. 22.2 and 22.3 seller disclosure facts and information statements; s. 22.4 show properties without
-  regard to remuneration; s. 22.6 inform of significant steps; s. 22.7 competing offers (number to every
-  offeror, substance only on the seller's direction, no personal information); s. 22.9 disclosure of
-  interest before any offer; s. 22.10 convey written offers as soon as possible regardless of content or
-  remuneration, subject to the client's written directions; s. 23 remuneration conditions, buyer with
-  another unexpired buyer agreement, no suggestion that fees are fixed by a board or government;
-  s. 23.1 financial benefit disclosure; s. 25 inducement promises; s. 26 third-party services;
-  s. 39 amounts under $25.
-  Second read of [S3] the same day gave: s. 1(1) client means a person receiving services with
-  representation under a brokerage representation agreement or under a designated representation
-  agreement; s. 4 broker and salesperson applicants at least 18 and resident in Canada; a broker
-  applicant needs 24 of the prior 36 months as a registered salesperson; s. 10 a registrant who leaves a
-  brokerage may reapply within the earlier of 60 days or the old expiry date; s. 12 12-month wait after a
-  refusal; s. 21 sale of a business: 12 months of profit and loss, assets and liabilities, excluded
-  items (deemed included if not listed and the agreement is silent); s. 22.5 access to a property only
-  with a registrant present or the owner's written consent; s. 24 records of Ontario business kept in
-  Ontario; s. 30 broker of record supervises, a designated backup broker acts when they cannot;
-  s. 33 written notice of ending employment, copy to the registrar within five days.
-  Third read of [S3] on 2026-12-12 (fact gate fixes): s. 4(1) applicant requirements include age (at
-  least 18); s. 17 deposit within five business days (brokerage); ss. 14 to 20 trust duties all fall on
-  the brokerage, and no section requires a salesperson to hand trust money to the brokerage; s. 22.0.1(1)
-  a designated representative may not represent more than one client in the same trade unless the
-  clients get disclosure and give written consent; s. 22.6 promptly inform a client of all significant
-  steps taken in providing services; s. 22.11 a registrant representing a client whose agreement
-  requires the registrant to deliver a deposit or documents delivers them in accordance with the
-  agreement; s. 33(1) a broker or salesperson who ends their own employment gives the brokerage written
-  notice with the effective date and forwards a copy to the registrar within five days after it takes
-  effect (s. 33(2): when the brokerage ends it, the brokerage sends the notice, with written reasons).
-  Fourth read of [S3] on 2026-12-12 (gate round 2 top-up): s. 12.1(1) a registrant discloses the name in
-  which they are registered clearly and prominently in all their advertisements; s. 12.1(5), (6) a CREA
-  member may use REALTOR alone or followed immediately by broker or salesperson, and then need not use a
-  title from s. 12.1(4)(c) or (d); s. 12.1(8) nothing in an advertisement that could reasonably identify a
-  party to a trade without that party's written consent; s. 13.1(1) the information given to a
-  self-represented party before assistance includes a description of the type of assistance the brokerage
-  is permitted to provide and a recommendation to seek independent professional advice; s. 21(2) the
-  profit and loss statement covers the preceding 12 months or, if the seller has owned the business for
-  less than 12 months, the period since the seller acquired it; s. 21(4) the buyer's signed
-  acknowledgement of the seller's sworn statement replaces only items 1 and 2 (profit and loss, assets
-  and liabilities), not the item 3 list of excluded fixtures and assets; s. 22.1(2) best efforts to get
-  the client's written acknowledgement of the material fact disclosure and advice, with a copy;
-  s. 22.2(2) best efforts to get each buyer's written acknowledgement of a seller's legally required
-  disclosure, with a copy.
-  Fifth read of [S3] on 2026-12-12 (REP top-up after the deferral; consolidation current from
-  December 1, 2023): s. 13.1(1) lists five things a brokerage serving a client gives a self-represented
-  party before assisting them: that it provides services to a client in the trade, that it or its
-  designated representative represents a client, the risks of its assistance, a description of the kinds
-  of assistance it may give, and a recommendation to get independent professional advice; s. 13.1(3)(a)
-  the brokerage explains that information; s. 22(5) a brokerage representing more than one client in the
-  same trade treats the interests of those clients in an objective and impartial manner; s. 22.0.1 a
-  designated representative may represent more than one client in the same trade only after the
-  disclosure and each client's written consent, and s. 22.0.1(4) then treats their interests in an
-  objective and impartial manner; s. 22.0.5 a designated representative protects each client's
-  confidential information. Used for F194, F195, F196.
-  [S2] re-read the same day for s. 8: s. 8(1) a registrant that represents a client promotes and protects
-  the client's best interests; s. 8 says nothing about multiple representation, so F194 rests on
-  O. Reg. 567/05 s. 22(5) alone.
-- [S4] O. Reg. 579/05, Educational Requirements, Insurance, Records and Other Matters (under TRESA),
-  current from December 1, 2023: https://www.ontario.ca/laws/regulation/050579
-  Fetched 2026-12-12. Gave: s. 1(2) repeat all courses if more than 12 months pass after the last course
-  before applying; s. 6(1) 24-month gap rule; s. 10 registration expires the day before the second
-  anniversary; s. 11 group insurance (amounts not used in the bank: insurer-set figures); s. 12 trust
-  records; s. 13 monthly reconciliation within 30 days of the bank statement (or of month end), signed
-  and dated by the broker of record; s. 14 shortfall: notify the registrar and cover it immediately;
-  s. 17 trade record sheet, entered by the salesperson, signed when no conditions remain, corrections
-  initialled and the original left legible; s. 19 records kept six years at the main office;
-  s. 20 a rejected written offer kept at least one year.
-- Condominium Act, 1998, S.O. 1998, c. 19, current from December 31, 2025:
-  https://ontario.ca/laws/statute/98c19
-  Fetched 2026-12-12. The stored copy the fetch tool returned stops at about s. 21 (120,000 characters),
-  so only these sections were read: s. 1 (unit, common elements, common interest), s. 6 (freehold
-  types: standard, phased, vacant land, common elements; and leasehold), s. 7 (declaration states each
-  unit's common interest and common expense share), ss. 10 to 15 (units and common elements are real
-  property; owners hold the common elements as tenants in common; the common interest cannot be
-  separated from the unit; no partition). Sections 72 to 98 could not be read on e-Laws, so they come
-  from [S5], the Condominium Authority's own guide, which cites them.
-- [S5] Condominium Authority of Ontario, Condo Buyers' Guide (2025 edition; the guide a developer must
-  give under Condominium Act s. 72(1)):
+
+## RECO bulletins
+- RECO Bulletin 2.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-2-representation/
+  Gave: Multiple representation under brokerage representation; Scenario (F222); Scenario (F222, F226, F229); Multiple representation (F224).
+- RECO Bulletin 2.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-3-representation-agreements/
+  Gave: What is a representation agreement (F221, F057, F470); Implied agreements (F227); Effective Date and Expiry Date (F084, F083, F085); Agreement with a seller client (F086); Circumstances in which remuneration payable might change (F087); Summary (F479); Method for determining the amount of remuneration payable (F096, F474, F097, F098); Termination provisions (F477); Summary and Holdover clauses (F601).
+- RECO Bulletin 2.5. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-5-confidentiality/
+  Gave: Duty of confidentiality (F210); Confidential client information under brokerage representation (F230); Designated representative (F058).
+- RECO Bulletin 2.7. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-7-implied-representation-agreements/
+  Gave: Summary (F220, F228); Clear communication (F225).
+- RECO Bulletin 3.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-3-2-multiple-representation/
+  Gave: Summary (F054); Disclosure to every other buyer (F061); Step 1: Make the required disclosure (F445, F446); Brokerage representation and designated representation (F447); Designated representation (F223); Disclosure of seller client and buyer client to other buyers (F602, F603).
+- RECO Bulletin 3.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-3-3-financial-benefits/
+  Gave: Summary (F002, F437); Step 1: Disclosure of financial benefit (F214, F041, F437); What is a financial benefit (F438); When there is more than one agreement in respect of the same trade (F439, F100).
+- RECO Bulletin 3.4. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-3-4-personal-trades-and-property-interests/
+  Gave: Personal trades (F212, F433); Step 1: Provide written notice to each party to the agreement (F034, F211, F035); Step 2: Obtain acknowledgement of receipt of the notice (F034); Property interests (F036, F436); Timing of the disclosure (F037); Making the required disclosure (F037); Scenarios (F434, F435).
+- RECO Bulletin 4.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-4-1-number-and-content-of-competing-offers/
+  Gave: Sharing the contents of competing offers (F075, F248, F454); Personal and identifying information (F077); Competing offers (F246); Representing a seller client (F249); Summary (F074); Representing a buyer client (F460).
+- RECO Bulletin 4.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-4-3-managing-a-pre-emptive-offer/
+  Gave: Pre-emptive offer scenarios, Scenario 2 (F250); Pre-emptive offer scenarios, Scenario 4 (F251); Step 3 (F252); What happens if the seller's agent is representing the buyer (F459).
+- RECO Bulletin 5.4. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-5-4-advertising-sold-property/
+  Gave: Advertising before a transaction is completed (F203); Advertising after a transaction is completed (F204, F205); Property sold and price or terms included (both headings) (F205).
+- RECO Bulletin 6.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-6-2-remuneration-clause-in-an-agreement-of-purchase-and-sale/
+  Gave: Components of a remuneration clause (F261, F476); No agreement with a self-represented seller (F262); Seller offers less than buyer's commitment (F475).
+- RECO Bulletin 7.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-1-protection-of-property/
+  Gave: Access to property (F207); Restrictions related to access (F208); Summary (F209); Unaccompanied access (F022).
+- RECO Bulletin 7.4. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-4-facts-a-seller-has-a-legal-obligation-to-disclose/
+  Gave: Patent defects (F240); Facts a seller is legally obligated to disclose (F240, F241, F242, F243); Latent defects (F241); Real estate agent's obligation to disclose (F065).
+- RECO Bulletin 7.5. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-5-stigmas/
+  Gave: When representing seller clients (F244).
+- RECO Bulletin 2.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-1-reco-information-guide/
+  Gave: Step 1: Provide the RECO Information Guide (F050); RECO's online tool (F051).
+- RECO Bulletin 2.4. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-2-4-dealing-with-a-self-represented-party/
+  Gave: Step 2 (F046); Summary (F441); Caution when providing assistance (F442).
+- RECO Bulletin 3.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-3-1-disclosures-consents-and-acknowledgements/
+  Gave: Dealing with clients of other agents (F030); Third party goods or services (F042); Summary (F052, F444); Information statement re seller's property (F066, F452); Remuneration terms that might affect whether an offer is accepted (F079); Deposit terms for money held in trust (F102).
+- RECO Bulletin 4.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-4-2-managing-a-delayed-offer-presentation-process/
+  Gave: Legal obligation to convey offers (F067); Handling a change in the seller's direction (F455, F456, F457); Step 3: Document the seller's instructions (F461).
+- RECO Bulletin 5.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-5-1-advertising-requirements/
+  Gave: Tell the public who you are (F018, F400); Identification of a specific property (F021).
+- RECO Bulletin 5.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-5-2-permitted-terms/
+  Gave: Salesperson (F019, F020); Personal real estate corporations (F401).
+- RECO Bulletin 5.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-5-3-advertising-online/
+  Gave: Consent to use someone else's information (F402, F403).
+- RECO Bulletin 7.2. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-2-lockboxes/
+  Gave: Representing a seller client (F406); Lockboxes when representing a buyer client (F407).
+- RECO Bulletin 7.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-3-material-facts/
+  Gave: Summary (F062); Working with a seller (F063, F450).
+- RECO Bulletin 7.6. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-7-6-hosting-an-open-house/
+  Gave: When the seller is represented under a designated representation agreement (F448).
+- RECO Bulletin 1.3. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-1-3-notice-requirements/
+  Gave: Notice to RECO, Termination of employment (F006); Disclosures by agents to brokerages (F200, F201); Notice to RECO, Changes to information (F174).
+- RECO Bulletin 1.1. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-1-1-professional-conduct/
+  Gave: Dealings with self-represented parties (F026); Confidentiality (F027).
+- RECO Bulletin 3.5. RECO bulletin, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/reco-bulletins/reco-bulletin-3-5-conflicts-of-interest/
+  Gave: Summary (F028); Step 4: Obtain the client's consent (F430); Step 2: Advise the client to seek independent professional advice (F431).
+
+## Other RECO pages
+- RECO Information Guide. Content December 1, 2023. Read 2026-12-22.
+  https://www.reco.on.ca/wp-content/uploads/RECO-Information-Guide.pdf
+  Gave: How to make a complaint (F031); Know the risks of representing yourself (F045); Termination provisions (F059); Signing a contract with a real estate brokerage (F088); Holdover clause (F471, F472); Expiry date (F473); You have responsibilities as a client (F480).
+- RECO TRESA FAQs. Last updated May 8, 2024, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/tresa-explained/tresa-faqs/
+  Gave: Prospective residential or commercial lease clients (F440).
+- RECO Registration FAQ. RECO web page, read 2026-12-22. Read 2026-12-22.
+  https://www.reco.on.ca/agents-and-brokerages/info-for-real-estate-agents/registration-faq/
+  Gave: How do I transfer my registration (F413); How do I reinstate my registration (F408, F409); Why hasn't my renewal been processed yet (F410); How do I complete post-registration (F411); I have a criminal record or pending charges (F412).
+
+## Ontario government, Landlord and Tenant Board and Condominium Authority
+- Ontario LTCQ client guide. Ontario web page, read 2026-12-22. Read 2026-12-22.
+  https://www.ontario.ca/land-registration/land-titles-conversion-qualified-ltcq-land-titles-plus-ltplus-client-guide
+  Gave: Background (F283, F284, F502, F503, F504); 2.0 Making and Perfecting a Possessory Claim (F500); Plan of Survey (F501); Declaration of Possession (F505).
+- Ontario Bulletin 90003. Bulletin 90003, page updated August 12, 2022. Read 2026-12-22.
+  https://www.ontario.ca/land-registration/90003-designation-matrimonial-home
+  Gave: Bulletin content (F510, F511, F514).
+- Ontario Dividing property. Updated March 10, 2026. Read 2026-12-22.
+  https://www.ontario.ca/page/dividing-property-when-marriage-or-common-law-relationship-ends
+  Gave: Dividing property when a marriage ends (F512); Common law couples (F513); Exceptions (F515).
+- Ontario Citizens Guide, severances. Ontario web page, read 2026-12-22. Read 2026-12-22.
+  https://www.ontario.ca/document/citizens-guide-land-use-planning/land-severances-consents
+  Gave: About land severances (F277, F278, F517, F518); Conditions of severance approval (F519, F520, F521); Certificate of cancellation (F522).
+- Ontario Citizens Guide, zoning. Ontario web page, read 2026-12-22. Read 2026-12-22.
+  https://www.ontario.ca/document/citizens-guide-land-use-planning/zoning-bylaws
+  Gave: Minor variances (F281, F523); Zoning bylaw amendments (F524, F527); Interim control bylaws (F525); Temporary use bylaws (F526).
+- Ontario Citizens Guide, subdivisions. Ontario web page, read 2026-12-22. Read 2026-12-22.
+  https://www.ontario.ca/document/citizens-guide-land-use-planning/subdivisions
+  Gave: A registered plan of subdivision (F529).
+- Ontario Land transfer tax. Ontario web page, read 2026-12-22. Read 2026-12-22.
+  https://www.ontario.ca/document/land-transfer-tax
+  Gave: Who pays land transfer tax (F378, F590); Paying the tax (F378); Harmonized sales tax (F591).
+- CAO Condo Buyers Guide. 2025 edition. Read 2026-12-22.
   https://www.condoauthorityontario.ca/wp-content/uploads/2023/09/CAOs-Buyers-Guide_2025.pdf
-  Fetched 2026-12-12. Gave: status certificate within 10 days of payment, current only as of the day
-  issued, contents (governing documents, budget, reserve fund study statement, fees, insurance, special
-  assessments, litigation); the $100 cap is a fee and is left out; new condo: 10 calendar days to cancel
-  by written notice after the buyer has the signed agreement, disclosure statement and guide, deposits
-  refunded with interest; a material change gives a second 10 days; interim occupancy fee from
-  occupancy to closing, capped at interest on the unpaid balance plus estimated taxes plus projected
-  common expenses (s. 80); deposits held in trust; common expenses payable even with a claim against
-  the corporation (s. 84(1)); lien must be registered within three months of default, with at least 10
-  days' notice to the owner (ss. 85, 86), and generally ranks ahead of mortgages; reserve fund only for
-  major repair and replacement, studies at least every three years; exclusive-use common elements
-  (balconies, patios); declaration, by-laws (registered), rules; Act prevails; owners' meeting quorum
-  25%, requisition by 15%; phased condos final phase within 10 years; common elements condos tied to
-  parcels of tied land; Tarion one-year, two-year and seven-year warranties transfer to later owners.
-  The $20,000 Tarion deposit figure is a capped amount that can change and is left out.
-- [S6] Land Titles Act, R.S.O. 1990, c. L.5, current from December 4, 2024:
-  https://ontario.ca/laws/statute/90l05
-  Fetched 2026-12-12 (stored copy stops near 120,000 characters; ss. 78, 93, 99, 100, 128 and 129 were
-  headings only and are not used). Gave: s. 1 fraudulent person and fraudulent instrument; s. 43 a
-  caution before first registration lapses unless renewed within five years; s. 44(1) liabilities that
-  bind registered land without being on the register (taxes and rates, easements and rights of way,
-  leases with no more than three years to run where there is actual occupation, spousal rights under
-  Part II of the Family Law Act, construction liens still within their registration period,
-  expropriation rights, public highways); s. 44(6) a writ against a prior owner binds only if noted on
-  the register; s. 45 first registration with absolute title gives the fee simple subject to the
-  register and s. 44; s. 51 no title by length of possession after registration (except a person in
-  possession when a possessory title was first registered); s. 57 compensation: a good faith purchaser
-  or mortgagee for value is not liable merely because the vendor took title by fraud; Assurance Fund
-  claims for fraud need due diligence and must be brought within six years.
-- Conveyancing and Law of Property Act: the e-Laws page returned no text (site title only), so it is
-  not used.
+  Gave: 3.3 Cooling-Off Period (F140, F143, F141, F142, F543); 4.1 Interim Occupancy (F144, F145, F291, F540); 4 and 6.2, unit warranty (F146); 3.2 Key Pre-Construction Documents (F290); 3.6 Pre-Construction Condo Assignment and Selling (F541); 2, Common Elements Condominium Corporation (F135); 2, Vacant Land Condominium Corporation (F296); 2, Leasehold corporations (F298); 11.3 How are Common Expenses Calculated (F133); 3.9 Leasing a Condo Unit (F292, F544, F554); 12.2 Changes to Common Elements by Owners (F294); Exclusive use common elements (F549); 11.8 Condo Owner Insurance (F550); Appendix B: Resale Condo Checklist (F136, F139, F545, F151); 11.4 Liens (F148, F546, F150, F547); 11.5 Special Assessments (F548); 11.6 Chargebacks (F551); 11.9 Deductibles (F552).
+- Ontario standard lease guide. March 2021 edition, current file on ontario.ca. Read 2026-12-22.
+  https://files.ontario.ca/mmah-guide-to-standard-lease-for-rental-housing-en-2022-04-19.pdf
+  Gave: Section 15, Additional terms (F560); Part 2, H. Deposits (F312, F313, F314, F563); Section 17, Signatures (F561, F564); Part 2, N. Landlord's entry into rental unit (F337); Part 2, B. Change of landlord (F576); Part 2, D. Ending the tenancy (F572); Part 2, P. Assign or sublet (F574).
+- Ontario Residential rent increases. Updated June 23, 2026. Read 2026-12-22.
+  https://www.ontario.ca/page/residential-rent-increases
+  Gave: Rules for rent increase (F316, F317, F567); Rent increase guideline (F318).
+- LTB Guide to the RTA. Last updated July 2026. Read 2026-12-22.
+  https://tribunalsontario.ca/documents/ltb/Brochures/Guide%20to%20RTA%20%28English%29.html
+  Gave: Post-dated cheques and automatic payments (F315); Who is covered by this Act (F332); The rent increase guideline (F566).
+- LTB How a Landlord Can End a Tenancy. LTB brochure, read 2026-12-22. Read 2026-12-22.
+  https://tribunalsontario.ca/documents/ltb/Brochures/How%20a%20Landlord%20Can%20End%20a%20Tenancy%20%28EN%29.html
+  Gave: Table 18: Personal use by purchaser (F338, F325).
+- LTB How a Tenant Can End Their Tenancy. LTB brochure, read 2026-12-22. Read 2026-12-22.
+  https://tribunalsontario.ca/documents/ltb/Brochures/How%20a%20Tenant%20Can%20End%20Their%20Tenancy%20%28EN%29.html
+  Gave: What happens when a fixed-term tenancy ends (F310); Giving notice and termination dates (F570, F328); When an agreement is not valid (F329); If the landlord refuses to let you assign (F330); Assignment is not a sublet (F573); Making an agreement with your landlord (F575).
+- LTB Interpretation Guideline 12. LTB guideline, read 2026-12-22. Read 2026-12-22.
+  https://tribunalsontario.ca/documents/ltb/Interpretation%20Guidelines/12%20-%20Eviction%20for%20Personal%20Use.html
+  Gave: Use by a Purchaser or Their Family (F324); No more than 3 Residential Units (except for Condominiums) (F324); Compensation (F325, F326).
+- LTB Interpretation Guideline 19. Updated July 1, 2026. Read 2026-12-22.
+  https://tribunalsontario.ca/documents/ltb/Interpretation%20Guidelines/19%20-%20The%20Landlords%20Right%20of%20Entry%20into%20a%20Rental%20Unit.html
+  Gave: Entry with notice (F319, F569); Entry without notice (F320); Tenants' rights and responsibilities (F568).
+- Ontario Renting commercial property. Updated July 2, 2026. Read 2026-12-22.
+  https://www.ontario.ca/page/renting-commercial-property-ontario
+  Gave: Month-to-month tenancy (F345); Fixed-term lease (F584, F341, F346); Rent increases (F585); Commercial lease agreements (F586); Background (F586); Option 1: Change the locks and end a tenancy (F340, F580); Late or unpaid rent (F581); Before landlords can sell seized property (F582); If the tenant does not pay the rent arrears (F583, F588); Option 2: Seize and sell a tenant's property (F587).
 
-## Mortgage finance
-- [S7] Interest Act, R.S.C. 1985, c. I-15 (federal, applies in Ontario), current to June 19, 2024:
-  https://laws-lois.justice.gc.ca/eng/acts/I-15/FullText.html
-  Fetched 2026-12-12. Gave: s. 3 5% a year where interest is payable but no rate is fixed; s. 4 a rate
-  stated for a period shorter than a year needs the yearly equivalent (does not apply to mortgages on
-  real property); s. 6 a blended-payment mortgage must state the principal and the rate calculated
-  yearly or half-yearly, not in advance; s. 7 if the stated rate is lower, it caps the interest;
-  second read 2026-12-12: s. 6 also says that without that statement no interest whatever is
-  chargeable, payable or recoverable on the principal;
-  s. 8 no fine, penalty or higher rate on arrears; s. 10 a mortgage with a term over five years may be
-  paid off after five years with three months' further interest, except mortgages given by
-  corporations.
-- Arithmetic. The salesperson program lists "The Financial Aspects of the Buying and Selling Process"
-  (Course 2) and condominium budgets (Course 3) but publishes no formula sheet. The bank uses only
-  standard arithmetic: converting a semi-annually compounded rate (the Interest Act convention) to its
-  effective annual and monthly equivalents, loan-to-value and down payment, interest-only payments,
-  blended payment and outstanding balance by the standard annuity formula, a unit's common expense share
-  from its declaration percentage, and the interim occupancy fee caps from [S5]. Every computed key will
-  be asserted in code (CHECKS) in q_fin.py, as in bcrealestate.
+## Valuation, mortgages and FINTRAC
+- MPAC Shopping Centres guide. MPAC methodology guide, 2016. Read 2026-12-22.
+  https://www.mpac.ca/sites/default/files/docs/pdf/ShoppingCentres.pdf
+  Gave: 3.2 Establishing Effective Gross Income (F348); 3.3 Establishing Net Operating Income (F355); 3.3, Excluded Expenses (F349); 2.1 Outline (F350, F352); 3.1 Determining Potential Gross Income (F350); 3.4, Figure 3.4 (F351); 3.3, Non-recoverable Operating Expenses (F353).
+- CMHC Homebuying Step by Step. Revised 2026 (60946 20260709-001A). Read 2026-12-22.
+  https://assets.cmhc-schl.gc.ca/sites/cmhc/consumers/home-buying/buying-guides/home-buying/homebuying-step-by-step-guide-en.pdf
+  Gave: Step 3, Mortgage 101 (F360, F368); Words to know (F367, F369); Words to know, Mortgage term (F380); Words to know, Amortization (F380).
+- CMHC What is mortgage loan insurance. CMHC web page, read 2026-12-22. Read 2026-12-22.
+  https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/what-is-mortgage-loan-insurance
+  Gave: Opening paragraph (F362); Minimum down payment (F363, F364).
+- CMHC Calculating GDS/TDS. CMHC web page, read 2026-12-22. Read 2026-12-22.
+  https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/calculating-gds-tds
+  Gave: Debt Service Ratios (F365); Condo Fees and Site or Ground Rent (F366).
+- FINTRAC real estate identity guidance. FINTRAC guidance, read 2026-12-22. Read 2026-12-22.
+  https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/client/real-eng
+  Gave: Receipt of funds (F371, F372, F373).
+- FINTRAC real estate record guidance. FINTRAC guidance, read 2026-12-22. Read 2026-12-22.
+  https://fintrac-canafe.canada.ca/guidance-directives/recordkeeping-document/record/real-eng
+  Gave: Information records (F377).
+- FINTRAC large cash guidance. FINTRAC guidance, read 2026-12-22. Read 2026-12-22.
+  https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/lctr-doie/lctr-doie-eng
+  Gave: 3. When to submit (F374); 24-hour rule (F375).
+- FINTRAC suspicious transaction guidance. FINTRAC guidance, read 2026-12-22. Read 2026-12-22.
+  https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/str-dod/str-dod-eng
+  Gave: 4. When to submit a Suspicious Transaction Report (F376).
 
-- [S8] Bank Act, S.C. 1991, c. 46 (federal), s. 418, current to 2026-03-17 (last amended 2026-03-07):
-  https://laws-lois.justice.gc.ca/eng/acts/B-1.01/section-418.html
-  Fetched 2026-12-12. Gave: s. 418(1) a bank may not make (or refinance) a loan secured on residential
-  property in Canada for buying, renovating or improving it if the loan plus the amount outstanding on any
-  mortgage with an equal or prior claim exceeds 80 per cent of the property's value at the time of the
-  loan; s. 418(2)(b) the limit does not apply where the excess over 80 per cent is guaranteed or insured
-  by a government agency or a private insurer approved by the Superintendent. The section text dates
-  from 2007 (2007, c. 6, s. 27).
-- Amortization versus term: a blended payment is the annuity payment over the amortization period, so
-  when the term is shorter the outstanding balance at the end of the term is the present value of the
-  payments still to be made (standard annuity arithmetic, as for F168 and F169).
-
-## Tried and not used
-- O. Reg. 365/22 s. 10 re-read 2026-12-12 for any list of what a registrant may still do for a
-  self-represented party: the section has no exceptions, so nothing was added from it.
-- TRESA re-read 2026-12-12 (ss. 27, 31, 35.1) for salesperson-level trust facts and personal real estate
-  corporation conditions: trust duties all fall on the brokerage, and the PREC conditions are not in the
-  Act or O. Reg. 567/05, so nothing was added; the trust category was cut to 2 questions per test.
-- Residential Tenancies Act, 2006: the only e-Laws URLs a search returned were numbered old versions,
-  and the newest one failed to load, so residential leasing rules (deposits, notice periods, rent
-  increases) are left out rather than taken from an old consolidation.
-- Condominium Act ss. 72 to 98 on e-Laws (truncated stored copy): taken from [S5] instead, which cites
-  the sections.
-- Humber Curriculum Policy (September 19, 2022):
-  https://humber.ca/realestate/become-a-salesperson/admission-requirements/program-policies/curriculum-policy.html
-  Fetched 2026-12-12: exams proctored, online at a testing facility, components in a fixed order; no
-  pass mark or question count.
+## Read and not used, or not readable
+- Ontario e-Laws (www.ontario.ca/laws): the consolidations of TRESA, O. Reg. 567/05, O. Reg. 579/05, O. Reg. 365/22, the
+  Residential Tenancies Act, Condominium Act, Land Titles Act, Planning Act, Family Law Act and Commercial Tenancies
+  Act were read on 2026-12-22 as background. The pages build their text in the browser, so the evidence checker
+  gets no text from them. No fact cites them: each rule rests on another official page above, or was dropped.
+  Dropped for that reason: the sale of a business statements (O. Reg. 567/05, s. 21), inducement promises,
+  registration term and re-employment, trade record sheets, Land Titles Act s. 44 exceptions, tenancies in
+  common, matrimonial home consent and the double-rent rule.
+- Landlord and Tenant Board pages disagree on whether a 120-day notice also frees a landlord from paying a tenant who
+  leaves for a buyer's own use (the brochure's Table 18 says yes; its Table 17 and the September 21, 2026 update
+  say no). F325 is limited to 60 days' notice, where every page agrees. Do not write a question on the 120-day point.
+- Federal Interest Act and Bank Act (Justice Laws website): the site refused the request on 2026-12-22, so every
+  earlier fact that rested on them was dropped, with the mortgage arithmetic built on them.
+- canada.ca consumer mortgage pages did not load on 2026-12-22. CMHC and FINTRAC pages are used instead.
 
 ## Left out on purpose
-- Fees (program, exam, registration, status certificate cap), commission rates, land transfer tax
-  rates, insurance policy minimums, the Tarion deposit cap and any figure that is indexed or set by a
-  board.
-- Course 1 to 4 content with no primary source read here: building construction, valuation and
-  listing price methods, commercial property types and leasing, rural properties (wells, septic),
-  residential tenancies, OREA form clause wording (proprietary forms).
-- Broker-level duties (broker of record management, branch supervision), registrar and Tribunal
-  procedure deadlines, disciplinary orders.
-- Document history (which regulation replaced which) and section numbers as answers.
+- Fees, commission rates, land transfer tax rates, insurance minimums, the Tarion deposit cap, the yearly rent
+  increase guideline and any other figure that is indexed or set by a board.
+- Residential tenancy rules that changed in September 2026, until they have settled.
+- Building construction, rural wells and septic systems (no primary source read), and OREA form wording
+  (proprietary).
+- Broker of record and brokerage office duties (trust reconciliation and records), registrar and Tribunal
+  procedure, and condominium governance (quorums, meetings).
+- The three facts a fact gate cut on 2026-12-12 (F194, F195, F196): two were common sense, one repeated F054.
+- Section numbers and the history of the regulations as answers.

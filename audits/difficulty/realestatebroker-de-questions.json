@@ -1,0 +1,1698 @@
+{
+  "author": "builder-realestatebroker-de",
+  "novice": "novice-reader-realestatebroker-de",
+  "choices": "choices-reader-realestatebroker-de",
+  "reviewer": "reader-realestatebroker-de",
+  "items": {
+    "REBRDE-PROP-041": {
+      "mistakes": {
+        "1": "Thinks the removal right protects only business tenants' trade fixtures, not a residential tenant's ornaments.",
+        "2": "Thinks anything fastened to a wall becomes part of the real estate for good.",
+        "3": "Thinks the landlord gains an ownership interest that a departing tenant must buy out."
+      },
+      "defence": "\"Yes\" with a condition of payment and the two \"No\" answers read just as naturally. Picking A needs the ornament and domestic use exception, which most people have never heard of.",
+      "revision": "13e1289be5533c3feb1bffb1be8f786864b5596fefb3eeb60b5a8d9390442a28",
+      "novice": "knowledge",
+      "rule": "Must know a residential tenant may remove a non-trade fixture that comes off without damage; the trade fixture and bolting options are believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-PROP-042": {
+      "mistakes": {
+        "0": "Thinks a debt takes on the character of the house that secures it.",
+        "2": "Thinks a right to occupy land must itself be real property, missing that a leasehold is a chattel real.",
+        "3": "Thinks a claim that arises from a land sale counts as an interest in land."
+      },
+      "defence": "",
+      "revision": "ec175ed0c199a8ad6b63222c7be0f8c7100197243f4a53a823c82b16d036004b",
+      "novice": "knowledge",
+      "rule": "Must know an easement is real property while a short lease, note and claim for money are not.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-PROP-043": {
+      "mistakes": {
+        "0": "Thinks anything still rooted in the soil is part of the land whoever planted it.",
+        "1": "Thinks a planted crop is an item attached to land and so follows the fixture tests.",
+        "3": "Thinks crops belong to the land in the way an easement or water right does."
+      },
+      "defence": "",
+      "revision": "719af0873cd21e01dedd70c4f8df312f9dc603a22f1e0c22bd4ee31e97999e59",
+      "novice": "knowledge",
+      "rule": "Must know a tenant farmer's annual crop is personal property (goods) even while growing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-PROP-048": {
+      "mistakes": {
+        "0": "Applies the owner's home-state rule, which fits personal property, to land.",
+        "1": "Applies the usual contract rule of the place of signing to the passing of title to land.",
+        "2": "Thinks a deal that touches two states turns into a matter of federal law."
+      },
+      "defence": "",
+      "revision": "fa36d611b0c2f6345ec9ce26b047fd82484569ddbba56371ed8bec95a6f3bedf",
+      "novice": "knowledge",
+      "rule": "Must know the law of the land's location governs real property transfers.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-PROP-044": {
+      "mistakes": {
+        "0": "Numbers every row in the same direction, so that subtracting six gives the section above.",
+        "1": "Goes in the wrong direction and picks the section directly south of 24.",
+        "3": "Picks the next lower number, which is the neighbor to the west and not to the north."
+      },
+      "defence": "",
+      "revision": "a7c60e32a23608f74633bf9bfb426a154f0e21ffe899dbeb756322dc68090c47",
+      "novice": "knowledge",
+      "rule": "Must know sections are numbered in a serpentine path starting at the northeast corner, so Section 24 is on the east edge with 13 directly above it; naive left-to-right counting suggests 18.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-PROP-045": {
+      "mistakes": {
+        "0": "Counts the quarter-quarters in a single quarter-section and forgets that half a section has two of them.",
+        "2": "Uses the count for a whole section and overlooks that only half is divided.",
+        "3": "Doubles the whole-section count when it should be halved."
+      },
+      "defence": "The four counts are plain halvings and doublings of each other, so nothing in the list points to 8. Reaching it needs the acreage of a section and of a quarter-quarter.",
+      "revision": "20dffb62e4cc040a1ce15d7db09791626521bf72be1112b3b9863175c1f00bc8",
+      "novice": "knowledge",
+      "rule": "Must know half a section is 320 acres and a quarter-quarter is 40.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-PROP-046": {
+      "mistakes": {
+        "0": "Reads the range number as miles.",
+        "1": "Multiplies five ranges by six miles and gives the far edge, not the near one.",
+        "3": "Counts four full ranges but uses five miles for each."
+      },
+      "defence": "",
+      "revision": "075bd4ccc038af3d69b87958eac731e6adf2c07657d176680f11d99e796d889d",
+      "novice": "knowledge",
+      "rule": "Must know ranges are 6 miles wide and Range 5 begins 24 miles out.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-PROP-024": {
+      "mistakes": {
+        "0": "Thinks a benefit that no longer needs a neighbor's consent becomes an easement in gross.",
+        "1": "Thinks an appurtenant easement can never be separated from the land it benefits.",
+        "2": "Thinks a lost easement drops down to a mere permission to cross."
+      },
+      "defence": "",
+      "revision": "b6ffad26d163727d61970523837f4a0d8ef333348fd21fbd209fe5a4efaef747",
+      "novice": "knowledge",
+      "rule": "Must know common ownership of both parcels ends an easement by merger.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-PROP-020": {
+      "mistakes": {
+        "0": "Applies first in time, first in right to every lien.",
+        "1": "Thinks a court judgment outranks other debts on the land.",
+        "2": "Thinks a federal tax claim always beats a local one."
+      },
+      "defence": "The curb assessment stands out as the smallest and newest claim, but by the usual first in time rule that is the reason to rank it last. Choosing it needs the statute that puts a city assessment ahead of older liens.",
+      "revision": "b69c27c44635ede589315d863f59a3c56f503cbe161abfda8a5879d46621aa6c",
+      "novice": "knowledge",
+      "rule": "Must know that property taxes and municipal assessments (here the city curb assessment) outrank earlier-recorded mortgages, judgments and even federal tax liens regardless of date; a beginner would pick the oldest (2019 mortgage) or the federal tax lien.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-PROP-047": {
+      "mistakes": {
+        "0": "Thinks a variance is a special favor beyond what neighbors have.",
+        "1": "Confuses a variance with a rezoning.",
+        "2": "Confuses relief from a dimension rule with leave for a prohibited use."
+      },
+      "defence": "",
+      "revision": "bbe821287867020c0a5a7df51faacd9b21941e9c6201d41e39e4b797240fb619",
+      "novice": "knowledge",
+      "rule": "Must know a variance is meant only to give the same building rights as neighbors, not wider ones or a new use or zone.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-TITLE-001": {
+      "mistakes": {
+        "1": "Thinks the longer interest is the higher one, although 99 years usually outlasts a life.",
+        "2": "Thinks the power to sell marks a freehold, although a lease can be assigned too.",
+        "3": "Thinks freedom from rent is what separates owners from tenants in this classification."
+      },
+      "defence": "Freedom from rent is the more intuitive difference between an owner and a tenant. Only the indefinite-duration test explains why a very long lease still falls short.",
+      "revision": "4ab39255049e884e0a297261b5d460c0448bf76f00cc964719da61e894d14fb5",
+      "novice": "knowledge",
+      "rule": "Must know a freehold is defined by uncertain duration, not by length, rent or transferability; 'lasts longer' is a strong trap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-TITLE-041": {
+      "mistakes": {
+        "1": "Thinks a corporation cannot co-own land with a person at all.",
+        "2": "Thinks a corporation cannot be a partner with an individual.",
+        "3": "Thinks only individuals can be members of a limited liability company."
+      },
+      "defence": "",
+      "revision": "9bf0bd3a3df8756dae1a2c929a268f91c766b178832a697ca17f052d945a989e",
+      "novice": "knowledge",
+      "rule": "Must know a corporation cannot hold joint tenancy with survivorship because it does not die.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks shares in a tenancy in common match physical portions of the land.",
+        "1": "Thinks a co-owner in exclusive possession turns into a tenant who owes rent.",
+        "2": "Thinks possession of the whole starts only after partition."
+      },
+      "defence": "",
+      "revision": "e4d56db7d8db1b5561d51e8540b856b3dcdf24e261d521b4086d1a2cf38d3010",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession lets each tenant in common use the whole, including the fenced part.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-TITLE-042": {
+      "mistakes": {
+        "0": "Thinks every handover of leased space to a third party is an assignment.",
+        "2": "Thinks a new occupant means a new contract that replaces the old one.",
+        "3": "Thinks temporary use of someone else's space is only a permission."
+      },
+      "defence": "",
+      "revision": "ad1ed71649dfb23bfef3fa8a352e3d8775baf7e2573096ab6b9151ae1a807819",
+      "novice": "knowledge",
+      "rule": "Must know that giving up less than the remaining term is a sublease, not an assignment.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-TITLE-017": {
+      "mistakes": {
+        "1": "Thinks a later title needs a later deed before it can move.",
+        "2": "Thinks a deed signed before the grantor has title is a complete nullity.",
+        "3": "Thinks the buyer must give fresh consideration for the title that arrives later."
+      },
+      "defence": "Most people expect that a man cannot sell what he does not own, which points to \"The seller, as his deed was void\". Only the after-acquired title rule leads to the buyer.",
+      "revision": "63ada5fd7f399012570d2c67002bbfd771a365b0dcec83c646ee3428aa8f0947",
+      "novice": "knowledge",
+      "rule": "Must know the after-acquired title doctrine passes title to the earlier grantee automatically.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-TITLE-043": {
+      "mistakes": {
+        "0": "Thinks title insurance covers every easement whether or not the records show it.",
+        "1": "Thinks a policy pays for any defect even if the buyer hid what she knew.",
+        "3": "Thinks the insurer inspects the property and so covers claims of occupants."
+      },
+      "defence": "",
+      "revision": "4d980ecaa4c6d88495500a3ff5b40d2556b5f166211e58361be364382c8836e1",
+      "novice": "knowledge",
+      "rule": "Must know a standard owner's policy covers forgery but not unrecorded easements, occupants' claims or defects the insured knew.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-TITLE-044": {
+      "mistakes": {
+        "0": "Thinks recording is what passes title, when it only protects the grantee against others.",
+        "1": "Thinks an undated deed is invalid.",
+        "2": "Thinks a deed is like a sale contract and must state the price."
+      },
+      "defence": "Lack of recording is the popular answer, because people link ownership with the public record. The rule that delivery passes title has to be learned.",
+      "revision": "9ffc808d66b04bdee69bf662f27e1298959e9e81519c1f259a32beece5d8d7c1",
+      "novice": "knowledge",
+      "rule": "Must know delivery, unlike recording, date or price, is required to pass title.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-TITLE-045": {
+      "mistakes": {
+        "1": "Thinks a notice of a lawsuit is already a judgment lien on the owner's property.",
+        "2": "Confuses an extra entry in the records with a missing deed.",
+        "3": "Thinks every recorded burden was created by the owner's grant."
+      },
+      "defence": "General lien is an equally natural choice for the trace of a lawsuit. Telling a dead claim from a lien needs the definition of a cloud.",
+      "revision": "95b0f25c064f18e0943ad3eb030185f98910849c47288789f89706497fb025c9",
+      "novice": "knowledge",
+      "rule": "Must know the term cloud on the title for a stale recorded lis pendens, versus encumbrance, lien or chain gap.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-VALUE-041": {
+      "mistakes": {
+        "0": "Thinks an outdated design can never be put right at a sensible cost.",
+        "2": "Thinks wear and tear cannot be reversed once it has happened.",
+        "3": "Thinks skipped repairs are a permanent loss when they are the usual curable kind."
+      },
+      "defence": "",
+      "revision": "b6e497ef8304990bfa69c9ae11fad5e1e9ea131a6029b10e1a4bf2fde9fc6def",
+      "novice": "knowledge",
+      "rule": "Must know external obsolescence is almost always incurable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-VALUE-042": {
+      "mistakes": {
+        "0": "Thinks the principle behind the sales comparison and cost approaches also underlies the income approach.",
+        "1": "Confuses income brought in by a property with the value one component adds to the whole.",
+        "3": "Thinks income depends on the property matching its surroundings."
+      },
+      "defence": "",
+      "revision": "fc5506dae2bbd8a51ef61962216b4719652549114e61b362f89aa2a58ae96b09",
+      "novice": "knowledge",
+      "rule": "Must know the income approach rests on anticipation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-VALUE-043": {
+      "mistakes": {
+        "0": "Takes the best known influence on price for one of the essential elements.",
+        "1": "Thinks what a property cost to make is what gives it value.",
+        "2": "Thinks physical state is a requirement for value and not just an influence on it."
+      },
+      "defence": "Location, cost and condition are what most people would name first. Transferability is the least familiar word, and only someone who knows the four-element list can choose it with reason.",
+      "revision": "7634d005e0bd0eb1a1cfac6cf28463c3f8a214fdbc0815f1484b1d0b0719740e",
+      "novice": "knowledge",
+      "rule": "Must know the four elements (demand, utility, scarcity, transferability); location, cost and condition all sound like value factors.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-VALUE-021": {
+      "mistakes": {
+        "1": "Thinks paying the fee makes the buyer the appraiser's client.",
+        "2": "Thinks the duty of confidentiality ends when the loan has closed.",
+        "3": "Thinks only the document is confidential and the value conclusion may be shared."
+      },
+      "defence": "",
+      "revision": "c5a7d1f5e9f005e8e7700f9d4488838e6b73a281988d39c1bbaaf54a42b3100c",
+      "novice": "knowledge",
+      "rule": "Must know the appraiser's client is the lender and confidentiality applies even though the buyer paid; 'she paid' options are tempting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-VALUE-023": {
+      "mistakes": {
+        "0": "Uses the residential figure below which no licensed appraisal is needed.",
+        "1": "Uses the commercial real estate threshold from the agency rules for every kind of transaction.",
+        "3": "Thinks the statutory limit was doubled to keep up with prices."
+      },
+      "defence": "$400,000 and $500,000 are both real appraisal thresholds and just as plausible. Only knowledge of which limit covers every transaction separates them.",
+      "revision": "c19497d7d58a199b6599e9891d8ca2370d8d59030f05f7bf1569c23fe277940d",
+      "novice": "knowledge",
+      "rule": "Must know the 1,000,000 dollar threshold above which a state certified appraiser is required; 400,000 and 500,000 are familiar competing figures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-VALUE-044": {
+      "mistakes": {
+        "1": "Uses the older residential threshold that applied before it was raised.",
+        "2": "Uses the threshold for commercial real estate.",
+        "3": "Uses the level at which a certified appraiser is always required."
+      },
+      "defence": "",
+      "revision": "86e2558ca8925be7e722046287a78312a656a0d451d875cacfde97f020d27f65",
+      "novice": "knowledge",
+      "rule": "Must know the federal residential appraisal exemption threshold is $400,000; $250,000 (the old figure) and $500,000 are equally plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-VALUE-045": {
+      "mistakes": {
+        "0": "Subtracts the full new cost and leaves out the depreciation.",
+        "2": "Subtracts only the depreciation from the sale price.",
+        "3": "Stops at the depreciated value of the building."
+      },
+      "defence": "Each figure in the list comes from two of the three numbers given, so none stands out. The right one needs both steps of the abstraction method.",
+      "revision": "072e4558bd50f71dfd1e49426fcbcc966b336831d64ec1cb487f93190c139cc3",
+      "novice": "knowledge",
+      "rule": "Must know abstraction: price minus depreciated building cost (380,000 - 240,000).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-VALUE-046": {
+      "mistakes": {
+        "0": "Thinks the market's refusal to pay is an outside force and so external.",
+        "1": "Thinks any loss in a building component is physical.",
+        "3": "Confuses an appraiser's loss in value with an owner's accounting write-off."
+      },
+      "defence": "",
+      "revision": "6733e3b2bc976770d929bf6c661dc7a57ce397b54ea1f7f2de2c1eb589e7f68b",
+      "novice": "knowledge",
+      "rule": "Must know that an over-improvement is classed as functional obsolescence.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-VALUE-009": {
+      "mistakes": {
+        "1": "Uses the principle for what one component adds to a whole property.",
+        "2": "Thinks any gain without building work is an unearned increment, which really comes from outside growth.",
+        "3": "Thinks the lots lift each other's value as a better neighbor does."
+      },
+      "defence": "All four options are genuine appraisal terms for a rise in value. Only the definition tied to joining parcels under one owner selects plottage.",
+      "revision": "2b13b26d4adcd4da975f5754f5ad85bb3873490a71a60dab52008dcc22f70bf1",
+      "novice": "knowledge",
+      "rule": "Must know the term plottage (assemblage gain) as against unearned increment, progression and contribution.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-VALUE-047": {
+      "mistakes": {
+        "0": "Adds the pool because the comparable has something extra.",
+        "1": "Makes the time adjustment and leaves out the pool.",
+        "2": "Subtracts the pool and leaves out the time adjustment."
+      },
+      "defence": "The four figures are the four combinations of adding, subtracting or omitting the two adjustments. Choosing one needs the rule that a superior comparable is adjusted downward.",
+      "revision": "4be43df9c3419abd1ea09c39d4ed4a98e198ff193bc61648a5bea8501a207563",
+      "novice": "knowledge",
+      "rule": "Must know to add the time adjustment and subtract the comparable's extra pool.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-041": {
+      "mistakes": {
+        "1": "Applies the single-object rule and thinks any illegality destroys the whole contract.",
+        "2": "Thinks illegality gives a party the choice to cancel, as fraud does.",
+        "3": "Thinks a contract that is partly lawful is saved in full."
+      },
+      "defence": "Three options begin with \"The whole contract\", but void is the answer a layperson expects from illegality. The rule for several distinct objects has to be known.",
+      "revision": "85f8542a6a9054886234b21d5a2565f54e1d4d476f3bd6e2a40ca8d631658003",
+      "novice": "knowledge",
+      "rule": "Must know a divisible contract keeps its lawful part.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-043": {
+      "mistakes": {
+        "0": "Thinks performance alone accepts an offer of a reward.",
+        "2": "Thinks the only thing missing is completion of the result.",
+        "3": "Thinks an offer that asks for an act must first be answered with a promise."
+      },
+      "defence": "Fairness suggests that the broker who did the job is paid, and D is also a \"No\". Only the knowledge rule separates B from both.",
+      "revision": "ca67140fde4293d14189c9fe241d874f0c69df7778c17532d219d8a4d8b2289f",
+      "novice": "knowledge",
+      "rule": "Must know the contract rule that an offer cannot be accepted by someone unaware of it; fairness suggests paying, so the answer is not obvious.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-042": {
+      "mistakes": {
+        "0": "Applies the rule for fraud in the inducement, where the signer knows it is a contract.",
+        "1": "Thinks the contract is good but cannot be proved in court.",
+        "3": "Thinks a signature binds whatever the signer was told."
+      },
+      "defence": "Voidable is the usual label for fraud and the most common wrong answer. Choosing void needs the split between fraud in the inception and in the inducement.",
+      "revision": "2cd6f413801db740a65104a9b1bf41d86ab808485cc70240a2fa61e7ed3eb40c",
+      "novice": "knowledge",
+      "rule": "Must know fraud in the execution makes a contract void, unlike fraud in the inducement, which makes it voidable; 'tricked' suggests voidable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-005": {
+      "mistakes": {
+        "1": "Thinks a free right to cancel is just another contingency.",
+        "2": "Confuses a promise that binds to nothing with a small consideration.",
+        "3": "Uses the word for a contract that both sides have fully performed."
+      },
+      "defence": "",
+      "revision": "bf502ed5a2c80df17e28ad9f20dc997aa59afd3abaca1b79dbe5646e3d3510c0",
+      "novice": "knowledge",
+      "rule": "Must know the term illusory promise.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks a promise to hold an offer open binds without payment.",
+        "1": "Thinks naming a period turns an offer into an option even if nothing is paid.",
+        "2": "Thinks any change by the owner works as a new offer in reply."
+      },
+      "defence": "",
+      "revision": "7075bcad90686c16148f32435ca429ea9531dd63b76552b887f222f7cdf166fa",
+      "novice": "knowledge",
+      "rule": "Must know an unpaid promise to hold open is unenforceable, so the offer can be revoked on notice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-044": {
+      "mistakes": {
+        "0": "Thinks consideration must bear some relation to the value of the property.",
+        "1": "Thinks a token price leaves the option as revocable as a plain offer.",
+        "2": "Thinks courts refuse to enforce a bargain with an unequal price."
+      },
+      "defence": "",
+      "revision": "cfa08d24ee325c83de568915ee1ab21c746f39f00a093e1a90fd6342a801fc78",
+      "novice": "knowledge",
+      "rule": "Must know nominal consideration is enough to bind an option.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-AGENCY-045": {
+      "mistakes": {
+        "1": "Thinks every spoken promise stands beside the writing as its own agreement.",
+        "2": "Thinks an omitted term makes a written contract invalid.",
+        "3": "Thinks the rule is about proof, so that a witness cures it."
+      },
+      "defence": "A witness making an oral promise count is what most people believe. The parol evidence rule runs against that instinct.",
+      "revision": "226292a7218ac8f9236fdc8c7e158a9f0b77641bfc7988dc31a41da82a6a2552",
+      "novice": "knowledge",
+      "rule": "Must know the parol evidence rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-AGENCY-046": {
+      "mistakes": {
+        "0": "Thinks selling the property withdraws every open offer by itself.",
+        "2": "Thinks the second contract automatically ranks as a backup.",
+        "3": "Thinks a seller can be bound to only one buyer at a time."
+      },
+      "defence": "Common sense says a house already sold cannot be sold again, which points to A. Only the rule on communicated revocation gives Ann a contract.",
+      "revision": "27f0bbbb63bc8c56be9d9d9a87818ddfafeb68cdadaed4a80ed1782daf1fb897",
+      "novice": "knowledge",
+      "rule": "Must know an offer stays open until the offeree learns of revocation, so Ann's acceptance binds despite the sale; a novice would likely say the sale ended it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-007": {
+      "mistakes": {
+        "0": "Thinks any mention of a different term is a counteroffer.",
+        "1": "Thinks silence means consent to the earlier date.",
+        "3": "Thinks an unanswered question means the offer was withdrawn."
+      },
+      "defence": "The counteroffer rule is well known and makes A tempting. The finer rule that an inquiry is no rejection must be known to reject it.",
+      "revision": "d4d8935c4a7d8aadbf21f8df97a7b89521b3eee373b4b8b7d4a06a9770d0ffd5",
+      "novice": "knowledge",
+      "rule": "Must know a mere inquiry is not a counteroffer and does not end the offer, so acceptance binds on the original terms.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks the assignee's assumption replaces the assignor's duty.",
+        "2": "Thinks telling the seller is enough to hand over the obligation.",
+        "3": "Thinks recording a document shifts personal liability."
+      },
+      "defence": "",
+      "revision": "4e9140998a5fd8bb1c94b216b67e2990e4c79c641cdeae4ba08f9bd71a94596a",
+      "novice": "knowledge",
+      "rule": "Must know assignment does not release the assignor; only the other party's release (novation) does. A test-wise reader may lean to the seller's release, but notice and the assignee's promise are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-020": {
+      "mistakes": {
+        "0": "Thinks every real estate licensee is a special agent, as a listing broker usually is.",
+        "1": "Thinks broad duties over one property amount to power over all the owner's affairs.",
+        "2": "Thinks a manager who orders work through others is an agent under an agent."
+      },
+      "defence": "",
+      "revision": "5759551d12c36823d96ce07dccd9df88e3f810635d07aa79129904f463be0ac0",
+      "novice": "knowledge",
+      "rule": "Must know ongoing property management makes a general agent, not special or universal.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-028": {
+      "mistakes": {
+        "0": "Thinks the person who pays is always the client.",
+        "1": "Thinks serving the buyer while paid by the seller is dual agency.",
+        "2": "Uses the older idea that a cooperating broker is paid as the seller's subagent."
+      },
+      "defence": "",
+      "revision": "d3c865003ebcabc44e30a94ede6c90ed38f244a7533ea49ca1c8709c644656b6",
+      "novice": "knowledge",
+      "rule": "Must know payment alone does not create agency; a novice could read the payment as making the broker the seller's agent or subagent, and 'No one's agent' is not an obvious pick.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks a fixed listing term makes the authority irrevocable.",
+        "1": "Thinks work already done gives the broker a stake in the property.",
+        "3": "Thinks recording a listing turns it into an interest in land."
+      },
+      "defence": "The \"Yes\" answers fit the belief that a signed listing cannot be cancelled. Rejecting them needs the meaning of an agency coupled with an interest.",
+      "revision": "7dc7653ff5ba78bc54cb432e035d30772039dfe7c6daddb1f5acd71793a02573",
+      "novice": "knowledge",
+      "rule": "Must know a commission expectation is not an interest in the subject matter. The two Yes options and the recording condition can be doubted, but the knowledge of the coupled-with-interest rule is what settles it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-048": {
+      "mistakes": {
+        "0": "Thinks a listing binds the estate for its term as other contracts do.",
+        "1": "Thinks notice to the heirs carries the agency over to them.",
+        "3": "Thinks a buyer in hand gives the broker an interest that survives death."
+      },
+      "defence": "Contracts usually survive death, so \"for the full six months\" is a reasonable guess. Agency is the exception and has to be known.",
+      "revision": "b8e489c3a71b3a231980e5cf1739ead947a1eb7a888cc713bb6e5f9347bfa959",
+      "novice": "knowledge",
+      "rule": "Must know that death of the principal ends a listing agency even within the term.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-AGENCY-049": {
+      "mistakes": {
+        "0": "Thinks a cash offer removes the need for the owner's decision.",
+        "1": "Reads \"exclusive right to sell\" as authority to sell on the listed terms.",
+        "2": "Thinks the broker may accept first and have the owner confirm later."
+      },
+      "defence": "The very name of the listing, \"exclusive right to sell\", points to B. The limit to soliciting offers has to be known.",
+      "revision": "1ba0194e20794ac870fece871e968510f88b8b5d738e777126cc2f45e0ee5429",
+      "novice": "knowledge",
+      "rule": "Must know an exclusive right-to-sell listing gives no authority to accept an offer for the owner, even at full price.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-PRACT-041": {
+      "mistakes": {
+        "1": "Applies the common law control test, which the statute does not use.",
+        "2": "Thinks working on the firm's premises makes a worker an employee under this section.",
+        "3": "Thinks a statutory nonemployee must be free to serve several firms."
+      },
+      "defence": "",
+      "revision": "7f0319b06c76d186e061e31aec73f40cc5f0e5f8c8c7d36787447e02bb07d1b6",
+      "novice": "knowledge",
+      "rule": "Must know statutory nonemployee status requires a written contract; 'must attend meetings' or 'works at office' are tempting control factors.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-PRACT-010": {
+      "mistakes": {
+        "0": "Nets the overdrawn owner against the others and finds that the books agree.",
+        "2": "Compares the two totals the wrong way round.",
+        "3": "Counts both the shortfall and the overdraft, although they are the same $400."
+      },
+      "defence": "The $400 appears twice in the list and the netted books really do balance, so \"No discrepancy\" is a strong trap. The no-offset rule is needed.",
+      "revision": "dda911883c3e8396c3f968d8a61e3f0de040227452c2a1e34ea160acc4a0df02",
+      "novice": "knowledge",
+      "rule": "Must know that an overdrawn owner balance cannot offset others, so liabilities are 50,400 against 50,000 of cash, a 400 shortage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-PRACT-043": {
+      "mistakes": {
+        "0": "Uses the three-year period known from state record rules and lead paint forms.",
+        "2": "Uses the one-year period for some RESPA lawsuits.",
+        "3": "Thinks federal settlement records follow a ten-year period."
+      },
+      "defence": "Three years is the period agents meet most often and is as likely a guess. Only the text of the RESPA rule gives five.",
+      "revision": "b9606f508540cc276a6de08e53120029fbd97e3bcc89912c9edde1688b0c285a",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA (Regulation X) retention period for affiliated business arrangement documents is 5 years; all four periods look plausible and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-PRACT-001": {
+      "mistakes": {
+        "1": "Thinks \"exclusive\" always means commission is owed only when the broker finds the buyer.",
+        "2": "Notices the free sale by the owner and overlooks that only one broker is hired.",
+        "3": "Thinks \"owing nothing\" refers to a net price arrangement."
+      },
+      "defence": "",
+      "revision": "6ac363d767d7eb921b6e7d87a8bc338d2f1c493713824fa65f51b33b2fec9322",
+      "novice": "knowledge",
+      "rule": "Must know the term exclusive agency listing.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-PRACT-044": {
+      "mistakes": {
+        "0": "Thinks a public record is needed to protect a claim to commission.",
+        "1": "Thinks the broker must keep working for the owner after expiration.",
+        "3": "Thinks protection after the term is possible only by lengthening the listing."
+      },
+      "defence": "A signed extension looks like the safest formal step. Knowing that the clause runs on a list of prospects is specific trade knowledge.",
+      "revision": "af5b1986fdbd529c114f1001d7479a646857b112356a940fb0d52aaa1f54d5ce",
+      "novice": "knowledge",
+      "rule": "Must know a protection clause is usually preserved by delivering the names of prospects to the owner; extension, advertising or recording are also conceivable to a novice.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-PRACT-005": {
+      "mistakes": {
+        "1": "Thinks the fee is charged on what the building could earn when full.",
+        "2": "Thinks the manager shares in the profit after expenses.",
+        "3": "Thinks management is priced on asset value like an investment fund."
+      },
+      "defence": "",
+      "revision": "6e584068e9ca8ab59dee936a001c9730b47ee54b0adeacb2de63162f403ca216",
+      "novice": "knowledge",
+      "rule": "Must know percentage management fees are based on collected gross income, not potential rent or net income.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-PRACT-023": {
+      "mistakes": {
+        "0": "Thinks a fee paid every month is fixed, although it follows rent collected.",
+        "1": "Thinks salaried staff cost the same at any occupancy.",
+        "3": "Thinks lawns must be mown whatever the occupancy and so are fixed."
+      },
+      "defence": "",
+      "revision": "367fcd70ad4f4e6c1f817bbf6525835484a9b63a44f0182bcb7f4eb9645b7285",
+      "novice": "knowledge",
+      "rule": "Must know that permits and licences are booked as fixed expenses while payroll, management fees and grounds care vary with operation.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-PRACT-046": {
+      "mistakes": {
+        "0": "Thinks a greater risk of damage justifies a greater deposit.",
+        "1": "Thinks permission for an alteration may be sold for a fee.",
+        "2": "Thinks the cost may be spread over the rent."
+      },
+      "defence": "",
+      "revision": "6322f558f1bbb8205a83870e51c4179223ce8242b162412a863aaa761eb97356",
+      "novice": "knowledge",
+      "rule": "Must know the Fair Housing rule allowing a negotiated interest-bearing restoration escrow rather than a bigger deposit or fee.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-PRACT-047": {
+      "mistakes": {
+        "1": "Thinks the elevator alone brings every unit under the rules.",
+        "2": "Uses the ground-floor rule, which applies to larger buildings without an elevator.",
+        "3": "Thinks every new building needs one accessible unit."
+      },
+      "defence": "",
+      "revision": "0d1ddb77f283afe42094a41c51dd1c3d9e6a1a9a892c0da9c00126a13f5e1bb5",
+      "novice": "knowledge",
+      "rule": "Must know the accessibility design rules apply only to buildings of four or more units, so none of three.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-PRACT-048": {
+      "mistakes": {
+        "0": "Thinks existing buildings are exempt until they are altered.",
+        "2": "Thinks the duty begins only when somebody complains.",
+        "3": "Thinks the duty is tied to the start of a new lease."
+      },
+      "defence": "",
+      "revision": "26d1295b5e3b45b7c41a33246ce9a426b8f644c1a1ee19e3b749c60a0feaef5e",
+      "novice": "knowledge",
+      "rule": "Must know the ADA readily achievable standard for barrier removal in existing buildings.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-PRACT-049": {
+      "mistakes": {
+        "0": "Uses the period for a person who only made an inquiry.",
+        "1": "Thinks the relationship lasts about half a year.",
+        "3": "Thinks a purchase gives one year of permission."
+      },
+      "defence": "",
+      "revision": "3ba84e9b5624143d90e6ff97bb468c6679f3b6a25bfe12322be522d47bcec7c4",
+      "novice": "knowledge",
+      "rule": "Must know the 18-month established business relationship window after a purchase.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-PRACT-050": {
+      "mistakes": {
+        "0": "Thinks only an agreement on prices breaks antitrust law.",
+        "1": "Thinks an agreement is lawful while other competitors remain.",
+        "2": "Thinks harm through higher prices must be shown first."
+      },
+      "defence": "",
+      "revision": "994664eb7041c6c9b6caa56f994e1790fe081c767b7076b46342f1413fd16878",
+      "novice": "knowledge",
+      "rule": "Must know dividing territories is per se illegal regardless of fees.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-ENV-014": {
+      "mistakes": {
+        "0": "Subtracts the rise in value from the cost.",
+        "2": "Thinks the lien covers all of the government's unrecovered cost.",
+        "3": "Adds the cost and the rise in value."
+      },
+      "defence": "",
+      "revision": "04a789334c086da8ce849a7beea8b91dbad6b0458ce045c981f52f8f1f423fd5",
+      "novice": "knowledge",
+      "rule": "Must know the windfall lien is capped at the lesser of unrecovered response costs and the increase in value; a novice could also pick 500,000 or 200,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-ENV-017": {
+      "mistakes": {
+        "1": "Thinks any earlier business with the polluter is a barred affiliation, tenancy included.",
+        "2": "Thinks a supplier shares responsibility for the polluter's site.",
+        "3": "Thinks buying directly from the polluter carries over the liability."
+      },
+      "defence": "",
+      "revision": "c9ae28885191ce32a79d55f723f6144a593c2cc75822fc2b2ae43d0951466e20",
+      "novice": "knowledge",
+      "rule": "Must know which affiliations defeat bona fide prospective purchaser status (family relationship), as opposed to the instruments of purchase or sale of services.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-ENV-009": {
+      "mistakes": {
+        "1": "Thinks a few hours are enough for radon to build up.",
+        "2": "Thinks a full day of closed windows is needed first.",
+        "3": "Confuses the minimum length of the test with the time before it."
+      },
+      "defence": "",
+      "revision": "2ab9aa49302b3bfe29079657e552c3c7ed869cbe4b2d3e4908a408f79c0ba985",
+      "novice": "knowledge",
+      "rule": "Must know the closed-house period before a short radon test is 12 hours; 24 and 48 hours are equally or more tempting.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-ENV-043": {
+      "mistakes": {
+        "1": "Uses the HUD figure for a small interior area.",
+        "2": "Uses the outdoor limit for indoor work.",
+        "3": "Thinks the exemption covers about one wall of a room."
+      },
+      "defence": "20 square feet is also a real limit in the same definition, so a guesser has no reason to prefer 6. The split between inside and outside must be known.",
+      "revision": "65beb7da042a77c5d7f4d5142d2a2bc7f78651b7fc5f0e7806ec3dc6e3c96f49",
+      "novice": "knowledge",
+      "rule": "Must know the interior minor repair limit of 6 square feet per room.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-ENV-044": {
+      "mistakes": {
+        "0": "Uses 25 percent of the structure's value.",
+        "2": "Uses 75 percent of the structure's value.",
+        "3": "Thinks the work must cost as much as the house is worth."
+      },
+      "defence": "The options are an even ladder of quarters, and any of them could be a legal threshold. The 50 percent rule must be known.",
+      "revision": "7d0a3fd2f38c836934e2ba1cb097e3badbbab115d584801914b5a9879e7f2117",
+      "novice": "knowledge",
+      "rule": "Must know the 50 percent substantial improvement threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-ENV-045": {
+      "mistakes": {
+        "0": "Thinks the agency that runs the Clean Water Act in general also issues the fill permits.",
+        "1": "Thinks wetlands are regulated as wildlife habitat.",
+        "3": "Links wetlands with flood zones and so with the flood agency."
+      },
+      "defence": "The environmental agency is the obvious choice for a Clean Water Act permit. That the Army issues it goes against expectation and must be learned.",
+      "revision": "5758b86154dc6c963ff52d9ae751fe26d5ac0e140240a837b054b5c6f6709412",
+      "novice": "knowledge",
+      "rule": "Must know the Army Corps of Engineers, not EPA or Fish and Wildlife, issues Clean Water Act wetland fill permits.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-ENV-015": {
+      "mistakes": {
+        "0": "Thinks every part of an old report goes stale, historical photographs included.",
+        "1": "Thinks the buyer must certify her knowledge anew under the 180-day rule.",
+        "3": "Thinks historical maps must be fetched again for each purchase."
+      },
+      "defence": "",
+      "revision": "0040fc7ca71fb2cbcce39260baa7f60677f6bf8e9306c49074d7529c3231fbca",
+      "novice": "knowledge",
+      "rule": "Must know which environmental inquiry components must be updated within 180 days.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-ENV-046": {
+      "mistakes": {
+        "0": "Thinks the form can go once the first year of ownership is over.",
+        "1": "Uses the five-year RESPA period for affiliated business disclosures.",
+        "2": "Uses a seven-year habit from tax and accounting records."
+      },
+      "defence": "Five and seven years are common record periods and just as plausible. The lead disclosure rule itself has to be known.",
+      "revision": "4d496ae9653b5476cc1d68c6c77dadbf8289204a09e0313a0356219f2691b660",
+      "novice": "knowledge",
+      "rule": "Must know the lead disclosure retention period of 3 years.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-ENV-047": {
+      "mistakes": {
+        "1": "Thinks the coverage must always equal the loan.",
+        "2": "Thinks half of the loan has to be covered.",
+        "3": "Uses the $500,000 limit for nonresidential buildings."
+      },
+      "defence": "",
+      "revision": "4e230d4f71add76cd8721b00b0057d7df6d9f1f21ef70e6aa5ed5bdbe794d267",
+      "novice": "knowledge",
+      "rule": "Must know the $250,000 federal flood insurance maximum for a one-family building.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-FIN-002": {
+      "mistakes": {
+        "0": "Thinks a package of lots makes a package mortgage, which really adds personal property.",
+        "2": "Thinks one loan around many lots is a wraparound.",
+        "3": "Thinks a balance that changes with each sale means an open-end loan."
+      },
+      "defence": "",
+      "revision": "3e88bf88c85710f60128d7d699ed3f45d8e5f953d9adb3e23ed340bbd63b095e",
+      "novice": "knowledge",
+      "rule": "Must know the term blanket mortgage.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-FIN-041": {
+      "mistakes": {
+        "0": "Thinks one loan covering another debt is a blanket mortgage.",
+        "2": "Thinks enlarging a debt means drawing more on an open-end loan.",
+        "3": "Notices only that the old loan stays in place."
+      },
+      "defence": "",
+      "revision": "71df1a649481ed6f1475c756c6fb6127b92de7ff72ccc00e1f1ec44e1dcf7148",
+      "novice": "knowledge",
+      "rule": "Must know the term wraparound mortgage.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-FIN-042": {
+      "mistakes": {
+        "0": "Uses 3 percent, a minimum known from some conventional loans.",
+        "1": "Uses 5 percent, the usual low conventional down payment.",
+        "3": "Uses 10 percent, the traditional deposit."
+      },
+      "defence": "",
+      "revision": "9a5a1b60bbf5bf4e9d364eeb607a02420e4f3f4729dfb906eab00fb3e5af973a",
+      "novice": "knowledge",
+      "rule": "Must know the FHA statutory minimum investment of 3.5 percent.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-FIN-043": {
+      "mistakes": {
+        "0": "Uses 78 percent, where insurance ends without a request.",
+        "1": "Uses 90 percent, thinking a tenth of equity is enough.",
+        "2": "Uses 75 percent, a figure some lenders set for other cases."
+      },
+      "defence": "",
+      "revision": "b5d9a8a9d4200b3a52798ddbc3a213feb8291e36f63c64f9e1157360e9e7c141",
+      "novice": "knowledge",
+      "rule": "Must know PMI cancellation can be requested at 80 percent of original value.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-FIN-044": {
+      "mistakes": {
+        "1": "Thinks the seller only refunds what the buyer paid.",
+        "2": "Thinks the penalty is double the charge.",
+        "3": "Uses the maximum fine for illegal kickbacks under another section."
+      },
+      "defence": "",
+      "revision": "91bbda5e5251566edef3283966818154a9d10a6289d0c17c90fcbf20431f051d",
+      "novice": "knowledge",
+      "rule": "Must know RESPA section 9 liability is three times the title insurance charge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-FIN-045": {
+      "mistakes": {
+        "0": "Thinks quoting the annual percentage rate triggers the other terms.",
+        "2": "Thinks any mention of payments is a trigger, even without an amount.",
+        "3": "Thinks any mention of a down payment is a trigger, even without a figure."
+      },
+      "defence": "",
+      "revision": "9ce0f894f78009688a811eeb64e2aabeca5be5a0da74e8cd597c5766a525be42",
+      "novice": "knowledge",
+      "rule": "Must know Regulation Z trigger terms include the repayment period, while the APR and vague phrases do not trigger.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-FIN-014": {
+      "mistakes": {
+        "0": "Thinks a large rise in the cash needed gives the buyer more time.",
+        "2": "Thinks losing a seller credit restarts the clock because it hurts the buyer.",
+        "3": "Confuses fee tolerance limits with the waiting period."
+      },
+      "defence": "A $2,000 surprise at closing looks like the change that most deserves more time. The closed list of three triggers must be known.",
+      "revision": "56861cd598762307f3f28b03530ceda7592d648df14ebae21a44eca87cab97b0",
+      "novice": "knowledge",
+      "rule": "Must know the three triggers for a new waiting period: APR inaccuracy, loan product change, added prepayment penalty.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-FIN-046": {
+      "mistakes": {
+        "0": "Knows a refund is due but gives the servicer three months.",
+        "1": "Uses the choice that exists only for a surplus under $50.",
+        "3": "Thinks the servicer may keep a surplus as extra cushion."
+      },
+      "defence": "Crediting next year's payments is a genuine option in the rule, only for smaller amounts. The $50 line and the 30 days must both be known.",
+      "revision": "73cfc9b2e61120ec31c1b026728e79a13481e5f7560cfb5ccf012a6e8f5b4710",
+      "novice": "knowledge",
+      "rule": "Must know a surplus of $50 or more is refunded within 30 days.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-MATH-041": {
+      "mistakes": {
+        "0": "Uses one acre and forgets to multiply by 2.5.",
+        "1": "Applies the 2.5 acres twice, once in the area and again to the depth found.",
+        "2": "Treats the lot as a triangle and doubles the depth."
+      },
+      "defence": "Without the number of square feet in an acre no option can be tested. The four depths all look possible for a lot of this size.",
+      "revision": "f6b9a1ad38b9dcfa6660e268f8f5dfbec15ad6b1c42a3e239588be94c1042d18",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet: 2.5 x 43,560 / 242 = 450 feet.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-MATH-042": {
+      "mistakes": {
+        "1": "Leaves out the vacancy allowance.",
+        "2": "Leaves out the operating expenses.",
+        "3": "Capitalizes the full rent with no deductions."
+      },
+      "defence": "",
+      "revision": "661cab35f9f0e6345f52a97519d808c544bff6ffceff91a12f8f60f4b9e80eb7",
+      "novice": "knowledge",
+      "rule": "Must compute effective gross income, subtract expenses and divide by the cap rate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-MATH-043": {
+      "mistakes": {
+        "0": "Applies the rate to the full market value.",
+        "2": "Applies the rate to the 40 percent that is not assessed.",
+        "3": "Counts the hundreds of assessed value and forgets to multiply by $1.85."
+      },
+      "defence": "All four figures are believable yearly tax bills. The right one needs the assessment ratio and the per-$100 rate applied in turn.",
+      "revision": "b98ca7de0e36a3d9edc789ad165d7dd8dc0c0ad7e9112e24755befa494d2c53f",
+      "novice": "knowledge",
+      "rule": "Must apply assessment ratio then the rate per $100.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-MATH-044": {
+      "mistakes": {
+        "0": "Gives the agent's share, not the brokerage's.",
+        "1": "Stops at the brokerage's part before paying the agent.",
+        "3": "Takes 30 percent of the whole commission and skips the split between brokerages."
+      },
+      "defence": "",
+      "revision": "518a3587d5d944b165db5b12dbd3d93c0d8bff328ac05bae4d407b4706339975",
+      "novice": "knowledge",
+      "rule": "Must work the split: commission, brokerage 55 percent, then keep the 30 percent not paid to the agent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-MATH-045": {
+      "mistakes": {
+        "0": "Subtracts 20 from 30 and counts only ten days.",
+        "1": "Charges a full month of interest.",
+        "2": "Counts one day too many."
+      },
+      "defence": "$360, $396 and $432 are ten, eleven and twelve days of the same $36. The inclusive count decides it, not the look of the figures.",
+      "revision": "5309249b75a4b9dd594c5ca001969eabcfd048cbdfe032f5fc0dd2e2ca7b9f71",
+      "novice": "knowledge",
+      "rule": "Must compute daily interest and count 11 days inclusive.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-MATH-046": {
+      "mistakes": {
+        "1": "Gives the buyer the nine days that belong to the seller.",
+        "2": "Finds the right amount but reverses who owes it.",
+        "3": "Uses the seller's nine days and also reverses the direction."
+      },
+      "defence": "",
+      "revision": "96f7d3c100aa54ac6cf16588ab770fe39e80614d9f43a594ffbb39aa4bd8121f",
+      "novice": "knowledge",
+      "rule": "Must prorate with the closing day to the buyer: 21 days at $60 from seller to buyer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-MATH-047": {
+      "mistakes": {
+        "0": "Depreciates the land together with the building.",
+        "2": "Depreciates the land instead of the building.",
+        "3": "Uses a 20-year life for the building."
+      },
+      "defence": "",
+      "revision": "e33b93902e11f90d33e6bbcee27e425025ebc2f9f33c786f369aaada649660f7",
+      "novice": "knowledge",
+      "rule": "Must remove land and divide by 27.5 years.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-MATH-048": {
+      "mistakes": {
+        "0": "Charges the fee on all 24 units.",
+        "1": "Gives the fee for one month.",
+        "3": "Gives the fee lost on the two empty units."
+      },
+      "defence": "$25,200 and $23,100 look equally natural. Only leaving uncollected rent out of the fee base separates them.",
+      "revision": "6f25fcc38b1e0408c05230605299784d8a954d989282f1cdb7a1560d2de769cb",
+      "novice": "knowledge",
+      "rule": "Must take 7 percent of collected rent from 22 occupied units over 12 months.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-COM-001": {
+      "mistakes": {
+        "0": "Thinks half of those present is enough.",
+        "1": "Uses a simple majority of the six who attend.",
+        "2": "Thinks discipline needs everyone present to agree."
+      },
+      "defence": "",
+      "revision": "ae61f7a4874271827802977b37f16cc82ae610329cb73f54738f348a9859bbfa",
+      "novice": "knowledge",
+      "rule": "Must know the vote rule for Delaware Commission discipline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-COM-002": {
+      "mistakes": {
+        "1": "Uses the lowest fine for repeat unlicensed practice as the maximum.",
+        "2": "Thinks the Commission is limited to half the real amount.",
+        "3": "Uses the court's maximum fine for repeat unlicensed practice."
+      },
+      "defence": "",
+      "revision": "0c309ab93b8690de1a4185872dddbe692bea58de11e81521fc34b3179d95a154",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's maximum monetary penalty per violation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-COM-003": {
+      "mistakes": {
+        "0": "Uses the time for requesting an expedited hearing.",
+        "2": "Expects the longer notice given before an ordinary hearing.",
+        "3": "Uses the 72-hour escrow deposit period."
+      },
+      "defence": "",
+      "revision": "806a17d47e83f28d82d642bfca724438a618b42f01a8e3157d8aaad414ad90a0",
+      "novice": "knowledge",
+      "rule": "Must know the notice period before a Delaware temporary suspension.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-COM-004": {
+      "mistakes": {
+        "0": "Thinks only one victim can recover from the fund.",
+        "1": "Thinks the fund pays every proven loss in full.",
+        "3": "Applies the $50,000 limit to each of the three buyers."
+      },
+      "defence": "Both $120,000 and $150,000 follow from sensible reasoning with the figures given. The per-transaction cap has to be known.",
+      "revision": "85427f3b68a006f8ba0f7b2a2e278e643fba107f5d0ed8c94e4e7528f4dc296f",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware Guaranty Fund's per-transaction maximum.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-LIC-001": {
+      "mistakes": {
+        "0": "Thinks only sales count.",
+        "1": "Counts sales and management deals and leaves out the leases.",
+        "2": "Counts every kind of transaction."
+      },
+      "defence": "30 matches the number in the stem and 40 is the plain total, so both attract a guess. Knowing which deals are eligible is required.",
+      "revision": "fb8fe9ab52b10428488f7911454675eb901d302a6c540d15facdf933d13a5336",
+      "novice": "knowledge",
+      "rule": "Must know which of sales, leases and management deals count toward Delaware's 30.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-LIC-002": {
+      "mistakes": {
+        "1": "Uses the rule for a license expired under six months.",
+        "2": "Thinks a lapsed licensee starts again as a new applicant.",
+        "3": "Thinks passing the exam makes the course unnecessary."
+      },
+      "defence": "",
+      "revision": "237c5109c2e1085fe42d322b5549e21168783d47af5f80eceb2bb5a766b97bcb",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's reinstatement requirement after a license lapsed eight months.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-LIC-003": {
+      "mistakes": {
+        "0": "Thinks the late period works as a grace period for practice.",
+        "2": "Knows practice must stop but gives the late period three months.",
+        "3": "Thinks there are three months of grace with full rights."
+      },
+      "defence": "",
+      "revision": "a0f4b15ab54f9c0653f22296f1f59d5079e24a2a87852612d08eb947798bf9dd",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's late renewal window and practice ban.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-CON-001": {
+      "mistakes": {
+        "0": "Thinks the broker must buy within a month of expiration.",
+        "1": "Uses the ninety-day period known from lien and other property deadlines.",
+        "3": "Thinks the broker may take as long as four months."
+      },
+      "defence": "The four periods are an even series and 30 or 90 days are more common deadlines. Rule 10.2 has to be known.",
+      "revision": "8e836c74cccd4767f436660fd1d240d3264e2f4ac69d87ad46ddfcbb87e74273",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's deadline for settling a guaranteed purchase.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-CON-002": {
+      "mistakes": {
+        "0": "Thinks a newspaper ad may leave out the brokerage's full name.",
+        "1": "Thinks only an online ad needs the office's phone number.",
+        "2": "Thinks labelling phone numbers is an online rule only."
+      },
+      "defence": "All four are genuine advertising duties, so none looks out of place. Knowing which one is added for the internet is the point.",
+      "revision": "1f6ec1109b5a32e91a0bc07fa0f4a24e16a0752050693b708d1cdc3f1f347991",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's extra content rule for internet ads.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-CON-003": {
+      "mistakes": {
+        "1": "Thinks sharing commission with an unlicensed buyer is always banned.",
+        "2": "Thinks an unusual payment needs the regulator's permission.",
+        "3": "Thinks what she does with her own share is her private matter."
+      },
+      "defence": "Many people believe rebates to unlicensed persons are illegal, which favors B. The Delaware exception and its written notice have to be known.",
+      "revision": "a3f6d54668e79db05d075d2d868774b3e6f4051522032372c65da6d25c18092e",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's rule on rebates to the other party (disclosure to the client); a cautious guess of telling the seller is possible, but ban and Commission approval are also plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-CON-004": {
+      "mistakes": {
+        "0": "Thinks a company must hold a license like an agent's before it can be paid.",
+        "2": "Thinks the client controls who receives the agent's pay.",
+        "3": "Thinks commission can be paid only to a natural person with a license."
+      },
+      "defence": "",
+      "revision": "7aacdd1d3eb18ebae8fe6870daf8204f43cab69939bd9b0889714915f1cc2170",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware condition for paying commissions to an agent's LLC.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-CON-005": {
+      "mistakes": {
+        "0": "Thinks extra work on the lease is what earns the pay.",
+        "1": "Uses the rule for a lease that later becomes a sale.",
+        "3": "Thinks the other side must consent to the broker's compensation."
+      },
+      "defence": "",
+      "revision": "a3b9007983eb57412cdf0f89f8bf5a9920ceb21f936453a1882216a446b66976",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's rule on whether a sale-only listing carries compensation to a lease that grows out of the talks.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-CON-006": {
+      "mistakes": {
+        "0": "Knows it must be written but thinks it can wait until an offer is near.",
+        "1": "Knows it is due at once but thinks telling is enough.",
+        "2": "Thinks an oral word before an offer satisfies the duty."
+      },
+      "defence": "The four options pair two forms with two times, so nothing stands out. In practice such news is often given by word of mouth, and both parts of rule 10.6 are needed.",
+      "revision": "6f7c69b5e2419016a7994e65f4e6a9b133819bcc3cfbb5cb2e70ceee4583fa8a",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's required form and timing for telling an inquirer a home is under contract.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-CON-007": {
+      "mistakes": {
+        "1": "Thinks a new house always uses the new construction form.",
+        "2": "Thinks a house nobody has lived in is exempt.",
+        "3": "Thinks the builder's warranty takes the place of a disclosure."
+      },
+      "defence": "",
+      "revision": "6db89fb6fcbdb07ce0cdbc87bd994064428b2b3277c682e2d0649fadb2e5e576",
+      "novice": "knowledge",
+      "rule": "Must know which Delaware disclosure form applies to a new house with a certificate of occupancy before agreement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-CON-008": {
+      "mistakes": {
+        "0": "Thinks an executor must disclose because the buyer is a stranger.",
+        "2": "Thinks every sale for money needs the form, even between co-owners.",
+        "3": "Thinks a lender who takes the deed is an ordinary buyer."
+      },
+      "defence": "",
+      "revision": "bc85911384dcb58a8a7ad29e0527a4355f5316c07a530211867913058050cfaa",
+      "novice": "knowledge",
+      "rule": "Must know which transfers Delaware exempts from seller disclosure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-CON-009": {
+      "mistakes": {
+        "0": "Thinks a safety question must be answered from the agent's own knowledge.",
+        "1": "Thinks it belongs on the seller's disclosure form.",
+        "3": "Thinks a written request lifts the confidentiality."
+      },
+      "defence": "Answering honestly looks like the ethical course and makes A attractive. That the information is confidential is a specific statutory rule.",
+      "revision": "3daae315ddc81ea71b546f80d23c02d10c2e153909b9361af6b4bcf18fface6c",
+      "novice": "knowledge",
+      "rule": "Must know Delaware directs such questions to the State Police.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-CON-010": {
+      "mistakes": {
+        "0": "Links the records with the two-year license period.",
+        "1": "Uses the five-year RESPA period for affiliated business papers.",
+        "2": "Uses the seven-year habit from tax records."
+      },
+      "defence": "Five and seven years are common record periods and as likely to be picked. The three years come from the Commission's rule.",
+      "revision": "0bbe393dbc2a55ef87c8a253b863a80ffff0ede92165bc483f7cbaf690c81d3b",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's record retention period for money records.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRDE-CON-011": {
+      "mistakes": {
+        "1": "Applies the old common law rule that a principal answers for the agent.",
+        "2": "Combines the broker's liability with the common law liability of the client.",
+        "3": "Thinks independent contractor status protects the broker."
+      },
+      "defence": "Independent contractor status usually shields the hiring party, which makes D attractive. Both statutory rules are needed to reach A.",
+      "revision": "3824cc2d95e5d66519e5666360180b16a3442272e19aa2434a0541ec60206b45",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's vicarious liability rule for an independent contractor statutory agent's innocent misstatement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-CON-012": {
+      "mistakes": {
+        "0": "Thinks an agent stands for the brokerage and not for the client.",
+        "2": "Thinks notice to one agent reaches everyone on that side.",
+        "3": "Thinks notice counts only when given to the person directly."
+      },
+      "defence": "",
+      "revision": "32174522e693210ba63b5ab0c7fbf8975765a5ab92de05926f44a15d4e3e466d",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's agency rule on whether notice to a designated agent reaches the client and the broker; several combinations are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-CON-013": {
+      "mistakes": {
+        "0": "Thinks common law agency means representing sellers only.",
+        "1": "Thinks the condition concerns the client's confidential information.",
+        "3": "Thinks greater liability must be matched by insurance."
+      },
+      "defence": "",
+      "revision": "5adee026a7fca33b5c95c251961fa5a7a917c8610069382924336d15218ef199",
+      "novice": "knowledge",
+      "rule": "Must know what Delaware requires of a brokerage's policy before common law agency.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-CON-014": {
+      "mistakes": {
+        "0": "Thinks only a month-long or vacation-style stay is short enough to skip the statement.",
+        "1": "Thinks the exemption is for a single three-month season and ends there.",
+        "2": "Thinks any lease shorter than half a year counts as short term and is exempt."
+      },
+      "defence": "All four are round lease lengths and nothing in the stem favors one. Picking 120 days needs the figure in 24 Del. C. § 2938(e).",
+      "revision": "f59ccce02e57510aecf0570f337be40210a1385104599979d5505cc133d47d11",
+      "novice": "knowledge",
+      "rule": "One has to know the Delaware length cutoff for a nonrenewable lease to be exempt from the Consumer Information Statement; 30, 90, 120 and 180 days are all plausible and neither the stem nor their order points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-CON-015": {
+      "mistakes": {
+        "1": "Uses the chairperson's time for contacting the licensee.",
+        "2": "Thinks two months are allowed to arrange an evaluation.",
+        "3": "Thinks the screen may follow within a quarter."
+      },
+      "defence": "Seven days is a real period in the same rule and fits an urgent safety matter better. The two steps have to be told apart.",
+      "revision": "72b5ffd507aa21db520c545d7908ab1ad1745eff37a6db7475b22c0b52fc0328",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware deadline for the first screening in voluntary impairment treatment.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRDE-CON-016": {
+      "mistakes": {
+        "0": "Confuses the transfer with the duty to report a termination at once.",
+        "2": "Knows it runs in business days but doubles the number.",
+        "3": "Thinks there is a month for ordinary license changes."
+      },
+      "defence": "Ten business days and thirty days are just as common for filings. Subsection (c) has to be known.",
+      "revision": "243925784a8deb91a9f9b466d7aa72a10f93b42dd1195370aabfa61dd47400dc",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware deadline for the old broker to file the transfer form.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-CON-017": {
+      "mistakes": {
+        "0": "Thinks checking set standards is clerical and involves no approval.",
+        "1": "Thinks explaining a printed clause is only giving information.",
+        "3": "Thinks a small discount is part of showing a unit."
+      },
+      "defence": "",
+      "revision": "f58b2b8204ab6f35371b1b3cbc8f3e6d7e94f054d4cf0a0a4dec05db66fbbada",
+      "novice": "knowledge",
+      "rule": "Must know the licensing line: unlicensed staff may show units but not approve, negotiate or explain lease terms. A test-wise guess of showing is possible, but approving by set standards also looks clerical.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-TOP-001": {
+      "mistakes": {
+        "0": "Thinks the buyer owes the part the statement left out.",
+        "1": "Thinks unpaid assessments follow the unit in full.",
+        "2": "Adds the stated and the true figure."
+      },
+      "defence": "",
+      "revision": "569654108cccad09aa8d7beea5f032c31767e177ed824acfadfa517e41c95d5a",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware resale certificate caps the buyer's liability at the amount it states.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-TOP-002": {
+      "mistakes": {
+        "1": "Uses the four-unit line from residential disclosure and lending rules.",
+        "2": "Thinks \"small\" means ten units at most.",
+        "3": "Thinks the exemption reaches mid-size buildings."
+      },
+      "defence": "",
+      "revision": "bdb6a39205cb4a1a6235a9380fb3bf8feb49b1d82e63287b6d325829b59e3925",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware unit-count limit for the small condominium exemption.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-TOP-003": {
+      "mistakes": {
+        "0": "Thinks the period runs from the day of notice.",
+        "2": "Uses the general counting rule that starts the day after an event.",
+        "3": "Thinks the period starts one month after the notice."
+      },
+      "defence": "",
+      "revision": "efe7d48f3f15cf0d9f8c1560102314e2e930a3db770da8c35a1664846d84e0c4",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's 60-day period starts the first day of the month after notice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-TOP-004": {
+      "mistakes": {
+        "0": "Takes the lesser of the two limits.",
+        "1": "Uses 5 percent of the rent, a figure known from late fees.",
+        "3": "Uses 20 percent of the rent."
+      },
+      "defence": "",
+      "revision": "e7f00f7cb24f779c30d4f36bfb43c90253a92abbd8accbeb0614863beceabf00",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's application fee cap (greater of $50 or 10 percent of rent).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-TOP-005": {
+      "mistakes": {
+        "0": "Halves the 3 percent rate and misses the reduction.",
+        "1": "Adds the local tax and gives half of the combined 4 percent.",
+        "2": "Gives the whole state tax and forgets the equal split."
+      },
+      "defence": "",
+      "revision": "fdf359e03e691f8a47472b441ff660e543cb3e73aa3099ef094ef50b32e05bdb",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's state transfer tax rate with the full county tax and the equal buyer-seller split.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-TOP-006": {
+      "mistakes": {
+        "1": "Thinks words of grant promise title against the whole world.",
+        "2": "Confuses a warranty of title with one about the state of a home.",
+        "3": "Thinks a warranty exists only if the deed uses the word."
+      },
+      "defence": "\"No warranty\" is the natural reading of a deed that mentions none. The statutory effect of the two verbs has to be known.",
+      "revision": "9fc417b9cf5ff920d86587e957ca0020c19f38177272e27307db73c859c6bc93",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware statutory meaning of the words grant and convey.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-TOP-007": {
+      "mistakes": {
+        "0": "Uses the federal answer period, which is also the Division's time to serve notice.",
+        "2": "Expects the usual period for answering a lawsuit.",
+        "3": "Uses the time the Division has for its investigation."
+      },
+      "defence": "",
+      "revision": "4bd14d5f86c610006f4e11e94e052bc9e8c9acbc1db2e07cc6178452fa324a24",
+      "novice": "knowledge",
+      "rule": "Must know the answer period set for a Delaware fair housing complaint.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-TOP-008": {
+      "mistakes": {
+        "0": "Thinks an undisputed deposit is due almost at once.",
+        "1": "Uses the fourteen-day period known from other places.",
+        "3": "Thinks the landlord has a month and a half to settle accounts."
+      },
+      "defence": "",
+      "revision": "b350fc9fc3050541555ae64f28c53d5cd94d914741e002c44e12a08f50dd6cd0",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's deposit return deadline of 20 days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-TOP-009": {
+      "mistakes": {
+        "0": "Counts the recovery fees and leaves out the fines.",
+        "1": "Counts the fines and leaves out the recovery fees.",
+        "2": "Charges the $25 fine for each sign but thinks the $15 recovery fee is paid once for all four."
+      },
+      "defence": "",
+      "revision": "48e13f5d467dfd0f154d032519b712f8680a336b8eebfd6d4b1aa33ec4a2040e",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's per-sign charges for removed clear-zone signs (fine plus fee) to total four signs; no option stands out from the stem.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-TOP-010": {
+      "mistakes": {
+        "1": "Thinks the mortgage must be recorded almost together with the deed.",
+        "2": "Uses a one-month grace period as found in other recording rules.",
+        "3": "Uses the ninety-day period known from lien filings."
+      },
+      "defence": "Thirty days is the more usual grace period and as likely a guess. The Delaware period has to be known.",
+      "revision": "81ed68259830dc2a731ea9c65b1dd5b7239d1515857cf7b889945862f2c22c7b",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware recording window that gives a purchase money mortgage priority over prior judgments.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRDE-TOP-011": {
+      "mistakes": {
+        "0": "Thinks a recorded mortgage ranks right behind property tax.",
+        "2": "Thinks a court judgment outranks a small local levy.",
+        "3": "Thinks the ditch levy comes first and county tax after it."
+      },
+      "defence": "",
+      "revision": "14ec6a291cc66838b14e11e79ab4f883f30ae59a76d438f762e5b0844b273043",
+      "novice": "knowledge",
+      "rule": "Must know Delaware lien priority, including where the tax ditch levy stands relative to county tax, mortgage and judgment.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRDE-TOP-012": {
+      "mistakes": {
+        "0": "Uses the 30 days for turning the agreed price into a contract.",
+        "1": "Adds the two 30-day negotiation steps together.",
+        "3": "Thinks a community sale has four months to close."
+      },
+      "defence": "",
+      "revision": "94b876d3db06742e34674fc01ddf9141d08f3198e4d4499a6e8633e9c80659e1",
+      "novice": "knowledge",
+      "rule": "Must know the Delaware deadline to close after an association signs to buy its community.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRDE-TOP-013": {
+      "mistakes": {
+        "0": "Thinks receipt requires that someone reads the message.",
+        "1": "Confuses the time of sending with the time of receipt.",
+        "2": "Thinks a message that arrives late in the week counts from the next business day."
+      },
+      "defence": "",
+      "revision": "298379abcb89e281fe15e4341f6b37be86d5846c553d7826aaf597b88186e409",
+      "novice": "knowledge",
+      "rule": "Must know an electronic record is received when it reaches the designated system, opened or not.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRDE-TOP-014": {
+      "mistakes": {
+        "1": "Thinks there is a month after settlement as for other reports.",
+        "2": "Thinks the gain is reported only with the yearly return.",
+        "3": "Thinks an estimated tax always follows the quarterly calendar."
+      },
+      "defence": "",
+      "revision": "40404dd7714a75a073269d36143bddee212cc2d644a4646d1c5081fa0850965f",
+      "novice": "knowledge",
+      "rule": "Must know Delaware requires the nonresident estimated tax form with the deed before recording.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-TOP-015": {
+      "mistakes": {
+        "0": "Thinks the law stops at duplexes.",
+        "2": "Thinks small apartment houses up to six units are included.",
+        "3": "Thinks the law covers any small apartment building."
+      },
+      "defence": "Two units is just as natural a limit for a law about homes. The definition in the statute has to be known.",
+      "revision": "1997e25b90094c3c1ece68cdf550333e64cbd82f9e85a5b5aa9a28f46e0367bd",
+      "novice": "knowledge",
+      "rule": "Must know the unit limit in Delaware's home inspection law.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-TOP-016": {
+      "mistakes": {
+        "0": "Measures the tower and leaves out the blade.",
+        "1": "Adds two blades, as for the full rotor.",
+        "3": "Uses two times the height as the setback."
+      },
+      "defence": "Tower only and full rotor are both natural readings of height. The statute's definition with one blade must be known.",
+      "revision": "2b02f2910d95d8fbafee107a7035513cd9a941cdf11d33e19285ba83847c3f21",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's maximum turbine setback multiple and whether blade length counts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-BRK-001": {
+      "mistakes": {
+        "0": "Counts 72 hours straight through the weekend.",
+        "1": "Leaves out only one day of the weekend.",
+        "2": "Thinks the broker has five business days."
+      },
+      "defence": "",
+      "revision": "8b3f7b2fba7832dd5c3db5bf6a5e8eb5b813fa9841536131e6a3240e01d248b9",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's default deposit deadline and how days are counted.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRDE-BRK-002": {
+      "mistakes": {
+        "1": "Thinks escrow accounts always earn interest that must be credited to clients.",
+        "2": "Thinks the examiner checks what the broker expects to earn.",
+        "3": "Confuses escrow records with yearly bank reporting."
+      },
+      "defence": "Interest owed to each client looks like the most client-protective entry. The rule's focus on the broker's own money has to be known.",
+      "revision": "62965bd9ad770c028ccdce6e1d31ca80a3d200ef41eb640aec224ecb76b9e101",
+      "novice": "knowledge",
+      "rule": "Must know Delaware escrow records must always show the broker's own funds in the account.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRDE-BRK-003": {
+      "mistakes": {
+        "0": "Uses the minimum age for a salesperson.",
+        "2": "Uses the common age for full legal capacity in other licensing laws.",
+        "3": "Thinks the broker's age is set above the associate broker's."
+      },
+      "defence": "18 and 21 are the familiar legal ages and draw most guesses. The unusual 23 has to be known.",
+      "revision": "c62c0a73b6f64b8494ac629c3bb28858b5be13715df23f7dc52b6e5946c5b95d",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's minimum broker age.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-BRK-004": {
+      "mistakes": {
+        "0": "Thinks a higher license makes up for a missing year.",
+        "1": "Thinks a broker may supervise with little experience if it is local.",
+        "3": "Adds up separate stretches and overlooks that the years must be continuous."
+      },
+      "defence": "",
+      "revision": "0188cd92a45e97bc479ce1d02c1aacab8f19ebc1d9d7462dd88eb6d467d288e5",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's license level and experience requirement for a branch supervisor.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRDE-BRK-005": {
+      "mistakes": {
+        "0": "Thinks the cap is the usual legal rate margin of 5 percent.",
+        "1": "Thinks a common consumer loan rate of 12 percent is allowed.",
+        "2": "Thinks the ordinary credit card rate of 18 percent is the cap."
+      },
+      "defence": "",
+      "revision": "62a52046f70af172bca6b06d09670f0d558a676fddd796ceedd8080a3cb04898",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's interest cap for foreclosure consultant loans.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-BRK-006": {
+      "mistakes": {
+        "1": "Thinks the park can hold up the title over unpaid rent.",
+        "2": "Thinks a titled mobile home is taxed as land at transfer.",
+        "3": "Assumes a sales tax as on a vehicle bought in most states."
+      },
+      "defence": "",
+      "revision": "33c48fa7da77bba419b7d64c55686a7317627a1555845abbdc033b2059c9bdda",
+      "novice": "knowledge",
+      "rule": "Must know which payment (lot rent, sales tax, county tax or transfer tax) Delaware DMV requires before mobile home title transfer.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-BRK-007": {
+      "mistakes": {
+        "0": "Uses one half of one percent.",
+        "2": "Uses 2 percent of the price.",
+        "3": "Uses 5 percent of the price."
+      },
+      "defence": "Any of the small percentages could be the threshold. The 1 percent line has to be known before the arithmetic starts.",
+      "revision": "6798d0227c83fc1eaa672d4dcf9e21665fa0194a163be23237688f30322abe45",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's escrow threshold percentage for unfinished new-home work.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRDE-BRK-008": {
+      "mistakes": {
+        "0": "Thinks a claimant may file her own lien.",
+        "1": "Thinks the title company handles every filing at the recorder's office.",
+        "3": "Thinks the agent who made the sale may file for the brokerage."
+      },
+      "defence": "",
+      "revision": "b220eea22dc7e2676b5d04e8e81abab693ad50aa5c5d096e830edbf4f14a7632",
+      "novice": "knowledge",
+      "rule": "Must know who Delaware allows to file a commercial broker's lien.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRDE-BRK-009": {
+      "mistakes": {
+        "0": "Uses a one-month cure period as in many loan contracts.",
+        "1": "Uses the sixty-day period for ending a tenancy.",
+        "2": "Uses a ninety-day period known from foreclosure practice."
+      },
+      "defence": "",
+      "revision": "7954a026a2f6f08c151e5ba422ddab3c47771e0c0102e567d5d9a11fb3e71f3d",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's redemption period under a conditional sales agreement.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRDE-BRK-010": {
+      "mistakes": {
+        "1": "Uses the three-day period for cancelling a consumer contract.",
+        "2": "Uses a five-day review period known from condominium papers.",
+        "3": "Uses the ten-day period of the lead paint inspection."
+      },
+      "defence": "",
+      "revision": "788c5217433f27a695ce3dfb44cdc40b7925acd3c490b75c3b7d308ffd9b58a3",
+      "novice": "knowledge",
+      "rule": "Must know Delaware's review period for a loan modification contract; the four short periods are all plausible.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "code": "DE",
+  "name": "Delaware",
+  "examLabel": "Delaware Broker",
+  "fullName": "Delaware real estate broker exam",
+  "total": 130,
+  "general": 80,
+  "passPct": 70,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 8,
+    "rebValue": 10,
+    "rebAgency": 15,
+    "rebPractice": 12,
+    "rebEnvironment": 9,
+    "rebFinance": 8,
+    "rebMath": 8,
+    "rebDECommission": 4,
+    "rebDELicense": 3,
+    "rebDEConduct": 17,
+    "rebDETopics": 16,
+    "rebDEBroker": 10
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE Delaware broker outlines (national Apr 2025, state Jun 2020) and current Delaware law. Not affiliated with the Delaware Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs a scaled score of 70, which is not the same as 70% correct.",
+  "trainingCovers": "Delaware law and national broker topics",
+  "setNames": {
+    "1": "Delaware License Law & Broker Duties",
+    "2": "Delaware Property Law, Disclosures & Finance",
+    "3": "Property, Title, Value & Math",
+    "4": "Contracts, Agency & Practice"
+  },
+  "setCategories": {
+    "1": [
+      "rebDECommission",
+      "rebDELicense",
+      "rebDEConduct",
+      "rebDEBroker"
+    ],
+    "2": [
+      "rebDETopics",
+      "rebEnvironment",
+      "rebFinance"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice"
+    ]
+  },
+  "note": "80 national and 50 Delaware items, the scored counts in the Pearson VUE Delaware outlines (#090802, national broker outline effective Apr 1, 2025, state outline effective Jun 1, 2020; handbook #090800, Jan 2026). The pass mark is a scaled 70, not a percentage. 10 adapted national items and 120 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck 24 Del. C. 2902 after Feb 26, 2027.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebDECommission": "Delaware: Commission Duties and Powers",
+    "rebDELicense": "Delaware: Licensing",
+    "rebDEConduct": "Delaware: Duties of Licensees",
+    "rebDETopics": "Delaware: Property and Housing Law",
+    "rebDEBroker": "Delaware: Broker Topics"
+  }
+}

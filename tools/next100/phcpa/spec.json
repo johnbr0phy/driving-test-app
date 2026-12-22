@@ -1,0 +1,246 @@
+{
+  "id": "phcpa",
+  "stateCode": "PHCPA",
+  "idBase": "auto",
+  "slug": "/philippines-cpale",
+  "landingPath": "/philippines-cpale-practice-test",
+  "bankFile": "data/philippines-cpale-questions.json",
+  "sourcesDir": "tools/next100/phcpa",
+  "name": "Philippines CPA Licensure Exam Practice Test",
+  "shortName": "Philippines CPALE",
+  "examLabel": "Philippine CPA licensure exam",
+  "fullName": "Philippine Licensure Examination for Certified Public Accountants (LECPA)",
+  "questionIdPrefix": "PHCPA-",
+  "icon": "book",
+  "passPct": null,
+  "blueprintComment": "PRC Board of Accountancy 2022 syllabi and tables, effective October 2022. Five subjects with 70 multiple-choice questions and one with 100. Scale 450 to 50 by largest remainder using syllabus order to break ties. Four mixed reviews share the topic pools with training. Raw scores only. No subject grades, conditional status or official examination simulation. Resolution 20 of 2026 applies in 2029.",
+  "categories": [
+    {
+      "key": "phcpaFar",
+      "label": "Financial Accounting and Reporting",
+      "perTest": 8,
+      "segment": "FAR"
+    },
+    {
+      "key": "phcpaAdv",
+      "label": "Advanced Financial Accounting and Reporting",
+      "perTest": 8,
+      "segment": "ADV"
+    },
+    {
+      "key": "phcpaMgt",
+      "label": "Management Services",
+      "perTest": 8,
+      "segment": "MGT"
+    },
+    {
+      "key": "phcpaAud",
+      "label": "Auditing",
+      "perTest": 8,
+      "segment": "AUD"
+    },
+    {
+      "key": "phcpaRfb",
+      "label": "Regulatory Framework for Business Transactions",
+      "perTest": 11,
+      "segment": "RFB"
+    },
+    {
+      "key": "phcpaTax",
+      "label": "Taxation",
+      "perTest": 7,
+      "segment": "TAX"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Financial Accounting",
+      "categories": [
+        "phcpaFar"
+      ]
+    },
+    {
+      "name": "Advanced Accounting",
+      "categories": [
+        "phcpaAdv"
+      ]
+    },
+    {
+      "name": "Management Services",
+      "categories": [
+        "phcpaMgt"
+      ]
+    },
+    {
+      "name": "Auditing",
+      "categories": [
+        "phcpaAud"
+      ]
+    },
+    {
+      "name": "Business Law",
+      "categories": [
+        "phcpaRfb"
+      ]
+    },
+    {
+      "name": "Taxation",
+      "categories": [
+        "phcpaTax"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your CPALE progress and revisit missed questions",
+    "trainingSub": "Review six Philippine board subjects, starting with financial accounting.",
+    "testsHeading": "Practice tests with 50 questions across six subjects",
+    "heroSubs": [
+      "Start with Financial Accounting, the first of six training sets.",
+      "Work through one subject at a time.",
+      "Review missed calculations before the next mixed test.",
+      "Compare your mistakes across subjects and revisit a weak area.",
+      "All steps complete. Revisit a topic or try another test."
+    ],
+    "sourceLine": "Original questions based on the Philippine Board of Accountancy syllabi, Philippine legislation, auditing standards and accounting references."
+  },
+  "region": "PH",
+  "nonDriving": true,
+  "theme": {
+    "hue": 175,
+    "saturation": 4,
+    "lightness": 10,
+    "comment": "Philippine CPALE, deep slate"
+  },
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Philippine CPALE reviewer covering accounting, management services, auditing, business law and taxation.",
+    "org": "Professional Regulation Commission, Board of Accountancy",
+    "group": "Philippines government and licensure exams",
+    "aliases": "cpale lecpa licensure examination for certified public accountants philippine cpa board exam reviewer prc accountancy",
+    "searchCases": [
+      [
+        "cpale",
+        "PH"
+      ],
+      [
+        "lecpa",
+        "PH"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",
+    "rows": [
+      {
+        "label": "Official format",
+        "value": "Six papers, 450 multiple-choice questions in total"
+      },
+      {
+        "label": "General pass rule",
+        "value": "75% general average with no subject below 65%"
+      },
+      {
+        "label": "Practice format",
+        "value": "Four mixed tests of 50 questions, scored by number correct"
+      }
+    ],
+    "basedOn": "PRC Board of Accountancy Resolution 30 of 2022 and section 16 of Republic Act 9298",
+    "source": {
+      "name": "PRC Board of Accountancy tables of specifications",
+      "url": "https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Philippines CPALE Practice Test 2026 - CPA Board Reviewer",
+    "metaDescription": "Study for the Philippine CPA board exam with 200 original practice questions, six subject sets and four mixed tests. Review the reasoning behind each answer.",
+    "description": "A Philippine CPALE reviewer for financial reporting, management services, auditing, business law and taxation.",
+    "keywords": "CPALE reviewer Philippines, LECPA practice test, Philippine CPA board exam questions, accountancy board reviewer",
+    "currency": "PHP",
+    "subtitle": "Study all six Philippine accountancy board subjects with 200 questions and explanations. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions",
+      "Six subject training sets",
+      "Four mixed tests of 50 questions",
+      "Explanations for each answer",
+      "Practice on missed questions"
+    ],
+    "howTrain": "Choose a subject and work through short cases. Check the rule or calculation after each answer, then return to the misses.",
+    "howTest": "Answer 50 questions drawn from all six subjects. Review your raw score and check which steps or rules you missed. Training and tests use the same 200 questions.",
+    "blueprintHeading": "Which subjects are on the Philippine CPA exam?",
+    "blueprintIntro": "The official papers total 450 questions. Each mixed practice test has 8 financial accounting, 8 advanced accounting, 8 management services, 8 auditing, 11 regulatory framework and 7 taxation questions. The counts below describe the official papers.",
+    "contentAreas": [
+      {
+        "name": "Financial Accounting and Reporting",
+        "weight": "70 questions"
+      },
+      {
+        "name": "Advanced Financial Accounting and Reporting",
+        "weight": "70 questions"
+      },
+      {
+        "name": "Management Services",
+        "weight": "70 questions"
+      },
+      {
+        "name": "Auditing",
+        "weight": "70 questions"
+      },
+      {
+        "name": "Regulatory Framework for Business Transactions",
+        "weight": "100 questions"
+      },
+      {
+        "name": "Taxation",
+        "weight": "70 questions"
+      }
+    ],
+    "studyHeading": "How to review for the CPALE",
+    "studyTips": [
+      {
+        "title": "Keep a record of the error",
+        "body": "For each missed calculation, write down the first line where your reasoning differed. Separate recognition errors from arithmetic slips."
+      },
+      {
+        "title": "Identify the reporting entity",
+        "body": "Mark whether a problem asks about a group, a separate entity or a partnership before choosing the accounting treatment."
+      },
+      {
+        "title": "Read the audit evidence twice",
+        "body": "Decide whether the auditor found a misstatement or lacked evidence. Then assess how far the effect could spread."
+      },
+      {
+        "title": "Read the current law",
+        "body": "Check the applicable period and the type of taxpayer or business. A change in either can change the answer."
+      }
+    ],
+    "faqHeading": "Philippine CPALE questions",
+    "faqs": [
+      {
+        "q": "Are CPALE and LECPA the same exam?",
+        "a": "Yes. Both refer to the Philippine licensure examination for certified public accountants administered by the Professional Regulation Commission and the Board of Accountancy."
+      },
+      {
+        "q": "How long is a practice test?",
+        "a": "Each practice test mixes 50 questions. The official examination uses six separate papers. The shorter format lets you review several subjects in one sitting."
+      },
+      {
+        "q": "What is the CPALE passing grade?",
+        "a": "Section 16 of Republic Act 9298 sets a general average of 75% with no subject below 65%. Rules for conditional credit and reexamination also apply. Tigertest reports practice scores only."
+      },
+      {
+        "q": "Which syllabus does this reviewer follow?",
+        "a": "The six subjects follow the PRC syllabi in force from October 2022. The revised tables announced in 2026 apply from calendar year 2029. Each practice test samples selected skills across the current subjects."
+      },
+      {
+        "q": "Are these official board questions?",
+        "a": "No. These are original practice problems. Tigertest is independent of the PRC and the Board of Accountancy."
+      },
+      {
+        "q": "What can I use for free?",
+        "a": "Start for free without an account. Premium unlocks the remaining practice steps and full statistics. Training and mixed tests draw on the same question bank."
+      }
+    ],
+    "ctaHeading": "Try a Philippine CPALE question",
+    "ctaText": "Start with one accounting decision and check your reasoning against the explanation."
+  }
+}

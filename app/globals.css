@@ -11583,6 +11583,34 @@
     --brand-gradient-to: 225 40% 96%;
   }
 
+  /* Praxis 5205, dark olive gray */
+  [data-theme="praxis5205"] {
+    --brand: 90 10% 18%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 90 40% 96%;
+    --brand-hover: 90 10% 14%;
+    --brand-dark: 90 10% 12%;
+    --brand-darker: 90 5% 9%;
+    --brand-muted: 90 30% 68%;
+    --brand-border: 90 30% 80%;
+    --brand-border-light: 90 25% 90%;
+    --brand-gradient-to: 80 40% 96%;
+  }
+
+  /* Philippine CPALE, deep slate */
+  [data-theme="phcpa"] {
+    --brand: 175 4% 10%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 175 40% 96%;
+    --brand-hover: 175 4% 6%;
+    --brand-dark: 175 4% 5%;
+    --brand-darker: 175 0% 4%;
+    --brand-muted: 175 30% 68%;
+    --brand-border: 175 30% 80%;
+    --brand-border-light: 175 25% 90%;
+    --brand-gradient-to: 165 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11713,6 +11741,30 @@
     --brand-muted: 235 30% 45%;
     --brand-dark: 235 20% 65%;
     --brand-darker: 235 15% 78%;
+  }
+
+  .dark [data-theme="phcpa"] {
+    --brand: 175 4% 44.8%;
+    --brand-hover: 175 4% 36.8%;
+    --brand-light: 175 40% 13%;
+    --brand-gradient-to: 165 40% 11%;
+    --brand-border-light: 175 25% 24%;
+    --brand-border: 175 30% 34%;
+    --brand-muted: 175 30% 45%;
+    --brand-dark: 175 4% 65%;
+    --brand-darker: 175 0% 78%;
+  }
+
+  .dark [data-theme="praxis5205"] {
+    --brand: 90 10% 43%;
+    --brand-hover: 90 10% 35%;
+    --brand-light: 90 40% 13%;
+    --brand-gradient-to: 80 40% 11%;
+    --brand-border-light: 90 25% 24%;
+    --brand-border: 90 30% 34%;
+    --brand-muted: 90 30% 45%;
+    --brand-dark: 90 10% 65%;
+    --brand-darker: 90 5% 78%;
   }
 
   .dark [data-theme="cabc4"] {

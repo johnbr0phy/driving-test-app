@@ -33,13 +33,23 @@ export interface StateFamilyEntry {
 
 export const STATE_FAMILY_REGISTRY = [
   {
+    // "florida real estate broker" is this exam, so the real estate pattern leaves it out.
+    id: "realestatebroker",
+    stateOnly: false,
+    bankStem: "realestatebroker",
+    bankModule: "realEstateBrokerStates",
+    bankLabel: "real estate broker",
+    terms: { exam: "real estate broker exam", title: "Real Estate Broker Practice Exam", licence: "real estate broker license" },
+    searchPattern: /\b(?:real ?est\w*|managing) brokers?\b|\bbrokers? (?:licen[cs]e|exam)\b/,
+  },
+  {
     id: "realestate",
     stateOnly: false,
     bankStem: "real-estate",
     bankModule: "realEstateStates",
     bankLabel: "real estate",
     terms: { exam: "real estate exam", title: "Real Estate Practice Exam", licence: "real estate license" },
-    searchPattern: /\breal ?est\w*|\brealtor\b|\bdre\b/,
+    searchPattern: /\breal ?est\w*\b(?! brokers?\b)|\brealtor\b|\bdre\b/,
   },
   {
     id: "insurance",

@@ -16,3 +16,5 @@ import "./states/cosmetology-mn";
 import "./states/cosmetology-ky";
 import "./states/cosmetology-in";
 import "./states/cosmetology-al";
+import "./states/cosmetology-ks";
+import "./states/cosmetology-ar";

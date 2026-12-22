@@ -9,4 +9,3 @@ import "./states/contractorlaw-nc";
 import "./states/contractorlaw-sc";
 import "./states/contractorlaw-ms";
 import "./states/contractorlaw-ut";
-import "./states/contractorlaw-al";

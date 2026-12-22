@@ -1,0 +1,265 @@
+{
+  "id": "dp700",
+  "stateCode": "DP700",
+  "idBase": "auto",
+  "slug": "/dp-700",
+  "landingPath": "/dp-700-practice-test",
+  "bankFile": "data/dp-700-questions.json",
+  "sourcesDir": "tools/next100/dp700",
+  "name": "DP-700 Fabric Data Engineer Practice Test",
+  "shortName": "DP-700",
+  "examLabel": "Microsoft DP-700 exam",
+  "fullName": "Microsoft Exam DP-700: Implementing Data Engineering Solutions Using Microsoft Fabric (Microsoft Certified: Fabric Data Engineer Associate)",
+  "questionIdPrefix": "DP700-",
+  "icon": "cpu",
+  "passPct": 70,
+  "blueprintComment": "Microsoft study guide for Exam DP-700 (learn.microsoft.com, skills measured as of October 19, 2026, page updated 2026-12-08, no retirement notice; checked 2026-12-21): 100 minutes, 700 or greater to pass. Domains: Implement and manage an analytics solution 30-35%; Ingest and transform data 30-35%; Monitor and optimize an analytics solution 30-35%. Three equal midpoints of 32.5 scaled to 50 give 16.67 each; floors 16, 16, 16 and the two spare seats go to the first two domains in outline order: 17, 17, 16. Microsoft gives no subdomain weights, so each domain is split by its count of skill bullets (largest remainder): implement and manage 17 = workspace settings and lifecycle 7 (7 bullets) + security and governance 7 (8) + orchestration 3 (3); ingest and transform 17 = loading patterns, data stores, shortcuts, mirroring and pipelines 7 (8 bullets) + batch transformation 4 (4) + streaming 6 (7); monitor and optimize 16 = monitoring and alerts 4 (4 bullets) + errors 6 (7) + performance 6 (6). passPct 70 is 700 over the 1000 top of Microsoft's scaled score, a practice target only.",
+  "categories": [
+    {
+      "key": "dp700Manage",
+      "label": "Workspace Settings & Lifecycle",
+      "perTest": 7,
+      "segment": "MGT"
+    },
+    {
+      "key": "dp700Security",
+      "label": "Security & Governance",
+      "perTest": 7,
+      "segment": "SEC"
+    },
+    {
+      "key": "dp700Orchestrate",
+      "label": "Orchestration",
+      "perTest": 3,
+      "segment": "ORC"
+    },
+    {
+      "key": "dp700Ingest",
+      "label": "Loading Patterns & Batch Ingestion",
+      "perTest": 7,
+      "segment": "ING"
+    },
+    {
+      "key": "dp700Transform",
+      "label": "Batch Transformation",
+      "perTest": 4,
+      "segment": "TRN"
+    },
+    {
+      "key": "dp700Streaming",
+      "label": "Streaming Data",
+      "perTest": 6,
+      "segment": "STR"
+    },
+    {
+      "key": "dp700Monitor",
+      "label": "Monitoring & Alerts",
+      "perTest": 4,
+      "segment": "MON"
+    },
+    {
+      "key": "dp700Errors",
+      "label": "Identify & Resolve Errors",
+      "perTest": 6,
+      "segment": "ERR"
+    },
+    {
+      "key": "dp700Optimize",
+      "label": "Performance Optimization",
+      "perTest": 6,
+      "segment": "OPT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Workspaces, Lifecycle & Security",
+      "categories": [
+        "dp700Manage",
+        "dp700Security"
+      ]
+    },
+    {
+      "name": "Orchestration & Batch Ingestion",
+      "categories": [
+        "dp700Orchestrate",
+        "dp700Ingest"
+      ]
+    },
+    {
+      "name": "Transformation & Streaming",
+      "categories": [
+        "dp700Transform",
+        "dp700Streaming"
+      ]
+    },
+    {
+      "name": "Monitoring & Errors",
+      "categories": [
+        "dp700Monitor",
+        "dp700Errors"
+      ]
+    },
+    {
+      "name": "Performance Optimization",
+      "categories": [
+        "dp700Optimize"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your DP-700 progress and track every question you miss",
+    "trainingSub": "Five sets that follow the three skill areas of the DP-700 study guide, from Spark workspace settings, Git and deployment pipelines to OneLake security, pipelines, shortcuts, mirroring, eventstreams, KQL, monitoring and performance tuning. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the DP-700 skill weights, 70% practice target",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Workspaces, Lifecycle & Security.",
+      "Master each skill area, then test yourself.",
+      "Keep going. Every skill area you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Book your DP-700 exam."
+    ],
+    "sourceLine": "Based on the Microsoft DP-700 study guide and Microsoft Learn documentation. Original questions; Fabric features and limits change, so check the current docs."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 134,
+    "saturation": 75,
+    "lightness": 10,
+    "comment": "DP-700 Fabric Data Engineer theme (global): deep lakehouse green"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for Microsoft Exam DP-700 (Fabric Data Engineer Associate): Spark workspace settings, Git integration and deployment pipelines, workspace roles, OneLake security and data masking, pipelines, Dataflow Gen2 and notebooks, shortcuts and mirroring, eventstreams, KQL and Spark structured streaming, monitoring, error handling and performance tuning, weighted like the three skill areas.",
+    "org": "Microsoft · DP-700 study guide",
+    "group": "IT certifications",
+    "aliases": "dp-700 dp 700 dp700 microsoft fabric data engineer fabric data engineer associate microsoft fabric data engineering implementing data engineering solutions using microsoft fabric fabric lakehouse onelake eventstream eventhouse dp-203 dp 203",
+    "searchCases": [
+      [
+        "dp-700",
+        "GLOBAL"
+      ],
+      [
+        "microsoft fabric data engineer",
+        "US"
+      ],
+      [
+        "fabric data engineer associate",
+        "GLOBAL"
+      ]
+    ],
+    "related": [
+      "pl300",
+      "dp900",
+      "databricksde"
+    ]
+  },
+  "shareCard": {
+    "description": "Original DP-700 practice questions on Fabric workspaces, deployment pipelines, OneLake security, pipelines, shortcuts, mirroring, eventstreams, KQL, monitoring and performance tuning, weighted like the three skill areas."
+  },
+  "teacherLed": "a Microsoft Fabric training program",
+  "facts": {
+    "answer": "Microsoft Exam DP-700, Implementing Data Engineering Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Data Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing and managing an analytics solution, ingesting and transforming data, and monitoring and optimizing the solution, using SQL, PySpark and KQL. Microsoft does not publish a fixed question count.",
+    "rows": [
+      {
+        "label": "Time",
+        "value": "100 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 or greater"
+      },
+      {
+        "label": "Retakes",
+        "value": "First retake 24 hours after a failed attempt"
+      },
+      {
+        "label": "Renewal",
+        "value": "Every 12 months by a free online assessment"
+      }
+    ],
+    "basedOn": "the Microsoft DP-700 study guide (skills measured as of October 19, 2026) and the Fabric Data Engineer Associate certification page, checked December 2026",
+    "source": {
+      "name": "Microsoft Learn: Study guide for Exam DP-700",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700"
+    }
+  },
+  "landing": {
+    "title": "Free DP-700 Practice Test 2026 - Fabric Data Engineer Exam Prep",
+    "metaDescription": "DP-700 Fabric Data Engineer practice: 200 original questions on workspaces, OneLake security, pipelines, shortcuts, eventstreams, KQL and tuning. Start free.",
+    "description": "Practice for Microsoft Exam DP-700, Implementing Data Engineering Solutions Using Microsoft Fabric: 200 original questions across the three skill areas of the study guide, from Spark workspace settings, Git integration, deployment pipelines and OneLake security to pipelines, Dataflow Gen2, shortcuts, mirroring, eventstreams, KQL, Spark structured streaming, monitoring, error handling and performance tuning. Four 50-question tests in the exam's skill weights with a 70% practice target and an explanation on every question.",
+    "keywords": "DP-700 practice test, DP-700 practice exam, Fabric Data Engineer Associate practice questions, Microsoft Fabric data engineer exam, DP-700 exam questions 2026, Implementing Data Engineering Solutions Using Microsoft Fabric, Microsoft Fabric certification practice",
+    "currency": "USD",
+    "subtitle": "200 DP-700 questions in the exam's three skill weights. Free to start, no account needed.",
+    "featureList": [
+      "200 DP-700 Fabric Data Engineer practice questions",
+      "4 practice tests of 50 questions with a 70% practice target",
+      "Tests weighted like the three DP-700 skill areas",
+      "5 training sets by skill area",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by skill area, from Workspaces, Lifecycle & Security to Performance Optimization. Master a skill area, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the three DP-700 skill areas, with a 70% practice target and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the DP-700 Skills Measured",
+    "blueprintIntro": "Microsoft's study guide for Exam DP-700 (skills measured as of October 19, 2026) gives each of the three skill areas 30 to 35 percent of the exam. The practice tests here keep that even split in 50 questions and divide each area by the skills Microsoft lists under it.",
+    "contentAreas": [
+      {
+        "name": "Implement and manage an analytics solution",
+        "weight": "30-35%"
+      },
+      {
+        "name": "Ingest and transform data",
+        "weight": "30-35%"
+      },
+      {
+        "name": "Monitor and optimize an analytics solution",
+        "weight": "30-35%"
+      }
+    ],
+    "studyHeading": "How to Pass the DP-700 Exam",
+    "studyTips": [
+      {
+        "title": "Learn who can do what",
+        "body": "Many questions turn on a role or permission: which workspace role can connect Git, who can deploy between pipeline stages, what a Viewer can read through the SQL endpoint but not through Spark, and what a OneLake security role adds. Build a table of roles against actions and test yourself on it."
+      },
+      {
+        "title": "Know when to use which tool",
+        "body": "The exam asks you to choose between a pipeline, Dataflow Gen2, a notebook and a Copy job, between a lakehouse, a warehouse and an eventhouse, and between a shortcut, mirroring and ingestion. For each pair, learn the one condition that decides it, such as multi-table transactions or a changing schema."
+      },
+      {
+        "title": "Practise all three languages",
+        "body": "Microsoft expects you to read and write SQL, PySpark and KQL. Get used to KQL details such as the default join kind, arg_max and update policies, to T-SQL limits in the warehouse and the SQL analytics endpoint, and to Spark structured streaming options such as triggers and checkpoints."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by skill area. Aim for 80% or better on all four practice tests before you book, so you have room above the 70% practice target. After each test, drill the questions you missed and retrain your weakest area."
+      }
+    ],
+    "faqHeading": "DP-700 Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the passing score for the DP-700 exam?",
+        "a": "Microsoft's study guide says a score of 700 or greater is required to pass. The certification page gives 100 minutes for the exam, and you can ask for 30 more minutes if the exam is not offered in your preferred language. A scaled score does not tell you what percentage of questions you need to get right. Tigertest uses 70% as a practice target. Microsoft does not publish the number of questions."
+      },
+      {
+        "q": "What does the DP-700 exam cover?",
+        "a": "Three skill areas, each 30 to 35 percent of the exam: implement and manage an analytics solution (workspace settings, lifecycle management, security and governance, orchestration), ingest and transform data (loading patterns, batch data and streaming data), and monitor and optimize an analytics solution (monitoring Fabric items, resolving errors and tuning performance). Microsoft says candidates should be skilled in SQL, PySpark and KQL."
+      },
+      {
+        "q": "Which certification does DP-700 earn?",
+        "a": "Passing DP-700 earns Microsoft Certified: Fabric Data Engineer Associate. Microsoft associate certifications expire each year, and you renew by passing a free online assessment on Microsoft Learn."
+      },
+      {
+        "q": "Can I retake DP-700 if I fail?",
+        "a": "Yes. Microsoft's certification page says you can retake the exam 24 hours after the first attempt, and that the wait for later retakes varies. Check Microsoft's exam retake policy for the current rules before you rebook."
+      },
+      {
+        "q": "Are these the real DP-700 exam questions?",
+        "a": "No. Every question here is written by Tigertest from Microsoft's published study guide and the Microsoft Fabric documentation on Microsoft Learn, so it covers the same skills without copying the exam. Tigertest is not affiliated with Microsoft. Fabric features, defaults and limits change, so check the current documentation for anything you rely on at work."
+      }
+    ],
+    "ctaHeading": "Ready to Pass DP-700?",
+    "ctaText": "Start for free. No account required. 200 questions across the three DP-700 skill areas.",
+    "teachClass": "a Microsoft Fabric class",
+    "teachWhat": "skill areas"
+  }
+}

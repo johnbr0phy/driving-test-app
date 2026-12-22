@@ -18,18 +18,21 @@ replacement through the full flow. Count only successful builds toward the targe
 ```mermaid
 flowchart TD
   P[Picks] --> D[Duplicate check]
-  D --> R[Research: sources.md + facts.py]
+  D --> R[Research: sources.md + facts.py with passages]
   R --> FG{Fact gate}
   FG -- cut facts --> RF[Replace facts] --> FG
   FG -- pass --> W[Write questions from approved facts]
   W --> OO{Options-only gate}
   OO -- fail --> OF[Fix from the fact sheet] --> OO
-  OO -- pass --> SC[Source check: key, stem, options, explanation] --> BR{Blind review}
-  BR -- disagreements --> BF[Settle against sources] --> RR{Re-read changed items}
+  OO -- pass --> BR{Blind read + novice read}
+  BR -- findings --> BF[Fix against sources] --> RR{Re-read changed items}
   RR -- not clean --> BF
-  RR -- clean --> E{Final evidence verified?}
-  BR -- pass --> E
-  PB[Prebuilt] --> E
+  RR -- clean --> SR{Subject reader}
+  BR -- clean --> SR
+  PB[Prebuilt: options-only + novice] --> SR
+  SR -- objections --> SF[Fix, re-read changed items] --> SR
+  SR -- clean --> E{Both records verified?}
+  SR -- 2 fix rounds --> X
   E -- yes --> I[Integrate: scaffold, checks, commit, eight at a time]
   E -- no --> X
   OO -- 3 rounds failed --> X[Defer: commit research]
@@ -47,13 +50,12 @@ every gate reach Integrate.
 | # | Step | Who (model) | Writes | Done when |
 |---|---|---|---|---|
 | 1 | Duplicate check | script runner (Sonnet) | nothing | `check-duplicates.ts` clears the id |
-| 2 | Research | builder (Fable) | `sources.md`, `facts.py`, `spec.json` | `check_facts.py` PASS |
+| 2 | Research | builder (Fable) | `sources.md`, `facts.py`, `spec.json` | `check_facts.py --evidence` and `review.py quotes` PASS |
 | 3 | Fact gate | fresh reader (Fable) | nothing | no fact fails the level test |
 | 4 | Write | builder (Fable) | `q_<segment>.py`, the bank | `check_bank.py --require-facts` ALL PASS |
-| 5 | Options-only gate | reader, confirmer, scorer (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
-| 5b | Source check | two readers, half the bank each (Fable); fixer (Fable) | fixes only | every finding settled against the sources |
-| 6 | Blind review | blind reader (Fable); fixer (Fable) | fixes only | disagreements settled, the last re-read of changed items clean, agreement at or above the floor |
-| 6b | Evidence | collector, independent reader, verifier | evidence file per bank | strict verification passes on every final item |
+| 5 | Options-only gate | reader, checker (Sonnet); fixer (Fable) | fixes only | `options_only.py score` PASS |
+| 6 | Reads | blind reader (Fable), novice reader and checker (Sonnet); fixer (Fable) | fixes only | disagreements settled, no giveaway left, the last re-read of changed items clean, agreement at or above the floor |
+| 6b | Evidence | collector, subject reader per 100 questions, fixer (Fable); verifier (Sonnet) | evidence and difficulty records | every final item accepted, strict verification passes |
 | 7 | Integrate | one agent per eight exams (Fable) | wiring, commits, deferred research | `automerge-checks.sh` PASS, pushed after each group |
 | 8 | Learn | one agent (Fable) | `BUILDER.md`, this file | rules committed, run logged |
 
@@ -67,6 +69,10 @@ The builder reads the exam owner's own documents and records each one, dated, in
 It then writes `facts.py`: one plain sentence per fact, with a type and a source tag. It writes
 no questions yet.
 
+- `EVIDENCE` in `facts.py` holds the passage behind each fact: URL, edition, locator and quote,
+  copied while the page is open. `review.py quotes` checks each quote against the live page, so a
+  source the verifier cannot open is found here and not after the bank is written. Sheets from
+  before Dec 21 2026 have none; the collector then finds the passages in step 6b.
 - At least 60% as many facts per category as the category's pool. A fact carries at most two
   questions.
 - Definitions at most 30% of the sheet.
@@ -86,6 +92,8 @@ when it is:
 4. One study's result.
 5. Unstable, or source-dependent with no source named.
 
+A fact its saved passage does not state is cut too.
+
 The builder drops the cut facts and adds one only where a category would fall under its count. A
 second round reads only the facts the builder added; when the fix only removed facts, there is no
 second round. In the last round the facts that still fail are dropped and the exam goes on (since
@@ -101,67 +109,87 @@ on the built question file to catch wordy outliers. Cut repeated wording where t
 and all plausible mistakes survive. Preserve material conditions, units and authentic scenarios.
 Recheck that length no longer gives the key away.
 
+The builder ends with `review.py packets`, which writes the readers' files. Every fixer does the
+same after its last edit. No agent runs only to start a script, and no reader is told where the
+bank is.
+
+### Sample, between the fact gate and the full write
+The writer first writes about 40 questions across every category. Three options-only readers and a
+checker read them (`review.py sample`). If more than 15% give the key away, whoever found it, the
+writer gets one fix and a fresh read; a sample that still fails defers the exam with 160 questions
+unwritten. A sample that passes stays as the first questions of the bank, and its giveaway shapes go
+into the writer's prompt. The 15% is a first setting (Dec 21 2026: cfer's whole bank had 25% in round
+1 and 17% in round 2, and never passed the gate). A resumed exam has no sample.
+
 ### 5. Options-only gate
 A reader sees only the options and picks the answer a test-wise guesser would pick. Each round
-has four parts:
+reads the whole bank, because the ceiling is a share of the bank, and has four parts:
 
 1. **Read.** The reader tags each pick K (recognises a true fact), S (surface cue) or G (guess).
-2. **Confirm.** A second reader judges each S flag on the whole question. Only confirmed cues
+   Two scouts read the same options beside it. One reader notices only part of the cues: on Dec 21
+   2026 fortianalyzer and cfer were deferred after three rounds, and all 47 cues that were new in
+   rounds 2 and 3 sat on questions nobody had changed. Scouts' cues are confirmed and fixed with the
+   rest, but the gate passes or fails on the first reader alone, on the same limits as before.
+2. **Confirm.** The checker, a second reader, judges each S flag on the whole question. Only confirmed cues
    count, because S flags vary a lot between readers.
-3. **Score.** `options_only.py score` with the confirmations in place.
+3. **Score.** The checker runs `review.py score`, which uses `options_only.py`, with the confirmations in place.
 4. **Fix.** The fixer acts on the score:
    - Over the ceiling: items the reader recognised get a different approved fact. Rewriting only
      the wrong options does not fix this.
    - Confirmed cues: all four options get one shape.
 
-After three failed rounds, the exam is deferred.
+After three failed rounds, the exam is deferred. Confirmed cues left in a passing bank (up to 3%)
+go to the first fix in step 6. This read is also the choices read of the difficulty record.
 
-### 5b. Source check
-Two readers, half the bank each, read every question beside the fact sheet and `sources.md`. They
-check four things: the key states its fact exactly; the stem gives every condition the key
-depends on; no wrong option is also true; the explanation says nothing false, outdated or
-stronger than the source. For a fact that can change, they open the owner's page. The fixer
-settles each finding against the source, and changed items get an options-only re-read.
-
-### 6. Blind review
+### 6. Blind and novice reads
 Use a new shuffle for each review and keep its private key with that run. A fixed shuffle once
 gave the same answer letters across two different banks (fdnyf02 and faaamg, Dec 13 2026).
 If the reviewer notices a repeated pattern, regenerate the files and send them to a fresh reader.
 
-A blind reader answers the final bank from subject knowledge alone. The fixer then works through
-the results:
+Two readers work side by side. A blind reader answers the final bank from subject knowledge alone. A
+novice reader says of each question whether a test-wise beginner could answer it without the
+knowledge it tests, and by which shortcut ([the difficulty review](../../docs/difficulty.md)). If
+blind agreement is under the floor, the exam is deferred at once. The fixer then works through the
+results:
 
 - **Disagreements and flagged items:** check each against the source. Fix a wrong key or make an
   ambiguous item single-answer. Keep a key the source confirms: a reader who does not know a
   specific rule is not a reason to change it.
+- **Giveaways and ambiguities the novice names:** every one is rewritten.
 - **Rereads:** rewrite in plain words, same fact and key.
-- **Changed items:** a fresh options-only read and a fresh blind read on those items only. A
+- **Changed items:** fresh options-only, novice and blind reads on those items only. The script finds
+  them by a hash of stem, options and key, so a fixer cannot forget one, and a cue or giveaway left
+  unchanged stays on the list. A
   confirmed giveaway or a new disagreement gets another fix and another re-read. The exam passes
   only when a re-read comes back clean; after three fix rounds it is deferred.
 - **A reader that wrote no complete answers file** is run once more. A score from a missing or
   half-written file is not a review.
 
-If agreement on the first full read is under the floor, the exam is deferred.
-
 ### 6b. Final evidence
 
-Use [the verification guide](../evidence/README.md) on the **finished bank**, including
-every `prebuilt` bank. Use the spec's `bankFile` and the same exam's `sources.md`.
+Follow [the verification guide](../evidence/README.md) on the **finished bank**, including every
+`prebuilt` bank (it gets step 5 and the novice read first). `tools/fastbuild/review.py` does the
+mechanical work.
 
-1. The collector runs `prepare`, records exact quotations, editions, locations and calculations
-   for each item, then runs `packet` for the full bank in a fresh private directory.
-2. A fresh independent reader checks the cited documents in context. For every question,
-   check the conditions in the stem, why the key follows, why each alternative fails and
-   every claim in the explanation. Recompute the numbers. Edit only the packet's review fields.
-3. The verifier runs `record`, then `verify` on the complete bank. Include coverage in the
-   report. Commit the verified file under `audits/evidence/` with the bank. Keep packets private.
+1. **Collect.** `review.py seed` copies each fact's saved passage to its questions. The collector adds
+   passages for conditions, wrong options and explanations the fact's passage does not cover, and
+   the calculations. `review.py subject` checks every quote and calculation and writes one file per
+   100 questions, with the text around each quote.
+2. **Read.** One fresh subject reader per question. It checks the authority, the conditions in the stem,
+   the key, why each other option fails and every claim in the explanation, and recomputes the
+   numbers. In the same read it names the mistake behind each wrong option and defends each question
+   a reader got right from the options alone. Until Dec 21 2026 this took a source check by two readers and
+   then a third full read.
+3. **Fix.** An objection goes to a fixer, at most twice. Changed items get fresh options-only, novice
+   and blind reads (step 6), then the subject reader reads only the questions whose wording or
+   evidence changed. An edit to `facts.py` or `sources.md` sends the whole bank back to the reader, so
+   the fixer uses spare approved facts instead and names any wrong fact in its notes.
+4. **Record.** `review.py record` writes `audits/evidence/<bank>` and `audits/difficulty/<bank>` and
+   verifies the complete bank. It fails when any question is unread, changed since its read or
+   objected to. Commit both files with the bank. Keep packets private.
 
-A reader objection allows one replacement attempt using spare approved facts. The
-rebuilt bank needs fresh options-only and blind reviews and a new evidence packet.
-A missing reviewer, unreadable source, remaining dispute or failed command defers the exam.
-On retry, replace unsupported items in the source files, rebuild and repeat the affected
-checks including options-only, blind review and the final evidence gate. Never patch an
-answer during integration. A source change also requires new verification.
+A missing reader, unreadable source, remaining objection or failed command defers the exam. Never
+patch an answer during integration.
 
 ### 7. Integrate
 Exams are wired eight at a time. One agent scaffolds each passed exam in its group, records its
@@ -186,6 +214,14 @@ cost a deferral, gets one of these:
 
 It adds one line to the run log at the end of this file.
 
+## Resuming a deferred exam
+
+An exam that passed the fact gate and was deferred with its questions written goes in both `ids`
+and `resume`. Research adds only what DEFERRED.md names, the fact gate reads only the facts added
+or changed, and the writer keeps the existing questions, except the giveaways DEFERRED.md lists.
+When a gate on the questions stopped it, list it in `factsReady` too and research is skipped. Every later gate runs in full. Do not
+resume an exam deferred by the fact gate itself: its sheet was never approved.
+
 ## Gates
 
 | Gate | Pass | Rounds before deferral | Where it is set |
@@ -195,9 +231,10 @@ It adds one line to the run log at the end of this file.
 | Bank checks | `check_bank.py --require-facts` ALL PASS | builder fixes | `check_bank.py` |
 | Options-only overall | at or under the live-bank ceiling (82%); aim for 75% or lower | 3 | `tools/options_only.py` |
 | Confirmed surface cues | at most 3% of items | (same rounds) | `tools/options_only.py` |
-| Source check | every finding settled against the sources | 1 fix, then an options-only re-read of changed items | the Source check step |
-| Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.blindFixRounds` |
-| Final evidence | every final item passes live verification | defer on any gap | `tools/evidence/verify.py` |
+| Blind agreement | at or above 0.90 on the first full read, every disagreement settled against sources | fix and re-read changed items until clean, at most 3 | `GATE.blindFloor`, `GATE.readFixRounds` |
+| Novice read | no giveaway or ambiguous item left; read beside the options-only round. At most 4 questions still listed after the fix rounds are replaced with new ones, which get the same fresh reads | (same rounds), then 3 replace rounds | `docs/difficulty.md`, `GATE.readFixRounds`, `GATE.replaceMax`, `GATE.replaceRounds` |
+| Subject reader | no objection to any item | 2 fixes, each re-read | `GATE.evidenceFixRounds` |
+| Final records | every final item passes live verification and the difficulty check | defer on any gap | `tools/evidence/verify.py`, `tools/evidence/difficulty.py` |
 | Site checks | `automerge-checks.sh` PASS | integration fixes | `scripts/automerge-checks.sh` |
 
 The reviewer models set the scale. The 82% ceiling was calibrated on Sonnet options-only
@@ -235,7 +272,7 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Re-checks re-read the whole bank | one changed fact would have cost two full 200-item reads | Post-fix re-checks read only the changed items |
 | Whole exams deferred over a few facts | nine deferrals on Dec 6 2026 over 1 to 4 replacement facts each | The last fact-gate round drops the facts and goes on; only a short category defers |
 | Deferred research was lost | aucapstone, nzewrb, ieelect2, cswip (#1170) | A step commits `tools/next100/<id>/` and a `DEFERRED.md` for every deferred exam |
-| Nobody read keys and explanations against the sources | 59 issues in the Dec 1 batch, one a wrong key (#1124); about 20 false or outdated lines in awssap (#1167) | Source check on every exam (step 5b) |
+| Nobody read keys and explanations against the sources | 59 issues in the Dec 1 batch, one a wrong key (#1124); about 20 false or outdated lines in awssap (#1167) | A subject reader on every exam (step 6b) |
 | The last fix was never read | #1163 and #1164 shipped final edits unread and claimed re-checks | Fix and re-read loop until a read is clean (step 6) |
 | A reader wrote no answers | uksiaguard: 59 "disagreements" from a missing file (#1122) | The scorer checks the answers file is complete; one rerun |
 | Too easy for the exam's tier | awssap: Associate-level recall in a Professional exam (#1163, #1167) | Level test point 3 cuts facts from the tier below; `caseShareMin` for professional exams |
@@ -243,6 +280,8 @@ was deferred. Each row is a failure from that run and the step that now prevents
 | Theme colour clashes fixed by hand | #1122, #1124, #1138, #1146, #1164 | The scaffolder takes the nearest free colour |
 | A build changed search ranking | #1132 edited `lib/testSearch.ts`, #1133 reverted it | Integration rule: only the exam's own aliases |
 | A test with no keyed answers was picked | postal474 | The duplicate step and the builder drop it |
+| The same questions were read again for each gate | options twice (gate, difficulty) and sources twice (source check, evidence) | One read per purpose, shared by the gates that need it (Dec 21 2026) |
+| A finished bank would have failed at the push | CI has required a difficulty record since Dec 2026 and no build step made one | The novice read (step 6) and the record (step 6b) |
 | Model names in commits and PR text | 76 commit trailers since Nov 29 | Integration and Learn prompts ban them; the coordinator writes the PR without them |
 
 ## Running it by hand
@@ -254,8 +293,8 @@ with the same models. Three rules hold:
 2. Never run the blind review before the options-only gate passes.
 3. Run step 6b after the last edit and before integration, even for prebuilt banks.
 
-Make each review file fresh (`make` again) after any change to the bank. A score from an old
-file is not a pass.
+Run `review.py packets` again after any change to the bank. A score from an old file is not a
+pass, and the script refuses one.
 
 ## Taking out an exam that was already wired
 
@@ -290,6 +329,11 @@ Old flow (Dec 4 2026, for comparison):
 The new flow adds one fact gate read (about 50k to 100k). It is meant to remove most fix rounds.
 Check this against the first run's numbers and record them in the run log.
 
+The Dec 21 2026 change has not been measured on a real build. A clean exam of 200 questions
+starts 12 agents where it started 15, and those 15 made no difficulty record. Write the
+first run's tokens per exam here, with the novice reader's giveaway count: that reader is new and its
+strictness is not calibrated. If it sends sound recall questions back, sharpen its prompt.
+
 ## Open changes
 
 - Check stem length at the write step, not only in `automerge-checks.sh`. On Dec 12 2026 ukplab1
@@ -304,9 +348,6 @@ Check this against the first run's numbers and record them in the run log.
   only Premium tiers for workspaces, the feature table lists four). Naming the edition in the stem
   did not settle it. Prefer a fact every source agrees on.
 - A `--remove <id>` mode for `scaffold.ts`. It would replace the hand steps above.
-- Two independent options-only readers per round, counting only items both get right. This
-  would cut noise further than the confirm step alone. Try it if confirmed cues still vary a lot
-  between rounds.
 - A sample gate before the full sheet: the builder writes about 5 facts per category, a fresh
   reader applies the level test, and only then does the builder write the rest. If most of a
   category's sample fails, the builder changes source or the exam is deferred there. On Dec 6 2026
@@ -355,6 +396,9 @@ Check this against the first run's numbers and record them in the run log.
   has under 75% of its pool, so a short sheet is caught before the gate (nabnha lost its only
   fact for one topic; coa had four segments short after 39 cuts; in the second Dec 7 2026 run
   coa was one fact short in a pool of 8 and cpo lost all four facts of one topic).
+  Done on Dec 21 2026: it fails a topic whose facts cannot carry its `min` questions (two per
+  fact), after research and after each gate round. cfer had passed the fact gate with two facts in
+  a topic with a `min` of 6, and was deferred only once its whole bank was written.
 - A last fact-gate round that leaves one topic empty, or one category one or two facts short,
   should not defer the whole exam (second Dec 7 2026 run: cpo had 33 facts where its category
   needed 22, but the topic 'pumps, piping and meters' had none; coa needed one more ethics
@@ -371,6 +415,10 @@ Check this against the first run's numbers and record them in the run log.
   NFPA, API, ASME). It also applies to a site that blocks automated reading: on Dec 10 2026
   ascpmla was picked again and spent four searches to find ascp.org still returning 403. An exam
   whose `FAILED.md` says `blocked` is not picked again until the named document is in its folder.
+  Seen again on Dec 22 2026: nzdg stopped after research. The Land Transport Rule: Dangerous Goods
+  2005 is published only on nzta.govt.nz, which serves a bot block page, and legislation.govt.nz
+  answers with a challenge; the pages that open cover three of the seven outcomes of unit standard
+  16718. The one fetch at the picks step should use the same fetcher as `review.py quotes`.
 
 - Stop re-picking exams the fact gate defers twice on the same soft category (Dec 10 2026).
   coa (deferred Dec 7 twice and Dec 10, history taking one fact short) and cosmoinstructor
@@ -403,14 +451,35 @@ Check this against the first run's numbers and record them in the run log.
   joined and scored; (3) if it still fails, report the exam as "review not run" with the bank kept,
   so the next run starts at the blind review, not at research. The same split suits the
   options-only reader. nojeger's review was finished and it was wired later the same day.
+  Seen again on Dec 22 2026: uscgab and awsdop, two written banks of 200, were deferred the same
+  way ("novice or blind read: no complete answers file, twice"). Two of three deferrals in that run
+  came from this missing step, none from the banks. Both resume at the reads (`resume` and
+  `factsReady`).
 
+  Done on Dec 22 2026. The cause: the reader typed 200 picks as one string of letters, lost count, and
+  said "done" in the same step as the write that failed. Every packet reader now saves about 50
+  answers at a time next to their item ids and runs `review.py answered` until it prints COMPLETE,
+  and a retry runs only the reader that is unfinished.
+  Seen again later on Dec 22 2026, at another place: dp600 and sc401 were deferred at the re-read
+  of the changed items ("a reader wrote no complete answers file, twice"). Their last packets held
+  1 and about 10 questions, and no reader of the three (options-only, novice, blind) left any
+  answers file in the round folder, so the readers did not start or stopped before the first write;
+  nobody lost count. Three parts are still missing: (1) `readRound` reports which reader left no
+  file and what it returned, and that goes into `DEFERRED.md`; (2) a reader with no file at all is
+  started again up to three times, since a packet of 10 costs little; (3) such an exam is listed as
+  "review not run" and resumes at that re-read, as part (3) above already asks. Both banks were
+  edited after their last clean read, so neither can be wired until the re-read runs.
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
   given; nodrosje on Dec 8 2026: 36 cuts left room for four question faults). Pass a count of cuts per level test with a few examples, and every question fault.
+  Seen again on Dec 22 2026: uscgoiler showed its 40 fact cuts and none of its question faults.
+  Seen a third time the same day: onmortgage showed 40 fact cuts and none of the question faults
+  that deferred it at the options-only gate.
+  A fourth time: careco showed 40 fact cuts and none of the faults of its six fix rounds.
 
-- Clinical exams: the source check (step 5b) reads against the fact sheet and opens a source only
-  for facts that change or look doubtful. The fnp rebuild used one reviewer per 50 questions who
-  opened every cited source; add that depth for clinical exams if the lighter check misses keys.
+- Clinical exams: the subject reader now sees the passage behind every key (step 6b, Dec 21 2026).
+  The fnp rebuild went further, with one reviewer per 50 questions who opened every cited source. Lower
+  `PART` in `review.py` for clinical exams if the read misses keys.
 
 - The fact top-up should see the facts already cut (Dec 10 2026: fltlsae and huvadasz were each
   three facts short in one segment, and all five top-up facts of each failed the gate). Its prompt
@@ -424,6 +493,54 @@ Check this against the first run's numbers and record them in the run log.
   disagreement after three rewordings). After the last round, replace that item with a question
   on another approved fact in the same category, give the new item one options-only and blind
   re-read, and defer only if that fails too.
+  Seen again on Dec 22 2026, four times in one run: uscgab (2 novice giveaways left), dp600 (2
+  items), awsdop (4) and uscgoiler (4, one a disagreement) were deferred as finished banks of 200
+  after three fix rounds. The same step covers novice giveaways: after the last round each item
+  still listed, up to about 2% of the bank, is replaced with a question on another approved fact
+  of its category (a number, sequence or role), the new items get one options-only, novice and
+  blind re-read, and the exam defers only if one of them fails. All four resume at the reads
+  (`resume` and `factsReady`) with the items in their `DEFERRED.md`. `BUILDER.md` section 4 now
+  tells the fixer to replace, not reword, an item flagged in two rounds.
+  Dec 22 2026, third run: uscgab was finished this way. One item that rewording could not fix was
+  replaced with another approved fact of its topic, the last re-read was clean, and it is ready.
+  The replace step is now in the workflow (`GATE.replaceMax`, `GATE.replaceRounds`). Two finished
+  banks still missed it by one question on Dec 22 2026, and both cases are for John:
+  - careco used all three replace rounds and was deferred on ONRE-REP-017 alone. The last blind
+    reader picked the key; it only noted that another option was "partly defensible". The saved RECO
+    Bulletin 3.2 passage states the key. `settle` counts such a flag like a disagreement, and after the
+    last round nobody checks it against the source. Missing step: when all that is left is a flag or
+    disagreement, a fresh reader compares the item with its passage, and the exam defers only if a
+    second option really holds.
+  - cfer had 5 questions left where the step takes at most 4, so none was replaced. Four of them were
+    harassment questions on facts from one EEOC page. The limit stays unless John changes it; the
+    next run replaces the five with questions from other facts, not more wording.
+- The fact gate should read only facts that are on the sheet (Dec 22 2026, uscgab resume). Two
+  top-up facts, F191 and F192, were sent to the gate while `facts.py` ended at F190 and only
+  `sources.md` described them: one gate read could judge nothing, another cut both (a quote
+  with no order of steps for a fact typed sequence; common sense and the engine room's part).
+  The same two ids were then given to other facts, so the cut list names two facts per id. Before
+  each gate read the workflow should run `check_facts.py --evidence` and confirm that every id it
+  sends is in FACTS, EVIDENCE and the topic map, and it should refuse an id that is already on the
+  cut list. `BUILDER.md` section 2 now says both to the builder.
+- `BUILDER.md` is about 37 KB, twice the 19 KB the Learn step is told to keep it under (Dec 22
+  2026). Each run adds dated examples and none are removed; the last Dec 22 run cut as much as it
+  added, so the size stayed the same. John decides: a pruning pass that
+  keeps each rule and its last two examples, or a higher limit.
+- A blind agreement just under the floor defers at once with no list of the items (Dec 22 2026,
+  sc401: 0.895, one item under 0.90, after a fact gate that cut 25 facts). Its `DEFERRED.md` can
+  only say "run the blind read again". The workflow should write the disagreeing item ids and the
+  reader's picks into `DEFERRED.md`, and John decides whether a first read within two items of
+  the floor may go to the fix rounds (every disagreement is settled against sources there anyway).
+  Seen again on Dec 22 2026: huvadasz, 0.885, 23 questions apart. The item ids are now in the
+  reason. The Learn step compared all 23 keys with their saved passages: 22 say what the passage
+  says, and one (HUVAD-GAZ-010) has a second figure in brackets in the source table that the fact
+  leaves out. Nearly all ask for one figure or date from Hungarian hunting law (season dates,
+  hours, metres, joules), and the reader marked 15 of its 23 misses low confidence and 6 medium. So here the floor
+  measured what the reader remembers of a national rule, not the bank. Missing step: under the
+  floor, a reader compares each disagreement with its passage before the exam is deferred; it defers
+  when keys are wrong or items have two answers, and goes on to the fix rounds when the source
+  confirms them. John decides, since this changes what the floor means. huvadasz needs that
+  decision, a new GAZ-010, and then the rest of its reads.
 - The picks step should skip exams already recorded as retired. nbrctmc was dropped as retired on
   Dec 7 2026 and picked again on Dec 10 2026 (the NBRC replaces the TMC and CSE in January 2027);
   each time a research start was spent to find it out.
@@ -437,11 +554,15 @@ Check this against the first run's numbers and record them in the run log.
   rounds (`GATE.optsRounds`), but calrbs shipped after a fourth, and ftcegk and texescore needed a
   last re-read after their third. John decides: the limit becomes four rounds, or it stays at three
   and such an exam defers. Both texts then say the same.
+  Seen again on Dec 21 2026: fortianalyzer was deferred after three rounds with 12 confirmed cues.
 - Readers in a run by hand must write their answers file with a shell command and list it before
   they return (Dec 13 2026: two blind readers returned "done" with no file on disk, and the run
   lost a round to reruns). The scorer's completeness check caught it; the prompt should prevent it.
 - The picks step still offered nbrctmc (Dec 13 2026, third time, after Dec 7 and Dec 10). Keep a
   retired list in `tools/queue/` that the picks step reads before it ranks.
+  Dec 22 2026: awsans was picked with its last exam day on 2026-12-31 and no replacement named.
+  The list should also hold exams with an announced last day, and the picks step should skip any
+  whose last day is under six months away.
 - A `facts.py` with a plain list (nccercore) breaks when a cut fact is set to None; the issacpt
   rule (None for positional ids) applies only where ids are positional. `check_facts.py` could
   accept both, or the fact gate prompt could name which the sheet uses.
@@ -449,6 +570,19 @@ Check this against the first run's numbers and record them in the run log.
   whether a `perTest` move can clear a short category (Dec 12 2026, careco: REP one fact short,
   every other category at its minimum, so no move could fit). careco is also a case for the one
   extra top-up round for a category at most two facts short, described above.
+- The same count per topic, after the fact gate (Dec 22 2026, uscgab: deferred on one question).
+  The replace step asks for an approved fact that no question uses, in the same category and topic
+  plan. The topic 'engine order telegraph' had 2 approved facts left and 3 questions at a `min` of
+  3, the only unused helm fact belonged to another topic, and `check_bank.py --require-facts`
+  refused the swap. Two parts: (1) after the gate, `check_facts.py` prints the facts per topic
+  beside half the topic's `min` plus one and fails a topic under it, so the top-up happens before
+  the write (`BUILDER.md` section 2 now says so to the builder); (2) when the replace step finds no
+  unused fact in the topic, the workflow runs one top-up round for that topic through the fact gate
+  before it defers. uscgab needs one engine order telegraph fact from NAVEDTRA 14067 chapter 2, or
+  John's word that the topic's `min` may drop to 2 (the draft is in its `DEFERRED.md`).
+- `check_facts.py` checks the topic plan only when `topics.json` exists, while `BUILDER.md` asks for
+  one in every exam (Dec 22 2026: onmortgage reached the options-only gate with no `topics.json`
+  and no `TOPICS`). The check should fail a sheet without one.
 - A `scaffold.ts --theme-check <hue> <saturation> <lightness>` mode that builders may run, with
   the scaffolder's own clash and white-text rules, in place of the one-line check in `BUILDER.md`
   section 3 (Dec 12 2026: 4 of 5 themes moved 50 to 60 degrees).
@@ -461,6 +595,43 @@ Check this against the first run's numbers and record them in the run log.
   because worker-level content (traffic control tasks, truck engines and brakes, CSI sell-side
   process) is only in paid or unreadable course texts.
 
+- If banks still reach the third options-only round with cues, in that round give every still-cued
+  item a spare approved fact of another type (a number, time or step, not a verdict). A script scan
+  for the known shapes before the gate (a lone option naming the manufacturer or a regulator, a lone
+  yes or no, limit words on three options) would catch part of them earlier.
+  Seen again on Dec 21 2026: cfer was deferred a third time, on its second resume. The first reader
+  had 7 surface-cue hits and the scouts' cues brought the confirmed giveaways to 26, in every
+  category, all shapes `BUILDER.md` section 4 already names. The rules did not stop them: the bank
+  predates the Dec 21 rule, and a resume fixes options round by round on the facts it has.
+  Two steps are missing:
+  - A resume after an options-only deferral starts with a rewrite pass that does not count as a
+    round: every item listed in `DEFERRED.md`, and every item whose key is a yes or no verdict, a
+    purpose, a consequence or "follow the manufacturer", moves to a number, sequence or role fact
+    (after a fact gate top-up when the sheet has too few), and the two scouts read the bank until
+    they find nothing new. Only then does round 1 of the gate run.
+  - `check_facts.py` should warn when over a third of a category's facts are of type rule or
+    condition with a verdict, purpose or duty as the answer, so a sheet that can only give cued
+    questions is topped up before any question is written.
+  Seen again on Dec 22 2026: onmortgage was deferred after three rounds with 7 surface-cue hits and
+  11 confirmed giveaways, 10 of them in ethics, disclosure, fraud, law and licensing. Its fact gate
+  had already cut 22 facts as the compliant or sensible answer, and what stayed in those categories
+  still gave verdict questions. The warning above would have flagged the sheet; `BUILDER.md` now
+  lists these categories under soft subjects. Third exam deferred this way (fortianalyzer, cfer).
+  Cleared later on Dec 22 2026: onmortgage passed on its resume. All 11 items in its `DEFERRED.md`
+  moved to another approved fact (31 of its 200 questions changed fact in all), which three rounds
+  of rewording had not achieved. That supports the first step above.
+- The case-share check fits clinical exams only (Dec 22 2026, gcpdevops: deferred with 200
+  questions written and every other check passing). `check_facts.py` counts a stem as a case only
+  when it names a person (patient, woman, child, student and similar), so a cloud bank with a
+  situation sentence in 199 of 200 stems scored 2% against a `caseShareMin` of 0.6, which
+  `BUILDER.md` section 2 asks of every professional exam. Builders have met this three ways: awsdop,
+  awsdea and az305 set `caseShareMin` to 0 with a note, 20 or more exams (gcworkspace, pcap, feee,
+  nabcep, faaiar) carry the figure under a `professionalCases` key that nothing reads, and gcpdevops
+  kept 0.6 and failed. John decides: (1) the check also counts a stem with a situation sentence
+  before the question (a full stop, then the question) when `topics.json` says the exam's cases
+  name no person, or (2) such exams set 0 and the share is left to the readers. Until then a
+  builder settles the value before writing and does not change it after a check fails. gcpdevops
+  needs only this decision, then the reads.
 - Generated files (`lib/examSources.json`, bank sizes, training parts) must be built with no
   untracked exam research in the checkout: `build_exam_sources.py` reads every
   `tools/next100/*/sources.md`, so unbuilt research made the file stale on the PR branch and failed
@@ -505,3 +676,12 @@ Check this against the first run's numbers and record them in the run log.
 | 2026-12-13 | retry of held: ukecs, cfal2 | 2 (ukecs, cfal2) | none | Every role ran on one model, so options-only scores are not on the earlier scale. Options shapes again: the key as the odd one out by kind, the only hedged or procedural option (ukecs ENV-010 took 4 rounds), a guideline stated as a hard limit, and a fact tag pointing at a page that did not hold the fact (cfal2 F200, F202, F203 re-sourced). Integrate: cfal2 stems were too long for the site (median 21 words), so 76 were trimmed and reread blind (76 of 76 agreed); the UK count tests needed a hand bump. Options-only 68% (ukecs) and 64% (cfal2); source check 12 and 5 findings; blind 180/182 then clean after 4 reread rounds (ukecs), 200/200 with 4 fixes (cfal2). |
 | 2026-12-13 | publicadjuster (national part, from the top 10) | 1 (publicadjuster) | none | Built from NAIC models, ISO forms, the New York standard fire policy and the NFIP form, blueprint from five state outlines (no national exam exists). Fact gate cut 24 facts, then 5 of the 20 replacements (common sense, restating another fact, an old form edition). Source check 6 findings (an edition, a missing policy condition, a model's exceptions), options-only 64% with 7 confirmed cues, re-read clean; blind 198 of 200 on first read, both disagreements were NFIP figures the source confirms. State versions (FL, TX, CA) are a separate build. |
 | 2026-12-15 | accalw (ACCA Corporate and Business Law, from a search request; TOEFL Listening skipped because it needs audio) | 1 (accalw) | none | Own ID block 4284800 from next-id. Fact gate cut 8 facts. Options-only 76% with 0 cues; the options-only reader ran on a different model from the usual one because it was not available here. Source check found 11 items: one key on a section never brought into force, 8 stems missing a condition, 2 explanations claiming more than the source. Blind 200 of 200 on first read; 2 stems reworded from reader notes and reread clean. Scaffolder mascot anchor fixed for the typed BORROWED_SETS map. |
+| 2026-12-21 | fortianalyzer, cfer | 0 | fortianalyzer (options-only: 12 confirmed surface cues after 3 rounds, over 3% of items), cfer (bank checks: the topic 'training and competency records' has 2 approved facts, so 4 questions at most where topics.json wants 6 to 10; every other gate passed) | fortianalyzer: the fact gate cut 31 facts, about 20 of them names that give the answer away (a status, function, widget or column name) and the built-in-item pattern written once per feature, then administrator duties in an analyst exam and quotes narrower than the fact; in questions the key echoed the stem's feature word or was the one broad option. cfer: nothing compares a topic's facts with its minimum questions before the bank is written. Research for both is kept. |
+| 2026-12-21 | cfer (resume, one training-records fact added) | 0 | cfer (options-only: 8 confirmed surface cues after 3 rounds, over 3% of items) | The fact gate cut 4 of the added training-records facts (common sense, the manager's or vendor's duty, one restating F150); the topic kept 3 facts. In questions the key stood out by shape: the only option naming the manufacturer or deferring to a regulator, the only hedged, moderate, strict or thorough option, a yes or no verdict against unsafe options, a stem word or synonym echoed in the key. Second options-only deferral of the day; see Open changes. |
+| 2026-12-21 | cfer (second resume) | 0 | cfer (options-only: 7 surface-cue hits by the first reader after 3 rounds, over 3% of items; 26 confirmed giveaways left with the scouts' cues) | The same option shapes as the first resume, in all seven categories: the key as the only safe, thorough, most complete, most frequent or most inclusive option, the only one deferring to the manufacturer or an authority, the only hedged or two-part one, the odd one out by kind, the meeting point or narrowest corner of permuted options, a yes or no verdict, a stem word or day number echoed, and an everyday-sense purpose or consequence against contrived wrong options. Rewriting options on the same facts did not clear them; see Open changes for a rewrite pass before round 1 of a resume. |
+| 2026-12-22 | faaatp, dp700, uscgab, awsans, awsdop, gcpdevops | 2 (faaatp, dp700) | uscgab, awsdop (novice or blind read: no complete answers file, twice; both banks written), gcpdevops (bank checks: case stems 2% where topics.json wants 60%, because the check counts only stems that name a person), awsans (retired: last exam day 2026-12-31, no replacement) | No deferral came from a bank's content. Fact gate cuts, 18 to 28 per exam: names that give the answer away (permission, view, metric, parameter and mode names in dp700 and awsdop), quotes that stop before the fact's last detail (11 cuts in four exams), another party's duty (air traffic control, the operator, the maker, the master), the tier below, and in uscgab nine facts from a Navy manual the Coast Guard exam is not set from. In questions: a stem word echoed in the key, the key as the odd one out by kind or form, the only option using both stem numbers, items plain logic settles, and distractors from another category. faaatp and dp700: options-only 34% and 32%, blind 0.995 and 0.97, 3 fix rounds each, last re-read clean. See Open changes for the reader file, the case-share check and the retired list. |
+| 2026-12-22 | faacfii, uscgab, awsdop, dp600, sc401, uscgoiler (uscgab and awsdop resumed at the reads) | 1 (faacfii) | uscgab, awsdop, dp600, uscgoiler (novice or blind re-read: 2 to 4 items still flagged after 3 fix rounds, every other item clean), sc401 (blind agreement 0.895, under the 0.90 floor) | Four of five deferrals were finished banks with a handful of items a novice could still answer; no step replaces such items (Open changes). Fact gate cuts: names and settings that give the answer away again (dp600, sc401, uscgoiler, faacfii), about 22 of 40 uscgoiler cuts and 14 of 25 sc401 cuts common sense, quotes narrower than the fact in all four new exams (13 cuts), the controller's or administrator's duty, Navy-manual figures in a Coast Guard exam again, and in sc401 a retiring feature and a topic outside the outline. In questions: the stem or the term's name giving the key, the key as the only option fitting the stem's actor or product, a 2 by 2 grid where common sense settles one half, a stem word echoed in the key, two-part options needing a reread. faacfii: options-only 54%, blind 0.99, 16 novice giveaways on the first read, 2 fix rounds, subject reader 2 objections settled. |
+| 2026-12-22 | uscgab (third run, resumed at the reads) | 1 (uscgab) | none | One exam, so no fault came up in two exams; every question fault was a shape the card already names. Fact top-up: F191 and F192 reached the gate before they were in `facts.py`, were cut, and their ids were reused (Open changes). In questions: the stem or order name restating the key ("Hold" and cannot slip, clockwise and right-laid), the key as the only option naming the stem's action, the largest figure as key, distractors that were opposites of the key or unrelated to the stem; one item could not be fixed by rewording and was replaced from another approved fact. The subject reader found 3 stems missing a deciding condition (International or Inland Rules, distance from land, build date) and one explanation claiming too much. Options-only 46%, blind 0.995 and 6 novice giveaways on the first read, 4 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
+| 2026-12-22 | uscgoiler, uscgab, dp600, sc401 (three resumed at the reads), onmortgage, nzdg | 1 (uscgoiler) | uscgab (one question not replaced: its topic had no unused approved fact), dp600, sc401 (re-read of the changed items: no reader left an answers file, twice), onmortgage (options-only: 7 surface-cue hits after 3 rounds, 11 confirmed giveaways), nzdg (blocked: the Dangerous Goods Rule is only on nzta.govt.nz, which blocks automated reading) | Three of five deferrals were steps, not content: a re-read that never ran (dp600, sc401) and a replacement with no spare fact in its topic (uscgab); see Open changes. onmortgage: the fact gate cut 40 facts, 22 of them the compliant or sensible answer, then licence and employer admin, private lending outside the level 1 licence and facts restating another; its ethics, disclosure and fraud questions stayed guessable. Question faults in the four resumed banks were shapes the card already names: the stem or a term's name giving the key, the key as the only option with a qualifier, a source or the stem's subject, the most complete or extreme option, filler distractors, stems needing a second read. uscgoiler: options-only 56%, blind 1 and novice 11 giveaways on the first full read, 2 fix rounds, subject reader 4 objections settled, 200 of 200 verified. |
+| 2026-12-22 | onmortgage (resumed from its options-only deferral) | 1 (onmortgage) | none | One exam and no deferral, so no fault met the bar for a new rule, and the card already names nearly all of them. The main fault was again the key guessable without the knowledge: everyday-word definitions, the safest or most complete option, the term's plain meaning, the stem paraphrasing the key term, wrong options nobody would pick. Fixed by moving 31 questions, the 11 deferred ones included, to other approved facts and using the rule for the neighbouring case as wrong options. New here, one exam only: a stem whose listed steps gave away the next one. The subject reader raised 7 objections, all settled (a missing condition, a defensible wrong option, an explanation claiming too much, an outdated fact). Options-only 56%, blind 0.97 and 36 novice giveaways on the first full read, 3 fix rounds, last re-read clean; evidence 200 of 200 verified, difficulty 200 of 200 recorded. |
+| 2026-12-22 | cfer, careco, huvadasz (three earlier deferrals, retried) | 0 | cfer (5 novice giveaways left after 3 fix rounds, one over the replace limit; 4 are harassment questions), careco (one flagged question, ONRE-REP-017, after 3 fix and 3 replace rounds), huvadasz (blind agreement 0.885, under the 0.90 floor) | Main fault: facts and keys that common sense gives away. The fact gate cut at least 40 facts in careco, 36 of them the compliant, consenting or disclosing answer, and 32 in huvadasz, 17 of them common sense, then the hunt organiser's or an authority's duty, quotes narrower than the fact and figures only one text gives. In cfer questions: the key as the safest or most inclusive option, the stem or the term's name giving the key, wrong options nobody would pick. Two deferrals look like gate steps rather than bad banks: the saved passage confirms the careco key and 22 of the 23 huvadasz keys the reader missed (Open changes). |

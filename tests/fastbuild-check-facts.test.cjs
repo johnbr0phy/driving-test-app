@@ -80,3 +80,38 @@ test('a topic plan is enforced: every topic covered, none overloaded, and enough
   assert.match(build(i => (i % 2 ? 'knee' : 'asthma'), { a: 'F002 x', b: 'F004 x' }, cases).stdout, /'asthma': 0 questions/);
   assert.match(build(i => (i % 2 ? 'knee' : 'asthma'), tags, ['What is a?', 'What is b?']).stdout, /case stems are 0%/);
 });
+
+// Dec 21 2026: cfer was deferred after its bank was written, over a topic with two facts and a
+// minimum of six questions.
+test('a topic with too few facts for its questions fails before any question is written', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
+  const check = facts => {
+    sheet(dir, good(12));
+    const topics = Object.fromEntries(good(12).map((f, i) => [f[0], i < facts ? 'records' : 'cleaning']));
+    fs.appendFileSync(path.join(dir, 'facts.py'), `TOPICS = ${JSON.stringify(topics)}\n`);
+    fs.writeFileSync(path.join(dir, 'topics.json'), JSON.stringify({ topics: [{ name: 'records', min: 5, max: 8 }, { name: 'cleaning', min: 6, max: 12 }] }));
+    return run(dir);
+  };
+  assert.match(check(2).stdout, /'records': 2 facts, needs at least 3 for its 5 questions/);
+  assert.equal(check(3).status, 0);
+});
+
+test('each fact carries the passage it was read from, on a page sources.md lists', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'facts-'));
+  sheet(dir, good(12));
+  assert.equal(run(dir).status, 0); // a sheet from before EVIDENCE
+  assert.notEqual(run(dir, '--evidence').status, 0);
+  const base = fs.readFileSync(path.join(dir, 'facts.py'), 'utf8');
+  const passages = (change = {}, skip) => {
+    const all = Object.fromEntries(good(12).filter(f => f[0] !== skip).map(f => [f[0],
+      { url: 'https://example.gov/manual', edition: '2026', locator: 's1', quote: 'The distance is set in this section', ...change }]));
+    fs.writeFileSync(path.join(dir, 'facts.py'), `${base}\nEVIDENCE = ${JSON.stringify(all)}\n`);
+    return run(dir);
+  };
+  fs.writeFileSync(path.join(dir, 'sources.md'), 'Manual: https://example.gov/manual, fetched 2026-12-21');
+  assert.equal(passages().status, 0);
+  assert.match(passages({}, 'F004').stdout, /F004: no passage/);
+  assert.match(passages({ url: 'https://example.gov/other' }).stdout, /not in sources\.md/);
+  assert.match(passages({ quote: 'too short' }).stdout, /under 20/);
+  assert.match(passages({ locator: '' }).stdout, /needs url/);
+});

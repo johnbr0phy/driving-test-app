@@ -66,6 +66,14 @@ jobs:
             CUR=$(git rev-parse origin/production)
             if [ "$CUR" = "$SHA" ]; then echo "production is already at $SHA."; exit 0; fi
             if git merge-base --is-ancestor "$SHA" "$CUR"; then echo "production ($CUR) is already past $SHA."; exit 0; fi
+            # After a hotfix shipped straight to production and was merged back,
+            # the newest green main commit can predate it. That heals itself at
+            # the next green Checks run, so wait instead of failing (Dec 21 2026:
+            # 19 failed runs in 16 hours). Only a hotfix missing from main fails.
+            if ! git merge-base --is-ancestor "$CUR" "$SHA" && git merge-base --is-ancestor "$CUR" HEAD; then
+              echo "::warning title=Release waiting::production ($CUR) is on main, but no main commit since it has passed Checks. Newest green: $SHA."
+              exit 0
+            fi
             if ! git merge-base --is-ancestor "$CUR" "$SHA"; then echo "production ($CUR) is not behind main; fix it by hand."; exit 1; fi
             if [ "$MIN_WAIT" -gt 0 ]; then
               # --first-parent: a merge commit carries the merge time; the PR branch

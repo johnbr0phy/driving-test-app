@@ -1,0 +1,112 @@
+{
+  "id": "soap",
+  "stateCode": "SOAP",
+  "idBase": "auto",
+  "slug": "/soa-exam-p",
+  "landingPath": "/soa-exam-p-practice-test",
+  "bankFile": "data/soa-exam-p-questions.json",
+  "sourcesDir": "tools/next100/soap",
+  "name": "SOA Exam P Probability Practice Test",
+  "shortName": "SOA Exam P",
+  "examLabel": "SOA Exam P",
+  "fullName": "Society of Actuaries Probability Exam (Exam P)",
+  "questionIdPrefix": "SOAP-",
+  "icon": "calculator",
+  "testCount": 4,
+  "questionsPerTest": 30,
+  "passPct": null,
+  "blueprintComment": "SOA Exam P syllabus, November 2026, pp. 1 to 4. January and March 2027 retain these weights. The 30-question test uses 8 general probability (23% to 30%), 14 univariate (44% to 50%, split 7 and 7 for practice) and 8 multivariate (23% to 30%). Four choices here, five on Exam P. Practice reports raw scores and omits pilot items and form scaling.",
+  "categories": [
+    {"key": "soapGeneral", "label": "General Probability", "perTest": 8, "segment": "GEN"},
+    {"key": "soapDiscrete", "label": "Discrete Variables and Moments", "perTest": 7, "segment": "DSC"},
+    {"key": "soapContinuous", "label": "Continuous Variables and Payments", "perTest": 7, "segment": "CON"},
+    {"key": "soapMultiple", "label": "Multivariate Random Variables", "perTest": 8, "segment": "MUL"}
+  ],
+  "trainingSets": [
+    {"name": "General Probability", "categories": ["soapGeneral"]},
+    {"name": "Discrete Variables and Moments", "categories": ["soapDiscrete"]},
+    {"name": "Continuous Variables and Payments", "categories": ["soapContinuous"]},
+    {"name": "Multivariate Random Variables", "categories": ["soapMultiple"]}
+  ],
+  "copy": {
+    "guestPrompt": "to save your Exam P progress and track the problems you miss",
+    "trainingSub": "Work through counting, claim distributions, insurance payments and joint risks. Missed problems come back so you can try the calculation again.",
+    "testsHeading": "Practice tests · 30 questions each, scored out of 30",
+    "heroSubs": [
+      "Start with General Probability, then try the first 30-question test.",
+      "Check which outcomes belong in each conditional probability.",
+      "Use your mistakes to choose which calculation to revisit.",
+      "Try the remaining tests, then review your solutions.",
+      "You've finished all four sets and tests. Revisit any problems you missed."
+    ],
+    "sourceLine": "Original Tigertest questions follow the SOA Exam P syllabus. Each has four choices. The official exam has five."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 235, "saturation": 20, "lightness": 10, "comment": "SOA Exam P midnight blue"},
+  "mascot": "cpafar",
+  "catalog": {
+    "blurb": "Probability for actuaries, from counting and conditional events to claim sizes and joint distributions.",
+    "org": "Society of Actuaries · Probability (P)",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "soa exam p actuarial exam p soa probability exam society of actuaries probability",
+    "searchCases": [["soa exam p", "US"], ["society of actuaries probability", "CA"], ["soa probability exam", "GB"]],
+    "related": ["frm1", "cfal1"]
+  },
+  "shareCard": {"title": "SOA Exam P Probability Practice Test", "description": "Practice with 120 original problems on probability, random variables and insurance payments. Each answer comes with an explanation."},
+  "facts": {
+    "answer": "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    "rows": [
+      {"label": "Questions", "value": "30, including unscored pilot questions"},
+      {"label": "Time", "value": "3 hours"},
+      {"label": "Choices", "value": "5 per question, with 1 correct answer"},
+      {"label": "Scoring", "value": "SOA scales exam forms and counts unanswered scored questions as incorrect."},
+      {"label": "Reference", "value": "SOA provides a standard normal table."}
+    ],
+    "basedOn": "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    "source": {"name": "Society of Actuaries Exam P syllabuses", "url": "https://www.soa.org/education/exam-req/edu-exam-p-detail/study"}
+  },
+  "landing": {
+    "title": "Free SOA Exam P Practice Test 2026 - Probability for Actuaries",
+    "metaDescription": "Practice for SOA Exam P with 120 original probability problems. Try a 30-question test or study by topic, from Bayes' rule to insurance payments.",
+    "description": "Prepare for the Society of Actuaries Probability exam with 120 original problems. Four 30-question tests follow the SOA topic ranges. Practice uses four choices, scores every question and explains the calculation.",
+    "keywords": "SOA Exam P practice test, Society of Actuaries probability exam, actuarial Exam P, univariate random variables, multivariate probability, deductible problems",
+    "currency": "USD",
+    "subtitle": "Solve 120 original problems on probability, random variables and insurance payments. Free to start, no account needed.",
+    "featureList": [
+      "120 original Exam P practice problems",
+      "Four 30-question tests within the SOA topic ranges",
+      "Four training sets with repeat practice on missed questions",
+      "Four choices per practice question and an explanation for each solution",
+      "Raw scores out of 30"
+    ],
+    "howTrain": "Start with events and counting. Then work through claim counts, continuous losses and payments before combining risks. When a problem comes back, try solving it without your previous notes.",
+    "howTest": "Each test draws 30 problems from the same bank as training. You get a raw score and explanations. Tigertest uses four choices per question. SOA uses five and excludes pilot questions from scoring.",
+    "blueprintHeading": "How the 30 questions break down",
+    "blueprintIntro": "The SOA publishes ranges for three topics. Each Tigertest test has 8 general probability questions, 14 on one random variable and 8 on several variables. The two middle training sets split the univariate topic evenly. The mix on an official form can vary.",
+    "contentAreas": [
+      {"name": "General Probability", "weight": "23% to 30%"},
+      {"name": "Univariate Random Variables", "weight": "44% to 50%"},
+      {"name": "Multivariate Random Variables", "weight": "23% to 30%"}
+    ],
+    "studyHeading": "How to approach Exam P problems",
+    "studyTips": [
+      {"title": "Mark the conditioning event", "body": "If a claim is known to exceed a deductible, cross out the smaller losses first. Divide by the probability of the remaining group."},
+      {"title": "Decide what the count records", "body": "A count of failures before the first success starts at zero. A count of trials through that success starts at one. Write the smallest possible value before choosing a formula."},
+      {"title": "Separate losses from payments", "body": "Sketch the payment at each loss level. Mark where the deductible ends, where a limit applies and whose share the percentage describes."},
+      {"title": "Check how risks combine", "body": "List each weight alongside its random variable. When combining independent risks, square the weights for the variance calculation. Take the square root at the end if the question asks for standard deviation."}
+    ],
+    "faqHeading": "SOA Exam P questions",
+    "faqs": [
+      {"q": "How long is Exam P?", "a": "SOA allows three hours for 30 questions. That works out to six minutes per question on average. To practice pacing here, use a separate three-hour timer."},
+      {"q": "How close is the practice test to Exam P?", "a": "The question count matches and the topic mix is within the published ranges. SOA gives five choices per question and includes unscored pilot items. Tigertest gives four choices and scores all 30 problems."},
+      {"q": "How many correct answers do I need to pass?", "a": "The SOA syllabus describes scaling across exam forms and gives no fixed number correct out of 30. Your practice score shows how many problems you solved correctly."},
+      {"q": "What should I know before studying?", "a": "SOA assumes you know calculus, including series, differentiation and integration. It also expects familiarity with the concepts in its Risk and Insurance reading."},
+      {"q": "Do I get a normal table on Exam P?", "a": "Yes. Computer-based candidates open the table with the Exhibit button. SOA supplies a printed table for paper exams. Leave your own copy at home."},
+      {"q": "Are these official SOA questions?", "a": "No. Tigertest wrote original problems from the published learning outcomes and probability rules. The training sets and practice tests share the same 120 problems."},
+      {"q": "What can I practice for free?", "a": "You can start without an account. Training Sets 1 and 2 and Practice Tests 1 and 2 are free. Premium opens the last two sets and the last two tests."}
+    ],
+    "ctaHeading": "Try your first Exam P problems",
+    "ctaText": "Start with General Probability or go straight to a 30-question practice test."
+  }
+}

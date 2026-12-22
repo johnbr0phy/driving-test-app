@@ -226,11 +226,14 @@ reworded in plain words, same fact and key.
 
 Rechecked the following items against the primary sources listed below.
 
-- NC State Extension Gardener Handbook, chapter 3, Botany, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany
+- BMC Plant Biology 2024, Rhytidome- and cork-type barks of holm oak, cork oak and their hybrids (PMC11145776, version 1), read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC11145776.1/PMC11145776.1.txt
   ISAARB-BIO-009
 
-- NC State Extension Gardener Handbook, chapter 11, Woody Ornamentals, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/11-woody-ornamentals
+- Purdue Extension, Construction and Trees: Guidelines for Protection (FNR-463-W), read 2026-12-22. https://www.extension.purdue.edu/extmedia/fnr/fnr-463-w.pdf
   ISAARB-CON-005
 
-- NC State Extension Gardener Handbook, chapter 5, Diseases and Disorders, read 2026-12-21. https://content.ces.ncsu.edu/extension-gardener-handbook/5-diseases-and-disorders
+- Scientific Reports 2017, Bark and wood tissues of American elm exhibit distinct responses to Dutch elm disease (PMC5540924, version 1), read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC5540924.1/PMC5540924.1.txt
+  ISAARB-DIA-011
+
+- Oklahoma State University Extension, EPP-7602, Dutch Elm Disease and Its Control (2014), read 2026-12-22. https://pods.okstate.edu/fact-sheets/EPP-7602pod2014.pdf
   ISAARB-DIA-011

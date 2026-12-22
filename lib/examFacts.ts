@@ -69,6 +69,95 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     basedOn: "the ETS Praxis 5205 Study Companion and 2026-27 Praxis Tests Information Bulletin, checked December 2026",
     source: { name: "ETS Praxis Teaching Reading: Elementary (5205) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf" },
   },
+  soap: {
+    answer:
+      "The Society of Actuaries gives candidates three hours to answer 30 multiple-choice questions on Exam P. Each question has five choices and one correct answer. The exam covers general probability, univariate random variables and multivariate random variables.",
+    rows: [
+      { label: "Questions", value: "30, including unscored pilot questions" },
+      { label: "Time", value: "3 hours" },
+      { label: "Choices", value: "5 per question, with 1 correct answer" },
+      { label: "Scoring", value: "SOA scales exam forms and counts unanswered scored questions as incorrect." },
+      { label: "Reference", value: "SOA provides a standard normal table." },
+    ],
+    basedOn: "the Society of Actuaries Exam P syllabuses for November 2026, January 2027 and March 2027, checked December 2026",
+    source: { name: "Society of Actuaries Exam P syllabuses", url: "https://www.soa.org/education/exam-req/edu-exam-p-detail/study" },
+  },
+  onmortgage: {
+    answer:
+      "The Ontario Mortgage Agent Level 1 exam is the final exam of an FSRA-approved Mortgage Agent Level 1 course, which every new mortgage agent in Ontario must pass before applying for a licence. Each approved provider sets its own exam; the Mortgage Professionals Canada exam has 50 multiple-choice questions and a 60% pass mark.",
+    rows: [
+      { label: "Questions", value: "50 multiple choice (Mortgage Professionals Canada course)" },
+      { label: "Pass mark", value: "60% (Mortgage Professionals Canada course)" },
+      { label: "Who sets it", value: "Each FSRA-approved course provider" },
+      { label: "After passing", value: "Apply for the licence within two years" },
+    ],
+    basedOn: "FSRA's Become a Mortgage Agent Level 1 page, the MBRCC Mortgage Associates Program Competencies and Curriculum and the Mortgage Professionals Canada course page, checked December 2026",
+    source: { name: "FSRA: Become A Mortgage Agent Level 1", url: "https://www.fsrao.ca/licensing/mortgage-agent-level-1/become-mortgage-agent-level-1" },
+  },
+  uscgoiler: {
+    answer:
+      "The QMED Oiler exam is the US Coast Guard exam for the Oiler rating, one of the Qualified Member of the Engine Department ratings on a merchant mariner credential. Table 1 to 46 CFR 12.505(c) lists its subjects in six groups: general engineering, electrical, safety and environmental protection, shipboard equipment and systems, steam propulsion and motor propulsion.",
+    rows: [
+      { label: "Credential", value: "QMED rating endorsement, Oiler" },
+      { label: "Exam subjects", value: "Table 1 to 46 CFR 12.505(c), Oiler column" },
+      { label: "Minimum age", value: "18" },
+      { label: "Service", value: "6 months in a rating at least equal to Wiper or Coal Passer, or approved training" },
+    ],
+    basedOn: "46 CFR 12.501 to 12.505 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    source: { name: "46 CFR 12.505: Examination requirements (QMED ratings)", url: "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-505.pdf" },
+  },
+  uscgab: {
+    answer:
+      "The Able Seaman exam is the US Coast Guard written exam for the Able Seafarer deck rating on a merchant mariner credential. Under 46 CFR 12.405 it covers nautical terms, use of the compass, running lights, passing signals, fog signals and distress signals, helm orders and the engine room telegraph, plus pollution rules, and the duties of a Lifeboat Operator. Knots, bends, splices and hitches are shown by making them.",
+    rows: [
+      { label: "Credential", value: "Able Seafarer (Able Seaman) rating endorsement" },
+      { label: "Exam subjects", value: "46 CFR 12.405, with Lifeboat Operator subjects in 12.407" },
+      { label: "Language", value: "English only" },
+      { label: "Unlimited rating", value: "Three years of deck service on oceans or the Great Lakes" },
+    ],
+    basedOn: "46 CFR 12.401 to 12.407 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    source: { name: "46 CFR 12.405: Examination for Able Seafarer endorsements", url: "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-405.pdf" },
+  },
+  faacfii: {
+    answer:
+      "The FAA Flight Instructor Instrument Airplane knowledge test (test code FII) has 50 questions, a time limit of 2.5 hours and a passing score of 70%. Applicants must be at least 16, and no instructor endorsement is needed to take it. A passed knowledge test counts toward the practical test for 24 calendar months.",
+    rows: [
+      { label: "Test code", value: "FII" },
+      { label: "Questions", value: "50" },
+      { label: "Time", value: "2.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "16" },
+      { label: "Result valid for", value: "24 calendar months" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-8081-9E, checked December 2026",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
+  dp700: {
+    answer:
+      "Microsoft Exam DP-700, Implementing Data Engineering Solutions Using Microsoft Fabric, earns the Microsoft Certified: Fabric Data Engineer Associate certification. It is a proctored exam of 100 minutes, and you need a score of 700 or greater to pass. It covers implementing and managing an analytics solution, ingesting and transforming data, and monitoring and optimizing the solution, using SQL, PySpark and KQL. Microsoft does not publish a fixed question count.",
+    rows: [
+      { label: "Time", value: "100 minutes" },
+      { label: "Passing score", value: "700 or greater" },
+      { label: "Retakes", value: "First retake 24 hours after a failed attempt" },
+      { label: "Renewal", value: "Every 12 months by a free online assessment" },
+    ],
+    basedOn: "the Microsoft DP-700 study guide (skills measured as of October 19, 2026) and the Fabric Data Engineer Associate certification page, checked December 2026",
+    source: { name: "Microsoft Learn: Study guide for Exam DP-700", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700" },
+  },
+  faaatp: {
+    answer:
+      "The FAA Airline Transport Pilot Multiengine Airplane knowledge test (test code ATM) has 125 questions, a time limit of 3.5 hours and a passing score of 70%. Applicants must be at least 18 and present a graduation certificate from an ATP Certification Training Program. A passed ATM test is valid for 60 calendar months.",
+    rows: [
+      { label: "Test code", value: "ATM" },
+      { label: "Questions", value: "125" },
+      { label: "Time", value: "3.5 hours" },
+      { label: "Passing score", value: "70%" },
+      { label: "Minimum age", value: "18" },
+      { label: "Result valid for", value: "60 calendar months" },
+    ],
+    basedOn: "the FAA Airman Knowledge Testing Matrix revised September 25, 2026 and FAA-S-ACS-11A, checked December 2026",
+    source: { name: "FAA Airman Knowledge Testing Matrix", url: "https://www.faa.gov/training_testing/testing/testing_matrix" },
+  },
   cabc4: {
     answer:
       "The ICBC Class 4 knowledge test is part of getting a commercial driver's licence in British Columbia. Both restricted and unrestricted applicants study the Class 4 chapters in Driving Commercial Vehicles. ICBC also tests traffic signs.",

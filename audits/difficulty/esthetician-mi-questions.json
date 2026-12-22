@@ -1,0 +1,983 @@
+{
+  "author": "esthetician-mi-author",
+  "novice": "esthetician-mi-novice-reader",
+  "choices": "esthetician-mi-choices-reader",
+  "reviewer": "esthetician-mi-subject-reviewer",
+  "items": {
+    "ESTHMI-INF-005": {
+      "mistakes": {
+        "0": "Thinks any physical barrier against blood is an engineering control, although gloves are PPE.",
+        "2": "Confuses a work practice, which changes how the job is done, with a control built into the workplace.",
+        "3": "Thinks every protection the employer must offer under the standard is an engineering control."
+      },
+      "defence": "Every option is a real measure under the same OSHA standard, so the reader must know which category each one falls in.",
+      "revision": "1a2a159ec067b8291722604dca472f68b590dc19bf30f729e6ef8b314cf0554e",
+      "novice": "knowledge",
+      "rule": "Must know the term engineering control means a device such as a sharps container rather than PPE, vaccine or work practice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-INF-009": {
+      "mistakes": {
+        "1": "Transfers the oxidizing action of bleach and hydrogen peroxide to alcohol.",
+        "2": "Thinks a liquid film smothers microbes by shutting out air.",
+        "3": "Assumes alcohol works like a strong alkali such as lye or ammonia."
+      },
+      "defence": "Oxidizing and raising pH are how other real germ killers act, so the reader has to match the mechanism to alcohol in particular.",
+      "revision": "b6bb050b3486962c683926a6d85348982322936cf7a52bdf049606f56e827a37",
+      "novice": "knowledge",
+      "rule": "Must know alcohol kills by denaturing proteins; oxidizing cell parts and cutting off oxygen sound just as plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMI-INF-014": {
+      "mistakes": {
+        "0": "Expects gloves and goggles to be listed with the safe handling advice in Section 7.",
+        "1": "Thinks the section that names the hazards also lists the gear that guards against them.",
+        "2": "Associates protective equipment with emergency crews and so with the fire section."
+      },
+      "defence": "",
+      "revision": "fc617bd39af19dca508ca109c44379be11975019bbfd7bc8e01ce6ff188da4c9",
+      "novice": "knowledge",
+      "rule": "Must know SDS section names; Exposure controls (with personal protection) competes with Handling and storage and Hazard identification.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-INF-015": {
+      "mistakes": {
+        "1": "Uses the six month deadline that applies to revising the label.",
+        "2": "Assumes safety data sheets are only reviewed on an annual cycle.",
+        "3": "Thinks the sheet follows the label's print schedule and has no deadline of its own."
+      },
+      "defence": "",
+      "revision": "7490624d346f02d7a5b483f588ad97cf91fc4d10bfe1010bc095c51d05c2ef02",
+      "novice": "knowledge",
+      "rule": "Must know the Hazard Communication Standard gives the manufacturer three months to add significant new hazard information to the SDS; all four timeframes sound plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-INF-017": {
+      "mistakes": {
+        "1": "Thinks the exemption follows the contents, so the bottle can go unlabeled until it is used up.",
+        "2": "Reads 'immediate use' as one calendar day instead of one work shift.",
+        "3": "Knows that workplace containers need labels but not the exception for the person who fills one."
+      },
+      "defence": "",
+      "revision": "27422f3fcd9d4c6b6e64c5f9853f2f4d79a63abb30b61b504f60c2e64cd898bf",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's secondary container exemption covers use by the same person within that work shift; a beginner would likely say label at once.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-INF-019": {
+      "mistakes": {
+        "0": "Confuses the louse, which lives on hair and skin, with the mite that burrows.",
+        "2": "Takes itchy contagious sores as a sign of a parasite, although impetigo is bacterial.",
+        "3": "Thinks ringworm is caused by a small creature in the skin, although it is a fungus."
+      },
+      "defence": "",
+      "revision": "12be9ba3be1cdc9f72e30c063b10bf27e0db4ea2647e7a820a71677f43c59c54",
+      "novice": "knowledge",
+      "rule": "Must know that scabies is the itch mite disease; pediculosis is lice, and a beginner needs the term (scabies being a familiar word helps only if already learned).",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMI-CHM-002": {
+      "mistakes": {
+        "0": "Thinks the limit is about body heat or a hot summer day.",
+        "1": "Recalls the 140 degree figure used for hot water or flash points and applies it to the can.",
+        "3": "Thinks the can has to stay near room temperature to be safe."
+      },
+      "defence": "All four are believable storage limits in round figures, so only knowledge of the FDA warning text picks out 120.",
+      "revision": "feac11da2c72419ab36b4b5fa19df5458137898018b75caed61afa4a703f4c94",
+      "novice": "knowledge",
+      "rule": "Must know the FDA aerosol warning's storage limit is 120 degrees F; all four values are plausible temperatures and neither the stem nor their order singles one out.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-CHM-004": {
+      "mistakes": {
+        "0": "Applies the descending order rule for a plain cosmetic to the whole product.",
+        "1": "Thinks the cosmetic side leads because the product is sold as a cosmetic.",
+        "3": "Thinks Drug Facts covers only the active drug, so inactive ingredients need no listing."
+      },
+      "defence": "Descending order is the true rule for a plain cosmetic, so the reader needs the separate rule for a product that is also a drug.",
+      "revision": "d1e3b1c165477b252ee11d5bf8dcc896aa3cebe2c3300782465f5d7fe99e68f5",
+      "novice": "knowledge",
+      "rule": "Must know drug-cosmetics list active ingredients first and then cosmetic ingredients; all-together descending order and the reversed order are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMI-MUP-007": {
+      "mistakes": {
+        "0": "Distrusts mica because it is a mined mineral and assumes it carries lead.",
+        "1": "Assumes a metal oxide pigment must be a toxic heavy metal.",
+        "2": "Confuses the allergy concern over carmine, an insect dye, with metal poisoning."
+      },
+      "defence": "All four are real eye cosmetic ingredients or colors, and a mined mineral or a metal oxide sounds as risky as kohl, so the reader must know which one is barred and carries lead.",
+      "revision": "0500a04b859304b505175127a01ac2e16e85c446f1014ff16f553ada4b940492",
+      "novice": "knowledge",
+      "rule": "One has to know kohl is the unapproved, lead-linked eye cosmetic ingredient; iron oxide, mica and carmine are not ruled out by the stem.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMI-MISAFE-001": {
+      "mistakes": {
+        "1": "Thinks a brief soak of five minutes is enough for small metal tools.",
+        "2": "Thinks a longer hospital-style soak of 20 minutes is the legal minimum when a label is silent.",
+        "3": "Applies the 25 minute wash cycle for towels to tools."
+      },
+      "defence": "",
+      "revision": "090b57d85b1f62652b5b5a8337b38263f81d504de2ef116e6a3949b508c96c25",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's default 10 minute immersion; 10 minutes is a common guess but relies on prior disinfection knowledge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-MISAFE-002": {
+      "mistakes": {
+        "0": "Thinks an ordinary household hot water setting satisfies the rule.",
+        "2": "Uses the 140 degree hot wash found in general laundry advice.",
+        "3": "Thinks towels need near-sterilizing heat, as with commercial dish sanitizing."
+      },
+      "defence": "",
+      "revision": "3b0c8e370c8d358af1b87b2f3cd5064c1a7fc648b24a93c80b15e363ba58e063",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's washing temperature; four plausible values.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-003": {
+      "mistakes": {
+        "0": "Carries over the 10 minute immersion minimum for tools to laundry.",
+        "1": "Thinks a machine's quick cycle is long enough at high heat.",
+        "3": "Assumes the rule asks for a full normal machine cycle."
+      },
+      "defence": "",
+      "revision": "70fd09e451186dcc8358f6f4d84ffb6c436b4d7868ff57e88ce4c8904680f155",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's minimum wash and rinse cycle length.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-004": {
+      "mistakes": {
+        "0": "Thinks an EPA-registered disinfectant soak also sterilizes.",
+        "1": "Applies the wipe method, which is allowed only for ordinary tools.",
+        "2": "Believes boiling is an accepted stand-in for an autoclave."
+      },
+      "defence": "",
+      "revision": "30a9117f7a9abdb0f6c2ace644ea0a9e8d92949700e80ce515d044f9eb11f49c",
+      "novice": "knowledge",
+      "rule": "Must know liquid sterilant is the alternative to an autoclave; a test-wise reader could lean on 'sterilant' as the strongest, but EPA disinfectant immersion is a very tempting rival.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-005": {
+      "mistakes": {
+        "0": "Believes ultraviolet light disinfects a tool once the debris is off.",
+        "2": "Takes the name 'sanitizer' to mean the cabinet can deal with blood contamination.",
+        "3": "Stretches the ban on disinfecting with it into a ban on owning it."
+      },
+      "defence": "The rule bans one use and allows another, so a reader needs the storage exception as well as the prohibition.",
+      "revision": "912e452d6fda929c4a4cdefc38345b2d51e838472d601654ab058ae81f6a606a",
+      "novice": "knowledge",
+      "rule": "Must know a UV cabinet is for storing already disinfected tools and does not disinfect or sterilize under the rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMI-MISAFE-006": {
+      "mistakes": {
+        "0": "Thinks the normal wipe between patrons still applies when there was only a little blood.",
+        "1": "Applies the standard 10 minute disinfection although blood raises the requirement to sterilization.",
+        "3": "Extends the discard rule for porous items to a reusable metal tool."
+      },
+      "defence": "",
+      "revision": "3297ff02084ed398edb2c757bac8a4d6a86cbf1f84da387f1ca05416282b7faa",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan blood spill rule's action for the contaminated tool (discard, sterilize or soak).",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-007": {
+      "mistakes": {
+        "0": "Thinks alcohol is the general disinfectant for blood on any surface.",
+        "1": "Knows peroxide lifts blood stains and takes that for the required disinfectant.",
+        "2": "Thinks removing the visible blood with hot soapy water is enough."
+      },
+      "defence": "All four are used to clean up blood somewhere, and the chemical name hides that the answer is bleach, so the reader must know both.",
+      "revision": "7b475967ce5fa8edbabf07b347f2110f0f1694ff9bd8cec90ecf6fbb15f14565",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan rule names sodium hypochlorite; bleach is a good guess for blood but alcohol and peroxide compete.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-008": {
+      "mistakes": {
+        "1": "Expects the licensee to give the first aid in person once gloved.",
+        "2": "Thinks wound care is a duty of the establishment owner.",
+        "3": "Applies general first aid advice to clean the cut, which this rule does not state."
+      },
+      "defence": "",
+      "revision": "2ca1db9b4daa13e629a402cf975dfbb18bd1003cbea0727830796845a40e1cfa",
+      "novice": "knowledge",
+      "rule": "Must know whether the rule has the licensee give supplies to the patron or treat the wound personally; gloving and bandaging is a very plausible alternative.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-009": {
+      "mistakes": {
+        "0": "Thinks the ban on styptic pencils covers styptic in every form.",
+        "1": "Thinks a licensee may not press anything on a client's wound.",
+        "3": "Thinks applying a bandage counts as medical treatment and is banned."
+      },
+      "defence": "",
+      "revision": "53a02ecc59d8046adba1d359e5ed30986a481ea0d33aa3ac61c799436baee64f",
+      "novice": "knowledge",
+      "rule": "Must know lump alum is banned (shared use); liquid styptic is allowed.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMI-MISAFE-010": {
+      "mistakes": {
+        "0": "Thinks metal tools always need a soak because they touch skin and hair.",
+        "1": "Assumes a tool used on clogged pores cannot be wiped and must be soaked.",
+        "2": "Thinks a surface touched by every client's head needs the strongest listed method."
+      },
+      "defence": "The stem says most tools may be scrubbed, so the reader must know that brushes are the listed exception to that choice.",
+      "revision": "7953d6f22e75339139792e78b5f5cc7ee0af33ad2a0961657ede28e606772d0b",
+      "novice": "knowledge",
+      "rule": "Must know which tools require immersion; comedone extractor and metal tweezers are both metal skin tools, so the rule has to be known.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-011": {
+      "mistakes": {
+        "0": "Thinks only a wash the spa controls itself can meet the rule.",
+        "1": "Thinks the spa has to document the 160 degree temperature.",
+        "3": "Thinks laundry detergent must be a registered disinfectant like the product used on tools."
+      },
+      "defence": "",
+      "revision": "e786aaed81a264e66f6805ab7466a08df3be304d2210f7b7f15055e03de2be8d",
+      "novice": "knowledge",
+      "rule": "Must know Michigan presumes commercially laundered items meet the rule without temperature records; D is the only lenient option, but a beginner would expect a missing record to bring a requirement such as A or B.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-012": {
+      "mistakes": {
+        "0": "Applies the after-each-patron rule for tools and chairs to the waste container.",
+        "2": "Treats the bin as part of a weekly deep clean.",
+        "3": "Thinks a covered bin holds a day of waste safely, so disinfecting every other day is enough."
+      },
+      "defence": "",
+      "revision": "7078394f15584575781477282821a9c0cb4533ba63ebb2e73b49f665f9462047",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's frequency for unlined containers; 24 hours is a common guess but 'after each patron' competes.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-013": {
+      "mistakes": {
+        "0": "Thinks a clean item left on an open stand breaks the covered storage rule.",
+        "1": "Thinks hanging a tool on the wall exposes it and is not allowed.",
+        "2": "Thinks towels are not an accepted storage place for electrical items."
+      },
+      "defence": "",
+      "revision": "750055a23ade9fa06b89815f2b34feaf3d28b7d2e3f7fb3e60005433fc0e3f17",
+      "novice": "knowledge",
+      "rule": "Must know Michigan forbids storing disinfected tools hanging or in a given place; a hook on the wall is the only uncovered-sounding option among several, though 'clean stand' is also uncovered.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-014": {
+      "mistakes": {
+        "1": "Assumes that the usual handwashing instruction is what the Michigan text states.",
+        "2": "Takes common glove practice for a requirement of the rule.",
+        "3": "Confuses antiseptic, made for skin, with disinfectant, made for tools and surfaces."
+      },
+      "defence": "",
+      "revision": "bd2e02ca82a8bf9aab93e936927a534bf27182a1ad9484ca1576082848fc4ade",
+      "novice": "knowledge",
+      "rule": "One has to know the wording of Michigan's patron protection rule. Washing with soap, applying an antiseptic, wiping with a disinfectant and wearing gloves are all believable hand steps; common sense leans to washing but cannot show which one the text names.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMI-MISAFE-015": {
+      "mistakes": {
+        "0": "Reverses the two, thinking the FDA covers chemicals used in personal care.",
+        "2": "Thinks the EPA registers everything that kills germs, devices included.",
+        "3": "Thinks the FDA covers all health and beauty equipment and chemicals."
+      },
+      "defence": "The options cover every pairing of two agencies, so the reader has to know which agency goes with chemicals and which with devices.",
+      "revision": "7bec41ae1169b1fc4a623456c5dd3259e31a0c958fa41831f05309fc65aebfab",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants and FDA regulates sterilizers.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-016": {
+      "mistakes": {
+        "0": "Reads the pocket ban as covering tools and forgets that supplies are named too.",
+        "1": "Thinks a sealed wrapper removes the hygiene concern and so the ban.",
+        "3": "Thinks the ban is about contamination, so disinfected tools may be carried."
+      },
+      "defence": "Two options offer sensible exceptions that the rule does not contain, so the reader must know that supplies and clean items are both covered.",
+      "revision": "2da35f6c1201d3a04c7a38b6791c4dbbefd522a4f3bd9bf31554bbb72b086d5d",
+      "novice": "knowledge",
+      "rule": "Must know the uniform pocket ban covers supplies, even sealed ones, and whether tools are treated differently.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-017": {
+      "mistakes": {
+        "1": "Recalls Section 8, the PPE section, and takes it for the total.",
+        "2": "Recalls 12, the ecological section, as the end of the sheet.",
+        "3": "Overcounts by assuming topics such as training and storage of records have sections of their own."
+      },
+      "defence": "",
+      "revision": "4a367622cd473253561ac7bc8691fa0d702c3fd65cc132fcaeda1edb1c2af900",
+      "novice": "knowledge",
+      "rule": "Must know the SDS has 16 sections.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-MISAFE-018": {
+      "mistakes": {
+        "0": "Thinks blood spill waste goes with ordinary waste as long as the bin is covered.",
+        "2": "Thinks anything with blood on it goes in a sharps container, even soft waste.",
+        "3": "Confuses soaking contaminated tools with disposing of waste."
+      },
+      "defence": "Covered bins and sharps boxes are both real spa containers, so the reader must know which one the blood spill rule describes.",
+      "revision": "bb72d8dc3bf2daed7da1da5976e2457d21ff568a6b0323e339cd3d2695ce1d4e",
+      "novice": "knowledge",
+      "rule": "Must know the rule's wording on containers or bags for blood waste; sharps container and covered waste container are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISAFE-019": {
+      "mistakes": {
+        "0": "Thinks caution is the milder of the two words, as on many signs.",
+        "1": "Remembers caution from pesticide labels and leaves out danger.",
+        "3": "Picks everyday safety sign words that OSHA does not use as signal words."
+      },
+      "defence": "Caution is a real signal word on EPA pesticide labels, so the reader must know that OSHA chemical labels do not use it.",
+      "revision": "2bd815918f71158bd6a5a7754dc7d1c6adda041fe2eaa7a22decdd33faba9e62",
+      "novice": "knowledge",
+      "rule": "Must know the two GHS signal words are Danger and Warning; Caution pairings are tempting.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMI-MISAFE-020": {
+      "mistakes": {
+        "0": "Thinks the virus dies soon after the blood dries.",
+        "1": "Thinks a surface is safe again by the next day.",
+        "2": "Swaps in the three week figure that the course gives for hepatitis C."
+      },
+      "defence": "",
+      "revision": "91886e2f05c39827be6ece67239f14ebd27598eda9dffc587dc8579ab20c5e7b",
+      "novice": "knowledge",
+      "rule": "Must know HBV survives about seven days dried.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MISAFE-021": {
+      "mistakes": {
+        "0": "Thinks cleaning off debris is the extra step that makes a tool sterile.",
+        "2": "Confuses sterilants with antiseptics, which are the products for skin.",
+        "3": "Gives the definition of sanitizing instead of sterilizing."
+      },
+      "defence": "The wrong options describe cleaning, antisepsis and sanitizing, so the reader has to tell four levels of control apart.",
+      "revision": "87360c342e831c0d680f418387dcd8a6435d2e2057d640f76f89516d65a6ccd8",
+      "novice": "knowledge",
+      "rule": "Must know sterilization kills bacterial spores; 'lowers to a safe level' and others describe sanitation and need the distinction.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-CON-001": {
+      "mistakes": {
+        "0": "Confuses type III, which burns moderately and tans gradually, with minimal burning.",
+        "2": "Thinks a good tan points to type V, which rarely burns and tans dark brown.",
+        "3": "Reads the scale in the wrong direction and puts minimal burning near the fair end."
+      },
+      "defence": "",
+      "revision": "be62f1e23d3e52ba37049448749ef940dea091f5fca7120a527d2b6f544ca21a",
+      "novice": "knowledge",
+      "rule": "One has to know the Fitzpatrick descriptions to separate type IV from III ('burns minimally, always tans well to a moderate brown').",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-SKN-002": {
+      "mistakes": {
+        "0": "Thinks defensive cells sit in the outermost layer where germs arrive.",
+        "2": "Links 'granules' with immune cells and picks the granular layer.",
+        "3": "Confuses them with melanocytes and Merkel cells, which are in the basal layer."
+      },
+      "defence": "",
+      "revision": "d5d436479d96102806d0ac1faa0e0a002286f4a4d380455af0ef411c9982f72f",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells are located in the stratum spinosum; all four layers are real candidates.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-SKN-003": {
+      "mistakes": {
+        "0": "Thinks the spiny layer, where keratin production starts, is also where cells die.",
+        "1": "Knows the horny layer is dead and assumes that the cells die there.",
+        "2": "Confuses the layer where cells are formed with the layer where they harden."
+      },
+      "defence": "",
+      "revision": "038332806001e2e0fae842efe05c1b8e34dd35f6a525c09226875027f399b36c",
+      "novice": "knowledge",
+      "rule": "Must know which layer keratinizes and begins to die (granulosum versus corneum).",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-SKN-005": {
+      "mistakes": {
+        "0": "Swaps the two dermal layers and puts the net-like one on top.",
+        "1": "Thinks the subcutaneous layer is part of the dermis.",
+        "2": "Thinks the clear layer next to other epidermal strata is the top of the dermis."
+      },
+      "defence": "",
+      "revision": "f1f3b3b713e938e13bc9689a75742e83baf5943a3fc71e68e576c27067fec586",
+      "novice": "knowledge",
+      "rule": "Must know the papillary layer is the upper dermis; 'fingerlike bumps' are papillae only for someone who knows the term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-SKN-006": {
+      "mistakes": {
+        "0": "Knows the papillary layer has collagen fibers but not that they form only a loose mesh.",
+        "1": "Takes 'basal' to mean the base of the dermis, when it is the bottom of the epidermis.",
+        "3": "Thinks the tough horny layer gets its strength from collagen, not keratin."
+      },
+      "defence": "",
+      "revision": "fbe7b25194d4ef2ebe93a7a9b48a06768430146f11a640417056747e19d88188",
+      "novice": "knowledge",
+      "rule": "Must know the reticular layer is the deeper dermis.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-SKN-012": {
+      "mistakes": {
+        "0": "Swaps the two sweat glands, although eccrine glands open on the skin surface.",
+        "2": "Knows sebaceous glands open into follicles and surge at puberty but forgets they make oil.",
+        "3": "Thinks glands switched on by hormones must be the hormone glands."
+      },
+      "defence": "",
+      "revision": "681b6eb1ca5d416cab3f780bd23b6c68282961f3d14484b75c503e63d402041a",
+      "novice": "knowledge",
+      "rule": "Must know apocrine glands open into follicles and start at puberty, versus eccrine or sebaceous.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-DIS-003": {
+      "mistakes": {
+        "0": "Thinks excessive sweating and smelly sweating have the same name.",
+        "2": "Confuses an oil gland disorder with a sweat gland disorder.",
+        "3": "Does not know that asteatosis means a lack of oil and dry skin."
+      },
+      "defence": "",
+      "revision": "4e0ac4db6f0d1d4e8823491efdc89eec2af2d47f99ff039022056380e2bb20b8",
+      "novice": "knowledge",
+      "rule": "Must know that bromidrosis means foul-smelling sweat, as distinct from hyperhidrosis (excess sweat), asteatosis (lack of oil) and seborrhea (excess oil).",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-DIS-007": {
+      "mistakes": {
+        "1": "Thinks any raised lump ending in -oma is the cyst, though a keratoma is a callus.",
+        "2": "Thinks a blackhead, a plug of sebum in the pore, is the same as a cyst.",
+        "3": "Confuses a wart on the surface with a lump beneath it."
+      },
+      "defence": "",
+      "revision": "827908be5425b6964de13fd594ed03bc711a7e2e1362b594d389af38db5cd6ad",
+      "novice": "knowledge",
+      "rule": "Must know steatoma is the term for a sebaceous cyst.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-DIS-021": {
+      "mistakes": {
+        "0": "Thinks the best known skin cancer is also the most common.",
+        "1": "Knows squamous cell is common but not that it is second and more aggressive.",
+        "3": "Confuses Merkel cells, which sit in the basal layer, with basal cells."
+      },
+      "defence": "Squamous cell carcinoma is also common and usually curable, so the reader must know which of the two is first and seldom spreads.",
+      "revision": "7d331b9c1fbf827a5c4b06480522cb615dacd8d32b755890b976c4522ce0ea49",
+      "novice": "knowledge",
+      "rule": "Must know basal cell carcinoma is the most common and rarely spreads.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-DIS-022": {
+      "mistakes": {
+        "0": "Thinks any visible spot over a millimeter counts as a warning sign.",
+        "2": "Recalls a small ordinary mole and sets the cutoff at half its real value.",
+        "3": "Thinks a mole must reach about half an inch before size matters."
+      },
+      "defence": "Each size could be a sensible cutoff for a mole, so the reader has to know the published 6 mm figure.",
+      "revision": "bb9035c1862dbe9d1fddd778058f8bc110324a04b2cabaa8f0a42dcd7bef63b3",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-DIS-023": {
+      "mistakes": {
+        "0": "Thinks E refers to a raised mole, since some melanomas have a raised surface.",
+        "1": "Thinks E stands for ragged edges, which the list covers under B for border.",
+        "3": "Picks a clinical word for redness that begins with the right letter."
+      },
+      "defence": "",
+      "revision": "584bcbb46c8797ad5fc6368dc872c011363b08654e327fff6941bd15bbb383e6",
+      "novice": "knowledge",
+      "rule": "Must know E means Evolving; Elevated is a plausible rival.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-MICON-001": {
+      "mistakes": {
+        "0": "Thinks the skin recovers as soon as the drug has left the body.",
+        "1": "Thinks a few weeks of skin renewal is enough after the drug.",
+        "3": "Thinks isotretinoin leaves skin fragile for years."
+      },
+      "defence": "",
+      "revision": "f28fa5eec951121fab2764fea10e06980dd102be750c5b562c1323b913448218",
+      "novice": "knowledge",
+      "rule": "Must know the isotretinoin window of 6 months.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MICON-002": {
+      "mistakes": {
+        "0": "Thinks an allergy shows at once, like stinging or irritation.",
+        "1": "Thinks a same-day check a few hours later is enough.",
+        "2": "Applies the longer reading time of a doctor's allergy patch test."
+      },
+      "defence": "",
+      "revision": "45a4d71cbafb795c2c952129f5b1bbb0409bdd1bcbef0be26db167bfda7dd541",
+      "novice": "knowledge",
+      "rule": "Must know the guide's patch test wait; 24 versus 72 hours is a real choice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MICON-003": {
+      "mistakes": {
+        "1": "Uses the 24 to 48 hour wait of a lash adhesive or tint patch test.",
+        "2": "Thinks any allergy would show within a few days, so the test can stop there.",
+        "3": "Uses the time a skin care routine needs to show results."
+      },
+      "defence": "Short patch tests are common in salons, so the reader must know that this home test runs longer.",
+      "revision": "ea2df1be1c870e7f1e8b96f8ab005f0e34dd1f743dd897cd7aab5d3cf82afa46",
+      "novice": "knowledge",
+      "rule": "One has to know the dermatologists' 7 to 10 day test period; 1 to 2 or 3 to 4 days are what a novice might well guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-FAC-020": {
+      "mistakes": {
+        "1": "Thinks any double-digit SPF meets FDA advice.",
+        "2": "Uses the SPF 30 advice of dermatologist groups as FDA's minimum.",
+        "3": "Thinks the top labeled value is the minimum recommended."
+      },
+      "defence": "SPF 30 is the well-known dermatologist recommendation, so the reader must know that the FDA's own minimum is lower.",
+      "revision": "9cf8ceb709371d0574f0505403a0e7f1c4875470430e1fed091763431dafd464",
+      "novice": "knowledge",
+      "rule": "One has to know the required label wording says SPF 15; the familiar advice of 30 pulls a novice to the wrong choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-FAC-021": {
+      "mistakes": {
+        "0": "Thinks SPF covers the aging UVA rays, which the broad spectrum claim addresses.",
+        "2": "Thinks sunburn is a heat burn, so SPF must measure infrared.",
+        "3": "Thinks sunscreen is rated by how much sunlight it blocks out."
+      },
+      "defence": "UVA and UVB are both ultraviolet and both on sunscreen labels, so the reader must know which one the sunburn test reflects.",
+      "revision": "1fef580b6fb6e8cd582617b4d84ee6d5d71f4795fa01d99bda8206facdfe0e8a",
+      "novice": "knowledge",
+      "rule": "Must know SPF measures UVB; common consumer knowledge but still the tested fact.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-FAC-024": {
+      "mistakes": {
+        "0": "Confuses the claim with the wait between applying sunscreen and going out.",
+        "1": "Confuses it with the two hour reapplication advice.",
+        "2": "Thinks water resistant means waterproof."
+      },
+      "defence": "",
+      "revision": "98c9931ee5f65c132d33c815a14cf0c122627b0df4f5a38c1ababffddebbf953",
+      "novice": "knowledge",
+      "rule": "Must know water resistance claims are 40 or 80 minutes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-CHM-010": {
+      "mistakes": {
+        "0": "Picks the best known exfoliating acid, which is an AHA.",
+        "1": "Confuses lactic acid, an AHA, with the beta group.",
+        "3": "Thinks any strong peel acid such as TCA belongs to the BHAs."
+      },
+      "defence": "",
+      "revision": "661501afefff949b52b0bd266a12b634cbce137b46c519b2bf3429a8c9d09299",
+      "novice": "knowledge",
+      "rule": "One has to know salicylic acid is the beta hydroxy acid, while lactic and glycolic are alpha hydroxy acids.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-ELE-005": {
+      "mistakes": {
+        "1": "Confuses microcurrent with galvanic desincrustation, which softens sebum.",
+        "2": "Confuses it with high-frequency current, whose electrode produces ozone.",
+        "3": "Confuses it with electrolysis, which uses current on the follicle."
+      },
+      "defence": "",
+      "revision": "b29c79528a34009c76ad27bd288ea0a2b428a8b6ff29f408d3a1b4f0d6e5fb1b",
+      "novice": "knowledge",
+      "rule": "Must know microcurrent is used to tone facial muscles.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-ELE-006": {
+      "mistakes": {
+        "0": "Knows red light is used on acne but not that it works by calming inflammation.",
+        "2": "Thinks amber light, sold for redness and tone, is the acne setting.",
+        "3": "Thinks heat from infrared kills the bacteria."
+      },
+      "defence": "",
+      "revision": "db3ebb9f1719e8b46b955065c2de3a18c575342530afae330c2514c5f2d4afae",
+      "novice": "knowledge",
+      "rule": "Must know blue LED targets acne bacteria.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-MISKIN-001": {
+      "mistakes": {
+        "0": "Thinks the legal limit is the short time used for one desincrustation step.",
+        "1": "Confuses it with the 10 minute immersion time for tools.",
+        "3": "Thinks the limit is as long as a typical treatment segment of half an hour."
+      },
+      "defence": "",
+      "revision": "ad711e98c77db2a67de0adfea5b65541aeb52d22fd0b0da7954b35a4f5302cff",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's per-treatment time limit for galvanic current; four plausible durations.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MISKIN-002": {
+      "mistakes": {
+        "0": "Thinks the machine passes on the alternating current of the wall outlet.",
+        "1": "Confuses the galvanic machine with the high-frequency machine beside it.",
+        "2": "Confuses galvanic with faradic, the current used to make muscles contract."
+      },
+      "defence": "All four are real currents in esthetics, so the reader has to link galvanic with steady one-way current.",
+      "revision": "2e076244951a992cf7f699856fb557a4571d4c484c6dd0de6444b2c112b6f71c",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMI-MISKIN-003": {
+      "mistakes": {
+        "1": "Thinks sensitivity ends once the lotion has been washed off for a day.",
+        "2": "Thinks a few days is enough for the surface cells to recover.",
+        "3": "Applies a full skin renewal cycle in place of the week FDA states."
+      },
+      "defence": "",
+      "revision": "1383cbcb9f8b0bc9642aa800a8334826bc625c0fd056fdebd9e0665274622b73",
+      "novice": "knowledge",
+      "rule": "Must know the FDA's one week figure after stopping AHA.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-MISKIN-004": {
+      "mistakes": {
+        "0": "Confuses the AHA ceiling with the 2 percent level usual for salicylic acid.",
+        "2": "Thinks a home peel strength of 20 percent counts as an everyday consumer product.",
+        "3": "Uses the 30 percent level known from professional salon peels."
+      },
+      "defence": "All four percentages are used for exfoliating acids, so the reader must know which one goes with consumer AHA products.",
+      "revision": "ef72720793f9e63f8d968fab0887b061223afa31a0a3030ad3b9c949e2a0c06c",
+      "novice": "knowledge",
+      "rule": "One has to know the panel's 10 percent limit for non-salon AHA products; 20 and 30 percent are credible and nothing in the stem picks among them.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MISKIN-005": {
+      "mistakes": {
+        "0": "Reverses the rule because 'origin' sounds like the starting point.",
+        "1": "Confuses cross-fiber friction with the general direction of facial massage.",
+        "2": "Thinks strokes should spread from the thick middle of the muscle."
+      },
+      "defence": "",
+      "revision": "0a9481a31c4d9befdece125e4664ac104e1969b345889c1f82383d690ca91a4f",
+      "novice": "knowledge",
+      "rule": "Must know massage goes from insertion toward origin.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMI-MISKIN-006": {
+      "mistakes": {
+        "1": "Mixes up the two French terms and takes gliding strokes for kneading.",
+        "2": "Thinks tapotement, which is tapping, is a pinching and lifting movement.",
+        "3": "Thinks deep rubbing against the tissue is the same as kneading it."
+      },
+      "defence": "",
+      "revision": "46eaca744d72f67ade7db7985bc360a64de862a5f88350fd7e20f2672cfc6871",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is the kneading movement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MISKIN-007": {
+      "mistakes": {
+        "0": "Thinks exfoliation may reach the first layer below the dead cells.",
+        "2": "Thinks an esthetician may work down to the top of the dermis.",
+        "3": "Thinks the license stops at the dermis, so all of the epidermis is allowed."
+      },
+      "defence": "",
+      "revision": "ddca593b5f0acc4776bb6bc2f3137e65f23450504bd600442c30da585bcfbb86",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's definition limits services to the epidermis or stratum corneum; rival layers are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MIMUP-001": {
+      "mistakes": {
+        "0": "Follows the common artist practice that sharpening makes a pencil clean again.",
+        "1": "Thinks a disinfected sharpener is the missing step that makes sharing acceptable.",
+        "3": "Treats the pencil as a tool that can be disinfected between patrons."
+      },
+      "defence": "",
+      "revision": "39c1fd025c4916b4e43dfb324053b3d09d69b20b368696ec716dc12c7cc80dc3",
+      "novice": "knowledge",
+      "rule": "Must know how Michigan treats a sharpened cosmetic pencil between patrons; sharpening alone, disinfecting the sharpener, wiping and never reusing are all believable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMI-MIMUP-002": {
+      "mistakes": {
+        "1": "Thinks eye products spoil within weeks of opening.",
+        "2": "Applies the usual life of other opened face makeup to eye makeup.",
+        "3": "Goes by the once a year clear-out many people do."
+      },
+      "defence": "Each period is a normal shelf life for some cosmetic, so the reader must know that the advice for eye makeup is unusually short.",
+      "revision": "efaeb7551bc3d66a209d7c9914b09ebda1345ddd1d6bb919206caf07210eda21",
+      "novice": "knowledge",
+      "rule": "One has to know the Academy's 3 month replacement period; 6 and 12 months are equally believable to a novice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMI-HRL-011": {
+      "mistakes": {
+        "0": "Thinks the coal tar dyes allowed in hair color are allowed on lashes.",
+        "1": "Assumes henna is allowed near the eye because it is a plant dye.",
+        "2": "Remembers lead acetate from progressive hair dyes and applies it to lashes."
+      },
+      "defence": "",
+      "revision": "950f6195ce2e05dad96a95a596156a7fdda651b37adb2cf103832b0a6ec82287",
+      "novice": "knowledge",
+      "rule": "Must know the FDA's permitted additive is silver nitrate; henna and coal tar are tempting.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-MUP-008": {
+      "mistakes": {
+        "1": "Assumes the limit is legal adulthood, as with many salon services.",
+        "2": "Takes the start of the teen years as the cutoff.",
+        "3": "Applies the strictest age limit used for other regulated products."
+      },
+      "defence": "Every option is a familiar legal age and 18 is the natural guess, so the number has to be known from the rule.",
+      "revision": "e6d7965e460acccb10bee72015535c5c8e93de5631a2d579b013102caff74e7c",
+      "novice": "knowledge",
+      "rule": "One has to know the age cutoff set in the federal rule for the permitted lash and brow tint additive. 13, 16, 18 and 21 are all real age limits; 18 is a natural first guess but nothing in the stem or the order of the values settles it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MILASH-001": {
+      "mistakes": {
+        "0": "Thinks a lash tint needs a few minutes to develop, as other tints do.",
+        "2": "Goes by the usual processing time of a salon lash tint.",
+        "3": "Applies a brow lamination or hair color timing to the tint gel."
+      },
+      "defence": "",
+      "revision": "1b9e3ed470df74115b364ef10c9a0dd6909714529cbdd5f0010ae3af66f56531",
+      "novice": "knowledge",
+      "rule": "One has to know the 1 minute limit for the permitted tint additive; 5, 10 and 15 minutes all sound like plausible processing times.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-MILASH-002": {
+      "mistakes": {
+        "0": "Thinks the law allows only the short stain of a henna-type tint.",
+        "1": "Thinks a color that fades in a season still counts as temporary.",
+        "3": "Thinks anything short of permanent makeup is allowed for half a year."
+      },
+      "defence": "",
+      "revision": "e87cadfd4388d14a70a215d9790218717a76da46cf5fe7eb07fe0763dbdd86f5",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's maximum duration for brow tint.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MILASH-003": {
+      "mistakes": {
+        "0": "Thinks the glue is safe once it feels dry a few hours later.",
+        "1": "Thinks keeping the lashes dry overnight is long enough.",
+        "2": "Thinks lash glue takes about a week to set, like the healing time after brow tattooing."
+      },
+      "defence": "Every range is advice a client might hear after a beauty service, so the reader must know the period for lash adhesive.",
+      "revision": "e3e44841be0fb38b5c3638a70d206b4c251f32b01edf7ad36271c8cdac706473",
+      "novice": "knowledge",
+      "rule": "Must know the dry period after extensions; 24 to 48 hours is a common guess but other ranges are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMI-HRL-002": {
+      "mistakes": {
+        "0": "Reverses the application and removal directions and uses the thick layer of hard wax.",
+        "1": "Thinks wax is dotted on and then blended like a cream.",
+        "3": "Confuses strip wax with thick stripless wax and works it in like a massage."
+      },
+      "defence": "Thick wax is right for the stripless method, so the reader has to tie both thinness and direction to strip wax.",
+      "revision": "036f39b19f0979f98ea94d4f621275292fcd1dbe1ce3da5dfefcdcc8cb6f3f93",
+      "novice": "knowledge",
+      "rule": "Must know soft wax is applied thinly in the direction of growth.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-HRL-004": {
+      "mistakes": {
+        "0": "Thinks fresh stubble can be waxed as it can be shaved.",
+        "1": "Thinks longer hair gives the strip a better hold, so an inch is ideal.",
+        "3": "Thinks hair never needs trimming because the wax pulls out any length."
+      },
+      "defence": "Both too short and too long are real waxing problems, so the reader must know where the working length lies.",
+      "revision": "e7f588a60091e3af2e38b52cb7c380bd4dfa5d331ea60bde9f1fdcbda790a64b",
+      "novice": "knowledge",
+      "rule": "Must know about 1/4 inch for waxing; the middle-sized value is a fair guess but it is the tested fact.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMI-HRL-005": {
+      "mistakes": {
+        "0": "Confuses depilation with epilation, such as waxing or tweezing.",
+        "2": "Thinks a chemical hair remover works permanently, like electrolysis.",
+        "3": "Confuses depilatory cream with facial hair bleach, also a cream left on the skin."
+      },
+      "defence": "",
+      "revision": "0a6383d05c89cf6993a7f18af028ecbe507f2be6afaf1b63200e46be9ea17dba",
+      "novice": "knowledge",
+      "rule": "Must know depilatories are chemicals that dissolve hair at the surface.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MIREMO-001": {
+      "mistakes": {
+        "0": "Thinks skin has recovered by the next half day.",
+        "2": "Thinks redness and surface cells need about three days to settle before any wax may touch the skin again.",
+        "3": "Thinks a full week is needed, as after a peel or other strong exfoliation."
+      },
+      "defence": "Longer rests are sensible advice as well, so the reader needs the period this guide actually states.",
+      "revision": "54a64f942737ddf79d32505348182778345470be41a1d1e92e121f1eda08b6dd",
+      "novice": "knowledge",
+      "rule": "Must know the guide's re-waxing interval; four plausible durations.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMI-MIREMO-002": {
+      "mistakes": {
+        "0": "Thinks pregnancy is in the group told to consult a doctor first, with diabetes and phlebitis.",
+        "1": "Mixes the guide's caution about recent skin care acids with its separate 24 hour limits.",
+        "3": "Thinks sensitivity means pain, so the skin should be numbed first."
+      },
+      "defence": "Asking a doctor sounds safest and is in the same guide, so the reader must know which clients that advice is for.",
+      "revision": "645af112504d38ea61747be7b9f44c50967553d349491f36168497407c95ab3c",
+      "novice": "knowledge",
+      "rule": "Sensitivity points toward a patch test, but a doctor consultation is an equally natural choice for a pregnant client, so one must know what the guide suggests.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMI-MIREMO-003": {
+      "mistakes": {
+        "0": "Thinks washing the cream off a few hours earlier is enough.",
+        "1": "Thinks skipping the cream the night before is enough.",
+        "2": "Remembers the figures two to five but thinks the unit is weeks, as with stronger drugs."
+      },
+      "defence": "Two options share the same numbers with different units, so the reader must know that the AAD period is in days.",
+      "revision": "338c29cd153f4d7a1385b19dea138960eabdd9bb43fd42e679b2de51ebac0c85",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologists' 2 to 5 days interval.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMI-MIREMO-004": {
+      "mistakes": {
+        "1": "Thinks a slow pull is gentler and safer for the skin.",
+        "2": "Confuses the direction for spreading the wax with the direction for pulling the strip.",
+        "3": "Treats the strip like a bandage eased off along the hair."
+      },
+      "defence": "",
+      "revision": "148ef8d6bf5a068fb60872b10a11802442c570864df6c23107a4e721a6d47575",
+      "novice": "knowledge",
+      "rule": "Must know soft wax strips are pulled quickly against the hair growth; a beginner with waxing experience may know it, but it is the tested fact.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MIREMO-005": {
+      "mistakes": {
+        "0": "Applies the wax strip rule to tweezers.",
+        "1": "Thinks a straight upward pull is the shortest way out of the follicle.",
+        "3": "Thinks brow hairs are all pulled inward to one landmark, whichever way they grow."
+      },
+      "defence": "Against the growth is right for a wax strip, so the reader has to keep the two hair removal methods apart.",
+      "revision": "a6bb3bd141ace371bc8616e8455cf8ddf372d46f4f0671dab71ca2c1a4cd57c6",
+      "novice": "knowledge",
+      "rule": "Must know tweezing pulls in the direction of growth.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMI-MIREMO-006": {
+      "mistakes": {
+        "0": "Thinks a flat spatula spreads the thinnest and most even layer.",
+        "1": "Thinks the edge should stand upright to scrape the wax along.",
+        "2": "Thinks the spatula should be nearly upright so that its edge scrapes the wax thin, although the task list wants a lower tilt."
+      },
+      "defence": "Three angles and flat contact are all physically workable, so the reader must know the angle the task list grades.",
+      "revision": "aac8e005e733165b86834941bb69e5decc3500bf1ba92cf1d86c22812224a2f1",
+      "novice": "knowledge",
+      "rule": "Must know the exam standard's 45-degree spatula angle; 45 is a common guess but needs study.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMI-MIREMO-007": {
+      "mistakes": {
+        "1": "Thinks blades are kept off the face, though dermaplaning is a listed service.",
+        "2": "Thinks thin underarm skin is off limits for a razor.",
+        "3": "Thinks intimate areas fall outside the esthetician license."
+      },
+      "defence": "",
+      "revision": "82f540ffd5a65dff59d9b5b31ba68f478118193e69538632860fa1691487dade",
+      "novice": "knowledge",
+      "rule": "Must know Michigan excludes the scalp; a beginner may guess from 'esthetics is skin, hair on the head is cosmetology' but that is itself scope knowledge.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMI-MIREMO-008": {
+      "mistakes": {
+        "0": "Applies the oil used before hard wax or tweezing to soft wax.",
+        "2": "Thinks the skin should be moisturized first to protect it from the wax.",
+        "3": "Thinks toner is the last step before wax and needs no drying."
+      },
+      "defence": "Oil is used before some hair removal, including tweezing in the same list, so the reader must know that soft wax needs a dry surface.",
+      "revision": "97d86affd433d96b79bbc4bbd76220295728220c8170d46c951dec500bfb0142",
+      "novice": "knowledge",
+      "rule": "Must know powder is applied before soft wax; oil and moisturizer are unlikely but oil is used before hard wax, so it needs knowledge.",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

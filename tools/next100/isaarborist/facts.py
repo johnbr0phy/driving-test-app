@@ -40,7 +40,7 @@ _ROWS = [
     ("F002", "BIO", "roots and water movement", "rule", "Transpiration, the loss of water vapor mainly through the stomata, is what pulls water up through the xylem.", NC3),
     ("F007", "BIO", "stems, wood and bark", "rule", "The vascular cambium is a thin layer between xylem and phloem: it lays down new wood on its inner side and new bark on its outer side, which is how a stem grows in diameter.", NC3),
     ("F008", "BIO", "stems, wood and bark", "definition", "Heartwood is the darker center of a trunk that was once sapwood; its cells no longer conduct water, while the sapwood around it still does.", NC3),
-    ("F009", "BIO", "stems, wood and bark", "rule", "The inner bark is the phloem, and the outer bark is made of cork cells produced by the cork cambium.", NC3),
+    ("F009", "BIO", "stems, wood and bark", "rule", "The living phloem forms the inner bark, and the cork cambium produces the cork cells of the outer bark.", NC3),
     ("F010", "BIO", "stems, wood and bark", "definition", "A node is the point on a stem where a leaf and its bud are attached, and the internode is the length of stem between two nodes.", NC3),
     ("F013", "BIO", "leaves, photosynthesis and energy", "condition", "Guard cells close the stomata in high heat with low humidity, during drought, and usually in the dark.", NC3),
     ("F014", "BIO", "leaves, photosynthesis and energy", "rule", "Starch is the main form in which a plant stores the carbohydrate it makes.", NC3),

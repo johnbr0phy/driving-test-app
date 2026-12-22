@@ -7276,6 +7276,546 @@
           ]
         }
       ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 13358600,
+      "examLabel": "Maryland Cosmetologist Theory",
+      "fullName": "Maryland cosmetologist theory exam",
+      "total": 100,
+      "general": 49,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Maryland Cosmetology Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Maryland Cosmetologist, PSI Test Taker Guide v1.1 effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 49 shared items and 51 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 18068100,
+      "examLabel": "Ohio Cosmetology Theory Exam",
+      "fullName": "Ohio Cosmetology theory exam",
+      "total": 100,
+      "general": 37,
+      "passPct": null,
+      "blueprint": {
+        "ohInfection": 24,
+        "ohChemistry": 5,
+        "ohTools": 8,
+        "ohAnatomy": 27,
+        "ohNails": 7,
+        "ohSkin": 7,
+        "ohHair": 22
+      },
+      "vendor": "Ohio State Cosmetology and Barber Board",
+      "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Cosmetology Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
+      "passLine": "Practice shows raw scores. The board's packet publishes no numeric pass mark.",
+      "trainingCovers": "infection control and Ohio rules, chemistry, tools and electricity, anatomy, hair, skin and nails",
+      "setNames": {
+        "1": "Infection Control & Safety",
+        "2": "Chemistry, Tools & Electricity",
+        "3": "Anatomy & Physiology",
+        "4": "Hair, Skin & Nail Services"
+      },
+      "setCategories": {
+        "1": [
+          "ohInfection"
+        ],
+        "2": [
+          "ohChemistry",
+          "ohTools"
+        ],
+        "3": [
+          "ohAnatomy"
+        ],
+        "4": [
+          "ohHair",
+          "ohSkin",
+          "ohNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Ohio Cosmetology Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 37 reused national items (10 reworded) and 63 new items, 20 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "ohInfection": "Infection Control & Safety",
+        "ohChemistry": "Product Knowledge & Chemistry",
+        "ohTools": "Implements, Tools & Equipment",
+        "ohAnatomy": "Anatomy & Physiology",
+        "ohNails": "Nail Care & Services",
+        "ohSkin": "Skin Care & Services",
+        "ohHair": "Hair Care & Services"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 12616400,
+      "examLabel": "Virginia Cosmetology Written Exam",
+      "fullName": "Virginia Cosmetology written exam",
+      "total": 110,
+      "general": 22,
+      "passPct": null,
+      "blueprint": {
+        "vaLaw": 10,
+        "vaScience": 35,
+        "vaHair": 45,
+        "vaSkin": 10,
+        "vaNails": 10
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology regulations (18VAC41-20) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
+      "trainingCovers": "Virginia law, scientific concepts, hair, skin and nails",
+      "setNames": {
+        "1": "Virginia State Law",
+        "2": "Scientific Concepts",
+        "3": "Hair Care & Services",
+        "4": "Skin & Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "vaLaw"
+        ],
+        "2": [
+          "vaScience"
+        ],
+        "3": [
+          "vaHair"
+        ],
+        "4": [
+          "vaSkin",
+          "vaNails"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Virginia Cosmetology written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 35, Hair 45, Skin 10, Nails 10, State Law 10). 22 national items and 88 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
+      "categoryLabels": {
+        "vaLaw": "Virginia State Law",
+        "vaScience": "Scientific Concepts",
+        "vaHair": "Hair Care and Services",
+        "vaSkin": "Skin Care and Services",
+        "vaNails": "Nail Care and Services"
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 15668150,
+      "examLabel": "Michigan Cosmetology Theory",
+      "fullName": "Michigan cosmetology theory exam",
+      "total": 100,
+      "general": 39,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Michigan Cosmetology outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Michigan Cosmetology, PSI Test Taker Guide, COSMETOLOGY v1.2 effective 5/20/26, 100 scored plus 10 unscored in 120 minutes, pass 70 of 100. Practice matches the scored topic counts and omits unscored items and the practical test. 39 shared items and 61 items written for this form, most from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195). Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 14244350,
+      "examLabel": "Colorado Cosmetologist Theory",
+      "fullName": "Colorado cosmetologist theory exam",
+      "total": 100,
+      "general": 53,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Colorado Cosmetology Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Colorado Cosmetologist, PSI National Cosmetology Theory, Colorado Cosmetology Test Taker Guide v1.6 effective 6/23/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 53 shared items and 47 items written for this form, 19 of them on 4 CCR 731-1. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 14375250,
+      "examLabel": "New Jersey Cosmetologist Theory",
+      "fullName": "New Jersey Cosmetologist-Hair Stylist theory exam",
+      "total": 110,
+      "general": 10,
+      "passPct": 75,
+      "blueprint": {
+        "njScience": 35,
+        "njHair": 45,
+        "njSkin": 10,
+        "njNails": 10,
+        "njBarber": 5,
+        "njLaw": 5
+      },
+      "categoryLabels": {
+        "njScience": "Scientific Concepts",
+        "njHair": "Hair Care and Services",
+        "njSkin": "Skin Care and Services",
+        "njNails": "Nail Care and Services",
+        "njBarber": "Barbering",
+        "njLaw": "New Jersey State Law"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey Cosmetologist-Hair Stylist Theory Examination bulletin (effective December 1, 2026) and the New Jersey Cosmetology and Hairstyling Act. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "scientific concepts, hair, skin, nails, barbering and New Jersey law",
+      "setNames": {
+        "1": "New Jersey Law & Scientific Concepts",
+        "2": "Hair Care & Services",
+        "3": "Skin Care & Services",
+        "4": "Nail Care & Barbering"
+      },
+      "setCategories": {
+        "1": [
+          "njLaw",
+          "njScience"
+        ],
+        "2": [
+          "njHair"
+        ],
+        "3": [
+          "njSkin"
+        ],
+        "4": [
+          "njNails",
+          "njBarber"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "New Jersey Cosmetologist-Hair Stylist, NIC theory bulletin effective December 1, 2026: 110 scored plus 10 unscored in 120 minutes, pass at 75% (N.J.A.C. 13:28-1.2). Practice matches the scored topic counts and omits unscored items and the practical test. Not the beautician exam. 10 shared items and 100 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 10072900,
+      "examLabel": "Minnesota Cosmetologist Written Exams",
+      "fullName": "Minnesota cosmetologist written exams",
+      "total": 190,
+      "general": 20,
+      "passPct": 75,
+      "blueprint": {
+        "mnSafety": 25,
+        "mnClients": 4,
+        "mnAnatomy": 8,
+        "mnShampoo": 5,
+        "mnStyling": 7,
+        "mnCutting": 12,
+        "mnColor": 12,
+        "mnTexture": 11,
+        "mnEsthetics": 8,
+        "mnNails": 8,
+        "mnGeneral": 4,
+        "mnLicensing": 8,
+        "mnPractice": 14,
+        "mnEnforcement": 4,
+        "mnpSafety": 9,
+        "mnpShampoo": 7,
+        "mnpStyling": 6,
+        "mnpColor": 8,
+        "mnpWaving": 4,
+        "mnpRelaxing": 4,
+        "mnpCutting": 8,
+        "mnpSkin": 5,
+        "mnpRemoval": 3,
+        "mnpNails": 4,
+        "mnpEnhance": 2
+      },
+      "categoryLabels": {
+        "mnSafety": "Safety and Infection Control",
+        "mnClients": "Client Services",
+        "mnAnatomy": "Hair, Skin and Nail Anatomy",
+        "mnShampoo": "Shampooing and Scalp Care",
+        "mnStyling": "Hairstyling",
+        "mnCutting": "Haircutting",
+        "mnColor": "Haircoloring",
+        "mnTexture": "Chemical Texture",
+        "mnEsthetics": "Skin Care",
+        "mnNails": "Nail Care",
+        "mnGeneral": "Minnesota Board and Scope",
+        "mnLicensing": "Minnesota Licensing",
+        "mnPractice": "Minnesota Salon Practice",
+        "mnEnforcement": "Minnesota Enforcement",
+        "mnpSafety": "Practical: Safety",
+        "mnpShampoo": "Practical: Shampoo and Analysis",
+        "mnpStyling": "Practical: Styling",
+        "mnpColor": "Practical: Haircolor",
+        "mnpWaving": "Practical: Permanent Waving",
+        "mnpRelaxing": "Practical: Relaxing",
+        "mnpCutting": "Practical: Haircutting",
+        "mnpSkin": "Practical: Facials and Makeup",
+        "mnpRemoval": "Practical: Hair Removal",
+        "mnpNails": "Practical: Manicure and Pedicure",
+        "mnpEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "safety, hair, haircolor, texture, skin, nails and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety, Clients & Anatomy",
+        "3": "Shampoo, Styling & Cutting",
+        "4": "Haircolor, Perms & Relaxers",
+        "5": "Skin Care & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "mnGeneral",
+          "mnLicensing",
+          "mnPractice",
+          "mnEnforcement"
+        ],
+        "2": [
+          "mnSafety",
+          "mnpSafety",
+          "mnClients",
+          "mnAnatomy"
+        ],
+        "3": [
+          "mnShampoo",
+          "mnpShampoo",
+          "mnStyling",
+          "mnpStyling",
+          "mnCutting",
+          "mnpCutting"
+        ],
+        "4": [
+          "mnColor",
+          "mnpColor",
+          "mnTexture",
+          "mnpWaving",
+          "mnpRelaxing"
+        ],
+        "5": [
+          "mnEsthetics",
+          "mnpSkin",
+          "mnpRemoval",
+          "mnNails",
+          "mnpNails",
+          "mnpEnhance"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 100, 30 and 60 questions, or take all three together.",
+      "testsHeading": "Combined practice with 190 questions",
+      "note": "Minnesota Cosmetologist, PSI bulletin effective 12/15/2026. General Theory 100 scored in 2 hours, State 30 in 1 hour, Written Practical 60 in 2 hours, 75% on each. Practice omits the 20 unscored items. 20 adapted national items and 170 new items. Dashboard: five training sets (30, 46, 45, 39 and 30 questions), three short tests, three papers and the combined test, twelve steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 120,
+          "categories": [
+            "mnSafety",
+            "mnClients",
+            "mnAnatomy",
+            "mnShampoo",
+            "mnStyling",
+            "mnCutting",
+            "mnColor",
+            "mnTexture",
+            "mnEsthetics",
+            "mnNails"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnGeneral",
+            "mnLicensing",
+            "mnPractice",
+            "mnEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 120,
+          "categories": [
+            "mnpSafety",
+            "mnpShampoo",
+            "mnpStyling",
+            "mnpColor",
+            "mnpWaving",
+            "mnpRelaxing",
+            "mnpCutting",
+            "mnpSkin",
+            "mnpRemoval",
+            "mnpNails",
+            "mnpEnhance"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 12574050,
+      "examLabel": "Kentucky Cosmetology Theory",
+      "fullName": "Kentucky cosmetology theory exam",
+      "total": 100,
+      "general": 42,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Cosmetology Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
     }
   ],
   "esthetician": [
@@ -7398,6 +7938,509 @@
       "testsHeading": "Full practice exam with 85 questions",
       "note": "Pennsylvania Esthetician, November 2026. 40 adapted national items and 45 new items. Written practice only.",
       "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 11342900,
+      "examLabel": "Maryland Esthetician Theory",
+      "fullName": "Maryland esthetician theory exam",
+      "total": 75,
+      "general": 31,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Maryland Esthetician Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real theory test allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Maryland Esthetician, PSI Test Taker Guide v1.1 effective July 8, 2026: 75 scored plus 10 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 31 shared items and 44 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 13652450,
+      "examLabel": "Michigan Esthetician Theory",
+      "fullName": "Michigan esthetician theory exam",
+      "total": 75,
+      "general": 29,
+      "passPct": 74,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Michigan Esthetician outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
+      "passLine": "The real exam passes at 56 of 75 scored questions.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Michigan Esthetician, PSI Test Taker Guide, ESTHETICIAN v1.2 effective 5/20/26, 75 scored plus 10 unscored in 90 minutes, pass 56 of 75. passPct 74 = ceil(0.74 x 75) = 56, the real line. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 29 shared items and 46 items written for this form, 22 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1210. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 18131050,
+      "examLabel": "Colorado Esthetician Theory",
+      "fullName": "Colorado esthetician theory exam",
+      "total": 75,
+      "general": 31,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the August 2026 PSI Colorado Esthetician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Colorado Esthetician, PSI National Esthetician Theory, Colorado Esthetician Test Taker Guide v1.6 effective 8/12/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 31 shared items and 44 items written for this form, 35 of them on 4 CCR 731-1. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 15585800,
+      "examLabel": "Ohio Esthetics Theory Exam",
+      "fullName": "Ohio Esthetics theory exam",
+      "total": 100,
+      "general": 36,
+      "passPct": null,
+      "blueprint": {
+        "ohEstInfection": 45,
+        "ohEstSkin": 20,
+        "ohEstAnatomy": 15,
+        "ohEstChemistry": 10,
+        "ohEstTools": 10
+      },
+      "categoryLabels": {
+        "ohEstInfection": "Infection Control",
+        "ohEstSkin": "Skin Care & Services",
+        "ohEstAnatomy": "Anatomy & Physiology",
+        "ohEstChemistry": "Product Knowledge & Chemistry",
+        "ohEstTools": "Implements, Tools & Equipment"
+      },
+      "vendor": "Ohio State Cosmetology and Barber Board",
+      "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Esthetics Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
+      "passLine": "Practice shows raw scores. The board's packet publishes no numeric pass mark.",
+      "trainingCovers": "infection control and Ohio rules, skin care services, anatomy, chemistry, tools and electricity",
+      "setNames": {
+        "1": "Infection Control & Ohio Rules",
+        "2": "Skin Care & Services",
+        "3": "Anatomy & Physiology",
+        "4": "Chemistry, Tools & Electricity"
+      },
+      "setCategories": {
+        "1": [
+          "ohEstInfection"
+        ],
+        "2": [
+          "ohEstSkin"
+        ],
+        "3": [
+          "ohEstAnatomy"
+        ],
+        "4": [
+          "ohEstChemistry",
+          "ohEstTools"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Ohio Esthetics Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor. 36 reused national items (14 reworded) and 64 new items, 32 of them from ORC Chapter 4713 and OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets (45, 20, 15 and 20 questions), three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 12389300,
+      "examLabel": "Virginia Esthetician Written Exam",
+      "fullName": "Virginia Esthetician written exam",
+      "total": 110,
+      "general": 56,
+      "passPct": null,
+      "blueprint": {
+        "vaEstLaw": 10,
+        "vaEstInfection": 14,
+        "vaEstScience": 41,
+        "vaEstFacials": 27,
+        "vaEstServices": 18
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology esthetics regulations (18VAC41-70) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
+      "trainingCovers": "Virginia law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "Virginia State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "vaEstLaw"
+        ],
+        "2": [
+          "vaEstInfection",
+          "vaEstScience"
+        ],
+        "3": [
+          "vaEstFacials"
+        ],
+        "4": [
+          "vaEstServices"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Virginia Esthetician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026), section 5.9: 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 55, Skin Care and Services 45, Virginia State Law 10); each national area is split into two practice categories. 56 national items and 54 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
+      "categoryLabels": {
+        "vaEstLaw": "Virginia State Law",
+        "vaEstInfection": "Infection Control and Safety",
+        "vaEstScience": "Skin Science, Anatomy and Chemistry",
+        "vaEstFacials": "Skin Analysis, Facials and Equipment",
+        "vaEstServices": "Makeup, Hair Removal and Other Services"
+      }
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 12654750,
+      "examLabel": "New Jersey Skin Care Theory Exam",
+      "fullName": "New Jersey Skin Care Theory Examination",
+      "total": 105,
+      "general": 53,
+      "passPct": 75,
+      "blueprint": {
+        "njEstLaw": 5,
+        "njEstInfection": 14,
+        "njEstScience": 41,
+        "njEstFacials": 27,
+        "njEstServices": 18
+      },
+      "categoryLabels": {
+        "njEstLaw": "New Jersey State Law",
+        "njEstInfection": "Infection Control and Safety",
+        "njEstScience": "Skin Science",
+        "njEstFacials": "Facials and Skin Analysis",
+        "njEstServices": "Makeup and Hair Removal"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Skin Care Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, infection control, skin science, facials, makeup and hair removal",
+      "setNames": {
+        "1": "New Jersey State Law",
+        "2": "Scientific Concepts",
+        "3": "Facials & Skin Analysis",
+        "4": "Makeup & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "njEstLaw"
+        ],
+        "2": [
+          "njEstInfection",
+          "njEstScience"
+        ],
+        "3": [
+          "njEstFacials"
+        ],
+        "4": [
+          "njEstServices"
+        ]
+      },
+      "heroLead": "105 scored questions cover scientific concepts, skin care services and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Skin Care Theory Examination for the skin care specialist license, Candidate Information Bulletin effective December 1, 2026: 115 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 105 scored section counts (Scientific Concepts 55, Skin Care and Services 45, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 53 national items and 52 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 10936950,
+      "examLabel": "Kentucky Esthetician Theory",
+      "fullName": "Kentucky esthetician theory exam",
+      "total": 75,
+      "general": 25,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Esthetician Test Taker Guide and the Kentucky Board of Cosmetology infection control regulation. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Kentucky Esthetician, PSI National Esthetician Theory, Kentucky Esthetician Test Taker Guide V1.3 effective 9/8/2026, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 25 shared items and 50 items written for this form, 24 of them on 201 KAR 12:100 or KRS 317A.130. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 12533400,
+      "examLabel": "Minnesota Esthetician Written Exams",
+      "fullName": "Minnesota esthetician written exams",
+      "total": 155,
+      "general": 29,
+      "passPct": 75,
+      "blueprint": {
+        "mnEstSafety": 26,
+        "mnEstClient": 7,
+        "mnEstSkin": 11,
+        "mnEstFacials": 17,
+        "mnEstHairRemoval": 8,
+        "mnEstMakeup": 6,
+        "mnEstGeneral": 4,
+        "mnEstLicensing": 8,
+        "mnEstPractice": 14,
+        "mnEstEnforcement": 4,
+        "mnEstpSafety": 12,
+        "mnEstpAnalysis": 8,
+        "mnEstpFacial": 13,
+        "mnEstpMakeup": 6,
+        "mnEstpHairRemoval": 11
+      },
+      "categoryLabels": {
+        "mnEstSafety": "Safety and Infection Control",
+        "mnEstClient": "Client Consultation and Professional Conduct",
+        "mnEstSkin": "Skin Structure and Physiology",
+        "mnEstFacials": "Basic Facials",
+        "mnEstHairRemoval": "Hair Removal",
+        "mnEstMakeup": "Makeup",
+        "mnEstGeneral": "Minnesota Board and Scope",
+        "mnEstLicensing": "Minnesota Licensing",
+        "mnEstPractice": "Minnesota Salon Practice",
+        "mnEstEnforcement": "Minnesota Enforcement",
+        "mnEstpSafety": "Practical: Safety and Infection Control",
+        "mnEstpAnalysis": "Practical: Skin Analysis",
+        "mnEstpFacial": "Practical: Basic Facial",
+        "mnEstpMakeup": "Practical: Makeup",
+        "mnEstpHairRemoval": "Practical: Hair Removal"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the December 2026 PSI Minnesota cosmetology bulletin and Minnesota law and rules. Independent practice, unaffiliated with PSI or the Minnesota Board of Cosmetology.",
+      "passLine": "Each of the three exams requires 75%.",
+      "trainingCovers": "infection control, skin, facials, hair removal, makeup and Minnesota law",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Client Care",
+        "3": "Skin & Facials",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "mnEstGeneral",
+          "mnEstLicensing",
+          "mnEstPractice",
+          "mnEstEnforcement"
+        ],
+        "2": [
+          "mnEstSafety",
+          "mnEstpSafety",
+          "mnEstClient"
+        ],
+        "3": [
+          "mnEstSkin",
+          "mnEstpAnalysis",
+          "mnEstFacials",
+          "mnEstpFacial"
+        ],
+        "4": [
+          "mnEstHairRemoval",
+          "mnEstpHairRemoval",
+          "mnEstMakeup",
+          "mnEstpMakeup"
+        ]
+      },
+      "heroLead": "Practice General Theory, State and Written Practical separately, with 75, 30 and 50 questions, or take all three together.",
+      "testsHeading": "Combined practice with 155 questions",
+      "note": "Minnesota Esthetician, PSI bulletin effective 12/15/2026. General Theory 75 scored in 1.5 hours, State 30 in 1 hour, Written Practical 50 in 1.5 hours, 75% on each. Practice omits the 20 unscored items. 29 adapted national items and 126 new items. Advanced Practice Esthetician is a separate license and is not covered. Dashboard: four training sets (30, 45, 49 and 31 questions), three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnEstSafety",
+            "mnEstClient",
+            "mnEstSkin",
+            "mnEstFacials",
+            "mnEstHairRemoval",
+            "mnEstMakeup"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnEstGeneral",
+            "mnEstLicensing",
+            "mnEstPractice",
+            "mnEstEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnEstpSafety",
+            "mnEstpAnalysis",
+            "mnEstpFacial",
+            "mnEstpMakeup",
+            "mnEstpHairRemoval"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 11721500,
+      "examLabel": "Alabama Esthetician Theory",
+      "fullName": "Alabama esthetician theory exam",
+      "total": 75,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 14,
+        "psiSkin": 13,
+        "psiMakeup": 2,
+        "psiLash": 5,
+        "psiRemove": 11
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Alabama Esthetician Test Taker Guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, consultations, skin care, makeup, lashes, brows and hair removal",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Skin Analysis",
+        "3": "Skin Care & Makeup",
+        "4": "Lashes, Brows & Hair Removal"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin",
+          "psiMakeup"
+        ],
+        "4": [
+          "psiLash",
+          "psiRemove"
+        ]
+      },
+      "heroLead": "Study by topic or take a 75-question practice exam. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 75 questions",
+      "note": "Alabama Esthetician, PSI National Esthetician Theory, Alabama Esthetician Test Taker Guide V1.1 effective 6/18/26, 75 scored plus 10 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 75 rounded as on the California form: 30, 14, 13, 2, 5, 11) and omits unscored items and the practical test. 27 shared items and 48 separate items, 15 of them on Ala. Admin. Code 250-X-3-.02 or 250-X-7-.05. Dashboard: four training sets (30, 14, 15 and 16 questions), three short tests and the full exam, eight steps."
     }
   ],
   "barber": [
@@ -7525,6 +8568,498 @@
       "heroLead": "Practice all 100 questions on the full Florida barber exam. The restricted barber exam has a different outline.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Florida Barber, August 2024. 55 adapted national items and 45 new items. Written practice only."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 12302850,
+      "examLabel": "Pennsylvania Barber Theory Exam",
+      "fullName": "Pennsylvania barber theory exam",
+      "total": 110,
+      "general": 25,
+      "passPct": null,
+      "blueprint": {
+        "paBarLaw": 10,
+        "paBarSafety": 28,
+        "paBarHair": 8,
+        "paBarShave": 8,
+        "paBarCut": 28,
+        "paBarChemical": 22,
+        "paBarSkin": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Pennsylvania State Board of Barber Examiners exam materials and the May 2026 outline. Independent practice, unaffiliated with the board or Pearson VUE.",
+      "trainingCovers": "Pennsylvania law, safety, hair, cutting, shaving, chemical services and skin",
+      "setNames": {
+        "1": "Pennsylvania Law & Skin Care",
+        "2": "Safety & Sanitation",
+        "3": "Cutting, Styling & Shaving",
+        "4": "Hair & Chemical Services"
+      },
+      "setCategories": {
+        "1": [
+          "paBarLaw",
+          "paBarSkin"
+        ],
+        "2": [
+          "paBarSafety"
+        ],
+        "3": [
+          "paBarCut",
+          "paBarShave"
+        ],
+        "4": [
+          "paBarHair",
+          "paBarChemical"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 general questions and 10 Pennsylvania law questions. The real exam allows 2 hours 15 minutes and also includes unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Pennsylvania Barber, Pearson VUE handbook and outline, May 2026. 25 adapted national items and 85 new items. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a scaled score of 75.",
+      "categoryLabels": {
+        "paBarLaw": "Pennsylvania Law",
+        "paBarSafety": "Rules, Regulations and Safety",
+        "paBarHair": "Hair and Scalp Structure and Care",
+        "paBarShave": "Shaving and Beard Design",
+        "paBarCut": "Hair Cutting and Styling",
+        "paBarChemical": "Chemical Services",
+        "paBarSkin": "Skin Care"
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 17446850,
+      "examLabel": "Ohio Barber Theory Exam",
+      "fullName": "Ohio Barber Theory exam",
+      "total": 100,
+      "general": 20,
+      "passPct": null,
+      "blueprint": {
+        "ohBarSafety": 25,
+        "ohBarAnatomy": 10,
+        "ohBarHair": 30,
+        "ohBarChem": 5,
+        "ohBarTools": 15,
+        "ohBarSkin": 5,
+        "ohBarLaw": 10
+      },
+      "vendor": "Ohio State Cosmetology and Barber Board",
+      "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Barber Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4709 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
+      "passLine": "Practice shows raw scores. The board's packet publishes no numeric pass mark.",
+      "trainingCovers": "infection control and safety, haircutting, shaving and chemical services, tools and chemistry, anatomy, skin care and Ohio rules",
+      "setNames": {
+        "1": "Infection Control & Safety",
+        "2": "Hair Care Services",
+        "3": "Tools, Equipment & Chemistry",
+        "4": "Anatomy, Skin Care & Ohio Rules"
+      },
+      "setCategories": {
+        "1": [
+          "ohBarSafety"
+        ],
+        "2": [
+          "ohBarHair"
+        ],
+        "3": [
+          "ohBarTools",
+          "ohBarChem"
+        ],
+        "4": [
+          "ohBarAnatomy",
+          "ohBarSkin",
+          "ohBarLaw"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Ohio Barber Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, seven subject areas, no vendor. 20 reused national items, all reworded, and 80 new items; 27 rest on ORC Chapter 4709 or OAC 4713. Written practice only. Raw scores because no numeric pass mark is published. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "ohBarSafety": "Infection Control & Safety",
+        "ohBarAnatomy": "Anatomy & Physiology",
+        "ohBarHair": "Hair Care Services",
+        "ohBarChem": "Product Knowledge & Chemistry",
+        "ohBarTools": "Implements, Tools & Equipment",
+        "ohBarSkin": "Skin Care Services",
+        "ohBarLaw": "Rules and Regulations"
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 18719600,
+      "examLabel": "Michigan Barber Theory",
+      "fullName": "Michigan barber theory exam",
+      "total": 85,
+      "general": 47,
+      "passPct": 65,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Michigan Barber Test Taker Guide effective May 20, 2026. Independent practice, unaffiliated with PSI or the Michigan Board of Barber Examiners.",
+      "passLine": "The passing score on the real theory exam is 56 of 85 points.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Shaving",
+        "3": "Client analysis and skin care",
+        "4": "Cutting, styling and chemical services"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiShave"
+        ],
+        "3": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "4": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real theory exam allows 120 minutes, adds 10 unscored questions and needs 56 of 85 points to pass.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Michigan Barber, PSI Test Taker Guide V1.0, effective May 20, 2026, 85 scored plus 10 unscored in 120 minutes, 56 of 85 points to pass (passPct 65 = ceil(0.65 x 85) = 56). 47 shared items and 38 items written for this form. Theory only: the practical exam is separate."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 18460150,
+      "examLabel": "Virginia Barber Written Exam",
+      "fullName": "Virginia Barber written exam",
+      "total": 60,
+      "general": 7,
+      "passPct": null,
+      "blueprint": {
+        "vaBarLaw": 10,
+        "vaBarScience": 20,
+        "vaBarTools": 5,
+        "vaBarHair": 15,
+        "vaBarFacial": 10
+      },
+      "categoryLabels": {
+        "vaBarLaw": "State Law",
+        "vaBarScience": "Scientific Concepts",
+        "vaBarTools": "Implements and Equipment",
+        "vaBarHair": "Hair Care Services",
+        "vaBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology regulations (18VAC41-20) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 75.",
+      "trainingCovers": "Virginia law, scientific concepts, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "Virginia State Law",
+        "2": "Scientific Concepts",
+        "3": "Hair Care and Tools",
+        "4": "Facial Hair and Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "vaBarLaw"
+        ],
+        "2": [
+          "vaBarScience"
+        ],
+        "3": [
+          "vaBarTools",
+          "vaBarHair"
+        ],
+        "4": [
+          "vaBarFacial"
+        ]
+      },
+      "heroLead": "60 scored questions cover 50 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Virginia Barber, Prov Candidate Information Bulletin VA CIB 2026.12.21, section 5.2, 60 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts. 7 adapted national items and 53 new items. Eight dashboard steps: four training sets, three short tests and the full form. Written practice only."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 12718400,
+      "examLabel": "Colorado Barber Theory",
+      "fullName": "Colorado barber theory exam",
+      "total": 85,
+      "general": 20,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Barber outline and the rules of the Colorado Office of Barber and Cosmetology Licensure. Independent practice, unaffiliated with PSI or the Office.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Client analysis and skin care",
+        "3": "Cutting, styling, color and texture",
+        "4": "Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "3": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiShave"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Colorado Barber Test Taker Guide, PSI, v1.6 effective 6/23/26, 85 scored plus 10 unscored in 120 minutes, 70% to pass. Practice matches the scored topic counts and omits unscored items. 20 adapted national items and 65 new items. The practical exam is separate and comes first."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 12076750,
+      "examLabel": "Maryland Barber Theory Exam",
+      "fullName": "Maryland Barber Theory exam",
+      "total": 100,
+      "general": 10,
+      "passPct": 70,
+      "blueprint": {
+        "mdBarSafety": 25,
+        "mdBarConsult": 3,
+        "mdBarAnatomy": 10,
+        "mdBarShampoo": 7,
+        "mdBarStyle": 5,
+        "mdBarCut": 15,
+        "mdBarChemical": 15,
+        "mdBarShave": 10,
+        "mdBarLaw": 10
+      },
+      "categoryLabels": {
+        "mdBarSafety": "Safety, Sanitation and Disinfection",
+        "mdBarConsult": "Client Consultation and Professional Conduct",
+        "mdBarAnatomy": "Hair, Scalp and Skin Anatomy",
+        "mdBarShampoo": "Shampooing, Conditioning and Scalp Care",
+        "mdBarStyle": "Hairstyling",
+        "mdBarCut": "Haircutting",
+        "mdBarChemical": "Chemical Services",
+        "mdBarShave": "Shaving",
+        "mdBarLaw": "Maryland Laws and Regulations"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Candidate Information Bulletin for the Maryland Board of Barbers (updated July 29, 2026), Business Occupations and Professions Article Title 4 and COMAR 09.16. Independent practice, unaffiliated with the Board or PSI.",
+      "trainingCovers": "safety and sanitation, Maryland law, anatomy, haircutting, styling, chemical services and shaving",
+      "setNames": {
+        "1": "Safety & Sanitation",
+        "2": "Maryland Law, Consultation & Anatomy",
+        "3": "Cutting, Styling & Shampooing",
+        "4": "Chemical Services & Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "mdBarSafety"
+        ],
+        "2": [
+          "mdBarLaw",
+          "mdBarConsult",
+          "mdBarAnatomy"
+        ],
+        "3": [
+          "mdBarCut",
+          "mdBarStyle",
+          "mdBarShampoo"
+        ],
+        "4": [
+          "mdBarChemical",
+          "mdBarShave"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam weighted like the official outline. The real exam allows 120 minutes and includes 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Maryland Barber Theory, PSI Candidate Information Bulletin updated 7/29/26: 120 minutes, 70 percent, 10 unscored items. The bulletin leaves out the scored count, so 100 is our practice length, chosen to match the outline percentages, never an official count. 10 adapted national items and 90 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 10306450,
+      "examLabel": "North Carolina Apprentice Barber Written Exam",
+      "fullName": "North Carolina apprentice barber written exam",
+      "total": 110,
+      "general": 7,
+      "passPct": 70,
+      "blueprint": {
+        "ncBarLaw": 10,
+        "ncBarScience": 35,
+        "ncBarTools": 10,
+        "ncBarHair": 40,
+        "ncBarFacial": 15
+      },
+      "categoryLabels": {
+        "ncBarLaw": "NC Rules and Regulations",
+        "ncBarScience": "Scientific Concepts",
+        "ncBarTools": "Implements and Equipment",
+        "ncBarHair": "Hair Care Services",
+        "ncBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "North Carolina Board of Barber and Electrolysis Examiners",
+      "sourceLine": "Based on the North Carolina Board of Barber and Electrolysis Examiners exam instructions and the NIC Barber Styling theory outline. Independent practice, unaffiliated with the board or NIC.",
+      "trainingCovers": "North Carolina rules, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "North Carolina Rules & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "ncBarLaw",
+          "ncBarTools"
+        ],
+        "2": [
+          "ncBarScience"
+        ],
+        "3": [
+          "ncBarHair"
+        ],
+        "4": [
+          "ncBarFacial"
+        ]
+      },
+      "heroLead": "110 scored questions cover 10 on North Carolina rules and 100 on barbering. The real exam allows 90 minutes and also includes 10 unweighted questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "North Carolina apprentice barber, board exam sheet and NIC bulletin revised March 2020. 7 adapted national items and 103 new items. Written practice only. 10 unweighted NIC items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "passLine": "The real exam requires at least 70 on each of its two parts. Practice shows one overall score."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 10305250,
+      "examLabel": "Indiana Barber Written Exam",
+      "fullName": "Indiana Barber written exam",
+      "total": 110,
+      "general": 22,
+      "passPct": 75,
+      "blueprint": {
+        "inBarLaw": 10,
+        "inBarSafety": 30,
+        "inBarHair": 10,
+        "inBarShave": 15,
+        "inBarCut": 25,
+        "inBarChemical": 10,
+        "inBarSkin": 10
+      },
+      "categoryLabels": {
+        "inBarLaw": "Indiana License Law",
+        "inBarSafety": "Rules, Regulations and Safety",
+        "inBarHair": "Hair and Scalp Care",
+        "inBarShave": "Shaving and Beard Design",
+        "inBarCut": "Haircutting and Hairstyling",
+        "inBarChemical": "Chemical Services",
+        "inBarSkin": "Skin Care"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the barber sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, hair and scalp care, shaving, cutting and styling, chemical services and skin care",
+      "setNames": {
+        "1": "Indiana Law & Shaving",
+        "2": "Safety & Sanitation",
+        "3": "Cutting & Styling",
+        "4": "Hair, Chemical Services & Skin"
+      },
+      "setCategories": {
+        "1": [
+          "inBarLaw",
+          "inBarShave"
+        ],
+        "2": [
+          "inBarSafety"
+        ],
+        "3": [
+          "inBarCut"
+        ],
+        "4": [
+          "inBarHair",
+          "inBarChemical",
+          "inBarSkin"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 10377900,
+      "examLabel": "New Jersey Barber Theory Exam",
+      "fullName": "New Jersey barber theory exam",
+      "total": 105,
+      "general": 19,
+      "passPct": 75,
+      "blueprint": {
+        "njBarLaw": 5,
+        "njBarScience": 35,
+        "njBarTools": 10,
+        "njBarHair": 40,
+        "njBarFacial": 15
+      },
+      "categoryLabels": {
+        "njBarLaw": "New Jersey State Law",
+        "njBarScience": "Scientific Concepts",
+        "njBarTools": "Implements and Equipment",
+        "njBarHair": "Hair Care Services",
+        "njBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey Barber Theory Examination bulletin (effective December 1, 2026), New Jersey law and the rules of the State Board of Cosmetology and Hairstyling. Independent practice, unaffiliated with the board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "New Jersey Law & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "njBarLaw",
+          "njBarTools"
+        ],
+        "2": [
+          "njBarScience"
+        ],
+        "3": [
+          "njBarHair"
+        ],
+        "4": [
+          "njBarFacial"
+        ]
+      },
+      "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 105 questions",
+      "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "nailtech": [
@@ -7652,6 +9187,459 @@
       "sourceLine": "Based on the Pennsylvania State Board of Cosmetology exam materials and the November 2026 Pearson VUE outline. Independent practice.",
       "heroLead": "Practice 50 general questions and 10 on Pennsylvania law. The real exam also has 15 unscored questions.",
       "note": "The 50 general practice items cover safety (17), analysis (9), services (16) and enhancements (8). The remaining 10 cover Pennsylvania rules."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 16465450,
+      "examLabel": "Maryland Nail Technician Theory",
+      "fullName": "Maryland nail technician theory exam",
+      "total": 60,
+      "general": 18,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Maryland Nail Technician Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real theory test allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Maryland Nail Technician, PSI Test Taker Guide v1.1 effective July 8, 2026: 60 scored plus 5 unscored in 90 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 18 shared items and 42 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 11013100,
+      "examLabel": "Michigan Manicurist Theory",
+      "fullName": "Michigan manicurist theory exam",
+      "total": 60,
+      "general": 15,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Michigan Manicurist outline effective May 20, 2026 and the Michigan Cosmetology General Rules. Independent practice, unaffiliated with PSI or the Michigan Board of Cosmetology.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Michigan Manicurist, PSI Test Taker Guide, MANICURIST v1.2 effective 5/20/26, 60 scored plus 5 unscored in 90 minutes, pass 45 of 60. Practice matches the scored topic weights (50, 18, 10 and 22 percent as 30, 11, 6 and 13 items) and omits unscored items and the practical test. 15 shared items and 45 items written for this form, 24 of them from the Michigan Cosmetology General Rules (R 338.2101 to R 338.2195) and MCL 339.1201. Dashboard: 4 training sets plus 3 short tests and the full exam, 8 steps."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 14065500,
+      "examLabel": "Colorado Nail Technician Theory",
+      "fullName": "Colorado nail technician theory exam",
+      "total": 60,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Colorado Nail Technician Test Taker Guide and the Colorado Office of Barber and Cosmetology Licensure rules. Independent practice, unaffiliated with PSI or the Office.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Colorado Nail Technician, PSI National Nail Technician Theory, Colorado Nail Technician Test Taker Guide v1.6 effective 6/23/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Colorado law section. Practice matches the scored topic counts and omits unscored items. 27 shared items and 33 items written for this form, 22 of them on 4 CCR 731-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 13270150,
+      "examLabel": "Ohio Manicure Theory Exam",
+      "fullName": "Ohio Manicure Theory exam",
+      "total": 100,
+      "general": 44,
+      "passPct": null,
+      "blueprint": {
+        "ohNailInfection": 35,
+        "ohNailAnatomy": 20,
+        "ohNailChemistry": 10,
+        "ohNailTools": 5,
+        "ohNailServices": 30
+      },
+      "categoryLabels": {
+        "ohNailInfection": "Infection Control",
+        "ohNailAnatomy": "Anatomy and Physiology",
+        "ohNailChemistry": "Product Knowledge and Chemistry",
+        "ohNailTools": "Implements, Tools and Equipment",
+        "ohNailServices": "Nail Care and Services"
+      },
+      "vendor": "Ohio State Cosmetology and Barber Board",
+      "sourceLine": "Based on the Ohio State Cosmetology and Barber Board Manicure Theory Testing Information Packet (9/2025 revision), Ohio Revised Code Chapter 4713 and Ohio Administrative Code 4713. Independent practice, unaffiliated with the board.",
+      "passLine": "Practice shows raw scores. The board's packet publishes no numeric pass mark.",
+      "trainingCovers": "infection control and Ohio rules, anatomy, chemistry, tools and nail services",
+      "setNames": {
+        "1": "Infection Control",
+        "2": "Anatomy & Physiology",
+        "3": "Chemistry, Tools & Equipment",
+        "4": "Nail Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ohNailInfection"
+        ],
+        "2": [
+          "ohNailAnatomy"
+        ],
+        "3": [
+          "ohNailChemistry",
+          "ohNailTools"
+        ],
+        "4": [
+          "ohNailServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 multiple choice questions in 90 minutes.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Ohio Manicure Theory, board Testing Information Packet, 9/2025 revision: 100 questions in 90 minutes, five subject areas, no vendor (the board gives its own exam under ORC 4713.24). 44 reused national items (all with rewritten options, most reworded) and 56 new items, 22 of them from ORC Chapter 4713 and OAC 4713. Written practice only; the Manicuring Practical is not modelled. Raw scores because no numeric pass mark is published. Categories are ohNail* so they do not collide with the cosmetology Ohio row; categoryLabels in this row carry their names. Dashboard: four training sets (35, 20, 15 and 30 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 16554650,
+      "examLabel": "Virginia Nail Technician Written Exam",
+      "fullName": "Virginia Nail Technician written exam",
+      "total": 110,
+      "general": 38,
+      "passPct": null,
+      "blueprint": {
+        "vaNailLaw": 10,
+        "vaNailInfection": 15,
+        "vaNailAnatomy": 15,
+        "vaNailChemistry": 10,
+        "vaNailClientCare": 9,
+        "vaNailTools": 13,
+        "vaNailManiPedi": 18,
+        "vaNailEnhance": 20
+      },
+      "categoryLabels": {
+        "vaNailLaw": "Virginia State Law",
+        "vaNailInfection": "Infection Control and Safety",
+        "vaNailAnatomy": "Anatomy and Physiology",
+        "vaNailChemistry": "Chemistry of Nail Products",
+        "vaNailClientCare": "Pre-Service and Post-Service",
+        "vaNailTools": "Nail Service Tools",
+        "vaNailManiPedi": "Manicure and Pedicure Services",
+        "vaNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Virginia Board for Barbers and Cosmetology regulations (18VAC41-20) and the Prov Candidate Information Bulletin revised December 21, 2026. Independent practice, unaffiliated with the Board, NIC or Prov.",
+      "trainingCovers": "Virginia law, scientific concepts, tools, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Virginia State Law",
+        "2": "Scientific Concepts",
+        "3": "Client Care, Tools & Manicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "vaNailLaw"
+        ],
+        "2": [
+          "vaNailInfection",
+          "vaNailAnatomy",
+          "vaNailChemistry"
+        ],
+        "3": [
+          "vaNailClientCare",
+          "vaNailTools",
+          "vaNailManiPedi"
+        ],
+        "4": [
+          "vaNailEnhance"
+        ]
+      },
+      "heroLead": "110 scored questions cover 100 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Virginia Nail Technician written exam, Prov Candidate Information Bulletin VA CIB 2026.12.21 (effective October 31, 2026, revised December 21, 2026): 120 questions, 10 unscored pilot items, 90 minutes, passing score 75. Practice matches the 110 scored topic counts (Scientific Concepts 40, Nail Technology Procedures 60, State Law 10), split by the NIC nail technology outline. 38 adapted national items and 72 items written for this form. Written practice only.",
+      "passLine": "Practice shows raw scores. The real exam requires a passing score of 75."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "idBase": 16963000,
+      "examLabel": "New Jersey Manicurist Theory Exam",
+      "fullName": "New Jersey Manicurist theory exam",
+      "total": 110,
+      "general": 29,
+      "passPct": 75,
+      "blueprint": {
+        "njNailLaw": 5,
+        "njNailHair": 5,
+        "njNailInfection": 16,
+        "njNailAnatomy": 14,
+        "njNailChemistry": 10,
+        "njNailClientCare": 11,
+        "njNailTools": 12,
+        "njNailManiPedi": 18,
+        "njNailEnhance": 19
+      },
+      "categoryLabels": {
+        "njNailLaw": "New Jersey State Law",
+        "njNailHair": "Hair Removal",
+        "njNailInfection": "Infection Control and Safety",
+        "njNailAnatomy": "Anatomy and Physiology",
+        "njNailChemistry": "Chemistry of Nail Products",
+        "njNailClientCare": "Pre-Service and Post-Service",
+        "njNailTools": "Nail Service Tools",
+        "njNailManiPedi": "Manicure and Pedicure Services",
+        "njNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "Prometric",
+      "sourceLine": "Based on the New Jersey State Board of Cosmetology and Hairstyling rules (N.J.A.C. 13:28) and the New Jersey Manicurist Theory Examination bulletin effective December 1, 2026. Independent practice, unaffiliated with the Board, NIC or Prometric.",
+      "trainingCovers": "New Jersey law, hair removal, scientific concepts, tools, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "New Jersey Law & Hair Removal",
+        "2": "Scientific Concepts",
+        "3": "Client Care, Tools & Manicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "njNailLaw",
+          "njNailHair"
+        ],
+        "2": [
+          "njNailInfection",
+          "njNailAnatomy",
+          "njNailChemistry"
+        ],
+        "3": [
+          "njNailClientCare",
+          "njNailTools",
+          "njNailManiPedi"
+        ],
+        "4": [
+          "njNailEnhance"
+        ]
+      },
+      "heroLead": "110 scored questions cover scientific concepts, nail procedures, hair removal and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 17919000,
+      "examLabel": "Kentucky Nail Technician Theory",
+      "fullName": "Kentucky nail technician theory exam",
+      "total": 60,
+      "general": 8,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Nail Technician Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Kentucky Nail Technician, PSI National Manicurist (Nail Technician) theory test, Kentucky Nail Technician Test Taker Guide V1.3 effective 9/8/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items and the practical test. 8 shared items and 52 items written for this form, with 21 items citing 201 KAR 12:100 or KRS 317A.020. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 17655950,
+      "examLabel": "Minnesota Nail Technician Exam",
+      "fullName": "Minnesota Nail Technician written exams",
+      "total": 135,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "mnNailSafety": 21,
+        "mnNailClient": 3,
+        "mnNailStructure": 9,
+        "mnNailCare": 15,
+        "mnNailArtificial": 12,
+        "mnNailGeneral": 4,
+        "mnNailLicensing": 8,
+        "mnNailPractice": 14,
+        "mnNailEnforcement": 4,
+        "mnpNailSafety": 13,
+        "mnpNailAnalysis": 7,
+        "mnpNailCare": 13,
+        "mnpNailEnhance": 12
+      },
+      "categoryLabels": {
+        "mnNailSafety": "Safety and Infection Control",
+        "mnNailClient": "Client Consultation",
+        "mnNailStructure": "Nail, Hand and Foot Anatomy",
+        "mnNailCare": "Manicures and Pedicures",
+        "mnNailArtificial": "Artificial Nails",
+        "mnNailGeneral": "Minnesota Board and Scope",
+        "mnNailLicensing": "Minnesota Licensing",
+        "mnNailPractice": "Minnesota Salon Practice",
+        "mnNailEnforcement": "Minnesota Enforcement",
+        "mnpNailSafety": "Practical: Safety",
+        "mnpNailAnalysis": "Practical: Nail Analysis",
+        "mnpNailCare": "Practical: Manicure and Pedicure",
+        "mnpNailEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on Minnesota Statutes chapter 155A, Minnesota Rules chapter 2105 and the PSI Minnesota cosmetology bulletin effective December 15, 2026. Independent practice, unaffiliated with the Minnesota Board of Cosmetology or PSI.",
+      "trainingCovers": "safety and infection control, Minnesota law, nail analysis, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Infection Control",
+        "3": "Nail Analysis, Manicures & Pedicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "mnNailGeneral",
+          "mnNailLicensing",
+          "mnNailPractice",
+          "mnNailEnforcement"
+        ],
+        "2": [
+          "mnNailSafety",
+          "mnpNailSafety"
+        ],
+        "3": [
+          "mnNailClient",
+          "mnNailStructure",
+          "mnNailCare",
+          "mnpNailAnalysis",
+          "mnpNailCare"
+        ],
+        "4": [
+          "mnNailArtificial",
+          "mnpNailEnhance"
+        ]
+      },
+      "heroLead": "135 scored questions cover all three Minnesota written exams: General Theory, State and Written Practical. The real combo exam allows 4 hours and adds 20 unscored questions.",
+      "testsHeading": "Full practice exam with 135 questions",
+      "note": "PSI Minnesota cosmetology bulletin effective December 15, 2026: nail technician combo exam, 135 scored and 20 unscored questions, 4 hours, 75 percent on each part. Parts: General Theory 60 scored (90 minutes), State 30 scored (60 minutes), Written Practical 45 scored (90 minutes). Practice follows the official topic percentages, rounded to whole questions. 6 adapted national items and 129 items written for this form. Dashboard: four training sets, three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnNailSafety",
+            "mnNailClient",
+            "mnNailStructure",
+            "mnNailCare",
+            "mnNailArtificial"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnNailGeneral",
+            "mnNailLicensing",
+            "mnNailPractice",
+            "mnNailEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnpNailSafety",
+            "mnpNailAnalysis",
+            "mnpNailCare",
+            "mnpNailEnhance"
+          ]
+        }
+      ],
+      "passLine": "Each of the three exams requires 75%."
     }
   ]
 }

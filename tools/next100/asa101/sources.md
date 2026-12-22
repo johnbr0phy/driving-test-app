@@ -158,7 +158,9 @@ labels in square brackets.
 
 Rechecked the following items against the primary sources listed below.
 
-https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide
+https://www.ksss.se/globalassets/images/ksss-j70/ns-tuning-guide-j70-2019.pdf
+
+https://archive.j105.org/fleet17/TuningGuides/UK-J105-Trim%20Guide.pdf
 
 - MIT, Sailing booklet, Spring 2007, read 2026-12-21. https://ocw.mit.edu/courses/pe-810-sailing-spring-2007/f7fdc138336e2a0437c598c7f789d6d8_booklet.pdf
   ASA101-PRT-002, ASA101-PTS-003, ASA101-PTS-004
@@ -169,7 +171,10 @@ https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide
 - USCG, A Boater’s Guide to the Federal Requirements for Recreational Boats, 2023, read 2026-12-21. https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf
   ASA101-SAF-005
 
-- North Sails, J/105 Tuning Guide, read 2026-12-21. https://www.northsails.com/en-us/blogs/north-sails-blog/j105-tuning-guide
+- North Sails, J/70 Tuning Guide, Rev. T03 (PDF dated 26 September 2019), read 2026-12-22. https://www.ksss.se/globalassets/images/ksss-j70/ns-tuning-guide-j70-2019.pdf
+  ASA101-SAI-020
+
+- UK Sailmakers, J/105 trim guide, read 2026-12-22. https://archive.j105.org/fleet17/TuningGuides/UK-J105-Trim%20Guide.pdf
   ASA101-SAI-020
 
 - US Coast Guard Auxiliary, Sailing course, read 2026-12-21. https://edept.cgaux.org/pdf/Chapter_4%20_Rigging_and_Boat_Handling.pdf

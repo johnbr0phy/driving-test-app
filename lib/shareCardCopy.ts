@@ -1,5 +1,12 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
   praxis5205: { description: "Practice the five selected-response areas of Praxis Teaching Reading: Elementary (5205) with classroom examples and explanations." },
+  soap: { title: "SOA Exam P Probability Practice Test", description: "Practice with 120 original problems on probability, random variables and insurance payments. Each answer comes with an explanation." },
+  onmortgage: { description: "200 original questions for Ontario's Mortgage Agent Level 1 course exam: products, FSRA rules, disclosure, qualifying, fraud and ethics." },
+  uscgoiler: { description: "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules." },
+  uscgab: { description: "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules." },
+  faacfii: { description: "Practice for the FAA Flight Instructor Instrument knowledge test: instructor rules, IFR regulations, instruments, navigation, holding, approaches and weather." },
+  dp700: { description: "Original DP-700 practice questions on Fabric workspaces, deployment pipelines, OneLake security, pipelines, shortcuts, mirroring, eventstreams, KQL, monitoring and performance tuning, weighted like the three skill areas." },
+  faaatp: { description: "Practice for the FAA Airline Transport Pilot knowledge test: Part 121 and 117 rules, weather, high-altitude aerodynamics and air carrier operations." },
   awsscs: { description: "Practice AWS security decisions across six SCS-C03 domains. Investigate missing CloudTrail events, choose controls for a VPC, evaluate IAM access and verify S3 retention." },
   jpjdla: { title: "JDLA G practice in Japanese", description: "Study AI and deep learning in Japanese with 200 original questions and explanations." },
   nold: { title: "Øv til løyveeksamen for drosje", description: "200 spørsmål på bokmål om drosjeløyve, ansatte, priser og økonomi. Se forklaringen etter hvert svar." },

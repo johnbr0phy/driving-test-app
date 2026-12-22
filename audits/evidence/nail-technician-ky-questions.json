@@ -1,0 +1,1985 @@
+{
+  "bank": "data/nail-technician-ky-questions.json",
+  "sources": "tools/nailtech/states/nailtech-ky/sources.md",
+  "items": {
+    "NAILKY-KYSAFE-001": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The bleach must be 5.25 percent sodium hypochlorite or higher and used as labeled.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(4)(b)1",
+          "quote": "An EPA-registered Sodium Hypochlorite 5.25 percent or higher (household chlorine bleach) product used in accordance with the instructions for disinfection and dilution on the label"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5b746a6b30c3f674aef5a9eae8862b8861a84c45466033dd24b300f5ea78ff19",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Definition of disinfectant, Section 1(4)(b)1, sets sodium hypochlorite at '5.25 percent or higher', so 5.25 is the floor. 3.5 and 1.5 fall below it, and 8.25 is accepted but is not the lowest. The label condition in the explanation is in the same clause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-002": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The bleach must be unexpired and made less than six months before use.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(4)(b)2",
+          "quote": "Is not expired; and b. Has a manufacture date of less than six (6) months prior to use"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "35aff7355219478b8c419224eae63154e86a2e452fe8d1bdb7655f4b2e53a943",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 1(4)(b)2 joins two tests with 'and': not expired, and a manufacture date of less than six months prior to use. The stem grants the first, leaving six months. 30 days is stricter than the rule and 12 months and 2 years are looser.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-003": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Disinfectant is made fresh daily and whenever diluted or soiled.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 5(1)",
+          "quote": "Disinfectants shall be prepared fresh daily and any time the solution becomes diluted or soiled."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c6702394f60f2bde43508884cb30b97698ddc80864a3737f2542e7720c175a2",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 5(1) says disinfectants are prepared fresh daily and also whenever diluted or soiled. The stem rules out dilution and soiling, so only the daily duty applies. Per-client, 3-day and weekly changes are nowhere in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-004": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "No contact time means the product is not an EPA registered disinfectant.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 5(2)",
+          "quote": "If no contact time is indicated for disinfecting, the product is not an EPA registered disinfectant and shall not be used as one."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8d54ba77e7cfb9493ef4f80767088d5e844a83262d7afc62c2cdffcbf345a19",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 5(2) treats a missing disinfecting contact time as meaning the product is not an EPA registered disinfectant and may not be used as one. No default time, instant action or dry-on-surface rule appears, so the other three fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-005": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The storage label is \"disinfected\" or \"ready to use\".",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 3(7)",
+          "quote": "Disinfected implements shall be stored in a clean, covered container, drawer, or bag labeled as \"disinfected\" or \"ready to use\"."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5a3adec08f76deb69d48bfa7ec7c03b39cd5ad2d8212555712cdded5bee253c",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "First sentence of Section 3(7) gives exactly two storage labels, 'disinfected' or 'ready to use'. The stem uses up the first. Sanitized, clean and sterile are not accepted label words there, and a drawer is one of the listed places.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-006": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Items waiting for disinfection are covered and labeled \"dirty\".",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 3(7)",
+          "quote": "Dirty items shall be kept covered and labeled \"dirty\" until they are properly disinfected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f39bc002dd3bda02a6a86da75f8602d3e9de0a9dcd73b511b6069dd92dca455c",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Second sentence of Section 3(7) has dirty items kept covered and labeled \"dirty\" until disinfected. The word is in quotation marks in the rule, so used, contaminated and not disinfected do not meet it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-007": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "After the contact time the implements are removed, rinsed and dried.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 3(6)",
+          "quote": "When the full contact time has been met, implements shall be removed, rinsed, and dried with a single use paper towel or air dried."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6858c5a17967cdd0a78566fefffc3687b1e32fc88d2495e63cae2cb60204a435",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 3(6) starts when the full contact time has been met: remove, rinse, then dry by single use paper towel or air. Air drying is allowed only after the rinse, so C fails; wet pouching and leaving tools in the solution contradict the step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-008": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Cleaning does not make multi-use items safe for use.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(1)(b)",
+          "quote": "\"Clean\" does not mean making multi-use items safe for use."
+        },
+        {
+          "claim": "Cleaning removes residue and oils and reduces and slows pathogens.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(1)(a)",
+          "quote": "removing debris, product residues, organic matter, and oils that may interfere with disinfection chemicals; and 3. Reducing the number and slowing the growth of pathogens on both porous and non-porous surfaces"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f89cebcda1ec7f62783a7d28693889ef33b54248e1c437c6f1be06b712f885f",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 1(1)(b) says 'clean' does not mean making multi-use items safe for use. The other three options are all listed in 1(1)(a) as things cleaning does: removing oils and residues, reducing the number and slowing the growth of pathogens.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-009": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The spore test is every thirty days through an independent laboratory.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 22(1)",
+          "quote": "Autoclaves used to sterilize shall be spore tested through an independent laboratory every thirty (30) days to ensure functionality."
+        },
+        {
+          "claim": "Results are kept onsite for twelve months.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 22(2)",
+          "quote": "Laboratory results shall be kept onsite for twelve (12) months."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "282d217eed9e9ff18a21225b88d56629992c0ed354919e1dedca5fa81c4642c4",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 22(1) sets independent laboratory spore tests every thirty days for autoclaves used to sterilize. Twelve months in 22(2) is how long results are kept, not the interval. 7 and 90 days are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-010": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The hamper for soiled towels is closed and side vented.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 15(3)",
+          "quote": "a closed, side vented hamper or receptacle shall be provided for all soiled towels and linens"
+        },
+        {
+          "claim": "Trash containers have solid sides and a liner.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 14(1)",
+          "quote": "All trash containers shall have solid sides and a liner shall be used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0073cb5fd5180ab6b5744d934ca7871b82662b9d7b5a01deb99342926b302d45",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 15(3) requires a closed, side vented hamper for soiled towels and linens. Solid sides and a liner come from Section 14(1) on trash containers, and no biohazard label is asked for in the laundering section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-011": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Styptics are liquid or powder only.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 17(6)",
+          "quote": "Styptics to arrest bleeding shall be used only in liquid or powder form and shall be applied using new gauze, or cotton."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "071a7192780917fa362f560b69208ea36ec668aa86dfeb41647ecc295c67e1c4",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 17(6) limits styptics to liquid or powder form, applied with new gauze or cotton. Powder is the only one of those offered; gel, stick and pencil fall outside 'only'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-012": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Blood is cleaned with gloves on. The cut is treated after they come off.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 17(4)",
+          "quote": "If the injury is on licensee, the licensee shall put on gloves and any blood on the workstation or client shall be cleaned. The licensee shall then remove gloves, wash the area, and apply antibiotic cream and a bandage to the area."
+        },
+        {
+          "claim": "Disposable items are thrown away when the service is complete.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 17(5)",
+          "quote": "When service is complete, all disposable items shall be immediately thrown away"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7923d19b55b7eb7001deb3590e50de6f2009e64b7b99181378db0e2725556e31",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 17(4) orders it: gloves on, blood on workstation or client cleaned, then gloves removed, area washed, cream and bandage. B and D therefore come after removal, and 17(5) puts disposal at the end of the service.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-013": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Acetone soak, scrub, then disinfectant soak.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 7(5)",
+          "quote": "Drill bits shall be soaked in acetone to remove product, scrubbed, and soaked in disinfectant for full contact time after each use."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1dee12a1bfddac86e77c0324c3ae412dc8050d333f778fd2f5f15988e21abe0b",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 7(5) lists acetone to remove product, then scrubbing, then the disinfectant soak. Disinfectant is the last soak, not the first, and alcohol and soapy water are not in the drill bit step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-014": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The bowl is filled with clean water before disinfectant is added.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 7(1)",
+          "quote": "Removing all removable parts; (b) Emptying bowl and scrub with detergent and scrub brush; (c) Rinsing bowl and filling with clean water; (d) Adding appropriate disinfectant in a proper concentration for the size of bowl"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "45c196b70c6ed44f23bc7a1513c82b1929f7403abc80dfd7b71d4b33b37b0237",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 7(1)(c) is rinse and fill with clean water, directly before (d) adding disinfectant. Drying the bowl contradicts (c), parts are only removed in (a) with no refitting step, and circulation in (e) is of disinfectant, not detergent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-015": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Pumice stones are single use, and so are files unless metal or glass. Only wooden pushers are listed as single use.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 10(1)",
+          "quote": "This includes items such as nail files or emery boards made of any material except metal or glass, all cotton, buffing blocks, pumice stones, wooden cuticle pushers"
+        },
+        {
+          "claim": "Metal pushers and plastic or metal spatulas are cleaned and disinfected before each use.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 3(1)",
+          "quote": "All non-porous implements used on the public shall be cleaned and disinfected before each use, including items such as combs, brushes, shears, hair clips, hair rollers, pushers, nippers, and plastic or metal spatulas."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6785f8b280463bf5cfb46680e0cfdf1b7fbc22ce55a8d51b76e651d0679ee35",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 10(1) names pumice stones as single use and excepts metal or glass files. Section 3(1) puts pushers and plastic or metal spatulas among implements that are cleaned and disinfected; 10(1) discards only wooden pushers and wooden spatulas. So only the stone fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-016": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Cabinets may be locked or not in public spaces or bathrooms.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 4(2)",
+          "quote": "Stored in original containers in cabinets that may be locked or that are not in public spaces or bathrooms"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "358747823715e7d6ac35144f00a72eef3331b8325e8a82d9b1f319a4f2c4eadf",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 4(2) allows cabinets that may be locked or that are not in public spaces or bathrooms, so an unlocked cabinet is ruled out in exactly those two places. Laundry room, dispensary and break room are not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-017": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "MMA and IBMA are prohibited by name.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 21",
+          "quote": "Methyl Methacrylate acid (MMA); (2) Isobornyl Methacrylate (IBMA)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "acf201a1b26cc41e3b9c408d0e18e1c3e55d08af284f7d07379033e844b3fa41",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 21 items (1) and (2) name methyl methacrylate and isobornyl methacrylate. I read the full list of seven: hydroxyethyl, ethyl and butyl methacrylate are not named.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-018": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The label background is fluorescent orange or orange-red. Red bags or red containers may be used in place of the label.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition",
+          "locator": "1910.1030(g)(1)(i)(C) and (E)",
+          "quote": "(C) These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color. (D) Labels shall be affixed as close as feasible to the container by string, wire, adhesive, or other method that prevents their loss or unintentional removal. (E) Red bags or red containers may be substituted for labels."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1001cb074becb1ac54fc1eaabf57dea271c2e434cb12360ac88982032bb7e945",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "1910.1030(g)(1)(i)(C) requires labels to be fluorescent orange or orange-red, or predominantly so. Paragraph (E) lets red bags or containers replace the label, which is why red is wrong for the label itself. Yellow and pink are not in the paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILKY-KYSAFE-019": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Vaccination is made available within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition",
+          "locator": "1910.1030(f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        },
+        {
+          "claim": "It is at no cost to the employee.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition",
+          "locator": "1910.1030(f)(1)(ii)(A)",
+          "quote": "Made available at no cost to the employee;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ae76d3657fbb3bd57efd38f3920029a837cd41e535f55b0911113466a763186",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "1910.1030(f)(2)(i) gives 10 working days from initial assignment for employees with occupational exposure. The stem says she never had the vaccine, which deals with the prior series exception. 3, 30 and 90 do not appear; (f)(1)(ii)(A) supports no cost.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILKY-KYSAFE-020": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Flash point is one of the required physical and chemical properties.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "(f) Initial boiling point and boiling range; (g) Flash point; (h) Evaporation rate;"
+        },
+        {
+          "claim": "Section 9 is physical and chemical properties.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "9. Physical and chemical properties"
+        },
+        {
+          "claim": "Odor and pH are in the same list of physical and chemical properties.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "(a) Appearance (physical state, color, etc.); (b) Odor; (c) Odor threshold; (d) pH;"
+        },
+        {
+          "claim": "The fire-fighting section covers extinguishing media and precautions for fire-fighters, not flash point.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
+          "quote": "(a) Suitable (and unsuitable) extinguishing media. (b) Specific hazards arising from the chemical (e.g., nature of any hazardous combustion products). (c) Special protective equipment and precautions for fire-fighters."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bf14d74677dbb6441b5287675071953b9df02f6c3525e6387551c8584a36b3e",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Table D.1 lists flash point under heading 9 with odor, pH and boiling point; heading 5 holds extinguishing media and fire-fighter precautions only. I checked the May 2024 final rule, whose revised table still puts flash point, odor, pH and boiling point in section 9.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKY-KYSAFE-021": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Sections 4, 6 and 8 by title.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200(g)(2)",
+          "quote": "(ii) Section 2, Hazard(s) identification; (iii) Section 3, Composition/information on ingredients; (iv) Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6e89a85e4265e354c9ac2d3cadfc18088e1ca242b8e3dac133901dd536e332a",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "1910.1200(g)(2)(vi) titles Section 6 accidental release measures. Section 4 is first aid, 8 is exposure controls and 10 is stability and reactivity in the same list. The current eCFR text keeps the title.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKY-KYSAFE-022": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Danger is for more severe hazards and warning for less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200(c), Signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8553ab76b61137e6d974e49098681c960294cd5e92709accfb8190f036b22375",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The definition of signal word names only 'danger' and 'warning', with 'warning' for the less severe hazards. Danger is the reverse, and Notice and Caution are not OSHA signal words. The sentence is unchanged in the current eCFR.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILKY-KYSAFE-023": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "After a client injury the licensee washes her hands between taking gloves off and putting gloves on again.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 17(3)",
+          "quote": "The licensee shall then remove gloves, wash his or her own hands and re-apply gloves for the duration of the service."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ce5f4aa21038b03ba783be44c8102d86ed3b86be9ace9de7849b0b8ad4e34002",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 17(3) for a client injury reads: remove gloves, wash his or her own hands and re-apply gloves for the duration of the service. A and C leave out the gloves, C also swaps in sanitizer, and D skips the hand wash.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-024": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Surgical masks protect from neither dusts nor vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and Respirators, p. 6",
+          "quote": "Surgical masks may help prevent the spread of germs but will not protect you from dusts or vapors."
+        },
+        {
+          "claim": "Dust masks stop dust but not vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and Respirators, p. 6",
+          "quote": "Dust masks are intended to prevent inhalation of dust; they will not protect against inhalation of vapors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ccc13d6e0ae8ba01c31d7a311799461247d5ebea3ea08138bcee2af5c103f8d3",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The EPA guide's mask list says surgical masks 'will not protect you from dusts or vapors', so neither is right and the other three each claim some protection. The separate dust mask answer supports the last sentence of the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-KYSAFE-025": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Endospores tend to survive typical disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.1, Disinfection paragraph",
+          "quote": "Typical disinfection does not lead to sterilization because endospores tend to survive even when all vegetative cells have been killed."
+        },
+        {
+          "claim": "Sterilization removes or kills vegetative cells, endospores and viruses.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.1, Sterilization",
+          "quote": "sterilization: the complete removal or killing of all vegetative cells, endospores, and viruses from the targeted item or environment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6f595d36a95a9f76aa37fd62f13156f5d3a12d6e46ef6f6853367de07b46241c",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "OpenStax 13.1 says endospores tend to survive typical disinfection even when vegetative cells are killed, and defines sterilization as removing endospores too. Vegetative bacteria are named as killed; fungi and enveloped viruses are not described as survivors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "NAILKY-KYSAFE-026": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The same product can carry different names.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants",
+          "locator": "How to Read Registration Numbers",
+          "quote": "This number is a unique identifier of the product. The same product can have different names and be sold under a variety of company names."
+        },
+        {
+          "claim": "Only the EPA registration number identifies a product accurately.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants",
+          "locator": "How to Read Registration Numbers",
+          "quote": "The only way to accurately identify a product is by the EPA registration number."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f71aff34af8e961283ead1a7c5e51f64f9214bd778a13abec9ece081b5b9701f",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The EPA page says the only way to accurately identify a product is by the EPA registration number, right after noting that names vary between companies. 'Only' rules out establishment number, ingredients and lot number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants": "4af878ac5c8b8bfbe06e989c378ccf0d1e84883f0a5a983add183aa025bc2ac5"
+      }
+    },
+    "NAILKY-KYSAFE-027": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Water blisters and throbbing areas are signs of possible sensitization.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Sensitization, page 5",
+          "quote": "Red or itchy skin, water blisters, and areas that throb or feel warm are signs of possible sensitization of the skin."
+        },
+        {
+          "claim": "Sensitization usually follows repeated or prolonged contact.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Sensitization, page 5",
+          "quote": "Sensitization or hypersensitivity reactions usually occur as a result of repeated or prolonged contact with a chemical substance that interacts with the body’s immune system."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8404212c404a00660144fa60eab684f98eab2c5df2c54355d5412d91e122660",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The guide's Sensitization section lists red or itchy skin, water blisters and areas that throb or feel warm as signs of possible skin sensitization, after repeated or prolonged contact, matching the months in the stem. It ties these signs to no other option.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-KYSAFE-028": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The virus remains infectious on surfaces for at least 7 days.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, passage on transmission of HBV",
+          "quote": "remains infectious on environmental surfaces for at least 7 days"
+        },
+        {
+          "claim": "It can be transmitted without visible blood.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Introduction, passage on transmission of HBV",
+          "quote": "exposure to infectious blood or body fluids. HBV is highly infectious, can be transmitted in the absence of visible blood"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8af2f9684459a06a1f6ad6d89ff7f56060900cf55c1374833a9e76fe719f623",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The CDC recommendations report states twice that the virus stays infectious or viable on environmental surfaces for at least 7 days. 4 hours, 24 hours and 3 days understate that minimum. The visible blood remark is in the same sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "NAILKY-KYSAFE-029": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Lotions are dispensed from a shaker or pump.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 11(3)",
+          "quote": "Powders and lotions shall be dispensed from a shaker or pump ensuring that the licensee's or client's hands never touch the dispensing portions of the container."
+        },
+        {
+          "claim": "Spatulas are for products such as pomades, waxes and gels.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 11(2)",
+          "quote": "Products such as pomades, waxes, and gels shall be removed with either a single use spatula that is disposed of immediately after a single use or a disinfected multi use spatula."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "583bf83b518ecae3a146aefe08fe5b4b29b121594f8aba205363515545d53ef1",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 11(3) has powders and lotions dispensed from a shaker or pump. Section 11(2) keeps the two spatula types for products such as pomades, waxes and gels, and a squeeze tube is neither a shaker nor a pump.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSAFE-030": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Waste that absorbed product goes in a sealed container.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Best Shop Practices, To Minimize Inhalation",
+          "quote": "Place all waste that has absorbed product, such as paper towels, gauze, cotton, or other absorbent material, in a sealed container"
+        },
+        {
+          "claim": "The sealed container comes before the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Best Shop Practices, To Minimize Inhalation",
+          "quote": "resealable bag) before disposing of it in the trash."
+        },
+        {
+          "claim": "An empty plastic milk jug is one example of the container.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "To minimize inhalation, page 2",
+          "quote": "Place all waste that has absorbed product, such as paper towels, gauze, cotton, or other absorbent material, in a sealed container (e.g., an empty plastic milk jug or"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ccf4c37beb29c5840be54526a5a21210db1e56d96958af87202268982e65d733",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Best Shop Practices puts cotton and other waste that absorbed product in a sealed container, such as a milk jug or resealable bag, before the trash. The lidded can comes after that, and neither a hamper nor air drying is suggested.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-KYCONS-001": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Visible redness or rash in the service area bars the service unless there is a physician's note of a noncontagious condition such as psoriasis.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 18(3)",
+          "quote": "Licensees shall not perform a service on a client who has visible swelling, eruption, redness, bruising on skin, or rash in an area where a service is to be performed unless the client supplies a physician's note indicating they are suffering from a noncontagious condition, such as psoriasis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9921c44d09fefe83afe53f16ec56a9cb65bb353e968dc1b1523489a2f99d0abe",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 18(3) bars service on visible redness or rash in the service area unless the client supplies a physician's note of a noncontagious condition, and names psoriasis. A client statement or faded patch does not meet the exception, and noncontagious status alone is not enough.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYCONS-002": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Thyroid disease may cause onycholysis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "Thyroid diseases such as hyperthyroidism or hypothyroidism may cause brittle nails or splitting of the nail bed from the nail plate (onycholysis)."
+        },
+        {
+          "claim": "Lung disease may cause clubbing.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "Disorders that affect the amount of oxygen in the blood (such as heart problems and lung diseases including cancer or infection) may cause clubbing."
+        },
+        {
+          "claim": "Iron deficiency anemia is linked to thin nails that curve inward.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "The nail has raised ridges and is thin and curved inward. This disorder is associated with iron deficiency anemia."
+        },
+        {
+          "claim": "Heart valve infection may cause red streaks in the nail bed.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection",
+          "quote": "Certain infections (especially of the heart valve) may cause red streaks in the nail bed (splinter hemorrhages)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd6d4b1e1bee98b1bf77019d967de7d995c36b8a76f0a1a988504bbb32fec33b",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "MedlinePlus ties hyperthyroidism and hypothyroidism to splitting of the bed from the plate. The same page gives clubbing for lung disease, thin inward curved nails for iron deficiency anemia and red streaks for heart valve infection; I found no onycholysis link to those three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILKY-KYCONS-003": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "They run in the direction of nail growth.",
+          "url": "https://medlineplus.gov/ency/article/003283.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Splinter hemorrhages",
+          "locator": "Considerations",
+          "quote": "They run in the direction of nail growth."
+        },
+        {
+          "claim": "The name comes from looking like a splinter.",
+          "url": "https://medlineplus.gov/ency/article/003283.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Splinter hemorrhages",
+          "locator": "Considerations",
+          "quote": "They are named splinter hemorrhages because they look like a splinter under the fingernail."
+        },
+        {
+          "claim": "They look like thin red to reddish-brown lines of blood.",
+          "url": "https://medlineplus.gov/ency/article/003283.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Splinter hemorrhages",
+          "locator": "Considerations",
+          "quote": "Splinter hemorrhages look like thin, red to reddish-brown lines of blood under the nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6cdfaf77b5afc559024b6d20468ab48c3da3db1bd440206370972076d70f9464",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The MedlinePlus entry says the lines run in the direction of nail growth, which is lengthwise from base to tip. Crosswise, curved and slanted courses contradict that. The appearance in the stem and the splinter name are in the adjoining sentences.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003283.htm": "d268c9282e5bfa8dcbb2be258b43b4efdb33e6c876c7cbcb32a88133dedc300d"
+      }
+    },
+    "NAILKY-KYCONS-004": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "A bacterial nail infection can turn the nail greenish black.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Infection under nail",
+          "quote": "When bacteria cause a nail infection, the nail can turn greenish black"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8aeab8a25f2a6655a4f15b240ac9114b0499618bbb0588101c6151a9cd0a6b78",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy's 'Infection under nail' entry says that when bacteria cause a nail infection the nail can turn greenish black. The page does not give yeast, a virus or mold as a cause of that color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILKY-KYCONS-005": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The wait after one dip nail is 7 days.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "ask your nail tech to do just one dip nail. You can get regular nail polish on the rest of your nails. Then wait 7 days."
+        },
+        {
+          "claim": "With no reaction after 7 days the rest can be done.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "No skin reaction after 7 days: Go ahead, get a dip powder manicure on the rest of your nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "91f7289af7807e22aee4c66633425ee0b8ee3a609352b3908ae3177ce90312bc",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The dip powder page tells a first timer to have one dip nail, then wait 7 days, and go ahead if there is no reaction. 24 and 72 hours are too short, and a month on that page is the gap between sets, not the trial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILKY-STR-002": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The lunula is the visible edge of the matrix.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Structure, Nail Root",
+          "quote": "The edge of the germinal matrix is seen as a white, crescent shaped structure called the lunula."
+        },
+        {
+          "claim": "The lunula is the crescent-shaped region over the matrix.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "a thick layer of epithelium over the nail matrix forms a crescent-shaped region called the lunula (the “little moon”)"
+        },
+        {
+          "claim": "The hyponychium lies beneath the free edge.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "06665ba3cb6203e0f6b1977f8e9c261bfe4623f74a8ef3e2596ad56761f04fff",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "OpenStax 5.2 places the lunula over the nail matrix, and the handbook calls it the edge of the germinal matrix. Eponychium is the cuticle fold, hyponychium lies under the free edge, and the bed begins beyond the lunula and looks pink.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILKY-STR-016": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The stratum lucidum is found only in the thick skin of the palms, soles and digits.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, Stratum Lucidum",
+          "quote": "This thin layer of cells is found only in the thick skin of the palms, soles, and digits."
+        },
+        {
+          "claim": "It lies between the stratum corneum and the stratum granulosum.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "“Thick skin” is found only on the palms of the hands and the soles of the feet. It has a fifth layer, called the stratum lucidum, located between the stratum corneum and the stratum granulosum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1174d77176b47c15da778d2fd6b5061e033a76172885c6c3cdca71043d9280f",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "OpenStax 5.1 says the stratum lucidum is found only in thick skin of palms, soles and digits, as a fifth layer. Spinosum, granulosum and corneum are listed among the four layers of thin skin too. Its position in the explanation matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILKY-KYCONS-006": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Paronychia is inflammation of the nail folds.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Paronychia",
+          "quote": "Paronychia is the inflammation of the nail fold(s)."
+        },
+        {
+          "claim": "Onycholysis is separation of the plate from the bed.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "Onycholysis is separation of the nail plate from the nail bed."
+        },
+        {
+          "claim": "Onychomycosis is most commonly caused by dermatophytes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659",
+          "locator": "Onychomycosis",
+          "quote": "Onychomycosis is most commonly caused by dermatophytes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dde0c052eb03f18a59ea200be00a15f01e627c453a90e51e321c40dabd299e9b",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The review defines paronychia as inflammation of the nail folds. It defines onycholysis as plate separation and describes onychomycosis as mostly dermatophyte infection; onychorrhexis is ridging and splitting of the plate, so none of them names fold inflammation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKY-KYCONS-007": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "No shaving for at least 24 hours before a pedicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Manicure and pedicure safety",
+          "quote": "That means not shaving your lower legs for at least 24 hours before you get a pedicure."
+        },
+        {
+          "claim": "A nick from shaving raises the risk of infection.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c7208308522297a93da8e1ef3fe26bca6fbb42cc3cc4b362209b7c34bb7dfd8",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy page says no shaving of the lower legs for at least 24 hours before a pedicure. 2 hours is below that, while 72 hours and 7 days overstate the stated minimum. The nick and infection reason follows directly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILKY-STR-006": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Fingernails grow about 3 mm a month and toenails about 1 mm.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onychomycosis",
+          "quote": "Fingernails grow more quickly (approximately 3 mm/month) than toenails (approximately 1 mm/month)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f7ef03b2ffd891df9002fa539b9c464df38d4c56067bceda25897236431e8776",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The nail health review gives approximately 3 mm a month for fingernails against 1 mm for toenails, the figure quoted in the stem. 0.5 would be slower than toenails, and 6 and 10 are two and three times or more the stated rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKY-KYCONS-008": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Lung disease and rheumatoid arthritis can cause yellow nails that thicken and seem to stop growing.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Yellow nail syndrome",
+          "quote": "If your nails turn yellow, thicken, and seem to stop growing, it could be a sign of something going on inside your body. Lung disease and rheumatoid arthritis can cause yellow nails."
+        },
+        {
+          "claim": "The Academy's color table links yellow nails to lung disease and white nails to liver disease.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Table of nail colors and health problems",
+          "quote": "White nails Liver disease, diabetes Pale nails Anemia Half pink, half white nails Kidney disease Yellow nails Lung disease, nail infection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c5639d26ef764b09b65bb7aa1b01496b8ae46ae5b4036fcac5ffb6fdd249432",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy's yellow nail entry describes nails that turn yellow, thicken and seem to stop growing and names lung disease and rheumatoid arthritis. Its color table ties liver disease to white nails and heart disease to dusky red half-moons; thyroid is not mentioned on the page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILKY-MAN-011": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The four movements defined.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aa6587177ba6be4cecf7823c3f9ec92b82cfcdc49f1e21362da0ece89638bcb",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 2.6.1 defines effleurage as long, gliding strokes and gives kneading, tapping and circular rubbing to the other three names. Elsewhere the article describes this massage as a gentler form of Swedish massage using the same techniques, which supports the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILKY-MAN-012": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Friction is deep, circular rubbing.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb1c2aa4a2e037980511c2457f7a2d476fa4327dd48e41bbffa97439f84e3d04",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The article defines friction as deep, circular rubbing, and says the techniques were used on the soles as well, which is the scene in the stem. Kneading, tapping and long gliding strokes, its definitions of the other three, are not circular rubbing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILKY-KYSKIN-001": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The statute protects callus graters.",
+          "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56210",
+          "edition": "Kentucky Revised Statutes, KRS 317A.020, effective June 27, 2025, PDF read 2026-12-22",
+          "locator": "KRS 317A.020(10)",
+          "quote": "Nothing in this section shall be construed to prohibit an instructor, student, cosmetologist, or nail technician from using callus graters for callus removal, and the board shall not promulgate any administrative regulation prohibiting the use of callus graters for callus removal."
+        },
+        {
+          "claim": "Credo blades, rasps and an unguarded straight razor are prohibited.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 21(3)",
+          "quote": "Blades for cutting the skin including items such as a straight razor without a guard, and credo blades, rasps"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0f4c6628ec5f505974329fc13cc6566c5d5a4c2c02f27c3025ce074e436c49a",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "KRS 317A.020(10) protects callus graters for callus removal and bars the board from prohibiting them. Section 21(3) of the regulation prohibits credo blades and rasps, and an unguarded straight razor; no law gives a razor the statutory protection asked about.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56210": "07c3eda1fd323d3aff2c015d1923545ed36a259675e48a2dedc7ec1be6d82c24",
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYSKIN-002": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Lotion is used on dry skin but not between the toes.",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Diabetes: taking care of your feet",
+          "locator": "Daily foot care",
+          "quote": "Use lotion, petroleum jelly, lanolin, or oil on dry skin. Do not put lotion, oil, or cream between your toes unless instructed to do so by your provider."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fce74ab5238efb1b25f9f955eda81ea114355514dbb6760df9e269b52c8d44cf",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The MedlinePlus foot care page allows lotion on dry skin but not between the toes unless the provider instructs it, the same exception as in the stem. Heels, ankles and soles fall under the general permission.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/patientinstructions/000081.htm": "dc1224758df4554a7ef8e709718f9af05418513af3f9d5155207ac7b3cd9e572"
+      }
+    },
+    "NAILKY-KYSKIN-003": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "A callus forms because stem cells in the stratum basale divide more often, which thickens the skin where it is rubbed.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.4, Calluses",
+          "quote": "This occurs because the basal stem cells in the stratum basale are triggered to divide more often to increase the thickness of the skin at the point of abrasion to protect the rest of the body from further damage."
+        },
+        {
+          "claim": "The stratum basale is the deepest layer of the epidermis.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "is the deepest epidermal layer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a7e640cb15293488b48afc7f47377903136e7241f6439edf33453a3372cf5c4d",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "OpenStax 5.4 explains a callus from ill-fitting shoes by stem cells in the stratum basale dividing more often. The corneum and granulosum are upper layers whose cells do not divide, and the dermis is not where epidermal cells arise. 5.1 calls the basale the deepest epidermal layer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILKY-KYSKIN-004": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Towels in a warmer are washed daily, used or not.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 6(2)",
+          "quote": "Towels used in a towel warmer both wet and dry shall be washed daily, regardless if used or not, and replaced at the opening of each day."
+        },
+        {
+          "claim": "The warmer is disinfected daily and left open to dry.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 6(1)",
+          "quote": "Towel warmers shall be disinfected daily using disinfecting wipes or a spray and left open to allow the warmer to dry completely."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7e0792bdd3e68c9241308ecbb23d0224809c1ab53e74cb3524e8b4284f3ac01f",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Section 6(2) has warmer towels washed daily 'regardless if used or not' and replaced at opening, so unused towels are washed that day. Reuse, leaving them inside and moving them unwashed to the clean linen cabinet all skip that wash.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-CON-011": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Touch-ups are needed every 2 to 3 weeks.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a35635a916558158088e8d72edd1473a46deb196d96833735d913a6b8230bc10",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy's artificial nail page says touch-ups are needed every 2 to 3 weeks to fill the gaps as nails grow. The other ranges are clearly shorter or longer and do not overlap it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILKY-CHM-019": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Trace water starts cyanoacrylate polymerizing.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        },
+        {
+          "claim": "Ethyl cyanoacrylate is listed for fingernail glue.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table, p. ii",
+          "quote": "Ethyl cyanoacrylate Fingernail glue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ab6d711e37746e8f172b665bdf8709aa6a08c94b79c9d5a42ea071a5ed94b772",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "OpenStax 31.1 says trace water or bases on a surface are enough to start cyanoacrylate polymerizing. Acid is the opposite of a base, and acetone and oil are not initiators there. The EPA table confirms cyanoacrylate as the fingernail glue ingredient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-ENH-039": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "UV nail lamps use UV-A.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Nail cosmetics and skin cancer",
+          "quote": "These UV light lamps use UV-A to photocure, harden, and dry the nail cosmetics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8da7ea2fb80ea103686a722bbf8aff01b0b02a02461e7b21751454d40a59b713",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The review says these UV lamps use UV-A to photocure, harden and dry nail cosmetics, and gives gel lamp wavelengths of 340 to 380 nm, inside the UV-A band. UV-B and UV-C are shorter and infrared is not ultraviolet.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILKY-KYNAIL-001": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Phthalates improve flexibility and prevent chipping, and DBP is a common one.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1",
+          "locator": "Section 2, Composition of Nail Polish: Toxic Ingredients and Their Potential Effects, phthalates",
+          "quote": "Phthalates are used in nail polishes and act as a plasticizer [3], commonly used to improve nail polish flexibility and prevent chipping. Dibutyl phthalate (DBP) is a common phthalate used in nail polishes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67aae3a236374e0ddee4801c1268321a4a0f07c7a2b03b27b2268cff89995d77",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The 2025 review calls phthalates plasticizers used to improve nail polish flexibility and prevent chipping, and names DBP as a common one. It does not credit them with drying time, shine or color depth.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23"
+      }
+    },
+    "NAILKY-KYNAIL-002": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "MMA needs heavy filing to bond well.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Factsheet on Liquid Methyl Methacrylate (MMA) Monomer",
+          "quote": "Liquid MMA monomer does not bond well to the natural nail without heavy filing with coarse abrasives, which may cause damage to the nail plate and bed."
+        },
+        {
+          "claim": "MMA is a prohibited item in Kentucky.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "Kentucky Board of Cosmetology, 201 KAR 12:100, Infection control, health, and safety, eff. 12-2-2025, official PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 21(1)",
+          "quote": "Methyl Methacrylate acid (MMA)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c0f888f39f4c54726ec0edcc03c8559fad0f8e363495f932c11125dc2c6096d",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The EPA MMA factsheet says the liquid monomer does not bond well to the natural nail without heavy filing with coarse abrasives. It offers no lamp cure, glue layer or primer as a way round that. Section 21(1) of the regulation supports 'banned'.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739",
+        "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf": "7e96c772420390371f8f2d6c5dc57f5703188ec95559f8ce97d5aad68825a069"
+      }
+    },
+    "NAILKY-KYNAIL-003": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Benzoyl peroxide is a powder additive for artificial nails.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, page ii, Benzoyl Peroxide",
+          "quote": "Benzoyl Peroxide Powder additive for Overexposure may cause irritation to eyes, skin, nose, mouth, artificial nailsA,B,E throat, and lungs, and skin rash"
+        },
+        {
+          "claim": "Ethyl cyanoacrylate is listed for fingernail glue.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table, p. ii",
+          "quote": "Ethyl cyanoacrylate Fingernail glue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31ec52be83cf996fdb8608536d03b7008fef76e53108d95cbc358e3d64227731",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The EPA ingredients table lists benzoyl peroxide as a powder additive for artificial nails. Glue is listed against ethyl cyanoacrylate and acetone against remover, and the peroxide row names no primer, so the powder is the only match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-KYNAIL-004": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Cuticle remover is caustic and is kept off the surrounding skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 11, p. 105",
+          "quote": "Using a cotton wool bud, apply cuticle remover. Cuticle remover is caustic, so one must take care while applying it. Using it sparingly and not spread it on to the surrounding skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75ce6e440a311500ba982c2d0cc8ad0319b8385b20182f5b795bbef295d95ac2",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Step 11 of the handbook's manicure calls cuticle remover caustic, to be used sparingly and not spread onto surrounding skin. Thinner, dehydrator and polish remover are solvents that dry the skin and are not described as caustic.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKY-KYNAIL-005": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Strengthening polishes increase stiffness and may make nails break more.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on strengthening polishes",
+          "quote": "Polishes that contain strengthening ingredients increase nail stiffness, which may make nails break more frequently."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "881777f7f66f7cdf5dee5e69a3c2ece49d53759c462b687577bb42137b7290b0",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy page says strengthening ingredients increase stiffness, which may make nails break more frequently. Yellowing on that page is tied to bright polish without a base coat, and it does not mention peeling in layers or faster growth from strengtheners.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILKY-KYNAIL-006": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Wait one month after removing the color.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "If you like gel or dip powder manicures, Dr. Lipner recommends, “After removing the color, wait one month before getting another one of these manicures.”"
+        },
+        {
+          "claim": "Regular nail polish is okay to wear.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover after each dip powder manicure",
+          "quote": "If you like nail color, it’s okay to wear regular nail polish"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cf2a1a61c31ab22e1e07967101f169406b4aea6d597017cab84bc392cc896db6",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The Academy's page quotes Dr. Lipner: after removing the color, wait one month before another gel or dip manicure. One week is the single nail trial on the same page; two weeks and three months are not given. Regular polish is said to be okay meanwhile.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILKY-KYNAIL-007": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Petroleum jelly goes on the cuticle and surrounding skin.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish",
+          "edition": "American Academy of Dermatology, Dermatologist's secret for removing gel nail polish at home",
+          "locator": "Follow these steps, step 1",
+          "quote": "Apply a thin layer of petroleum jelly to each cuticle and the surrounding skin. This will help protect your skin from the acetone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "113b403e111761debb9e1525d0f841512090e0acabc10c1292b299d50a6b8224",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Step 1 of the Academy's removal method is a thin layer of petroleum jelly on each cuticle and the surrounding skin to protect from acetone. Cuticle oil, base coat and lotion are not named in that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish": "7dfd15c68635a36d87c19222ff6aa2a7a62a10a6d36802eb04455667080a3798"
+      }
+    },
+    "NAILKY-KYNAIL-008": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "Formalin is listed for nail hardener.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, page ii, Formalin",
+          "quote": "Formalin**† Nail hardener"
+        },
+        {
+          "claim": "Formalin is an aqueous solution, particularly one with 37 to 50 percent formaldehyde.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table notes",
+          "quote": "The term formalin describes aqueous solutions, particularly those containing 37 to 50 percent formaldehyde"
+        },
+        {
+          "claim": "Acetone is used in nail polish remover.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, ingredients table, Acetone",
+          "quote": "Acetone Nail polish remover,"
+        },
+        {
+          "claim": "Ethyl cyanoacrylate is a fingernail glue ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table, p. ii",
+          "quote": "Ethyl cyanoacrylate Fingernail glue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1032f7f8c6e8ab0c44e8ae058537fb0b4138fa20f7a3026830412725acc78048",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The EPA table lists formalin against nail hardener only, and its note defines formalin as an aqueous solution of formaldehyde. Glue is listed against ethyl cyanoacrylate and remover against acetone, and formalin's row does not name cuticle remover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILKY-KYNAIL-009": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The plate is damp so it is not scratched.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Step-by-step manicure, step 12",
+          "quote": "The nail plate should be kept flat and be damp so that the nail plate is not scratched."
+        },
+        {
+          "claim": "The knife is kept flat to avoid cutting the cuticle.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Step-by-step manicure, step 12",
+          "quote": "The knife should also be kept flat to avoid cutting the cuticle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e20ca2b4ab56b9d8360367abfe13e7b70cb92532b27b25c809292c69b5eb99bf",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "Step 12 of the handbook's manicure says the plate should be damp while the cuticle knife is used so that it is not scratched, and the knife kept flat. Dry contradicts it, and buffed or oiled is not stated. The attribution keeps the claim to that handbook.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILKY-KYNAIL-010": {
+      "author": "builder-nailtech-ky",
+      "citations": [
+        {
+          "claim": "The file is perpendicular for the hard square.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Square, How to File",
+          "quote": "the file should be perpendicular to the nail to achieve the hard square"
+        },
+        {
+          "claim": "Tilting under the corners is a squoval step.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Nail Shapes, The Squoval",
+          "quote": "Once the side walls are straight, tilt the file underneath the corners."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "733d5483743d612efc77e6ed3f463b569d997ce1d361c4b1ee0f42ddb75661de",
+        "reviewer": "reader-nailtech-ky",
+        "reason": "The handbook's square shape instructions say the file should be perpendicular to the nail to achieve the hard square. Tilting under the corners belongs to the squoval, the side wall is a separate step, and 45 degrees would bevel the edge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    }
+  }
+}

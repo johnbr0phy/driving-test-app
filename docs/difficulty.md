@@ -22,6 +22,10 @@ pad options or make a correct choice less precise to lower the score.
 
 ## Run before a PR
 
+A fast build does all of this inside its workflow: `tools/fastbuild/review.py` makes the packets,
+joins the reads and writes the record (`tools/fastbuild/WORKFLOW.md`, steps 6 and 6b). The steps
+below are for every other build.
+
 For each new single-answer bank use a new private work directory outside Git.
 Use the path from the repo root. Stage new data files before running changed checks.
 
@@ -39,7 +43,10 @@ python3 -I tools/evidence/difficulty.py prepare "$bank" "$work"
 2. Give only `choices/packet.json` to a different fresh reader. Fill in `pick`
    with the displayed letter and `why` with K for a known fact, G for a guess
    or S for a surface clue. Leave prompts, tokens and options unchanged. Use
-   the same format as the existing options-only pass. Avoid sending a second
+   the same format as the existing options-only pass. When that pass is finished on these
+   exact options, do not read them again: add `--options <its folder>` to `prepare` and
+   the packet comes filled in. It takes `options_only.py` folders and the `options`
+   folder of a Codex review. Avoid sending a second
    packet to a reader who has seen the full questions.
 3. A separate subject reviewer reads the final questions and explanations.
    In `review.json`, record the four distinct role IDs and one specific mistaken

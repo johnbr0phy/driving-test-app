@@ -1,0 +1,34 @@
+{
+  "bank": "data/realestatebroker-questions.json",
+  "sources": "tools/realestatebroker/sources.md",
+  "items": {
+    "REBR-AGENCY-032": {
+      "author": "builder-realestatebroker-national",
+      "citations": [
+        {
+          "claim": "Traditional MLS rules made the cooperating broker a subagent of the seller.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Listing and cooperating brokers",
+          "quote": "under traditional M.L.S. rules, the cooperating broker is appointed as a subagent of the principal (i.e., the seller)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "78549310285095df244143edb0b12c1c08a4116dd716b4ab6776d2b0d9cfc4b0",
+        "reviewer": "reader-realestatebroker-national",
+        "reason": "Read in context in DRE Reference Book chapter 10, part H (Consideration in the Listing Context), the paragraph on listing and cooperating brokers: under traditional M.L.S. rules the cooperating broker is appointed as a subagent of the principal, i.e. the seller, which is the keyed option. That appointment to the seller's side excludes agent of the buyer only and dual agent, and appointment as a subagent excludes a nonagent facilitator. Part F of the chapter allows a buyer-only role where a writing clearly separates the relationships, and the Subagency section says NAR rules since the early 1990s make subagency optional, but the stem asks only about the traditional rules, so neither makes another option defensible. The single explanation clause restates the quoted sentence and is framed as historical, so nothing in it is outdated. Nothing needs computing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf": "727ad19d064b8613644cd0aa5b2fd13ae4ef152827d21de8a48fc4425d704ab4"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "code": "LA",
+ "name": "Louisiana",
+ "examLabel": "Louisiana Broker",
+ "fullName": "Louisiana real estate broker exam",
+ "total": 135,
+ "general": 80,
+ "passPct": 75,
+ "passIsTarget": true,
+ "blueprint": {
+  "rebProperty": 10,
+  "rebTitle": 8,
+  "rebValue": 10,
+  "rebAgency": 15,
+  "rebPractice": 12,
+  "rebEnvironment": 9,
+  "rebFinance": 8,
+  "rebMath": 8,
+  "rebLACommission": 5,
+  "rebLALicensing": 8,
+  "rebLABroker": 14,
+  "rebLACivil": 14,
+  "rebLAAgency": 14
+ },
+ "vendor": "Pearson VUE",
+ "sourceLine": "Source-checked practice on the Pearson VUE Louisiana broker outlines (national Apr 2025, state Sept 2021) and current Louisiana law. Not affiliated with LREC or Pearson VUE; confirm rules in official LREC materials.",
+ "passLine": "The real exam needs a scaled score of 75 on each part, which is not a percentage. 75% is our practice target.",
+ "trainingCovers": "Louisiana license law, civil law and agency, and national broker topics",
+ "setNames": {
+  "1": "Louisiana License Law & Broker Duties",
+  "2": "Louisiana Civil Law & Agency",
+  "3": "Property, Title, Value & Math",
+  "4": "Agency, Practice, Disclosures & Finance"
+ },
+ "setCategories": {
+  "1": [
+   "rebLACommission",
+   "rebLALicensing",
+   "rebLABroker"
+  ],
+  "2": [
+   "rebLACivil",
+   "rebLAAgency"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment",
+   "rebFinance"
+  ]
+ },
+ "note": "80 national and 55 Louisiana items, the scored counts in the Pearson VUE Louisiana handbook (July 2024) and outlines (Apr 2025; national broker outline effective Apr 1, 2025, state outline effective Sept 1, 2021, middle of each published range). 17 adapted national items and 118 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Rules follow the December 2026 LREC rule (LR 52:2224). Recheck the outlines in 2027.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebLACommission": "Louisiana: Commission Duties and Powers",
+  "rebLALicensing": "Louisiana: Licensing",
+  "rebLABroker": "Louisiana: Broker Duties, Escrow and Records",
+  "rebLACivil": "Louisiana: Civil Law",
+  "rebLAAgency": "Louisiana: Law of Agency"
+ }
+}

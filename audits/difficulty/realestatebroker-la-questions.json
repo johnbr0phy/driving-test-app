@@ -1,0 +1,1763 @@
+{
+  "author": "builder-realestatebroker-la",
+  "novice": "novice-realestatebroker-la",
+  "choices": "choices-realestatebroker-la",
+  "reviewer": "reader-realestatebroker-la",
+  "items": {
+    "REBRLA-COM-001": {
+      "mistakes": {
+        "0": "The fund pays only the first buyer who claims and nothing to the others.",
+        "2": "The $50,000 limit for one licensee is also the limit for a single sale.",
+        "3": "Each claimant is paid in full because each judgment is under the limit for one claim."
+      },
+      "defence": "The sum of the claims, $45,000, looks natural, and choosing $20,000 over it takes knowing that the cap is set by transaction and not by claimant.",
+      "revision": "dfac656cd2c81ec41fbe4f87e812a700446932e0044a86732d0738661910bf19",
+      "novice": "knowledge",
+      "rule": "Must know the recovery fund's per-transaction cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-COM-002": {
+      "mistakes": {
+        "0": "The $20,000 cap for one transaction is the most the fund ever pays for a broker.",
+        "1": "The fund's total for a broker is twice the cap for one transaction.",
+        "3": "The fund covers a broker up to a round $100,000, as an insurance policy might."
+      },
+      "defence": "All four are round sums, and only the statute separates the $20,000 transaction cap from the $50,000 licensee cap.",
+      "revision": "818da4f82a272088edbf06eca72fbedff0ccb43e078cd78cc8ee05250e31a8d3",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana recovery fund per-licensee cap; the dollar amounts give no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-COM-003": {
+      "mistakes": {
+        "0": "A licensee sues the commission in the district court of the parish where she works.",
+        "1": "Appeals from a state agency go directly to the state's highest court.",
+        "3": "A licensing decision raises federal due process rights, so a federal court reviews it."
+      },
+      "defence": "Suing at home in Lafayette is the ordinary venue assumption; a learner has to know that the license law fixes one court for all these cases.",
+      "revision": "025038ed5ccaa0f4a3a16e41a20eb35f29b70eadd9cf6eddcd8444859423e4d5",
+      "novice": "knowledge",
+      "rule": "Must know judicial review is filed in the 19th district, East Baton Rouge.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-COM-004": {
+      "mistakes": {
+        "0": "The penalty for unlicensed work is capped at $2,000, as a lesser licensing fine might be.",
+        "1": "Unlicensed activity draws only a small citation of up to $500.",
+        "3": "The commission can fine an unlicensed person as much as $10,000."
+      },
+      "defence": "Nothing in the stem hints at the amount, and every option is a believable fine, so the statutory maximum has to be known.",
+      "revision": "0de92d3752efcf22fc6455503d73aed659c44b57d3a6c667b0216d38808e7810",
+      "novice": "knowledge",
+      "rule": "Must know the unlicensed activity civil penalty cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-COM-005": {
+      "mistakes": {
+        "0": "The 10-day period for reporting judgments also applies to returning licenses.",
+        "2": "The broker has a month to wind up his office before returning licenses.",
+        "3": "A suspension is an emergency, so everything must be returned the next day."
+      },
+      "defence": "The four periods are all plausible deadlines after a suspension, and only the license law's 72-hour rule picks one.",
+      "revision": "1bd50d2aed69d602e0e01931a01ccf4f29803aa36d7620119d93b9f11813f68b",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for returning licenses after suspension.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-LIC-001": {
+      "mistakes": {
+        "0": "Three years as a salesperson is enough for a Louisiana broker license.",
+        "2": "A salesperson must work for five full years before applying as a broker.",
+        "3": "The two years required just before applying are the whole experience requirement."
+      },
+      "defence": "",
+      "revision": "a26474f7ab29f5e14b66d56725fdea959942726220370fbc0c0b820eb8902b76",
+      "novice": "knowledge",
+      "rule": "Must know the prior licensure years required for a Louisiana broker license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-LIC-002": {
+      "mistakes": {
+        "0": "The 45 post-license hours are what a broker applicant still needs.",
+        "1": "The 90 salesperson hours do not count, so all 150 hours must be taken again.",
+        "3": "Only the 30 hours on broker responsibilities are needed after the salesperson course."
+      },
+      "defence": "",
+      "revision": "c811d9ca78acf4ce328774c85cc58e72344d6856eebbda4026cf554bb7a62937",
+      "novice": "knowledge",
+      "rule": "Must know the total course hours for a first broker license (150) and subtract 90.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-LIC-003": {
+      "mistakes": {
+        "1": "The LLC has the same 10 days that licensees get to report a judgment.",
+        "2": "The LLC has 15 days, like the status report due after one firm acquires another.",
+        "3": "The LLC gets a month to search for a replacement broker."
+      },
+      "defence": "A vacancy could reasonably be given 10, 15 or 30 days, and only the statute supplies five calendar days.",
+      "revision": "4b7ed59228c13ffed94b44e8b300f676ac9adf89f14b9c484da57ace927a3dad",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana deadline for reporting a new qualifying broker; the day counts give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-LIC-004": {
+      "mistakes": {
+        "0": "The broker who is giving up the licensees must report them, and has a month to do it.",
+        "1": "The buying broker reports, but has a full 30 days after the closing.",
+        "3": "The selling broker still sponsors the licensees, so he must send the 7-day notice."
+      },
+      "defence": "",
+      "revision": "6e3e76feb2a4791533d998a7351a51c284650f642b10b56c51e45e8212f1e6bd",
+      "novice": "knowledge",
+      "rule": "Must know which firm's broker notifies the commission and the day count.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-LIC-005": {
+      "mistakes": {
+        "0": "Managing farmland for others is property management, so it needs a license.",
+        "1": "A sheriff's sale of land for others is brokerage and needs a license.",
+        "2": "An executor sells a home that is not his own, so he needs a license."
+      },
+      "defence": "A cafe sale looks like a business deal and farm management looks like property management, so the answer turns on knowing the definition and the list of exemptions.",
+      "revision": "c0877686f5336a2add1b62f38f2964aca3c43eb66972ea43c1fc49d5c29dea4f",
+      "novice": "knowledge",
+      "rule": "Must know the licensing exemptions; selling a business with its lease requires a license while farm management and officials or executors do not.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-LIC-006": {
+      "mistakes": {
+        "1": "She must make up 12 hours for each of the four years she was inactive.",
+        "2": "The 20-hour requirement covers any inactive period longer than a year.",
+        "3": "One year of ordinary continuing education is enough to return."
+      },
+      "defence": "",
+      "revision": "5f46e70d48ab2af6cce8e401f6d011e2ff9400aa4ccd41a3272e2b9e0254ac39",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana reactivation hour cap for a licensee inactive for several years.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-LIC-007": {
+      "mistakes": {
+        "0": "A written notice by email satisfies the 10-day reporting duty.",
+        "1": "The duty is only to let the commission know within a month, by any written means.",
+        "3": "Certified mail is right, but the licensee has 30 days to send it."
+      },
+      "defence": "",
+      "revision": "19fd85b4fa47052746b8eda8b5cf20392b6426732a024ffbc6525d4d28a99de9",
+      "novice": "knowledge",
+      "rule": "Must know both the delivery method and the day count for reporting a final judgment.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-LIC-008": {
+      "mistakes": {
+        "0": "A passing score expires after 90 days if no broker has been found.",
+        "1": "The commission gives a new applicant more time to find a sponsor.",
+        "3": "Nobody can be licensed without a sponsor, so the application is refused."
+      },
+      "defence": "Denial or a voided score is what most people expect when a requirement is missed; the inactive license is a specific commission rule.",
+      "revision": "3ab454889816148627da29a683bd15148cfab7c35e75dfb95cb18fd8207a7994",
+      "novice": "knowledge",
+      "rule": "Must know what follows a missed 90-day sponsorship filing; inactive license, voided score, extension and denial are all believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-STA-001": {
+      "mistakes": {
+        "0": "The broker has a month and a half after the notice to resolve the dispute.",
+        "1": "The broker has the longer 60-day period and may keep holding the money until it ends.",
+        "3": "The 10-day period for sending the notice is also the time for paying out."
+      },
+      "defence": "The nearest rival is 10 days, which is a real period in the same rule, so a learner must keep the notice period and the action period apart.",
+      "revision": "4fb93d98575303b4c65857d028d4cea3f7a3717e67f8b6cbaa15c5926595c7a2",
+      "novice": "knowledge",
+      "rule": "Must know the days after written notice before disbursing or depositing in court.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-STA-002": {
+      "mistakes": {
+        "0": "Only $200 of a broker's own money may stay in the account.",
+        "1": "The limit on a broker's own money is $1,000.",
+        "2": "The limit on a broker's own money is $500."
+      },
+      "defence": "",
+      "revision": "aa8a53691c770d15e2ec4711e79404daeb5fe0b08dd098d8cafde6288efa710e",
+      "novice": "knowledge",
+      "rule": "Must know the cap on broker funds in escrow and subtract it from 3,100.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-STA-003": {
+      "mistakes": {
+        "0": "The broker who receives the check deposits it in his own firm's escrow account.",
+        "2": "Deposits belong with the title company that will close the sale.",
+        "3": "The closing attorney holds the deposit because he passes the act of sale."
+      },
+      "defence": "The buyer's broker has the money in hand, which makes his account the intuitive pick; only the rule sends it to the listing broker.",
+      "revision": "80a163f6ad0414799a9ec36b687fb00772945f2ae6ea8812916f380531be7317",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana default sends the deposit to the listing broker; the receiving broker, title company and attorney are all plausible holders.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-STA-004": {
+      "mistakes": {
+        "0": "Rents and tenants' damage deposits may share a single rental account.",
+        "1": "A separate operating account counts as a required client account too.",
+        "3": "One trust account is enough if the broker keeps a ledger for each client."
+      },
+      "defence": "",
+      "revision": "5cbcf5e12cee1ac535348fe39efde5c43d17d7ff39a8ca3d00a0080c3015c81d",
+      "novice": "knowledge",
+      "rule": "Must know how many escrow accounts Louisiana requires for sales deposits, rents and security deposits.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-STA-005": {
+      "mistakes": {
+        "0": "Escrow money must be released almost at once, within five days of the agreement.",
+        "1": "The broker may hold agreed funds for as long as 60 days.",
+        "2": "The 10-day period for sending a dispute notice also governs an agreed payment."
+      },
+      "defence": "",
+      "revision": "3c805eb258ebaee5d7c581979cae7cdc1fafa114941d412f4be703a4ecfbf612",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana disbursement deadline when parties agree but set no date.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-STA-006": {
+      "mistakes": {
+        "0": "The ad must show when the broker's authority to advertise began.",
+        "1": "The ad must give the age of the house so buyers can judge its condition.",
+        "2": "The ad must show when the listing runs out so buyers know it is current."
+      },
+      "defence": "Listing start and end dates sound just as useful to a buyer, so the learner has to know that the rule dates the ad and not the listing.",
+      "revision": "160097c0b41e24c3eb8d0aab872f4db17d27ce0ca5e94dac300da5ebc92ffddb",
+      "novice": "knowledge",
+      "rule": "Must know which date Louisiana ads must display (all four are plausible dates).",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-STA-007": {
+      "mistakes": {
+        "0": "A company owned only by the married couple counts as the salesperson's own.",
+        "1": "Registering the corporation with the commission makes the payment lawful.",
+        "2": "Majority ownership is enough control for the corporation to be paid."
+      },
+      "defence": "Majority control and registration are common tests in other settings; the sole owner, officer and director test is particular to this statute.",
+      "revision": "f9a6f64455c00ff39f87cf29a49b0b540d43cd7cf893e8eaa27d5e821c9a48fe",
+      "novice": "knowledge",
+      "rule": "Must know the ownership condition for paying a licensee's unlicensed corporation; the four ownership tests are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-STA-008": {
+      "mistakes": {
+        "1": "The commission handles money still owed after a license is transferred.",
+        "2": "The old broker owed her the money, so he can send her a check.",
+        "3": "Payment at the closing table is allowed because she earned it on that sale."
+      },
+      "defence": "She earned the share while with the old broker, so a direct check seems fair; the current-broker rule has to be known.",
+      "revision": "79638b48f8ad7a766e4209faedccbc1442d6af3c94b6a53b0659d936ea9f01dc",
+      "novice": "knowledge",
+      "rule": "Must know whether an old broker may pay a departed salesperson directly or only through the new sponsoring broker; the familiar 'pay through your broker' guess is plausible but needs confirmation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-STA-009": {
+      "mistakes": {
+        "0": "New agents get a full month to reconsider a non-compete agreement.",
+        "1": "The seven-day cooling-off period used for some land sales applies here.",
+        "3": "The rescission period is ten calendar days from signing."
+      },
+      "defence": "Each option is a familiar style of cooling-off period, so the three-business-day rule must be known.",
+      "revision": "bb30fc5414d0087d97613e730d4df7c967544aa78ecc50862cd96cae5921f3f5",
+      "novice": "knowledge",
+      "rule": "Must know the agent's non-compete rescission window.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-STA-010": {
+      "mistakes": {
+        "1": "A note may be taken only if it is turned into money within ten days.",
+        "2": "A note is good only when equal cash is deposited with it.",
+        "3": "The commission must approve any earnest money that is not cash."
+      },
+      "defence": "The other steps all sound like prudent safeguards, so picking disclosure in the agreement takes knowing the second condition.",
+      "revision": "c9138e0341e4178953d14aab89a2b2deac990a1814734cb9d0c3a24f76082cff",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana rule that a promissory note deposit must be shown in the purchase agreement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRLA-STA-011": {
+      "mistakes": {
+        "1": "The agreement only has to be on file by the time the sale is passed.",
+        "2": "The commission cares about the agreement only when money is shared.",
+        "3": "The agreement must be filed within 10 days after the brokers sign it."
+      },
+      "defence": "Filing within days of signing, or before the sale is passed, is just as plausible a deadline, so the learner must know that the rule ties delivery to the start of marketing.",
+      "revision": "4ca35e75e514f38ee33a9041ca24c29465d36b4c9a014a75a677a24aabce8292",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana deadline for filing a co-marketing agreement with the commission; all four times are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRLA-STA-012": {
+      "mistakes": {
+        "0": "A murder must be disclosed unless the seller tells the broker not to.",
+        "1": "A recent murder is a known defect that belongs on the property disclosure form.",
+        "2": "Louisiana requires disclosure of a death in the house for three years."
+      },
+      "defence": "",
+      "revision": "76d38966a6d51ebfadea73c0ac49398d94f9d2a9efd72bd7be2f43c297f7de7a",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana treats a homicide as not a material defect requiring disclosure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRLA-STA-013": {
+      "mistakes": {
+        "1": "Rental property is commercial, so a fourplex needs no residential disclosure.",
+        "2": "The disclosure duty applies only when a licensee handles the sale.",
+        "3": "Selling a house \"as is\" removes the duty to disclose known defects."
+      },
+      "defence": "Selling \"as is\" or without an agent is widely thought to avoid disclosure, so the learner needs the statute's coverage and its list of exemptions.",
+      "revision": "47ad8748d121ea2231049d2ea36c849e969414bb6e6d49a262df22f6901cb2ba",
+      "novice": "knowledge",
+      "rule": "Must know new never-occupied homes are exempt from the disclosure form.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-STA-014": {
+      "mistakes": {
+        "0": "The letter signed by both brokers is itself the authority to move the money.",
+        "1": "The money belongs to clients, so each of them must agree before it moves.",
+        "2": "Telling the commission 7 days ahead is enough, with no need for a reply."
+      },
+      "defence": "",
+      "revision": "1500adaaf52060db23093fc8063e5b9cde9efe1d2bad872570b8d571e74389a6",
+      "novice": "knowledge",
+      "rule": "Must know the condition for transferring escrow funds on sale of a brokerage (each depositor's written consent versus commission approval).",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRLA-CIV-001": {
+      "mistakes": {
+        "1": "Ten years of good-faith use creates any kind of servitude.",
+        "2": "Respecting the request for so long gives the neighbor a personal right for life.",
+        "3": "Thirty years of use creates a servitude even without a title."
+      },
+      "defence": "Thirty years matches a well-known prescription period and points to the wrong answer; only the split between apparent and nonapparent servitudes defeats it.",
+      "revision": "c2c492f7ab0882d7d7538c44c4ab672790c471288e3ffec67d27ef47af3b8cd5",
+      "novice": "knowledge",
+      "rule": "Must know a negative (nonapparent) servitude cannot be acquired by prescription or orally; needs title.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-CIV-002": {
+      "mistakes": {
+        "0": "The usufruct ends once no child is young enough to be a forced heir.",
+        "2": "The usufruct is temporary and lasts only while the estate is being settled.",
+        "3": "A usufruct always lasts for life, whatever the spouse does later."
+      },
+      "defence": "A usufruct is usually thought of as lasting for life, so the remarriage rule has to be known to reject \"only when she dies\".",
+      "revision": "a1cd6a5956f5f0b46ac82796b9ecbc93b901b128d2af46eeef162edbd2323848",
+      "novice": "knowledge",
+      "rule": "Must know legal usufruct of the surviving spouse ends at death or remarriage.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-CIV-003": {
+      "mistakes": {
+        "0": "The spouse inherits first and the mother only has use of the land.",
+        "2": "A wife with no children in the picture inherits everything outright.",
+        "3": "The closest relatives by blood divide the land's ownership equally."
+      },
+      "defence": "",
+      "revision": "b7990655171a96239308cbe16295eccbda8854805ca42a4f82b902fd9925e110",
+      "novice": "knowledge",
+      "rule": "Must know separate property passes to siblings subject to parents' usufruct when there are no descendants.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-CIV-004": {
+      "mistakes": {
+        "0": "Only the child under 18 is a forced heir, so three-fourths may be left away.",
+        "1": "A parent may leave everything to anyone she likes.",
+        "3": "The children must receive three-fourths when there are two of them."
+      },
+      "defence": "Freedom to leave it all, or counting only the minor child, is the usual guess; the age limit of 23 and the one-half share must both be known.",
+      "revision": "c4112c0fe6741ca410326671bee2354b050124f90f5f729aa446b04b09b5d67c",
+      "novice": "knowledge",
+      "rule": "Must know forced heirship: only the child 23 or younger count, both here, so half is disposable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-CIV-005": {
+      "mistakes": {
+        "1": "An undivided share cannot be sold until a court divides the land.",
+        "2": "Co-owners have a right to buy the share before an outsider can.",
+        "3": "One objection from a co-owner blocks any sale of any interest."
+      },
+      "defence": "The stem stresses the others' objection, which invites a consent answer; the rule for a share as opposed to the whole has to be known.",
+      "revision": "df053b9087f3c73edb00d00cedbe161918329de51b37a97b3108800d20dbaaa7",
+      "novice": "knowledge",
+      "rule": "Must know a Louisiana co-owner may sell her undivided share without consent.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-CIV-006": {
+      "mistakes": {
+        "0": "The buyer only has to raise the price to half of the value, the line for lesion.",
+        "2": "The supplement is a flat half of the land's fair market value.",
+        "3": "The buyer must pay the full market value on top of what he has paid."
+      },
+      "defence": "",
+      "revision": "8c2c55eaa8aefa5212b79894cc983073b6054898d5459217595380f3b2928a57",
+      "novice": "knowledge",
+      "rule": "Must know lesion remedy is paying the supplement up to full value: 200,000 - 90,000.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-CIV-007": {
+      "mistakes": {
+        "0": "An offeror may always withdraw before the other side accepts.",
+        "2": "A promise to keep an offer open binds only if something was paid for it.",
+        "3": "The withdrawal killed the offer, so it has to be made again."
+      },
+      "defence": "In most of the country the withdrawal would work without payment, which makes two wrong answers attractive; the civil law rule must be known.",
+      "revision": "3c388874da8fa99eddf44bbf7b71960b16b2768702ca77b3dd43ce599a8b551b",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana makes an offer with a stated period irrevocable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRLA-CIV-008": {
+      "mistakes": {
+        "1": "The option lapsed with the low offer and has to be bought again.",
+        "2": "The owner's refusal closes all dealings under the option.",
+        "3": "A counteroffer rejects and ends the original offer, as it does with ordinary offers."
+      },
+      "defence": "",
+      "revision": "15c92b396ef65518f6ee0319dfa634f1cf24344614111b048096a0f081986661",
+      "novice": "knowledge",
+      "rule": "Must know a counter-proposal or refusal does not end an option before its term expires.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-CIV-009": {
+      "mistakes": {
+        "0": "An unknowing seller settles the matter with a price reduction.",
+        "1": "Any hidden defect makes the seller take back the house and refund the price.",
+        "2": "Every losing seller owes attorney fees, whether or not he knew of the defect."
+      },
+      "defence": "Refunding the price is the better-known remedy, so the stem's facts matter only to someone who knows that good faith gives a chance to repair.",
+      "revision": "e41d931038029ebbb5ba0f60d5a3f1582eab1dfc3c6af1a02e26b06064a7f507",
+      "novice": "knowledge",
+      "rule": "Must know a good faith seller is first bound to repair.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-CIV-010": {
+      "mistakes": {
+        "0": "The parish clerk collects the payments because the contract is recorded there.",
+        "2": "Paying the mortgage lender directly is what protects the buyer.",
+        "3": "The seller stays the borrower, so he collects and then pays the lender."
+      },
+      "defence": "",
+      "revision": "ce37e0d623efddc6dc1817dd488488e655cdb7d77efc7e91c3dca68a832dfa5a",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana bond-for-deed law routes payments on mortgaged property to an escrow agent bank.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-CIV-011": {
+      "mistakes": {
+        "0": "Half a month's notice is needed to end a monthly lease.",
+        "1": "A monthly tenancy takes a full month's notice.",
+        "3": "The five-day notice for weekly leases also covers monthly ones."
+      },
+      "defence": "",
+      "revision": "f00783109f085aa5041cc1056dcba47b0e0ead4f0557a86ac485658177de6059",
+      "novice": "knowledge",
+      "rule": "Must know the Louisiana Civil Code 10-day notice for month-to-month leases.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-CIV-012": {
+      "mistakes": {
+        "1": "A recorded judgment attaches only to land the debtor owned that day.",
+        "2": "Each new purchase must be tied to the judgment by another filing.",
+        "3": "A judgment burdens only the land that it identifies."
+      },
+      "defence": "The timing in the stem suggests the land escaped the filing, and a learner has to know that a judicial mortgage is general and reaches future property.",
+      "revision": "86274293aee20c91c4ce949966374274225032fee0b32974879dcd887511fb94",
+      "novice": "knowledge",
+      "rule": "Must know a recorded Louisiana judgment mortgage attaches to after-acquired property in that parish without refiling.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-CIV-013": {
+      "mistakes": {
+        "0": "Neighbors have five years, a common limit for suits over land records.",
+        "2": "Neighbors have only the one year that applies to many damage claims.",
+        "3": "Neighbors have ten years, as with other rights in land."
+      },
+      "defence": "",
+      "revision": "91d02822b8f50586dedb9982b42ba0f2f97f4f1f420e9fd2da2390b5877e3456",
+      "novice": "knowledge",
+      "rule": "Must know the two-year prescription for noticeable building restriction violations.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-CIV-014": {
+      "mistakes": {
+        "0": "A usufruct is personal to its holder, so it can never be sold or leased.",
+        "2": "A right of use belongs only to the named person and can never be transferred.",
+        "3": "A naked owner cannot sell while someone else has the use of the property."
+      },
+      "defence": "",
+      "revision": "270b5bb67d7e410cfec78ac38c5be518f1812bc17ca8a74b20ef3a7fd50b3815",
+      "novice": "knowledge",
+      "rule": "Must know habitation cannot be transferred or leased.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGY-001": {
+      "mistakes": {
+        "0": "Anyone who works with both sides of a sale is a dual agent.",
+        "1": "She is a dual agent until the buyer's written consent removes the conflict.",
+        "2": "Dual agency exists only when both sides pay the agent."
+      },
+      "defence": "Working with both sides is the usual definition of dual agency, so the owner exception has to be known to answer no for the right reason.",
+      "revision": "213af207de3af5945bdf91d2c777a710ceae6a510c253e0750195ef9cfd6474c",
+      "novice": "knowledge",
+      "rule": "Must know an owner selling her own property is a principal, not an agent; 'works with both sides' is a strong lure.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGY-002": {
+      "mistakes": {
+        "0": "An exclusive listing makes everything the agent knows the seller's knowledge.",
+        "1": "Knowledge passes up through the broker and from him to the seller.",
+        "2": "An agent's knowledge is always treated as the client's knowledge."
+      },
+      "defence": "General agency law imputes an agent's knowledge to the principal, so the answer depends on knowing that this statute reverses it.",
+      "revision": "70cec609f6194288742e25168b55befab4806b0a616d7f60aeb8930bca90177f",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana does not impute a dual agent's knowledge to the client.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGY-003": {
+      "mistakes": {
+        "1": "A principal answers for whatever the agent does in the sale.",
+        "2": "Keeping the agent on after the lie makes the seller responsible for it.",
+        "3": "The seller becomes liable once he takes the benefit of the closed sale."
+      },
+      "defence": "",
+      "revision": "94eb36a4bda7aea7ba2767414f9de6281b28b66e3e992c84b0dc3625bb6d2cfd",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana statute shields a client from liability for a licensee's misrepresentation the client did not know of, against the general agency guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-AGY-004": {
+      "mistakes": {
+        "0": "The broker who first shows the house starts working for the seller.",
+        "2": "Being paid from the listing broker's commission makes a broker the seller's agent.",
+        "3": "Placing a listing in the MLS offers subagency to every member."
+      },
+      "defence": "MLS membership and commission splits did create subagency under older practice, so the written-agreement rule has to be known.",
+      "revision": "4e6b073e3a5e62f471364ebf1027998c91c00feffb23c93a6cf3b2c0adcb87af",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana requires a written agreement to create subagency.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRLA-AGY-005": {
+      "mistakes": {
+        "0": "Drafting a person's offer makes the licensee that person's agent.",
+        "1": "The buyer's signature on the offer makes her agent for both sides.",
+        "2": "She stands in as his agent whenever his own agent is away."
+      },
+      "defence": "Helping with an offer looks like representation, and only the statutory list of ministerial acts shows that it is not.",
+      "revision": "d9a692655a2a43203c4c019e5a0b8bf62d49f262d04de8b4ac83e4dbe2245162",
+      "novice": "knowledge",
+      "rule": "Must know filling in facts is a ministerial act that creates no agency with the other party.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-AGY-006": {
+      "mistakes": {
+        "0": "Leases of up to five years are outside the disclosure rule.",
+        "1": "The exemption stops at leases of two years.",
+        "2": "Only leases of a year or less are exempt."
+      },
+      "defence": "",
+      "revision": "3c5043914022c7e817106b5ecd094029d9c9763d22a3d4db919738a7108df7c0",
+      "novice": "knowledge",
+      "rule": "Must know the lease length under which agency disclosure is not required.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-AGY-007": {
+      "mistakes": {
+        "0": "The form is due as soon as a buyer asks to see any house.",
+        "2": "Disclosure can wait until an offer is prepared.",
+        "3": "Disclosure is only needed when the buyer becomes a client."
+      },
+      "defence": "Three other moments in a sale look like natural deadlines, so the learner must know that confidential information is the trigger.",
+      "revision": "b6a1f6fbe4a710a413a2b2c6e01965c6091d7996cc957fb4bd1e1cc21bebe032",
+      "novice": "knowledge",
+      "rule": "Must know which event Louisiana sets as the latest point for the agency disclosure form; showing a house, hearing the buyer's top price, writing an offer and signing to hire are all plausible triggers, and guessing the earliest step does not settle it between the showing request and the price disclosure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGY-008": {
+      "mistakes": {
+        "1": "The buyer's agent may gain from a higher price only when the seller pays.",
+        "2": "Gaining from a higher price puts the agent on the seller's side too.",
+        "3": "Such pay is lawful only below a percentage set by the commission."
+      },
+      "defence": "The arrangement looks like a conflict of interest, so a learner needs the statute that says it is no breach.",
+      "revision": "7da5e7eedb2b857b78d67590457d7b4126545db5aa61d9adf7cbd36a03651402",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana says a price-based compensation arrangement is not a breach of duty.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGY-009": {
+      "mistakes": {
+        "1": "A spoken statement can never make an agent liable to a client.",
+        "2": "An agent guarantees the truth of everything she passes to a client.",
+        "3": "Only an agent who knowingly repeats a lie can be liable to her client."
+      },
+      "defence": "Actual knowledge is the closest rival and a common legal standard, so the words \"should have known\" must be known.",
+      "revision": "554ef7ba8faf80e18159f9312c7be8d6c6c4f53ce3b0b857c39c8f03e0ec0b60",
+      "novice": "knowledge",
+      "rule": "Must know Louisiana's actual-knowledge standard for passing on client information; 'knew or should have known' is the usual competing guess.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGY-010": {
+      "mistakes": {
+        "0": "Agency forms can be discarded after two years.",
+        "1": "The three-year period for federal lead records applies to agency forms.",
+        "2": "Agency forms must be kept for ten years, like a long legal limitation period."
+      },
+      "defence": "Two, three and ten years are all used for some record, so only the commission's rule settles on five.",
+      "revision": "631317ff947a4a33002d9030dc1298640c8e8d14d8efb611cb173471e0f22535",
+      "novice": "knowledge",
+      "rule": "Must know the retention period for agency disclosure forms; the year values give no cue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGY-011": {
+      "mistakes": {
+        "0": "First-time buyers are excused from the written agreement.",
+        "1": "A fourplex is investment property and so is not a home under the law.",
+        "3": "Only single-family houses count as homes, so a duplex is excluded."
+      },
+      "defence": "The three buildings differ only by number of units, so the one-to-four definition is what decides it.",
+      "revision": "12a8c86fa41fa2f33595a37fff7b816b63c16c9d968fb39c080c38555f0d8ce4",
+      "novice": "knowledge",
+      "rule": "Must know the buyer agreement law covers one-to-four-unit residential, so a six-unit is outside; a beginner could guess the biggest building but needs the four-unit threshold.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-AGY-012": {
+      "mistakes": {
+        "0": "The buyer who refused must also approve his staying with the seller.",
+        "1": "The conflict bars him from this sale but not from later ones.",
+        "2": "A conflict between two clients means the agent must drop both."
+      },
+      "defence": "Professional ethics in other fields often mean dropping both clients, so the statute's permission to keep one has to be known.",
+      "revision": "e3dd58eab1528ba7cd88c1cb5fd60134b08034aed525b2888f8a8f0548369266",
+      "novice": "knowledge",
+      "rule": "Must know whether withdrawal from the buyer lets the agent keep representing the seller in that same sale.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGY-013": {
+      "mistakes": {
+        "0": "The commission can authorize an agent to go around the listing broker.",
+        "1": "The owner may waive the listing broker's role whenever she likes.",
+        "3": "The buyer's instructions allow his agent to speak with anyone."
+      },
+      "defence": "",
+      "revision": "ba7acd09102a5c7e97a092280d50e22e32208dc3646f4d468043899dd154b4d1",
+      "novice": "knowledge",
+      "rule": "Must know the listing broker's consent is what permits direct negotiation with the owner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-AGY-014": {
+      "mistakes": {
+        "1": "Agents must answer each other's questions about their clients.",
+        "2": "Once the sale has closed, the information can no longer hurt the client.",
+        "3": "The duty of confidentiality ends together with the listing agreement."
+      },
+      "defence": "Closing or expiry looks like the natural end of a duty, so the learner must know that confidentiality survives and which events lift it.",
+      "revision": "179a87feff6745eee625f3399000d9fceebf7997059552a5cfa478af86a77550",
+      "novice": "knowledge",
+      "rule": "Must know confidentiality ends only when another source makes the information public or the client permits disclosure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-PROP-024": {
+      "mistakes": {
+        "0": "Losing the separate parcel leaves a personal easement held by the owner.",
+        "1": "An easement tied to land always stays with that land, whoever owns both parcels.",
+        "2": "Owning both parcels reduces the easement to a permission that can be withdrawn."
+      },
+      "defence": "Easements are taught as running with the land, which favors \"continues\", so the merger rule has to be known.",
+      "revision": "445de073ec8c4a762a50835a7c61c28ac087929b7dbd8d9311a384db395f8d45",
+      "novice": "knowledge",
+      "rule": "Must know merger of ownership extinguishes an easement.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-PROP-018": {
+      "mistakes": {
+        "0": "A right that lasts for years over another's land must be a future estate.",
+        "2": "Severalty means a right that is separate from the owner's own title.",
+        "3": "Any easement across land is attached to a neighboring parcel."
+      },
+      "defence": "The stem never uses the word easement in describing the right, so the learner must match \"no benefited parcel\" to the term in gross.",
+      "revision": "08e38da548449b91d49ff086127eab7ee6ac74d97ef3eb3f4d22ffa7b4baff4d",
+      "novice": "knowledge",
+      "rule": "Must know easement in gross means no dominant parcel.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-PROP-041": {
+      "mistakes": {
+        "0": "Corrections fall on the north and east because surveys start in the southwest.",
+        "1": "Shortages are left at the corner where section numbering ends, the southeast.",
+        "2": "Shortages are pushed to the south and west edges of the township."
+      },
+      "defence": "The four direction pairs look alike, so nothing but the survey rule points to north and west.",
+      "revision": "080666eb77fccc76fc33664468f65bb272f413041632910458876f5adb8b3c87",
+      "novice": "knowledge",
+      "rule": "Must know survey excess and shortage is placed in the north and west sections of a township.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-PROP-042": {
+      "mistakes": {
+        "0": "A tenant's own improvements are like trade fixtures, so they are personal property.",
+        "1": "Whatever is built on land always becomes part of that land.",
+        "3": "The cabin stays personal property while the lease runs and joins the land afterwards."
+      },
+      "defence": "Common-law fixture rules make a tenant's structure look like personal property, and only the Civil Code gives the separate immovable.",
+      "revision": "c7f0823384213cc71a89d75cda3c90cb88dbabbf3c9aa64290502f137f61ff4a",
+      "novice": "knowledge",
+      "rule": "One has to know that in Louisiana a building owned by someone other than the landowner is a separate immovable, not movable or part of the ground.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-PROP-043": {
+      "mistakes": {
+        "0": "Anything planted in the soil has become a fixture.",
+        "1": "A crop stays part of the land until it is harvested.",
+        "3": "The tenant's right to come and harvest makes the crop an easement."
+      },
+      "defence": "",
+      "revision": "976a7d891593f85af3e86f3c969f3a81404a8833b45a67dce10a46cff4fc2542",
+      "novice": "knowledge",
+      "rule": "Must know growing annual crops (emblements) of a tenant are personal property/goods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-PROP-044": {
+      "mistakes": {
+        "0": "Scarcity is physical because the amount of land is fixed.",
+        "1": "Permanence is physical because buildings last a long time.",
+        "3": "Area preference is physical because it is about where the land sits."
+      },
+      "defence": "",
+      "revision": "e506c08c879842597d4cd39ed44dcfb00895d6689dfd96a88472ed517ff1208f",
+      "novice": "knowledge",
+      "rule": "Must know the physical (indestructibility, immobility, uniqueness) versus economic characteristics list.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-PROP-045": {
+      "mistakes": {
+        "0": "A deal that touches two states is governed by federal law.",
+        "2": "A deed is a contract, so the law of the place of signing controls its effect.",
+        "3": "Property follows its owner, so the law of the owner's home state controls."
+      },
+      "defence": "Each connection to a state looks relevant, and the learner has to know that land follows its location and not its owner.",
+      "revision": "246d7a9679043a8fd4d4cd81f4125093fc188ece6ec1df365aa085821bfa600f",
+      "novice": "knowledge",
+      "rule": "Must know the law of the land's location governs title; a familiar rule but it is what the item tests.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-PROP-046": {
+      "mistakes": {
+        "0": "The east half is taken of the whole southeast quarter, skipping one step.",
+        "1": "The half is read as another quarter, which divides 40 acres by four.",
+        "3": "The two quarters are applied and the final half is left out."
+      },
+      "defence": "",
+      "revision": "406af99c373a0a502d41c0d9f5416606ea99049437da7e34c1f015d4db1eff52",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and divide by the fractions (20 acres).",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-PROP-047": {
+      "mistakes": {
+        "1": "The side of a quarter section is mistaken for the side of its quarter.",
+        "2": "The side of a whole section, one mile, is used without dividing.",
+        "3": "The mile is divided by eight as if each quartering cut the side by more than half."
+      },
+      "defence": "All four lengths are real survey distances, so the learner must know that quartering twice cuts the side to a fourth.",
+      "revision": "3715e85abbbb6d9d5f41e1319867a8871d763a9823c5d426377382fdef362b8b",
+      "novice": "knowledge",
+      "rule": "Must know a quarter-quarter is 40 acres, 1,320 feet a side.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-PROP-048": {
+      "mistakes": {
+        "0": "The ordinary seven-day cooling-off period applies even with no report.",
+        "2": "The buyer has one year from signing to undo the contract.",
+        "3": "The buyer has six months from signing to undo the contract."
+      },
+      "defence": "",
+      "revision": "ffd99977499373fb97042490a256f043a04d496733524e8809f8aef3d77da0e4",
+      "novice": "knowledge",
+      "rule": "Must know the ILSA two-year revocation period when no property report was given.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-TITLE-006": {
+      "mistakes": {
+        "0": "The landlord's claim for rent is a lien on the tenant's estate.",
+        "2": "The landlord's right to enter is an easement over the tenant's goods.",
+        "3": "The interest that follows a tenant's possession is called a remainder."
+      },
+      "defence": "",
+      "revision": "5de6183ce9a6a09e0918276781166a9e35946c251afe3b33a8ddbd92cf26ce86",
+      "novice": "knowledge",
+      "rule": "Must know the landlord holds a reversion; other estate terms are plausible to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-TITLE-004": {
+      "mistakes": {
+        "0": "A 40% owner may keep 40% of the ground for herself.",
+        "1": "Co-owners who do not live there are limited to a share of the rent.",
+        "2": "Nobody may occupy the land until a court has divided it."
+      },
+      "defence": "The matching 40% figures tempt a reader to match share to ground, so unity of possession has to be known.",
+      "revision": "ec15d45b15ed1829548d2f2e7f5b22c002395092b06d7205084ba1909b4e7cc2",
+      "novice": "knowledge",
+      "rule": "Must know each cotenant may possess the whole regardless of share.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-TITLE-041": {
+      "mistakes": {
+        "0": "Staying on after a lease automatically makes a month-to-month tenancy.",
+        "2": "The fixed-term estate continues for as long as the tenant remains.",
+        "3": "Staying without a lease makes the tenancy one at the landlord's will."
+      },
+      "defence": "At will and at sufferance are easily swapped, and only the meaning of \"without consent\" separates them.",
+      "revision": "6ad8b796d69b8261688dab1d63cd1f44527b4c3517d8467aa33d9710b1bf8c7f",
+      "novice": "knowledge",
+      "rule": "Must know estate at sufferance versus estate at will.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-TITLE-042": {
+      "mistakes": {
+        "1": "Bo is still Ann's joint tenant and takes her half by survivorship.",
+        "2": "The original and the new co-owner divide the half between them.",
+        "3": "Cy steps into the joint tenancy and takes Ann's half as survivor."
+      },
+      "defence": "Joint tenancy suggests survivorship, which points to Cy or Bo, so the learner must know that Bo's deed severed it.",
+      "revision": "4e306707641b70c6edb088ab7f74278af220909b38f8dc13d87880d26b1bfb11",
+      "novice": "knowledge",
+      "rule": "Must know that a conveyance severs the joint tenancy into a tenancy in common, so Ann's share passes to her heirs.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-TITLE-043": {
+      "mistakes": {
+        "1": "A deed is formal, so it is void unless dated and sealed.",
+        "2": "Title does not pass until the deed is recorded.",
+        "3": "A deed must be notarized before it can transfer title."
+      },
+      "defence": "Recording and notarizing are routine steps in real sales, so the learner must know which steps are needed for validity.",
+      "revision": "e78d002ee40384aa9cf60ccd64f064b66794802ced415a5df9f838c198183ed0",
+      "novice": "knowledge",
+      "rule": "Must know delivery and acceptance are required while recording, notary and seal are not.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-TITLE-044": {
+      "mistakes": {
+        "1": "The executor takes over and receives what the buyer was due.",
+        "2": "The heirs step into the buyer's place and receive the title.",
+        "3": "The deed stands unless the buyer's heirs choose to cancel it."
+      },
+      "defence": "Heirs normally take what a dead person was due, so the answer turns on knowing that a grantee must exist when the deed is made.",
+      "revision": "bb57e41a0299a9d9e2f8c3ef3e5a9bfa60b571a32330d47f0141115ba8a1bc08",
+      "novice": "knowledge",
+      "rule": "Must know a deed to a dead grantee is void.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-TITLE-045": {
+      "mistakes": {
+        "0": "Title that a seller gains later always passes to the person he already sold to.",
+        "1": "A buyer who receives nothing is always owed her money back, whatever the sale said about warranty.",
+        "3": "Every seller must either deliver what he sold or refund the price."
+      },
+      "defence": "Keeping the money for a lot he never owned looks unfair, so three options that favor the buyer are tempting; the learner must know that this kind of transfer drops both the refund and the later title.",
+      "revision": "b8a3a39bf5874f1f9d19de696fbde209011b1c4aeb87b5e92023b70229cbbd55",
+      "novice": "knowledge",
+      "rule": "One must know that a Louisiana quitclaim (transfer of rights without warranty) carries no after-acquired title and no return of the price; the as-is wording hints at A, but getting the price back or the lot later both look fair to a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-TITLE-046": {
+      "mistakes": {
+        "0": "Forgery is a crime by a third person, so no title policy covers it.",
+        "2": "The insurer is not responsible for a recorded lien that its search missed.",
+        "3": "Lack of mental capacity cannot be seen in the records, so it is excluded."
+      },
+      "defence": "",
+      "revision": "5aeb6fa29a93a28d51b933e3d6a053e447249c7650b88723db6dacbed0076c27",
+      "novice": "knowledge",
+      "rule": "Must know standard owner's policies except unrecorded leases or parties in possession; the other three are covered defects.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRLA-VALUE-020": {
+      "mistakes": {
+        "0": "Using yearly rent divides the estimate by twelve.",
+        "1": "The multiplier is a ratio, so the rent period makes no difference.",
+        "2": "The mismatch only adds one extra month's rent."
+      },
+      "defence": "",
+      "revision": "822b0ac4ecf938df05220b9675da5890786dd58e480767f7dd0c654ebe1d6cce",
+      "novice": "knowledge",
+      "rule": "Must see a monthly multiplier applied to annual rent gives twelve times the value, which requires knowing GRM is price over monthly rent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-VALUE-017": {
+      "mistakes": {
+        "1": "Loan payments are deducted as an operating expense along with everything else.",
+        "2": "Loan payments are deducted while reserves are left out.",
+        "3": "Reserves are not cash spent, so they are not deducted."
+      },
+      "defence": "Each wrong figure comes from one real decision about reserves or debt service, so the arithmetic cannot be right without the rule.",
+      "revision": "f172788262f8bb732a0b95a7f30a837fcea35db26b2de1f8e11637ba610ffc29",
+      "novice": "knowledge",
+      "rule": "Must know NOI subtracts taxes, management and reserves but not loan payments; each other figure is a believable slip.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-VALUE-016": {
+      "mistakes": {
+        "0": "The appraiser starts gathering sales as soon as the problem is clear.",
+        "1": "The value approaches are picked before the work is planned.",
+        "2": "Highest and best use has to be settled before anything else is planned."
+      },
+      "defence": "Every option is a real step in the process, so only knowing the order gives the answer.",
+      "revision": "16e00c003239ea1b04b3b47fcec257d5af173e4668093b020d6bf88c1a29c674",
+      "novice": "knowledge",
+      "rule": "Must know the order of the appraisal process, that scope of work follows problem definition and precedes approaches, data and highest and best use.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRLA-VALUE-006": {
+      "mistakes": {
+        "0": "Demolition cost is left out when uses are compared.",
+        "2": "New construction is the best use even when its net value is lower.",
+        "3": "The demolition cost is added to the redevelopment value."
+      },
+      "defence": "",
+      "revision": "0c3b08e3d61137d7f14c0f4e1990ba3fd17b688deea08b8aada7819879251146",
+      "novice": "knowledge",
+      "rule": "Must subtract demolition cost and compare with existing use: 390,000 is below 420,000.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-VALUE-041": {
+      "mistakes": {
+        "0": "Land under a building can be worth only what its present use supports.",
+        "2": "The cost approach uses what the owner actually paid for the land.",
+        "3": "Depreciation is taken from the land as well as from the building."
+      },
+      "defence": "The word cost points to the price paid, and the store on the lot points to its current use.",
+      "revision": "e36e6c7323853097026668c3d674228d8988fef2bd3a01b27f0075c5e851b9bf",
+      "novice": "knowledge",
+      "rule": "One has to know the cost approach values the land as if vacant at its highest and best use, even with a building on it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-VALUE-042": {
+      "mistakes": {
+        "0": "Prices fall because buyers replace one house with a cheaper equal one.",
+        "2": "Builders come because they expect future benefits, so this is anticipation.",
+        "3": "Each new house contributes to the value of the area."
+      },
+      "defence": "",
+      "revision": "b1698c81800f075544b52dea30ad43e7ff08c4bbbd799acc29f33f116bdd3ba5",
+      "novice": "knowledge",
+      "rule": "Must know the principle of competition by name, though the stem's 'builders' drawn by profits hints only if the term is understood.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-VALUE-043": {
+      "mistakes": {
+        "1": "The $1 million business-loan exemption applies to every commercial property loan.",
+        "2": "The older $250,000 threshold still applies to commercial property.",
+        "3": "The $400,000 residential threshold applies to commercial property too."
+      },
+      "defence": "All four amounts have been or are thresholds in this field, so the learner has to know which belongs to commercial real estate.",
+      "revision": "1d84bdbeb09c2173f92986c3365eeda2a943c7783c5d6152a01b486edb61f55c",
+      "novice": "knowledge",
+      "rule": "Must know the commercial real estate appraisal threshold is $500,000 and that the $1,000,000 business loan threshold does not apply when repayment depends on rents.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-VALUE-044": {
+      "mistakes": {
+        "0": "Any quick resale more than 5 percent above cost needs two appraisals.",
+        "1": "Only a jump of more than a quarter of the price is treated as a flip.",
+        "3": "The 20 percent test for 91 to 180 days applies to a 60-day resale."
+      },
+      "defence": "The 20 percent rival is a real test in the same rule, so the learner has to link the 60 days to the right band.",
+      "revision": "ab270b464accd9f341d648270aead955b5294dc5d1e4041a6df0a6cc7eefa6f2",
+      "novice": "knowledge",
+      "rule": "Must know the higher-priced mortgage flipping thresholds by holding period (10% within 90 days).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-VALUE-045": {
+      "mistakes": {
+        "0": "The time adjustment is made and the garage is forgotten.",
+        "1": "The garage is taken off and the price rise is ignored.",
+        "2": "The garage is added because it is worth money."
+      },
+      "defence": "Every amount combines the same three figures, so the learner must know both that a price rise since the sale is added and that a feature only the comparable has is taken off.",
+      "revision": "d2c4809205facb75c3a8b930cc0d113f644aee33f1ab58e2c8904d468dc1b9ff",
+      "novice": "knowledge",
+      "rule": "One has to know that the comparable, not the subject, is adjusted: raise 350,000 by 6% for the market change (371,000) and subtract the 15,000 garage the subject lacks (356,000); 386,000 and 335,000 catch wrong direction or a skipped step.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-VALUE-046": {
+      "mistakes": {
+        "0": "Buyers' tastes are a market force, so the loss is economic.",
+        "1": "An older house that loses value must be wearing out.",
+        "2": "An outdated feature the owner never changed is maintenance put off."
+      },
+      "defence": "The cause named is buyers, which points to the market, while the source treats changed taste about a feature as functional.",
+      "revision": "9772ca2eada8c560df590666b84309a5fe81e99eefe2292a31be9145f82238d0",
+      "novice": "knowledge",
+      "rule": "One has to know that loss from outdated design within the property (low ceilings) is functional obsolescence even when buyer taste causes it, not economic.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-018": {
+      "mistakes": {
+        "0": "A contract that no court will enforce never existed.",
+        "2": "The late party may cancel the contract as if misled.",
+        "3": "A contract whose time has run counts as finished."
+      },
+      "defence": "",
+      "revision": "944c02f57eb68e7305aeba832a726f0241cb6e218eed3a7dc29e853066f982d6",
+      "novice": "knowledge",
+      "rule": "Must know a time-barred contract is unenforceable rather than void or voidable.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-005": {
+      "mistakes": {
+        "1": "Freedom to cancel is just one more condition in the contract.",
+        "2": "The promise is consideration, only a very small one.",
+        "3": "The buyer's promise counts as already performed."
+      },
+      "defence": "Conditional and illusory promises are easy to confuse, and only the unlimited freedom to cancel separates them.",
+      "revision": "e94766b959ce3047c3260c0afefeb740fd7648c4a854acdf3d77c3ed18e7cafd",
+      "novice": "knowledge",
+      "rule": "Must know illusory promise is the name; 'Illusory commitment' echoes a broken promise but a beginner needs the term.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-041": {
+      "mistakes": {
+        "1": "The commission is split when someone else brings the buyer.",
+        "2": "A broker who did not find the buyer recovers only what she spent.",
+        "3": "A broker is paid only for a buyer she found, which is the open listing rule."
+      },
+      "defence": "Common sense says no commission without finding the buyer. Knowing the exclusive agency rule is what separates the answers.",
+      "revision": "601e06d7e07c00d7b520a69571e9ae306f6d59e009c2590d1b65461d12f6e8e7",
+      "novice": "knowledge",
+      "rule": "One has to know that an exclusive agency listing excuses commission only when the owner sells personally, so a neighbor finding the buyer still earns the broker the full commission.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-042": {
+      "mistakes": {
+        "0": "Only the owner promises money, so only one side is bound.",
+        "2": "Any contract signed by two parties is bilateral.",
+        "3": "Pay that depends on a sale makes the listing a one-sided offer."
+      },
+      "defence": "Two options say bilateral, so the learner must know that exchanged promises and not signatures are the reason.",
+      "revision": "095dacd323cb74c0ea468917121f973cf374e7d01c780a284c376cdf95829beb",
+      "novice": "knowledge",
+      "rule": "Must know an exclusive right-to-sell listing is bilateral because the broker promises effort.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-043": {
+      "mistakes": {
+        "0": "A signature binds the signer whatever she was told.",
+        "1": "Every kind of fraud makes a contract voidable by the victim.",
+        "2": "The contract is good but lacks proof, so it cannot be enforced."
+      },
+      "defence": "Voidable is the standard result of fraud, so choosing void takes knowing the difference between fraud in the execution and in the inducement.",
+      "revision": "fe1e2145485ccd801c54c61f25736c26f72b797ca64c7148faffdc098cf8fc94",
+      "novice": "knowledge",
+      "rule": "Must know that fraud about the nature of the document (fraud in the execution) makes the contract void, not merely voidable. A beginner would be drawn to Voidable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-044": {
+      "mistakes": {
+        "0": "Consideration must bear some fair relation to the land's value.",
+        "1": "An option binds only when a minimum share of the price is paid.",
+        "2": "So small a payment leaves the owner free to withdraw."
+      },
+      "defence": "One dollar against $500,000 looks like no consideration at all, so the adequacy rule has to be known.",
+      "revision": "0f203bd1a6d213bbb081b4850f838704688e967adc0ebd340c7710e5ea66def1",
+      "novice": "knowledge",
+      "rule": "Must know that nominal $1 consideration supports an option under general contract law.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-045": {
+      "mistakes": {
+        "1": "A listing hires an agent, so it must be signed in ink.",
+        "2": "A lease longer than a year cannot be signed electronically.",
+        "3": "Land contracts are too important for electronic signatures."
+      },
+      "defence": "Land contracts and long leases have their own writing rules, which makes them tempting, so the Act's list of exceptions must be known.",
+      "revision": "a2b27e479bb9236eddea987009f5bc307f9f25c14140a9cafbede40afb65e4b7",
+      "novice": "knowledge",
+      "rule": "Must know E-SIGN excludes wills.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-046": {
+      "mistakes": {
+        "0": "An agreed change binds at once, spoken or written.",
+        "2": "A written land contract can never be changed by word of mouth.",
+        "3": "A witness makes a spoken change as good as a written one."
+      },
+      "defence": "\"Never\" follows from the well-known writing rule for land, so the exception for performed agreements has to be known.",
+      "revision": "738ad97d49903e89596e7d2012b48cb1c23914c8cbe8f7f9e287d30c87291339",
+      "novice": "knowledge",
+      "rule": "Must know that an oral change to a written land contract, though not enforceable while unperformed, takes effect once both sides carry it out; a beginner leaning on 'land deals must be in writing' would pick Never, and one thinking agreement is enough would pick As soon as both agree.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-047": {
+      "mistakes": {
+        "0": "The owner is bound only up to the limit she set.",
+        "1": "An order over the limit binds her only if she later approves it.",
+        "3": "An agent who exceeds his actual authority never binds the owner."
+      },
+      "defence": "The cap was real, which makes \"no\" look fair, so the learner has to know that a secret limit does not affect a third party.",
+      "revision": "f4872b2874f1f6b2be9ffc3fbe665c322b8bee9368288bce8859deb4934ebbb7",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority binds the principal despite a secret limit.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-048": {
+      "mistakes": {
+        "0": "An exclusive listing gives the broker general power to act for the owner.",
+        "1": "Exclusive means that the broker may do everything for the owner.",
+        "3": "A broker is an agent only because the public takes him for one."
+      },
+      "defence": "The word exclusive suggests broad power, so the learner must know that the class depends on the scope of the work.",
+      "revision": "28e05eda39c4cfce0cbbdaa2e1dba2e0e0a8624691a50d91053ac10f21bb0821",
+      "novice": "knowledge",
+      "rule": "Must know a listing broker's limited authority makes him a special agent; 'exclusive' and 'right-to-sell' tempt toward general or universal.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-049": {
+      "mistakes": {
+        "0": "An owner who ratifies may improve the price at the same time.",
+        "1": "An owner may accept the good clauses and refuse the bad ones.",
+        "2": "An owner who ratifies may limit how long she is bound."
+      },
+      "defence": "Accepting only part looks like a fair compromise, and only the entire-act rule for ratification excludes it.",
+      "revision": "327c5a68890e232cc0d935647237edc65436b0e6dabb73e41972cb1fc1d5ebf1",
+      "novice": "knowledge",
+      "rule": "Must know ratification is all or nothing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-050": {
+      "mistakes": {
+        "1": "The agent owes the tenant the same loyalty she owes the owner.",
+        "2": "Losing the lease means the agent took the tenant's property.",
+        "3": "The agent personally promised undisturbed possession."
+      },
+      "defence": "",
+      "revision": "5ae0f57bbb90d7ef675a79860c905016ced7d217dd0a1059a09ade72f8ee1af3",
+      "novice": "knowledge",
+      "rule": "Must know the doctrine of implied warranty of authority.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-051": {
+      "mistakes": {
+        "0": "A signed listing binds the owner's heirs until its end date.",
+        "2": "The executor takes over every contract of the dead owner, the listing included.",
+        "3": "The listing is on hold until the estate is settled."
+      },
+      "defence": "Most contracts do pass to an estate, so the learner has to know that agency is personal and ends at death.",
+      "revision": "c6173c955280b19edb11d9dd826875ce5d93dff6a5bfa7091f33bcf2d204b49d",
+      "novice": "knowledge",
+      "rule": "Must know a listing is a personal agency contract that ends when the principal dies; binding heirs or the executor sounds just as reasonable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-AGENCY-052": {
+      "mistakes": {
+        "0": "A withdrawal takes effect when it is mailed, as an acceptance does.",
+        "1": "Both letters count on arrival, so the withdrawal got there first.",
+        "3": "An acceptance forms the contract only when the buyer receives it."
+      },
+      "defence": "Each date is when one of the letters was sent or arrived, so the separate timing rules for withdrawal and acceptance must be known.",
+      "revision": "a1674ea7ed647971992393c78e0ed1581fccf826f857f0d2dd4ac845f8c2ce0b",
+      "novice": "knowledge",
+      "rule": "Must know that a revocation takes effect only when received (Wednesday) while a mailed acceptance takes effect when sent (mailbox rule, Tuesday); the options split two yes and two no with all four days plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-AGENCY-053": {
+      "mistakes": {
+        "0": "A fixed listing term keeps the agency alive until it runs out.",
+        "2": "Ending the agency early takes the broker's consent.",
+        "3": "A right to revoke means that there is nothing to pay."
+      },
+      "defence": "Two options say the agency ends and two say it does not, so both the power to revoke and its price must be known.",
+      "revision": "877290263f04d91ddd3180013604d4f0d1000ab433005eb41aeda2d82474ac7e",
+      "novice": "knowledge",
+      "rule": "Must know the principal has power to revoke but may be liable for damages.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-PRACT-023": {
+      "mistakes": {
+        "0": "Utilities that the owner pays are the same every month.",
+        "1": "A management fee is fixed because its percentage is fixed.",
+        "3": "A service under contract costs the same at any occupancy."
+      },
+      "defence": "",
+      "revision": "684d537d94e0a665c349c03552eee233c39d7369186f8c91ec6aaec0a5f30592",
+      "novice": "knowledge",
+      "rule": "Must know fixed versus variable expenses; property taxes do not vary with occupancy, but the beginner needs that concept.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-PRACT-012": {
+      "mistakes": {
+        "0": "An uncleared check is added back to the bank balance.",
+        "1": "The bank's figure is right until the check clears.",
+        "2": "The balance to report is the amount still outstanding."
+      },
+      "defence": "Both $21,000 and $18,600 come from the same two numbers, so the learner must know which way an outstanding check moves the balance.",
+      "revision": "6a28394a52585172dfab661f340ca12dbe25e1d2e2557d7109de65a6af925dce",
+      "novice": "knowledge",
+      "rule": "Must know outstanding checks are subtracted from the bank balance.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-PRACT-007": {
+      "mistakes": {
+        "0": "Doors are ordinary parts of a building that wear out, so they are upkeep.",
+        "1": "Appliances are movable, so they are a running cost and not a capital item.",
+        "3": "A protective coating is preventive upkeep."
+      },
+      "defence": "All four jobs sound like upkeep of worn items, and only the HUD list puts interior painting apart.",
+      "revision": "a023d7555b0b18f71fe926026cac2c3bb74fad3be5a56e12a21777c4c7fe9459",
+      "novice": "knowledge",
+      "rule": "New doors and refrigerators read as replacements, but both sealcoating the whole lot and repainting unit interiors sound like routine upkeep; one has to know HUD treats interior painting, not the lot-wide sealcoat, as ordinary maintenance outside the replacement reserve.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRLA-PRACT-005": {
+      "mistakes": {
+        "1": "A landlord who must allow the change must also pay for it.",
+        "2": "The landlord pays up to a reasonable amount set by law.",
+        "3": "The Act divides the cost of a modification between the two."
+      },
+      "defence": "",
+      "revision": "12da15db36fc4313449ba5906cfef9c4f616f7658bfd2b04dc6c28f8cde9962b",
+      "novice": "knowledge",
+      "rule": "Must know the Fair Housing Act makes the tenant pay for reasonable modifications in private housing; landlord pays is the intuitive guess.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-PRACT-041": {
+      "mistakes": {
+        "0": "An inquiry only covers a short follow-up of about a month.",
+        "1": "The period for a past customer's transaction also applies to someone who only asked.",
+        "2": "Any contact with the firm keeps it free to call for a year."
+      },
+      "defence": "All four are plausible limits, and the 18-month figure is the real limit for a completed transaction, so the two periods must be known apart.",
+      "revision": "c58233b9c4cdf05c9190e03ac76aca24a287401909c7297ea527eb2cee4b012e",
+      "novice": "knowledge",
+      "rule": "One must know that an inquiry alone creates an established business relationship lasting 3 months under the do-not-call rules (18 months is the figure for a completed transaction); all four durations are plausible and nothing in the stem points to one.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-PRACT-042": {
+      "mistakes": {
+        "0": "The older $10 million corporate maximum still applies.",
+        "1": "The corporate fine tops out at $50 million.",
+        "3": "The $1 million limit for individuals also applies to a company."
+      },
+      "defence": "",
+      "revision": "7d2d919cea29113d4a96338527271e84ed656ee5dd9b7f7e9a4464b0012eb6e3",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act corporate maximum of 100 million.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-PRACT-043": {
+      "mistakes": {
+        "0": "A simple majority of about 60 percent makes a community senior housing.",
+        "1": "Three-fourths of the units is the federal share.",
+        "2": "Every unit must have an older resident, as in 62-and-older housing."
+      },
+      "defence": "",
+      "revision": "0ba4b9b449c8def5278dd10b0c095b4d7946eef58f5dbe86baceebc8220cfc73",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent occupancy figure; the four values give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-PRACT-044": {
+      "mistakes": {
+        "1": "Every apartment in a new multifamily building must meet the rules.",
+        "2": "Only a token two units have to be accessible.",
+        "3": "Half of the units in the building must meet the rules."
+      },
+      "defence": "",
+      "revision": "1c22906f73573586ff81e10f270fc072ef5630b7f982eb395ce44e81cfbfd103",
+      "novice": "knowledge",
+      "rule": "Must know non-elevator buildings with 4+ units cover only ground-floor units (4).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-PRACT-045": {
+      "mistakes": {
+        "1": "A business with fewer than 15 employees is outside the whole Act.",
+        "2": "Buildings older than the Act are exempt until they are remodeled.",
+        "3": "Apartments fall under fair housing law only, so their office is exempt."
+      },
+      "defence": "The small-employer and old-building exemptions are widely believed, so the learner must know which exemption is in the law.",
+      "revision": "4328ad26b970f7241b573b542996095b530a48adba79cbc7cab7c1a8d7210e2a",
+      "novice": "knowledge",
+      "rule": "Must know religious organizations' operations are exempt from ADA public accommodation rules; the never-remodeled 1950 store looks like an equally good grandfather exemption.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-PRACT-046": {
+      "mistakes": {
+        "0": "Marketing email must stop within three business days.",
+        "1": "A sender has about a month of business days to clear its list.",
+        "2": "The sender has 15 business days after an opt-out."
+      },
+      "defence": "Nothing in the stem suggests a number, and all four are plausible processing times.",
+      "revision": "39c5fee682ed9c7456ce76b9b277d6fbfac28250e5a6188cd861eed546c30624",
+      "novice": "knowledge",
+      "rule": "Must know the CAN-SPAM 10 business day opt-out limit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-PRACT-047": {
+      "mistakes": {
+        "0": "A do-not-call request lasts ten years.",
+        "2": "The 18-month business relationship period sets how long the request lasts.",
+        "3": "The request has to be renewed every two years."
+      },
+      "defence": "The 18-month figure is a real number from the same rules, so a learner must keep the two periods apart.",
+      "revision": "62bc184c811f183f109e3072f64198b2cd007b9470514787cf602c1b3cb6a95f",
+      "novice": "knowledge",
+      "rule": "Must know the FCC company-specific do-not-call request duration (5 years).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-PRACT-048": {
+      "mistakes": {
+        "0": "The brokerage has 30 days to report a large cash payment.",
+        "1": "Cash reports are due monthly, like some tip and payroll reports.",
+        "3": "Cash is reported with the yearly income tax return."
+      },
+      "defence": "",
+      "revision": "10c37fc15d2cce50e6366f139358a91aa7507dead3b639116cc9cd18e1071a3f",
+      "novice": "knowledge",
+      "rule": "Must know Form 8300 is due 15 days after receiving the cash.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-ENV-019": {
+      "mistakes": {
+        "0": "D stands for a dangerous coastal zone with wave action.",
+        "1": "Letters after C mark an area studied and found to be of moderate risk.",
+        "3": "A letter late in the list means that the risk was found to be low."
+      },
+      "defence": "The zone letters are not self-explanatory, and \"low risk\" is a common reading, so the table has to be known.",
+      "revision": "b10f3a9bae6f87052b93de4785100afcf2052753ecdaad5a21a3695b41b2b53c",
+      "novice": "knowledge",
+      "rule": "Must know Zone D means undetermined flood risk; 'D' and the other fully-analyzed wordings do not force it for a beginner with confidence.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-ENV-015": {
+      "mistakes": {
+        "0": "Old aerial photographs have to be bought again for each purchase.",
+        "1": "A purchaser's special knowledge expires after 180 days.",
+        "3": "Street directories must be searched again within 180 days."
+      },
+      "defence": "",
+      "revision": "2c6a8eeda200ca4a0ee3bc11824761873255001b4da9e3af2748a936393ef00b",
+      "novice": "knowledge",
+      "rule": "Must know which inquiry components expire at 180 days (site inspection, among others) versus historical records; a beginner may lean to inspection but needs the rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-ENV-006": {
+      "mistakes": {
+        "0": "Lead forms can be thrown out after one year.",
+        "2": "The five-year period for agency disclosure forms applies to lead forms.",
+        "3": "Lead forms follow the seven-year habit used for tax papers."
+      },
+      "defence": "",
+      "revision": "8bed024d26edb5f66bf099be00f6b7e789d918cd46cccf9ca58825e67fe009cb",
+      "novice": "knowledge",
+      "rule": "Must know the three-year lead disclosure record retention.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRLA-ENV-041": {
+      "mistakes": {
+        "0": "Only one- and two-family houses are outside the rule.",
+        "1": "The rule starts with buildings of more than six units.",
+        "3": "The rule reaches only buildings of more than ten units."
+      },
+      "defence": "Two, six and ten are all believable size limits, so the definition of a facility must be known.",
+      "revision": "c688cd2ed15139c73a6618939217079bb19b46cefc18d9ea24d08a8dcf81f0bf",
+      "novice": "knowledge",
+      "rule": "Must know the NESHAP residential exemption is four or fewer units.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-ENV-042": {
+      "mistakes": {
+        "0": "Repair costing a quarter of the value makes the damage substantial.",
+        "2": "The line is 30 percent of the value before the flood.",
+        "3": "The line is 80 percent of the value, close to a total loss."
+      },
+      "defence": "",
+      "revision": "51c28c9d6858109ee6612e843f6c004134bbfe2415563c184f1f3dfb6b5cc3e0",
+      "novice": "knowledge",
+      "rule": "Must know substantial damage starts at repair cost of 50% of pre-damage market value ($100,000 here).",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRLA-ENV-043": {
+      "mistakes": {
+        "1": "Work under 50 square feet per room is too small for the rule.",
+        "2": "The 20-square-foot outdoor limit also applies indoors.",
+        "3": "Any indoor work over two square feet triggers the rule."
+      },
+      "defence": "The 20-square-foot figure is real but is for exteriors, so the learner must match the limit to indoor work.",
+      "revision": "ced5802bae10d9cb49c19d2f541826fffea889d8bc1de2fdba32e53542754f04",
+      "novice": "knowledge",
+      "rule": "Must know the EPA RRP interior threshold of 6 square feet per room.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-ENV-044": {
+      "mistakes": {
+        "1": "Wetlands hold flood water, so the flood agency grants the permit.",
+        "2": "The agency that enforces the Clean Water Act issues all its permits.",
+        "3": "Wetlands are wildlife habitat, so the wildlife agency decides."
+      },
+      "defence": "",
+      "revision": "522c041e085bf48bf7fe7891e8a677677b0b6b801f37c29535d73c3a23cd32f0",
+      "novice": "knowledge",
+      "rule": "Must know the Army Corps issues section 404 permits; EPA is a strong distractor.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-ENV-045": {
+      "mistakes": {
+        "1": "The lender's money is at risk, so the lender must agree.",
+        "2": "The buyer can waive only after the seller has tested for lead.",
+        "3": "A federal safety right cannot be given up by a buyer."
+      },
+      "defence": "Safety rights often cannot be waived, so a cautious guesser says no; the written waiver has to be known.",
+      "revision": "0ba5e68abefdce53cb9babcaa270118a100063b8d857fbd731dd69191a219a74",
+      "novice": "knowledge",
+      "rule": "Must know the buyer may waive the lead inspection period in writing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-ENV-046": {
+      "mistakes": {
+        "0": "The notice follows the ten-day periods used in contract inspections.",
+        "1": "The seller may tell the buyer within a month after the sale.",
+        "2": "The duty must be disclosed before any offer, like a property defect."
+      },
+      "defence": "Disclosure before an offer sounds the most protective, so the learner has to know that this statute uses the transfer date.",
+      "revision": "bdccd15f7a6f7ec51115f8179a77cd1eacffededff98b8587985a6538cd7e1a8",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for notifying a transferee of the flood insurance duty.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRLA-FIN-014": {
+      "mistakes": {
+        "0": "Any increase in closing costs restarts the review period.",
+        "2": "A change in the cash the buyer needs restarts the period.",
+        "3": "A higher monthly housing payment restarts the period."
+      },
+      "defence": "Losing a seller credit can cost the buyer far more, so the size of the change misleads; the list of three triggers must be known.",
+      "revision": "353e07395e6110effd60b245d99fd43f5d84b549978010f3f6a743b48d051985",
+      "novice": "knowledge",
+      "rule": "Must know the three triggers for a new waiting period: APR, loan product, prepayment penalty.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-FIN-041": {
+      "mistakes": {
+        "0": "Both lenders share the property in proportion to their loans.",
+        "2": "A recorded lien stays on the land whoever buys it.",
+        "3": "The second lender moves up once the first loan is gone."
+      },
+      "defence": "Moving up to first place is right when a first loan is paid off, so the learner must know that foreclosure works differently.",
+      "revision": "5d622e2ac78ed37a115d4b812a73633bfe54acfe33694bf0b7a07632c9fe46c2",
+      "novice": "knowledge",
+      "rule": "Must know foreclosure of a senior mortgage extinguishes junior liens on the property.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRLA-FIN-042": {
+      "mistakes": {
+        "1": "The insurance ends automatically at 75 percent of original value.",
+        "2": "The 80 percent level for a requested cancellation is also the automatic one.",
+        "3": "The insurance ends once the borrower has 10 percent equity."
+      },
+      "defence": "Eighty percent is the better-known figure, so the learner must separate cancellation on request from automatic termination.",
+      "revision": "d2747fdcf2a067207c579d95c70f6fed91d69717f20317ab4cb85291f765ef3d",
+      "novice": "knowledge",
+      "rule": "Must know automatic PMI termination is 78 percent, not the 80 percent borrower-request point.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-FIN-043": {
+      "mistakes": {
+        "1": "The older 3 percent minimum still applies.",
+        "2": "Every FHA borrower must put 10 percent down.",
+        "3": "FHA uses the 5 percent minimum of some conventional loans."
+      },
+      "defence": "",
+      "revision": "cef175961dff6778a67c1ded646764f7c6598ad16aefd252d90ce1ccf86a8b88",
+      "novice": "knowledge",
+      "rule": "Must know the FHA 3.5% minimum investment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-FIN-044": {
+      "mistakes": {
+        "0": "The government sets the rate, so a negotiated one is not allowed.",
+        "1": "Rural loans are repaid yearly after harvest and not monthly.",
+        "3": "The guarantee is limited to terms shorter than 30 years."
+      },
+      "defence": "",
+      "revision": "a28f7214d60aa89330dfb6a1d24ede17fbc86f16597b5d5bb865a6a2988662b6",
+      "novice": "knowledge",
+      "rule": "Must know USDA guaranteed loans require a fixed rate, so an adjustable rate is ineligible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRLA-FIN-045": {
+      "mistakes": {
+        "0": "Any mortgage loan to a person can be cancelled within three days.",
+        "2": "Buying a main home is the case that the three-day right protects.",
+        "3": "Every refinance of a residence can be rescinded, whoever the lender is."
+      },
+      "defence": "Three of the four loans are on her main residence, and many borrowers expect a new home purchase to be the protected case, so picking the equity loan takes knowing that purchase loans and same-lender refinances are exempt.",
+      "revision": "646a55d19c5ad6921c3cbb12272495f66988110ffb043e07cd631868f02340b1",
+      "novice": "knowledge",
+      "rule": "Must know that rescission does not cover purchase loans or a same-lender no-cash refinance, but does cover a new lender's equity loan on the main residence. A beginner can drop the rental and purchase options at best by hunch and still has to separate A from D.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRLA-FIN-046": {
+      "mistakes": {
+        "1": "The penalty is double the title insurance charge.",
+        "2": "The refund is owed on top of three times the charge.",
+        "3": "The seller only has to refund what the insurance cost."
+      },
+      "defence": "",
+      "revision": "730772311b2dcf99445557634ba925ab4757782ee06d505f9e47f536cc9320cc",
+      "novice": "knowledge",
+      "rule": "Must know RESPA section 9 liability is three times the title insurance charges.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-FIN-047": {
+      "mistakes": {
+        "0": "Withholding is about 3 percent of the price.",
+        "1": "The ordinary 15 percent rate applies even to a buyer's own residence.",
+        "3": "The top capital gains rate of 20 percent is withheld."
+      },
+      "defence": "",
+      "revision": "65b30a08190a1e987aa36c937b533cb56bb645c7c69dbaafd30c2cd82108b425",
+      "novice": "knowledge",
+      "rule": "Must know the FIRPTA residence tiers: 10% for price over 300,000 up to 1,000,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-MATH-041": {
+      "mistakes": {
+        "0": "The street share is added to the land and not taken away.",
+        "1": "The whole 2.5 acres is divided into lots with no land lost to streets.",
+        "3": "The 20 percent is taken off a second time after the lots are counted."
+      },
+      "defence": "",
+      "revision": "8d26097e5cae41d518f36832de33dbccea8f2817067601fad8d903c4da59c985",
+      "novice": "knowledge",
+      "rule": "Must compute 2.5 x 43,560 x 0.8 / 8,712 = 10.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-MATH-042": {
+      "mistakes": {
+        "0": "Net income is taken for effective gross income.",
+        "2": "Net income is divided by the expense share and not by what is left.",
+        "3": "Expenses are added back as 40 percent of net income."
+      },
+      "defence": "",
+      "revision": "9d3e08354031c28ef5d27db3dd6655a4e59a7983616712f9a0f840dd1aa8a662",
+      "novice": "knowledge",
+      "rule": "Must work NOI = price x cap rate, then divide by 0.60 to get effective gross income.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRLA-MATH-043": {
+      "mistakes": {
+        "1": "The exemption comes off market value and the tax is taken on the rest.",
+        "2": "The $7,500 exemption is itself the amount that is taxed.",
+        "3": "The whole assessed value is taxed because the exemption is forgotten."
+      },
+      "defence": "The assessment ratio and the exemption are not given in the stem, so the figure cannot be worked out without knowing both.",
+      "revision": "cdb4f9cd7c3e19c3a74e8e23c3e5d02d3a02f4e1d8c717c80131d2f0e0417251",
+      "novice": "knowledge",
+      "rule": "Must know the 10% residential assessment and 7,500 homestead exemption: (24,000-7,500) x 0.1.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRLA-MATH-044": {
+      "mistakes": {
+        "0": "The agent's 70 percent is reported as what the firm keeps.",
+        "1": "The firm's 30 percent is taken from the full commission, before the split with the other firm.",
+        "2": "The listing firm's share is given before its agent is paid."
+      },
+      "defence": "",
+      "revision": "6c77e41d81e42e5f2eed3fff3cfd3dee535b1eed13b0ac9617fe824bbe493dcf",
+      "novice": "knowledge",
+      "rule": "Must compute 480,000 x .055 x .55 x .30 for what the firm keeps.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-MATH-045": {
+      "mistakes": {
+        "0": "Points are charged on the appraised value and not on the loan.",
+        "1": "The loan is figured on the higher price and not on the lower appraisal.",
+        "2": "Points are charged on the purchase price."
+      },
+      "defence": "",
+      "revision": "f4b0a5462250c6c8495ce30eac56171b0b1df2ff68c8db0219041619276ab188",
+      "novice": "knowledge",
+      "rule": "Must take 90% of the lower value (270,000) and 2% of the loan.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRLA-MATH-046": {
+      "mistakes": {
+        "0": "The seller's nine days are given in place of the buyer's.",
+        "1": "The seller's part is given, with the closing day counted as his.",
+        "3": "The closing day is left out of the buyer's count."
+      },
+      "defence": "$1,000 is one day away and looks just as neat, so the learner must count the closing day correctly.",
+      "revision": "563ca458e6e19a4c860c5de8082e41d8b0067791fa1f1b950db37bc6337153ce",
+      "novice": "knowledge",
+      "rule": "Must prorate with closing day to the buyer: 21 days x 50 = 1,050.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRLA-MATH-047": {
+      "mistakes": {
+        "0": "Gain on a home sale is fully taxable once it passes the limit.",
+        "1": "The $500,000 exclusion for married couples applies to her.",
+        "2": "Half of the gain on a home is taxed, as with some investment gains."
+      },
+      "defence": "The stem gives no exclusion amount, so the learner has to supply $250,000 and know that only the excess is taxed.",
+      "revision": "e0a1b5077be3f7d501914802bad225b427b072be421a9e3b1d37af9e8fbeaa9a",
+      "novice": "knowledge",
+      "rule": "Must know a single seller may exclude up to $250,000 of gain on a main home, leaving $80,000 taxable; the figures give no clue and $0 tempts a beginner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRLA-MATH-048": {
+      "mistakes": {
+        "0": "The uncollected 8 percent is added to the rent before the fee is taken.",
+        "1": "The fee is taken on scheduled rent and not on what was collected.",
+        "2": "The fee is taken on the rent that was not collected."
+      },
+      "defence": "Each wrong amount is 6 percent of a different base, so the learner must know that a fee on collections leaves out unpaid rent.",
+      "revision": "3a9a489b423b0608c4c48f805f28e17b905bf0fed90f1e40aedeabb8924c87c7",
+      "novice": "knowledge",
+      "rule": "Must compute 10 x 1,000 x 12 x 0.92 x 0.06; other choices are computation errors.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

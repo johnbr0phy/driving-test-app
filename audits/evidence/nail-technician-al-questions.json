@@ -1,0 +1,2055 @@
+{
+  "bank": "data/nail-technician-al-questions.json",
+  "sources": "tools/nailtech/states/nailtech-al/sources.md",
+  "items": {
+    "NAILAL-ALSAFE-001": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Metal shears may be disinfected with an EPA-registered spray after cleaning.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (20)",
+          "quote": "Metal shears may be disinfected using an EPA-registered spray disinfectant that is bactericidal, virucidal, and fungicidal, provided the shears are first cleaned of all visible debris"
+        },
+        {
+          "claim": "Other items are disinfected by complete immersion.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (20)",
+          "quote": "A wet disinfecting unit is any covered receptacle that is large enough to completely immerse items to be disinfected"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ef6a17c2e95e73ef0fb509e50852c60c8de24498326f78c11870a2d1cb1d967",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (20) of the rule in force since October 15, 2026 gives one exception to immersion units: metal shears, by EPA-registered spray, once visible debris is off. Pushers, glass files and plastic spatulas are not in that exception and fall under the immersion requirement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The disinfectant is labeled as effective against HIV and hepatitis B (HEPB).",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (20)",
+          "quote": "labeled as effective against HIV and HEPB"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4c21f912ebf873a889448e5c97ac630f3e0c8f5043181bc342304868a3bafe3",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (20) reads 'labeled as effective against HIV and HEPB', and HEPB is hepatitis B. Hepatitis C, herpes and HPV are named nowhere in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-003": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The three required claims.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (20)",
+          "quote": "EPA registered disinfectant that is bactericidal, virucidal, and fungicidal"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ba3a60d36266d3f81264ac95e9414b0853b1d4f0706be001a7b3c10888bb2ca",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (20) lists exactly bactericidal, virucidal and fungicidal. I searched the full rule and it asks for no sporicidal, tuberculocidal or algaecidal claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-004": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Styptic pencils are banned.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (4)",
+          "quote": "No licensee shall use styptic pencils."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ebeef2c88d5e379b41d77587cf49e5c661d0c5390724bc8a40fc0fe3fb1e51f",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (4) is a single sentence banning styptic pencils. The rule never mentions powder, liquid or gel styptic, and the stem asks only what is banned by name.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-005": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Methyl methacrylate may not be on the premises.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (5)",
+          "quote": "No shop, salon, school, or facility shall have on the premises methyl methacrylate"
+        },
+        {
+          "claim": "Ethyl methacrylate is used in artificial nails.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Ethyl methacrylate",
+          "quote": "Ethyl methacrylate Artificial nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "be5ac3e8b2bff3370b7359d267637becb2ff017d57829f08e3678dcf185533cd",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (5) names methyl methacrylate and then only a general class of FDA-banned substances. The other three are not named, and the EPA table row for ethyl methacrylate confirms it is a separate artificial nail ingredient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALSAFE-006": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The unit is a covered receptacle that fully immerses the items.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (20)",
+          "quote": "A wet disinfecting unit is any covered receptacle that is large enough to completely immerse items to be disinfected which contains an approved disinfectant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "baec9fb66194f58e61d89e23f230e9c1a7398c668944fadd524eb8423946331e",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (20) defines the unit as 'any covered receptacle' large enough for complete immersion and holding an approved disinfectant. Timer, drain and tray do not occur in the definition, so the cover is the only listed feature.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-007": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "A single-use item that touched blood goes in a lined, covered waste receptacle.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (27)",
+          "quote": "Any single-use item which has come in contact with blood or body fluids shall be disposed of in a lined, covered waste receptacle."
+        },
+        {
+          "claim": "Waste capable of releasing blood is first placed in a leak-resistant bag or container.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (27)",
+          "quote": "Any waste capable of releasing blood or other bodily fluids during handling shall be placed in a leak-resistant bag or container prior to disposal."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "56525ebed56d3b4b68dd3f6d16265141608fad3abf1e218a49b37ce0552fbf18",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (27) sends any single-use item that touched blood to a lined, covered receptacle; the leak-resistant bag is only for waste able to release blood, which the dry spot rules out. A cotton pad is neither a sharp nor a linen under paragraph (21).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-008": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The tub is drained, then air dried or wiped dry.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (30)(d)",
+          "quote": "Drain tub and air dry or wipe dry with clean towel or paper towel."
+        },
+        {
+          "claim": "Cleaning and rinsing come before disinfection.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (30)(b)",
+          "quote": "Clean tub or basin with soap or detergent and clean water. Rinse with clean water."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d2247a81a0b655849b6e6b3b3981f5ea552742334026cd582ecc705b2794dceb",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (30)(d) goes from draining straight to air drying or wiping dry. Detergent and rinsing are in (30)(b), before the disinfectant. EPA advice does rinse afterwards, but the stem is tied to the Board's procedure, so rinsing is not defensible.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-009": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Removable parts come off first.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (30)(a)",
+          "quote": "After each client, remove all removable parts and clean with soap or detergent and water."
+        },
+        {
+          "claim": "The tub is cleaned and rinsed next.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (30)(b)",
+          "quote": "Clean tub or basin with soap or detergent and clean water. Rinse with clean water."
+        },
+        {
+          "claim": "Disinfectant is added after cleaning.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (30)(c)",
+          "quote": "Fill the tub or basin with clean water and add EPA registered disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7786c8880352705526f15bf05385a15bc97082ac97f81f1495d73eab21436531",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (30)(a) opens with removing and cleaning removable parts. Detergent and rinsing of the tub are (b) and the disinfectant fill is (c), so the lettered order excludes the other three as first steps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-010": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Contents of the blood spill kit.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (34)",
+          "quote": "The blood spill kit shall include disposable gloves, absorbent materials, disinfectant effective against bloodborne pathogens, and disposable biohazard waste containment materials."
+        },
+        {
+          "claim": "Eye flushing materials are in the first aid kit.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (34)",
+          "quote": "The kit shall include appropriate personal protective equipment and eye flushing materials where chemical services are performed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee1b1ee231a555739f02cc9b937fa33b8a469a158646aade0e8858a62fbc0a7c",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (34) lists gloves, absorbent materials, disinfectant and biohazard waste containment for the spill kit. Eye flushing materials are assigned to the first aid kit, and bandages and antiseptic wipes are not in the spill kit list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-011": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The stripes turn black at the right temperature.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "has white stripes that turn black when the appropriate temperature is achieved during a successful autoclave run"
+        },
+        {
+          "claim": "The tape does not prove sterility.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "autoclave tape provides no indication of length of exposure, so it cannot be used as an indicator of sterility"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5bc1622097f8485a956b6a19c5646b1eafee68c6dc62001932a19a930f129c4",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The OpenStax autoclave passage says the stripes turn black at the appropriate temperature and that the tape gives no indication of exposure length and is no indicator of sterility. That directly rejects the sterile, spore-kill and cycle-length options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b"
+      }
+    },
+    "NAILAL-ALSAFE-012": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The first section is Identification.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(2)(i)",
+          "quote": "(i) Section 1, Identification; (ii) Section 2, Hazard(s) identification"
+        },
+        {
+          "claim": "The last section is Section 16.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(2)(xvi)",
+          "quote": "Section 16, Other information, including date of preparation or last revision"
+        },
+        {
+          "claim": "The sheet has at least these numbered sections in this order.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(2)",
+          "quote": "includes at least the following section numbers and headings"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cb91344d2d487f9679f7ca7ca2c7f91c5aaf28cc4db29dd91ff5687e47661ae",
+        "reviewer": "reader-nailtech-al",
+        "reason": "I counted (g)(2)(i) to (xvi) in the 2024 CFR text: sixteen headings, Identification to Other information. Sections 12 to 15 are not enforced by OSHA but Note 1 still requires the headings, so 16 stands and 8, 12 and 20 fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILAL-ALSAFE-013": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The label color.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(1)(i)(C)",
+          "quote": "These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color."
+        },
+        {
+          "claim": "Red bags may replace labels.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(1)(i)(E)",
+          "quote": "Red bags or red containers may be substituted for labels."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f79ca467c659f5700fba231523f06cb299471055cebb94cc92034da6a36de117",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (g)(1)(i)(C) requires fluorescent orange or orange-red labels with contrasting lettering. Red appears only in (E), for bags or containers used instead of a label. Yellow and white are not allowed as the predominant color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILAL-ALSAFE-014": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The three named groups.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (23)",
+          "quote": "Chemicals such as oxidizers, catalysts, and solvents must be segregated in storage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "74de19f4cdbe636a88e9aa61b847bea6006153579381633c894bf2cd399d2665",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (23) names oxidizers, catalysts and solvents. Acids are not mentioned, and cleaning and disinfecting products are covered by a different sentence on following the manufacturer's directions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSAFE-015": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The vaccine is made available within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (f)(2)(i)",
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22d90b5002af180cb827faa70fa210554d3d304e355cc20ec53acc947ad1dd55",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (f)(2)(i) sets 10 working days from initial assignment for workers with occupational exposure. The listed exceptions concern workers already vaccinated, immune or with a contraindication and do not change the period, so 3, 30 and 90 are wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILAL-ALSAFE-016": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Latex and vinyl are permeable.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Gloves, page 5",
+          "quote": "latex and vinyl gloves are permeable to many nail product ingredients and should not be used"
+        },
+        {
+          "claim": "Nitrile protects best.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Gloves, page 5",
+          "quote": "Nitrile gloves provide the best protection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "62281ca9654aa0047280db58f6bc2d6e537757a0dd1774148c77fec37308823c",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Page 5 of the EPA guide says latex and vinyl gloves are both permeable to many nail product ingredients and that nitrile protects best. The options cover every latex and vinyl combination and only 'both' agrees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALSAFE-017": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Section 8 and Section 11 headings.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (g)(2)(viii) to (xi)",
+          "quote": "Section 8, Exposure controls/ personal protection; (ix) Section 9, Physical and chemical properties; (x) Section 10, Stability and reactivity; (xi) Section 11, Toxicological information"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63879e819a0f543527a6826896a52d9a49845e92390fd1336a2f9c21f9c50151",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (g)(2)(viii) is headed Exposure controls/personal protection. In the same list Section 2 is hazard identification, Section 4 first aid and Section 11 toxicological information.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILAL-ALSAFE-018": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The two signal words and their use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (c), definition of signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f3d97d1537f3696b814a59e1d8f6431762e6440691a90dd0ec35473c00c1bc9",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The paragraph (c) definition states that the signal words used are danger and warning, with warning for the less severe hazards. Caution, hazard and notice are not signal words under this standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILAL-ALSAFE-019": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Class B covers flammable liquids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection, scope, application and definitions, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (c), Class B fire",
+          "quote": "Class B fire means a fire involving flammable or combustible liquids"
+        },
+        {
+          "claim": "Class A covers ordinary combustibles.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection, scope, application and definitions, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (c), Class A fire",
+          "quote": "Class A fire means a fire involving ordinary combustible materials such as paper, wood, cloth"
+        },
+        {
+          "claim": "Class C covers energized electrical equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection, scope, application and definitions, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (c), Class C fire",
+          "quote": "Class C fire means a fire involving energized electrical equipment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef350e887a34e259a40284549a046e83011eedba31d8ee9dc3dda79c2dd91865",
+        "reviewer": "reader-nailtech-al",
+        "reason": "1910.155(c)(9) puts flammable or combustible liquids in Class B. The neighboring definitions give Class A to ordinary combustibles, Class C to energized electrical equipment and Class D to combustible metals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf": "cc4d5eadc2d745bfecfc3e6500b68a808a63a67d15fdd94d094cbe8f8c17c80c"
+      }
+    },
+    "NAILAL-INF-005": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Fomites are contaminated inanimate objects.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Contact Transmission",
+          "quote": "Indirect contact transmission involves inanimate objects called fomites that become contaminated by pathogens from an infected individual or reservoir"
+        },
+        {
+          "claim": "A vector is an animal.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Vector Transmission",
+          "quote": "a mechanical or biological vector, an animal (typically an arthropod) that carries the disease from one host to another"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "58a16c432ace0dd361d724fa75f24653a408a13b4bb1336ec2b7d0c6f6cf8d30",
+        "reviewer": "reader-nailtech-al",
+        "reason": "OpenStax calls a contaminated inanimate object that passes on a pathogen a fomite, which fits the file. It defines a vector as an animal, a carrier as an individual, and a reservoir as where the pathogen normally resides.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "NAILAL-INF-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Shapes and arrangements of bacteria.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Bacteriology unit, three general forms of bacteria",
+          "quote": "When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        },
+        {
+          "claim": "Cocci are round and bacilli are rods.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Bacteriology unit, three general forms of bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "282a4e744f909d33bacb9904884d350a2b59fa1ccf17295a6c452972ee509c30",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The bacteriology unit says cocci in a chain are streptococci, in a cluster staphylococci and in pairs diplococci, and that bacilli are rods. The text is old but this naming is unchanged, and round plus chains leaves one answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILAL-ALSAFE-020": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Quats disrupt the membrane.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "quats have the ability to insert into the bacterial phospholipid bilayer and disrupt membrane integrity"
+        },
+        {
+          "claim": "This kills the cell.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Figure 13.26",
+          "quote": "Quats are able to infiltrate the phospholipid plasma membranes of bacterial cells and disrupt their integrity, leading to death of the cell."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2091425c41ae90bb3630b21c041bdde60b24c4eacf14b46e3b5104b6121d9b06",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The surfactants section and the Figure 13.26 caption say quats insert into the phospholipid membrane and disrupt it, killing the cell. The section attributes no cell wall synthesis, DNA or osmotic action to quats.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILAL-ALSAFE-021": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Exclamation mark is for skin sensitization, health hazard for respiratory sensitization.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Appendix C, C.2.1.4",
+          "quote": "If the health hazard pictogram is included for respiratory sensitization, the exclamation mark pictogram shall not appear where it is used for skin sensitization or for skin or eye irritation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb8bff1f7fca60b65386442380b832adad6ff834a2d7ab50721fef7b4fdd0bed",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Appendix C.2.1.4 shows the exclamation mark is the pictogram used for skin sensitization, displaced only when a health hazard pictogram is present for respiratory sensitization. The stem says skin sensitization is the only hazard, so health hazard, corrosion and skull do not apply.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILAL-INF-010": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Chlorine in water forms hypochlorous acid.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Halogens",
+          "quote": "When chlorine gas is mixed with water, it produces a strong oxidant called hypochlorous acid, which is uncharged and enters cells easily."
+        },
+        {
+          "claim": "The acid does the killing.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Halogens",
+          "quote": "with the resulting hypochlorous acid producing the actual antimicrobial effect"
+        },
+        {
+          "claim": "Carbolic acid is phenol.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Phenolics",
+          "quote": "began using carbolic acid, known as phenol"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "344b8a1340a44b32073bd0dab51c88c6c6ed941f57f72caa37d2095cd97df037",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The halogens passage says chlorine in water produces hypochlorous acid and credits that acid with the actual antimicrobial effect. Hydrochloric and perchloric acid get no such role, and carbolic acid is identified as phenol.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILAL-INF-009": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Quats are a class of disinfectants and antiseptics.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Cationic detergents include an important class of disinfectants and antiseptics called the quaternary ammonium salts (quats)"
+        },
+        {
+          "claim": "Benzalkonium chlorides are the quats in many disinfectants.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Mixtures of quats are also commonly found in household cleaners and disinfectants, including many current formulations of Lysol brand products, which contain benzalkonium chlorides as the active ingredients."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3291fe88c5eea38328bdebb8d361254b8f64a474d2810392041e7aed63a9aa7",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The surfactants section classes quats as cationic disinfectants and names benzalkonium chlorides among them, with the figure listing it as a common quat. Phenolics, halogens and aldehydes are separate families in the chapter; the chloride is only a counterion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "NAILAL-ALSAFE-022": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Dibutyl phthalate may harm reproduction.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Dibutyl phthalate",
+          "quote": "may be hazardous to human reproduction and development"
+        },
+        {
+          "claim": "Formalin is linked to asthma-like problems.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Formalin",
+          "quote": "may cause asthma-like respiratory problems"
+        },
+        {
+          "claim": "Dibutyl phthalate is a nail hardener ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Dibutyl phthalate",
+          "quote": "Dibutyl phthalate** Nail polish, nail hardener"
+        },
+        {
+          "claim": "The harm follows prolonged exposure to high concentrations.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Dibutyl phthalate",
+          "quote": "Prolonged exposure to high concentrations may be hazardous to human reproduction and development"
+        },
+        {
+          "claim": "Formalin is a nail hardener ingredient too.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Formalin",
+          "quote": "Formalin**† Nail hardener"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bf3182a752685c8627c2dfbf3e9e8f2b8bb86935688eb082321e797f2e888fbb",
+        "reviewer": "reader-nailtech-al",
+        "reason": "I checked the printed table on page ii by eye: the dibutyl phthalate row lists nail hardener as a use and prolonged high exposure as hazardous to reproduction. The formalin, ethyl acetate and TFR resin rows carry no reproductive warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALSAFE-023": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Product-soaked waste is sealed before the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "To minimize inhalation, page 2",
+          "quote": "Place all waste that has absorbed product, such as paper towels, gauze, cotton, or other absorbent material, in a sealed container (e.g., an empty plastic milk jug or"
+        },
+        {
+          "claim": "A resealable bag also serves, before disposal in the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "To minimize inhalation, page 2",
+          "quote": "resealable bag) before disposing of it in the trash."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5547d9d7a09fc92b841575fbf4da5e27995483f6332e8a9c08b092fbf9799857",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Page 2 says product-soaked cotton goes in a sealed container, such as a milk jug or resealable bag, before it goes in the trash. That puts the lidded metal can second, and neither linen containers nor air drying appear in the advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALSAFE-024": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Surfaces stay wet for 10 minutes or the label time.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Step-by-step instructions, After Each Client",
+          "quote": "Surfaces must remain wet with the disinfectant for 10 minutes or the time stated on the label, which may be shorter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "893b07c75929da6f60a3468edd009c20b1fb8024e125c673c61d1fc066985410",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The EPA page says surfaces stay wet for 10 minutes or the label time, which may be shorter. With no label time only the 10 minute figure is left, and 2, 5 and 20 minutes appear nowhere as defaults.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILAL-ALSAFE-025": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Contaminated laundry is bagged and not sorted or rinsed at the location of use.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (d)(4)(iv)(A)(1)",
+          "quote": "Contaminated laundry shall be bagged or containerized at the location where it was used and shall not be sorted or rinsed in the location of use."
+        },
+        {
+          "claim": "Contaminated laundry is laundry soiled with blood.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "Paragraph (b), definition of contaminated laundry",
+          "quote": "Contaminated Laundry means laundry which has been soiled with blood"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a71a8555d1c76457d803ff90e62cd602468fd93bda7645ff760d64175070e555",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (d)(4)(iv)(A)(1) says bag or containerize where used and do not sort or rinse there, and paragraph (b) makes a blood-soiled towel contaminated laundry. Rinsing and sorting are forbidden and spraying is not the prescribed handling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILAL-ALSAFE-026": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Standard autoclave temperatures.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "Standard operating temperatures for autoclaves are 121 °C or, in some cases, 132 °C"
+        },
+        {
+          "claim": "Endospores can survive boiling.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "especially endospores, which are known to survive boiling temperatures"
+        },
+        {
+          "claim": "Autoclaves use steam under raised pressure.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "increasing amounts of steam trapped within the enclosed chamber, resulting in increased interior pressure and temperatures above the boiling point of water"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "121*9/5+32",
+          "places": 0,
+          "result": "250",
+          "unit": "°F",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "81fb3d8dc27c6e45ec78aa00c1cd9c2e19b7eee79515ba46f6f5e4cefd0cace4",
+        "reviewer": "reader-nailtech-al",
+        "reason": "OpenStax gives 121 °C, or in some cases 132 °C, as standard autoclave temperatures. I worked 121 x 9/5 + 32 = 249.8, rounded to 250 °F, and also confirmed 162, 212 and 356 °F for the other options. None of those Celsius values is a standard autoclave setting.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b"
+      }
+    },
+    "NAILAL-DIS-001": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Beau lines are depressions across the nail.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Beau lines (also called Beau's lines) are depressions across the fingernail."
+        },
+        {
+          "claim": "Severe illness may cause them.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Severe illness or surgery may cause horizontal depressions in the nails called Beau lines."
+        },
+        {
+          "claim": "Koilonychia is thin and curved inward.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "The nail has raised ridges and is thin and curved inward."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c0b69d4ef399e5c3160b449737d3192f29268bfa49f5d811cf795dc37e46a95e",
+        "reviewer": "reader-nailtech-al",
+        "reason": "MedlinePlus defines Beau lines as depressions across the nail and says severe illness may cause them. Koilonychia is described there as a thin inward-curved nail; onychorrhexis is lengthwise splitting and pterygium is tissue growth, so neither fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILAL-DIS-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Koilonychia is thin and curved inward.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Koilonychia is an abnormal shape of the fingernail. The nail has raised ridges and is thin and curved inward."
+        },
+        {
+          "claim": "The nail dips in the middle.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Spoon-shaped nails",
+          "quote": "thin fingernails that dip down in the middle and look like spoons"
+        },
+        {
+          "claim": "Koilonychia is associated with iron deficiency anemia.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "This disorder is associated with iron deficiency anemia."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57b0d361df96c4d0bfe2ee00d866a828995ad4f71ae7e7059b354eaeec6ccf11",
+        "reviewer": "reader-nailtech-al",
+        "reason": "MedlinePlus describes koilonychia as thin and curved inward and tied to iron deficiency anemia, and the AAD page gives the name for nails that dip like spoons. The others mean nail biting, ram's horn nail and thickened nail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILAL-DIS-012": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Definition of pitting.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is the presence of small depressions on the nail surface."
+        },
+        {
+          "claim": "Pitting is associated with psoriasis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is associated with psoriasis and alopecia areata"
+        },
+        {
+          "claim": "Thyroid disease causes other changes.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "Thyroid diseases such as hyperthyroidism or hypothyroidism may cause brittle nails or splitting of the nail bed from the nail plate (onycholysis)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e9bcccec09e84f5d40b6225196e3dc02f857664ae192f255abc1ddc879ea70e",
+        "reviewer": "reader-nailtech-al",
+        "reason": "MedlinePlus says pitting is associated with psoriasis and alopecia areata, and only psoriasis is offered. It ties iron deficiency to spoon nails and thyroid disease to brittle nails or onycholysis, and links no foot fungus to pits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILAL-DIS-010": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Location of tinea unguium.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea unguium (onychomycosis) Toenails, fingernails"
+        },
+        {
+          "claim": "Location of tinea capitis.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea capitis (ringworm) Scalp"
+        },
+        {
+          "claim": "Location of tinea pedis.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea pedis (athlete’s foot) Feet"
+        },
+        {
+          "claim": "Location of tinea cruris.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea cruris (jock itch) Groin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "64ecfea781df62ad1ae93e7381ecf9d802ad683a862d35802d08dec9d426c753",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Table 21.3 places tinea unguium on toenails and fingernails. The same table puts capitis on the scalp, cruris on the groin and pedis on the feet, so each other option belongs to a differently named tinea.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "NAILAL-ALCONS-001": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Pseudomonas causes green nail syndrome.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Green nail",
+          "quote": "Pseudomonas aeruginosa is a gram-negative coccobacillus that is the most common cause of bacterial infections of the nail and is known to cause GNS by the production of the blue-green pigment pyocyanin"
+        },
+        {
+          "claim": "Trichophyton rubrum causes onychomycosis.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onychomycosis",
+          "quote": "Onychomycosis is most commonly caused by dermatophytes, specifically Trichophyton rubrum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6b942dd8a1af81448fe214c5665ce15949670170040f4322a688ef8c82ac9ce3",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The review says Pseudomonas aeruginosa causes green nail syndrome through the pigment pyocyanin. It ties Trichophyton rubrum to onychomycosis, and names neither Staphylococcus nor Candida as the source of the green color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILAL-STR-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The lunula is the edge of the matrix.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Structure, Nail Root",
+          "quote": "The edge of the germinal matrix is seen as a white, crescent shaped structure called the lunula."
+        },
+        {
+          "claim": "The hyponychium is beneath the free edge.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b949faa38112c5b42df49d5a0f210b1e23739468dc58730c23bf603a20c31a3e",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The handbook says the edge of the germinal matrix is seen as the lunula, and OpenStax places the lunula over the nail matrix at the base. It separates it from the pink bed, the eponychium fold and the hyponychium under the free edge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILAL-ALCONS-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "One dip nail, then a 7-day wait.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Tip on allergic reactions",
+          "quote": "ask your nail tech to do just one dip nail. You can get regular nail polish on the rest of your nails. Then wait 7 days."
+        },
+        {
+          "claim": "No reaction means the rest can be done.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Tip on allergic reactions",
+          "quote": "No skin reaction after 7 days: Go ahead, get a dip powder manicure on the rest of your nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cbfec5729e3b7fec02320fe3958ef283395b9ad8985a47ed508c47bf9500f3ae",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD article says to have one dip nail done, wait 7 days, and go ahead if the skin has not reacted. The 2 to 4 week figures there concern a reaction that lingers, so 24 hours, 72 hours and 30 days do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILAL-ALCONS-003": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "No shaving for at least 24 hours before.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "That means not shaving your lower legs for at least 24 hours before you get a pedicure. If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b897ed8476590d0f6cb6fa55ce1cdbbfcac94686a627e359d40aa72caf16b4fc",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD page says no shaving of the lower legs for at least 24 hours before a pedicure because of nick infections. Two hours is too short, and the page sets no 3 or 7 day minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILAL-ALCONS-004": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Services are declined until symptoms have cleared.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (13)",
+          "quote": "Clients who have symptoms of infectious or communicable disease should be declined services until symptoms have cleared."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4f744221c8caf7a38f09509247e13daf753d098ac3bd89d21cdae098298b148",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (13) says clients with symptoms of communicable disease should be declined until symptoms have cleared. The rule contains no doctor's release, fever interval or day count.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALCONS-005": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Half pink, half white nails: kidney disease.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Table of nail colors",
+          "quote": "Half pink, half white nails Kidney disease"
+        },
+        {
+          "claim": "White nails: liver disease.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Table of nail colors",
+          "quote": "White nails Liver disease, diabetes"
+        },
+        {
+          "claim": "Yellow nails: lung disease.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Table of nail colors",
+          "quote": "Yellow nails Lung disease, nail infection"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4fa27339d2f2b6245e1395b259fc176ebc365e55174ddbcc18f09c415cd591f",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD color table pairs half pink, half white nails with kidney disease. White nails go with liver disease, yellow with lung disease, and heart disease appears only beside dusky red half-moons.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILAL-ALCONS-006": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Paronychia is a skin infection around the nails.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Definition",
+          "quote": "Paronychia is a skin infection that occurs around the nails."
+        },
+        {
+          "claim": "Main symptom.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Symptoms",
+          "quote": "The main symptom is a painful, red, swollen area around the nail, often at the cuticle"
+        },
+        {
+          "claim": "Leukonychia is white streaks or spots.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Leukonychia is white streaks or spots on the nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efc784a6bb6c8b4eb89eee1ae15d4426a9947d5b31608987e6ee03e319c9fd13",
+        "reviewer": "reader-nailtech-al",
+        "reason": "MedlinePlus defines paronychia as a skin infection around the nails with a painful, red, swollen area. Its nail page gives leukonychia as white marks and onycholysis as separation from the bed; onychomycosis is infection of the nail itself.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001444.htm": "e79e1308f67c5f28c663bd077c12343920cb97986c1162c2648c448812863438",
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILAL-ALSKIN-001": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Scope is limited to the stratum corneum.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (8)",
+          "quote": "confined to non-invasive services performed on the epidermis, specifically the stratum corneum and must not alter, cut or damage living cells"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "77586a47e070b8db6dcfc2b0a28e46346a278f901169de8c8a48804fe89cb2fa",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (8) confines licensed services to the epidermis, 'specifically the stratum corneum', without damage to living cells. The basale and spinosum are living epidermal layers and the papillary layer is dermis, so all three are outside the scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-ALSKIN-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Massage covers hands, forearms, feet and lower legs.",
+          "url": "https://www.aboc.alabama.gov/sites/default/files/2026-06/Rules%20and%20Regs%20Document%205.15.2026.pdf",
+          "edition": "Alabama Board of Cosmetology and Barbering, The Alabama Cosmetology Act and Administrative Rules, 2026 Edition, includes amendments through May 15, 2026",
+          "locator": "Code of Alabama 34-7B-1(15), definition of manicure, page 1",
+          "quote": "massaging the hands, forearms, feet, or lower legs of the general public for compensation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3676274436747959f5c563ba6c5689fedf768cc9773e01f89ddbca79e0cdc778",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Code 34-7B-1(15), read on page 1 of the 2026 edition, covers massaging the hands, forearms, feet or lower legs. Any option with whole arms or whole legs goes past that definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aboc.alabama.gov/sites/default/files/2026-06/Rules%20and%20Regs%20Document%205.15.2026.pdf": "de60f473ab77cac4a793d783f3153a8c915490694e8d0f07496e97caca4ef3c2"
+      }
+    },
+    "NAILAL-ALSKIN-003": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Waxing is limited to above the neck.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (15)",
+          "quote": "The scope of waxing for a Manicurist/Waxer is limited to treatment above the neck."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0b16d53553beade950128503bca7fdf741bd4944920cf6c3df3d8e0cf2018131",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (15) limits a Manicurist/Waxer to waxing above the neck. The later mention of face or body only defines the word waxing and does not widen that limit, so hands, feet and whole-body answers fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-MAN-011": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Definitions of the movements.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "485f8a2f1dab94e8f1576000e59d25f0ecd209f9af72cb93592fbadc6ff29785",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Section 2.6.1 of the paper glosses effleurage as long, gliding strokes and gives petrissage, tapotement and friction their own different glosses. The corrected locator matches the heading where the passage sits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILAL-MAN-012": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Definitions of the movements.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "399feb1f695d45e22a31a8570125645011be44dd6b98041014133716e640417f",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Section 2.6.1 glosses petrissage as kneading and squeezing. It gives tapping for tapotement, circular rubbing for friction and shaking for vibration, and the corrected locator is the right heading.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILAL-ALSKIN-004": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The layer is only in thick skin.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, Stratum Lucidum",
+          "quote": "This thin layer of cells is found only in the thick skin of the palms, soles, and digits."
+        },
+        {
+          "claim": "It is the fifth layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "It has a fifth layer, called the stratum lucidum, located between the stratum corneum and the stratum granulosum"
+        },
+        {
+          "claim": "Thin skin has the other four layers.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "From deep to superficial, these layers are the stratum basale, stratum spinosum, stratum granulosum, and stratum corneum. Most of the skin can be classified as thin skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d149c32bf52c6896fd261b4662e7c3357d78306daf11931c6ca3b4b899bd4d0",
+        "reviewer": "reader-nailtech-al",
+        "reason": "OpenStax says the stratum lucidum is found only in the thick skin of palms, soles and digits. It lists the basale, spinosum, granulosum and corneum as the four layers of thin skin, which removes every other option.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILAL-ALNAIL-001": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Drills must be marked or intended for human nails.",
+          "url": "https://admincode.alaleg.gov/api/rule/250-X-3-.02",
+          "edition": "Ala. Admin. Code r. 250-X-3-.02, Health and Public Safety Standards, amended effective October 15, 2026",
+          "locator": "Paragraph (6)",
+          "quote": "Only drills marked or intended by the manufacturer “For Human Nails” are acceptable."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ad3134467090d6c52d2013446c684af53931f756b7f1e50329d6e021d4032cf4",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Paragraph (6) accepts only drills marked or intended by the manufacturer 'For Human Nails'. The other three phrases do not occur in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://admincode.alaleg.gov/api/rule/250-X-3-.02": "b9a46ddf83160e8921a26eee7ec32a9d1424533c8b073dd8469391f39a20f17d"
+      }
+    },
+    "NAILAL-CHM-019": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Traces of water start the polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "762ea091fb74dbcf02f81cf6df4fd9e329291e8350c849da672de24ba425ed97",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The passage on super glue says trace water or bases on a surface start the cyanoacrylate polymerizing. Acetone, oils and dust are not named as initiators, and the stem asks what starts hardening.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILAL-ENH-039": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "UV nail lamps use UV-A.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Nail cosmetics and skin cancer",
+          "quote": "These UV light lamps use UV-A to photocure, harden, and dry the nail cosmetics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "efe64acbcfccb160e2780668d8bdfdb73f5f2a590ea5faa1d07d3b13795d76ff",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The nail cosmetics and skin cancer section says the lamps use UV-A to photocure and harden. The key follows for a UV lamp, and UV-B, UV-C and infrared are not given as the curing radiation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILAL-CON-011": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Touch-ups every 2 to 3 weeks.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50a5d9cb43018e7b8e0e8635adfd5c157425eada5794ad18b6fd19ae1239a921",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD introduction says touch-ups are needed every 2 to 3 weeks to fill the growth gaps. The other three intervals do not overlap that range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILAL-MAN-030": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "The coarse side shortens and the fine side shapes and bevels.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Equipment, Emery board",
+          "quote": "This has two sides: a coarse side for shortening nails and a fine side, which is used for shaping and bevelling."
+        },
+        {
+          "claim": "Ridges are removed with a buffer.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Equipment, 3-way buffer",
+          "quote": "This is used to smooth the nail and to remove any longitudinal and horizontal lines."
+        },
+        {
+          "claim": "Shine comes from buffing.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Equipment, Nail buffer",
+          "quote": "Buffing adds sheen, stimulates circulation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c3f454c965c1d5032f631a6d09ab930651869b1aec71833345d553570dc5c72",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The handbook gives the coarse side of the emery board to shortening and the fine side to shaping and beveling. It gives removal of lines to the 3-way buffer and sheen to buffing, so each other option belongs to another surface or tool.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILAL-ALNAIL-002": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Stiffer nails may break more frequently.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on strengthening polishes",
+          "quote": "Polishes that contain strengthening ingredients increase nail stiffness, which may make nails break more frequently."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c20502375fb71a425f1dbd627c602d641d55559bb2da77f7da196424b66d883",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD page says strengthening ingredients increase stiffness, which may make nails break more frequently. Its yellowing remark is about bright red or orange polish, and it makes no peeling or slower-growth claim for these products.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILAL-ALNAIL-003": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Wait one month between these manicures.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover",
+          "quote": "After removing the color, wait one month before getting another one of these manicures."
+        },
+        {
+          "claim": "Regular polish is okay.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover",
+          "quote": "it’s okay to wear regular nail polish"
+        },
+        {
+          "claim": "The advice covers gel and dip powder.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Give your nails time to recover",
+          "quote": "If you like gel or dip powder manicures"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8556759ac7c167f842ab54f19e4aa0b9f92993f251f03bfc2706ecb48aacfaad",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The article quotes Dr. Lipner advising one month after color removal before another gel or dip manicure, with regular polish allowed. The 7 day and 2 to 4 week figures there are about skin reactions, so the shorter options are not this break.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILAL-ALNAIL-004": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Growth times for fingernails and toenails.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish",
+          "edition": "American Academy of Dermatology, Dermatologist's secret for removing gel nail polish at home",
+          "locator": "Letting gel polish grow out",
+          "quote": "It takes about six months to grow out your fingernails. Toenails need 12 to 18 months to grow out."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "37212ea2d321fbf37219ea52d55735c380bddd3477a3defd4448c719d72f033d",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD gel removal page gives 12 to 18 months for toenails and about six months for fingernails. The 6 to 8 month option is near the fingernail figure and the other two fit neither.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish": "7dfd15c68635a36d87c19222ff6aa2a7a62a10a6d36802eb04455667080a3798"
+      }
+    },
+    "NAILAL-ALNAIL-005": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Benzoyl peroxide is a powder additive.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Benzoyl peroxide",
+          "quote": "Benzoyl Peroxide Powder additive for"
+        },
+        {
+          "claim": "The powder is for artificial nails.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Appendix, ingredients table, Benzoyl peroxide",
+          "quote": "artificial nailsA,B,E throat, and lungs, and skin rash"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1cd317e7f9f22f5c7c84a02497b951b99102995b2b2045388c67087163d7c459",
+        "reviewer": "reader-nailtech-al",
+        "reason": "I read the row in the printed table: benzoyl peroxide is a powder additive for artificial nails. The remover, glue and hardener rows belong to acetone, ethyl cyanoacrylate and formalin among others, not to this ingredient.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALNAIL-006": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Cuticle remover is caustic and used sparingly.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 11",
+          "quote": "Cuticle remover is caustic, so one must take care while applying it. Using it sparingly and not spread it on to the surrounding skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "90d8962e6c7dda9488048d9e99b6476ab66b5c88e84fc7ce388635950bea9a43",
+        "reviewer": "reader-nailtech-al",
+        "reason": "Step 11 of the handbook's manicure calls cuticle remover caustic, to be used sparingly and kept off the surrounding skin. I searched the book and it calls no other manicure product caustic; removers and thinners are solvents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILAL-ALNAIL-007": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "MMA needs heavy filing that may damage the nail.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), revised March 2007",
+          "locator": "Factsheet on liquid methyl methacrylate monomer, page v",
+          "quote": "Liquid MMA monomer does not bond well to the natural nail without heavy filing with coarse abrasives, which may cause damage to the nail plate and bed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10210bf617f49676cee744e738313e8d193a10d628ac99482c46e65b8c887a62",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The page v factsheet says liquid MMA does not bond well without heavy filing with coarse abrasives, which may damage plate and bed. It names no lamp, glue or primer as the condition for bonding.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILAL-ALNAIL-008": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "LED emits lower levels of UV and cures more quickly.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Tip on curing lights",
+          "quote": "LED emits lower levels of UV radiation than a UV curing light. An LED light also cures more quickly, which reduces your UV exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "12b100ef4f11d3c9c3d88a018768b304085220382d390263408a28da205b5760",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD page says LED emits lower levels of UV than a UV light and also cures more quickly. 'Lower levels' rules out both no-UV options and 'more quickly' rules out slower curing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILAL-MAN-018": {
+      "author": "builder-nailtech-al",
+      "citations": [
+        {
+          "claim": "Red polish without a base coat can yellow the nails.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Yellow nails",
+          "quote": "Wearing red nail polish without a base coat or smoking can turn your nails yellow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d870bdbd3f3a6fc15ad6e52b7bd23cd6b50232ca7d23a5f20c9ff1ac1714227",
+        "reviewer": "reader-nailtech-al",
+        "reason": "The AAD page says red polish without a base coat, or smoking, can turn nails yellow. The stem now asks for the Academy's own statement, so pink, orange or brown tints seen in practice are not competing answers.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    }
+  }
+}

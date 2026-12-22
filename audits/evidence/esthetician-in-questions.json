@@ -1,0 +1,3005 @@
+{
+  "bank": "data/esthetician-in-questions.json",
+  "sources": "tools/esthetician/states/esthetician-in/sources.md",
+  "items": {
+    "ESTHIN-LAW-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Microneedling goes from 0.3 to 2 millimeters deep.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-14.7",
+          "quote": "\"Microneedling\" means a cosmetic procedure that uses fine needles to create tiny punctures in the skin at a penetration depth of at least three-tenths (0.3) of a millimeter but not greater than two (2) millimeters."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1c1e95d627134fa48bbc4356e7e302f32277ab2038a8f22f02933cfb69febc1",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-2-14.7 sets the range at not less than 0.3 and not more than 2 millimeters. 0.3 is the floor, 1 falls inside the range and 3 is over the cap, so only 2 is the deepest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Initial provisional licenses last no more than two years",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-17(c)",
+          "quote": "initial provisional licenses are valid for a length of time determined by the board, but not to exceed two (2) years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1ec240ba54171e034e54bc68826f5f2c57abade70a1ad5e3350e431a4160bb60",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-4-17(c) lets the board choose the term but caps an initial provisional license at two years. Six months and one year are below the cap and four years is the regular term in (a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Practice counts at 100 hours a year for an esthetician with at least 400 hours of education.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-2(e)",
+          "quote": "One (1) year of licensed practice as an esthetician is equal to one hundred (100) hours of education to an applicant who has completed at least four hundred (400) hours of education."
+        },
+        {
+          "claim": "The rule applies to an out-of-state esthetician whose training hours fall short of Indiana's.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-2(e)",
+          "quote": "This subsection applies only to applications for an esthetician license under IC 25-8-12.5. If the jurisdiction issuing a license does not impose substantially equal requirements for education hours as required under subsection (a)(2), the board may approve the combination of education hours plus actual licensed practice in the other jurisdiction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7fa759b9a9bbf5f07ed75b9405552af19ebac3443b68477bef24c7d0d1789a64",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-4-2(e) credits a year of practice as 100 hours only for an applicant with at least 400 hours. In the same section 200 is for electrologists, 300 for manicurists and 700 for instructors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The license term.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-17(a)",
+          "quote": "a license issued under this article expires on a date specified by the licensing agency under IC 25-1-5-4 and expires four (4) years after the initial expiration date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb328496aaf6146e11c7f8a0d24858ffc029660da2a62474488e81ca6747de8f",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-4-17(a) gives a first expiration date set by the agency and then four years. Instructor and provisional licenses are the only exceptions, so one, two and three years do not fit an esthetician.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A person who only does threading or braiding is not an esthetician.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-9.5(c)",
+          "quote": "(c) The term does not include a person who: (1) engages in threading; (2) engages in natural hair braiding; and (3) does not engage in one (1) or more of the practices described in subsection (a)."
+        },
+        {
+          "claim": "Hair removal with depilatories, waxing or tweezers is esthetician practice.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-9.5(a)(3)",
+          "quote": "(3) Removing superfluous hair from the body by the use of depilatories, waxing, or tweezers."
+        },
+        {
+          "claim": "Threading is not cosmetology.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-5(c)(1)",
+          "quote": "(c) \"Cosmetology\" does not include performing the following: (1) The act of threading."
+        },
+        {
+          "claim": "Hair removal with depilatories, waxing or tweezers is cosmetology.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-5(a)(4)",
+          "quote": "(4) Removing superfluous hair from the body by the use of depilatories, waxing, or tweezers."
+        },
+        {
+          "claim": "Unpaid acts are not cosmetology, so the question asks about a service performed for pay.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-5(b)(4)",
+          "quote": "(4) without compensation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "210811444d53eaace45dc3b146e9511739127e5bd426c4d1080aa7ec9863cc44",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-2-5(c)(1) and 9.5(c)(1) both leave threading out, while waxing, tweezers and depilatories are listed under both licenses. The words for pay remove the no-compensation exception.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Proof of microneedling training is given when the agency requests it.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-12.5-9",
+          "quote": "At the agency's request, a person who offers microneedling shall provide the agency with proof of advanced training or certification for microneedling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c53558ca272aea5dc4a676d7fec16441cc853d6b2bafb816578f17c032a2bca8",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-12.5-9 ties the proof to the agency's request and to nothing else. I read the rest of the chapter and found no filing before treatment, at renewal or within 30 days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A professional who leases part of a salon from a licensee needs no salon license of her own.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-7-7",
+          "quote": "The board may not require a beauty culture professional to obtain a license under this chapter if the beauty culture professional has leased or subleased a portion of a beauty culture salon from a person licensed under this chapter."
+        },
+        {
+          "claim": "Beauty culture professionals include licensed estheticians.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-2.6",
+          "quote": "An esthetician licensed under IC 25-8-12.5."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb1ecf5d217a783313de3cc0ca2c19f123829550f7c50c5bcadf90a771b74c08",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-7-7 forbids requiring a salon license from a beauty culture professional leasing part of a licensed salon, and 2-2.6(4) counts estheticians. The chapter has no joint or booth renter license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Unlicensed practice is a Class C infraction",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-14-5",
+          "quote": "performs any act authorized by a license issued under this article without possessing a valid license to do so; commits a Class C infraction."
+        },
+        {
+          "claim": "Giving facials is esthetician practice.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-9.5(a)(1)",
+          "quote": "(1) Giving facials, applying makeup, and giving skin care."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0420d2b16d5cb83a0f046ba79d0403fc887147c05af716b6b28bbd5758c75db7",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-14-5(2) makes doing a licensed act without a license a Class C infraction, and facials are listed in 2-9.5(a)(1). The section names no misdemeanor and no Class A level.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-009": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Deadline for a change of address.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-10",
+          "quote": "submitting a written statement that sets forth the current address of the person to the board no later than thirty (30) days following the change"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0de7ea9fe4579840701a1409e7f996c28aad4409b25352e2c81405c9c46b3c49",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-4-10 requires a written statement of the current address no later than 30 days after the change. A 60 or 90 day notice would be late and no 10 day rule appears.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-LAW-010": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "An esthetician applicant needs a tenth grade education or its equivalent.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-12.5-4(2)",
+          "quote": "(2) have successfully completed the tenth grade or received the equivalent of a tenth grade education;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "484c5ee5d154a654faaa12975284bf20c8b6bdfd3407b3c18a1e30ba5cb0352f",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-12.5-4(2) asks for the tenth grade or its equivalent. Eighth grade is short of that, and the section asks for neither a diploma nor college.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-SAF-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Tweezers must be sterilized by steam autoclave or dry heat.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(b)(2)",
+          "quote": "Forceps, tweezers, and comedone extractors must be sterilized using a steam autoclave or dry heat sterilizer according to the manufacturer's instructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff525b08ea4a209a208c62b37c2ce1d64954005ea5f36476c05565ea59dedf21",
+        "reviewer": "reader-esthetician-in",
+        "reason": "820 IAC 3-1-16.1(b)(2) names tweezers and allows only a steam autoclave or dry heat sterilizer. The tuberculocidal choice in (b)(3) excludes them and ultraviolet is not mentioned, so each other pair fails.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hands are cleaned with germicidal soap or a sanitizer of at least 70 percent alcohol.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(d)(1)",
+          "quote": "Wash their hands in fresh water with germicidal soap (antimicrobiotic) or waterless hand sanitizer that contains at least seventy percent (70%) alcohol immediately before serving each customer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f2fe32e561d637838bfc6575555419d5f2eb8737cbee52e78e574680b0103c6",
+        "reviewer": "reader-esthetician-in",
+        "reason": "820 IAC 3-1-16.1(d)(1) sets at least 70 percent alcohol for waterless sanitizer. 50 and 60 are under the floor and 90 is above the lowest amount allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Facial bowls are disinfected and rinsed with warm water.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(c)",
+          "quote": "Before use on a customer, facial bowls, towel warmers, and facial sinks must be cleaned with an EPA registered, bactericide, viricide, and fungicide disinfectant and rinsed with warm water."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cffad2756f9ee866763138815adbbf6a38a206c38d96d4bca3c16a72f8a9ba6b",
+        "reviewer": "reader-esthetician-in",
+        "reason": "820 IAC 3-1-16.1(c) has facial bowls cleaned with disinfectant and rinsed with warm water before use on a customer. It does not call for alcohol, cold water or air drying.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Forceps, tweezers and comedone extractors need a steam autoclave or dry heat.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(b)(2)",
+          "quote": "Forceps, tweezers, and comedone extractors must be sterilized using a steam autoclave or dry heat sterilizer according to the manufacturer's instructions."
+        },
+        {
+          "claim": "Any other instrument may be disinfected with a tuberculocidal product instead.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(b)(3)",
+          "quote": "Instruments, other than those instruments under subdivision (2), must be sterilized or disinfected by using an EPA registered tuberculocidal, bactericide, viricide, and fungicide disinfectant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00a3792a22543023daa84e598ee39bc1c64c3c03bcdb3124c55e1b272d620df3",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Rule 16.1(b)(2) lists forceps, tweezers and comedone extractors for heat sterilizing. Scissors are not on that list, so (b)(3) lets them be disinfected with a tuberculocidal product.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The esthetics room walls must be at least 7 feet high.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.3(b)(1)",
+          "quote": "surrounded by walls at least seven (7) feet in height from the floor; and"
+        },
+        {
+          "claim": "A salon offering esthetics with other services keeps a separate room.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.3(a)",
+          "quote": "salons where esthetics services are provided along with other beauty culture services shall maintain a separate room"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca420d2bc9a9df7f3f0254d3a5cd4edae83cd977ebb1114dd8410c450228d7b2",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Rule 16.3(b)(1) sets walls of at least seven feet around the esthetics room, and (a) applies it to salons mixing services. Six is too low, and eight and ten exceed the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Up to three years expired, the first set of reinstatement requirements applies.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-21(a)",
+          "quote": "The board may, upon application, reinstate a license under this article that has been expired for not more than three (3) years if the person holding the license meets the requirements of IC 25-1-8-6(c)."
+        },
+        {
+          "claim": "After three years, a different set of requirements applies.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-4-21(b)",
+          "quote": "unless the person holding the license meets the requirements for reinstatement under IC 25-1-8-6(d)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d8f54459208e153d5192359c5d0e74e4c043ff4cff570a27ff2f4426bc4508e1",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-4-21(a) covers a license expired not more than three years and (b) moves later applicants to IC 25-1-8-6(d). The change of requirements therefore comes at three years, not one, two or five.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-SAF-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Instruments must be washed in a low residue detergent before sterilization.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(b)(1)(A)",
+          "quote": "washed using a clean scrub brush in a low residue detergent and rinsed before sterilization to remove visible debris"
+        },
+        {
+          "claim": "After washing, instruments are also disinfected as part of the required steps.",
+          "url": "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Esthetician Sanitation Rules, effective July 22, 2026",
+          "locator": "820 IAC 3-1-16.1(b)(1)(B)",
+          "quote": "disinfected using an EPA registered bactericide, viricide, and fungicide disinfectant, used according to the manufacturer's instructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4635828ca8946a03c17d37f92d4043b9661be208750bca93f452f5b7cfe8ee2b",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Rule 16.1(b)(1)(A) says a low residue detergent with a clean scrub brush. It does not name an antibacterial, enzymatic or neutral pH product, and the explanation follows (A), (B) and (b)(2) and (3) in order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Esthetician%20Sanitation%20Rules%207.22.26.pdf": "3f8343dc7c73884df277e98e9b3fca5589fcca6d0d6529af9ff37adb3f9b8c6e"
+      }
+    },
+    "ESTHIN-SAF-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "An esthetician applicant must be at least 17.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-12.5-4(1)",
+          "quote": "(1) be at least seventeen (17) years of age;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "914bf429c00478f3812af31ab831cc4eb2a2a384081aceaea738bafeaa2f9ad0",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-12.5-4(1) requires an applicant to be at least 17. Sixteen is too young, and 18 and 21 are above the stated minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-SAF-009": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Eyelash extensions are exempt.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-1.1-2(b)",
+          "quote": "(b) The application of eyelash extensions as described in subsection (a) is exempt from regulation"
+        },
+        {
+          "claim": "Esthetician lash services.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-9.5(a)(4)",
+          "quote": "(4) Performing any: (A) eyelash:"
+        },
+        {
+          "claim": "Lifts, tinting and lamination.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, IC 25-8, Beauty Culture, PDF read 2026-12-22",
+          "locator": "IC 25-8-2-9.5(a)(4)",
+          "quote": "(i) lift; or (ii) tinting; (B) eyebrow: (i) lamination; or (ii) tinting;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1ceb7bacc940e4d0373c44db58f3eac579be3c0713d765820b95e499d4175bc",
+        "reviewer": "reader-esthetician-in",
+        "reason": "IC 25-8-1.1-2(b) exempts applying eyelash extensions. Section 2-9.5(a)(4) lists lash lifts, lash tinting and brow lamination as esthetician services, which removes the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "ESTHIN-SAF-010": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Section 6 of a Safety Data Sheet is accidental release measures.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage;"
+        },
+        {
+          "claim": "Section 6 holds the methods and materials for containment and cleaning up.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix D, item 6",
+          "quote": "(b) Methods and materials for containment and cleaning up."
+        },
+        {
+          "claim": "Section 13 of a Safety Data Sheet is disposal considerations.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(xiii) Section 13, Disposal considerations;"
+        },
+        {
+          "claim": "Section 4 is first aid, not spills.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(iv) Section 4, First-aid measures;"
+        },
+        {
+          "claim": "Section 8 is exposure controls, not spills.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(viii) Section 8, Exposure controls/ personal protection;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "15a77a65f5eac560b11763ccbe7c83f1bb90a4871d7aa51ea629c0b2b94e7b27",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Appendix D item 6 holds methods and materials for containment and cleaning up. Paragraph (g)(2) gives 4 to first aid, 8 to exposure controls and 13 to disposal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHIN-SAF-011": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Danger marks the more severe hazards and warning the less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), definition of signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff702eeb0986c058f661ea88be5b2c48114a9ea8c0eee8a0ec419e5d27b91029",
+        "reviewer": "reader-esthetician-in",
+        "reason": "29 CFR 1910.1200(c) says only danger and warning are used, with warning for the less severe hazards. The stem names that rule, so caution and notice from other systems are out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHIN-SAF-012": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A flame over a circle marks oxidizers.",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/ghs/",
+          "edition": "PubChem (National Library of Medicine), GHS Classification Summary, Rev. 11 (2025), page read 2026-12-22",
+          "locator": "Hazard Class Pictograms",
+          "quote": "Flame Over Circle Oxidizers GHS03"
+        },
+        {
+          "claim": "A plain flame marks flammables.",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/ghs/",
+          "edition": "PubChem (National Library of Medicine), GHS Classification Summary, Rev. 11 (2025), page read 2026-12-22",
+          "locator": "Hazard Class Pictograms",
+          "quote": "Flame Flammables GHS02"
+        },
+        {
+          "claim": "Oxidizers can make other materials burn, generally by giving off oxygen.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200, Appendix B, B.13.1",
+          "quote": "Oxidizing liquid means a liquid which, while in itself not necessarily combustible, may, generally by yielding oxygen, cause, or contribute to, the combustion of other material."
+        },
+        {
+          "claim": "Explosives have their own symbol, the exploding bomb.",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/ghs/",
+          "edition": "PubChem (National Library of Medicine), GHS Classification Summary, Rev. 11 (2025), page read 2026-12-22",
+          "locator": "Hazard Class Pictograms",
+          "quote": "Exploding Bomb Explosives GHS01"
+        },
+        {
+          "claim": "Corrosives have their own symbol, corrosion.",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/ghs/",
+          "edition": "PubChem (National Library of Medicine), GHS Classification Summary, Rev. 11 (2025), page read 2026-12-22",
+          "locator": "Hazard Class Pictograms",
+          "quote": "Corrosion Corrosives GHS05"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "369b3cd53f3eb28b411c06aba2e5ae3d8fbcf32b8fed45273e2b617823ba875c",
+        "reviewer": "reader-esthetician-in",
+        "reason": "PubChem pairs flame over circle with oxidizers, plain flame with flammables, exploding bomb with explosives and corrosion with corrosives. Appendix B.13.1 supports the sentence on helping other material burn.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pubchem.ncbi.nlm.nih.gov/ghs/": "5fe2030b2279a05a3dd60c2454315beb671844a7714f93335949ca74f5988e8d",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHIN-SAF-013": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A portable container needs no label when it is only for the immediate use of the employee who made the transfer.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(f)(8)",
+          "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
+        },
+        {
+          "claim": "Immediate use is use by the person who transferred it, within the same work shift.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1200(c), definition of immediate use",
+          "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3ebf140d25b88ec411fee0348278cfacfabb73928feb33911fb9ab5cf3f7a07",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Paragraph (f)(8) waives the label for immediate use by the person who made the transfer, and (c) limits immediate use to that work shift. A day, a week or until empty can run past the shift.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "ESTHIN-SAF-014": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A ground fault interrupter trips on leakage current.",
+          "url": "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices",
+          "edition": "OpenStax, College Physics 2e (2022), web edition read 2026-12-22",
+          "locator": "23.8, ground fault interrupter",
+          "quote": "GFIs are usually set to interrupt the circuit if the leakage current is greater than 5 mA"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d147c6f0a487f737564f2542c8baf3e1c48eb07fa25e3c0e5a5451122f39f831",
+        "reviewer": "reader-esthetician-in",
+        "reason": "College Physics 23.8 says these devices usually trip above 5 mA, the accepted maximum harmless shock. 50 mA is ten times that, and 5 A and 20 A are load currents.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/college-physics-2e/pages/23-8-electrical-safety-systems-and-devices": "58e0ad63eff125d96665bb966b1c924ec4fb84d8137287c5706a5dcf3fffb6f2"
+      }
+    },
+    "ESTHIN-SAF-015": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Endospores tend to survive typical disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "13.1, Disinfection paragraph",
+          "quote": "Typical disinfection does not lead to sterilization because endospores tend to survive even when all vegetative cells have been killed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bbc6fdec52ee1374ba452ff6aea81eac09d009499156e697ac5921e9794d545a",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Microbiology 13.1 says endospores tend to survive disinfection even when all vegetative cells are dead. Growing bacteria and yeasts are vegetative cells, and enveloped viruses are easier to inactivate than spores.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "ESTHIN-SAF-016": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Quats are cationic detergents used as disinfectants.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Cationic detergents include an important class of disinfectants and antiseptics called the quaternary ammonium salts (quats)"
+        },
+        {
+          "claim": "Surfactants are the main ingredients in detergents.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Surfactants are the major ingredients in soaps and detergents."
+        },
+        {
+          "claim": "Iodine and chlorine are halogens.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.3, Halogens",
+          "quote": "Other chemicals commonly used for disinfection are the halogens iodine, chlorine, and fluorine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "967e0682e1d7a205ef2fca493f09a4fb38b1af8c75eb32173a62d691f8c602eb",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Microbiology 13.3 places quats among cationic detergents in its Surfactants part. Phenolics, halogens and aldehydes are treated there as separate groups, and the halogen examples match the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426"
+      }
+    },
+    "ESTHIN-SAF-017": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The standard autoclave operating temperature is 121 °C.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "Standard operating temperatures for autoclaves are 121 °C or, in some cases, 132 °C, typically at a pressure of 15 to 20 pounds per square inch (psi)."
+        },
+        {
+          "claim": "Some endospores survive boiling.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Boiling",
+          "quote": "However, boiling is less effective at killing endospores; some endospores are able to survive up to 20 hours of boiling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5c02453b8d5369a2f3e9251bc350b38dab847f5ac8de3227ddd8334de9af6a13",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Microbiology 13.2 gives 121 degrees C as the standard autoclave setting, with 132 in some cases. 100 is boiling, which some endospores survive, and 160 and 177 are not steam settings in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms": "2f90790169b421d846e004734a02de64872540c09dbdd61bbb72765c70c3321b"
+      }
+    },
+    "ESTHIN-SAF-018": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Class B fires involve flammable or combustible liquids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(9)",
+          "quote": "Class B fire means a fire involving flammable or combustible liquids"
+        },
+        {
+          "claim": "Class A is paper, wood or cloth.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(8)",
+          "quote": "Class A fire means a fire involving ordinary combustible materials such as paper, wood, cloth"
+        },
+        {
+          "claim": "Class C is energized electrical equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.155(c)(10)",
+          "quote": "Class C fire means a fire involving energized electrical equipment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8d70eed85bf07069a290912bd876c086051df69aaa7dfe928a03e3baa1fa3da",
+        "reviewer": "reader-esthetician-in",
+        "reason": "29 CFR 1910.155(c)(9) puts flammable liquids, such as alcohol, in Class B. Class A is paper, wood and cloth, C is energized equipment and D is combustible metals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf": "cc4d5eadc2d745bfecfc3e6500b68a808a63a67d15fdd94d094cbe8f8c17c80c"
+      }
+    },
+    "ESTHIN-SAF-019": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hepatitis B virus stays infectious on surfaces for at least 7 days.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, transmission",
+          "quote": "remains infectious on environmental surfaces for at least 7 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40ae6f935a51afba18c489fa333989c83ecef286769a3ba27edba8d1cf975d33",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The 2018 federal hepatitis B recommendations say the virus stays infectious on surfaces for at least 7 days. An hour or a day understates that, and three months is not stated.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "ESTHIN-SAF-020": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A passive carrier is contaminated and can pass the pathogen on without being infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "A passive carrier is contaminated with the pathogen and can mechanically transmit it to another host; however, a passive carrier is not infected."
+        },
+        {
+          "claim": "An active carrier is infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "an active carrier is an infected individual who can transmit the disease to others"
+        },
+        {
+          "claim": "An asymptomatic carrier is infected.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 16.3, Reservoirs and Carriers",
+          "quote": "Active carriers who do not present signs or symptoms of disease despite infection are called asymptomatic carriers."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c045cea5011b1f3513e4e3686191163cb2dac5e52106ec3852a1c0d4948a6c9",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Microbiology 16.3 defines a passive carrier as contaminated but not infected and gives unwashed hands as its example. Active and asymptomatic carriers are infected there, and chronic carriage also means infection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "ESTHIN-SAF-021": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A new skin care product is tested on a small spot twice a day for 7 to 10 days.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+          "edition": "American Academy of Dermatology, How to test skin care products, last updated 8/10/21",
+          "locator": "How to test skin care products, tips",
+          "quote": "Apply the product to a test spot twice daily for seven to 10 days."
+        },
+        {
+          "claim": "If no reaction shows after 7 to 10 days, the product can be used.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+          "edition": "American Academy of Dermatology, How to test skin care products, last updated 8/10/21",
+          "locator": "How to test skin care products, tips",
+          "quote": "If after seven to 10 days you don’t have a skin reaction, such as red, itchy, or swollen skin, go ahead and use the product."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "01332df6e3f173de2cd3b27b907b12651fe60147d8ad0152eafe6a5bc176cf48",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The dermatology academy page says twice daily for seven to 10 days on a test spot and then use the product. The other three periods are shorter or longer than that stated range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products": "5cdf2a39f446f9d82621e0d3cee68f39c409f354298c97c9968897cc9008dbb0"
+      }
+    },
+    "ESTHIN-SAF-022": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "No reaction within 24 hours of the test means the depilatory can be used in that area.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Depilatories, Always, test first",
+          "quote": "If within 24 hours of applying the product you don’t have a skin reaction, you can use the product in that area."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1bc4cd6a55c18225e6ec08984391b9fba68217b61c9ad98103fef9f32a6ab2a8",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The academy page on depilatories says the product can be used in the area if no reaction shows within 24 hours of applying it. Fifteen minutes and four hours are too short and seven days is not asked.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    },
+    "ESTHIN-SAF-023": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Rosin is found in both adhesive bandages and wax. An allergy to it is a contraindication to waxing.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, waxing, Contra-Indications to Treatment",
+          "quote": "Allergy to any products a therapist will be using (such as rosin, found in sticking plasters and wax)"
+        },
+        {
+          "claim": "A contraindication such as an allergy must be ruled out before waxing.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, waxing, Contra-Indications to Treatment",
+          "quote": "Make sure that area is free from contra-indications before beginning any treatment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff216d0d0ecfd44366c79131765fc320c946821cde09f4dcb706f937bc654c9a",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The handbook's contraindication list names rosin as found in sticking plasters and wax. It does not name chamomile, paraffin or beeswax as shared, and none of them is the usual resin in plaster adhesive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHIN-SAF-024": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The warning on a cosmetic in a pressurized container says not to store it above 120 degrees Fahrenheit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec740-11.pdf",
+          "edition": "21 CFR 740.11, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 740.11(a)(1)",
+          "quote": "Do not store at temperature above 120 °F."
+        },
+        {
+          "claim": "The warning is required on cosmetics expelled from the package under pressure.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec740-11.pdf",
+          "edition": "21 CFR 740.11, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 740.11(a)(1)",
+          "quote": "The label of a cosmetic packaged in a self-pressurized container and intended to be expelled from the package under pressure shall bear the following warning:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "654925c41675d5082cc42de37e17ab732b80ef4e2cd4a2a4327f63f0ba03851b",
+        "reviewer": "reader-esthetician-in",
+        "reason": "21 CFR 740.11(a)(1) prints the warning not to store above 120 degrees F for pressurized cosmetics. The rule offers no other temperature, so 90, 100 and 150 do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec740-11.pdf": "4c70defe6c27bd3f0f068636649a8d7992c7b9012bbfed93e1d8991ce8470927"
+      }
+    },
+    "ESTHIN-SAF-025": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Biohazard labels are fluorescent orange or orange-red.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(g)(1)(i)(C)",
+          "quote": "These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "04ac7246ea50174e2255ed2ceb2ef1f9fdc4f6f892e16deb12fafd8c22a65d67",
+        "reviewer": "reader-esthetician-in",
+        "reason": "29 CFR 1910.1030(g)(1)(i)(C) requires fluorescent orange or orange-red. Red is allowed only for bags or containers used in place of labels, and yellow and green are not mentioned.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHIN-SAF-026": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hands are washed after gloves come off.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
+          "locator": "29 CFR 1910.1030(d)(2)(v)",
+          "quote": "Employers shall ensure that employees wash their hands immediately or as soon as feasible after removal of gloves or other personal protective equipment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e696ad561c22d2dc7c51c908ce630076ec176f25ebcf6e85814e005a9eb8bf81",
+        "reviewer": "reader-esthetician-in",
+        "reason": "29 CFR 1910.1030(d)(2)(v) calls for washing immediately or as soon as feasible after gloves come off. I found no matching duty there before gloving, at shift start or before touching a clean tool.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "ESTHIN-SKN-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The stratum spinosum looks spiny.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "As the name suggests, the stratum spinosum is spiny in appearance due to the protruding cell processes that join the cells via a structure called a desmosome."
+        },
+        {
+          "claim": "Langerhans cells in this layer engulf bacteria.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Spinosum",
+          "quote": "Interspersed among the keratinocytes of this layer is a type of dendritic cell called the Langerhans cell, which functions as a macrophage by engulfing bacteria, foreign particles, and damaged cells that occur in this layer."
+        },
+        {
+          "claim": "The spinosum lies just above the basal layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "From deep to superficial, these layers are the stratum basale, stratum spinosum, stratum granulosum, and stratum corneum."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e26c40f5cda9a963ee066de0473ab7d83139813d8663b595d5436d5b0c8f43d6",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Anatomy and Physiology 5.1 puts Langerhans cells among the keratinocytes of the stratum spinosum and lists what they engulf. It does not place them in the corneum, lucidum or granulosum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHIN-SCI-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The stratum lucidum occurs only in thick skin of the palms, soles and digits.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Lucidum",
+          "quote": "This thin layer of cells is found only in the thick skin of the palms, soles, and digits."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bb7c99449c093c8f0cba3a0e025b3b8982ef447ba7f7552bda344ce0f641db4",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 5.1 says the lucidum is found only in thick skin of the palms, soles and digits. The basale, spinosum and granulosum are among the four layers of thin skin, so the face has them.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHIN-SKN-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The reticular layer is the thicker, deeper dermal layer of dense connective tissue.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Reticular Layer",
+          "quote": "Underlying the papillary layer is the much thicker reticular layer, composed of dense, irregular connective tissue."
+        },
+        {
+          "claim": "Its collagen gives strength and its elastin gives elasticity.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Reticular Layer",
+          "quote": "Elastin fibers provide some elasticity to the skin, enabling movement. Collagen fibers provide structure and tensile strength,"
+        },
+        {
+          "claim": "The dense collagen bundles belong to the reticular layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Figure 5.7",
+          "quote": "The dermal papillae extending into the epidermis belong to the papillary layer, whereas the dense collagen fiber bundles below belong to the reticular layer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2a7e95c0942807cf376947bd60a17f055aae1f6e1d254716215b8ba334699876",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The Figure 5.7 caption gives the dense collagen bundles to the reticular layer. The papillary layer is a loose mesh, the subcutaneous layer is fatty loose tissue and the basal layer is epidermis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHIN-SKN-012": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Apocrine glands are found with hair follicles in the armpits and genital regions.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "An apocrine sweat gland is usually associated with hair follicles in densely hairy areas, such as armpits and genital regions."
+        },
+        {
+          "claim": "Their ducts empty into the hair follicle.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "Apocrine sweat glands are larger than eccrine sweat glands and lie deeper in the dermis, sometimes even reaching the hypodermis, with the duct normally emptying into the hair follicle."
+        },
+        {
+          "claim": "Bacteria break down apocrine sweat, causing odor; the release is hormone controlled.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Sweat Glands",
+          "quote": "In addition to water and salts, apocrine sweat includes organic compounds that make the sweat thicker and subject to bacterial decomposition and subsequent smell. The release of this sweat is under both nervous and hormonal control, and plays a role in the poorly understood human pheromone response."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a6450388430e105c13bfa02492d51a3eba21237529585e885471f88f198100af",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 5.2 says apocrine ducts normally empty into the follicle and the thicker sweat is decomposed by bacteria. Eccrine sweat is mostly water, sebaceous glands make oil and endocrine glands have no duct.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "ESTHIN-SCI-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Type III burns moderately and tans gradually to light brown.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(3) Burns moderately; tans gradually (light brown) (normal)."
+        },
+        {
+          "claim": "Type II burns easily and tans minimally.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(2) Always burns easily; tans minimally (sensitive)."
+        },
+        {
+          "claim": "Type IV burns minimally and tans well.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(4) Burns minimally; always tans well (moderate brown) (normal)."
+        },
+        {
+          "claim": "The FDA also prints the same list with Roman numerals.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-part352.pdf",
+          "edition": "21 CFR part 352, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 352.72(a)(1), stayed part, cited for the numerals only",
+          "quote": "III—Burns moderately; tans gradually (light brown) (normal)."
+        },
+        {
+          "claim": "Type V rarely burns.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf",
+          "edition": "21 CFR 201.327, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 201.327(i)(3)(ii)(A)",
+          "quote": "(5) Rarely burns; tans profusely (dark brown) (insensitive)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b28d40f817dbc4e8ebffa6516794dd773379a74abbd8dacc1c5c29c9586c2f99",
+        "reviewer": "reader-esthetician-in",
+        "reason": "21 CFR 201.327 type 3 reads burns moderately, tans gradually, light brown. Type 2 always burns easily, 4 burns minimally and 5 rarely burns, and part 352 shows the same list in Roman numerals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol4/pdf/CFR-2025-title21-vol4-sec201-327.pdf": "2c087c5a208ff77fae259a4d0956df99a5af032d8765bb537ac7e594dc53e99b",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol5/pdf/CFR-2025-title21-vol5-part352.pdf": "9a940d1992dab3770fbeae6152cb231092f842330a403ad442a53dcbcd63e875"
+      }
+    },
+    "ESTHIN-SCI-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A wheal is an itchy, swollen lesion that lasts only a few hours.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions (scan text)",
+          "quote": "Whealan itchy, swollen lesion which lasts only a feiv hours"
+        },
+        {
+          "claim": "A vesicle holds clear fluid.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "a blister with clear fluid"
+        },
+        {
+          "claim": "A pustule contains pus.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit IV, The Skin, Lesions",
+          "quote": "an inflamed, raised portion of skin containing pus"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d70599b25dc7ed624a42bca697ae030c6e5ff4f4950a46903fc49eaadde4e59",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The lesion list defines a wheal as itchy, swollen and lasting only a few hours. A vesicle has clear fluid, a pustule has pus, and a papule is a solid bump that does not clear in hours.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHIN-SCI-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Cutibacterium acnes in the follicles glows orange-red.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Cutibacterium acnes emits orange-red fluorescence"
+        },
+        {
+          "claim": "Pseudomonas bacteria can glow green.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Pseudomonas secretes fluorescein, a phosphor that glows green under a Wood’s lamp."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36f6b291d151e6cf7d7a0f2c83e7f4edcb124c5adb9219d77353a88077e74403",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 2.2 of the Wood's lamp review gives orange-red for Cutibacterium acnes and green for Pseudomonas. Blue-white and pale yellow are not given for acne bacteria, and the word can keeps the last sentence accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt": "280e6df3ac3983be7450a7eaa153d9f603e7383a9e2e57f259b1a70a6f9289de"
+      }
+    },
+    "ESTHIN-SCI-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Isotretinoin within the past 6 months raises the risk of scarring from microdermabrasion.",
+          "url": "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs",
+          "edition": "American Academy of Dermatology, Microdermabrasion: FAQs, page read 2026-12-22",
+          "locator": "Warning",
+          "quote": "If you have taken this medicine within the past 6 months, you have a higher risk for complications, including scarring."
+        },
+        {
+          "claim": "The medicine in the warning is isotretinoin.",
+          "url": "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs",
+          "edition": "American Academy of Dermatology, Microdermabrasion: FAQs, page read 2026-12-22",
+          "locator": "Warning",
+          "quote": "Are taking (or have taken) the acne medicine, isotretinoin, which is prescribed to treat severe acne."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f45f22ae791874137ac6fa87c0dde743500282640591fa511f529567442f4987",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The academy page warns of complications, including scarring, when isotretinoin was taken within the past 6 months. The stem names the academy, so two weeks, six weeks and two years do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/cosmetic/age-spots-marks/microdermabrasion-faqs": "ce40b5480d1c2cdfd5102cddfeea0986fb5ad74b4155c309f4161c244a9fac9c"
+      }
+    },
+    "ESTHIN-SCI-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Merkel cells are epidermal receptors that produce the sense of touch.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The first is a Merkel cell, which functions as a receptor and is responsible for stimulating sensory nerves that the brain perceives as touch."
+        },
+        {
+          "claim": "Melanocytes make the pigment melanin.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "The second is a melanocyte, a cell that produces the pigment melanin."
+        },
+        {
+          "claim": "Merkel cells lie in the stratum basale.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.1, Stratum Basale",
+          "quote": "Two other cell types are found dispersed among the basal cells in the stratum basale."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ada3785bc688ce2941b9b427ad0f2ec1f1a295b0268bc274dbf0be9a086d0ef3",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 5.1 calls the Merkel cell a receptor that stimulates nerves the brain perceives as touch. Melanocytes make pigment, Langerhans cells engulf invaders and keratinocytes make keratin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "ESTHIN-SCI-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Bacteria cause impetigo",
+          "url": "https://medlineplus.gov/impetigo.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Impetigo, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Impetigo is a skin infection caused by bacteria."
+        },
+        {
+          "claim": "A fungus causes tinea",
+          "url": "https://medlineplus.gov/tineainfections.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Tinea Infections, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Tinea is the name of a group of diseases caused by a fungus."
+        },
+        {
+          "claim": "A mite causes scabies",
+          "url": "https://medlineplus.gov/scabies.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Scabies, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Scabies is an itchy skin condition caused by the microscopic mite Sarcoptes scabei."
+        },
+        {
+          "claim": "A virus causes cold sores",
+          "url": "https://medlineplus.gov/coldsores.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus health topic, Cold Sores, page read 2026-12-22",
+          "locator": "Summary",
+          "quote": "Cold sores are caused by a contagious virus called herpes simplex virus (HSV)."
+        },
+        {
+          "claim": "The radial growth forms the red ring, and the name ringworm is misleading.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 21.4, Tineas",
+          "quote": "This causes the formation of a red ring, leading to the misleading name of ringworm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "19f8624a2c4dbb92d4e6211d419f8dcf88c0af1697141c30c4273ae0020cf78f",
+        "reviewer": "reader-esthetician-in",
+        "reason": "MedlinePlus gives bacteria as the cause of impetigo, a fungus for tinea including ringworm, a mite for scabies and a virus for cold sores. Exactly one option is bacterial.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/impetigo.html": "836056741a88234da11fd518412b7ef6968a3fc928208a6282ff81b850a3008e",
+        "https://medlineplus.gov/tineainfections.html": "a123672acfc57d3f3676546beb4369c07266097daffd355cbc40c3a7c3109cb8",
+        "https://medlineplus.gov/scabies.html": "796ebfd136312f477fd1be34d9853baa43dcab2fe4fb6fd3578a077e29ece207",
+        "https://medlineplus.gov/coldsores.html": "0d6aef8d202116eca84bfef50e55fb549ef9bf20eb3de3c1915611970d563437",
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "ESTHIN-SCI-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Telangiectasia means prominent red or purple blood vessels in the skin.",
+          "url": "https://dermnetnz.org/topics/terminology",
+          "edition": "DermNet, Terminology in dermatology, page read 2026-12-22",
+          "locator": "Colour, telangiectasia",
+          "quote": "Telangiectasia — prominent cutaneous blood vessels; they are red or purple"
+        },
+        {
+          "claim": "Erythema is redness from an increased blood supply.",
+          "url": "https://dermnetnz.org/topics/terminology",
+          "edition": "DermNet, Terminology in dermatology, page read 2026-12-22",
+          "locator": "Colour, erythema",
+          "quote": "Erythema — red skin due to an increased blood supply"
+        },
+        {
+          "claim": "Purpura is bleeding into the skin, and an ecchymosis is a bruise.",
+          "url": "https://dermnetnz.org/topics/terminology",
+          "edition": "DermNet, Terminology in dermatology, page read 2026-12-22",
+          "locator": "Colour, purpura",
+          "quote": "Purpura — bleeding into the skin, either as petechiae (small red, purple or brown spots) or ecchymoses (bruises)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f79608594fd1147157e519ca17baae4f0d1f6e86d9b3ea31c23f1687021177b",
+        "reviewer": "reader-esthetician-in",
+        "reason": "DermNet defines telangiectasia as prominent red or purple skin vessels. Erythema is redness from blood supply, and purpura and ecchymosis are bleeding into the skin, not visible vessels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://dermnetnz.org/topics/terminology": "f326f254d345463c461704ef8e3f8e3bfcc1cef155e8315b3839fc65b5ddd5b3"
+      }
+    },
+    "ESTHIN-FAC-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Muscles are massaged from insertion to origin.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit III, The Human Body, Muscle Massage",
+          "quote": "As a rule we massage muscles in the direction from the more movable part (insertion) to the less movable part (origin)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5917489d9e2f7795edead349454addef1da31c2b56ebab147f6ed4e3f9a88485",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The muscle massage passage says as a rule to go from the more movable insertion to the less movable origin. Origin to insertion is the reverse, and the other two directions are not the stated rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHIN-FAC-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Petrissage is kneading and squeezing.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2, relaxation massage protocol",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d32fdb672e8a20343bfbf843105d2360552c38fe6b6131ecabe80d26c87b59f",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The massage protocol glosses petrissage as kneading and squeezing, effleurage as gliding, tapotement as tapping and friction as deep circular rubbing. Each option has its own gloss, so one fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "ESTHIN-FAC-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Use downward motions on the nose. Lift the chin up, work outward on the cheeks and mouth, and rotate upward at the forehead.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 85, Give Facials",
+          "quote": "Lift chin up. b. Use outward motions on the cheeks and mouth; downward motions on the nose area. c. Rotate pressure upward at the forehead and inward at the eyes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69b297b1ecf389678e824b762c8adab9626b7d84fb622ac297ff1d0d5b9bc0e4",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The facial procedure gives downward motions on the nose only. It lifts the chin up, works outward on the cheeks and rotates upward at the forehead, which excludes the other three.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHIN-FAC-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Facial steaming should not be done for more than 10 minutes.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 2, Session 1, steaming, step 4",
+          "quote": "It is to be ensured that steaming should not be done for more than 10 minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a3f8fa1db3b1d3e893635577bc1115b4686e36e6b29a9242412f91fe5a1be12f",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The Class XII handbook says steaming should not be done for more than 10 minutes. Three minutes is under the limit, and 20 and 30 minutes go past it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHIN-FAC-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Glycolic acid is the smallest alpha hydroxy acid.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt",
+          "edition": "Măgerușan Ș and others, A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris, Molecules 2023, PMC10608815 version 1",
+          "locator": "Section 4.2.1, Glycolic Acid",
+          "quote": "is the simplest AHA with the smallest molecular weight and size"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7b4a086cd95b40e2743aaa4e6162009988e15754b6a3a6d4533008dd069d050",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 4.2.1 calls glycolic acid the simplest alpha hydroxy acid with the smallest weight and size. Lactic, malic and mandelic acids all have more carbon atoms and heavier molecules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt": "05246f970720a230876d211dfebe53c6f479f3baeba9db1ba8c105ae046d0680"
+      }
+    },
+    "ESTHIN-FAC-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Effleurage starts and ends the massage routine.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 2, Session 1, Massage Movements",
+          "quote": "Effleurage massage is a smoothing stroking movement, which starts and ends the massage routine."
+        },
+        {
+          "claim": "Petrissage is deep kneading.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 2, Session 1, Massage Movements",
+          "quote": "It is a deep kneading movement, used to stimulate blood flow and to soothe nerve endings."
+        },
+        {
+          "claim": "Tapotement is beating and similar stimulating movements.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 2, Session 1, Massage Movements",
+          "quote": "This movement includes beating, pounding, cupping, hacking and frictions."
+        },
+        {
+          "claim": "Tapotement is stimulating.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 2, Session 1, Massage Movements",
+          "quote": "All these movements are stimulating and should only be used if a general toning effect is required"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76d13e5c7d81bba0cf7a76071cac4e8b8a5a0a7cfaef50e4f03cf52712e5ab4c",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The 2018 handbook says effleurage starts and ends the massage routine. It describes petrissage as deep kneading and tapotement as stimulating, and gives no opening or closing role to vibration.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "ESTHIN-FAC-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Kaolin is one of the most common clays in clay masks.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "Talc and kaolin are among the most commonly used clay minerals in cosmetic products, especially in clay masks"
+        },
+        {
+          "claim": "It works as an absorbent that takes excess oil and impurities off the skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt",
+          "edition": "Chuesomboon P and others, Potential of Encapsulated Bovine Colostrum in Powder-Based Formulations for Facial Clay, Peel-Off Gel, and Sleeping Gel Masks, Gels 2025;11(2):111, PMC11854522 version 1",
+          "locator": "Section 2.5.1, Blank Powder for Conventional Facial Clay Masks",
+          "quote": "which functioned as absorbents to remove excess oil and impurities from the skin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "88b593a972ae945882b003061cdf9c53000e0c33740eaad2f908c25e8fb63840",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 2.5.1 names kaolin as a common clay in clay masks that works as an absorbent for excess oil. Glycerin holds water, collagen is a film-forming protein and allantoin is a soothing agent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11854522.1/PMC11854522.1.txt": "b5e3ad884ddec49807aa34fe24c8d5b85f750a9a8ff27d1920389bc61203eebc"
+      }
+    },
+    "ESTHIN-FAC-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Sorbitol is a humectant.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "Humectants Glycerin, gelatin, propylene glycol, butylene glycol, panthenol, sorbitol, urea"
+        },
+        {
+          "claim": "Humectants attract and hold water in the skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "attract and hold water in the skin"
+        },
+        {
+          "claim": "Petrolatum, dimethicone and lanolin are occlusives.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "Occludents White soft paraffin/petrolatum, beeswax, mineral oil, dimethicone, lanolin"
+        },
+        {
+          "claim": "Occlusives form a layer that blocks water loss.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt",
+          "edition": "Barnes TM and others, Vehicles for Drug Delivery and Cosmetic Moisturizers: Review and Comparison, Pharmaceutics 2021;13(12):2012, PMC8703425",
+          "locator": "Table 2, Common moisturizers and their effects on the skin",
+          "quote": "form an inert layer on the skin and physically block transepidermal water loss (TEWL)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4edf1c44a25ffac371c8c3e064f159ce69ad62ec947db01b1b029659c3c35d9a",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Table 2 lists lanolin with occludents, which form a layer that physically blocks water loss. Glycerin, sorbitol and urea are all in its humectant row, so only lanolin fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8703425.1/PMC8703425.1.txt": "9d66f9db3801480120928e169eae3b99b631b1ab6a6ab4fb253bd788d6765f93"
+      }
+    },
+    "ESTHIN-FAC-009": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Crystal systems most commonly use aluminum oxide, sodium bicarbonate or ceramic crystals.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13184425.1/PMC13184425.1.txt",
+          "edition": "Springer A and others, Mechanically Induced Skin Renewal, J Cosmet Dermatol 2026, PMC13184425 version 1",
+          "locator": "Section 3.1.2, Microdermabrasion",
+          "quote": "which most commonly use aluminum oxide, sodium bicarbonate, or ceramic crystals"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "193c2c347a7181cbee258deac198fdd43d64ebc119923fb6af45d5ef9f50dabf",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 3.1.2 says crystal systems most commonly use aluminum oxide, sodium bicarbonate or ceramic crystals. Titanium dioxide, zinc oxide and silica are not in that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13184425.1/PMC13184425.1.txt": "a302bfb15a03cd2f4022b376c91739c7edf1803d653263769a7fd4a6e312c53f"
+      }
+    },
+    "ESTHIN-FAC-010": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Frosting is whitening from protein coagulation, and it fades in 20 to 30 minutes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt",
+          "edition": "Măgerușan Ș and others, A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris, Molecules 2023, PMC10608815 version 1",
+          "locator": "Section 4.1, Trichloroacetic acid",
+          "quote": "frosting (skin whitening due to protein coagulation) can occur; frosting disappears in 20–30 min and is replaced by erythema"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c24fc97426be61f36ecdeb1f8a323fff0da45efd363c572f8ecbcfcab3b9402",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 4.1 defines frosting as whitening due to protein coagulation that fades in 20 to 30 minutes and gives way to erythema. That rules out crystals, pigment loss and vessel narrowing as the cause.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt": "05246f970720a230876d211dfebe53c6f479f3baeba9db1ba8c105ae046d0680"
+      }
+    },
+    "ESTHIN-FAC-011": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Alpha hydroxy acids may make skin more sensitive to the sun during use and for up to a week after stopping.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance",
+          "quote": "may increase skin sensitivity to the sun while the products are used and for up to a week after use is stopped"
+        },
+        {
+          "claim": "Glycolic acid is an alpha hydroxy acid used in cosmetics.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, Comments on Draft Guidance",
+          "quote": "glycolic acid or lactic acid, the predominant AHAs present in cosmetic products"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee8b6a53c8c4920869f2cd9a38aee1e63f3cf9ff5c56bdfde1af56909376c0ff",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The 2005 Federal Register notice says sun sensitivity may last for up to a week after use is stopped. One day is too short, and a month or three months goes beyond the stated limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf": "f47cd910dc3d0eb704bf409a4646bd6f17192e65dd69161171d92b7f32dbb134"
+      }
+    },
+    "ESTHIN-FAC-012": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Bergamot oil can cause blistering light reactions on skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4345801.1/PMC4345801.1.txt",
+          "edition": "Navarra et al., Citrus bergamia essential oil: from basic research to clinical application, Frontiers in Pharmacology (2015), read 2026-12-22",
+          "locator": "Adverse Effects",
+          "quote": "The cases of the two patients were described as having localized and disseminated bullous phototoxic skin reactions that developed 48–72 h after ultraviolet exposure subsequent to aromatherapy with BEO."
+        },
+        {
+          "claim": "Bergapten in bergamot oil causes the reaction, so a version without it is made for cosmetics.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4345801.1/PMC4345801.1.txt",
+          "edition": "Navarra et al., Citrus bergamia essential oil: from basic research to clinical application, Frontiers in Pharmacology (2015), read 2026-12-22",
+          "locator": "BEO Chemical Composition",
+          "quote": "Due to the well-known 5-MOP-induced photo-toxicity, a furocoumarins-free essential oil has been prepared for perfumery and cosmetic uses."
+        },
+        {
+          "claim": "5-MOP is bergapten.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4345801.1/PMC4345801.1.txt",
+          "edition": "Navarra et al., Citrus bergamia essential oil: from basic research to clinical application, Frontiers in Pharmacology (2015), read 2026-12-22",
+          "locator": "BEO Chemical Composition",
+          "quote": "5-methoxypsoralen, also known as bergapten or 5-MOP"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c4502d5991eb6c13946c1482981a3b3cdd12eebed53e4491fa71f12c9cf8e19",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The review reports two blistering phototoxic cases after bergamot aromatherapy and ultraviolet exposure, and names bergapten as the phototoxic part. Lavender, eucalyptus and tea tree are not known for that psoralen reaction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4345801.1/PMC4345801.1.txt": "fa1ef53ae3451ce8c750be8fb25cde2e43ed7fd03a8af9be30dfc78290f7af05"
+      }
+    },
+    "ESTHIN-FAC-013": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The first galvanic step moves the negative electrode over the gel.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 5, Session 1, Galvanic Facial Treatment, step 6",
+          "quote": "Initiate the Galvanic application by moving the negative electrode over the gelled portion."
+        },
+        {
+          "claim": "The negative electrode pushes negatively charged gel into the pores.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 5, Session 1, Galvanic Facial Treatment, step 6",
+          "quote": "Due to similar charges the electrode further pushes the negative charged gel particles deep down the pores."
+        },
+        {
+          "claim": "That step is desincrustation.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 5, Session 1, Galvanic Facial Treatment, step 6",
+          "quote": "This step of galvanic treatment is called as de-incrustation."
+        },
+        {
+          "claim": "The positive electrode is used next.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 5, Session 1, Galvanic Facial Treatment, step 6",
+          "quote": "Now introduce the positive electrode over the gel treated area."
+        },
+        {
+          "claim": "The second phase is iontophoresis (spelled Ionotophoresis in the handbook).",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit 5, Session 1, Galvanic Facial Treatment, step 6",
+          "quote": "This second phase of galvanic treatment is called as Ionotophoresis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1987ec9bc461dbea04d3867e949d5317986237b23305ee1a2772587854ab5719",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Step 6 moves the negative electrode over the gel and calls that step de-incrustation. The positive one belongs to the second phase, only one is used at a time, and skin type does not choose the pole.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "ESTHIN-ANA-013": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The buccinator compresses the cheek and is used to blow.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 11.3, Muscles That Create Facial Expression",
+          "quote": "A large portion of the face is composed of the buccinator muscle, which compresses the cheek. This muscle allows you to whistle, blow, and suck; and it contributes to the action of chewing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f70105d81b6a65797431518d86746dbecd861044e7de0d8e70be46cbb0e6822d",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 11.3 says the buccinator compresses the cheek and allows whistling and blowing. The zygomaticus lifts the mouth corner, the platysma is in the neck and the orbicularis oculi closes the eye.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back": "a91c625c9db14d2b2109469101c114930631255b1e774fb28246c840f96016b1"
+      }
+    },
+    "ESTHIN-FAC-014": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Jessner's solution combines resorcinol, lactic acid and salicylic acid.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt",
+          "edition": "Măgerușan Ș and others, A Comprehensive Bibliographic Review Concerning the Efficacy of Organic Acids for Chemical Peels Treating Acne Vulgaris, Molecules 2023, PMC10608815 version 1",
+          "locator": "Section 5, Combined Peeling Formulas",
+          "quote": "combining three key ingredients: resorcinol, lactic acid, and salicylic acid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c6424f56723558d9c8aebe99130ec028f19f2b2a7cd369c8983b34d67380587",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 5 lists the three ingredients of Jessner's peel as resorcinol, lactic acid and salicylic acid. With two given in the stem, phenol, glycolic acid and trichloroacetic acid are not the third.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC10608815.1/PMC10608815.1.txt": "05246f970720a230876d211dfebe53c6f479f3baeba9db1ba8c105ae046d0680"
+      }
+    },
+    "ESTHIN-HRL-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Strip wax goes on in a thin layer and the strip is pulled against hair growth.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 5, Waxing",
+          "quote": "In strip waxing, a thin layer of wax is applied over the skin and a cloth or a paper strip is applied and pulled against the direction of hair growth."
+        },
+        {
+          "claim": "Wax is brushed on in the direction the hair grows.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Brush on wax in the direction that the hair grows."
+        },
+        {
+          "claim": "The strip comes off against the hair growth.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task: Remove Hair Using Wax Depilatory, performance guide",
+          "quote": "Pull waxing strip firmly and quickly off against the hair growth."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ad6040af6af3054088ee2024edcbe9abc6dcb97201e84b0988ba9b9fa9a87c9",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The V-TECS procedure brushes wax on in the direction of growth and pulls the strip against it, and the Class XI handbook agrees on the pull. Each other pair gets at least one direction wrong.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHIN-HRL-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hair should be between 1/8 and 1/4 inch; too short and the wax cannot grip.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 5, Waxing, step 7",
+          "quote": "The hair should ideally be between 1/8-inch and 1/4-inch (3 mm and 6 mm) long. If the hair is too short, then the wax won't pull the hair out by the roots. If the hair is too long, significant discomfort might be experienced."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fb7579f3967739840f9b044d9dfe561ee6d85afd5c2593ee5a9058491e373c4",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The handbook gives 1/8 to 1/4 inch as ideal and warns that short hair will not come out by the roots. 1/16 is below that range, and 1 and 1 1/2 inches are well above it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHIN-HRM-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Retinoids are stopped two to five days before a facial wax.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Avoid retinoid creams before waxing",
+          "quote": "Avoid using over-the-counter skin care products containing retinol and prescription retinoids two to five days prior to waxing your face to avoid removing skin along with your hair."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bd264bf2805de1eb1a1c402cf93d3dc065d54fbf059c192fa08bc83c4bc00371",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The academy's waxing page says to avoid retinol and prescription retinoids two to five days before waxing the face. Hours are too short, and the weeks offered are longer than advised.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHIN-HRM-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The AAD does not recommend waxing for a person who is using an antibiotic.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair",
+          "edition": "American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23",
+          "locator": "Waxing, how to get the best results",
+          "quote": "Waxing is not recommended if you are currently: Taking isotretinoin (a prescription medication approved to treat severe acne) or have taken it within the past 6 months. Using an antibiotic"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "32f81e81a739605999dd05693905ad1e22fec00f114080e395b35d1ec3cbab4b",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The academy page lists currently using an antibiotic among the reasons waxing is not recommended. Its other entries are isotretinoin and tretinoin, so an antacid, antihistamine or birth control pill is not one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair": "c0aaed0af4b29a67d34a503c90165efbd02bced1615be0dba2d9572b495ab6b7"
+      }
+    },
+    "ESTHIN-HRM-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hard wax is used on small, sensitive areas such as the underarms.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Different types of hot wax, Hard wax",
+          "quote": "It is used over smaller and sensitive areas like upper lips, underarms and bikini area."
+        },
+        {
+          "claim": "Hard wax cools and hardens on the skin and is then pulled off.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Different types of hot wax, Hard wax",
+          "quote": "the warm wax is applied directly to the skin and given some time to cool and harden and then, pulled in opposite direction"
+        },
+        {
+          "claim": "Soft wax is pulled off with a strip.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Different types of hot wax, Soft wax",
+          "quote": "A strip of paper or cloth is applied over it and pulled off taking the hair along with it."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b6ad3d3391fa1e4462194cbe0540a3c7d0eea9d7e5cd4af88a5d3e92537bd7a0",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The handbook gives hard wax to small, sensitive areas including the underarms and lets it harden and be pulled off. Soft wax is for larger areas and needs the strip, so the other pairs fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHIN-HRM-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Grasp each hair and pull it with a quick motion in the direction the hair grows.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 88, written question 122 and answer",
+          "quote": "Grasp each hair individually with tweezers and pull with a quick motion in the direction in which the hair grows."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d21a49ab77dd70451a67c83e64ca9e96d6715570379a998282f4a7559ceb18bf",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The V-TECS answer says pull with a quick motion in the direction the hair grows. Slow pulling fails on speed, and pulling against the growth fails on direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHIN-HRM-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Catagen is the short transition from active growth, lasting 2 to 3 weeks.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Hair Growth",
+          "quote": "The catagen phase lasts only 2 to 3 weeks, and marks a transition from the hair follicle’s active growth."
+        },
+        {
+          "claim": "Anagen is the growth phase.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Hair Growth",
+          "quote": "The first is the anagen phase, during which cells divide rapidly at the root of the hair, pushing the hair shaft up and out."
+        },
+        {
+          "claim": "Telogen is the rest phase that follows.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.2, Hair Growth",
+          "quote": "Finally, during the telogen phase, the hair follicle is at rest and no new growth occurs."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b589eb11c8c575d2d92570cb5e5ea7a068c3eac50a4781db0671b78625c84eb0",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 5.2 says catagen marks the transition from active growth and lasts 2 to 3 weeks. Anagen is the growth itself, telogen comes after catagen, and exogen is shedding later still.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "ESTHIN-HRM-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Chemical depilatories dissolve hair by breaking disulfide bonds and may irritate the skin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13615992.1/PMC13615992.1.txt",
+          "edition": "Yesiladali M and others, Where are we in the diagnosis and treatment of hirsutism? A narrative review, Rev Endocr Metab Disord 2026;27(5):1041-1057, PMC13615992 version 1",
+          "locator": "Mechanical hair removal, Temporary Methods",
+          "quote": "Chemical depilatories dissolve hair by breaking disulfide bonds, they may lead to possible irritant dermatitis and hyperpigmentation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8b543eea3653310f458cf64339a425d6893f1eba2e2f3371465d79d77c0f40f0",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The hirsutism review says chemical depilatories dissolve hair by breaking disulfide bonds. It names no other bond, and hydrogen, salt and peptide bonds are not the target of these products.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13615992.1/PMC13615992.1.txt": "22f4547fd20d8096f7b3a16ba0396c9086abc7d8981d7b322d76daf2f935b126"
+      }
+    },
+    "ESTHIN-HRM-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Petroleum jelly controls the amount of hair being removed. Eye pads protect the eyes.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 4, Waxing Preparation, step 3",
+          "quote": "When waxing the eye brows, apply eye pads to protect the eyes and petroleum jelly to control the amount of hair being removed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1102a982c751c1869553104d45370e8ee4c7468f769934d16a02e7b295362435",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Waxing preparation step 3 gives petroleum jelly the job of controlling how much hair is removed and gives eye protection to the pads. Better grip or keeping wax warm is not a stated or real effect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "ESTHIN-HRM-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The American Academy of Dermatology advises leaving the cloth strip on for two to three seconds.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Apply the cloth strip",
+          "quote": "place the cloth strip over the wax and press down firmly. Leave the cloth on for two to three seconds."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ff94ed6ec0e9cd4b3c1a933d9ff222b527b2b53a148a8b1b4892e60f23d59a3",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The academy page says to leave the cloth on for two to three seconds after pressing. The stem asks for the academy's advice, so the longer times in A, B and C do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax": "e3bcf41a5f78e752ea48c6d4f5d02cfcb8e97cd02d2b1d8545ed69e2746ae300"
+      }
+    },
+    "ESTHIN-HAI-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Hirsutism is excessive terminal hair in a male pattern in women, typically from androgen excess.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7432488.1/PMC7432488.1.txt",
+          "edition": "Grymowicz M and others, Hormonal Effects on Hair Follicles, Int J Mol Sci 2020;21(15):5342, PMC7432488 version 1",
+          "locator": "Section 4, Hirsutism",
+          "quote": "Hirsutism is a common endocrine disorder which occurs in 5–10% of women of reproductive age, and is defined as excessive terminal hair in a male pattern in women"
+        },
+        {
+          "claim": "It is usually hormonal.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7432488.1/PMC7432488.1.txt",
+          "edition": "Grymowicz M and others, Hormonal Effects on Hair Follicles, Int J Mol Sci 2020;21(15):5342, PMC7432488 version 1",
+          "locator": "Section 4, Hirsutism",
+          "quote": "Hirsutism is observed in women when there is excessive growth of terminal hair in sex-specific areas, typically due to androgen excess"
+        },
+        {
+          "claim": "Hypertrichosis is generalized excess hair in a nonsexual pattern.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7432488.1/PMC7432488.1.txt",
+          "edition": "Grymowicz M and others, Hormonal Effects on Hair Follicles, Int J Mol Sci 2020;21(15):5342, PMC7432488 version 1",
+          "locator": "Section 4, Hirsutism",
+          "quote": "Hirsutism should be distinguished from hypertrichosis, which is excessive hair growth distributed in a generalized, nonsexual pattern and is not caused by androgen excess"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e06df71646d7b545664c2779c458b70736c786ba403c64e38e9280c21de2f86a",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Section 4 defines hirsutism as excess terminal hair in a male pattern in women and separates hypertrichosis as general and nonsexual. Alopecia is hair loss and canities is graying.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7432488.1/PMC7432488.1.txt": "5dda857ef23c3db385a5ede67cab11c3af10ae5367776620fcdb369d7825ece9"
+      }
+    },
+    "ESTHIN-MUP-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A tone is a hue with pure gray added.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The‘True tone’ is the combination of any hue with the addition of pure grey."
+        },
+        {
+          "claim": "A tint is a color mixed with white.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The tint is defined as the mixture of a colour with white."
+        },
+        {
+          "claim": "A shade is a color with its lightness reduced, for example with black.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "Shade is the mixture of a colour which reduces lightness. To obtain a deeper, richer red black is added to the bright red."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a94993afc14c03d7be738368483a720214e038bc6937652a4b08f0feed230540",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The color terms define tone as a hue with pure grey added, tint as mixed with white and shade as made less light, for example with black. Hue is the starting color, not the result.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHIN-MUP-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Eye makeup is thrown away and replaced after three months.",
+          "url": "https://www.aao.org/eye-health/tips-prevention/eye-makeup",
+          "edition": "American Academy of Ophthalmology, eye makeup safety page, page read 2026-12-22",
+          "locator": "How to Avoid Eye Infection",
+          "quote": "Throw away eye makeup after three months and get new products."
+        },
+        {
+          "claim": "Infection-causing bacteria grow easily in creamy or liquid eye makeup.",
+          "url": "https://www.aao.org/eye-health/tips-prevention/eye-makeup",
+          "edition": "American Academy of Ophthalmology, eye makeup safety page, page read 2026-12-22",
+          "locator": "How to Avoid Eye Infection",
+          "quote": "Infection-causing bacteria grow easily in creamy or liquid eye makeup."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "34a2e02a5521b8beac0a88aba2f7909e8ed8eac471ad9b4440e037ebeb1f5550",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The ophthalmology academy says to throw away eye makeup after three months because bacteria grow in creamy or liquid products. One month is earlier than advised, and 6 and 12 months are too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aao.org/eye-health/tips-prevention/eye-makeup": "1cac8540401117a85a2145c251cf623f2df9134add2930c7149cf990a007e428"
+      }
+    },
+    "ESTHIN-MUP-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Colors next to each other on the wheel are analogous.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The colours that are found right next to each other on the colour wheel are called as Analogous colours."
+        },
+        {
+          "claim": "Complementary colors sit opposite each other on the wheel.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 4, Terms",
+          "quote": "The colours that are opposite to each other on the colour wheel"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de70fba4401837cc8884698c27a4a81801d07cdb8aa0c66ac2d5f533b58c33e0",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The handbook calls colors right next to each other on the wheel analogous and opposite ones complementary. Triadic colors are spaced evenly apart and a monochromatic look uses one hue.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHIN-MUP-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Cream blush goes over the base and before the powder.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 2, Types of Blush, Cream Blush",
+          "quote": "This should be applied over the base but before the powder."
+        },
+        {
+          "claim": "Powder blush goes on after face powder (the table columns run together in the extracted text).",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 2, Types of Blush, Powder Blush",
+          "quote": "blusher is applied after the face powder"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57b6fe282afdca4b9e66ee5167c30eef600a9ce3b80bce5d6a7ddd56fa8c8e6e",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The blush section puts cream blush over the base but before the powder, and powder blush after face powder. The other three positions break one of those two limits for a cream.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d"
+      }
+    },
+    "ESTHIN-MUP-005": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The first lash goes at the outer corner.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 87, performance guide",
+          "quote": "Place lash at the outer corner of the left eye, on top of natural lashes and as close to natural lashline as possible."
+        },
+        {
+          "claim": "Lashes are then placed side by side toward the inner corner.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Performance Objective V-TECS 87, performance guide",
+          "quote": "continue placing lashes side by side from outer to inner corner of the left"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ecc56d65484d5652a2fbc8a2d4eeea6e4e11e9a1a3c98670488817876870516",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The V-TECS guide places the first lash at the outer corner and continues side by side toward the inner corner. Starting at the inner corner, center or longest lash contradicts that order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "ESTHIN-MUP-006": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Trace amounts of water on a surface are enough to start cyanoacrylate polymerizing and binding.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "973ac13dee834bd89058f453dc30b8f5a111b29179a55e05e559c39b38dc7db3",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Organic Chemistry 31.1 says trace water or bases on a surface start cyanoacrylate polymerization. Of the options only moisture is such a trigger, since the reaction is not started by oxygen, light or heat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "ESTHIN-MUP-007": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "The permitted tint is not applied for longer than 1 minute and is removed at once.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)(4)",
+          "quote": "Application of the cosmetic containing silver nitrate is not intended to exceed 1 minute and is intended to be followed by immediate removal."
+        },
+        {
+          "claim": "It is listed for professional-use products that color eyebrows and eyelashes.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf",
+          "edition": "21 CFR 73.2550, April 1, 2025 edition (GPO)",
+          "locator": "21 CFR 73.2550(c)",
+          "quote": "The color additive silver nitrate may be safely used in externally applied professional-use only cosmetics intended to impart color to the eyebrows and eyelashes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "069285c9befbdd0d5b3b0a00849e9bc5cdd5c6a8604b44ab1fc5e7a817552faf",
+        "reviewer": "reader-esthetician-in",
+        "reason": "21 CFR 73.2550(c)(4) says application is not intended to exceed 1 minute and removal follows immediately. Three, five and ten minutes all exceed that limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf": "8c600c2ed3bdb13cf5cf1486c887133961f46a7f90661eba85acccebd863aedd"
+      }
+    },
+    "ESTHIN-MUP-008": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A green concealer goes on red areas before foundation.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 1, Session 3, Application of Foundation, step 4",
+          "quote": "Apply green cover stick/concealer before the foundation if you have any pimples or red areas."
+        },
+        {
+          "claim": "Red and green are complementary colors.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf",
+          "edition": "Central Board of Secondary Education, Beauty and Wellness, Class XI student handbook (2018)",
+          "locator": "Unit on makeup, Complementary Make-up Colours for Green Eyes",
+          "quote": "Red is the complementary colour to green eyes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4b10304db89c75d687d7acb05e921d24667cf2715eb1cb0a04a29011e11ae72",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The foundation steps put green concealer on pimples or red areas before foundation, and the 2018 handbook confirms red and green are complementary. Peach, lavender and orange are not opposite red.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d",
+        "https://cbseacademic.nic.in/web_material/Curriculum/Vocational/2018/Beauty%20and%20Wellness%20XI.pdf": "b1b8482cce9e286de93f2dacbe93c166b30b3615ed768c927e6da073571467ff"
+      }
+    },
+    "ESTHIN-ELE-001": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A galvanic device emits direct current.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XII student handbook, CBSE",
+          "locator": "Unit 2, Session 2, Galvanic electro-facial skin treatment",
+          "quote": "A sophisticated galvanic device is required which emits Direct Current (DC) to bring some chemical changes in the skin."
+        },
+        {
+          "claim": "Faradic and high-frequency currents are alternating currents, not direct current.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Alternating Current in Massage",
+          "quote": "There are two types of alternating currents used in salons. 1. \"Faradic\" current. This weak A-C current is believed to improve muscle tone and increase the activity of the sweat glands."
+        },
+        {
+          "claim": "High-frequency current is alternating current stepped up in frequency.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Alternating Current in Massage",
+          "quote": "This is weak 60-cycle current stepped up by a machine to much higher frequency."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c369e30aedeccdf40fee4da01f745fe10f93bd5268faecd2f1e09c5aa7e4d825",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The Class XII handbook says the galvanic device emits direct current. The massage passage lists faradic and high-frequency as the two alternating currents used in salons, so A, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXII.pdf": "fa2773be092433c0e86d304cb8ec21409654ab62796bd25b1b7af96f3c36a11d",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "ESTHIN-ELE-002": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Direct current forms hydrochloric acid at the positive electrode and sodium hydroxide at the negative one.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7129577.1/PMC7129577.1.txt",
+          "edition": "Cell proliferation and apoptosis in rat mammary cancer after electrochemical treatment (EChT), PMC7129577 version 1",
+          "locator": "Introduction",
+          "quote": "At the cathode (negative electrode) sodium hydroxide and hydrogen gas are liberated, whereas at the anode (positive electrode), hydrochloric acid, oxygen, and chlorine gas are produced"
+        },
+        {
+          "claim": "Direct (galvanic) current forms sodium hydroxide at the cathode and hydrochloric acid at the anode.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8588136.1/PMC8588136.1.txt",
+          "edition": "Cheah YJ and others, Wound Healing with Electrical Stimulation Technologies: A Review, Polymers (Basel) 2021;13(21):3790, PMC8588136 version 1",
+          "locator": "Section 3.1, Direct Current (DC)",
+          "quote": "a constant application of cathode and anode whereby sodium and chloride ions are attracted, respectively, forming basic sodium hydroxide and acidic hydrochloric acid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3db8a0c252141ee0cfc229b9b285f2848ec33ef7cf81b014ee3e7433fa60c795",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Both papers put hydrochloric acid at the anode, the positive electrode, and sodium hydroxide at the cathode. Neither reports lactic acid or ammonium hydroxide, and the explanation now makes no claim on acid strength.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7129577.1/PMC7129577.1.txt": "3b2120cc5c8207dbc9759b6aa79bf67390d0b585095a48d7fffe512d6e050e14",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8588136.1/PMC8588136.1.txt": "81ad2cbec74abda6c814c55792f840364998033777b61fa0a830940ad8df82d0"
+      }
+    },
+    "ESTHIN-ELE-003": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "A lotion with alcohol is applied after the high-frequency current, never before.",
+          "url": "https://files.eric.ed.gov/fulltext/ED112217.pdf",
+          "edition": "Pace F, Barbering: A Teacher's Guide, New Jersey Department of Education and Rutgers (April 1975), ERIC ED112217",
+          "locator": "Student Information Sheet H, item 2",
+          "quote": "When high-frequency is to be used in connection with lotion containing an alcoholic content, the lotion must be applied after using the current----never before"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a388beed8df38edebb382e29b5396890bff9d18a0f7fecd9dcb14b1d3b7abdbb",
+        "reviewer": "reader-esthetician-in",
+        "reason": "Information Sheet H item 2 says a lotion with alcohol must be applied after the high-frequency current, never before. That directly excludes before and both, and during is not after.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED112217.pdf": "336fdd49896f5590384fe03ad3c84abb12dcbc4eea07ddb10e615f18e7c2f348"
+      }
+    },
+    "ESTHIN-ELE-004": {
+      "author": "builder-esthetician-in",
+      "citations": [
+        {
+          "claim": "Blue LED light kills acne bacteria.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt",
+          "edition": "Cohen M and others, Home-based devices in dermatology: a systematic review of safety and efficacy, Arch Dermatol Res 2022;314(3):239-246, PMC8918178 version 1",
+          "locator": "Light emitting diode for acne vulgaris",
+          "quote": "Blue light (BL) light-emitting diodes (LEDs) activate endogenous porphyrins produced by C. acnes which induce free radical production resulting in bacterial cell death"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d1c547a20fc564e77f8dbc6df196e84637dbe245f49e1eaa64c963ff5d857e65",
+        "reviewer": "reader-esthetician-in",
+        "reason": "The home device review says blue light activates porphyrins made by C. acnes, which leads to free radicals and cell death. It names no lipase, endotoxin or fatty acid as the light target.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC8918178.1/PMC8918178.1.txt": "65083b2655c38342881c6f78711c7f46befc143d0ab82f4c4c7c57f927880982"
+      }
+    }
+  }
+}

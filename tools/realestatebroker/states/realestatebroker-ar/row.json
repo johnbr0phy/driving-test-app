@@ -1,0 +1,84 @@
+{
+  "code": "AR",
+  "name": "Arkansas",
+  "examLabel": "Arkansas Broker",
+  "fullName": "Arkansas real estate broker exam",
+  "total": 120,
+  "general": 0,
+  "passPct": 70,
+  "blueprint": {
+    "rebARCommission": 5,
+    "rebARLicense": 12,
+    "rebAROther": 7,
+    "rebARSupervise": 8,
+    "rebARTrust": 8,
+    "rebARBusiness": 6,
+    "rebARAgency": 10,
+    "rebAgency": 10,
+    "rebProperty": 6,
+    "rebTitle": 6,
+    "rebValue": 6,
+    "rebARManage": 12,
+    "rebPractice": 5,
+    "rebEnvironment": 4,
+    "rebFinance": 12,
+    "rebMath": 3
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE Arkansas unified broker outline (effective Dec 2025) and current Arkansas law. Not affiliated with AREC or Pearson VUE; confirm rules in official AREC materials.",
+  "passLine": "The real exam needs a scaled score of 70, which is not a percentage of correct answers.",
+  "trainingCovers": "Arkansas license law, trust funds, agency, contracts and property management",
+  "heroLead": "Arkansas license law, supervision, trust funds, agency and property management.",
+  "testsHeading": "Full-length practice exam · 120 questions weighted to the Pearson VUE Arkansas broker outline",
+  "setNames": {
+    "1": "Arkansas License Law & Commission",
+    "2": "Arkansas Brokerage, Trust Funds & Agency",
+    "3": "Property, Value & Management",
+    "4": "Contracts, Federal Law, Finance & Math"
+  },
+  "setCategories": {
+    "1": [
+      "rebARCommission",
+      "rebARLicense",
+      "rebAROther"
+    ],
+    "2": [
+      "rebARSupervise",
+      "rebARTrust",
+      "rebARBusiness",
+      "rebARAgency"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebARManage"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance",
+      "rebMath"
+    ]
+  },
+  "note": "120 items at the ten area percentages of the Pearson VUE Arkansas Unified Real Estate Broker outline (#090402, 06/2026, effective Dec 1, 2025), rounded to whole questions. One exam, no separate national part, so general is 0. 16 adapted national items and 104 new items. Official minutes are not published for this exam. Rules are 17 CAR Part 220 as amended September 20, 2026. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebARCommission": "Arkansas: Commission and Recovery Fund",
+    "rebARLicense": "Arkansas: Licensing",
+    "rebAROther": "Arkansas: Time-Shares and Auctions",
+    "rebARSupervise": "Arkansas: Broker Supervision",
+    "rebARTrust": "Arkansas: Trust Funds and Records",
+    "rebARBusiness": "Arkansas: Advertising, Listings and Pay",
+    "rebARAgency": "Arkansas: Agency and Disclosure",
+    "rebAgency": "Contracts & Agency",
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebARManage": "Arkansas: Property Management",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations"
+  }
+}

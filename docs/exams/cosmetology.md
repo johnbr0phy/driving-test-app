@@ -18,6 +18,8 @@
 
 `cosmetology-md` (`/cosmetology/md/dashboard`, landing `/cosmetology-practice-test/maryland`) uses the existing state picker, `COSMO_MD`, block 13358600 and prefix `COSMOMD-`. The 100 questions follow the scored topic counts of the [PSI Maryland Cosmetology Test Taker Guide](../cosmetology-state-sources/md.md) (v1.1, effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%), with four training sets, three short tests and the full practice exam. 49 questions map to the national bank and 51 were written for this form. The theory outline has no Maryland law section. The 10 unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/md.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
 
+Sources checked for national questions that state forms reuse are in `tools/cosmetology/shared-sources.md`. The national list `tools/cosmetology/sources.md` covers the national bank only: changing it makes the national evidence reviews stale.
+
 ## Michigan and Colorado theory exams
 
 Both states use the PSI national outline: 100 scored plus 10 unscored questions in 120 minutes, no state law section. Each form follows the scored topic counts, with four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.

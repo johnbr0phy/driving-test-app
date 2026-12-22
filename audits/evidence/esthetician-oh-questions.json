@@ -1329,18 +1329,18 @@
       "author": "builder-esthetician-oh",
       "citations": [
         {
-          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment.",
+          "claim": "Hepatitis B vaccination is made available within 10 working days of initial assignment to employees with occupational exposure, unless already vaccinated, immune or medically unable.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9b9aef5551637b430f7ddc0234a621187123f72eb83b9214bafb27b7818d7425",
+        "revision": "a2c6604c4c56a30e71fc0aa28d398be58f7b95f079e70fda57e3cdf4de65fd46",
         "reviewer": "reader-esthetician-oh",
-        "reason": "29 CFR 1910.1030(f)(2)(i) makes the vaccination available within 10 working days of initial assignment to exposed employees. The figures 3, 30 and 90 do not occur there as that deadline.",
+        "reason": "29 CFR 1910.1030(f)(2)(i), read in the GPO text, says hepatitis B vaccination shall be made available after the required training and within 10 working days of initial assignment to all employees with occupational exposure. The paragraph gives that one deadline, so 3, 30 and 90 are wrong. Its three exceptions (complete series already received, immunity shown by antibody testing, medical contraindication) are the three the explanation lists, and the quoted passage covers each. The figure is read from the rule, not computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2364,18 +2364,25 @@
       "author": "builder-esthetician-oh",
       "citations": [
         {
-          "claim": "Anabolic reactions build larger molecules from smaller ones; catabolic reactions break down to obtain energy.",
+          "claim": "Anabolic reactions use energy to build larger molecules from smaller ones; catabolic reactions break down food to obtain energy.",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions",
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
           "locator": "Section 24.1, introduction",
           "quote": "The reactions governing the breakdown of food to obtain energy are called catabolic reactions. Conversely, anabolic reactions use the energy produced by catabolic reactions to synthesize larger molecules from smaller ones"
+        },
+        {
+          "claim": "Catabolic reactions break larger molecules down and release energy.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 24.1, Catabolic Reactions",
+          "quote": "Catabolic reactions break down large organic molecules into smaller molecules, releasing the energy contained in the chemical bonds."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4a65775e02670a60402ac756ecfed188652e480c2b9adc3d580325fda79e4e00",
+        "revision": "24d8ae9922293788a2c81cb88124220d3dce9f9825b4946c8a1eb70ee5d03e50",
         "reviewer": "reader-esthetician-oh",
-        "reason": "OpenStax 24.1 says anabolic reactions synthesize larger molecules from smaller ones and catabolic reactions break them down for energy; it also describes storage by building fat. Homeostasis and digestion are not the building phase.",
+        "reason": "OpenStax 24.1 defines metabolism as the sum of catabolism and anabolism and says anabolic reactions use energy to synthesize larger molecules from smaller ones, which is the stem's description. Catabolic reactions do the reverse, breaking large molecules into smaller ones and releasing bond energy. Homeostasis is not one of the two parts of metabolism, and digestion breaks food molecules down, so neither fits. Both halves of the explanation are in the two quotations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2837,11 +2844,11 @@
       "author": "builder-esthetician-oh",
       "citations": [
         {
-          "claim": "Basal cell carcinoma is the most common cancer in the United States.",
-          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
-          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
-          "locator": "Section 5.4, Basal Cell Carcinoma",
-          "quote": "It is the most common of all cancers that occur in the United States and is frequently found on the head, neck, arms, and back,"
+          "claim": "Basal cell carcinoma is the most common type of skin cancer.",
+          "url": "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq",
+          "edition": "National Cancer Institute, Skin Cancer Treatment (PDQ), Patient Version, page read 2026-12-22",
+          "locator": "Stages of skin cancer, Basal cell carcinoma",
+          "quote": "Basal cell carcinoma is the most common type of skin cancer."
         },
         {
           "claim": "Basal cell carcinoma rarely spreads.",
@@ -2851,18 +2858,25 @@
           "quote": "Basal cell carcinoma of the skin rarely spreads to other parts of the body."
         },
         {
-          "claim": "Melanoma is the most fatal skin cancer.",
+          "claim": "Squamous cell carcinoma is the second most common skin cancer.",
           "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
           "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
-          "locator": "Section 5.4, Melanoma",
-          "quote": "It is the most fatal of all skin cancers, as it is highly metastatic and can be difficult to detect before it has spread to other organs."
+          "locator": "Section 5.4, Squamous Cell Carcinoma",
+          "quote": "It is the second most common skin cancer."
+        },
+        {
+          "claim": "Squamous cell carcinoma can spread if it is not removed.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22",
+          "locator": "Section 5.4, Squamous Cell Carcinoma",
+          "quote": "If not removed, these carcinomas can metastasize."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "8b03d304463e9582eb24031921e418a388ac6c4bd253c9326206756fb302de9c",
+        "revision": "66a7ddeb389f6ed56bc2e413b440ce1e5944366e8d2218ae2eca451f041b87ef",
         "reviewer": "reader-esthetician-oh",
-        "reason": "OpenStax 5.4 calls basal cell carcinoma the most common cancer in the United States, squamous cell more aggressive and melanoma the most fatal, and NCI says basal cell rarely spreads. Merkel cell carcinoma is rare, so it cannot be the most common.",
+        "reason": "The NCI patient page says basal cell carcinoma is the most common type of skin cancer and, under staging, that it rarely spreads to other parts of the body. Only one cancer can be the most common, which rules out melanoma and Merkel cell carcinoma; OpenStax 5.4 places squamous cell carcinoma second and says it can metastasize if not removed. The page's note that basal cell can grow into nearby tissue does not conflict, since the explanation speaks of other parts of the body. Both sentences of the explanation are in the four quotations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2872,8 +2886,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25",
-        "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq": "e2f80fcb542acb49c99d2eaa2d56d38af76f580c71db156789126e79f22dd7f6"
+        "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq": "e2f80fcb542acb49c99d2eaa2d56d38af76f580c71db156789126e79f22dd7f6",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system": "1441708314f1f89a26a0f5614a4930027dcbc3b293dd228c8fd1546bd9ed0e25"
       }
     },
     "ESTHOH-ANA-014": {

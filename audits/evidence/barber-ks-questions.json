@@ -679,18 +679,18 @@
       "author": "builder-barber-ks",
       "citations": [
         {
-          "claim": "Every accepted set of terms includes fungicide and virucide",
+          "claim": "Sterilant qualifies on its own; otherwise fungicide and virucide go with disinfectant, bactericide or germicide",
           "url": "https://kbob.kansas.gov/wp-content/uploads/2016/01/Article-25-Sanitary-Regulations-for-Barbers.pdf",
           "edition": "K.A.R. 28-25, Sanitary Regulations for Barbers (effective August 23, 1993), board PDF",
           "locator": "K.A.R. 28-25-10(a)",
-          "quote": "sterilant; or bactericide, fungicide and virucide; or disinfectant, fungicide and virucide; or germicide, fungicide and virucide"
+          "quote": "contains one of the following terms on its label: sterilant; or bactericide, fungicide and virucide; or disinfectant, fungicide and virucide; or germicide, fungicide and virucide"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "65418aaf843d70c136253cf3f499bd936396b52b1faf70b4bb9263cd55d25914",
+        "revision": "0fca7dde15c507982caf74ef53e4f7d96111f06825633d635a67e86707c09885",
         "reviewer": "reader-barber-ks",
-        "reason": "Each three-term set in K.A.R. 28-25-10(a) holds fungicide and virucide. With disinfectant and virucide printed, fungicide completes the set. Bactericide and germicide only stand in for disinfectant, and tuberculocide is not in the rule.",
+        "reason": "I read K.A.R. 28-25-10 and 28-25-11 in full in the board's PDF, and the published Kansas text still reads the same. Subsection (a) covers all non-electrical instruments, so combs and shears fall under it, and lists sterilant alone or three triples, each containing fungicide and virucide. With disinfectant and virucide on the label, only fungicide completes a triple. Bactericide and germicide are the words that stand where disinfectant already stands, so either would still leave fungicide missing, and tuberculocide appears nowhere in the rule. The explanation restates the quoted list and adds nothing.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1186,7 +1186,7 @@
           "claim": "Towels that aid transmission are fomites",
           "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
           "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
-          "locator": "13.1, Laboratory Biological Safety Levels and fomites",
+          "locator": "13.1, opening paragraphs",
           "quote": "Inanimate items, such as doorknobs, toys, or towels, which may harbor microbes and aid in disease transmission, are called fomites."
         },
         {
@@ -1206,9 +1206,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "6c78742bec11f16adc77d8e88ce45682124900a87ee3887863227f2721097559",
+        "revision": "aa589d8b72b28969b08524c085419a5173e357a5fcebc7736a87b842b3872e53",
         "reviewer": "reader-barber-ks",
-        "reason": "Section 13.1 names towels among inanimate items called fomites. Section 16.3 defines a vector as an animal and a carrier as a person without symptoms, and a reservoir is where a pathogen lives, not a towel passing it on.",
+        "reason": "OpenStax 13.1 names towels among the inanimate items that aid transmission and calls them fomites, and 16.3 also shows a towel as a fomite in indirect contact spread. A vector is defined there as an animal. A carrier is an individual able to transmit without symptoms, and even its passive carrier example is a person. Reservoirs are where a pathogen normally resides, with soil and water as the nonliving examples, so a towel moving germs between clients is not one. All three explanation clauses match the three quotations.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1261,25 +1261,32 @@
       "author": "builder-barber-ks",
       "citations": [
         {
-          "claim": "Portable containers for immediate use need no label",
+          "claim": "Portable containers for immediate use need no label; the exception sets no size or hazard limit",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
           "locator": "1910.1200(f)(8)",
           "quote": "The employer is not required to label portable containers into which hazardous chemicals are transferred from labeled containers, and which are intended only for the immediate use of the employee who performs the transfer."
         },
         {
-          "claim": "Immediate use is one person within one shift",
+          "claim": "Immediate use is one person within one shift, so use on a later shift falls outside it",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, July 1, 2024 edition (GPO)",
           "locator": "1910.1200(c), Immediate use",
           "quote": "Immediate use means that the hazardous chemical will be under the control of and used only by the person who transfers it from a labeled container and only within the work shift in which it is transferred."
+        },
+        {
+          "claim": "Kansas requires every bottle and container in use to be labeled",
+          "url": "https://kbob.kansas.gov/wp-content/uploads/2016/01/Article-25-Sanitary-Regulations-for-Barbers.pdf",
+          "edition": "K.A.R. 28-25, Sanitary Regulations for Barbers (effective August 23, 1993), board PDF",
+          "locator": "K.A.R. 28-25-6",
+          "quote": "All bottles and containers in use shall be distinctly and correctly labeled to disclose their contents."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "b90e5f067e24fc7707f10744c97a4be386da042b7ad2cb383c9765922e78d13c",
+        "revision": "c56d78210fcc2b06f8996c51a4424b3c70dfce9ed3f718e38e3b0751506ede37",
         "reviewer": "reader-barber-ks",
-        "reason": "1910.1200(f)(8) exempts portable containers for immediate use, and the definition limits that to the person who transfers it within the same work shift. Week end, month end and until empty all go past the shift.",
+        "reason": "Paragraph (f)(8) waives the label only for a portable container meant for the immediate use of the person who fills it, and (c) limits immediate use to that person and to the shift of the transfer. Use on the next shift therefore needs a label. Neither paragraph sets a volume limit, separates out flammables or counts clients, so a second client served in the same shift stays inside the waiver. The last sentence, on Kansas, matches K.A.R. 28-25-6, which requires all bottles in use to be labeled, and the stem asks only about the federal rule.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1289,7 +1296,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed",
+        "https://kbob.kansas.gov/wp-content/uploads/2016/01/Article-25-Sanitary-Regulations-for-Barbers.pdf": "09dc0f954f2d07e4fc3e9086af4db9511753331ce3a3aefb6900b90d587bbc0a"
       }
     },
     "BARBERKS-SCI-015": {
@@ -3018,18 +3026,25 @@
       "author": "builder-barber-ks",
       "citations": [
         {
-          "claim": "Overdirecting back adds length at the forehead",
+          "claim": "The guideline is cut at the crown end of the top",
+          "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
+          "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
+          "locator": "Chapter 5, clipper cut procedure, step 11a",
+          "quote": "Cut a narrow guideline at the crown end of the horseshoe parting."
+        },
+        {
+          "claim": "Overdirecting back to the guideline while moving toward the forehead adds length at the forehead",
           "url": "https://www.education.gov.za/Portals/0/Documents/Manuals/Occupational%20Subjects/Year%203/Hairdressing%20Teacher%20Guide%20BARBERING%20Y3.pdf",
           "edition": "Department of Basic Education (South Africa), Hairdressing Technology Teacher Guide Year 3: Barbering, PDF read 2026-12-22",
           "locator": "Chapter 5, clipper cut procedure, step 11b",
-          "quote": "over direct the hair back toward the guideline in order to increase the length at the forehead"
+          "quote": "as you move toward the forehead, over direct the hair back toward the guideline in order to increase the length at the forehead"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "de2bafd7a669c2a2cec802cba2f5035c2779a0aa4b3470d9d7f67c0920e51425",
+        "revision": "bd881aa4f0402b0b977a86dc0c380da82314936905fd63f2d8416f9067afc745",
         "reviewer": "reader-barber-ks",
-        "reason": "Step 11b cuts to a guideline at the crown and overdirects the hair back to it to increase length at the forehead. That is extra length in front, so equal length, more at the crown and a shorter front are wrong.",
+        "reason": "In the teacher guide's clipper cut, step 11a sets a guideline at the crown end and step 11b overdirects the hair back to it while moving toward the forehead, to increase the length at the forehead. The stem describes that same movement. The crown is cut at the guide's own length, so no extra length is left there. One length on top is step 11a's cut to the exact guide length, without the backward pull, and a shorter front is the opposite of the stated purpose. The explanation is step 11b restated.",
         "math": "none",
         "official": true,
         "question": true,

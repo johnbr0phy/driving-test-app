@@ -16,6 +16,7 @@ touches the same shared files.
    - `audits/difficulty/<stem>-<st>-questions.json` exists
    - `row.json` has a label for every blueprint category, and set 1 is the state's own law
    - no question names another state, and each has a `sourceQuestionId`
+   - at least 3 questions are adapted from the national set (one for each short test)
 4. Commit only that state's files: the bank in `data/`, both `audits/` records,
    `tools/<folder>/states/<st>.json`, `tools/<folder>/states/<family>-<st>/` and
    `docs/<family>-state-sources/<st>.md`. Push after each finished state, so nothing is lost if the

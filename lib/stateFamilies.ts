@@ -133,6 +133,16 @@ export const STATE_FAMILY_REGISTRY = [
     terms: { exam: "manicurist exam", title: "Manicurist Practice Test", licence: "manicurist license" },
     searchPattern: /\bnail ?tech(?:nician|nology)?s?\b|\bmanicurists?\b|\bnails\b/,
   },
+  {
+    // The national exam is the NHIE; most people search for the licence, not the exam name.
+    id: "nhie",
+    stateOnly: false,
+    bankStem: "nhie",
+    bankModule: "homeInspectorStates",
+    bankLabel: "home inspector",
+    terms: { exam: "home inspector exam", title: "Home Inspector Practice Exam", licence: "home inspector license" },
+    searchPattern: /\bhome inspect(?:ors?|ions?)\b|\bnhie\b/,
+  },
 ] as const satisfies readonly StateFamilyEntry[];
 
 export type StateFamily = (typeof STATE_FAMILY_REGISTRY)[number]["id"];

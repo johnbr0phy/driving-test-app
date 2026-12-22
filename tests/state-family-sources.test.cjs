@@ -18,6 +18,7 @@ const FAMILIES = {
   barber: ['barber', 'barber'],
   nailtech: ['nailtech', 'nail-technician'],
   realestatebroker: ['realestatebroker', 'realestatebroker'],
+  nhie: ['nhie', 'nhie'],
 };
 // State banks built elsewhere (notary CA and NY come from tools/fastbuild/build_bank.py).
 const BUILT_ELSEWHERE = { notary: ['ca', 'ny'] };

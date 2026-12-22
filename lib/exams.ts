@@ -45058,6 +45058,19 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
     ],
   },
+  // The national NHIE (/home-inspector, block 16000) stays as it is and is the family's
+  // "Other state" version. Each state row names its own sets, state licence law and standards
+  // of practice first, because the state exams differ (Dec 22 2026).
+  nhie: {
+    family: nhie, idPrefix: "nhie", stateCodePrefix: "HOMEINSP", questionPrefix: "HINSP", slugBase: "/home-inspector",
+    title: "Home Inspector", short: "Home Inspector", progress: "home inspector", generalWord: "National",
+    sets: [
+      { name: "Reporting & Professional Practice", categories: ["nhieReporting", "nhieDefects", "nhieProfessional"] },
+      { name: "Exterior, Structure & Interiors", categories: ["nhieExterior", "nhieStructure"] },
+      { name: "Electrical, Plumbing & Life Safety", categories: ["nhieElectrical", "nhiePlumbing", "nhieFireplace"] },
+      { name: "Heating, Cooling & Ventilation", categories: ["nhieHvac", "nhieVentilation"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

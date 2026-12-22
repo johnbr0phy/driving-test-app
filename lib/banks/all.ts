@@ -230,6 +230,7 @@ import "./cma";
 import "./cen";
 import "./rma";
 import "./nhie";
+import "./homeInspectorStates";
 import "./txadjuster";
 import "./ccaf";
 import "./sfadmin";

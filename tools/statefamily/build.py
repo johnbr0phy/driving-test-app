@@ -40,6 +40,7 @@ FAMILIES = {
     "esthetician": {"folder": "esthetician", "stem": "esthetician", "label": "esthetician"},
     "barber": {"folder": "barber", "stem": "barber", "label": "barber"},
     "realestatebroker": {"folder": "realestatebroker", "stem": "realestatebroker", "label": "real estate broker"},
+    "nhie": {"folder": "nhie", "stem": "nhie", "label": "home inspector"},
     "nailtech": {"folder": "nailtech", "stem": "nail-technician", "label": "manicurist"},
 }
 

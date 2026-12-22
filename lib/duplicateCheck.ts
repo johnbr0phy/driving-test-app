@@ -28,7 +28,7 @@ import { EXAMS_V2 } from "./v2/registry";
 import { TEST_CATALOG } from "./testCatalog";
 import { searchAllTests } from "./testSearch";
 import { regionOfTest, type Region } from "./region";
-import { STATE_FAMILIES } from "./stateFamilies";
+import { STATE_FAMILIES, stateFamilyEntry } from "./stateFamilies";
 import { states } from "@/data/states";
 
 export interface DuplicateCandidate {
@@ -76,7 +76,7 @@ function statesIn(text: string): { code: string; name: string }[] {
 const STATE_WORDS = new Set(states.flatMap((s) => words(s.name)));
 
 /** Family words that are too generic to tie a candidate to a family on their own. */
-const WEAK_FAMILY_WORDS = new Set(["insurance", "agent", "sales", "salesperson", "producer", "lines", "property"]);
+const WEAK_FAMILY_WORDS = new Set(["insurance", "agent", "sales", "salesperson", "producer", "lines", "property", "business", "law"]);
 
 /** US exams with no state versions and no state in their name, with the words that identify each. */
 const FAMILY_IDS = new Set<string | undefined>([...STATE_FAMILIES, ...EXAM_VARIANTS.map((v) => v.variantOf)]);
@@ -89,10 +89,18 @@ const NATIONAL_WITHOUT_FAMILY = EXAMS.filter(
 }));
 
 /** State families (lib/stateFamilies.ts) with the words that identify each, for states they have no row for yet. */
+const strongWords = (name: string) => [...new Set(significant(name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w));
 const STATE_FAMILY_WORDS = STATE_FAMILIES.flatMap((familyId) => {
   const e = EXAMS.find((x) => x.id === familyId);
-  return e ? [{ id: e.id, name: e.name, strong: [...new Set(significant(e.shortName || e.name, STATE_WORDS))].filter((w) => !WEAK_FAMILY_WORDS.has(w)) }] : [];
+  if (!e) return [];
+  // "Business and Law" says nothing on its own, so that family goes by its full name ("contractor").
+  const short = strongWords(e.shortName || e.name);
+  const standalone: Record<string, string> = stateFamilyEntry(familyId)?.standaloneStates ?? {};
+  return [{ id: e.id, name: e.name, strong: short.length > 0 ? short : strongWords(e.name), standalone }];
 });
+
+/** Trades with their own contractor exam: "Florida roofing contractor" is not the business and law exam. */
+const CONTRACTOR_TRADE = /\b(roof\w*|electric\w*|plumb\w*|hvac|mechanical|landscap\w*|pool|solar|paint\w*|drywall|concrete|masonry)\b/;
 
 export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()): DuplicateResult {
   const block: string[] = [];
@@ -117,7 +125,9 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
       const strong = familyWords.filter((w) => !WEAK_FAMILY_WORDS.has(w));
       const shared = familyWords.filter((w) => candWords.has(w) || words(text).includes(w));
       const sharedStrong = shared.filter((w) => !WEAK_FAMILY_WORDS.has(w));
-      if (sharedStrong.length > 0 || (strong.length === 0 && shared.length > 0)) {
+      if (v.variantOf === "contractorlaw" && CONTRACTOR_TRADE.test(words(text).join(" "))) {
+        if (shared.length > 0) review.push(`trade exam next to a state version: "${v.name}" (${v.id})`);
+      } else if (sharedStrong.length > 0 || (strong.length === 0 && shared.length > 0)) {
         block.push(`state version exists: "${v.name}" (${v.id}, ${st.name} version of ${v.variantOf})`);
       } else if (shared.length > 0) {
         review.push(`state version shares "${shared.join(", ")}": "${v.name}" (${v.id})`);
@@ -182,6 +192,10 @@ export function checkDuplicate(c: DuplicateCandidate, repoRoot = process.cwd()):
       if (f.id === id || f.strong.length === 0 || !f.strong.every((w) => textWords.has(w))) continue;
       for (const st of candStates) {
         if (EXAM_VARIANTS.some((v) => v.variantOf === f.id && v.jurisdiction?.code === st.code)) continue;
+        if (f.standalone[st.code]) {
+          review.push(`${st.name} has its own standalone test for "${f.name}": ${f.standalone[st.code]}. Never add a ${st.name} row.`);
+          continue;
+        }
         review.push(
           `${st.name} version of "${f.name}" (${f.id}), a state family with no ${st.name} row yet: add ${st.name} as a row in lib/stateVariantSpecs.json. Do not build a standalone state exam.`,
         );

@@ -45058,6 +45058,20 @@ const STATE_FAMILY_TEMPLATES: Record<string, StateFamilyTemplate> = {
       { name: "Financing & Calculations", categories: ["rebFinance", "rebMath"] },
     ],
   },
+  // The national Business and Law exam (/contractor-business-law, block 41200) stays as it is and
+  // is the family's "Other state" version. Each state row names its own sets, state licence and
+  // lien law first, because every board's outline differs (Dec 22 2026). California is not a row:
+  // its CSLB Law and Business test (cslblaw) is a standalone exam.
+  contractorlaw: {
+    family: contractorlaw, idPrefix: "contractorlaw", stateCodePrefix: "CONTRLAW", questionPrefix: "CBL", slugBase: "/contractor-business-law",
+    title: "Contractor Business and Law", short: "Business and Law", progress: "Business and Law", generalWord: "National",
+    sets: [
+      { name: "Business, Finance & Tax", categories: ["cblOrg", "cblFinance", "cblTax"] },
+      { name: "Estimating & Project Management", categories: ["cblEstimate", "cblProject"] },
+      { name: "Contracts, Insurance & Bonds", categories: ["cblContract", "cblRisk"] },
+      { name: "Labor Laws & Jobsite Safety", categories: ["cblLabor", "cblSafety"] },
+    ],
+  },
   cosmetology: {
     family: cosmetology, idPrefix: "cosmetology", stateCodePrefix: "COSMO", questionPrefix: "COSMO", slugBase: "/cosmetology",
     title: "Cosmetology", short: "Cosmetology", progress: "cosmetology", generalWord: "National",

@@ -33,6 +33,6 @@ Counts are from the [Prov exam page](https://provexam.com/test-information/virgi
 
 ## Sources and state mapping
 
-The [item references](../../tools/cosmetology/states/cosmetology-va/sources.md) document the source of each question. Of 110 practice questions, 22 reuse national questions and 88 are new: 10 from the [Virginia regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/) and 78 general questions from public texts. The [editable rows](../../tools/cosmetology/states/va.json) identify the national items. The [statute](https://law.lis.virginia.gov/vacode/title54.1/chapter7/) (Code of Virginia, Title 54.1, Chapter 7) defines the licensed scopes. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+The [item references](../../tools/cosmetology/states/cosmetology-va/sources.md) document the source of each question. Of 110 practice questions, 22 reuse national questions and 88 are new: 10 from the [Virginia regulations](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf) and 78 general questions from public texts. The [editable rows](../../tools/cosmetology/states/va.json) identify the national items. The statute (Code of Virginia, Title 54.1, Chapter 7) defines the licensed scopes. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
 
 Practice shows raw scores, because the bulletin gives the passing score of 75 without a scale.

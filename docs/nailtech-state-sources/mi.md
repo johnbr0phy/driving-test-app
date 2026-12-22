@@ -33,8 +33,8 @@ This is the same PSI national outline as the California form. The Michigan form 
 
 ## Michigan law
 
-- Occupational Code, 1980 PA 299, Article 12, MCL 339.1201 to 339.1218. https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-299-1980-12
-- MCL 339.1201, definition of manicuring services (the skin of the hands, arms and feet). https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1201
+- Occupational Code, 1980 PA 299, Article 12, MCL 339.1201 to 339.1218.
+- MCL 339.1201, definition of manicuring services (the skin of the hands, arms and feet), as amended by 2024 PA 160, effective April 2, 2025. https://www.legislature.mi.gov/documents/2023-2024/publicact/pdf/2024-PA-0160.pdf
 - Cosmetology General Rules, R 338.2101 to R 338.2195. https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf
 - The Michigan questions use the health and safety rules: R 338.2101 (definitions of autoclave, blade, disinfectant, sterilant and wet sanitizer), R 338.2171 (establishment requirements), R 338.2171a (disinfecting and sterilizing, pedicure basins, dusters, towels), R 338.2171b (patron protection), R 338.2179e (blood spill procedures) and R 338.2179g (prohibitions: methyl methacrylate, nail white pencil, lump alum and styptic pencil, uniform pockets, ultraviolet sanitizers, blades). They sit in the PSI safety, skin care and nail care domains.
 - Michigan defines "clean" as disinfected or sterilized under R 338.2171a, so national questions on cleaning as soil removal are not reused. National questions that state a disinfectant standard Michigan does not (hospital grade, three label claims, label contact time alone) are not reused either.

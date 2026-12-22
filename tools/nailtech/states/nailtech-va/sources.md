@@ -22,15 +22,14 @@ The [NIC National Nail Technology Theory Examination bulletin](https://prov-test
 
 ## Virginia references
 
-The bulletin names [18VAC41-20, Barbering and Cosmetology Regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/) as the state law reference. The ten law questions rest on these sections:
+The bulletin names 18VAC41-20, Barbering and Cosmetology Regulations, as the state law reference. The ten law questions rest on these sections:
 
-- [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/)
-- [Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section90/)
-- [Virginia Administrative Code, 18VAC41-20-160, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section160/)
-- [Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section180/)
-- [Virginia Administrative Code, 18VAC41-20-280, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section280/)
+- [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation 18VAC41-20, effective December 1, 2025, fetched 2026-12-22](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), for sections 270, 160, 180 and 280
+- [Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), fast-track regulation 18VAC41-20, effective August 15, 2024, fetched 2026-12-22](https://register.dls.virginia.gov/vol40/iss23/v40i23.pdf), for section 90
 
-The [Code of Virginia, section 54.1-700](https://law.lis.virginia.gov/vacode/title54.1/chapter7/section54.1-700/) was read for the definition of nail care. No question rests on it.
+These are the dated issues that hold the latest amendment of each section. On 2026-12-22 the wording relied on, with the struck text left out, was compared with the online Virginia Administrative Code and was the same. The Register prints struck text beside new text, so some quotes in the evidence file contain repealed words, and each locator names them. The online Code pages are not cited because they print the current date.
+
+The Code of Virginia, section 54.1-700, was read for the definition of nail care. No question rests on it.
 
 ## Technical references
 
@@ -88,16 +87,16 @@ The table omits the `NAILVA-` prefix. The second column gives the national item 
 
 | Item | National item | Sources |
 | --- | --- | --- |
-| LAW-001 | new | [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 B 2 a |
-| LAW-002 | new | [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 B 7 a and b; [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 B 7 c and d |
-| LAW-003 | new | [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 F 3 |
-| LAW-004 | new | [Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section90/), 18VAC41-20-90 A |
-| LAW-005 | new | [Virginia Administrative Code, 18VAC41-20-90, effective August 15, 2024](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section90/), 18VAC41-20-90 B |
-| LAW-006 | new | [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 E 2 |
-| LAW-007 | new | [Virginia Administrative Code, 18VAC41-20-160, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section160/), 18VAC41-20-160 |
-| LAW-008 | new | [Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section180/), 18VAC41-20-180 B; [Virginia Administrative Code, 18VAC41-20-180, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section180/), 18VAC41-20-180 B 1 |
-| LAW-009 | new | [Virginia Administrative Code, 18VAC41-20-280, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section280/), 18VAC41-20-280, subdivision 9 |
-| LAW-010 | new | [Virginia Administrative Code, 18VAC41-20-270, effective December 1, 2025](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/section270/), 18VAC41-20-270 B 1 |
+| LAW-001 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 B 2 a |
+| LAW-002 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 B 7 a and b; [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 B 7 c and d |
+| LAW-003 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 F 3 |
+| LAW-004 | new | [Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), fast-track regulation, effective August 15, 2024](https://register.dls.virginia.gov/vol40/iss23/v40i23.pdf), 18VAC41-20-90 A |
+| LAW-005 | new | [Virginia Register of Regulations, Vol. 40, Issue 23 (July 1, 2024), fast-track regulation, effective August 15, 2024](https://register.dls.virginia.gov/vol40/iss23/v40i23.pdf), 18VAC41-20-90 B |
+| LAW-006 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 E 2 |
+| LAW-007 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-160 |
+| LAW-008 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-180 B; [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-180 B 1 |
+| LAW-009 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-280, subdivision 9 |
+| LAW-010 | new | [Virginia Register of Regulations, Vol. 42, Issue 5 (October 20, 2025), final regulation, effective December 1, 2025](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), 18VAC41-20-270 B 1 |
 | INF-001 | NAIL-INF-002 | [New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245](https://files.eric.ed.gov/fulltext/ED072245.pdf), Bacteriology unit, three general forms of bacteria; [California Board of Barbering and Cosmetology, 2026 Barbering and Cosmetology Act and Regulations Excerpts (16 CCR Division 9)](https://www.barbercosmo.ca.gov/laws_regs/article_12.pdf), 16 CCR section 984(c), list of infectious or communicable diseases |
 | INF-002 | NAIL-INF-005 | [OpenStax, Microbiology (2016)](https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission), Section 16.3, Contact Transmission |
 | INF-003 | NAIL-INF-008 | [US EPA, Selected EPA-Registered Disinfectants](https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants), Paragraph on the lists of registered disinfectants; [US EPA, Selected EPA-Registered Disinfectants](https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants), How to use disinfectants, contact time; [US EPA, Selected EPA-Registered Disinfectants](https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants), How to Read Registration Numbers |

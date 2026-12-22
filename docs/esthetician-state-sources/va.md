@@ -32,6 +32,6 @@ Counts are from the [Prov exam page](https://provexam.com/test-information/virgi
 
 ## Sources and state mapping
 
-The [item references](../../tools/esthetician/states/esthetician-va/sources.md) document the source of each question. Of 110 practice questions, 56 reuse national questions and 54 are new: 10 from the [Virginia esthetics regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter70/), and 44 general questions from public texts. Federal rules on cosmetics, sunscreen labels and color additives are cited from the published laws, regulations and Federal Register notices on [govinfo](https://www.govinfo.gov/). The [editable rows](../../tools/esthetician/states/va.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
+The [item references](../../tools/esthetician/states/esthetician-va/sources.md) document the source of each question. Of 110 practice questions, 56 reuse national questions and 54 are new: 10 from the [Virginia esthetics regulations](https://register.dls.virginia.gov/vol42/iss05/v42i05.pdf), and 44 general questions from public texts. Federal rules on cosmetics, sunscreen labels and color additives are cited from the published laws, regulations and Federal Register notices on [govinfo](https://www.govinfo.gov/). The [editable rows](../../tools/esthetician/states/va.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
 Practice shows raw scores, because the bulletin gives the passing score of 75 without a scale.

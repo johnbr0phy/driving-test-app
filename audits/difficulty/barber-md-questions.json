@@ -669,16 +669,16 @@
     },
     "BARBERMD-MDCUT-001": {
       "mistakes": {
-        "0": "Confuses the test for the occipital bone with the ridge",
-        "1": "Confuses the test for the apex with the ridge",
-        "3": "Thinks the ridge starts at the front hairline"
+        "0": "The learner confuses the parietal ridge with the occipital bone, which is the landmark found with a comb flat against the nape.",
+        "1": "The learner confuses the parietal ridge with the apex, which is the highest point found with a comb flat on top of the head.",
+        "3": "The learner believes that the parietal ridge is a front hairline landmark, when it runs from the temples to the bottom of the crown around the widest part of the head."
       },
-      "defence": "",
+      "defence": "The options-only reader picked the side of the head as a guess (tag G) without seeing the question, and nothing in the four parallel head locations points to it. The novice said a beginner cannot settle between the top and the side, because a comb laid flat on top or at the nape is also a real method for finding the apex or the occipital bone, so the answer needs knowledge of which landmark each placement finds.",
       "revision": "9645bbbcac1564cfccecfc7da2643ca31d59ac2d0057834880d7d623f6debab4",
       "novice": "knowledge",
-      "rule": "Must know where the parietal ridge is on the head.",
-      "pick": 0,
-      "why": "S"
+      "rule": "One has to know that the parietal ridge is the widest curve of the head, found by laying a comb flat on the side of the head. The forehead and nape can be doubted, but a beginner still cannot settle between the top and the side.",
+      "pick": 2,
+      "why": "G"
     },
     "BARBERMD-MDCUT-002": {
       "mistakes": {
@@ -1241,14 +1241,14 @@
     },
     "BARBERMD-MDLAW-006": {
       "mistakes": {
-        "0": "Thinks finished work may always be billed",
-        "1": "Imports a probation period from ordinary jobs",
-        "3": "Thinks nothing an apprentice touches can be billed"
+        "0": "The learner believes that a master barber's constant supervision makes the apprentice's own complete service chargeable, when Maryland bars any fee for it.",
+        "1": "The learner believes that Maryland sets a probation period after which an apprentice's work can be billed, when the law looks only at whether the apprentice assists or does the whole service.",
+        "3": "The learner believes that any involvement of an unlicensed apprentice makes a service free, when the usual fee is allowed if the apprentice only assists the master barber."
       },
       "defence": "",
-      "revision": "9f39dfc218c8b6fd3ca4a94e3dd9975178676096752015b7028eaa97c5a34f79",
+      "revision": "5e6a799848865ec1ece6575211537e43872de6f55c7d48e2b033068ab1408046",
       "novice": "knowledge",
-      "rule": "Must know Maryland's rule on charging for apprentice work.",
+      "rule": "One has to know Maryland's rule on whether a shop may charge for an apprentice's service under constant supervision. 'Never before licensing', 'only when assisting', 'for the whole service' and 'after 90 days' are all believable limits, and the stem does not point to any of them.",
       "pick": 3,
       "why": "S"
     },

@@ -174,7 +174,7 @@ Q = [
 ("Under the International Rules, from what length must a vessel carry a bell in addition to a whistle?",
  "20 meters",
  ["12 meters", "30 meters", "50 meters"],
- "International Rule 33(a) requires a whistle at 12 meters or more in length and a bell in addition at 20 meters or more. The Inland Rules require both the whistle and the bell from 12 meters.",
+ "International Rule 33(a) requires a whistle at 12 meters or more in length and a bell in addition at 20 meters or more.",
  "F026 " + NR + ", Rule 33(a)"),
 ("Under the Navigation Rules, what must a vessel of 100 meters or more carry in addition to a whistle and a bell?",
  "Gong",

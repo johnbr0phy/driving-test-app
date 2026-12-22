@@ -11,9 +11,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "1": "Gives the arc of one sidelight instead of the masthead light",
-        "2": "Gives the sternlight arc, mixing up the two white lights",
-        "3": "Thinks the masthead light is an all-round light seen from every side"
+        "1": "Takes the arc of one sidelight for the masthead light",
+        "2": "Mixes the masthead light up with the sternlight's arc",
+        "3": "Assumes a light high on the mast must be visible all round"
       },
       "defence": ""
     },
@@ -24,8 +24,8 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Uses the lights of a vessel fishing other than by trawling",
-        "2": "Uses the pilot vessel lights",
+        "0": "Uses the lights for fishing other than trawling",
+        "2": "Uses the lights of a pilot vessel on duty",
         "3": "Uses the optional masthead lights of a sailing vessel"
       },
       "defence": ""
@@ -37,11 +37,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Inverts the pattern, putting diamonds outside and the ball in the middle",
+        "0": "Knows balls and a diamond are used but inverts the order",
         "1": "Uses the three balls of a vessel aground",
-        "3": "Puts the constrained-by-draft cylinder in the middle"
+        "3": "Swaps the diamond for the cylinder of a draft-constrained vessel"
       },
-      "defence": "The reader has to know the middle shape is a diamond and the outer ones balls; the three-ball option is a genuine signal that must be told apart."
+      "defence": "Needs the ball, diamond, ball sequence itself, because the wrong sets reuse shapes that mark other vessels."
     },
     "USCGAB-ROR-004": {
       "revision": "00ca92c237a99ad53be11c74cf49c6dd1db2e528bfc10a807eecd13b342258f5",
@@ -50,9 +50,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Treats the tug as an ordinary power-driven vessel with a single forward masthead light",
-        "1": "Uses the number for a tow of 200 meters or less",
-        "2": "Adds one light too many, perhaps counting the towing light or sternlight with them"
+        "0": "Counts only the ordinary masthead light of a vessel underway",
+        "1": "Uses the signal for a tow of 200 meters or less",
+        "2": "Adds a further light for the length on top of the three"
       },
       "defence": ""
     },
@@ -63,9 +63,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Uses the International Rule 24(c) display, which is a sternlight",
-        "2": "Uses the display for towing astern, a towing light above the sternlight",
-        "3": "Moves the special flashing light, which belongs at the head of the tow, to the pusher's stern"
+        "1": "Treats the pushing vessel as an ordinary power-driven vessel underway",
+        "2": "Uses the stern lights of a vessel towing astern",
+        "3": "Moves the special flashing light from the head of the tow to the tug's stern"
       },
       "defence": ""
     },
@@ -76,11 +76,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Uses the three red lights of a vessel constrained by her draft, perhaps matching the three balls shown by day",
-        "2": "Uses the lights of a vessel restricted in her ability to maneuver",
-        "3": "Uses the red over white of a vessel fishing"
+        "0": "Carries over the count of three from the day shapes for aground",
+        "2": "Uses the restricted in ability to maneuver lights",
+        "3": "Uses the lights of a vessel fishing other than trawling"
       },
-      "defence": "The reader must know a vessel aground shows two reds at night though she shows three balls by day; the three-red option is the natural trap."
+      "defence": "Needs the count of two in Rule 30(d); a person who knows that the day signal is three balls is drawn to three red lights."
     },
     "USCGAB-ROR-007": {
       "revision": "97c4732aaee309890bf1c1b00ee8f87e77030cceeb89b46c69c3a8190ca90046",
@@ -89,11 +89,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Gives the Inland meaning of two short blasts",
-        "1": "Gives the International meaning of one short blast",
-        "3": "Gives the meaning of three short blasts"
+        "0": "Swaps the Inland one blast and two blast meanings",
+        "1": "Applies the International signal of action",
+        "3": "Mixes it up with the three short blast signal"
       },
-      "defence": "Three of the options are real Rule 34 meanings in the right style, so the reader must know the Inland signal of intent and which side goes with one blast."
+      "defence": "Needs to separate Inland intent signals from International action signals and then recall which side goes with one blast."
     },
     "USCGAB-ROR-008": {
       "revision": "e7faa252f45d48d4d2e4506711eac777f79327d0985409ffe4977f1651e0b49c",
@@ -102,9 +102,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Repeats the request to overtake to starboard as the reply",
-        "1": "Repeats the request to overtake to port as the reply",
-        "2": "Gives the restricted-visibility signal of a hampered vessel"
+        "0": "Repeats the request to overtake to starboard as if it meant consent",
+        "1": "Repeats the request to overtake to port as if it meant consent",
+        "2": "Uses the fog signal of a hampered vessel"
       },
       "defence": ""
     },
@@ -115,9 +115,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Gives the signal for a power-driven vessel making way",
-        "2": "Gives the signal of the hampered vessels in Rule 35(c)",
-        "3": "Gives the signal of the last manned vessel of a tow"
+        "1": "Uses the signal for a power-driven vessel making way",
+        "2": "Treats a stopped vessel as if she were not under command",
+        "3": "Uses the signal of the last vessel in a tow"
       },
       "defence": ""
     },
@@ -128,11 +128,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Uses the extra strokes of a vessel aground",
-        "2": "Thinks a large ship adds a whistle blast",
-        "3": "Thinks a second bell is rung aft where the rule requires a gong"
+        "0": "Uses the separate strokes that mark a vessel aground",
+        "2": "Thinks an anchored vessel sounds her whistle after the bell",
+        "3": "Knows a signal is made aft but thinks it is another bell"
       },
-      "defence": "The reader must know both the 100-meter threshold and that the after signal is a gong; the second-bell and bell-stroke options are close traps."
+      "defence": "Needs the gong requirement at 100 meters or more; a second bell aft is a natural guess for marking both ends of a long ship."
     },
     "USCGAB-ROR-011": {
       "revision": "78c549eb1b6bd398cf47bfd3f524e7e247855a9ed26cd9e39f2ddbf57c4d2275",
@@ -141,9 +141,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Reverses the two letters",
-        "1": "Guesses another two-letter group with no distress meaning",
-        "3": "Picks a plausible-looking code group that the Annex does not list"
+        "0": "Remembers the two letters but reverses their order",
+        "1": "Picks unfamiliar letters that suggest an SOS or Mayday message",
+        "3": "Mixes the pair up with some other code group starting with D"
       },
       "defence": ""
     },
@@ -154,11 +154,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Uses the Rule 21(f) rate of an ordinary flashing light",
-        "1": "Picks a slow rate, thinking of a slowly blinking beacon",
-        "2": "Borrows the one-minute interval of the gun signal"
+        "0": "Uses the general flashing light rate in Rule 21",
+        "1": "Thinks of a slow navigation aid type of flash",
+        "2": "Uses the one minute interval of the distress gun"
       },
-      "defence": "The reader must tell the 50 to 70 of the distress strobe from the 120 of the Rule 21 flashing light, both of which are offered."
+      "defence": "Needs the Inland distress light rate; 120 or more is the general definition of a flashing light and is a strong rival."
     },
     "USCGAB-ROR-013": {
       "revision": "49f5b050de74bc91271bf7fd91fa9234094f516f76f3c095895ef92fe230d84c",
@@ -167,11 +167,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Swaps the sides and puts the red light to starboard",
-        "2": "Has the right color but gives the sternlight arc",
-        "3": "Gets both the side color and the arc wrong, using port red and the sternlight arc"
+        "1": "Swaps the side colors and gives starboard the port red",
+        "2": "Knows green is starboard but borrows the sternlight arc",
+        "3": "Swaps the colors and also borrows the sternlight arc"
       },
-      "defence": "The options are an even two-by-two grid of color and arc, so the reader must know both that starboard is green and that a sidelight covers 112.5 degrees."
+      "defence": "Needs two separate facts, that starboard is green and that a sidelight covers 112.5 rather than 135; the four pairs cross both evenly."
     },
     "USCGAB-ROR-014": {
       "revision": "4227a1675ab14b5952fe7814c84ed778ec16e800ba4c5b1277dfc9a895346a86",
@@ -180,9 +180,9 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Uses the 22.5 degrees abaft the beam that ends the masthead and sidelight arcs",
-        "2": "Assumes the sternlight covers the whole after half, 90 degrees each side",
-        "3": "Gives the sidelight arc of 112.5 degrees as the half arc of the sternlight"
+        "0": "Uses the 22.5 degrees abaft the beam that ends the sidelights",
+        "2": "Thinks the sternlight covers everything from the beam aft",
+        "3": "Gives the full arc of a sidelight in place of the sternlight half-arc"
       },
       "defence": ""
     },
@@ -193,11 +193,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Assumes one flash a second is enough to count as flashing",
-        "1": "Takes the top rate of the Inland special flashing light (50 to 70)",
-        "3": "Picks a middle value between the special flashing rate and the true 120"
+        "0": "Assumes one flash each second is the definition",
+        "1": "Recalls the 70 at the top of the special flashing light range",
+        "3": "Guesses a middle rate without knowing the defined minimum"
       },
-      "defence": "Nothing in the four plain numbers points to 120; the reader has to recall the Rule 21(f) rate and not confuse it with the 50 to 70 of the special flashing light."
+      "defence": "Needs the defined minimum rate in Rule 21(f); 60 and 90 look equally natural, and 70 is the upper limit for the special flashing light."
     },
     "USCGAB-ROR-016": {
       "revision": "82336a26c42d854b4f402705441303538f442ce7c41dea390fd7514efec01320",
@@ -206,9 +206,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Knows it is yellow but places it aft, like the yellow towing light",
-        "1": "Places it forward correctly but thinks it is a white light like a masthead light",
-        "2": "Gets both wrong, treating it as a white light at the stern of the tow"
+        "0": "Knows it is yellow but places it aft like a towing light",
+        "1": "Knows it is forward but thinks white like a masthead light",
+        "2": "Pictures a white sternlight at the end of the tow"
       },
       "defence": ""
     },
@@ -219,11 +219,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Thinks a second masthead light on a vessel under 50 meters would mislead and is forbidden",
-        "2": "Applies the two-light rule for vessels of 50 meters or more to a 40-meter vessel",
-        "3": "Applies the two-light rule and also forgets the after light must be higher"
+        "1": "Reads the under 50 meter exemption as a prohibition",
+        "2": "Applies the 50 meter and over rule to a 40 meter vessel",
+        "3": "Thinks both lights are compulsory and forgets the after one is higher"
       },
-      "defence": "The reader needs the 50-meter threshold and the 'may do so' wording; the options pair required and allowed counts evenly, so the wording alone does not select the key."
+      "defence": "Needs the 50 meter threshold and the words 'may do so'; nothing in the choices reveals that 40 meters is on the exempt side."
     },
     "USCGAB-ROR-018": {
       "revision": "2f9a7b8665886feea57c7b9f1e9db68bc985f3b3cf861bdd8443461ae23ad15c",
@@ -232,11 +232,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Includes the tug's own length by starting at her bow",
-        "2": "Stops at the bow of the last vessel, leaving out that vessel's length",
-        "3": "Starts at the tug's bow and also stops short at the bow of the last vessel"
+        "0": "Includes the tug's own hull in the length of the tow",
+        "2": "Measures only the towline span up to the last barge's bow",
+        "3": "Includes the tug's hull but leaves out the last vessel's hull"
       },
-      "defence": "All four options are built from the same two start points and two end points, so only knowing the rule's stern-to-after-end wording picks the right pair."
+      "defence": "Needs the two end points written in Rule 24(a), because the choices combine tug bow or stern with either end of the last vessel."
     },
     "USCGAB-ROR-019": {
       "revision": "b3b4bc7003797eceaaa3275a656bdb5f017fb3560e3a9342c779028e17ba0f3c",
@@ -245,9 +245,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Knows it goes with the sternlight but reverses the order",
-        "1": "Thinks the yellow light sits on the mast above the white towing masthead lights",
-        "3": "Thinks the yellow light is carried on the mast under the masthead lights"
+        "0": "Reverses the vertical order of the two stern lights",
+        "1": "Groups the towing light with the extra masthead lights at the top",
+        "3": "Pictures a yellow light hung under the masthead lights on the same mast"
       },
       "defence": ""
     },
@@ -258,9 +258,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Reverses the order of the two colors",
-        "1": "Uses the lights of a vessel fishing other than trawling",
-        "2": "Uses the lights of a vessel on pilotage duty"
+        "0": "Remembers the colors but turns the order upside down",
+        "1": "Confuses the sailing signal with a vessel fishing, not trawling",
+        "2": "Confuses the sailing signal with a pilot vessel"
       },
       "defence": ""
     },
@@ -271,11 +271,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Remembers a cone but points it the wrong way, as for outlying fishing gear",
-        "2": "Uses the cylinder of a vessel constrained by her draft",
-        "3": "Uses the two-cone shape of a vessel engaged in fishing"
+        "1": "Remembers the cone but points it the way used for outlying fishing gear",
+        "2": "Recalls the shape of a vessel constrained by her draft",
+        "3": "Recalls the double cone shape of a fishing vessel"
       },
-      "defence": "Three of the options are cone shapes, so the reader must know the motor-sailing shape is a single cone and that its apex points down."
+      "defence": "Needs the assigned shape for motor-sailing and which way its point faces; every choice is a real day shape in the Rules."
     },
     "USCGAB-ROR-022": {
       "revision": "97d973e2f77cad49c82c18384898d49eb5d103e434a469c86f66eaa60b84a181",
@@ -284,11 +284,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Mixes up the two fishing displays and gives the trawler's green over white",
+        "0": "Thinks all fishing including trawling shares red over white",
         "2": "Reverses the pilot vessel's white over red",
-        "3": "Remembers red on top but forgets the sailing lights are red over green"
+        "3": "Recalls red on top for sailing but forgets that the lower light is green"
       },
-      "defence": "Each option is a real vessel with its own two-light display, so the reader has to know which color pair belongs to which of the four."
+      "defence": "Needs the color code for each of four vessel types; each choice is a vessel that does show a two-light vertical signal."
     },
     "USCGAB-ROR-023": {
       "revision": "0b3e47f3d40f431411c826c27579f9589ed400a39fc13878714a41b209e4d379",
@@ -297,9 +297,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Confuses the figure with the 50-meter length thresholds elsewhere in the lights rules",
-        "1": "Picks a round hundred, as in the 100-meter length rules",
-        "3": "Borrows the 200-meter figure that governs the length of a tow"
+        "0": "Borrows the 50 meter length used for masthead lights",
+        "1": "Borrows the 100 meter length used for deck lights and gongs",
+        "3": "Borrows the 200 meter tow length threshold"
       },
       "defence": ""
     },
@@ -310,9 +310,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Uses the cone apex down of a vessel under sail and power",
-        "1": "Uses the ball that marks a vessel at anchor",
-        "2": "Uses the diamond of a long tow or the middle shape of a restricted vessel"
+        "0": "Turns the cone the way a motor-sailing vessel shows it",
+        "1": "Thinks of the ball used at anchor, as if the gear were moored",
+        "2": "Recalls the diamond that marks a tow longer than 200 meters"
       },
       "defence": ""
     },
@@ -323,9 +323,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Drops the middle white light from the red, white, red of a restricted vessel",
-        "2": "Confuses the two-light fishing displays with two red lights",
-        "3": "Thinks of the pilot vessel's two-light display, which is white over red"
+        "1": "Merges the two Rule 27 vessels and forgets the white middle light",
+        "2": "Assumes red marks fishing gear hazards and applies it to a trawler",
+        "3": "Forgets that the pilot's upper light is white"
       },
       "defence": ""
     },
@@ -336,11 +336,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Uses the two cones, apexes together, of a vessel engaged in fishing",
-        "2": "Takes the diamond from the restricted-vessel signal and doubles it",
-        "3": "Gives the three balls of a vessel aground"
+        "0": "Mixes the signal up with the two cones of a fishing vessel",
+        "2": "Takes the diamond from the restricted in ability signal",
+        "3": "Uses the three balls of a vessel aground"
       },
-      "defence": "All options are simple stacks of shapes; the reader must know the count is two and the shape is a ball, and tell it from the three balls of a vessel aground."
+      "defence": "Needs the shape and the count in Rule 27(a); cones, diamonds and three balls are all used for other vessels."
     },
     "USCGAB-ROR-027": {
       "revision": "7fc99d3f48a7b69c22f721df2942b7e152a563522ef63eb3610f88a554b37ccd",
@@ -349,11 +349,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Inverts the pattern and puts white at the top and bottom",
+        "0": "Knows the pattern alternates but inverts the two colors",
         "1": "Uses the three red lights of a vessel constrained by her draft",
-        "3": "Mixes in the green of the mineclearance lights"
+        "3": "Brings in the green associated with mineclearance lights"
       },
-      "defence": "The reader must recall which color sits in the middle; the three-red option is a real signal for another vessel, so guessing by pattern does not work."
+      "defence": "Needs the exact color order in Rule 27(b); an inverted pattern and an all-red set are just as well formed."
     },
     "USCGAB-ROR-028": {
       "revision": "0e29d9f0296eebaf1d559cea10b5a05b865870a81ecfc4efb574f260bc1f71bb",
@@ -363,8 +363,8 @@
       "why": "K",
       "mistakes": {
         "0": "Uses the two red lights of a vessel not under command",
-        "1": "Uses the three green lights of a mineclearance vessel",
-        "2": "Takes green from mineclearance and two from not under command, a display no rule gives"
+        "1": "Uses the green color and count of mineclearance lights",
+        "2": "Confuses both the count and the color of the draft signal"
       },
       "defence": ""
     },
@@ -375,9 +375,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Uses the diamond of a long tow",
-        "2": "Uses the cone that points toward outlying fishing gear",
-        "3": "Uses the two balls of a vessel not under command"
+        "1": "Recalls the diamond that marks a long tow",
+        "2": "Recalls the fishing gear cone",
+        "3": "Uses the shapes of a vessel not under command"
       },
       "defence": ""
     },
@@ -388,9 +388,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Reverses the order and gives the fishing vessel's red over white",
-        "2": "Uses the trawler's green over white",
-        "3": "Reverses the trawler's lights, a display no rule gives"
+        "0": "Reverses the order into the fishing vessel signal",
+        "2": "Uses the lights of a vessel trawling",
+        "3": "Remembers white on top but gives the wrong lower color"
       },
       "defence": ""
     },
@@ -401,9 +401,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Uses the 50-meter threshold below which one anchor light is enough",
-        "1": "Picks a larger round figure, thinking only very long ships need deck lights",
-        "3": "Borrows 200 meters from the towing rule"
+        "0": "Uses the 50 meter limit for showing a single anchor light",
+        "1": "Borrows the 150 meter fishing gear distance",
+        "3": "Borrows the 200 meter tow length"
       },
       "defence": ""
     },
@@ -415,8 +415,8 @@
       "why": "G",
       "mistakes": {
         "0": "Miscounts the two balls of a vessel not under command",
-        "1": "Matches three balls to the three red lights of a constrained vessel",
-        "2": "Thinks of the anchor ball and multiplies it"
+        "1": "Links the three red lights of deep draft with three balls",
+        "2": "Thinks an anchored vessel shows more than her one ball"
       },
       "defence": ""
     },
@@ -427,11 +427,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Thinks danger means red and gives the constrained-by-draft lights",
-        "2": "Remembers green but gives the trawler's two lights",
-        "3": "Uses the general restricted-vessel lights, which Rule 27(b) excludes for mineclearance"
+        "1": "Assumes that danger is marked by red and picks the deep draft signal",
+        "2": "Sees green and thinks of the trawler's lights",
+        "3": "Applies the general signal for restricted in ability to maneuver"
       },
-      "defence": "Every option is a real display from Rules 26 to 28, so the reader must know that mineclearance alone uses three greens."
+      "defence": "Needs to know that mineclearance is excepted from red, white, red and has its own green set; danger alone would suggest red."
     },
     "USCGAB-ROR-034": {
       "revision": "036ca0b492f7e0cb8c55ebf53e0823cbf63fdc6bfcfb3642d26c2f530904c157",
@@ -440,11 +440,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Spreads the three lights along the length of the ship",
-        "2": "Assumes they are stacked like the other Rule 27 signals",
-        "3": "Assumes a vertical stack and moves it aft"
+        "0": "Spreads the lights along the hull so that they mark both ends",
+        "2": "Assumes they sit in a vertical line like most special lights",
+        "3": "Assumes a vertical line facing vessels coming up from astern"
       },
-      "defence": "The reader must know the lights form a triangle on the foremast and yard and are not stacked like the other Rule 27 signals; the key is not the only option that names specific fittings."
+      "defence": "Needs the triangular placement in Rule 27(f), an exception to the vertical line that nearly every other light signal uses."
     },
     "USCGAB-ROR-035": {
       "revision": "243bb6cdf21b573d45bd85b9dc62c65e1daca3d80263d3bb69da9541ce832fe6",
@@ -453,11 +453,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Applies the Inland Rule 33(a), where whistle and bell both start at 12 meters, or assumes the bell comes with the whistle at the same length",
-        "1": "No such figure in Rule 33; a learner guessing a round mid-size length between 12 and 100 meters lands on 30 meters",
-        "3": "Borrows the 50 meter length from the light rules (second masthead light, 6 mile masthead range) and assumes sound equipment steps up there too"
+        "0": "Uses the whistle length, or the Inland rule that adds the bell at 12 meters",
+        "1": "Guesses a round length between the two real thresholds",
+        "3": "Borrows the 50 meter length from the lights rules"
       },
-      "defence": "The four lengths are all plausible rule thresholds and nothing in their wording marks one out; choosing 20 over 12 still needs knowing that International Rule 33(a) puts the whistle alone at 12 meters and adds the bell at 20, unlike the Inland rule that requires both at 12."
+      "defence": "Needs the International bell threshold; 12 meters is a real answer under the Inland Rules, so the stem's rule set must be noticed."
     },
     "USCGAB-ROR-036": {
       "revision": "b1c6d00e14b9ad19ca84264f839881e4f30cd5415859aaa7ffd635d725b0e29e",
@@ -466,11 +466,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Thinks a big ship needs a louder powered signal such as a siren",
-        "1": "Thinks of the fog signals and names a foghorn",
-        "2": "Thinks a second, smaller bell is carried aft"
+        "0": "Thinks a very large vessel needs a louder powered siren",
+        "1": "Uses the everyday name for a fog signal device",
+        "2": "Thinks a second bell is needed for the after part of the ship"
       },
-      "defence": "The reader has to recall the third sound appliance named in Rule 33; the distractors are all plausible sound makers found aboard ships."
+      "defence": "Needs the equipment list in Rule 33(a); a siren or a foghorn sounds just as natural for a big ship in fog."
     },
     "USCGAB-ROR-037": {
       "revision": "dedba509ac2f6a3769d79093b9e88bf4e4d41074a75565d3768de7541290ed89",
@@ -479,11 +479,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Halves the figure, thinking of one compass point (11.25 degrees)",
-        "2": "Rounds two points up to four points, a common slip with 22.5 and 45",
-        "3": "Uses the sternlight figure of 67.5 degrees from right aft"
+        "1": "Uses one compass point abaft the beam instead of two",
+        "2": "Rounds two points abaft the beam up to a half right angle, four points",
+        "3": "Recalls the sternlight's 67.5 degrees from right aft"
       },
-      "defence": "The four values are all multiples of a compass point and none is marked out by form; the reader must recall that the masthead arc ends two points abaft the beam."
+      "defence": "Needs the remembered cut-off of two points abaft the beam, since each figure is a real multiple of compass points used for bearings or lights."
     },
     "USCGAB-ROR-038": {
       "revision": "3462fc2d2044bbf20680c33953bb83bfb8df0630f307236202889d2e0a3218b2",
@@ -492,11 +492,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Thinks short means a mere toot of under a second",
-        "2": "Thinks the short blast is half the shortest prolonged blast",
-        "3": "Confuses it with the low end of a longer signal"
+        "0": "Assumes short means as brief as the whistle allows",
+        "2": "Doubles the length so that the blast is clearly heard",
+        "3": "Picks a length just under the prolonged blast"
       },
-      "defence": "The four durations are close together and evenly spaced, so the reader must know the Rule 32 definition of about one second."
+      "defence": "Needs the defined duration in Rule 32(b); two seconds is an equally believable length for a blast called short."
     },
     "USCGAB-ROR-039": {
       "revision": "91d4184a538f01f24ade058af7bf353cb8b1b2a4859fbb3ae84219f5f4534cff",
@@ -505,11 +505,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Thinks it is only a little longer than a short blast",
-        "1": "Thinks prolonged means a long blast near ten seconds",
-        "3": "Confuses the blast with a still longer continuous signal"
+        "0": "Confuses it with something only slightly longer than a short blast",
+        "1": "Overestimates how long prolonged means",
+        "3": "Thinks of an old long blast held for ten seconds or more"
       },
-      "defence": "All options are ranges of seconds of similar form; the reader needs the four to six seconds of Rule 32(c)."
+      "defence": "Needs the defined four to six second range; all choices are ordinary ranges that could describe a long blast."
     },
     "USCGAB-ROR-040": {
       "revision": "977f9cec329567b59570cf7c6eec23d0201e469132071d7aebe079c48c9a7a78",
@@ -518,9 +518,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Gives the meaning of two short blasts",
-        "1": "Gives the Inland meaning of one short blast",
-        "2": "Thinks of the Inland overtaking signal, where one short means overtaking to starboard"
+        "0": "Swaps the one blast and two blast meanings",
+        "1": "Applies the Inland signal of intent",
+        "2": "Applies the Inland one blast overtaking meaning"
       },
       "defence": ""
     },
@@ -531,9 +531,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "1": "Gives the signal for altering to port or leaving to starboard",
-        "2": "Gives the doubt signal",
-        "3": "Gives the blind-bend or leaving-the-dock signal"
+        "1": "Mixes up the two blast and three blast signals",
+        "2": "Uses the doubt or danger signal for going astern",
+        "3": "Thinks of the Inland signal for backing out of a berth"
       },
       "defence": ""
     },
@@ -544,11 +544,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Uses the three blasts of the astern propulsion signal",
-        "2": "Uses the four blasts of the pilot identity signal or simply undercounts",
-        "3": "Thinks a danger signal needs a longer string of blasts"
+        "0": "Uses the astern propulsion count as a warning",
+        "2": "Remembers the older idea of four or more danger blasts",
+        "3": "Thinks of the seven blast shipboard emergency signal"
       },
-      "defence": "The options are four bare counts; the reader has to recall the 'at least five' of Rule 34(d)."
+      "defence": "Needs the minimum number in Rule 34(d); three and seven are both real whistle counts used for other purposes."
     },
     "USCGAB-ROR-043": {
       "revision": "af0a95c6ef317af5b3b1d54f90b480a09141056bebeb0b0b7cbb1848f750930f",
@@ -557,11 +557,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Gives the signal for overtaking on the port side",
-        "1": "Drops one of the two prolonged blasts",
-        "3": "Drops a prolonged blast and uses the port-side count of short blasts"
+        "0": "Swaps the starboard and port overtaking endings",
+        "1": "Remembers one short for starboard but drops a prolonged blast",
+        "3": "Uses the restricted visibility pattern of one prolonged and two short"
       },
-      "defence": "The options combine one or two prolonged blasts with one or two short ones; the reader must know both parts, two prolonged and then one short for starboard."
+      "defence": "Needs both the two prolonged opening and one short for starboard; the four choices cross one or two of each kind."
     },
     "USCGAB-ROR-044": {
       "revision": "1459bdbe0b4a6a5fc03abbdc872a7f3fffd5b21fb9a0f90744a6a0e2a3538b38",
@@ -570,9 +570,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Gives the Inland signal for overtaking on the port side",
-        "1": "Thinks of the bend or leaving-berth signal",
-        "2": "Gives the International narrow-channel signal"
+        "0": "Swaps the starboard and port side signals",
+        "1": "Uses the blast for leaving a berth or nearing a bend",
+        "2": "Applies the International narrow channel signal"
       },
       "defence": ""
     },
@@ -583,11 +583,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Confuses it with a maneuvering signal of one short blast",
-        "2": "Uses the fog signal of a vessel stopped and making no way",
-        "3": "Adds a short blast as if signalling a turn to starboard after leaving"
+        "1": "Takes the starboard side maneuvering signal for getting underway",
+        "2": "Uses the fog signal for a vessel stopped in the water",
+        "3": "Adds a passing signal to the departure blast"
       },
-      "defence": "The reader must know the Inland-only Rule 34(g) signal; the options are all short combinations of prolonged and short blasts with nothing to single one out."
+      "defence": "Needs the Inland-only departure signal in Rule 34(g); the other patterns are also made from recognized blasts."
     },
     "USCGAB-ROR-046": {
       "revision": "50b8810dc98ee63d0ccba770253f5ec85cc7ca5da12022a860184e3a64846181",
@@ -596,11 +596,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Mixes up the making way and stopped signals",
-        "2": "Forgets that a sailing vessel sounds one prolonged and two short",
-        "3": "Thinks an anchored vessel whistles when her signal is a bell"
+        "0": "Swaps the making way and stopped signals",
+        "2": "Thinks every vessel underway sounds the same single blast",
+        "3": "Thinks an anchored vessel uses the whistle as her main signal"
       },
-      "defence": "The reader must separate making way from stopped, which differ by one blast, and know the sailing and anchored signals as well."
+      "defence": "Needs the difference between making way and merely underway in Rule 35, as both power-driven choices sound only prolonged blasts."
     },
     "USCGAB-ROR-047": {
       "revision": "43083cd144235e3bee7e14ceedb680d268205d30b77288753252d7d648f48a01",
@@ -609,9 +609,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Uses the one-minute interval of the anchor bell",
-        "1": "Stretches the interval a minute too far",
-        "3": "Picks a round five minutes, far longer than the rule allows"
+        "0": "Uses the one minute bell interval of a vessel at anchor",
+        "1": "Recalls a longer limit than the rule allows",
+        "3": "Assumes a widely spaced signal is enough in open water"
       },
       "defence": ""
     },
@@ -622,11 +622,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Gives the signal of the last manned vessel towed",
-        "1": "Gives the optional warning signal of a vessel at anchor",
-        "2": "Gives the signal of a power-driven vessel stopped"
+        "0": "Uses the signal for the last manned vessel of a tow",
+        "1": "Uses the optional warning signal of a vessel at anchor",
+        "2": "Treats her as an ordinary vessel stopped and making no way"
       },
-      "defence": "Each option is a genuine fog signal for some vessel, so the reader must know which belongs to a vessel not under command."
+      "defence": "Needs the group signal for hampered vessels; each other pattern is a genuine fog signal that belongs to someone else."
     },
     "USCGAB-ROR-049": {
       "revision": "087c16587f3da18f44b6021b15f2d2ae200fbd4c945a2386b07c589f573beb54",
@@ -635,11 +635,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Gives the signal of the towing vessel herself",
-        "2": "Gives the signal of a power-driven vessel making way",
-        "3": "Remembers four blasts but makes them all short, which is the pilot identity signal"
+        "1": "Gives the towed vessel the same signal as the tug",
+        "2": "Treats the towed vessel as a power-driven vessel making way",
+        "3": "Recalls four blasts in all but makes every one short"
       },
-      "defence": "The reader must tell the towed vessel's four-blast signal from the towing vessel's three-blast one; two options contain four blasts."
+      "defence": "Needs to tell the towed vessel's signal from the tug's, which differ by just one short blast."
     },
     "USCGAB-ROR-050": {
       "revision": "e91bfe70992372b7c859f46d1826c5eb4f9c11b6d2d6614c4e32d96bfd26c8c9",
@@ -648,11 +648,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Confuses it with the one-second short blast",
-        "2": "Doubles the true figure",
-        "3": "Thinks the bell fills half of the one-minute interval"
+        "0": "Confuses it with the one second length of a short blast",
+        "2": "Doubles the length, thinking longer is safer in fog",
+        "3": "Confuses the ringing time with a fraction of the one minute interval"
       },
-      "defence": "Only recall of the 'about 5 seconds' wording separates the four durations; none stands out by form."
+      "defence": "Needs the stated ringing time in Rule 35(g); ten seconds would be just as sensible to someone without the rule."
     },
     "USCGAB-ROR-051": {
       "revision": "b03f97187ebae57d2fe6ff2ede4eed45e23959a65149856857db8356209ce508",
@@ -661,9 +661,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Halves the true interval",
-        "1": "Uses the two-minute interval of the whistle fog signals",
-        "3": "Picks a longer interval, thinking an anchored vessel needs to signal less"
+        "0": "Assumes that the bell must be rung more often than the rule says",
+        "1": "Uses the two minute limit for whistle signals underway",
+        "3": "Thinks a stationary vessel may signal far less often"
       },
       "defence": ""
     },
@@ -674,11 +674,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Reverses the pattern of long and short blasts",
-        "1": "Puts the prolonged blast last",
-        "2": "Gives the fog signal of a hampered vessel underway"
+        "0": "Inverts the pattern of short and prolonged blasts",
+        "1": "Puts the prolonged blast last instead of in the middle",
+        "2": "Uses the signal of a vessel not under command or towing"
       },
-      "defence": "All four are three-blast patterns of the same elements; the reader needs the exact order short, prolonged, short."
+      "defence": "Needs the order in the rule; every choice is a three blast mix and nothing in the stem hints which position is prolonged."
     },
     "USCGAB-ROR-053": {
       "revision": "7c0eabb5ec5c919b7a403bc1696045cb1d024973543b8f462e035d8970e6b5fe",
@@ -687,9 +687,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Matches the strokes to the two red lights shown aground",
-        "2": "Thinks of four from the four-blast signals",
-        "3": "Confuses the strokes with the five blasts of the doubt signal"
+        "1": "Links the count with the two red lights shown aground",
+        "2": "Links the count with the four blasts of a pilot or a towed vessel",
+        "3": "Links the count with the five blast doubt signal"
       },
       "defence": ""
     },
@@ -700,11 +700,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Knows the rapid ringing is the anchor signal and overlooks the extra strokes",
-        "2": "Thinks a disabled vessel uses the bell when she sounds one prolonged and two short",
-        "3": "Thinks a deep-draft vessel uses a bell signal when she uses the whistle"
+        "0": "Hears the rapid bell and ignores the separate strokes",
+        "2": "Thinks the added strokes mean the vessel has lost control",
+        "3": "Links shallow water with the draft-constrained vessel's signal"
       },
-      "defence": "The reader has to know that the three strokes are what turn the anchor bell signal into the aground signal."
+      "defence": "Needs to know that the three strokes on each side of the ringing separate aground from at anchor, since both ring the same bell."
     },
     "USCGAB-ROR-055": {
       "revision": "634227fdfd40d0a3eab88f0378299ec6f7d6a5052a3910210d439b947d077d24",
@@ -713,9 +713,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Uses the astern propulsion count",
-        "1": "Picks a longer string of blasts than the rule gives",
-        "3": "Gives the signal of a power-driven vessel stopped"
+        "0": "Uses the three blasts that mean astern propulsion",
+        "1": "Overcounts, remembering only that it is a long run of short blasts",
+        "3": "Uses the signal of a vessel stopped and making no way"
       },
       "defence": ""
     },
@@ -726,11 +726,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks distress guns are fired in quick succession",
-        "1": "Thinks shots are spaced far apart to save charges",
-        "2": "Picks a long interval, confusing it with watch or log intervals"
+        "0": "Thinks distress needs near continuous firing",
+        "1": "Assumes long gaps to save ammunition",
+        "2": "Confuses it with a signal given on the quarter hour"
       },
-      "defence": "The reader must recall the 'about a minute' of Annex IV; the four intervals range widely and none is flagged by wording."
+      "defence": "Needs the listed interval in Annex IV; five minutes is a workable guess for a gun fired by a ship in trouble."
     },
     "USCGAB-ROR-057": {
       "revision": "4e95f260aea9f88593f5140eabad10e418b6c7ce89ec19233c3e849cef8c706d",
@@ -739,11 +739,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Carries the red of flares and rockets over to the smoke signal",
-        "2": "Assumes ordinary white smoke",
-        "3": "Confuses orange with yellow, the color of some other signals"
+        "1": "Carries the red of distress flares over to smoke",
+        "2": "Thinks of steam or plain smoke seen from a ship",
+        "3": "Remembers a bright color but picks yellow rather than orange"
       },
-      "defence": "The reader must know that smoke is orange while flares are red, which is the distinction the red option tests."
+      "defence": "Needs to separate the smoke color from the red light of flares in the same annex, as red is the usual distress color."
     },
     "USCGAB-ROR-058": {
       "revision": "2396c2fa3c7decf2a589c70eb75d83f224f3d028cfae773b96a2ccc5ea9dc791",
@@ -752,11 +752,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Takes a cone from the day shapes of the steering rules",
-        "2": "Takes the diamond used in towing and restricted signals",
-        "3": "Thinks two flags together make the signal"
+        "0": "Remembers a shape goes with the flag but picks a cone",
+        "2": "Borrows the diamond used for tows and restricted vessels",
+        "3": "Thinks that two flags together make the signal, as with N.C."
       },
-      "defence": "All options are ordinary day shapes or flags; the reader must recall that Annex IV names a ball."
+      "defence": "Needs the listed partner of the square flag; cones and diamonds are day shapes a deckhand knows equally well."
     },
     "USCGAB-ROR-059": {
       "revision": "a10ae4aeb62c9c18ef04f52cdcb3bf3658426707a1d0233e67c6841dac0dc2e7",
@@ -765,11 +765,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks holding the arms up overhead is the signal",
-        "1": "Thinks of crossing the arms overhead, a wave-off gesture",
-        "3": "Thinks any energetic one-arm wave shows distress"
+        "0": "Confuses it with the raised arms shown to rescue aircraft",
+        "1": "Uses the common overhead wave to attract attention",
+        "3": "Thinks any large one-armed wave is the recognized signal"
       },
-      "defence": "The reader must know the arms are outstretched to the sides and moved up and down; the other gestures are plausible ways to attract attention."
+      "defence": "Needs the listed movement in Annex IV; crossing the arms overhead is what most people would do without knowing it."
     },
     "USCGAB-ROR-060": {
       "revision": "67a29f96196cece55b6f763c0635d0b5a959d57ec17bc1f28cb64f80b6e89f08",
@@ -778,9 +778,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Confuses the parachute flare with rockets or shells throwing red stars",
+        "0": "Confuses the parachute flare with rockets throwing red stars",
         "1": "Carries the orange of the smoke signal over to the flare",
-        "2": "Mixes the star rockets with the orange smoke color"
+        "2": "Combines the orange of smoke with the stars of rockets"
       },
       "defence": ""
     },
@@ -791,9 +791,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "1": "Confuses it with easing the rudder",
-        "2": "Thinks shifting means returning the rudder to the centerline",
-        "3": "Confuses it with 'Meet her'"
+        "1": "Confuses it with an order to ease the rudder",
+        "2": "Confuses it with the order 'Midships'",
+        "3": "Confuses it with the order 'Meet her'"
       },
       "defence": ""
     },
@@ -804,11 +804,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Thinks 'Steady' means settle on the course last ordered",
-        "2": "Thinks the ship returns to the heading she had before the turn",
-        "3": "Thinks the helmsman lets the swing die and holds wherever she ends up"
+        "0": "Thinks it means return to the course previously ordered",
+        "2": "Thinks it cancels the turn and goes back to the start",
+        "3": "Lets the swing die out first and holds whatever results"
       },
-      "defence": "The last-course-ordered option is a very natural reading of 'Steady', so the reader must know the manual's definition."
+      "defence": "Needs the moment that fixes the heading; the heading after the swing stops is tempting since a ship cannot stop turning at once."
     },
     "USCGAB-HLM-003": {
       "revision": "662264082d06076f40783672e7312d24e360733f13b726c5eea1e0912245a23c",
@@ -817,11 +817,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Gets the direction of turn right but counts headings the wrong way",
-        "1": "Takes the card's apparent movement as the ship's and also lowers the heading",
-        "3": "Takes the card's apparent leftward movement as the ship turning left"
+        "0": "Gets the turn right but counts headings downward to the right",
+        "1": "Believes that the card moves with the ship and reads the turn as left",
+        "3": "Reads the turn as left and also counts headings the wrong way"
       },
-      "defence": "The four options pair turn direction with heading change evenly, so the reader must reason that the card stays still and that right means higher numbers."
+      "defence": "Needs two ideas, that the ship turns under a steady card and that headings grow clockwise; the choices cross direction with heading evenly."
     },
     "USCGAB-HLM-004": {
       "revision": "33d0a05f36a76d822a4c59e01c7670ba6471b3383498352753fb7036807c370b",
@@ -830,11 +830,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks an engine matter is reported to the engineers",
-        "1": "Thinks the helmsman needs to know first because he steers",
-        "2": "Thinks the report goes up through the watch petty officer"
+        "0": "Thinks the engine casualty is reported to the engineer",
+        "1": "Thinks the helmsman beside him needs to know first",
+        "2": "Thinks reports pass through the petty officer of the watch"
       },
-      "defence": "The reader must know that the telegraph operator reports to the officer in charge of the watch and not to engineering or another watchstander."
+      "defence": "Needs to know who receives telegraph reports on the bridge; the chief engineer looks natural when the cause is an engine casualty."
     },
     "USCGAB-HLM-005": {
       "revision": "29c2ee0f3a70d570da3e572eb8b4695437545711aa2a7bff4c5b56a2b770f967",
@@ -843,11 +843,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Gives a half point",
-        "2": "Thinks of 15 degrees, the hourly change of longitude",
-        "3": "Gives two points"
+        "1": "Gives the value of half a point",
+        "2": "Divides the circle into 24 parts like hours of longitude",
+        "3": "Gives two points, the spacing of 16 compass directions"
       },
-      "defence": "The reader must know there are 32 points in the circle; a half point and two points are both offered and differ only by a factor of two."
+      "defence": "Needs the 32 point division of the card; half and double that value appear as choices, so the odd fraction alone does not decide."
     },
     "USCGAB-HLM-006": {
       "revision": "659958269a7b57abcd090fd21472b654d917f77064e34702a6703ee8947fd4e7",
@@ -856,9 +856,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Subtracts the westerly variation",
-        "2": "Ignores variation altogether",
-        "3": "Applies the 10 degrees twice"
+        "0": "Subtracts the westerly variation instead of adding it",
+        "2": "Believes variation does not affect the magnetic heading",
+        "3": "Applies the ten degrees of variation twice"
       },
       "defence": ""
     },
@@ -869,9 +869,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Counts the wrong way round from ahead",
-        "1": "Places 270 a little too far aft",
-        "3": "Mixes up 270 with 180"
+        "0": "Counts the bearing anticlockwise from the bow",
+        "1": "Places 270 aft of the beam rather than on it",
+        "3": "Thinks 270 is directly behind the ship"
       },
       "defence": ""
     },
@@ -882,11 +882,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Assumes ordinary ship directions are used at the wheel",
-        "1": "Thinks steering orders refer to the wind",
-        "2": "Uses terms that describe position across the ship, not a turn"
+        "0": "Assumes the standard shipboard side terms apply to helm orders",
+        "1": "Thinks of sailing terms for turning toward or away from the wind",
+        "2": "Thinks of deck work terms for toward and away from the centerline"
       },
-      "defence": "Port and starboard is the natural seaman's guess and is exactly what the manual rules out, so the reader must know the helm order convention."
+      "defence": "Needs the manual's exception for helm orders, as port and starboard is what a seaman would normally expect."
     },
     "USCGAB-HLM-009": {
       "revision": "30cd04ac07c9397901cc1b4639c63a1fa5a31172412e842842935029b49f1215",
@@ -895,9 +895,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Thinks the amount of rudder leads, as in 'full right rudder'",
-        "2": "Thinks the course to steer is given before the rudder",
-        "3": "Thinks the order begins with how fast to turn"
+        "1": "Thinks the amount comes first, as in ten degrees right",
+        "2": "Thinks the course to reach leads the order",
+        "3": "Mixes up rudder orders with engine orders"
       },
       "defence": ""
     },
@@ -908,9 +908,9 @@
       "pick": 3,
       "why": "S",
       "mistakes": {
-        "0": "Returns to the course held before the turn",
-        "2": "Continues to the course the turn was aimed at",
-        "3": "Assumes the ship overshoots and steadies past the new course"
+        "0": "Returns the ship to the heading from which she began the turn",
+        "2": "Carries on to the intended new course instead",
+        "3": "Allows for overswing and steadies past the new course"
       },
       "defence": ""
     },
@@ -921,11 +921,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Takes 'full' to mean the limit when it usually means 30 degrees",
-        "1": "Takes standard rudder for the largest normal angle",
-        "3": "Borrows 'flank' from the engine orders, where it is the top speed"
+        "0": "Takes full to mean all the rudder there is",
+        "1": "Takes standard to mean the greatest normal setting",
+        "3": "Carries the top engine speed word flank over to the rudder"
       },
-      "defence": "Full rudder sounds like the maximum, so the reader must know the manual's distinction between full and hard rudder."
+      "defence": "Needs the manual's difference between full and hard rudder; in plain English full also sounds like the maximum."
     },
     "USCGAB-HLM-012": {
       "revision": "554239823ec5f64ac73f64d83ee6e4192274fffa9746ef43713d0c400b077aa1",
@@ -936,9 +936,9 @@
       "mistakes": {
         "0": "Confuses it with 'Shift your rudder'",
         "1": "Confuses it with 'Steady'",
-        "2": "Confuses it with easing the rudder"
+        "2": "Confuses it with an order to ease the rudder"
       },
-      "defence": "Each wrong option is the meaning of another standard helm order, so the reader must know which meaning goes with 'Meet her'."
+      "defence": "Needs the meaning of this order among several that sound alike; two choices use opposite rudder, so the purpose must be known."
     },
     "USCGAB-HLM-013": {
       "revision": "b16ba74e05474498cadd1713e36ed6809a9bfa2933a04b043394a2aa35505d4d",
@@ -947,9 +947,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "1": "Reads it as a caution about the rate of turn",
-        "2": "Reads it as a caution about too much rudder",
-        "3": "Reads it as notice that the ordered course is near"
+        "1": "Takes it as a caution about the rate of turn",
+        "2": "Takes it as a caution about too much rudder",
+        "3": "Takes it as notice to get ready to meet the swing"
       },
       "defence": ""
     },
@@ -960,11 +960,11 @@
       "pick": 1,
       "why": "S",
       "mistakes": {
-        "0": "Thinks 'Meet her' brings the ship to rest on her heading, as 'Steady' does",
-        "2": "Thinks the opposite rudder turns the ship back",
-        "3": "Thinks the order keeps the turn going at the same rate"
+        "0": "Takes checking the swing to mean stopping it dead",
+        "2": "Thinks that opposite rudder is held until the ship swings back",
+        "3": "Thinks the order only keeps the turn from speeding up"
       },
-      "defence": "The reader must know the 'check but not stop' wording; the stops-it option is the obvious rival and is not marked as wrong by its form."
+      "defence": "Needs the 'check but not stop' part of the definition; stopping the swing on the heading is what the order 'Steady' achieves."
     },
     "USCGAB-HLM-015": {
       "revision": "c9af2a7c1271d1ae66187da4de0ad28b30b1e35e16fedf44a738726db5cdb470",
@@ -973,9 +973,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a faster ship needs more rudder to be turned",
-        "1": "Thinks draft alone decides the rudder needed",
-        "3": "Thinks speed makes no difference to rudder angle"
+        "0": "Thinks more speed has to be overcome with more rudder",
+        "1": "Thinks underwater depth alone sets the rudder's effect",
+        "3": "Thinks a given rudder angle always gives the same turn"
       },
       "defence": ""
     },
@@ -986,9 +986,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Thinks the reference mark stays put while the card swings",
-        "1": "Thinks the bowl holding the card stays steady, though it is fixed to the ship",
-        "2": "Thinks the compass stand is the steady part"
+        "0": "Thinks the reading mark is fixed while the card turns past it",
+        "1": "Thinks the gimbaled bowl keeps its direction as well as its level",
+        "2": "Thinks the stand bolted to the deck does not turn with the ship"
       },
       "defence": ""
     },
@@ -999,11 +999,11 @@
       "pick": 0,
       "why": "S",
       "mistakes": {
-        "1": "Thinks the test must show the shaft actually turning",
-        "2": "Thinks only the two extreme positions are tried",
+        "1": "Checks the engines' response in place of the pointer's",
+        "2": "Thinks the two end positions prove the whole range",
         "3": "Tests only the extremes and also looks at the shaft"
       },
-      "defence": "The options form a two-by-two grid of how far the handle is moved and what is checked, so both parts of the procedure must be known."
+      "defence": "Needs both parts of the manual's test, every sector and the answering pointer; the choices cross two of each."
     },
     "USCGAB-HLM-018": {
       "revision": "b3ead77c7612aa0e2a401dcf8a488cd6cbeb949b3b5ef1c7586c658501c18b01",
@@ -1012,9 +1012,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Gives the true bearing as the relative bearing",
-        "2": "Measures the 90 degrees counterclockwise",
-        "3": "Adds the heading and bearing, 300 + 030, and gets 330"
+        "0": "Gives the true bearing as if it were relative",
+        "2": "Subtracts the bearing from the heading and measures anticlockwise",
+        "3": "Adds the heading and the true bearing together"
       },
       "defence": ""
     },
@@ -1025,9 +1025,9 @@
       "pick": 0,
       "why": "S",
       "mistakes": {
-        "0": "Thinks the pointer keeps showing the bridge's last order",
-        "1": "Thinks the pointer is a request that the bridge must grant",
-        "3": "Thinks the telegraph falls to stop after a casualty"
+        "0": "Thinks that the pointer always repeats the bridge's order",
+        "1": "Thinks the engine room uses it to request permission",
+        "3": "Thinks that a casualty resets the telegraph to stop"
       },
       "defence": ""
     },
@@ -1038,11 +1038,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Knows 'rhumb line' as a course line and places it in the compass",
-        "1": "Remembers 'agonic line' from variation and takes it for a compass mark",
-        "2": "Thinks a line of position is the ship's own centerline mark"
+        "0": "Mixes it up with a constant course line on a chart",
+        "1": "Mixes it up with the line of zero variation",
+        "2": "Mixes it up with a bearing line plotted on a chart"
       },
-      "defence": "All four are real navigation terms ending in 'line', so the reader must know which one is the mark inside the compass."
+      "defence": "Needs the name of the mark; the others are real navigation lines that a beginner cannot rule out by sound."
     },
     "USCGAB-HLM-021": {
       "revision": "041caeba10772aa2d915c689931f0939d9401174599ef3b9e96822748a19d4a0",
@@ -1051,9 +1051,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Gives variation the behaviour of deviation",
-        "2": "Thinks the sign flips when the ship points the other way",
-        "3": "Thinks variation vanishes when the ship lies along the meridian"
+        "1": "Gives variation the behavior of deviation",
+        "2": "Thinks the error changes sign when the ship is turned end for end",
+        "3": "Thinks the error vanishes along the north-south line"
       },
       "defence": ""
     },
@@ -1064,9 +1064,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Mixes up variation and deviation",
-        "2": "Does not know declination is another word for variation",
-        "3": "Takes magnetic dip for a heading error"
+        "0": "Swaps the meanings of variation and deviation",
+        "2": "Does not see that declination is another name for variation",
+        "3": "Thinks the needle's vertical tilt depends on the ship's heading"
       },
       "defence": ""
     },
@@ -1077,11 +1077,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Mixes up variation with deviation, which is on the ship's card",
-        "1": "Thinks it is printed with the chart title and notes",
-        "3": "Thinks it is listed in a navigation publication"
+        "0": "Confuses variation with the deviation recorded for the ship",
+        "1": "Expects it among the general chart notes",
+        "3": "Expects local navigation data to be in the Light List"
       },
-      "defence": "The deviation card is the standing trap, so the reader must know that variation belongs to the place and is printed on the chart's compass rose."
+      "defence": "Needs to know what is printed in the compass rose; the title block holds other chart notes and a deviation card holds the other compass error."
     },
     "USCGAB-HLM-024": {
       "revision": "47b1665ce6cf3df06d88de8e0cfdf9a562c7b7b15c636191b3b23f4e659c3a41",
@@ -1090,11 +1090,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks broad on the bow is about a third of the way to the beam",
-        "1": "Thinks it is two thirds of the way to the beam",
-        "2": "Places it nearly on the beam"
+        "0": "Takes broad to mean only a little off the bow",
+        "1": "Takes broad to mean well round toward the beam",
+        "2": "Takes broad on the bow to mean almost abeam"
       },
-      "defence": "The reader must know that 'broad' means four points, halfway between ahead and abeam; the bearings offered are all on the starboard bow."
+      "defence": "Needs the fixed meaning of broad on the bow in Table 2-1; in ordinary speech the word could describe any of these angles."
     },
     "USCGAB-HLM-025": {
       "revision": "4209d1764ceb86cec9e0f3c2e1b8cad55b2cea48440dc0fcbacfc273dcfef356",
@@ -1103,9 +1103,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Gives two points, a fine angle on the bow",
-        "2": "Places broad on the bow six points round, abaft the true position",
-        "3": "Gives eight points, which is the beam"
+        "1": "Places broad on the bow only two points off",
+        "2": "Counts to two points forward of the beam",
+        "3": "Confuses broad on the bow with on the beam"
       },
       "defence": ""
     },
@@ -1117,8 +1117,8 @@
       "why": "G",
       "mistakes": {
         "0": "Subtracts the relative bearing from the heading",
-        "2": "Gives the relative bearing as the true bearing",
-        "3": "Gives the ship's heading as the bearing"
+        "2": "Treats the relative bearing as already true",
+        "3": "Gives the ship's heading as the bearing of the light"
       },
       "defence": ""
     },
@@ -1129,11 +1129,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Subtracts the 5 degrees twice",
-        "1": "Leaves the variation out",
-        "3": "Adds the easterly variation"
+        "0": "Subtracts the easterly variation twice",
+        "1": "Leaves the variation out altogether",
+        "3": "Adds the easterly variation as if it were westerly"
       },
-      "defence": "The options are symmetric about 200, so the reader must know that easterly error is subtracted when going from true to magnetic."
+      "defence": "Needs the sign rule for easterly error when leaving true; the choices lie on both sides of 200, so the direction must be known."
     },
     "USCGAB-HLM-028": {
       "revision": "6fe2d1de11f1ada45a9f2ac94fc0f503287d779ea22de7051fcc2a45845c9ba3",
@@ -1142,9 +1142,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Adds heading and beam to get the true bearing 000",
-        "1": "Gives the bearing of dead astern",
-        "2": "Repeats the ship's true heading"
+        "0": "Works out the true bearing of the buoy instead",
+        "1": "Takes the beam for dead astern",
+        "2": "Uses the ship's true heading, or the port beam, as the bearing"
       },
       "defence": ""
     },
@@ -1155,9 +1155,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Mixes up faking down and flemishing",
+        "1": "Swaps the names for flemishing and faking down",
         "2": "Thinks any circular lay is coiling down",
-        "3": "Takes seizing, a lashing, for a way of laying a line down"
+        "3": "Does not know that seizing means binding parts together"
       },
       "defence": ""
     },
@@ -1168,9 +1168,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a small step of 30 degrees off the line is enough to clear the snap-back",
-        "2": "Picks 45 degrees as a familiar safe-angle figure from other rigging rules",
-        "3": "Believes standing directly behind the pull, 180 degrees, is out of the danger zone"
+        "0": "Thinks standing just off the line of pull is enough to miss the snap-back",
+        "2": "Takes halfway between in line and square off as the safe compromise",
+        "3": "Thinks standing directly behind the pull keeps the handler clear of it"
       },
       "defence": ""
     },
@@ -1181,22 +1181,22 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Uses the square knot, which joins lines of the same size",
-        "1": "Picks a hitch, which is for making fast to an object",
-        "3": "Picks the loop knot because it is so widely used"
+        "0": "Uses the best known joining knot whatever the sizes",
+        "1": "Uses a hitch meant for a ring or spar",
+        "3": "Thinks the all-purpose bowline is the special choice here"
       },
-      "defence": "The four are the most common knots a seaman learns, so the reader must know which one is meant for lines of unequal size."
+      "defence": "Needs the special use of the becket bend; the square knot also joins two lines and is the familiar guess."
     },
     "USCGAB-MAR-004": {
-      "revision": "e28d4a73361cc59f3cbe0097e352730f57002dbbf6e3029eff43cf34ce2d4fd0",
+      "revision": "8aaeae3e4fdc6d23a2fc89ac7e7f35b5223076cbcae110c3ce54c390b64aa7eb",
       "novice": "knowledge",
-      "rule": "Must know a seizing secures the end, with a half hitch being an equally natural guess.",
+      "rule": "One has to know that a half hitch in the end secures a clove hitch that might work loose; a round turn or whipping also sound like ways to secure an end.",
       "pick": 1,
-      "why": "K",
+      "why": "S",
       "mistakes": {
-        "0": "Thinks a second, separate knot is tied in the end",
-        "1": "Thinks the end is lashed down with small stuff",
-        "2": "Confuses it with a round turn and two half hitches"
+        "0": "Thinks a joining knot should be used to lock the end",
+        "1": "Confuses stopping a hitch slipping with stopping an end fraying",
+        "2": "Thinks an extra turn round the spar is what secures it"
       },
       "defence": ""
     },
@@ -1207,11 +1207,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Reads the designation backwards, taking the first number as wires and the second as strands",
-        "2": "Takes the second number for the rope diameter in millimeters",
-        "3": "Both reverses the order and reads a number as a diameter"
+        "1": "Reads the two numbers in reverse order, wires first and strands second",
+        "2": "Takes the second number as the diameter of the rope in millimeters",
+        "3": "Reverses the numbers and also takes one of them as the diameter"
       },
-      "defence": "The designation convention has to be known: the mirror-image option with 19 strands of 6 wires is equally well formed, and nothing in the stem says which number counts strands."
+      "defence": "Needs the order of the wire rope designation, strands first and then wires in each strand"
     },
     "USCGAB-MAR-006": {
       "revision": "1fc7e75ead3799da574ea409de0de914f773b2293248823f6498fff79bdbb97d",
@@ -1220,11 +1220,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Uses the loose everyday word for stray strands sticking out of a rope",
-        "2": "Reasons from barbed wire that sharp broken wires are barbs",
-        "3": "Guesses a plausible sounding name from the way the wire ends stick out like spurs"
+        "0": "Picks a descriptive word for thin projecting wires instead of the taught term",
+        "2": "Recalls that the wire snags like a hook and picks the barb of the hook",
+        "3": "Takes the word for any sharp projection as the name for broken wires"
       },
-      "defence": "This is a vocabulary item: all four options are short names for something sharp that sticks out, and only knowing the seaman's term picks fishhooks."
+      "defence": "Needs the manual term itself, since every option describes something sharp that sticks out"
     },
     "USCGAB-MAR-007": {
       "revision": "82091779513069c14d78abdabf26392f4684af1b5692a6db84afb4018605c306",
@@ -1233,11 +1233,11 @@
       "pick": 2,
       "why": "S",
       "mistakes": {
-        "0": "Mixes up short and long splice and thinks the short splice is the one that passes through a block",
-        "1": "Thinks a splice is the way to join lines of unequal size, as a bend would be",
-        "3": "Treats the short splice as a quick temporary join to be undone soon, like a bend"
+        "0": "Confuses the short splice with the long splice, which keeps the diameter down for a sheave",
+        "1": "Takes a splice for a bend such as the double becket bend, which joins unequal lines",
+        "3": "Treats a splice as a temporary join like a square knot or a bend"
       },
-      "defence": "The reader must know that a short splice thickens the line; the option about running through a block reads just as plausibly and is the long splice case, so the wording does not point to C."
+      "defence": "Needs to know that a short splice thickens the line while a long splice does not"
     },
     "USCGAB-MAR-008": {
       "revision": "b757d75988601e39910fab50e5151dbc482ce0e732ccb9f483844092dc8fa8ca",
@@ -1246,9 +1246,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Describes flemishing",
-        "1": "Describes coiling down",
-        "2": "Describes securing a line on bitts"
+        "0": "Confuses faking down with flemishing",
+        "1": "Confuses faking down with coiling down",
+        "2": "Confuses laying out a line with making it fast to bitts"
       },
       "defence": ""
     },
@@ -1259,9 +1259,9 @@
       "pick": 1,
       "why": "S",
       "mistakes": {
-        "1": "Reverses the rule, thinking surging is the gentle way to ease a line off a turning drum",
-        "2": "Confuses paying out with casting off, so thinks the turns are simply thrown off",
-        "3": "Assumes a stopped capstan and hand control is safer than running it under power"
+        "1": "Swaps the rule round, thinking slack turns slipping on the drum are the controlled way to ease",
+        "2": "Thinks freeing the drum completely is the quick way to let line run out",
+        "3": "Thinks a stopped drum with hand tending gives the finest control"
       },
       "defence": ""
     },
@@ -1272,9 +1272,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Applies the natural fiber method of drawing the inside end up through the eye to synthetic line",
-        "2": "Thinks a new coil is just cut loose and shaken out on deck",
-        "3": "Thinks the outer end is lifted off the top of the coil, which puts turns in the line"
+        "0": "Applies the method for a natural fiber coil to synthetic line",
+        "2": "Thinks cutting the lashings frees the coil, which would leave it in kinks",
+        "3": "Thinks taking turns off a stationary coil is the same as unreeling it"
       },
       "defence": ""
     },
@@ -1285,9 +1285,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Misses the word unlike and attributes the eye method to synthetic line",
-        "1": "Thinks wire rope is drawn from the middle of its coil instead of unreeled",
-        "3": "Guesses the composite spring-lay rope because it is the least familiar choice"
+        "0": "Misses the contrast and gives synthetic line the natural fiber method",
+        "1": "Thinks wire is drawn from the center of its coil, though it must be unreeled",
+        "3": "Thinks a rope that is part fiber follows the fiber line method"
       },
       "defence": ""
     },
@@ -1298,11 +1298,11 @@
       "pick": 3,
       "why": "S",
       "mistakes": {
-        "0": "Knows braid is spliced differently from laid line and concludes it cannot be spliced",
-        "1": "Thinks the smooth braid surface slips on a capstan",
-        "2": "Extends the manual's warning that some knots slip in synthetic line to braid and hitches"
+        "0": "Thinks a braid cannot be spliced because it has no lay to unlay",
+        "1": "Thinks a smooth braid slips so much that it cannot be worked on a drum",
+        "2": "Thinks the smooth cover of a braid makes hitches fall out"
       },
-      "defence": "Each option is a believable weakness of braided rope; the reader needs the manual's point that a braid can hide its inner yarns to choose D over the splicing or hitch options."
+      "defence": "Needs to know that the cover of some braids hides the inner yarns, as the others are also plausible faults"
     },
     "USCGAB-MAR-013": {
       "revision": "90d8bb36ba53c635fb4c7f58f88d987d30f00b8af6685718cbc45de2fd9d3a08",
@@ -1311,9 +1311,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Gets kinking right but adds fusing, a hazard of synthetic fibre generally",
-        "2": "Gets the dirt point right but believes braid does not stretch",
-        "3": "Thinks braid cures the two best known synthetic line problems, stretch and heat fusing"
+        "1": "Knows braid does not kink but credits it with the no-fuse property given for aramid line",
+        "2": "Knows braid stays closed to dirt but thinks a braid also does not stretch",
+        "3": "Confuses braided line in general with low-stretch aramid line that does not fuse"
       },
       "defence": ""
     },
@@ -1324,9 +1324,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Picks a bend, which joins two lines",
-        "2": "Picks the carrick bend because mooring lines are hawsers",
-        "3": "Picks a hitch, which needs an object to hold its shape"
+        "0": "Thinks a line joining bend also forms the eye",
+        "2": "Links mooring lines and hawsers with the carrick bend",
+        "3": "Thinks a hitch over the bollard takes the place of an eye"
       },
       "defence": ""
     },
@@ -1337,9 +1337,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Picks a bend for joining hawsers",
-        "1": "Picks the becket bend because the word 'bending' is in the stem",
-        "3": "Picks the bowline as the usual all-round knot"
+        "0": "Picks a bend that joins two hawsers",
+        "1": "Picks a bend that joins lines of different sizes",
+        "3": "Thinks the general purpose loop knot is best on a spar"
       },
       "defence": ""
     },
@@ -1350,37 +1350,37 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Picks the carrick bend because a hawser is involved",
-        "1": "Uses the square knot for any join",
-        "2": "Thinks the messenger is hitched round the hawser"
+        "0": "Sees the word hawser and picks the hawser joining bend",
+        "1": "Uses the ordinary joining knot for unequal lines",
+        "2": "Hitches the messenger round the hawser as if it were a spar"
       },
       "defence": ""
     },
     "USCGAB-MAR-017": {
-      "revision": "c1d6b2cbd8da3c394b149149665355139fa896792d6a3307fd2413ad49b29220",
+      "revision": "03c96cf2e6942990e93f525efdf5c642d043cf3128d0a7398b745695b573a9cb",
       "novice": "knowledge",
-      "rule": "Must know a carrick bend is used to join two hawsers.",
-      "pick": 0,
+      "rule": "One has to know that the carrick bend is the knot made of two crossing overhand loops used for hawsers; square knot and becket bend are equally credible joining knots.",
+      "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Thinks a heavy-duty bend is meant for wire",
-        "2": "Takes a bend for a hitch to a spar",
-        "3": "Thinks it makes a hawser fast to a fitting"
+        "1": "Knows it joins lines but picks the unequal size bend",
+        "2": "Thinks two crossed overhand turns make a square knot",
+        "3": "Mixes the crossed turns of a clove hitch up with crossed loops"
       },
-      "defence": "The reader must know that a bend joins two lines and that this one is for hawsers; the wire rope option is a credible heavy-duty rival."
+      "defence": ""
     },
     "USCGAB-MAR-018": {
-      "revision": "af4a4b59c54d623c01beb0a45a11111ad270eb42e66a4ae05a96cbe94a3fde78",
+      "revision": "5bc0a8fc8242d6109aef12f0646438505b2b1e7d3ebf19b58a9672cfe5ec841b",
       "novice": "knowledge",
-      "rule": "Must know which fittings a drawn-up carrick bend can pass around.",
-      "pick": 1,
-      "why": "K",
+      "rule": "One has to know that the carrick bend is the hawser bend that can be passed around a barrel or winch. A sheave, hook or chock are all common things line runs over or through, so the stem does not single one out without knowing the knot's use in heaving in.",
+      "pick": 2,
+      "why": "G",
       "mistakes": {
-        "0": "Thinks of the fittings a mooring line is belayed on",
-        "2": "Thinks of the fittings a line leads through",
-        "3": "Thinks of running the join through tackle"
+        "0": "Thinks of attaching the knot to lifting gear",
+        "2": "Thinks of mooring lines being led through chocks",
+        "3": "Thinks the knot will render through a sheave"
       },
-      "defence": "All four are pairs of real deck fittings that lines pass over or through; only knowledge of the bend's flat form around a winch barrel picks the key."
+      "defence": ""
     },
     "USCGAB-MAR-019": {
       "revision": "4265198b97cf1b58816f0201549342c7c7b3243af0f4db3956d1f78f872288ee",
@@ -1389,11 +1389,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Picks the everyday square knot, which the manual says is not adequate",
-        "1": "Does not know the granny is a faulty knot that never holds",
-        "3": "Thinks a knot that draws tight on itself grips slippery line"
+        "0": "Trusts the knot that holds well in manila line",
+        "1": "Confuses the granny with a sound square knot",
+        "3": "Thinks a knot that tightens under load must be secure"
       },
-      "defence": "The square knot is the common choice and is the very knot the manual warns against, so the reader must know the synthetic line caution."
+      "defence": "Needs the synthetic line warning; the square knot is well known and is good in manila, so general knot knowledge can mislead."
     },
     "USCGAB-MAR-020": {
       "revision": "97269b80c7403c45542a17e0b5af81cfb01984d14760494df106f5d11eda5756",
@@ -1402,9 +1402,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Reverses the manual, which names the bowline as secure",
-        "1": "Thinks a hawser bend slips in synthetic line",
-        "2": "Thinks a simple stopper knot is the one warned against"
+        "0": "Reverses the manual's advice about the bowline",
+        "1": "Assumes a hawser bend must slip in synthetic line",
+        "2": "Assumes a simple stopper knot is the one that slips"
       },
       "defence": ""
     },
@@ -1415,9 +1415,9 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "1": "Recalls that the long splice is for joining lines and misses that it is chosen when diameter must not grow",
-        "2": "Picks the best known splice without noting an eye splice forms a loop rather than joining two lines",
-        "3": "Confuses the back splice, which finishes a rope end, with a splice that joins lines"
+        "1": "Remembers that the long splice joins lines but forgets it is chosen when thickness matters",
+        "2": "Thinks the eye splice joins two lines, when it forms a loop in one line",
+        "3": "Thinks the back splice joins lines, when it only finishes the end of one"
       },
       "defence": ""
     },
@@ -1428,11 +1428,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Associates fid and mallet with all fancy rope work, though they are for splicing and serving",
-        "2": "Thinks the marlinespike opens the strands for the whipping twine",
-        "3": "Confuses whipping a rope end with serving a wire, which uses a serving board"
+        "0": "Thinks of the tools that open strands of large line for splicing",
+        "2": "Picks the tool that opens strands of wire rope or line, not one that sews",
+        "3": "Confuses whipping a line end with serving, which wraps a length of line"
       },
-      "defence": "The reader must know that a permanent whipping is sewn through the strands; every option is a real marlinespike seamanship tool, so the answer is not signalled."
+      "defence": "Needs to know that a permanent whipping is sewn through the strands"
     },
     "USCGAB-MAR-023": {
       "revision": "d1b92036ecfbf0acf9bb8e06d140fa2c1db35d6308379b886d217031ad4214ca",
@@ -1441,11 +1441,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks more wires make the rope better in every way, including wear",
-        "1": "Reverses both properties, treating the 37-wire strand as stiffer and weaker to wear",
-        "3": "Believes more wires means a stiffer, tougher rope because there is more steel in each strand"
+        "0": "Thinks more wires improve both flexibility and wear, missing that thin wires break easily",
+        "1": "Thinks more wires make a stiffer rope, while remembering that they wear quickly",
+        "3": "Treats the rope with more wires as the stiff, hard-wearing one, which describes 6 by 19"
       },
-      "defence": "The reader must know that at equal diameter more wires means smaller wires, and that small wires bend easily but wear through; all four pairings are offered so the answer cannot be picked by form."
+      "defence": "Needs to know how wire size at one diameter trades flexibility against abrasion"
     },
     "USCGAB-MAR-024": {
       "revision": "0c9f309239aa5d2919d50ce05af77b01f6e1ae859c837b5bc27c14ca8fdd6166",
@@ -1454,9 +1454,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Gets the count right but thinks thinner wires wear better",
-        "1": "Assumes more steel of every kind, more and larger wires, must resist wear best",
-        "2": "Confuses flexibility with durability and picks the flexible makeup of many small wires"
+        "0": "Remembers that fewer wires is right but thinks small wires present less surface to wear",
+        "1": "Remembers that larger wires resist wear but adds more of them, as if metal alone counted",
+        "2": "Thinks many small wires share the rubbing, though the manual says they break easily"
       },
       "defence": ""
     },
@@ -1467,9 +1467,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Does not know reef knot is another name for the square knot",
-        "2": "Thinks a badly tied square knot slips, so it is a slip knot",
-        "3": "Thinks the faulty knot turns into a becket bend"
+        "1": "Does not know the reef knot is the correct square knot",
+        "2": "Thinks a badly tied square knot turns into a slip knot",
+        "3": "Thinks parts that lie unequally make a becket bend"
       },
       "defence": ""
     },
@@ -1480,9 +1480,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a stiff wire of few large wires suits mooring lines that are handled around bitts",
-        "2": "Associates heavy stiff wire with towing and picks hawsers",
-        "3": "Assumes any wire rope is meant for hoisting, missing that 6 X 7 is too stiff for it"
+        "0": "Thinks a stiff rope with few wires suits lines that are handled and bent round bitts",
+        "2": "Confuses it with 6 by 37, which the manual lists for towing hawsers",
+        "3": "Assumes any wire rope can hoist, though the manual rules out 6 by 7 for this"
       },
       "defence": ""
     },
@@ -1493,9 +1493,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Assumes plain bright steel wire is the default issue",
-        "1": "Thinks standing rigging exposed to weather would be specified in stainless steel",
-        "3": "Carries over plastic-coated lifeline wire seen on small craft"
+        "0": "Transfers the ungalvanized steel used for 6 by 37 hoisting rope to 6 by 7",
+        "1": "Assumes corrosion resistance at sea must come from stainless steel",
+        "3": "Thinks of coated lifeline wire seen on small craft"
       },
       "defence": ""
     },
@@ -1506,11 +1506,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Gives left regular lay, reversing both parts",
-        "1": "Gives right lang lay",
-        "2": "Gives left lang lay"
+        "0": "Describes left regular lay, taking right as the direction of the wires",
+        "1": "Describes right lang lay, where wires and strands go the same way",
+        "2": "Describes left lang lay"
       },
-      "defence": "All four combinations are offered, so the reader must know that the name follows the strands and that regular lay means opposite twists."
+      "defence": "Needs to know that right names the strands and regular means the wires go the other way"
     },
     "USCGAB-DCK-001": {
       "revision": "73ffd4087c292333a7a46d1133830a6a5c93cbb357630663cb2076c669c68bb9",
@@ -1519,11 +1519,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Rounds the shot to a tidy 10 fathoms",
-        "2": "Confuses the shot with a longer round figure of 20 fathoms",
-        "3": "Takes the 30-fathom mark, two shots, for the length of one shot"
+        "1": "Rounds the length to an even ten fathoms",
+        "2": "Mixes the 90 feet of a shot with a rounder count of fathoms",
+        "3": "Takes the 30-fathom marking, which is the second mark, as the length of one shot"
       },
-      "defence": "A bare recall of the figure 15 is required; the four lengths are evenly spread round numbers and none stands out."
+      "defence": "Needs the memorized length of a shot, because all four lengths look reasonable"
     },
     "USCGAB-DCK-002": {
       "revision": "efe9a3f4fa70861653368199f08acc2f1dd2161887bcd7de357e872f39f2d855",
@@ -1532,9 +1532,9 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Starts the red, white, blue sequence one shot late and puts red at 45 fathoms",
-        "2": "Shifts the sequence by one and gives the 30-fathom color",
-        "3": "Confuses the detachable link color with the yellow warning shot"
+        "0": "Mixes it with the 15-fathom or 60-fathom link, both of which are red",
+        "2": "Stops one mark short, at the 30-fathom link",
+        "3": "Confuses the link color with the yellow of the next-to-last shot"
       },
       "defence": ""
     },
@@ -1545,22 +1545,22 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Thinks broken-out flukes already mean the anchor is clear of the bottom",
-        "1": "Places the report one stage too early, before the flukes break out",
-        "3": "Skips to the final report made when the anchor is in the hawsepipe"
+        "0": "Thinks the anchor is aweigh as soon as the flukes let go",
+        "1": "Gives the earlier report, made before the anchor breaks out",
+        "3": "Gives the final report, made with the shank in the hawsepipe"
       },
       "defence": ""
     },
     "USCGAB-DCK-004": {
-      "revision": "ce0d48d5f4f4e8e5768ef0f61e2a0c2372f5b87acaf1ab9933f6313472c52a21",
+      "revision": "eac1503703d62a344b32a6306d5d9b332a6890f45237ed4f9606ff00d7591798",
       "novice": "knowledge",
-      "rule": "Must know chain direction is reported by clock positions.",
-      "pick": 0,
-      "why": "G",
+      "rule": "Must know the manual's convention for reporting how the chain tends (clock, compass points, points on the bow or degrees are all plausible nautical direction systems).",
+      "pick": 1,
+      "why": "K",
       "mistakes": {
-        "0": "Thinks directions at sea are always given by compass points",
-        "1": "Uses the lookout's relative bearing in degrees",
-        "2": "Uses the older points-on-the-bow system for the chain"
+        "0": "Thinks the forecastle gives the chain a compass direction, as a wind or course direction would be named",
+        "1": "Carries over the lookout's way of reporting an object, in degrees relative to the ship's head",
+        "2": "Remembers the older lookout terms such as 'two points on the starboard bow' and applies them to the chain"
       },
       "defence": ""
     },
@@ -1571,9 +1571,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Gives the meaning of hold, thinking check means stop the line dead",
-        "2": "Gives the meaning of ease",
-        "3": "Gives the meaning of single up"
+        "1": "Gives the meaning of hold, where the line may not slip at all",
+        "2": "Gives the meaning of ease, which slackens the line",
+        "3": "Gives the meaning of single up, an order before getting underway"
       },
       "defence": ""
     },
@@ -1584,9 +1584,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Takes double literally as two parts",
-        "2": "Counts two bights and gets four parts",
-        "3": "Triples the doubled figure by guesswork"
+        "0": "Takes the word doubling literally and counts two parts",
+        "2": "Doubles a pair of parts instead of adding a two-part bight to one",
+        "3": "Counts the three parts at both ends of the line"
       },
       "defence": ""
     },
@@ -1597,9 +1597,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Thinks of a light fishing-type sinker",
-        "1": "Thinks a sounding weight needs to be heavier to reach bottom under way",
-        "3": "Confuses it with the heavy deep-sea lead"
+        "0": "Thinks of a light weight that is easy to throw, as on a heaving line",
+        "1": "Thinks a heavier weight is needed to reach bottom under way",
+        "3": "Confuses the hand lead with the much heavier deep-sea lead"
       },
       "defence": ""
     },
@@ -1610,9 +1610,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Swaps the two warning shots and puts yellow on the last one, which is red",
-        "1": "Thinks the first shot out is marked so the crew sees the anchor is near",
-        "2": "Guesses a halfway warning color on the middle shot"
+        "0": "Swaps the two warning colors and gives yellow to the shot that is red",
+        "1": "Thinks the yellow marks the start of the chain at the anchor end",
+        "2": "Thinks yellow marks the halfway point of the chain"
       },
       "defence": ""
     },
@@ -1623,9 +1623,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Gives the 15-fathom marking of one link",
-        "2": "Gives the 45-fathom marking of three links",
-        "3": "Gives the 60-fathom marking of four links"
+        "1": "Gives the count for the 15-fathom mark",
+        "2": "Gives the count for the 45-fathom mark",
+        "3": "Gives the count for the 60-fathom mark"
       },
       "defence": ""
     },
@@ -1636,9 +1636,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks the link that joins shots also joins the anchor",
-        "2": "Knows a swivel sits next to the anchor and takes it for the connection",
-        "3": "Confuses a stopper that holds the chain on deck with the anchor connection"
+        "0": "Confuses joining shot to shot with joining chain to anchor",
+        "2": "Thinks the swivel near the anchor is the piece that makes the attachment",
+        "3": "Thinks the stopper that holds the anchor taut is what attaches it"
       },
       "defence": ""
     },
@@ -1649,9 +1649,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Reverses the two stoppers, thinking the one the ship rides to is outboard",
+        "0": "Swaps the two stoppers, putting the riding stopper outboard",
         "1": "Thinks the windlass brake sits right at the hawsepipe",
-        "3": "Places the bitter end fitting at the wrong end of the chain run"
+        "3": "Follows the chain the wrong way, to its inboard end"
       },
       "defence": ""
     },
@@ -1662,11 +1662,11 @@
       "pick": 3,
       "why": "S",
       "mistakes": {
-        "0": "Thinks the stoppers take the load first and the brake only backs them up afterwards",
-        "1": "Thinks the brake is slacked once the stoppers hold",
-        "2": "Thinks the brake is eased so the chain settles onto the stoppers"
+        "0": "Has both steps right but in reverse order",
+        "1": "Thinks the stoppers go on first so the brake can be released to them",
+        "2": "Thinks the brake must be slack so the chain settles on the stoppers"
       },
-      "defence": "The order of the two steps is the whole question and both orders are offered with both brake actions, so the sequence must be known."
+      "defence": "Needs the taught sequence, since either order and either brake state is plausible"
     },
     "USCGAB-DCK-013": {
       "revision": "2bdb683aa1f7d0514591ad35fb275ad35b8eaad60c43be137d8fbdc2c8ff2216",
@@ -1675,8 +1675,8 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Thinks the end is made fast at the bottom of the locker under the pile of chain",
-        "2": "Places the securing point at the chain pipe where the chain enters",
+        "1": "Knows it is in the chain locker but puts it on the bottom, under the chain",
+        "2": "Thinks the end is fixed where the chain enters the locker",
         "3": "Thinks the end is secured on deck by the windlass"
       },
       "defence": ""
@@ -1688,9 +1688,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Borrows tending, the word used for the direction of the chain",
-        "2": "Thinks of a ship riding to her anchor and applies it to the buoy",
-        "3": "Uses the general ready-and-waiting phrase standing by"
+        "0": "Confuses it with the word for the direction the chain leads",
+        "2": "Uses the word for a ship lying to her anchor",
+        "3": "Takes a common order to line handlers as the state of the buoy"
       },
       "defence": ""
     },
@@ -1701,9 +1701,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Uses the right idea of a little extra but in feet instead of fathoms",
-        "1": "Thinks in chain units and allows half a shot",
-        "3": "Thinks a generous full shot of extra line is the allowance"
+        "0": "Remembers a small extra allowance but takes it in feet",
+        "1": "Measures the buoy line allowance in units of chain",
+        "3": "Thinks the buoy line needs scope like the anchor chain"
       },
       "defence": ""
     },
@@ -1714,9 +1714,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Confuses short stay with up and down, when the flukes have already broken out",
-        "1": "Thinks short stay means the anchor is already off the bottom",
-        "2": "Thinks the order brings the anchor all the way home"
+        "0": "Goes one stage too far, to the point where the flukes have broken out",
+        "1": "Takes short stay to mean the anchor has left the bottom",
+        "2": "Takes short stay to mean the chain is fully in and the anchor stowed"
       },
       "defence": ""
     },
@@ -1727,11 +1727,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Confuses aweigh with housed",
-        "2": "Links the word to the moment the anchor meets the bottom when let go",
-        "3": "Thinks aweigh is reported while the chain is still at short stay"
+        "1": "Confuses aweigh with housed, the report for the shank in the hawsepipe",
+        "2": "Thinks of the anchor going down instead of being weighed",
+        "3": "Takes the stage just before breaking out as aweigh"
       },
-      "defence": "Four distinct stages of anchor work are offered and the reader must know which one the term names; none is implausible on its face."
+      "defence": "Needs the exact meaning of aweigh against the other reports made while weighing"
     },
     "USCGAB-DCK-018": {
       "revision": "c1a3c07fb1ddb4335952eae6041ed575c7d8dbb3bd7b2cf396a9940eaf32bc8f",
@@ -1740,11 +1740,11 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Thinks the heavy crown end is drawn into the pipe",
-        "2": "Misses that the flukes lie against the ship's side outside the pipe",
-        "3": "Thinks housed is reported as soon as the shackle enters the pipe"
+        "0": "Thinks the crown, the lowest part, is drawn into the pipe",
+        "2": "Thinks the flukes go inside, though they rest against the ship side",
+        "3": "Thinks it is housed as soon as the fitting above the anchor enters the pipe"
       },
-      "defence": "The reader needs to know the parts of an anchor and which one enters the pipe; crown, shank and flukes are all real parts."
+      "defence": "Needs to know which part of a stockless anchor stows inside the hawsepipe"
     },
     "USCGAB-DCK-019": {
       "revision": "f5e87f07c187aa9dc43e4d6c8f40f000f63113f7d674b1d07c20d361d203c264",
@@ -1753,9 +1753,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Thinks springs hold the ship in, when they check fore-and-aft movement",
-        "1": "Names a line by where it leaves the ship, not by its lead",
-        "3": "Names the stern line for the same reason, by position instead of lead"
+        "0": "Confuses springs, which check movement along the pier, with breasts",
+        "1": "Thinks the forward line holds the ship in rather than checking fore-and-aft motion",
+        "3": "Thinks the after line holds the ship in rather than checking fore-and-aft motion"
       },
       "defence": ""
     },
@@ -1766,11 +1766,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Confuses it with doubling up a line",
-        "1": "Recalls marrying, the term for laying two lines together",
-        "2": "Recalls frapping, binding lines together"
+        "0": "Confuses it with doubling up a mooring line",
+        "1": "Uses the word for bringing two lines or falls together",
+        "2": "Uses the word for binding lines together with turns"
       },
-      "defence": "Doubling, marrying and frapping are genuine line-handling terms, so only knowing the term for this move gives the answer."
+      "defence": "Needs the term itself, as the other verbs are also real words of line handling"
     },
     "USCGAB-DCK-021": {
       "revision": "de902caaa4e3181944ccf63e6d46bff86e6ff1e79d0e9721618cdca18daf6c7c",
@@ -1779,9 +1779,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "1": "Thinks the bight stays and the standing part comes in",
-        "2": "Thinks single up leaves only a bow and a stern line",
-        "3": "Takes single literally as one line for the whole ship"
+        "1": "Thinks the bight added when doubling up is what stays",
+        "2": "Thinks single up means casting off everything except one line at each end",
+        "3": "Thinks single up leaves one single line for the entire ship"
       },
       "defence": ""
     },
@@ -1792,9 +1792,9 @@
       "pick": 2,
       "why": "S",
       "mistakes": {
-        "0": "Thinks ease means slack the line right off",
-        "2": "Gives the meaning of check",
-        "3": "Guesses a fixed fraction of the tension"
+        "0": "Takes ease to mean slack the line completely",
+        "2": "Gives the meaning of check, which only stops the line parting",
+        "3": "Thinks easing means halving the strain"
       },
       "defence": ""
     },
@@ -1805,11 +1805,11 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Uses 10 fathoms for a shot and gets 40",
-        "1": "Uses 20 fathoms for a shot and gets 80",
-        "3": "Uses 30 fathoms for a shot, or multiplies 4 by 30, and gets 120"
+        "0": "Uses 10 fathoms for each shot",
+        "1": "Uses 20 fathoms for each shot",
+        "3": "Uses 30 fathoms for each shot, the depth of the second marking"
       },
-      "defence": "The learner must recall 15 fathoms per shot before multiplying; each wrong option is four times another plausible shot length."
+      "defence": "Needs the 15-fathom length of a shot before the multiplication can be done"
     },
     "USCGAB-DCK-024": {
       "revision": "551b8fb9ad2eb5094cb6600877e922fadd003f9ce002b13235fbbaaf6f2c0bd8",
@@ -1818,11 +1818,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks the 30-fathom link is red, when it is white",
-        "1": "Swaps the warning shots and makes the next-to-last shot red",
-        "2": "Thinks the 45-fathom link shares the yellow of the next-to-last shot"
+        "0": "Knows the last shot is red but thinks the red link is at 30 fathoms",
+        "1": "Knows the first link is red but swaps red and yellow on the last two shots",
+        "2": "Misplaces both colors, matching the blue link with the yellow shot"
       },
-      "defence": "Two separate facts must be combined, the link color sequence and the colors of the last two shots; the options differ only in which mark and which shot are paired."
+      "defence": "Needs both the link color sequence and the colors of the last two shots"
     },
     "USCGAB-DCK-025": {
       "revision": "456fbf6313264b37294a4e461410e15c06a7a61a601ebb8ed927f37a816c9003",
@@ -1831,9 +1831,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Confuses the fitting a line passes through with the one it is made fast to",
-        "2": "Thinks of a cleat, where a line is belayed",
-        "3": "Thinks of a pad eye because a line can be led through an eye"
+        "1": "Confuses the fitting that leads the line with the one that holds it",
+        "2": "Thinks of the horned fitting on which lines are belayed",
+        "3": "Thinks any deck fitting with an opening is a lead for mooring lines"
       },
       "defence": ""
     },
@@ -1844,9 +1844,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Picks the other belaying fitting, which has horns and not cylinders",
-        "2": "Sees vertical cylinder and thinks of the capstan barrel",
-        "3": "Confuses leading a line with securing it"
+        "0": "Remembers that cleats hold lines but not that they have horns, not cylinders",
+        "2": "Thinks of the vertical drum that heaves lines in",
+        "3": "Thinks of a roller lead, which guides a line but does not hold it"
       },
       "defence": ""
     },
@@ -1857,9 +1857,9 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Sees the word holding in the stem and picks hold, which allows no rendering",
-        "1": "Thinks letting line render means the order to ease",
-        "3": "Thinks the order only stops the capstan"
+        "0": "Follows the word holding in the stem and misses that hold allows no slipping",
+        "1": "Thinks any order that lets line out under strain is ease",
+        "3": "Thinks stopping the heaving is what protects a strained line"
       },
       "defence": ""
     },
@@ -1870,9 +1870,9 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Confuses the topping lift that holds the boom up with what swings it",
-        "1": "Carries over stays, which brace a mast fore and aft",
-        "2": "Carries over shrouds from mast rigging"
+        "0": "Confuses the topping lift, which controls height, with the guys",
+        "1": "Thinks of the fore-and-aft standing rigging of a mast",
+        "2": "Thinks of the athwartships standing rigging of a mast"
       },
       "defence": ""
     },
@@ -1883,9 +1883,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Guesses a shorter round figure close to the liferaft rules",
-        "2": "Gives the heaving line length",
-        "3": "Gives the towline length"
+        "1": "Gives the hawser length of a rescue boat sea anchor",
+        "2": "Gives the length of the heaving line",
+        "3": "Gives the length of the towline"
       },
       "defence": ""
     },
@@ -1896,9 +1896,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Thinks of a single dose period",
-        "2": "Assumes one day's supply",
-        "3": "Confuses it with a three-day ration idea"
+        "0": "Thinks the kit holds a single dose period",
+        "2": "Assumes a one-day supply",
+        "3": "Assumes a three-day supply like other emergency stores"
       },
       "defence": ""
     },
@@ -1909,9 +1909,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Gets exterior right but ties the knife to the sea anchor line",
-        "1": "Gets the painter right but thinks the knife is kept dry inside",
-        "3": "Gets both parts wrong, inside and by the sea anchor"
+        "0": "Knows it is outside but thinks it serves to cut the sea anchor free",
+        "1": "Knows it is by the painter but thinks it is kept inside, out of the weather",
+        "3": "Thinks it is kept inside and serves the sea anchor"
       },
       "defence": ""
     },
@@ -1922,9 +1922,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Thinks even a small turnover triggers the drill",
-        "1": "Guesses a third of the crew",
-        "2": "Assumes a majority must be new"
+        "0": "Thinks a small change of crew is enough to trigger the drill",
+        "1": "Takes a third of the crew as the trigger",
+        "2": "Thinks the drill is needed only when most of the crew is new"
       },
       "defence": ""
     },
@@ -1935,11 +1935,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Confuses it with the monthly abandon-ship drill",
-        "2": "Guesses an in-between interval",
+        "1": "Confuses launching with the monthly drill each crewmember attends",
+        "2": "Confuses it with the 2-month instruction period",
         "3": "Confuses it with the 4-month davit-launched liferaft training"
       },
-      "defence": "The reader must separate the monthly drill from the three-monthly launching; every month is the obvious pick for anyone who only knows the drill rule."
+      "defence": "Needs the 3-month launch interval as distinct from the monthly drills"
     },
     "USCGAB-LBT-006": {
       "revision": "9fd38142255b7fda2a4802c0ba36c92c190ef7e2adca6194e1ca7fb7e12e7051",
@@ -1948,11 +1948,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a single man-overboard buoy is enough",
-        "2": "Counts both bridge wings twice",
-        "3": "Confuses it with a total lifebuoy count"
+        "0": "Thinks a single smoke lifebuoy on the bridge is enough",
+        "2": "Thinks each bridge wing needs a pair",
+        "3": "Overestimates, thinking of the total number of lifebuoys on board"
       },
-      "defence": "The number must be known; one is the natural guess for a man-overboard buoy and the options do not hint at two."
+      "defence": "Needs the count in the rule, which also reflects one for each side of the bridge"
     },
     "USCGAB-LBT-007": {
       "revision": "2f6d24036a976de1d067d2dac26c6a044caa8e130dec6ec50fcedb94668f41dc",
@@ -1961,9 +1961,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Thinks people hold the falls that lift the boat",
-        "1": "Confuses it with the lines that steady the falls",
-        "3": "Thinks of the line that holds the boat alongside"
+        "0": "Reasons that since the falls take the load of the hoist, the crew should hold on to them too",
+        "1": "Confuses the line that steadies the boat against swinging with the line that steadies the people in it",
+        "3": "Knows the sea painter is made fast to the boat before hoisting and takes it for the crew's safety line"
       },
       "defence": ""
     },
@@ -1974,8 +1974,8 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "0": "Gives the painter's fixed minimum",
-        "1": "Gives the 20 meters from the rigid liferaft painter rule",
+        "0": "Gives the fixed minimum of the lifeboat painter",
+        "1": "Gives the fixed part of a rigid liferaft painter",
         "2": "Gives the towline length"
       },
       "defence": ""
@@ -1987,9 +1987,9 @@
       "pick": 1,
       "why": "K",
       "mistakes": {
-        "1": "Thinks of the weighted monkey fist on a ship's heaving line",
-        "2": "Confuses it with the self-igniting light on a lifebuoy",
-        "3": "Thinks a clip is fitted so the line can be made fast to a survivor"
+        "1": "Thinks of the knot on a heaving line used for mooring",
+        "2": "Thinks of the light attached to a lifebuoy",
+        "3": "Thinks the line clips to the person or to a fitting"
       },
       "defence": ""
     },
@@ -2000,11 +2000,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Thinks the coxswain keeps it to hand at the helm",
-        "2": "Groups it with other emergency gear",
-        "3": "Thinks it is a tool kept with the engine"
+        "0": "Thinks the hatchet goes where the coxswain can reach it",
+        "2": "Groups the hatchet with the other emergency stores",
+        "3": "Thinks of the hatchet as a tool for the engine"
       },
-      "defence": "Four places inside a lifeboat are offered with nothing to rank them; the reader must know the hatchet is for cutting the boat free and so sits by the release gear."
+      "defence": "Needs the place named in the rule, as every option is a sensible place in a boat"
     },
     "USCGAB-LBT-011": {
       "revision": "88e84f55c93f3085c20f1ae29cd4032806b84418b594c6332e47f5585be99ada",
@@ -2013,11 +2013,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks of port and starboard and not bow and stern",
-        "1": "Places one hatchet correctly at the bow but the other amidships",
-        "3": "Places one at the stern and the other amidships"
+        "0": "Thinks opposite means port and starboard",
+        "1": "Puts one at the painter and one with the crew amidships",
+        "3": "Puts one with the coxswain and one amidships"
       },
-      "defence": "The reader must know the rule says opposite ends; one on each side is the natural symmetrical guess and is equally plausible from the wording."
+      "defence": "Needs to know that the rule says opposite ends, not opposite sides"
     },
     "USCGAB-LBT-012": {
       "revision": "a3beccfe45eaad5360781635bc46bd109782b78b025400c05484b37adfc32c8e",
@@ -2026,22 +2026,22 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a free-fall boat needs fending off as it leaves",
-        "1": "Confuses lifeboats with float-free liferaft arrangements",
-        "2": "Thinks of a ramp where the boat slides past the hull"
+        "0": "Thinks the need to push clear comes after a free-fall launch",
+        "1": "Thinks a boat floating off a sinking ship is the case in the rule",
+        "2": "Thinks of a boat scraping down a ramp"
       },
       "defence": ""
     },
     "USCGAB-LBT-013": {
-      "revision": "51d2ace77db8766e628bf9d19ceea2a20b093e1b217ead75d66858156c2fb504",
+      "revision": "73b21a91c32480036abe244ba5dbe8506d32ef2041a73970951e08ce9dfd7647",
       "novice": "knowledge",
-      "rule": "Must know the 50 m towline length.",
-      "pick": 3,
-      "why": "K",
+      "rule": "One has to know the regulatory 50 m minimum for the rescue boat's buoyant towline; 15, 30, 50 and 100 m are all plausible and the order of values gives no cue.",
+      "pick": 2,
+      "why": "G",
       "mistakes": {
-        "1": "Gives the painter's fixed minimum",
+        "1": "Gives the fixed minimum of the painter",
         "2": "Gives the heaving line length",
-        "3": "Doubles the true figure, thinking a tow needs a long line"
+        "3": "Overestimates, doubling the required length"
       },
       "defence": ""
     },
@@ -2052,9 +2052,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks bulbs fail more often and doubles them",
-        "2": "Thinks batteries run out sooner and doubles them",
-        "3": "Assumes two of each as a safety margin"
+        "0": "Thinks bulbs fail more often, so two are carried",
+        "2": "Thinks batteries run down first, so two sets are carried",
+        "3": "Assumes two of each spare for extra safety"
       },
       "defence": ""
     },
@@ -2065,9 +2065,9 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Thinks of a rigger's knife with a marlinespike",
-        "1": "Thinks of a pocket multi-tool",
-        "3": "Thinks of a sailor's knife with a shackle key"
+        "0": "Thinks of the spike on a rigging knife",
+        "1": "Thinks of a general pocket multi-tool",
+        "3": "Thinks of a deck knife used to open shackles"
       },
       "defence": ""
     },
@@ -2078,11 +2078,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Confuses it with the rigid liferaft knife",
-        "1": "Mixes it with the flashlight spares container",
-        "2": "Confuses it with the hatchet stowage"
+        "0": "Applies the rule for the knife of a rigid liferaft",
+        "1": "Confuses it with the container for spare flashlight parts",
+        "2": "Applies the bracket and opposite ends rule for hatchets"
       },
-      "defence": "Three of the options are real stowage rules for other items in the same section, so the reader must match the right rule to the jackknife."
+      "defence": "Needs to separate the jackknife rule from those for the liferaft knife and the hatchets"
     },
     "USCGAB-LBT-017": {
       "revision": "03e75b8d8cc8d0ee43c466e77a9a4263a186d842b4e11452acd620562c73f1b0",
@@ -2092,10 +2092,10 @@
       "why": "G",
       "mistakes": {
         "1": "Counts only the attached sea anchor and forgets the spare",
-        "2": "Assumes two spares besides the attached one",
-        "3": "Thinks of one for each side or corner"
+        "2": "Counts two spares besides the attached one",
+        "3": "Thinks of one for each side or corner of the raft"
       },
-      "defence": "The count is not hinted at; a reader has to know a spare is carried as well as the attached one, and one is the natural guess."
+      "defence": "Needs to know that the rule requires a spare in addition to the attached sea anchor"
     },
     "USCGAB-LBT-018": {
       "revision": "b5fed112e0aa0bd8ffd54db576723f7f9d68da7fe8a8b3c9e984af0ede85de18",
@@ -2104,24 +2104,24 @@
       "pick": 1,
       "why": "S",
       "mistakes": {
-        "0": "Thinks it rides on the painter, the line already streamed from the raft",
-        "2": "Thinks both are kept stowed until needed",
-        "3": "Thinks it is packed with the other equipment"
+        "0": "Thinks the sea anchor streams from the painter",
+        "2": "Thinks both are stowed until the crew needs them",
+        "3": "Thinks the working sea anchor is part of the loose equipment"
       },
-      "defence": "The reader must know the working sea anchor is fixed to the raft itself; attached to the painter is a close and tempting alternative."
+      "defence": "Needs to know that the working sea anchor is rigged to the raft and not stowed or put on the painter"
     },
     "USCGAB-LBT-019": {
-      "revision": "1b3f61ce69eb660a189d558549349e11f34b35bf910eae35aa09b3b36c9a708a",
+      "revision": "7472aa8aeb0db0fee832a62b9f551214f5d4263ecb23d8dd23082d32c666061d",
       "novice": "knowledge",
-      "rule": "Must know the bucket lanyard length of 1.8 m.",
+      "rule": "Must know the minimum lanyard length 46 CFR 199.175 sets for a non-buoyant survival craft bucket; all four lengths are reasonable for a bailer lanyard.",
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Gives the hatchet lanyard length of 3 feet",
-        "1": "Guesses a longer round metric figure",
-        "3": "Thinks it must reach the water from the gunwale with room to spare"
+        "0": "Mixes up the bucket with the dipper, whose lanyard should be at least 0.9 meters (3 feet) long",
+        "1": "Assumes the lanyard minimum allows for lowering the bucket well down a high-sided lifeboat to the water",
+        "3": "Treats the bucket lanyard as a long retrieving line that must reach a bucket drifting clear of the craft"
       },
-      "defence": "A bare figure must be recalled; the 3-foot option is the hatchet lanyard from the same section, a real trap."
+      "defence": "The four lengths are all workable for a lanyard and one of them is the dipper's own figure, so the reader must know that 199.175(b)(4) sets 6 feet for the bucket."
     },
     "USCGAB-LBT-020": {
       "revision": "dfa5ae28b551928e8fb9bba569eb6bd5a4d02ffaba8af0ed24714c10a29b0207",
@@ -2130,9 +2130,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Thinks a hatchet that could go overboard must float",
-        "1": "Confuses it with the liferaft knife, which has a buoyant handle",
-        "2": "Assumes a waterproof flashlight must also float"
+        "0": "Confuses the hatchet, which needs a lanyard, with items that must float",
+        "1": "Confuses the jackknife with the liferaft knife, which has a buoyant handle",
+        "2": "Assumes a watertight flashlight must also float"
       },
       "defence": ""
     },
@@ -2143,9 +2143,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "1": "Thinks drills alternate month by month",
-        "2": "Confuses it with the three-monthly lifeboat launching",
-        "3": "Thinks of half-yearly free-fall launching"
+        "1": "Confuses it with the 2-month period for covering all appliances in instruction",
+        "2": "Confuses it with the 3-month lifeboat launching interval",
+        "3": "Confuses it with the 6-month free-fall launch"
       },
       "defence": ""
     },
@@ -2156,9 +2156,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Applies the ordinary lifeboat interval",
-        "2": "Guesses between the two real figures",
-        "3": "Gives the extended period the OCMI may allow"
+        "0": "Applies the ordinary 3-month launching interval",
+        "2": "Guesses a period between the rule and its extension",
+        "3": "Takes the extension the OCMI may grant as the rule"
       },
       "defence": ""
     },
@@ -2169,9 +2169,9 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Guesses a shorter interval near the monthly drills",
-        "1": "Confuses it with the free-fall launch interval",
-        "3": "Assumes annual training"
+        "0": "Confuses it with the 2-month period for all appliances",
+        "1": "Confuses it with the 6-month free-fall launch",
+        "3": "Confuses it with yearly liferaft servicing"
       },
       "defence": ""
     },
@@ -2182,11 +2182,11 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Thinks free-fall launching is the dangerous drill that is restricted",
-        "1": "Thinks handling an inflated raft on a davit needs calm water",
-        "2": "Thinks a fully loaded boat is the hazard the rule guards against"
+        "0": "Thinks the drop of a free-fall launch is the danger the rule covers",
+        "1": "Thinks the hanging raft is the case limited to calm water",
+        "2": "Thinks a full boat is the danger the rule covers"
       },
-      "defence": "All four are drills with some risk; the reader must know the rule singles out launching while the vessel is moving."
+      "defence": "Needs to know which launch the rule singles out, as all four sound risky in a seaway"
     },
     "USCGAB-LBT-025": {
       "revision": "50867e4517a69496e6b280abdfd052970ef803100f3a1e4ed1d301f5eb9d5aa3",
@@ -2195,8 +2195,8 @@
       "pick": 3,
       "why": "S",
       "mistakes": {
-        "1": "Thinks experience in that boat is what counts",
-        "2": "Thinks rank or license is the requirement",
+        "1": "Thinks experience in handling that boat is the requirement",
+        "2": "Thinks the rule turns on the license held",
         "3": "Thinks a lifeboatman certificate is the requirement"
       },
       "defence": ""
@@ -2208,11 +2208,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Thinks it must happen soon after sailing",
-        "2": "Halves the day",
-        "3": "Thinks the muster period matches a longer voyage"
+        "0": "Thinks the muster must come within hours of sailing",
+        "2": "Halves the period, thinking of a half day",
+        "3": "Thinks the muster may wait until the second day"
       },
-      "defence": "The stem gives one day and the answer is also 24 hours, but nothing says the two periods are equal; 12 hours and 6 hours are just as natural for a safety muster."
+      "defence": "Needs the 24-hour limit for passenger musters on longer voyages"
     },
     "USCGAB-LBT-027": {
       "revision": "c486bf4d45bbc565bbe16871de48d4b85aa09cbd0b7ed1c597b3a8611daa1207",
@@ -2221,11 +2221,11 @@
       "pick": 2,
       "why": "S",
       "mistakes": {
-        "0": "Thinks it is tied to passengers coming aboard",
-        "1": "Thinks it is needed in time for the first drill",
-        "3": "Thinks it goes up when the crew is engaged"
+        "0": "Thinks the list is posted for the passengers",
+        "1": "Thinks the list only has to be up for a drill to be held",
+        "3": "Thinks the list must be up before there is a crew to fill it"
       },
-      "defence": "Each option is a plausible deadline at the start of a voyage; the reader needs the rule's own trigger."
+      "defence": "Needs the event named in the rule, as each option is some point before trouble"
     },
     "USCGAB-LBT-028": {
       "revision": "6f1eb92b42742dbd3f887c1bea21494a60cfd71e9d2224fbcb84847c77c94e60",
@@ -2234,9 +2234,9 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "0": "Swaps crew accommodation for embarkation stations",
-        "1": "Swaps the engine room for embarkation stations",
-        "2": "Drops the bridge in favor of embarkation stations"
+        "0": "Adds the embarkation stations, where people muster, and drops crew accommodation",
+        "1": "Adds the embarkation stations and forgets the engine room",
+        "2": "Adds the embarkation stations and forgets the navigating bridge"
       },
       "defence": ""
     },
@@ -2247,11 +2247,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Thinks servicing is half-yearly",
-        "2": "Guesses an interval short of a year",
-        "3": "Thinks of a two-year inspection cycle"
+        "1": "Confuses servicing with a half-yearly launching interval",
+        "2": "Thinks servicing is due before a full year has passed",
+        "3": "Thinks servicing follows a two-year cycle"
       },
-      "defence": "A bare interval must be recalled; the options are ordinary maintenance periods with nothing to choose between them."
+      "defence": "Needs the 12-month servicing interval for inflatable gear"
     },
     "USCGAB-LBT-030": {
       "revision": "83ba743638a6a3220bf58f8038ef393dd056e0c6e97eff58e759224796519a2c",
@@ -2260,11 +2260,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Carries over the lifeboat painter minimum",
-        "2": "Guesses a longer figure",
-        "3": "Doubles the true figure"
+        "0": "Gives the fixed minimum of the lifeboat painter",
+        "2": "Guesses a length halfway between common line lengths",
+        "3": "Doubles the fixed length as well as the height"
       },
-      "defence": "The wording closely matches the lifeboat painter rule, whose fixed length is 15 meters, so the reader must know the lifebuoy figure separately."
+      "defence": "Needs the 30-meter figure as distinct from the 15-meter painter minimum"
     },
     "USCGAB-LBT-031": {
       "revision": "d8a44b46cd24a6fe4c0efda3236fb1eeb8c1025e0d97b1e32571e6e34214306c",
@@ -2273,22 +2273,22 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Thinks it is placed behind to be seen from astern",
-        "1": "Thinks the highest point of the jacket is used",
-        "3": "Thinks it sits mid-chest with the whistle"
+        "0": "Knows it is at the shoulder but puts it behind, to be seen from astern",
+        "1": "Thinks the highest point is the required place",
+        "3": "Thinks the light goes where the wearer can see it best"
       },
-      "defence": "All four are places a light could sit clear of the water; only the rule tells the reader it is the front shoulder."
+      "defence": "Needs the front shoulder position, as each option is a place where a light could be seen"
     },
     "USCGAB-LBT-032": {
-      "revision": "a17fa873442734e0972649ec4b7b5bff60e6204799e43cd36417866a613466f9",
+      "revision": "2fa1fc7a07461ea7e945d93e6244a86b68660a5031d8dae20ae30cae3d7bcab6",
       "novice": "knowledge",
-      "rule": "Must know which lifeboat line carries the 50 m minimum; towline, painter and heaving line are all plausibly long.",
+      "rule": "One has to know that the rescue boat's extra equipment includes a towline of at least 50 m, for marshaling and towing survival craft, as distinct from the painter (length set by stowage height or a different minimum), the sea anchor hawser and the heaving line. The stem gives the figure and the rescue boat role but names none of the four lines.",
       "pick": 0,
-      "why": "K",
+      "why": "S",
       "mistakes": {
-        "0": "Thinks the painter is the longest line in the boat",
-        "1": "Confuses the heaving line with the towline",
-        "2": "Does not recall how short the bucket lanyard is"
+        "0": "Thinks the painter, also used for towing, carries the 50-meter figure",
+        "1": "Confuses the 30-meter heaving line with the 50-meter towline",
+        "2": "Thinks the sea anchor needs the longest line in the boat"
       },
       "defence": ""
     },
@@ -2299,11 +2299,11 @@
       "pick": 0,
       "why": "G",
       "mistakes": {
-        "1": "Thinks one lifeline per span is enough",
-        "2": "Thinks one is needed for each thwart group",
-        "3": "Thinks one is fitted for each crew position"
+        "1": "Thinks one line for the whole boat is enough",
+        "2": "Thinks of one at each fall and one amidships",
+        "3": "Thinks of a pair at each davit"
       },
-      "defence": "The count has to be recalled; one and two are both reasonable minimums and nothing in the stem favors two."
+      "defence": "Needs the minimum number set for the davit span"
     },
     "USCGAB-LBT-034": {
       "revision": "c7e82069272df64db7e3c60121bffa34965a3f1cc9f467b728d4b78052266dc3",
@@ -2312,24 +2312,24 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Uses the stowage height alone",
-        "2": "Doubles the height and stops, without comparing it with 30 meters",
-        "3": "Adds the doubled height to another figure or doubles twice"
+        "0": "Uses the stowage height once and forgets the rest of the rule",
+        "2": "Doubles the height but forgets the 30-meter minimum",
+        "3": "Adds the height to the fixed minimum"
       },
       "defence": ""
     },
     "USCGAB-LBT-035": {
-      "revision": "a22de90f31e2c086f9558bdb46754e2d5af062c1f7fc289a00832ef30f082f9d",
+      "revision": "3f550ac2315a8d3e4f668071390f84a30e13696a8242d12cd385d4e08bf7620e",
       "novice": "knowledge",
-      "rule": "One has to know the manual puts the arms across the front of the lifejacket; wrapping them around the knees is an equally believable huddle.",
+      "rule": "Must know the minimum of 12 rocket parachute flares set by 199.60.",
       "pick": 2,
-      "why": "K",
+      "why": "G",
       "mistakes": {
-        "0": "Recalls the common picture of HELP as hugging the knees to the chest",
-        "1": "Confuses it with the tight-arms variant the manual gives for a Type III PFD",
-        "3": "Thinks of treading water or balancing, which the manual says to avoid"
+        "0": "Thinks of a half dozen flares, as in small craft kits",
+        "1": "Guesses a figure between common flare counts",
+        "3": "Overestimates the minimum by half"
       },
-      "defence": "Hugging the drawn-up knees is the image many learners have of HELP, so the manual's own wording must be known to choose the folded arms."
+      "defence": "Needs the number of flares set for the vessel as distinct from its boats"
     },
     "USCGAB-LBT-036": {
       "revision": "5cc467a271c799e2c15a9c6f141de4734ceaef806f5c04c01d9c9b13fee585a7",
@@ -2338,24 +2338,24 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "0": "Uses the stowage height itself and forgets to double it",
-        "1": "Applies the fixed 15 meters without comparing it with twice the height",
-        "2": "Adds or confuses the heaving line length of 30 meters"
+        "0": "Uses the stowage distance once instead of twice",
+        "1": "Applies the fixed minimum without checking the doubled distance",
+        "2": "Uses the 30-meter figure of a heaving line or lifebuoy lifeline"
       },
       "defence": ""
     },
     "USCGAB-SAF-001": {
-      "revision": "4ad29fb07eeba37e02e80bc7821c0a21c79e930115e049c53d01846b9beb9f23",
+      "revision": "e23e6ce7818f0f974d7b0cd8991e9c81fcbdc7245cfca30383de4ff29468f110",
       "novice": "knowledge",
-      "rule": "Must know the 15 ppm limit.",
+      "rule": "Must know that the 33 CFR 151.10(a) limit for bilge water from a non-tanker is 15 ppm; all four values are plausible concentrations and the stem gives no clue.",
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Thinks of a stricter figure used for some special equipment",
-        "2": "Guesses a looser round figure",
-        "3": "Recalls the old 100 ppm standard"
+        "1": "Assumes the federal limit is as strict as the 5 ppm set by some tighter local or inland water rules",
+        "2": "Believes the limit is relaxed to a higher figure once the ship is beyond 12 nautical miles from land",
+        "3": "Recalls the old 100 ppm offshore limit that applied before the oil discharge rules were tightened"
       },
-      "defence": "The figure must be recalled; 100 ppm was once a real limit and remains a tempting choice."
+      "defence": "All four are round ppm limits in the same form and the stem hints at none, so the reader must know that 151.10(a)(5) sets 15 ppm, and that being offshore does not raise it."
     },
     "USCGAB-SAF-002": {
       "revision": "ee7ad714a1c1380906eb213d9bf3bd0a21719f906b6bef76eb7a83e36208c158",
@@ -2364,11 +2364,11 @@
       "pick": 1,
       "why": "G",
       "mistakes": {
-        "0": "Remembers the one-half barrel figure of paragraph (a)(1) but misses that it stops below 1600 gross tons",
-        "2": "Assumes capacity scales up with tonnage past one barrel, or recalls the two barrel step of the cargo transfer hose containment table in 155.310",
-        "3": "Takes the largest cargo transfer containment figure (four barrels for the biggest hoses under 155.310) as the fuel tank vent requirement"
+        "0": "Uses the figure for a ship under 1600 gross tons",
+        "2": "Assumes capacity rises by a barrel for each 1,000 tons",
+        "3": "Overestimates, thinking of the larger containment for cargo manifolds"
       },
-      "defence": "One barrel is not marked out by the wording: half, one, two and four barrels form an even ladder and the half barrel is a real figure in the same paragraph. Picking the key still needs the 1600 gross ton break in 155.320(a) and knowing that the requirement tops out at one barrel."
+      "defence": "Needs the 1600-ton threshold and the capacity that goes with it"
     },
     "USCGAB-SAF-003": {
       "revision": "d7681a4f1b4f1813f584f942c79604a58309000bf7ba1eb375c3f490f9d2eacd",
@@ -2377,37 +2377,37 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Gives the distance for ground food waste",
-        "1": "Recalls the 25 miles of the older dunnage rule",
-        "3": "Gives the animal carcass distance"
+        "0": "Applies the distance for ground food waste",
+        "1": "Uses the old 25-mile distance for floating dunnage",
+        "3": "Uses the distance for animal carcasses"
       },
-      "defence": "The 3-mile option is the real figure for ground waste, so the reader must know which figure goes with which state of the waste."
+      "defence": "Needs the 12-mile distance and that the 3-mile one depends on grinding"
     },
     "USCGAB-SAF-004": {
-      "revision": "f8dc4ca01df84286f3aebdce6aeb8a1b3e64446afe9d28d50e726a27b1af2fd3",
+      "revision": "2f6839f9d6bde401205355f0d5c197e43eac081c9336ee2b9e40593fa920750a",
       "novice": "knowledge",
-      "rule": "Must know combustible metals are Class D.",
-      "pick": 2,
-      "why": "K",
-      "mistakes": {
-        "0": "Treats metal as an ordinary solid combustible",
-        "1": "Thinks burning metal behaves like a liquid fuel",
-        "2": "Associates metal with electrical gear"
-      },
-      "defence": ""
-    },
-    "USCGAB-SAF-005": {
-      "revision": "43336d8bd5d0c17b45bf1a40762eca0d429ccb20bbae9c11284da7d9c41fb64e",
-      "novice": "knowledge",
-      "rule": "Must know the Williamson turn's 60 degree first change.",
-      "pick": 1,
+      "rule": "Must know that each fire drill checks the system with two jets of water.",
+      "pick": 3,
       "why": "G",
       "mistakes": {
-        "1": "Thinks a smaller initial swing is used",
-        "2": "Thinks the boat first turns square to its track",
-        "3": "Confuses the first alteration with the final reciprocal course"
+        "0": "Thinks one jet shows that the pump delivers water",
+        "1": "Thinks of one jet for each of several fire stations",
+        "2": "Thinks many hoses must run to load the pumps"
       },
-      "defence": ""
+      "defence": "Needs the number of jets named in the drill rule"
+    },
+    "USCGAB-SAF-005": {
+      "revision": "64945ab666fbaa41357724d2b268bfb81bbe7ac1e015b7cd28f25d93dfa15e80",
+      "novice": "knowledge",
+      "rule": "Must know that code flag Oscar signals a person overboard.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses it with the flag for a diver down",
+        "2": "Confuses it with the flag for a pilot on board",
+        "3": "Confuses it with the flag for a ship about to sail"
+      },
+      "defence": "Needs the code flag meanings, because all four are flags commonly shown by ships"
     },
     "USCGAB-SAF-006": {
       "revision": "70d174ad2a3eacd91428c3b33639889d64f9222042ac421af2cfba729c06fe19",
@@ -2416,9 +2416,9 @@
       "pick": 2,
       "why": "G",
       "mistakes": {
-        "0": "Gets the special area right but imports a minimum speed of 7 knots, the figure used for en route discharges of noxious liquid substances, instead of the plain proceeding en route condition",
-        "2": "Confuses machinery space bilge discharges with oil tanker cargo residue discharges, which must be more than 50 nautical miles from land",
-        "3": "Applies the oil tanker cargo discharge distance of 50 nautical miles together with a speed figure taken from the noxious liquid substance rules"
+        "0": "Knows the special area rule but thinks en route is a minimum speed",
+        "2": "Uses the 50-mile distance from oil tanker cargo residue rules",
+        "3": "Combines the tanker distance with an invented speed"
       },
       "defence": ""
     },
@@ -2429,11 +2429,11 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks of an index-card sized label",
-        "1": "Thinks of a letter-size notice",
-        "3": "Thinks of a large poster"
+        "0": "Thinks a card-sized notice is enough",
+        "1": "Thinks a full letter-size sheet is the minimum",
+        "3": "Thinks of a large poster-size sign"
       },
-      "defence": "The size must be recalled; the options are all ordinary sign sizes."
+      "defence": "Needs the minimum dimensions, since all four are usual sizes for notices"
     },
     "USCGAB-SAF-008": {
       "revision": "e6077f4dfc90a96f88c25cf843392d5c74427b3309a005721c2396fc9de6c3a2",
@@ -2442,9 +2442,9 @@
       "pick": 2,
       "why": "S",
       "mistakes": {
-        "0": "Thinks of where bunkering is controlled",
-        "1": "Thinks of tanker cargo pumping",
-        "2": "Thinks of the separator because it handles oily water"
+        "0": "Thinks the notice belongs where fuel oil is transferred",
+        "1": "Thinks of the cargo pumps of a tank vessel",
+        "2": "Thinks the notice belongs at the equipment that treats bilge water"
       },
       "defence": ""
     },
@@ -2455,11 +2455,11 @@
       "pick": 0,
       "why": "K",
       "mistakes": {
-        "1": "Thinks tank openings must be shut to contain vapor",
-        "2": "Thinks gauging openings are the leak path",
-        "3": "Thinks of other deck openings to the sea"
+        "1": "Thinks of the rule for closing cargo tank openings against vapor",
+        "2": "Thinks of tank openings that could overflow",
+        "3": "Thinks every opening in the hull or bulwark must be shut"
       },
-      "defence": "Each option names real openings on deck; the reader must know the rule targets where spilled oil would run overboard."
+      "defence": "Needs to know that the rule targets the deck openings that lead spilled oil overboard"
     },
     "USCGAB-SAF-010": {
       "revision": "786d29096e4b28b343aecf24e58cbb470ee57204a0e2b53cba9300905e1e1630",
@@ -2468,11 +2468,11 @@
       "pick": 1,
       "why": "S",
       "mistakes": {
-        "0": "Thinks containment under the hose end is enough",
-        "2": "Thinks an improvised plug meets the rule",
-        "3": "Thinks lifting the end keeps oil in"
+        "0": "Thinks catching drips is enough for an open end",
+        "2": "Thinks an improvised plug will do in place of a blank",
+        "3": "Thinks hoisting the end clear of the deck stops a spill"
       },
-      "defence": "Draining into a drip pan is an ordinary practice and reads as plausibly as blanking; the rule's requirement must be known."
+      "defence": "Needs the required closure, as the other options are real but insufficient deck practices"
     },
     "USCGAB-SAF-011": {
       "revision": "5d72a78f42241e901db67316e7bbea4185086b4800f940613d7a783888ac812a",
@@ -2481,11 +2481,11 @@
       "pick": 2,
       "why": "S",
       "mistakes": {
-        "0": "Thinks the senior people on each side sign",
-        "1": "Thinks bunkering paperwork belongs to the chief engineer",
-        "3": "Thinks the watch officer signs"
+        "0": "Thinks the heads of the ship and the terminal must sign",
+        "1": "Thinks the officer responsible for bunkers signs for everyone",
+        "3": "Thinks the officer on watch signs, whoever runs the transfer"
       },
-      "defence": "The reader must know the regulatory role of person in charge; the other options name real senior people who might be expected to sign."
+      "defence": "Needs to know that the designated persons in charge sign, not a particular rank"
     },
     "USCGAB-SAF-012": {
       "revision": "2380d7b5aa0975445a17a45c190fe1c8120df8224d5f327bf277425139a37bdb",
@@ -2494,11 +2494,11 @@
       "pick": 3,
       "why": "K",
       "mistakes": {
-        "0": "Gives the first fallback as the primary contact",
-        "1": "Gives the EPA fallback as the primary contact",
-        "2": "Gives the last-resort contact"
+        "0": "Takes the first fallback as the first call",
+        "1": "Takes the EPA fallback as the first call",
+        "2": "Takes the last fallback as the first call"
       },
-      "defence": "All four are real recipients named in the section; the reader must know their order of preference."
+      "defence": "Needs the order of notification, as the other three are all in the rule as fallbacks"
     },
     "USCGAB-SAF-013": {
       "revision": "c2714daa6eff7ebf37681ef2ed74646ac85be28b2c23fee6fe5f7a0c522136ad",
@@ -2507,11 +2507,11 @@
       "pick": 0,
       "why": "S",
       "mistakes": {
-        "1": "Thinks a steady course is the requirement",
-        "2": "Invents a minimum speed for dispersal",
-        "3": "Invents a higher minimum speed"
+        "1": "Thinks en route means holding one heading",
+        "2": "Uses a 4-knot figure from the rules on sewage discharge",
+        "3": "Thinks a high speed is needed to scatter the waste"
       },
-      "defence": "Speed minimums sound regulatory and appear in other discharge rules; the reader must know this rule only says en route."
+      "defence": "Needs the condition in the garbage rule, as speed limits do exist in other discharge rules"
     },
     "USCGAB-SAF-014": {
       "revision": "b31a7e029bd15307fa9a14cb92188d0c14171868d65772d3a7c4d57ad1439b5f",
@@ -2520,9 +2520,9 @@
       "pick": 3,
       "why": "G",
       "mistakes": {
-        "0": "Applies the food waste distance",
-        "2": "Recalls the older 25-mile figure",
-        "3": "Carries over the 50 miles of tanker rules"
+        "0": "Uses the distance for food waste and cargo residues",
+        "2": "Uses the old 25-mile distance for floating dunnage",
+        "3": "Uses the 50-mile distance from tanker oil rules"
       },
       "defence": ""
     },
@@ -2533,74 +2533,74 @@
       "pick": 2,
       "why": "K",
       "mistakes": {
-        "0": "Thinks ground waste may go almost anywhere",
-        "1": "Halves the 12 miles",
-        "3": "Recalls the older 25-mile figure"
+        "0": "Thinks ground waste may go over almost at the shore",
+        "1": "Halves the 12-mile distance for unground waste",
+        "3": "Uses the old 25-mile distance for floating dunnage"
       },
-      "defence": "A figure must be recalled and the options do not include the unground distance as an anchor, so there is no cue toward 3."
+      "defence": "Needs the reduced distance that applies once the waste is ground"
     },
     "USCGAB-SAF-016": {
-      "revision": "21131937549683850ef87634d0ca46643428e91a6488e358377eb91bd93f68dc",
+      "revision": "c1481b3cfe16c660b9a379be7141cafd652f6c653a4023f7f63c091806a81f80",
       "novice": "knowledge",
-      "rule": "Must know Class B covers flammable liquids and grease, as against metals, electrical and solids.",
-      "pick": 1,
-      "why": "K",
+      "rule": "Must know the 2-week limit for training a new crewmember on fire-extinguishing appliances under 199.180.",
+      "pick": 2,
+      "why": "G",
       "mistakes": {
-        "0": "Thinks rubber burns like an oil product",
-        "1": "Does not know potassium is a combustible metal",
-        "2": "Thinks live wiring belongs with liquid fuels"
+        "0": "Uses the 24-hour limit for crew drills or passenger musters",
+        "1": "Thinks the training is due within the first week",
+        "2": "Uses the monthly drill interval"
       },
       "defence": ""
     },
     "USCGAB-SAF-017": {
-      "revision": "62af3f9c173af7bde4b073362d3e607e9066dade2e1fbe99df65c93fbe97a542",
+      "revision": "0e036b9292ac2a9b02f5784941d1a2548189dcf3d48fcabafc9b1e2c24904c78",
       "novice": "knowledge",
-      "rule": "Must know Class C means energized electrical equipment.",
-      "pick": 3,
-      "why": "K",
+      "rule": "Must know the 2-month cycle within which instruction has to cover all fire-extinguishing appliances.",
+      "pick": 2,
+      "why": "G",
       "mistakes": {
-        "1": "Confuses Class C with Class D",
-        "2": "Confuses Class C with Class B",
-        "3": "Confuses Class C with Class A"
+        "1": "Uses the monthly interval at which instruction is given",
+        "2": "Uses the 3-month lifeboat launching interval",
+        "3": "Uses the 6-month free-fall launch interval"
       },
       "defence": ""
     },
     "USCGAB-SAF-018": {
-      "revision": "d56f7af409bbc56214ea1fa0823f02561a3dc63df3ff4c94b99d8b045cf5c19d",
+      "revision": "5c27c78b6e151f6b247b1fcef3ded3fe38f35ba45023b9c939078ce6b8cbb187",
       "novice": "knowledge",
-      "rule": "Must know Class A is ordinary solids such as rubber, not oils, grease or metals.",
+      "rule": "Must know that 199.70 requires at least one-half of the lifebuoys to have self-igniting lights; all four fractions are plausible.",
       "pick": 2,
-      "why": "K",
+      "why": "G",
       "mistakes": {
-        "0": "Thinks thick grease is a solid combustible",
-        "2": "Does not know titanium burns as a metal fire",
-        "3": "Thinks heavy lube oil is not a flammable liquid"
+        "0": "Thinks only a few lifebuoys need lights",
+        "2": "Thinks one in three is enough",
+        "3": "Thinks most of the lifebuoys must be lighted"
       },
       "defence": ""
     },
     "USCGAB-SAF-019": {
-      "revision": "e328fa90f450de8dc06a7c6645fbacf688423454f6989a8974734d2d8536003d",
+      "revision": "9f45c71e4969235976e9b293ba9f5167c6672712f980c8a846cae878f6851f47",
       "novice": "knowledge",
-      "rule": "Must know the Anderson turn starts with full rudder toward the person's side.",
+      "rule": "Must know that ground food waste may be discharged inside a special area only 12 nautical miles or more from the nearest land.",
       "pick": 2,
-      "why": "K",
+      "why": "G",
       "mistakes": {
-        "0": "Thinks the boat turns away to avoid running over the person",
-        "1": "Gets the side right but uses half rudder",
-        "3": "Gets both the side and the amount wrong"
+        "0": "Applies the reduction for ground waste that holds only outside special areas",
+        "1": "Uses the old 25-mile distance for floating dunnage",
+        "3": "Uses the 50-mile distance from tanker oil rules"
       },
-      "defence": "Both sides and both rudder amounts are offered; the reader must know the turn is toward the person, which also swings the stern clear."
+      "defence": "Needs to know that inside a special area grinding does not shorten the distance"
     },
     "USCGAB-SAF-020": {
-      "revision": "507c5aad041b3c35fff09480d37b959062fb6cb7853ecf171f127a6a9f60392d",
+      "revision": "b463934518b2889861c829c42552280140fcb335d952534c04e151ab0b4429cc",
       "novice": "knowledge",
-      "rule": "Must know which named turn the manual rates fastest.",
-      "pick": 0,
-      "why": "K",
+      "rule": "Must know that a temporary bolted connection on an ANSI flange needs at least four bolts under 156.130; two, three or six could each seem possible.",
+      "pick": 1,
+      "why": "G",
       "mistakes": {
-        "0": "Picks the best known turn",
-        "1": "Thinks the simple oval is quickest",
-        "2": "Recalls the Scharnow turn from ship handling texts"
+        "0": "Thinks two opposite bolts can hold a temporary joint",
+        "1": "Thinks three evenly spaced bolts are enough",
+        "2": "Applies every other hole to a larger flange and misses the stated floor"
       },
       "defence": ""
     }

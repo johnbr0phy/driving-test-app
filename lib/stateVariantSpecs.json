@@ -8902,6 +8902,60 @@
         "nvEstElectricity": "Electricity & Electrotherapy",
         "nvLaw": "Nevada State Law"
       }
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 19746450,
+      "examLabel": "Kansas Esthetician Theory",
+      "fullName": "Kansas esthetics written theory exam",
+      "total": 100,
+      "general": 12,
+      "passPct": 75,
+      "blueprint": {
+        "ksEstLaw": 25,
+        "ksEstSafety": 40,
+        "ksEstTools": 6,
+        "ksEstChemistry": 6,
+        "ksEstAnatomy": 2,
+        "ksEstServices": 21
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on the July 2026 Kansas esthetics bulletin from National Testing Network, Kansas statutes and rules, and open federal and textbook sources. Independent practice, unaffiliated with National Testing Network or the Kansas Board of Cosmetology.",
+      "trainingCovers": "Kansas law, safety and infection control, tools, chemistry, anatomy and skin care services",
+      "setNames": {
+        "1": "Kansas Law",
+        "2": "Safety & Infection Control",
+        "3": "Tools, Chemistry & Anatomy",
+        "4": "Skin Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ksEstLaw"
+        ],
+        "2": [
+          "ksEstSafety"
+        ],
+        "3": [
+          "ksEstTools",
+          "ksEstChemistry",
+          "ksEstAnatomy"
+        ],
+        "4": [
+          "ksEstServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real written theory exam has 100 questions and allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Esthetics Written Theory, National Testing Network bulletin revised July 2026: 100 questions in 2 hours, pass at 75%, 25% on Kansas law. Kansas's own outline, not NIC. Practice matches the outline percentages. The separate Written Practical exam (125 questions) is not modelled. 12 shared items and 88 separate items, 48 of them on Kansas statutes or rules. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "ksEstLaw": "Kansas Laws & Regulations",
+        "ksEstSafety": "Safety, Sanitation & Infection Control",
+        "ksEstTools": "Implements, Tools & Equipment",
+        "ksEstChemistry": "Product Knowledge & Chemistry",
+        "ksEstAnatomy": "Anatomy & Physiology",
+        "ksEstServices": "Skin Care & Services"
+      }
     }
   ],
   "barber": [

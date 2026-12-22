@@ -46,3 +46,11 @@ Both states use the PSI national outline: 100 scored plus 10 unscored questions 
 ## Kentucky cosmetology theory exam
 
 - `cosmetology-ky` (`/cosmetology/ky/dashboard`, landing `/cosmetology-practice-test/kentucky`): state `COSMO_KY`, block 12574050, prefix `COSMOKY-`, pass at 70%. The PSI master cosmetology theory exam has 100 scored plus 10 unscored questions in 120 minutes. The practice exam follows the topic weights of the [test taker guide effective September 8, 2026](../cosmetology-state-sources/ky.md). The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.
+
+## Indiana Cosmetologist written exam
+
+- `cosmetology-in` (`/cosmetology/in/dashboard`, landing `/cosmetology-practice-test/indiana`): state `COSMO_IN`, block 15317500, prefix `COSMOIN-`, pass at 75%. The practice form follows the [PSI Indiana bulletin effective May 27, 2025](../cosmetology-state-sources/in.md): 100 general and 10 Indiana law questions in 120 minutes. The 10 unscored questions are omitted. Four training sets, three short tests and the full exam (eight steps). On July 20, 2026 the board discussed moving to the PSI national exam; no adoption was found by December 22, 2026, so recheck this version after the January 13, 2027 rules meeting.
+
+## Alabama cosmetology theory exam
+
+- `cosmetology-al` (`/cosmetology/al/dashboard`, landing `/cosmetology-practice-test/alabama`): state `COSMO_AL`, block 13559200, prefix `COSMOAL-`, pass at 70%. The practice exam follows the [PSI Alabama guide effective May 1, 2026](../cosmetology-state-sources/al.md): 100 scored questions in 120 minutes; the 10 unscored ones are omitted. The outline has no state law section, so Alabama's safety rules sit in set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.

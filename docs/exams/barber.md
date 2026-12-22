@@ -47,3 +47,11 @@ All of these versions offer four training sets, three short tests and the full p
 ## New Jersey Barber Theory Examination
 
 - `barber-nj` (`/barber/nj/dashboard`, landing `/barber-practice-test/new-jersey`): state `BARBER_NJ`, block 10377900, prefix `BARBERNJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 105 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../barber-state-sources/nj.md): scientific concepts 35, implements and equipment 10, hair care services 40, facial hair and skin care 15, state law 5. The practical test is omitted.
+
+## Alabama barber styling theory exam
+
+- `barber-al` (`/barber/al/dashboard`, landing `/barber-practice-test/alabama`): state `BARBER_AL`, block 12737350, prefix `BARBERAL-`, pass at 70%. The practice exam follows the [PSI Alabama guide effective May 1, 2026](../barber-state-sources/al.md): 85 scored questions in 120 minutes; the 10 unscored ones are omitted. The outline has no state law section, so Alabama's safety rules sit in set 1. Four training sets, three short tests and the full exam (eight steps). The practical exam is not modelled.
+
+## Kansas barber written exam
+
+- `barber-ks` (`/barber/ks/dashboard`, landing `/barber-practice-test/kansas`): state `BARBER_KS`, block 13286200, prefix `BARBERKS-`, pass at 80% on each part. The form joins the 100 scored NIC Barber Styling theory questions ([Kansas bulletin effective October 31, 2026](../barber-state-sources/ks.md), 90 minutes) and the board's 25-question rules test (30 minutes). The 10 unscored theory questions are omitted. Kansas rules sit in set 1. Four training sets, three short tests and the full exam (eight steps).

@@ -1,0 +1,244 @@
+{
+  "id": "uscgrules",
+  "stateCode": "USCGRULES",
+  "idBase": "auto",
+  "slug": "/uscg-rules-of-the-road",
+  "landingPath": "/uscg-rules-of-the-road-practice-test",
+  "bankFile": "data/uscg-rules-of-the-road-questions.json",
+  "sourcesDir": "tools/next100/uscgrules",
+  "name": "USCG Rules of the Road Practice Test",
+  "shortName": "USCG Rules of the Road",
+  "examLabel": "USCG Rules of the Road exam",
+  "fullName": "US Coast Guard Rules of the Road exam (International and Inland Navigation Rules)",
+  "questionIdPrefix": "USCGRR-",
+  "icon": "lifebuoy",
+  "passPct": 90,
+  "blueprintComment": "46 CFR 11.910 Table 2 (2025 CFR edition, GPO; checked 2026-12-22) lists COLREGS and the Inland Navigational Rules as deck officer exam topics without weights. The National Maritime Center's Deck and Engineering Guide (June 2011) gives the module Rules of the Road: International and Inland as 50 questions with a minimum score of 90. Weights are Tigertest's estimate by part of the Rules: Rules 1 to 10 9, Rules 11 to 19 10, Rules 20 to 25 11, Rules 26 to 30 with Annexes II and V 9, Rules 32 to 37 with Annex IV 11 (50).",
+  "categories": [
+    {
+      "key": "uscgrulesConduct",
+      "label": "Application, Safe Speed & Channels",
+      "perTest": 9,
+      "segment": "GEN"
+    },
+    {
+      "key": "uscgrulesSteering",
+      "label": "Steering & Sailing Rules",
+      "perTest": 10,
+      "segment": "SIT"
+    },
+    {
+      "key": "uscgrulesLights",
+      "label": "Running & Towing Lights",
+      "perTest": 11,
+      "segment": "LGT"
+    },
+    {
+      "key": "uscgrulesSpecial",
+      "label": "Special Vessels: Lights & Shapes",
+      "perTest": 9,
+      "segment": "SPC"
+    },
+    {
+      "key": "uscgrulesSignals",
+      "label": "Whistle, Fog & Distress Signals",
+      "perTest": 11,
+      "segment": "SIG"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Application, Safe Speed & Channels",
+      "categories": [
+        "uscgrulesConduct"
+      ]
+    },
+    {
+      "name": "Steering & Sailing Rules",
+      "categories": [
+        "uscgrulesSteering"
+      ]
+    },
+    {
+      "name": "Running & Towing Lights",
+      "categories": [
+        "uscgrulesLights"
+      ]
+    },
+    {
+      "name": "Special Vessels: Lights & Shapes",
+      "categories": [
+        "uscgrulesSpecial"
+      ]
+    },
+    {
+      "name": "Whistle, Fog & Distress Signals",
+      "categories": [
+        "uscgrulesSignals"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Rules of the Road progress and track every question you miss",
+    "trainingSub": "Five sets that follow the order of the Navigation Rules, from safe speed and narrow channels to lights, shapes and fog signals. Every question says whether the International Rules, the Inland Rules or both apply. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions on the International and Inland Rules, 90% to pass",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Application, Safe Speed & Channels.",
+      "Master each part of the Rules, then test yourself.",
+      "Keep going. Every light and signal you master shows up on the tests.",
+      "Review your mistakes, then retake any test below 90%.",
+      "All done. Time to book your Coast Guard exam."
+    ],
+    "sourceLine": "Based on the Coast Guard Navigation Rules and Regulations Handbook and the Inland Navigation Rules in 33 CFR parts 83 to 90. Original questions; carry a current copy of the Rules on board."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 6,
+    "saturation": 85,
+    "lightness": 8,
+    "comment": "USCG Rules of the Road theme (US): port sidelight deep red"
+  },
+  "mascot": "boating",
+  "catalog": {
+    "blurb": "Practice for the US Coast Guard Rules of the Road module that deck officers take: International (COLREGS) and Inland Navigation Rules on safe speed, crossing and overtaking, restricted visibility, lights and shapes, towing lights, whistle signals and fog signals, with the 90% pass mark.",
+    "org": "US Coast Guard National Maritime Center · 46 CFR 11.910",
+    "group": "Aviation, radio & trade licenses",
+    "aliases": "uscg rules of the road coast guard rules of the road colregs 72 colregs inland navigation rules international navigation rules nav rules q100 nmc deck officer module merchant mariner credential mate master third mate captain",
+    "searchCases": [
+      [
+        "coast guard rules of the road",
+        "US"
+      ],
+      [
+        "uscg rules of the road",
+        "US"
+      ]
+    ],
+    "related": [
+      "uscgoupv",
+      "uscgab"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice for the Coast Guard Rules of the Road exam: International and Inland Rules, lights, shapes, whistle and fog signals, 90% to pass."
+  },
+  "teacherLed": "a captain license or deck officer course",
+  "facts": {
+    "answer": "The US Coast Guard Rules of the Road exam is the navigation rules module of the deck officer exams for a merchant mariner credential. The National Maritime Center's exam guide lists the International and Inland module as 50 multiple-choice questions with a minimum score of 90%, so you can miss five. It is taken without reference books in the exam room.",
+    "rows": [
+      {
+        "label": "Module",
+        "value": "Rules of the Road: International and Inland"
+      },
+      {
+        "label": "Questions",
+        "value": "50 multiple choice in the NMC exam guide (June 2011 edition)"
+      },
+      {
+        "label": "Pass mark",
+        "value": "90%"
+      },
+      {
+        "label": "Subjects",
+        "value": "COLREGS and Inland Navigational Rules, 46 CFR 11.910"
+      }
+    ],
+    "basedOn": "46 CFR 11.910 in the 2025 Code of Federal Regulations (GPO) and the National Maritime Center's Deck and Engineering Guide, June 2011, checked December 2026",
+    "source": {
+      "name": "46 CFR 11.910: Subjects for deck officer endorsements",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec11-910.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free USCG Rules of the Road Practice Test 2026 - COLREGS & Inland",
+    "metaDescription": "Coast Guard Rules of the Road practice: 200 original questions on International and Inland Rules, lights, shapes and sound signals. 90% to pass. Start free.",
+    "description": "Practice for the US Coast Guard Rules of the Road exam: 200 original questions on the International Rules (COLREGS) and the Inland Navigation Rules, covering safe speed, narrow channels, traffic separation schemes, crossing, overtaking and head-on situations, restricted visibility, running lights, towing lights, day shapes, whistle signals, fog signals and distress signals. Four 50-question tests with the 90% pass mark and an explanation on every question.",
+    "keywords": "coast guard rules of the road test, USCG rules of the road practice test, COLREGS practice test, inland navigation rules test, deck officer exam rules of the road, navigation lights and shapes questions, captain license rules of the road 2026",
+    "currency": "USD",
+    "subtitle": "200 International and Inland Rules questions with the real 90% pass mark. Free to start, no account needed.",
+    "featureList": [
+      "200 Rules of the Road practice questions",
+      "4 practice tests of 50 questions with the 90% pass mark",
+      "Every question names the International Rules, the Inland Rules or both",
+      "5 training sets in the order of the Rules",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets in the order of the Rules, from Application, Safe Speed & Channels to Whistle, Fog & Distress Signals. Master a set, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests across all parts of the International and Inland Rules, with the 90% pass mark and an explanation of the right answer on every question.",
+    "blueprintHeading": "Built on the International and Inland Rules",
+    "blueprintIntro": "The Coast Guard lists COLREGS and the Inland Navigational Rules as deck officer exam topics in 46 CFR 11.910. It does not publish how many questions come from each rule, so the tests here spread 50 questions over the parts of the Rules, with lights and sound signals carrying the most. The split below is Tigertest's own.",
+    "contentAreas": [
+      {
+        "name": "Application, definitions, safe speed, risk of collision, narrow channels and traffic schemes (Rules 1 to 10)",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Sailing, overtaking, head-on, crossing, stand-on duties and restricted visibility (Rules 11 to 19)",
+        "weight": "10 of 50 here"
+      },
+      {
+        "name": "Lights for power-driven, sailing, towing and pushing vessels (Rules 20 to 25)",
+        "weight": "11 of 50 here"
+      },
+      {
+        "name": "Lights and shapes for fishing, restricted, pilot, anchored and aground vessels (Rules 26 to 30)",
+        "weight": "9 of 50 here"
+      },
+      {
+        "name": "Whistle signals, fog signals and distress signals (Rules 32 to 37)",
+        "weight": "11 of 50 here"
+      }
+    ],
+    "studyHeading": "How to Pass the Rules of the Road Exam",
+    "studyTips": [
+      {
+        "title": "Read which rules apply first",
+        "body": "Before you look at the options, find the words International, Inland or both in the question. A tug pushing ahead shows a sternlight under one set of rules and two yellow towing lights under the other. Many wrong answers are right answers to the other set."
+      },
+      {
+        "title": "Make a list of the differences",
+        "body": "Most of the two sets of rules match word for word, so learn the shared text once and keep a short list of where they part: passing signals, overtaking signals, pushing lights, river right of way, special anchorage areas and vessels constrained by their draft."
+      },
+      {
+        "title": "Learn lights as whole pictures",
+        "body": "Do not stop at the two or three colored lights. For each vessel ask what she shows making way, stopped and at anchor, and whether she adds masthead lights. That is how you separate a vessel not under command from one restricted in her ability to maneuver."
+      },
+      {
+        "title": "Practise above 90%",
+        "body": "With 50 questions and a 90% pass mark you can miss five. Aim for 95% or better on all four practice tests before you book. After each test, drill the questions you missed and retrain your weakest set."
+      }
+    ],
+    "faqHeading": "Rules of the Road Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "What is the pass mark for the Coast Guard Rules of the Road exam?",
+        "a": "The National Maritime Center's exam guide gives a minimum score of 90% for the Rules of the Road module, higher than the 70% it sets for most other deck modules. The practice tests here use the same 90% line. The NMC sets the current format, so confirm it with the NMC or your Regional Exam Center before you sit."
+      },
+      {
+        "q": "How many questions are on the Rules of the Road exam?",
+        "a": "The exam guide lists the International and Inland module as 50 multiple-choice questions, which means you can miss five and still pass. The practice tests here are the same length."
+      },
+      {
+        "q": "Do I need both the International and the Inland Rules?",
+        "a": "Most deck officer endorsements cover both. Table 2 of 46 CFR 11.910 lists COLREGS and the Inland Navigational Rules as separate topics, and some river endorsements are examined on the Inland Rules only. Check the table for the endorsement you are applying for."
+      },
+      {
+        "q": "Can I use the rule book in the exam?",
+        "a": "No. The exam guide says the reference materials supplied in the exam room are for every deck module except Rules of the Road, so learn the Rules by heart. On board it is different: the Inland Rules require a self-propelled vessel of 12 meters or more to carry a copy."
+      },
+      {
+        "q": "Is this the same as the OUPV or Able Seaman practice test?",
+        "a": "No. Those exams mix a few navigation rules questions with charts, seamanship and safety. This one is only the Rules of the Road, International and Inland, in the depth the separate module asks for. Many candidates use it together with the test for their license."
+      },
+      {
+        "q": "Are these the real Coast Guard exam questions?",
+        "a": "No. Every question here is written by Tigertest from the Navigation Rules handbook and the Code of Federal Regulations. None is copied from the Coast Guard's question bank or sample exams. Tigertest is not affiliated with the US Coast Guard."
+      }
+    ],
+    "ctaHeading": "Ready for the 90% Line?",
+    "ctaText": "Start for free. No account required. 200 questions on the International and Inland Rules.",
+    "teachClass": "a captain license or deck officer class",
+    "teachWhat": "the Navigation Rules"
+  }
+}

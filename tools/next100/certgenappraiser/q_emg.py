@@ -1,0 +1,23 @@
+CAT = "cgaEmerging"; SEG = "EMG"
+Q = [
+("An appraiser acts only as the operator of an automated valuation model. Under USPAP guidance, what should not be attached to its output?",
+ "Appraiser's certification",
+ ["Name of the model", "Date of the data used", "List of the data entered"],
+ "Advisory Opinion 18 says an appraiser acting only as an operator should not attach an appraiser's certification. The output of such a model is not, by itself, an appraisal.",
+ "F205 USPAP 2024, Advisory Opinion 18, Communicating the AVM Output"),
+("An appraiser values a building without visiting it. What must the certification say under USPAP 2024?",
+ "That the appraiser did not inspect it",
+ ["Why no inspection was possible", "Who inspected it instead", "When it will be inspected"],
+ "USPAP does not require an inspection, but the certification must say whether the appraiser personally inspected the subject.",
+ "F209 USPAP 2024, Advisory Opinion 2, The Issue"),
+("A client supplies a data collector's inspection report. Under USPAP guidance, who decides whether a personal inspection is still needed?",
+ "Appraiser",
+ ["Client", "Data collector", "Loan underwriter"],
+ "The appraiser decides what credible results require, even when the client supplies an inspection report.",
+ "F210 USPAP 2024, Advisory Opinion 2, Personal Inspection Versus a Third-Party Inspection"),
+("Which of these can be the appraiser's personal inspection under USPAP guidance?",
+ "Site visit assisted by a drone",
+ ["Drone video ordered for the report", "Data collector's photos of each room", "Drone photos taken by a licensed pilot"],
+ "A drone may assist a personal inspection. Video or photos produced for the appraiser never replace one.",
+ "F208 USPAP 2024, Advisory Opinion 2, What is a Personal Inspection"),
+]

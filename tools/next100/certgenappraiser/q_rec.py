@@ -1,0 +1,23 @@
+CAT = "cgaReconcile"; SEG = "REC"
+Q = [
+("Averaging the results of the three approaches into a final value wrongly assumes what about them?",
+ "They are equally valid",
+ ["They use the same data", "They depend on market rents", "They have no adjustments"],
+ "A simple average implies that every value indication has equal validity. The appraiser weighs the indications instead.",
+ "F164 BOE AH 502, Reaching the Final Value Estimate, p. 111"),
+("A church has few comparable sales and no market rent evidence. Toward which value indication is it typically reconciled?",
+ "Cost approach",
+ ["Sales comparison approach", "Income approach", "Average of all three approaches"],
+ "With few or no sales and no rent evidence, a special-purpose property is typically reconciled toward the cost approach. Averaging would treat the weak indications as equally valid.",
+ "F165 BOE AH 502, Appropriateness of Approaches, p. 109"),
+("An appraiser weighs four adjusted sale prices to reach one sales comparison figure. What is this step?",
+ "Reconciliation within an approach",
+ ["Reconciliation among the approaches", "Final opinion of value", "Verification of the sales data"],
+ "Reconciliation takes place within each approach as well as among the approaches. Here only one approach is involved.",
+ "F167 BOE AH 502, Reconciliation and Final Value Estimate, p. 108"),
+("Under USPAP 2024, what about the data must be reconciled within the approaches used?",
+ "Quality and quantity",
+ ["Quality and source", "Age and quantity", "Age and source"],
+ "Standards Rule 1-6(a) requires reconciling the quality and quantity of the data available and analyzed within the approaches used.",
+ "F169 USPAP 2024, Standards Rule 1-6(a)"),
+]

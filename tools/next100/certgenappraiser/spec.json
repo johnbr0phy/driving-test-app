@@ -1,0 +1,301 @@
+{
+  "id": "certgenappraiser",
+  "stateCode": "CERTGENAPPRAISER",
+  "idBase": "auto",
+  "slug": "/certified-general-appraiser",
+  "landingPath": "/certified-general-appraiser-practice-test",
+  "bankFile": "data/certified-general-appraiser-questions.json",
+  "sourcesDir": "tools/next100/certgenappraiser",
+  "name": "Certified General Appraiser Practice Test",
+  "shortName": "Certified General Appraiser",
+  "examLabel": "Certified General appraiser exam",
+  "fullName": "AQB Certified General Real Property Appraiser exam",
+  "questionIdPrefix": "CGAPP-",
+  "icon": "building",
+  "passPct": 68,
+  "blueprintComment": "AQB National Uniform Licensing and Certification Examination content outline, Certified General column, effective April 1, 2026 (rev04/2026; checked 2026-12-22): 110 scored items, market 20, property 12, land 4, sales 15, cost 12, income 21, reconciliation 1, USPAP 19, emerging methods 3, statistics 3. Scaled to 50 by largest remainder: 9, 5, 2, 7, 5, 10, 1, 9, 1, 1. Property, cost and reconciliation tie for the last place; reconciliation takes it so the area is not empty. Official pass is a scaled 75 on a 0 to 110 scale; passPct 68 is 75/110.",
+  "categories": [
+    {
+      "key": "cgaMarket",
+      "label": "Real Estate Market",
+      "perTest": 9,
+      "segment": "MKT"
+    },
+    {
+      "key": "cgaProperty",
+      "label": "Property Description",
+      "perTest": 5,
+      "segment": "PRP"
+    },
+    {
+      "key": "cgaLand",
+      "label": "Land or Site Valuation",
+      "perTest": 2,
+      "segment": "LND"
+    },
+    {
+      "key": "cgaSales",
+      "label": "Sales Comparison Approach",
+      "perTest": 7,
+      "segment": "SAL"
+    },
+    {
+      "key": "cgaCost",
+      "label": "Cost Approach",
+      "perTest": 5,
+      "segment": "CST"
+    },
+    {
+      "key": "cgaIncome",
+      "label": "Income Approach",
+      "perTest": 10,
+      "segment": "INC"
+    },
+    {
+      "key": "cgaReconcile",
+      "label": "Reconciliation of Value",
+      "perTest": 1,
+      "segment": "REC"
+    },
+    {
+      "key": "cgaUspap",
+      "label": "USPAP & Fair Housing",
+      "perTest": 9,
+      "segment": "USP"
+    },
+    {
+      "key": "cgaEmerging",
+      "label": "Emerging Appraisal Methods",
+      "perTest": 1,
+      "segment": "EMG"
+    },
+    {
+      "key": "cgaStats",
+      "label": "Appraisal Statistics",
+      "perTest": 1,
+      "segment": "STA"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Market Analysis & Highest and Best Use",
+      "categories": [
+        "cgaMarket"
+      ]
+    },
+    {
+      "name": "Property, Land & Statistics",
+      "categories": [
+        "cgaProperty",
+        "cgaLand",
+        "cgaEmerging",
+        "cgaStats"
+      ]
+    },
+    {
+      "name": "Sales Comparison & Cost",
+      "categories": [
+        "cgaSales",
+        "cgaCost"
+      ]
+    },
+    {
+      "name": "Income & Reconciliation",
+      "categories": [
+        "cgaIncome",
+        "cgaReconcile"
+      ]
+    },
+    {
+      "name": "USPAP & Fair Housing",
+      "categories": [
+        "cgaUspap"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Certified General appraiser progress and track every question you miss",
+    "trainingSub": "Five sets that follow the AQB Certified General outline, from market analysis and highest and best use to income capitalization, discounted cash flow and USPAP. Missed questions come back until you master them.",
+    "testsHeading": "Practice tests · 50 questions in the proportions of the Certified General outline",
+    "heroSubs": [
+      "Five training sets, four practice tests. Start with Market Analysis & Highest and Best Use.",
+      "Master each topic, then test yourself.",
+      "Keep going. Every topic you master shows up on the tests.",
+      "Review your mistakes, then retake any test you haven't passed.",
+      "All done. Check your state board's steps, then book your exam."
+    ],
+    "sourceLine": "Based on the AQB Certified General content outline effective April 1, 2026 and USPAP 2024. Original questions; 50 per test. The real exam passes at a scaled score of 75 on a 0 to 110 scale, which is not a percentage. Not affiliated with The Appraisal Foundation or an exam vendor."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 92,
+    "saturation": 40,
+    "lightness": 9,
+    "comment": "Certified General Appraiser theme (US): deep ledger olive, apart from the teal of the residential appraiser"
+  },
+  "mascot": "appraiser",
+  "catalog": {
+    "blurb": "Practice for the Certified General appraiser exam on the April 2026 AQB outline: highest and best use, sales comparison, cost and depreciation, direct and yield capitalization, discounted cash flow, leased fee and leasehold interests, USPAP 2024 and statistics.",
+    "org": "Appraiser Qualifications Board · The Appraisal Foundation",
+    "group": "Real estate, insurance, securities & notary licenses",
+    "aliases": "certified general appraiser certified general real property appraiser certified general appraiser exam aqb certified general cg appraiser",
+    "searchCases": [
+      [
+        "certified general appraiser",
+        "US"
+      ],
+      [
+        "certified general real property appraiser",
+        "US"
+      ],
+      [
+        "aqb certified general",
+        "US"
+      ]
+    ],
+    "related": [
+      "appraiser",
+      "realestatebroker",
+      "realestate"
+    ]
+  },
+  "teacherLed": "a Certified General appraiser qualifying education program",
+  "facts": {
+    "answer": "The Certified General Real Property Appraiser exam is the AQB national exam for the Certified General appraiser credential. It has 125 questions, 110 scored and 15 unscored, with six hours allowed. Scores are scaled from 0 to 110, and 75 passes.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "125: 110 scored and 15 unscored"
+      },
+      {
+        "label": "Time",
+        "value": "6 hours"
+      },
+      {
+        "label": "Passing score",
+        "value": "Scaled 75 on a 0 to 110 scale, not a percentage"
+      },
+      {
+        "label": "Largest areas",
+        "value": "Income approach 19.1%, real estate market 18.2%, USPAP 17.3%"
+      }
+    ],
+    "basedOn": "the AQB content outlines effective April 1, 2026, the AQB exam overview and the Pearson VUE candidate handbook, checked December 2026",
+    "source": {
+      "name": "The Appraisal Foundation: National Uniform Licensing and Certification Examination",
+      "url": "https://appraisalfoundation.org/pages/national-uniform-licensing-and-certification-examination"
+    }
+  },
+  "landing": {
+    "title": "Free Certified General Appraiser Practice Test 2026 - AQB Exam Prep",
+    "metaDescription": "Certified General appraiser practice: 200 original questions on income capitalization, sales comparison, cost, highest and best use and USPAP. Start for free.",
+    "description": "Practice for the AQB Certified General Real Property Appraiser exam: 200 original questions on the outline effective April 1, 2026, from market analysis, highest and best use, land valuation and sales comparison to cost and depreciation, direct and yield capitalization, discounted cash flow, USPAP 2024, fair housing, valuation tools and statistics. Four 50-question tests in the real exam's proportions, with an explanation on every question.",
+    "keywords": "certified general appraiser practice test, certified general appraiser exam questions, AQB certified general exam, certified general real property appraiser exam prep, commercial appraiser exam, income approach practice questions, USPAP practice questions 2026",
+    "currency": "USD",
+    "subtitle": "200 Certified General questions on the April 2026 AQB outline, weighted like the real exam. Free to start, no account needed.",
+    "featureList": [
+      "200 Certified General appraiser practice questions",
+      "4 practice tests of 50 questions",
+      "Tests weighted like the April 2026 AQB outline",
+      "5 training sets by topic",
+      "Instant feedback with explanations"
+    ],
+    "howTrain": "Five training sets by topic, from Market Analysis & Highest and Best Use to USPAP & Fair Housing. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
+    "howTest": "Four 50-question tests weighted like the Certified General outline, with an explanation of the right answer on every question. The real exam has 125 questions in six hours, so these are shorter.",
+    "blueprintHeading": "Built on the AQB Certified General Outline",
+    "blueprintIntro": "The Appraiser Qualifications Board publishes how many of the 110 scored items come from each content area. The Certified General paper asks 21 items on the income approach, against 5 on the Licensed Residential paper. The practice tests here keep the Certified General split in 50 questions.",
+    "contentAreas": [
+      {
+        "name": "Real Estate Market",
+        "weight": "20 of 110"
+      },
+      {
+        "name": "Property Description",
+        "weight": "12 of 110"
+      },
+      {
+        "name": "Land or Site Valuation",
+        "weight": "4 of 110"
+      },
+      {
+        "name": "Sales Comparison Approach",
+        "weight": "15 of 110"
+      },
+      {
+        "name": "Cost Approach",
+        "weight": "12 of 110"
+      },
+      {
+        "name": "Income Approach",
+        "weight": "21 of 110"
+      },
+      {
+        "name": "Reconciliation of Value Indications",
+        "weight": "1 of 110"
+      },
+      {
+        "name": "USPAP",
+        "weight": "19 of 110"
+      },
+      {
+        "name": "Emerging Appraisal Methods",
+        "weight": "3 of 110"
+      },
+      {
+        "name": "Appraisal Statistical Methods",
+        "weight": "3 of 110"
+      }
+    ],
+    "studyHeading": "How to Prepare for the Certified General Exam",
+    "studyTips": [
+      {
+        "title": "Give the income approach the most time",
+        "body": "It is the largest area. Practice rebuilding an operating statement, then the ways to find a cap rate: from sales, by the band of investment and from debt coverage. Learn which expenses stay out of net operating income."
+      },
+      {
+        "title": "Know direct from yield capitalization",
+        "body": "Direct capitalization uses one stabilized year. Yield capitalization discounts each year's cash flow and the reversion. Be ready to say which method fits a building that is still leasing up."
+      },
+      {
+        "title": "Keep the property interest in view",
+        "body": "Fee simple, leased fee and leasehold can have different values when contract rent differs from market rent. Read each question for the interest being valued before you choose a rent or a sale adjustment."
+      },
+      {
+        "title": "Fix your misses, then retest",
+        "body": "Tigertest tracks your accuracy by topic. After each test, drill the questions you missed and retrain your weakest topic, with USPAP rules and their time limits high on the list."
+      }
+    ],
+    "faqHeading": "Certified General Appraiser Exam Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the Certified General appraiser exam?",
+        "a": "There are 125 questions. Of these, 110 are scored and 15 are unscored questions being tried out for future exams. You have six hours, two more than on the Licensed Residential and Certified Residential exams."
+      },
+      {
+        "q": "What score do you need to pass?",
+        "a": "You need a scaled score of 75 on a scale from 0 to 110. A scaled score is not the percentage of questions you got right, so there is no fixed number of correct answers. The 68% line on these practice tests is our own study mark, taken from 75 over 110."
+      },
+      {
+        "q": "What does the Certified General exam cover?",
+        "a": "The AQB outline effective April 1, 2026 has ten areas: income approach 21 items, real estate market 20, USPAP 19, sales comparison 15, property description 12, cost approach 12, land or site valuation 4, emerging appraisal methods 3, statistical methods 3 and reconciliation 1. The practice tests keep those proportions in 50 questions."
+      },
+      {
+        "q": "How is it different from the Licensed Residential exam?",
+        "a": "The two papers share the outline but not the weights. The Certified General exam asks 21 income approach items where the Licensed Residential exam asks 5, and 15 sales comparison items where the other asks 28. It also covers emerging appraisal methods, which the Licensed Residential exam does not test."
+      },
+      {
+        "q": "Which edition of USPAP do these questions use?",
+        "a": "The 2024 edition, effective January 1, 2024, which The Appraisal Foundation listed as current when we checked in December 2026. The questions test the rules in our own words and do not replace the USPAP publication or a USPAP course."
+      },
+      {
+        "q": "Are these the real exam questions?",
+        "a": "No. Every question is written by Tigertest from the published outline and public appraisal references. Tigertest is not affiliated with The Appraisal Foundation, the AQB or an exam vendor. Your state appraiser board sets the application steps, so check with it before you book."
+      }
+    ],
+    "ctaHeading": "Ready to Practice for Certified General?",
+    "ctaText": "Start for free. No account required. 200 questions across all ten areas of the AQB outline.",
+    "teachClass": "a Certified General appraiser class",
+    "teachWhat": "content areas"
+  }
+}

@@ -1,0 +1,251 @@
+{
+ "_": "Topic plan for the Certified General Appraiser bank (2026-12-22). Topics follow the lettered lines of the AQB outline effective April 1, 2026; targets split each pool (4 x perTest) and sum to 200. The outline gives no weights below the ten content areas, so the split inside an area is Tigertest's own. caseShareMin is 0 because check_facts.py counts a case only when the stem names a person (man, woman, adult); appraisal cases describe a building, a lease, a sale or an assignment. The writer still makes at least half of the stems applied: a property situation, an assignment decision or a calculation with made-up figures, and most of the income questions.",
+ "caseShareMin": 0,
+ "topics": [
+  {
+   "name": "value principles",
+   "group": 1,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "government powers, value types and dates",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "market analysis",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "investment and mortgage math",
+   "group": 1,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "highest and best use",
+   "group": 1,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "legal description and site",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "ownership and leasehold interests",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "easements and restrictions",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "commercial property types and leased area",
+   "group": 2,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "land valuation methods",
+   "group": 3,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "site value influences",
+   "group": 3,
+   "target": 2,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "name": "elements and sequence of adjustment",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "units and selection of comparables",
+   "group": 4,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "estimating adjustments",
+   "group": 4,
+   "target": 9,
+   "min": 7,
+   "max": 11
+  },
+  {
+   "name": "sales reconciliation",
+   "group": 4,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "cost components and concepts",
+   "group": 5,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "cost estimating methods",
+   "group": 5,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "depreciation methods",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "obsolescence and curability",
+   "group": 5,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "rent, leases and vacancy",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "operating expenses and net income",
+   "group": 6,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "direct capitalization and multipliers",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "building capitalization rates",
+   "group": 6,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "yield capitalization and discounted cash flow",
+   "group": 6,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "lease-up and special income cases",
+   "group": 6,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "reconciliation",
+   "group": 7,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  },
+  {
+   "name": "ethics and workfile",
+   "group": 8,
+   "target": 8,
+   "min": 6,
+   "max": 10
+  },
+  {
+   "name": "competency, scope of work and jurisdictional exception",
+   "group": 8,
+   "target": 6,
+   "min": 4,
+   "max": 8
+  },
+  {
+   "name": "Standard 1 and assignment conditions",
+   "group": 8,
+   "target": 7,
+   "min": 5,
+   "max": 9
+  },
+  {
+   "name": "Standard 2 reporting and certification",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "Standards 3 and 4 appraisal review",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "fair housing and valuation bias",
+   "group": 8,
+   "target": 5,
+   "min": 3,
+   "max": 7
+  },
+  {
+   "name": "AVMs and valuation tools",
+   "group": 9,
+   "target": 3,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "name": "alternative inspections and data",
+   "group": 9,
+   "target": 1,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "name": "statistical methods",
+   "group": 10,
+   "target": 4,
+   "min": 2,
+   "max": 6
+  }
+ ]
+}

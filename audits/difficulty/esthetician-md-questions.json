@@ -1,0 +1,983 @@
+{
+  "author": "esth-md-author",
+  "novice": "esth-md-novice-reader",
+  "choices": "esth-md-choices-reader",
+  "reviewer": "esth-md-subject-reviewer",
+  "items": {
+    "ESTHMD-INF-005": {
+      "mistakes": {
+        "1": "Counts any barrier against blood as engineering, missing that worn items are PPE.",
+        "2": "Treats every required safety step as an engineering control, though washing is a practice.",
+        "3": "Thinks a measure the employer must provide is an engineered one."
+      },
+      "defence": "All four are real duties in the same rule, so only knowing how the rule sorts controls separates them.",
+      "revision": "161b0153f2a9aa96d42802c2d099cf9cd6a59ea5383fa034be18531a61a3dc67",
+      "novice": "knowledge",
+      "rule": "Must know engineering control means a device that removes the hazard, not a work practice, vaccine or protective equipment.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-INF-006": {
+      "mistakes": {
+        "0": "Confuses it with the hazardous chemical list kept under the hazard communication rule.",
+        "2": "Assumes OSHA uses the hospital term for a general infection policy.",
+        "3": "Mixes up the record made after an incident with the plan written beforehand."
+      },
+      "defence": "Every option sounds like genuine safety paperwork; the learner must know OSHA's title.",
+      "revision": "964ed7949b06d795e16a48f5fc3f1c5f30ece4e9988f33a1bc60a89c60aca6e4",
+      "novice": "knowledge",
+      "rule": "Must know the document is named the exposure control plan; the distractors are invented but similar-sounding, so the official name is needed.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-INF-009": {
+      "mistakes": {
+        "0": "Believes alcohol is cut half and half with water.",
+        "1": "Knows some water is needed but still assumes closer to pure works better.",
+        "3": "Believes undiluted alcohol kills best."
+      },
+      "defence": "Intuition favours the strongest solution; knowing why water helps is what picks 70%.",
+      "revision": "f8fe4e2c57236b757e367901886d8a28835b51d5e94d454837ef2eb3c1d485d4",
+      "novice": "knowledge",
+      "rule": "Must know alcohol disinfectant is used near 70 percent; this is common lore but still a fact, as 90 or 100 attract beginners.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-INF-010": {
+      "mistakes": {
+        "0": "Pictures an autoclave as a hot-air oven, which is a dry heat sterilizer.",
+        "1": "Confuses it with the ultraviolet cabinet seen in salons.",
+        "2": "Imagines a wet sanitizer that is heated until the chemical boils."
+      },
+      "defence": "Each option is a real or familiar salon decontamination idea, so the machine's working principle must be known.",
+      "revision": "48e076a9958c31627bb81f63ee8634cef33037d7f49850b905f0763cec4d1cff",
+      "novice": "knowledge",
+      "rule": "Must know an autoclave uses steam under pressure (moist heat above boiling); dry heat, UV and boiling are credible to a beginner.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-INF-012": {
+      "mistakes": {
+        "1": "Uses epidemic for any disease established in an area, missing the sudden rise in cases.",
+        "2": "Thinks lasting presence makes a pandemic, when worldwide spread does.",
+        "3": "Reads low level as occasional, but sporadic cases are not constant."
+      },
+      "defence": "The four words are near neighbours and only their definitions separate them.",
+      "revision": "e14a8951967e930877718203a813abc727a173d61794fc57b7e2f92ebe06b2ac",
+      "novice": "knowledge",
+      "rule": "Must know the term endemic versus epidemic, pandemic and sporadic.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-INF-013": {
+      "mistakes": {
+        "0": "Equates disinfection with sterilization.",
+        "2": "Confuses disinfecting with cleaning, which carries germs away.",
+        "3": "Confuses a killing agent with a bacteriostatic one."
+      },
+      "defence": "The learner must separate four levels of control that everyday speech lumps together.",
+      "revision": "2838538b10c0a63e32a1f85551dd75d987f776b94e2471081ad3af78a5ee86b1",
+      "novice": "knowledge",
+      "rule": "Must know disinfection inactivates most but not all microbes, unlike sterilization or bacteriostasis.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-INF-016": {
+      "mistakes": {
+        "0": "Expects protective gear beside safe handling, which is Section 7.",
+        "1": "Is one place off and lands on physical and chemical properties.",
+        "3": "Files protection with reactivity hazards, which is Section 10."
+      },
+      "defence": "Nothing in the wording points to a number, so the section order must have been learned.",
+      "revision": "23b55303d468cc8fd80d23aa45370a723875c2ee0d4a468d69195e682c4aa493",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 8 is exposure controls and personal protection.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-INF-015": {
+      "mistakes": {
+        "0": "Confuses keeping the sheet in the workplace with producing it.",
+        "1": "Confuses passing the sheet along with preparing it.",
+        "2": "Believes a government body approves chemicals and issues their sheets."
+      },
+      "defence": "Everyone in the supply chain handles the sheet, so the learner must know who originates it.",
+      "revision": "0917e4f168748c0dbb211b3e891b25ad609cad1bae6638cd9522286ee14cf77a",
+      "novice": "knowledge",
+      "rule": "Must know the SDS duty falls on the manufacturer or importer, not the employer or distributor.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-INF-017": {
+      "mistakes": {
+        "1": "Assumes a safety correction must be made within a month.",
+        "2": "Gives the label the safety data sheet's three-month period.",
+        "3": "Assumes labels are updated in a yearly review."
+      },
+      "defence": "The rule has two different periods, and the learner must match six months to labels.",
+      "revision": "53d350ac4e00889752e446d5db386b7ff2b0e0c9d6ae5cf196647666346fc4b9",
+      "novice": "knowledge",
+      "rule": "One must know that OSHA HazCom (1910.1200) gives six months to revise a label after becoming newly aware of significant hazard information; 30 days, 3, 6 and 12 months are all plausible deadlines, and a beginner would likely guess the shortest.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMD-INF-018": {
+      "mistakes": {
+        "0": "Thinks the wash belongs before gloving, so clean gloves cover clean hands.",
+        "2": "Applies the state salon rule about washing before each client to OSHA.",
+        "3": "Ties washing to the end of the appointment, not to glove removal."
+      },
+      "defence": "All four are sensible habits, and Maryland itself requires washing before each client, so the OSHA trigger must be known.",
+      "revision": "78c44d9b24a21e9fe633fc5649aecc6e9e2e2a63a334d0ed2e6acf928cb8ec1a",
+      "novice": "knowledge",
+      "rule": "One has to know that OSHA requires handwashing right after gloves are removed; 'just before gloves are put on' and 'after each client has left' sound just as sensible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-INF-019": {
+      "mistakes": {
+        "0": "Thinks the crusts of impetigo come from a parasite.",
+        "1": "Takes ringworm's name to mean a creature in the skin.",
+        "3": "Knows pediculosis is a parasite but treats lice and mites as the same."
+      },
+      "defence": "All four are contagious skin conditions; the learner must know each cause.",
+      "revision": "1ad4502f446c980bed220803367d755f16cfac2d06c77f8051baa6c964f2295a",
+      "novice": "knowledge",
+      "rule": "Must know scabies is the mite condition and pediculosis is lice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-CHM-004": {
+      "mistakes": {
+        "0": "Thinks it follows a one-month enrolment window, as staff benefits do.",
+        "1": "Assumes one working week because blood exposure is urgent.",
+        "2": "Thinks the offer can wait until a probation period of about two months is over."
+      },
+      "defence": "All four are plausible employer deadlines. Only the rule's own figure separates them.",
+      "revision": "748c00f94202c9d3ab103a1cd1e20f0121d1eeecee1ea753f16fcc86fa69091a",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's deadline of 10 working days from initial assignment; 5, 10, 30 and 60 are all believable and value order does not reveal it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMD-MDSAFE-001": {
+      "mistakes": {
+        "1": "Assumes hospital grade means it must kill spores.",
+        "2": "Thinks the main salon risk is fungus, so the rule must target it.",
+        "3": "Thinks stopping bacterial growth is enough for implements."
+      },
+      "defence": "Each option is a real disinfectant label claim, so the word in Maryland's rule must be known.",
+      "revision": "207a340fb4972ea8ebd8ec4167d763ce0987b073c356a9ac5dc08a158d78967f",
+      "novice": "knowledge",
+      "rule": "Must know Maryland requires a tuberculocidal hospital-grade disinfectant.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-002": {
+      "mistakes": {
+        "0": "Believes an ultraviolet cabinet is the required partner to the wet sanitizer.",
+        "2": "Moves the closed container for floor waste into the per-station list.",
+        "3": "Assumes each station needs its own sink because hands are washed before each client."
+      },
+      "defence": "All options are ordinary salon fixtures; the per-station pairing must be known.",
+      "revision": "3818b51116d025ec40f87d79853b3841006958d416984fef1af985b09cb998d7",
+      "novice": "knowledge",
+      "rule": "Must know the station requirement is a closed dry drawer or cabinet; sink, waste container and UV cabinet are credible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-003": {
+      "mistakes": {
+        "0": "Carries over the medical-office red bag.",
+        "1": "Thinks anything with blood on it goes in with sharps.",
+        "3": "Applies the ordinary floor-waste rule to blood."
+      },
+      "defence": "Medical habit points to red bags or sharps boxes; Maryland's own method must be known.",
+      "revision": "511253f18596b68df58ead90be7be3a11e8dc770fdbe0c656ac725f632e60c2a",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's disposal container; the red biohazard bag is the intuitive guess and closed container or double bag remain possible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-004": {
+      "mistakes": {
+        "0": "Assumes the rule follows the common modern choice of nitrile.",
+        "1": "Thinks any light disposable service glove meets the rule.",
+        "2": "Reads latex as household rubber and assumes washable gloves will do."
+      },
+      "defence": "Current practice favours nitrile, so the older wording of the rule must be known.",
+      "revision": "bb447ec936122d75e9365f067186e55e0fd710bb638572b4db2d6398a409fac3",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland general rule names surgical latex gloves; nitrile is the tempting modern answer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-005": {
+      "mistakes": {
+        "1": "Judges the solution by how it looks.",
+        "2": "Applies the common end-of-day change for wet disinfectant.",
+        "3": "Assumes a covered tray solution stays good for a week."
+      },
+      "defence": "Many jurisdictions use a daily or when-soiled standard, so Maryland's stricter one must be known.",
+      "revision": "8c0f36f155de476315c0a840b6cbaf67a64422b353121e3bb61332f91c216822",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland change frequency for contact disinfectant; after each use and end of day both sound reasonable.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-006": {
+      "mistakes": {
+        "0": "Applies the full-immersion standard taught elsewhere as Maryland's minimum.",
+        "2": "Thinks only the working tip needs treatment even if more touches the client.",
+        "3": "Assumes the rule sets a fixed fraction of the length."
+      },
+      "defence": "Full immersion is what most courses teach, so the lesser Maryland minimum must be known.",
+      "revision": "0f3039496f952a6563ed03f38154dbfb8071e447f319d15e62f0b59ad929aa18",
+      "novice": "knowledge",
+      "rule": "Must know the stated minimum immersion depth; whole implement and client-contact parts are both believable for an 'at a minimum' stem.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-007": {
+      "mistakes": {
+        "0": "Thinks washing alone replaces disinfection when soaking is impossible.",
+        "1": "Believes an ultraviolet lamp disinfects tools that cannot be soaked.",
+        "3": "Confuses storing a disinfected tool with treating a used one."
+      },
+      "defence": "The learner must know the state's substitute for immersion.",
+      "revision": "c0eb5304853d4150476d320b04b840c80667e1e3fc3cc4251483f568cc8594e4",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland method for non-immersible implements is cleaning and spraying with antimicrobial; drawer, soapy cloth and UV do not disinfect to a test-wise reader but still tempt a beginner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-008": {
+      "mistakes": {
+        "0": "Assumes any tool that pierces skin must be sterilized under the rule.",
+        "1": "Thinks an alcohol wipe counts as the full required step.",
+        "2": "Confuses cleaning with disinfection."
+      },
+      "defence": "A lancet breaks skin, so many expect sterilization; what Maryland actually requires must be known.",
+      "revision": "c6cc961267b1c02076a39e92ec4e68f256621ae1c2b4e7407ca74df8499a3cbb",
+      "novice": "knowledge",
+      "rule": "Must know Maryland's required level for a reusable lancet; disinfection and autoclave sterilization are both believable, and the strictest-option guess is not clearly safe.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-009": {
+      "mistakes": {
+        "1": "Applies the blood-contaminated material rule to ordinary waste.",
+        "2": "Thinks a liner is what matters, not a lid.",
+        "3": "Treats used cotton like laundry."
+      },
+      "defence": "Maryland has separate rules for waste, blood and towels, and the learner must match them.",
+      "revision": "5b44814fae23a6c9140b46f2fd4fd60f68243687d9bcae26ed434058f4060a64",
+      "novice": "knowledge",
+      "rule": "Must know Maryland wants a closed container; open bin is out but double bag and hamper remain tempting, though closed container is fairly guessable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-010": {
+      "mistakes": {
+        "0": "Assumes the largest contact areas, seat and arms, are the ones covered.",
+        "2": "Confuses covering client rests with keeping work surfaces clear.",
+        "3": "Thinks anything a client sits or steps on needs a cover."
+      },
+      "defence": "Any touched surface seems plausible, so the two named surfaces must be known.",
+      "revision": "49ec51d62c32a43867ab636ffd0442ca8c5e78382beaee2dfdd4e09092fe3e26",
+      "novice": "knowledge",
+      "rule": "Must know the rule names head rests and foot rests; the other surface lists are equally plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-011": {
+      "mistakes": {
+        "0": "Thinks only washing is regulated and air drying is fine.",
+        "1": "Thinks a sanitizing rinse by hand is enough.",
+        "3": "Misses that a contract is the alternative to in-house laundering."
+      },
+      "defence": "Air drying or hand washing sounds adequate; the rule's requirement for both machines must be known.",
+      "revision": "9ee6638dfcc6161a4394cd16cbf38dcbe9fe9e466adc11efcda5a65b8a6b44d6",
+      "novice": "knowledge",
+      "rule": "Must know Maryland requires an automatic washer and dryer rather than a washer with rack, a sink or a service.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-012": {
+      "mistakes": {
+        "0": "Thinks clean and folded is enough without enclosure.",
+        "1": "Mixes up the place for soiled towels with that for clean ones.",
+        "2": "Thinks the closed, dry drawer may hold any clean item."
+      },
+      "defence": "Hamper, drawer and cabinet all appear in the rules, so the learner must match each to its contents.",
+      "revision": "9d4739e3e675c8b63d07361d8c63f70e3a7ba5cb6cd4583b3ed098c47377bddd",
+      "novice": "knowledge",
+      "rule": "Must know towels go in a closed cabinet; drawer, hamper and open shelf leave a real choice though closed storage is guessable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-013": {
+      "mistakes": {
+        "1": "Thinks draping is single client because it lies on skin, missing that it is laundered.",
+        "2": "Thinks pencils are single client, missing that sharpening permits reuse, or confuses them with the styptic pencil.",
+        "3": "Thinks metal tools that touch skin are single use."
+      },
+      "defence": "All four touch clients; the learner must know which cannot be sanitized between them.",
+      "revision": "29adf9e6652adcc9b283346d50068fbf870280597af7df682c4b784f6b074730",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland list; an eyebrow pencil and a sponge are both believable single-client items.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMD-MDSAFE-014": {
+      "mistakes": {
+        "0": "Carries the spatula over from the rule on dipping creams.",
+        "2": "Knows lotion is often put on cotton and assumes the rule names it.",
+        "3": "Assumes the rule wants a disposable tool."
+      },
+      "defence": "A hand seems less hygienic than the other options, so the rule itself must be known.",
+      "revision": "68a7890ed4c2e10fce5e6d3f08417f305ea439b26ec7d2ae3f57f62ae1a8fad2",
+      "novice": "knowledge",
+      "rule": "Must know the rule's wording; a pledget, disposable applicator and disinfected hand are all believable places to pour lotion.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-015": {
+      "mistakes": {
+        "0": "Thinks only metal can be clean enough.",
+        "1": "Thinks a dedicated spatula kept in the jar prevents contamination.",
+        "3": "Thinks clean must mean freshly pulled from disinfectant."
+      },
+      "defence": "The learner must know the condition attached to the spatula, not just that one is used.",
+      "revision": "9e75e8b54ececdfd38a388ed0ba705dbb0ce1a0737f2cda399e02eaae31026bd",
+      "novice": "knowledge",
+      "rule": "Must know Maryland also requires the spatula to come from the wet sanitizer; stay-in-jar is odd but client contact and metal are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-016": {
+      "mistakes": {
+        "0": "Follows the common advice to sharpen just before the next client.",
+        "1": "Treats it as a daily setup chore.",
+        "2": "Sees sharpening as a matter of a good line, not sanitation."
+      },
+      "defence": "Sharpening before use is common teaching, so Maryland's stated timing must be known.",
+      "revision": "bf2787cd37614509a43128913944310219884aa4707f60921cd1a6766ad884b6",
+      "novice": "knowledge",
+      "rule": "One has to know Maryland's timing for sharpening lip and eyebrow pencils; 'Before each use' and 'After each use' are equally plausible to a beginner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-MDSAFE-017": {
+      "mistakes": {
+        "1": "Thinks an air dryer meets or replaces the towel requirement.",
+        "2": "Assumes cloth towels with a hamper are what the rule expects.",
+        "3": "Assumes a modern sanitizer pump is required beside soap."
+      },
+      "defence": "All are common rest room fittings; the one required must be known.",
+      "revision": "62425a31b50f143564976e2811ab8c0100162081419cf14241e2876741664458",
+      "novice": "knowledge",
+      "rule": "Must know the rest room requirement is disposable towels; air dryer and sanitizer pump are believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDSAFE-018": {
+      "mistakes": {
+        "0": "Thinks laundering a fabric cover is equal to disinfecting the bed.",
+        "2": "Applies the paper cover used on head rests to the bed's material.",
+        "3": "Thinks medical grade is the test, though foam absorbs liquid."
+      },
+      "defence": "The learner must connect the covering with disinfection between clients.",
+      "revision": "f492d0bff451d6c24b330dd5442010cc7a2ba2aa23b1fb4a077894349d4f8204",
+      "novice": "knowledge",
+      "rule": "Must know Maryland requires non-porous material; a test-wise reader can lean to it as the only wipeable choice, but disposable sheeting is a real rival.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-CON-002": {
+      "mistakes": {
+        "0": "Thinks the fairest type is the one that burns easily, missing that it never tans.",
+        "1": "Reads burns moderately and tans gradually as the same thing.",
+        "3": "Counts the scale from the darkest skin."
+      },
+      "defence": "The neighbouring types differ by degree, so the table must be known.",
+      "revision": "4a930b8c914389a903e5297e3c59bf3cf442d4244054c9be3b2ed40f63c30f7b",
+      "novice": "knowledge",
+      "rule": "Must know that 'always burns easily, tans minimally' is Type II, not Type I, which burns and never tans.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMD-DIS-022": {
+      "mistakes": {
+        "0": "Thinks any mole bigger than a pinhead is suspect.",
+        "1": "Rounds the threshold up to one centimeter.",
+        "2": "Thinks only a strikingly large mole is a warning sign."
+      },
+      "defence": "A bare number gives nothing to reason from; the threshold must be learned.",
+      "revision": "277ebd9ffeed3b30cb32850c33346ff923b886dd46f81f84f3173693a52cab5c",
+      "novice": "knowledge",
+      "rule": "Must know the 6 millimeter threshold.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-DIS-023": {
+      "mistakes": {
+        "1": "Recalls an older version in which E stood for elevated.",
+        "2": "Uses E for the outline, which is B for border.",
+        "3": "Picks a clinical E word for redness, which is not one of the signs."
+      },
+      "defence": "Elevated is a widespread alternative and edges sounds right, so NCI's own word must be known.",
+      "revision": "606f4cdbcc148e44bcc4c9f6b430e90a443618ac6ce199eca9560e5d27738715",
+      "novice": "knowledge",
+      "rule": "Must know E is Evolving; Elevated and Erythema are believable E words.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-DIS-021": {
+      "mistakes": {
+        "0": "Mixes up the second most common type with the first.",
+        "2": "Thinks the best-known skin cancer is the most common.",
+        "3": "Assumes a rarely discussed cancer must be a harmless one, though it is rare and spreads often."
+      },
+      "defence": "Two facts must be matched to one cancer, and squamous cell carcinoma is also common.",
+      "revision": "245ce4dfc78c08040cc94ca3292b0d32ea1bb74da8dbd532d96347f0c6cc30a4",
+      "novice": "knowledge",
+      "rule": "Must know basal cell carcinoma is the most common and rarely spreads.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-DIS-007": {
+      "mistakes": {
+        "0": "Takes the oma ending to mean any lump, though a keratoma is thickened skin.",
+        "1": "Knows comedones hold sebum but misses that they are plugs, not sacs.",
+        "3": "Uses the term for a wart for any raised growth."
+      },
+      "defence": "The learner must know the Greek-derived name for a sebaceous cyst.",
+      "revision": "07a70b4e59f23149ddf9a37c3173874f0f2d729469b7ccb1745389192ed87347",
+      "novice": "knowledge",
+      "rule": "Must know a sebaceous cyst is called a steatoma.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-DIS-002": {
+      "mistakes": {
+        "0": "Reads hyper as a lack.",
+        "1": "Confuses odor with amount.",
+        "2": "Knows it means too little of something but not that the something is oil."
+      },
+      "defence": "Similar endings make the terms look alike; the prefixes must be known.",
+      "revision": "84ac03c33098b2329dbfbf143649c609565da8e1572bd5119c445d5acaa87705",
+      "novice": "knowledge",
+      "rule": "Must know anhidrosis versus hyperhidrosis, asteatosis and bromidrosis; the prefix an- suggests absence rather than too little.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-DIS-024": {
+      "mistakes": {
+        "1": "Thinks a scratch line and a skin crack are the same.",
+        "2": "Uses ulcer for any open sore.",
+        "3": "Names the scab that may form later, not the sore."
+      },
+      "defence": "All four are breaks or changes in skin; the cause named in the stem must be matched to a term.",
+      "revision": "681f17804b6a9687a58e7e2aaba442aa3cd940f59149caa5105241cb9e3e59e4",
+      "novice": "knowledge",
+      "rule": "Must know the term excoriation versus fissure, ulcer and crust.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMD-SKN-012": {
+      "mistakes": {
+        "0": "Knows eccrine glands are the main sweat glands and assumes the armpit too.",
+        "2": "Knows sebaceous glands open into follicles but forgets they make oil.",
+        "3": "Mixes up the ear canal's wax glands with armpit glands."
+      },
+      "defence": "Eccrine and sebaceous glands each meet part of the stem, so both features must be known.",
+      "revision": "dbf949128c5019e940edbc928e3ec28a98fb2a043d915c0d7ce6862214a68fbe",
+      "novice": "knowledge",
+      "rule": "Sebaceous (oil) and ceruminous (earwax) can be set aside, but one has to know that apocrine, not eccrine, glands are the armpit sweat glands that open into hair follicles.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMD-SKN-006": {
+      "mistakes": {
+        "0": "Knows collagen is dermal but picks the loose upper layer.",
+        "1": "Thinks the deepest tissue holds the dense collagen, though the hypodermis is mostly fat and loose tissue.",
+        "3": "Confuses the base of the epidermis with the dermis."
+      },
+      "defence": "The learner must know the two dermal layers apart by tissue type.",
+      "revision": "1485c3e742917bbb7e83e5730a18d5cfc4a17bbc4e8955564fc21e491dca9900",
+      "novice": "knowledge",
+      "rule": "Must know dense collagen bundles are in the reticular layer.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-SKN-017": {
+      "mistakes": {
+        "0": "Thinks pigment is made where colour shows.",
+        "1": "Takes the granules of this layer for pigment.",
+        "2": "Mixes up melanocytes with the Langerhans cells found here."
+      },
+      "defence": "Colour is seen at the surface, so knowing that pigment starts in the deepest layer is needed.",
+      "revision": "eb33fa4e9029ec215348503e4bcc6672d911d4a954a8c59d6da7ab4e389cf41b",
+      "novice": "knowledge",
+      "rule": "Must know melanocytes sit in the stratum basale.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-SKN-002": {
+      "mistakes": {
+        "1": "Confuses Langerhans cells with melanocytes.",
+        "2": "Confuses them with the keratinocytes around them.",
+        "3": "Confuses them with the dividing basal cells."
+      },
+      "defence": "Each option is another epidermal cell's job, so cells must be matched to functions.",
+      "revision": "b5967730e21566f4a9ad90590cc7b7d71f757db62870ed1fb4d50520cceab4f7",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells are immune cells that engulf debris; the other three are real epidermal functions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-MDCON-001": {
+      "mistakes": {
+        "0": "Thinks a doctor's note can clear a contagious client.",
+        "2": "Thinks a doctor can approve wart cutting because it seems medical.",
+        "3": "Thinks tattooing needs medical sign-off, though the ban has none."
+      },
+      "defence": "All four are prohibited, so only knowing which paragraph has the exception answers it.",
+      "revision": "76421c6019881bf12a183e46463d75b5534c1afc01b760e9720a3428a048bd5d",
+      "novice": "knowledge",
+      "rule": "Must know which prohibition carries the physician exception; inflamed skin and wart removal both sound doctor-authorizable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDCON-002": {
+      "mistakes": {
+        "0": "Thinks redness should be gone the same day.",
+        "1": "Allows one night for irritation and no longer.",
+        "3": "Thinks irritation is normal for a full week."
+      },
+      "defence": "Some redness is normal, so the point at which it is not must be known.",
+      "revision": "78e3bf0dcd1356cdff026d2d8906f32162da9ec63c44bee99d5e64e09e32de31",
+      "novice": "knowledge",
+      "rule": "Must know the AAD threshold of two days.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMD-MDCON-003": {
+      "mistakes": {
+        "0": "Confuses the wait with the time the product stays on.",
+        "1": "Thinks a reaction shows within a couple of hours.",
+        "2": "Confuses it with long delayed-allergy readings."
+      },
+      "defence": "The product works in minutes, so a learner must know that reactions can be delayed.",
+      "revision": "d0e68d0812008bb17e79aa5c383db37b646a5f1a330b07871737a8b83dcb829a",
+      "novice": "knowledge",
+      "rule": "Must know the AAD watch period of 24 hours; though a common patch-test figure, other periods are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-CHM-009": {
+      "mistakes": {
+        "1": "Thinks salicylic acid is an AHA.",
+        "2": "Knows citric is an AHA but overrates how common it is.",
+        "3": "Goes by familiar names, one uncommon AHA and one BHA."
+      },
+      "defence": "Citric is a true AHA and salicylic is a famous exfoliant, so classes and frequency must be known.",
+      "revision": "afc8749e475b951638267378eadc4b4c2fa0809e7e00e54a0384426b5bab8cac",
+      "novice": "knowledge",
+      "rule": "Must know glycolic and lactic are the common AHAs and that salicylic is a BHA.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-FAC-020": {
+      "mistakes": {
+        "0": "Thinks any labelled protection meets the advice.",
+        "2": "Gives the American Academy of Dermatology figure as the FDA's.",
+        "3": "Thinks the top common rating is the minimum."
+      },
+      "defence": "SPF 30 is the widely quoted dermatology figure, so the FDA's own minimum must be known.",
+      "revision": "f7e9caf8eae6f89b2eaf511eb3e3daa9a3bcce2808cfef03166a57f20ad5c973",
+      "novice": "knowledge",
+      "rule": "Must know the FDA label figure is SPF 15; the popular advice of SPF 30 pulls a beginner elsewhere.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-FAC-021": {
+      "mistakes": {
+        "0": "Swaps the ray types, or thinks SPF covers ageing rays.",
+        "1": "Links sunburn with heat.",
+        "3": "Thinks SPF measures blocking of brightness."
+      },
+      "defence": "Many think SPF covers all UV; the learner must link sunburn with UVB.",
+      "revision": "2e4471acfe4ee169dfea33b86b3f72372c739de8c074c308950d254faeb5fc7d",
+      "novice": "knowledge",
+      "rule": "Must know SPF mainly measures UVB protection.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHMD-FAC-024": {
+      "mistakes": {
+        "0": "Underestimates the times, thinking water strips sunscreen within minutes.",
+        "1": "Thinks the label uses round one and two hour figures.",
+        "2": "Confuses it with the two-hour reapplication advice."
+      },
+      "defence": "The pairs look equally likely, so the two label times must be known.",
+      "revision": "628e6999f9c6ebc8074cef211f507cbf15c3ad8bfbe7cd809b7d7dbdfc355254",
+      "novice": "knowledge",
+      "rule": "Must know water resistance claims are 40 or 80 minutes.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-CHM-002": {
+      "mistakes": {
+        "1": "Thinks the cutoff is for trace amounts only.",
+        "2": "Thinks minor ingredients start at 5 percent.",
+        "3": "Thinks only main ingredients above a tenth of the formula need ordering."
+      },
+      "defence": "The cutoff is a bare figure that must be learned.",
+      "revision": "8a73e35fd0f7c9f64072831dd5e931cae908ea6e21488d6b7ca6abbc0c9ff1d0",
+      "novice": "knowledge",
+      "rule": "One has to know the labeling cutoff is 1 percent; 0.1, 5 and 10 percent are all believable thresholds, and neither the stem nor the order of the values points to one.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-ELE-006": {
+      "mistakes": {
+        "0": "Knows red light is used on acne but not that its role is calming.",
+        "2": "Links green with calming or clearing the skin.",
+        "3": "Links yellow with treating redness and assumes that covers acne."
+      },
+      "defence": "Red is also used on acne, so the mechanism named in the stem must be tied to blue.",
+      "revision": "ab8be927fd9dfe2f551a1252e2642562451665aa22a04fb984e05bca2c58600b",
+      "novice": "knowledge",
+      "rule": "Must know blue light kills acne bacteria; red is a believable rival.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMD-MDSKIN-001": {
+      "mistakes": {
+        "0": "Thinks peels may affect only dead surface cells.",
+        "1": "Thinks the upper dermis is still superficial enough.",
+        "3": "Thinks any depth above the fat is allowed."
+      },
+      "defence": "The learner must know both the legal limit and which layers lie past it.",
+      "revision": "c05b7cf5cb6dfbb24f90dc50ddbba5116be731dae939dd1dde4dd6c3115ce6d7",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland depth limit is the stratum corneum rather than the whole epidermis or deeper.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-MDSKIN-002": {
+      "mistakes": {
+        "0": "Thinks heated wax counts as a medical treatment.",
+        "1": "Thinks working near the eye needs a health license.",
+        "2": "Thinks pulling hair and surface cells counts as removing layers of skin."
+      },
+      "defence": "Microdermabrasion is an ordinary esthetics service in many states, so Maryland's ban must be known.",
+      "revision": "6489adabd195a7fe517cb02585f3bd6d795e9f407e7d854e455203dde222696b",
+      "novice": "knowledge",
+      "rule": "Must know microdermabrasion needs a health occupation license in Maryland.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDSKIN-003": {
+      "mistakes": {
+        "1": "Thinks galvanic current is what firms the face.",
+        "2": "Thinks a strong-sounding electrical facial device is the one banned.",
+        "3": "Reads lift literally as suction raising the skin."
+      },
+      "defence": "All four are real facial machines and suction also lifts skin, so the device named in the rule must be known.",
+      "revision": "fd1ae6321a09506905e8bad3973c61fb6f5bc223b92648736c92a64b428cd945",
+      "novice": "knowledge",
+      "rule": "One has to know which device Maryland's rule names. 'Lifts' pulls toward the muscle stimulator (firming muscles), but vacuum suction also literally lifts skin, and a beginner cannot rule out high frequency or galvanic devices from the stem.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHMD-MDSKIN-004": {
+      "mistakes": {
+        "0": "Thinks any exfoliating acid sold for breakouts is a listed acne active, as salicylic acid is.",
+        "2": "Treats the milder AHA in many facial lotions as a listed acne active.",
+        "3": "Mixes up fading the marks left by acne with treating acne."
+      },
+      "defence": "All four are known from skin care for blemished or marked skin. The solver has to know the FDA list.",
+      "revision": "d42f3f05db131639d92d85cfe85b9a82451291227a12d41890dd80d5c55a2706",
+      "novice": "knowledge",
+      "rule": "Must know that sulfur is an FDA OTC acne active; glycolic and lactic acids sound just as plausible for breakouts, and nothing in the stem points to sulfur.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-MDSKIN-005": {
+      "mistakes": {
+        "0": "Thinks sensitivity ends when the product is off the skin.",
+        "1": "Thinks a short recovery of a few days is enough.",
+        "3": "Confuses it with a full skin renewal cycle."
+      },
+      "defence": "The learner must know that sun sensitivity outlasts use, and for how long.",
+      "revision": "bb15a354476899abf753627f1b06151d22bbd7a895ec62674a006e808eebbc7b",
+      "novice": "knowledge",
+      "rule": "Must know the Sunburn Alert says for a week afterwards.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHMD-MDSKIN-006": {
+      "mistakes": {
+        "0": "Thinks consumer limits are far lower than they are.",
+        "1": "Confuses a professional peel strength with the consumer limit.",
+        "2": "Uses the high strength linked with trained-user salon peels."
+      },
+      "defence": "Salon peels use higher strengths, so the consumer limit must be known.",
+      "revision": "07920e9f43410305a44b90f2f6c564f0a21db20e6626bc053edf2bd68289dd28",
+      "novice": "knowledge",
+      "rule": "Must know the CIR limit for non-salon glycolic and lactic acid is 10 percent; 5, 10 and 20 are all believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHMD-MDSKIN-007": {
+      "mistakes": {
+        "1": "Thinks a lower pH is always acceptable because the acids work better there.",
+        "2": "Thinks the limit sits nearer skin's own acidity.",
+        "3": "Confuses the limit with the skin's natural pH."
+      },
+      "defence": "The learner must know the figure, and that lower pH means a stronger acid.",
+      "revision": "7af844cc05aa9061435fb802895f978cd49762a8f1789802e8c623869f0533a6",
+      "novice": "knowledge",
+      "rule": "Must know the CIR minimum pH is 3.5; all four values are plausible and the order gives no clue.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-MDMUP-001": {
+      "mistakes": {
+        "0": "Thinks the infection risk near the eye calls for a new tube every month.",
+        "2": "Gives mascara the longer working life of a cream or liquid makeup.",
+        "3": "Goes by the yearly clear-out used for powders and lipsticks."
+      },
+      "defence": "A tube usually still has product and works well after three months, so looks do not reveal the answer; the Academy's figure must be known.",
+      "revision": "45ff2877b75d70c1d5adbfa450c87c48388f0644627c19c31d65755326780e11",
+      "novice": "knowledge",
+      "rule": "Must know the AAD mascara replacement time of 3 months; 1 and 6 months are also reasonable guesses.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHMD-MUP-007": {
+      "mistakes": {
+        "0": "Knows a tint is a softened color but forgets it is made with white.",
+        "1": "Uses shade for any color made duller or darker.",
+        "3": "Confuses the color under the skin with a mixed color."
+      },
+      "defence": "All four are color words used in makeup work. Only the one made with gray fits.",
+      "revision": "bbffbd15db2045450a2dca91c628923be56d5aeadd5f58178d8ef77f8b2f0fd5",
+      "novice": "knowledge",
+      "rule": "Must know that adding gray makes a tone, as opposed to a shade (black) or a tint (white); the stem wording does not point to any of them.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-MDLASH-001": {
+      "mistakes": {
+        "0": "Thinks adhesive spoils within two weeks.",
+        "1": "Uses a two-month working life.",
+        "2": "Uses a quarterly replacement cycle."
+      },
+      "defence": "Adhesive makers and salons use various times, so the state's limit must be known.",
+      "revision": "00331fad0593e47fcbfc4428ea439ccf837d7407d4800f14ab936e38ff9a455a",
+      "novice": "knowledge",
+      "rule": "Must know the Maryland discard period for lash adhesive; the four day counts are all plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHMD-MDLASH-002": {
+      "mistakes": {
+        "1": "Thinks allergy risk makes latex free the requirement.",
+        "2": "Thinks anything near the eye must be sterile.",
+        "3": "Knows gentle paper tape is common and assumes it is required."
+      },
+      "defence": "Each option is a plausible safety feature, so the rule's own term must be known.",
+      "revision": "1afe8afe51bae7de33926c25c041772fc33fc9e6f773c24790e88ec6c61aaba4",
+      "novice": "knowledge",
+      "rule": "Must know Maryland requires medical grade tape; sterile and latex free are believable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-HRL-011": {
+      "mistakes": {
+        "0": "Thinks eye-area products are held to 1 percent.",
+        "2": "Uses a familiar 10 percent cosmetic limit.",
+        "3": "Uses a hair developer strength for a lash tint."
+      },
+      "defence": "The limit is a bare figure that cannot be reasoned out.",
+      "revision": "c662855dcd42142e1547ffa9ba9e084935b0a0ef74431a8c5d012875ca587f3c",
+      "novice": "knowledge",
+      "rule": "Must know the FDA silver nitrate cap for professional tints is 4 percent; the four strengths are all believable.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-MDLASH-003": {
+      "mistakes": {
+        "0": "Thinks a few minutes is needed for color to take.",
+        "1": "Uses the usual developing time of other tints.",
+        "3": "Uses hair color timing."
+      },
+      "defence": "Many lash tints develop for several minutes, so this shorter limit must be known.",
+      "revision": "04008c290e5ee656a0f80904f23b6e88e587cd22bfd3d68ee686dda74131442f",
+      "novice": "knowledge",
+      "rule": "Must know the FDA maximum contact time of 1 minute for the tint.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MUP-008": {
+      "mistakes": {
+        "0": "Thinks anything fixed near the eye is a device, as contact lenses are.",
+        "1": "Thinks an adhesive that can cause reactions is a drug.",
+        "2": "Confuses extensions with lash tints, whose colors are color additives."
+      },
+      "defence": "Items glued near the eye sound medical, so the FDA's classing must be known.",
+      "revision": "0621255fdb0228e9ff6e8c1137ccba6aef06afcf1b354f36fb62946f7547bd03",
+      "novice": "knowledge",
+      "rule": "Must know the FDA classes lash extensions and adhesives as cosmetics, not medical devices.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-HRL-002": {
+      "mistakes": {
+        "1": "Reverses the two directions.",
+        "2": "Thinks pulling with growth is gentler and right.",
+        "3": "Thinks working against growth throughout grips hair better."
+      },
+      "defence": "The two steps go in opposite directions, and the learner must know which is which.",
+      "revision": "427c462443174113b868204c5de1240376393b5431150b677d9fa0b53f078edd",
+      "novice": "knowledge",
+      "rule": "Must know strip wax is spread with hair growth and pulled against it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-001": {
+      "mistakes": {
+        "0": "Thinks threading cuts hair at the surface like shaving.",
+        "2": "Thinks it lasts only slightly longer than a depilatory.",
+        "3": "Overestimates regrowth time, as if follicles were damaged."
+      },
+      "defence": "The learner must know that threading removes hair from the root and how long that lasts.",
+      "revision": "9ee776a972d01df756fc3b78100481dbc5b5647c7e086448e96ecd83bae96d85",
+      "novice": "knowledge",
+      "rule": "Must know threading lasts about 4 to 5 weeks by the AAD; a beginner could as easily pick 1 to 2 weeks.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-002": {
+      "mistakes": {
+        "0": "Confuses astringent with antiseptic.",
+        "1": "Takes the cool, tight feel for numbing.",
+        "3": "Thinks every product applied afterwards is there to hydrate."
+      },
+      "defence": "The antiseptic is used at the same stage, so the learner must know the two products apart.",
+      "revision": "d518e68ef108bde312fe7e6387ce867577d066272ba491766beb6b648867865b",
+      "novice": "knowledge",
+      "rule": "One has to know that an astringent contracts or tightens tissue; after tweezing, disinfecting the open follicles is an equally tempting guess, so the stem gives no way to choose between it and contracting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-003": {
+      "mistakes": {
+        "0": "Thinks stubble length is enough for wax to grip.",
+        "1": "Thinks longer hair gives a better hold.",
+        "2": "Thinks hair must be grown well out before waxing."
+      },
+      "defence": "The learner must know that hair can be both too short to grip and too long.",
+      "revision": "45a814634e44a4dc80b048887222424147129e75484e9b73b9f45b605fb3bfc4",
+      "novice": "knowledge",
+      "rule": "Must know the AAD length of 1/4 to 3/4 inch; a beginner may lean to 1/16 to 1/8.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-MDREMO-004": {
+      "mistakes": {
+        "1": "Thinks skipping one night's application is enough.",
+        "2": "Uses the longer break often taught in salons.",
+        "3": "Uses the break advised before deeper treatments."
+      },
+      "defence": "Everyone may know to stop, but the period must be learned.",
+      "revision": "e79fe6a49c7d07ff38527acc2aec7ca20b5642cf8215f1bca01202d79b8ed97c",
+      "novice": "knowledge",
+      "rule": "Must know the AAD stop interval of 2 to 5 days before a facial wax.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHMD-MDREMO-005": {
+      "mistakes": {
+        "0": "Confuses it with the one month wait applied to other isotretinoin precautions.",
+        "2": "Thinks one season is enough for skin to recover.",
+        "3": "Uses the longer wait sometimes advised before resurfacing."
+      },
+      "defence": "The drug is stopped long before the risk ends, so the interval must be known.",
+      "revision": "fffbf45340c8a8e9e850687dba32c23b10987863658f2f5615ff206bde264f8c",
+      "novice": "knowledge",
+      "rule": "Must know the AAD isotretinoin waiting period of 6 months.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHMD-MDREMO-006": {
+      "mistakes": {
+        "0": "Thinks ibuprofen is a risk because it can increase bleeding.",
+        "1": "Thinks an antihistamine dries skin enough to make it tear.",
+        "3": "Thinks the vitamin A in a multivitamin acts like a retinoid."
+      },
+      "defence": "Antibiotics are not an obvious skin risk, so the AAD's list must be known.",
+      "revision": "385c84187ece701c9fb5500e3f278da7db244109c99f4e0c17bc7bc857e690f4",
+      "novice": "knowledge",
+      "rule": "Must know the AAD lists antibiotics among medications that rule out waxing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-007": {
+      "mistakes": {
+        "0": "Thinks waxing suits any skin in professional hands.",
+        "1": "Thinks a cream without pulling is gentlest.",
+        "2": "Thinks painless means non-irritating."
+      },
+      "defence": "A gentle-sounding cream or a painless shave seems safer, so the AAD's view must be known.",
+      "revision": "7442e4ebe1b0b817170bf23fb9560e7ca2211c765651e16f3f3d5b574169663e",
+      "novice": "knowledge",
+      "rule": "Must know the AAD names threading for sensitive or acne-prone skin; shaving is also believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-008": {
+      "mistakes": {
+        "1": "Thinks the wax must first cool on the strip.",
+        "2": "Thinks the wax must harden, as stripless wax does.",
+        "3": "Confuses it with the minutes a depilatory cream needs."
+      },
+      "defence": "Most guess the wax needs time to set, so the very short wait must be known.",
+      "revision": "819da8a6d933673d186a9ba6a9a2460d181c56dc02d653528aa8b04dc1e1386a",
+      "novice": "knowledge",
+      "rule": "Must know the AAD says 2 to 3 seconds; a beginner may expect a longer wait.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHMD-MDREMO-009": {
+      "mistakes": {
+        "0": "Thinks the back of the hand is as heat sensitive as the wrist.",
+        "2": "Thinks a quick fingertip touch shows whether wax is safe.",
+        "3": "Thinks the test belongs on the skin to be treated."
+      },
+      "defence": "The other sites are commonly used in practice, so the recommended one must be known.",
+      "revision": "8b24b4eb725f9bdb890011cb2a2f229c97e8636cf3c5630a835777a488a13895",
+      "novice": "knowledge",
+      "rule": "Must know the AAD says inside of the wrist; wrist is a familiar temperature-test spot but back of hand and waxing area also seem sensible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHMD-MDREMO-010": {
+      "mistakes": {
+        "0": "Thinks warming the skin first makes waxing hurt less.",
+        "1": "Thinks a skin cream softens hair for easier removal, unaware retinol raises the risk of lifting skin.",
+        "3": "Confuses pre-wax powder, which helps grip, with pain relief."
+      },
+      "defence": "Warmth is a common salon idea, so the learner must know the AAD advises cold.",
+      "revision": "48cb78d1742ceef787fbe0d02bf3859f47ecc692b7bb91b006b3761c5a5f6993",
+      "novice": "knowledge",
+      "rule": "Must know the AAD suggests cold packs; warm compresses are a strong rival.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

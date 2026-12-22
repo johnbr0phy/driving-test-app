@@ -1,0 +1,1438 @@
+{
+  "author": "cosmetology-va-author",
+  "novice": "cosmetology-va-novice-reader",
+  "choices": "cosmetology-va-choices-reader",
+  "reviewer": "cosmetology-va-subject-reviewer",
+  "items": {
+    "COSMOVA-LAW-001": {
+      "mistakes": {
+        "1": "Assumes a short bridge of about six weeks, just long enough to sit the exam.",
+        "2": "Assumes a two-month permit, a common length for other trades.",
+        "3": "Assumes six months, borrowing the 180-day period used elsewhere in licensing."
+      },
+      "defence": "",
+      "revision": "08532bf77e63df3b8837f0ff0cf5f9ba61825f5af2ed404efacacccedaf51f17",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia temporary license term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-LAW-002": {
+      "mistakes": {
+        "1": "Believes a short dip is enough once the tool has been washed.",
+        "2": "Mistakes a longer manufacturer contact time for the state minimum.",
+        "3": "Doubles the minimum, thinking stronger protection is the legal floor."
+      },
+      "defence": "",
+      "revision": "08357664efb874f1226b1495566f2f61b56f3f46750118fb34381edc91c9b492",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's minimum immersion time.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-LAW-003": {
+      "mistakes": {
+        "1": "Has the month-end start right but thinks renewal is annual.",
+        "2": "Knows the two-year term but counts from the printed issue date.",
+        "3": "Thinks the license runs one calendar year from the day it was issued."
+      },
+      "defence": "The two month-end options and the two two-year options are balanced, so the wording does not show which pair is right; the section must be known.",
+      "revision": "77918f4f1a1d131406088a50471030efca333b1efcbd69472b22c981f92ae03b",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's two year term counted from the end of the issue month.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-LAW-004": {
+      "mistakes": {
+        "0": "Believes an address change is urgent and due in under two weeks.",
+        "1": "Assumes the board allows two months for paperwork.",
+        "2": "Confuses the notice period with the 90 days of a temporary license."
+      },
+      "defence": "",
+      "revision": "39f320613c12afb8ffb1fc95d512ae1d1f6e4854377883a64c626d937c30f852",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's 30 day address change deadline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-LAW-005": {
+      "mistakes": {
+        "1": "Thinks a cosmetologist's hair training extends to supervising barbers.",
+        "2": "Knows waxing is included but swaps barber in for nail.",
+        "3": "Assumes hair cutting trades supervise each other, which the rule gives to master barbers."
+      },
+      "defence": "",
+      "revision": "a5998518b76405cd7b878816895299b654380183389985244a81f675626fa941",
+      "novice": "knowledge",
+      "rule": "Must know which Virginia temporary license holders a cosmetologist may supervise.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOVA-LAW-006": {
+      "mistakes": {
+        "0": "Confuses the yearly update with the retention period.",
+        "2": "Borrows the two-year license term.",
+        "3": "Applies a typical three-year business record period."
+      },
+      "defence": "",
+      "revision": "23aac60db6c3e1cee0ec91cb265984e97ee5dd210ff0ea50b299a2766e270649",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's self-inspection retention period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-LAW-007": {
+      "mistakes": {
+        "0": "Reverses the rule, thinking the drill is for refining the natural plate.",
+        "1": "Thinks a gentle bit makes the drill acceptable on natural nails too.",
+        "2": "Thinks cuticle bits are allowed because they are sold for that use."
+      },
+      "defence": "",
+      "revision": "553180b4178dd2749267bcb99eca326d02a9b980d92e3ca79522c4dd54823fa3",
+      "novice": "knowledge",
+      "rule": "Must know Virginia limits the drill to artificial nail surfaces; the most restrictive option is tempting but 'natural plate only' is equally restrictive.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOVA-LAW-008": {
+      "mistakes": {
+        "1": "Thinks the antiseptic used on skin also handles a blood spill.",
+        "2": "Confuses stopping a small cut from bleeding with cleaning up a spill.",
+        "3": "Knows peroxide lifts blood stains and takes it for the required disinfectant."
+      },
+      "defence": "",
+      "revision": "78d86618f538fbce1e609e63404899d2d489e8408e59422af5cd20575ea57902",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia rule's listed kit contents; bleach, styptic, peroxide and alcohol are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOVA-LAW-009": {
+      "mistakes": {
+        "0": "Mistakes the point where the reinstatement fee starts for the final deadline.",
+        "2": "Assumes the right to reinstate lapses after a single year.",
+        "3": "Confuses this with the five-year record period for the self-inspection form."
+      },
+      "defence": "",
+      "revision": "ea9f010305a34bfb568d3f06f39a49070b31b2022cd6a7bf3e028dc05c30604b",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's reinstatement cutoff.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-LAW-010": {
+      "mistakes": {
+        "0": "Thinks only an original is valid, so it must travel with the worker.",
+        "2": "Thinks one posting at the main workplace covers the others.",
+        "3": "Thinks having proof on file satisfies the display rule."
+      },
+      "defence": "Carrying the original or posting it at the main salon both sound reasonable; that the Board issues duplicates for each location is a specific rule.",
+      "revision": "c9a49769495688e2248a46184e18e1461dd8cb20256b778141135c09acf0d8d8",
+      "novice": "knowledge",
+      "rule": "One has to know Virginia's display rule for a second salon: whether a duplicate is posted at each, or the original or a photocopy is enough.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SCI-001": {
+      "mistakes": {
+        "0": "Thinks an envelope shields a virus, when it makes it easier to kill.",
+        "2": "Thinks ordinary growing bacteria are what survive disinfection.",
+        "3": "Confuses fungal spores and molds with bacterial endospores."
+      },
+      "defence": "Four real microbe groups are offered, and only knowledge of resistance order singles out endospores.",
+      "revision": "5de32baab209baec69bd0a172276f7ae224ffda03fd77d9764d05f7c864753e7",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores survive disinfection; molds and viruses are the other candidates.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SCI-002": {
+      "mistakes": {
+        "0": "Believes every tool must be spore-free, as in surgery.",
+        "1": "Believes washing off debris is enough between clients.",
+        "3": "Believes hot water kills whatever the wash leaves."
+      },
+      "defence": "Sterilization is the stronger sounding choice, so a guess on caution fails; the required level has to be known.",
+      "revision": "f6fdc1efcf05ad969eb3b47900dbcbff09c3936eaf0b0e7ee4e078fa2d49f596",
+      "novice": "knowledge",
+      "rule": "Must know reusable nonporous implements require disinfection, not sterilization or cleaning alone.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-003": {
+      "mistakes": {
+        "1": "Thinks salon disinfectant must meet a hospital standard with spore and TB claims.",
+        "2": "Thinks lice control is part of tool disinfection.",
+        "3": "Thinks insects and spores are what the label must cover."
+      },
+      "defence": "The three -cidal lists look alike in form; one must know that fungi, bacteria and viruses are the required trio.",
+      "revision": "179fcd7c9ab7b26e13baef11e46f22315ccf2ae35dba51b20ea04b40b6d5aec8",
+      "novice": "knowledge",
+      "rule": "Must know the required trio is bactericidal, fungicidal and virucidal; every option mixes plausible -cidal words.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SCI-004": {
+      "mistakes": {
+        "0": "Thinks going into liquid anyway makes drying pointless, missing that water dilutes the solution.",
+        "1": "Thinks a heat step must come before the chemical one.",
+        "2": "Thinks alcohol must prepare the tool for the disinfectant."
+      },
+      "defence": "Wet from the rinse seems natural for a tool about to be soaked; the drying step must be learned.",
+      "revision": "90e1dcbda6f6636bf9471161a69fb056723a78a5448518686b4bb71e465e97c1",
+      "novice": "knowledge",
+      "rule": "One has to know that a washed tool is dried fully before immersion so rinse water does not dilute the disinfectant; 'wet, straight from the rinse' is just as plausible to a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOVA-SCI-005": {
+      "mistakes": {
+        "0": "Confuses the food-borne form of hepatitis with the blood-borne one.",
+        "2": "Knows hepatitis C is blood-borne and wrongly assumes a vaccine exists.",
+        "3": "Links cuts from sharp tools with a tetanus shot."
+      },
+      "defence": "Three hepatitis types are offered together, so one must know which is both blood-borne and vaccine-covered.",
+      "revision": "761f758db3115aee8432fc9fef1c2e5be17a3017ef7d41500603ea98aaea859b",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA bloodborne rule requires the hepatitis B vaccine, not hepatitis A, C or tetanus.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-SCI-006": {
+      "mistakes": {
+        "0": "Thinks of the yellow used on general caution signs.",
+        "1": "Carries the red of the bag over to the label.",
+        "3": "Associates green with safety and first aid signs."
+      },
+      "defence": "All options share one form, and red is a tempting carry-over from the stem; the color rule must be known.",
+      "revision": "6af7c7267941bcfbf61242c68413ba6858888149881130a3497826e7b925898e",
+      "novice": "knowledge",
+      "rule": "Must know OSHA specifies fluorescent orange or orange-red for biohazard labels.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-007": {
+      "mistakes": {
+        "0": "Thinks the fungi feed on the main dermal protein.",
+        "2": "Thinks the fungi feed on the stretch fibers of the dermis.",
+        "3": "Thinks the fungi live on blood."
+      },
+      "defence": "All four are real body proteins; one must link tinea with the dead keratinized tissues.",
+      "revision": "dec6067b91de6c8a28f76f46a205aa0b22197c72c8ae7af1182fae4a5da0f78a",
+      "novice": "knowledge",
+      "rule": "Must know tinea fungi feed on keratin, the protein of skin, hair and nails.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-SCI-008": {
+      "mistakes": {
+        "1": "Uses disinfectant for any germ killer, skin or surface.",
+        "2": "Thinks the strongest term covers skin as well.",
+        "3": "Thinks cleaning away soil is the same as reducing microbes chemically."
+      },
+      "defence": "",
+      "revision": "1869fa71d527dc6cbdc6548ee2297786f3dfd24d832f95a12860eaa6ed6558c2",
+      "novice": "knowledge",
+      "rule": "Must know antiseptic (skin) versus disinfectant (surfaces).",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-SCI-009": {
+      "mistakes": {
+        "0": "Swaps the chain-forming cocci with the cluster-forming ones.",
+        "2": "Remembers strepto for a skin infection but attaches it to rods.",
+        "3": "Thinks any grouping of round cells is called by the name for pairs."
+      },
+      "defence": "",
+      "revision": "060ef6d5b8a19b3eba366bc0c4bc3a6474bb17e3966e08e52a1641186b8ca7aa",
+      "novice": "knowledge",
+      "rule": "Must know staphylo- denotes grape-like clusters versus strepto- chains.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOVA-SCI-010": {
+      "mistakes": {
+        "0": "Thinks precautions start once a client is known to be infected.",
+        "1": "Thinks every body fluid is covered, as in older hospital practice.",
+        "3": "Thinks dried or small traces on tools fall outside the rule."
+      },
+      "defence": "",
+      "revision": "fa27898abc7e7570cfe5ef5e623c6ffedebad328497e36ef51fb6bdb7278b3b2",
+      "novice": "knowledge",
+      "rule": "One has to know that universal precautions cover blood (and other potentially infectious materials) but not sweat without visible blood; the word 'universal' pulls a beginner toward 'both'.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOVA-SCI-011": {
+      "mistakes": {
+        "0": "Thinks the list of chemicals also gives the first-aid details.",
+        "2": "Confuses the salon's written plan with the per-product sheet.",
+        "3": "Thinks the numbered sections are on the container label."
+      },
+      "defence": "All four are parts of the hazard communication rule; one must know which has numbered sections.",
+      "revision": "3d6c37b9eedc8698e0eb1846f07603635c1e792178cc0e5d91829a863c751ed8",
+      "novice": "knowledge",
+      "rule": "Must know the sectioned document is the safety data sheet; a numbered section list hints at SDS but the program and label remain plausible to a novice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SCI-012": {
+      "mistakes": {
+        "0": "Thinks salon chemicals all fall under the cosmetics regulator.",
+        "1": "Thinks the workplace safety agency approves the products used at work.",
+        "3": "Thinks infection guidance and product registration come from the same agency."
+      },
+      "defence": "All four are federal health or safety bodies that a salon meets, so the split of duties has to be known.",
+      "revision": "d30497bd7915da92445340345330571025840cfb3308346ec88719fd29e6c969",
+      "novice": "knowledge",
+      "rule": "Must know EPA, not FDA, OSHA or CDC, registers disinfectants.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-013": {
+      "mistakes": {
+        "0": "Thinks UV storage light sterilizes what is put inside.",
+        "2": "Thinks boiling water kills everything within minutes.",
+        "3": "Thinks alcohol strong enough for skin prep also kills spores."
+      },
+      "defence": "Each option is a familiar salon or home germ-control method; one must know which reaches spores.",
+      "revision": "67ce5f1c947182452a4d2bc5df7aef88c2a969e46b5fadc3ce3ada0cd9f324f1",
+      "novice": "knowledge",
+      "rule": "Must know the autoclave is the sterilization method; boiling and UV sound plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SCI-014": {
+      "mistakes": {
+        "1": "Assumes small quantities are exempt.",
+        "2": "Thinks a data sheet at hand replaces the label.",
+        "3": "Thinks the original label covers any bottle filled from it."
+      },
+      "defence": "The SDS and visible-jug options sound like sensible safeguards; the immediate-use exception is a specific rule.",
+      "revision": "477d562b0e5bfa1baecd8cb9c8005c3409ee585c42a440405fe9439bf474f1e5",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's immediate-use exemption for portable containers; SDS at station, small volume and jug in view all sound plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-SCI-015": {
+      "mistakes": {
+        "0": "Uses vector for anything that transports germs.",
+        "1": "Thinks any place germs sit is a reservoir.",
+        "3": "Takes carrier in its everyday sense of something that carries."
+      },
+      "defence": "Vector and carrier both match the everyday sense of carrying germs; the technical term for an object must be known.",
+      "revision": "8947e4439982ffd81165216cbcb5affdefe74f98ec3d81fd18fada189072ebf2",
+      "novice": "knowledge",
+      "rule": "Must know an inanimate object that transmits pathogens is a fomite, not a vector or carrier.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-016": {
+      "mistakes": {
+        "0": "Thinks new cells form at the surface that is seen.",
+        "2": "Thinks the clear layer of thick skin is where cells start.",
+        "3": "Thinks the grainy look of the layer is new cells forming."
+      },
+      "defence": "",
+      "revision": "feb76ea6216d5b574bf9b3bb7a29070c226c3fb8c7b5b90738ed3fadf59a558e",
+      "novice": "knowledge",
+      "rule": "Must know the germinativum layer; 'germinate' hints but a beginner unfamiliar with the layer names must link it to cell production.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SCI-017": {
+      "mistakes": {
+        "0": "Has the two melanins reversed.",
+        "1": "Knows carotene is orange and takes it for a melanin.",
+        "3": "Confuses the hair protein with its pigment."
+      },
+      "defence": "",
+      "revision": "a25dac10eae003871c2d321cd002f47d715441a049a01e45a5bb16a417fcba3a",
+      "novice": "knowledge",
+      "rule": "Must know pheomelanin is the red form and eumelanin the dark form.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SCI-018": {
+      "mistakes": {
+        "0": "Confuses oil on the skin with sweat.",
+        "1": "Thinks hormones released in stress are what come out as sweat.",
+        "2": "Thinks lymph fluid is the source of sweat."
+      },
+      "defence": "",
+      "revision": "89161a61ac2c0db9dfba18034304cb3316460df8dbe3fd4f21b697b55c80e159",
+      "novice": "knowledge",
+      "rule": "Must know sudoriferous means sweat glands versus sebaceous.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SCI-019": {
+      "mistakes": {
+        "1": "Mixes up the two sweat gland types.",
+        "2": "Thinks the oil glands cool the skin.",
+        "3": "Knows ceruminous glands are modified sweat glands and thinks they help with cooling."
+      },
+      "defence": "",
+      "revision": "a6653343e88e6a44c639d47ac2077dd28225759b13220133d83fb7e55b517956",
+      "novice": "knowledge",
+      "rule": "Must know eccrine glands, not apocrine, make the watery cooling sweat.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-020": {
+      "mistakes": {
+        "0": "Confuses the dividing cells with the tissue that feeds them.",
+        "2": "Thinks the central core of the strand carries blood.",
+        "3": "Thinks the muscle attached to the follicle brings the nerve supply."
+      },
+      "defence": "",
+      "revision": "79988534911317c09a6776e6ac32ba5ed7c6f740ba2d303c748440ddf8ee8a65",
+      "novice": "knowledge",
+      "rule": "Must know the hair papilla holds the capillaries and nerves; matrix is a real distractor.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-SCI-021": {
+      "mistakes": {
+        "0": "Confuses the main bulk of the strand with its cover.",
+        "1": "Reverses the inner core and the outer layer.",
+        "3": "Takes the skin pocket around the root for a layer of the hair."
+      },
+      "defence": "",
+      "revision": "bbc0bdf7a1b2aa4bd8a2c561d8e6f4f813da4b4305f85c5618e1f14cbc180562",
+      "novice": "knowledge",
+      "rule": "Must know the hair layer names; cuticle is fairly familiar but cortex and medulla are the tested contrast.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SCI-022": {
+      "mistakes": {
+        "0": "Knows the cheek muscle helps with chewing and takes it as the main one.",
+        "1": "Thinks the neck muscle that pulls the jaw also closes it.",
+        "2": "Confuses closing the lips with closing the jaw."
+      },
+      "defence": "",
+      "revision": "a6aa4a7287747bfb8ed2563c97665717dba947ff56668dceac05cdb474b782a6",
+      "novice": "knowledge",
+      "rule": "Must know the masseter is the chewing muscle among the named facial muscles.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-023": {
+      "mistakes": {
+        "1": "Thinks the plate grows up from the tissue beneath it.",
+        "2": "Thinks the cuticle fold makes the nail because growth seems to start there.",
+        "3": "Places the growth zone under the free edge."
+      },
+      "defence": "",
+      "revision": "e454ce996d90a55b807ab8ccdadcc3a5aaeb3e121e3f1cbab2f76e82a14665ec",
+      "novice": "knowledge",
+      "rule": "Must know the matrix produces the plate; nail bed is a strong distractor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-024": {
+      "mistakes": {
+        "0": "Thinks high-pressure vessels need the valves.",
+        "1": "Thinks the smallest vessels control flow direction.",
+        "3": "Confuses arterioles' control of flow with valves."
+      },
+      "defence": "",
+      "revision": "277eb40e725e5cd09011ac1d93f8312c0b04c6fbe985cc6b8b65dab73874db7d",
+      "novice": "knowledge",
+      "rule": "Must know that veins, not arteries, arterioles or capillaries, have valves.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SCI-025": {
+      "mistakes": {
+        "0": "Knows the temporals are paired side bones but misplaces them above.",
+        "1": "Thinks the back bone extends over the top.",
+        "2": "Knows the sphenoid wings reach both sides of the skull and thinks they rise to the top."
+      },
+      "defence": "",
+      "revision": "16889e539a920ce06dc80c4949a0fb13f5b034f7b6b5e63280d1d9a36078a99f",
+      "novice": "knowledge",
+      "rule": "Must know the parietal bones form the sides and top of the cranium.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-SCI-026": {
+      "mistakes": {
+        "1": "Reverses the upper and lower jaw.",
+        "2": "Thinks the cheekbone carries the upper teeth.",
+        "3": "Links the roof of the mouth with the jaw."
+      },
+      "defence": "",
+      "revision": "8b8a76c51c893a4c2619ab26acda1b8bbe2a5ce7521dc266b55ff65c9a7e5db8",
+      "novice": "knowledge",
+      "rule": "Must know the maxilla is the upper jaw; mandible, zygomatic and palatine are all facial bones.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-SCI-027": {
+      "mistakes": {
+        "0": "Counts the upper arm bone as part of the forearm.",
+        "1": "Confuses wrist and palm bones with the forearm.",
+        "3": "Confuses the paired lower leg bones with the arm's."
+      },
+      "defence": "Every pair consists of genuine limb bones, so one must know which pair lies in the forearm.",
+      "revision": "8b121b1ebffd57a8c9f95c1c2cca28f2b1f39404becc70d85185f9141a5328f7",
+      "novice": "knowledge",
+      "rule": "Must know the anatomy names radius and ulna against tibia/fibula and humerus.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOVA-SCI-028": {
+      "mistakes": {
+        "0": "Goes by the name, although the facial nerve is mainly motor.",
+        "1": "Knows the vagus is widespread and assumes it covers the face.",
+        "2": "Confuses the nerve to the neck and shoulder with a facial one."
+      },
+      "defence": "",
+      "revision": "d3e96af49a7ef97ecfe1845318d197ca17f591940ba51b9494d5aea69a4894fa",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal is sensory; the facial nerve is a strong name-based distractor.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SCI-029": {
+      "mistakes": {
+        "0": "Thinks the scale doubles at each step.",
+        "1": "Uses the change for two units.",
+        "3": "Knows the change is large but does not know the scale is base ten."
+      },
+      "defence": "One hundred is the right figure for two units, so knowing only that the scale is steep is not enough.",
+      "revision": "2fe87dbdc9a2e9bde4c601580bccf2d59b65734ec3b299c2e8468a2027965d6b",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic by tens.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-030": {
+      "mistakes": {
+        "1": "Gives the smallest part of an element.",
+        "2": "Confuses a charged particle with a unit of the compound.",
+        "3": "Confuses a type of substance with a particle."
+      },
+      "defence": "Atom is the popular answer to 'smallest particle'; the distinction between element and compound must be known.",
+      "revision": "d1b4dbfe89e3601b62af45188259af143f185a78346f0ae76f2c00099b791b14",
+      "novice": "knowledge",
+      "rule": "Must know the smallest unit of a compound is a molecule, not an atom, ion or element.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SCI-031": {
+      "mistakes": {
+        "0": "Thinks any powder in liquid is a solution.",
+        "2": "Knows the particles are undissolved but misses that they settle.",
+        "3": "Confuses a chemical union with a physical mix."
+      },
+      "defence": "",
+      "revision": "ef3100bebbe6f7eb81e84108e2c0ea78a7273c101bfe5623cc91bb3302e06f7a",
+      "novice": "knowledge",
+      "rule": "Must know a mixture whose particles settle out is a suspension, not a colloid or solution.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SCI-032": {
+      "mistakes": {
+        "0": "Confuses the metals soap is made from with those that make scum.",
+        "1": "Thinks metal stains in water are what cause scum.",
+        "2": "Thinks water treatment chemicals cause scum."
+      },
+      "defence": "The options are balanced pairs of real water constituents; one must know what makes water hard.",
+      "revision": "d30103b21be37f3023f4134af4ca510f95f851ae4f8d43fa96594b9ccf0e605f",
+      "novice": "knowledge",
+      "rule": "Must know hard water minerals are calcium and magnesium.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOVA-SCI-033": {
+      "mistakes": {
+        "1": "Reverses direct and alternating current.",
+        "2": "Thinks every facial machine current is galvanic.",
+        "3": "Confuses the two currents named after scientists."
+      },
+      "defence": "",
+      "revision": "08b9e726396eb11182f203d20b0be05a0d4f40b4246cdb616b83b9327aa23cfa",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SCI-034": {
+      "mistakes": {
+        "1": "Thinks an object shows the color it takes in.",
+        "2": "Applies the rule for transparent objects to cloth.",
+        "3": "Confuses the prism effect with surface color."
+      },
+      "defence": "Absorbs is a common misconception and equally short, so the physics must be known.",
+      "revision": "9e00e76d6e62ff86a0bef0aac26f98f4a0370d99176853d26f5f747f80d17bd9",
+      "novice": "knowledge",
+      "rule": "Must know an object's color is the light it reflects.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SCI-035": {
+      "mistakes": {
+        "0": "Reverses solute and solvent.",
+        "1": "Thinks the agent that helps liquids mix is what dissolves.",
+        "2": "Confuses a kind of mixture with one of its parts."
+      },
+      "defence": "Solute and solvent are easily swapped, and nothing in the wording separates them.",
+      "revision": "ecd25dfa29c652626554e744ce7667e8618a871689736539c625305f87ac9dff",
+      "novice": "knowledge",
+      "rule": "Must know the difference between solvent and solute.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-001": {
+      "mistakes": {
+        "0": "Thinks hair barely stretches before it breaks.",
+        "1": "Gives the figure for dry hair.",
+        "3": "Thinks wet hair is almost fully elastic."
+      },
+      "defence": "",
+      "revision": "01ff22d031080c48c62d2254c697b209529c4616da31553f5dd5bc1347098926",
+      "novice": "knowledge",
+      "rule": "Must know the figure for wet hair elasticity (up to 50 percent); the other values are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-002": {
+      "mistakes": {
+        "0": "Thinks the tough outer cover gives hair its strength.",
+        "2": "Thinks the central core holds the strand together.",
+        "3": "Thinks the root pocket controls how the strand behaves."
+      },
+      "defence": "Cuticle is a natural guess for strength because it is the hard outer layer; the role of the cortex must be known.",
+      "revision": "f59a0aac8b8e464aa96fcc142e8e2403640ccad5d1e9726124d6992ccecdbc55",
+      "novice": "knowledge",
+      "rule": "Must know the cortex, not the cuticle or medulla, gives strength and elasticity.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-003": {
+      "mistakes": {
+        "1": "Goes by what a client describes about looks.",
+        "2": "Mixes scalp and curl typing with strand analysis.",
+        "3": "Confuses design features of a style with hair analysis."
+      },
+      "defence": "Color, condition and curl type are real consultation topics; the standard four must be known.",
+      "revision": "ada73bbfe9f228a1b211fc9f5c1bfa7ec5cda290aa02c6f32f3c6f75bc4ded55",
+      "novice": "knowledge",
+      "rule": "Must know the four analyzed traits are texture, density, porosity and elasticity.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-HAIR-004": {
+      "mistakes": {
+        "0": "Knows a horseshoe section passes the crown and thinks it reaches the nape.",
+        "2": "Confuses the ear-to-ear direction with front to back.",
+        "3": "Thinks partings turning from one point make the center line."
+      },
+      "defence": "",
+      "revision": "43a59d0e030129ea70dcc0c7e8762c74934301cca375c79d7fa797316b58141f",
+      "novice": "knowledge",
+      "rule": "Must know the name of the center front to nape parting (profile).",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-005": {
+      "mistakes": {
+        "0": "Reverses the bond-breaking and bond-forming steps.",
+        "1": "Confuses the second perm step with the first.",
+        "3": "Thinks water is what splits the bonds."
+      },
+      "defence": "",
+      "revision": "6a06222e88e07a793a491882df3a5c819a1e4c39f2518d15d7cee81d494c7ae1",
+      "novice": "knowledge",
+      "rule": "Must know bond breaking in a perm is called reduction, not oxidation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-006": {
+      "mistakes": {
+        "0": "Confuses the cream base of the relaxer with its reaction.",
+        "1": "Thinks alkali on hair acts as it does when making soap.",
+        "2": "Confuses the after-step with the relaxing reaction."
+      },
+      "defence": "Saponification also involves strong alkali and looks equally technical, so the term must be known.",
+      "revision": "dcacdb9edcc7ee5c30b0cf4d80e718a672f8e2e3f3a638ab98e1919c1b641d79",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOVA-HAIR-007": {
+      "mistakes": {
+        "0": "Uses the hydroxide relaxer's neutralizing step for thio.",
+        "1": "Thinks the ammonia in the product also ends its action.",
+        "3": "Mistakes a no-lye activator for a neutralizer."
+      },
+      "defence": "",
+      "revision": "60263921d7dacfc904931147a14f9782c5c6e08f4a70e00f9a90b407150f9178",
+      "novice": "knowledge",
+      "rule": "Must know thio relaxers are neutralized by oxidation with hydrogen peroxide; an acid shampoo is a tempting alternative.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-008": {
+      "mistakes": {
+        "0": "Thinks all permanent straightening uses lye.",
+        "1": "Thinks the no-lye hydroxide is made for use with heat.",
+        "2": "Confuses the guanidine relaxer activator with the thermal product."
+      },
+      "defence": "All four are straightening chemicals; one must know which system is used with the iron.",
+      "revision": "c1c42bf9598aae0ae7b8596ed1cc11e105ba15d44c95e631aba4e9e4a0669b98",
+      "novice": "knowledge",
+      "rule": "Must know Japanese thermal reconditioning is a thio system (ammonium thioglycolate) rather than a hydroxide or guanidine.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-009": {
+      "mistakes": {
+        "0": "Thinks color that lasts several weeks also lifts.",
+        "1": "Thinks peroxide in the formula means it lightens.",
+        "2": "Thinks a surface coating can make hair lighter."
+      },
+      "defence": "",
+      "revision": "ae1339355a71297d243f9006780b07c372bcebc32b78c82a6b74d3bb87d7b336",
+      "novice": "knowledge",
+      "rule": "Must know only permanent color lifts and deposits; a beginner might guess permanent but demi and semi are real competitors.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-010": {
+      "mistakes": {
+        "0": "Confuses horizontal with vertical lines.",
+        "1": "Gives horizontal lines the job of diagonal ones.",
+        "3": "Thinks weight and fullness are the same result."
+      },
+      "defence": "",
+      "revision": "5c05e5cf4ff70d664fbbfc2b9974c48266f38313909d14b4097cfffcccc71ce5",
+      "novice": "knowledge",
+      "rule": "Must know horizontal lines build weight rather than remove it or create fullness.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-011": {
+      "mistakes": {
+        "0": "Thinks a level line joins the lengths.",
+        "1": "Thinks lines used for layering also do the blending.",
+        "2": "Thinks a rounded line is needed for a smooth blend."
+      },
+      "defence": "",
+      "revision": "56bbf993f0aa56a7e6f97fd3a3e9acbec49f2f6d1d13a8fded8aff56f76997ea",
+      "novice": "knowledge",
+      "rule": "Must know which cutting line blends long into short layers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-012": {
+      "mistakes": {
+        "1": "Confuses the blunt one-length cut with graduation.",
+        "2": "Confuses uniform layering with graduation.",
+        "3": "Thinks the highest lift gives the stacked shape."
+      },
+      "defence": "",
+      "revision": "87161034b6cf2302a90991e7334cdb46cdac5afe11e7a2b17478949fea73a0d2",
+      "novice": "knowledge",
+      "rule": "Must know graduation is associated with 45 degrees.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-013": {
+      "mistakes": {
+        "0": "Thinks the bump at the back is the crest.",
+        "2": "Takes crest to mean the top point of the head.",
+        "3": "Thinks the lower back area is the crest."
+      },
+      "defence": "Apex fits the everyday meaning of crest, so the trade term must be known.",
+      "revision": "abc8c96e03d1bbf613d44d8ca7ea9fe425deb744b2d4012a15990424645dfa62",
+      "novice": "knowledge",
+      "rule": "Must know the parietal ridge is called the crest area; apex sounds like a crest and competes.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-014": {
+      "mistakes": {
+        "0": "Uses the side-of-head comb test instead.",
+        "1": "Uses the top-of-head comb test instead.",
+        "3": "Confuses the two-comb corner test with this one."
+      },
+      "defence": "",
+      "revision": "e348d1e8f6423a8d32eeedf40ace29b96660ab8aec127623fe7706a3e6024853",
+      "novice": "knowledge",
+      "rule": "Must know which reference point a flat comb from the nape leaves the head at.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-015": {
+      "mistakes": {
+        "0": "Confuses how thick a strand is with how many hairs there are.",
+        "1": "Confuses strand size with how it takes up liquid.",
+        "2": "Confuses handling a single strand to stretch it with measuring it."
+      },
+      "defence": "",
+      "revision": "bce37b8ccf1179cf235a5031285750c3ba0350ace15286fb1b0c26fe18f0cca0",
+      "novice": "knowledge",
+      "rule": "Must know that strand diameter is called texture rather than density.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-016": {
+      "mistakes": {
+        "1": "Reverses the effects of acid and alkali.",
+        "2": "Thinks the product forms a film as a conditioner does.",
+        "3": "Thinks the chemical toughens the outer layer."
+      },
+      "defence": "Open and close are mirror opposites, so a guesser cannot tell them apart without the pH rule.",
+      "revision": "1d79c6edc72d5bd07be151d0dbb788a2cddc2a5d102e53a41b80c85965944c33",
+      "novice": "knowledge",
+      "rule": "Must know alkaline opens and acid closes the cuticle.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-017": {
+      "mistakes": {
+        "0": "Thinks no-ammonia color needs no developer either.",
+        "2": "Thinks the most used salon color comes ready to apply.",
+        "3": "Thinks a lifting color works on its own."
+      },
+      "defence": "",
+      "revision": "afa93fff4e36c0fc8c3f17a8089aa1ae52ddd08062d3f847a5e5a4bbe669abf8",
+      "novice": "knowledge",
+      "rule": "Must know semipermanent color needs no developer, unlike demipermanent and permanent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-018": {
+      "mistakes": {
+        "0": "Confuses mixing a tertiary with neutralizing a tone.",
+        "1": "Thinks third-level colors come from two second-level ones.",
+        "3": "Thinks darkening a color creates a new class."
+      },
+      "defence": "",
+      "revision": "f0166154af1dbe944202277e765732e2ecd19d3ca91044baad900e99641e09d2",
+      "novice": "knowledge",
+      "rule": "Must know a tertiary color mixes a secondary with a neighboring primary.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-HAIR-019": {
+      "mistakes": {
+        "0": "Thinks a neighboring warm tone hides yellow.",
+        "1": "Uses the tone that cancels red.",
+        "2": "Uses the tone that cancels orange."
+      },
+      "defence": "",
+      "revision": "1047313f18efa57d4de60473ec8eb6e7bb5997c4a185560b35ab013d8faa9e4b",
+      "novice": "knowledge",
+      "rule": "Must know violet is the complement of yellow.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-020": {
+      "mistakes": {
+        "1": "Uses the tone that cancels red.",
+        "2": "Uses the tone that cancels yellow.",
+        "3": "Thinks a deeper warm tone covers orange."
+      },
+      "defence": "",
+      "revision": "a71cad2205e55007ca2ac054bd0592f98db4dc047ed85ae4941521b7835b89e6",
+      "novice": "knowledge",
+      "rule": "Must know the color wheel pairing of blue with orange.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-021": {
+      "mistakes": {
+        "0": "Thinks the scale begins at zero.",
+        "2": "Thinks the scale has five steps with the highest number darkest.",
+        "3": "Reverses the scale, taking the highest number as the most pigment."
+      },
+      "defence": "",
+      "revision": "f810b1e35e2bb7a80547d1f3fe55a25eac7114db6daf10fe31dcc215f501322f",
+      "novice": "knowledge",
+      "rule": "Must know the level scale starts at 1 as darkest, not 0 or 10 as darkest.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-022": {
+      "mistakes": {
+        "0": "Gives the strength of 10 volume.",
+        "1": "Gives the strength of 30 volume.",
+        "3": "Gives the strength of 40 volume."
+      },
+      "defence": "All four figures belong to real developer strengths, so the pairing itself must be known.",
+      "revision": "301438ba4ec49d4f099873a118a645b8f29d227ba68652753aab7a803db6d588",
+      "novice": "knowledge",
+      "rule": "Must know 20 volume equals 6 percent peroxide.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-023": {
+      "mistakes": {
+        "0": "Thinks the most common developer is the one for deposit.",
+        "1": "Thinks more strength drives in more color.",
+        "2": "Thinks the darkest result needs the strongest developer."
+      },
+      "defence": "",
+      "revision": "08b586d0d105d02f5f737548bd1c7ff51c2aac5d2fc1c52f4da537febfaf1d25",
+      "novice": "knowledge",
+      "rule": "Must know 10 volume is deposit only; a test-wise novice may guess lowest number, but it needs the volume-to-lift relation.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-HAIR-024": {
+      "mistakes": {
+        "1": "Knows resorcinol is in permanent color and misreads its role.",
+        "2": "Thinks a slip agent helps the color get in.",
+        "3": "Thinks an oil softens the cuticle open."
+      },
+      "defence": "Resorcinol is just as real a tint ingredient, so its role must be told from that of ammonia.",
+      "revision": "23b549286b90a6d5efd126b6d9b70011c9823809eb8ececb196bd109daed6ea2",
+      "novice": "knowledge",
+      "rule": "Must know ammonia is the alkaline agent that opens the cuticle; familiar but resorcinol and oils are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-025": {
+      "mistakes": {
+        "0": "Confuses the skin allergy test with a test of the color result.",
+        "2": "Thinks absorption speed alone gives the timing.",
+        "3": "Thinks stretch shows how long color can stay on."
+      },
+      "defence": "",
+      "revision": "7058e876b1c1bff3e3c7385305fd592cf673ea9836bfec609d0d521d2c94c6ff",
+      "novice": "knowledge",
+      "rule": "One has to know that a strand test checks processing time and colour result, while patch tests allergy and elasticity and porosity test the hair's condition.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-026": {
+      "mistakes": {
+        "0": "Thinks the test should be where the color shows most.",
+        "1": "Thinks a hidden low spot is used.",
+        "3": "Thinks the highest point of the head represents the whole."
+      },
+      "defence": "",
+      "revision": "afc20d8f8beccf824e11788d9bd120665323cd06b9e584b85b7e2c792f05abaf",
+      "novice": "knowledge",
+      "rule": "Must know the convention that the preliminary color strand is taken from the lower crown.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-027": {
+      "mistakes": {
+        "0": "Knows a rinse cannot lighten but misses that it has no peroxide.",
+        "1": "Knows it uses peroxide but misses that it lifts.",
+        "2": "Thinks the lift comes from a separate bleach."
+      },
+      "defence": "The two conditions each fit another option, so one must know which color meets both.",
+      "revision": "81aa173a2ccb451f0554acc3af4353bce4d49c032024ada104d071bcfc1be3c6",
+      "novice": "knowledge",
+      "rule": "Must know demipermanent uses developer without lifting.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-028": {
+      "mistakes": {
+        "1": "Thinks oils in the product cause the allergy.",
+        "2": "Thinks the developer's sting is the allergy being tested.",
+        "3": "Confuses a perm chemical with a tint ingredient."
+      },
+      "defence": "",
+      "revision": "2f5016070ff331526510487ba23a7269c6da92dc7bb8bc140b7b6497f186d50d",
+      "novice": "knowledge",
+      "rule": "Must know aniline derivatives are the sensitizing ingredient.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-029": {
+      "mistakes": {
+        "0": "Thinks a conditioning cream base makes it the gentlest.",
+        "2": "Thinks a dry product is weaker until mixed.",
+        "3": "Thinks a thick mix works more gently."
+      },
+      "defence": "",
+      "revision": "5e46ed73e0ea8102cc46241f6170fbc1acc4bbe570133d62f6492e82e974fe8b",
+      "novice": "knowledge",
+      "rule": "Must know oil lighteners are the mildest form.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-030": {
+      "mistakes": {
+        "0": "Thinks concentrated air sets a firmer curl.",
+        "1": "Thinks air passing through the brush builds curl.",
+        "3": "Thinks a wide flat brush shapes curl."
+      },
+      "defence": "All four are blow-dry tools; one must know that spreading the airflow keeps curl.",
+      "revision": "be040b2b714d0d7e3fc0ba42dfc80ad478fa79aba333ad46dc690d1a2e70e5c1",
+      "novice": "knowledge",
+      "rule": "Must know the diffuser is the curl attachment rather than the concentrator or a brush.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-031": {
+      "mistakes": {
+        "0": "Thinks more heat always sets a curl harder.",
+        "1": "Thinks moisture fixes the shape after drying.",
+        "2": "Thinks brushing while warm shapes the curl."
+      },
+      "defence": "Reheating sounds logical because heat formed the curl; that cooling sets it must be known.",
+      "revision": "bf13b4c0ebb68c54d691aec55ced30c3347d871cfec3cf921d462ec05c1865de",
+      "novice": "knowledge",
+      "rule": "Must know a curl sets as it cools before release.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-032": {
+      "mistakes": {
+        "1": "Confuses the stroking movement with kneading.",
+        "2": "Confuses circular finger movements with kneading.",
+        "3": "Confuses a percussion movement with kneading."
+      },
+      "defence": "",
+      "revision": "160b3aa72e6cc2a1019396ad6706ab7a6c52c80ccdbbd509e5f1cc063b213434",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is kneading.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOVA-HAIR-033": {
+      "mistakes": {
+        "0": "Thinks the same relaxer can never be applied again, even to new growth.",
+        "2": "Thinks any color is barred on relaxed hair.",
+        "3": "Thinks protein treatment reacts with the relaxer."
+      },
+      "defence": "",
+      "revision": "58e9299e03fdd3efd110a037a452083e5fa261f373f6eda755ac3e305c90c24b",
+      "novice": "knowledge",
+      "rule": "Must know thio perms are incompatible with hydroxide relaxed hair.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-034": {
+      "mistakes": {
+        "0": "Has the activator right but pairs it with lye.",
+        "1": "Has the calcium hydroxide right but pairs it with the perm acid.",
+        "3": "Thinks an acid plus an alkali makes the mild relaxer."
+      },
+      "defence": "",
+      "revision": "d31bf8b1e5846f9fa99255d225e25a2921fea7514cc8987e031559d11f94f8a2",
+      "novice": "knowledge",
+      "rule": "Must know guanidine relaxers mix calcium hydroxide with guanidine carbonate; 'no-lye' removes sodium hydroxide options but two choices remain.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-035": {
+      "mistakes": {
+        "0": "Thinks protecting the hairline and ears is enough for any relaxer.",
+        "1": "Thinks the scalp must be stripped clean first.",
+        "2": "Confuses the step after relaxing with preparation."
+      },
+      "defence": "",
+      "revision": "ca92d9b4f7d71dbc38aaa97cde78302a4439ae2fa62a19298779c313149a1f5e",
+      "novice": "knowledge",
+      "rule": "Must know base relaxers need base cream on the entire scalp; the name 'base' narrows to the two base cream options but hairline versus entire scalp must be known.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-036": {
+      "mistakes": {
+        "1": "Prepares hair as for a perm, washed and damp.",
+        "2": "Knows it must be dry but washes first.",
+        "3": "Knows not to wash but thinks damp hair helps the product spread."
+      },
+      "defence": "",
+      "revision": "4d2984745ec2a85e441ffda9c4594db1136203eb083b1a6916fab3162ded40f6",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on unshampooed, dry hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-037": {
+      "mistakes": {
+        "0": "Thinks work starts at the front where results show most.",
+        "2": "Thinks the ends need the longest time.",
+        "3": "Thinks weak hair should be treated first to finish it quickly."
+      },
+      "defence": "",
+      "revision": "5d050ee9e66a2eea41ad7af8007a9212947ad773e1c8114d14ba89e5811b106f",
+      "novice": "knowledge",
+      "rule": "Must know virgin relaxer starts at the most resistant area.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-038": {
+      "mistakes": {
+        "0": "Thinks the relaxer should start as close to the scalp as possible, as on a retouch.",
+        "1": "Thinks a wide gap is needed for scalp safety.",
+        "3": "Thinks only the mid-lengths are treated at first."
+      },
+      "defence": "Four distances in inches give no wording clue; the stated range has to be known.",
+      "revision": "4eda9e4985bbeaf0da0a40c4673dec5f8a7f771f451b9cd17a25dab0ad8e08c3",
+      "novice": "knowledge",
+      "rule": "Must know the 1/4 to 1/2 inch distance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-039": {
+      "mistakes": {
+        "0": "Uses the thio neutralizer on a hydroxide relaxer.",
+        "1": "Thinks deep cleansing is what matters, whatever the pH.",
+        "2": "Thinks thorough rinsing stops the relaxer."
+      },
+      "defence": "",
+      "revision": "c73db3a0a446d9a5efb50ee1c92268cc571b586118525fef80df86fb7fd43f74",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers are neutralized with acid-balanced shampoo, not peroxide neutralizer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-040": {
+      "mistakes": {
+        "1": "Knows the smell of color services and applies it here.",
+        "2": "Links the sulfur in hair with a gas given off by heat.",
+        "3": "Thinks a cleaning chemical gas is involved."
+      },
+      "defence": "",
+      "revision": "0cbeaaac45e4557efbe11494b8a13864b85080aba7485529544b5bdedb48d468",
+      "novice": "knowledge",
+      "rule": "Must know heated keratin treatments release formaldehyde; widely publicized but the other gases are salon-plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-041": {
+      "mistakes": {
+        "0": "Confuses conditioning agents with cleansers.",
+        "2": "Thinks the mild baby-shampoo type is the main cleanser.",
+        "3": "Thinks uncharged agents do the main cleaning."
+      },
+      "defence": "",
+      "revision": "dead57a4946e834d9fca44b4e368410e93aab8409c9a02991db7bac4bc2b4840",
+      "novice": "knowledge",
+      "rule": "Must know that anionic surfactants are the primary cleansers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-042": {
+      "mistakes": {
+        "0": "Thinks conditioner adds the same charge the hair has.",
+        "1": "Thinks an uncharged coating is what cuts static.",
+        "3": "Takes neutralize to mean adding a balanced mix."
+      },
+      "defence": "",
+      "revision": "208aaf32a428819a298f200ce2183e12d07f732a6e11c808e1632d5b591b3f77",
+      "novice": "knowledge",
+      "rule": "One has to know that conditioners deposit positive charges that offset the negative charge on hair; the charge names alone give no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-HAIR-043": {
+      "mistakes": {
+        "0": "Confuses a wet set with a perm.",
+        "1": "Thinks the backbone of the protein opens in water.",
+        "2": "Thinks salt bonds dissolve as table salt does."
+      },
+      "defence": "",
+      "revision": "822713465544c95852ebb14e9a2932637babd92debe2c9390adfb980e047b546",
+      "novice": "knowledge",
+      "rule": "Must know water breaks hydrogen bonds; salt, sulfur and peptide bonds are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-044": {
+      "mistakes": {
+        "1": "Confuses the neutralizer with the waving lotion.",
+        "2": "Confuses it with what water does in a set.",
+        "3": "Thinks the neutralizer opens the hair as the lotion does."
+      },
+      "defence": "",
+      "revision": "8938a691ec7ae829cb8eab7bf8da3807b7c2c9ba8493488e7cf3ebcf8df0d6a0",
+      "novice": "knowledge",
+      "rule": "Must know neutralizer rebuilds the sulfur bonds; 'forms' versus 'breaks' is not decidable without the perm chemistry.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOVA-HAIR-045": {
+      "mistakes": {
+        "0": "Thinks a natural dye is blended with the modern tint.",
+        "2": "Thinks a metal dye is blended with the modern tint.",
+        "3": "Counts the developer as one of the dyes."
+      },
+      "defence": "",
+      "revision": "f2dd6c750485a1c54870dce4c4be4f532b7e2eba1cdaf2b824061fdd9b53524f",
+      "novice": "knowledge",
+      "rule": "Must know a compound dye is vegetable dye with metallic salts added; all pairings are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOVA-SKN-001": {
+      "mistakes": {
+        "0": "Confuses the growing phase with the resting one.",
+        "1": "Confuses the brief transition with rest.",
+        "3": "Thinks the shedding stage is the resting stage."
+      },
+      "defence": "",
+      "revision": "0a26fd1c4f9e1db37fe76f096423c06e61eacb203d902dd04137c5e206894534",
+      "novice": "knowledge",
+      "rule": "Must know telogen is the resting phase, not catagen, anagen or exogen.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SKN-002": {
+      "mistakes": {
+        "0": "Thinks any product on acne skin is unsafe.",
+        "1": "Thinks extra moisture interferes with the drug.",
+        "2": "Thinks makeup is barred during acne treatment."
+      },
+      "defence": "",
+      "revision": "014823ebcbcd16c16a40069b30e1089b909fdae6c33268a050a553a40b38975e",
+      "novice": "knowledge",
+      "rule": "Must know isotretinoin thins skin and contraindicates waxing; a novice may suspect waxing as the only harsh service, but all others are so gentle it stands out.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SKN-003": {
+      "mistakes": {
+        "1": "Thinks soft means gentle on delicate skin.",
+        "2": "Thinks no heat makes it the choice for sensitive areas.",
+        "3": "Confuses a softening treatment wax with a hair removal wax."
+      },
+      "defence": "Soft wax sounds like the gentle choice, so the name points away from the key.",
+      "revision": "152c5fb8a885570a976f4ae3fb0e90d57c5ae0bbd2fb97f654156872810777aa",
+      "novice": "knowledge",
+      "rule": "Must know hard wax, not soft or cold wax, is used on small sensitive areas.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SKN-004": {
+      "mistakes": {
+        "0": "Confuses a pigment condition with a dryness condition.",
+        "1": "Sees the fat root in the word and takes the cyst for a lack of oil.",
+        "2": "Reverses too much and too little oil."
+      },
+      "defence": "The options are four clinical names, two sharing the steat root; the meaning must be known.",
+      "revision": "e187b4345baf659b45e966c64919ed00ba76461d9c155098fb09f479ddb86de9",
+      "novice": "knowledge",
+      "rule": "One has to know that asteatosis is the name for deficient sebum (seborrhea is the excess, steatoma a sebaceous cyst, chloasma a pigment patch); no stem word points to it without knowing the root steat means fat and telling it apart from Steatoma.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOVA-SKN-005": {
+      "mistakes": {
+        "0": "Knows it is galvanic but confuses cleansing with product penetration.",
+        "2": "Thinks any electric skin method pushes product in.",
+        "3": "Thinks polishing the surface is what carries product in."
+      },
+      "defence": "",
+      "revision": "a47fcf39b88ca13fa0158a4f35ac17fac9b13e92477aa278ae8e8a396ed47a9a",
+      "novice": "knowledge",
+      "rule": "Must know that iontophoresis is the galvanic process that pushes water-soluble products into the skin, while desincrustation, also galvanic, loosens sebum in follicles. The stem gives no word that echoes Iontophoresis.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-SKN-006": {
+      "mistakes": {
+        "0": "Mixes up the mole signs with the advice to have a sore checked when it has not healed after several weeks.",
+        "1": "Confuses the visible signs with tumor depth, which a laboratory measures after removal.",
+        "2": "Takes flaking, a sign of eczema or another dry skin condition, for a melanoma warning sign."
+      },
+      "defence": "All four options begin with D and describe something a mole could show, and two of them give a figure. The reader has to know that D stands for diameter.",
+      "revision": "afb9800fde5ae22bdd665358541fd4de9121c1807b1ba6436516c26cfca3907e",
+      "novice": "knowledge",
+      "rule": "One has to know that D in ABCDE stands for Diameter (over about 6 mm). All four options begin with D and are plausible mole findings (dryness, duration, depth, diameter), and both B and D give a figure, so wording and elimination do not settle it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOVA-SKN-007": {
+      "mistakes": {
+        "0": "Knows the direction but thinks lifting straight up is cleaner.",
+        "1": "Knows the angle but pulls the way the wax was applied.",
+        "3": "Thinks pulling with growth and straight up is gentler."
+      },
+      "defence": "",
+      "revision": "2a11d59db0dbe42c3fb069fe18a07ead198dbe039a233002ae8c80c9bf9c7233",
+      "novice": "knowledge",
+      "rule": "Must know soft wax comes off against growth and nearly parallel to the skin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-SKN-008": {
+      "mistakes": {
+        "0": "Thinks any oily area makes the whole skin oily.",
+        "1": "Thinks a shiny center is part of normal skin.",
+        "2": "Thinks uneven oil is a sign of sensitivity."
+      },
+      "defence": "",
+      "revision": "4ddc6033e59421bd865d1d49f5b3b7ea7aafc652fd7b7c917e9aac48300bc76d",
+      "novice": "knowledge",
+      "rule": "Must know a T-zone pattern is called combination rather than oily; commonly known but it is the tested term.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-SKN-009": {
+      "mistakes": {
+        "1": "Thinks rubbing warms the skin up first.",
+        "2": "Thinks brisk edge-of-hand strokes open the routine.",
+        "3": "Thinks tapping wakes up and closes the massage."
+      },
+      "defence": "All four are true massage terms of similar form; one must know which opens and closes.",
+      "revision": "4368a79d79363f886cbb530499ceecf4e4d2c911204a5c047738c479a55d6999",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the stroking movement that opens and closes a massage.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-SKN-010": {
+      "mistakes": {
+        "0": "Thinks wax only strips the visible hair.",
+        "2": "Thinks thread cuts the hair at the skin.",
+        "3": "Thinks tweezers snap the hair at the skin."
+      },
+      "defence": "",
+      "revision": "c2fc08c8cbb64b92e86eb509019f07f2aba9a7cd5781c0617dd7112cb482db1a",
+      "novice": "knowledge",
+      "rule": "Must know depilatory creams act at the surface while wax, thread and tweeze pull from the follicle; many would guess it but it is the tested fact.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOVA-NAL-001": {
+      "mistakes": {
+        "0": "Confuses overgrowth with spotting.",
+        "2": "Confuses splitting with spotting.",
+        "3": "Thinks biting damage is named by the white marks."
+      },
+      "defence": "",
+      "revision": "c03002c2350d70ac7788cc7e4820b41d51919c8c02b40340047a164d4493064e",
+      "novice": "knowledge",
+      "rule": "Must know the term leukonychia for white spots, or decode the root leuko for white.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-NAL-002": {
+      "mistakes": {
+        "0": "Confuses the term with onychauxis.",
+        "1": "Confuses the term with onychorrhexis.",
+        "3": "Thinks the term covers corrugations."
+      },
+      "defence": "",
+      "revision": "42e40c90201f49254b3cc494bdde63549c76142b1154f5772c8a98f63257184f",
+      "novice": "knowledge",
+      "rule": "Must know the term onychophagy means nail biting, or decode the Greek root for eating.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOVA-NAL-003": {
+      "mistakes": {
+        "0": "Confuses a habit that can lead to infection with the infection.",
+        "1": "Confuses white marks in the plate with inflamed skin.",
+        "2": "Confuses a splitting plate with inflamed skin."
+      },
+      "defence": "",
+      "revision": "1a5f5583fac6f0e4d637d0290e31fcaad910c5cc0f863bf77e5a0f3d14d6bef8",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia among the onych- terms.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-NAL-004": {
+      "mistakes": {
+        "0": "Thinks waxing first lets the soak soothe the skin.",
+        "2": "Thinks a clean basin makes the order unimportant.",
+        "3": "Thinks cool water removes the infection risk."
+      },
+      "defence": "",
+      "revision": "da9b0ff0ebf12ed311d4a75ef50363cb44baab875900760440c4b6eae26a1da5",
+      "novice": "knowledge",
+      "rule": "One has to know that freshly waxed skin should not go into a foot spa because bacteria can enter it, so the soak comes first.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-NAL-005": {
+      "mistakes": {
+        "0": "Thinks warm water itself is harmful, not just hot water or soaking.",
+        "1": "Thinks rubbing the feet dry risks injury.",
+        "3": "Applies the between-the-toes warning to the whole foot."
+      },
+      "defence": "",
+      "revision": "95a666aa4ad7939befaf554c07ce286a238512858fc8446ce728db37f9e905fa",
+      "novice": "knowledge",
+      "rule": "Must know diabetics should not soak feet; washing and drying are safe but lotion versus soaking needs the health rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-NAL-006": {
+      "mistakes": {
+        "0": "Confuses the coarse side with the fine side.",
+        "1": "Thinks the finest surface is for shine.",
+        "3": "Thinks the smooth side eases back the cuticle."
+      },
+      "defence": "Buffing to a shine is the natural guess for a fine surface; the board's stated use must be known.",
+      "revision": "243432921f6c223adf5f073842a8b8e0c1549253c2193c6da52aebea3d5e3ac2",
+      "novice": "knowledge",
+      "rule": "Must know the fine side shapes and bevels while shortening is for coarser grit; buffing to shine is a competing guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOVA-NAL-007": {
+      "mistakes": {
+        "0": "Thinks the tool that works the cuticle also trims hangnails.",
+        "1": "Thinks a pushing tool removes loose skin.",
+        "2": "Thinks smoothing the nail wears a hangnail away."
+      },
+      "defence": "",
+      "revision": "114b91af8cb1adb5b544ffbf6dbf66707f2a3995380cb3a689ea330eac6ee65e",
+      "novice": "knowledge",
+      "rule": "Must know hangnails are cut with a nipper, not a cuticle knife or orange stick.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-NAL-008": {
+      "mistakes": {
+        "1": "Confuses the acrylic monomer in current use with the one FDA acted on.",
+        "2": "Confuses the primer acid with the monomer.",
+        "3": "Confuses a polish solvent with an acrylic monomer."
+      },
+      "defence": "Ethyl and methyl methacrylate differ by one word; which one FDA acted on must be known.",
+      "revision": "b4edbf3a9d28473c3990dd3f7c6d3070e4ac5447e32995ed59ffafca73130951",
+      "novice": "knowledge",
+      "rule": "Must know FDA acted against methyl methacrylate, not ethyl methacrylate or methacrylic acid.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOVA-NAL-009": {
+      "mistakes": {
+        "0": "Confuses a polish solvent with the hardener.",
+        "2": "Confuses an artificial nail remover with the hardener.",
+        "3": "Confuses an acrylic primer with the hardener."
+      },
+      "defence": "All four are nail product chemicals; one must know which bonds with keratin.",
+      "revision": "903be217a5de7ec80aa0c8c597e30a2369110c5f5b314dd07263376343709e65",
+      "novice": "knowledge",
+      "rule": "Must know formaldehyde is the keratin cross-linking hardener.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOVA-NAL-010": {
+      "mistakes": {
+        "0": "Swaps the two skins with similar names, taking the one under the free edge for the one at the base.",
+        "1": "Thinks the skin around the sides of the nail also covers the base.",
+        "3": "Thinks the skin folds that overlap the sides of the nail also cover the lunula."
+      },
+      "defence": "All four are true names for skin around the nail, and three share the same ending. The options do not show which one lies at the base, so the anatomy must be known.",
+      "revision": "4ef184e888e3a4238df040ad9f20660362713cfcaaf2895591d00742767c083f",
+      "novice": "knowledge",
+      "rule": "One has to know that the eponychium is the skin at the nail base overlapping the lunula; hyponychium, perionychium and nail wall are all nail-surround terms, and nothing in the stem points to one without knowing the prefixes.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

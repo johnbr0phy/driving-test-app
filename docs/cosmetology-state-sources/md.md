@@ -41,7 +41,7 @@ PSI Maryland Cosmetology Test Taker Guide v1.1, pages 23 to 28, read 2026-12-22.
 
 The editable file `tools/cosmetology/states/md.json` maps 49 existing questions by `nationalId` to `tools/cosmetology/national.json` and holds 51 questions written for this form. A national question was reused only when its primary-source citation was on file and its answer holds under Maryland's salon rules. Eleven reused rows keep the national question and options; four of them (COSMOMD-ANA-013, COSMOMD-NAL-004, COSMOMD-COL-012 and COSMOMD-TEX-016) carry an explanation reworded to the cited source after the subject reader review of 2026-12-22. The round 1 review of 2026-12-22 reworded the other 38 from the open sources in the source list, and three of those (COSMOMD-INF-025, COSMOMD-INF-028 and COSMOMD-CUT-006) now test a Maryland rule. Each reused row keeps its `sourceQuestionId` and takes the PSI topic.
 
-The 51 new questions come from the Board's own sanitation and prohibition rules (COMAR 09.22.02.03 to .07) and from public federal and medical sources: FDA cosmetics pages, American Academy of Dermatology (AAD) patient guidance and an open-access trichology review. A question on a Maryland rule names Maryland in the stem. A question on a figure from the FDA, the AAD or the review names that source in the stem. The PSI guide supplies the outline and format only. Its listed commercial textbooks were not used.
+The 51 new questions come from the Board's own sanitation and prohibition rules (COMAR 09.22.02.03 to .07) and from public federal and medical sources: federal statutes, regulations and Federal Register notices on cosmetics, American Academy of Dermatology (AAD) patient guidance and an open-access trichology review. A question on a Maryland rule names Maryland in the stem. A question on a figure from the FDA, the AAD or the review names that source in the stem. The PSI guide supplies the outline and format only. Its listed commercial textbooks were not used.
 
 The [source list](../../tools/cosmetology/states/cosmetology-md/sources.md) links every document. Left out: fees, training hours, licence classes, renewal and the practical test. The Business Occupations and Professions Article, Title 5 (https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gbo&section=5-101&enactments=false) was read for scope and is not tested, because the theory outline has no state law section.
 
@@ -65,7 +65,7 @@ Questions appear in bank order. Each row lists the IDs covered by the cited sect
 | COSMOMD-INF-023 | 29 CFR 1910.1030. |
 | COSMOMD-INF-025 | COMAR 09.22.02.07B(2). COMAR 09.22.02.04B(9). |
 | COSMOMD-INF-026 | 29 CFR 1910.1200. |
-| COSMOMD-INF-027 | FDA, Nail Care Products, How Nail Products Are Regulated. EPA Selected EPA-Registered Disinfectants. 29 CFR 1910.1200. |
+| COSMOMD-INF-027 | 21 U.S.C. 393(b)(2)(D). 21 U.S.C. 321(i). 21 CFR 720.4(c)(8). 21 U.S.C. 364e(c). 15 U.S.C. 2052(a)(5)(H). EPA Selected EPA-Registered Disinfectants. 29 CFR 1910.1200. |
 | COSMOMD-INF-028 | COMAR 09.22.02.04B(16). |
 | COSMOMD-INF-030 | California 16 CCR Article 12 (general standard), definition of autoclave. California 16 CCR Article 12 (general standard), definition of sterilize. OpenStax Microbiology 13.2. |
 | COSMOMD-INF-033 | 29 CFR 1910.1200. |
@@ -105,13 +105,14 @@ Questions appear in bank order. Each row lists the IDs covered by the cited sect
 | COSMOMD-MDCUT-003 | COMAR 09.22.02.04B(27). COMAR 09.22.02.04B(10). |
 | COSMOMD-COL-012 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. ERIC ED072245, Related Science of Cosmetology. |
 | COSMOMD-CHM-005 | ERIC ED072245, Related Science of Cosmetology. |
-| COSMOMD-MDCOL-001, COSMOMD-MDCOL-002 | FDA, Hair Dyes, Coal-tar Hair Dye Safety Checklist. |
+| COSMOMD-MDCOL-001 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. ERIC ED072245, Related Science of Cosmetology. |
+| COSMOMD-MDCOL-002 | 21 CFR 73.2190. 21 CFR 73.2550. |
 | COSMOMD-MDCOL-003 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. |
 | COSMOMD-MDCOL-004 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
 | COSMOMD-MDCOL-005 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. |
 | COSMOMD-MDCOL-006 | Hair Cosmetics: An Overview (PMC4387693), Hair straightening and hair dyes. |
-| COSMOMD-MDCOL-007 | FDA, Hair Dyes, Safety Issues, allergic reactions. FDA, Hair Dyes, Other Types of Hair-coloring Products. |
-| COSMOMD-MDCOL-008 | FDA, Hair Dyes, Other Types of Hair-coloring Products. |
+| COSMOMD-MDCOL-007 | PPD case report (PMC10701577). Hair Cosmetics: An Overview (PMC4387693). PPD in henna study (PMC2872353). FDA bismuth citrate final rule, 75 FR 14491. FDA lead acetate final rule, Federal Register, October 8, 2021. |
+| COSMOMD-MDCOL-008 | 21 CFR 73.2110(c). Hair dye review (PMC2700586). FDA lead acetate final rule, Federal Register, October 8, 2021. 21 CFR 73.2550. Hair Cosmetics: An Overview (PMC4387693). |
 | COSMOMD-TEX-003 | ERIC ED072245, Related Science of Cosmetology. |
 | COSMOMD-TEX-016 | Hair Cosmetics: An Overview (PMC4387693), Hair straightening section. |
 | COSMOMD-TEX-019 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners section. |
@@ -119,15 +120,16 @@ Questions appear in bank order. Each row lists the IDs covered by the cited sect
 | COSMOMD-MDTEX-001, COSMOMD-MDTEX-002, COSMOMD-MDTEX-003, COSMOMD-MDTEX-004 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
 | COSMOMD-MDTEX-005 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. Hair Cosmetics: An Overview (PMC4387693), Hair straightening and hair dyes. Hair Cosmetics: An Overview (PMC4387693), What is carbocysteine. |
 | COSMOMD-MDTEX-006 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
-| COSMOMD-MDTEX-007 | FDA, Hair Smoothing Products That Release Formaldehyde When Heated, Opening section. |
-| COSMOMD-MDTEX-008 | FDA, Hair Smoothing Products That Release Formaldehyde When Heated, What Should Consumers Know?, Ask your salon professional. |
-| COSMOMD-SKN-018 | FDA, Alpha Hydroxy Acids, How can AHAs be used safely?. FDA, Alpha Hydroxy Acids, Has FDA conducted research on the safety of AHAs?. |
+| COSMOMD-MDTEX-007 | California Board Health and Safety Course. Hair Cosmetics: An Overview (PMC4387693). |
+| COSMOMD-MDTEX-008 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
+| COSMOMD-SKN-018 | FDA AHA labeling notice, 67 FR 71577. FDA AHA labeling notice, 70 FR 1721. |
 | COSMOMD-MDSKIN-001 | COMAR 09.22.02.03J(1). COMAR 09.22.02.03J. COMAR 09.22.02.03J(3). COMAR 09.22.02.06B(11). |
 | COSMOMD-MDSKIN-002 | COMAR 09.22.02.03I. COMAR 09.22.02.05B(6). COMAR 09.22.02.06B(13)-(14). |
 | COSMOMD-MDSKIN-003 | COMAR 09.22.02.05B(2). COMAR 09.22.02.05B(4). |
 | COSMOMD-MDLASH-001 | COMAR 09.22.02.07B(5). |
 | COSMOMD-MDLASH-002 | COMAR 09.22.02.07B(9). COMAR 09.22.02.07B(8). |
-| COSMOMD-MDLASH-003, COSMOMD-MDLASH-004 | FDA, Eye Cosmetic Safety, Dying to dye your eyelashes?. |
+| COSMOMD-MDLASH-003 | 21 CFR 73.2550. |
+| COSMOMD-MDLASH-004 | 21 CFR 73.2550. |
 | COSMOMD-SKN-004 | MedlinePlus, Isotretinoin. California Board Waxing Safety Tips. |
 | COSMOMD-SKN-009 | AAD 6 ways to remove unwanted hair, Laser hair removal, fast facts. AAD 6 ways to remove unwanted hair, Laser hair removal. |
 | COSMOMD-SKN-012 | AAD Hair removal: How to wax, Avoid retinoid creams before waxing. |
@@ -142,5 +144,5 @@ Questions appear in bank order. Each row lists the IDs covered by the cited sect
 | COSMOMD-MDNAIL-003 | COMAR 09.22.02.06B(2). |
 | COSMOMD-MDNAIL-004 | COMAR 09.22.02.06B(12). COMAR 09.22.02.06B(14). |
 | COSMOMD-MDNAIL-005 | COMAR 09.22.02.06B(11)(b). COMAR 09.22.02.06B(11)(a). COMAR 09.22.02.06B(11)(c). |
-| COSMOMD-MDNAIL-006 | FDA, Nail Care Products, Methacrylate Monomers in Artificial Nails. |
-| COSMOMD-MDNAIL-007 | FDA, Nail Care Products, Formaldehyde in Nail Hardeners and Nail Polishes. |
+| COSMOMD-MDNAIL-006 | Nail technician exposure study, South Africa (PMC10193029). The Safety of Nail Products (PMC12256712). New York Department of State nail chemicals page. |
+| COSMOMD-MDNAIL-007 | Nail health in women (PMC7105659). Hair Cosmetics: An Overview (PMC4387693). The Safety of Nail Products (PMC12256712). 16 CFR 1700.14(a)(18). |

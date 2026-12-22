@@ -5,3 +5,8 @@
 import "./states/nailtech-ca";
 import "./states/nailtech-tx";
 import "./states/nailtech-pa";
+import "./states/nailtech-md";
+import "./states/nailtech-mi";
+import "./states/nailtech-co";
+import "./states/nailtech-oh";
+import "./states/nailtech-va";

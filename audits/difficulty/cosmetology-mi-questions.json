@@ -1,0 +1,1308 @@
+{
+  "author": "builder-cosmetology-mi",
+  "novice": "cosmetology-mi-novice-reader",
+  "choices": "cosmetology-mi-options-reader",
+  "reviewer": "reader-cosmetology-mi",
+  "items": {
+    "COSMOMI-INF-002": {
+      "mistakes": {
+        "0": "Fungal infections are stubborn on skin, so the fungus must also be the hardest to kill on a comb",
+        "2": "Hepatitis B and HIV are the most feared pathogens, so disinfectant must not be enough for them",
+        "3": "Antibiotic-resistant staph is assumed to resist disinfectant as well"
+      },
+      "defence": "Every option is a real salon pathogen; the reader has to know the spore is the form disinfection leaves out.",
+      "revision": "dca1cff420cd70c75cc6296288b3d1ac9203351fb7f68d88aa5f113bfe2c922e",
+      "novice": "knowledge",
+      "rule": "Must know disinfection does not reliably kill bacterial spores.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-INF-015": {
+      "mistakes": {
+        "0": "Assumes a pre-soak is mandatory while blood is still on the tool",
+        "1": "Mixes up sharps storage with locked chemical storage",
+        "3": "Turns \"as soon as possible\" into a fixed hour"
+      },
+      "defence": "Soaking and a time limit sound just as sensible as the hand rule, so the actual provision must be known.",
+      "revision": "2c1a67660f1caf7adc217428e1d1746feef79e7686a448d99c3ac24e08ecbc43",
+      "novice": "knowledge",
+      "rule": "Must know OSHA forbids storage that requires reaching in by hand; soaking and one-hour options are plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-INF-018": {
+      "mistakes": {
+        "0": "Files every contagious salon skin infection under bacteria such as staph",
+        "2": "Groups ringworm with viral skin growths such as warts",
+        "3": "Takes the word worm in ringworm literally"
+      },
+      "defence": "The name misleads toward a parasite, so the fungal cause has to have been learned.",
+      "revision": "02c3de9211d1a5e94d79add9a5615f40c04eb1d49ce11739a8943b3e438a9c83",
+      "novice": "knowledge",
+      "rule": "Must know tinea is a fungal infection; the name 'ringworm' even lures a beginner toward Parasites.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-INF-021": {
+      "mistakes": {
+        "1": "Reads the handwashing time advice as a kill time",
+        "2": "Credits plain soap with the lasting effect of an antiseptic",
+        "3": "Believes heat activates soap as a germ killer"
+      },
+      "defence": "Most people think soap kills germs; the lift-away mechanism is learned.",
+      "revision": "38bd81e433478b8b30356ddeafe5e5fe25a60dad17f7d51c1ceedbbe735c7782",
+      "novice": "knowledge",
+      "rule": "Must know plain soap removes microbes without killing them; familiar handwashing fact but kill claims stay tempting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-INF-022": {
+      "mistakes": {
+        "0": "Swaps the chain and cluster arrangements of the two pus formers",
+        "2": "Confuses rod-shaped bacteria in chains with round clustered ones",
+        "3": "Remembers diplococci as grouped cocci but not that they are only pairs"
+      },
+      "defence": "The four Greek names look alike; only the prefix for cluster decides it.",
+      "revision": "191f51816d7fb69f0e617b8228af9ca568736e5d1438d705361e2d94aba9bd5a",
+      "novice": "knowledge",
+      "rule": "Must know the term staphylococci for grape-like clusters versus streptococci chains.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOMI-INF-023": {
+      "mistakes": {
+        "0": "Thinks precautions start only when a client discloses an infection",
+        "1": "Assumes every body fluid is covered",
+        "3": "Judges risk by how healthy the client looks"
+      },
+      "defence": "The sweat exclusion runs against the common belief that all fluids count.",
+      "revision": "4f210384273b3adca255f46cc9de8f688ffe27009938b6be9cade6bd8bf0d2b4",
+      "novice": "knowledge",
+      "rule": "One must know that universal precautions cover blood (and other potentially infectious materials) but not sweat without visible blood; a beginner would likely read universal as both fluids.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-INF-026": {
+      "mistakes": {
+        "0": "Expects first aid beside the hazard warnings",
+        "2": "Treats a splash as an accidental release",
+        "3": "Expects injury steps under safe handling"
+      },
+      "defence": "Section numbers cannot be inferred from the scenario.",
+      "revision": "79c6ba3974fa11e231b07598b841e5cd4822ff5f76641daa9b4b17a4a43037ab",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 4 is first aid.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-INF-027": {
+      "mistakes": {
+        "0": "Knows EPA from disinfectant labels and extends it to all salon chemicals",
+        "1": "Thinks salon use makes the product a workplace matter",
+        "3": "Takes CDC for the regulator of anything touching health"
+      },
+      "defence": "Each agency has a true salon connection, so the split of duties must be known.",
+      "revision": "28b4e54c9bef3ccbc8e01e344c05cac9db4ada7c3de7cb2527526df4c9614d2e",
+      "novice": "knowledge",
+      "rule": "Must know FDA regulates salon nail products; OSHA and EPA are plausible lures.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-INF-033": {
+      "mistakes": {
+        "1": "Assumes immediate use means about an hour",
+        "2": "Assumes a one day limit",
+        "3": "Thinks the same user may keep it for the working week"
+      },
+      "defence": "The limit is a defined regulatory term, not a round number.",
+      "revision": "b412a396e249e3cf38086c7d8e34edbf84f4074e8ff7e0b013a57d8190655695",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's immediate-use exemption lasts only the work shift.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-INF-035": {
+      "mistakes": {
+        "0": "Assumes anything carried through the air is airborne",
+        "1": "Thinks contact without touching must be indirect",
+        "3": "Uses vector loosely for the person who carries the germ"
+      },
+      "defence": "The everyday meaning of airborne points to the wrong class.",
+      "revision": "fe3b673771d8cc6834f84ef9ec35295ae5c2729993a9996f95b0a6b12d566047",
+      "novice": "knowledge",
+      "rule": "Must know the text classes a sneeze on someone nearby as direct, indirect or airborne; a beginner would likely pick airborne.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-INF-036": {
+      "mistakes": {
+        "0": "Assumes salon supplies are cosmetics",
+        "1": "Associates germ killing with drugstore antiseptics",
+        "2": "Associates disinfecting instruments with medical devices"
+      },
+      "defence": "Pesticide sounds like an insect product, so the class must be learned.",
+      "revision": "e46ac9f7ebc403690a1fd4a5c1af742e0f5ae9a07032250b24fd0068c5c78e8f",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants as pesticides.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-001": {
+      "mistakes": {
+        "1": "Thinks a brief dip of about five minutes is enough",
+        "2": "Recalls a longer soak from another product or state",
+        "3": "Moves the 25 minute laundry figure to tools"
+      },
+      "defence": "The number is set by rule and cannot be reasoned out.",
+      "revision": "6f34166e9d68caa134187169f55bd48d9325c8ee58f06f1102063f2ce2b50b4f",
+      "novice": "knowledge",
+      "rule": "Must know the default minimum immersion; 10 minutes is familiar but not derivable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MISAFE-002": {
+      "mistakes": {
+        "0": "Uses the usual home water heater setting",
+        "2": "Uses a common hot wash setting",
+        "3": "Uses the hot water sanitizing figure from food service"
+      },
+      "defence": "All four are real hot water figures; only the rule picks one.",
+      "revision": "fff9752b28468e2025e968b21a3b59ec193bf3c642aa38a9becc1db4542c71ec",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan laundry temperature among four reasonable values.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MISAFE-003": {
+      "mistakes": {
+        "0": "Transfers the wet sanitizer time to laundry",
+        "1": "Thinks of a short quick wash cycle",
+        "3": "Assumes a full normal home cycle is needed"
+      },
+      "defence": "The Michigan minimum must be known.",
+      "revision": "a38a5e36bce7088b6ffcdbf093157e9a80d7cf1cee67ebbaf456bd28e7cbc824",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan minimum cycle time among four reasonable durations.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-MISAFE-004": {
+      "mistakes": {
+        "0": "Uses disinfectant and sterilant as the same thing",
+        "1": "Applies the wipe method allowed for ordinary tools",
+        "3": "Believes steam is the only way to sterilize"
+      },
+      "defence": "The words disinfectant and sterilant must be told apart and the non-autoclave route known.",
+      "revision": "181bc4c2967870ee8b6a5b075dbdf4bd8076f1c3f071dde0183c87350bb9e73c",
+      "novice": "knowledge",
+      "rule": "Must know that without an autoclave full immersion in a liquid sterilant is accepted, not merely an EPA disinfectant and not 'autoclave only'.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOMI-MISAFE-005": {
+      "mistakes": {
+        "0": "Trusts the word sanitizer on the unit",
+        "1": "Thinks ultraviolet light sterilizes metal",
+        "2": "Sees the cabinet as a holding bin for the day's used tools"
+      },
+      "defence": "The product name suggests the very use that is banned.",
+      "revision": "b03d1f147ad63ced6285268a9a9bb6d4f8519258dc29be452e5ecb4f497b58bd",
+      "novice": "knowledge",
+      "rule": "Must know UV cabinets are only for storing already disinfected tools; the name 'sanitizer' makes the disinfecting or holding uses tempting.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MISAFE-006": {
+      "mistakes": {
+        "0": "Uses the alcohol known from tool and skin wiping",
+        "2": "Knows peroxide lifts blood stains",
+        "3": "Thinks ordinary cleaning is enough for a floor"
+      },
+      "defence": "Alcohol and peroxide are both well known for blood; the rule names bleach.",
+      "revision": "ab30e4899610586f9b4e4a69a8f72bb6be9aaf8d1b4014cbcc123bc6b3ffd3f1",
+      "novice": "knowledge",
+      "rule": "Must know the rule names sodium hypochlorite; alcohol and peroxide are plausible disinfectants.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-007": {
+      "mistakes": {
+        "0": "Applies the everyday wipe method",
+        "1": "Applies the everyday wet sanitizer time",
+        "3": "Thinks anything bloody is discarded"
+      },
+      "defence": "The step up from disinfect to sterilize after blood must be known.",
+      "revision": "b60c39390b3977117729405486889bd47e9362ad3d98139c2652a9babca47f41",
+      "novice": "knowledge",
+      "rule": "Must know what Michigan's blood spill rule demands for tools; wipe, timed soak, discard and sterilize are all reasonable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-008": {
+      "mistakes": {
+        "0": "Carries over the red biohazard bag from hospitals",
+        "1": "Carries over double bagging from other states' salon rules",
+        "2": "Carries over the leakproof container rule for regulated waste"
+      },
+      "defence": "Each wrong feature is a real blood waste practice elsewhere, so Michigan's own wording decides.",
+      "revision": "e287079d7b0f6861fb308f6513021f525f2ce34a919b2be7a87321766afcd93d",
+      "novice": "knowledge",
+      "rule": "Must know which bag property the Michigan rule names: red color, biohazard-style labeling, double bagging and leak-proof seams are all plausible for blood waste, and the stem points to none of them.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-009": {
+      "mistakes": {
+        "1": "Assumes it must be nearly within reach",
+        "2": "Uses a general travel distance for flammable liquid hazards",
+        "3": "Uses the usual class A extinguisher travel distance"
+      },
+      "defence": "The distance is a Michigan figure; other fire code distances mislead.",
+      "revision": "bea2c0856c4a7bfe307bfa866ef621b97d3231705741524af73893fceda6f2e7",
+      "novice": "knowledge",
+      "rule": "Must know the required extinguisher distance; values cannot be derived by order.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-010": {
+      "mistakes": {
+        "0": "Extends the after-each-patron tool rule to bins",
+        "2": "Treats it as a weekly deep clean task",
+        "3": "Thinks bins need care only when they look dirty"
+      },
+      "defence": "The interval differs from the tool interval and must be known.",
+      "revision": "11801f370217cc9e2035830a6cafb7a70f18c39fc045ab52fc931cd56d3998f7",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan frequency for unlined waste containers.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-011": {
+      "mistakes": {
+        "0": "Applies the general spray and towel option",
+        "1": "Applies the general wipe option",
+        "3": "Treats the duster like salon linen"
+      },
+      "defence": "The stem states the general rule, and the exception must be known.",
+      "revision": "d39ccd558f0f1ce6a5df5f77f744f0c70568fee8b23b73cfc9ed9a4c78f3e9b2",
+      "novice": "knowledge",
+      "rule": "Must know a neck duster must be machine washed at 160 degrees, against the stem's hint of spray or wipe and the usual immersion.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-MISAFE-012": {
+      "mistakes": {
+        "0": "Thinks an EPA detergent replaces heat and time",
+        "2": "Assumes the hottest home setting reaches the legal temperature",
+        "3": "Moves the 25 minutes from washing to drying"
+      },
+      "defence": "The presumption is a specific exception that common sense does not single out.",
+      "revision": "4bc8f6098e2ef61f35fef4b84d0c5d97859b01ca1bc8557b2df66b883b6486ba",
+      "novice": "knowledge",
+      "rule": "Must know Michigan presumes commercially laundered towels comply; high-heat drying, hot home washing and disinfectant detergent all sound like plausible criteria.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-013": {
+      "mistakes": {
+        "1": "Thinks the 10 minute rule needs a built-in timer",
+        "2": "Knows solutions are changed on schedule and assumes a date is required",
+        "3": "Pictures the usual jar with its basket"
+      },
+      "defence": "All are common on real units; only the cover is in the definition.",
+      "revision": "e4b49d87f7f1f516b50208032155cc1c0bab5a11ca9f71db6825407af1ae2911",
+      "novice": "knowledge",
+      "rule": "Must know the definition requires a cover; mix-date label and lift-out tray are plausible container features.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-014": {
+      "mistakes": {
+        "0": "Treats the bowl like a pedicure basin",
+        "2": "Uses the laundry temperature for the bowl",
+        "3": "Thinks washing away residue disinfects"
+      },
+      "defence": "Three nearby Michigan procedures must be kept apart.",
+      "revision": "f57c3cdbb8dae6dc5e219d7c9951413a89eadcd6160e77f338668c8fdf76a379",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan bowl disinfection method; scrubbing versus soaking 10 minutes are both plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-015": {
+      "mistakes": {
+        "0": "Thinks clean clips cannot contaminate anything",
+        "1": "Thinks the ban targets corded tools",
+        "3": "Thinks the ban is only about dirty tools"
+      },
+      "defence": "The clips are stated to be disinfected, which tempts readers to allow it.",
+      "revision": "7b8faa6aa2d8cdc2a5cb22f4fcfa9c20f00df2ca6538aa5797b4c2cf13ea679e",
+      "novice": "knowledge",
+      "rule": "Must know pockets may not hold any tools or supplies; the absolute option is guessable but 'only used tools' and 'non-electrical' stay plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-016": {
+      "mistakes": {
+        "0": "Recalls the code printed on safety glasses",
+        "1": "Recalls the code for eyewash stations",
+        "2": "Recalls the code on high visibility vests"
+      },
+      "defence": "All are genuine safety codes and look alike.",
+      "revision": "d5a4c3d630debaf4d99f4804c5367eb5743c3f4df75d4e8d4d64a5af26da6407",
+      "novice": "knowledge",
+      "rule": "Must know which ANSI standard number covers first aid kits (Z308.1).",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-MISAFE-017": {
+      "mistakes": {
+        "1": "Applies general first aid training to dress the wound",
+        "2": "Applies direct pressure as first aid classes teach",
+        "3": "Thinks antiseptic comes first"
+      },
+      "defence": "First aid habits point away from the self-care step in the rule.",
+      "revision": "860e835aaecaabe397b41f28b9105604344f17f6700180454bc0acce62786852",
+      "novice": "knowledge",
+      "rule": "Must know the next step in Michigan's blood spill rule; gloves, antiseptic, cotton or supplies are all plausible first aid.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-018": {
+      "mistakes": {
+        "0": "Extends EPA registration from liquids to devices",
+        "2": "Thinks workplace equipment is listed with OSHA",
+        "3": "Thinks CDC approves sterilizers because it issues guidance"
+      },
+      "defence": "Salon training stresses EPA registration, so the device exception must be known.",
+      "revision": "1dadae82a1255027431b495b24a0c520770ab6b3a466064f0e6873d27b300e72",
+      "novice": "knowledge",
+      "rule": "Must know Michigan's rule names the FDA; EPA and OSHA are strong lures.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MISAFE-019": {
+      "mistakes": {
+        "0": "Thinks soft brushes cannot be disinfected",
+        "1": "Thinks tools that touch follicles are single use",
+        "3": "Thinks capes are disposable after each patron"
+      },
+      "defence": "The reader must know which soft items have a disinfection method.",
+      "revision": "08d794d54f44a4c6d37f3b03496fd890d217c89d0d5ebaa2a0f456f6f9a78ecb",
+      "novice": "knowledge",
+      "rule": "Must know powder puffs cannot be reused while capes, tweezers and dusters can be cleaned; porosity reasoning is needed and nail duster is a real lure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-ANA-002": {
+      "mistakes": {
+        "0": "Confuses the visible outer skin with new skin",
+        "2": "Reads lucidum, the clear layer, as fresh cells",
+        "3": "Reads grains in the granulosum as growing cells"
+      },
+      "defence": "The Latin names must be known.",
+      "revision": "4488c54adf311722091a1ed96f384482340ecb155ddc77953ab9721e73eaaabb",
+      "novice": "knowledge",
+      "rule": "Must know the germinativum is where cells divide, though the name germinative hints to those who connect it with growth.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOMI-ANA-004": {
+      "mistakes": {
+        "0": "Mixes up oil and sweat glands",
+        "1": "Thinks endocrine means any secreting gland",
+        "2": "Thinks watery fluid comes from lymph"
+      },
+      "defence": "The anatomical word for sweat gland must be recognized.",
+      "revision": "fdc42cbab0ed0c93b57288f3690c4c0fe4b4537e518cc76d880ffc8d0113e18d",
+      "novice": "knowledge",
+      "rule": "Must know the term sudoriferous for sweat glands; sebaceous and endocrine are real distractors.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOMI-ANA-005": {
+      "mistakes": {
+        "1": "Confuses sebum with sweat",
+        "2": "Confuses sebum with melanin",
+        "3": "Thinks oil feeds the hair root"
+      },
+      "defence": "Each wrong job belongs to another skin structure.",
+      "revision": "54268fb7c3da5d38ad55ecb5c702f60fdbf75b43314377004b9aacc440b0ba2e",
+      "novice": "knowledge",
+      "rule": "Must know sebum is the oil that lubricates and waterproofs; sweat cools is the confusion.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-ANA-006": {
+      "mistakes": {
+        "0": "Assumes growth and blood supply are in the same structure",
+        "2": "Thinks the central core holds the vessels",
+        "3": "Takes the word cuticle for living tissue, as at the base of a nail"
+      },
+      "defence": "Matrix and papilla sit together, so their roles must be known.",
+      "revision": "37b33b4a175701cfe1d7087fe8ab894de1d4cc3ec41d6f9c7359b9e353acaa30",
+      "novice": "knowledge",
+      "rule": "Must know the papilla holds capillaries and nerves, not the matrix.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-ANA-007": {
+      "mistakes": {
+        "0": "Thinks the bulkiest layer is the outer one",
+        "1": "Reverses core and covering",
+        "3": "Takes the sheath around the root for a hair layer"
+      },
+      "defence": "The three layers must be ordered from memory.",
+      "revision": "c77cf3658c85472bc3b83143f5a9a85fa8c7a127eccf542339b6af743708cbcb",
+      "novice": "knowledge",
+      "rule": "Must know cuticle is the outer scale layer versus cortex and medulla; basic hair anatomy.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOMI-ANA-012": {
+      "mistakes": {
+        "0": "Thinks all muscles that move something are skeletal",
+        "1": "Gets the reflex right but assumes striated tissue",
+        "2": "Thinks a person can raise the hairs at will"
+      },
+      "defence": "Both parts of the classification must be right.",
+      "revision": "a8aba90ca40530200a8c6af156ab20c08d46c616b771b66fc0bd943d760708b0",
+      "novice": "knowledge",
+      "rule": "Must know the arrector pili is smooth and involuntary; needs anatomy knowledge of muscle types.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-ANA-013": {
+      "mistakes": {
+        "1": "Assumes the plate grows from the bed under it",
+        "2": "Assumes the cuticle at the base makes the nail",
+        "3": "Confuses the skin under the free edge with the growth zone"
+      },
+      "defence": "The nail appears to grow from its bed or cuticle, so the matrix must be known.",
+      "revision": "d32b63c81a645383b0b05b1c3c6e847f82e0bb66c62273c390633ae67f50661a",
+      "novice": "knowledge",
+      "rule": "Must know the matrix grows the nail; nail bed is a strong lure.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-CON-003": {
+      "mistakes": {
+        "0": "Underrates hair as barely elastic",
+        "1": "Uses the dry hair figure",
+        "3": "Thinks wet hair can nearly double"
+      },
+      "defence": "The dry hair figure is among the options, so the wet figure must be known apart from it.",
+      "revision": "cef58cccc21dfd2e9570543b7834cea63b80b5a6fb9bc9ae1bc3ea51c0c6cab7",
+      "novice": "knowledge",
+      "rule": "Must know the 50 percent wet-stretch figure; 20 percent is equally believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-CON-010": {
+      "mistakes": {
+        "0": "Thinks lye is the standard for very curly hair whatever the scalp",
+        "1": "Knows guanidine is milder but calls it lye",
+        "3": "Knows no-lye is milder but calls sodium hydroxide no-lye"
+      },
+      "defence": "Both the chemical and its class must match.",
+      "revision": "c8e1612a9fc0a869d573eceaab826f56987aaf9bd20dae9d7a0e3d8b3a4596d6",
+      "novice": "knowledge",
+      "rule": "'No-lye' sounds gentler and drops B and D, but one must still know guanidine, not sodium hydroxide, is the no-lye relaxer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-CON-013": {
+      "mistakes": {
+        "1": "Lists what the eye sees on the finished hair",
+        "2": "Mixes scalp type and curl type with hair properties",
+        "3": "Lists design choices from a style consultation"
+      },
+      "defence": "All lists sound like consultation topics; the technical four must be known.",
+      "revision": "3f8cafb460c5d97be0e735d858b9ff5e194e9c1c8d72b20f8018cacedf2b43f0",
+      "novice": "knowledge",
+      "rule": "Must know the four analyzed qualities are texture, density, porosity and elasticity; other sets sound plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-INF-019": {
+      "mistakes": {
+        "0": "Picks the more noticeable bumps that follow redness",
+        "2": "Thinks breakage is what tension does first",
+        "3": "Picks the best known sign, the fringe"
+      },
+      "defence": "All four are true signs, so the order must be known.",
+      "revision": "4777071062b412c2136a56099e1188824a79b672c4c691c379798fdb3c9ebe5e",
+      "novice": "knowledge",
+      "rule": "Must know that perifollicular redness precedes pustules, broken hairs and the sparse fringe sign in traction alopecia; a beginner could plausibly pick broken hairs or the fringe as the first sign, and redness is only a guess from a mild-comes-first hunch.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-SKN-020": {
+      "mistakes": {
+        "0": "Believes any mole bigger than a pinpoint is already a warning sign",
+        "1": "Remembers a small figure but not the right one",
+        "3": "Thinks only a centimeter-wide mole matters"
+      },
+      "defence": "The figure must be memorized.",
+      "revision": "8e491730e45f1a31641d2336028f71a79032f1c3f817cceb2a75867309d66469",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm ABCDE threshold.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-NAL-002": {
+      "mistakes": {
+        "0": "Believes the folk idea of calcium shortage",
+        "2": "Mistakes white spots for the first sign of fungus",
+        "3": "Blames the product used at the cuticle"
+      },
+      "defence": "The calcium belief is widespread.",
+      "revision": "d024de1c83628bd6e1589510262cef8e337d2daf12770ddbc30647b43941c2a7",
+      "novice": "knowledge",
+      "rule": "Must know leuconychia comes from minor nail trauma; the calcium myth and fungus are tempting to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-NAL-003": {
+      "mistakes": {
+        "0": "Thinks foot fungus includes the nails",
+        "1": "Misreads capitis as a nail term",
+        "3": "Uses the general body ringworm name"
+      },
+      "defence": "All are tineas, so the Latin site must be known.",
+      "revision": "504d1851c1a82307b0ea9097332a22e310cbc859e11a659644394b7004f8b5de",
+      "novice": "knowledge",
+      "rule": "Must know tinea unguium is nail fungus.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-NAL-004": {
+      "mistakes": {
+        "0": "Thinks the name for nail biting covers the sore skin it causes",
+        "1": "Confuses a nail color change with an infection",
+        "2": "Confuses brittle nails with inflamed folds"
+      },
+      "defence": "Four similar terms must be told apart.",
+      "revision": "309b1ef799ce82ec9da853f65e74e6f46b43c305aab8fb3e172f3d21efbd27a6",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia among similar Greek nail words.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOMI-NAL-019": {
+      "mistakes": {
+        "0": "Thinks warm water of any kind is unsafe because of poor sensation",
+        "1": "Thinks rubbing dry can injure the skin",
+        "3": "Extends the ban on lotion between the toes to the whole foot"
+      },
+      "defence": "Soaking is a normal pedicure step, so its risk must be known.",
+      "revision": "ac8d335045369fe338cfe2ad0104a13ce03258092f35eea54629655ffee93f4d",
+      "novice": "knowledge",
+      "rule": "Must know that soaking is the specific hazard for diabetic feet; washing in warm water and lotion look equally safe or unsafe to a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MICONS-001": {
+      "mistakes": {
+        "0": "Thinks an allergy shows almost at once, like a sting or burn",
+        "1": "Thinks the test belongs a full week ahead, like booking a consultation",
+        "2": "Thinks an overnight wait is enough for a delayed reaction"
+      },
+      "defence": "All four are workable waits; the reader has to have learned the interval dye makers set for a delayed allergy.",
+      "revision": "b85239933b6cd8a2db1d1c8620630f1d9b493a406dfcffb9618c525987bae044",
+      "novice": "knowledge",
+      "rule": "One has to know the 48-hour patch test convention; 12 hours, 48 hours and 7 days are all conceivable waits, and nothing in the stem or the order of values points to 48.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MICONS-002": {
+      "mistakes": {
+        "1": "Blames ammonia because it stings and smells",
+        "2": "Links a dark metallic dye with a dark tattoo",
+        "3": "Blames the developer for all color reactions"
+      },
+      "defence": "The black henna and PPD link must be known.",
+      "revision": "0946cd8a6efdf8849b7d17ad7893c2ebfb05e30d487436f7325b68eeb47abc12",
+      "novice": "knowledge",
+      "rule": "Must know black henna contains PPD; ammonia and peroxide are plausible irritants to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-MICONS-003": {
+      "mistakes": {
+        "0": "Knows primer as the harsh acid product and assumes that means formaldehyde",
+        "2": "Assumes the strongest smelling solvent contains formaldehyde",
+        "3": "Knows formaldehyde is linked with polish and moves it to the remover"
+      },
+      "defence": "All four are strong-smelling nail chemicals, so the reader must know which one works by means of formaldehyde. Hardening is a clue only to someone who knows formaldehyde hardens keratin.",
+      "revision": "f46446dd53b8208d0dd685a6657a78c49798e242030fce3ed3afab76159bfa8a",
+      "novice": "knowledge",
+      "rule": "The removers can be doubted, but choosing hardener over primer needs knowing that nail hardeners use formaldehyde as the active ingredient.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MISTYLE-001": {
+      "mistakes": {
+        "0": "Thinks hair that straightens quickly is weak hair that tension will pull out",
+        "1": "Takes flaking for relaxer damage to the follicles",
+        "3": "Thinks early reversion means more frequent relaxing and so more breakage"
+      },
+      "defence": "Stinging is often dismissed as normal during a relaxer.",
+      "revision": "a92842b655f0c86d3166e42bf66172c4346fe8777f3a55d410e0ce8f316ecad7",
+      "novice": "knowledge",
+      "rule": "Must know that prior stinging during relaxers predicts traction alopecia risk with braids.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MISTYLE-002": {
+      "mistakes": {
+        "1": "Thinks heat always gives a stronger curl than water",
+        "2": "Thinks rollers dry damp hair into shape",
+        "3": "Combines wet hair and heat as the strongest set"
+      },
+      "defence": "Both parts must be known.",
+      "revision": "2f1c04988670526d632babd09c04b12d7a75a93d797d3d39970d5d3125281ad8",
+      "novice": "knowledge",
+      "rule": "Must know electric rollers go on dry hair and give less curl than a wet set.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MICUT-001": {
+      "mistakes": {
+        "1": "Thinks dry hair shows the true length",
+        "2": "Thinks only the ends being cut need water",
+        "3": "Thinks smooth pressed hair lets a blade glide"
+      },
+      "defence": "Scissors can be used dry, so the razor rule must be known.",
+      "revision": "81eee9cfa075b772cc739d07f2987e47452aa4c8585823ece5266918c845a1d1",
+      "novice": "knowledge",
+      "rule": "Must know razor cuts need wet hair; 'thoroughly wet' and 'completely dry' are both believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MICUT-002": {
+      "mistakes": {
+        "0": "Thinks checking means repeating the same sections",
+        "2": "Confuses checking with crown sectioning",
+        "3": "Checks only balance at a center line"
+      },
+      "defence": "The term cross-check must be tied to the opposite parting.",
+      "revision": "3509d79c6bde45826fb256701542bb6de2ca0803caca881fdbf07a651ce4d48a",
+      "novice": "knowledge",
+      "rule": "Must know cross-checking uses partings opposite to the cutting partings, so horizontal; same partings is a plausible wrong choice.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MICUT-003": {
+      "mistakes": {
+        "0": "Thinks an open stand leaves the tool exposed",
+        "1": "Thinks hanging a tool is unsanitary",
+        "3": "Thinks cloth recontaminates the tool"
+      },
+      "defence": "A container sounds the most sanitary because other clean tools go there.",
+      "revision": "0f7329a17fb2145c163e44a9ec66df142ea423efa92acfb2d212ea4e031393d7",
+      "novice": "knowledge",
+      "rule": "Must know the Michigan storage wording for corded clippers; a hook versus container is not obvious.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-COL-012": {
+      "mistakes": {
+        "0": "Confuses semipermanent with permanent because both last beyond a wash",
+        "1": "Thinks a peroxide developer in demi color means lift",
+        "2": "Thinks bright temporary color on dark hair lightens it"
+      },
+      "defence": "The effect of each category must be known.",
+      "revision": "2be918360efa4da2e4f850ac69d2be028c56d6db220472e577db52c56af8bd93",
+      "novice": "knowledge",
+      "rule": "Must know permanent color lifts and deposits in one step; demipermanent is a lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-CHM-005": {
+      "mistakes": {
+        "1": "Reverses the two reactions",
+        "2": "Thinks reduction builds sulfur bonds",
+        "3": "Thinks oxidation supplies the sulfur for new bonds"
+      },
+      "defence": "Reduction sounds like taking away, so the definition must be known.",
+      "revision": "53e6158eeb6cc5a72b60a328c6d0cbc9852925eb2a2b3e45439d8b29df807133",
+      "novice": "knowledge",
+      "rule": "Must know oxidation adds oxygen and reduction adds hydrogen.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-MICOLOR-001": {
+      "mistakes": {
+        "0": "Thinks the developer opens the cuticle",
+        "1": "Recognizes resorcinol as a color ingredient and guesses its job",
+        "2": "Reads the amino name as ammonia"
+      },
+      "defence": "All four are in permanent color; the function must be known.",
+      "revision": "eacd79906595a2956ce9479cfc6259ed8c4a577b31de2426bac082b9c10fc018",
+      "novice": "knowledge",
+      "rule": "Must know ammonia is the alkalizer; peroxide, resorcinol and para-aminophenol sound alike to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MICOLOR-002": {
+      "mistakes": {
+        "1": "Thinks coating the outside is enough",
+        "2": "Thinks the deepest core gives permanence",
+        "3": "Confuses the follicle lining with the hair shaft"
+      },
+      "defence": "The hair layer must be known.",
+      "revision": "1fc090235500a0a7eb4040a27316e5f0f4be332d2d932ccb1d11d87bdc33dff8",
+      "novice": "knowledge",
+      "rule": "Must know permanent pigment lodges in the cortex rather than the cuticle or medulla.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MICOLOR-003": {
+      "mistakes": {
+        "0": "Thinks deposit-only color needs no developer",
+        "1": "Thinks demi differs only in its dyes",
+        "2": "Thinks ammonia can replace the oxidizer"
+      },
+      "defence": "Many believe demi color has no peroxide at all.",
+      "revision": "2ec497e5db5a65fc9ff0b3fa83289630dc46671791556ae96c47bfef4756b9fe",
+      "novice": "knowledge",
+      "rule": "Must know demi-permanent still uses peroxide at lower strength, unlike semi-permanent with none; 'absent, no developer' is a tempting gentle choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MICOLOR-004": {
+      "mistakes": {
+        "0": "Recognizes resorcinol as a permanent color ingredient and takes it for the alkalizer",
+        "1": "Thinks the developer opens the cuticle, so it can do ammonia's job",
+        "3": "Reads the amine in the name as a form of ammonia"
+      },
+      "defence": "Every option is found in or used with permanent color and two names suggest an amine, so the job of each ingredient must be known.",
+      "revision": "6437524210883758cd015cd348db553a93af59a35984ed1928b2f2cf37c5b394",
+      "novice": "knowledge",
+      "rule": "One has to know that ethanolamine (MEA) is the alkaline substitute for ammonia; the 'amine' sound does not settle it because para-toluenediamine is also an amine, and peroxide and resorcinol are familiar haircolor ingredients.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MICOLOR-005": {
+      "mistakes": {
+        "0": "Turns the salon caution about metallic hennas on treated hair into a legal label warning",
+        "1": "Swaps in the age limit that belongs to silver nitrate lash and brow color",
+        "2": "Turns a salon waiting period between chemical services into a label rule"
+      },
+      "defence": "The treated hair caution is familiar salon teaching, so the reader must know what the federal label text says.",
+      "revision": "1563f40db86890946ce65ea31bcaa9c9308b1fc19d796a9db5ce54ca81ddbb81",
+      "novice": "knowledge",
+      "rule": "One has to know the required henna label caution; cut or abraded scalp is a sensible guess, but the age, perm and bleached-hair warnings are also believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MICOLOR-006": {
+      "mistakes": {
+        "1": "Confuses the other gradual metallic dye",
+        "2": "Confuses henna with warnings about black henna",
+        "3": "Knows silver nitrate as restricted for lashes"
+      },
+      "defence": "Two metallic dyes look equally suspect.",
+      "revision": "114d442c7febd9b5f4f5c37a6ee4a8a8c77e7f30993a57df67a56e47a8fffafb",
+      "novice": "knowledge",
+      "rule": "Must know lead acetate approval was withdrawn; bismuth citrate and silver nitrate are real competing color additives, though lead's reputation helps a little.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MICOLOR-007": {
+      "mistakes": {
+        "0": "Thinks it should start almost at the scalp",
+        "2": "Knows the application must stay clear of the scalp but underestimates how far body heat speeds processing",
+        "3": "Overestimates how far body heat acts"
+      },
+      "defence": "All four are short plausible gaps; the reader has to have learned the starting distance used because of scalp heat.",
+      "revision": "a3497e38f292d8b98a3cc2f8766ffa108a2fa079b8ade341f742bd829fe4f884",
+      "novice": "knowledge",
+      "rule": "One has to know the standard distance from the scalp on a virgin lightener application; one eighth, one quarter, one half and two inches cannot be settled by order or wording.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-MICOLOR-008": {
+      "mistakes": {
+        "0": "Thinks resorcinol forms the pigment because it is a dye ingredient",
+        "1": "Thinks ammonia develops the color",
+        "3": "Thinks the developer is the color former"
+      },
+      "defence": "Ingredient roles must be known.",
+      "revision": "856a959da215fd443a0c5c7e8c8b4dd3dd7aa0c4c053b8f73e773e72c019d5ef",
+      "novice": "knowledge",
+      "rule": "Must know para-aminophenol is the intermediate while resorcinol is a coupler; the para- name is not explained by the stem.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-TEX-003": {
+      "mistakes": {
+        "0": "Thinks bond breaking is oxidation because oxygen attacks",
+        "1": "Mixes up the lotion and the neutralizer",
+        "3": "Thinks wetting with lotion splits bonds with water"
+      },
+      "defence": "The first and second steps are easily reversed.",
+      "revision": "3c950e5e9a1cfa6578176c9b1dcae6357cd949fd8676130630fc06ca89df2f9f",
+      "novice": "knowledge",
+      "rule": "Must know disulfide bond breaking is reduction, as against oxidation, hydrolysis or neutralization.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-TEX-016": {
+      "mistakes": {
+        "0": "Associates an alkaline cream with blending oil and water",
+        "1": "Associates sodium hydroxide with soap making",
+        "2": "Thinks of the shampoo step that ends the service"
+      },
+      "defence": "Saponification is a real hydroxide reaction, so the hair term must be known.",
+      "revision": "5b16c8367880f60e5f1dcdd4bc8464b97bd8c85c843b0677df4446e39febc2e4",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization; neutralization is a plausible lure.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOMI-TEX-019": {
+      "mistakes": {
+        "0": "Thinks of the cap used in highlighting or processing",
+        "1": "Thinks base cream shields hair as well as skin",
+        "3": "Thinks of papers used in perm wrapping"
+      },
+      "defence": "All are real salon supplies; the test setup must be known.",
+      "revision": "75f888a10f46d9f58547d9d1762754405ccbb492b2cd357d8b6272cacd6225e0",
+      "novice": "knowledge",
+      "rule": "Must know the strand test isolates hair with slit foil; base cream is a plausible lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-TEX-020": {
+      "mistakes": {
+        "0": "Thinks strong permanent straightening means lye",
+        "1": "Thinks a gentler process means no-lye hydroxide",
+        "2": "Confuses the neutralizer with the reducer"
+      },
+      "defence": "Peroxide is truly used in the service, so its role must be known.",
+      "revision": "fa0bc0e6df043364d2f964f56f7c611d88129758454f39e3035bf798f56dc61c",
+      "novice": "knowledge",
+      "rule": "Must know thermal reconditioning uses ammonium thioglycolate.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-CHM-002": {
+      "mistakes": {
+        "0": "Reads a higher pH number as more hydrogen",
+        "2": "Thinks pure water is richest in hydrogen because of its formula",
+        "3": "Thinks cleansing products are acidic"
+      },
+      "defence": "The inverse scale runs against intuition.",
+      "revision": "e9d5eaf356f837c687e33b866bdda1d19b7a849e47a6c138c533d1a6bffca78a",
+      "novice": "knowledge",
+      "rule": "Must know low pH means high hydrogen ion concentration; a beginner may choose the highest pH.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-CHM-003": {
+      "mistakes": {
+        "0": "Thinks each step doubles",
+        "1": "Uses the change over two steps",
+        "3": "Knows a step is more than double but not that the scale is built on powers of ten"
+      },
+      "defence": "The scale looks linear, so the log basis must be known.",
+      "revision": "01ff020bd64a97e5832454124149fd200e67fe1c5c7bff146a801fea5fd1139f",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic by ten; five, two and a hundred are otherwise possible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-MITEX-001": {
+      "mistakes": {
+        "0": "Thinks every hydroxide is lye",
+        "1": "Thinks the perm chemical is lye",
+        "2": "Thinks the other metal hydroxide is lye"
+      },
+      "defence": "Three options are hydroxides or straighteners.",
+      "revision": "3c31691157f9fb1ff7b1e62675349aeace14c516d7acdf315e645538c5da1f5e",
+      "novice": "knowledge",
+      "rule": "Must know lye is sodium hydroxide; three hydroxides compete.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-MITEX-002": {
+      "mistakes": {
+        "1": "Thinks the activator is mixed into lye to soften it",
+        "2": "Pairs two known straighteners",
+        "3": "Pairs lye with a neutralizer"
+      },
+      "defence": "The two parts each appear in a wrong pair.",
+      "revision": "77b781544c1dca536a7872a5e99a102cd50dafae40cf66958ff145c0c5b4ea6b",
+      "novice": "knowledge",
+      "rule": "Must know guanidine relaxer is calcium hydroxide plus guanidine carbonate; 'no-lye' rules out sodium hydroxide options but two remain.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOMI-MITEX-003": {
+      "mistakes": {
+        "0": "Thinks the oldest, most porous hair breaks first",
+        "2": "Thinks fragile edges break first",
+        "3": "Thinks the chemical attacks the root"
+      },
+      "defence": "Ends are the usual answer for damage in general.",
+      "revision": "e1aa60f5dfa0cc063c528c5b6ef14a97f49e94210bf0cc49abc93292fc7437d9",
+      "novice": "knowledge",
+      "rule": "Must know breakage occurs at the line of demarcation; porous ends and hairline are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-MITEX-004": {
+      "mistakes": {
+        "0": "Thinks any color is unsafe after a relaxer",
+        "1": "Thinks lye and no-lye chemically clash",
+        "3": "Thinks two relaxers within months always clash"
+      },
+      "defence": "The reader must know that lye and no-lye share the hydroxide family.",
+      "revision": "26231859f5359fbae8d7e5561687f16a469bb150deec49b314f1d9e7ab7ce804",
+      "novice": "knowledge",
+      "rule": "Must know thio is incompatible with hydroxide-relaxed hair.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-MITEX-005": {
+      "mistakes": {
+        "0": "Confuses two glycols",
+        "1": "Associates the no-lye relaxer activator with harsh fumes",
+        "2": "Associates the strong perm smell with formaldehyde"
+      },
+      "defence": "The similar glycol name must be told apart.",
+      "revision": "f09b5ff01ece1a84c8430e56567d6a6186129b5e864845d7b844e670498bd345",
+      "novice": "knowledge",
+      "rule": "Must know methylene glycol releases formaldehyde.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MITEX-006": {
+      "mistakes": {
+        "1": "Thinks water need not be removed before neutralizer",
+        "2": "Thinks rinsing ends the wrap",
+        "3": "Thinks loose rods can be fixed after processing"
+      },
+      "defence": "The blotting step is easily forgotten.",
+      "revision": "e120dcf86fef0cae83059cac0854aed252601a670445ab4b55b387ab7bfd4208",
+      "novice": "knowledge",
+      "rule": "Must know blotting comes between rinsing and neutralizer; neutralizing at once is a strong lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-SKN-018": {
+      "mistakes": {
+        "0": "Thinks peeling pulls out oil",
+        "2": "Thinks peeling clears pores",
+        "3": "Thinks a gel is the gentlest choice"
+      },
+      "defence": "Peel-off masks are often sold for oil and blackheads.",
+      "revision": "61841d12b1d96ba15846f00b9c2c1e0b37ddbcab507504030b33cb225a68ce5b",
+      "novice": "knowledge",
+      "rule": "Must know paraffin and peel-off masks suit mature or dry skin.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-CHM-013": {
+      "mistakes": {
+        "1": "Confuses infrared with ultraviolet's vitamin effect",
+        "2": "Thinks any lamp warmth tans",
+        "3": "Thinks heat lamps are germicidal"
+      },
+      "defence": "All wrong effects are true of the other lamp.",
+      "revision": "c18650f45462a63437c90974b8cf8f5e6f2b85a2e80611a2cdea4c203a40868f",
+      "novice": "knowledge",
+      "rule": "Must know infrared is heat (sweat and oil) while UV tans, kills germs and makes vitamin D; basic but it is the fact tested.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MISKIN-001": {
+      "mistakes": {
+        "0": "Thinks sensitivity ends the next day",
+        "2": "Thinks a few days are enough",
+        "3": "Assumes a full skin renewal cycle"
+      },
+      "defence": "The period is a label fact.",
+      "revision": "ca36317d09d086d729222228b53f0a3f3eb718b6d2edcd2d2b30c3a3161bba1a",
+      "novice": "knowledge",
+      "rule": "Must know the FDA's one week after figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MISKIN-002": {
+      "mistakes": {
+        "0": "Thinks sterilizing makes it lawful",
+        "1": "Thinks a signed consent makes it lawful",
+        "3": "Knows use is barred but not possession"
+      },
+      "defence": "The possession ban goes further than expected.",
+      "revision": "d5916c99325269fbe3cc06b6cb241c688eda633282a330612a3250fc140d2181",
+      "novice": "knowledge",
+      "rule": "Must know Michigan bans callus shavers outright, even possession; consent or sterilizing versions sound plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MILASH-001": {
+      "mistakes": {
+        "0": "Uses a short processing time from other tints",
+        "1": "Uses the time of vegetable or peroxide lash tints",
+        "2": "Uses hair color timing"
+      },
+      "defence": "The very short limit is unlike other tints.",
+      "revision": "f9c86ee9c308d49b7f78f0ad8fce6daa12cc397891a61e37e4fd5cbefcbfef6e",
+      "novice": "knowledge",
+      "rule": "One has to know the FDA's maximum application time for silver nitrate brow color; the four times give no clue from order or stem.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-MILASH-002": {
+      "mistakes": {
+        "1": "Uses a medicine label age",
+        "2": "Uses the age of legal adulthood",
+        "3": "Uses the strictest common age limit"
+      },
+      "defence": "Eighteen is the natural guess, so the figure must be known.",
+      "revision": "cdcd7929c674c1d821850c176af24072d00add5417a6ee801631398df6a00c5e",
+      "novice": "knowledge",
+      "rule": "Must know the age limit for silver nitrate tints; 16 and 18 are both plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-MILASH-003": {
+      "mistakes": {
+        "0": "Thinks cleansing makes skin absorb stain",
+        "2": "Thinks brushing irritates the brow",
+        "3": "Thinks the jelly blocks the tint"
+      },
+      "defence": "Shaping before tinting seems a natural order.",
+      "revision": "451804c024be26873909061a063f6f2bf58caf8a1a3419a07cd626cefcff2aa1",
+      "novice": "knowledge",
+      "rule": "Must know tweezing opens follicles before tint; applying petroleum jelly around the brow and cleansing are normal tint prep, which a beginner may not know.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MILASH-004": {
+      "mistakes": {
+        "0": "Thinks items worn at the eye are devices like contact lenses",
+        "1": "Thinks adhesives near the eye are drugs",
+        "3": "Confuses extensions with lash tints"
+      },
+      "defence": "Items near the eye suggest stricter classes.",
+      "revision": "377d259f364a5840ddc93628a2ece557e95e0a92de8562f980492c03b0161532",
+      "novice": "knowledge",
+      "rule": "Must know FDA classes lash extensions and adhesives as cosmetics; medical device and color additive are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOMI-SKN-003": {
+      "mistakes": {
+        "0": "Thinks it is an aftercare balm",
+        "1": "Thinks it helps wax hold short hairs",
+        "3": "Thinks it insulates skin from hot wax"
+      },
+      "defence": "Its soothing reputation points elsewhere.",
+      "revision": "2f8fe02ed85cbd9f03f2cabe10f685c12816ff460af4356b9dbb6cedb621d157",
+      "novice": "knowledge",
+      "rule": "Must know petroleum jelly shields hairs to be kept from the wax; soothing is a plausible lure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOMI-SKN-004": {
+      "mistakes": {
+        "0": "Thinks of a brief topical retinoid pause",
+        "1": "Uses the one month pregnancy precaution",
+        "2": "Thinks a season is enough"
+      },
+      "defence": "The one month figure belongs to another warning for the same drug.",
+      "revision": "2fd0dda50ff26d589bf8a5989c06f7a3a8870fa2eb49c4509b8617c43537d2ba",
+      "novice": "knowledge",
+      "rule": "Must know the 6 month wait after isotretinoin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MIREMO-001": {
+      "mistakes": {
+        "0": "Thinks overnight rest is enough",
+        "1": "Doubles the period to be safe",
+        "2": "Thinks of regrowth time"
+      },
+      "defence": "The interval must be known.",
+      "revision": "72f4ef9d106919485020f121ca2b580bafd7ef0c61519d8143548680789cf91d",
+      "novice": "knowledge",
+      "rule": "One has to know the guide's re-waxing interval; 12 hours, 24 hours, 48 hours and 7 days are all believable and the stem gives no clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOMI-MIREMO-002": {
+      "mistakes": {
+        "1": "Thinks an acid product only calls for testing",
+        "2": "Thinks chemotherapy is just added sensitivity",
+        "3": "Thinks a day is enough after sunburn"
+      },
+      "defence": "Pregnancy is often assumed to be a refusal.",
+      "revision": "29b578c510f41a3237002d5075d9c6bb11b1b8030cfb2d4ec3d8a39c13ca549b",
+      "novice": "knowledge",
+      "rule": "One has to know which condition the guide treats as patch-test-first rather than no waxing; chemotherapy and recent sunburn look like refusals, but pregnancy and glycolic acid use both stay plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MIREMO-003": {
+      "mistakes": {
+        "0": "Thinks a skin disease needs medical clearance",
+        "2": "Thinks pregnancy always needs a doctor's approval",
+        "3": "Confuses two vein conditions"
+      },
+      "defence": "Two vein conditions get different advice.",
+      "revision": "88e36a4bd5fae3b79941e27301624b003629e8d991863bae6b6e690482739c79",
+      "novice": "knowledge",
+      "rule": "One has to know the guide sends phlebitis to a doctor; varicose veins, rosacea and pregnancy are all equally or more tempting to a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MIREMO-004": {
+      "mistakes": {
+        "0": "Believes advertising for permanent laser removal",
+        "1": "Thinks pulling the root out ends growth",
+        "3": "Thinks repeated waxing ends growth"
+      },
+      "defence": "Laser is the popular answer.",
+      "revision": "ff2d56e6cad868940a43127aad66cabadbaaf0b6da339053aa8e8144b34ce926",
+      "novice": "knowledge",
+      "rule": "Must know electrolysis, not laser, is the permanent method; laser is a strong lure.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOMI-MIREMO-005": {
+      "mistakes": {
+        "0": "Thinks powder protects against heat",
+        "1": "Thinks powder dulls pain",
+        "2": "Thinks powder is there to make fine hairs visible"
+      },
+      "defence": "Less pain is a side effect that tempts the numbing answer.",
+      "revision": "737f66b0aac2d2b04026a647ac5022d4c7c5eae9d8bfe5ffb2da6000149c1bfa",
+      "novice": "knowledge",
+      "rule": "Must know powder absorbs oil and moisture so wax grips hair, a taught waxing fact, though fairly intuitive about powder; other purposes remain possible for a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MIREMO-006": {
+      "mistakes": {
+        "0": "Thinks removal follows the application direction and lifts straight up",
+        "1": "Knows the direction but lifts straight up",
+        "2": "Knows the angle but follows the growth"
+      },
+      "defence": "Both the direction and angle must be known.",
+      "revision": "a1cf3e7ab640a59441027c08422f3b3dba878bb9193c3f8a6bcb46cdaa553500",
+      "novice": "knowledge",
+      "rule": "One has to know that soft wax strips come off against the growth and kept low, parallel to the skin; the direction and angle form a full 2x2 grid, and a beginner might well pick the 90-degree pull.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOMI-MINAIL-001": {
+      "mistakes": {
+        "0": "Confuses ethyl with methyl",
+        "2": "Reads methacrylic acid as the banned substance",
+        "3": "Thinks a flammable solvent is banned"
+      },
+      "defence": "Three names are nearly alike.",
+      "revision": "d7207aef86df3ae4764edf6298cf1816454558116d150d929ea587e83ad92ffe",
+      "novice": "knowledge",
+      "rule": "Must know MMA versus EMA is the banned monomer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOMI-MINAIL-002": {
+      "mistakes": {
+        "0": "Thinks wood is banned because it is porous",
+        "1": "Thinks buffers are banned because they cannot be disinfected",
+        "3": "Thinks metal at the cuticle is banned like a blade"
+      },
+      "defence": "The harmless-looking pencil is not the item people expect.",
+      "revision": "94c13fe1c6b4abcbb1c0d02ab1bae2e748ae33ed2838f1a4c29a5170cc700e40",
+      "novice": "knowledge",
+      "rule": "Must know which manicure item Michigan bans (nail white pencil); metal pusher and orangewood stick are lures.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOMI-MINAIL-003": {
+      "mistakes": {
+        "0": "Thinks of short wipe contact times",
+        "1": "Thinks a quick flush is enough",
+        "2": "Uses an end of day soak length"
+      },
+      "defence": "The figure is set by rule.",
+      "revision": "efe9df3cc6ac46847776dc3c69b39d8e1b68c758ea2923b6de4ffa128bcc1e50",
+      "novice": "knowledge",
+      "rule": "Must know the default circulation time of 10 minutes; 10 is a familiar contact time but 5 and 30 are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MINAIL-004": {
+      "mistakes": {
+        "1": "Applies the usual debris-first order for tools",
+        "2": "Thinks disinfectant goes into the used water",
+        "3": "Starts with the dirtiest part"
+      },
+      "defence": "Every other tool procedure starts with debris.",
+      "revision": "63b8387d47bdb37153f7295df12f6986efaa17cc5dd1f2591edf3270c3822a90",
+      "novice": "knowledge",
+      "rule": "Must know the basin sequence order; draining water and removing debris both sound like a plausible first step.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOMI-MINAIL-005": {
+      "mistakes": {
+        "0": "Thinks a liner changes nothing",
+        "2": "Thinks waste must be disinfected first",
+        "3": "Thinks only untouched outer areas need care"
+      },
+      "defence": "The exemption and its exception must both be known.",
+      "revision": "36c34cd12430f3e902f3de7a5a191854fe414abc0c93a65addb533372a1b3bd3",
+      "novice": "knowledge",
+      "rule": "Must know what still needs disinfecting with a liner; screen and removable parts is reasonably inferable since the liner covers the basin, but whole basin and outside compete.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOMI-MINAIL-006": {
+      "mistakes": {
+        "0": "Thinks any dulling is damage",
+        "1": "Thinks smoothing takes off too much",
+        "3": "Thinks the limit is about shaping the edge rather than thinning the plate"
+      },
+      "defence": "The options are all stages of filing; the reader has to know the rule stops at an exposed nail bed, not at routine dulling or smoothing.",
+      "revision": "a8bdd5b21f56fc6e03d070c693bac1f4f45f6d34e46de25de3ef3f61b98bf3c7",
+      "novice": "knowledge",
+      "rule": "Must know the wording limit (nail bed exposed versus shine removed); a beginner could think removing shine is the prohibited extent, though exposing the nail bed is extreme.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOMI-MINAIL-007": {
+      "mistakes": {
+        "0": "Thinks sterilizing saves every item",
+        "2": "Thinks pumice is hard stone and disinfecting is enough",
+        "3": "Thinks anything bloody is discarded"
+      },
+      "defence": "Pumice being porous and the need to sterilize must both be known.",
+      "revision": "eb4836362fbcd58c33bb6a6e9dfa61a0bf3132804953019ab3ade2d7eebf48c5",
+      "novice": "knowledge",
+      "rule": "Must know which porous implements are discarded and that metal is disinfected or sterilized per Michigan rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOMI-MINAIL-008": {
+      "mistakes": {
+        "1": "Thinks strong-sounding chemicals are solvents",
+        "2": "Confuses phthalates with the resin",
+        "3": "Confuses phthalates with formaldehyde"
+      },
+      "defence": "All four roles exist in nail products.",
+      "revision": "fef9b0d82c5662cea14ca36a91a12cf902b5f58a23e5e006a2d679f5d773c6cc",
+      "novice": "knowledge",
+      "rule": "One has to know that phthalates such as dibutyl phthalate are plasticizers that keep the polish film from chipping.",
+      "pick": 0,
+      "why": "K"
+    }
+  }
+}

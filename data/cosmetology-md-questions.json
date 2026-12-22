@@ -844,14 +844,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDCOL-001",
     "category": "psiColor",
-    "question": "Per the FDA hair dye safety checklist, how long should a client wait after a perm before using hair dye?",
-    "optionA": "At least 14 days",
-    "optionB": "At least 3 days",
-    "optionC": "At least 24 hours",
-    "optionD": "At least 48 hours",
+    "question": "Per Hair Cosmetics: An Overview (2015), what is the hydrogen peroxide concentration in permanent hair dyes?",
+    "optionA": "6%",
+    "optionB": "2%",
+    "optionC": "20%",
+    "optionD": "30%",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The FDA checklist says to wait at least 14 days after bleaching, relaxing or perming before using dye.",
+    "explanation": "The review gives 6% for permanent dyes and a lower 2% for demi-permanent dyes. A 20 volume developer is a 6% solution, so its volume number is not its percentage.",
     "sourceQuestionId": "COSMOMD-MDCOL-001"
   },
   {
@@ -859,14 +859,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDCOL-002",
     "category": "psiColor",
-    "question": "For how long before a haircolor service does the FDA checklist say not to scratch or brush the scalp?",
-    "optionA": "One day",
-    "optionB": "Three days",
-    "optionC": "Seven days",
-    "optionD": "14 days",
+    "question": "Under federal rules, which warning must the label of a henna hair color carry?",
+    "optionA": "Do not use on bleached or relaxed hair",
+    "optionB": "Do not use on cut or abraded scalp",
+    "optionC": "Do not use on persons under the age of 16",
+    "optionD": "Do not use within 14 days of a perm",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The FDA checklist says not to scratch or brush the scalp three days before using hair dyes. It also says not to dye a scalp that is irritated, sunburned or damaged.",
+    "explanation": "Federal rules require a henna label to warn against use on a cut or abraded scalp and in the area of the eye. The under 16 warning belongs to silver nitrate lash and brow color.",
     "sourceQuestionId": "COSMOMD-MDCOL-002"
   },
   {
@@ -881,7 +881,7 @@
     "optionD": "They rinse out in one shampoo",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Demi-permanent dyes have no ammonia or ethanolamine, so they only reach the cuticle and are less effective on gray or white hair. They still contain hydrogen peroxide and para-dyes.",
+    "explanation": "The review says demi-permanent dyes have no ammonia or ethanolamine, and that they only reach the cuticle, so they are less effective on gray or white hair. It says they still contain hydrogen peroxide and para-dyes.",
     "sourceQuestionId": "COSMOMD-MDCOL-003"
   },
   {
@@ -934,14 +934,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDCOL-007",
     "category": "psiColor",
-    "question": "Which hair dye ingredient does the FDA single out as more prominently tied to allergic reactions?",
+    "question": "Which hair dye ingredient is a common cause of allergic contact dermatitis?",
     "optionA": "Bismuth citrate",
     "optionB": "Lead acetate",
     "optionC": "Paraphenylenediamine",
     "optionD": "Henna",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The FDA says paraphenylenediamine, or PPD, has been implicated more prominently in allergic reactions. Henna and bismuth citrate are color additives approved for use on hair.",
+    "explanation": "Paraphenylenediamine, or PPD, is a common allergen in dark hair dyes. Allergy to natural henna is very rare, and studies the FDA reviewed did not show bismuth citrate to be a skin sensitizer.",
     "sourceQuestionId": "COSMOMD-MDCOL-007"
   },
   {
@@ -949,14 +949,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDCOL-008",
     "category": "psiColor",
-    "question": "Which FDA-approved color additive is used in dyes that darken hair gradually with repeated applications?",
+    "question": "Which color additive is FDA-approved for scalp hair and used in dyes that darken it gradually with repeated applications?",
     "optionA": "Lead acetate",
     "optionB": "Silver nitrate",
     "optionC": "Paraphenylenediamine",
     "optionD": "Bismuth citrate",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Bismuth citrate is approved for use on hair and is used in dyes that darken hair gradually. The FDA repealed the regulation that allowed lead acetate in hair dyes.",
+    "explanation": "Bismuth citrate is approved for coloring hair on the scalp and is used in dyes that darken hair gradually. Silver nitrate is listed only for eyebrows and eyelashes, and the FDA repealed the regulation that allowed lead acetate in hair dyes.",
     "sourceQuestionId": "COSMOMD-MDCOL-008"
   },
   {
@@ -1129,14 +1129,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDTEX-008",
     "category": "psiTexture",
-    "question": "Per the FDA, what may a hair smoothing product sold only to salon professionals lack?",
-    "optionA": "Directions for safe use",
-    "optionB": "Warning statements",
-    "optionC": "A safety data sheet",
-    "optionD": "A list of ingredients",
+    "question": "How does formaldehyde act on hair during a smoothing treatment?",
+    "optionA": "It breaks disulfide bonds",
+    "optionB": "It converts cystine to lanthionine",
+    "optionC": "It splits peptide bonds",
+    "optionD": "It crosslinks keratin",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The Fair Packaging and Labeling Act applies only to products sold at retail, so a professional-only product may have no ingredient list. It must still carry directions for safe use and any needed warnings, and OSHA requires a safety data sheet.",
+    "explanation": "Formaldehyde crosslinks the keratin filaments, which keeps the hair in the straight shape set by the blow-dry. Hydroxide relaxers work differently: they break disulfide bonds, form lanthionine and split some peptide bonds.",
     "sourceQuestionId": "COSMOMD-MDTEX-008"
   },
   {
@@ -1151,7 +1151,7 @@
     "optionD": "For three months",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The alert says an AHA may make the skin more sensitive to the sun, so the client should use sunscreen, wear protective clothing and limit sun exposure while using the product and for a week afterwards. In FDA studies the added sensitivity was gone one week after use stopped.",
+    "explanation": "The alert says an AHA may make the skin more sensitive to the sun, so the client should use sunscreen and limit sun exposure while using the product and for a week afterwards. Studies the FDA reviewed found that the added sensitivity diminishes after a week without the product.",
     "sourceQuestionId": "COSMO-SKN-018"
   },
   {
@@ -1474,14 +1474,14 @@
     "state": "MD",
     "questionId": "COSMOMD-MDNAIL-006",
     "category": "psiNails",
-    "question": "Which monomer was in the artificial nail products the FDA removed from the market after injury reports?",
+    "question": "Which artificial nail ingredient did the FDA act against in the 1970s after reports of fingernail damage and deformity?",
     "optionA": "Ethyl methacrylate",
     "optionB": "Methyl methacrylate",
     "optionC": "Methacrylic acid",
     "optionD": "Dibutyl phthalate",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "After reports of nail damage and deformity, the FDA removed products containing 100 percent methyl methacrylate monomer. Ethyl methacrylate was not associated with those injuries.",
+    "explanation": "The FDA acted against methyl methacrylate after reports of fingernail damage and deformity and contact dermatitis. Ethyl methacrylate replaced it.",
     "sourceQuestionId": "COSMOMD-MDNAIL-006"
   },
   {
@@ -1496,7 +1496,7 @@
     "optionD": "Acetonitrile",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "In nail hardeners, formaldehyde bonds with the keratin in the nails and makes them harder. Frequent use may leave nails brittle.",
+    "explanation": "Some nail hardeners contain formaldehyde, up to 5 percent, and formaldehyde forms cross-links with keratin. It can also make the nail separate from the nail bed.",
     "sourceQuestionId": "COSMOMD-MDNAIL-007"
   }
 ]

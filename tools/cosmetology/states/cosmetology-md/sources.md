@@ -27,22 +27,36 @@ All 100 questions are original Tigertest practice items: 49 mapped to the nation
 - US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22. https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants
 - 29 CFR 1910.1030, Bloodborne pathogens, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026. https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf
 - 29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026. https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf
-- US FDA, Nail Care Products, page read 2026-12-22. https://www.fda.gov/cosmetics/cosmetic-products/nail-care-products
-- US FDA, Hair Dyes, content current as of 09/25/2025. https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes
-- US FDA, Hair Smoothing Products That Release Formaldehyde When Heated, content current as of 10/15/2024. https://www.fda.gov/cosmetics/cosmetic-products/hair-smoothing-products-release-formaldehyde-when-heated
-- US FDA, Eye Cosmetic Safety, content current as of 06/28/2022. https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety
-- US FDA, Alpha Hydroxy Acids, content current as of 11/22/2022. https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids
+- 21 U.S.C. 321, United States Code, 2023 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap9-subchapII-sec321.pdf
+- 21 U.S.C. 393, United States Code, 2023 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap9-subchapX-sec393.pdf
+- 21 U.S.C. chapter 9, subchapter VI (Cosmetics), United States Code, 2023 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap9-subchapVI.pdf
+- 15 U.S.C. 2052, United States Code, 2023 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/USCODE-2023-title15/pdf/USCODE-2023-title15-chap47-sec2052.pdf
+- 21 CFR 720.4, April 1, 2024 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec720-4.pdf
+- 21 CFR 73.2110, April 1, 2025 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2110.pdf
+- 21 CFR 73.2190, April 1, 2025 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2190.pdf
+- 21 CFR 73.2550, April 1, 2025 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/CFR-2025-title21-vol1/pdf/CFR-2025-title21-vol1-sec73-2550.pdf
+- 16 CFR 1700.14, January 1, 2025 edition (GPO), read 2026-12-22. https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol2/pdf/CFR-2025-title16-vol2-sec1700-14.pdf
+- FDA, Termination of Listing of Color Additives Exempt From Certification; Lead Acetate, Federal Register, October 8, 2021, read 2026-12-22. https://www.govinfo.gov/content/pkg/FR-2021-10-08/pdf/2021-21892.pdf
+- FDA, Listing of Color Additives Exempt From Certification; Bismuth Citrate, Federal Register, March 26, 2010 (75 FR 14491), read 2026-12-22. https://www.govinfo.gov/content/pkg/FR-2010-03-26/pdf/2010-6731.pdf
+- FDA, notice of draft guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, December 2, 2002 (67 FR 71577), read 2026-12-22. https://www.govinfo.gov/content/pkg/FR-2002-12-02/pdf/02-30340.pdf
+- FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721), read 2026-12-22. https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf
+- New York Department of State, Hazardous Chemicals Found in Nail Salon Products, page read 2026-12-22. https://dos.ny.gov/hazardous-chemicals-found-nail-salon-products
 
 ## Medical and dermatology sources
 
 - Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1. https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt
 - NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Head lice, page read 2026-12-22. https://medlineplus.gov/ency/article/000840.htm
 - NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia, page read 2026-12-22. https://medlineplus.gov/ency/article/001444.htm
-- NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Fungal nail infection, page read 2026-12-22. https://medlineplus.gov/ency/article/001330.htm
 - NIDDK, Diabetes & Foot Problems, last reviewed January 2017. https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems
 - NIH National Library of Medicine, MedlinePlus Drug Information, Isotretinoin, page read 2026-12-22. https://medlineplus.gov/druginfo/meds/a681043.html
 - American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22. https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax
 - American Academy of Dermatology, 6 ways to remove unwanted hair, last updated 9/7/23. https://www.aad.org/public/everyday-care/skin-care-basics/hair/remove-unwanted-hair
+- Hair dye poisoning and the developing world, J Emerg Trauma Shock 2009, PMC2700586, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC2700586.1/PMC2700586.1.txt
+- McClain J et al., Paraphenylenediamine allergic contact dermatitis in an African American male, JAAD Case Rep 2023;43:7-8, PMC10701577, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC10701577.1/PMC10701577.1.txt
+- Al-Suwaidi A, Ahmed H, Determination of para-Phenylenediamine (PPD) in Henna in the United Arab Emirates, Int J Environ Res Public Health 2010, PMC2872353, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC2872353.1/PMC2872353.1.txt
+- Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt
+- The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025, PMC12256712, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt
+- Exposure of formal and informal nail technicians to organic solvents found in nail products, Front Public Health 2023, PMC10193029, read 2026-12-22. https://pmc-oa-opendata.s3.amazonaws.com/PMC10193029.1/PMC10193029.1.txt
 
 ## Open textbooks and vocational guides
 
@@ -54,12 +68,9 @@ All 100 questions are original Tigertest practice items: 49 mapped to the nation
 - New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245. https://files.eric.ed.gov/fulltext/ED072245.pdf
 - OpenStax, Microbiology (2016), web edition read 2026-12-22. https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms
 - OpenStax, Microbiology (2016), web edition read 2026-12-22. https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission
-- OpenStax, College Physics 2e (2022), web edition read 2026-12-22. https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current
 - OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin
 - OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin
 - OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-4-diseases-disorders-and-injuries-of-the-integumentary-system
-- OpenStax, Anatomy and Physiology 2e (2022), web edition read 2026-12-22. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back
-- South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398. https://files.eric.ed.gov/fulltext/ED264398.pdf
 
 ## Rules of another state used for general standards on reused questions
 
@@ -85,7 +96,7 @@ Reused questions with the national wording keep the citations recorded for their
 | COSMOMD-INF-023 | 29 CFR 1910.1030. |
 | COSMOMD-INF-025 | COMAR 09.22.02.07B(2). COMAR 09.22.02.04B(9). |
 | COSMOMD-INF-026 | 29 CFR 1910.1200. |
-| COSMOMD-INF-027 | FDA, Nail Care Products, How Nail Products Are Regulated. EPA Selected EPA-Registered Disinfectants. 29 CFR 1910.1200. |
+| COSMOMD-INF-027 | 21 U.S.C. 393(b)(2)(D). 21 U.S.C. 321(i). 21 CFR 720.4(c)(8). 21 U.S.C. 364e(c). 15 U.S.C. 2052(a)(5)(H). EPA Selected EPA-Registered Disinfectants. 29 CFR 1910.1200. |
 | COSMOMD-INF-028 | COMAR 09.22.02.04B(16). |
 | COSMOMD-INF-030 | California 16 CCR Article 12 (general standard), definition of autoclave. California 16 CCR Article 12 (general standard), definition of sterilize. OpenStax Microbiology 13.2. |
 | COSMOMD-INF-033 | 29 CFR 1910.1200. |
@@ -129,14 +140,14 @@ Reused questions with the national wording keep the citations recorded for their
 | COSMOMD-MDCUT-003 | COMAR 09.22.02.04B(27). COMAR 09.22.02.04B(10). |
 | COSMOMD-COL-012 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. ERIC ED072245, Related Science of Cosmetology. |
 | COSMOMD-CHM-005 | ERIC ED072245, Related Science of Cosmetology. |
-| COSMOMD-MDCOL-001 | FDA, Hair Dyes, Coal-tar Hair Dye Safety Checklist. |
-| COSMOMD-MDCOL-002 | FDA, Hair Dyes, Coal-tar Hair Dye Safety Checklist. |
+| COSMOMD-MDCOL-001 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. ERIC ED072245, Related Science of Cosmetology. |
+| COSMOMD-MDCOL-002 | 21 CFR 73.2190. 21 CFR 73.2550. |
 | COSMOMD-MDCOL-003 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. |
 | COSMOMD-MDCOL-004 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
 | COSMOMD-MDCOL-005 | Hair Cosmetics: An Overview (PMC4387693), Hair dyes. |
 | COSMOMD-MDCOL-006 | Hair Cosmetics: An Overview (PMC4387693), Hair straightening and hair dyes. |
-| COSMOMD-MDCOL-007 | FDA, Hair Dyes, Safety Issues, allergic reactions. FDA, Hair Dyes, Other Types of Hair-coloring Products. |
-| COSMOMD-MDCOL-008 | FDA, Hair Dyes, Other Types of Hair-coloring Products. |
+| COSMOMD-MDCOL-007 | PPD case report (PMC10701577). Hair Cosmetics: An Overview (PMC4387693). PPD in henna study (PMC2872353). FDA bismuth citrate final rule, 75 FR 14491. FDA lead acetate final rule, Federal Register, October 8, 2021. |
+| COSMOMD-MDCOL-008 | 21 CFR 73.2110(c). Hair dye review (PMC2700586). FDA lead acetate final rule, Federal Register, October 8, 2021. 21 CFR 73.2550. Hair Cosmetics: An Overview (PMC4387693). |
 | COSMOMD-TEX-003 | ERIC ED072245, Related Science of Cosmetology. |
 | COSMOMD-TEX-016 | Hair Cosmetics: An Overview (PMC4387693), Hair straightening section. |
 | COSMOMD-TEX-019 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners section. |
@@ -147,16 +158,16 @@ Reused questions with the national wording keep the citations recorded for their
 | COSMOMD-MDTEX-004 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
 | COSMOMD-MDTEX-005 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. Hair Cosmetics: An Overview (PMC4387693), Hair straightening and hair dyes. Hair Cosmetics: An Overview (PMC4387693), What is carbocysteine. |
 | COSMOMD-MDTEX-006 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
-| COSMOMD-MDTEX-007 | FDA, Hair Smoothing Products That Release Formaldehyde When Heated, Opening section. |
-| COSMOMD-MDTEX-008 | FDA, Hair Smoothing Products That Release Formaldehyde When Heated, What Should Consumers Know?, Ask your salon professional. |
-| COSMOMD-SKN-018 | FDA, Alpha Hydroxy Acids, How can AHAs be used safely?. FDA, Alpha Hydroxy Acids, Has FDA conducted research on the safety of AHAs?. |
+| COSMOMD-MDTEX-007 | California Board Health and Safety Course. Hair Cosmetics: An Overview (PMC4387693). |
+| COSMOMD-MDTEX-008 | Hair Cosmetics: An Overview (PMC4387693), Hair straighteners. |
+| COSMOMD-SKN-018 | FDA AHA labeling notice, 67 FR 71577. FDA AHA labeling notice, 70 FR 1721. |
 | COSMOMD-MDSKIN-001 | COMAR 09.22.02.03J(1). COMAR 09.22.02.03J. COMAR 09.22.02.03J(3). COMAR 09.22.02.06B(11). |
 | COSMOMD-MDSKIN-002 | COMAR 09.22.02.03I. COMAR 09.22.02.05B(6). COMAR 09.22.02.06B(13)-(14). |
 | COSMOMD-MDSKIN-003 | COMAR 09.22.02.05B(2). COMAR 09.22.02.05B(4). |
 | COSMOMD-MDLASH-001 | COMAR 09.22.02.07B(5). |
 | COSMOMD-MDLASH-002 | COMAR 09.22.02.07B(9). COMAR 09.22.02.07B(8). |
-| COSMOMD-MDLASH-003 | FDA, Eye Cosmetic Safety, Dying to dye your eyelashes?. |
-| COSMOMD-MDLASH-004 | FDA, Eye Cosmetic Safety, Dying to dye your eyelashes?. |
+| COSMOMD-MDLASH-003 | 21 CFR 73.2550. |
+| COSMOMD-MDLASH-004 | 21 CFR 73.2550. |
 | COSMOMD-SKN-004 | MedlinePlus, Isotretinoin. California Board Waxing Safety Tips. |
 | COSMOMD-SKN-009 | AAD 6 ways to remove unwanted hair, Laser hair removal, fast facts. AAD 6 ways to remove unwanted hair, Laser hair removal. |
 | COSMOMD-SKN-012 | AAD Hair removal: How to wax, Avoid retinoid creams before waxing. |
@@ -171,8 +182,8 @@ Reused questions with the national wording keep the citations recorded for their
 | COSMOMD-MDNAIL-003 | COMAR 09.22.02.06B(2). |
 | COSMOMD-MDNAIL-004 | COMAR 09.22.02.06B(12). COMAR 09.22.02.06B(14). |
 | COSMOMD-MDNAIL-005 | COMAR 09.22.02.06B(11)(b). COMAR 09.22.02.06B(11)(a). COMAR 09.22.02.06B(11)(c). |
-| COSMOMD-MDNAIL-006 | FDA, Nail Care Products, Methacrylate Monomers in Artificial Nails. |
-| COSMOMD-MDNAIL-007 | FDA, Nail Care Products, Formaldehyde in Nail Hardeners and Nail Polishes. |
+| COSMOMD-MDNAIL-006 | Nail technician exposure study, South Africa (PMC10193029). The Safety of Nail Products (PMC12256712). New York Department of State nail chemicals page. |
+| COSMOMD-MDNAIL-007 | Nail health in women (PMC7105659). Hair Cosmetics: An Overview (PMC4387693). The Safety of Nail Products (PMC12256712). 16 CFR 1700.14(a)(18). |
 
 ## Not confirmed and left out
 
@@ -224,3 +235,32 @@ A subject reader fetched all 34 cited documents and checked every question again
 
 - Explanation reworded to what the source says, question and options unchanged: COSMOMD-ANA-013 (a nail lost to disease grows back only if the matrix stays healthy, ERIC ED072245), COSMOMD-NAL-004 (MedlinePlus gives bacteria, fungi or both as causes and ties frequent water exposure to the fungal form), COSMOMD-COL-012 (an alkalizer, usually ammonia; ammonia-free products carry ethanolamine), COSMOMD-TEX-016 (lanthionization replaces a third of the cystine with lanthionine). These four keep the national question wording with a Maryland explanation.
 - New fact of the same topic from a United States source: COSMOMD-SKN-018 no longer asks a mask time from the PSSCIVE handbook. It asks how long sun protection continues after use of an alpha hydroxy acid product ends, from the sunburn alert the FDA recommends (FDA, Alpha Hydroxy Acids).
+
+## Source replacement, 2026-12-22
+
+The FDA website answers some automated readers with HTTP 404, so the 12 questions that cited it now rest on statutes, regulations and Federal Register notices from the Government Publishing Office, the California Board textbook, a New York State page and open-access medical articles. Ids, PSI topics and answer letters stay.
+
+- Citations only, wording unchanged: COSMOMD-INF-027, COSMOMD-MDCOL-008, COSMOMD-MDTEX-007, COSMOMD-MDLASH-003, COSMOMD-MDLASH-004.
+- Explanation narrowed to the new passages, question and options unchanged: COSMOMD-SKN-018, COSMOMD-MDNAIL-007.
+- Question reworded with the same options and key: COSMOMD-MDCOL-007, COSMOMD-MDTEX-008, COSMOMD-MDNAIL-006.
+- New fact of the same topic: COSMOMD-MDCOL-001 (where a permanent color touch-up goes) and COSMOMD-MDCOL-002 (the warnings a henna label must carry). No open primary page outside the FDA site gives the 14 day and three day figures they tested.
+- The American Cancer Society page on hair dyes repeats those two figures, but the evidence checker cannot read how that site encodes its pages. Pages of the California Department of Toxic Substances Control and the New York State Department of Health refused automated reading. None of the three was used.
+
+## Round 8 review, 2026-12-22
+
+Another blind read and beginner read of the questions changed in the source replacement led to 2 replacements. Each one asks a different sourced fact of the same topic. Ids, PSI topics and answer letters stay. Every new passage was matched word for word against the text fetched on 2026-12-22.
+
+- Source check of the earlier COSMOMD-MDCOL-001: the review does say the touch-up goes "only to the new growth", so the key was right. The question was replaced because a beginner could guess it.
+- New fact of the same topic: COSMOMD-MDCOL-001 (hydrogen peroxide concentration in permanent dyes) and COSMOMD-MDTEX-008 (how formaldehyde acts on hair in a smoothing treatment).
+
+## Round 9 review, 2026-12-22
+
+- COSMOMD-MDCOL-001: the review was fetched again and says 6% for permanent dyes, so the key stays. The options 9% and 12% were replaced with 2% (the review's figure for demi-permanent dyes), 20% and 30% (volume numbers read as percentages), because stronger developers are also sold for permanent color and could be argued as right. The explanation now cites ERIC ED072245 for 20 volume being a 6% solution.
+
+## Round 10 review, 2026-12-22
+
+- COSMOMD-MDCOL-001: kept unchanged. The review was fetched again and gives hydrogen peroxide as "lower (2%) as compared to permanent hair dyes (6%)". The question names that review, so 6% is the only right option: 2% is its demi-permanent figure, and 20% and 30% appear nowhere in it as a dye strength.
+
+## Final subject reader review, 2026-12-22
+
+- COSMOMD-MDNAIL-006: question reworded, same options and key. The sources disagree on the date and form of the FDA action on methyl methacrylate, so the question now says only that the FDA acted in the 1970s after reports of fingernail damage and deformity (PMC10193029). The Boston exposure study is no longer cited.

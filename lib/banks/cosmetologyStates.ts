@@ -7,3 +7,7 @@ import "./states/cosmetology-tx";
 import "./states/cosmetology-pa";
 import "./states/cosmetology-fl";
 import "./states/cosmetology-md";
+import "./states/cosmetology-oh";
+import "./states/cosmetology-va";
+import "./states/cosmetology-mi";
+import "./states/cosmetology-co";

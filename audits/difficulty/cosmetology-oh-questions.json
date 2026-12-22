@@ -1,0 +1,1308 @@
+{
+  "author": "cosmo-oh-author",
+  "novice": "cosmo-oh-novice-reader",
+  "choices": "cosmo-oh-options-reader",
+  "reviewer": "cosmo-oh-subject-reviewer",
+  "items": {
+    "COSMOOH-INF-001": {
+      "mistakes": {
+        "1": "Believes blood-borne germs call for a much stronger 20 percent mix.",
+        "2": "Carries over a 1:20 dilution used for general surface cleaning.",
+        "3": "Recalls the weak 1:100 household sanitizing dilution."
+      },
+      "defence": "All four are dilutions in real use somewhere, and only the Ohio definition settles which one applies.",
+      "revision": "e9e9910e7eb060a60a37d6767c4ea0cab183779d44da335d418821041f41895e",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio bleach ratio; 1:9, 1:4, 1:99 and 1:19 all look like possible dilutions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-INF-002": {
+      "mistakes": {
+        "0": "Thinks a hospital disinfectant kills everything, spores included.",
+        "2": "Treats sanitizing as the word for making something completely germ-free.",
+        "3": "Assumes decontaminating an item means no living organism is left on it."
+      },
+      "defence": "The four words are used loosely as synonyms in daily life; the spore criterion separates them only for someone who learned the levels.",
+      "revision": "5b3130f19f6d012f8cbee04162c76e450e7922915ea52f0b10f9ea251736de76",
+      "novice": "knowledge",
+      "rule": "Must know only sterilization kills spores, unlike disinfection, sanitation and decontamination.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-INF-003": {
+      "mistakes": {
+        "0": "Applies the short contact time printed on many ready-to-use wipes.",
+        "2": "Halves the time, thinking bleach works faster than other products.",
+        "3": "Confuses the bleach minimum with a longer cold soak used in chemical sterilizing."
+      },
+      "defence": "The times shown are all plausible label times; the rule fixes the bleach minimum.",
+      "revision": "8204435c8cdc0e32d13bb09c234483605ad8e564c85b80ab8db1def1e1e117b1",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio bleach contact time; 2, 5, 10 and 20 minutes are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-INF-004": {
+      "mistakes": {
+        "1": "Thinks the agency that regulates cosmetics and antiseptics also registers surface disinfectants.",
+        "2": "Thinks the workplace safety agency approves the chemicals workers use.",
+        "3": "Thinks the agency that publishes infection guidance also registers products."
+      },
+      "defence": "All four agencies touch salon health and safety, so the registering role has to be known.",
+      "revision": "953db378a844a082342eed1a5198875477a84968391f391de1ba748b7d2a3885",
+      "novice": "knowledge",
+      "rule": "Must know disinfectants are registered with the EPA; FDA is a strong distractor.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-INF-005": {
+      "mistakes": {
+        "0": "Applies the wash-then-immerse procedure, which the rule gives only for synthetic bristles.",
+        "1": "Treats a porous brush like a cloth towel that can be laundered.",
+        "3": "Treats the brush like a station surface that only needs a disinfectant wipe."
+      },
+      "defence": "Cleaning an expensive boar-bristle brush seems the sensible choice; the duty to discard it is specific to the porous rule.",
+      "revision": "89e309e099f4e1668ace88743d8d7d5a8b560bfa42484f9a861229aa230dfbf5",
+      "novice": "knowledge",
+      "rule": "Must know whether a natural-bristle brush is washed and immersed or must be discarded as porous.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOOH-INF-006": {
+      "mistakes": {
+        "0": "Applies the double-bag rule for spill-cleaning towels to clothing worn at the time.",
+        "1": "Applies the bleach immersion rule for mops and buckets to clothing.",
+        "2": "Thinks a barrier over the stain is enough to go back to work."
+      },
+      "defence": "A and B are true steps from the same paragraph for other items, so the reader has to match the step to clothing.",
+      "revision": "d9c2fc2b536ebff5b5a588cb750e8fd657e59112d4a9dd06ddf148608ca8cf19",
+      "novice": "knowledge",
+      "rule": "Must know whether a blood-soaked garment only has to come off or must be bleach-soaked or double-bagged; double bagging is a tempting blood rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOOH-INF-007": {
+      "mistakes": {
+        "0": "Turns the duty to mix disinfectant fresh daily into a duty to write the time on the bottle.",
+        "1": "Thinks the contact time must be printed because staff must observe it.",
+        "2": "Confuses a disinfectant bottle with a container for contaminated waste."
+      },
+      "defence": "Dates and contact times are good practice elsewhere; only the Ohio text limits the label duty to contents.",
+      "revision": "15d1baeb010e45c61b77f06bb95955f744c932ca8f85dcdd7b2b6183510ea64c",
+      "novice": "knowledge",
+      "rule": "Must know the rule asks for a contents label; mix date and contact time are equally plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-INF-008": {
+      "mistakes": {
+        "0": "Thinks personal protection comes before anything else, stopping included.",
+        "2": "Goes straight to caring for the wound.",
+        "3": "Jumps to first aid because covering the cut seems most urgent."
+      },
+      "defence": "Every option is a true step of the same procedure, so only the taught order answers it.",
+      "revision": "2fa62de6260c67ecb2f71e8a9153080669f9d299b4f56e8fbfa783c46466b1ec",
+      "novice": "knowledge",
+      "rule": "Must know the official order: stopping the service comes before gloving or rinsing, all of which sound like possible first steps.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-INF-009": {
+      "mistakes": {
+        "1": "Thinks bleach in a separate wash makes the towel safe to reuse.",
+        "2": "Thinks disinfecting first makes laundering acceptable.",
+        "3": "Thinks sealing it off from other linen is enough before a normal wash."
+      },
+      "defence": "Laundering soiled towels is the normal salon rule; the blood exception has to be learned.",
+      "revision": "eedebf187652cf9d04d064fa7e6a8ff9088117be27f50ee224669280a82721fc",
+      "novice": "knowledge",
+      "rule": "Must know whether Ohio discards or launders a bloody towel; soaking, bleaching and bagging are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-INF-010": {
+      "mistakes": {
+        "0": "Thinks precautions depend on knowing a client is infected.",
+        "1": "Thinks universal means every body fluid, sweat included.",
+        "3": "Thinks the standard protects only hospital workers or only fresh wounds."
+      },
+      "defence": "The word universal pulls toward both fluids; the OSHA definition excludes sweat.",
+      "revision": "c13afb19f81084208ba29f9d72f07813ac80f2a0a728a1a7547b4d89e17790d3",
+      "novice": "knowledge",
+      "rule": "Must know universal precautions cover blood and other potentially infectious materials but not sweat without visible blood; a beginner would likely read 'universal' as covering both.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-INF-011": {
+      "mistakes": {
+        "0": "Assumes protection is due within the first working week.",
+        "2": "Assumes about a calendar month of working days to arrange a clinic.",
+        "3": "Confuses it with a 30-day new-hire or benefits deadline."
+      },
+      "defence": "Each period is an ordinary workplace deadline; the regulation supplies the number.",
+      "revision": "672b5323ca04f8ce10b6fdadc0cf2eb618b99c129317f01ad0c04aabe5ce39ab",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's deadline is 10 working days from assignment; 5, 20 and 30 are all equally plausible and the value order gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-INF-012": {
+      "mistakes": {
+        "0": "Confuses the orange color of the biohazard label with the container that replaces it.",
+        "1": "Takes yellow from hazard signs or from chemotherapy waste bins.",
+        "3": "Takes blue from recycling or linen bins."
+      },
+      "defence": "Orange is part of the same standard, so the label color and the container color must be told apart.",
+      "revision": "21ad9485e94e9a5c1fc6cbd73c8f422505ee7836f4608f0f9023bcbf2e2d42cf",
+      "novice": "knowledge",
+      "rule": "Must know OSHA lets red containers substitute for the label; orange and yellow are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOOH-INF-013": {
+      "mistakes": {
+        "0": "Knows the styptic pencil sold for home shaving and assumes salons may use it.",
+        "1": "Thinks anything squeezed from a tube avoids touching the client.",
+        "3": "Thinks a dabbed paste or stick is acceptable if wiped between clients."
+      },
+      "defence": "The styptic pencil is the best-known form, so ordinary knowledge points to a wrong option.",
+      "revision": "8f559378b67bc153721ab72168d20c2f56fe14d5facfeb5bc8f95996b97ff7b9",
+      "novice": "knowledge",
+      "rule": "Must know Ohio allows only liquid or powder styptic; the familiar styptic pencil is the trap.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOOH-INF-014": {
+      "mistakes": {
+        "0": "Thinks a vector is anything that transports germs, objects included.",
+        "2": "Takes carrier in its everyday sense of an item that carries something.",
+        "3": "Thinks the towel hosts the germs living on it."
+      },
+      "defence": "Carrier and vector both sound like the answer in ordinary English; the technical sense limits them to living things.",
+      "revision": "c499c93f750b4c6fe7fa71522628d16d98daa5401a7639fef6fa773593c09582",
+      "novice": "knowledge",
+      "rule": "Must know that fomite means a contaminated nonliving object, and that vector (like host and carrier) refers to a living thing; the stem's 'nonliving' only helps someone who knows those terms.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-INF-015": {
+      "mistakes": {
+        "0": "Mixes up strep and staph, or thinks chains are the clustering form.",
+        "2": "Remembers a strepto- name and overlooks that bacilli are rods.",
+        "3": "Thinks round bacteria found together in any number are diplococci."
+      },
+      "defence": "The names differ by one prefix, and the arrangement each prefix describes has to be known.",
+      "revision": "02867abc5cf0efee7442915ca1ee6f8bf142e6266d70dcb64c06c858bdaf437f",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci are the grape-like clusters, streptococci are chains.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-INF-016": {
+      "mistakes": {
+        "0": "Pictures only the area covered by the chair base.",
+        "2": "Assumes the cover must span the whole work station.",
+        "3": "Reads the three foot radius as a six foot distance, using the diameter."
+      },
+      "defence": "The distances are all reasonable room dimensions; the rule sets the radius.",
+      "revision": "394068ed75e3e2b946d00872a797258b353ff22fc849e5df893f84417d472adb",
+      "novice": "knowledge",
+      "rule": "One has to know the Ohio minimum radius of nonabsorbent flooring around a styling chair; all four distances are plausible and nothing in the stem or the order of the values points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-INF-017": {
+      "mistakes": {
+        "0": "Thinks any touching, even of an object, is direct contact.",
+        "1": "Thinks germs from hair and scalp travel by air.",
+        "3": "Calls the comb a vector because it carries the germs."
+      },
+      "defence": "The word touching suggests direct contact; the comb in between makes it indirect.",
+      "revision": "d8e3de780ed62f3c35a484dba99e6144b4b24c66c18e918923414841ca475fb5",
+      "novice": "knowledge",
+      "rule": "Must know spread through an object is indirect transmission; \"touching\" tempts toward direct.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-INF-018": {
+      "mistakes": {
+        "1": "Thinks disinfectant is the general word for any germ killer, skin use included.",
+        "2": "Thinks a stronger germ killer is better and safe on skin.",
+        "3": "Thinks washing products are named for reducing microbes on skin."
+      },
+      "defence": "Antiseptic and disinfectant are swapped freely in everyday speech; living skin decides.",
+      "revision": "3c12d91b1ee9164769764604e04ea46be154918587ce9f10f0c74a5a093c23c4",
+      "novice": "knowledge",
+      "rule": "Must know antiseptic is the skin-safe term, distinct from disinfectant.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-INF-019": {
+      "mistakes": {
+        "1": "Assumes stylists must hang their own licenses at the station, as in other states.",
+        "2": "Extends the individual photo ID duty to the owner and to the wall.",
+        "3": "Thinks consumer rules require a posted price list."
+      },
+      "defence": "Licenses hung at stations are a common sight, which points to B; Ohio's text has them kept, not posted.",
+      "revision": "a1d86bc76e302c1c3ec7e4de5c9a8ea585da2f99fbf1d4ba0799502dfc7ca8b2",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires posting the infection control standards; individual licenses are equally plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-INF-020": {
+      "mistakes": {
+        "0": "Assumes a cleaning log is required, as some states ask for pedicure units.",
+        "1": "Thinks ownership papers must be shown to an inspector.",
+        "3": "Thinks equipment needs dated inspection tags like fire extinguishers."
+      },
+      "defence": "A cleaning log is a familiar inspection demand; Ohio's rule asks for the manual instead.",
+      "revision": "682a1fa94c4cecf5a7a3ce0a4ff2439fd6fa49445cdf9bb8726f99edf2530936",
+      "novice": "knowledge",
+      "rule": "One has to know that Ohio requires the manufacturer's or owner's manual for equipment in service; a cleaning log or inspection tag sounds at least as likely to a beginner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-INF-021": {
+      "mistakes": {
+        "0": "Confuses it with 3 percent drugstore hydrogen peroxide.",
+        "2": "Picks the strength printed on concentrated household bleach.",
+        "3": "Confuses the strength of the bleach with the one-in-ten final dilution."
+      },
+      "defence": "8.25 percent and 10 percent are real figures connected with bleach; the rule's floor is different.",
+      "revision": "c13757a4e60efdc44399a83453012467886a82bb34c09bed4ce99362d1eafe3b",
+      "novice": "knowledge",
+      "rule": "One has to know Ohio's minimum sodium hypochlorite percentage for disinfectant bleach; 5.25 and 8.25 are both familiar household bleach strengths, so the values alone do not settle it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-INF-022": {
+      "mistakes": {
+        "0": "Remembers January but has the wrong year of the two-year cycle.",
+        "2": "Assumes odd-year licenses end with the calendar year.",
+        "3": "Assumes each license runs two years from its own issue date."
+      },
+      "defence": "Each option describes a normal two-year licensing cycle; only the statute gives Ohio's date.",
+      "revision": "aca55e08a158889e6fa3906514a9604c35bea1db5cbb34896c98de5b48e38146",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio expiry is January 31 of odd-numbered years.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-INF-023": {
+      "mistakes": {
+        "0": "Thinks first aid comes right with the hazards near the front.",
+        "2": "Mixes up treating a person with cleaning up a spill.",
+        "3": "Mixes up first aid with protective equipment."
+      },
+      "defence": "Section numbers carry no hint; the order has to be learned.",
+      "revision": "4cec09e18ac2fb2ad6737d3f30e1d9c13d329b6a41474bf17a2a7caca52a386e",
+      "novice": "knowledge",
+      "rule": "Must know SDS Section 4 is first aid.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-INF-024": {
+      "mistakes": {
+        "1": "Reads immediate use as the task in hand.",
+        "2": "Thinks a one-day limit applies, like daily disinfectant mixing.",
+        "3": "Thinks sole use removes the label duty for good."
+      },
+      "defence": "Immediate suggests a single task or a day; the regulation defines it by the shift.",
+      "revision": "476327e685271dd6f849188a1783b0fdda2ef2e387f0ccddf04aa510e96e6bfa",
+      "novice": "knowledge",
+      "rule": "Must know the portable container exemption lasts only for the work shift.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-CHM-001": {
+      "mistakes": {
+        "0": "Thinks neutral is the 5.5 of skin, so 7 must be on one side, and picks acid.",
+        "2": "Compares 7 with skin and hair and calls it slightly alkaline.",
+        "3": "Thinks a higher number means more acid."
+      },
+      "defence": "Skin-balanced products are sold at about 5.5, so a learner can take that as neutral.",
+      "revision": "ada176c7918604dc82a0c87276a7ce9a4fed9a0de1b2fa7d2bf3698c7f54c9b6",
+      "novice": "knowledge",
+      "rule": "Must know 7 is the neutral point of the pH scale.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-CHM-002": {
+      "mistakes": {
+        "0": "Assumes each step doubles the strength.",
+        "1": "Takes the change over two steps for one step.",
+        "3": "Halves the tenfold figure or treats it as a five-step half scale."
+      },
+      "defence": "The size of a step is not visible on a pH strip; it comes from the logarithm.",
+      "revision": "f48b38f01297adb3c42fe05262302d779258b4c4caacabceadacf5924c1a0ccd",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, tenfold per unit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOOH-CHM-003": {
+      "mistakes": {
+        "1": "Swaps the two perm steps and gives the waving lotion's reaction.",
+        "2": "Takes the product name neutralizer literally as acid cancelling alkali.",
+        "3": "Confuses perm rebonding with the hydroxide relaxer reaction."
+      },
+      "defence": "The product name points straight at C, which is wrong.",
+      "revision": "7d91ccfb8d84255a44b0ce570bd5cee30ccfa45c92e9d35301812058f3660807",
+      "novice": "knowledge",
+      "rule": "Must know neutralizing is oxidation; the word 'neutralizer' pulls a novice toward acid-alkali neutralization.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-CHM-004": {
+      "mistakes": {
+        "0": "Swaps the two halves of a solution.",
+        "1": "Thinks whatever is mixed in to make a liquid uniform is the emulsifier.",
+        "2": "Thinks fine particles spread in a liquid are called a colloid."
+      },
+      "defence": "Solute and solvent sound alike and are often reversed.",
+      "revision": "88f038b45049b9fb0beff583eaf12816534fd0b7c7a26ee530b4066aad6eaf2b",
+      "novice": "knowledge",
+      "rule": "Must know solute (dissolved) versus solvent (dissolver).",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-CHM-005": {
+      "mistakes": {
+        "0": "Thinks a smooth, uniform cream must be a full solution.",
+        "2": "Thinks oil held in water is just suspended in it.",
+        "3": "Thinks the binder joins oil and water chemically."
+      },
+      "defence": "A cream looks uniform, which suggests a solution or compound; the binder is the learned sign.",
+      "revision": "cceb177e6806bbb48d0275a654c9c96025ab845c8a7ea35448de31c6b863bea5",
+      "novice": "knowledge",
+      "rule": "Must know that a mixture of oil and water held by a binder is called an emulsion rather than a suspension.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-TLS-001": {
+      "mistakes": {
+        "0": "Assumes the usual wiring metal must be the best conductor.",
+        "1": "Thinks power-line metal is chosen for the best conduction.",
+        "3": "Thinks gold-plated connectors mean gold conducts best."
+      },
+      "defence": "Copper wiring is what everyone sees, so everyday knowledge gives the second-best metal.",
+      "revision": "dcbbca8389af31062cfaaa2d66f0db5ff7389a4be2577deabb89dff16033d144",
+      "novice": "knowledge",
+      "rule": "Must know silver conducts better than copper, the tempting choice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-TLS-002": {
+      "mistakes": {
+        "1": "Thinks steady household supply means the current always runs the same way.",
+        "2": "Thinks faradic, used in facial machines, is the one-way current.",
+        "3": "Thinks the high-frequency Tesla current flows one way through the electrode."
+      },
+      "defence": "Three of the options are salon currents that must be sorted into reversing or one-way.",
+      "revision": "1319523ae6c00a7884d6e31601d2cb03546724d03cee533842c676e2d9fbc4c7",
+      "novice": "knowledge",
+      "rule": "Must know the term direct current for one-way flow versus alternating, Tesla and faradic.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-TLS-003": {
+      "mistakes": {
+        "0": "Confuses the amount of current with the force behind it.",
+        "1": "Thinks resistance is the force acting on electrons.",
+        "2": "Thinks watts, printed on appliances, measure the push."
+      },
+      "defence": "All four words turn up together in any talk of circuits, and only one is the force; the other three are flow, opposition and power.",
+      "revision": "f5f101b551f94a1186d37e1558bca709476887bd8dbabcc0ef2af8aecd5ee039",
+      "novice": "knowledge",
+      "rule": "Must know voltage is the pressure, versus amperage (flow), resistance and wattage.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-TLS-004": {
+      "mistakes": {
+        "1": "Remembers galvanic as the facial current and overlooks that it is direct.",
+        "2": "Thinks high-frequency works the muscles because it tingles.",
+        "3": "Thinks a static charge makes the muscles twitch."
+      },
+      "defence": "Galvanic and high-frequency are equally familiar facial currents; type and purpose separate them.",
+      "revision": "e3eee8ca708f7303ec61850e9c58eb57a92a054eb8060da309efb0ef6d96200b",
+      "novice": "knowledge",
+      "rule": "Must know faradic is the muscle-toning alternating current versus galvanic, high-frequency and static.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-TLS-005": {
+      "mistakes": {
+        "1": "Holds shears like household scissors with the index finger in the ring.",
+        "2": "Uses the middle finger, as most people do with paper scissors.",
+        "3": "Mixes up the still blade with the moving blade."
+      },
+      "defence": "Household scissors are held with the middle or index finger, so habit gives a wrong answer.",
+      "revision": "da29b8abede3b4215bb9c2a0b0d051412628805615ff05ef53280e6a55457c5d",
+      "novice": "knowledge",
+      "rule": "Must know that the still blade is controlled by the ring finger while the thumb moves the other blade; a beginner could plausibly pick thumb, index or middle finger.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-TLS-006": {
+      "mistakes": {
+        "0": "Thinks the interrupter outlet near a sink guards against every electrical fault.",
+        "2": "Thinks the ground wire drains off excess current.",
+        "3": "Thinks insulation stops the wires from overheating."
+      },
+      "defence": "All four are real safety features; only one responds to too much heat and current.",
+      "revision": "de7ea66ae4d98c9640e2ad8f55ce9578c3cb911a88226e09dc0697a969394dd9",
+      "novice": "knowledge",
+      "rule": "Must know a circuit breaker handles overload while a ground fault interrupter handles leakage.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-TLS-007": {
+      "mistakes": {
+        "0": "Halves 60, thinking two cycles make one reversal.",
+        "1": "Takes cycles and reversals as the same thing.",
+        "3": "Counts four reversals for each cycle."
+      },
+      "defence": "The stem's own 60 invites B; knowing a cycle has two reversals is needed.",
+      "revision": "6f3e13d2dc026caf3c32430d8c2a0aa0efb51e46ca777948bae8108f54b98c40",
+      "novice": "knowledge",
+      "rule": "Must know each cycle reverses direction twice (120), with 60 as the tempting trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-TLS-008": {
+      "mistakes": {
+        "0": "Thinks two notched blades cut twice as much.",
+        "1": "Thinks the number of notched blades changes only the feel.",
+        "2": "Thinks notched blades make a solid cut line."
+      },
+      "defence": "More teeth sounds like more cutting, so intuition gives the opposite answer.",
+      "revision": "24cb9727ac6dbf47244896285de6280396512907f4f5730807166da27902eec4",
+      "novice": "knowledge",
+      "rule": "Must know that double-notched thinning shears remove less hair than single-notched ones; the naive guess that more notches remove more hair points to the wrong option.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-ANA-001": {
+      "mistakes": {
+        "1": "Thinks dermis simply means skin and so the surface.",
+        "2": "Reads hypo- as outer instead of beneath.",
+        "3": "Knows papillary is an upper layer but not that it is upper dermis."
+      },
+      "defence": "Dermis is the everyday root for skin, so it draws a guess; the prefixes epi- and hypo- decide the order.",
+      "revision": "524ab6723a12293f2da7bc7cd8b63483da77306c0e7f653375a6e7aaddf88694",
+      "novice": "knowledge",
+      "rule": "Must know the epidermis is the outer layer, above the dermis and hypodermis.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-002": {
+      "mistakes": {
+        "0": "Thinks the thick spiny layer makes the cells because it has most of them.",
+        "2": "Thinks the granular layer is where new cells form.",
+        "3": "Thinks the nourishing dermal layer below makes epidermal cells."
+      },
+      "defence": "The Latin names give no hint of cell division to someone who has not studied the layers.",
+      "revision": "db2d8d76b3eac97702e8fae43a4b5a02490c89d6004e77f447fe049d7e3337ce",
+      "novice": "knowledge",
+      "rule": "Must know mitosis occurs in the stratum basale.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-ANA-003": {
+      "mistakes": {
+        "0": "Knows hair is made of keratin and thinks it also colors it.",
+        "1": "Thinks the main skin protein sets skin tone.",
+        "3": "Knows carotene tints skin yellow-orange and extends it to hair."
+      },
+      "defence": "Keratin and carotene both have a true link with hair or skin color.",
+      "revision": "a2da9d89e6008ae8f67195fe3d60b5a9fe4a2be06de2838f1d58e303b67907e5",
+      "novice": "knowledge",
+      "rule": "Must know melanin is the pigment, against keratin, carotene and collagen.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-ANA-004": {
+      "mistakes": {
+        "1": "Gives the tissue of the epidermis.",
+        "2": "Gives the fatty tissue of the layer below.",
+        "3": "Thinks skin firms and moves by muscle tissue in the dermis."
+      },
+      "defence": "Three options are real tissues found in or next to skin.",
+      "revision": "2b3788e0f4d2358d0cd50f13be98e4c0f43998497e5394340e6281c7a1086672",
+      "novice": "knowledge",
+      "rule": "Must know the dermis is dense irregular connective tissue.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-005": {
+      "mistakes": {
+        "0": "Mixes up the oil gland with the sweat gland.",
+        "1": "Thinks sweating is a hormone gland's job because hormones trigger it.",
+        "2": "Thinks lymph fluid leaves the body as sweat."
+      },
+      "defence": "Sudoriferous and sebaceous are easily swapped; nothing in either word says sweat to a beginner.",
+      "revision": "889c7d06a502f151443a0a3c77f0f2b3bc2a53f4f6817ea055e5106f54f26511",
+      "novice": "knowledge",
+      "rule": "Must know sudoriferous means sweat glands, versus sebaceous and endocrine.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-006": {
+      "mistakes": {
+        "1": "Thinks oil and sweat share one duct to the pore.",
+        "2": "Thinks sebum drains through the lymph system.",
+        "3": "Thinks oil is released when the skin is touched, so the gland must sit on a nerve."
+      },
+      "defence": "Oil and sweat reach the skin together, which suggests a shared duct.",
+      "revision": "d45e8fbbbf778563211a2b837b4c086954bd082bfdb759761d2736922793a8b5",
+      "novice": "knowledge",
+      "rule": "Must know sebaceous glands open into hair follicles.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-ANA-007": {
+      "mistakes": {
+        "0": "Swaps the growth phase and the resting phase.",
+        "2": "Thinks the transition phase is the rest.",
+        "3": "Takes lanugo, a kind of fine hair, for a stage of growth."
+      },
+      "defence": "The phase names are unfamiliar Greek words that say nothing about rest.",
+      "revision": "4e9d4ba2510889ee300b86b13740a7fd7a803aa18c8a8122af1224b60f0f31ca",
+      "novice": "knowledge",
+      "rule": "Must know telogen is the resting phase, as opposed to catagen.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-008": {
+      "mistakes": {
+        "0": "Thinks the thickest, strongest layer is the outside one.",
+        "1": "Has the layers in reverse order, medulla outermost.",
+        "3": "Takes the sheath around the root for a layer of the hair."
+      },
+      "defence": "Cuticle is best known from nails, so a beginner may not link it with hair.",
+      "revision": "00d18c7ad0c4344b9ca8b226c5715ad25d0d4bac7a7fa23024c05205d8e9fcd4",
+      "novice": "knowledge",
+      "rule": "Must know cuticle is the scale layer versus cortex and medulla.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-009": {
+      "mistakes": {
+        "0": "Gives the length of the resting phase.",
+        "2": "Gives the length of the growth phase.",
+        "3": "Thinks a transition is almost immediate."
+      },
+      "defence": "Two wrong options are the true lengths of the other phases.",
+      "revision": "453c194717e98e8c3ce9b47fb61e1b44470c643fa800176db1d940db3e96dc62",
+      "novice": "knowledge",
+      "rule": "Must know catagen lasts 2 to 3 weeks.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOOH-ANA-010": {
+      "mistakes": {
+        "0": "Confuses a ring muscle of the eye with a muscle around the hair.",
+        "1": "Thinks the forehead and scalp muscle lifts the hair.",
+        "2": "Knows platysma is a thin sheet under the skin and thinks it raises bumps."
+      },
+      "defence": "The frontalis and platysma both move skin, so the tiny hair muscle must be known by name.",
+      "revision": "94f59d1ea57727236ae411cd399b2bb32d81b9fc58e3396c5aad2b54c6f4182b",
+      "novice": "knowledge",
+      "rule": "Must know the arrector pili is the hair-raising muscle among named muscles.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-ANA-011": {
+      "mistakes": {
+        "0": "Swaps the fixed end and the moving end.",
+        "1": "Thinks the bulging middle does the attaching.",
+        "3": "Thinks a ligament ties muscle to bone."
+      },
+      "defence": "Origin sounds like where movement starts, which points the wrong way.",
+      "revision": "4455dbf30c19ef26e42ec2e6ec23d8f7c89b992e355436e3d928661fb04bde31",
+      "novice": "knowledge",
+      "rule": "Must know insertion is the more movable attachment and origin the fixed one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-012": {
+      "mistakes": {
+        "0": "Swaps veins and arteries.",
+        "1": "Thinks the smallest vessels are where blood leaves the heart.",
+        "3": "Thinks lymph vessels are a second set of outgoing blood vessels."
+      },
+      "defence": "Artery and vein are regularly reversed by people who have not learned the direction rule.",
+      "revision": "44c5096c7c668833dda3d4b10b686afccb4ce13e20cf428318224eef264b8ef5",
+      "novice": "knowledge",
+      "rule": "Must know arteries carry blood away from the heart and veins return it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-ANA-013": {
+      "mistakes": {
+        "0": "Knows the parietal bones cover much of the head and extends them to the back.",
+        "1": "Places the temporal bone behind the ear and so at the back.",
+        "2": "Thinks the unfamiliar sphenoid is the back bone."
+      },
+      "defence": "The names do not state a position; parietal and temporal lie right beside it.",
+      "revision": "8efdc1e17ad01f7e1c5cb7c99537229f60f78dcd15fc89e485ffdbb8b63f68a9",
+      "novice": "knowledge",
+      "rule": "Must know the occipital bone is at the back of the skull.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOOH-ANA-014": {
+      "mistakes": {
+        "1": "Mixes up upper and lower jaw names.",
+        "2": "Thinks the cheekbone moves when chewing.",
+        "3": "Thinks the flexible tip of the nose is bone."
+      },
+      "defence": "Maxilla and mandible are often swapped, and the cheek visibly moves with chewing.",
+      "revision": "275258e57eae87373f34948110a0e53a0ef5792aa99d660ac68e8e12eb17bec5",
+      "novice": "knowledge",
+      "rule": "Must know the mandible is the jawbone, the movable one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-015": {
+      "mistakes": {
+        "0": "Counts the humerus as part of the forearm.",
+        "1": "Takes wrist and hand bones for forearm bones.",
+        "3": "Mixes up the paired bones of the leg and arm."
+      },
+      "defence": "Option A contains one right bone and D is the matching pair in the leg.",
+      "revision": "53642eb4953f37b791d74b2084e9444deefc4e8ece12a00492b9b4a3785e6af7",
+      "novice": "knowledge",
+      "rule": "Must know radius and ulna are the forearm bones.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-ANA-016": {
+      "mistakes": {
+        "0": "Thinks the nerve named facial must carry facial feeling.",
+        "1": "Knows the vagus as a major sensory nerve and extends it to the face.",
+        "2": "Thinks the accessory nerve of the neck also covers the face."
+      },
+      "defence": "The name facial points to A, which is the motor nerve.",
+      "revision": "1a6ba8f908e29d7351fb8d51aa87da099755807d50ef912f08357f64fa711776",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal is the sensory nerve while the facial nerve is mainly motor.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-ANA-017": {
+      "mistakes": {
+        "0": "Knows swollen tendons are involved and thinks they are the squeezed part.",
+        "1": "Thinks numbness means blood flow is cut off.",
+        "2": "Thinks the band over the wrist is the injured structure."
+      },
+      "defence": "Tendons are truly involved, so cause and squeezed structure must be told apart.",
+      "revision": "485ea0b65b7158946d4484350a572968012273cf2b05a76abeb23e83c5b29446",
+      "novice": "knowledge",
+      "rule": "Must know carpal tunnel syndrome compresses the median nerve, not a tendon or ligament.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-ANA-018": {
+      "mistakes": {
+        "1": "Thinks the nail grows up from the bed it lies on.",
+        "2": "Thinks the nail comes out of the cuticle fold at its base.",
+        "3": "Thinks new nail forms under the free edge where growth is seen."
+      },
+      "defence": "Growth is seen at the tip and the nail sits on the bed, so appearances suggest B or D.",
+      "revision": "e3634ca944042f9a2aed3dcb5dc937d865a936825990a146ede557be95c9e14d",
+      "novice": "knowledge",
+      "rule": "Must know the matrix, not the nail bed, produces the plate.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-ANA-019": {
+      "mistakes": {
+        "1": "Swaps epi- and hypo-, the base and the underside.",
+        "2": "Thinks peri- describes the edge at the tip.",
+        "3": "Thinks the mantle is the skin sheltered by the nail tip."
+      },
+      "defence": "Three names differ only by prefix.",
+      "revision": "4c5371877ad1a79d63158a50b6365cebe234007e8a26992bc8bd411b00ca0fd6",
+      "novice": "knowledge",
+      "rule": "Must know hyponychium against eponychium, mantle and perionychium.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-ANA-020": {
+      "mistakes": {
+        "0": "Thinks any trouble in the skin beside the nail is paronychia.",
+        "2": "Knows onychorrhexis means splitting but applies it to skin, not nail.",
+        "3": "Takes leuconychia for the pale, dry skin strip."
+      },
+      "defence": "The everyday word hangnail is not offered, so the technical name is needed.",
+      "revision": "25f1e5f216ed3aeb32177da0d7ed06f6b6c0c84cf3e97f69d0d0772e9adb1586",
+      "novice": "knowledge",
+      "rule": "One has to know that a hangnail is called agnail, as against paronychia, leuconychia and onychorrhexis.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOOH-ANA-021": {
+      "mistakes": {
+        "0": "Links crumbling edges with brittle, splitting nails.",
+        "1": "Links the discolored streaks with leuconychia.",
+        "3": "Thinks ragged edges come from biting."
+      },
+      "defence": "Each wrong term covers one of the signs, and only the whole set points to fungus.",
+      "revision": "4d32e3d5acff52c45056fdf86af9b602271c0fa241591adcbdbfa7309c2b2087",
+      "novice": "knowledge",
+      "rule": "Must know that onychomycosis is nail fungus among four similar 'onych' terms.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-ANA-022": {
+      "mistakes": {
+        "0": "Names the biting habit that can lead to it.",
+        "1": "Takes leukonychia for a general nail disease name.",
+        "2": "Takes split, brittle nails for the sore tissue beside them."
+      },
+      "defence": "All four are Greek nail terms with no plain-English clue.",
+      "revision": "f8af986dbfec7c1083b2cbe1f4829405d7559017c08fec70040691cafc22c4c4",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia against three other nail terms.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-ANA-023": {
+      "mistakes": {
+        "0": "Thinks any mole bigger than a pinhead is suspicious.",
+        "1": "Doubles the figure, remembering about half an inch.",
+        "2": "Thinks only a coin-sized mole is a concern."
+      },
+      "defence": "The sign is known as a letter D, but the number must be learned.",
+      "revision": "164fb4a2ac9cce98ad3fa7aea72847013401b0f0b002f73a9052fbce53bdec3b",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm diameter threshold.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOOH-ANA-024": {
+      "mistakes": {
+        "0": "Connects canities with white flakes because it concerns white hair.",
+        "2": "Uses alopecia for scalp trouble in general.",
+        "3": "Thinks a tricho- word must cover scalp scaling."
+      },
+      "defence": "Canities relates to white and alopecia to the scalp, so both attract a guess.",
+      "revision": "200f9e8300354546aabcba0b0fc082e8317d36363946ec326cfd396b488536b4",
+      "novice": "knowledge",
+      "rule": "One has to know that pityriasis is the term for dandruff, not alopecia, trichoptilosis or canities.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-ANA-025": {
+      "mistakes": {
+        "0": "Thinks braiding the whole head thins the whole head evenly.",
+        "2": "Confuses it with pattern or central scalp hair loss.",
+        "3": "Thinks pulling only breaks the hair along its length."
+      },
+      "defence": "Braids cover the whole head, so nothing in the stem gives away the margin.",
+      "revision": "5e628b97c4fa461cd2862821f59afa78b42b58b2ecc795480d0c032f692511a0",
+      "novice": "knowledge",
+      "rule": "Must know tension from tight braids causes loss chiefly at the hairline margin rather than at the crown or evenly across the scalp.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOOH-ANA-026": {
+      "mistakes": {
+        "0": "Thinks hair barely stretches before it breaks.",
+        "1": "Gives the figure for dry hair.",
+        "3": "Thinks water makes hair stretch almost like elastic."
+      },
+      "defence": "The 20 percent figure is true for dry hair, so wet and dry have to be separated.",
+      "revision": "4e15e934a975b02c1d1e7e35bce6984a8a7f4a6503890cb89c73e543d9203c17",
+      "novice": "knowledge",
+      "rule": "Must know wet hair stretches up to about 50 percent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-ANA-027": {
+      "mistakes": {
+        "1": "Thinks dark hair looks fuller so has more strands.",
+        "2": "Thinks thick-looking red hair has the most strands.",
+        "3": "Thinks color is only pigment and cannot go with hair count."
+      },
+      "defence": "Dark hair looks denser, and D sounds sensible; the ranking has to be learned.",
+      "revision": "0112bcb81d05f96f86645ab4314ccbdf7f33a54f8dde3262f9b0ac34a095d22c",
+      "novice": "knowledge",
+      "rule": "One has to know that blond hair has the highest density.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-NAL-001": {
+      "mistakes": {
+        "0": "Thinks individual container means single-use only.",
+        "1": "Thinks powder used by one client may be kept for that client.",
+        "3": "Thinks adding fresh powder makes the container ready for someone else."
+      },
+      "defence": "Individual container suggests throwing it away; the rule's second choice has to be known.",
+      "revision": "54d0bd9a9c6290397b1028cdc20b749653fa00592b65815ea5bc4414e07478dc",
+      "novice": "knowledge",
+      "rule": "Must know that the client's leftover dip powder may not be saved for that client's next visit and its container may not be disinfected for reuse.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-NAL-002": {
+      "mistakes": {
+        "0": "Applies the once-daily rule for chairs and stations.",
+        "2": "Thinks a filter needs only weekly maintenance.",
+        "3": "Remembers a two-week deep-soak schedule from other states' rules."
+      },
+      "defence": "Chairs and stations in the same chapter are done daily, so a daily answer is a natural carry-over; the pedicure rule differs.",
+      "revision": "c0eb0a1489ed83182b1fc049d795bf886f33f18d7c02dc19c69c7d673bca7d13",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio filter screen schedule; after each use, daily and weekly are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-NAL-003": {
+      "mistakes": {
+        "0": "Confuses it with onychophagy.",
+        "1": "Confuses it with leuconychia.",
+        "2": "Confuses it with onychauxis."
+      },
+      "defence": "The common onycho- stem gives no help; the ending carries the meaning.",
+      "revision": "b5eef7f492d04b9394914dffd639c491ddef54fce8da414ca7d2d876a34cec37",
+      "novice": "knowledge",
+      "rule": "Must know onychorrhexis means split or brittle nails.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOOH-NAL-004": {
+      "mistakes": {
+        "1": "Reverses the direction, filing outward to shape the sides.",
+        "2": "Files with the sawing motion most people use at home.",
+        "3": "Thinks a flat edge in one pass is gentlest."
+      },
+      "defence": "Sawing back and forth is the everyday habit, so experience misleads.",
+      "revision": "94bf839e4416a69c9398387e670c7c16f0ac5f909dee0c5101493a1d4a13804f",
+      "novice": "knowledge",
+      "rule": "Must know the taught filing direction is corner to center.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-NAL-005": {
+      "mistakes": {
+        "0": "Thinks any warm water is a burn risk for numb feet.",
+        "1": "Thinks rubbing feet dry could injure the skin.",
+        "3": "Applies the no-lotion-between-toes rule to the whole foot."
+      },
+      "defence": "Soaking is the normal start of a pedicure and seems gentle.",
+      "revision": "73e7503da99089ab477f5a19983506d29e9aed40defed1bdce39aa5034d32365",
+      "novice": "knowledge",
+      "rule": "Must know diabetics should not soak their feet, while washing in warm water is still allowed.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-NAL-006": {
+      "mistakes": {
+        "0": "Confuses wraps with tips or sculptured extensions.",
+        "2": "Confuses a wrap with a top coat.",
+        "3": "Confuses a wrap with ridge filler."
+      },
+      "defence": "All four are goals of something laid over the nail plate.",
+      "revision": "5ec7d7fbe169c9500041d708faf42c64048aaeedc0cd5971c1bf2cf5c69cce3e",
+      "novice": "knowledge",
+      "rule": "Must know a wrap on natural nails is for strengthening; lengthening, ridge smoothing and sealing are plausible uses.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-NAL-007": {
+      "mistakes": {
+        "0": "Swaps ethyl and methyl, naming the monomer the ban leaves out.",
+        "1": "Confuses the primer acid with the monomer liquid.",
+        "3": "Confuses a polish solvent with an acrylic monomer."
+      },
+      "defence": "The names differ by a syllable, and ethyl methacrylate is still used in the same service.",
+      "revision": "0190c49f708f9ada73fac6b5955b9e4a125e40555553c849d28d71e3655e9e0e",
+      "novice": "knowledge",
+      "rule": "One has to know that methyl methacrylate (MMA) is the banned monomer and ethyl methacrylate (EMA) the permitted one; the stem gives no paraphrase cue and the three methacrylate-type names are all plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-SKN-001": {
+      "mistakes": {
+        "0": "Applies the usual one-day rule after waxing.",
+        "1": "Applies the usual two-day aftercare advice.",
+        "3": "Assumes a full skin renewal cycle has to pass."
+      },
+      "defence": "One and two days are common aftercare periods and a month sounds like a skin cycle; only the FDA conclusion gives a week.",
+      "revision": "5c298e0e16f920ca9e2277c54480c66bdba9c05a7b098339d88440ce8d9c35cc",
+      "novice": "knowledge",
+      "rule": "Must know the FDA alert says one week after stopping AHA use.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-SKN-002": {
+      "mistakes": {
+        "0": "Gives the limit commonly set for home-use acid products.",
+        "1": "Picks a cautious middle figure, thinking anything above it belongs to doctors.",
+        "2": "Thinks the strongest professional solutions are open to every licensee."
+      },
+      "defence": "All four are real peel strengths; the Ohio ceiling has to be known.",
+      "revision": "b04b40f73359a6713da53b14657fb9b284ee64ce4e5284c94275d819303404ab",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's 30 percent peel limit.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOOH-SKN-003": {
+      "mistakes": {
+        "0": "Treats it like stopping a retinoid cream before waxing.",
+        "1": "Uses the one-month period known from the drug's pregnancy warning.",
+        "2": "Thinks the drug stays in the skin for years."
+      },
+      "defence": "One month is a true isotretinoin figure for another warning, so the waxing period must be known.",
+      "revision": "ee490ff02f41d311b9dcfa5a554fa97ddfae51bc6aa0ad1d677da3bf80208bc9",
+      "novice": "knowledge",
+      "rule": "Must know the six month wait after oral isotretinoin.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOOH-SKN-004": {
+      "mistakes": {
+        "1": "Thinks extraction covers draining any blemish.",
+        "2": "Thinks a small surface growth counts as cosmetic care.",
+        "3": "Thinks freeing a trapped hair is part of hair removal."
+      },
+      "defence": "All four are small skin jobs clients ask for; the rule allows one of them.",
+      "revision": "945a4816de8a03d18bda34e01c604068816b3d8c2111930621828bdb1f875ebb",
+      "novice": "knowledge",
+      "rule": "Must know which single use of a lancet Ohio permits among pustule, ingrown hair, skin tag and comedo.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-SKN-005": {
+      "mistakes": {
+        "1": "Believes laser removal is permanent, as it is often advertised.",
+        "2": "Thinks repeated removal by the root stops regrowth for good.",
+        "3": "Thinks threading destroys the root as it pulls the hair."
+      },
+      "defence": "Laser is widely spoken of as permanent; the reduction distinction must be learned.",
+      "revision": "48e52e65175c742fd400d269852dddcb186c12c817af9c7e678feb6fb247f004",
+      "novice": "knowledge",
+      "rule": "Must know electrolysis, not laser, is the method that can be called permanent.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-SKN-006": {
+      "mistakes": {
+        "0": "Mixes up the two French terms for stroking and kneading.",
+        "2": "Thinks tapotement means trailing the fingers lightly.",
+        "3": "Thinks sliding over skin is by definition friction."
+      },
+      "defence": "The terms are French and friction sounds like gliding contact.",
+      "revision": "6caf1d831d2523f7d18b3c50c45355433aa3b9f804914814b64a66caf9fb2746",
+      "novice": "knowledge",
+      "rule": "Must know effleurage is the gliding stroke, as opposed to petrissage (kneading), tapotement (tapping) and friction (rubbing).",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-SKN-007": {
+      "mistakes": {
+        "0": "Thinks the cream loosens the whole hair like wax does.",
+        "2": "Thinks a chemical that dissolves hair also destroys its source.",
+        "3": "Thinks the cream soaks down into the follicle."
+      },
+      "defence": "A chemical that melts hair seems to reach deeper than a razor.",
+      "revision": "7e2c59a02b79ffef6f0548866c2db4ea88dabf738c208310b4af4e37afadfe32",
+      "novice": "knowledge",
+      "rule": "Must know depilatories dissolve hair at the skin surface, unlike epilation.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-HAR-001": {
+      "mistakes": {
+        "0": "Applies the wipe-down used for non-porous surfaces to a cape.",
+        "1": "Thinks a dried disinfectant spray equals laundering.",
+        "3": "Thinks contact matters only when hair is wet or chemicals are used."
+      },
+      "defence": "Disinfecting a vinyl cape sounds sufficient; the rule asks for laundering.",
+      "revision": "938981e4ff5f9d1679584c001bb0e2ba86e0b6641f639a84725e3b3694cd7638",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's cape rule: laundering, spraying and wiping vinyl all sound like adequate cleaning.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOOH-HAR-002": {
+      "mistakes": {
+        "0": "Thinks the paper strip is there to catch drips.",
+        "2": "Thinks the strip holds or cushions the cape fastening.",
+        "3": "Confuses it with the cotton or cream placed along the hairline."
+      },
+      "defence": "A paper band at the neck looks like a drip catcher or a comfort item.",
+      "revision": "77d3450034f9510f1c1c1205c6e117253b292121d0e4e373d9ec5f33023fb67c",
+      "novice": "knowledge",
+      "rule": "Must know the neck strip is a sanitation barrier against the cape, with water absorption a plausible alternative.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-HAR-003": {
+      "mistakes": {
+        "0": "Applies the after-each-use rule for shampoo bowls to chairs.",
+        "1": "Thinks only chemical residue calls for disinfecting.",
+        "2": "Treats the chair as furniture on a weekly cleaning schedule."
+      },
+      "defence": "Cleaning between patrons is required, so A seems right until cleaning and disinfecting are separated.",
+      "revision": "ea80b3f7dc00fca75a986674e9eea74f6575da9292d832c26900543f96eb341c",
+      "novice": "knowledge",
+      "rule": "Must know the chair interval is once daily or after each patron as the rule sets it; both are believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOOH-HAR-004": {
+      "mistakes": {
+        "1": "Thinks the acid mantle is as acidic as vinegar or lemon.",
+        "2": "Thinks healthy skin must be neutral like water.",
+        "3": "Thinks soap-like alkalinity is normal for hair."
+      },
+      "defence": "Neutral sounds healthy, so the acid range has to be learned.",
+      "revision": "1ffa178e079c8b4b8aa6b761a051ff27644a75aa3168182dcaf6f42bf437277a",
+      "novice": "knowledge",
+      "rule": "Must know the 4.5 to 5.5 range; a beginner might choose near neutral.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-HAR-005": {
+      "mistakes": {
+        "0": "Thinks thinning works best right at the base.",
+        "2": "Thinks thick hair needs thinning close to the scalp to lose bulk.",
+        "3": "Uses the distance for fine hair."
+      },
+      "defence": "Coarse hair seems to need closer thinning, which is the reverse of the rule.",
+      "revision": "fcdc048c062d93bc6af13de4ff8ac7198db43db38a9cf5833ab86baa82f9639c",
+      "novice": "knowledge",
+      "rule": "Must know the starting distance for thinning coarse hair; the four distances are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-HAR-006": {
+      "mistakes": {
+        "0": "Thinks removing length removes lift.",
+        "1": "Thinks the swirl shows only at the ends.",
+        "3": "Thinks a shorter whorl springs into tighter curl."
+      },
+      "defence": "Short hair is often thought to lie flat or curl more; the growth direction changes that.",
+      "revision": "26b189f0d2273230d1476e88e1134489c9066a3b03588290fcdb7a3be47625cf",
+      "novice": "knowledge",
+      "rule": "Must know a crown whorl cut short stands up because of its growth pattern.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOOH-HAR-007": {
+      "mistakes": {
+        "0": "Mixes in the ridge of a finger wave and the arc base shape.",
+        "1": "Gives the parts of a hair strand.",
+        "2": "Joins a pin curl stem with the parts of a wave."
+      },
+      "defence": "Each wrong set contains terms from hair or setting lessons.",
+      "revision": "ef916451ea5c3d329700b302cd2f77fcc6cc18c93fd631356700217ea2299fa8",
+      "novice": "knowledge",
+      "rule": "Must know the pin curl parts are base, stem and circle.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-HAR-008": {
+      "mistakes": {
+        "1": "Names the next step, when the strand is drawn smooth.",
+        "2": "Confuses it with the similar-sounding scissor technique.",
+        "3": "Confuses it with dividing the head before a service."
+      },
+      "defence": "Ribboning is the neighboring step and slithering sounds alike.",
+      "revision": "3e8e0ade3c642cc720957ad2efbb8987b7558b0423beb1497738bd42b44b60db",
+      "novice": "knowledge",
+      "rule": "Must know that removing a section from a shaping for a pin curl is called slicing; blocking, ribboning and slithering are all real-sounding hair terms and the stem does not paraphrase any of them.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOOH-HAR-009": {
+      "mistakes": {
+        "0": "Thinks pushing the hair up toward the scalp is the right way to build lift.",
+        "2": "Thinks the roots should be dried first by aiming at the scalp.",
+        "3": "Thinks airflow across the strand dries all sides evenly."
+      },
+      "defence": "Many people dry upward or at the roots at home, so habit misleads.",
+      "revision": "e5e7b4f28dac8a1dbb4a322b29e76cb98a2d567f6d872643e4ddab34c2de7fa8",
+      "novice": "knowledge",
+      "rule": "Must know air is directed from scalp to ends to smooth the cuticle.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-HAR-010": {
+      "mistakes": {
+        "0": "Gives the rebonding step.",
+        "1": "Gives the name of the second perm product.",
+        "3": "Thinks the wet lotion splits the bonds with water, as it does hydrogen bonds."
+      },
+      "defence": "Oxidation and neutralization are both real perm steps, so order and direction matter.",
+      "revision": "71502afa5d22fd68cd3b3d22b8adf15cf7e868768b13669b15a1dd05aa10a961",
+      "novice": "knowledge",
+      "rule": "Must know bond breaking in a perm is reduction, not oxidation or neutralization.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOOH-HAR-011": {
+      "mistakes": {
+        "0": "Gives the active ingredient of lye relaxers.",
+        "1": "Gives the oxidizer used in the neutralizer.",
+        "3": "Gives another neutralizer oxidizer."
+      },
+      "defence": "All four are used in texture services, so each must be tied to its step.",
+      "revision": "97414fa5db61fb3d62322ecbfd81cf2cc7910628f718e0d791be3e3a6584eabb",
+      "novice": "knowledge",
+      "rule": "Must know ammonium thioglycolate is the cold wave reducing agent, against bromate, hydroxide and peroxide.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-HAR-012": {
+      "mistakes": {
+        "0": "Thinks the creamy relaxer works by emulsifying the hair.",
+        "1": "Knows strong alkali makes soap from fat and applies it to hair.",
+        "2": "Confuses the relaxer reaction with the neutralizing shampoo afterward."
+      },
+      "defence": "Saponification is a true reaction of the same chemical, and neutralization is part of the service.",
+      "revision": "192512cdeaea1ee5e4bf1269a0dd38943ada6e2514970afae2dbdd3555d1f69f",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization for hydroxide relaxers.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOOH-HAR-013": {
+      "mistakes": {
+        "0": "Thinks sections must be made before anything touches the hair.",
+        "1": "Thinks protecting the scalp comes before handling the hair.",
+        "2": "Thinks hair must be wet before a relaxer, as for a perm."
+      },
+      "defence": "Three options are true steps in the same service, and the sequence decides.",
+      "revision": "32ff88f3bbf4e99ef5f29f7f1edbb99e80e8c9ee3e9ce222bdbfe9a3c37950d2",
+      "novice": "knowledge",
+      "rule": "One has to know that a relaxer on clean dry hair starts by sectioning, without detangling first, and that base goes on after the sections are made. Common sense would suggest detangling first.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOOH-HAR-014": {
+      "mistakes": {
+        "1": "Starts where the result is most visible.",
+        "2": "Starts at the top and works down.",
+        "3": "Starts at the fine hair by the temples because it is easiest to reach."
+      },
+      "defence": "Starting in front or on top feels natural; the guide starts at the back.",
+      "revision": "a728ff284d71aca9fcc05f58701772cc6f61b33ce1271523f642d5935f09cbba",
+      "novice": "knowledge",
+      "rule": "One has to know where on the head relaxer is applied first (resistance of the hair by area); temples, hairline, crown and nape are all believable starting points.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOOH-HAR-015": {
+      "mistakes": {
+        "0": "Thinks heat must come as steam to protect the hair.",
+        "1": "Thinks large rollers stretch the hair straight.",
+        "2": "Confuses it with pressing, done with a heated comb."
+      },
+      "defence": "A heated comb also straightens hair, but in pressing with oil and only for a time; the thio service uses the iron.",
+      "revision": "0d0554fdd6488c302cbe129e28bb41f6402c60eb03e56d9e8ce95d3f92543fd9",
+      "novice": "knowledge",
+      "rule": "Must know Japanese thermal straightening uses flat ironing rather than hot combing or steam.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOOH-HAR-016": {
+      "mistakes": {
+        "1": "Thinks scalp oil blocks or dilutes the lightener.",
+        "2": "Thinks roots are darker and so treated differently.",
+        "3": "Puts the porosity of the ends at the roots."
+      },
+      "defence": "Porosity is a true half of the reason but at the other end of the strand.",
+      "revision": "763cd10c4e156948f3af6fd88c9f80984bfdac504e0133cf8965da0af4ad09c7",
+      "novice": "knowledge",
+      "rule": "Must know scalp body heat speeds lightener near the roots; pigment, oil and porosity are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-HAR-017": {
+      "mistakes": {
+        "0": "Stops one stage early at gold.",
+        "2": "Remembers the warm middle stage as the end point.",
+        "3": "Thinks lightening continues until no color is left."
+      },
+      "defence": "White sounds lightest, so the listed end point must be known.",
+      "revision": "599d3cb55d00c0f66a67b33f5cc61f704fcac0adf44b3b7402d662b9886f40a6",
+      "novice": "knowledge",
+      "rule": "Must know lightening stops at pale yellow; White is the tempting trap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOOH-HAR-018": {
+      "mistakes": {
+        "0": "Thinks a color lasting several weeks must alter the natural shade.",
+        "1": "Knows demipermanent uses developer and thinks it can therefore lift.",
+        "2": "Thinks a bright temporary color lightens the hair beneath."
+      },
+      "defence": "Demipermanent color also uses peroxide, which makes it a close wrong choice.",
+      "revision": "c1e381046f96675c2d04efba24d99261673af54114f3abb5d48074748094457d",
+      "novice": "knowledge",
+      "rule": "Must know only permanent color lifts and deposits in one step, versus demipermanent.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-HAR-019": {
+      "mistakes": {
+        "0": "Thinks the strongest, penetrating color is the one that clashes.",
+        "1": "Thinks any color still in the hair blocks waving.",
+        "3": "Thinks a coating on the surface keeps the lotion out."
+      },
+      "defence": "Permanent tint sounds the most reactive, yet it is the one said to be compatible.",
+      "revision": "bcdf8cdfa44969c8e83a1001c867946ba1c041ca2f4f198a968d25a1fac4f4a9",
+      "novice": "knowledge",
+      "rule": "Must know metallic dyes react with waving chemicals, unlike aniline, semipermanent or temporary color.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOOH-HAR-020": {
+      "mistakes": {
+        "0": "Thinks a plant dye is a common allergen, like other plants.",
+        "1": "Thinks every coloring product needs the test.",
+        "2": "Thinks a stick rubbed on by hand is the riskiest contact with skin and so needs the test."
+      },
+      "defence": "The option names say little about allergy; the aniline link must be learned.",
+      "revision": "5484c7788ad0331ab3907281817385b74fe3678a63e43b82221435826379aa21",
+      "novice": "knowledge",
+      "rule": "Must know aniline derivative tints require the patch test, not henna, crayon or temporary rinse.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-HAR-021": {
+      "mistakes": {
+        "1": "Gives the strength of 10 volume peroxide.",
+        "2": "Gives the strength of 30 volume peroxide.",
+        "3": "Gives the strength of 40 volume peroxide."
+      },
+      "defence": "The wrong options are the true percentages of the other developer strengths.",
+      "revision": "6d850d455956ee1b04a05e28fd78727816dca00631326153450dbc427f158a92",
+      "novice": "knowledge",
+      "rule": "Must know 20 volume equals 6 percent.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOOH-HAR-022": {
+      "mistakes": {
+        "0": "Uses the pins that hold rollers on a client's own hair.",
+        "2": "Uses the clips that hold pin curls on a client's head.",
+        "3": "Uses sectioning clips because they grip firmly."
+      },
+      "defence": "Clippies and bobby pins are normal on a head, so the wig rule must be known.",
+      "revision": "023f210e043c2753a3c07468abca3df5416dfe629d4e8d855b00a73fd8e3f90c",
+      "novice": "knowledge",
+      "rule": "Must know T-pins secure rollers to a wig block.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

@@ -734,29 +734,29 @@
     },
     "COSMOMD-MDCOL-001": {
       "mistakes": {
-        "1": "Uses the three day figure from the next checklist item.",
-        "2": "Thinks one day for the hair to settle is enough.",
-        "3": "Uses the 48 hours taught for patch tests and for not shampooing after a perm."
+        "1": "Swaps the two figures and gives permanent dye the weaker demi-permanent strength.",
+        "2": "Reads the 20 of a 20 volume developer as its percentage.",
+        "3": "Reads the 30 of a 30 volume developer as its percentage."
       },
-      "defence": "48 hours is a familiar salon number, so D draws guessers. The FDA figure is much longer.",
-      "revision": "8e7f7416d3af07270321cd865d807fef885c9a3cc8553164e1d3c61a9371937a",
+      "defence": "Developers are sold by volume number, so 20% and 30% look familiar to a guesser. Knowing that 20 volume is a 6% solution, or knowing the figure itself, is needed.",
+      "revision": "c0f4cb2fd700870bc0b9e8be174958328a602433940fa046c20e4289f7f2b782",
       "novice": "knowledge",
-      "rule": "Must know the FDA waiting period after a perm; all four intervals are plausible.",
-      "pick": 3,
-      "why": "K"
+      "rule": "One has to know the figure the cited source gives for peroxide in permanent dyes (6%, about 20 volume). Common sense might drop 30% and 20% as too harsh, but 2% versus 6% stays open without that knowledge.",
+      "pick": 2,
+      "why": "G"
     },
     "COSMOMD-MDCOL-002": {
       "mistakes": {
-        "0": "Thinks avoiding it the day before is enough.",
-        "2": "Assumes a full week is needed for the scalp to recover.",
-        "3": "Uses the 14 day wait from the chemical service item."
+        "0": "Carries the compatibility caution for relaxers and metallic dyes over to the henna label.",
+        "2": "Applies the silver nitrate lash and brow warning to henna.",
+        "3": "Applies the waiting time advised for coal-tar dyes to henna."
       },
-      "defence": "Four time spans, one of them a real figure from the same checklist. The right one has to be recalled.",
-      "revision": "793d69f0d5428159d2a94cf4db14ab6fe14f3c2fc400dc5e95aac8c4148ab120",
+      "defence": "All four read like real label warnings and one is a real warning for another color additive. Matching the scalp warning to henna takes knowledge of the rule.",
+      "revision": "7e9734736c3ecf644dba0eff61ef02b9b0715021621db3aff794c4d0e11550a2",
       "novice": "knowledge",
-      "rule": "Must know the specific waiting period the FDA checklist gives among one, three, seven and 14 days.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know which statement federal rules require for henna; perm, bleached hair, cut scalp and age limit all read as believable hair color label warnings.",
+      "pick": 1,
+      "why": "S"
     },
     "COSMOMD-MDCOL-003": {
       "mistakes": {
@@ -764,7 +764,7 @@
         "1": "Thinks only permanent color uses oxidation dyes.",
         "3": "Confuses demi-permanent color with temporary rinses."
       },
-      "defence": "A and B sound like the textbook difference between demi and permanent color. The source says both are false.",
+      "defence": "The first two options sound like the textbook difference between demi and permanent color, yet demi color contains both ingredients. How deep the dye goes has to be known.",
       "revision": "2461cf0ed72699da675ac642fe692fe94ccc8d78b436dbcd214d10a527a5b1a8",
       "novice": "knowledge",
       "rule": "One has to know demi-permanents lack the para-dyes or how their chemistry differs from permanent dye; no option is excluded by the stem.",
@@ -814,27 +814,27 @@
       "mistakes": {
         "0": "Assumes a metal-based additive is the allergen.",
         "1": "Thinks the ingredient the FDA withdrew was withdrawn for allergy.",
-        "3": "Confuses plain henna with 'black henna', which the page ties to PPD."
+        "3": "Confuses plain henna with 'black henna', which has PPD added to it."
       },
       "defence": "Lead acetate is the ingredient with the bad name and the FDA did act on it. The allergy link belongs to PPD.",
-      "revision": "53454f41811923e603174ead98942068aebb0631341bae1dcb0264dbd8006e66",
+      "revision": "5869e19d907c7dae5e643dc60cade163b50ff4eaf5a4f5951ab7dc7fc2ab2318",
       "novice": "knowledge",
-      "rule": "Must know PPD is the dye allergen singled out; henna and lead acetate are tempting to a beginner.",
+      "rule": "Must know paraphenylenediamine is the common dye sensitizer; lead acetate, bismuth citrate and henna are all named colorants a beginner could blame.",
       "pick": 2,
       "why": "K"
     },
     "COSMOMD-MDCOL-008": {
       "mistakes": {
-        "0": "Remembers the classic progressive dye and does not know its approval was repealed.",
-        "1": "Knows silver nitrate is FDA listed and assumes it is the progressive hair dye.",
-        "2": "Thinks the common dye ingredient is an approved color additive."
+        "0": "Remembers the classic progressive dye ingredient and does not know the FDA repealed its approval.",
+        "1": "Knows silver nitrate is an FDA-listed additive for hair and that silver salts darken gradually, and misses that the listing covers only eyebrows and eyelashes.",
+        "2": "Takes the best-known hair dye ingredient for the approved one, confusing an oxidation dye developed with peroxide with a metallic dye that builds up gradually."
       },
-      "defence": "Lead acetate was the answer for decades, so A catches anyone working from old material. Current FDA status is needed.",
-      "revision": "02a23110fd9a45fa4c247571ac389fd2f9c646e4295641cbc5ec72a57604ff14",
+      "defence": "Three of the four options are real metal salts tied to gradual hair coloring, and lead acetate was the textbook answer for decades. Choosing bismuth citrate needs the current FDA status of each one and the scalp versus brow and lash limit, which the wording does not reveal.",
+      "revision": "6f6fbac716b566c68504a3ddb2f02437602d8d768a8fc1005fb6d15d51f814ef",
       "novice": "knowledge",
-      "rule": "Must know which approved additive is used in progressive dyes; lead acetate approval was withdrawn and silver nitrate is a brow tint.",
+      "rule": "One has to know that bismuth citrate is the FDA-listed additive for progressive scalp hair dyes; lead acetate is a tempting distractor (its approval was repealed) and nothing in the stem points to the key.",
       "pick": 2,
-      "why": "K"
+      "why": "S"
     },
     "COSMOMD-TEX-003": {
       "mistakes": {
@@ -981,15 +981,15 @@
     },
     "COSMOMD-MDTEX-008": {
       "mistakes": {
-        "0": "Thinks professionals are assumed to know how to use the product.",
-        "1": "Thinks warnings are a consumer protection only.",
-        "2": "Thinks a cosmetic is not a hazardous chemical and needs no data sheet."
+        "0": "Thinks every straightening service works by breaking disulfide bonds, as relaxers do.",
+        "1": "Takes the hydroxide relaxer reaction for the smoothing reaction.",
+        "2": "Thinks smoothing works by loosening the protein chain itself."
       },
-      "defence": "An ingredient list seems the most basic label item, so a guesser keeps it. The retail-only scope of the labeling act is the point.",
-      "revision": "fc88b5d6c49dc8957294f81aa7fed7eb5b63feeff0075712a3d100e2bb2a3f13",
+      "defence": "Bond breaking is what most learners link with straightening, so the first option draws guessers. That smoothing adds crosslinks has to be known.",
+      "revision": "ca517848906d0b8bf72a9504f1568393c055bc2a42d14a951ac213f9d6b2e3f1",
       "novice": "knowledge",
-      "rule": "One has to know professional-only cosmetics are exempt from the retail ingredient list requirement.",
-      "pick": 2,
+      "rule": "One has to know formaldehyde crosslinks keratin rather than breaking bonds; 'breaks disulfide bonds' stays tempting to a beginner who links smoothing with bond breaking.",
+      "pick": 0,
       "why": "K"
     },
     "COSMOMD-SKN-018": {
@@ -1099,7 +1099,7 @@
     "COSMOMD-SKN-004": {
       "mistakes": {
         "0": "Thinks the drug is gone from the body within a month.",
-        "1": "Thinks one skin season of three months is enough.",
+        "1": "Thinks a few full cycles of skin renewal are enough for the drug effect to pass.",
         "3": "Takes the most cautious figure, a full year."
       },
       "defence": "Four waiting periods that all sound cautious. The six month figure is a specific fact.",
@@ -1281,13 +1281,13 @@
     "COSMOMD-MDNAIL-006": {
       "mistakes": {
         "0": "Mixes up the two methacrylates that differ by one syllable.",
-        "2": "Knows methacrylic acid primers carry a poison warning and takes that for removal.",
+        "2": "Mixes up the primer acid with the methacrylate monomer in the acrylic liquid.",
         "3": "Picks the phthalate because of its known health concerns."
       },
       "defence": "Ethyl and methyl methacrylate are nearly the same word and both are nail monomers. Only knowledge picks the right one.",
-      "revision": "7bea53a61898e16c026550df91989aa73fb0adc6e47ea4871552d435332554a6",
+      "revision": "4054e0a90726141298054f07331113cc368e68a94216179a42f2290cbbdf5ffb",
       "novice": "knowledge",
-      "rule": "Must know MMA, not EMA, was the monomer removed from the market; both look alike.",
+      "rule": "Must know the FDA acted against liquid methyl methacrylate (MMA) monomer, not ethyl methacrylate, methacrylic acid or dibutyl phthalate; the stem's wording matches no option and three are closely related methacrylic names.",
       "pick": 1,
       "why": "K"
     },
@@ -1297,7 +1297,7 @@
         "1": "Thinks the plasticizer is what strengthens the nail.",
         "3": "Takes a harsh sounding solvent for the active hardener."
       },
-      "defence": "Three options are polish chemicals with safety concerns. Which one reacts with keratin is chemistry knowledge.",
+      "defence": "All four are chemicals from nail products with known safety concerns. Which one reacts with keratin is chemistry knowledge.",
       "revision": "e488857c667475dd59ae504b60cb0bc7f3a0776f5e3707b30265a081aa4bfde6",
       "novice": "knowledge",
       "rule": "Must know formaldehyde is the hardener that cross-links keratin; toluene, DBP and acetonitrile are all nail chemicals.",

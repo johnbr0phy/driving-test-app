@@ -1,0 +1,2180 @@
+{
+  "bank": "data/nail-technician-mi-questions.json",
+  "sources": "tools/nailtech/states/nailtech-mi/sources.md",
+  "items": {
+    "NAILMI-INF-009": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Quats are an important class of disinfectants.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants",
+          "quote": "Cationic detergents include an important class of disinfectants and antiseptics called the quaternary ammonium salts (quats)"
+        },
+        {
+          "claim": "State boards of cosmetology recommend quaternary ammonium compounds as disinfectants.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Sterilization and sanitation unit, types of disinfectants",
+          "quote": "Most state boards of cosmetology recommend the following types of disinfectants: 1. Formaldehyde gas in water 2. Quaternary ammonium compounds"
+        },
+        {
+          "claim": "Quats disinfect surfaces but do not kill endospores, so they do not sterilize.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants, properties of quats",
+          "quote": "They are also active against fungi, protozoans, and enveloped viruses, but endospores are unaffected. In clinical settings, they may be used as antiseptics or to disinfect surfaces."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d3a2608b12bc9f5b06ee45f60e9ca6c0807ba1fbfd2fd1cfde6c0139dc609f7c",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 13.3 calls quats an important class of disinfectants and the 1972 cosmetology text lists them among disinfectants state boards recommend for salon implements. OpenStax allows antiseptic use only in clinical settings, not as the common salon use; spores survive quats, so they are not sterilants; no source makes them dehydrators.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILMI-INF-010": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Sodium hypochlorite is the chemical in household bleach.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Halogens",
+          "quote": "Sodium hypochlorite is the chemical component of common household bleach"
+        },
+        {
+          "claim": "Bleach must never be mixed with ammonia because a toxic gas forms.",
+          "url": "https://medlineplus.gov/ency/article/002488.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Sodium hypochlorite poisoning",
+          "locator": "Paragraph warning against mixing with ammonia",
+          "quote": "NEVER mix ammonia with sodium hypochlorite (bleach or bleach-containing products). This common household error produces chlorine, which is a toxic gas"
+        },
+        {
+          "claim": "Blood-soiled floors and durable surfaces are cleaned with a sodium hypochlorite solution such as household bleach or another approved hospital grade disinfectant.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179e(1)(e)",
+          "quote": "Immediately clean floors and other durable surfaces soiled with blood with a sodium hypochlorite solution such as household bleach or other approved hospital grade disinfectant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3d568cafe6fec639a1273e839b004abe019e35f0ad079b29657811a05a6232dd",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 13.3 names sodium hypochlorite as the chemical in household bleach, and R 338.2179e(1)(e) uses the same words for blood-soiled floors. Peroxide, isopropyl alcohol and quats are separate chemicals that are not household bleach as the rule uses the term.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms": "ca184afa5e89b76895b79bff3113a0547a6a2b309bbea2167d033277c4c2d426",
+        "https://medlineplus.gov/ency/article/002488.htm": "291095da44b23c092583760c6d13b5c3bb601b95c46c155ded40037e649d79d6",
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-001": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Non-electrical tools are immersed for at least 10 minutes or the period the manufacturer recommends.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(b)(i)",
+          "quote": "Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
+        },
+        {
+          "claim": "Towels are machine washed with detergent in water of at least 160 degrees Fahrenheit for at least 25 minutes.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)",
+          "quote": "Towels, capes, and neck strips must be machine washed with a detergent in water of not less than 160 degrees Fahrenheit for not less than 25 minutes during a wash and rinse cycle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0eb5fbec97f16875436811b88744f576f76634177beb175dd5d0312902c50be3",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(1)(b)(i) sets immersion at not less than 10 minutes or the maker's period, and the stem removes the maker's period. Five minutes is below the floor, 15 is longer than the shortest, and 25 is the wash time in subrule (4) for towels.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-002": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)",
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
+        },
+        {
+          "claim": "The step after disinfecting a non-electrical tool is to dry it fully by air or with a clean towel.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(c)",
+          "quote": "(c) Fully dry by air or with a clean towel. (2) Unless otherwise provided under this rule, all removeable parts of an electrical tool"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "95be92db53568455eb997aa95745f8098cff9d2e163d4d448a355d9a5d0d51d7",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(1) fixes the order (a) debris, (b) disinfect, (c) fully dry by air or clean towel, so drying is next. Debris removal comes first; subrule (1) has no hot rinse or pouch step for non-electrical tools.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-003": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)",
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
+        },
+        {
+          "claim": "Non-electrical tools are immersed for at least 10 minutes or the period the manufacturer recommends.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(b)(i)",
+          "quote": "Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
+        },
+        {
+          "claim": "The other allowed method is scrubbing all surfaces with a disinfectant wipe, or a disinfectant spray and clean towel.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(b)(ii)",
+          "quote": "Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
+        },
+        {
+          "claim": "A UV sanitizer may not disinfect or sterilize, only store disinfected items.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(g)",
+          "quote": "Use an ultraviolet ray electrical sanitizer to disinfect or sterilize items. However, items that are disinfected or sterilized pursuant to R 338.2171a may be stored in an ultraviolet ray electrical sanitizer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ccd3cb0488560b52b5e2cb25a2520ef6410deb5fefc56c18df914a6b576f9342",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(1)(b) lists only two methods, immersion or scrubbing all surfaces with a wipe (or spray and clean towel), so the wipe is the alternative. R 338.2179g(1)(g) bars UV units for disinfecting, and bead heat and soapy water are not in the list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-004": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Tools that go beneath the top layer of the skin are sterilized in a liquid sterilant or an autoclave.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(3)",
+          "quote": "Tools and supplies that go beneath the top layer of the skin must be sterilized after each use in the following sequential manner: (a) Remove all visible debris. (b) Sterilize using either of the following methods: (i) Full immersion in a liquid sterilant for not less than 10 minutes or the period recommended by the manufacturer of the sterilant. (ii) Sterilization in an autoclave"
+        },
+        {
+          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)",
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
+        },
+        {
+          "claim": "Removable parts of electrical tools are disinfected.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(2)",
+          "quote": "all removeable parts of an electrical tool must be disinfected after each use on a patron"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c97d0406ee019c5cdc24dd6b450ac8902df068ce96b7b76d6874f94968a5e86b",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(3) requires sterilizing after each use for tools that go beneath the top layer of skin. Reuse on several patrons, a cutting edge or pedicure use alone falls under subrule (1) or (2), which call for disinfecting.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-005": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "An autoclave is a device registered and listed with the FDA.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2101(1)(b)",
+          "quote": "means a device registered and listed as an autoclave or dry-heat sterilizer with the United States Food and Drug Administration."
+        },
+        {
+          "claim": "A disinfectant is registered with the EPA.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2101(1)(g)",
+          "quote": "means a substance, or mixture of substances, that is registered as a disinfectant by the United States Environmental Protection Agency (EPA)."
+        },
+        {
+          "claim": "A sterilant is registered with the EPA.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2101(1)(q)",
+          "quote": "means a substance, or mixture of substances, that is registered as a sterilant by the EPA."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e61f0b64ed6f3d03321473a968e2adcc7799e7ca998f4469d02a6d7cc1e2154",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2101(1)(b) defines an autoclave as a device registered and listed with the FDA. EPA appears in the definitions of disinfectant, sterilant and wet sanitizer only; OSHA and CDC are not in the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-006": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Towels are machine washed with detergent in water of at least 160 degrees Fahrenheit for at least 25 minutes.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)",
+          "quote": "Towels, capes, and neck strips must be machine washed with a detergent in water of not less than 160 degrees Fahrenheit for not less than 25 minutes during a wash and rinse cycle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f224db62cab29a314d8b338c239727fdf7e7df54a94590ea5e17319e04cd2adb",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(4) says water of not less than 160 degrees Fahrenheit for towels. 120 and 140 are below that floor and 180 is hotter than the lowest allowed. The 25 minute cycle in the explanation is in the same sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-007": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Towels are machine washed with detergent in water of at least 160 degrees Fahrenheit for at least 25 minutes.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)",
+          "quote": "Towels, capes, and neck strips must be machine washed with a detergent in water of not less than 160 degrees Fahrenheit for not less than 25 minutes during a wash and rinse cycle."
+        },
+        {
+          "claim": "The detergent does not have to be an EPA-registered disinfectant.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)(a)",
+          "quote": "(a) A detergent registered as a disinfectant with the EPA is not required."
+        },
+        {
+          "claim": "Commercial laundering is presumed to satisfy the rule.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(4)(c)",
+          "quote": "Towels, capes, and neck strips laundered through commercial laundry services are presumed to satisfy the requirements of this subrule."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e273997edff521c0e538b0fea99d00b2c95b5df2f8e097c0caa198d4c591ecdf",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(4)(a) says an EPA-registered disinfectant detergent is not required, which is option D. The subrule never mentions bleach, (c) presumes commercial laundering compliant, and the only machine washing exemption in (b) is for plastic or nylon capes, not a dryer cycle.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-008": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A first aid kit stamped ANSI/ISEA Z308.1 by its manufacturer satisfies the establishment rule.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171(1)(h)",
+          "quote": "A first aid kit labeled by the manufacturer with a stamp indicating “ANSI/ISEA Z308.1” satisfies the requirement of this rule."
+        },
+        {
+          "claim": "An establishment needs at least 1 first aid kit labeled by the manufacturer as meeting the ANSI and ISEA workplace first aid kit standard.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171(1)(h)",
+          "quote": "(h) At least 1 first aid kit that is labeled by the manufacturer as meeting the American National Standards Institute (ANSI) and International Safety Equipment Association (ISEA) American national standard"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd0f4aeae8f4f263aa9de98babf883ab4c32cdbde42542e6be57e4e0c48a804f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171(1)(h) says a maker's stamp of ANSI/ISEA Z308.1 satisfies the first aid kit rule. The paragraph names no OSHA, NFPA or ASTM designation, so the other three stamps do not meet its words.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-009": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The basin sequence is drain, remove debris, circulate disinfectant for 10 minutes or the label period, then drain, rinse and dry.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(7)",
+          "quote": "a basin used by a patron for pedicuring services must be disinfected in the following sequential manner: (a) Drain all water from the basin. (b) Remove all visible debris. (c) Circulate a disinfectant in the basin for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (d) Drain, rinse, and fully dry by air or with a clean towel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0478c9368a660dbd7af4722b9e58ce3237b5a40f59bdc19fbbdfedee91cd7b6",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(7) runs drain, remove visible debris, circulate disinfectant, then drain, rinse and dry. Debris removal is the only step between draining and disinfecting; rinsing is step (d), screens are handled in (e), and a soapy refill is not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-010": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A lined basin need not be disinfected, but screens and removable parts that contact water or skin must be.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(8)",
+          "quote": "A basin that uses a liner that is disposed of after each use by a patron and that prevents water and skin from contacting the basin is not required to be disinfected pursuant to subrule (7) of this rule. However, a screen and any other removable parts that contact the water or skin must be disinfected pursuant to subrule (7) of this rule."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "63753a45a23eaff80444f7da679ad7542b49309267abd86142fef199a40f80fb",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(8) exempts a basin with a disposable liner but still requires a screen and other removable parts that contact water or skin to be disinfected. That rules out the whole basin and nothing further, and the rim and drain are not singled out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-011": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Nail dusters are cleared of debris and immersed in a wet sanitizer for 10 minutes or the label period.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(10)",
+          "quote": "Neck and nail dusters and other brushes not included under subrule (11) of this rule must be disinfected after each use in the following sequential manner: (a) Remove all visible debris. (b) Immerse in a wet sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
+        },
+        {
+          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)",
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
+        },
+        {
+          "claim": "The other allowed method is scrubbing all surfaces with a disinfectant wipe, or a disinfectant spray and clean towel.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)(b)(ii)",
+          "quote": "Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "40a1f78f9894e1ad85ff73351eb374da00d556940d6bb8431ca38552af9e8d57",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(10) gives neck and nail dusters one method, immersion in a wet sanitizer for 10 minutes or the maker's period. The wipe or spray option sits in subrule (1), which yields to other provisions, and soapy water is not a listed method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-012": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The service is suspended and the bleeding person is given supplies to stop the bleeding and cover the wound.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179e(1)(a)-(b)",
+          "quote": "(a) Temporarily suspend the service being performed. (b) Provide the bleeding person with adequate first aid supplies so that the bleeding person can stop the bleeding and cover the wound."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9871f454e276ae2061e883c85486049a8965d7c26d097eaadb9daa458aba9cb",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179e(1)(b) has the licensee provide supplies so that the bleeding person can stop the bleeding and cover the wound. The rule therefore gives the act to the patron, not to the manicurist, the owner or another licensee.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-013": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Tools that contact blood are sterilized, porous materials are discarded and floors are cleaned with a bleach solution.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179e(1)(c)-(e)",
+          "quote": "(c) Sterilize any equipment, tool, or implement that comes into contact with blood. (d) Immediately discard porous materials, including abrasive boards/blocks/buffers, orangewood sticks, and pumice stones, if involved in a blood spill. (e) Immediately clean floors and other durable surfaces soiled with blood with a sodium hypochlorite solution such as household bleach"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b67002d1afeac5e3cb26ef568b5e0105e5d06b13b2bfd7e24a2ecbad8bdd6248",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179e(1)(c) says to sterilize any equipment, tool or implement that contacts blood. Immediate discarding in (d) covers porous materials, bleach in (e) covers floors and durable surfaces, and a 10 minute disinfecting soak is the ordinary between-patron step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-014": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Waxing is done after the foot bath soak, never before it.",
+          "url": "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons",
+          "edition": "US EPA, Recommended Cleaning and Disinfection Procedures for Foot Spa Basins in Salons",
+          "locator": "Customer Precautions",
+          "quote": "Complete pedicure or wax after the foot bath soak: Any procedure that risks damage to a client's skin should not be done before soaking feet in the foot spa basin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cf1030b926b3a322c4f9103f7106a0bd0f8cc2206d1a84bafa81c4b24d2c03b",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The EPA foot spa page says to complete a pedicure or wax after the foot bath soak because procedures that risk skin damage should not come before soaking. That excludes before and either order, and waxing during the soak is not after it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/pesticides/recommended-cleaning-and-disinfection-procedures-foot-spa-basins-salons": "286136432daca171ac8066740757c01bfa767a4f0aa98a401e894f9271677ae2"
+      }
+    },
+    "NAILMI-MISAFE-015": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Lump alum and the styptic pencil may not be used to stop bleeding.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(d)",
+          "quote": "(d) Use lump alum or a styptic pencil to stop bleeding."
+        },
+        {
+          "claim": "The prohibitions bind students, apprentices and licensees.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)",
+          "quote": "A student, apprentice, or licensee shall not do any of the following, and a licensee shall not allow another to do any of the following:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "984c6f729a868bd5362c396e39fec351973b57ea9467454cded3b3ffd5eeb991",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179g(1)(d) bans lump alum or a styptic pencil to stop bleeding, so lump alum is the other product. Powdered alum, liquid styptic and silver nitrate do not appear anywhere in the prohibition list I read.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-016": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A UV sanitizer may store disinfected items but may not disinfect or sterilize them.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(g)",
+          "quote": "Use an ultraviolet ray electrical sanitizer to disinfect or sterilize items. However, items that are disinfected or sterilized pursuant to R 338.2171a may be stored in an ultraviolet ray electrical sanitizer."
+        },
+        {
+          "claim": "The prohibitions bind students, apprentices and licensees.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)",
+          "quote": "A student, apprentice, or licensee shall not do any of the following, and a licensee shall not allow another to do any of the following:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9feaf788f9a6141584b0d8bc4ebbcbea83eac37492f7082f4a8d4ce489701747",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179g(1)(g) bars using a UV electrical sanitizer to disinfect or sterilize but lets items already disinfected or sterilized be stored in it. The first and third options are the barred uses, and drying in the unit is not given as a use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-017": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Electrical items with a cord must not be stored in a container used for other clean items; a stand, a hook or a clean towel covered by a clean towel are allowed.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(2)(c)",
+          "quote": "(c) Fully dry by air or with a clean towel before storing in a clean place such as a stand, hook, or on a clean towel covered by a clean towel. Electrical items with a cord must not be stored in a container used for storing other clean items."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef170eba980cd2a370a8200c314a2b3a7f89827635f9434cb14e0b58b40e7c8a",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171a(2)(c) says corded electrical items must not be stored in a container used for other clean items. The same paragraph allows a stand, a hook, or a clean towel covered by a clean towel, which are the other three options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-018": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "An unlined waste container is disinfected at least once every 24 hours.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171(2)(c)",
+          "quote": "Disinfect waste containers at least once every 24 hours unless lined with a plastic bag that is disposed of each time the waste container is emptied."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "569dd80b08de830bfb0c319d64a1100a78c632e3add1543ac9d99c334e7307b6",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171(2)(c) requires waste containers to be disinfected at least once every 24 hours unless lined with a disposed plastic bag, and the stem says there is no liner. The shorter intervals exceed the minimum and weekly falls short of it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-019": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Blood spill waste goes in clearly labeled containers or bags.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179e(1)(f)",
+          "quote": "(f) Dispose of blood spill waste in clearly labeled containers or bags."
+        },
+        {
+          "claim": "Sterilizing is the step for equipment, tools and implements that touch blood.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179e(1)(c)",
+          "quote": "(c) Sterilize any equipment, tool, or implement that comes into contact with blood."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc25b13263eb4d78f98259e0d21f684b6bc342d5a3265204f60b068109ad1161",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179e(1)(f) says to dispose of blood spill waste in clearly labeled containers or bags. An ordinary station bin or any bin after double bagging lacks the label, and the sterilizing step in (c) is for tools, not waste.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-020": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A licensee applies antiseptic to the hands before any cosmetology service.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171b(b)",
+          "quote": "Apply antiseptic to his or her hands before performing any cosmetology service."
+        },
+        {
+          "claim": "Antiseptics, unlike disinfectants, are safe on living skin.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.1, Disinfection paragraph",
+          "quote": "Unlike disinfectants, antiseptics are antimicrobial chemicals safe for use on living skin or tissues."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61339f37d8add230e1538b838cef8d62b203ab884012d801126dac2846d11f1d",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171b(b) tells a licensee to apply antiseptic to his or her hands before any cosmetology service. OpenStax 13.1 says antiseptics, unlike disinfectants, are safe on living skin; sterilants and barrier cream are not named in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722",
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "NAILMI-MISAFE-021": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The list is of things an establishment must have and maintain.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171(1)(e)",
+          "quote": "An establishment or school shall have and maintain all of the following:"
+        },
+        {
+          "claim": "The manufacturer-labeled container of each disinfectant and sterilant is kept.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171(1)(e)",
+          "quote": "(e) The manufacturer-labeled container of each disinfectant and sterilant that is used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "144b2c8f79208b916863962a4fa003b26abe96ebc0016961741c053ab6047f88",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2171(1)(e) lists the manufacturer-labeled container of each disinfectant and sterilant used among things to have and maintain. I read the full list in (1) and (2): it has no mixing log, soak-time chart or EPA certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISAFE-022": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Using or possessing methyl methacrylate monomers is prohibited.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(a)",
+          "quote": "(a) Use or possess methyl methacrylate monomers."
+        },
+        {
+          "claim": "Ethyl methacrylate is an artificial nail ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table, p. ii",
+          "quote": "Ethyl methacrylate Artificial nails"
+        },
+        {
+          "claim": "Methacrylic acid is an artificial nail ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table (continued), p. iii",
+          "quote": "Methacrylic acid Artificial nails"
+        },
+        {
+          "claim": "Ethyl cyanoacrylate is a fingernail glue ingredient.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Appendix, Ingredients Table, p. ii",
+          "quote": "Ethyl cyanoacrylate Fingernail glue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "102a36b3e1ea8da13fcba6b7e5e5725e713533c2bde5bbd76c8f5f49e6ad7add",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179g(1)(a) prohibits using or possessing methyl methacrylate monomers and names no other monomer. The EPA guide's ingredient table lists ethyl methacrylate and methacrylic acid for artificial nails and ethyl cyanoacrylate for glue, matching the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722",
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-MISAFE-023": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A surgical mask does not protect from dusts or vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and Respirators, p. 6",
+          "quote": "Surgical masks may help prevent the spread of germs but will not protect you from dusts or vapors."
+        },
+        {
+          "claim": "A dust mask protects from dust but not vapors.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Masks and Respirators, p. 6",
+          "quote": "Dust masks are intended to prevent inhalation of dust; they will not protect against inhalation of vapors."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a4b952a2c01d4af8748dd29edeb518b93b3fc4b60ff5805115b7402b0385f65",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "Page 6 of the EPA guide says surgical masks may help prevent spread of germs but will not protect from dusts or vapors, so neither is right. Dust but not vapors describes the guide's dust mask, and the other two options contradict the sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-MISAFE-024": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Nitrile gloves protect best, and latex and vinyl are permeable to many nail product ingredients.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Gloves, p. 5",
+          "quote": "Nitrile gloves provide the best protection – latex and vinyl gloves are permeable to many nail product ingredients and should not be used."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8e32ce4ae3bdb2b333353ea1270e425b0d8ef11a23412de521bfacf57f1bdb55",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The EPA guide says nitrile gloves provide the best protection and that latex and vinyl are permeable to many nail product ingredients and should not be used. Polyethylene is not mentioned, so it cannot be the guide's best choice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-MISAFE-025": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A metal trash can with a self-closing lid belongs at every work station.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "Best Shop Practices Checklist for Owners/Managers, p. 7",
+          "quote": "Place a metal trash can with a self-closing lid at every work station."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b5d531049c8557b22b3b38f836168c2855ed02b3b41e2928f1981981a430c234",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The EPA owner checklist says to place a metal trash can with a self-closing lid at every work station. An open top lacks the lid and both plastic cans fail the metal requirement, so only option A matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-MISAFE-026": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Section 4 is first-aid measures, section 2 hazard identification, section 6 accidental release and section 8 exposure controls and personal protection.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition",
+          "locator": "1910.1200(g)(2)",
+          "quote": "(ii) Section 2, Hazard(s) identification; (iii) Section 3, Composition/information on ingredients; (iv) Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85ff917f53ec3fc4025f6a79b3b887d32dcb3114d032e0aa7c9f8661cb6e059f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "29 CFR 1910.1200(g)(2) lists the headings in fixed order: 2 hazards, 4 first-aid measures, 6 accidental release, 8 exposure controls and personal protection. Only Section 4 is first aid, and each other option is correctly described in the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILMI-MISAFE-027": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Endospores tend to survive typical disinfection.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.1, Disinfection paragraph",
+          "quote": "Typical disinfection does not lead to sterilization because endospores tend to survive even when all vegetative cells have been killed."
+        },
+        {
+          "claim": "Sterilization removes or kills all vegetative cells, endospores and viruses.",
+          "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.1, Sterilization",
+          "quote": "sterilization: the complete removal or killing of all vegetative cells, endospores, and viruses from the targeted item or environment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dc8a71a33eb3ae80360850839d98fc74cf325fca350faabc1dbe21d837cdd22",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 13.1 says endospores tend to survive typical disinfection even when all vegetative cells are killed, and its definition of sterilization includes endospores. Vegetative bacteria are excluded by that sentence, and enveloped viruses and fungi are among the easier targets of disinfectants.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth": "7bae05655f50ef55cf4d515cb9e4eafdfeb3028318acf16884aa87cff7eb2d50"
+      }
+    },
+    "NAILMI-MISAFE-028": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The FDA has no power to require approval of cosmetic products and ingredients before sale, except color additives.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4421754.1/PMC4421754.1.txt",
+          "edition": "More than Cosmetic Changes: Taking Stock of Personal Care Product Safety, Environ Health Perspect 2015;123(5):A120, PMC4421754",
+          "locator": "Regulation of personal care products",
+          "quote": "the agency currently does not have the authority to require premarket approval of cosmetic products and ingredients, other than color additives"
+        },
+        {
+          "claim": "Color additives for cosmetics must be listed by regulation as suitable and safe for the use.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap9-subchapVII-partB-sec379e.pdf",
+          "edition": "21 U.S.C. 379e, United States Code, 2023 edition (GPO)",
+          "locator": "21 U.S.C. 379e(b)(1)",
+          "quote": "color additives for use in or on cosmetics, if and to the extent that such additives are suitable and safe for any such use when employed in accordance with such regulations"
+        },
+        {
+          "claim": "Nail polish is a cosmetic product category.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec720-4.pdf",
+          "edition": "21 CFR 720.4, April 1, 2024 edition (GPO)",
+          "locator": "21 CFR 720.4(c)(8)",
+          "quote": "(v) Nail polish and enamel."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e4a36e364ca517ca265ffe03e2c28c7d0ffd8cb1676678a98f5b726f5cc843b0",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The journal article says FDA lacks authority to require premarket approval of cosmetic products and ingredients other than color additives, and 21 U.S.C. 379e(b)(1) has colors listed by regulation. The article is from 2015, so I opened FDA's live authority page, which still states the same single exception. Solvent, resin and plasticizer have no such approval.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4421754.1/PMC4421754.1.txt": "59f73a7db09a3547a8e56c5b66beaec44274a3044c0cc33d60e573e69a6952a5",
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/pdf/USCODE-2023-title21-chap9-subchapVII-partB-sec379e.pdf": "aea9d789a0b16e5de189dcc97401b86382bd40621e4b2a8662f39026079105b1",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol7/pdf/CFR-2024-title21-vol7-sec720-4.pdf": "2100410a19e80c3231debdd22a61f7cbf4a8673944cfb12a577860fe91139888"
+      }
+    },
+    "NAILMI-DIS-001": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Beau lines are depressions across the nail.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Beau lines (also called Beau's lines) are depressions across the fingernail."
+        },
+        {
+          "claim": "Severe illness causes the horizontal depressions called Beau lines.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Severe illness or surgery may cause horizontal depressions in the nails called Beau lines."
+        },
+        {
+          "claim": "Beau's lines are indentations across the nail that signal growth disrupted by illness.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Identification of Nail Conditions, ridged nails",
+          "quote": "One condition, Beau's lines, is characterised by indentations across the nail bed, is a sign of disrupted growth due to illness."
+        },
+        {
+          "claim": "Beau lines can follow illness or injury to the nail.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations, causes of Beau lines",
+          "quote": "These lines can occur after illness, injury to the nail, eczema around the nail, during chemotherapy for cancer"
+        },
+        {
+          "claim": "Deep grooves across the width of a nail mean its growth was slowed or stopped for a while.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Deep groove in nail (medical name: Beau lines)",
+          "quote": "If you see deep grooves that run the width of your nail like the ones shown in this picture, it means that something slowed (or stopped) your nails from growing for a while."
+        },
+        {
+          "claim": "Slowed nail growth from illness or injury produces the grooves.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Deep groove in nail (medical name: Beau lines)",
+          "quote": "A fever, injury, chemotherapy, or major stress can cause your nails to grow slowly or stop growing."
+        },
+        {
+          "claim": "Koilonychia is a different condition, a thin nail curved inward.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Koilonychia is an abnormal shape of the fingernail. The nail has raised ridges and is thin and curved inward."
+        },
+        {
+          "claim": "Onychorrhexis is a different condition, a dry, brittle nail that splits vertically.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Contra-Indications that may restrict the Service, p. 101",
+          "quote": "Onychorrhexis - Dryness and brittleness of nail that cause Vertical splitting of the nail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef9c7ac5bff247ef03df05ffe16b89a788c3d340c884f520c059bdecca42e2bf",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus says severe illness may cause horizontal depressions called Beau lines, and the AAD describes the same deep grooves across the width. Onychorrhexis is vertical splitting, koilonychia is a thin inward-curved nail, and pterygium is tissue growing onto the plate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILMI-DIS-002": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Koilonychia is a thin nail curved inward, linked to iron deficiency anemia.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Koilonychia is an abnormal shape of the fingernail. The nail has raised ridges and is thin and curved inward. This disorder is associated with iron deficiency anemia."
+        },
+        {
+          "claim": "Spoon-shaped nails are a sign of lack of iron.",
+          "url": "https://medlineplus.gov/ency/article/002422.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Iron in diet",
+          "locator": "Side Effects, low iron level",
+          "quote": "Physical signs of lack of iron are a pale tongue and spoon-shaped nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23dba2489c815dea843df9409b3222b8259aa02d54f9afbc8b7b9b1ada4ee40c",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus ties koilonychia to iron deficiency anemia on its nail page and lists spoon-shaped nails as a sign of lack of iron on its iron page. Neither passage links the shape to calcium, biotin or vitamin D, and the stem is limited to MedlinePlus.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://medlineplus.gov/ency/article/002422.htm": "ab00fb1db58154f9f011e86b3c021dc7dccf247f628089aedada73de1ded15a7"
+      }
+    },
+    "NAILMI-DIS-010": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Athlete's foot is tinea pedis, a fungal infection of the feet.",
+          "url": "https://medlineplus.gov/ency/article/000875.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Athlete's foot",
+          "locator": "Definition",
+          "quote": "Athlete's foot is an infection of the feet caused by fungus. The medical term is tinea pedis or ringworm of the foot."
+        },
+        {
+          "claim": "Onychomycosis is a tinea of the toenails and fingernails.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table of common tineas",
+          "quote": "Tinea unguium (onychomycosis) Toenails, fingernails"
+        },
+        {
+          "claim": "Tinea capitis is on the scalp; tinea pedis is athlete's foot.",
+          "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 21.4, Table 21.3",
+          "quote": "Tinea capitis (ringworm) Scalp Tinea pedis (athlete’s foot) Feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5964766e86679a2b44210abb090d80b0cc0401db93a77df4237b37f99c715f98",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus gives tinea pedis as the medical term for athlete's foot, and OpenStax Table 21.3 agrees. The table puts tinea capitis on the scalp and onychomycosis in the nails; paronychia is infection of the skin around a nail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000875.htm": "6a092790763939043debbee6a5eb6ee2730759ca0266ae6fed92054ac0e7014c",
+        "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin": "08ecd930226490575d4ab3967b3e409c5e1dfebed35306c5a3434f93b86f4819"
+      }
+    },
+    "NAILMI-DIS-011": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Warts are caused by a virus.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Definition",
+          "quote": "They are caused by a virus called human papillomavirus (HPV)."
+        },
+        {
+          "claim": "Plantar warts are on the soles of the feet and warts spread by contact.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Causes and Symptoms",
+          "quote": "Warts can spread from person to person by contact"
+        },
+        {
+          "claim": "Plantar warts are found on the soles of the feet.",
+          "url": "https://medlineplus.gov/ency/article/000885.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Warts",
+          "locator": "Symptoms",
+          "quote": "Plantar warts found on the soles of the feet."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e680220e1a6c471aa19d5bd48bd9322c65cb909e37b72a544ade795c461bfc6d",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus says warts are caused by human papillomavirus and that plantar warts are the ones on the soles, so the cause is a virus. Fungus, bacteria and parasites are not causes of warts; the contact spread in the explanation is also on the page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/000885.htm": "f65c3a1a78118a0b6910576d3fad6dca4d45092678d3494fc1a53eadee22bc5a"
+      }
+    },
+    "NAILMI-DIS-012": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Pitting is small depressions on the nail surface, associated with psoriasis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is the presence of small depressions on the nail surface."
+        },
+        {
+          "claim": "Pitting is associated with psoriasis.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "Pitting is associated with psoriasis and alopecia areata."
+        },
+        {
+          "claim": "Psoriasis may cause pitting and splitting of the plate from the bed.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Infection and Diseases",
+          "quote": "Psoriasis may cause pitting, splitting of the nail plate from the nail bed, and chronic (long-term) destruction of the nail plate (nail dystrophy)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc6f791c3b286d6236d21d0c201eb6698b20268f6da21d7ac3591f3816b7028f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus defines pitting as small depressions on the nail surface and associates it with psoriasis and alopecia areata. Alopecia areata is not offered. Leukonychia is white marks, onychophagy is nail biting and tinea pedis is a foot skin infection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74"
+      }
+    },
+    "NAILMI-STR-016": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The stratum lucidum is found only in the thick skin of the palms and soles.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "“Thick skin” is found only on the palms of the hands and the soles of the feet. It has a fifth layer, called the stratum lucidum, located between the stratum corneum and the stratum granulosum"
+        },
+        {
+          "claim": "The stratum lucidum is a thin, see-through layer found only in the thick skin of the palms, soles and digits.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, Stratum Lucidum",
+          "quote": "The stratum lucidum is a smooth, seemingly translucent layer of the epidermis located just above the stratum granulosum and below the stratum corneum. This thin layer of cells is found only in the thick skin of the palms, soles, and digits."
+        },
+        {
+          "claim": "The stratum corneum is the outermost layer.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, Stratum Corneum",
+          "quote": "The stratum corneum is the most superficial layer of the epidermis and is the layer exposed to the outside environment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0267cd0f0f51ffa08232d3221f68fdcc36fe089f175ac19682650410de4d5b8b",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 5.1 says the stratum lucidum is a thin translucent layer found only in the thick skin of palms, soles and digits. The spinosum, granulosum and corneum are present in thin skin too, so they are not limited to palms and soles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILMI-MICON-001": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Paronychia is a skin infection around the nails.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Definition and Causes",
+          "quote": "Paronychia is a skin infection that occurs around the nails."
+        },
+        {
+          "claim": "It follows injury such as picking a hangnail or trimming the cuticle.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Causes",
+          "quote": "It is from injury to the area, such as biting off or picking a hangnail or from trimming or pushing back the cuticle."
+        },
+        {
+          "claim": "The main symptom is a painful, red, swollen area around the nail.",
+          "url": "https://medlineplus.gov/ency/article/001444.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Paronychia",
+          "locator": "Symptoms",
+          "quote": "The main symptom is a painful, red, swollen area around the nail, often at the cuticle or at the site of a hangnail or other injury."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "973aa55f4e9c33463a36d94f90d3b453c665b034251406ccbba285360418451f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus says paronychia follows picking a hangnail and shows as a painful, red, swollen area around the nail, which is the stem. Onycholysis is plate lifting, onychorrhexis is brittle splitting and pterygium is tissue growth, none of them an infected fold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/001444.htm": "e79e1308f67c5f28c663bd077c12343920cb97986c1162c2648c448812863438"
+      }
+    },
+    "NAILMI-MICON-002": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The matrix at the nail root holds the proliferating cells, and the lateral folds anchor the sides.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The nail body forms at the nail root, which has a matrix of proliferating cells from the stratum basale that enables the nail to grow continuously. The lateral nail fold overlaps the nail on the sides, helping to anchor the nail body."
+        },
+        {
+          "claim": "The hyponychium is the area beneath the free edge.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The area beneath the free edge of the nail, furthest from the cuticle, is called the hyponychium."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "846d3cfca0abae0ddcce7e459799705f0053fcb2ad4c0b29a69f543dbcbe430f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 5.2 says the nail root has a matrix of proliferating cells that lets the nail grow continuously. It describes the bed as the vessel-rich pink area, the lateral fold as an anchor, and the hyponychium as the area beneath the free edge.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILMI-MICON-003": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Onycholysis is the splitting of the nail plate and nail bed.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "Thyroid diseases such as hyperthyroidism or hypothyroidism may cause brittle nails or splitting of the nail bed from the nail plate (onycholysis)."
+        },
+        {
+          "claim": "A nail that lifts and is no longer completely attached is onycholysis; common causes include fungal infection, psoriasis and an aggressive manicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Fingernail lifting up (medical name: Onycholysis)",
+          "quote": "If a nail starts to lift up so that it’s no longer completely attached, you’ll likely see white discoloration, as shown here."
+        },
+        {
+          "claim": "Koilonychia is a thin nail that curves inward.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "The nail has raised ridges and is thin and curved inward."
+        },
+        {
+          "claim": "Fungal infection, psoriasis and injury from an aggressive manicure are often the cause when a nail lifts.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Fingernail lifting up, list of causes",
+          "quote": "When a nail lifts up, the cause is often: A fungal infection Psoriasis Injury from an aggressive manicure"
+        },
+        {
+          "claim": "Onychomadesis is a different condition, in which part of the nail is missing.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Missing nail (onychomadesis)",
+          "quote": "you’ll have a place on your nail(s) that’s missing nail. The medical name for this condition is onychomadesis"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4b4a6f3d5690f7c13d220758b65cbc1558e980e7b96356e1de7594b805dfd71e",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MedlinePlus defines onycholysis as the nail bed splitting from the plate, and the AAD uses it for a nail lifting and no longer fully attached, with the three causes quoted. Onychomadesis is missing nail after growth stops, onychorrhexis is vertical splitting, koilonychia is spoon shape.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94"
+      }
+    },
+    "NAILMI-MICON-004": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "One dip nail is done first, followed by a 7 day wait.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "ask your nail tech to do just one dip nail. You can get regular nail polish on the rest of your nails. Then wait 7 days."
+        },
+        {
+          "claim": "With no reaction after 7 days the full set can go ahead.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "No skin reaction after 7 days: Go ahead, get a dip powder manicure on the rest of your nails."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18f0ce1261c0c233adb8f8660a77e132eeda30f5846097dfc9ef1a99337113ba",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD dip powder page says to have one dip nail done and then wait 7 days, going ahead if there is no reaction. 24 and 48 hours are shorter than its wait. The 2 to 4 weeks on the page concerns a lingering reaction, so 14 days is not the wait.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILMI-MICON-005": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The lower legs are not shaved for at least 24 hours before a pedicure.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Dermatologists' top manicure and pedicure tips",
+          "quote": "Shave your lower legs after getting a pedicure, not before. That means not shaving your lower legs for at least 24 hours before you get a pedicure. If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f421581b94950252d18554d372ed4c480599459045fa37a42bbdec1a1879a51",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD safety page says not to shave the lower legs for at least 24 hours before a pedicure because of infection risk from a nick. Twelve hours is too short, and 48 and 72 hours exceed the stated minimum the stem asks for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILMI-MAN-011": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Effleurage is a long, gliding stroke.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Introduction, Swedish massage techniques",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        },
+        {
+          "claim": "The hand massage starts with effleurage up to the elbow.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 14",
+          "quote": "Massage the hand with light effleurage movements to begin with. Support the hand and massage right up to the elbow."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07520ba0faf36ee23c18fee57ed8ae3688b9bf0a90eaef8c1ac4a9d2a39bcfc3",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The massage study defines effleurage as long, gliding strokes and the NCERT manicure starts the hand massage with light effleurage up to the elbow. The same definitions make petrissage kneading, tapotement tapping and friction deep circular rubbing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMI-MAN-029": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Massage follows pushing back and clipping the cuticles, and the cream is wiped off before polish.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 9 to 14",
+          "quote": "Using orangewood stick, push cuticles back and clip any excess. Clean underneath nails. Apply buffing cream and buff nails. Remove excess cream with water or polish remover. Give hand/finger massage using massage cream. Wipe cream off nails."
+        },
+        {
+          "claim": "The massage step comes right after cuticle nipping.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, steps 13 and 14",
+          "quote": "14. Select a suitable medium for massage."
+        },
+        {
+          "claim": "After the massage the cream is wiped off, and only then is the base coat applied.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "V-TECS 92, performance guide steps 14 to 16",
+          "quote": "Wipe cream off nails. Repeat Steps 7-15 for left hand. Apply basecoat starting with thumb."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7a388eaab2862208a36cc9c50091f9712c8100d0a8527ea58bcb2a6401f29e82",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "V-TECS task 92 orders polish removal, soak, cuticle work, buffing, massage, then base coat, and the NCERT steps put massage directly after cuticle nipping. That places it after cuticle work and excludes before the soak, before polish removal and after top coat.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937",
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMI-MISKIN-001": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Manicuring services include massaging the skin of the hands, arms and feet.",
+          "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1201",
+          "edition": "Michigan Compiled Laws, Occupational Code (1980 PA 299), section 339.1201, Michigan Legislature web text read 2026-12-22",
+          "locator": "MCL 339.1201(m)",
+          "quote": "the cleansing, massaging, stimulating, exercising, or beautifying of the skin of the hands, arms, and feet, manually or with the use of tools, appliances, or cosmetic preparations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a52734ca027891172aa28c7301d56062c87bcae2ddf864511900755ae19daedc",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "MCL 339.1201(m), read in its current text with history through 2024 Act 160, covers massaging the skin of the hands, arms and feet. Options with legs or lower legs add an area the definition omits, and hands and feet only drops the arms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-339-1201": "b6cbc3df8cbfa2fc17cab24dd1ad3049f1d9513365d30c1cb8aaba1fe276f168"
+      }
+    },
+    "NAILMI-MISKIN-002": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "A blade may not be used or possessed in manicuring or pedicuring.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(h)",
+          "quote": "(h) Use or possess a blade in the practice of manicuring or pedicuring."
+        },
+        {
+          "claim": "A blade includes razors, callus shavers, graters and credo blades.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2101(1)(c)",
+          "quote": "means a flat or curved implement designed for cutting, including, but not limited to, implements commonly referred to as razors, callus shavers, graters, and credo blades intended to cut or shave growths of skin on the hands and feet."
+        },
+        {
+          "claim": "The prohibitions bind students, apprentices and licensees.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)",
+          "quote": "A student, apprentice, or licensee shall not do any of the following, and a licensee shall not allow another to do any of the following:"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1b2dffd1aba4e0c881b66e0a0c63c0259bcfda4b12b959f5cb88408c13d04fa",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179g(1)(h) bars using or possessing a blade in manicuring or pedicuring, and R 338.2101(1)(c) names credo blades as blades. Possession alone in a pedicure kit is therefore barred, and there is no exception for fresh blades or heel skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MISKIN-003": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Lotion goes on dry skin but not between the toes unless a provider instructs it.",
+          "url": "https://medlineplus.gov/ency/patientinstructions/000081.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Diabetes: taking care of your feet",
+          "locator": "Daily foot care",
+          "quote": "Use lotion, petroleum jelly, lanolin, or oil on dry skin. Do not put lotion, oil, or cream between your toes unless instructed to do so by your provider."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "831583f83e2e6733d6738ff0aedc44f8d51168cac79343912f927dc0f30e696f",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The MedlinePlus diabetes foot care page recommends lotion on dry skin but not between the toes unless the provider instructs it. Heels, soles and ankles carry no such limit on the page, so only the first option fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/patientinstructions/000081.htm": "dc1224758df4554a7ef8e709718f9af05418513af3f9d5155207ac7b3cd9e572"
+      }
+    },
+    "NAILMI-MISKIN-004": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Clients' feet do not go into water that contains an EPA-registered disinfectant.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "To Ensure Adequate Shop Cleanliness, p. 4",
+          "quote": "Do not put clients’ feet into water that contains an EPA-registered disinfectant and avoid skin contact with the disinfectant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9bc4d2225e70ae4060701e7dfd2a56eeb2c407553a9df621c9a4e94b96a5acc4",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "Page 4 of the EPA guide says not to put clients' feet into water containing an EPA-registered disinfectant and to avoid skin contact with it. The guide has no such instruction about liquid soap, antiseptic soaks or tea tree oil.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-CHM-011": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Phthalates are plasticizers that improve the flexibility of nail polish and help prevent chipping.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish, phthalates",
+          "quote": "Phthalates are used in nail polishes and act as a plasticizer [3], commonly used to improve nail polish flexibility and prevent chipping."
+        },
+        {
+          "claim": "DBP was the plasticizer the nail polish industry used most.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "Cole de Paula A and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025;2025:6330337, PMC11991789",
+          "locator": "Section 3.1.2.2, Dibutylphthalate (DBP)",
+          "quote": "DBP was the plasticizer most used by the nail polish industry"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dcd191158aef1e784a95425e29f81d4520b5ebe9f5a9f411e3c3e8ca00e131a9",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The review says phthalates act as plasticizers that improve polish flexibility and prevent chipping, names DBP as one, and the second paper calls DBP the plasticizer the industry most used. Drying is a solvent matter, UV curing a gel matter, and odor is not a plasticizer role.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt": "ebe698807d2ced631935c26e7d41a4304683ced20207a53f34472df71b73f6b0"
+      }
+    },
+    "NAILMI-CHM-012": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Formaldehyde in nail hardeners can cause onycholysis.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659",
+          "locator": "Onycholysis",
+          "quote": "Nail hardeners are another potential cause of onycholysis because they may contain up to 5% formaldehyde, which can cause inflammatory and painful onycholysis"
+        },
+        {
+          "claim": "Onycholysis is the splitting of the nail plate and nail bed.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Causes, Diseases",
+          "quote": "Thyroid diseases such as hyperthyroidism or hypothyroidism may cause brittle nails or splitting of the nail bed from the nail plate (onycholysis)."
+        },
+        {
+          "claim": "Formaldehyde hardens the nail by bonding with its keratin.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712",
+          "locator": "Section 2, Composition of Nail Polish",
+          "quote": "Formaldehyde is present in nail polishes and acts to harden the nail by forming bonds with the naturally occurring keratin in the nails."
+        },
+        {
+          "claim": "Spoon-shaped nails are a sign of lack of iron.",
+          "url": "https://medlineplus.gov/ency/article/002422.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Iron in diet",
+          "locator": "Side Effects, low iron level",
+          "quote": "Physical signs of lack of iron are a pale tongue and spoon-shaped nails."
+        },
+        {
+          "claim": "Nail fungus is an infection, most often by dermatophytes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659",
+          "locator": "Onychomycosis",
+          "quote": "Onychomycosis is most commonly caused by dermatophytes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49954a8e9df095e4f36d8d0dd46fe394f0b6d38df611a662b617aae4a2e9d5fc",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The dermatology review says hardeners with up to 5% formaldehyde can cause painful onycholysis, which MedlinePlus defines as plate and bed splitting, so lifting is right. Formaldehyde bonds keratin and hardens; fungus is a dermatophyte infection; spoon shape is an iron deficiency sign.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9",
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23",
+        "https://medlineplus.gov/ency/article/002422.htm": "ab00fb1db58154f9f011e86b3c021dc7dccf247f628089aedada73de1ded15a7"
+      }
+    },
+    "NAILMI-CHM-019": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Traces of water on a surface start cyanoacrylate polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "952483c044ffbaa522770d9f0074cb12b331719964b4a628c13612851c627a0e",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "OpenStax 31.1 says trace water or bases on a surface start cyanoacrylate polymerization and bind articles, so moisture is the trigger. It mentions no light or heat cure, and acetone is a solvent for the glue, not an initiator.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILMI-CON-011": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Artificial nails need touch-ups every 2 to 3 weeks as the nail grows.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0520a671bfa9bdd788fa3106ffff5cd6ca4c6ec48f0b68839278f9980f90a292",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD artificial nails page, which covers acrylics, says touch-ups are needed every 2 to 3 weeks to fill gaps as nails grow. One week and 10 days are earlier and 4 to 6 weeks later than that interval, with no overlap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILMI-ENH-029": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Sprinkling powder from the original container onto the nails is the AAD's way to avoid double dipping.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Skip the double dip",
+          "quote": "Sprinkle the powder from the original containers onto your nails."
+        },
+        {
+          "claim": "Double dipping is dipping into a container someone else has dipped into, so one dip per finger in a shared jar still counts.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Skip the double dip",
+          "quote": "never dip your nails into a container that someone else has dipped their nails into. This is known as double dipping, which can spread bacteria and other germs from one person to another."
+        },
+        {
+          "claim": "The other accepted method is pouring powder into a disposable container and discarding what is unused.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Skip the \"double dip\"",
+          "quote": "Pour each powder from its original container into a disposable container and then throw away any unused powder."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6990692a3b5009c1ede30a12ffb36a595d61be05140f6e061ceae73f3b19494",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD defines double dipping as dipping into a container someone else has used, and accepts sprinkling from the original container or pouring into a disposable one. One dip in a shared jar still meets the definition; alcohol wiping and returning powder are not accepted methods.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILMI-MAN-030": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The handled nail buffer has a chamois leather pad and is used with buffing paste, which adds sheen.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, item 7, Nail buffer, p. 99",
+          "quote": "A pad covered with chamois leather and with a handle. Used in conjunction with buffing paste. Buffing adds sheen"
+        },
+        {
+          "claim": "The emery board shortens, shapes and bevels nails.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Manicure and Pedicure Equipment and Materials, item 1, Emery board, p. 98",
+          "quote": "This has two sides: a coarse side for shortening nails and a fine side, which is used for shaping and bevelling."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4a3ce904b214fff486e2e1c612691503e78da8a9460a351b5683e7fe4646ad5",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The NCERT equipment list describes the nail buffer as a pad covered with chamois leather with a handle, used with buffing paste to add sheen. Emery is the separate shaping board in item 1; pumice and silicone are not described as a pad cover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMI-MINAIL-001": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Sunscreen of SPF 30 or higher goes on the hands before a gel manicure to protect from the curing UV.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures",
+          "edition": "American Academy of Dermatology, Gel manicures: tips for healthy nails",
+          "locator": "Wear sunscreen",
+          "quote": "Before getting a gel manicure, apply a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher to your hands to prevent skin cancer and premature skin aging. This will help protect your skin from the ultraviolet radiation used to seal gel nail polish to the nail."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d5f1066e66a28523b5b201b531aab5f22fb79b13d13cea53a52adf7be5b48e6",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD gel manicure page says a broad-spectrum, water-resistant sunscreen with SPF 30 or higher before the manicure, for the UV used to cure polish. SPF 15 and 20 fall under it, and SPF 50 is above the minimum the stem asks for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures": "fc5766c83699edabe48d72b3b89fdaeabb99c4b02647f523e11c02e18acd2d3f"
+      }
+    },
+    "NAILMI-MINAIL-002": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "The list is of things a student, apprentice or licensee may not do.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)",
+          "quote": "A student, apprentice, or licensee shall not do any of the following, and a licensee shall not allow another to do any of the following:"
+        },
+        {
+          "claim": "Using a nail white pencil is prohibited.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2179g(1)(c)",
+          "quote": "(c) Use a nail white pencil."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "595f53049e856abdcfbe279b835f56fbf718f65f77aaa301b2fc7bb84a199024",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "R 338.2179g(1)(c) says a student, apprentice or licensee shall not use a nail white pencil. I read all of (a) to (k): nail bleach, ridge filler and cuticle remover are not listed, so only the pencil is prohibited.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf": "b8fa60ba347dbdf187b941c4b2f02eb70cae6034a608467594f7fa8ad2e45722"
+      }
+    },
+    "NAILMI-MINAIL-003": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Petroleum jelly goes on the cuticle and surrounding skin to protect it from acetone.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish",
+          "edition": "American Academy of Dermatology, Dermatologist's secret for removing gel nail polish at home",
+          "locator": "Follow these steps, step 1",
+          "quote": "Apply a thin layer of petroleum jelly to each cuticle and the surrounding skin. This will help protect your skin from the acetone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cc8b374b81a2ffddae0b613b35c100cc7454e341b84f0e5f4b70716bfbea539",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "Step 1 on the AAD gel removal page is a thin layer of petroleum jelly on each cuticle and the surrounding skin to protect from acetone, before the cotton is cut and soaked. Cuticle oil, hand cream and base coat are not in that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish": "7dfd15c68635a36d87c19222ff6aa2a7a62a10a6d36802eb04455667080a3798"
+      }
+    },
+    "NAILMI-MINAIL-004": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "An LED lamp emits lower levels of UV than a UV curing lamp and cures more quickly.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Go to a salon that uses an LED curing light",
+          "quote": "LED emits lower levels of UV radiation than a UV curing light. An LED light also cures more quickly, which reduces your UV exposure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e02bdc63e84a59b1365744026abede3aab66c0581c163a66b75823cca5def87c",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD artificial nails page says LED emits lower levels of UV radiation than a UV curing light and cures more quickly. Lower levels means some UV remains, which excludes none, the same and higher.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILMI-MINAIL-005": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Ozone generating air cleaners are avoided because even low ozone levels can cause breathing problems.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001)",
+          "locator": "To Minimize Inhalation, p. 2",
+          "quote": "Use professional quality room air cleaning devices. Avoid using ozone generating air cleaning devices. Healthy people, as well as those with respiratory difficulty, can experience breathing problems when exposed to even relatively low levels of ozone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7bb4444d4f8bb0e0214b9b680d30756a846652cc6abe63fdb4ad959bd9bfca94",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "Page 2 of the EPA guide says to avoid ozone generating air cleaning devices since even low ozone can cause breathing problems. The same section tells salons to keep charcoal and dust filters replaced and favors exhaust vented outdoors, so those three are accepted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILMI-MINAIL-006": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "Cuticle remover is caustic, used sparingly and kept off surrounding skin.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 11, p. 105",
+          "quote": "Using a cotton wool bud, apply cuticle remover. Cuticle remover is caustic, so one must take care while applying it. Using it sparingly and not spread it on to the surrounding skin."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "33bae76e31bfb7428b8d9d62a2226b1d5212897486162ac033c655fed832833b",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "Step 11 of the NCERT manicure says cuticle remover is caustic, to be used sparingly and not spread on the surrounding skin. Polish remover, thinner and dehydrator are solvent products, not alkaline ones, and the text gives them no caustic warning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILMI-MINAIL-007": {
+      "author": "builder-nailtech-mi",
+      "citations": [
+        {
+          "claim": "An extra layer of base coat prevents discoloration under bright red or orange polish.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Dermatologists' top manicure and pedicure tips",
+          "quote": "If you want to wear a bright red or orange polish, prevent discoloration by applying an extra layer of base coat."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18f78627dd0bc6d70b63b96af56ff19e48694f5cd4a1b9d5947bf547b518796c",
+        "reviewer": "reader-nailtech-mi",
+        "reason": "The AAD safety page says to prevent discoloration from bright red or orange polish by applying an extra layer of base coat. It does not offer top coat, ridge filler or a thinner color coat for this, and the stem is limited to the AAD.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    }
+  }
+}

@@ -1,0 +1,1308 @@
+{
+  "author": "builder-esthetician-oh",
+  "novice": "novice-reader-esthetician-oh",
+  "choices": "choices-reader-esthetician-oh",
+  "reviewer": "reader-esthetician-oh",
+  "items": {
+    "ESTHOH-INF-001": {
+      "mistakes": {
+        "0": "Thinks a stronger 1 to 4 mix is required because it must kill germs",
+        "1": "Remembers a 5 percent (1 in 20) dilution instead of Ohio's 1 in 10",
+        "3": "Uses the 1 in 100 dilution quoted for routine surface cleaning"
+      },
+      "defence": "",
+      "revision": "7cce229052c4c3ed16efb1f18e6183d775ff8ccf4f9145e22425ebdc53a81c6d",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's bleach dilution ratio.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-INF-002": {
+      "mistakes": {
+        "0": "Applies the short contact time printed on many ready to use wipes",
+        "1": "Assumes five minutes from general label habits",
+        "3": "Assumes a full half hour soak, confusing disinfection with sterilant times"
+      },
+      "defence": "All four are contact times seen on real product labels, so only the bleach rule itself picks ten minutes.",
+      "revision": "a0fb8865991fbb2b5d95f59b32122cdc9a0a9936b2ce744854ebf4663b8c83f9",
+      "novice": "knowledge",
+      "rule": "Must know the required bleach contact time.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHOH-INF-003": {
+      "mistakes": {
+        "1": "Thinks bacteria, being the usual infectious germ, must enter cells to multiply",
+        "2": "Thinks mold depends on a living host because it grows on something",
+        "3": "Thinks yeast needs body cells because it causes infections in people"
+      },
+      "defence": "",
+      "revision": "b37ea7b1b997c66b19d396fa683a008b037279bedac793591610378ce8d97e3b",
+      "novice": "knowledge",
+      "rule": "Must know viruses need a living host cell.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-INF-004": {
+      "mistakes": {
+        "0": "Confuses the bottle strength with a weaker mixed solution",
+        "1": "Transfers the familiar 3 percent of hydrogen peroxide to bleach",
+        "2": "Takes the usual strength of today's concentrated bleach as the legal minimum"
+      },
+      "defence": "8.25% is a real bleach strength on store shelves, so the reader must separate the legal floor from what is sold.",
+      "revision": "a4086f9619620f516e9a31010aa2a6b3288bf17f3ec97e01c22f6a58540e8a48",
+      "novice": "knowledge",
+      "rule": "Must know the minimum hypochlorite percentage Ohio accepts.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-INF-005": {
+      "mistakes": {
+        "0": "Mixes up cocci, which are round, with the rod form",
+        "1": "Thinks a long corkscrew counts as a rod",
+        "2": "Reads a pair of joined cocci as one rod"
+      },
+      "defence": "These are four true bacterial names with no rod hint in any of them, so the shape vocabulary has to be known.",
+      "revision": "62147796cd51e0f106f75cb18ba5ecad8313bb80f4efb269d0884511e44fd7b8",
+      "novice": "knowledge",
+      "rule": "Must know bacilli are rod shaped.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-INF-006": {
+      "mistakes": {
+        "0": "Sees a flame and reads it as flammable, the pair the OSHA preamble calls easily confused",
+        "2": "Reads the burst of flame above a round object as a bomb",
+        "3": "Thinks the picture shows a substance burning into a surface"
+      },
+      "defence": "The word flame pulls an untrained reader to Flammables; Oxidizers is right only for someone who has learned the circle.",
+      "revision": "58dc0eb8efd1cff8dcdb19f18b1669e6624bc0274f3169ce9c6cdb220b126c59",
+      "novice": "knowledge",
+      "rule": "Must know that the flame over a circle is the oxidizer pictogram, distinct from the plain flame used for flammables. The word 'flame' in the stem pulls a beginner toward Flammables, and nothing in the stem or options gives away Oxidizers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-007": {
+      "mistakes": {
+        "0": "Confuses the food borne hepatitis with the blood borne one on the label",
+        "1": "Assumes hepatitis C is listed because it also spreads by blood",
+        "2": "Assumes herpes is listed because estheticians see cold sores on clients"
+      },
+      "defence": "Hepatitis C is an equally plausible bloodborne virus, so the exact label claims in the rule decide it.",
+      "revision": "dbcab1b9cc08fb38730192182aa901d695396df427978ebfb36ead4d607b92c7",
+      "novice": "knowledge",
+      "rule": "Must know the third virus is hepatitis B rather than C.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-INF-008": {
+      "mistakes": {
+        "0": "Carries the per patron rule for implements over to stations",
+        "2": "Thinks opening and closing disinfection are both mandated",
+        "3": "Treats station disinfection as a weekly deep clean"
+      },
+      "defence": "",
+      "revision": "7c47995ce4b9c407c4c6cadf37de8c5b484df0faa1ca31d40c17827a3da18d0e",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio minimum frequency; daily and after every patron are both believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHOH-INF-009": {
+      "mistakes": {
+        "1": "Swaps the chain form with the cluster form",
+        "2": "Thinks any joined cocci, even a pair, is the cluster name",
+        "3": "Forgets that spirilla are spiral, not round"
+      },
+      "defence": "Three options share the coccus root, so the reader must know what the prefixes staphylo, strepto and diplo mean.",
+      "revision": "2afb9d8db8ab3b5521cd45fcf34e74c50406ed2f4891686d4727dc304757253b",
+      "novice": "knowledge",
+      "rule": "Must know staphylo means clusters and strepto chains.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-010": {
+      "mistakes": {
+        "1": "Reverses the two feeding terms, giving parasites the dead tissue",
+        "2": "Thinks anything living on tissue must be the disease causing type",
+        "3": "Thinks viruses feed on dead cells they have destroyed"
+      },
+      "defence": "Saprophyte is an uncommon word and may be guessed as the odd one, but choosing it knowingly needs the parasite and saprophyte contrast.",
+      "revision": "f50d606d189ed03498042cbf9aa0a766694231ce028fc5920554c94a934dc335",
+      "novice": "knowledge",
+      "rule": "Must know the term saprophyte versus parasite.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-011": {
+      "mistakes": {
+        "0": "Applies the synthetic bristle procedure in (A)(1) to natural bristles",
+        "2": "Thinks a disinfectant spray is enough for a brush",
+        "3": "Treats a brush as a linen item"
+      },
+      "defence": "",
+      "revision": "11f817697fa719de7e104d5f7117c0c148e3d9235e47e88e82ef465f13f20044",
+      "novice": "knowledge",
+      "rule": "Must know whether Ohio treats natural-bristle brushes as discard or disinfect.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHOH-INF-012": {
+      "mistakes": {
+        "0": "Assumes a twice yearly safety review",
+        "1": "Assumes a review that matches a two year license cycle",
+        "2": "Confuses it with three year record or training intervals"
+      },
+      "defence": "",
+      "revision": "d8156c2f61a947daddc705d0a1def7374b86c8a74eea1440c65e09318c5a4dd2",
+      "novice": "knowledge",
+      "rule": "Must know the exposure control plan is reviewed at least every year; other intervals are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-INF-013": {
+      "mistakes": {
+        "0": "Thinks every client needs a new batch even when the solution is clean",
+        "1": "Follows the weekly schedule some products advertise",
+        "3": "Judges the solution by its look, waiting for cloudiness"
+      },
+      "defence": "The stem says the solution still looks good, which tempts the reader to keep it; only the daily rule overrides that.",
+      "revision": "c9397ba9dfb78d0c1c1a17066ea81b480b05d74254b5aa8674cdd2a3f6522875",
+      "novice": "knowledge",
+      "rule": "Must know the one-day limit on disinfectant solution; one patron and one week are also believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-INF-014": {
+      "mistakes": {
+        "1": "Takes the natural hair stylist hours in the same section",
+        "2": "Uses the 750 hours other states require",
+        "3": "Takes the hair designer hours in the same section"
+      },
+      "defence": "450 and 1,000 are real Ohio figures for sibling licenses, so the esthetician number has to be known.",
+      "revision": "82b04343bcaa9bd90cc8b2534d2b1c65c84b4c5755a7b61f9c9033dc6857e17a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's school-hour figure for esthetics; the four hour values are all believable and neither the stem nor their order points to one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-015": {
+      "mistakes": {
+        "1": "Confuses alcohol with the one in ten bleach dilution",
+        "2": "Thinks a mild strength is enough and gentler",
+        "3": "Assumes undiluted alcohol must be strongest"
+      },
+      "defence": "",
+      "revision": "2ebcd9ecf9b5a2f52b15369dfeaab776d9d292be1fb33d15f88c29be1516461b",
+      "novice": "knowledge",
+      "rule": "Must know about 70% alcohol beats 100%.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-INF-016": {
+      "mistakes": {
+        "1": "Thinks separation from other linens makes laundering allowed",
+        "2": "Applies the bleach treatment meant for mops and buckets",
+        "3": "Thinks hot water makes a bloody towel safe to reuse"
+      },
+      "defence": "Laundering is Ohio's normal towel rule, so the reader must know the blood exception that removes it.",
+      "revision": "4838ad7bd61fea423d552f1de72b8e262be35fcabf45f85f21f8177dacccc11e",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's double-bag discard rule; bleaching and laundering are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-017": {
+      "mistakes": {
+        "0": "Applies the cleanup cloth rule to clothing",
+        "1": "Applies the mop and bucket rule to clothing",
+        "2": "Thinks covering the stain is enough protection"
+      },
+      "defence": "Double bags and bleach are both true steps in the same rule for other objects, so the object has to be matched to its paragraph.",
+      "revision": "6eb5300413a3564d04863fa119c0ebffa841028ee49b88f466b5b9cefc341a53",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio smock rule; discarding, bleaching and removing are all believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-INF-018": {
+      "mistakes": {
+        "0": "Mixes the similar words epidemic and endemic",
+        "2": "Thinks a disease that never goes away is a pandemic",
+        "3": "Reads low level as occasional and picks sporadic"
+      },
+      "defence": "Low level points a guesser toward sporadic; constantly present in one region matches only the learned term endemic.",
+      "revision": "f6aedea10fbaba1df53c333d46f1aa5fec4193954f91a567dcfb0961d4d4452a",
+      "novice": "knowledge",
+      "rule": "Must know that endemic means constantly present in a region, as distinct from epidemic, pandemic and sporadic.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-INF-019": {
+      "mistakes": {
+        "0": "Thinks any hospital disinfectant sprayed on meets the mop rule",
+        "1": "Treats a mop head like a towel to be laundered",
+        "3": "Applies the discard rule for cleanup cloths to mops"
+      },
+      "defence": "",
+      "revision": "622c6507ade8f5c39240ec04230733381bfe7f0194ebee26d7c36b109f7be00c",
+      "novice": "knowledge",
+      "rule": "Must know the blood spill rule calls for immersing the mop in bleach solution rather than spraying it with hospital-level disinfectant.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHOH-INF-020": {
+      "mistakes": {
+        "0": "Thinks implements should stay in solution until use",
+        "1": "Thinks an ultraviolet cabinet is the mandated storage",
+        "2": "Thinks a clean towel keeps tools clean on the station"
+      },
+      "defence": "Covered trays and ultraviolet cabinets are real salon fixtures that sound safer, so the storage paragraph must be known.",
+      "revision": "2c7713ca510051bd6f844922a3dedf6968572ab4175765e8fbc99d469c664d77",
+      "novice": "knowledge",
+      "rule": "Must know Ohio wants a closed dustproof container, not disinfectant tray or UV cabinet.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-INF-021": {
+      "mistakes": {
+        "0": "Uses disinfectant as a general word for any germ killer",
+        "1": "Thinks the strongest agent gives the safest skin",
+        "3": "Thinks soap like cleaners are the antimicrobial for skin"
+      },
+      "defence": "People say disinfect for skin in daily speech, so choosing antiseptic needs the technical distinction.",
+      "revision": "9fb3b946a6b90a743b6d4ed731e2b82cc8c0c236b306e300bd3b4c63f3473379",
+      "novice": "knowledge",
+      "rule": "Must know the antiseptic versus disinfectant distinction.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-INF-022": {
+      "mistakes": {
+        "0": "Thinks gear is part of how a product is handled",
+        "1": "Thinks the hazard section also lists the gear",
+        "2": "Links protective gear with firefighting equipment"
+      },
+      "defence": "",
+      "revision": "240e8fbde353c9c4e453758e5e7264ac22bb47a149ae41d4158749ee53499469",
+      "novice": "knowledge",
+      "rule": "Must know protective equipment sits under the exposure controls section rather than handling or hazard identification.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-INF-023": {
+      "mistakes": {
+        "0": "Assumes the daily change rule means the mix date must be labeled",
+        "1": "Assumes the bottle must carry a use by date",
+        "2": "Assumes a log style sign off by the preparer"
+      },
+      "defence": "Because solution is changed daily, a mixing date sounds required; only the text of paragraph (C) shows it is not.",
+      "revision": "6b1c22e6f23266dbddbff34d207a20883ff7d1e1b96d05455724fe359bc98204",
+      "novice": "knowledge",
+      "rule": "Must know the board's label rule asks for contents; a mixing or expiration date is equally believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-INF-024": {
+      "mistakes": {
+        "1": "Remembers the drugstore styptic pencil",
+        "2": "Thinks a gel or cream is cleaner to apply",
+        "3": "Accepts powder but wrongly keeps the stick"
+      },
+      "defence": "The styptic pencil is the form most people know, so the reader has to know Ohio bars it.",
+      "revision": "4ba599741269ed1ba287504a15ba71cd69d8dc49f66f9d5371869be1178557f1",
+      "novice": "knowledge",
+      "rule": "Must know Ohio allows styptic only as liquid or powder.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-025": {
+      "mistakes": {
+        "1": "Carries over yearly training from the Bloodborne Pathogens Standard",
+        "2": "Carries over the ten day hepatitis B vaccine window",
+        "3": "Assumes a probation period before training is due"
+      },
+      "defence": "Annual retraining is true of the sister OSHA standard, so the two standards must be told apart.",
+      "revision": "8365544a0eb79ded9218058d80c9d9c5574724bddd7b2615289d8f4fddbca6bb",
+      "novice": "knowledge",
+      "rule": "One has to know HazCom trains at initial assignment and on new hazards, not annually or within a day-count grace period.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-026": {
+      "mistakes": {
+        "1": "Thinks anything that moves germs is a vector, though vectors are living",
+        "2": "Thinks any place germs sit is their reservoir",
+        "3": "Uses the everyday sense of carrier for an object"
+      },
+      "defence": "In everyday speech carrier would fit a towel, so the technical word for an inanimate item must be learned.",
+      "revision": "1c6732a3d757510145ac07e94252a4fb69ec134c306b6423a5097d2d0ca03d28",
+      "novice": "knowledge",
+      "rule": "Must know fomite versus vector and reservoir.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-027": {
+      "mistakes": {
+        "0": "Pictures the old open powder dish and puff",
+        "1": "Applies the manicure powder rule to talc",
+        "2": "Applies the cream and wax spatula habit to powder"
+      },
+      "defence": "An individual cup per patron sounds most sanitary and is a true rule for another powder, so talc's own rule must be known.",
+      "revision": "898f54e6a4b1376dbcfe1486f2ed87df9d23a7962e8e4182be0a771952e6c68b",
+      "novice": "knowledge",
+      "rule": "Must know Ohio wants talc from a shaker, not an individual cup or a spatula from a jar.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-INF-028": {
+      "mistakes": {
+        "0": "Confuses the louse with the mite as both are itchy parasites",
+        "2": "Thinks any contagious rash with sores is impetigo",
+        "3": "Believes ringworm is caused by an animal in the skin"
+      },
+      "defence": "",
+      "revision": "a119ac5352eb58cd45a9d7858898a31def74afd78bc8322b42b20efe7b28bb3d",
+      "novice": "knowledge",
+      "rule": "Must know the itch-mite condition is called scabies, not pediculosis.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-029": {
+      "mistakes": {
+        "1": "Thinks disinfecting makes shared slippers acceptable",
+        "2": "Thinks a clean towel underfoot keeps feet off the floor",
+        "3": "Thinks a disposable mat meets the bare feet rule"
+      },
+      "defence": "Each option keeps feet off the floor, so common sense cannot choose; the rule names one item.",
+      "revision": "96232c78f00a5d78ce4ae7dd80616c57af33a3c1fde159a3552029d6ccf3208e",
+      "novice": "knowledge",
+      "rule": "Must know Ohio specifies single-use footwear; reusable disinfected slippers are a believable alternative.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHOH-INF-030": {
+      "mistakes": {
+        "1": "Confuses the static ending with the cidal ending",
+        "2": "Thinks a bacteria product must destroy spores too",
+        "3": "Thinks it describes a cleanser that removes germs"
+      },
+      "defence": "Most people expect an antibacterial word to mean killing, so the meaning of static has to be known.",
+      "revision": "8bfc2eba33d31e993bc1340e08f1c4a83b73072fb2ec4cf3cfce86821d8665e7",
+      "novice": "knowledge",
+      "rule": "Must know -static means halting growth rather than killing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-031": {
+      "mistakes": {
+        "0": "Thinks hot soapy hand washing is equivalent",
+        "2": "Applies the bleach contact time for implements to towels",
+        "3": "Relies on the old practice of boiling linens"
+      },
+      "defence": "",
+      "revision": "6f2fb327449e70e9752cac3be11b37476c717326aff784ca3685aaa16de03c16",
+      "novice": "knowledge",
+      "rule": "Must know Ohio only requires machine laundering with detergent, not a disinfectant soak.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-INF-032": {
+      "mistakes": {
+        "0": "Does not know vegetative means the growing, easily killed form",
+        "1": "Thinks mold is the toughest because it returns in damp rooms",
+        "3": "Thinks yeast resists because it causes stubborn infections"
+      },
+      "defence": "Stubborn household mold is the everyday guess, so the reader must know what an endospore is.",
+      "revision": "c31021ddf74cad7525f677fc009fedfeb5a8a22c0436d97d93b95dffaa6ccc54",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores resist disinfection.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-INF-033": {
+      "mistakes": {
+        "1": "Thinks a mole always needs medical clearance before a service",
+        "2": "Treats grouped pigment spots as a rash",
+        "3": "Thinks scar tissue needs a doctor's note"
+      },
+      "defence": "A raised mole sounds the most medical to an outsider, so knowing the list is what points to an ordinary bruise.",
+      "revision": "f49b5f083bc1de2dbb09228599614b04eedfbf060b658a29cf5c5fdc7dbe603c",
+      "novice": "knowledge",
+      "rule": "Must know which condition Ohio names for physician permission; a raised mole, bruising and a scar all sound plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-INF-034": {
+      "mistakes": {
+        "0": "Confuses the two herpes family viruses that both blister",
+        "1": "Links any lip or skin growth to the wart virus",
+        "2": "Mistakes the crusted sore for a bacterial infection such as impetigo"
+      },
+      "defence": "",
+      "revision": "18039404a17e213a65bce8dc443f3d158c45a7945c91e08caf59a7cbceb3b1d8",
+      "novice": "knowledge",
+      "rule": "Must know fever blisters come from herpes simplex rather than varicella-zoster.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-INF-035": {
+      "mistakes": {
+        "0": "Thinks the body making its own antibodies makes it natural",
+        "1": "Thinks an injection hands over ready made protection",
+        "3": "Confuses vaccine protection with what a mother passes to a baby"
+      },
+      "defence": "",
+      "revision": "66cbfbec908ff4600a19bc3cfcd8fd161c983267dd80052f0b4a67fb60dffce1",
+      "novice": "knowledge",
+      "rule": "Must know vaccine immunity is active rather than passive.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-INF-036": {
+      "mistakes": {
+        "0": "Thinks the rules belong where products are mixed",
+        "1": "Thinks each worker must have a copy in view",
+        "2": "Thinks the notice is for staff only, like labor posters"
+      },
+      "defence": "The standards are aimed at workers, which makes staff areas sound natural; the public posting is a statutory detail.",
+      "revision": "467806bb0644557d506e1ea605b0dda0bdedeea9822af2a48cb35db17fa559c6",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires the standards posted in a public conspicuous place, not the dispensary or a station.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-INF-037": {
+      "mistakes": {
+        "0": "Links cruris with the Latin crus, meaning leg",
+        "1": "Swaps tinea cruris with tinea barbae",
+        "3": "Swaps tinea cruris with tinea unguium"
+      },
+      "defence": "The Latin root suggests the leg, so a clever guess goes wrong and the named site has to be learned.",
+      "revision": "2a72214d3e7ecc5936d12ec48f81204d5c6d78f8e4369337be31c07100ad78d3",
+      "novice": "knowledge",
+      "rule": "Must know that tinea cruris is ringworm of the groin.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-INF-038": {
+      "mistakes": {
+        "0": "Assumes an urgent window like the one after an exposure",
+        "1": "Assumes a one month onboarding window",
+        "3": "Assumes a ninety day probation period"
+      },
+      "defence": "",
+      "revision": "7bd6e5b53e1d85b79e50303d939594a7aa6585472ac3c365978abb27ae12a2b5",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day figure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-INF-039": {
+      "mistakes": {
+        "0": "Thinks inspectors check continuing education on the spot",
+        "2": "Thinks school proof must be kept at work",
+        "3": "Confuses OSHA vaccination records with license inspection"
+      },
+      "defence": "Every option is a document an esthetician may hold, so the license statute has to be known.",
+      "revision": "1553428ba5f0da303d12d6f40d77bde4c9732d39dcba7289dd6881561666ca2a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio asks for government photo ID; other documents are believable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-INF-040": {
+      "mistakes": {
+        "0": "Links hazard signs with caution yellow",
+        "1": "Links safety labels with first aid green",
+        "2": "Links the label with blue mandatory instruction signs"
+      },
+      "defence": "Yellow is the common warning color, so the biohazard label color must be known from the standard.",
+      "revision": "7d6025851f6f063bedd299311ff6646b1468e3fe82cc7ef76c4f02e775a49855",
+      "novice": "knowledge",
+      "rule": "Must know biohazard labels are fluorescent orange.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-INF-041": {
+      "mistakes": {
+        "1": "Has the month right but the year parity reversed",
+        "2": "Assumes licenses end with the calendar year",
+        "3": "Assumes a calendar year end and the wrong parity"
+      },
+      "defence": "The options cross two months with two parities, so both facts have to be recalled.",
+      "revision": "52b72611196425fd9a79de1a4cb2f1cf43d8025baddf22a46c4ce508d36fa7e7",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's renewal month and year parity; four parallel combinations.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-INF-042": {
+      "mistakes": {
+        "0": "Thinks caution, a common everyday label word, is the milder OSHA term",
+        "1": "Takes notice, used on workplace signs, as a chemical label word",
+        "2": "Reverses the order of danger and warning"
+      },
+      "defence": "Caution sounds milder than Warning, so the natural guess is wrong unless one knows OSHA uses only two words.",
+      "revision": "b9ef67a01484049acba218caaff2fc51ad08f1552edfedb2349939e120f546a1",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA pair is Danger and Warning; Caution is a strong lure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-INF-043": {
+      "mistakes": {
+        "0": "Remembers the old eight part data sheet layout",
+        "1": "Counts only the health and safety sections",
+        "2": "Assumes topics such as label text and training each get a section of their own"
+      },
+      "defence": "Four bare counts give no cue; the number comes only from the standard's list.",
+      "revision": "4a2bd2bff4358ed6893930329803ab6ee1491fe556ab4faa0c6ec094b89aa4a9",
+      "novice": "knowledge",
+      "rule": "Must know an SDS has 16 sections.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-INF-044": {
+      "mistakes": {
+        "0": "Thinks a quick splash clears the chemical",
+        "2": "Thinks rinsing until it feels better, a few minutes, is enough",
+        "3": "Overestimates the minimum, delaying medical help"
+      },
+      "defence": "All four durations sound possible in an emergency, so the first aid minimum has to be known.",
+      "revision": "d79f9acbd7b221363bff42ebe7fb039905d6b72e9196158bf0bf8614a459e31c",
+      "novice": "knowledge",
+      "rule": "Must know the 15-minute eye flush figure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHOH-INF-045": {
+      "mistakes": {
+        "0": "Thinks blood viruses die as soon as blood dries",
+        "1": "Thinks a virus is gone by the next working day",
+        "2": "Thinks the virus lasts like a bacterial spore"
+      },
+      "defence": "Many people think dried blood is quickly harmless, so the week long figure must be learned.",
+      "revision": "1257620e3cb5a0e31b0a6b676575ac517fc812dd26781d1b18b513da9c56765c",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives about seven days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-SKN-001": {
+      "mistakes": {
+        "0": "Confuses type II, which burns easily but tans a little",
+        "2": "Swaps burning and tanning in the type IV description, which burns little and tans well",
+        "3": "Reads the scale backward, with VI as fairest"
+      },
+      "defence": "",
+      "revision": "5e907f16c2efc5a3121856f62b5aec202541d29bbb011d87026d635d285a0ea9",
+      "novice": "knowledge",
+      "rule": "Must know the Fitzpatrick scale starts at I for the fairest skin and which end is which.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-SKN-002": {
+      "mistakes": {
+        "0": "Confuses dehydrated skin, which lacks water, with the dry type",
+        "2": "Links pale skin with dryness",
+        "3": "Links fine lines with collagen loss only"
+      },
+      "defence": "Dry in plain English means lacking water, so the correct answer runs against the everyday guess.",
+      "revision": "619fd2792ae458c929c9c520a7c3103384a61c5e725f60b103cfd2110e62560a",
+      "novice": "knowledge",
+      "rule": "Must know dry skin means lack of sebum, as distinct from dehydration (water).",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-SKN-003": {
+      "mistakes": {
+        "0": "Thinks a disinfectant spray replaces laundering",
+        "1": "Judges a cape by how it looks",
+        "3": "Learned the strip as an absolute rule and misses the laundered cape exception"
+      },
+      "defence": "Never is what many salons teach, so the reader has to know Ohio's laundered cape exception.",
+      "revision": "e0ecf2c2b4852cf69d18c7002f01594aa9bdfcdfe32685a8f44ac0c95722626e",
+      "novice": "knowledge",
+      "rule": "Must know Ohio never lets a cape touch skin; laundering since last patron is a believable alternative.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHOH-SKN-004": {
+      "mistakes": {
+        "0": "Applies the towel laundering rule to neck strips",
+        "2": "Thinks a paper barrier makes reuse safe",
+        "3": "Thinks drying time removes germs"
+      },
+      "defence": "A strip of cloth seems like laundry, so the rule's separate treatment of strips and towels must be known.",
+      "revision": "c7ee0e56972c87a464083ce8397177a13e1b182b564ea4bd7df0797f6e242e39",
+      "novice": "knowledge",
+      "rule": "Must know a reusable neck strip has to be laundered rather than disinfected.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHOH-SKN-005": {
+      "mistakes": {
+        "1": "Swaps petrissage with effleurage, the gliding stroke",
+        "2": "Thinks the French sounding tapping stroke is the kneading one",
+        "3": "Thinks firm rubbing and kneading are the same movement"
+      },
+      "defence": "",
+      "revision": "887026c81a7b9afa61e050920bb256ad72f8f9d88b31db732c81686a6516b84e",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is the kneading movement.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-SKN-006": {
+      "mistakes": {
+        "1": "Thinks chemical services are reserved for medical staff",
+        "2": "Thinks estheticians may treat only the face",
+        "3": "Thinks electrical apparatus needs another license"
+      },
+      "defence": "Lymphatic drainage is a gentle massage sold in spas, while chemical and electrical sound riskier, so the prohibited list must be known.",
+      "revision": "9ae033217fdd61242c3bdf4800f38af438f1f2a6b9af47fa381a2974d42da9fa",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio board excludes lymphatic drainage.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-SKN-007": {
+      "mistakes": {
+        "0": "Gives peel-off masks the oil absorbing job of clay masks",
+        "2": "Thinks peeling pulls out blemishes and blackheads",
+        "3": "Thinks masks are for maintenance of skin that needs little"
+      },
+      "defence": "",
+      "revision": "5fdcea6b72af54000d47784bc067f2b563664a48dfcf99f6b20c4ec38e1f5dc0",
+      "novice": "knowledge",
+      "rule": "Must know which skin type peel-off masks suit; a beginner could as easily link peeling with oily or acne skin as paraffin with dry skin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-SKN-008": {
+      "mistakes": {
+        "1": "Counts the granular layer as part of the dead surface",
+        "2": "Thinks superficial peels may legally reach the spiny layer",
+        "3": "Thinks exfoliating means renewing the layer that makes new cells"
+      },
+      "defence": "The four layer names give no hint, so one must know which one is the dead surface and that the law stops there.",
+      "revision": "4fe65496e4ab14b1aafd963aea9fc9ad022bb336fee775438a5ef27f1175e13e",
+      "novice": "knowledge",
+      "rule": "Must know the outermost layer is the stratum corneum among four Latin names.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-SKN-009": {
+      "mistakes": {
+        "0": "Uses the 10 percent limit often quoted for consumer acid products",
+        "1": "Remembers a 20 percent strength used in salicylic peels",
+        "3": "Assumes professionals may go well above salon strength"
+      },
+      "defence": "",
+      "revision": "d9008c1544a29b40a572bd8fe4c12cc86a661dee2e72617cb4f5369931204893",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's concentration limit for an undocumented peel.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-SKN-010": {
+      "mistakes": {
+        "0": "Thinks the strong pH used in medical peels is allowed",
+        "1": "Takes the pH of strong unbuffered acid peels, near 2, as the permitted floor",
+        "3": "Thinks the limit sits near the skin's own acidity"
+      },
+      "defence": "",
+      "revision": "c95f581f3627fbbd2ae6e7a374cf46c13449d355081d4ac2276bb6939eced9cb",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's pH floor of 3 for an undocumented peel.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-SKN-011": {
+      "mistakes": {
+        "0": "Thinks lancing an inflamed spot is routine extraction",
+        "2": "Thinks freeing a trapped hair is part of hair removal",
+        "3": "Thinks tiny growths are cosmetic and may be snipped"
+      },
+      "defence": "Lancing usually suggests draining, so the reader must know both what a milium is and the narrow Ohio permission.",
+      "revision": "47ccb0034c1d93d3d8525af423bb5ad3b2d041c240f59a7e8dba4cb345436983",
+      "novice": "knowledge",
+      "rule": "Must know a lancet may open the surface over a milium; lifting an ingrown hair is a believable alternative.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-SKN-012": {
+      "mistakes": {
+        "0": "Thinks sugaring is not on the hair removal list",
+        "1": "Thinks threading needs a separate license or none",
+        "2": "Thinks lashes belong to another license"
+      },
+      "defence": "Dermaplaning is openly sold by estheticians in other states, so its ban is a matter of Ohio law.",
+      "revision": "a93da72bfe0d4288213394e84d0600043daef61f33b11a3d5e532a66242d4967",
+      "novice": "knowledge",
+      "rule": "Must know Ohio prohibits dermaplaning for estheticians.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-SKN-013": {
+      "mistakes": {
+        "0": "Thinks shorter hair means a cleaner result",
+        "1": "Thinks wax needs plenty of hair to grip",
+        "3": "Thinks the longest hair comes out easiest"
+      },
+      "defence": "The lengths are plain numbers, so the working range has to be known.",
+      "revision": "88ab1d2442ebf6f808662fa505504068924b8e831f394d333d09f45a9624fd09",
+      "novice": "knowledge",
+      "rule": "Must know the quarter-inch waxing length.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-SKN-014": {
+      "mistakes": {
+        "0": "Thinks self neutralizing peels are exempt from the limits",
+        "1": "Thinks the pH floor may be met after application",
+        "3": "Thinks general safety testing is the legal test"
+      },
+      "defence": "Each option is a plausible maker's safety claim, so one must know Ohio's test is depth of penetration.",
+      "revision": "be6210321e4d3aa4d177922612b9170d836830ac145bc95a5d51823d96150f8a",
+      "novice": "knowledge",
+      "rule": "Must know the over-limit peel condition is depth confined to the stratum corneum; 'safe for every skin type' can be dropped as absolute, but the pH, self-neutralizing and depth options still read as plausible safety proofs.",
+      "pick": 2,
+      "why": "S"
+    },
+    "ESTHOH-SKN-015": {
+      "mistakes": {
+        "0": "Applies the thick hard wax layer and reverses the direction",
+        "1": "Thinks spots of wax are enough for the strip to grab",
+        "3": "Treats wax like a cream worked in circles"
+      },
+      "defence": "The choice needs two facts together, thickness and direction, and the wrong ones borrow from hard wax practice.",
+      "revision": "47a063255d045ace93b98590f7413877e18cdd2a7bd2e8bae25771b7abc85744",
+      "novice": "knowledge",
+      "rule": "Must know soft wax goes on thinly in the direction of growth.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-SKN-016": {
+      "mistakes": {
+        "0": "Confuses the application direction with the removal direction",
+        "1": "Thinks lifting straight up is gentler on skin",
+        "3": "Thinks pulling sideways avoids breaking hairs"
+      },
+      "defence": "",
+      "revision": "103581e702d91e1868f330d311e121349f86e2cd36ccc04125d21cc7d6c10c5f",
+      "novice": "knowledge",
+      "rule": "Must know the strip is pulled against growth.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-SKN-017": {
+      "mistakes": {
+        "0": "Pictures ripping the strip straight up off the skin",
+        "2": "Thinks slow removal hurts less",
+        "3": "Thinks turning the strip releases the wax"
+      },
+      "defence": "A straight upward rip is how waxing is usually pictured, so the correct angle must come from training.",
+      "revision": "01e7edfadf8e72029846de516dcd3a03826ed0d83cbdfb65acc7adedd23e2f0c",
+      "novice": "knowledge",
+      "rule": "Must know the strip is pulled back close to the skin; slow roll and twist can be doubted, but shallow angle versus straight up needs waxing technique, and straight up sounds reasonable to a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ESTHOH-SKN-018": {
+      "mistakes": {
+        "0": "Confuses tertiary with secondary colors",
+        "1": "Reasons that if two primaries make a secondary, two secondaries make a tertiary",
+        "2": "Mixes up a neighboring color with the opposite one"
+      },
+      "defence": "The pattern primary to secondary suggests two secondaries, so the wheel position of red-violet has to be understood.",
+      "revision": "e9cc485047393c2b064eb378b43c0ecf89694ed6d330ffe0387f6e86b60c7ddf",
+      "novice": "knowledge",
+      "rule": "One has to know a tertiary is a secondary mixed with more of an adjacent primary, as opposed to mixing two secondaries or adding a complement.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-SKN-019": {
+      "mistakes": {
+        "0": "Swaps complementary, meaning opposite, with neighboring",
+        "2": "Thinks the in between colors are named for adjacency",
+        "3": "Thinks the basic three sit side by side"
+      },
+      "defence": "",
+      "revision": "6d2951ad6e2bc30dfb833036e934a7e8c1f55be18ca9d61931a76f597c0a57ba",
+      "novice": "knowledge",
+      "rule": "Must know the term analogous versus complementary and tertiary.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-SKN-020": {
+      "mistakes": {
+        "0": "Uses shade loosely for any lighter or darker version",
+        "1": "Confuses adding white with adding grey",
+        "2": "Thinks hue means a lighter version of a color"
+      },
+      "defence": "",
+      "revision": "4fc4539ba4b62ed5941165f9b07ba1a0945d84dda8b2203c4470b18d024d8ccf",
+      "novice": "knowledge",
+      "rule": "Must know tint versus shade and tone.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-ANA-001": {
+      "mistakes": {
+        "1": "Reverses anabolism and catabolism",
+        "2": "Confuses keeping balance with building up",
+        "3": "Thinks digestion builds the body directly"
+      },
+      "defence": "",
+      "revision": "d4e2c94794cb1fd7ac3084a5b83d24b84aa927c2aa0e675626cf692118dd88f8",
+      "novice": "knowledge",
+      "rule": "Must know anabolism versus catabolism.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-ANA-002": {
+      "mistakes": {
+        "0": "Thinks tissue that protects the body is epithelial",
+        "1": "Groups bone with muscle as one movement tissue",
+        "3": "Thinks fat and blood are secretions"
+      },
+      "defence": "",
+      "revision": "c00b1be74c2c4785a0d7a15749b92f20f933cb577f9dcf9f34dababae1db4368",
+      "novice": "knowledge",
+      "rule": "Must know these are all connective tissue.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-ANA-003": {
+      "mistakes": {
+        "0": "Swaps the ductless and ducted gland names",
+        "1": "Thinks hormones are released through digestion",
+        "3": "Thinks release into blood is a form of excretion"
+      },
+      "defence": "Exocrine and endocrine differ by one prefix, so the reader must know which one has no ducts.",
+      "revision": "ed5c30aaa6f080ffde9ec09e37f80b064d2a77b477d66ca9df241c6723943b88",
+      "novice": "knowledge",
+      "rule": "Must know hormone glands are endocrine, not exocrine.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-ANA-004": {
+      "mistakes": {
+        "0": "Confuses the grin muscle beside the mouth with the cheek muscle",
+        "2": "Thinks the cheekbone muscle presses the cheek",
+        "3": "Thinks the broad neck muscle also squeezes the cheeks"
+      },
+      "defence": "",
+      "revision": "5ef8773240eba1a541b765e94adec3a6258e07d75275a5ccd7bcd84e22dd730c",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator is the cheek compressor.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-ANA-005": {
+      "mistakes": {
+        "1": "Gives the trigeminal nerve, which feels the face, the expression muscles",
+        "2": "Thinks the wide ranging vagus nerve moves the face",
+        "3": "Thinks the accessory nerve of the neck also moves the face"
+      },
+      "defence": "",
+      "revision": "10fcbc51094ff6fb5ece121d10a21c8f09de6bc975508d10b670af04a5f935d3",
+      "novice": "knowledge",
+      "rule": "Must know the seventh cranial nerve is the facial nerve.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-ANA-006": {
+      "mistakes": {
+        "0": "Reverses origin and insertion",
+        "2": "Thinks the thick middle is the anchor",
+        "3": "Thinks the covering tissue is the attachment"
+      },
+      "defence": "",
+      "revision": "c8d05ea3a7f8687a2709b6dd8385e5523a5ea601dd52945ebc551436e1518a6d",
+      "novice": "knowledge",
+      "rule": "Must know origin versus insertion.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-ANA-007": {
+      "mistakes": {
+        "0": "Mixes up the two sweat gland types",
+        "2": "Remembers that oil glands open into follicles and forgets the stem says sweat",
+        "3": "Links puberty with hormone glands"
+      },
+      "defence": "",
+      "revision": "2a766fb8e76b32441e5f89dcf68e7682660c570d43db5a9d715ae3033ae700ac",
+      "novice": "knowledge",
+      "rule": "Must know apocrine versus eccrine glands.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-ANA-008": {
+      "mistakes": {
+        "0": "Thinks defense cells sit at the outer surface",
+        "2": "Thinks grainy cells are the engulfing cells",
+        "3": "Confuses them with melanocytes or Merkel cells in the basal layer"
+      },
+      "defence": "",
+      "revision": "27057b8fc6b6adbfaf26605e0e8bf9b6f38a38a0a5a27bd77e9ef374970fe73e",
+      "novice": "knowledge",
+      "rule": "Must know Langerhans cells sit in the stratum spinosum.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-ANA-009": {
+      "mistakes": {
+        "0": "Thinks the change starts as soon as cells leave the basal layer",
+        "1": "Confuses where cells are fully dead with where they begin to die",
+        "2": "Confuses where cells are born with where they die"
+      },
+      "defence": "",
+      "revision": "6ef5d760e0ba94281e02ddd0f8d3454b0e388ba2f515943a0ea74bbc23224800",
+      "novice": "knowledge",
+      "rule": "Must know keratinization and cell death occur in the stratum granulosum.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-ANA-010": {
+      "mistakes": {
+        "0": "Swaps the upper and lower dermal layers",
+        "1": "Thinks deepest epidermis means deep dermis",
+        "3": "Thinks the tough horny layer holds the collagen"
+      },
+      "defence": "Basal sounds deepest of all, so the reader must know which names belong to the dermis and their order.",
+      "revision": "c654bf2b11f7c8e41e5f555706804e37ac2c71427cb31345bdf7d159b2737c56",
+      "novice": "knowledge",
+      "rule": "Must know reticular versus papillary layer.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-ANA-011": {
+      "mistakes": {
+        "0": "Thinks heavy sweating is the same as foul sweat",
+        "2": "Confuses excess oil with sweat odor",
+        "3": "Confuses lack of oil with a sweat disorder"
+      },
+      "defence": "",
+      "revision": "811baad86b11e865e73550cb852bc25b6cdcbb5dbd56a4c4b390144dcc7cb204",
+      "novice": "knowledge",
+      "rule": "Must know the term bromhydrosis.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-ANA-012": {
+      "mistakes": {
+        "1": "Confuses fatty lump with thickened skin",
+        "2": "Thinks any sebum filled spot is a comedone",
+        "3": "Thinks any raised lump is a wart"
+      },
+      "defence": "",
+      "revision": "b9b8e422fa5e62c02410b17a69cc9d228fa9761810e87d4b7276913f2a2ce96c",
+      "novice": "knowledge",
+      "rule": "Must know the term steatoma for a sebaceous cyst.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-ANA-013": {
+      "mistakes": {
+        "0": "Assumes the best known skin cancer is the most common",
+        "1": "Confuses the two common nonmelanoma cancers",
+        "3": "Thinks an unfamiliar rare cancer is one that rarely spreads"
+      },
+      "defence": "",
+      "revision": "a06993fe546ce0fa197004ccd52af4ce852df3e90f5c187f4b4a4d1ca8b7f815",
+      "novice": "knowledge",
+      "rule": "Must know basal cell carcinoma is the common, rarely spreading cancer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-ANA-014": {
+      "mistakes": {
+        "0": "Thinks any pinpoint mole is suspicious",
+        "2": "Thinks the threshold is half its true size",
+        "3": "Thinks only a large mole counts"
+      },
+      "defence": "Four plain sizes offer no cue, so the ABCDE threshold itself is tested.",
+      "revision": "b2aa015ca596248d759ea57a2a1d99120916129198555381eba6cec9f0d92e5e",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-ANA-015": {
+      "mistakes": {
+        "0": "Thinks any raised, itchy bump, like a bite or poison ivy blister, is a vesicle",
+        "2": "Thinks swelling means infection, so the lesion must hold pus",
+        "3": "Confuses the scab left after scratching with the itchy lesion itself"
+      },
+      "defence": "Itchy and swollen also fits a blister in plain speech, so the reader must know wheal as the hive lesion that comes and goes quickly.",
+      "revision": "8a85e186a1250bc08098b7d64d00313d7266047966abae7553ce2a5ae4fdb179",
+      "novice": "knowledge",
+      "rule": "One has to know that a wheal is the transient itchy swelling (hive), as distinct from a vesicle, pustule or crust; the stem does not paraphrase the term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-CHM-001": {
+      "mistakes": {
+        "0": "Confuses it with trace level limits used for contaminants",
+        "1": "Thinks the cut off is half a percent, a common preservative level",
+        "3": "Thinks minor ingredients start at five percent"
+      },
+      "defence": "The options are bare percentages, so only the labeling rule supplies the cut off.",
+      "revision": "838cde1ac2e4b70ab16031e0bb3fc2bdbce86607555dd9975e240d6ae7468832",
+      "novice": "knowledge",
+      "rule": "One has to recall the FDA 1 percent threshold; 0.1, 0.5, 1 and 5 percent are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-CHM-002": {
+      "mistakes": {
+        "1": "Thinks one pH step doubles acidity",
+        "2": "Reads the pH number 5 as the factor",
+        "3": "Counts two tenfold steps instead of one"
+      },
+      "defence": "Without knowing the scale is logarithmic there is no way to choose between small and large multipliers.",
+      "revision": "c3a2ed6b60da7ee31c2a6a026b6a849f3eebf63fae12d8327e64f6505fa2e744",
+      "novice": "knowledge",
+      "rule": "Must know each pH unit is a tenfold change.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-CHM-003": {
+      "mistakes": {
+        "0": "Thinks ordinary dye used on hair is fine for lashes",
+        "1": "Thinks a plant dye must be allowed near eyes",
+        "2": "Remembers lead acetate from old progressive hair dyes"
+      },
+      "defence": "",
+      "revision": "cb3e5ff95785f7394723548ee014bd902d62fee0fff0372cfe36a9ad40e453fd",
+      "novice": "knowledge",
+      "rule": "Must know which dye the FDA permits; henna is a tempting wrong guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-CHM-004": {
+      "mistakes": {
+        "0": "Thinks oil truly dissolves once a cream looks uniform",
+        "1": "Confuses an emulsifier with a preservative",
+        "2": "Confuses an emulsifier with a pH adjuster"
+      },
+      "defence": "Dissolves the oil sounds right to a lay reader, so the difference between dissolving and dispersing must be known.",
+      "revision": "4d8f714574194d8be71da85ed6356bd6e98f549120ed6151bbcb7ba9fb11bea1",
+      "novice": "knowledge",
+      "rule": "Must know an emulsifier keeps droplets dispersed rather than dissolving oil in water.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-CHM-005": {
+      "mistakes": {
+        "0": "Swaps the alpha and beta families",
+        "2": "Thinks fruit and milk acids are enzymes",
+        "3": "Groups all renewal ingredients as retinoids"
+      },
+      "defence": "",
+      "revision": "d2c8d6329aef03f4954b929aca41ba53491dbc716e8038a82f2cd121078c8e78",
+      "novice": "knowledge",
+      "rule": "Must know glycolic and lactic are alpha rather than beta hydroxy acids.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-CHM-006": {
+      "mistakes": {
+        "0": "Thinks a pure compound such as water cannot be split",
+        "1": "Thinks a clear, even solution is a pure substance",
+        "3": "Does not know a suspension is a mixture"
+      },
+      "defence": "",
+      "revision": "20b22b19da0b012500890912c2e75c1387f70a7a06cf809321e3c4c90243cf8c",
+      "novice": "knowledge",
+      "rule": "Must know the definition of an element as against a compound.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-CHM-007": {
+      "mistakes": {
+        "0": "Thinks SPF rates aging rays as well as burning rays",
+        "2": "Thinks SPF rates protection from the sun's heat",
+        "3": "Thinks SPF rates blocking of ordinary light"
+      },
+      "defence": "UVA and UVB differ by one letter, so the reader must know which one the sunburn test follows.",
+      "revision": "5eac2d65a632be39e62fd797bda652e35fecdeb4aaf6e52efef3ea590c08157f",
+      "novice": "knowledge",
+      "rule": "Must know SPF measures UVB rather than UVA.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ESTHOH-CHM-008": {
+      "mistakes": {
+        "0": "Thinks heat always causes a chemical change",
+        "1": "Thinks heating in air means oxidizing",
+        "3": "Thinks a change that makes nothing new must be called neutral, so names it neutralization"
+      },
+      "defence": "",
+      "revision": "8d038b5572e2aa4f29ec777b157f73279415f51b8c35a0377e2a4e37a43ac435",
+      "novice": "knowledge",
+      "rule": "Must know melting is a physical change rather than a chemical one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ESTHOH-CHM-009": {
+      "mistakes": {
+        "0": "Halves the figures, recalling the wait before sun exposure",
+        "1": "Confuses it with the two hour reapplication rule",
+        "2": "Believes in waterproof sunscreen"
+      },
+      "defence": "Two hours is a familiar sunscreen number and 20 to 30 minutes another, so the label pair must be known.",
+      "revision": "e0b7e348ea059168d4ac0c53467ff28fc6d1cd86a5620418d5b8ffec52358370",
+      "novice": "knowledge",
+      "rule": "Must know the labeled water-resistance times are 40 or 80 minutes.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-CHM-010": {
+      "mistakes": {
+        "0": "Hears fatty acids and assumes an acid is what turns fat into soap",
+        "1": "Confuses glycerol, the alcohol released when soap forms, with the ingredient that reacts",
+        "3": "Confuses soap making with silicone-based modern cleansers and creams"
+      },
+      "defence": "Nothing in the stem hints at a base; the reader has to know saponification, and the term fatty acids pulls toward acid.",
+      "revision": "b440fbcd7231554e11e0f9e49d6acfe45b993672d6d1839bfba252d139d76382",
+      "novice": "knowledge",
+      "rule": "One has to know that soap comes from saponification, where fats react with an alkali (lye). Nothing in the stem points to it, and acid, alcohol and silicone are all plausible chemical partners to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ESTHOH-TLS-001": {
+      "mistakes": {
+        "0": "Thinks galvanic current reverses like house current",
+        "1": "Confuses it with the current used for sparking electrodes",
+        "2": "Groups the two old named salon currents together"
+      },
+      "defence": "Galvanic and faradic are both old names, so the reader must know which one is one directional.",
+      "revision": "3a51e32e5a5ebcb4ae04a9200c3416a3d69c17c94cb16e42656a4ad23b891874",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-TLS-002": {
+      "mistakes": {
+        "1": "Halves the cycle count instead of doubling it",
+        "2": "Counts one reversal per cycle",
+        "3": "Doubles twice, or mixes in the 240 volt figure"
+      },
+      "defence": "",
+      "revision": "f7ceb817904f567c658d35e51b4d5241df746b5826087a0c916bf11669aa44e2",
+      "novice": "knowledge",
+      "rule": "Must know 60 cycles means 120 reversals; the stem number is the trap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ESTHOH-TLS-003": {
+      "mistakes": {
+        "1": "Confuses microcurrent with radiofrequency heating",
+        "2": "Confuses it with electrolysis",
+        "3": "Confuses it with galvanic iontophoresis"
+      },
+      "defence": "",
+      "revision": "9b499687a96559313e522514bdbf453d0524fd285321580bf81d4ab7f364efd3",
+      "novice": "knowledge",
+      "rule": "Must know microcurrent is used to tone muscles, not to push in product.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-TLS-004": {
+      "mistakes": {
+        "1": "Confuses the strength of flow with the pressure behind it",
+        "2": "Thinks resistance is the force on the electrons",
+        "3": "Confuses power used with driving force"
+      },
+      "defence": "",
+      "revision": "077f7ac4730a7cdeb0eebd5aaaee7beb4c722c67b32ac26aae7df1dc25cb8265",
+      "novice": "knowledge",
+      "rule": "Must know voltage is the electrical pressure, not amperage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ESTHOH-TLS-005": {
+      "mistakes": {
+        "0": "Assumes the usual wiring metal is the best conductor",
+        "1": "Assumes the most precious metal conducts best",
+        "3": "Links aluminum with power lines"
+      },
+      "defence": "Copper is what wires are made of, so the everyday guess is wrong unless the ranking is known.",
+      "revision": "0c21f5bfe9a167b98b564d32410b115ef22fe854d54f9c4d76602774121256c1",
+      "novice": "knowledge",
+      "rule": "Must know silver outconducts copper; the everyday guess is copper.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ESTHOH-TLS-006": {
+      "mistakes": {
+        "0": "Confuses blue with red light, used for lines",
+        "2": "Thinks blue light lightens dark spots",
+        "3": "Confuses LED with laser hair removal"
+      },
+      "defence": "",
+      "revision": "ec21f7325bd1bb1aa87a051642d85cdce1efd29eba0e4b1c48aee5fba5de2b64",
+      "novice": "knowledge",
+      "rule": "Must know blue LED targets acne.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ESTHOH-TLS-007": {
+      "mistakes": {
+        "0": "Thinks a GFI does the job of a circuit breaker",
+        "1": "Thinks a GFI is a surge protector",
+        "2": "Thinks it is a heat cut off like the one in a dryer"
+      },
+      "defence": "The other three name real protective devices, so the reader must know how a GFI senses a fault.",
+      "revision": "b62d396fa55bf43776c0ba9798736be0192dd0d1bb1ccc4b5b90ea9e67c9b646",
+      "novice": "knowledge",
+      "rule": "One has to know a GFI compares hot and neutral current; overload, over-voltage and heat are all plausible trip causes.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ESTHOH-TLS-008": {
+      "mistakes": {
+        "1": "Thinks each machine needs a written cleaning log",
+        "2": "Thinks proof of purchase must be kept for inspectors",
+        "3": "Thinks each device needs an electrician's tag"
+      },
+      "defence": "",
+      "revision": "1f2d2e955f14090c5bae4aa1b97a7dba605545e5621d87b6a5174586751645aa",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires the manufacturer's manual rather than a cleaning log.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ESTHOH-TLS-009": {
+      "mistakes": {
+        "0": "Carries the ten minute bleach contact time over to heat",
+        "1": "Thinks only immersion ever counts as disinfection",
+        "2": "Thinks a spray must finish the job after heat"
+      },
+      "defence": "Two options say yes and two say no, so the reader needs both the permission and its true condition.",
+      "revision": "18573d920c3e5432861b4106ddf202aa90545ccc9ae71a8b2255b17c23bf48fa",
+      "novice": "knowledge",
+      "rule": "One has to know Ohio's rule on heated tools; whether heat as the maker suggests suffices or a further disinfectant step is needed cannot be reasoned out.",
+      "pick": 3,
+      "why": "S"
+    },
+    "ESTHOH-TLS-010": {
+      "mistakes": {
+        "1": "Confuses the breaker with the GFI",
+        "2": "Thinks a breaker trips when power sags",
+        "3": "Thinks a breaker drains static electricity"
+      },
+      "defence": "",
+      "revision": "4dfe2cf56344cd1b176bb6dd137027d6ca94e85957888ef6a824e1dd498f3ca8",
+      "novice": "knowledge",
+      "rule": "Must know a breaker guards wiring against overload, not people against shock.",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

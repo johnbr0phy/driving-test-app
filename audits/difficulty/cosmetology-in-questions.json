@@ -1,0 +1,1438 @@
+{
+  "author": "builder-cosmetology-in",
+  "novice": "novice-reader-cosmetology-in",
+  "choices": "options-reader-cosmetology-in",
+  "reviewer": "reader-cosmetology-in",
+  "items": {
+    "COSMOIN-SAF-001": {
+      "mistakes": {
+        "1": "Applies the whole-premises rule, one wet and one dry, to every single station.",
+        "2": "Thinks a station needs a spare wet container because the dry one does not count.",
+        "3": "Carries the sterilizer required for esthetician services over to every hair station."
+      },
+      "defence": "",
+      "revision": "26a5bbcfff1a14defb1dbe9bb1dc8ec3a0d45099711f815933ea0e505ab27c91",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's workstation receptacle requirement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-SAF-002": {
+      "mistakes": {
+        "0": "Believes the ultraviolet storage cabinet sterilizes the tools kept in it.",
+        "2": "Confuses loosening debris by sound waves with killing microbes.",
+        "3": "Assumes a glass bead unit counts as the dry heat sterilizer the rule names."
+      },
+      "defence": "",
+      "revision": "b67dfa1b20e134b34cc80084ea4e3a5c171ec21143250491b0e43b4b0e1602ce",
+      "novice": "knowledge",
+      "rule": "Must know which alternative sterilizer Indiana accepts.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-SAF-003": {
+      "mistakes": {
+        "0": "Assumes tuberculocidal product is only for blood, and misses the separate rule for shampoo bowls.",
+        "1": "Thinks a mere trace of blood does not change the disinfectant that is needed.",
+        "3": "Thinks a floor needs a weaker product because it never touches a client."
+      },
+      "defence": "",
+      "revision": "f83b45025f3dfb55485954c17971006b736716acc249c359869f9748c8402542",
+      "novice": "knowledge",
+      "rule": "Blood rules out C and D, but choosing between a comb and a shampoo bowl needs the rule on implements versus surfaces.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-SAF-004": {
+      "mistakes": {
+        "0": "Thinks any sanitizer that is half alcohol is strong enough.",
+        "1": "Uses the familiar national advice of 60 percent instead of the state figure.",
+        "2": "Thinks the strongest alcohol is the legal floor."
+      },
+      "defence": "60 percent is the well known public health figure, so the choice needs the state rule, not general hand hygiene sense.",
+      "revision": "3dd9d6b3751e70a6429e57299c4bd03067d7d459e226815533b7b3fd645f176c",
+      "novice": "knowledge",
+      "rule": "Must know the minimum alcohol percentage for sanitizer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-SAF-005": {
+      "mistakes": {
+        "1": "Mixes the towel minimum up with the comb minimum of eight.",
+        "2": "Thinks the rule asks for two dozen, a full day of clients.",
+        "3": "Guesses a high stock figure because a towel is used for each client."
+      },
+      "defence": "",
+      "revision": "40df2c88137da53939575ea421b10c18b80017a4b7a4db12159d76b51cccc43a",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana minimum towel number; the values give no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-SAF-006": {
+      "mistakes": {
+        "0": "Thinks brushes are set at half the towel minimum.",
+        "2": "Swaps the comb figure for the brush figure.",
+        "3": "Applies the towel minimum to brushes."
+      },
+      "defence": "",
+      "revision": "dd9560801509e52ab5b79d6e2b57fbd40b44bc8357c847bf5a273916de9dedae",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana minimum hairbrush number; the values give no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-INF-026": {
+      "mistakes": {
+        "0": "Places safe handling with first aid, since both are about people.",
+        "1": "Thinks storage sits with fire measures because solvents burn.",
+        "3": "Confuses cleaning up a release with routine handling."
+      },
+      "defence": "",
+      "revision": "1542aa578923629b1f0554a5104667b4fa8b51bba49e1c76c0de774bd2d2574a",
+      "novice": "knowledge",
+      "rule": "Must know the SDS section numbering.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-INF-033": {
+      "mistakes": {
+        "0": "Thinks the exception follows the contents and lasts until they are used up.",
+        "1": "Reads one work shift as one calendar day.",
+        "2": "Remembers the sole-user condition but not the time limit."
+      },
+      "defence": "",
+      "revision": "f26f6fd699dc925ef35bd32fe8017bc7656310aac8c5f69a99f85346ad4147b0",
+      "novice": "knowledge",
+      "rule": "Must know the federal exemption for a secondary container covers the current work shift only.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-SAF-009": {
+      "mistakes": {
+        "1": "Has the ranking of the two words reversed.",
+        "2": "Remembers caution from pesticide or older product labels.",
+        "3": "Takes the workplace sign word for property messages as a chemical label word."
+      },
+      "defence": "",
+      "revision": "c57daee4024c04cb4d802ad14868241e1b95e75f728ebf81d1cf070de9cbe3ec",
+      "novice": "knowledge",
+      "rule": "Must know the signal words are Danger and Warning, with Caution a trap.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-SAF-010": {
+      "mistakes": {
+        "0": "Thinks the limit is just above a warm room.",
+        "2": "Picks a round figure near body heat.",
+        "3": "Thinks cans are safe until close to scalding heat."
+      },
+      "defence": "",
+      "revision": "1db6536efaf64a3411c21a47cdfe9c54d20afc6815577b0587bd4f30edf4ee36",
+      "novice": "knowledge",
+      "rule": "Must know the storage temperature limit for aerosols.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-SAF-011": {
+      "mistakes": {
+        "0": "Thinks the offer must come before the first few shifts end.",
+        "1": "Thinks the employer has a month, as with many staff benefits.",
+        "3": "Assumes a probation-length period applies."
+      },
+      "defence": "",
+      "revision": "9abd9b1c476f9566a1864a0794f6d570d46182fa2d9d08dacb90b1977276a933",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day vaccine offer rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SAF-012": {
+      "mistakes": {
+        "0": "Thinks records can go once the yearly refresher replaces them.",
+        "1": "Borrows the five-year period used for injury logs.",
+        "2": "Applies the medical record rule to training records."
+      },
+      "defence": "The 30-year choice is a real period from the same rule, so the reader has to know which record each period belongs to.",
+      "revision": "39c4bb8ab55157dfae5843ffa08d2a50b8bff26b249e622ab3aafdb8194e810c",
+      "novice": "knowledge",
+      "rule": "Must know the three-year training record rule, not the 30-year medical record rule.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-SAF-013": {
+      "mistakes": {
+        "1": "Thinks the device allows a current ten times higher than it does.",
+        "2": "Confuses milliamps with amps.",
+        "3": "Confuses the interrupter with the circuit breaker rating."
+      },
+      "defence": "Two of the values are ordinary household current ratings and 50 mA differs only by a factor of ten, so the trip level must be known.",
+      "revision": "bda84771b4912ca95fc9cb9dda4a022ccedaf89e76da7d63e9e0a4dab7255a50",
+      "novice": "knowledge",
+      "rule": "Must know the GFCI trips near 5 milliamps.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-SAF-014": {
+      "mistakes": {
+        "0": "Looks at the burning handle or cloth instead of the live current.",
+        "2": "Thinks electrical fires share the class for liquids and gases.",
+        "3": "Thinks the metal barrel makes it a metal fire."
+      },
+      "defence": "",
+      "revision": "cae8018ea35497229fb72e8bba18bc6bfa34e7d778da6139c6ba88158a1dae97",
+      "novice": "knowledge",
+      "rule": "Must know an energized electrical fire is Class C.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SAF-015": {
+      "mistakes": {
+        "0": "Confuses it with the heat of a hot water sanitizing rinse.",
+        "1": "Thinks steam at normal boiling point is enough to sterilize.",
+        "3": "Gives the setting of a dry heat oven."
+      },
+      "defence": "",
+      "revision": "a4d77be9bbcff985eb4042826757b9013f4a3b5630fcbdc42755c1c418a5f257",
+      "novice": "knowledge",
+      "rule": "Must know the autoclave operating temperature.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-INF-022": {
+      "mistakes": {
+        "0": "Mixes up the chain form with the cluster form.",
+        "1": "Thinks grouped cocci of any number are diplococci.",
+        "2": "Thinks the spiral bacteria are the ones that bunch together."
+      },
+      "defence": "All four are bacteria named for shape or grouping, so only knowing which prefix means a cluster settles it.",
+      "revision": "e32af280b9a5238b6e0bd48b9026761cca85971596c81f2b2684720873c0da3b",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci are the grapelike clusters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-INF-023": {
+      "mistakes": {
+        "1": "Thinks universal precautions cover every body fluid without exception.",
+        "2": "Thinks the exclusion of sweat holds even once blood is mixed in.",
+        "3": "Thinks precautions depend on whether the client seems sick."
+      },
+      "defence": "",
+      "revision": "65658129c14000fdcc731ee50046a76087bc70b6d97ab701272af53e9b0a812c",
+      "novice": "knowledge",
+      "rule": "Must know sweat is excluded unless visibly bloody, unlike many other body fluids.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-INF-018": {
+      "mistakes": {
+        "0": "Confuses it with tinea capitis.",
+        "2": "Confuses it with tinea cruris.",
+        "3": "Confuses it with tinea barbae."
+      },
+      "defence": "Every site listed really does get a tinea, so the reader must know what unguium names.",
+      "revision": "79aa40512c22f73ae26214e48eec11a3d5b464b818f3cd5f3a82fdc6c75247f7",
+      "novice": "knowledge",
+      "rule": "One has to know that tinea unguium is ringworm of the nails (unguis means nail); the four sites are all plausible places for tinea.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-INF-035": {
+      "mistakes": {
+        "0": "Thinks anything that travels through air is airborne, whatever the distance.",
+        "1": "Thinks indirect means the two people did not touch.",
+        "3": "Uses vector for any carrier, including the coworker."
+      },
+      "defence": "Airborne is the instinctive answer to a cough; the one meter boundary has to be known to reject it.",
+      "revision": "97ca6c798ff73f07cef3746a11db0feb565d11dc78cb18249f4779e54b7f7a5c",
+      "novice": "knowledge",
+      "rule": "One has to know that large cough droplets travelling under about a meter count as direct contact, not airborne; a beginner would be drawn to Airborne transmission.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-SAF-020": {
+      "mistakes": {
+        "0": "Thinks a vector is anything that carries disease, not a living carrier.",
+        "1": "Confuses the object with the microbe on it.",
+        "2": "Thinks a place where microbes sit must be a host."
+      },
+      "defence": "",
+      "revision": "a9e973618a83ad202a5e927a212b05658cb13928eeea75f1ec3e053806af22fa",
+      "novice": "knowledge",
+      "rule": "Must know the term fomite.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SAF-021": {
+      "mistakes": {
+        "1": "Uses disinfection for any cleaning of a surface, not its defined level.",
+        "2": "Thinks safe means no microbes left at all.",
+        "3": "Uses the skin term for a chair."
+      },
+      "defence": "",
+      "revision": "c42daa8e0a63e01311866bee7709bf96ab634dbac5a923dbe76f3788b1c3b7ff",
+      "novice": "knowledge",
+      "rule": "Must know sanitization versus disinfection by definition.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-SAF-022": {
+      "mistakes": {
+        "0": "Thinks quats work on bacteria only.",
+        "2": "Thinks single-celled animals resist a surface cleaner.",
+        "3": "Thinks a viral envelope protects the virus from detergents."
+      },
+      "defence": "The options are all microbes a quat might plausibly miss; knowing that endospores resist it is the tested fact.",
+      "revision": "c291ae08043754df775edd722ab055692f4f9edaa119285cf8f338a122c503fb",
+      "novice": "knowledge",
+      "rule": "Must know quats do not kill bacterial endospores.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-SAF-023": {
+      "mistakes": {
+        "0": "Takes ringworm for a bacterial rash or a worm.",
+        "1": "Thinks an itchy contagious rash must be bacterial.",
+        "3": "Thinks crusted sores near the mouth come from bacteria."
+      },
+      "defence": "",
+      "revision": "45441626003f9850a98ab270a4e19a7cf7727c2f4d4be16a981d159ba1935552",
+      "novice": "knowledge",
+      "rule": "Must know impetigo is bacterial.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SAF-024": {
+      "mistakes": {
+        "0": "Thinks ordinary soap is antibacterial.",
+        "1": "Thinks soap works like a disinfectant that only spores survive.",
+        "2": "Thinks soap leaves a lasting protective effect on the skin."
+      },
+      "defence": "Most people believe soap kills germs, and three choices build on that belief, so the right one needs the actual mechanism.",
+      "revision": "0e52e28bcde502d35463a2ef86f7136d453ca846835d2c2a3b529377d6293b28",
+      "novice": "knowledge",
+      "rule": "Must know plain soap lifts and rinses microbes rather than killing them.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-SAF-025": {
+      "mistakes": {
+        "1": "Thinks flushing can stop once the sting eases.",
+        "2": "Uses the short rinse time from a mild product leaflet.",
+        "3": "Reads continued flushing for severe burns as the minimum for all."
+      },
+      "defence": "",
+      "revision": "8fd5c77d224e8d18c5146226303ff3bd97f5ce6f3b173651011b27643dd3825a",
+      "novice": "knowledge",
+      "rule": "Must know the required flushing time of 15 minutes.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-SAF-026": {
+      "mistakes": {
+        "0": "Has the layers the wrong way round, which leaves the cape on the skin.",
+        "2": "Thinks the strip is only for fitting the cape.",
+        "3": "Thinks the strip is there to hold hair up."
+      },
+      "defence": "",
+      "revision": "4228e8dd13de088abc823136dd0f3398cf4347cadb155daefe80dff82181ced2",
+      "novice": "knowledge",
+      "rule": "Must know the neck strip is folded down over the cape; folding, tucking, pulling and clipping are all plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-SAF-027": {
+      "mistakes": {
+        "0": "Thinks any fire at a wooden station is an ordinary Class A fire.",
+        "1": "Links Class C with chemicals because of the letter.",
+        "3": "Thinks a hazardous chemical belongs in the special last class."
+      },
+      "defence": "The four letters give no hint of meaning, so the class must be matched to flammable liquids from memory.",
+      "revision": "8b8625cac55e00eae3a0d0aefbc6df064bb3f8287a2bffb0e4e6321ed51301e7",
+      "novice": "knowledge",
+      "rule": "Must know the fire classes: flammable liquids are Class B.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-SAF-028": {
+      "mistakes": {
+        "0": "Assumes brow hair counts as hair the rule allows.",
+        "1": "Knows henna from body art and assumes the rule approves it.",
+        "2": "Thinks a plant dye is gentle enough for use at the eye."
+      },
+      "defence": "",
+      "revision": "0c4b1b4893917a581673c0628472fcd09cb15bd4c45d6abd90b27edd5dacee28",
+      "novice": "knowledge",
+      "rule": "One has to know that the federal listing permits henna only for coloring scalp hair, not eyebrows, eyelashes or skin. The eye-area options can be doubted by caution, but henna hand designs are so familiar that a beginner could easily pick them over hair.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-SAF-029": {
+      "mistakes": {
+        "1": "Thinks minor means under one twentieth of the formula.",
+        "2": "Thinks only the main ingredients have to be ranked.",
+        "3": "Thinks only the few bulk ingredients must be in order."
+      },
+      "defence": "",
+      "revision": "3acc853a2d9a71329ec2e5b94a4b378363ac7742e0d6abc65ff5cf87c8f3294d",
+      "novice": "knowledge",
+      "rule": "Must know the 1 percent labeling threshold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-SAF-030": {
+      "mistakes": {
+        "0": "Takes the 1,000 hours named in the reciprocity rule for the school requirement.",
+        "2": "Assumes the shorter course length used by some programs.",
+        "3": "Assumes a full year of full-time work hours is needed."
+      },
+      "defence": "",
+      "revision": "9e9b7afbdbd3383a89f4fa4e608dd17ee2cc99e62e4b0e23a5c5ab59e3a183f7",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's required course hours.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-TRI-001": {
+      "mistakes": {
+        "0": "Gives the length of catagen.",
+        "1": "Thinks the rest lasts most of a year.",
+        "3": "Gives the length of the growth phase."
+      },
+      "defence": "",
+      "revision": "dfba5d847f684895802d8aa12b692eeda08c9a6374e979ecb8e68c5d111a83cb",
+      "novice": "knowledge",
+      "rule": "Must know telogen lasts a few months, not the anagen span of years.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-TRI-002": {
+      "mistakes": {
+        "0": "Thinks dark hair looks fuller, so there must be more of it.",
+        "1": "Thinks the most common hair color has the most strands.",
+        "2": "Confuses thick red strands with many strands."
+      },
+      "defence": "",
+      "revision": "150bad67575861778ef881ab5029805dc7002f827356ac1de850ac506a58ecfc",
+      "novice": "knowledge",
+      "rule": "Must know blond hair has the highest density.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-CON-003": {
+      "mistakes": {
+        "1": "Thinks healthy hair hardly stretches at all.",
+        "2": "Gives the figure taught for dry hair.",
+        "3": "Thinks good elasticity means doubling in length."
+      },
+      "defence": "",
+      "revision": "14bf33f73bc9f750bea740bcf8a221e8c008f1254f5e96817a056d82da5ee2c8",
+      "novice": "knowledge",
+      "rule": "Must know the wet stretch percentage for good elasticity.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-TRI-004": {
+      "mistakes": {
+        "0": "Follows the way hair is combed, with the cuticle.",
+        "2": "Thinks only the older half of the strand is tested.",
+        "3": "Confuses the check with rolling a strand to feel its texture."
+      },
+      "defence": "",
+      "revision": "34249593efbfea9fefca08bdeaedafc06c40ceef48240c1bd8e239a5662d4416",
+      "novice": "knowledge",
+      "rule": "Must know the porosity test slides from the end toward the scalp.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-SHA-001": {
+      "mistakes": {
+        "0": "Confuses the conditioning type with the cleansing type.",
+        "1": "Thinks a mild uncharged type does the main cleaning.",
+        "3": "Takes the type known from gentle baby shampoo for the main cleanser."
+      },
+      "defence": "",
+      "revision": "f178520521ce56e2696664a85ded64ee681544d54df29632a120adf9d6d35ea2",
+      "novice": "knowledge",
+      "rule": "Must know anionic surfactants are the primary cleansers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SHA-002": {
+      "mistakes": {
+        "0": "Reverses the start and the finish.",
+        "1": "Starts at the top because the hair is thickest there.",
+        "2": "Starts beside the ears because the head rests on the bowl."
+      },
+      "defence": "",
+      "revision": "adbfd61054dc40329861900b9419c1e8ad7fed93c2f7ba43c4343790884bd0a1",
+      "novice": "knowledge",
+      "rule": "Must know the lathering sequence starts at the front hairline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SHA-003": {
+      "mistakes": {
+        "1": "Confuses kneading with light stroking.",
+        "2": "Confuses kneading with tapping and hacking.",
+        "3": "Thinks deep pressure means a trembling movement."
+      },
+      "defence": "The French names tell a beginner nothing about the motion, so the term has to be learned.",
+      "revision": "bb103f2c20013d05be42d5e7ca77a2961ff0185745669847368b2bf0f445b66c",
+      "novice": "knowledge",
+      "rule": "Must know petrissage means kneading.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-SHA-004": {
+      "mistakes": {
+        "0": "Gives the name of dry dandruff.",
+        "2": "Confuses a fungal ringworm of the scalp with dandruff.",
+        "3": "Confuses patchy hair loss with a scaling condition."
+      },
+      "defence": "",
+      "revision": "b5003777b57af6a8bde65c2a299d7423231f9b73bc7a42e946e3330acfa8548b",
+      "novice": "knowledge",
+      "rule": "Must know pityriasis steatoides is the greasy form of dandruff.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-STY-001": {
+      "mistakes": {
+        "0": "Has the two ends of the shaping reversed.",
+        "1": "Thinks the ridge comes first because it is the visible part.",
+        "3": "Uses a pin curl part for a finger wave."
+      },
+      "defence": "",
+      "revision": "100e8a004b84407fb4408f38fc85c467f9a67939584e923a7771feab1a040f8d",
+      "novice": "knowledge",
+      "rule": "Must know a finger wave is started at the open end.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-STY-002": {
+      "mistakes": {
+        "0": "Uses the general roller base at the hairline too.",
+        "1": "Thinks an even base shape leaves no gaps.",
+        "2": "Thinks a curved base follows the curved hairline best."
+      },
+      "defence": "A curved base sounds natural for a curved hairline, so picking the triangle takes knowledge of the partings.",
+      "revision": "9e31e366d3ebd3f3999207956e3605f2549f10c3942272744902400c285b73cd",
+      "novice": "knowledge",
+      "rule": "Must know triangular bases prevent splits at the front hairline.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-STY-003": {
+      "mistakes": {
+        "1": "Treats a wig like clothing that is washed after each use.",
+        "2": "Reads weeks as months.",
+        "3": "Thinks a wig needs only seasonal care."
+      },
+      "defence": "All four intervals are believable for a wig, so the choice depends on the taught schedule.",
+      "revision": "7f8a34c266623d5b34d2c50a3cc6265d01608252699ca35bcee1c258b6be0bed",
+      "novice": "knowledge",
+      "rule": "Must know the recommended cleaning interval for a regularly worn human hair wig.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-STY-004": {
+      "mistakes": {
+        "0": "Notices the pointed chin but overlooks the narrow forehead.",
+        "2": "Thinks a narrow forehead alone makes a pear shape.",
+        "3": "Thinks a narrow forehead and chin mean a long face."
+      },
+      "defence": "",
+      "revision": "d3f84f31b7ab7a9472b0bc73ae006701cdbb0b60e8f195e35b25894d79c8927b",
+      "novice": "knowledge",
+      "rule": "Must know diamond versus heart: narrow forehead separates them.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-STY-005": {
+      "mistakes": {
+        "0": "Thinks a wet set works like a permanent wave.",
+        "1": "Thinks setting rearranges the protein chain itself.",
+        "3": "Thinks water alone breaks the bonds that pH controls."
+      },
+      "defence": "",
+      "revision": "2c756ac222fa09568ee88e772b7fc05e1f50c03730c0c35534d8818ea8da32fa",
+      "novice": "knowledge",
+      "rule": "Must know water and drying act on hydrogen bonds rather than salt bonds.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-CUT-001": {
+      "mistakes": {
+        "0": "Confuses a graduated cut with a one-length cut.",
+        "1": "Confuses graduation with layering.",
+        "2": "Thinks more stacking needs the highest lift."
+      },
+      "defence": "",
+      "revision": "bdf0c2963fd42031e058361dedde39dc56f0e75576e603a688c8277b82d7679a",
+      "novice": "knowledge",
+      "rule": "Must know graduation uses 45 degrees.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-CUT-002": {
+      "mistakes": {
+        "1": "Has horizontal and vertical effects reversed.",
+        "2": "Takes the fullness of a diagonal line for the most weight.",
+        "3": "Thinks an outward curve leaves the heaviest ends."
+      },
+      "defence": "",
+      "revision": "dc1edae25ee375068ae0a4a32b703bbd1e78024af051d5a393ab0fbf1c9245bf",
+      "novice": "knowledge",
+      "rule": "Must know a horizontal line builds the most weight.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-CUT-003": {
+      "mistakes": {
+        "0": "Thinks fine hair can be thinned right at the scalp.",
+        "2": "Gives the distance for coarse hair.",
+        "3": "Thinks fine hair should be thinned only near the ends."
+      },
+      "defence": "",
+      "revision": "b0d94423eda33219ec9404ee69ee257368e45d7208d07f9be35a8557698c743b",
+      "novice": "knowledge",
+      "rule": "Must know the thinning distance for fine hair.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-CUT-004": {
+      "mistakes": {
+        "0": "Remembers that blunt cutting keeps weight but forgets that it makes no layers.",
+        "1": "Thinks the comb method works at any length.",
+        "3": "Confuses texturizing the ends with layering."
+      },
+      "defence": "Several of these methods are used on long hair, so the pairing of layers with kept perimeter weight must be known.",
+      "revision": "54242314c5d80ad8867e3a76d10c457490ea7b7f2720810a49edd6740cf7c0a2",
+      "novice": "knowledge",
+      "rule": "Must know which named method layers long hair and keeps perimeter weight.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-CUT-005": {
+      "mistakes": {
+        "0": "Thinks tension keeps a cowlick under control, when it makes the cut hair spring up short.",
+        "1": "Thinks a cowlick must be stretched flat the other way to cut it out.",
+        "2": "Knows to ease the tension but thinks the growth has to be pushed the other way to correct it."
+      },
+      "defence": "",
+      "revision": "ea0843e6066f39cf9a0486f3528a7fb7d79f58a9dd84c734c3ed048692703376",
+      "novice": "knowledge",
+      "rule": "One has to know that a cowlick is cut with minimal tension in its natural fall, since tension makes it spring up short; taut or against-growth handling is also plausible for taming it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-CUT-006": {
+      "mistakes": {
+        "1": "Gives the length of a No. 1 guard.",
+        "2": "Gives the length of a No. 3 guard.",
+        "3": "Gives the length of a No. 4 guard."
+      },
+      "defence": "",
+      "revision": "f009dbd3365faf1cecbe7c1127e8643445dfde0c13d2f0c4da17188f5f0bb359",
+      "novice": "knowledge",
+      "rule": "Must know the length of a No. 2 guard.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-CUT-007": {
+      "mistakes": {
+        "0": "Thinks a middle tooth count is the gentlest.",
+        "2": "Thinks fewer teeth cut fewer hairs.",
+        "3": "Thinks the fewest teeth must take the least hair."
+      },
+      "defence": "",
+      "revision": "c1fad66b0457736bf4c6908ae6e155421cfe223e80201292de9c02d398ea7f9d",
+      "novice": "knowledge",
+      "rule": "Must know how tooth count relates to the amount of hair removed.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-CUT-008": {
+      "mistakes": {
+        "0": "Thinks clippers glide better through wet hair.",
+        "1": "Thinks comb control requires damp hair.",
+        "3": "Thinks a fade needs wet hair for a clean line."
+      },
+      "defence": "",
+      "revision": "7c9481df114c3d256639129ccc9cc0d0a395dd8ce92ea46b7174a6c7a4053e62",
+      "novice": "knowledge",
+      "rule": "Must know razor cutting requires wet hair.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-COL-001": {
+      "mistakes": {
+        "0": "Thinks a compound is the plant dye mixed with modern oxidation dye.",
+        "1": "Thinks metal salts are mixed with modern oxidation dye.",
+        "2": "Thinks the mixture has no metal in it."
+      },
+      "defence": "Each pair is a believable mixture, so the reader must know the old product class.",
+      "revision": "2822e3497fcb3c9469bcf6b950c1c036f25b613e2b9843ec57a0837a40e23306",
+      "novice": "knowledge",
+      "rule": "Must know what a compound tint combines.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-COL-002": {
+      "mistakes": {
+        "1": "Confuses the boiling reaction with the immediate color change of lead.",
+        "2": "Thinks silver reacts strongly, though it shows no change.",
+        "3": "Has heard of bismuth in color restorers and assumes it reacts this way."
+      },
+      "defence": "",
+      "revision": "0d9b989e733c7ac0285602334c6865d411e52e9509caca0f550f24759ff7107e",
+      "novice": "knowledge",
+      "rule": "Must know which metallic dye makes hair boil in the peroxide and ammonia test; all four metals sound possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-COL-003": {
+      "mistakes": {
+        "0": "Divides the volume number by ten.",
+        "2": "Gives the strength of 30 volume.",
+        "3": "Reads volume as percent."
+      },
+      "defence": "The volume number itself tempts the reader to 40 or 4, so the conversion has to be known.",
+      "revision": "1f417a744a2945b9e8870ee0c556addad0e61bd2adc1da6ed3083faf89bf5f6b",
+      "novice": "knowledge",
+      "rule": "Must know 40 volume equals 12 percent; 40 percent is a tempting trap.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-COL-004": {
+      "mistakes": {
+        "0": "Thinks fine hair always takes the weakest developer, even when it cannot give the lift.",
+        "1": "Uses the coarse hair choice for fine hair.",
+        "3": "Thinks any lightening needs the strongest developer."
+      },
+      "defence": "",
+      "revision": "91723dc14ed0984602431f1f93428e3ecf0b38268080b6edd28603dbd311cf8b",
+      "novice": "knowledge",
+      "rule": "Must know 20 volume gives two levels of lift.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-COL-005": {
+      "mistakes": {
+        "0": "Forgets that scalp heat makes roots lift faster.",
+        "1": "Uses the narrow gap that merely keeps product off the skin.",
+        "2": "Thinks only the older lengths are covered first."
+      },
+      "defence": "",
+      "revision": "623bb05e44024d1a80cb229ca2a3c8988b13636e106a20faec846a162a5461e5",
+      "novice": "knowledge",
+      "rule": "Must know the first application starts about 1/2 inch from the scalp because scalp heat speeds lifting at the roots. The stem hints at some gap, but 1/8 to 1/4 inch and 1/2 to 1 inch both remain plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-COL-006": {
+      "mistakes": {
+        "1": "Starts at the roots as in a retouch.",
+        "2": "Thinks ends need the most time.",
+        "3": "Thinks the most visible hair is done first."
+      },
+      "defence": "",
+      "revision": "f5c73b552897710ce5aabd7e436424c4344e8c649be7f7a6cbd6fdb45a464d19",
+      "novice": "knowledge",
+      "rule": "Must know virgin lightening starts at the mid-lengths.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-COL-007": {
+      "mistakes": {
+        "0": "Thinks finer sections look more separate.",
+        "2": "Thinks moderate dimension means distinct streaks.",
+        "3": "Knows heavy weaves contrast strongly but misses that weaving still blends the hair."
+      },
+      "defence": "",
+      "revision": "6fe72b325d3c43f61775e09003af76cb18dfc40a2696b958cd75801c36ff8f80",
+      "novice": "knowledge",
+      "rule": "Must know slicing gives distinct streaks, unlike a heavy weave.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-COL-008": {
+      "mistakes": {
+        "0": "Uses the toner choice for yellow hair.",
+        "1": "Uses the choice for orange hair.",
+        "3": "Thinks a warm light tone will hide green."
+      },
+      "defence": "",
+      "revision": "ee5c1f49932fc308f966ec0d74f22417d841d38d7558be819258c6a64415043b",
+      "novice": "knowledge",
+      "rule": "Must know red is the complement of green.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-COL-009": {
+      "mistakes": {
+        "0": "Thinks the filler must be deeper to hold the color.",
+        "1": "Thinks the filler is simply the target color.",
+        "2": "Thinks the filler should match the pre-lightened hair."
+      },
+      "defence": "Darker, equal and lighter all sound reasonable for a filler, so the two level rule must be known.",
+      "revision": "3256cc54b5b403cd97dfc81ef35152adfe8f4f739ef9ff7eea63f3e1c23601a4",
+      "novice": "knowledge",
+      "rule": "Must know the filler level relative to the target.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-COL-010": {
+      "mistakes": {
+        "1": "Thinks the darkest pigment is the most stubborn.",
+        "2": "Thinks the yellow left in hair is carotene.",
+        "3": "Thinks the red left in hair comes from blood."
+      },
+      "defence": "",
+      "revision": "1cead7c955c8312dd70b1bf64ef5bd9e07471c7a53eca0a1a5b79741aa180aca",
+      "novice": "knowledge",
+      "rule": "Must know eumelanin is harder to lift than pheomelanin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-COL-011": {
+      "mistakes": {
+        "0": "Knows resorcinol is in color but mistakes its role.",
+        "2": "Thinks any acid or alkali adjusts pH upward.",
+        "3": "Picks a known strong alkali, though it belongs in relaxers."
+      },
+      "defence": "All four names occur in salon products, so only their role in color separates them.",
+      "revision": "50d0fe5ae78fb0c2356a6d35a1c6170ee03bbf02fb27979eab81ee529dcd0075",
+      "novice": "knowledge",
+      "rule": "Must know ethanolamine is the ammonia substitute.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-COL-012": {
+      "mistakes": {
+        "0": "Thinks the low peroxide in demi color lifts natural hair.",
+        "1": "Thinks color that lasts several weeks must also lighten.",
+        "3": "Thinks a rinse can brighten brown hair to a lighter level."
+      },
+      "defence": "",
+      "revision": "2b0f7e45850e8e0f404b800f99a1c23a3eced42a711b79a32916c82ab85623f2",
+      "novice": "knowledge",
+      "rule": "Must know only permanent color lifts and deposits in one step.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-COL-013": {
+      "mistakes": {
+        "0": "Thinks an allergy shows within the appointment.",
+        "1": "Thinks a same-day test is long enough.",
+        "2": "Thinks an early test at booking still serves."
+      },
+      "defence": "",
+      "revision": "258e286d121cdbc1809f5b32f7ce2c37e765d5af20fa9cdceb4abbaa28d3e0b4",
+      "novice": "knowledge",
+      "rule": "Must know the patch test is done 24 to 48 hours ahead.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-COL-014": {
+      "mistakes": {
+        "1": "Thinks very porous hair loses color and looks lighter.",
+        "2": "Thinks patchy porosity shows up as a lighter result.",
+        "3": "Thinks normal hair needs a stronger formula."
+      },
+      "defence": "Extreme porosity is a tempting answer because it fades fast, so the way resistant hair takes color must be known.",
+      "revision": "d2047ebf5c817d637bb4dbdd58252ff64526340a17df0b20c5ade302672999f8",
+      "novice": "knowledge",
+      "rule": "Must know which porosity gives a lighter strand result; uneven, extreme and resistant are all arguable to a novice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-COL-015": {
+      "mistakes": {
+        "0": "Thinks a creamy, conditioning product must be the gentlest.",
+        "2": "Thinks a dry product is weak until mixed.",
+        "3": "Thinks a thick paste that stays put is mild."
+      },
+      "defence": "",
+      "revision": "ef85b3e3c1a43bbb402a7323dc7dece234f47a879802cd60077feebc8321671f",
+      "novice": "knowledge",
+      "rule": "Must know oil lighteners are the mildest.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-COL-016": {
+      "mistakes": {
+        "0": "Confuses demi-permanent color with semi-permanent, which is used without a developer.",
+        "1": "Thinks demi-permanent is a weaker lightening color, when it does not lighten at all.",
+        "3": "Confuses a gentle deposit color with a bond repair treatment."
+      },
+      "defence": "",
+      "revision": "2be1ed37116a74c01e4c5a4aaeb1020ac632b9a19baec35b82ad0daff5789107",
+      "novice": "knowledge",
+      "rule": "One has to know demi-permanent color has no ammonia but still uses a low-volume peroxide, to choose between the no-ammonia and no-peroxide options.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-COL-017": {
+      "mistakes": {
+        "0": "Thinks fine hair needs extra depth to hold color.",
+        "1": "Thinks the formula always equals the target level.",
+        "2": "Thinks fine hair fades so fast that it needs two levels more."
+      },
+      "defence": "",
+      "revision": "aa16803f37fffe0595606bc6b89fdf5e6c2116e85330e65c74e97019cd86ba1c",
+      "novice": "knowledge",
+      "rule": "Must know fine hair takes color darker so formulate one level lighter.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-COL-018": {
+      "mistakes": {
+        "1": "Thinks gray is a yellow tone to be cancelled.",
+        "2": "Thinks gray must be lifted before it takes color.",
+        "3": "Thinks shine is what gray hair lacks."
+      },
+      "defence": "Each additive has a real use in color work; knowing that gray hair lacks base pigment points to the natural shade.",
+      "revision": "5a22b501657c5671ed59f657d8e5c4d0923155220b4b1f8799696ef7c12a5d6e",
+      "novice": "knowledge",
+      "rule": "Must know a natural shade is added for gray coverage.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-COL-019": {
+      "mistakes": {
+        "0": "Has the two tones reversed.",
+        "2": "Thinks porous hair soaks up every tone alike.",
+        "3": "Thinks damaged hair will not hold any tone."
+      },
+      "defence": "",
+      "revision": "2e90cafef7652816ff3baf616d0c913b3d085f2c1718c35d64789463ebdebccd",
+      "novice": "knowledge",
+      "rule": "Must know which tones overporous hair grabs or rejects.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-COL-020": {
+      "mistakes": {
+        "0": "Thinks bleach closes the cuticle over the dye.",
+        "1": "Thinks bleach turns dye into a metallic color.",
+        "3": "Thinks bleach works on natural pigment and leaves dye where it is."
+      },
+      "defence": "",
+      "revision": "2fcfad539b19e3cc6499a07510ebc05c8b988507d89fec527b57df074d66e00c",
+      "novice": "knowledge",
+      "rule": "Must know how bleach affects semi-permanent direct dye; each outcome sounds possible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-COL-021": {
+      "mistakes": {
+        "0": "Uses the ratio for regular permanent color.",
+        "1": "Reverses developer and color.",
+        "2": "Thinks more lift always needs far more developer."
+      },
+      "defence": "All ratios look alike to a beginner and the reversed one is offered, so the high-lift mix has to be known.",
+      "revision": "60a0b83bd2fa5f5eb64feaab62d2b5c7823ee76f88866d39c5169119fd532860",
+      "novice": "knowledge",
+      "rule": "Must know high-lift color is mixed with twice as much developer as color.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-COL-022": {
+      "mistakes": {
+        "1": "Thinks the lightest hair needs the most toner time.",
+        "2": "Orders by position on the strand instead of level.",
+        "3": "Thinks one timing suits every level."
+      },
+      "defence": "Light first and dark first sound equally sensible unless the reader knows that light porous hair takes toner fastest.",
+      "revision": "230add0f612148e4081e5337098957112c1df120844aaa75d6d8d81304981aad",
+      "novice": "knowledge",
+      "rule": "Must know whether toning starts on the lightest or darkest area; A and B are equally believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-COL-023": {
+      "mistakes": {
+        "0": "Gives the undertone of a much darker level.",
+        "2": "Gives the undertone of a blond level.",
+        "3": "Gives the undertone of the lightest levels."
+      },
+      "defence": "",
+      "revision": "403891128180661dcc2eb0830aa4983f5fe701d7150824a94c32d3f06e0bd7c5",
+      "novice": "knowledge",
+      "rule": "Must know the underlying pigment at level 6.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-TEX-003": {
+      "mistakes": {
+        "0": "Confuses adding hydrogen with adding oxygen.",
+        "1": "Thinks the water in the lotion splits the bonds.",
+        "3": "Names the later step that rebuilds the bonds."
+      },
+      "defence": "",
+      "revision": "e237acceb28d06f5703b8d8ca4d875695e6f519d024663f785b7b38965438db8",
+      "novice": "knowledge",
+      "rule": "Must know adding hydrogen is reduction.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-WAV-002": {
+      "mistakes": {
+        "0": "Thinks permanent oxidation color always blocks a perm.",
+        "1": "Thinks any coating on the hair stops the lotion.",
+        "2": "Thinks color still in the cuticle rules out waving."
+      },
+      "defence": "",
+      "revision": "1b8f2d54d0c566d2e0f0f990d7fe035222f21469f310050b0338cffd2aeaf147",
+      "novice": "knowledge",
+      "rule": "Must know metallic dyes are incompatible with cold waving; aniline tint is a plausible rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-WAV-003": {
+      "mistakes": {
+        "1": "Thinks only a slight change is needed for a curl.",
+        "2": "Thinks most bonds must go for a lasting curl.",
+        "3": "Thinks the lotion breaks every bond before new ones form."
+      },
+      "defence": "",
+      "revision": "f450d6354c096738403e2b40ab977504941884c6307a800425ee2ee24580358f",
+      "novice": "knowledge",
+      "rule": "Must know the share of bonds broken in a perm.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-WAV-004": {
+      "mistakes": {
+        "0": "Thinks the curl is already set once the lotion is out.",
+        "2": "Forgets that water left in the hair dilutes the neutralizer.",
+        "3": "Thinks lotion must be washed out with shampoo."
+      },
+      "defence": "",
+      "revision": "4bd35be4a07d56a4713a66c5a2b7258242d8011d3a98b23ec064af92d16743d3",
+      "novice": "knowledge",
+      "rule": "Must know the hair is blotted on the rods before neutralizer; applying neutralizer is a tempting next step.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-WAV-005": {
+      "mistakes": {
+        "0": "Thinks the lotion alone fixes the curl.",
+        "1": "Thinks the ends hold because they were wound first.",
+        "3": "Thinks unneutralized hair recoils like overprocessed hair."
+      },
+      "defence": "",
+      "revision": "22d3a0d90bbf29779c0646370a6d756108e534e87b8cdf51aadff81ab7c1796c",
+      "novice": "knowledge",
+      "rule": "Must know the neutralizer re-forms the bonds, so without it the curl is not fixed; a beginner would as readily expect a tight curl or frizz.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-WAV-006": {
+      "mistakes": {
+        "0": "Thinks only the failed hair may be touched again.",
+        "1": "Thinks a full rod width of curled hair must be redone.",
+        "2": "Thinks a wide area must be redone to blend."
+      },
+      "defence": "The four amounts all sound workable; the half inch margin comes from the procedure, not from the wording.",
+      "revision": "ebc8055c9856bc5eeb49e10a063fbfaad6927f9c77412fb34715467c15908fe2",
+      "novice": "knowledge",
+      "rule": "Must know how much neighbouring hair is included in a rewrap.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-WAV-007": {
+      "mistakes": {
+        "1": "Confuses what the neutralizer gives off with what it takes out.",
+        "2": "Thinks nitrogen from the hair protein blocks the bonds.",
+        "3": "Thinks the lotion smell must be removed for bonds to form."
+      },
+      "defence": "",
+      "revision": "4471a808d48195818d25ef4649cf58644f6512a4956df65c7e22539bcbb7d8a2",
+      "novice": "knowledge",
+      "rule": "Must know neutralizing removes the added hydrogen; 'Oxygen' is a tempting wrong choice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-WAV-008": {
+      "mistakes": {
+        "0": "Confuses the lotion with the neutralizer.",
+        "2": "Confuses waving lotion with a lye relaxer.",
+        "3": "Thinks a wave lotion is made more acid."
+      },
+      "defence": "",
+      "revision": "74ef21ed95cbb508547e9044239c1de4bdbfcda5cb677cb08e4740de2a4a4a93",
+      "novice": "knowledge",
+      "rule": "Must know thioglycolic acid is paired with ammonia.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-TEX-016": {
+      "mistakes": {
+        "0": "Uses the term for thio relaxers and waving lotions.",
+        "1": "Uses the term for the peroxide neutralizing step.",
+        "3": "Thinks any change in hair protein is keratinization."
+      },
+      "defence": "Reduction is the usual word for breaking bonds in salon chemistry, so the separate hydroxide reaction must be known.",
+      "revision": "d840b78aba68aab05a23de91550266899ae5a5eb3eb122dfdc4295082347739b",
+      "novice": "knowledge",
+      "rule": "Must know the term lanthionization.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-REL-002": {
+      "mistakes": {
+        "0": "Applies the reduction chemistry of thio to hydroxide.",
+        "1": "Confuses the relaxer with an oxidizing neutralizer.",
+        "2": "Thinks every relaxer contains thio."
+      },
+      "defence": "",
+      "revision": "bcf11430b2e60c072096aa5c71b7791224600c1de0bd56e070ccfbc98445dd40",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers break disulfide bonds by high pH (lanthionization), not by oxygen, thio or hydrogen.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-REL-003": {
+      "mistakes": {
+        "1": "Thinks a relaxer softens hair but barely swells it.",
+        "2": "Overstates the swelling of a strong alkali.",
+        "3": "Thinks hair swells like a sponge."
+      },
+      "defence": "No multiple stands out on sight, and the smaller and larger ones are both believable for a strong alkali.",
+      "revision": "d6eb885bc1f14161048b3c8f519446173dc252e8649cd686075072d681cca1dc",
+      "novice": "knowledge",
+      "rule": "Must know the swelling figure for hydroxide relaxers; all multiples look possible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-REL-004": {
+      "mistakes": {
+        "0": "Thinks a little moisture helps the relaxer spread.",
+        "2": "Thinks oil must be washed off first.",
+        "3": "Prepares hair as for a permanent wave."
+      },
+      "defence": "",
+      "revision": "1596e8e2bb7eac8a8cc2c0211917b6801b3952bc1c49c67f3c1524591774b7fb",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on unshampooed dry hair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-REL-005": {
+      "mistakes": {
+        "0": "Uses the step that belongs to thio services.",
+        "1": "Thinks deep cleansing removes the alkali.",
+        "3": "Matches the word neutralizer without matching the chemistry."
+      },
+      "defence": "",
+      "revision": "5ef5c9c3850e381b9e71e09a0699dc558a710d9f7f5d582ecb62e9884b24166e",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers are neutralized with acid-balanced shampoo, not thio or peroxide neutralizer.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-REL-006": {
+      "mistakes": {
+        "0": "Thinks relaxed hair cannot take any setting tension.",
+        "1": "Thinks a second relaxer of the same kind is never allowed.",
+        "2": "Thinks all color is ruled out after a relaxer."
+      },
+      "defence": "",
+      "revision": "bb4e607b67782c36a0e709106b39b44c0c5b67b89b541e59a0f4bca14612fe00",
+      "novice": "knowledge",
+      "rule": "Must know thio perms are incompatible with hydroxide relaxed hair.",
+      "pick": 1,
+      "why": "S"
+    },
+    "COSMOIN-REL-007": {
+      "mistakes": {
+        "1": "Starts at the front because it shows most.",
+        "2": "Starts at the temples because the hair there is short.",
+        "3": "Starts around the ears because it is easy to reach."
+      },
+      "defence": "Starting at the front is a natural guess; one has to know where hair is most resistant.",
+      "revision": "55e8fc7d9b0a60658a313358b2d19954bb9f92ac8da5781b53cbc7fc5c89b475",
+      "novice": "knowledge",
+      "rule": "Must know virgin relaxer starts at the back, where hair is most resistant.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-REL-008": {
+      "mistakes": {
+        "0": "Thinks lasting straightening always means a lye relaxer.",
+        "2": "Knows the service is not lye based and picks the best known no-lye relaxer.",
+        "3": "Confuses it with a Brazilian keratin treatment, which also uses a flat iron."
+      },
+      "defence": "",
+      "revision": "8a185b39da103807138405f09bd454dc55867c253561a0ccceec70a0c33df8a5",
+      "novice": "knowledge",
+      "rule": "One has to know that Japanese thermal reconditioning uses a thio relaxer (ammonium thioglycolate) rather than a hydroxide or formaldehyde; the stem gives no wording clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "COSMOIN-SKN-001": {
+      "mistakes": {
+        "0": "Thinks skin recovers as soon as the drug clears.",
+        "1": "Uses a wait meant for milder peels or topical products.",
+        "3": "Thinks fragile skin after the drug lasts a full year."
+      },
+      "defence": "",
+      "revision": "105808c5cf106e2f1648985dc906bc9cba05aeb9ac18d7385cd0a39f1a0b07e6",
+      "novice": "knowledge",
+      "rule": "Must know the waxing wait after isotretinoin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-SKN-002": {
+      "mistakes": {
+        "0": "Uses the direction order for hard wax or sugar paste.",
+        "1": "Thinks pulling with the growth is kinder and still works.",
+        "2": "Thinks both steps go against growth to lift the hair."
+      },
+      "defence": "The options cover every pairing of the two directions, so neither half can be guessed from the wording.",
+      "revision": "a0dde57b9c4e8bf7ff2320b389a3d22dd1beab2cfd45092361440ac0d5c1caf9",
+      "novice": "knowledge",
+      "rule": "Must know soft wax goes with growth and is pulled against it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-SKN-003": {
+      "mistakes": {
+        "1": "Confuses the cleansing galvanic treatment with the infusing one.",
+        "2": "Thinks any skin treatment with current is electrolysis.",
+        "3": "Thinks a product enters because the skin is abraded."
+      },
+      "defence": "",
+      "revision": "3399df39531b749e1bf005e2316577899fd2b62e003bdc11e73d9a2dc9da3130",
+      "novice": "knowledge",
+      "rule": "Must know iontophoresis versus desincrustation as galvanic treatments.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-ANA-020": {
+      "mistakes": {
+        "0": "Takes the facial nerve to be sensory because of its name.",
+        "2": "Picks the calming nerve linked with massage.",
+        "3": "Confuses the neck and shoulder nerve with the face."
+      },
+      "defence": "",
+      "revision": "f5ac9095113b2b01824108c2cd9e13d1ba4468ef9169cfea273632b3aca04882",
+      "novice": "knowledge",
+      "rule": "Must know trigeminal is sensory while facial is motor.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-SKN-005": {
+      "mistakes": {
+        "0": "Confuses adding gray with adding white.",
+        "1": "Confuses adding gray with adding black.",
+        "3": "Thinks any softened color is a highlight."
+      },
+      "defence": "Tint, shade and tone are used loosely in daily speech, so the exact meaning of each must be learned.",
+      "revision": "d0b28ad500e1d760e3cc69a25cf2f7825095c20147a92f121f2bdfe4b5539bbc",
+      "novice": "knowledge",
+      "rule": "Must know tone means hue plus gray, versus tint and shade.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-NAI-001": {
+      "mistakes": {
+        "0": "Believes the common calcium myth.",
+        "1": "Thinks any white mark is a fungal patch.",
+        "2": "Thinks a cuticle chemical bleaches the plate."
+      },
+      "defence": "The calcium myth is widely believed, so rejecting it needs the actual cause.",
+      "revision": "d6f377e093a83acde5043dcd3f10be4902ef0a69ca7e952f6a2ba63c3925381a",
+      "novice": "knowledge",
+      "rule": "Must know white spots come from injury, against the popular calcium myth.",
+      "pick": 3,
+      "why": "K"
+    },
+    "COSMOIN-NAI-002": {
+      "mistakes": {
+        "1": "Has the direction reversed.",
+        "2": "Thinks sawing gives the smoothest edge.",
+        "3": "Thinks the file should follow the length of the nail."
+      },
+      "defence": "",
+      "revision": "ebb93c7da9f8dee07bbb6a777a17c714fdfde545573d5ee612e1db062fd6bbfe",
+      "novice": "knowledge",
+      "rule": "Must know nails are filed from corners to center.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-NAI-003": {
+      "mistakes": {
+        "0": "Confuses the permitted ethyl form with the banned methyl form.",
+        "2": "Thinks nail glue is the banned product.",
+        "3": "Thinks the powder initiator is the banned ingredient."
+      },
+      "defence": "",
+      "revision": "fd9345f5f08d336b4e138cd6dcc3fe7405b7a71cad94711220c0d36710fe177b",
+      "novice": "knowledge",
+      "rule": "Must know methyl methacrylate is the banned monomer among similar chemical names.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-NAL-004": {
+      "mistakes": {
+        "0": "Confuses nail biting with the infection it can lead to.",
+        "1": "Confuses white spots with an infection.",
+        "3": "Confuses split nails with infected skin."
+      },
+      "defence": "",
+      "revision": "0d3d969895ca2c77ef375fe8bd7f31ea06e5d24401c080cf22e52d6a6ded2ecd",
+      "novice": "knowledge",
+      "rule": "Must know the term paronychia among four similar nail disorder names.",
+      "pick": 0,
+      "why": "S"
+    },
+    "COSMOIN-NAL-019": {
+      "mistakes": {
+        "0": "Thinks soap is what dries diabetic skin.",
+        "1": "Thinks powder harms fragile skin, when it keeps the area dry.",
+        "2": "Applies the warning about lotion between the toes to the soles."
+      },
+      "defence": "",
+      "revision": "914ced4215a0561d247cb65857673e09f694ea7dd340b40185d3318c15a3fb3b",
+      "novice": "knowledge",
+      "rule": "Must know soaking is avoided for diabetic feet.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-LAW-001": {
+      "mistakes": {
+        "1": "Thinks the license is renewed each year like a business permit.",
+        "2": "Assumes the two-year cycle common to many licenses.",
+        "3": "Mixes the renewal cycle up with the three-year reinstatement limit."
+      },
+      "defence": "",
+      "revision": "478c29f8fdf565415117f081c2507ecb3fde2de3c498734b11cf20890f812364",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's renewal cycle.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-LAW-002": {
+      "mistakes": {
+        "0": "Thinks the simple route closes after one year.",
+        "2": "Adds a year to the four-year license term.",
+        "3": "Thinks a license can lapse for a decade without extra steps."
+      },
+      "defence": "Several year counts are believable for a lapse, and the license term itself is a different number, so the limit must be known.",
+      "revision": "d68933abd0e36248fc0656bc626f68d12132bb5fbe35aad9826b0c402f327700",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana reinstatement threshold in years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "COSMOIN-LAW-003": {
+      "mistakes": {
+        "0": "Thinks the board wants near immediate notice.",
+        "1": "Thinks the board allows two months to settle in after a move.",
+        "3": "Thinks the renewal form is the time to update it."
+      },
+      "defence": "Each deadline is used by some agency, so only the board's own notice rule decides.",
+      "revision": "01177c7628d3d44a317a3c2a5028065380281912c6423da2cd0319330e97f4fd",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's deadline for reporting a new address.",
+      "pick": 2,
+      "why": "K"
+    },
+    "COSMOIN-LAW-004": {
+      "mistakes": {
+        "0": "Links the tenth grade requirement with age 16.",
+        "1": "Assumes a license needs legal adulthood.",
+        "2": "Assumes the age limit used for alcohol sales."
+      },
+      "defence": "",
+      "revision": "924867da62c3f892468fdc5436c924600b64517ee9afe0432caea1eb8d4b3882",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's minimum age; 16, 17 and 18 are all credible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "COSMOIN-LAW-005": {
+      "mistakes": {
+        "1": "Thinks a year of work earns only half the credit.",
+        "2": "Thinks practice is credited more generously than the statute allows.",
+        "3": "Thinks one year closes a gap of a third of the course."
+      },
+      "defence": "",
+      "revision": "3c10472afeb82745a46b063c2112975a140cc8d16a47d1615d84d9b5af5bc5b3",
+      "novice": "knowledge",
+      "rule": "Must know the hours credited per year of practice.",
+      "pick": 3,
+      "why": "G"
+    },
+    "COSMOIN-LAW-006": {
+      "mistakes": {
+        "0": "Mixes it up with the thirty-day address notice.",
+        "2": "Thinks a temporary license runs half a year.",
+        "3": "Thinks it lasts a full year while review goes on."
+      },
+      "defence": "",
+      "revision": "a2bc7a2f3c916c0eb25175e28fb4acd96858d97659deb160c0fa072ee31c67c7",
+      "novice": "knowledge",
+      "rule": "Must know the maximum length of Indiana's temporary salon license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "COSMOIN-LAW-007": {
+      "mistakes": {
+        "0": "Thinks beard work belongs only to barbers.",
+        "1": "Confuses eyebrow threading, which is left out, with arching.",
+        "3": "Thinks makeup needs no license because anyone can apply it."
+      },
+      "defence": "Beard, brow and makeup work are each easy to imagine as unlicensed, so the statutory exclusion has to be known.",
+      "revision": "f394d7948dfa54142583a9a8652eb59e7e0d12f6f05f9cf35aa03c44ca672d04",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's statutory exclusions; braiding, makeup, brows and beards all seem possible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "COSMOIN-LAW-008": {
+      "mistakes": {
+        "0": "Thinks a lift is exempt because nothing is added to the lash.",
+        "1": "Thinks a simple tint is too minor to regulate.",
+        "2": "Thinks newer brow services are not yet in the law."
+      },
+      "defence": "Extensions seem the riskiest of the four, so the exemption runs against common sense and must be known.",
+      "revision": "c43d10992c33a4caeecc0743a4cfac831d30226d04b6e12d85b376892bf0d094",
+      "novice": "knowledge",
+      "rule": "Must know which service Indiana exempts; four lash and brow services are equally plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "COSMOIN-LAW-009": {
+      "mistakes": {
+        "1": "Thinks a personal license can be passed on or moved.",
+        "2": "Thinks an instructor's license moves with a change of school.",
+        "3": "Thinks a school is a business like a salon and is treated the same."
+      },
+      "defence": "",
+      "revision": "5daa09a820471969d8c7dcdf83691494bea7ad32575b237d5c4b270512d3d7b0",
+      "novice": "knowledge",
+      "rule": "Personal licenses can be ruled out, but choosing salon over beauty school needs the Indiana rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "COSMOIN-LAW-010": {
+      "mistakes": {
+        "0": "Confuses the practical with the computer-based written exam.",
+        "2": "Thinks the board runs both parts of the exam.",
+        "3": "Thinks a neutral school must examine the student."
+      },
+      "defence": "",
+      "revision": "936c614bf839b51e744e3e5e287d6be857b898fbf046e0c8c1372bf47f71a030",
+      "novice": "knowledge",
+      "rule": "Must know who administers Indiana's final practical demonstration.",
+      "pick": 2,
+      "why": "S"
+    }
+  }
+}

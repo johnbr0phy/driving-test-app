@@ -7816,6 +7816,75 @@
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 100 questions",
       "note": "Kentucky Cosmetology, PSI National Master Cosmetology theory, Kentucky test taker guide V1.3 effective 9/8/2026, 100 scored plus 10 unscored in 120 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items. 42 shared items and 58 items written for this form, 27 of them on Kentucky rules or statutes. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 15317500,
+      "examLabel": "Indiana Cosmetologist Written Exam",
+      "fullName": "Indiana Cosmetologist written exam",
+      "total": 110,
+      "general": 13,
+      "passPct": 75,
+      "blueprint": {
+        "inSafety": 30,
+        "inTrichology": 4,
+        "inShampoo": 4,
+        "inStyling": 5,
+        "inCutting": 8,
+        "inColor": 23,
+        "inWaving": 8,
+        "inRelaxing": 8,
+        "inSkin": 5,
+        "inNails": 5,
+        "inLaw": 10
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the cosmetologist sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, hair structure, scalp care, cutting and styling, haircolor, perms and relaxers, skin and nails",
+      "setNames": {
+        "1": "Safety & Sanitation",
+        "2": "Haircolor & Hair Structure",
+        "3": "Cutting, Styling, Skin & Nails",
+        "4": "Perms, Relaxers & Indiana Law"
+      },
+      "setCategories": {
+        "1": [
+          "inSafety"
+        ],
+        "2": [
+          "inColor",
+          "inTrichology"
+        ],
+        "3": [
+          "inShampoo",
+          "inCutting",
+          "inStyling",
+          "inSkin",
+          "inNails"
+        ],
+        "4": [
+          "inWaving",
+          "inRelaxing",
+          "inLaw"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Indiana Cosmetologist, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 13 adapted national items and 97 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Category labels needed: inSafety Rules, regulations and safety, inTrichology Trichology, inShampoo Shampooing and scalp care, inStyling Hairstyling, inCutting Haircutting, inColor Haircoloring, bleaching and tinting, inWaving Permanent waving, inRelaxing Chemical straightening and relaxing, inSkin Esthetics, inNails Nail care, inLaw Indiana license law. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "inSafety": "Rules, Regulations & Safety",
+        "inTrichology": "Trichology",
+        "inShampoo": "Shampooing & Scalp Care",
+        "inStyling": "Hairstyling",
+        "inCutting": "Haircutting",
+        "inColor": "Haircoloring, Bleaching & Tinting",
+        "inWaving": "Permanent Waving",
+        "inRelaxing": "Chemical Straightening & Relaxing",
+        "inSkin": "Esthetics",
+        "inNails": "Nail Care",
+        "inLaw": "Indiana License Law"
+      }
     }
   ],
   "esthetician": [

@@ -7276,6 +7276,60 @@
           ]
         }
       ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 13358600,
+      "examLabel": "Maryland Cosmetologist Theory",
+      "fullName": "Maryland cosmetologist theory exam",
+      "total": 100,
+      "general": 49,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Maryland Cosmetology Test Taker Guide (v1.1, effective July 8, 2026) and Maryland State Board of Cosmetologists rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real theory test allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Maryland Cosmetologist, PSI Test Taker Guide v1.1 effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%, no state law section. Practice matches the scored topic counts and omits unscored items and the practical test. 49 shared items and 51 items written for this form. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "esthetician": [

@@ -13,3 +13,7 @@
 ## Florida written practice
 
 `cosmetology-fl` uses the existing state picker, `COSMO_FL`, block 35750 and prefix `COSMOFL-`. The 130 questions follow the [Florida outline](../cosmetology-state-sources/fl.md), with four training sets, three short tests and a full practice form. Each of the two written papers has its own timer and raw result. The combined practice form has no official equivalent. The official passing score is scaled. Topic counts follow the published percentages rounded to whole questions for each paper. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Maryland theory exam
+
+`cosmetology-md` (`/cosmetology/md/dashboard`, landing `/cosmetology-practice-test/maryland`) uses the existing state picker, `COSMO_MD`, block 13358600 and prefix `COSMOMD-`. The 100 questions follow the scored topic counts of the [PSI Maryland Cosmetology Test Taker Guide](../cosmetology-state-sources/md.md) (v1.1, effective July 8, 2026: 100 scored plus 10 unscored in 120 minutes, pass at 75%), with four training sets, three short tests and the full practice exam. 49 questions map to the national bank and 51 were written for this form. The theory outline has no Maryland law section. The 10 unscored questions and the practical test are omitted. Edit `tools/cosmetology/states/md.json`, then rebuild with `python3 -I tools/statefamily/build.py cosmetology`.

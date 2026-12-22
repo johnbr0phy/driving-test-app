@@ -658,6 +658,13 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
+          "claim": "The wording is required on the public offering statement.",
+          "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
+          "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
+          "locator": "17 CAR § 220-1304(b)(2)",
+          "quote": "There shall be attached to the front of the public offering statement a notice in duplicate containing the following language"
+        },
+        {
           "claim": "Payments should be refunded within 30 days of receipt.",
           "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
           "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
@@ -674,9 +681,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c7189cc5816413c4d01987262ae4cfb52672390b0a4e7c7f71b909c08c432dcb",
+        "revision": "3346e4233459e793fa0147e16f3a28f70767c59bc617ae225e1a9d3fe44eb2a4",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "The notice text required by 17 CAR 220-1304(b)(2) says payments should be refunded within thirty days of receipt of the notice of cancellation; five days is the buyer's time to cancel, and the statute itself says only a reasonable time.",
+        "reason": "The IMPORTANT NOTICE text prescribed by 17 CAR 220-1304(b)(2) says payments made before cancellation should be refunded within thirty days of receipt of the notice of cancellation. The stem asks expressly for that wording, so the statute's looser 'reasonable time' in 18-14-409(a)(4) does not create a second answer. Five days appears in the rule only as the period for cancelling after signing, and neither ten nor sixty days appears there.",
         "math": "none",
         "official": true,
         "question": true,
@@ -896,11 +903,32 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
+          "claim": "A broker employed in an unrelated field may not employ licensees.",
+          "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
+          "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
+          "locator": "17 CAR § 220-1003(f)(1)",
+          "quote": "No broker who is gainfully employed, or who is engaged in a nonreal estate or nonproperty management related field, may employ any licensee to work under the broker's license issued to such broker."
+        },
+        {
+          "claim": "Outside work is presumed to be in an unrelated field.",
+          "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
+          "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
+          "locator": "17 CAR § 220-1003(f)(2)",
+          "quote": "A broker who is employed or who is engaged in any field other than real estate or property management will be presumed to be gainfully employed or engaged in a nonreal estate or nonproperty management related field."
+        },
+        {
           "claim": "Proof can overcome the presumption.",
           "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
           "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
           "locator": "17 CAR § 220-1003(f)(3)",
           "quote": "This presumption may be overcome by proof that such employment or engagement is:"
+        },
+        {
+          "claim": "The work must be in a related field.",
+          "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
+          "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
+          "locator": "17 CAR § 220-1003(f)(3)(A)",
+          "quote": "In a real estate or property management related field; and"
         },
         {
           "claim": "The work must be in the same office.",
@@ -912,9 +940,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "543c32045dd321252128d80d1990a5eb08bfa666ed03483937f15e79b282c58b",
+        "revision": "9e862b6bc8152a1afc8165d1bc907aaa0e5ba9b529b386b19574394b6b92c1d1",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "17 CAR 220-1003(f)(3) joins two tests with \"and\": a related field, which the question already grants, and work conducted in the same office as the broker's business. That leaves the office test as the missing one; hours, pay and an owner's approval appear nowhere in the subsection.",
+        "reason": "Under 17 CAR 220-1003(f)(3) the presumption against a broker with other employment is overcome only by proof that the work is (A) in a real estate or property management related field and (B) conducted in the same office as the broker's own business. 'And' makes both necessary. The stem supplies (A) and asks what else is needed, leaving (B). Hours, pay and an owner's approval are not mentioned in the paragraph. The explanation restates (f)(1) to (f)(3) without adding anything.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1140,11 +1168,18 @@
           "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
         },
         {
-          "claim": "The account equals the trust funds held.",
+          "claim": "Apart from permitted broker funds, the account equals the trust funds held.",
           "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
           "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
           "locator": "17 CAR § 220-1008(b)",
-          "quote": "principal broker's trust account shall at all times equal the total of the trust funds received for which the broker is accountable."
+          "quote": "Except as otherwise authorized by 17 CAR § 220-1007(d), the balance of a principal broker's trust account shall at all times equal the total of the trust funds received for which the broker is accountable."
+        },
+        {
+          "claim": "The exception is for the broker's own funds.",
+          "url": "https://webftp.blr.arkansas.gov/Home/FTPDocument?path=CAR%2FParts%2F17CARpt220.pdf",
+          "edition": "Code of Arkansas Rules, 17 CAR Part 220, file dated 09/23/2026, with the amendments effective September 20, 2026",
+          "locator": "17 CAR § 220-1007(d)",
+          "quote": "A principal broker may maintain the broker's own funds in a designated trust account only when they are clearly identified as the broker's deposit and only for the following purposes:"
         }
       ],
       "calculations": [
@@ -1164,9 +1199,9 @@
         }
       ],
       "review": {
-        "revision": "669dbe11e007a5ede756fc950eebc27105a8b52687da0bbb6cee4480e7b3add4",
+        "revision": "01e2cc083787fb4b7c803a431a0e42b0ffbcb2a3642e3554b83ee43d97f611e3",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "Outstanding checks come off and deposits in transit go on, $42,500 - $3,200 + $1,500 = $40,800 as I recomputed, and 17 CAR 220-1008(b) makes the account equal the trust funds held; the stem states no broker money in the account.",
+        "reason": "The reference book's worked reconciliation adds deposits in transit to the statement balance and takes off outstanding checks. By 17 CAR 220-1008(b) the resulting account balance must equal the trust funds the broker answers for, and 'only client money' removes the 220-1007(d) broker-funds exception. Worked by hand: 42,500 less 3,200 is 39,300, plus 1,500 is 40,800. $39,300 stops halfway, $37,800 takes off both items and $44,200 has the signs swapped, so one figure stands.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1660,18 +1695,32 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
-          "claim": "The buyer's licensee may go directly to the principal.",
+          "claim": "Under a waiver, other licensees must be told not to send the agent others' money.",
+          "url": "https://arec.arkansas.gov/wp-content/uploads/AR-Real-Estate-License-Law-April-2026.pdf",
+          "edition": "Arkansas Code Annotated, Real Estate License Law and Time-Share Law, August 2025 edition",
+          "locator": "§ 17-42-319(b)(1)",
+          "quote": "If a licensee enters into an agency relationship containing the waivers outlined in this section, all reasonable efforts must be taken to inform other licensees that: (1) Any moneys of others, including without limitation earnest money, advance fees, or security deposits are not to be transmitted or kept by the licensee, notwithstanding other applicable statutes and rules"
+        },
+        {
+          "claim": "A buyer's licensee may still take offers directly to the seller.",
           "url": "https://arec.arkansas.gov/wp-content/uploads/AR-Real-Estate-License-Law-April-2026.pdf",
           "edition": "Arkansas Code Annotated, Real Estate License Law and Time-Share Law, August 2025 edition",
           "locator": "§ 17-42-319(b)(2)",
-          "quote": "A licensee for a buyer or lessee remains authorized to present offers to buy, lease, or rent real property directly to the licensee's principal"
+          "quote": "A licensee for a buyer or lessee remains authorized to present offers to buy, lease, or rent real property directly to the licensee's principal notwithstanding a: (A) Waiver under subsection (a) of this section"
+        },
+        {
+          "claim": "No other licensee takes on the waived duties.",
+          "url": "https://arec.arkansas.gov/wp-content/uploads/AR-Real-Estate-License-Law-April-2026.pdf",
+          "edition": "Arkansas Code Annotated, Real Estate License Law and Time-Share Law, August 2025 edition",
+          "locator": "§ 17-42-319(a)(3)",
+          "quote": "I also understand that in a proposed real estate transaction, no other real estate licensee will perform the waived duties"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9e224afe79646dd4ef6441a94b4992df2c239124b59707b95a42d944b22676d7",
+        "revision": "d7f423c9d384cc847dfb12183d6943fa497414e984b7f3ae251c7eff751d682b",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "Section 319(b)(2) keeps a buyer's licensee authorized to present offers directly to the licensee's principal despite the waiver, so there is no need to go through the listing broker, an attorney or an escrow agent.",
+        "reason": "Read in full, 17-42-319(b) names two things the licensee must make all reasonable efforts to tell other licensees. The first is that others' money, earnest money included, is not to be transmitted to or kept by that licensee, which is the key. The second is that a buyer's licensee may present offers directly to the principal, so telling them not to do so, the blind reader's pick, is the reverse of the statute. The section speaks of an agency relationship containing the waivers, so the seller still has an agent, and the client's signed statement says no other licensee will perform the waived duties.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2719,18 +2768,25 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
-          "claim": "A homestead rises at most 5 percent a year.",
+          "claim": "For an owner under 65 and not disabled, a homestead's taxable value rises at most 5 percent a year.",
           "url": "https://www.dfa.arkansas.gov/wp-content/uploads/AACD_AnnualReport_2026_1.pdf",
           "edition": "Arkansas Assessment Coordination Division, Annual Report 2026",
           "locator": "Amendment 79",
-          "quote": "belonging to a person under age 65 and not disabled can only increase 5% annually"
+          "quote": "The taxable value of a homestead property belonging to a person under age 65 and not disabled can only increase 5% annually over the property’s most recent appraised value per year until the property reaches full assessed value."
         },
         {
           "claim": "Other property rises at most 10 percent.",
           "url": "https://www.dfa.arkansas.gov/wp-content/uploads/AACD_AnnualReport_2026_1.pdf",
           "edition": "Arkansas Assessment Coordination Division, Annual Report 2026",
           "locator": "Amendment 79",
-          "quote": "increase 10% per year until the property reaches full assessed value."
+          "quote": "The taxable value of all other real property parcels, commercial, agricultural, and vacant can only increase 10% per year until the property reaches full assessed value."
+        },
+        {
+          "claim": "The caps apply to increases from reappraisal.",
+          "url": "https://www.dfa.arkansas.gov/wp-content/uploads/AACD_AnnualReport_2026_1.pdf",
+          "edition": "Arkansas Assessment Coordination Division, Annual Report 2026",
+          "locator": "Amendment 79",
+          "quote": "limitations on how much the taxable assessed value of real property can increase as the result of a county-wide reappraisal."
         }
       ],
       "calculations": [
@@ -2750,9 +2806,9 @@
         }
       ],
       "review": {
-        "revision": "605bdc716c1af66f73af4e6a9ea75891495fb8c2080dbcd9a60b3325a2fca800",
+        "revision": "39ad214022fac593743ef1fff8309b187d5c6036edd4e0ae6bdb5904d9014c15",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "The Amendment 79 passage limits a homestead of an owner under 65 and not disabled to a 5 percent yearly increase after reappraisal, so $40,000 x 1.05 = $42,000 as I recomputed; 10 percent is for other property.",
+        "reason": "The Amendment 79 section of the state's 2026 report limits a homestead owner under 65 and not disabled to a 5% yearly rise in taxable value until full assessed value is reached. The stem now keeps the $40,000 taxable value apart from the $48,000 full assessed value and rules out new construction or improvements with 'reappraisal alone'. My own arithmetic: 5% of 40,000 is 2,000, so 42,000, which is below 48,000 and so the cap binds. $44,000 applies the 10% limit for other parcels, $48,000 ignores the cap, and $40,800 is a 2% rise with no basis in the section.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -3112,6 +3168,20 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
+          "claim": "The standards apply to residential leases.",
+          "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1052.pdf",
+          "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
+          "locator": "§ 18-17-502(a)",
+          "quote": "shall be implied in all leases and rental agreements for residential purposes"
+        },
+        {
+          "claim": "Hot water is one of the standards.",
+          "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1052.pdf",
+          "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
+          "locator": "§ 18-17-502(a)(1)",
+          "quote": "An available source of hot and cold running water;"
+        },
+        {
           "claim": "The remedy is to terminate without penalty.",
           "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1052.pdf",
           "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
@@ -3138,13 +3208,27 @@
           "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
           "locator": "§ 18-17-502(d)(3)(B)",
           "quote": "A tenant shall not offset or withhold rent from the"
+        },
+        {
+          "claim": "It is the only remedy.",
+          "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1052.pdf",
+          "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
+          "locator": "§ 18-17-502(d)(2)(A)",
+          "quote": "notice required by subdivision (d)(1) of this section, the tenant’s sole"
+        },
+        {
+          "claim": "A recoverable deposit is refunded.",
+          "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2FACT1052.pdf",
+          "edition": "Arkansas Act 1052 of 2021, section 18-17-502",
+          "locator": "§ 18-17-502(d)(2)(A)",
+          "quote": "and receive a refund of any security deposit recoverable under"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "20b6b25aec1edf39cd61ee65258ebfff345637599cb116efee09ca64ad22f439",
+        "revision": "3dd6006423c79e76d07426bd8082a2d1d907638fa3aaed9941d418c472247171",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "Act 1052 of 2021 lists hot and cold running water in 18-17-502(a)(1), and (d)(2)(A) makes ending the lease without penalty, with refund of a recoverable deposit, the sole remedy when rent is current and 30 days pass after notice. \"Sole\" excludes repair and deduct and a rent penalty, and (d)(3)(B) bars withholding.",
+        "reason": "Act 1052's 18-17-502(a)(1) requires an available source of hot water in a residential lease. The stem gives each condition of (d)(2)(A): rent current, proper notice, and 30 days gone without a cure by the landlord. The tenant's sole remedy is then to terminate without penalty and get back any recoverable deposit. Because it is the sole remedy, repair and deduct and a suit for two months' rent are out, and (d)(3)(B) expressly forbids withholding rent. Nothing in the stem points to a (c) excuse, and no later amendment was found.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3222,13 +3306,20 @@
           "edition": "Arkansas Act 559 of 2009, section 18-16-305",
           "locator": "§ 18-16-305(b)(2)",
           "quote": "landlord and if the landlord is unable to locate the tenant after reasonable"
+        },
+        {
+          "claim": "The returned payment becomes the landlord's.",
+          "url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT559.pdf",
+          "edition": "Arkansas Act 559 of 2009, section 18-16-305",
+          "locator": "§ 18-16-305(b)(2)",
+          "quote": "effort, then the payment shall become the property of the landlord one"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "92ba69e7884fa489f9975df42cd9979138277f6ff05cadc05b73624cd63cd04b",
+        "revision": "38246899587cd2387d89cd9307c8160225aa58a34a30550b852b76303eb1ea3d",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "Act 559 of 2009, 18-16-305(b)(2), gives a returned payment to the landlord 180 days from the date it was mailed when the tenant cannot be located after reasonable effort. The 60 days in subsection (a) is the time to return the deposit, and 90 and 365 days are not in the section.",
+        "reason": "Act 559 rewrote 18-16-305(b)(2): once the letter with the payment comes back and reasonable effort fails to locate the tenant, the payment becomes the landlord's 180 days from the mailing date. The stem states both events and counts from mailing. The act's only other period is 60 days, for returning the deposit after the tenancy ends, so 60, 90 and 365 days all fail. The period is read directly, with nothing to calculate, and a search found no later change to it.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3393,11 +3484,18 @@
       "author": "builder-realestatebroker-ar",
       "citations": [
         {
-          "claim": "Restoration may be a condition.",
+          "claim": "The landlord may negotiate escrow payments to secure the restoration.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
           "edition": "24 CFR 100.203, April 1, 2025 edition",
           "locator": "24 CFR 100.203(a)",
-          "quote": "condition permission for a modification on the renter agreeing to restore the interior of the premises to the condition that existed before the modification, reasonable wear and tear excepted."
+          "quote": "where it is necessary in order to ensure with reasonable certainty that funds will be available to pay for the restorations at the end of the tenancy, the landlord may negotiate as part of such a restoration agreement a provision requiring that the tenant pay into an interest bearing escrow account, over a reasonable period, a reasonable amount of money not to exceed the cost of the restorations."
+        },
+        {
+          "claim": "The tenant gets the interest.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
+          "edition": "24 CFR 100.203, April 1, 2025 edition",
+          "locator": "24 CFR 100.203(a)",
+          "quote": "The interest in any such account shall accrue to the benefit of the tenant."
         },
         {
           "claim": "The usual deposit may not be raised.",
@@ -3405,13 +3503,20 @@
           "edition": "24 CFR 100.203, April 1, 2025 edition",
           "locator": "24 CFR 100.203(a)",
           "quote": "The landlord may not increase for handicapped persons any customarily required security deposit."
+        },
+        {
+          "claim": "Removing grab bars at the end of the tenancy is a reasonable restoration term.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
+          "edition": "24 CFR 100.203, April 1, 2025 edition",
+          "locator": "24 CFR 100.203(c), Example (1)",
+          "quote": "It would be reasonable for the landlord to require the tenant to remove the grab bars at the end of the tenancy."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4ccda914d35343f36e6ef142ffee263f98a26de5918ea7c2187d6fad587b6656",
+        "revision": "215f3b797804336a85644c746a70c77fb06c6363e8b2a3758df6a8e216063ae7",
         "reviewer": "reader-realestatebroker-ar",
-        "reason": "24 CFR 100.203(a) lets a landlord condition permission on the renter agreeing to restore the interior, reasonable wear excepted, and bars raising the customary deposit; it gives no right to higher rent or the landlord's own contractor.",
+        "reason": "24 CFR 100.203(a) lets the landlord negotiate, as part of a restoration agreement, payments over a reasonable period into an interest-bearing escrow account, capped at the restoration cost, with interest to the tenant. The grab bar example in (c) confirms that removal can be required. The same paragraph forbids raising the customary deposit, and a kept fee or extra rent would not be the tenant's escrowed money, so neither fits the one security device the rule allows. The explanation keeps the 'where necessary' condition.",
         "math": "none",
         "official": true,
         "question": true,

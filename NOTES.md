@@ -59,6 +59,10 @@ These are one source finder's notes on 49 shared cosmetology questions. **No sec
 - **COSMO-NAL-017** (CA): Key supported. 'Service breakdown' is supported only indirectly (reduced mechanical properties of an imperfect cure, in a passage on side reactions, not on a mismatched lamp). No source addresses warranties or says a wrong lamp cures too fast; those options fail because the sources give a different reason. Suggest 'can leave' in place of 'leaves', since some gels are made for either lamp type.
 - **COSMO-NAL-018** (CA): Key supported. The exact phrase 'rings of fire' is not in a primary source; the unit says 'Red rings on nail plate'. Suggest 'red rings'. 'Burns' is supported as heat build-up, not as a burn. Note the bit is angled for other tasks (shortening, smile lines, lifted product), so the stem should say 'to thin or refine the surface of enhancements'. The California form: closed containers and filing dust are each sourced, but no source read says closed lids are what keep filing dust out of the jars, or rejects a towel or moving the jars; that reason is an inference.
 
+## Draft citations
+
+`NOTES-draft-citations-UNREVIEWED.json` holds the citations found for all 79 questions. **Nobody has reviewed them.** Check each against its page before using it in a ledger.
+
 ## To resume
 
 Cite the states' own questions first, then assemble the ledgers, then run the reads, the independent subject read and the recording (`tools/evidence/README.md`, `docs/difficulty.md`). Complete each `sources.md` before the reviews start, because every review is tied to it.

@@ -1,0 +1,73 @@
+{
+  "code": "CT",
+  "name": "Connecticut",
+  "examLabel": "Connecticut Broker",
+  "fullName": "Connecticut real estate broker exam",
+  "total": 120,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 9,
+    "rebTitle": 7,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebCTLicense": 7,
+    "rebCTConduct": 12,
+    "rebCTAgency": 10,
+    "rebCTLaws": 8,
+    "rebCTBroker": 8
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Connecticut broker outlines (bulletin updated Nov 2025) and current Connecticut law. Not affiliated with the Connecticut Department of Consumer Protection or PSI; confirm rules in official materials.",
+  "passLine": "The real exam needs 75% to pass, with a general portion of 75 questions and a Connecticut portion of 45.",
+  "trainingCovers": "Connecticut law and national broker topics",
+  "setNames": {
+    "1": "Connecticut License Law & Brokerage",
+    "2": "Connecticut Agency & Property Laws",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency, Practice & Disclosures"
+  },
+  "setCategories": {
+    "1": [
+      "rebCTLicense",
+      "rebCTConduct",
+      "rebCTBroker"
+    ],
+    "2": [
+      "rebCTAgency",
+      "rebCTLaws"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment"
+    ]
+  },
+  "note": "75 general and 45 Connecticut items, the question counts in the PSI bulletin (updated 11/13/2025). The general part is worth 80 points because some questions score up to two; that is not modelled. 22 adapted national items and 98 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. PA 26-23 renames the salesperson a real estate agent on January 1, 2027.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebCTLicense": "Connecticut: Licensing",
+    "rebCTConduct": "Connecticut: Rules for Licensees",
+    "rebCTAgency": "Connecticut: Agency",
+    "rebCTLaws": "Connecticut: Property Laws",
+    "rebCTBroker": "Connecticut: Broker Duties"
+  }
+}

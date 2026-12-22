@@ -1,0 +1,2008 @@
+[
+  {
+    "nationalId": "REBR-PROP-011",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-PROP-011",
+      "question": "In a rectangular survey, the range number counts strips of land east or west of which line?",
+      "optionA": "Base line",
+      "optionB": "Township line",
+      "optionD": "Section line",
+      "explanation": "Ranges are counted east or west from a principal meridian. Townships are counted north or south from a base line.",
+      "sourceQuestionId": "REBR-PROP-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-041",
+      "category": "rebProperty",
+      "question": "How many acres are in the W 1/2, NE 1/4, NE 1/4 of a section?",
+      "optionA": "10 acres",
+      "optionB": "20 acres",
+      "optionC": "40 acres",
+      "optionD": "80 acres",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A section is 640 acres and a quarter of a quarter-section is 40 acres. Half of that is 640 / 4 / 4 / 2 = 20 acres.",
+      "sourceQuestionId": "REBRCT-PROP-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-041",
+      "category": "rebTitle",
+      "question": "Two Connecticut joint tenants own a house. One mortgages her share, then dies. What happens to that mortgage?",
+      "optionA": "It still burdens the share passing to the survivor",
+      "optionB": "It ends, as her interest ends with her death",
+      "optionC": "It spreads to the whole house",
+      "optionD": "It becomes an unsecured claim on her estate",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A mortgage signed by fewer than all joint tenants continues, after that tenant's death, to encumber the interest that accrues to the survivor.",
+      "sourceQuestionId": "REBRCT-TITLE-041"
+    }
+  },
+  {
+    "nationalId": "REBR-PROP-024",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-PROP-024",
+      "question": "Lot A has a right of way over Lot B. Lot A's owner buys Lot B outright. What happens to it?",
+      "optionA": "It becomes an easement in gross",
+      "optionB": "It stays with Lot A as before",
+      "optionC": "It is extinguished",
+      "optionD": "It becomes a revocable license",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The same person now owns both the benefited and the burdened lot in full. That extinguishes the right of way.",
+      "sourceQuestionId": "REBR-PROP-024"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-042",
+      "category": "rebProperty",
+      "question": "How soon after finishing work must a Connecticut contractor lodge its mechanic's lien with the town clerk?",
+      "optionA": "Within 30 days",
+      "optionB": "Within 60 days",
+      "optionC": "Within 90 days",
+      "optionD": "Within one year",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A mechanic's lien certificate must be lodged within 90 days after the work stops. A copy goes to the owner within 30 days after that.",
+      "sourceQuestionId": "REBRCT-PROP-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-043",
+      "category": "rebProperty",
+      "question": "A Connecticut roofer starts work May 15. A mortgage is recorded June 1, the roofer's valid lien July 10. Which ranks first?",
+      "optionA": "The roofer's lien",
+      "optionB": "The mortgage",
+      "optionC": "Neither, as they share equally",
+      "optionD": "The mortgage, unless its lender knew of the work",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A Connecticut mechanic's lien takes precedence over an encumbrance that originates after the work began. The mortgage came after May 15.",
+      "sourceQuestionId": "REBRCT-PROP-043"
+    }
+  },
+  {
+    "nationalId": "REBR-TITLE-004",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-004",
+      "question": "Tenants in common own 70% and 30% of a farm. How much may the 30% owner occupy?",
+      "optionA": "Any 30% of it",
+      "optionB": "All of it",
+      "optionC": "The 30% set by the majority owner",
+      "optionD": "None of it without the other's consent",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Each tenant in common has a right to possession. Neither can exclude the other or claim a specific portion alone.",
+      "sourceQuestionId": "REBR-TITLE-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-042",
+      "category": "rebTitle",
+      "question": "Who holds title to the real property in a Connecticut housing cooperative?",
+      "optionA": "Each resident, for one unit",
+      "optionB": "The residents, as tenants in common",
+      "optionC": "The holder of the building's mortgage",
+      "optionD": "The association",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "In a cooperative the association owns the real property. Membership gives each member exclusive possession of a unit.",
+      "sourceQuestionId": "REBRCT-TITLE-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-044",
+      "category": "rebProperty",
+      "question": "A Connecticut shop, a legal nonconforming use, sits empty two years. What else must be shown to end the use?",
+      "optionA": "The neighbors' written objection",
+      "optionB": "The owner's intent not to resume it",
+      "optionC": "A change in the zoning map",
+      "optionD": "A written warning to the owner",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Connecticut zoning rules may not end a nonconforming use just because it was not used for a set time. The owner must stop it voluntarily and intend not to resume it.",
+      "sourceQuestionId": "REBRCT-PROP-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-045",
+      "category": "rebProperty",
+      "question": "A Connecticut owner wins a zoning variance, then sells the lot. What happens to the variance?",
+      "optionA": "It ends when the deed is recorded",
+      "optionB": "It stays with the seller",
+      "optionC": "It passes only if the board approves the buyer",
+      "optionD": "It passes to the buyer with the land",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A Connecticut variance runs with the land. It is not personal to the applicant and does not end solely because title is transferred.",
+      "sourceQuestionId": "REBRCT-PROP-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-020",
+      "category": "rebProperty",
+      "question": "A Connecticut garage breaks the zoning setback. After how long without an enforcement action is it deemed nonconforming?",
+      "optionA": "Three years",
+      "optionB": "Five years",
+      "optionC": "Ten years",
+      "optionD": "Fifteen years",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A building placed in breach of a setback is deemed nonconforming after three years with no action to enforce the rule.",
+      "sourceQuestionId": "REBRCT-PROP-020"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PROP-046",
+      "category": "rebProperty",
+      "question": "A lot buyer never got the property report federal law requires. How long may the buyer revoke?",
+      "optionA": "Seven days after signing",
+      "optionB": "One year after signing",
+      "optionC": "Three years after signing",
+      "optionD": "Two years after signing",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "When a required property report was not given before signing, the buyer may revoke the contract within two years from the date of signing.",
+      "sourceQuestionId": "REBRCT-PROP-046"
+    }
+  },
+  {
+    "nationalId": "REBR-VALUE-019",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-019",
+      "question": "NOI is $90,000. The market cap rate rises from 6% to 7.5%. How much value is lost?",
+      "optionA": "$225,000",
+      "optionB": "$375,000",
+      "optionC": "$300,000",
+      "optionD": "$1,200,000",
+      "explanation": "Value is income divided by the rate. $90,000 / 0.06 = $1,500,000 and $90,000 / 0.075 = $1,200,000, a loss of $300,000.",
+      "sourceQuestionId": "REBR-VALUE-019"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-041",
+      "category": "rebValue",
+      "question": "A Connecticut owner paid her broker $300 for a market analysis, then sold her house through it for $400,000 at 5%. What commission is still due?",
+      "optionA": "$20,000",
+      "optionB": "$19,985",
+      "optionC": "$20,300",
+      "optionD": "$19,700",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "In Connecticut the fee paid for the market analysis is credited against the commission when that owner lists a home of up to four families with the broker. $400,000 x 5% - $300 = $19,700.",
+      "sourceQuestionId": "REBRCT-VALUE-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-042",
+      "category": "rebValue",
+      "question": "A 2,000 square foot building costs $210 a square foot new, less 25% depreciation. Land is worth $90,000. What is the cost approach value?",
+      "optionA": "$382,500",
+      "optionB": "$315,000",
+      "optionC": "$405,000",
+      "optionD": "$510,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Depreciation comes off the building, not the land. The building is worth 2,000 x $210 x 75% = $315,000. Adding the land gives $315,000 + $90,000 = $405,000.",
+      "sourceQuestionId": "REBRCT-VALUE-042"
+    }
+  },
+  {
+    "nationalId": "REBR-VALUE-006",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-006",
+      "question": "A property is worth $420,000 as used, or $500,000 cleared. Clearing costs $110,000. What value does its most productive use support?",
+      "optionA": "$390,000",
+      "optionB": "$420,000",
+      "optionC": "$500,000",
+      "optionD": "$610,000",
+      "explanation": "The new use nets $500,000 - $110,000 = $390,000 after demolition. The present use is worth more, so it is the more productive one.",
+      "sourceQuestionId": "REBR-VALUE-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-020",
+      "category": "rebValue",
+      "question": "A renovated 40-year-old house is in the same condition as competing 15-year-old houses. What is the 15 years called?",
+      "optionA": "Its remaining economic life",
+      "optionB": "Its effective age",
+      "optionC": "Its chronological age",
+      "optionD": "Its total economic life",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Effective age reflects a property's condition compared with similar competing properties. It may be more than, less than or the same as the actual age, which is 40 years here.",
+      "sourceQuestionId": "REBRCT-VALUE-020"
+    }
+  },
+  {
+    "nationalId": "REBR-VALUE-009",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-VALUE-009",
+      "question": "A comparable sold in March and got a new kitchen in May. In June, which condition does the appraiser compare?",
+      "optionA": "Its condition in June",
+      "optionB": "The average of March and June",
+      "optionC": "Its condition once work is complete",
+      "optionD": "Its condition in March",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The March price was paid for the house as it stood then. FHA rules likewise accept listing photos to show a comparable's condition at the time of sale.",
+      "sourceQuestionId": "REBR-VALUE-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-041",
+      "category": "rebFinance",
+      "question": "How many business days before consummation must a lender at the latest mail the Loan Estimate?",
+      "optionA": "Three",
+      "optionB": "Five",
+      "optionC": "Ten",
+      "optionD": "Seven",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The Loan Estimate must be delivered or mailed no later than the seventh business day before consummation. Three business days is the latest a borrower may receive the Closing Disclosure.",
+      "sourceQuestionId": "REBRCT-FIN-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-042",
+      "category": "rebFinance",
+      "question": "An illegal RESPA kickback tainted a buyer's $900 title charge. What are the violators liable to pay the buyer?",
+      "optionA": "$2,700",
+      "optionB": "$900",
+      "optionC": "$1,800",
+      "optionD": "$10,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Those who violate the RESPA kickback rule owe the person charged three times the charge for the service: $900 x 3 = $2,700.",
+      "sourceQuestionId": "REBRCT-FIN-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-043",
+      "category": "rebFinance",
+      "question": "A home's original value was $350,000. At what balance may the borrower first ask to cancel private mortgage insurance?",
+      "optionA": "$280,000",
+      "optionB": "$273,000",
+      "optionC": "$262,500",
+      "optionD": "$315,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A borrower may request cancellation in writing when the balance reaches 80% of the original value: $350,000 x 80% = $280,000.",
+      "sourceQuestionId": "REBRCT-FIN-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-044",
+      "category": "rebFinance",
+      "question": "An owner finances the sale of three homes in one year. Which loan term costs her the federal loan originator exemption?",
+      "optionA": "A fixed rate for all 30 years",
+      "optionB": "A balloon payment due in year five",
+      "optionC": "A rate that first adjusts in year six",
+      "optionD": "A margin added to a Treasury index",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The three-property exemption requires a fully amortizing loan. It allows a fixed rate, or a rate that adjusts after five or more years and adds a margin to an index.",
+      "sourceQuestionId": "REBRCT-FIN-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-045",
+      "category": "rebFinance",
+      "question": "After a Connecticut strict foreclosure, how long past the redemption deadline may the lender seek a deficiency judgment?",
+      "optionA": "15 days",
+      "optionB": "90 days",
+      "optionC": "30 days",
+      "optionD": "One year",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "In Connecticut the motion must be filed within 30 days after the time limited for redemption has expired.",
+      "sourceQuestionId": "REBRCT-FIN-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-FIN-046",
+      "category": "rebFinance",
+      "question": "Which loan carries the federal right to rescind until midnight of the third business day?",
+      "optionA": "Home equity line on the borrower's residence",
+      "optionB": "Mortgage used to buy the borrower's residence",
+      "optionC": "Mortgage on the borrower's rental house",
+      "optionD": "Same-lender refinance of the residence with no new money",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The right covers a credit plan secured by the borrower's principal dwelling. Loans to buy that home, and same-lender refinancing with no new money, are exempt.",
+      "sourceQuestionId": "REBRCT-FIN-046"
+    }
+  },
+  {
+    "nationalId": "REBR-FIN-019",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-FIN-019",
+      "question": "An adjustable loan's margin is 2.25%. The index was 3.5% at closing and is 4% at reset. Uncapped, what is the new rate?",
+      "optionA": "5.75%",
+      "optionB": "6.25%",
+      "optionC": "4.5%",
+      "optionD": "6.75%",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The new rate is the current index plus the margin: 4% + 2.25% = 6.25%. The margin does not change after closing.",
+      "sourceQuestionId": "REBR-FIN-019"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-041",
+      "category": "rebAgency",
+      "question": "A Connecticut landlord and tenant agree orally to a one-year lease. What makes it enforceable without a writing?",
+      "optionA": "The tenant has paid a deposit",
+      "optionB": "The landlord has two witnesses",
+      "optionC": "The tenant has occupied the premises",
+      "optionD": "The tenant has signed a rental application",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The statute of frauds does not apply to an oral lease of one year or less once the tenant is or has been in actual occupation of the premises.",
+      "sourceQuestionId": "REBRCT-AGENCY-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-042",
+      "category": "rebAgency",
+      "question": "A buyer breaches a signed Connecticut purchase contract. How long does the seller have to sue on it?",
+      "optionA": "Three years",
+      "optionB": "Four years",
+      "optionC": "Six years",
+      "optionD": "Ten years",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Connecticut allows six years to sue on a contract in writing. An oral contract allows three years.",
+      "sourceQuestionId": "REBRCT-AGENCY-042"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-006",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-006",
+      "question": "A seller signs a $360,000 offer but writes in $365,000. The buyer refuses. Is $360,000 still open to accept?",
+      "optionA": "Yes, while the offer's deadline runs",
+      "optionB": "Yes, if the buyer was told in writing",
+      "optionC": "No, unless the seller returns the deposit",
+      "optionD": "No, the change ended the offer",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Changing the price makes a counteroffer and cancels the original offer.",
+      "sourceQuestionId": "REBR-AGENCY-006"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-008",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-008",
+      "question": "A seller promises, for no payment, to hold an offer open five days. On day two she withdraws it by notice. What results?",
+      "optionA": "The offer stayed open to day five",
+      "optionB": "The buyer held an option to day five",
+      "optionC": "The withdrawal needed the buyer's consent",
+      "optionD": "The offer ended on day two",
+      "explanation": "An offer can be withdrawn by notice before it is accepted, even if the offeror said it would stay open. Payment would have made it an option.",
+      "sourceQuestionId": "REBR-AGENCY-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-010",
+      "category": "rebAgency",
+      "question": "A seller releases her buyer and accepts a new buyer on the contract instead. What is this called?",
+      "optionA": "Novation",
+      "optionB": "Assignment",
+      "optionC": "Rescission",
+      "optionD": "Subrogation",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Novation replaces an existing obligation with a new one, here with a new party, and ends the old one. An assignment alone does not release the first buyer.",
+      "sourceQuestionId": "REBRCT-AGENCY-010"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-004",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-004",
+      "question": "A buyer's fraud led a seller to sign a sale contract the seller understood. What is the contract's status?",
+      "optionA": "Void from the start",
+      "optionB": "Voidable by either party",
+      "optionC": "Voidable by the seller",
+      "optionD": "Unenforceable by either party",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "When consent is induced by fraud, the contract is voidable by the person deceived. It is not void.",
+      "sourceQuestionId": "REBR-AGENCY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-043",
+      "category": "rebAgency",
+      "question": "On an owner-occupied home loan, which notice falls outside the federal E-SIGN rule that validates electronic records?",
+      "optionA": "Cancellation of homeowner's insurance",
+      "optionB": "Denial of a loan modification",
+      "optionC": "Final balloon payment coming due",
+      "optionD": "Right to cure a default",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "E-SIGN's main rule does not cover notices of default, foreclosure or the right to cure on a primary residence loan. Its insurance exception covers health and life insurance, not homeowner's.",
+      "sourceQuestionId": "REBRCT-AGENCY-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-044",
+      "category": "rebAgency",
+      "question": "A seller mails an acceptance Monday, as the offer allows. The buyer withdraws by phone Tuesday. The letter arrives Wednesday. What results?",
+      "optionA": "A contract made on Wednesday",
+      "optionB": "A contract made on Monday",
+      "optionC": "No contract, as the call came first",
+      "optionD": "No contract, as withdrawal must be written",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A contract is made when the acceptance is mailed by a permitted method. An offer can be withdrawn only before the acceptance is mailed, so Tuesday's call was too late.",
+      "sourceQuestionId": "REBRCT-AGENCY-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-045",
+      "category": "rebAgency",
+      "question": "A buyer makes an offer and dies. The seller, unaware, signs it the next day. What results?",
+      "optionA": "No contract, as the death ended the offer",
+      "optionB": "A contract, as the seller did not know",
+      "optionC": "A contract that binds the buyer's estate",
+      "optionD": "No contract, unless the heirs were told first",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The death of the person making the offer revokes it.",
+      "sourceQuestionId": "REBRCT-AGENCY-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-046",
+      "category": "rebAgency",
+      "question": "A purchase contract is signed but has not closed. What kind of contract is it?",
+      "optionA": "Executed",
+      "optionB": "Executory",
+      "optionC": "Unilateral",
+      "optionD": "Voidable",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "In an executory contract something remains to be done. In an executed contract both parties have completely performed.",
+      "sourceQuestionId": "REBRCT-AGENCY-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-047",
+      "category": "rebAgency",
+      "question": "Which detail may a Connecticut mortgage contingency clause leave out?",
+      "optionA": "The interest rate",
+      "optionB": "The loan amount",
+      "optionC": "The number of years to repay",
+      "optionD": "The deadline for the commitment",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Connecticut requires the clause to give at least the principal amount, the time for the commitment and the term of the mortgage in years.",
+      "sourceQuestionId": "REBRCT-AGENCY-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-048",
+      "category": "rebAgency",
+      "question": "A Connecticut landlord dies four months into a signed two-year lease that was never recorded. Does it bind her heirs?",
+      "optionA": "No, her death ended it",
+      "optionB": "No, it was over one year and unrecorded",
+      "optionC": "Yes, but only for the first year",
+      "optionD": "Yes, heirs are bound without recording",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "In Connecticut a lease of more than one year must be recorded to bind outsiders. The landlord, the tenant and their heirs are bound without recording.",
+      "sourceQuestionId": "REBRCT-AGENCY-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-049",
+      "category": "rebAgency",
+      "question": "A signed contract is the parties' final and full agreement. The seller had orally promised the refrigerator. What keeps that promise out?",
+      "optionA": "Statute of frauds",
+      "optionB": "Parol evidence rule",
+      "optionC": "Statute of limitations",
+      "optionD": "Mirror image rule",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The parol evidence rule bars outside evidence that would vary or add to a writing meant as the complete and final agreement.",
+      "sourceQuestionId": "REBRCT-AGENCY-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-050",
+      "category": "rebAgency",
+      "question": "A Connecticut store is sold with leases that were never recorded. Which one can still bind the buyer?",
+      "optionA": "Ten months, with a renewal option",
+      "optionB": "Ten months, with a purchase option",
+      "optionC": "Ten months, with no option",
+      "optionD": "Fourteen months, with no option",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "To bind outsiders, a Connecticut lease over one year, or one with a renewal or purchase option, must be recorded, or a notice of it must be.",
+      "sourceQuestionId": "REBRCT-AGENCY-050"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-016",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-016",
+      "question": "A seller dies two months into a six-month exclusive listing. What happens to the broker's authority?",
+      "optionA": "It runs for the other four months",
+      "optionB": "It passes to the seller's executor",
+      "optionC": "It ends at the death",
+      "optionD": "It continues until the estate cancels it",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "By law an agency ends when the principal or the agent dies. The seller is the principal, so the broker's authority ends with her death.",
+      "sourceQuestionId": "REBR-AGENCY-016"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-021",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-021",
+      "question": "A broker puts a buyer's deposit in the firm's operating account but spends none. What violation is this?",
+      "optionA": "Conversion",
+      "optionB": "Commingling",
+      "optionD": "None, as no money was spent",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Commingling is depositing another person's money in an account the licensee owns or controls that is not a proper trust account.",
+      "sourceQuestionId": "REBR-AGENCY-021"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-023",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-023",
+      "question": "An owner tells a roofer her manager may order repairs, but privately caps him at $500. Which authority covers $900?",
+      "optionA": "Apparent authority",
+      "optionB": "Express authority",
+      "optionC": "Ratified authority",
+      "optionD": "None above $500",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Apparent authority rests on the reasonable expectations of third parties who were led to believe the agent was authorized.",
+      "sourceQuestionId": "REBR-AGENCY-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-028",
+      "category": "rebAgency",
+      "question": "A Connecticut owner's power of attorney lets her husband sell her home and is silent on divorce. When would a divorce end his authority?",
+      "optionA": "When the couple separates",
+      "optionB": "When the case is filed",
+      "optionC": "When the appeal period ends",
+      "optionD": "When the judge grants it",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Filing for divorce, annulment or legal separation ends a spouse's authority as agent, unless the power of attorney says otherwise. No decree is needed.",
+      "sourceQuestionId": "REBRCT-AGENCY-028"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-031",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-031",
+      "question": "Which agency does the principal lack the power to revoke?",
+      "optionA": "One securing the agent's stake in the land",
+      "optionB": "One the contract calls irrevocable",
+      "optionC": "One with a stated term of ten years",
+      "optionD": "One whose agent has already paid for advertising",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A principal cannot revoke authority given to secure an interest the agent has in the property. Calling an agency irrevocable does not stop a revocation, though the principal may owe damages.",
+      "sourceQuestionId": "REBR-AGENCY-031"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-025",
+      "category": "rebAgency",
+      "question": "An agent signs an unauthorized sale. The buyer withdraws Monday. The owner approves it in writing Tuesday. What results?",
+      "optionA": "A contract, as approval dates back to the signing",
+      "optionB": "A contract, as the approval was in writing",
+      "optionC": "No contract, as the buyer withdrew first",
+      "optionD": "No contract, as such a sale can never be approved",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An owner may ratify an agent's unauthorized act, but only before the third party withdraws.",
+      "sourceQuestionId": "REBRCT-AGENCY-025"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-051",
+      "category": "rebAgency",
+      "question": "A Connecticut home contract sets a June 1, 2026 closing. With no extension or lawsuit, when does the buyer's interest in the land expire?",
+      "optionA": "June 1, 2027",
+      "optionB": "December 1, 2026",
+      "optionC": "December 1, 2027",
+      "optionD": "June 1, 2032",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A buyer's interest under a purchase contract lasts no more than one year past the agreed closing date. If no date was set, the limit is 18 months from signing.",
+      "sourceQuestionId": "REBRCT-AGENCY-051"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-052",
+      "category": "rebAgency",
+      "question": "Under an exclusive right-to-sell listing, the owner alone sells to her cousin. What commission is due?",
+      "optionA": "Half the commission",
+      "optionB": "The broker's advertising costs",
+      "optionC": "None",
+      "optionD": "The full commission",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Under an exclusive right-to-sell listing, the broker is entitled to a commission if the property sells during the listing period, regardless of who finds the buyer.",
+      "sourceQuestionId": "REBRCT-AGENCY-052"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-053",
+      "category": "rebAgency",
+      "question": "An open listing broker brings Kim to a house. The owner then sells to Kim directly on similar terms. Is a commission owed?",
+      "optionA": "Yes, as any sale by the owner earns one",
+      "optionB": "Yes, as the broker produced the buyer",
+      "optionC": "No, as an open listing lets the owner sell",
+      "optionD": "No, as the broker did not write the contract",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under an open listing the broker is paid if she was instrumental in finding the buyer. This broker brought Kim to the house, so the commission is owed.",
+      "sourceQuestionId": "REBRCT-AGENCY-053"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGENCY-054",
+      "category": "rebAgency",
+      "question": "A broker brings a ready, able buyer on every listing term. The seller refuses to sell. What does she owe?",
+      "optionA": "Nothing, as no sale closed",
+      "optionB": "The broker's expenses only",
+      "optionC": "Half the commission",
+      "optionD": "The full commission",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A broker is entitled to a commission by producing a buyer ready, willing and able to purchase on the seller's stated terms and price.",
+      "sourceQuestionId": "REBRCT-AGENCY-054"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-003",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-ENV-003",
+      "question": "With no other agreement, how long may the buyer of a 1965 house inspect for lead paint?",
+      "optionA": "3 days",
+      "optionB": "7 days",
+      "optionC": "30 days",
+      "optionD": "10 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The seller must allow a 10-day period unless both agree in writing on a different one.",
+      "sourceQuestionId": "REBR-ENV-003"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-008",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-ENV-008",
+      "question": "At what radon level, in picocuries per liter, does EPA say to fix a home?",
+      "optionA": "4 or higher",
+      "optionB": "1 or higher",
+      "optionC": "10 or higher",
+      "optionD": "20 or higher",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "EPA says to fix the home at 4 picocuries per liter or higher. Lower levels still pose some risk.",
+      "sourceQuestionId": "REBR-ENV-008"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-014",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-ENV-014",
+      "question": "A buyer knows a site is contaminated before buying it. Which federal cleanup protection could still apply?",
+      "optionA": "Innocent landowner",
+      "optionB": "Contiguous property owner",
+      "optionC": "Bona fide prospective purchaser",
+      "optionD": "None, as the buyer knew",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "People may acquire property knowing of contamination and still be protected as bona fide prospective purchasers, if they meet the conditions.",
+      "sourceQuestionId": "REBR-ENV-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-ENV-041",
+      "category": "rebEnvironment",
+      "question": "A listed house is near a river. Which flood map zone marks a special flood hazard area?",
+      "optionA": "Zone B",
+      "optionB": "Zone C",
+      "optionC": "Zone AE",
+      "optionD": "Zone D",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "On a federal flood map, Zone AE is an area of special flood hazard with water surface elevations determined. Zone D is undetermined but possible flood hazard.",
+      "sourceQuestionId": "REBRCT-ENV-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-ENV-042",
+      "category": "rebEnvironment",
+      "question": "After closing, how long must a seller's agent keep the signed federal lead paint disclosure?",
+      "optionA": "1 year",
+      "optionB": "3 years",
+      "optionC": "5 years",
+      "optionD": "7 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The seller and any agent must keep a copy of the completed disclosure for at least 3 years from the completion date of the sale.",
+      "sourceQuestionId": "REBRCT-ENV-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-032",
+      "category": "rebPractice",
+      "question": "A Connecticut home tenant, aged 64, will pay $1,500 a month. What is the largest security deposit the landlord may demand?",
+      "optionA": "$750",
+      "optionB": "$2,250",
+      "optionC": "$3,000",
+      "optionD": "$1,500",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "For a tenant aged 62 or older, the deposit may not be more than one month's rent. For a younger tenant the limit is two months' rent.",
+      "sourceQuestionId": "REBRCT-PRACT-032"
+    }
+  },
+  {
+    "nationalId": "REBR-PRACT-012",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-012",
+      "question": "A trust statement shows $24,600, before $2,150 in outstanding checks and a $900 deposit in transit. What should the books show?",
+      "optionA": "$21,550",
+      "optionB": "$23,350",
+      "optionC": "$24,600",
+      "optionD": "$25,850",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The bank balance is adjusted for outstanding checks and deposits in transit: $24,600 - $2,150 + $900 = $23,350.",
+      "sourceQuestionId": "REBR-PRACT-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-041",
+      "category": "rebPractice",
+      "question": "A tenant with a disability reinforces a bathroom wall and adds grab bars. What may the landlord make her remove at move-out?",
+      "optionA": "The grab bars only",
+      "optionB": "The wall reinforcement only",
+      "optionC": "Both the bars and the reinforcement",
+      "optionD": "Neither one",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Under the federal rule a landlord may require the bars removed and the wall repaired. Making the tenant take out the reinforcement is unreasonable, as it does not affect later use.",
+      "sourceQuestionId": "REBRCT-PRACT-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-005",
+      "category": "rebPractice",
+      "question": "Under state law, how long before the move-out date must a Connecticut landlord serve a notice to quit?",
+      "optionA": "At least 7 days",
+      "optionB": "At least 3 days",
+      "optionC": "At least 15 days",
+      "optionD": "At least 30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Connecticut requires a notice to quit at least three days before the lease ends or before the date the notice sets for leaving.",
+      "sourceQuestionId": "REBRCT-PRACT-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-043",
+      "category": "rebTitle",
+      "question": "A Connecticut buyer never records her deed. Against whom is it still good?",
+      "optionA": "The seller and the seller's heirs",
+      "optionB": "Everyone, once she moves in",
+      "optionC": "Later buyers, but not lenders",
+      "optionD": "Nobody, until it is recorded",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "In Connecticut an unrecorded conveyance does not hold the land against anyone but the grantor and the grantor's heirs.",
+      "sourceQuestionId": "REBRCT-TITLE-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-044",
+      "category": "rebTitle",
+      "question": "A foreigner sells a $290,000 house to a buyer who will live there. How much federal tax must be withheld?",
+      "optionA": "$29,000",
+      "optionB": "$43,500",
+      "optionC": "None",
+      "optionD": "$14,500",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "No withholding is required when the buyer will use the property as a residence and the amount realized is not over $300,000.",
+      "sourceQuestionId": "REBRCT-TITLE-044"
+    }
+  },
+  {
+    "nationalId": "REBR-TITLE-019",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-019",
+      "question": "Buyer and seller both claim the deposit. Which lawsuit may the escrow holder file?",
+      "optionA": "Interpleader",
+      "optionC": "Quiet title",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A neutral escrow holder may file an action of interpleader and ask a court to resolve the principals' dispute.",
+      "sourceQuestionId": "REBR-TITLE-019"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-TITLE-045",
+      "category": "rebTitle",
+      "question": "A paid-off Connecticut lender gets a written request for a mortgage release. How soon must it deliver one?",
+      "optionA": "10 days",
+      "optionB": "30 days",
+      "optionC": "60 days",
+      "optionD": "90 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The lender must deliver a release within 60 days of the written request. After that it owes damages for each week of delay.",
+      "sourceQuestionId": "REBRCT-TITLE-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-042",
+      "category": "rebPractice",
+      "question": "How long after a discriminatory act may a buyer file a federal fair housing complaint with HUD?",
+      "optionA": "180 days",
+      "optionB": "90 days",
+      "optionC": "Three years",
+      "optionD": "One year",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The complaint must be filed not later than one year after the discriminatory housing practice occurred or ended.",
+      "sourceQuestionId": "REBRCT-PRACT-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-043",
+      "category": "rebPractice",
+      "question": "What is the largest owner-occupied rental building the federal fair housing exemption covers?",
+      "optionA": "Two units",
+      "optionB": "Three units",
+      "optionC": "Six units",
+      "optionD": "Four units",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The federal exemption covers a dwelling for no more than four families if the owner lives in one of the units.",
+      "sourceQuestionId": "REBRCT-PRACT-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-044",
+      "category": "rebPractice",
+      "question": "What is the highest standard Sherman Act fine for a brokerage corporation convicted of price fixing?",
+      "optionA": "$1 million",
+      "optionB": "$100 million",
+      "optionC": "$10 million",
+      "optionD": "$50 million",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The Sherman Act sets a corporate fine of up to $100 million. The $1 million limit is for individuals.",
+      "sourceQuestionId": "REBRCT-PRACT-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-045",
+      "category": "rebPractice",
+      "question": "How long after a sale may a brokerage call a past client on the federal Do Not Call Registry?",
+      "optionA": "540 days",
+      "optionB": "90 days",
+      "optionC": "180 days",
+      "optionD": "730 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A purchase or transaction creates an established business relationship for 540 days. It no longer helps if the person has said not to call.",
+      "sourceQuestionId": "REBRCT-PRACT-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-046",
+      "category": "rebPractice",
+      "question": "How soon must marketing emails stop after an opt-out under the federal CAN-SPAM Act?",
+      "optionA": "Within 24 hours",
+      "optionB": "Within 3 business days",
+      "optionC": "Within 30 days",
+      "optionD": "Within 10 business days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "It is unlawful to send commercial email covered by the request more than 10 business days after receiving it.",
+      "sourceQuestionId": "REBRCT-PRACT-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-047",
+      "category": "rebPractice",
+      "question": "A licensed agent's contract denies she is an employee, but half her pay is hourly. Is she a federal statutory nonemployee?",
+      "optionA": "No, pay must track sales or output",
+      "optionB": "No, agents are always employees",
+      "optionC": "Yes, the contract settles it",
+      "optionD": "Yes, half her pay is commission",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "To qualify under the federal statute, substantially all of the agent's pay must relate to sales or other output rather than hours worked. A written contract on tax status is needed too.",
+      "sourceQuestionId": "REBRCT-PRACT-047"
+    }
+  },
+  {
+    "nationalId": "REBR-PRACT-021",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-021",
+      "question": "Two rival brokerages agree to charge at least 5%, though either may charge more. Is this legal?",
+      "optionA": "Legal, as each may charge more",
+      "optionB": "Legal, if clients are told of it",
+      "optionC": "Illegal, as a minimum price is fixed",
+      "optionD": "Illegal, but only if it raises prices",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Price fixing is an agreement among competitors to fix or maintain prices. Following a minimum fee schedule counts, even when they do not charge exactly the same price.",
+      "sourceQuestionId": "REBR-PRACT-021"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-048",
+      "category": "rebPractice",
+      "question": "Under the federal \"62 or older\" housing exemption, what share of residents must be at least 62?",
+      "optionA": "75%",
+      "optionB": "80%",
+      "optionC": "100%",
+      "optionD": "90%",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "That exemption is for housing solely occupied by persons 62 or older. The 80% test belongs to housing for persons 55 or older.",
+      "sourceQuestionId": "REBRCT-PRACT-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-PRACT-049",
+      "category": "rebPractice",
+      "question": "A brokerage refers buyers to a title company it partly owns. How long must it keep signed disclosures?",
+      "optionA": "2 years",
+      "optionB": "5 years",
+      "optionC": "3 years",
+      "optionD": "10 years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "RESPA rules require these documents to be kept for five years after they are signed.",
+      "sourceQuestionId": "REBRCT-PRACT-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-MATH-041",
+      "category": "rebMath",
+      "question": "A seller owes $215,000 plus $6,000 in costs and a 5% commission. What price nets her $64,000?",
+      "optionA": "$285,000",
+      "optionB": "$300,000",
+      "optionC": "$299,250",
+      "optionD": "$296,632",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "She keeps 95% of the price before the other costs. ($215,000 + $6,000 + $64,000) / 0.95 = $300,000. Adding 5% to the total falls short.",
+      "sourceQuestionId": "REBRCT-MATH-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-MATH-042",
+      "category": "rebMath",
+      "question": "What is Connecticut's state conveyance tax on a house that sells for $950,000?",
+      "optionA": "$7,125",
+      "optionB": "$11,875",
+      "optionC": "$9,500",
+      "optionD": "$7,875",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The state rate is 0.75% up to $800,000 and 1.25% on the part above it: $800,000 x 0.75% = $6,000 and $150,000 x 1.25% = $1,875, for $7,875.",
+      "sourceQuestionId": "REBRCT-MATH-042"
+    }
+  },
+  {
+    "nationalId": "REBR-MATH-012",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-MATH-012",
+      "question": "A buyer puts 15% down on $400,000 and pays 1.5 points. What do the points cost?",
+      "optionA": "$6,000",
+      "optionB": "$900",
+      "optionC": "$5,100",
+      "optionD": "$3,400",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "One point is 1% of the loan amount, not the price. The loan is $400,000 x 85% = $340,000, and 1.5% of that is $5,100.",
+      "sourceQuestionId": "REBR-MATH-012"
+    }
+  },
+  {
+    "nationalId": "REBR-MATH-015",
+    "overrides": {
+      "state": "CT",
+      "questionId": "REBRCT-MATH-015",
+      "question": "Yearly taxes of $6,480 are unpaid at closing. The seller owned for 100 of 360 days. What is the seller's entry?",
+      "optionA": "$1,800 credit",
+      "optionB": "$1,800 debit",
+      "optionC": "$4,680 debit",
+      "optionD": "$4,680 credit",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The seller's share is $6,480 x 100 / 360 = $1,800. The taxes are unpaid, so the seller owes that sum to the buyer.",
+      "sourceQuestionId": "REBR-MATH-015"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-001",
+      "category": "rebCTLicense",
+      "question": "How many hours of real estate work must a Connecticut broker applicant log over three years?",
+      "optionA": "1,000",
+      "optionB": "2,000",
+      "optionC": "1,500",
+      "optionD": "3,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The applicant needs three years as a supervised licensee just before applying, with at least 1,500 hours in the real estate business.",
+      "sourceQuestionId": "REBRCT-LIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-002",
+      "category": "rebCTLicense",
+      "question": "How many closed deals in five years let a Connecticut broker applicant skip two elective courses?",
+      "optionA": "4",
+      "optionB": "20",
+      "optionC": "10",
+      "optionD": "50",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The electives are waived for an applicant with at least 20 completed transactions within the five years before applying.",
+      "sourceQuestionId": "REBRCT-LIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-003",
+      "category": "rebCTLicense",
+      "question": "A Connecticut LLC is 45% owned by brokers and 55% by investors. How much more must brokers acquire for a broker license?",
+      "optionA": "6%",
+      "optionB": "5%",
+      "optionC": "15%",
+      "optionD": "30%",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "One or more brokers must own or control at least 51% of the interest in the LLC, and 51 - 45 = 6 more points.",
+      "sourceQuestionId": "REBRCT-LIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-004",
+      "category": "rebCTLicense",
+      "question": "A Connecticut brokerage names a new designated broker. How soon must it notify the Real Estate Commission?",
+      "optionA": "Within 7 days",
+      "optionB": "Within 14 days",
+      "optionC": "Within 90 days",
+      "optionD": "Within 30 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A business entity must report a change of its designated broker not later than 30 days after the change takes effect.",
+      "sourceQuestionId": "REBRCT-LIC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-005",
+      "category": "rebCTLicense",
+      "question": "Ana Ruiz and two other Connecticut licensees will advertise as a group. Which name is allowed?",
+      "optionA": "Ana Ruiz Team",
+      "optionB": "Ana Ruiz Group",
+      "optionC": "Ana Ruiz Realty",
+      "optionD": "Ana Ruiz Associates",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A team name may not use a word that implies a business entity, such as \"group\", \"realty\" or \"associates\". The word \"team\" is the exception.",
+      "sourceQuestionId": "REBRCT-LIC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-006",
+      "category": "rebCTLicense",
+      "question": "One Connecticut broker's fraud in one deal costs three buyers $20,000 each. What can the Guaranty Fund pay at most?",
+      "optionA": "$20,000",
+      "optionB": "$25,000",
+      "optionC": "$60,000",
+      "optionD": "$75,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The Real Estate Guaranty Fund pays no more than $25,000 for one transaction, regardless of how many people were harmed.",
+      "sourceQuestionId": "REBRCT-LIC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LIC-007",
+      "category": "rebCTLicense",
+      "question": "Who may lease Connecticut property for its owner as a leasing agent, with no real estate license?",
+      "optionA": "Employee leasing flats in the owner's 40-unit complex",
+      "optionB": "Employee leasing shops in the owner's 60-unit complex",
+      "optionC": "Employee leasing flats in the owner's 60-unit complex",
+      "optionD": "Contractor leasing flats for several 60-unit owners",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A leasing agent must be employed by the owner of a complex of at least 50 units and may lease only property used for residential occupancy.",
+      "sourceQuestionId": "REBRCT-LIC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-001",
+      "category": "rebCTConduct",
+      "question": "A licensee leaves a Connecticut broker May 1 and returns all records May 6. When is the broker's written accounting due?",
+      "optionA": "May 11",
+      "optionB": "May 31",
+      "optionC": "June 15",
+      "optionD": "May 16",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The accounting is due within 10 days after the records are turned over, or 45 days after the termination, whichever is earlier.",
+      "sourceQuestionId": "REBRCT-CON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-002",
+      "category": "rebCTConduct",
+      "question": "A licensee leaves a Connecticut broker but never returns the firm's records. How soon after leaving is the broker's written accounting due?",
+      "optionA": "Within 45 days",
+      "optionB": "Within 10 days",
+      "optionC": "Within 30 days",
+      "optionD": "Only once the records are returned",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The accounting is due within 10 days after the records are turned over or 45 days after the affiliation ends, whichever is earlier.",
+      "sourceQuestionId": "REBRCT-CON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-003",
+      "category": "rebCTConduct",
+      "question": "The last party signs a Connecticut contract on Thursday. With no bank holiday, when is the broker's deadline to bank the deposit?",
+      "optionA": "Friday",
+      "optionB": "Sunday",
+      "optionC": "Tuesday",
+      "optionD": "The next Thursday",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The deposit must go into the escrow or trust account within three banking days of the last needed signature. Those days are Friday, Monday and Tuesday.",
+      "sourceQuestionId": "REBRCT-CON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-004",
+      "category": "rebCTConduct",
+      "question": "A Connecticut buyer wrongfully refuses to close after the broker has earned $15,000. How much of the buyer's $20,000 deposit may the broker keep?",
+      "optionA": "$15,000",
+      "optionB": "$10,000",
+      "optionC": "None of it",
+      "optionD": "$5,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "When a buyer wrongfully fails to close, the broker has no right to any part of the deposit, even if compensation was earned.",
+      "sourceQuestionId": "REBRCT-CON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-005",
+      "category": "rebCTConduct",
+      "question": "A buyer making a Connecticut offer asks in writing about a suicide there. The owner will not say. What must the owner's agent do?",
+      "optionA": "Stay silent, as the fact is nonmaterial",
+      "optionB": "Report the suicide to the buyer anyway",
+      "optionC": "Wait for the buyer to ask a second time",
+      "optionD": "Tell the buyer in writing of the refusal",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "If the owner refuses to disclose, the agent must advise the buyer of that in writing.",
+      "sourceQuestionId": "REBRCT-CON-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-006",
+      "category": "rebCTConduct",
+      "question": "A Connecticut licensee may advertise another firm's listing. How soon must she update the ad after a change?",
+      "optionA": "Within 24 hours",
+      "optionB": "Within 5 days",
+      "optionC": "Within 10 days",
+      "optionD": "Within 72 hours",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Advertising another broker's listing needs that broker's permission and an update within 72 hours after any change.",
+      "sourceQuestionId": "REBRCT-CON-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-007",
+      "category": "rebCTConduct",
+      "question": "A Connecticut associate broker advertises a listing by text message. Besides her licensed name, what must the text include?",
+      "optionA": "Her license number",
+      "optionB": "A link to a compliant website",
+      "optionC": "Her supervising broker's street address",
+      "optionD": "The listing's MLS number",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An ad by text, email, app or social media needs the associate broker's licensed name and a link to a website that meets the state's advertising rules.",
+      "sourceQuestionId": "REBRCT-CON-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-008",
+      "category": "rebCTConduct",
+      "question": "In a Connecticut co-brokered sale with no special consent, whom may the listing broker pay?",
+      "optionA": "The cooperating broker only",
+      "optionB": "The cooperating broker's associate only",
+      "optionC": "Either the cooperating broker or its associate",
+      "optionD": "The buyer, who then pays the associate",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A broker may not compensate a cooperating broker's affiliated licensee without that broker's express prior knowledge and consent.",
+      "sourceQuestionId": "REBRCT-CON-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-009",
+      "category": "rebCTConduct",
+      "question": "A Connecticut licensee will be paid by both buyer and seller. By when must all parties be told?",
+      "optionA": "Before the first showing",
+      "optionB": "Within three days after the closing",
+      "optionC": "Before the deposit is banked",
+      "optionD": "Before the closing",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A licensee may not take compensation from more than one party without notifying all parties before the closing.",
+      "sourceQuestionId": "REBRCT-CON-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-010",
+      "category": "rebCTConduct",
+      "question": "What is the largest fine per violation the Connecticut Real Estate Commission may impose on a licensee?",
+      "optionA": "$1,000",
+      "optionB": "$5,000",
+      "optionC": "$2,500",
+      "optionD": "$10,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "After a hearing, the commission or department may fine a licensee up to $5,000 per violation, as well as or instead of suspending or revoking the license.",
+      "sourceQuestionId": "REBRCT-CON-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-011",
+      "category": "rebCTConduct",
+      "question": "A Connecticut owner offers her broker anything above $620,000. How may the broker take the listing?",
+      "optionA": "On those terms, if they are in writing",
+      "optionB": "On those terms, for commercial land only",
+      "optionC": "With an agreed fee added to the $620,000",
+      "optionD": "With the extra money split equally",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A Connecticut licensee may not accept a net listing. The agreed fee is added and the property is listed in the usual manner.",
+      "sourceQuestionId": "REBRCT-CON-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-CON-012",
+      "category": "rebCTConduct",
+      "question": "Which task may an unlicensed clerical employee of a Connecticut broker do on a licensee's behalf?",
+      "optionA": "List a property",
+      "optionB": "Negotiate a price",
+      "optionC": "Sign escrow checks",
+      "optionD": "Open an escrow account",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "An unlicensed clerical employee may list a property only on behalf of a licensee. Negotiating terms, and opening or signing on an escrow account, are not allowed.",
+      "sourceQuestionId": "REBRCT-CON-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-001",
+      "category": "rebCTAgency",
+      "question": "Besides agency choices, what must a Connecticut licensee give a home buyer by their first personal meeting?",
+      "optionA": "A residential condition report",
+      "optionB": "Fair housing information",
+      "optionC": "A dual agency consent form",
+      "optionD": "An estimate of closing costs",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "In residential deals the licensee must also give information on fair housing discrimination by the first personal meeting. The condition report comes from the seller, before the buyer signs.",
+      "sourceQuestionId": "REBRCT-AGY-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-002",
+      "category": "rebCTAgency",
+      "question": "Who may ask a Connecticut licensee to state in writing whom the licensee represents?",
+      "optionA": "A party with no licensee of its own",
+      "optionB": "The other side's licensee",
+      "optionC": "Any party in the deal",
+      "optionD": "Any person viewing the property",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "On request, the licensee must disclose the client's identity in writing to a party who is not represented by another licensee.",
+      "sourceQuestionId": "REBRCT-AGY-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-003",
+      "category": "rebCTAgency",
+      "question": "Before any contract, a buyer and seller sign Connecticut's statutory dual agency form. What is its effect?",
+      "optionA": "Informed consent is conclusively presumed",
+      "optionB": "Consent is presumed until a party objects",
+      "optionC": "The broker may tell each side the other's price limit",
+      "optionD": "The broker stops being an agent of either side",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Signing the form before the sale contract creates a conclusive presumption of informed consent to dual agency.",
+      "sourceQuestionId": "REBRCT-AGY-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-004",
+      "category": "rebCTAgency",
+      "question": "A Connecticut seller's sale has closed. For which purpose may her former agent use her confidential information?",
+      "optionA": "Collecting an unpaid commission",
+      "optionB": "Pricing a neighbor's listing",
+      "optionC": "Answering a negligence claim",
+      "optionD": "Advising the buyer on a resale",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A licensee may not use a past client's confidential information for gain. The exceptions are legal process, defending against alleged misconduct and preventing a crime.",
+      "sourceQuestionId": "REBRCT-AGY-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-005",
+      "category": "rebCTAgency",
+      "question": "A Connecticut broker designates Ann for the seller and Bo for the buyer. Who has primary responsibility for the seller?",
+      "optionA": "The broker",
+      "optionB": "Ann and the broker, equally",
+      "optionC": "Ann",
+      "optionD": "Ann and Bo, equally",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "After a designation, the duties to the seller or buyer are the primary responsibility of the individual designated.",
+      "sourceQuestionId": "REBRCT-AGY-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-006",
+      "category": "rebCTAgency",
+      "question": "When may a Connecticut listing broker appoint a subagent on a home sale?",
+      "optionA": "With the seller's written consent",
+      "optionB": "At no time",
+      "optionC": "When the listing is on an MLS",
+      "optionD": "When the buyer has no broker",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Connecticut bars a broker from appointing, employing, paying or cooperating with a subagent for the sale or purchase of real property.",
+      "sourceQuestionId": "REBRCT-AGY-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-007",
+      "category": "rebCTAgency",
+      "question": "A Connecticut licensee warns a prospective party not to share confidential information. Until when does that warning apply?",
+      "optionA": "The agency choices are disclosed in writing",
+      "optionB": "A written representation agreement is made",
+      "optionC": "The first personal meeting ends",
+      "optionD": "A written offer is presented",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The licensee must say that confidential information should not be shared until the party has entered into a written representation agreement with that licensee.",
+      "sourceQuestionId": "REBRCT-AGY-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-008",
+      "category": "rebCTAgency",
+      "question": "An owner's son will sign her Connecticut home listing under a power of attorney. How many witnesses must that power have?",
+      "optionA": "None, if notarized",
+      "optionB": "Two",
+      "optionC": "One",
+      "optionD": "Three",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An agent may sign a home listing for the owner only under a power executed like a conveyance. That takes two witnesses.",
+      "sourceQuestionId": "REBRCT-AGY-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-009",
+      "category": "rebCTAgency",
+      "question": "In which Connecticut sale may a signed letter naming client, term and fee replace a listing agreement?",
+      "optionA": "A six-family building",
+      "optionB": "A four-family building",
+      "optionC": "A single condominium unit",
+      "optionD": "One building lot for a home",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The letter is enough in a commercial transaction. That excludes buildings for up to four families and a single building lot for household use.",
+      "sourceQuestionId": "REBRCT-AGY-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-AGY-010",
+      "category": "rebCTAgency",
+      "question": "Despite diligent effort, a Connecticut licensee cannot reach another firm's exclusive listing agent or any stand-in. What may the licensee do?",
+      "optionA": "Wait until the listing expires",
+      "optionB": "Contact the seller through a lawyer only",
+      "optionC": "Offer the seller a new listing",
+      "optionD": "Contact the seller directly",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A licensee may contact the seller if the listing agent consents, or if diligent effort fails to reach that agent or the licensee covering for the agent.",
+      "sourceQuestionId": "REBRCT-AGY-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-001",
+      "category": "rebCTLaws",
+      "question": "In May 2015 a neighbor starts using a Connecticut path without permission. Uninterrupted, when can an easement arise?",
+      "optionA": "May 2025",
+      "optionB": "May 2035",
+      "optionC": "May 2036",
+      "optionD": "May 2030",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Connecticut requires 15 years of uninterrupted adverse use: 2015 + 15 = 2030.",
+      "sourceQuestionId": "REBRCT-LAW-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-002",
+      "category": "rebCTLaws",
+      "question": "A Connecticut home is worth $450,000. The tax rate is $30 per $1,000 of assessment. What is the yearly tax?",
+      "optionA": "$9,450",
+      "optionB": "$13,500",
+      "optionC": "$10,800",
+      "optionD": "$4,050",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Connecticut towns assess property at 70% of its value: $450,000 x 70% = $315,000. The tax is $315,000 x $30 / $1,000 = $9,450.",
+      "sourceQuestionId": "REBRCT-LAW-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-003",
+      "category": "rebCTLaws",
+      "question": "A Connecticut home seller never gives the buyer the required condition report. How much must the seller credit at closing?",
+      "optionA": "$250",
+      "optionB": "$1,000",
+      "optionC": "$500",
+      "optionD": "$2,500",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The purchase agreement must require a $500 credit at closing if the report is not furnished. The credit does not excuse hiding a serious known defect.",
+      "sourceQuestionId": "REBRCT-LAW-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-004",
+      "category": "rebCTLaws",
+      "question": "A Connecticut lease charges the highest legal late fee. Rent of $1,800 comes 15 days after the grace period. What is the fee?",
+      "optionA": "$75",
+      "optionB": "$90",
+      "optionC": "$140",
+      "optionD": "$50",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The late charge may not exceed the lesser of $5 a day up to $50, or 5% of the late rent. The $50 cap is below 5% of $1,800, which is $90.",
+      "sourceQuestionId": "REBRCT-LAW-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-005",
+      "category": "rebCTLaws",
+      "question": "Before closing, how long after being handed the resale certificate and documents may a Connecticut condo buyer cancel?",
+      "optionA": "3 business days",
+      "optionB": "15 calendar days",
+      "optionC": "30 calendar days",
+      "optionD": "5 business days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The contract is voidable for five days after hand delivery, not counting Saturdays, Sundays and legal holidays, or until the conveyance if that is sooner.",
+      "sourceQuestionId": "REBRCT-LAW-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-006",
+      "category": "rebCTLaws",
+      "question": "Which building does Connecticut's main fair housing section exempt entirely if its owner lives in one unit?",
+      "optionA": "A three-family house",
+      "optionB": "A two-family house",
+      "optionC": "A four-family house",
+      "optionD": "A six-family house",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Connecticut's section 46a-64c exempts a dwelling for no more than two families when the owner lives in the other unit.",
+      "sourceQuestionId": "REBRCT-LAW-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-007",
+      "category": "rebCTLaws",
+      "question": "A Connecticut licensee interprets for the buyer. Whose signature must the licensee get on the interpreter form?",
+      "optionA": "The buyer's only",
+      "optionB": "The buyer's and the seller's",
+      "optionC": "The buyer's and a witness's",
+      "optionD": "The buyer's and the supervising broker's",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "When the licensee acts as interpreter, the licensee must obtain the buyer's signature on a form in the buyer's native language.",
+      "sourceQuestionId": "REBRCT-LAW-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-LAW-008",
+      "category": "rebCTLaws",
+      "question": "A Connecticut sender emails a contract the recipient cannot print or save. What is its effect under state law?",
+      "optionA": "It cannot be enforced by either side",
+      "optionB": "It is valid once the recipient opens it",
+      "optionC": "It is valid if the sender keeps a copy",
+      "optionD": "It cannot be enforced against the recipient",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "If the sender keeps the recipient from storing or printing an electronic record, the record is not enforceable against the recipient.",
+      "sourceQuestionId": "REBRCT-LAW-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-001",
+      "category": "rebCTBroker",
+      "question": "A Connecticut listing expires in April 2026, the sale closes in May and escrow pays out in August. Until when are records kept?",
+      "optionA": "April 2033",
+      "optionB": "August 2033",
+      "optionC": "May 2033",
+      "optionD": "August 2031",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Records are kept at least seven years after the closing, the escrow payout or the end of the listing, whichever is latest.",
+      "sourceQuestionId": "REBRCT-BRK-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-002",
+      "category": "rebCTBroker",
+      "question": "Where must a Connecticut broker keep its escrow account?",
+      "optionA": "Any bank doing business in the state",
+      "optionB": "Any federally insured bank in the country",
+      "optionC": "A bank in the brokerage's own town",
+      "optionD": "A bank named by the Real Estate Commission",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The broker must keep a separate escrow or trust account in a bank of the broker's choice doing business in Connecticut.",
+      "sourceQuestionId": "REBRCT-BRK-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-003",
+      "category": "rebCTBroker",
+      "question": "A Connecticut broker records a lien for a home-sale commission. With no demand from the owner, how soon must it sue to foreclose?",
+      "optionA": "Within 45 days",
+      "optionB": "Within six months",
+      "optionC": "Within one year",
+      "optionD": "Within two years",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The broker must start foreclosure within one year after recording. If the owner serves a written demand to sue, the limit is 45 days.",
+      "sourceQuestionId": "REBRCT-BRK-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-004",
+      "category": "rebCTBroker",
+      "question": "A Connecticut store lease is signed March 1, occupied April 1 and pays rent from May 1. When does the commission rights notice's 60-day clock start?",
+      "optionA": "May 1",
+      "optionB": "March 1",
+      "optionC": "April 1",
+      "optionD": "The day the fee is due",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The notice must be recorded within 60 days after the signing, the tenant's occupancy or the rent start date in the lease, whichever is later.",
+      "sourceQuestionId": "REBRCT-BRK-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-005",
+      "category": "rebCTBroker",
+      "question": "An out-of-state broker works an office sale under a written agreement with a Connecticut broker. What is still barred?",
+      "optionA": "Advertise the property",
+      "optionB": "Receive part of the commission",
+      "optionC": "Negotiate with the seller",
+      "optionD": "Accompany a buyer to the site",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The law lets a cooperating out-of-state broker do acts that need a Connecticut license, but not accompany a prospective buyer at the site.",
+      "sourceQuestionId": "REBRCT-BRK-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-006",
+      "category": "rebCTBroker",
+      "question": "A broker applicant gives her Connecticut supervising broker a record of her work hours. How long does the broker have to certify it?",
+      "optionA": "14 days",
+      "optionB": "30 days",
+      "optionC": "90 days",
+      "optionD": "180 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The supervising licensee must certify the record as accurate or inaccurate not later than 90 days after receiving it.",
+      "sourceQuestionId": "REBRCT-BRK-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-007",
+      "category": "rebCTBroker",
+      "question": "A Connecticut broker sells a home and finds the buyer's first mortgage. How must the mortgage fee be paid?",
+      "optionA": "By the lender at closing",
+      "optionB": "Out of the loan proceeds",
+      "optionC": "Directly by the buyer",
+      "optionD": "Out of the seller's proceeds",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The mortgage fee must be paid directly by the buyer, not from the mortgage loan proceeds at closing.",
+      "sourceQuestionId": "REBRCT-BRK-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "CT",
+      "questionId": "REBRCT-BRK-008",
+      "category": "rebCTBroker",
+      "question": "A Connecticut broker dies. Without a hardship extension, how long may a custodial broker serve?",
+      "optionA": "60 days",
+      "optionB": "180 days",
+      "optionC": "90 days",
+      "optionD": "365 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A custodial broker serves for no more than 180 days. The department may extend the term on a hardship application.",
+      "sourceQuestionId": "REBRCT-BRK-008"
+    }
+  }
+]

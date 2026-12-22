@@ -210,10 +210,32 @@ def record(root, path, rows, packet):
     print(f"Recorded {len(rows)} independent verdicts.")
 
 
+def _drifted(payload, entry):
+    """True when the review matches this exact packet except for document hashes.
+    The question, citations, quotes, sources list, facts and calculations are all
+    unchanged and every quote was just found on its page; only other text on a
+    cited page moved."""
+    review, documents = entry.get("review"), entry.get("documents")
+    if not isinstance(review, dict) or not isinstance(documents, dict):
+        return False
+    current = {c["url"]: c["sha256"] for c in payload["citations"]}
+    if current == documents or current.keys() != documents.keys():
+        return False
+    reviewed = {**payload, "citations": [{**c, "sha256": documents[c["url"]]} for c in payload["citations"]]}
+    if review.get("revision") != digest(reviewed):
+        return False
+    try:
+        approve(reviewed, review)
+    except ERRORS:
+        return False
+    return True
+
+
 def check(root, path, rows, *, full=True, live=None, unreachable=False):
     """Return one status per row, even on missing records or inaccessible documents.
     With unreachable=True, a source that could not be fetched reads "unreachable"
-    instead of "blocked"."""
+    instead of "blocked", and a review whose only change is a cited page's other
+    text reads "drifted"."""
     if not ledger(root, path).exists():
         return {qid: "missing" for qid in rows}
     book = load(root, path)
@@ -228,6 +250,8 @@ def check(root, path, rows, *, full=True, live=None, unreachable=False):
         try:
             payload = evidence.packet(qid, row)
             entry = book["items"][qid]
+            if unreachable and _drifted(payload, entry):
+                return "drifted: source page changed since its review, every quote still found"
             approve(payload, entry.get("review", {}))
             require(entry.get("documents") == {c["url"]: c["sha256"] for c in payload["citations"]},
                     "document hashes missing or changed")
@@ -245,23 +269,26 @@ def check(root, path, rows, *, full=True, live=None, unreachable=False):
 
 def summary(path, results, allow_unreachable=False):
     """Pass only if every row is verified. allow_unreachable also passes rows whose
-    source could not be fetched (timeout, block, rate limit, server error). Those
-    rows were not checked, so they print as warnings."""
+    source could not be fetched (timeout, block, rate limit, server error), and
+    rows whose cited page changed while every quote is still on it. Those rows
+    print as warnings."""
     counts = Counter(r.split(":")[0] for r in results.values())
     print(f"{path}: {counts['verified']}/{len(results)} verified, {counts['missing']} missing, "
-          f"{counts['blocked']} blocked, {counts['unreachable']} unreachable")
+          f"{counts['blocked']} blocked, {counts['unreachable']} unreachable, {counts['drifted']} drifted")
+    titles = {"unreachable": "Source not checked", "drifted": "Source page changed"}
     # Group by cause so all affected IDs can be located even on a remote runner.
     examples = {}
     for qid, reason in results.items():
-        if reason.startswith(("blocked", "unreachable")):
+        if reason.startswith(("blocked", "unreachable", "drifted")):
             examples.setdefault(reason, []).append(qid)
     for reason, ids in list(examples.items())[:30]:
         line = f"{', '.join(ids[:30])}{' ...' if len(ids) > 30 else ''}: {reason}"
-        if allow_unreachable and reason.startswith("unreachable"):
-            print(f"::warning title=Source not checked::{path}: {line}")
+        kind = reason.split(":")[0]
+        if allow_unreachable and kind in titles:
+            print(f"::warning title={titles[kind]}::{path}: {line}")
         else:
             print(f"  {line}")
-    passed = counts["verified"] + (counts["unreachable"] if allow_unreachable else 0)
+    passed = counts["verified"] + (counts["unreachable"] + counts["drifted"] if allow_unreachable else 0)
     return passed == len(results)
 
 
@@ -354,7 +381,7 @@ def main():
     p = commands.add_parser("changed")
     p.add_argument("--base", required=True)
     p.add_argument("--allow-unreachable", action="store_true",
-                   help="warn instead of fail when a source site times out, blocks or rate limits")
+                   help="warn instead of fail when a source site times out, blocks or rate limits, or when a cited page changed but every quote is still on it")
     args = parser.parse_args()
     if args.action == "changed":
         from changes import gate

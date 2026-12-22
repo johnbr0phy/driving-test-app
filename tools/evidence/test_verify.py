@@ -264,6 +264,32 @@ export const SIGN_DESCRIPTIONS: Record<string, string> = {
         v.write(self.log, book)
         self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
 
+    def test_main_warns_when_only_other_page_text_changed(self):
+        self.git("add", "audits")
+        self.complete()
+        self.download.return_value = ((QUOTE + " Updated 21 December.").encode(), "text/plain", None)
+        self.assertFalse(gate(self.root, "HEAD"))
+        self.assertTrue(gate(self.root, "HEAD", allow_unreachable=True))
+        statuses = v.check(self.root, BANK, self.rows, unreachable=True).values()
+        self.assertTrue(all(r.startswith("drifted: ") for r in statuses))
+        self.assertTrue(all("stale" in r for r in self.status().values()))
+        # A quote that left the page still fails on main.
+        self.download.return_value = (b"Updated 21 December.", "text/plain", None)
+        self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
+        # A changed question with a changed page still fails on main.
+        self.download.return_value = ((QUOTE + " Updated 21 December.").encode(), "text/plain", None)
+        self.rows["one"]["optionB"] = "21"
+        v.write(self.bank, list(self.rows.values()))
+        self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
+        self.assertTrue(v.check(self.root, BANK, self.rows, unreachable=True)["one"].startswith("blocked"))
+        self.rows["one"]["optionB"] = "20"
+        v.write(self.bank, list(self.rows.values()))
+        # A rejected review stays rejected when its page changes.
+        book = v.read(self.log)
+        book["items"]["one"]["review"]["answer"] = False
+        v.write(self.log, book)
+        self.assertFalse(gate(self.root, "HEAD", allow_unreachable=True))
+
     def test_shared_handbook_is_live_once_per_run_and_each_bank_is_checked(self):
         self.complete()
         sibling = "data/sibling-questions.json"

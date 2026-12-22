@@ -37,6 +37,7 @@ import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/component
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
+import { NycFoodChinesePdf } from "@/components/exam/NycFoodChinesePdf";
 import { TeachNudge } from "@/components/TeachNudge";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
@@ -500,6 +501,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
             ) : (
               <TestLanguageChoice offered={testLanguages} value={lang} onChange={setTestLanguage} className="mt-3" />
             ))}
+          {exam.id === "nycfood" && <NycFoodChinesePdf />}
           <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedPractice} />
         </div>
 

@@ -253,16 +253,16 @@
     },
     "PESTPA-LBL-019": {
       "mistakes": {
-        "1": "The 4 hour interval allowed for certain low risk products is thought to be the general one.",
-        "2": "The interval for Categories III and IV is applied to Category II.",
-        "3": "The Category I interval is applied to Category II."
+        "1": "The candidate believes that workers may go back in after a wait of a few hours once sprays have dried, so that 4 hours is the general minimum for any product that is not in the most toxic category.",
+        "2": "The candidate believes that 12 hours is the standard interval for every farm pesticide below Category I, when it covers only products whose active ingredients are all in Category III or IV.",
+        "3": "The candidate believes that Categories I and II share the same interval because both are treated as highly toxic, when 48 hours applies to a sole Category I ingredient."
       },
-      "defence": "",
-      "revision": "71417cab0e013ae9eb62e5eaa6b229ff71752ddbd926cb96125af1dce82eb208",
+      "defence": "The options-only reader picked 24 hours but marked it as a guess, and nothing in the four bare durations singles it out. The novice reader called the item knowledge: the stem gives only the category, so a candidate must know that the rule sets 48 hours for Category I, 24 for Category II and 12 for Categories III and IV. Ranking the options does not settle it, because there are four durations and the rule has three basic tiers, and a person must also know that Category I is the most toxic.",
+      "revision": "5fe9812c589f589384963145ba75f3fd5bbd78af52e9983bfd62a15f5f89f9f2",
       "novice": "knowledge",
-      "rule": "Must know EPA's general REI for Category II is 24 hours (12, 48 are plausible).",
-      "pick": 2,
-      "why": "S"
+      "rule": "One has to know the EPA Worker Protection Standard tiers for a single-active-ingredient non-fumigant: Category I is 48 hours, Category II is 24 hours, Categories III and IV are 12 hours. All four durations are plausible and the stem does not point to one. Matching Category II to the second-longest value would need the unstated facts that Category I is the most toxic and that the choices map by rank.",
+      "pick": 0,
+      "why": "G"
     },
     "PESTPA-LBL-004": {
       "mistakes": {

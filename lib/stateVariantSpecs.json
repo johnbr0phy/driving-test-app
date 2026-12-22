@@ -7017,6 +7017,267 @@
       "note": "70 items: 44 national security guard items and 26 Texas items (Occupations Code ch. 1702, 37 TAC ch. 35, Code of Criminal Procedure 14.01 and 14.06, Penal Code ch. 9). DPS publishes no Level II question count or pass mark, so the form size fits the 6-hour course and 70% matches the national exam."
     }
   ],
+  "contractorlaw": [
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 12973150,
+      "examLabel": "Florida Business and Finance",
+      "fullName": "Florida Contractor Business and Finance exam",
+      "total": 120,
+      "general": 27,
+      "passPct": 70,
+      "blueprint": {
+        "cblFLBusiness": 13,
+        "cblFLRules": 18,
+        "cblFLBids": 16,
+        "cblFLContracts": 15,
+        "cblFLTrade": 12,
+        "cblFLAccount": 23,
+        "cblFLTaxes": 16,
+        "cblFLStaff": 7
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the DBPR Business and Finance outline (revised Oct 2009, current candidate booklet Jul 2024) and 2026 Florida law. Not affiliated with DBPR, the Construction Industry Licensing Board, Professional Testing or Pearson VUE; confirm rules in official materials.",
+      "passLine": "The real exam needs 70 percent.",
+      "trainingCovers": "Florida license and lien law, bids and contracts, accounting, taxes and job operations",
+      "setNames": {
+        "1": "Florida License, Lien & Business Law",
+        "2": "Bids, Contracts & Insurance",
+        "3": "Accounting, Taxes & Payroll",
+        "4": "Trade Operations & Hiring"
+      },
+      "setCategories": {
+        "1": [
+          "cblFLBusiness",
+          "cblFLRules"
+        ],
+        "2": [
+          "cblFLBids",
+          "cblFLContracts"
+        ],
+        "3": [
+          "cblFLAccount",
+          "cblFLTaxes"
+        ],
+        "4": [
+          "cblFLTrade",
+          "cblFLStaff"
+        ]
+      },
+      "heroLead": "Florida license and lien law, contracts, accounting and taxes.",
+      "testsHeading": "Full-length practice exam · 120 questions weighted to the DBPR outline",
+      "note": "120 items matching the six area percentages in the DBPR outline (revised Oct 2009; 13/31/12/39/7/18). 27 reused national items and 93 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The 60-question Service Pool form is not modelled.",
+      "categoryLabels": {
+        "cblFLBusiness": "Florida: Establishing the Business",
+        "cblFLRules": "Florida: Government Regulations",
+        "cblFLBids": "Overhead, Bids & Purchasing",
+        "cblFLContracts": "Draws, Insurance & Contracts",
+        "cblFLTrade": "Trade Operations",
+        "cblFLAccount": "Accounting & Cash Flow",
+        "cblFLTaxes": "Tax Returns & Payroll",
+        "cblFLStaff": "Human Resources"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 16481600,
+      "examLabel": "Virginia Class A Business and Law",
+      "fullName": "Virginia Class A contractor business and law exam",
+      "total": 98,
+      "general": 74,
+      "passPct": 71,
+      "passIsTarget": true,
+      "blueprint": {
+        "cblVALicense": 7,
+        "cblVARules": 5,
+        "cblVACode": 5,
+        "cblVAFund": 5,
+        "cblVAErosion": 2,
+        "cblVALien": 2,
+        "cblOrg": 2,
+        "cblEstimate": 11,
+        "cblContract": 14,
+        "cblProject": 8,
+        "cblRisk": 5,
+        "cblSafety": 7,
+        "cblLabor": 7,
+        "cblFinance": 10,
+        "cblTax": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Virginia Class A outlines (bulletin dated June 2024) and current Virginia law. Not affiliated with the Virginia Board for Contractors or PSI; confirm rules in official Board materials.",
+      "passLine": "The real exam needs 18 of 24 Virginia, 35 of 50 General and 17 of 24 Advanced answers, each part passed on its own. 71% is our practice target.",
+      "trainingCovers": "from license, code and lien law to estimating, contracts, finance, taxes and safety",
+      "setNames": {
+        "1": "Virginia License, Code & Lien Law",
+        "2": "Contracts, Projects & Risk",
+        "3": "Estimating, Finance & Organization",
+        "4": "Taxes, Labor & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "cblVALicense",
+          "cblVARules",
+          "cblVACode",
+          "cblVAFund",
+          "cblVAErosion",
+          "cblVALien"
+        ],
+        "2": [
+          "cblContract",
+          "cblProject",
+          "cblRisk"
+        ],
+        "3": [
+          "cblEstimate",
+          "cblFinance",
+          "cblOrg"
+        ],
+        "4": [
+          "cblTax",
+          "cblLabor",
+          "cblSafety"
+        ]
+      },
+      "heroLead": "Virginia contractor law first, then every topic on the Class A outline.",
+      "testsHeading": "Full-length practice exam · 98 questions weighted to the PSI Class A outlines",
+      "note": "24 Virginia, 50 General and 24 Advanced items, the scored counts in the PSI bulletin (6/5/2024). Topics shared by the General and Advanced parts are one category, so the parts are not modelled as separate papers. 24 Virginia part items plus 2 lien items make set 1. 19 adapted national items and 79 new items. The marks for the three parts add up to 70 of 98, so 71% is a practice target. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck laws effective January 1, 2027.",
+      "categoryLabels": {
+        "cblVALicense": "Virginia: Regulation of Contractors",
+        "cblVARules": "Virginia: Board Rules and Regulations",
+        "cblVACode": "Virginia: Building Codes",
+        "cblVAFund": "Virginia: Transaction Recovery Fund",
+        "cblVAErosion": "Virginia: Erosion and Sediment Control",
+        "cblVALien": "Virginia: Lien Laws",
+        "cblOrg": "Business Organization",
+        "cblEstimate": "Estimating & Bidding",
+        "cblContract": "Contract Management",
+        "cblProject": "Project Management",
+        "cblRisk": "Risk Management",
+        "cblSafety": "Safety",
+        "cblLabor": "Labor Laws",
+        "cblFinance": "Financial Management",
+        "cblTax": "Federal & State Taxes"
+      }
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 18832650,
+      "examLabel": "Georgia Business & Law Exam",
+      "fullName": "Georgia contractor Business and Law exam",
+      "total": 50,
+      "general": 18,
+      "passPct": 70,
+      "blueprint": {
+        "gaCblLicense": 5,
+        "gaCblEstimate": 7,
+        "gaCblFinance": 7,
+        "gaCblTax": 5,
+        "gaCblLabor": 5,
+        "gaCblProject": 6,
+        "gaCblContract": 6,
+        "gaCblRisk": 4,
+        "gaCblSafety": 5
+      },
+      "categoryLabels": {
+        "gaCblLicense": "Licensing Requirements",
+        "gaCblEstimate": "Estimating and Bidding",
+        "gaCblFinance": "Business Organization and Financial Management",
+        "gaCblTax": "Tax Laws",
+        "gaCblLabor": "Labor Laws",
+        "gaCblProject": "Project Management and Lien Law",
+        "gaCblContract": "Contracts",
+        "gaCblRisk": "Risk Management",
+        "gaCblSafety": "Environmental and Safety"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Georgia contractor bulletin (updated April 28, 2025), Georgia statutes and board rules, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Georgia licensing and lien law, bidding, contracts, finance, taxes, labor, risk and safety",
+      "setNames": {
+        "1": "Georgia Licensing & Lien Law",
+        "2": "Bidding & Contracts",
+        "3": "Business, Finance & Tax",
+        "4": "Labor, Risk & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "gaCblLicense",
+          "gaCblProject"
+        ],
+        "2": [
+          "gaCblEstimate",
+          "gaCblContract"
+        ],
+        "3": [
+          "gaCblFinance",
+          "gaCblTax"
+        ],
+        "4": [
+          "gaCblLabor",
+          "gaCblRisk",
+          "gaCblSafety"
+        ]
+      },
+      "heroLead": "Practice the 50-question Georgia Business & Law exam. The real exam is open book and allows 2 hours.",
+      "testsHeading": "Full practice exam with 50 questions",
+      "passLine": "You need 35 of 50 correct (70%) to pass.",
+      "note": "Georgia Business & Law, PSI bulletin updated 4/28/2025: 50 scored questions, 120 minutes, 70%, open book. Georgia's own outline (5/7/7/5/5/6/6/4/5). One to ten unscored experimental questions and the separate trade exams are not modelled. 18 adapted national items and 32 new items. Dashboard: four training sets (11, 13, 12 and 14 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 13381500,
+      "examLabel": "North Carolina Contractor Business and Law exam",
+      "fullName": "North Carolina general contractor Business and Law exam",
+      "total": 40,
+      "general": 3,
+      "passPct": 70,
+      "blueprint": {
+        "ncErosion": 3,
+        "ncLicense": 21,
+        "ncPay": 3,
+        "ncBond": 8,
+        "ncCall": 5
+      },
+      "categoryLabels": {
+        "ncErosion": "Erosion and Sedimentation Control",
+        "ncLicense": "Licensing",
+        "ncPay": "Subcontractor's Pay Requirements",
+        "ncBond": "Liens and Bonds",
+        "ncCall": "One Call"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the November 2026 PSI bulletin for the North Carolina Licensing Board for General Contractors, North Carolina statutes and board rules. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "North Carolina licensing law, liens and bonds, underground utility notices, erosion control and subcontractor payments",
+      "setNames": {
+        "1": "North Carolina Licensing Law",
+        "2": "Liens & Bonds",
+        "3": "One Call",
+        "4": "Erosion Control & Subcontractor Pay"
+      },
+      "setCategories": {
+        "1": [
+          "ncLicense"
+        ],
+        "2": [
+          "ncBond"
+        ],
+        "3": [
+          "ncCall"
+        ],
+        "4": [
+          "ncErosion",
+          "ncPay"
+        ]
+      },
+      "heroLead": "40 scored questions in the five areas of the North Carolina exam, 21 of them on licensing. The real exam is open book and allows 90 minutes.",
+      "testsHeading": "Full practice exam with 40 questions",
+      "note": "North Carolina general contractor Business and Law, PSI bulletin updated 11/9/2026: 40 scored items, 90 minutes, 70%, open book. Counts are the bulletin outline. 3 adapted national items and 37 new items. Unscored items omitted. The small Business and Law area inside some trade exams is not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+    }
+  ],
   "_order": [
     "realestate-ca",
     "realestate-nj",
@@ -8146,6 +8407,72 @@
         "nvNails": "Nails",
         "nvLaw": "Nevada State Law"
       }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "idBase": 14171700,
+      "examLabel": "Hawaii Cosmetologist Theory",
+      "fullName": "Hawaii cosmetologist theory exam",
+      "total": 100,
+      "general": 23,
+      "passPct": 75,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 19,
+        "psiStyle": 2,
+        "psiCut": 3,
+        "psiColor": 10,
+        "psiTexture": 12,
+        "psiSkin": 4,
+        "psiLash": 4,
+        "psiRemove": 8,
+        "psiNails": 8
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the January 2026 PSI Hawaii Cosmetology Test Taker Guide and Hawaii Revised Statutes chapter 439A. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care, lashes, hair removal and nails",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Consultation, Cutting & Styling",
+        "3": "Haircoloring & Chemical Texture",
+        "4": "Skin, Lashes, Hair Removal & Nails"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiCut",
+          "psiStyle"
+        ],
+        "3": [
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiSkin",
+          "psiLash",
+          "psiRemove",
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Hawaii Cosmetologist, PSI National Cosmetology Theory, Hawaii Cosmetology Test Taker Guide V1.0 effective 1/15/2026, 100 scored plus 10 unscored in 120 minutes, 75% to pass. No Hawaii law section. Practice matches the scored topic counts and omits unscored items. 23 shared items, all reworded, and 77 items written for this form. 10 items name Hawaii. Dashboard: four training sets (30, 24, 22 and 24 questions), three short tests and the full exam, eight steps.",
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Hair, Skin, and Nail Analysis",
+        "psiStyle": "Hairstyling",
+        "psiCut": "Haircutting",
+        "psiColor": "Haircoloring",
+        "psiTexture": "Chemical Texture Services",
+        "psiSkin": "Skin Care",
+        "psiLash": "Eyelash and Eyebrow",
+        "psiRemove": "Hair Removal",
+        "psiNails": "Nail Care"
+      }
     }
   ],
   "esthetician": [
@@ -8956,6 +9283,63 @@
         "ksEstAnatomy": "Anatomy & Physiology",
         "ksEstServices": "Skin Care & Services"
       }
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 12146400,
+      "examLabel": "Indiana Esthetician Written Exam",
+      "fullName": "Indiana Esthetician written exam",
+      "total": 85,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "inEstLaw": 10,
+        "inEstSafety": 26,
+        "inEstScience": 11,
+        "inEstFacials": 15,
+        "inEstHairRemoval": 11,
+        "inEstMakeup": 8,
+        "inEstElectricity": 4
+      },
+      "categoryLabels": {
+        "inEstLaw": "Indiana License Law",
+        "inEstSafety": "Rules, Regulations & Safety",
+        "inEstScience": "Esthetic Science & Skin Analysis",
+        "inEstFacials": "Facials",
+        "inEstHairRemoval": "Hair Removal",
+        "inEstMakeup": "Makeup",
+        "inEstElectricity": "Electricity & Electrotherapy"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the esthetician sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, skin science, facials, electrotherapy, hair removal and makeup",
+      "setNames": {
+        "1": "Indiana Law & Safety",
+        "2": "Skin Science & Analysis",
+        "3": "Facials & Electrotherapy",
+        "4": "Hair Removal & Makeup"
+      },
+      "setCategories": {
+        "1": [
+          "inEstLaw",
+          "inEstSafety"
+        ],
+        "2": [
+          "inEstScience"
+        ],
+        "3": [
+          "inEstFacials",
+          "inEstElectricity"
+        ],
+        "4": [
+          "inEstHairRemoval",
+          "inEstMakeup"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam: 75 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Indiana Esthetician, PSI Candidate Information Bulletin, effective May 27, 2025: 75 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Indiana's own outline, not NIC. 7 adapted national items and 78 new items, 19 on Indiana law or rules. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets (36, 11, 19 and 19 questions), three short tests and the full exam (eight steps)."
     }
   ],
   "barber": [
@@ -10392,6 +10776,159 @@
         }
       ],
       "note": "Nevada Nail Technologist, Pearson VUE handbook 202900 rev 02/2026: theory (NV-NT) 50 scored plus 10 unscored in 1 hour 30 minutes, and state law (NV-LAW) 25 scored in 30 minutes. 75% to pass each. Practice combines both, with theory counts chosen inside the outline ranges, and omits pretest items and the practical exam. 6 shared items and 69 items written for this form, 42 of the 75 on Nevada law or regulations. Dashboard: five training sets (18, 9, 16, 7 and 25 questions), three short tests and the full exam, nine steps."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 15030850,
+      "examLabel": "Alabama Manicurist Theory",
+      "fullName": "Alabama manicurist theory exam",
+      "total": 60,
+      "general": 16,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "categoryLabels": {
+        "psiSafety": "Safety and Infection Control",
+        "psiConsult": "Client Consultation and Analysis",
+        "psiSkin": "Skin Care",
+        "psiNails": "Nail Care"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Alabama Manicurist test taker guide and the Alabama Board of Cosmetology and Barbering health and safety rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Alabama Manicurist, PSI National Manicurist / Nail Technician Theory, Alabama Manicurist test taker guide V1.0 effective 5/1/26, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Alabama law section. Practice matches the scored topic counts (PSI percentages of 60 rounded: 30, 11, 6, 13) and omits unscored items and the practical test. 16 shared items and 44 items written for this form, 16 of them on Ala. Admin. Code 250-X-3-.02 or Code of Alabama 34-7B-1. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 11265350,
+      "examLabel": "Indiana Nail Technician Written Exam",
+      "fullName": "Indiana Nail Technician (Manicurist) written exam",
+      "total": 60,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "inNailLaw": 10,
+        "inNailSafety": 18,
+        "inNailAnalysis": 8,
+        "inNailServices": 17,
+        "inNailEnhance": 7
+      },
+      "categoryLabels": {
+        "inNailLaw": "Indiana License Law",
+        "inNailSafety": "Rules, Regulations & Safety",
+        "inNailAnalysis": "Nail Structure & Analysis",
+        "inNailServices": "Professional Services",
+        "inNailEnhance": "Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the manicurist sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, nail structure, manicures, pedicures, massage and nail enhancements",
+      "setNames": {
+        "1": "Indiana License Law",
+        "2": "Safety & Sanitation",
+        "3": "Manicures, Pedicures & Massage",
+        "4": "Nail Analysis & Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "inNailLaw"
+        ],
+        "2": [
+          "inNailSafety"
+        ],
+        "3": [
+          "inNailServices"
+        ],
+        "4": [
+          "inNailAnalysis",
+          "inNailEnhance"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam: 50 general questions and 10 Indiana law questions. The real exam allows 90 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Indiana Nail Technician (Manicurist), PSI Candidate Information Bulletin, effective May 27, 2025: 50 general and 10 state scored items plus 10 experimental, 90 minutes, 75% to pass. Weights 35, 17, 33 and 15 percent on the 50 general items give 17.5, 8.5, 16.5 and 7.5, rounded to 18, 8, 17 and 7. The 10 state items keep their own category. 7 adapted national items and 53 new items. Recheck before release: on July 20, 2026 the board discussed replacing the Indiana cosmetology and barber exam with the PSI national exam; no adoption was found by December 22, 2026. The rules subcommittee for 820 IAC meets January 13, 2027. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 16728500,
+      "examLabel": "Kansas Manicurist Written Theory",
+      "fullName": "Kansas manicurist written theory exam",
+      "total": 100,
+      "general": 7,
+      "passPct": 75,
+      "blueprint": {
+        "ksNailLaw": 25,
+        "ksNailSafety": 40,
+        "ksNailTools": 6,
+        "ksNailChemistry": 6,
+        "ksNailAnatomy": 2,
+        "ksNailServices": 21
+      },
+      "categoryLabels": {
+        "ksNailLaw": "Kansas Laws and Regulations",
+        "ksNailSafety": "Safety and Infection Control",
+        "ksNailTools": "Implements, Tools and Equipment",
+        "ksNailChemistry": "Product Knowledge and Chemistry",
+        "ksNailAnatomy": "Anatomy and Physiology",
+        "ksNailServices": "Nail Care and Services"
+      },
+      "vendor": "National Testing Network",
+      "sourceLine": "Based on Kansas statutes K.S.A. 65-1901 to 65-1912, K.A.R. 69 and 28-24, and the National Testing Network Kansas Manicurist bulletin of September 2025. Independent practice, unaffiliated with the Kansas Board of Cosmetology or National Testing Network.",
+      "trainingCovers": "Kansas law, safety and infection control, tools, chemistry, anatomy and nail services",
+      "setNames": {
+        "1": "Kansas State Law",
+        "2": "Safety & Infection Control",
+        "3": "Tools, Chemistry & Anatomy",
+        "4": "Nail Care & Services"
+      },
+      "setCategories": {
+        "1": [
+          "ksNailLaw"
+        ],
+        "2": [
+          "ksNailSafety"
+        ],
+        "3": [
+          "ksNailTools",
+          "ksNailChemistry",
+          "ksNailAnatomy"
+        ],
+        "4": [
+          "ksNailServices"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam with 25 Kansas law questions. The real written theory exam allows 2 hours.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Kansas Written Theory Exam: Manicure, National Testing Network Candidate Information Bulletin, revision September 2025: 100 questions, no unscored items mentioned, 2 hours, 75 to pass. Practice matches the bulletin's percentages (law 25, safety 40, tools 6, chemistry 6, anatomy 2, services 21). 7 adapted national items and 93 items written for this form. The separate Written Practical Exam (125 questions) is not modelled. Dashboard: four training sets (25, 40, 14 and 21 questions), three short tests and the full exam, eight steps."
     }
   ],
   "realestatebroker": [
@@ -10781,6 +11318,533 @@
         "rebVAAgency": "Virginia: Agency",
         "rebVAFair": "Virginia: Fair Housing",
         "rebVAActs": "Virginia: Specific Acts"
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 14001200,
+      "examLabel": "Pennsylvania Broker",
+      "fullName": "Pennsylvania real estate broker exam",
+      "total": 120,
+      "general": 80,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 8,
+        "rebValue": 10,
+        "rebAgency": 15,
+        "rebPractice": 12,
+        "rebEnvironment": 9,
+        "rebFinance": 8,
+        "rebMath": 8,
+        "rebPACommission": 4,
+        "rebPALicense": 6,
+        "rebPAAgency": 10,
+        "rebPARegs": 10,
+        "rebPAMisc": 5,
+        "rebPABrokerage": 5
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE Pennsylvania broker outlines (March 2026) and current Pennsylvania law. Not affiliated with the Pennsylvania State Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 75% on each part, national and Pennsylvania, each passed on its own.",
+      "trainingCovers": "Pennsylvania law and national broker topics",
+      "setNames": {
+        "1": "Pennsylvania License Law & Brokerage",
+        "2": "Pennsylvania Agency, Disclosure & Acts",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebPACommission",
+          "rebPALicense",
+          "rebPARegs",
+          "rebPABrokerage"
+        ],
+        "2": [
+          "rebPAAgency",
+          "rebPAMisc"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "80 national and 40 Pennsylvania items, the scored counts of the Pearson VUE outlines (#093901, March 2026). Pretest items are not modelled. 3 adapted national items and 117 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebPACommission": "Pennsylvania: Real Estate Commission",
+        "rebPALicense": "Pennsylvania: Licensure",
+        "rebPAAgency": "Pennsylvania: Agency and Disclosure",
+        "rebPARegs": "Pennsylvania: Licensee Regulations",
+        "rebPAMisc": "Pennsylvania: Other Acts and Forms",
+        "rebPABrokerage": "Pennsylvania: Brokerage Management"
+      }
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "idBase": 16593950,
+      "examLabel": "Washington Managing Broker",
+      "fullName": "Washington real estate managing broker exam",
+      "total": 134,
+      "general": 90,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 11,
+        "rebTitle": 8,
+        "rebValue": 7,
+        "rebAgency": 29,
+        "rebPractice": 16,
+        "rebEnvironment": 6,
+        "rebFinance": 8,
+        "rebMath": 5,
+        "rebWALicense": 15,
+        "rebWAConduct": 11,
+        "rebWATrust": 11,
+        "rebWAAgency": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Washington managing broker outlines (bulletin dated March 2024) and current Washington law. Not affiliated with the Washington State Department of Licensing or PSI; confirm rules in official Department materials.",
+      "passLine": "The real exam needs a scaled score of 75 on the national part and 75 on the Washington part, each passed on its own.",
+      "trainingCovers": "Washington law and national broker topics",
+      "setNames": {
+        "1": "Washington License Law & Supervision",
+        "2": "Washington Trust Accounts & Agency",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebWALicense",
+          "rebWAConduct"
+        ],
+        "2": [
+          "rebWATrust",
+          "rebWAAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "90 national and 44 Washington items, the question counts in the PSI bulletin (dated 3/28/2024). The parts are worth 100 and 48 points because some questions score up to two; that is not modelled. Broker is the entry license in Washington, so this is the managing broker exam. 26 adapted national items and 108 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebWALicense": "Washington: General Rules and Licensing",
+        "rebWAConduct": "Washington: Supervision, Offices, Pay and Advertising",
+        "rebWATrust": "Washington: Trust Accounts, Records and Property Management",
+        "rebWAAgency": "Washington: Brokerage Relationships"
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "idBase": 11703650,
+      "examLabel": "Michigan Broker",
+      "fullName": "Michigan real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 12,
+        "rebTitle": 4,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMILicense": 7,
+        "rebMIConduct": 15,
+        "rebMIAgency": 5,
+        "rebMIActs": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Michigan broker outline (bulletin updated July 2026) and current Michigan law. Not affiliated with LARA or PSI; confirm rules in official LARA materials.",
+      "passLine": "The real exam needs 90 of 120 points (75%) on one combined national and Michigan test.",
+      "trainingCovers": "Michigan law and national broker topics",
+      "setNames": {
+        "1": "Michigan License Law & Licensee Duties",
+        "2": "Michigan Agency, Housing & Land Laws",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebMILicense",
+          "rebMIConduct"
+        ],
+        "2": [
+          "rebMIAgency",
+          "rebMIActs"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "115 scored items worth 120 points in the PSI bulletin (updated 7/6/2026). 40 Michigan items is the sum of the printed counts and 75 national is the rest. Two-point and unscored questions are not modelled. 22 adapted national items and 93 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMILicense": "Michigan: Department, Board & Licensing",
+        "rebMIConduct": "Michigan: Rules for Licensee Activity",
+        "rebMIAgency": "Michigan: Agency & Broker Relationships",
+        "rebMIActs": "Michigan: Land, Housing & Other State Laws"
+      }
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 18988150,
+      "examLabel": "Kentucky Broker",
+      "fullName": "Kentucky real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebKYCommission": 7,
+        "rebKYLicense": 8,
+        "rebKYBrokerage": 18,
+        "rebKYContracts": 6,
+        "rebKYAgency": 8,
+        "rebKYManagement": 3
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Kentucky broker outlines (bulletin updated Oct 2023) and current Kentucky law. Not affiliated with the Kentucky Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs a score of at least 75%. If you fail one portion you retake only that one, but both must be passed within four months.",
+      "trainingCovers": "Kentucky law and national broker topics",
+      "setNames": {
+        "1": "Kentucky License Law & Brokerage",
+        "2": "Property, Title, Value & Math",
+        "3": "Kentucky Contracts, Disclosure & Agency",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebKYCommission",
+          "rebKYLicense",
+          "rebKYBrokerage"
+        ],
+        "2": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "3": [
+          "rebKYContracts",
+          "rebKYAgency",
+          "rebKYManagement",
+          "rebAgency"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "75 general and 50 state items, the question counts in the PSI bulletin (updated 10/1/2023, still current Dec 2026). The general part is worth 80 points because some questions score up to two; that is not modelled. 24 adapted national items and 101 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The Commission refreshed the PSI questions in 2026 with no new outline found; recheck the bulletin in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebKYCommission": "Kentucky: Real Estate Commission",
+        "rebKYLicense": "Kentucky: License Requirements",
+        "rebKYBrokerage": "Kentucky: Brokerage Activities",
+        "rebKYContracts": "Kentucky: Contracts",
+        "rebKYAgency": "Kentucky: Disclosures and Agency",
+        "rebKYManagement": "Kentucky: Property Management"
+      }
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 19394100,
+      "examLabel": "Maryland Broker",
+      "fullName": "Maryland real estate broker exam",
+      "total": 115,
+      "general": 75,
+      "passPct": 70,
+      "blueprint": {
+        "rebProperty": 9,
+        "rebTitle": 7,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMDCommission": 5,
+        "rebMDLicense": 8,
+        "rebMDBrokerage": 7,
+        "rebMDSupervision": 6,
+        "rebMDConduct": 9,
+        "rebMDEthics": 5
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Maryland broker outline (bulletin updated Aug 15, 2024) and current Maryland law. Not affiliated with the Maryland Real Estate Commission or PSI; confirm rules in official materials.",
+      "passLine": "The real exam needs 56 of 80 national points and 28 of 40 Maryland answers, each part passed on its own.",
+      "trainingCovers": "Maryland license law, supervision, trust money and national broker topics",
+      "setNames": {
+        "1": "Maryland License Law, Supervision & Ethics",
+        "2": "Contracts & Agency",
+        "3": "Property, Title, Value & Math",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebMDCommission",
+          "rebMDLicense",
+          "rebMDBrokerage",
+          "rebMDSupervision",
+          "rebMDConduct",
+          "rebMDEthics"
+        ],
+        "2": [
+          "rebAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "75 national and 40 Maryland items, the scored counts and topic weights in the PSI Maryland bulletin (updated Aug 15, 2024). National broker questions scored up to two points are not modelled. 14 adapted national items and 101 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The Commission was reviewing its Code of Ethics (COMAR 09.11.02) in late 2026: recheck the ethics items in 2027.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMDCommission": "Maryland: Commission Duties and Powers",
+        "rebMDLicense": "Maryland: Licensing",
+        "rebMDBrokerage": "Maryland: Brokerage Relationships",
+        "rebMDSupervision": "Maryland: Supervision",
+        "rebMDConduct": "Maryland: Business Conduct",
+        "rebMDEthics": "Maryland: Ethics"
+      }
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 10584600,
+      "examLabel": "Minnesota Broker",
+      "fullName": "Minnesota real estate broker exam",
+      "total": 135,
+      "general": 75,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 8,
+        "rebTitle": 8,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebMNLicense": 14,
+        "rebMNTrust": 6,
+        "rebMNConduct": 10,
+        "rebMNInterests": 12,
+        "rebMNConvey": 11,
+        "rebMNRemedies": 7
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Minnesota broker outlines (bulletin checked Dec 2026) and current Minnesota law. Not affiliated with the Minnesota Department of Commerce or PSI; confirm rules in official Commerce materials.",
+      "passLine": "The real exam needs 60 of 80 general points and 45 of 60 Minnesota answers, each part passed on its own.",
+      "trainingCovers": "Minnesota law and general broker topics",
+      "setNames": {
+        "1": "Minnesota License Law & Trust Accounts",
+        "2": "Minnesota Property, Closing & Foreclosure",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebMNLicense",
+          "rebMNTrust",
+          "rebMNConduct"
+        ],
+        "2": [
+          "rebMNInterests",
+          "rebMNConvey",
+          "rebMNRemedies"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 general and 60 Minnesota items, the counts in the PSI bulletin exam table (no revision date; PDF of Nov 17, 2026). The state outline prints 25, 10, 9 and 6 items, which add up to 50; they are scaled to 30, 12, 11 and 7. The general part is worth 80 points because some questions score up to two; that is not modelled. 21 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebMNLicense": "Minnesota: Licensing and the Commissioner",
+        "rebMNTrust": "Minnesota: Trust Accounts",
+        "rebMNConduct": "Minnesota: Conduct, Disclosure and Compensation",
+        "rebMNInterests": "Minnesota: Interests in Real Property",
+        "rebMNConvey": "Minnesota: Conveyance and Buyer Protection",
+        "rebMNRemedies": "Minnesota: Foreclosure, Contracts for Deed and Liens"
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "idBase": 11794050,
+      "examLabel": "South Carolina Broker",
+      "fullName": "South Carolina real estate broker exam",
+      "total": 125,
+      "general": 75,
+      "passPct": 74,
+      "blueprint": {
+        "rebProperty": 10,
+        "rebTitle": 6,
+        "rebValue": 6,
+        "rebAgency": 24,
+        "rebPractice": 13,
+        "rebEnvironment": 5,
+        "rebFinance": 7,
+        "rebMath": 4,
+        "rebSCLicense": 10,
+        "rebSCConduct": 9,
+        "rebSCTrust": 7,
+        "rebSCAgency": 13,
+        "rebSCActs": 7,
+        "rebSCClosing": 4
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI South Carolina broker outlines (bulletin updated Aug 2026) and current South Carolina law. Not affiliated with the South Carolina Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 60 of 80 national points and 36 of 50 South Carolina points, each part passed on its own.",
+      "trainingCovers": "South Carolina law and national broker topics",
+      "setNames": {
+        "1": "South Carolina License Law & Trust Funds",
+        "2": "South Carolina Agency, Statutes & Closing",
+        "3": "Property, Title, Value, Finance & Math",
+        "4": "Contracts, Agency, Practice & Disclosures"
+      },
+      "setCategories": {
+        "1": [
+          "rebSCLicense",
+          "rebSCConduct",
+          "rebSCTrust"
+        ],
+        "2": [
+          "rebSCAgency",
+          "rebSCActs",
+          "rebSCClosing"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebFinance",
+          "rebMath"
+        ],
+        "4": [
+          "rebAgency",
+          "rebPractice",
+          "rebEnvironment"
+        ]
+      },
+      "note": "75 national and 50 South Carolina items, the question counts in the PSI bulletin (updated 8/27/2026). The national part is worth 80 points because some questions score up to two; that is not modelled. Pass marks are 60 of 80 (75%) and 36 of 50 (72%), or 96 of 130 points (74%) together. 11 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the team rules (S.C. Code 40-57-360) that change on May 15, 2027; no question rests on them.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebSCLicense": "South Carolina: Commission and Licensing",
+        "rebSCConduct": "South Carolina: Licensee Conduct and Supervision",
+        "rebSCTrust": "South Carolina: Trust Accounts and Records",
+        "rebSCAgency": "South Carolina: Agency and Brokerage",
+        "rebSCActs": "South Carolina: Other Statutes",
+        "rebSCClosing": "South Carolina: Closing Details"
       }
     }
   ]

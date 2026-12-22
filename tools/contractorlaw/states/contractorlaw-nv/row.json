@@ -1,0 +1,66 @@
+{
+ "code": "NV",
+ "name": "Nevada",
+ "examLabel": "Nevada Contractor Management Survey (CMS)",
+ "fullName": "Nevada contractor Business and Law (CMS) exam",
+ "total": 60,
+ "general": 15,
+ "passPct": 75,
+ "blueprint": {
+  "nvCblLicense": 10,
+  "nvCblEstimate": 7,
+  "nvCblLien": 3,
+  "nvCblFinance": 12,
+  "nvCblTax": 5,
+  "nvCblLabor": 5,
+  "nvCblProject": 3,
+  "nvCblContract": 6,
+  "nvCblRisk": 4,
+  "nvCblSafety": 5
+ },
+ "categoryLabels": {
+  "nvCblLicense": "Licensing",
+  "nvCblEstimate": "Estimating and Bidding",
+  "nvCblLien": "Lien Law",
+  "nvCblFinance": "Financial Management",
+  "nvCblTax": "Tax Laws",
+  "nvCblLabor": "Labor Laws",
+  "nvCblProject": "Project Management",
+  "nvCblContract": "Contracts",
+  "nvCblRisk": "Risk Management",
+  "nvCblSafety": "Environmental and Safety"
+ },
+ "vendor": "PSI",
+ "sourceLine": "Based on the PSI Nevada contractor bulletin (updated March 25, 2026), Nevada statutes and board rules, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+ "trainingCovers": "Nevada licensing and lien law, bidding, contracts, finance, taxes, labor, risk and safety",
+ "setNames": {
+  "1": "Nevada Licensing & Lien Law",
+  "2": "Bidding, Projects & Contracts",
+  "3": "Finance & Tax",
+  "4": "Labor, Risk & Safety"
+ },
+ "setCategories": {
+  "1": [
+   "nvCblLicense",
+   "nvCblLien"
+  ],
+  "2": [
+   "nvCblEstimate",
+   "nvCblProject",
+   "nvCblContract"
+  ],
+  "3": [
+   "nvCblFinance",
+   "nvCblTax"
+  ],
+  "4": [
+   "nvCblLabor",
+   "nvCblRisk",
+   "nvCblSafety"
+  ]
+ },
+ "heroLead": "Practice the 60-question Nevada Contractor Management Survey (CMS) exam. The real exam is open book and allows 2 hours.",
+ "testsHeading": "Full practice exam with 60 questions",
+ "passLine": "You need 45 of 60 correct (75%) to pass.",
+ "note": "Nevada CMS (business and law), PSI bulletin updated 3/25/2026: 60 scored questions, 120 minutes, 75%, open book. Nevada's own outline (10/7/3/12/5/5/3/6/4/5). Three unscored questions (6 more minutes) and the separate trade exams are not modelled. 15 adapted national items and 45 new items. Dashboard: four training sets (13, 16, 17 and 14 questions), three short tests and the full exam, eight steps."
+}

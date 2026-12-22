@@ -1,0 +1,2521 @@
+{
+  "bank": "data/contractor-business-law-nv-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-nv/sources.md",
+  "items": {
+    "CBLNV-NVLIC-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The Board must be notified within 10 days.",
+          "url": "https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/Disassociation-Of-A-Qualified-Individual.pdf",
+          "edition": "Nevada State Contractors Board, Disassociation of a Qualified Individual form, August 2026 upload",
+          "locator": "Page 1, instructions citing NRS 624.285",
+          "quote": "Pursuant to NRS 624.285 if the licensee fails to notify the Board within the 10-day period the license must be automatically suspended."
+        },
+        {
+          "claim": "The notice is a written form sent when the qualifier leaves.",
+          "url": "https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/Disassociation-Of-A-Qualified-Individual.pdf",
+          "edition": "Nevada State Contractors Board, Disassociation of a Qualified Individual form, August 2026 upload",
+          "locator": "Page 1, instructions citing NRS 624.285",
+          "quote": "This form may be used to notify the Nevada State Contractors Board that a qualified individual or qualified employee is no longer associated to a license."
+        },
+        {
+          "claim": "The firm has 30 days to replace the person.",
+          "url": "https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/Disassociation-Of-A-Qualified-Individual.pdf",
+          "edition": "Nevada State Contractors Board, Disassociation of a Qualified Individual form, August 2026 upload",
+          "locator": "Page 1, instructions citing NRS 624.285",
+          "quote": "If the licensee fails to replace the person originally qualified within the 30-day period, the license is subject to suspension."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50f25991d36dddad2f143975cd324c34671f4921eeca2225171013819d0db447",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The Board form names the 10-day notice period of NRS 624.285, with automatic suspension if it is missed, and the current section requires written notice within 10 days after the association ends. The 30 days on the same form is the time to replace the qualifier, so it does not answer a question about notice. 5 and 60 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.nvcontractorsboard.com/wp-content/uploads/2026/08/Disassociation-Of-A-Qualified-Individual.pdf": "0015d26e753d91b830f0fef2b0fb4f1b1b1c24008e7c5d1fc92421906b76f6bb"
+      }
+    },
+    "CBLNV-NVLIC-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Four years within the 15 years before filing.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf",
+          "edition": "Assembly Bill 25, 2019 regular session, as enrolled",
+          "locator": "NRS 624.260(6), as amended",
+          "quote": "15 years immediately preceding the filing of the application for licensure, at least 4 years of experience as a journeyman, foreman, supervising employee or contractor"
+        },
+        {
+          "claim": "Training may satisfy up to 3 years.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf",
+          "edition": "Assembly Bill 25, 2019 regular session, as enrolled",
+          "locator": "NRS 624.260(6), as amended",
+          "quote": "Training received in a program offered at an accredited college or university or an equivalent program accepted by the Board may be used to satisfy not more than 3 years of experience"
+        },
+        {
+          "claim": "The exception is for those who qualified before.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf",
+          "edition": "Assembly Bill 25, 2019 regular session, as enrolled",
+          "locator": "NRS 624.260(7), as amended",
+          "quote": "has previously qualified for a contractor’s license in the same classification in which the applicant is applying for licensure"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e28c23d32638722f23134403a0fb0db160249ce932f29fec752c78da6587d218",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "AB 25 struck 10 and enacted 15 years in NRS 624.260(6), and the code in force still reads 15. \"First-time\" shuts out subsection 7, which drops the window for people who qualified before. 10 is the repealed figure and 5 and 20 have no basis. The 3-year credit for training is in the same subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf": "0f1eeff3eaae7d3c85afb04ea478580fafce58cf5bf93469ba132ae6d62279f7"
+      }
+    },
+    "CBLNV-NVLIC-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The limit adds up contracts on one site for one client.",
+          "url": "https://archive.leg.state.nv.us/Session/76th2011/Bills/AB/AB32_EN.pdf",
+          "edition": "Assembly Bill 32, 2011 regular session, as enrolled",
+          "locator": "NRS 624.220(2), as amended",
+          "quote": "the limit must be the maximum contract a licensed contractor may undertake on one or more construction contracts on a single construction site or subdivision site for a single client"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000+150000",
+          "result": "550,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "cfa5534c2df2f01da3f9122ac9169734aecbf71e0565148bef0ad334d5c20ab6",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.220(2) adds up contracts on one site for one client. The same client and same site job makes $400,000 + $150,000 = $550,000, over $500,000. Each other job differs in client or site and is below $500,000 alone. The stem rules out an aggregate limit, so nothing else can add them together.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/76th2011/Bills/AB/AB32_EN.pdf": "465c07937427f568b636c6cb493da3659393f73e05afa7c8a7deb42e0a1fb1e8"
+      }
+    },
+    "CBLNV-NVLIC-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Reinstatement within 6 months.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB540_EN.pdf",
+          "edition": "Assembly Bill 540, 2025 regular session, as enrolled",
+          "locator": "NRS 624.283(4), as amended",
+          "quote": "the licensee may have the license reinstated upon filing an application for renewal within 6 months after the date of suspension"
+        },
+        {
+          "claim": "After that the license may be cancelled.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB540_EN.pdf",
+          "edition": "Assembly Bill 540, 2025 regular session, as enrolled",
+          "locator": "NRS 624.283(4), as amended",
+          "quote": "A license which is not reinstated within 6 months after it is automatically suspended may be cancelled by the Board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "38b834109fb75b40a6592a2d33f7814e8cc36a299758c1299497756d4ba10085",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.283(4), as printed in the 2025 act and in the code, allows reinstatement on a renewal application filed within 6 months after suspension and lets the Board cancel a license not reinstated by then. 2 years is the license term in subsection 1, and 30 and 90 days are not used for reinstatement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB540_EN.pdf": "d04fe46599833d82d495976db8aefeb03c26c2ae5ef8f176412249afc785c836"
+      }
+    },
+    "CBLNV-NVLIC-005": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Common ownership of at least 25 percent.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf",
+          "edition": "Assembly Bill 25, 2019 regular session, as enrolled",
+          "locator": "NRS 624.260(5), as amended",
+          "quote": "A natural person may not qualify on behalf of another for more than one active license unless: (a) One person owns at least 25 percent of each licensee for which the person qualifies"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de33fdd75100b84476c36b4794fd9f7a18f41b7b1f713febe3d1dd595a34e3da",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.260(5)(a) asks for one person owning at least 25 percent of each licensee. A common owner is stated, so the route where one licensee owns the other is not in play, and for-profit excludes the public benefit route. 10 percent falls short, and 33 and 51 are above the minimum asked for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB25_EN.pdf": "0f1eeff3eaae7d3c85afb04ea478580fafce58cf5bf93469ba132ae6d62279f7"
+      }
+    },
+    "CBLNV-NVLIC-006": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "First offense minimum is $1,000.",
+          "url": "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB18_EN.pdf",
+          "edition": "Senate Bill 18, 2011 regular session, as enrolled",
+          "locator": "NRS 624.300(3)(b)(1), as amended",
+          "quote": "For a first offense, the Board shall impose an administrative fine of not less than $1,000 and not more than $50,000"
+        },
+        {
+          "claim": "Second offense minimum is $5,000.",
+          "url": "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB18_EN.pdf",
+          "edition": "Senate Bill 18, 2011 regular session, as enrolled",
+          "locator": "NRS 624.300(3)(b)(2), as amended",
+          "quote": "For a second offense, the Board shall impose an administrative fine of not less than $5,000"
+        },
+        {
+          "claim": "Third offense minimum is $10,000.",
+          "url": "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB18_EN.pdf",
+          "edition": "Senate Bill 18, 2011 regular session, as enrolled",
+          "locator": "NRS 624.300(3)(b)(3), as amended",
+          "quote": "For a third or subsequent offense, the Board shall impose an administrative fine of not less than $10,000"
+        },
+        {
+          "claim": "The offense is knowingly contracting with an unlicensed contractor.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/AB/AB227_EN.pdf",
+          "edition": "Assembly Bill 227, 2021 regular session, as enrolled",
+          "locator": "NRS 624.3015(4), as amended",
+          "quote": "Knowingly entering into a contract with a contractor while that contractor is not licensed."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "841f4e2c4382aa1927bb3da1322291b316f51b563e016c09c7177cf6b313973a",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.300(3)(b) applies to a breach of NRS 624.3015(4), knowingly contracting with an unlicensed contractor, and orders at least $1,000 for a first offense. $5,000 and $10,000 are the floors for the second and third, and $500 is under the statutory floor. Both sections read the same today.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB18_EN.pdf": "7e50664ad0cd02992ea37dbc47d8ad7c1af38c28192a4ac52e3d33ceeba960ba",
+        "https://archive.leg.state.nv.us/Session/81st2021/Bills/AB/AB227_EN.pdf": "da7bd3325f3504d78ac536121cd033e341c30ae049a35f351357087475cc54dd"
+      }
+    },
+    "CBLNV-NVLIC-007": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Relief after 5 consecutive years.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB458_EN.pdf",
+          "edition": "Assembly Bill 458, 2025 regular session, as enrolled",
+          "locator": "NRS 624.270(5), as amended",
+          "quote": "After a licensee has acted in the capacity of a licensed contractor in the State of Nevada for not less than 5 consecutive years, the Board may relieve the licensee of the requirement of filing a bond or establishing a cash deposit"
+        },
+        {
+          "claim": "A new bond may be required later.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB458_EN.pdf",
+          "edition": "Assembly Bill 458, 2025 regular session, as enrolled",
+          "locator": "NRS 624.270(5), as amended",
+          "quote": "The Board may at any time thereafter require the licensee to file a new bond or establish a new cash deposit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2fd11d5c87be15d1bcddf09970573914d6db6cee32cdb3e4e5ccb7264e05031f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.270(5) opens relief from the bond after not less than 5 consecutive years as a licensed contractor in Nevada, and the next sentence lets the Board require a bond again. 2 and 3 years are too short. 10 years is later than the first date the stem asks for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB458_EN.pdf": "37feb1bf5deefc4ede2715c35c49699301ed65698218578712e01268a06b7edc"
+      }
+    },
+    "CBLNV-NVLIC-008": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Bids show the license number and monetary limit.",
+          "url": "https://www.leg.state.nv.us/Register/2021Register/R021-21A.pdf",
+          "edition": "Nevada State Contractors Board, Adopted Regulation R021-21, amending NAC 624.640",
+          "locator": "NAC 624.640(5), as amended",
+          "quote": "Each licensee shall include in all bids the licensee submits or contracts he or she enters into for construction work within this State, the number of his or her license and any monetary limit placed upon the license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4249c3115d35d21e873acfc4fb046d50eebd969fca16a27a5b3ef00e963cab1b",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NAC 624.640(5) requires the number of the license and any monetary limit on it in all bids. The rule names neither the qualifier nor the bond, so the three other pairs each contain an item that is not required. The text adopted in R021-21 is the text now in the code.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.leg.state.nv.us/Register/2021Register/R021-21A.pdf": "b9a95dc2cb1737496c1c521a4f11c39b77947bd3decf6ba937223baf728f707a"
+      }
+    },
+    "CBLNV-NVLIC-009": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "A bid over the limit is void.",
+          "url": "https://www.leg.state.nv.us/Register/2021Register/R021-21A.pdf",
+          "edition": "Nevada State Contractors Board, Adopted Regulation R021-21, amending NAC 624.640",
+          "locator": "NAC 624.640(1), as amended",
+          "quote": "exceeds the monetary limit placed on the license, the bid or contract is void"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "77481a295de202308a130b69cdfac2c8a0a0b6c8bb3f731877e1bc8a4c005cd8",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NAC 624.640(1) says the bid or contract is void when the licensee exceeds the monetary limit. The subject of the sentence is the whole bid, with no saving for the part under the limit, for a bond or for lack of objection. The stem points to the Board rules, where this sentence is found.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.leg.state.nv.us/Register/2021Register/R021-21A.pdf": "b9a95dc2cb1737496c1c521a4f11c39b77947bd3decf6ba937223baf728f707a"
+      }
+    },
+    "CBLNV-NVLIC-010": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Individual cap of $40,000.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB26_EN.pdf",
+          "edition": "Assembly Bill 26, 2019 regular session, as enrolled",
+          "locator": "NRS 624.510(3)(a), as amended",
+          "quote": "The amount of actual damages suffered, but not to exceed [$35,000;] $40,000"
+        },
+        {
+          "claim": "Cap per contractor.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB26_EN.pdf",
+          "edition": "Assembly Bill 26, 2019 regular session, as enrolled",
+          "locator": "NRS 624.510(7), as amended",
+          "quote": "claims made against any single contractor must not exceed [$400,000.] $750,000 or 20 percent of the account balance, as determined on the date the Board approves payment of all the claims, whichever is less"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1f488e8a1bdfa50452c97dc4ec923f26b536c7bd028d1dbd2801c1c77e91fdd5",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.510(3) limits payment to an eligible injured person to actual damages of not more than $40,000, with $35,000 struck out in 2019. $750,000 is the subsection 7 cap for all claims against one contractor, which the explanation states with its 20 percent alternative. $10,000 and $100,000 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB26_EN.pdf": "a88e084133a610f75bde11134075ae9fb6d598859b2fab88b7fb227235cf86fd"
+      }
+    },
+    "CBLNV-NVEST-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Over 5 percent when no list is provided.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB283_EN.pdf",
+          "edition": "Assembly Bill 283, 2013 regular session, as enrolled",
+          "locator": "NRS 338.141(1)(b), as amended",
+          "quote": "the name of each first tier subcontractor who will provide labor or a portion of the work on the public work to the prime contractor for which the first tier subcontractor will be paid an amount exceeding 5 percent of the prime contractor’s total bid"
+        },
+        {
+          "claim": "The 3 percent test applies with a list.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB283_EN.pdf",
+          "edition": "Assembly Bill 283, 2013 regular session, as enrolled",
+          "locator": "NRS 338.141(1)(a), as amended",
+          "quote": "If the public body provides a list of the labor or portions of the public work which are estimated by the public body to exceed 3 percent of the estimated cost of the public work"
+        },
+        {
+          "claim": "The later list comes within 2 hours from the three lowest bidders.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB283_EN.pdf",
+          "edition": "Assembly Bill 283, 2013 regular session, as enrolled",
+          "locator": "NRS 338.141(1)(b), as amended",
+          "quote": "within 2 hours after the completion of the opening of the bids, the contractors who submitted the three lowest bids must submit a list"
+        },
+        {
+          "claim": "The 1 percent test applies to that later list.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB283_EN.pdf",
+          "edition": "Assembly Bill 283, 2013 regular session, as enrolled",
+          "locator": "NRS 338.141(1)(b)(2), as amended",
+          "quote": "subcontractor will be paid 1 percent of the prime contractor’s total bid or $50,000, whichever is greater"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80ff753c4725920233da879f3e3ec552d71dd952c95944d47277d6242d9544cd",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 338.141(1)(b) governs when the public body gives no list and has the bid name first-tier subcontractors paid more than 5 percent of the total bid. The stem limits the question to the bid as submitted, which excludes the 1 percent list due 2 hours after opening. 3 percent belongs to paragraph (a) and 10 percent to nothing in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB283_EN.pdf": "020ad72ea68ea417b3083c5aad20784ac306909b2c9c6747a0b5f1167ba6382f"
+      }
+    },
+    "CBLNV-NVEST-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The preference bid may be up to 5 percent higher.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB172_EN.pdf",
+          "edition": "Assembly Bill 172, 2013 regular session, as enrolled",
+          "locator": "NRS 338.1389(2)(b), as amended",
+          "quote": "Not more than 5 percent higher than the bid submitted by the lowest responsive and responsible bidder who"
+        },
+        {
+          "claim": "The rule covers work estimated above $250,000.",
+          "url": "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB172_EN.pdf",
+          "edition": "Assembly Bill 172, 2013 regular session, as enrolled",
+          "locator": "NRS 338.1389(1), as amended",
+          "quote": "shall award a contract for a public work for which the estimated cost exceeds $250,000 to the contractor who submits the best bid"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4000000*1.05",
+          "result": "4,200,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4000000*1.05",
+          "result": "4,200,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "0027f3784904b6efd70b329b16f9a223cf3dabdd4c32d57001ed964ae10c409c",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 338.1389(2)(b) lets a preference bid win when it is not more than 5 percent above the lowest bid without preference. $4,000,000 x 1.05 = $4,200,000. $4,400,000 is over the margin and the other two could win but are not the highest. State funding keeps the federal aid exception out and the job is above $250,000.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/77th2013/Bills/AB/AB172_EN.pdf": "314ac4f1120d1c7dbb0c18d1bf2f27d7d4a504e1b7ccac764ee5cca6add384fc"
+      }
+    },
+    "CBLNV-NVEST-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Protest within 5 business days.",
+          "url": "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB268_EN.pdf",
+          "edition": "Senate Bill 268, 2011 regular session, as enrolled",
+          "locator": "NRS 338.142(1), as amended",
+          "quote": "within 5 business days after the date the [bids were opened] recommendation to award a contract is issued by the public body or its authorized representative"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7efcecca06e6447692901bdcde6ca5875803d092b2561fa51755dd4397929217",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 338.142(1) sets 5 business days after the recommendation to award is issued, and the stem starts the time from that same event. The 2011 act struck bid opening as the start. 2 or 10 business days and 30 calendar days do not appear in the section, which is unchanged in the code.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/76th2011/Bills/SB/SB268_EN.pdf": "f24c4a6c051c58d298dde732aa9753cab7cdaae8a7c171c0298163bf5dad9706"
+      }
+    },
+    "CBLNV-NVEST-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Request at least 5 working days before the bid; approval first.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB397_EN.pdf",
+          "edition": "Senate Bill 397, 2019 regular session, as enrolled",
+          "locator": "NRS 624.220(3), as amended",
+          "quote": "must be submitted to the Board at least 5 working days before the date on which the licensed contractor intends to submit a bid for the project and must be approved by the Board before the submission of a bid by the contractor for the project"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fcac117f9b7bcb329708844b77dbb070befb23c32b3fcaa193751d1b4a56f474",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.220(3) says a request for a single project must reach the Board at least 5 working days before the date the contractor intends to bid and be approved before the bid. The stem describes a one-job increase, so this is the sentence that applies. The other three periods have no place in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB397_EN.pdf": "3fdbb618e962330617535caf153a1b3757985bd98db3db1765a31f0a4cf18297"
+      }
+    },
+    "CBLNV-NVEST-005": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Exemption under $100,000.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB136_EN.pdf",
+          "edition": "Assembly Bill 136, 2019 regular session, as enrolled",
+          "locator": "Section 4, NRS 338.080(3), as amended",
+          "quote": "Any contract for a public work whose estimated cost is less than [$250,000.] $100,000."
+        },
+        {
+          "claim": "The project may not be split.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB136_EN.pdf",
+          "edition": "Assembly Bill 136, 2019 regular session, as enrolled",
+          "locator": "Section 4, NRS 338.080(3), as amended",
+          "quote": "separated from the total project, even if that unit is to be completed at a later time, in order to lower the estimated cost of the project below"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c31d0841439d2cc4bfa56b418c73995349c33e286d6ac76cbc2f3bac3261e314",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Section 4 of AB 136 prints the exemption as subsection 3 of NRS 338.080, with $250,000 struck and $100,000 enacted, so the locator is now right. The code in force has the same amount and the same ban on splitting off a unit. $2,000 is the federal figure, $250,000 the repealed one, and $50,000 is in another rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB136_EN.pdf": "4b2b528f279d5d1f4b38adc6c17782ab02aeca06c0a00a89467b2ec40d5d4bef"
+      }
+    },
+    "CBLNV-NVEST-006": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Gross margin is revenue above cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "The gross profit margin ratio shows the margin of revenue above the cost of goods sold that can be used to cover operating expenses and profit."
+        },
+        {
+          "claim": "The ratio divides by sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90000/0.75",
+          "result": "120,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000/0.75",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000*1.25",
+          "result": "112,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100-25",
+          "result": "75",
+          "unit": "percent",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "08852cd03ed92d7f4d70cc9a9a859bc92375a40aa535220e0946de674a892886",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The textbook divides sales less cost by sales, so margin is measured on price. $120,000 less $90,000 is $30,000, exactly 25 percent of $120,000. The margins of $112,500, $115,000 and $140,625 are 20, about 21.7 and 36 percent. The $112,500 given for a 25 percent addition to cost is correct.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLNV-EST-011": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "A percentage markup is applied to the cost it is based on: price = cost x (1 + percent markup).",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "The formula for a markup based on a percentage is markup=percent markup×costmarkup=percent markup×cost, with the percent markup expressed as a decimal. The price of the item after the markup is retail price=cost+ markup"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000*1.25*1.08",
+          "result": "243,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000*1.25",
+          "result": "225,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000*1.25*1.08",
+          "result": "243,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000*1.33",
+          "result": "239,400",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "97ba414f01d6f7322b0ca86c16d7dc23605e5782ebcf025c2b044898938be7d0",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The cited formula multiplies a base by one plus the markup. The stem puts overhead on cost and profit on cost plus overhead, giving $225,000 and then $243,000. $225,000 has no profit, $239,400 adds 33 percent in one step, and $259,200 is $240,000 plus 8 percent, which treats overhead as a share of the total.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5"
+      }
+    },
+    "CBLNV-NVLIEN-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "40 days after a valid notice of completion.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf",
+          "edition": "Senate Bill 343, 2005 regular session, as enrolled",
+          "locator": "NRS 108.226(1)(b), as amended",
+          "quote": "Within 40 days after the recording of a valid notice of completion, if the notice of completion is recorded and served in the manner required"
+        },
+        {
+          "claim": "Otherwise 90 days.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf",
+          "edition": "Senate Bill 343, 2005 regular session, as enrolled",
+          "locator": "NRS 108.226(1)(a), as amended",
+          "quote": "Within 90 days after the date on which the latest of the following occurs"
+        },
+        {
+          "claim": "The residential notice of intent, which adds 15 days, does not apply to nonresidential projects.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf",
+          "edition": "Senate Bill 343, 2005 regular session, as enrolled",
+          "locator": "NRS 108.226(7), as amended",
+          "quote": "The provisions of subsection 6 do not apply to the construction of any nonresidential construction project."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9c0d0fdc5d834ace085accc2df901999bb080107d9263a8640e8c26a87b9c783",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 108.226(1)(b) gives 40 days after a valid notice of completion is recorded and served, and the stem states both facts. An office building is nonresidential, so subsection 7 removes the residential notice that adds 15 days. 90 days applies without the notice of completion, and 30 and 60 days are not in the section. The current code matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1"
+      }
+    },
+    "CBLNV-NVLIEN-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The lien reaches back 31 days and forward to completion.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/SB/SB338_EN.pdf",
+          "edition": "Senate Bill 338, 2017 regular session, as enrolled",
+          "locator": "NRS 108.245(6), as amended",
+          "quote": "has a right to lien for materials or equipment furnished or for work or services performed in the 31 days before the date the notice of right to lien is given and for the materials or equipment furnished or for work or services performed anytime thereafter until the completion of the work of improvement"
+        },
+        {
+          "claim": "Only those dealing directly with the owner are excused from the notice.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/SB/SB338_EN.pdf",
+          "edition": "Senate Bill 338, 2017 regular session, as enrolled",
+          "locator": "NRS 108.245(5), as amended",
+          "quote": "A prime contractor or other person who contracts directly with an owner or sells materials directly to an owner is not required to give notice"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "31+30-31",
+          "result": "30",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "ebb8b0ed5f0846ad873505db73ed08a3dde7fae970f4a383b82bc1f6bb01b3ec",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 108.245(6) reaches materials furnished in the 31 days before the notice and those furnished later. 31 days back from June 30 is May 30. The customer is a subcontractor, so the supplier had to give notice and the subsection 5 exemption does not help it. April 1 is too early, and June 15 and June 30 leave out covered deliveries.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/79th2017/Bills/SB/SB338_EN.pdf": "4fa87c2d4ad256eba66c704e0e74f79b708e59c0632cefe272595d031e976043"
+      }
+    },
+    "CBLNV-NVLIEN-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Six months unless suit or extension.",
+          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf",
+          "edition": "Senate Bill 206, 2003 regular session, as enrolled",
+          "locator": "NRS 108.233(1), as amended",
+          "quote": "period longer than 6 months after [such lien has been] the date on which the notice of lien was recorded, unless: (a) Proceedings are commenced in a proper court within that time to enforce the same"
+        },
+        {
+          "claim": "The extension is signed and recorded in the period.",
+          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf",
+          "edition": "Senate Bill 206, 2003 regular session, as enrolled",
+          "locator": "NRS 108.233(1)(b), as amended",
+          "quote": "is valid unless in writing and recorded in the county recorder’s office in which the notice of lien is recorded and unless the extension agreement is recorded within [such] the 6-month period"
+        },
+        {
+          "claim": "No extension past one year.",
+          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf",
+          "edition": "Senate Bill 206, 2003 regular session, as enrolled",
+          "locator": "NRS 108.233(2), as amended",
+          "quote": "must not be given for a period in excess of 1 year beyond the date on which the notice of lien is recorded."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cec8c0353a5c3f639f26a4d65b53acff932eb4361554186f25615eb97ed4482",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 108.233(1) ends the lien 6 months after recording unless suit is started or a signed extension is recorded within that time, and the stem excludes both. Subsection 2 makes 1 year the outer limit of an extension only. 90 days is a recording deadline in another section, and 2 years is not in this one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf": "296c24051946fdc07720ed8a9791ee472b00116c2122c30de8b77a0948fa3aac"
+      }
+    },
+    "CBLNV-NVFIN-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "A limit of $1,000,000 or more needs a CPA review or audit within 1 year.",
+          "url": "https://www.leg.state.nv.us/Register/2023Register/R048-23A.pdf",
+          "edition": "Nevada State Contractors Board, Adopted Regulation R048-23, amending NAC 624.593",
+          "locator": "NAC 624.593(4), as amended",
+          "quote": "$1,000,000 or more, prepared and reviewed or audited by an independent certified public accountant within 1 year before the filing of the application."
+        },
+        {
+          "claim": "Compiled statements are accepted only below $1,000,000.",
+          "url": "https://www.leg.state.nv.us/Register/2023Register/R048-23A.pdf",
+          "edition": "Nevada State Contractors Board, Adopted Regulation R048-23, amending NAC 624.593",
+          "locator": "NAC 624.593(3), as amended",
+          "quote": "$500,000 or more but less than [$250,000:] $1,000,000, either: (a) Prepared and compiled by an independent certified public accountant with full disclosures within 6 months before the filing of the application"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "abed435b365bcdaf241631535abc2ac7495eea03e7c5e42056eb3c61d239e6de",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NAC 624.593(4) requires a CPA review or audit within 1 year before filing for a limit of $1,000,000 or more. The review done 10 months before filing meets both tests. The 14-month review is too old, and a compiled statement is accepted only in the lower tiers, even one that is 5 months old.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.leg.state.nv.us/Register/2023Register/R048-23A.pdf": "c9945d5b2de6f452e64277d7a4ecf2c838cc435a2b06a04e7d743d9dcbde96e2"
+      }
+    },
+    "CBLNV-NVFIN-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Corporations pay $500.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf",
+          "edition": "Senate Bill 483, 2015 regular session, as enrolled",
+          "locator": "NRS 76.130(2), as amended",
+          "quote": "the fee for the renewal of a state business license is $500"
+        },
+        {
+          "claim": "The general fee is $200.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf",
+          "edition": "Senate Bill 483, 2015 regular session, as enrolled",
+          "locator": "NRS 76.130(1), as amended",
+          "quote": "a person who applies for renewal of a state business license shall submit a fee in the amount of [$100] $200 to the Secretary of State"
+        },
+        {
+          "claim": "The $500 fee is for a corporation organized in Nevada.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf",
+          "edition": "Senate Bill 483, 2015 regular session, as enrolled",
+          "locator": "NRS 76.130(2), as amended",
+          "quote": "If the person applying for the renewal of a state business license pursuant to subsection 1 is a corporation organized pursuant to chapter 78, 78A or 78B of NRS"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bee6b80ab8a1fafdc2485d27509f8d6d98471b59b009d7d6e63e4757425e16b4",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 76.130(2) sets $500 for renewal by a corporation organized under chapter 78, 78A or 78B, which the added quote now shows. Subsection 1 sets $200 for others. The code has the same amounts. $100 is the struck general fee, and $1,000 is not a fee in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf": "3049d60bbe6d6679fc9b17a87b10d17002127e185e81058407a69219fca950a3"
+      }
+    },
+    "CBLNV-NVFIN-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Records kept 3 years after completion.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB137_EN.pdf",
+          "edition": "Assembly Bill 137, 2015 regular session, as enrolled",
+          "locator": "NRS 624.3013(1), as amended",
+          "quote": "Failure to keep records showing all contracts, documents, receipts and disbursements by a licensee of all of the licensee’s transactions as a contractor and to keep them open for inspection by the Board or Executive Officer for a period of not less than 3 years after the completion of any construction project or operation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "97c43598cf6f00b45c9e11c697734055d71bda0b62fd07025facd91c94a8d93f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.3013(1) makes it a cause for discipline not to keep contracts, documents, receipts and disbursements open to the Board for at least 3 years after a project is completed. The question asks about Board inspection, so tax or lawsuit periods do not matter. 1 and 2 years are short and 6 is not required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/AB/AB137_EN.pdf": "1de4a7acd13d8eacbbec3f446b9c2bbb772bc84432b3d751649d037ab67783be"
+      }
+    },
+    "CBLNV-NVFIN-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Days in receivables is 365 over turnover.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/9-3-determine-the-efficiency-of-receivables-management-using-financial-ratios",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 9.3, Number of Days' Sales in Receivables Ratio",
+          "quote": "The ratio for 2017 is 73 days (365/5)"
+        },
+        {
+          "claim": "Turnover divides credit sales by average receivables.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, Accounts Receivable Turnover Ratio",
+          "quote": "Accounts Receivable Turnover=$100,000$25,000=4 times"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "365/(1460000/160000)",
+          "result": "40",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "365/(1460000/160000)",
+          "result": "40",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "1460000/160000",
+          "result": "9.125",
+          "unit": "times",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ff5b89bf08b33d260bede4f5a021dd67236a1bc34c29850e45ca46664fdd2007",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "One textbook section divides net credit sales by average receivables, and the other divides 365 by that turnover. $1,460,000 / $160,000 = 9.125 and 365 / 9.125 = 40 exactly. 9 is the turnover count and not days, 80 is double the result, and 30 does not come from the figures given.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/9-3-determine-the-efficiency-of-receivables-management-using-financial-ratios": "1616c4b311d1299d1d7488e5c719074cc940147c45ceb043dbe7141a7682cacf",
+        "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios": "b2b7002fa9acf7f51212727cf5c79354bd9da801cbdb276b6fbb374e2f412476"
+      }
+    },
+    "CBLNV-NVFIN-005": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Depreciation is added back.",
+          "url": "https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 5.5, operating activities",
+          "quote": "depreciation is a noncash expense. Thus, depreciation is added back to net income."
+        },
+        {
+          "claim": "A rise in receivables is a reduction.",
+          "url": "https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 5.5, operating activities",
+          "quote": "making an increase in accounts receivable a reduction on the statement"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "70000+15000-9000",
+          "result": "76,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "70000+15000-9000",
+          "result": "76,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "df07b35df289e14aca596a520fa8527ee7da0b1163f3d02a1fdf7d8bd1e30252",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The cash flow section starts from net income, adds back depreciation and treats an increase in receivables as a reduction. $70,000 + $15,000 - $9,000 = $76,000. $94,000 adds the receivables, $46,000 subtracts the depreciation, and $64,000 turns both signs round.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows": "03ffab151d39069cf6cbd409eacf3f537a54b249028bcc94cfcaee1fb5b529af"
+      }
+    },
+    "CBLNV-NVFIN-006": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The five-year rate is 40 percent.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, double-declining-balance",
+          "quote": "For a five-year asset, multiply 20% (100%/5-year life) × 2, or 40%."
+        },
+        {
+          "claim": "Year two uses cost less year-one depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, double-declining-balance example",
+          "quote": "Year 1 expense: [($10,000 – 0)/5] × 2 = $4,000 Year 2 expense: [($10,000 – $4,000)/5] × 2 = $2,400"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(30000-30000*0.4)*0.4",
+          "result": "7,200",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(30000-30000*0.4)*0.4",
+          "result": "7,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30000*0.4",
+          "result": "12,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30000-12000",
+          "result": "18,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100/5",
+          "result": "20",
+          "unit": "percent",
+          "target": "explanation"
+        },
+        {
+          "expression": "100/5*2",
+          "result": "40",
+          "unit": "percent",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ec90237b4005915b280236ef1155066c1180ccf0fba7ebccfd25babaa9995b42",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The textbook doubles the 20 percent rate of a five-year asset to 40 percent and applies it to cost less earlier depreciation. Year one is $12,000, leaving $18,000, and 40 percent of that is $7,200. $6,000 is straight-line, $12,000 is the first year, and $4,320 is the third.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLNV-FIN-009": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        },
+        {
+          "claim": "Straight-line spreads the depreciable amount evenly over the useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line depreciation is a method of depreciation that evenly splits the depreciable amount across the useful life of the asset."
+        },
+        {
+          "claim": "The depreciable amount is cost less salvage value.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Depreciable base",
+          "quote": "if we paid $50,000 for an asset and anticipate a salvage value of $10,000, the depreciable base is $40,000."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "34c00f691e5cbceccf0b98565a48dffeee384385202835e90489559d72f6c92f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The passages define depreciable base as cost less salvage, spread it evenly, and define book value as cost less accumulated depreciation. $80,000 / 8 = $10,000 a year, so three years leave $60,000. $56,250 ignores salvage, $30,000 is the accumulated amount, and $80,000 is the value after one year.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLNV-FIN-013": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        },
+        {
+          "claim": "The formula is fixed costs over the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "Break-Even Point in Dollars=Fixed costsContribution margin ratio"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "6f8b2b37270f3bb4554c8dc066908442da4908ed3777d72bd60fad76f91b0a75",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The section states break-even dollars as fixed costs over the contribution margin ratio and works an example the same way. $180,000 / 0.30 = $600,000, and 30 percent of $600,000 returns $180,000. $257,143 divides by 0.70. At $234,000 or $540,000 the margin would be less than the fixed costs.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLNV-FIN-014": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The debt-to-equity ratio is total liabilities over total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "250000/200000",
+          "result": "1.25",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "79594c3693345b759a629b8873e2e58e168226966f23d38d199c2360b9c84e5b",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The passage puts total liabilities in the numerator and total equity in the denominator. $200,000 / $250,000 = 0.8. 1.25 is that fraction inverted, 0.44 divides liabilities by the $450,000 of assets, and 1.8 divides assets by equity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75"
+      }
+    },
+    "CBLNV-FIN-015": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/400000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "b5a831ac3f175661f6390bd4875feacb20f1c70c8af91846584a7c15a9128652",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "26 CFR 1.460-4(b)(2) multiplies the contract price by the ratio of costs incurred to estimated total costs. $100,000 / $400,000 = 25 percent, and 25 percent of $500,000 = $125,000. $100,000 is cost to date and $25,000 is gross profit to date. $80,000 uses the wrong ratio on the wrong base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789"
+      }
+    },
+    "CBLNV-ORG-006": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "An LLC elects C corporation status on Form 8832 and S status on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "File Form 8832 to elect classification as a C corporation. File Form 2553 to elect classification as an S corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "639a143234dcd966cde66f5b23641c7df07e67c103b628857eb38bc340a8e578",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Publication 3402 says to file Form 8832 to elect C corporation classification and Form 2553 for S corporation. The stem asks for C, so 2553 is wrong. Form 1065 is a partnership return and Form W-4 a withholding certificate for employees, and neither elects a tax class.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLNV-ORG-007": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "With no election a single-owner entity is disregarded.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol20/pdf/CFR-2025-title26-vol20-sec301-7701-3.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 301.7701-3(b)(1)",
+          "quote": "unless the entity elects otherwise, a domestic eligible entity is— (i) A partnership if it has two or more members; or (ii) Disregarded as an entity separate from its owner if it has a single owner."
+        },
+        {
+          "claim": "The owner of a disregarded LLC reports its income on the owner's return, such as Schedule C.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Disregarded Entities",
+          "quote": "If an LLC has only one member and is classified as an entity disregarded as separate from its owner, its income, deductions, gains, losses, and credits are reported on the owner's income tax return. For example, if the owner of the LLC is an individual, the LLC's income and expenses would be reported on the following schedules filed with the owner's Form 1040: • Schedule C, Profit or Loss from Business"
+        },
+        {
+          "claim": "A single-member LLC can elect corporate treatment on Form 8832.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "An LLC with either a single member or more than one member can elect to be classified as a corporation rather than be classified as a partnership or disregarded entity under the default rules discussed earlier. File Form 8832 to elect classification as a C corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eaa4d9909d5d6ee61c6743e355a53820c978d9980065a5c1738fb140239216ad",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "26 CFR 301.7701-3(b)(1)(ii) disregards a domestic eligible entity with a single owner unless it elects otherwise. The partnership default needs two or more members, and either corporate status needs an election. Publication 3402 supports both Schedule C for an individual owner and Form 8832.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol20/pdf/CFR-2025-title26-vol20-sec301-7701-3.pdf": "3ffc863e4292aec10a2c44c46b5bd1f2113a844721bf964f89d97e2a57f80d6f",
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLNV-NVTAX-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The contractor is the consumer.",
+          "url": "https://tax.nv.gov/wp-content/uploads/2024/03/Construction.pdf",
+          "edition": "Nevada Department of Taxation, Construction Contractors presentation",
+          "locator": "Construction Contractors, Application of Tax, NAC 372.200",
+          "quote": "A construction contractor is considered a consumer of all tangible personal property purchased for use in improving real property"
+        },
+        {
+          "claim": "The contractor pays tax on its purchases.",
+          "url": "https://tax.nv.gov/wp-content/uploads/2024/03/Construction.pdf",
+          "edition": "Nevada Department of Taxation, Construction Contractors presentation",
+          "locator": "Construction Contractors, Application of Tax, NAC 372.200",
+          "quote": "A construction contractor is required to pay the tax on all material purchases that will be used in the construction job"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7eb24613cf3b7d90c2adf542c5913e6bee76afbe3f0056a25b7a945c3bb521e8",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The Department of Taxation guide to NAC 372.200 makes the contractor the consumer of materials bought to improve real property, and the rule taxes the sales price to the contractor. That price is $15,000. The $18,000 billed, the $50,000 contract and the $32,000 left for labor are not the price of that purchase.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://tax.nv.gov/wp-content/uploads/2024/03/Construction.pdf": "2f8dd36df1666a0399d73d3fa3d33fa0becba62010201924959e92f49201c315"
+      }
+    },
+    "CBLNV-NVTAX-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Tax on quarterly wages above $50,000.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf",
+          "edition": "Senate Bill 483, 2015 regular session, as enrolled",
+          "locator": "Section 70, NRS 363B.110(1), as amended",
+          "quote": "paid by the employer during a calendar quarter with respect to employment in connection with the business activities of the employer [.] exceeds $50,000."
+        },
+        {
+          "claim": "It may not be deducted from wages.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf",
+          "edition": "Senate Bill 483, 2015 regular session, as enrolled",
+          "locator": "Section 70, NRS 363B.110(2)(b), as amended",
+          "quote": "Must not be deducted, in whole or in part, from any wages of persons in the employment of the employer."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "595e36f36905a4080c723ad194d3055a5820fad99d49150ff941e271d9f79375",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Section 70 of SB 483 enacts the tax on wages paid in a calendar quarter that exceed $50,000 and says it must not be deducted from wages. This citation replaces the 2019 act that was struck down, and the code prints the same amount and rule. $25,000, $100,000 and $200,000 are not in NRS 363B.110.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB483_EN.pdf": "3049d60bbe6d6679fc9b17a87b10d17002127e185e81058407a69219fca950a3"
+      }
+    },
+    "CBLNV-NVTAX-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Commerce tax above $4,000,000.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB497_EN.pdf",
+          "edition": "Senate Bill 497, 2019 regular session, as enrolled",
+          "locator": "NRS 363C.200(1), as amended",
+          "quote": "a commerce tax is hereby imposed upon each business entity whose Nevada gross revenue in a taxable year exceeds $4,000,000"
+        },
+        {
+          "claim": "Return due by the 45th day.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB497_EN.pdf",
+          "edition": "Senate Bill 497, 2019 regular session, as enrolled",
+          "locator": "NRS 363C.200(2), as amended",
+          "quote": "on or before the 45th day immediately following the end of that taxable year, file with the Department"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1c72f7b103245ac9363da7fd22b7aeebc6cc449831e7e12a0e4dad3277c00f18",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 363C.200(1) imposes the commerce tax on a business entity whose Nevada gross revenue in a taxable year exceeds $4,000,000. Subsection 2 requires the return by the 45th day after the year ends. Revenue of $1 or $2 million is untaxed, and $10 million is well past the trigger the stem asks for.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB497_EN.pdf": "3313c9f2d1cbfaaed5c401de3ffd12e86cdaed638249ad702264867cf553ebcc"
+      }
+    },
+    "CBLNV-NVTAX-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The floor is 2.95 percent until 12 consecutive quarters.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB21_EN.pdf",
+          "edition": "Assembly Bill 21, 2025 regular session, as enrolled",
+          "locator": "NRS 612.550(2), as amended",
+          "quote": "The contribution rate of an employer may not be reduced below 2.95 percent, unless there have been 12 consecutive calendar quarters immediately preceding the computation date throughout which the employer has been subject to this chapter"
+        },
+        {
+          "claim": "A shorter period of at least 10 quarters can qualify.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB21_EN.pdf",
+          "edition": "Assembly Bill 21, 2025 regular session, as enrolled",
+          "locator": "NRS 612.550(2), as amended",
+          "quote": "may qualify for a rate less than 2.95 percent if his or her account has been chargeable throughout a lesser period not less than the 10-consecutive-calendar-quarter period ending on the computation date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c7c57ad0252a52ba250ef821105c364c62e154dbb5e3e48f83a374f8b16a0bd",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 612.550(2) bars a rate below 2.95 percent until 12 consecutive quarters of coverage, with an alternative of not less than 10 quarters. The 2025 act and the code keep it. The question asks for that floor, so 5.4 percent, a higher experience class, does not fit. 6.0 and 0.6 are federal unemployment figures.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB21_EN.pdf": "8f5f0fe707671d07466f8023b3882b71ce7d95be63867c533f72648aacaf4a1f"
+      }
+    },
+    "CBLNV-TAX-018": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c751530aa360e9fd92b5d449e7bbb0d62e1c5beba8487483e0b10006c5e3469f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Section 11 of the 2026 Publication 15 requires deposit by the next business day once $100,000 accumulates on any day, for monthly and semiweekly depositors alike. That displaces the monthly due date and the usual semiweekly days, and payment with the return is not open to an employer with this liability.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLNV-NVLAB-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Regular payday or seven days, whichever is earlier.",
+          "url": "https://www.labor.nv.gov/siteassets/employer/Rules_to_be_Observed_by_Employers_01.16.2025.pdf",
+          "edition": "Nevada Labor Commissioner, Rules to be Observed by Employers, January 16, 2025",
+          "locator": "Item 2, Quitting employee",
+          "quote": "must be paid no later than the day on which he would have regularly been paid or 7 days after he resigns or quits, whichever is earlier"
+        },
+        {
+          "claim": "Discharged workers are paid immediately.",
+          "url": "https://www.labor.nv.gov/siteassets/employer/Rules_to_be_Observed_by_Employers_01.16.2025.pdf",
+          "edition": "Nevada Labor Commissioner, Rules to be Observed by Employers, January 16, 2025",
+          "locator": "Item 1, Discharge of employee",
+          "quote": "Whenever an employer discharges an employee, the wages and compensation earned and unpaid at the time of such discharge shall become due and payable immediately."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+7",
+          "result": "10",
+          "unit": "th",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "27b72986b4a99d449202185be9bcba4caf1d1d5d4509e84878192cc8cf9fb2ef",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Item 2 of the Labor Commissioner notice takes the earlier of the regular payday and 7 days after quitting. 3 + 7 is the 10th, a Monday, ahead of payday on the 14th. Payment on the 3rd would follow item 1, which covers discharge, and nothing in the notice gives three days.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.labor.nv.gov/siteassets/employer/Rules_to_be_Observed_by_Employers_01.16.2025.pdf": "1f81040ea3db03b3d56a775f7d13930b3931927810fd31e1ee037bf45723a483"
+      }
+    },
+    "CBLNV-NVLAB-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Daily overtime after 8 hours below 1 1/2 times the minimum wage.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB340_EN.pdf",
+          "edition": "Senate Bill 340, 2021 regular session, as enrolled",
+          "locator": "NRS 608.018(1), as amended",
+          "quote": "More than 8 hours in any workday unless by mutual agreement the employee works a scheduled 10 hours per day for 4 calendar days within any scheduled week of work"
+        },
+        {
+          "claim": "The daily rule covers workers paid under 1 1/2 times the minimum.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB340_EN.pdf",
+          "edition": "Senate Bill 340, 2021 regular session, as enrolled",
+          "locator": "NRS 608.018(1), as amended",
+          "quote": "whenever an employee who receives compensation for employment at a rate less than 1 1/2 times the minimum rate set forth in NRS 608.250 works"
+        },
+        {
+          "claim": "At higher pay only weekly overtime applies.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB340_EN.pdf",
+          "edition": "Senate Bill 340, 2021 regular session, as enrolled",
+          "locator": "NRS 608.018(2), as amended",
+          "quote": "at a rate not less than 1 1/2 times the minimum rate set forth in NRS 608.250 works more than 40 hours in any scheduled week of work"
+        },
+        {
+          "claim": "The minimum wage is $12.00 for all employees, with or without health benefits.",
+          "url": "https://www.labor.nv.gov/siteassets/employer/Rules_to_be_Observed_by_Employers_01.16.2025.pdf",
+          "edition": "Nevada Labor Commissioner, Rules to be Observed by Employers, January 16, 2025",
+          "locator": "Item 4, minimum wage",
+          "quote": "each employer shall pay a wage to each employee of not less than $12.00 per hour worked"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*(12-8)",
+          "result": "12",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "12-8",
+          "result": "4",
+          "unit": "hours",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0c1252a5d5ae8ca30c87d1ba20ecce430c2182a949cf109b5324955694e6b6fe",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Item 4 of the notice sets a $12.00 minimum for all employees, so the daily rule covers pay under $18 and reaches $15. NRS 608.018(1)(b) counts hours over 8 in a workday: 4 on each of three days, or 12. A 12-hour day is not the agreed 10-hour schedule. The weekly total is 36, so only the daily rule produces overtime.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB340_EN.pdf": "85493b6a65e77250013e5263838023058b730d941e4d36598c1b409948cb620b",
+        "https://www.labor.nv.gov/siteassets/employer/Rules_to_be_Observed_by_Employers_01.16.2025.pdf": "1f81040ea3db03b3d56a775f7d13930b3931927810fd31e1ee037bf45723a483"
+      }
+    },
+    "CBLNV-NVLAB-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Written notice at least 7 days before work at the lower pay.",
+          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/AB/AB143_EN.pdf",
+          "edition": "Assembly Bill 143, 2003 regular session, as enrolled",
+          "locator": "NRS 608.100(3)(a), as amended",
+          "quote": "Not less than 7 days before the employee performs any work at the decreased wage, salary or compensation, the employer provides the employee with written notice of the decrease"
+        },
+        {
+          "claim": "A contract or union agreement can set another process.",
+          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/AB/AB143_EN.pdf",
+          "edition": "Assembly Bill 143, 2003 regular session, as enrolled",
+          "locator": "NRS 608.100(3)(b), as amended",
+          "quote": "relating to the decrease that are imposed on the employer pursuant to the provisions of any collective bargaining agreement or any contract between the employer and the employee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9efa3324441f75e39650f7286703385773fb96ff938072b428d51165d718a3a",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 608.100(3)(a) requires written notice not less than 7 days before the employee works at the lower pay. The alternative in paragraph (b) depends on a union or individual contract, which the stem excludes. 1 day is too short, and 14 and 30 days are more than the law asks. The code still has this text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/72nd2003/Bills/AB/AB143_EN.pdf": "8eea2c4aa50f3eb787c0049c1ab3f0e47f3fbcce85cc3adb0362235ba8916483"
+      }
+    },
+    "CBLNV-LAB-014": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The worksite needs 50 employees within 75 miles.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 825.110(a)(3)",
+          "quote": "Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f2ecd9da0dc3fd8f2f3b2972d468f147cb78844db24d77fb8c94e22f5c6cba8",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "29 CFR 825.110(a)(3) requires 50 or more employees within 75 miles of the worksite. The 50 in the rule is a head count, which makes 50 miles a misreading. 25 and 100 miles do not occur in the eligibility rule. The explanation restates the same paragraph.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf": "eb184959113864dec0c6d0f870c34d600bed7b8be42bbdc58d5139a9d0b2b6a0"
+      }
+    },
+    "CBLNV-LAB-007": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The order covers 16- and 17-year-olds.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a), Order 17",
+          "quote": "The following occupations in excavation operations are particularly hazardous for the employment of persons between 16 and 18 years of age"
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9fe48221085863dda03c89907b1c3c4a45701d51394194741d536aa09ecad483",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Order 17 in 29 CFR 570.68(a)(1) allows 16- and 17-year-olds in trenches only where the depth does not exceed four feet at any point. The stem excludes the apprentices and student-learners exempted in paragraph (b). 5, 6 and 8 feet would each permit work the order forbids.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    },
+    "CBLNV-NVPRJ-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "95 percent is paid.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB254_EN.pdf",
+          "edition": "Senate Bill 254, 2015 regular session, as enrolled",
+          "locator": "NRS 338.515(1), as amended",
+          "quote": "[Not more than 95] Ninety five percent of the amount of any progress payment [may] must be paid and 5 percent withheld as retainage"
+        },
+        {
+          "claim": "5 percent is held until half the work is done.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB254_EN.pdf",
+          "edition": "Senate Bill 254, 2015 regular session, as enrolled",
+          "locator": "NRS 338.515(1), as amended",
+          "quote": "must be paid and 5 percent withheld as retainage until 50 percent of the work required by the contract has been performed."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000*0.95",
+          "result": "190,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000*0.95",
+          "result": "190,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "29d18ccd570539b338537a916ad4b93965700c4c0713277d53cc5b350011524a",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 338.515(1) requires 95 percent of a progress payment to be paid and 5 percent withheld until 50 percent of the work is done. At 40 percent complete, $200,000 x 0.95 = $190,000. The bill is undisputed, so no other withholding applies. $195,000 uses the later 2.5 percent limit and $180,000 a 10 percent rate.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB254_EN.pdf": "6bdde1d600b0dbd26001dcd0beaf2a474aa84db729c7c94dbc76410ccdbdd215"
+      }
+    },
+    "CBLNV-PRJ-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "3+5+2",
+          "result": "10",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "777def5d95b9692995e169ef5757ee6e4284e57aba5db71a233fa5aaeba460a1",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The handbook says the longest path sets the duration. A-C-D-E is 3 + 2 + 4 + 2 = 11 days and A-B-E is 3 + 5 + 2 = 10. The stem makes E wait for both B and D, so 10 is not enough. 16 adds tasks that overlap, and 9 ends before E is done.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLNV-PRJ-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "382701256fbbe75d3e7a39b00f37794d67da44898b5eb104690c12e14465a484",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The handbook defines float as the days an activity can be delayed before it becomes critical. W and Y both start after X and both precede Z, so W has 7 - 3 = 4 days. 3 and 7 are the durations of W and Y, and zero float belongs to Y on the critical path.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLNV-NVCON-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Lesser of $1,000 or 10 percent.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB39_EN.pdf",
+          "edition": "Assembly Bill 39, 2023 regular session, as enrolled",
+          "locator": "NRS 624.970(2)(g), as amended",
+          "quote": "The amount, not to exceed $1,000 or 10 percent of the aggregate contract price, whichever is less, of any initial down payment or deposit"
+        },
+        {
+          "claim": "The exceptions are a consumer bond or Board relief.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB39_EN.pdf",
+          "edition": "Assembly Bill 39, 2023 regular session, as enrolled",
+          "locator": "NRS 624.970(2)(g), as amended",
+          "quote": "do not apply if the residential contractor has filed with the Board a bond solely for the protection of consumers in the amount of $100,000 or has been granted relief by the Board"
+        },
+        {
+          "claim": "The rule covers remodeling of a completed single-family residence.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB39_EN.pdf",
+          "edition": "Assembly Bill 39, 2023 regular session, as enrolled",
+          "locator": "NRS 624.970, definition of work concerning a residential improvement",
+          "quote": "any construction, remodeling, repair or improvement performed by a residential contractor to a completed, single-family residence"
+        },
+        {
+          "claim": "The rule applies when the owner lives in the home.",
+          "url": "https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB39_EN.pdf",
+          "edition": "Assembly Bill 39, 2023 regular session, as enrolled",
+          "locator": "NRS 624.970(1), as amended",
+          "quote": "any contract entered into between a residential contractor and the owner of a single-family residence who occupies the single-family residence for work concerning a residential improvement must comply with the provisions of this section"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30000*0.10",
+          "result": "3,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "86e272cc60b9b24cb6aab5776ef4728c52da7b9bdeab273d4e03fed08f0d336e",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.970(2)(g) caps the deposit at the lesser of $1,000 and 10 percent. The stem now has the homeowner's own kitchen, which fits the owner-occupied, completed residence quoted from subsection 1 and the definition, and it excludes the bond and relief exceptions. 10 percent is $3,000, so $1,000 governs and every other option is over the cap.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/82nd2023/Bills/AB/AB39_EN.pdf": "a6beaefe4c8307a966368b040ee31f705323989339bd3503dbbda47ba3384be3"
+      }
+    },
+    "CBLNV-NVCON-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "One year from completion of the punch list.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB440_EN.pdf",
+          "edition": "Assembly Bill 440, 2019 regular session, as enrolled",
+          "locator": "NRS 624.602(2)(b), as amended",
+          "quote": "Be valid for a period of at least 1 year from the date of completion of a written punch list."
+        },
+        {
+          "claim": "It is transferable.",
+          "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB440_EN.pdf",
+          "edition": "Assembly Bill 440, 2019 regular session, as enrolled",
+          "locator": "NRS 624.602(2)(d), as amended",
+          "quote": "Be transferable to a subsequent purchaser of the residence."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "402cf54343e19568ea029d65a63be785b458b5eafdb943a5dad16deee091a37b",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.602(2)(b) runs the warranty for at least 1 year from the date a written punch list is completed, and paragraph (d) makes it transferable to a later buyer. The section does not start the period at closing, move-in or final inspection. The section in force has the same words.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/AB/AB440_EN.pdf": "ce3e64a3588f14a8d04d54205c9130d0c6c121dcb98e20ee77d8852346235646"
+      }
+    },
+    "CBLNV-NVCON-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Payment within 21 days without a schedule.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB254_EN.pdf",
+          "edition": "Senate Bill 254, 2015 regular session, as enrolled",
+          "locator": "NRS 624.609(1)(b), as amended",
+          "quote": "If no such schedule is established or if the agreement is oral, pay the prime contractor within 21 days after the date the prime contractor submits a request for payment."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e1460636d39b520618bd4fa9098e854bd46eae1c982b2309e0061ced7361e95",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.609(1)(b) requires payment within 21 days after the prime contractor submits a request when no payment schedule is set. Private and commercial exclude the exemptions for public bodies and for a homeowner. 30 days is the public works period, and 10 and 45 days are not in this subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB254_EN.pdf": "6bdde1d600b0dbd26001dcd0beaf2a474aa84db729c7c94dbc76410ccdbdd215"
+      }
+    },
+    "CBLNV-NVCON-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The price rises by the amount sought.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB300_EN.pdf",
+          "edition": "Senate Bill 300, 2005 regular session, as enrolled",
+          "locator": "NRS 624.610(3)(a), as amended",
+          "quote": "The agreement price must be increased by the amount sought in the request for a change order"
+        },
+        {
+          "claim": "The time is extended as sought.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB300_EN.pdf",
+          "edition": "Senate Bill 300, 2005 regular session, as enrolled",
+          "locator": "NRS 624.610(3)(b), as amended",
+          "quote": "The time for performance must be extended by the amount sought in the request for a change order"
+        },
+        {
+          "claim": "The owner has 30 days to act.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB300_EN.pdf",
+          "edition": "Senate Bill 300, 2005 regular session, as enrolled",
+          "locator": "NRS 624.610(1)(d), as amended",
+          "quote": "Within 30 days after the date that a written request for a change order is submitted by the prime contractor to the owner, the owner fails to"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6666cd8d6b93a6361e111c33550f7d6364f7f0e02bbdd471ba76129bcd25e7e8",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 624.610(1)(d) gives the owner 30 days to issue the change order or answer in writing, and subsection 3 says price and time must be increased by the amounts sought. The owner here did nothing. The office job is outside the homeowner exemption. The statute sets no cost-only increase and no wait for final payment or a court.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB300_EN.pdf": "d0078d68681288ef7b2c6ec4a595b5c90f88a5bdc33d4451d3379d6b36258959"
+      }
+    },
+    "CBLNV-NVCON-005": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Six years for a written contract.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/SB/SB404_EN.pdf",
+          "edition": "Senate Bill 404, 2025 regular session, as enrolled",
+          "locator": "NRS 11.190(1), as amended",
+          "quote": "1. Within 6 years: (a) Except as otherwise provided in NRS 62B.420 and 176.275, an action upon a judgment or decree of any court of the United States, or of any state or territory within the United States, or the renewal thereof. (b) An action upon a contract, obligation or liability founded upon an instrument in writing"
+        },
+        {
+          "claim": "Four years for a contract not in writing.",
+          "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/SB/SB404_EN.pdf",
+          "edition": "Senate Bill 404, 2025 regular session, as enrolled",
+          "locator": "NRS 11.190(2), as amended",
+          "quote": "2. Within 4 years: (a) An action on an open account for goods, wares and merchandise sold and delivered. (b) An action for any article charged on an account in a store. (c) An action upon a contract, obligation or liability not founded upon an instrument in writing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ea8a429b03a0478f53b6624979106bf4f6b6ef924cbefb6bb210b330c5c50bc",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 11.190(1)(b) allows 6 years for an action on an obligation founded on a written instrument, and subsection 2(c) allows 4 years when it is not in writing. The contract is signed and written, so 6 applies. 3 years is for liability created by statute, and 10 years is not a period in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/83rd2025/Bills/SB/SB404_EN.pdf": "9f995b7276f836f7578f43c09100276d0d262142ebc6c2f1d08a3aecae595600"
+      }
+    },
+    "CBLNV-CON-022": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b5ab5765675ddb0834697e5e42e221c4e8736a70cdce0e0cc8708624dfba8af",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "The two chapters describe a novation as substituting a new person for the original obligor, with consent and with the original discharged. The stem has all three features. Assignment leaves the old party bound, rescission undoes the contract, and ratification confirms an earlier act. The delegator sentence is quoted.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLNV-NVRSK-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Employer report within 6 working days.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB289_EN.pdf",
+          "edition": "Senate Bill 289, 2021 regular session, as enrolled",
+          "locator": "NRS 616C.045(1), as amended",
+          "quote": "within 6 working days after the receipt of a claim for compensation from a physician"
+        },
+        {
+          "claim": "The report goes to the insurer.",
+          "url": "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB289_EN.pdf",
+          "edition": "Senate Bill 289, 2021 regular session, as enrolled",
+          "locator": "NRS 616C.045(1), as amended",
+          "quote": "an employer shall complete and file with his or her insurer or third-party administrator an employer’s report of industrial injury or occupational disease"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bea57d5b652b0fae9f0f1a3de3a3e504ee8ada8cc8d831b990901632ece0736c",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 616C.045(1) has the employer file its report with the insurer within 6 working days after receiving the claim for compensation from the physician. The stem starts from the same event and asks about the same report. 2, 10 and 30 working days are not in the section, and the code is unchanged on this point.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB289_EN.pdf": "328928f4c7db365baa55e5c53085c4ead21dad320255ad137644c1b382519b0a"
+      }
+    },
+    "CBLNV-NVRSK-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Payment bond at least 50 percent.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB467_EN.pdf",
+          "edition": "Senate Bill 467, 2005 regular session, as enrolled",
+          "locator": "NRS 339.025(1)(b), as amended",
+          "quote": "A payment bond in an amount to be fixed by the contracting body, but not less than 50 percent of the contract amount."
+        },
+        {
+          "claim": "The rule starts above $100,000.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB467_EN.pdf",
+          "edition": "Senate Bill 467, 2005 regular session, as enrolled",
+          "locator": "NRS 339.025(1), as amended",
+          "quote": "exceeding [$35,000] $100,000 for any project for the new construction, repair or reconstruction of any public building or other public work"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600000*0.50",
+          "result": "300,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000*0.50",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "77b8220d4edcdfd741eb28e1f70119013161e4d123a764417aa2d156d7a0801f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 339.025(1)(b) sets a payment bond of not less than 50 percent of the contract for public building work over $100,000. $600,000 x 0.50 = $300,000. $60,000 and $150,000 are below the floor. $600,000 may be required by the city but is not the smallest amount allowed.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB467_EN.pdf": "1d7c095770a0357dc3d6d752fdb6af46457ad67a0bd938abdee17abaa253d79b"
+      }
+    },
+    "CBLNV-NVRSK-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Bond of 1.5 times the lienable amount.",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf",
+          "edition": "Senate Bill 343, 2005 regular session, as enrolled",
+          "locator": "NRS 108.2415(1), as amended",
+          "quote": "the principal and a surety must execute a surety bond in an amount equal to 1.5 times the lienable amount in the notice of lien"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80000*1.5",
+          "result": "120,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000*1.5",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "fb0c46664d1de3c5575b5054caa5c32d38587a0b0f9634c8a07afdb7f4077f34",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 108.2415(1) requires a surety bond of 1.5 times the lienable amount in the notice of lien to release it. $80,000 x 1.5 = $120,000. $80,000 and $100,000 are too small, and $160,000 is twice the lien, more than the statute sets. The code keeps the same multiple.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1"
+      }
+    },
+    "CBLNV-RSK-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The obligee is the party the guarantee is made to, the project owner on a prime contractor's performance bond.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The guarantee promised by the bond is made to an entity called the obligee. In the case of bid bonds and performance bonds furnished by the prime construction contractor, the owner of the project being constructed is the obligee."
+        },
+        {
+          "claim": "The contractor furnishing the bond is the principal and the guarantor is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The entity that actually furnishes the bond is called the principal. The surety is the entity that furnishes the guarantee that the bond promises."
+        },
+        {
+          "claim": "The bonding company is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Surety",
+          "quote": "The surety (sometimes called the obligor or the bonding company) is a financial institution possessing great wealth and stability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "422a9af723268ee82b01eb088d5edd35af451dccfb6b32bd8ba95e0a5764b167",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "Chapter 9 says the owner is the obligee on a performance bond furnished by the prime contractor. It calls the party furnishing the bond the principal and the guarantor the surety, so both of those are other parties here. Insured is a term for a policyholder and not one of the parties to a bond.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLNV-NVSAF-001": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Supervisors need OSHA-30 within 15 days.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB233_EN.pdf",
+          "edition": "Senate Bill 233, 2015 regular session, as enrolled",
+          "locator": "NRS 618.983(2), as amended",
+          "quote": "Not later than 15 days after the date a supervisory employee is hired, the supervisory employee must obtain a completion card for"
+        },
+        {
+          "claim": "Other workers need OSHA-10 within 15 days.",
+          "url": "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB233_EN.pdf",
+          "edition": "Senate Bill 233, 2015 regular session, as enrolled",
+          "locator": "NRS 618.983(1), as amended",
+          "quote": "Not later than 15 days after the date a construction worker other than a supervisory employee is hired, the construction worker must obtain a completion card for an OSHA-10 course"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31210c24acec59a9b50d54054f2c3c2ea936596284101fd5e89ccfc291500774",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 618.983(2) requires a supervisory employee to obtain the OSHA-30 completion card not later than 15 days after hire, and subsection 1 gives other construction workers the same time for OSHA-10. 30, 60 and 90 days would all miss the deadline. The code still has the 2015 wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/78th2015/Bills/SB/SB233_EN.pdf": "e6353232fa1aaacf16eb45e083f06d5bf2cfd9d327e033c08126e5b5a12314ac"
+      }
+    },
+    "CBLNV-NVSAF-002": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "A committee is required above 25 employees.",
+          "url": "https://archive.leg.state.nv.us/Session/70th1999/Bills/AB/AB111_EN.pdf",
+          "edition": "Assembly Bill 111, 1999 regular session, as enrolled",
+          "locator": "NRS 618.383(2)(b), as amended",
+          "quote": "If an employer has more than 25 employees, or if an employer’s employees are engaged in the manufacture of explosives, the establishment of a safety committee."
+        },
+        {
+          "claim": "Employers with 10 or fewer employees are exempt.",
+          "url": "https://archive.leg.state.nv.us/Session/70th1999/Bills/AB/AB111_EN.pdf",
+          "edition": "Assembly Bill 111, 1999 regular session, as enrolled",
+          "locator": "NRS 618.383(8), as amended",
+          "quote": "An employer who has 10 or fewer employees is exempted from the provisions of this section"
+        },
+        {
+          "claim": "Employers must establish a written safety program.",
+          "url": "https://archive.leg.state.nv.us/Session/70th1999/Bills/AB/AB111_EN.pdf",
+          "edition": "Assembly Bill 111, 1999 regular session, as enrolled",
+          "locator": "NRS 618.383(1), as amended",
+          "quote": "an employer shall establish a written safety program and carry out the requirements of the program within 90 days after it is established."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49263b10b048c6abb4f724be9cfa7cfb2163f0db5cb27b55465ac04685f0fbca",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 618.383(2)(b) requires a safety committee when an employer has more than 25 employees. No explosives are used, so the second trigger is out. Subsection 8 exempts employers with 10 or fewer, so 10 marks the written program. 50 and 100 are not in the section, and the code has both figures unchanged.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/70th1999/Bills/AB/AB111_EN.pdf": "dc7b6c0fce7c2d423217cb1202ff3fa4ffa8b8ce5f02c2507960f660bc57a301"
+      }
+    },
+    "CBLNV-NVSAF-003": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Notice 2 working days to 28 calendar days ahead.",
+          "url": "https://archive.leg.state.nv.us/Session/74th2007/Bills/SB/SB396_EN.pdf",
+          "edition": "Senate Bill 396, 2007 regular session, as enrolled",
+          "locator": "NRS 455.110(1)(a), as amended",
+          "quote": "at least 2 working days but not more than [14] 28 calendar days before excavation or demolition is scheduled to commence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "05ae11bce7c521feb354c9dea6992cc2f170437d54af373d794dc6e6f3c9e6bf",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 455.110(1)(a) requires notice at least 2 working days but not more than 28 calendar days before digging, so 28 days ahead is the earliest. 60 days is too soon. 7 and 14 days are allowed but are not the earliest, and 14 is the limit the 2007 act replaced.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/74th2007/Bills/SB/SB396_EN.pdf": "01c7125a7cfe944641ee8cd51bf91a7296409010f10b9f6987825dc703298888"
+      }
+    },
+    "CBLNV-NVSAF-004": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "Fatal crashes are reported within 8 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB54_EN.pdf",
+          "edition": "Assembly Bill 54, 2017 regular session, as enrolled",
+          "locator": "NRS 618.378(1), as amended",
+          "quote": "Any accident or motor vehicle crash occurring in the course of employment which is fatal to one or more employees"
+        },
+        {
+          "claim": "The limit is 8 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB54_EN.pdf",
+          "edition": "Assembly Bill 54, 2017 regular session, as enrolled",
+          "locator": "NRS 618.378(1), as amended",
+          "quote": "must be reported by the employer orally to the nearest office of the Division within 8 hours after the time that the accident or crash is reported"
+        },
+        {
+          "claim": "Hospitalizations are reported within 24 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB54_EN.pdf",
+          "edition": "Assembly Bill 54, 2017 regular session, as enrolled",
+          "locator": "NRS 618.378(2), as amended",
+          "quote": "which results in the inpatient hospitalization of one or more employees"
+        },
+        {
+          "claim": "The hospitalization limit is 24 hours.",
+          "url": "https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB54_EN.pdf",
+          "edition": "Assembly Bill 54, 2017 regular session, as enrolled",
+          "locator": "NRS 618.378(2), as amended",
+          "quote": "must be reported by the employer orally to the nearest office of the Division within 24 hours"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1536079d5e0ff2e8d75da2eb4ec307af275dc9d13288dea81d4ece63abc13e26",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "NRS 618.378(1) names a motor vehicle crash in the course of employment that kills an employee and requires an oral report within 8 hours after the employer learns of it. 24 hours is the subsection 2 period for inpatient hospitalization. The section has no exemption for highway crashes or for crashes the police report.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/79th2017/Bills/AB/AB54_EN.pdf": "c4201abdd853fe904a48acf9f32cca0070db95017fad4317783222c084af8459"
+      }
+    },
+    "CBLNV-SAF-018": {
+      "author": "builder-contractorlaw-nv",
+      "citations": [
+        {
+          "claim": "The pamphlet is given no more than 60 days before the renovation.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-84.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 745.84(a)",
+          "quote": "No more than 60 days before beginning renovation activities in any residential dwelling unit of target housing, the firm performing the renovation must"
+        },
+        {
+          "claim": "The owner receives the pamphlet.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-84.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 745.84(a)(1)",
+          "quote": "Provide the owner of the unit with the pamphlet"
+        },
+        {
+          "claim": "The pamphlet is the EPA pamphlet titled Renovate Right.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-83.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 745.83, Pamphlet",
+          "quote": "Pamphlet means the EPA pamphlet titled Renovate Right: Important Lead Hazard Information for Families, Child Care Providers and Schools"
+        },
+        {
+          "claim": "Target housing is housing built before 1978, with limited exceptions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-103.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 745.103, Target housing",
+          "quote": "Target housing means any housing constructed prior to 1978, except housing for the elderly or persons with disabilities or any 0-bedroom dwelling"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10e34af4f8f5d5c9c759de504394cf0efaaac99a1844a6c03508cb900341bc5f",
+        "reviewer": "reader-contractorlaw-nv",
+        "reason": "40 CFR 745.84(a) requires the firm to provide the owner with the pamphlet no more than 60 days before renovation begins. The added passages from 745.83 and 745.103 support the pamphlet title and the pre-1978 test. 7 days is the minimum lead for mailing in the same section, and 30 and 90 days are not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-84.pdf": "5f37e70c532d924c147a8e685f8bae33f987186d79705b5489bff7133e94e007",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-83.pdf": "446ff724f46da3a8d296fd3f40a38bfa3f5c37280f0088d435906f25a518e434",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-103.pdf": "8c25750bd93f7768430885e584205e304219502cc430ba9a09b7afe4e49d1f5b"
+      }
+    }
+  }
+}

@@ -1,6 +1,8 @@
 "use client";
 
-import { ExamConfig, examBaseLanguage, examLanguages, localizeExam } from "@/lib/exams";
+import { useEffect, useMemo } from "react";
+import { interfaceForTest } from "@/i18n";
+import { ExamConfig, examBaseLanguage, examPracticeLanguages, localizeExam } from "@/lib/exams";
 import { getExamRoutes } from "@/lib/examRoutes";
 import { regionOfTest } from "@/lib/region";
 import { examUi } from "@/lib/examUi";
@@ -14,13 +16,26 @@ import { useTestLanguage } from "@/hooks/useTestLanguage";
  * question generators, plus what the dashboard's language choice needs.
  */
 export function useLocalizedExam(source: ExamConfig) {
-  const { lang, offered, picked, setLang } = useTestLanguage(source.id, examLanguages(source), examBaseLanguage(source));
+  const choices = useMemo(() => examPracticeLanguages(source), [source]);
+  const { lang, offered, picked, setLang } = useTestLanguage(source.id, choices, examBaseLanguage(source));
+  // A shared practice URL can select a language before the hydrated runner
+  // creates its attempt. Consume it once so a later dashboard pick wins.
+  useEffect(() => {
+    if (!source.practiceTranslations) return;
+    const url = new URL(window.location.href);
+    const choice = offered.find(code => code === url.searchParams.get("lang"));
+    if (!choice) return;
+    url.searchParams.delete("lang");
+    window.history.replaceState(window.history.state, "", url);
+    setLang(choice);
+  }, [source, offered, setLang]);
   const locale = source.locale === "pt-BR" && lang === "pt" ? "pt-BR" : regionOfTest(source.id) === "UK" ? "en-GB" : "en-US";
   return {
     exam: localizeExam(source, lang),
     routes: getExamRoutes(source.id, lang),
     ui: examUi(lang, locale),
     lang,
+    interfaceLang: interfaceForTest(lang),
     testLanguages: offered,
     testLanguagePicked: picked,
     setTestLanguage: setLang,

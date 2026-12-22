@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { useTranslation } from "@/contexts/LanguageContext";
-import { LANGUAGES, type Language } from "@/i18n";
+import { TEST_LANGUAGES, type TestLanguage } from "@/i18n";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 
 /**
@@ -11,20 +11,20 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
  * test really exists in (hooks/useTestLanguage.ts). Nothing when there is
  * only one. Tests already in progress keep the questions they started with.
  */
-export function TestLanguageChoice({
+export function TestLanguageChoice<L extends TestLanguage>({
   offered,
   value,
   onChange,
   className = "",
 }: {
-  offered: Language[];
-  value: Language;
-  onChange: (lang: Language) => void;
+  offered: L[];
+  value: L;
+  onChange: (lang: L) => void;
   className?: string;
 }) {
   const { t } = useTranslation();
   if (offered.length < 2) return null;
-  const options = LANGUAGES.filter((l) => offered.includes(l.code));
+  const options = TEST_LANGUAGES.filter((l): l is typeof l & { code: L } => offered.some(code => code === l.code));
   return (
     <div className={`flex flex-wrap items-center justify-center gap-2 text-sm ${className}`}>
       <span className="text-gray-600 dark:text-gray-300">{t("languageChoice.questionsIn")}</span>
@@ -55,8 +55,8 @@ export function TestLanguageChoice({
 }
 
 /** The chosen language as a flag and name, e.g. "🇪🇸 Español". */
-export function LanguageLabel({ lang }: { lang: Language }) {
-  const l = LANGUAGES.find((x) => x.code === lang);
+export function LanguageLabel({ lang }: { lang: TestLanguage }) {
+  const l = TEST_LANGUAGES.find((x) => x.code === lang);
   if (!l) return null;
   return (
     <span lang={l.code}>

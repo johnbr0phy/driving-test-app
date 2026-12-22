@@ -2,7 +2,7 @@
 // interface language (lib/language.ts). Pure, so both the hooks
 // (hooks/useTestLanguage.ts) and the page language (lib/pageLanguage.ts) use it.
 
-import type { Language } from "@/i18n";
+import type { Language, TestLanguage } from "@/i18n";
 import { isViState } from "@/data/viStates";
 import { isKoState } from "@/data/koStates";
 import { isZhState } from "@/data/zhStates";
@@ -12,15 +12,13 @@ import { isZhState } from "@/data/zhStates";
  * for this exam wins, then their own language when the exam has it, then
  * the exam's own language.
  */
-export function testLanguageFor(
-  pick: Language | undefined,
-  offered: Language[],
+export function testLanguageFor<L extends TestLanguage>(
+  pick: TestLanguage | undefined,
+  offered: L[],
   preferred: Language,
-  base: Language
-): Language {
-  if (pick && offered.includes(pick)) return pick;
-  if (offered.includes(preferred)) return preferred;
-  return base;
+  base: L
+): L {
+  return offered.find(l => l === pick) ?? offered.find(l => l === preferred) ?? base;
 }
 
 /** The DMV's languages for a state: Spanish everywhere, Vietnamese, Korean and

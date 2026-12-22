@@ -4,7 +4,7 @@
  * maps the same flow onto its namespaced IDs (201-204) under /htl.
  */
 import { ALL_EXAMS, ExamConfig, examDashboardTestIds, examTestIds, getExamById, hasTestSets, localizeExam, statePaperAt } from "./exams";
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
 import { isDrillFree as isDmvDrillFree } from "./missedQuestions";
 
 export interface PlanTrainingSet {
@@ -67,7 +67,7 @@ export const DMV_ROUTES: ExamRoutes = {
 };
 
 /** Routes for a registry exam. Personal access is decided by useExamLocks. */
-export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRoutes {
+export function routesForExam(exam: ExamConfig, lang: TestLanguage = "en"): ExamRoutes {
   const base = exam.slug;
   return {
     id: exam.id,
@@ -108,6 +108,9 @@ export function routesForExam(exam: ExamConfig, lang: Language = "en"): ExamRout
         label:
           lang === "ja"
             ? `練習セット「${set.name}」で復習する`
+            : lang === "zh" ? `复习「${set.name}」`
+            : lang === "ru" ? `Повторить тему «${set.name}»`
+            : lang === "bn" ? `আবার অনুশীলন করুন: ${set.name}`
             : lang === "es"
             ? `Practica el grupo ${set.name}: el mismo material, hasta dominarlo`
             : `Train the ${set.name} set — same material, mastery-style`,
@@ -136,7 +139,7 @@ const LOCALIZED_ROUTES = new Map<string, ExamRoutes>();
 
 /** `lang` only changes labels (examLabel, the plan step), never routes or IDs;
  *  pass the exam's content language from examLanguage(). */
-export function getExamRoutes(examId: string, lang: Language = "en"): ExamRoutes {
+export function getExamRoutes(examId: string, lang: TestLanguage = "en"): ExamRoutes {
   const routes = EXAM_ROUTES[examId];
   if (!routes) throw new Error(`Unknown exam: ${examId}`);
   if (lang === "en") return routes;

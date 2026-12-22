@@ -7,8 +7,8 @@
 // contexts/LanguageContext.tsx applies this.
 
 import { getExamV2ByPath } from "@/lib/v2/registry";
-import { DMV_LANGUAGES, type Language } from "@/i18n";
-import { examBaseLanguage, examLandingPath, examLanguages, getExamByPath } from "@/lib/exams";
+import { DMV_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
+import { examBaseLanguage, examLandingPath, examPracticeLanguages, getExamByPath } from "@/lib/exams";
 import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
 import { REGIONS, regionHomePath, regionOfTest, type Region } from "@/lib/region";
 
@@ -75,9 +75,9 @@ export function isTestPagePath(pathname: string | null | undefined): boolean {
 export function testPageLanguage(
   pathname: string | null | undefined,
   preferred: Language,
-  testLanguages: Partial<Record<string, Language>>,
+  testLanguages: Partial<Record<string, TestLanguage>>,
   dmvState: string | null
-): Language | null {
+): TestLanguage | null {
   if (!pathname) return null;
   const exam = getExamByPath(pathname);
   if (exam) {
@@ -85,7 +85,7 @@ export function testPageLanguage(
       pathname === examLandingPath(exam) ||
       Object.values(exam.translations ?? {}).some((t) => t?.landingPath === pathname);
     if (onLanding) return null;
-    return testLanguageFor(testLanguages[exam.id], examLanguages(exam), preferred, examBaseLanguage(exam));
+    return testLanguageFor(testLanguages[exam.id], examPracticeLanguages(exam), preferred, examBaseLanguage(exam));
   }
   const v2 = getExamV2ByPath(pathname);
   if (v2?.language && pathname !== v2.landingPath) return v2.language;

@@ -1,5 +1,5 @@
-import { EXAMS, ExamConfig, getExamById, examBaseLanguage, examEnglishName, examLandingPath, examLanguages, examTestTotal } from "./exams";
-import type { Language } from "@/i18n";
+import { EXAMS, ExamConfig, getExamById, examBaseLanguage, examEnglishName, examLandingPath, examPracticeLanguages, examTestTotal } from "./exams";
+import type { Language, TestLanguage } from "@/i18n";
 import { EXAMS_V2 } from "./v2/registry";
 import { lockedTestIds } from "./examLocks";
 import { BANK_SIZES } from "./v2/bankSizes";
@@ -33,7 +33,7 @@ export interface TestCatalogEntry {
    */
   pricing?: string;
   /** Languages the test can be taken in, its base language first. */
-  languages: Language[];
+  languages: TestLanguage[];
   /** Base language when it is not English (a native exam such as detheorie). */
   language?: Language;
   /** The exam's own name in its base language, for its country's homepage;
@@ -922,7 +922,7 @@ const examEntry = (exam: ExamConfig): TestCatalogEntry => ({
   questions: (EXAM_BANK_SIZES as Record<string, number>)[exam.id] ?? exam.testCount * exam.questionsPerTest,
   icon: exam.icon,
   theme: exam.id,
-  languages: examLanguages(exam),
+  languages: examPracticeLanguages(exam),
   // The last half of the dashboard is Premium (lib/examLocks.ts).
   pricing: `${examTestTotal(exam) - lockedTestIds(exam).length} free, ${lockedTestIds(exam).length} premium`,
   ...(examBaseLanguage(exam) !== "en"
@@ -1209,7 +1209,7 @@ const SEARCH_ALIASES: Record<string, string> = {
   nobat: "båtførerprøven batforerproven båtførerprøve båtførerbevis batforerbevis båtlappen batlappen båtsertifikat båtførerprøven test båtførerprøven spørsmål øve til båtførerprøven sjøveisreglene sjømerker norsk båtførerbevis norway boat licence norway boating licence norwegian boating license norwegian boat driver licence boat exam norway",
   sgsecurity: "singapore security officer security officer singapore plrd security guard singapore basic licensing units blu wsq security course provide guard and patrol services pgps handle security incidents and services hsis recognise terrorist threats rtt operate basic security equipment obse access control management security refresher e-quiz psia private security industry act",
   flpersonal: "florida 20-44 20 44 2044 personal lines agent license personal lines insurance florida personal lines exam florida home and auto insurance license homeowners auto insurance agent fl dfs pearson vue property casualty personal lines",
-  nycfood: "nyc food protection certificate new york city food protection course food handlers license nyc food handler nyc food handler certificate health department food safety certificate restaurant supervisor fpc exam health academy article 81 dohmh 纽约市食品安全证书模拟考试 纽约食品安全证书 纽约市食品保护证书 紐約市食品安全證書模擬考試 紐約市食物保護證書",
+  nycfood: "nyc food protection certificate new york city food protection course food handlers license nyc food handler nyc food handler certificate health department food safety certificate restaurant supervisor fpc exam health academy article 81 dohmh 纽约市食品安全证书模拟考试 纽约食品安全证书 纽约市食品保护证书 紐約市食品安全證書模擬考試 紐約市食物保護證書 examen protección de alimentos nueva york certificado de manipulación de alimentos нью-йорк пищевая безопасность экзамен санитарный сертификат নিউ ইয়র্ক খাদ্য সুরক্ষা পরীক্ষা",
   fdnys12: "fdny s12 s-12 s 12 certificate of fitness cof sprinkler certificate of fitness citywide sprinkler systems supervision of sprinkler systems fire sprinkler inspection nyc sprinkler test new york city fire department sprinkler exam",
   hazwoper: "hazwoper hazwoper 40 hazwoper 40 hour hazwoper test hazwoper exam hazwoper final exam hazwoper quiz hazwoper certification hazwoper training hazardous waste operations and emergency response 1910.120 osha hazwoper hazwoper 24 hour hazwoper 8 hour refresher hazmat technician hazardous waste worker superfund site worker hazmat training test",
   ncccorigger: "nccco rigger cco rigger rigger level 1 rigger level i rigger 1 certified rigger nccco signalperson cco signalperson signal person crane signalperson qualified rigger qualified signal person rigging test rigging certification rigger and signalman crane hand signals test sling inspection osha 1926.1428 signal person test rigger signalperson practice test",

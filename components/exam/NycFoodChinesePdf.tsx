@@ -1,7 +1,6 @@
 import { FileText } from "lucide-react";
 
-// Only the free first test is translated. Keep it separate from the language
-// picker, which changes the language of every test and training set.
+// The printable supplement covers Test 1. The language picker covers the whole course.
 export function NycFoodChinesePdf() {
   return (
     <a

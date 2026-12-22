@@ -4,7 +4,7 @@ import { ChevronRight } from "lucide-react";
 import { landingIn, type TestCatalogEntry } from "@/lib/testCatalog";
 import { CountUp } from "@/components/CountUp";
 import { getTigerAsset } from "@/lib/tigerAssets";
-import { LANGUAGES, type Language } from "@/i18n";
+import { TEST_LANGUAGES, type Language } from "@/i18n";
 import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { homeCopy } from "@/components/home/homeCopy";
 
@@ -88,7 +88,7 @@ export function TestCard({ test, answered, headingLevel = 3, lang = "en" }: { te
 /** The flags of every language a test comes in, same flags as the language switcher. */
 function LanguageFlags({ languages, lang }: { languages: TestCatalogEntry["languages"]; lang: Language }) {
   // In the test's own order (base language first), as the languages call themselves.
-  const langs = languages.map((code) => LANGUAGES.find((l) => l.code === code)).filter((l) => !!l);
+  const langs = languages.map((code) => TEST_LANGUAGES.find((l) => l.code === code)).filter((l) => !!l);
   const names = langs.map((l) => (lang === "en" ? l.englishName : l.label)).join(", ");
   const label = homeCopy(lang).card.availableIn(names);
   return (

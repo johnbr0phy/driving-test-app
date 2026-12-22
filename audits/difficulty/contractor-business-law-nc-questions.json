@@ -58,14 +58,14 @@
     },
     "CBLNC-LIC-005": {
       "mistakes": {
-        "0": "Takes the intermediate license working capital figure for the limited license net worth test.",
-        "1": "Believes a limited applicant needs only a modest net worth of $50,000, about three times the working capital figure.",
-        "2": "Takes the unlimited license working capital figure for the limited license net worth test."
+        "0": "The candidate believes the $75,000 figure is the limited license net worth alternative, when it is the working capital an intermediate license applicant must show.",
+        "1": "The candidate believes the smallest license class accepts a round $50,000 net worth, setting the alternative lower than the rule does.",
+        "2": "The candidate believes the $150,000 figure is a net worth test for a limited license, when it is the working capital an unlimited license applicant must show."
       },
       "defence": "",
       "revision": "360c5ad138c592855fef468ff554601e6b470971300b6e4c8c93845a70b0586f",
       "novice": "knowledge",
-      "rule": "Must know the limited license net worth alternative to $17,000 working capital is $80,000; $50,000, $75,000 and $150,000 are all plausible larger sums and $80,000 versus $75,000 cannot be settled by order or elimination.",
+      "rule": "Must know the net worth figure that substitutes for $17,000 working capital on a North Carolina limited license; the amounts are all plausible and nothing in the stem derives one from $17,000.",
       "pick": 0,
       "why": "G"
     },
@@ -227,14 +227,14 @@
     },
     "CBLNC-LIC-018": {
       "mistakes": {
-        "0": "Thinks a claim on a state fund must be made within a short administrative window of half a year.",
-        "1": "Assumes a two-year limit like those for many civil claims.",
-        "2": "Applies the period for claims based on bankruptcy, death or dissolution to a claim based on a judgment."
+        "0": "The candidate believes the fund uses a short claim window of six months after the appeals end, like a brief notice deadline.",
+        "1": "The candidate believes a homeowner has two years after the judgment becomes final, treating the fund deadline like a general limitation period for a lawsuit.",
+        "2": "The candidate believes the three-year period applies to every claim, when it runs from discovery of the misconduct and only covers a contractor's bankruptcy, death or dissolution."
       },
-      "defence": "One, two and three years are all common limitation periods and the three-year one is real for another claim type, so the reader must know which period follows a judgment.",
+      "defence": "The options-only reader picked one year but marked it a guess, a one in four chance. All four options are ordinary legal deadlines in the same form, and three years is a real deadline in the same rule for other claims, so choosing one year reliably takes knowing the judgment deadline. The novice reader also found no cue in the stem.",
       "revision": "7d385a5981c293e8a28820667e6c7c3e84ee647e685ac6b1b4f7bafc59dc061a",
       "novice": "knowledge",
-      "rule": "The Recovery Fund application window after appeals end (one year) is one of four ordinary limitation periods.",
+      "rule": "Must know the Recovery Fund filing deadline after all appeals on the unsatisfied judgment end; six months and one, two or three years are all plausible limitation periods and the stem gives no cue.",
       "pick": 3,
       "why": "G"
     },
@@ -357,14 +357,14 @@
     },
     "CBLNC-RSK-002": {
       "mistakes": {
-        "1": "Thinks the owner, as the main party paying for the work, is the bond's principal.",
-        "2": "Confuses the party protected by the guarantee with the company that gives it.",
-        "3": "Confuses the party that receives protection with the party that promises to repay the surety."
+        "1": "The candidate believes the owner is the principal because the owner is the main party who hires the contractor, when the principal is the contractor that furnishes the bond.",
+        "2": "The candidate believes the owner is the surety because the bond makes the owner sure of completion, when the surety is the company that gives the guarantee.",
+        "3": "The candidate believes the indemnitor is the party that gets compensated for a loss, when it is the party that promises to pay the surety back."
       },
       "defence": "",
-      "revision": "4e63000f0df7ef4799bc5e0c9563ca68df9ae21925111c840115e4294bd1391f",
+      "revision": "23f12943d3941bc161948c38ced3e80ef191e851966aa19e37f192da3cafccc3",
       "novice": "knowledge",
-      "rule": "Needs the surety vocabulary that the protected owner is the obligee; principal, surety and indemnitor are all real bond terms.",
+      "rule": "Must know surety bond party names: the party protected by the bond (the owner) is the obligee, while the contractor is the principal; a beginner could easily pick Principal for the owner.",
       "pick": 2,
       "why": "G"
     },

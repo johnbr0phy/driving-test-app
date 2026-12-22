@@ -166,13 +166,20 @@
           "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
           "locator": "21 NCAC 12A .0204(c)(2)",
           "quote": "have current assets that exceed the total current liabilities by at least seventy-five thousand dollars ($75,000)"
+        },
+        {
+          "claim": "A surety bond can replace the working capital or net worth showing.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0204(e)",
+          "quote": "or net worth under Subparagraph (b)(2) of this Rule, an applicant may obtain a surety bond from a surety authorized to transact surety business in North Carolina"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "391bae2cc71699efa82dd740747c2492c2b22d4eb5bf6df8b02503a62401ff05",
+        "revision": "d520a508742b6cd769d037932410942772d6d17d99acb18aaaef97db5dfbfd49",
         "reviewer": "reader-contractorlaw-nc",
-        "reason": "Rule .0204(b)(2) in the 2026 book accepts working capital of at least $17,000 or total net worth of at least $80,000 for a limited license. The stem now asks for the minimum, so $150,000, which would also satisfy the test, is not the answer; $50,000 and $75,000 fall short. Paragraphs (c)(2) and (d)(2) show $75,000 and $150,000 are working capital tests for higher licenses, and the surety bond route in (e) is not a net worth figure.",
+        "reason": "Rule .0204(b), headed Limited License, lets the applicant show working capital of $17,000 or a total net worth of at least $80,000, so $80,000 is the minimum net worth. $50,000 and $75,000 fall below it. $75,000 and $150,000 are the working capital tests in (c)(2) and (d)(2) for intermediate and unlimited licenses, and $150,000 is above the minimum asked for. Paragraph (e), read in full, allows a surety bond in lieu of the (b)(2) showing, which supports the opening words of the explanation. The amounts are read from the rule, with nothing to compute.",
         "math": "none",
         "official": true,
         "question": true,
@@ -595,18 +602,18 @@
           "quote": "Applicants seeking recovery from the fund shall be forever barred unless application is made within one year after termination of all proceedings, including appeals, in connection with an unsatisfied judgment obtained against a general contractor."
         },
         {
-          "claim": "Three years for bankruptcy, death or dissolution.",
+          "claim": "Bankruptcy, death or dissolution claims: three years from discovery or six years from substantial completion, whichever comes first.",
           "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
           "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
           "locator": "21 NCAC 12A .0904(a)",
-          "quote": "Claims based upon the bankruptcy, death, or dissolution of the general contractor shall be forever barred unless application is made within three years from the date of discovery"
+          "quote": "Claims based upon the bankruptcy, death, or dissolution of the general contractor shall be forever barred unless application is made within three years from the date of discovery by the applicant of the facts constituting the dishonest or incompetent conduct or within six years of substantial completion of the construction or alteration of the residence in question, whichever comes first."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "af58b1c178ea13d53659f88798803b83b6b05c8d3ed4ef27087189903ef391fe",
+        "revision": "39f8d27766d0244765b56dc349a519735a00e2eafb7d2fdba5cda6ef406b9d02",
         "reviewer": "reader-contractorlaw-nc",
-        "reason": "Rule .0904(a) bars an application not made within one year after termination of all proceedings, including appeals, on an unsatisfied judgment. The three-year period is for bankruptcy, death or dissolution claims and runs from discovery, with a six-year outer limit the explanation leaves out without misstating the rule. Six months and two years are not in it.",
+        "reason": "Rule .0904(a) bars an application not made within one year after termination of all proceedings, including appeals, on an unsatisfied judgment, which is exactly the situation in the stem. Six months, two years and three years do not match that bar. The three-year period runs from discovery and only covers bankruptcy, death or dissolution claims, which the stem excludes by naming a judgment. The second quoted sentence gives the three-year and six-year limits and 'whichever comes first' as the explanation states. The rule text on the state's administrative code site reads the same.",
         "math": "none",
         "official": true,
         "question": true,
@@ -964,7 +971,7 @@
       "author": "builder-contractorlaw-nc",
       "citations": [
         {
-          "claim": "The obligee is the party the guarantee is made to, normally the owner on a performance bond.",
+          "claim": "The obligee is the party the guarantee is made to, the project owner on a prime contractor's performance bond.",
           "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
           "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
           "locator": "Chapter 9, Relevant parties",
@@ -980,9 +987,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "cfdc8884d5b42a3c78f1e96555233db8b4f95ec414a8cb9ce52e615fea090dda",
+        "revision": "0d5ebedd0b242543a9605ce82a46cc85c90bb20d5af97a7613c1bb9f76a54590",
         "reviewer": "reader-contractorlaw-nc",
-        "reason": "Chapter 9 of the textbook says the guarantee is made to the obligee and that for a performance bond furnished by the prime contractor the project owner is the obligee. It names the furnishing contractor as principal, the guarantor as surety and the person promising to repay the surety as indemnitor, so each other term belongs to someone else.",
+        "reason": "Chapter 9 of the textbook says the guarantee is made to the obligee and that on performance bonds furnished by the prime contractor the project owner is the obligee. It defines the principal as the party furnishing the bond (here the contractor) and the surety as the party giving the guarantee. The same section defines an indemnitor as one who promises to pay the surety back, which the owner does not do. The book's different obligees, for subcontractor bonds and some payment bonds, do not apply to a prime contractor's performance bond. Both explanation sentences follow the quoted passages.",
         "math": "none",
         "official": true,
         "question": true,

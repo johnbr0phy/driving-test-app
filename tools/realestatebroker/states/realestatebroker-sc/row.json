@@ -1,0 +1,76 @@
+{
+  "code": "SC",
+  "name": "South Carolina",
+  "examLabel": "South Carolina Broker",
+  "fullName": "South Carolina real estate broker exam",
+  "total": 125,
+  "general": 75,
+  "passPct": 74,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 6,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebSCLicense": 10,
+    "rebSCConduct": 9,
+    "rebSCTrust": 7,
+    "rebSCAgency": 13,
+    "rebSCActs": 7,
+    "rebSCClosing": 4
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI South Carolina broker outlines (bulletin updated Aug 2026) and current South Carolina law. Not affiliated with the South Carolina Real Estate Commission or PSI; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs 60 of 80 national points and 36 of 50 South Carolina points, each part passed on its own.",
+  "trainingCovers": "South Carolina law and national broker topics",
+  "setNames": {
+    "1": "South Carolina License Law & Trust Funds",
+    "2": "South Carolina Agency, Statutes & Closing",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency, Practice & Disclosures"
+  },
+  "setCategories": {
+    "1": [
+      "rebSCLicense",
+      "rebSCConduct",
+      "rebSCTrust"
+    ],
+    "2": [
+      "rebSCAgency",
+      "rebSCActs",
+      "rebSCClosing"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment"
+    ]
+  },
+  "note": "75 national and 50 South Carolina items, the question counts in the PSI bulletin (updated 8/27/2026). The national part is worth 80 points because some questions score up to two; that is not modelled. Pass marks are 60 of 80 (75%) and 36 of 50 (72%), or 96 of 130 points (74%) together. 11 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the team rules (S.C. Code 40-57-360) that change on May 15, 2027; no question rests on them.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebSCLicense": "South Carolina: Commission and Licensing",
+    "rebSCConduct": "South Carolina: Licensee Conduct and Supervision",
+    "rebSCTrust": "South Carolina: Trust Accounts and Records",
+    "rebSCAgency": "South Carolina: Agency and Brokerage",
+    "rebSCActs": "South Carolina: Other Statutes",
+    "rebSCClosing": "South Carolina: Closing Details"
+  }
+}

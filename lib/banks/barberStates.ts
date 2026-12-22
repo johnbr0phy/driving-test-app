@@ -9,3 +9,4 @@ import "./states/barber-pa";
 import "./states/barber-oh";
 import "./states/barber-mi";
 import "./states/barber-va";
+import "./states/barber-co";

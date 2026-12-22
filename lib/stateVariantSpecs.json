@@ -8259,6 +8259,56 @@
       "heroLead": "60 scored questions cover 50 national theory questions and 10 Virginia law questions. The real exam allows 90 minutes and adds 10 unscored pilot questions.",
       "testsHeading": "Full practice exam with 60 questions",
       "note": "Virginia Barber, Prov Candidate Information Bulletin VA CIB 2026.12.21, section 5.2, 60 scored plus 10 unscored in 90 minutes. Practice matches the scored topic counts. 7 adapted national items and 53 new items. Eight dashboard steps: four training sets, three short tests and the full form. Written practice only."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "idBase": 12718400,
+      "examLabel": "Colorado Barber Theory",
+      "fullName": "Colorado barber theory exam",
+      "total": 85,
+      "general": 20,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the June 2026 PSI Barber outline and the rules of the Colorado Office of Barber and Cosmetology Licensure. Independent practice, unaffiliated with PSI or the Office.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Client analysis and skin care",
+        "3": "Cutting, styling, color and texture",
+        "4": "Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "3": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiShave"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Colorado Barber Test Taker Guide, PSI, v1.6 effective 6/23/26, 85 scored plus 10 unscored in 120 minutes, 70% to pass. Practice matches the scored topic counts and omits unscored items. 20 adapted national items and 65 new items. The practical exam is separate and comes first."
     }
   ],
   "nailtech": [

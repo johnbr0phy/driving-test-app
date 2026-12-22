@@ -69,8 +69,8 @@ state the whole fact, its condition and exception included. A quote about one of
 fact names (local, not global; two log types, not the third) supports that one only: narrow the
 fact to the quote (Dec 21 2026, fortianalyzer: 4 facts cut). The quote runs through the word that
 carries the answer and holds every detail the fact adds (how often, the second party, the format,
-what happens next), each condition, each list item and each strength word ("main", "best",
-"cannot"). Check the fact against it clause by clause: a quote that stops short, or starts after
+what happens next), each condition, each list item and each strength or order word ("main", "best",
+"cannot", "first": a sequence fact needs the step before or after in the quote). Check the fact against it clause by clause: a quote that stops short, or starts after
 the condition, gets the fact cut (Dec 22 2026: uscgab, dp700, awsdop, faaatp, faacfii, dp600,
 sc401, uscgoiler, 24 cuts). It becomes the evidence of every
 question on that fact. Check with `check_facts.py <dir> --evidence` and
@@ -177,7 +177,9 @@ fill it from a neighbouring trade.
 replacement is a number, role or case rule from a source already read, never a new definition or
 theory, checked against all five tests and against every reason the gate gave in round one, and
 never a cut fact brought back reworded, split or merged (Dec 10 2026: fltlsae, huvadasz, coa and
-cosmoinstructor all deferred on such top-ups). The gate's last round drops what still fails;
+cosmoinstructor all deferred on such top-ups). It takes a new id, never a cut fact's, and is in
+FACTS, EVIDENCE and TOPICS before the gate reads it (Dec 22 2026, uscgab: F191 and F192 were
+gated while only `sources.md` held them, then the ids went to other facts). The gate's last round drops what still fails;
 only a category under its count or an empty topic defers the exam.
 
 ## 3. Spec
@@ -294,7 +296,8 @@ then three wrong options of the same shape and length.
   sets for the same job (GB domestic and assimilated drivers' hours; the Working Time Regulations
   1998 and the Road Transport (Working Time) Regulations 2005), every stem and its fact name the
   set. Where a rule covers one group only (new residents, not visitors; a crew driver, not a solo
-  driver), the stem names that group. ukcpc2 needed 11 stems fixed and had one key that was wrong
+  driver), the stem names that group; so do the International or Inland Rules, a build date and
+  a distance from land (Dec 22 2026, uscgab: 3 stems). ukcpc2 needed 11 stems fixed and had one key that was wrong
   for domestic drivers; cam1 LIC-015 gave a new residents' rule to a visitor.
 - **Distractors are plausible errors**: the adjacent number, the other standard's rule, the right
   step at the wrong time, the rule for the neighbouring case; never another kind of goal or thing
@@ -313,7 +316,7 @@ then three wrong options of the same shape and length.
   - the key is the only option that defers to an authority (the manufacturer's instructions, a
     regulator, the standard), or the only safe, middle-ground, thorough or most complete one (a stopping rule
     that waits for a result, the one mechanism among bare claims), or the end of a scale (the most
-    frequent, the most inclusive). Give the authority, the thorough form or the extreme to two
+    frequent, the most inclusive, the largest figure: uscgab). Give the authority, the thorough form or the extreme to two
     options and ask which instruction or figure. A yes or no verdict with unsafe wrong options,
     and a "why" or "what happens if" stem whose key is the everyday-sense purpose or result, are
     cued by nature: ask for the limit, time, step or who, from a number, sequence or role fact
@@ -344,7 +347,8 @@ then three wrong options of the same shape and length.
   - the stem hands over the answer (Dec 22 2026: awsdop, faaatp, dp700, faacfii, dp600, uscgab,
     sc401): the key is the only
     option using every number or name in the stem, the stem states the figure to compute from, the
-    stem term is the key in other words (endurance, minimum fuel flow), the term's own name
+    stem term is the key in other words or by association (endurance, minimum fuel flow, the order
+    "Hold" for cannot slip, clockwise for right-laid), the term's own name
     pictures the answer (fishhooks, topping lift, bake time, Keep duplicates, a hook name that
     gives its place in the order): ask its limit, case or exception, not what it is or does; or plain logic settles it
     ("a role cannot grant above itself", "Viewer is read-only"). Give each stem value to two

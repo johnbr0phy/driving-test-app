@@ -1,0 +1,70 @@
+{
+  "code": "ND",
+  "name": "North Dakota",
+  "examLabel": "North Dakota Broker",
+  "fullName": "North Dakota real estate broker exam",
+  "total": 130,
+  "general": 90,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 14,
+    "rebTitle": 5,
+    "rebValue": 7,
+    "rebAgency": 29,
+    "rebPractice": 16,
+    "rebEnvironment": 6,
+    "rebFinance": 8,
+    "rebMath": 5,
+    "rebNDCommission": 6,
+    "rebNDLicensing": 8,
+    "rebNDPractice": 20,
+    "rebNDTopics": 6
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI North Dakota broker outlines (bulletin dated October 1, 2025) and current North Dakota law. Not affiliated with the North Dakota Real Estate Commission or PSI; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs 75 of 100 national points and 30 of 40 North Dakota points, each portion passed on its own.",
+  "trainingCovers": "North Dakota law and national broker topics",
+  "setNames": {
+    "1": "North Dakota License Law & Brokerage",
+    "2": "Contracts & Agency",
+    "3": "Property, Title, Value & Math",
+    "4": "Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebNDCommission",
+      "rebNDLicensing",
+      "rebNDPractice",
+      "rebNDTopics"
+    ],
+    "2": [
+      "rebAgency"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "4": [
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "90 national and 40 North Dakota items, the counts in the PSI bulletin dated 10/1/2025. The national outline's broker percentages are rounded to 90; the state outline prints no counts, so its split of 40 is ours. Some real national questions score up to two points, which is not modelled. 26 adapted national items and 104 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck the bulletin and North Dakota law after the 2027 legislative session.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebNDCommission": "North Dakota: Commission Duties and Powers",
+    "rebNDLicensing": "North Dakota: Licensing Requirements",
+    "rebNDPractice": "North Dakota: Rules for Licensees",
+    "rebNDTopics": "North Dakota: Land Sales, Closings and Recovery Fund"
+  }
+}

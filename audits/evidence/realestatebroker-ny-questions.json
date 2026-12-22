@@ -685,21 +685,21 @@
       "author": "builder-realestatebroker-ny",
       "citations": [
         {
-          "claim": "An ad that names the brokerage needs its full address or its telephone number, not both. Business cards are different: they must carry both.",
+          "claim": "A display ad for one home that names the brokerage needs its full address or its telephone number, not both.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "19 NYCRR 175.25(c)(1)",
           "quote": "provide the name of the real estate broker or real estate brokerage and either: (i) the full address of the real estate broker or real estate brokerage or, (ii) the telephone number of the real estate broker or brokerage."
         },
         {
-          "claim": "An ad that names the brokerage needs its full address or its telephone number, not both. Business cards are different: they must carry both.",
+          "claim": "Business cards must carry the business address.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "19 NYCRR 175.25(d)(2)",
           "quote": "business cards must contain the business address of the licensee"
         },
         {
-          "claim": "An ad that names the brokerage needs its full address or its telephone number, not both. Business cards are different: they must carry both.",
+          "claim": "Business cards must also carry the office telephone number.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "19 NYCRR 175.25(d)(2)",
@@ -708,9 +708,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "f21e26d4c60be4fe008eb02b3a5133b73ab6f39d26427bf3060037d341103721",
+        "revision": "739a3ad3addf319de4053cfc1c9bb278675cdc574b3cb4de6dd4dda71ee45e1a",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "19 NYCRR 175.25(c)(1) asks for the brokerage name and either its address or its telephone; this ad has the name and telephone, so nothing more is needed as contact detail. Both are required only on cards under (d)(2), and e-mail or cell never.",
+        "reason": "19 NYCRR 175.25(c)(1) asks an ad naming the brokerage for either its full address or its telephone number, joined by 'or'. The ad already has the name and telephone number, so no further contact detail is due. An e-mail address appears nowhere in the rule as a requirement, and 175.25(c)(5) only says licensees may add contact information, which rules out the agent's cell number. The looser classified and multi-property rule in 175.25(d)(1) is kept out by 'display ad for one home'. 175.25(d)(2) requires both business address and office telephone on business cards, as the explanation says.",
         "math": "none",
         "official": true,
         "question": true,
@@ -851,13 +851,20 @@
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "Real Property Law 242(1)(a)",
           "quote": "shall provide written notice to the prospective purchaser or to the prospective purchaser’s agent, clearly indicating this fact. Such notice shall be provided prior to accepting a purchase offer."
+        },
+        {
+          "claim": "Land within the free footage allowance or service lateral set by the Public Service Commission is exempt.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
+          "edition": "New York Department of State, Real Estate License Law, March 2026",
+          "locator": "Real Property Law 242(1)(c)",
+          "quote": "The provisions of this subdivision shall not apply in instances where the real property being sold lies within the applicable free footage allowance or service lateral specified by the Public Service Commission"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "41ba3cbdf62a0e3fb6a36eb9e7ffb1f07cd65baa44d1b24bbed14b50368f412f",
+        "revision": "582786eacba25f096c050ee0a5c4e806cb7fc2046e356eabfcc054a9f6af3d1b",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "RPL 242(1)(a) requires written notice of no electric service before the seller accepts a purchase offer. The listing agreement is not mentioned, and the after-contract and before-deed deadlines fall later than allowed.",
+        "reason": "Real Property Law 242(1)(a) makes a person offering land with no utility electric service give written notice of that fact 'prior to accepting a purchase offer'. The 242(1)(c) exemption covers land within the free footage allowance or service lateral, and the stem puts the land beyond both, so the duty applies. Contract signing and deed delivery come after acceptance and are too late; first substantive contact is the agency disclosure moment and section 242 does not use it. Both explanation sentences match the quoted subdivisions.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1143,9 +1150,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "dc77638434fc2f96c57bdb42c8ece84230fb2921f7f61493e16fde5fed6b46d7",
+        "revision": "999750b8945c398d320ada5acdb11635d9d48b219dc1292e262d9848204064ce",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "19 NYCRR 175.24(c) requires an MLS member's exclusive listing to give the homeowner the option of offers going through the listing or the selling broker. It does not require options on MLS delay, showings or commission split.",
+        "reason": "19 NYCRR 175.24(c) applies when a multiple listing service member takes an exclusive listing of residential property, which 175.24(a) defines to include one to four family dwellings, so a house listed by an MLS broker fits. The agreement must give the homeowner the option of having all negotiated offers submitted through the listing broker or the selling broker. The rest of the section only requires the explanation of exclusive right to sell and exclusive agency; it gives no choice about deposit holding, showings or a commission split. The explanation restates the quoted sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2728,18 +2735,32 @@
       "author": "builder-realestatebroker-ny",
       "citations": [
         {
-          "claim": "The protection does not apply to a rental unit in a two-family home occupied by the owner, or to an owner-occupied rooming house.",
-          "url": "https://dhr.ny.gov/system/files/documents/2022/05/nysdhr-soi-guidance-2020.pdf",
-          "edition": "New York State Division of Human Rights guidance, 2020",
-          "locator": "Question 13",
-          "quote": "do not apply to a rental unit in a two-family home occupied by the owner, or to rooming houses occupied by the owner"
+          "claim": "Each renewal takes at least 22.5 hours of continuing education in the two years before it.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
+          "edition": "New York Department of State, Real Estate License Law, March 2026",
+          "locator": "Real Property Law 441(3)(a)",
+          "quote": "within the two year period immediately preceding such renewal attended at least twenty-two and one-half hours which shall include"
+        },
+        {
+          "claim": "At least three of those hours must cover fair housing.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
+          "edition": "New York Department of State, Real Estate License Law, March 2026",
+          "locator": "Real Property Law 441(3)(a)",
+          "quote": "at least three hours of instruction pertaining to fair housing and/or discrimination in the sale or rental of real property"
+        },
+        {
+          "claim": "The 2.5-hour minimum is for ethical business practices.",
+          "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
+          "edition": "New York Department of State, Real Estate License Law, March 2026",
+          "locator": "Real Property Law 441(3)(a)",
+          "quote": "at least two and one-half hours of instruction pertaining to ethical business practices"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "68e9f6a9276e4f2e7a3f344828faf1329c870be442cfbdccba48f2cd862dbf3f",
+        "revision": "6646fd253a4f0daac18649e5fc0242dd4aa1ea51e41b8855fa211478d243af12",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "The Division of Human Rights guidance exempts a unit in a two-family home occupied by the owner, which \"the owner's own\" home conveys. The investor condominium, absent owner's house and six-unit building meet no listed exception; the state protection itself remains in force.",
+        "reason": "Real Property Law 441(3)(a) requires 22.5 hours in the two years before renewal, including at least three hours on fair housing and/or discrimination. The same sentence gives two hours to cultural competency and to implicit bias and 2.5 hours to ethical business practices, so 2 and 2.5 belong to other subjects; six is the fair housing part of the 77-hour salesperson course, not of renewal. I read on through 441(3) and 19 NYCRR 177.1 and found no exemption for a renewing broker. The figures are stated in the statute, not derived.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2749,7 +2770,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://dhr.ny.gov/system/files/documents/2022/05/nysdhr-soi-guidance-2020.pdf": "f224c7f96446b83a30fb2b0f71ab5234a88af0f971c67f5ed7db0adbbb2192f6"
+        "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf": "85dd154355bd63880f4219a77e76f6b2847ef1490b277a8b8d1960daa41dc3a3"
       }
     },
     "REBRNY-FAI-003": {
@@ -2918,32 +2939,32 @@
       "author": "builder-realestatebroker-ny",
       "citations": [
         {
-          "claim": "Letters, postcards, calls and public postings are prohibited. Ads are allowed in a general newspaper that is published at least weekly, sold rather than free, and read across a substantial part of the metropolitan area.",
+          "claim": "Letters, postcards, calls and public postings are prohibited.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "19 NYCRR 178.1",
           "quote": "include but are not limited to letters, postcards, telephone calls, door-to-door calls, handbills, and postings in public areas"
         },
         {
-          "claim": "Letters, postcards, calls and public postings are prohibited. Ads are allowed in a general newspaper that is published at least weekly, sold rather than free, and read across a substantial part of the metropolitan area.",
+          "claim": "Ads are allowed in a general newspaper published at least weekly and read across a substantial part of the metropolitan New York City area.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
           "locator": "19 NYCRR 178.5(c)",
           "quote": "if such newspaper has a general readership throughout the metropolitan New York City area or throughout a substantial portion of the metropolitan New York City area; (2) if such newspaper is published not less than once per week"
         },
         {
-          "claim": "Letters, postcards, calls and public postings are prohibited. Ads are allowed in a general newspaper that is published at least weekly, sold rather than free, and read across a substantial part of the metropolitan area.",
+          "claim": "The newspaper must be sold by copy or subscription rather than free.",
           "url": "https://dos.ny.gov/system/files/documents/2026/03/real-estate-license-law_03.2026.pdf",
           "edition": "New York Department of State, Real Estate License Law, March 2026",
-          "locator": "19 NYCRR 178.5(c)",
+          "locator": "19 NYCRR 178.5(c)(3)",
           "quote": "if such newspaper is sold by subscription or by individual copy and is not distributed free of charge"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bd675fca57991a783b38148f4aa789bffbf7ede72f89f202b8f632eb8fc50490",
+        "revision": "528ef40a56e78e14f63e1ce31d5007c835dc1786a35bc44c352669015dc0a7ca",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "19 NYCRR 178.5(c) permits ads in a newspaper with general readership, published at least weekly and sold, which \"paid weekly citywide\" meets. Calls, postcards and public postings are listed as prohibited in 178.5(b).",
+        "reason": "19 NYCRR 178.5(c), read whole in the March 2026 law book, says a nonsolicitation order does not prohibit ads in newspapers of general circulation that (1) are read across all or a substantial part of metropolitan New York City, (2) appear at least weekly and (3) are sold by subscription or individual copy and not given away. The stem supplies the first two, so sale by copy or subscription is the only condition left. The rule has no approval by the Secretary of State, no open-to-all-brokers test and no requirement to publish outside the area. The banned letters, postcards, calls and public postings are in 178.1.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3187,39 +3208,18 @@
       "author": "builder-realestatebroker-ny",
       "citations": [
         {
-          "claim": "Notice is 90 days for a tenant in place two or more years or holding a two-year lease, 60 days for more than one year but less than two, and 30 days for less than one year.",
+          "claim": "A landlord who will not renew an unregulated apartment lease must give 90 days of written notice to a tenant who has lived there two or more years or has a two-year lease.",
           "url": "https://ag.ny.gov/sites/default/files/tenants_rights.pdf",
           "edition": "New York Attorney General, Residential Tenants’ Rights Guide, read 2026-12-22",
           "locator": "Renewal Leases, Non-Rent Regulated Lease Renewals",
           "quote": "If you have lived in your apartment two or more years, or if you have a two-year lease, your landlord must provide you with 90 days advanced written notice before raising your rent or not renewing your lease"
-        },
-        {
-          "claim": "Notice is 90 days for a tenant in place two or more years or holding a two-year lease, 60 days for more than one year but less than two, and 30 days for less than one year.",
-          "url": "https://ag.ny.gov/sites/default/files/tenants_rights.pdf",
-          "edition": "New York Attorney General, Residential Tenants’ Rights Guide, read 2026-12-22",
-          "locator": "Renewal Leases, Non-Rent Regulated Lease Renewals",
-          "quote": "more than one year, but less than two years, your landlord must provide you with 60 days advanced notice"
-        },
-        {
-          "claim": "Notice is 90 days for a tenant in place two or more years or holding a two-year lease, 60 days for more than one year but less than two, and 30 days for less than one year.",
-          "url": "https://ag.ny.gov/sites/default/files/tenants_rights.pdf",
-          "edition": "New York Attorney General, Residential Tenants’ Rights Guide, read 2026-12-22",
-          "locator": "Renewal Leases, Non-Rent Regulated Lease Renewals",
-          "quote": "for less than one year, or have a lease for less than one year, your landlord must provide you with 30 days advanced notice"
-        },
-        {
-          "claim": "A tenant in place two or more years gets 90 days of notice.",
-          "url": "https://ag.ny.gov/sites/default/files/tenants_rights.pdf",
-          "edition": "New York Attorney General, Residential Tenants’ Rights Guide, read 2026-12-22",
-          "locator": "Renewal Leases, Non-Rent Regulated Lease Renewals",
-          "quote": "If you have lived in your apartment two or more years, or if you have a two-year lease, your landlord must provide you with 90 days advanced written notice"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "fbd60d959ad3912e396b5e6610b1867aad6ef7d43d4086f5ac73d70abcdb5e8e",
+        "revision": "de410cf92cc6abbe09eda022ee6a042d40887c435e7ccd624ba46dd2f74e0fff",
         "reviewer": "reader-realestatebroker-ny",
-        "reason": "The guide sets 90 days when a tenant in an unregulated unit has been there two or more years, and three years qualifies. Thirty and 60 days are the shorter tiers and 120 is not a tier; the explanation states each tier correctly.",
+        "reason": "The Attorney General's tenants' guide, under Non-Rent Regulated Lease Renewals and citing Real Property Law 226-c, requires 90 days of written notice of nonrenewal when the tenant has lived there two or more years or has a two-year lease. Three years is clearly past that line. The guide gives 60 days to occupancy of one to two years and 30 days to under one year, and has no 120-day tier. The stem says unregulated, so the separate stabilized renewal rules do not apply. The explanation repeats the guide's own two-or-more-years wording.",
         "math": "none",
         "official": true,
         "question": true,

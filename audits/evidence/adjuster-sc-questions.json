@@ -2241,9 +2241,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "eaae1354ccbd67adda1a86c6656e29bb0f9c35d239c2f947097e4198b4decf14",
+        "revision": "0869de4817db593d384db8587d1b874e42539c7787e7aa517fb431e563823125",
         "reviewer": "reader-adjuster-sc",
-        "reason": "The Part A other insurance clause makes coverage for a vehicle the insured does not own excess over any other collectible insurance. The share by limits in the same clause is for the remaining cases, so primary and equal shares fail.",
+        "reason": "Read in context, the Other Insurance clause closing Part A first says the insurer pays only its share, in proportion to limits, when other liability insurance applies, then says 'However' any insurance for a vehicle you do not own is excess over any other collectible insurance. That makes A right. It rules out B because excess is the opposite of primary, C because proportional sharing is the rule the 'However' sentence displaces, and it is by limits rather than equal, and D because Part A insures you or a family member for use of any auto. The explanation names the 2005 form, which is the edition cited, and its pro rata sentence is the clause's rule for autos outside the non-owned exception.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3020,27 +3020,26 @@
       "author": "builder-adjuster-sc",
       "citations": [
         {
-          "claim": "The seasonal provision allows 125 percent of the limit when the twelve-month average is within it.",
+          "claim": "Business income is covered for one year of interruption, with no stated dollar limit and no coinsurance requirement, so a dollar limit and 90 days are wrong.",
           "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
           "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
           "locator": "Section 15.2, Business Owners Policy",
-          "quote": "permits recovery of lost personal property up to 125 percent of the declared limit, as long as the average value of the personal property over the prior twelve months is not greater than the limit"
-        }
-      ],
-      "calculations": [
+          "quote": "The policy also provides business income loss for one year of interruption without a stated dollar limit or coinsurance requirement."
+        },
         {
-          "expression": "100000*1.25",
-          "result": "125,000",
-          "unit": "$",
-          "target": "answer",
-          "format": "grouped-en"
+          "claim": "The coverage is included automatically, so it does not depend on the insured choosing a limit for it.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Business Owners Policy",
+          "quote": "Many small businesses are prone to ignore this exposure, which is why the coverage is included automatically."
         }
       ],
+      "calculations": [],
       "review": {
-        "revision": "1ed9d8f871e4a91f1ea6080eeda2df486d75698a9bb9372ae34c04654a341ae2",
+        "revision": "aeb9dcd269db4b3bc553358b007616c5b188fe424bf09db6b829ff8d6d6a26fc",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Section 15.2 allows recovery up to 125 percent of the declared limit when the prior twelve-month average is not greater than the limit. The average equals $100,000, so the condition is met and $100,000 x 1.25 = $125,000.",
-        "math": "checked",
+        "reason": "Section 15.2 describes ISO's own business owners policy and says it provides business income loss for one year of interruption without a stated dollar limit or coinsurance requirement, included automatically. One year is therefore the cap (C). 'Without a stated dollar limit' excludes A and also B, since a contents limit is a stated dollar limit, and one year excludes 90 days (D). All three explanation clauses are in that sentence. The source is a textbook, not the form, so I checked its currency separately: a search summary of Verisk's ISO Businessowners overview gives the same limit, actual loss within 12 consecutive months after the damage. The 60-day ordinary payroll limit in the blind note concerns one expense and is not an option.",
+        "math": "none",
         "official": true,
         "question": true,
         "answer": true,
@@ -3449,32 +3448,46 @@
       "author": "builder-adjuster-sc",
       "citations": [
         {
-          "claim": "Fire, lightning and explosion are specified causes.",
-          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf",
-          "edition": "ISO Garage Coverage Form, CA 00 05 10 01",
-          "locator": "Section III, Coverage A1b, Specified Causes Of Loss, PDF page 9",
-          "quote": "(1) Fire, lightning or explosion;"
+          "claim": "The employer, as named insured, is an insured for any covered auto.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section II, A1, Who Is An Insured, PDF page 2",
+          "quote": "The following are \"insureds\": a. You for any covered \"auto\"."
         },
         {
-          "claim": "Theft, mischief and vandalism are the others.",
-          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf",
-          "edition": "ISO Garage Coverage Form, CA 00 05 10 01",
-          "locator": "Section III, Coverage A1b, Specified Causes Of Loss, PDF page 9",
-          "quote": "(2) Theft; or (3) Mischief or vandalism."
+          "claim": "Permissive users are insureds only for autos the employer owns, hires or borrows, with listed exceptions.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section II, A1, Who Is An Insured, PDF page 2",
+          "quote": "Anyone else while using with your permission a covered \"auto\" you own, hire or borrow except:"
         },
         {
-          "claim": "Comprehensive covers any cause except collision or overturn.",
-          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf",
-          "edition": "ISO Garage Coverage Form, CA 00 05 10 01",
-          "locator": "Section III, Coverage A1a, Comprehensive Coverage, PDF page 9",
-          "quote": "From any cause except: (1) The \"customer's auto's\" collision with another object; or (2) The \"customer's auto's\" overturn."
+          "claim": "An employee is not an insured for a covered auto owned by the employee or a household member.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section II, A1, Who Is An Insured, PDF page 2",
+          "quote": "Your \"employee\" if the covered \"auto\" is owned by that \"employee\" or a member of his or her household."
+        },
+        {
+          "claim": "The word you means the named insured, here the employer.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Introduction, PDF page 1",
+          "quote": "the words \"you\" and \"your\" refer to the Named Insured shown in the Declarations."
+        },
+        {
+          "claim": "Symbol 1 makes any auto a covered auto, which includes the employee's own car.",
+          "url": "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf",
+          "edition": "ISO Business Auto Coverage Form, CA 00 01 10 13",
+          "locator": "Section I, A, Description Of Covered Auto Designation Symbols, PDF page 1",
+          "quote": "Symbol 1 Any \"Auto\" 2 Owned \"Autos\" Only"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "890f4f44ecf41b9502be8437aecec8560383166e1613084865f24d5d1173b87c",
+        "revision": "599a644b4d08444828772a58e9058954982e5a62b2601a162526b29b43477ecd",
         "reviewer": "reader-adjuster-sc",
-        "reason": "Garagekeepers A1b lists fire, lightning, explosion, theft, mischief and vandalism. Hail is missing from that list and needs comprehensive coverage in A1a, which takes any cause but collision or overturn.",
+        "reason": "Section II, A1 makes 'You', the Named Insured, an insured for any covered auto, and Symbol 1 makes any auto a covered auto, so the employer is insured for the employee's car. Paragraph b covers other users only for autos the employer owns, hires or borrows, and exception (2) removes an employee whose own or household member's auto it is, so the employee is not insured. That excludes A, B and C. Paragraph c does not bring her back, since it covers those liable for an insured's conduct and she is the driver. The Employees As Insureds endorsement noted by the blind reader would change this, but the stem asks about the form itself and mentions no endorsement. Both explanation sentences match the quoted wording on PDF pages 1 and 2.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3484,7 +3497,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://www.independentagent.com/wp-content/uploads/2024/04/CA00051001.pdf": "739e63d47b8ab10299f273cff33e5329a5162007a42f6fa6a62cc41a519c7410"
+        "https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf": "2a0d6b98652d6f2440d5fda16e92b207820cce1f713fa98fc15b20b6270f0e2e"
       }
     },
     "ADJSC-CAW-042": {

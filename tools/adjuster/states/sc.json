@@ -914,7 +914,8 @@
       "state": "SC",
       "questionId": "ADJSC-AUT-005",
       "category": "adjPersonalAuto",
-      "sourceQuestionId": "ADJ-AUT-005"
+      "sourceQuestionId": "ADJ-AUT-005",
+      "explanation": "The 2005 ISO form makes coverage for a non-owned vehicle excess over any other collectible insurance. On an owned auto that form shares pro rata by limits."
     }
   },
   {
@@ -1224,14 +1225,14 @@
       "state": "SC",
       "questionId": "ADJSC-CPR-053",
       "category": "adjCommProperty",
-      "question": "A store's businessowners contents limit is $100,000, matching its 12-month average value. A peak-season loss can pay up to:",
-      "optionA": "$100,000",
-      "optionB": "$110,000",
-      "optionC": "$125,000",
-      "optionD": "$150,000",
+      "question": "A fire closes a shop insured under a standard ISO businessowners policy. What caps its business income payment?",
+      "optionA": "A stated dollar limit",
+      "optionB": "The contents limit",
+      "optionC": "One year of interruption",
+      "optionD": "90 days of interruption",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "The seasonal provision allows recovery up to 125% of the declared limit if the average value over the prior 12 months was within the limit.",
+      "explanation": "The policy includes business income loss for one year of interruption, with no stated dollar limit and no coinsurance requirement.",
       "sourceQuestionId": "ADJSC-CPR-053"
     }
   },
@@ -1396,14 +1397,14 @@
       "state": "SC",
       "questionId": "ADJSC-CAW-041",
       "category": "adjCommAutoWc",
-      "question": "Which damage to a customer's car falls outside garagekeepers specified causes of loss coverage?",
-      "optionA": "Fire in the repair bay",
-      "optionB": "Theft from the lot",
-      "optionC": "Vandalism overnight",
-      "optionD": "Hail on the lot",
+      "question": "An employee crashes her own car on company business. Who is insured under the employer's any-auto ISO Business Auto form?",
+      "optionA": "Both of them",
+      "optionB": "Neither of them",
+      "optionC": "The employee only",
+      "optionD": "The employer only",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Specified causes of loss are fire, lightning, explosion, theft, mischief and vandalism. Hail needs comprehensive coverage, which covers any cause except collision and overturn.",
+      "explanation": "The employer, as named insured, is covered for any covered auto. The form does not insure an employee for a covered auto owned by that employee or a household member.",
       "sourceQuestionId": "ADJSC-CAW-041"
     }
   },

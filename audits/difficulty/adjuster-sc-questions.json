@@ -760,14 +760,14 @@
     },
     "ADJSC-AUT-005": {
       "mistakes": {
-        "1": "The learner believes insurance follows the driver first.",
-        "2": "The learner believes the two insurers split the loss equally.",
-        "3": "The learner believes a policy covers only the listed autos."
+        "1": "The learner believes the driver's own policy follows the driver and pays first, ahead of the policy covering the vehicle.",
+        "2": "The learner believes two policies covering the same accident always split the loss evenly, whoever owns the vehicle.",
+        "3": "The learner believes a personal auto policy covers only the vehicles listed on it, so driving someone else's vehicle is uninsured."
       },
-      "defence": "Primary, shared and excess are all real ways to order coverage, and the form's rule must be known.",
+      "defence": "The options-only reader picked the key, but the opposite order, primary over the owner's policy, is just as plausible, and so is sharing. Choosing needs the Other Insurance rule that non-owned vehicle coverage is excess.",
       "revision": "b25ae15aa9e79593f854ae961e6494efb55f6216795d6e08752f4bfe95cf5416",
       "novice": "knowledge",
-      "rule": "One has to know non-owned auto liability is excess over other insurance.",
+      "rule": "One has to know that for a non-owned vehicle the Personal Auto Policy liability coverage is excess, with the owner's insurance paying first. Excess, shared, not provided and primary are all believable to a beginner.",
       "pick": 0,
       "why": "S"
     },
@@ -1020,16 +1020,16 @@
     },
     "ADJSC-CPR-053": {
       "mistakes": {
-        "0": "The learner overlooks the seasonal provision.",
-        "1": "The learner uses a 10 percent increase.",
-        "3": "The learner uses a 50 percent increase."
+        "0": "The learner believes business income in a businessowners policy has its own dollar limit in the declarations, as it does under a separate business income form.",
+        "1": "The learner believes business income is paid out of the business personal property limit, so the two losses share one amount.",
+        "3": "The learner knows the cap is a period of time but believes it is a short 90-day window instead of a full year."
       },
       "defence": "",
-      "revision": "54bc19d7f131482a592ba3a4ada376056c08c7f8adf33041383f91fea0e24965",
+      "revision": "cf80faa3fe92bfbcaa1b1fbbf6e6b84a4bc588870917c67b8206460eff89df6a",
       "novice": "knowledge",
-      "rule": "One has to know the businessowners seasonal increase of 25%.",
+      "rule": "One has to know that the ISO businessowners policy limits business income by time (12 months of actual loss) rather than by a dollar limit. A beginner would likely pick a stated dollar limit or the contents limit, and could not choose between one year and 90 days from the wording.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "ADJSC-LIA-007": {
       "mistakes": {
@@ -1176,16 +1176,16 @@
     },
     "ADJSC-CAW-041": {
       "mistakes": {
-        "0": "The learner believes fire in the insured's own shop is excluded.",
-        "1": "The learner believes theft needs comprehensive coverage.",
-        "2": "The learner believes vandalism needs comprehensive coverage."
+        "0": "The learner believes that because any auto is a covered auto, everyone driving one on company business is automatically an insured.",
+        "1": "The learner believes a business auto policy cannot apply to a car the business does not own, so not even the employer is insured.",
+        "2": "The learner believes insured status attaches to the owner and driver of the car, so the employer who was not driving has no coverage."
       },
       "defence": "",
-      "revision": "a94beb38d5de4b137d838dbfbac7363b51fa4aafd0470002561456b56f6bd51c",
+      "revision": "c8c2d3d3b54e05b9b828847a0e3dad0bd71c92adbfc9ac5a026ec0467d77f372",
       "novice": "knowledge",
-      "rule": "Must know which perils are listed under specified causes of loss (hail is not); all four sound like ordinary insured damage.",
+      "rule": "One has to know that under the Business Auto who-is-an-insured wording an employee is not an insured for a car the employee owns, even with any-auto symbol, so only the employer is covered. A beginner would likely be drawn to 'Both of them'.",
       "pick": 0,
-      "why": "S"
+      "why": "G"
     },
     "ADJSC-CAW-042": {
       "mistakes": {

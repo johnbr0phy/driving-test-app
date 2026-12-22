@@ -1,0 +1,85 @@
+{
+  "code": "HI",
+  "name": "Hawaii",
+  "examLabel": "Hawaii Broker",
+  "fullName": "Hawaii real estate broker exam",
+  "total": 125,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 9,
+    "rebTitle": 7,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebHIConduct": 13,
+    "rebHIEscrow": 4,
+    "rebHIManage": 5,
+    "rebHIFacts": 7,
+    "rebHIContracts": 7,
+    "rebHITitle": 6,
+    "rebHIOwnership": 3,
+    "rebHILand": 3,
+    "rebHIFinance": 2
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Hawaii broker outlines (bulletin effective Jan 2026) and current Hawaii law. Not affiliated with the Hawaii Real Estate Commission or PSI; confirm rules in official Commission materials.",
+  "passLine": "The real exam needs 75% on the uniform part and 75% on the Hawaii part, each passed on its own.",
+  "trainingCovers": "Hawaii law and national broker topics",
+  "setNames": {
+    "1": "Hawaii License Law, Escrow & Management",
+    "2": "Hawaii Disclosure, Contracts, Title & Land",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency, Practice & Disclosures"
+  },
+  "setCategories": {
+    "1": [
+      "rebHIConduct",
+      "rebHIEscrow",
+      "rebHIManage"
+    ],
+    "2": [
+      "rebHIFacts",
+      "rebHIContracts",
+      "rebHITitle",
+      "rebHIOwnership",
+      "rebHILand",
+      "rebHIFinance"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment"
+    ]
+  },
+  "note": "75 uniform and 50 Hawaii items, the question counts in the PSI bulletin (effective 1/16/2026). The uniform part is worth 80 points because some questions score up to two; that is not modelled. Uniform topic counts are the bulletin percentages of 75. 18 adapted national items and 107 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck HRS 521-68 in 2028 (L 2025, c 278 sunset).",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebHIConduct": "Hawaii: Professional Practices and Conduct",
+    "rebHIEscrow": "Hawaii: Escrow and Closing Statements",
+    "rebHIManage": "Hawaii: Property Management",
+    "rebHIFacts": "Hawaii: Material Facts and Disclosure",
+    "rebHIContracts": "Hawaii: Contracts",
+    "rebHITitle": "Hawaii: Title and Conveyances",
+    "rebHIOwnership": "Hawaii: Types of Ownership",
+    "rebHILand": "Hawaii: Land Utilization",
+    "rebHIFinance": "Hawaii: Financing"
+  }
+}

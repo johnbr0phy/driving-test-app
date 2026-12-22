@@ -29,3 +29,11 @@ All three states use the PSI national outline: 60 scored plus 5 unscored questio
 ## New Jersey Manicurist theory exam
 
 - `nailtech-nj` (`/nail-technician/nj/dashboard`, landing `/nail-technician-practice-test/new-jersey`): state `NAILTECH_NJ`, block 16963000, prefix `NAILNJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 110 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../nailtech-state-sources/nj.md): scientific concepts 40, nail procedures 60, hair removal 5, state law 5. The bulletin prints no counts inside the first two sections, so that split is ours. 29 questions map to the national bank and 81 were written for this form. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Kentucky nail technician theory exam
+
+- `nailtech-ky` (`/nail-technician/ky/dashboard`, landing `/nail-technician-practice-test/kentucky`): state `NAILTECH_KY`, block 17919000, prefix `NAILKY-`, pass at 70%. The PSI exam has 60 scored plus 5 unscored questions in 90 minutes. The practice exam follows the [test taker guide effective September 8, 2026](../nailtech-state-sources/ky.md): safety and infection control 30, consultation and nail analysis 11, skin care 6, nail care 13. The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.
+
+## Minnesota nail technician written exams
+
+- `nailtech-mn` (`/nail-technician/mn/dashboard`, landing `/nail-technician-practice-test/minnesota`): state `NAILTECH_MN`, block 17655950, prefix `NAILMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (60 scored, 90 minutes), State Exam (30 scored, 60 minutes) and Written Practical (45 scored, 90 minutes). The practice forms follow the [bulletin effective December 15, 2026](../nailtech-state-sources/mn.md) and omit the 20 unscored questions. Four training sets, with Minnesota law first, three short tests, three timed papers and the combined test (eleven steps).

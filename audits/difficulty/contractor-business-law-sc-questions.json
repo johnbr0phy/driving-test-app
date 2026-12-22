@@ -240,14 +240,14 @@
     },
     "CBLSC-SCCON-007": {
       "mistakes": {
-        "0": "Confuses the full response with the 15 days for saying the claim is not clear enough.",
-        "1": "Assumes a 30-day answer period like the one for a court complaint.",
-        "3": "Confuses the answer with the 90-day point at which an unsettled claim counts as denied."
+        "0": "The learner believes the 15-day limit for telling the claimant that the claim is not described clearly enough is the limit for answering the claim itself.",
+        "1": "The learner believes the shorter response period associated with home defect claims also governs office buildings, missing that nonresidential work has its own act.",
+        "3": "The learner believes the contractor may take the whole 90-day settlement window, after which an unsettled claim counts as denied, to give its first response."
       },
-      "defence": "",
-      "revision": "6957a3658850ecca520dcbe65f4742742e9a2f4b96149f4de3bf9a11d864f492",
+      "defence": "All four periods are plausible notice deadlines, and the novice reader found no cue in the stem. The options-only reader guessed and missed, so the learner has to know the response period in the nonresidential defects act.",
+      "revision": "63eba413c2c27dbf11bd1dcaeccbda3487bdbd856acd9f3bfaf79bb845050852",
       "novice": "knowledge",
-      "rule": "Must know the response period under the right-to-cure law for nonresidential defect claims.",
+      "rule": "One has to know the South Carolina response period for a pre-suit notice of claim on nonresidential (office building) construction defects; 15, 30, 60 and 90 days are all plausible and the stem gives no cue.",
       "pick": 1,
       "why": "G"
     },
@@ -266,15 +266,15 @@
     },
     "CBLSC-SCCON-009": {
       "mistakes": {
-        "0": "Thinks released retainage must be passed on almost at once, within three days.",
-        "1": "Assumes the prime has one working week to pass the retainage on.",
-        "2": "Applies the seven-day prompt payment rule for ordinary periodic payments to retainage."
+        "0": "The learner believes retainage must be passed on almost at once, reading the State's duty to release it to the prime forthwith as the prime's own deadline to the sub.",
+        "1": "The learner believes the prime has one working week to pass retainage down, assuming a usual office payment run sets the legal limit.",
+        "2": "The learner believes the prime gets the same three-week period that an owner has to pay a contractor's pay request, confusing the owner's deadline with the prime's."
       },
-      "defence": "",
-      "revision": "cf6371f07b5e48c1ff34723ddbb0914b7f99ebda92716633483f4aaca9ffdd0c",
+      "defence": "The four periods are all believable payment deadlines and neither the stem nor the options point to ten. The options-only reader marked its correct pick as a guess, and the novice reader found no cue, so only knowing the Procurement Code's retention rule settles it.",
+      "revision": "be7e2a57ddd63302683a66833a4826c6207c0e8b1570321a0d54e5d7fef23702",
       "novice": "knowledge",
-      "rule": "Must know the deadline for passing released retainage to the sub.",
-      "pick": 0,
+      "rule": "One has to know the SC Procurement Code deadline for a prime to pass a finished subcontractor's retainage on after receiving it on a state project; 3, 5, 10 and 21 days are all plausible prompt-pay periods and the stem gives no cue.",
+      "pick": 3,
       "why": "G"
     },
     "CBLSC-SCCON-010": {

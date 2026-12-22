@@ -765,6 +765,20 @@
       "author": "builder-contractorlaw-sc",
       "citations": [
         {
+          "claim": "The claimant first serves a written notice of claim on the contractor.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-530(A)",
+          "quote": "The claimant must serve a written notice of claim on the contractor, subcontractor, supplier, or design professional."
+        },
+        {
+          "claim": "The notice comes before suit: a suit filed first is stayed until the claimant complies.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-520",
+          "quote": "the court or arbitrator shall stay the action until the claimant has complied with the requirements of this article."
+        },
+        {
           "claim": "The contractor has sixty days to inspect, offer or deny.",
           "url": "https://www.scstatehouse.gov/code/t40c011",
           "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
@@ -795,9 +809,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "a4df9b166de48098428f2da6d6eca456c322d2eb4a878aad411b84a4bb2c4168",
+        "revision": "4ce9551909a06272e5c8f657ab8742ef842a556b1be1553dfbb16b57d4e8b7f8",
         "reviewer": "reader-contractorlaw-sc",
-        "reason": "An office is nonresidential property under 40-11-510, and 40-11-540(A) gives sixty days from service to inspect, offer or deny and to serve the written election. Fifteen days in 530(B) is only for asking for clarification, ninety days in 540(C) is when an unsettled claim is treated as denied, and thirty days is not used.",
+        "reason": "Read Article 3 (40-11-500 to 40-11-570) in full on the live code page. 40-11-510 defines nonresidential property as anything that is not a dwelling, so an office building falls under this act and not the residential one. 40-11-540(A) gives the contractor sixty days from service of the initial notice to inspect, offer to remedy or settle, or deny, requires written notice of that election within the same sixty days, and treats failure to respond within sixty days as a denial. The blind reader's 30 days has no basis in this article. 15 days in 40-11-530(B) is only for asking for a clearer description, and 90 days in 40-11-540(C) is when an unsettled claim is deemed denied, so neither is the response period. Both explanation sentences match the quoted 540(A) and 530(B) text.",
         "math": "none",
         "official": true,
         "question": true,
@@ -842,6 +856,13 @@
       "author": "builder-contractorlaw-sc",
       "citations": [
         {
+          "claim": "The retention rule covers state construction projects, treating each subcontractor's work as its own division.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(4)(b)",
+          "quote": "When the work to be performed on a state construction project or pursuant to a state construction contract is to be performed by multiple prime contractors or by a prime contractor and multiple subcontractors, the work contracted to be done by each individual contractor or subcontractor is considered a separate division of the contract for the purpose of retention."
+        },
+        {
           "claim": "Released retention goes to the subcontractor within ten days.",
           "url": "https://www.scstatehouse.gov/code/t11c035",
           "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
@@ -851,9 +872,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "aebd624164f9b01a1b22211e045b3d8f7eb2c00f1bc9d1d4f41331a864e716d0",
+        "revision": "c4df14c4c8818f4321dfa2955de443d525207abe2fccfc1206985541d02c3025",
         "reviewer": "reader-contractorlaw-sc",
-        "reason": "Under 11-35-3030(4)(b) retained funds for a completed division go to the prime, who must release the full amount to the responsible subcontractor within ten days of receipt. That special rule on retention sets the deadline; 3, 5 and 7 days are earlier than the law requires.",
+        "reason": "Read Section 11-35-3030(4)(b) in full on the live code page. Once a division of a state project is certified complete, its retained funds go forthwith to the prime contractor, who 'within ten days of its receipt' must release to the subcontractor responsible for the completed work the full retention withheld from him. The stem fixes the Procurement Code, a state project, a finished sub and the prime's receipt, so ten days is the only outer limit; 3, 5 and 21 days appear nowhere in that rule, and the first two would be stricter than the law while 21 would breach it. The explanation's three parts (full retention, responsible subcontractor, ten days from receipt) are all in the quoted passage. The section was last amended in 2019 and that part was untouched.",
         "math": "none",
         "official": true,
         "question": true,

@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/snowpro";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "SnowPro Core practice test, COF-C03 practice exam, COF-C03 questions, SnowPro Core Certification practice questions, Snowflake certification practice test 2026, free SnowPro Core practice test, Snowflake exam questions",
   alternates: {
+    languages: v2LandingAlternates("snowpro"),
     canonical: `${siteUrl}/snowpro-core-practice-test`,
   },
   openGraph: {
@@ -117,12 +120,14 @@ export default function SnowProLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="snowpro" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free SnowPro Core Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/snowpro-core/dashboard"
+            lang="en"
+            dashboardHref="/snowpro-core/dashboard?lang=en"
             shortName="SnowPro Core"
             subtitle="200 questions weighted to the five COF-C03 domains. Free to start, no account needed."
             shots={{ mobile: "/landing/snowpro-mobile.png", desktop: "/landing/snowpro-desktop.png" }}
@@ -275,7 +280,7 @@ export default function SnowProLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the SnowPro Core Exam?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all five domains.</p>
-          <ExamLandingCTA dashboardHref="/snowpro-core/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/snowpro-core/dashboard?lang=en" />
         </div>
       </div>
     </div>

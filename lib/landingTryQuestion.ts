@@ -90,7 +90,12 @@ function cardCost(stem: string, options: string[]): number {
 }
 
 /** Prefer a compact plain question, then a standalone question, then a passage. */
-function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): LandingTryQuestion | null {
+export function pickV2(
+  dashboardHref: string, lang?: TestLanguage, topic?: TryTopic,
+  // Access-filtered, localized questions for a translated landing. Never
+  // register these in the process-wide bank used by the English page.
+  localized?: QuestionV2[],
+): LandingTryQuestion | null {
   const exam = getExamV2ByPath(dashboardHref);
   if (!exam) return null;
   const pageLang = lang ?? exam.language ?? "en";
@@ -99,7 +104,7 @@ function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): L
   const scriptOk = (x: QuestionV2) => !LATIN_LANGS.has(pageLang) || mostlyLatin([x.stem, ...x.options!].join(" "));
   let bank;
   try {
-    bank = getBank(exam.id).questions;
+    bank = localized ?? getBank(exam.id).questions;
   } catch {
     return null;
   }
@@ -108,7 +113,7 @@ function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): L
     if (topic?.drillKey && drill.key !== topic.drillKey) continue;
     if (isDrillLocked(exam, drill.key, false)) continue;
     for (const q of drillQuestions(bank, drill, exam)) {
-      if (topic && !topic.ids.has(q.id)) continue;
+      if (q.redacted || (topic && !topic.ids.has(q.id))) continue;
       if (!isPrintable(exam.id, q, "any") || !q.options || q.options.length > 6 || !q.explanation) continue;
       if (/\||\{\{|\[\[/.test(q.explanation) || q.options.some((o) => /\||\{\{|\[\[|\n/.test(o))) continue;
       const passage = samplePassage(exam.id, q);
@@ -126,6 +131,8 @@ function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): L
   }
   if (!best) return null;
   const { q, drill, rich } = best;
+  const explicitLanguage = new URLSearchParams(dashboardHref.split("?")[1]).get("lang");
+  const languageQuery = explicitLanguage === pageLang ? "&lang=" + pageLang : "";
   const passage = samplePassage(exam.id, q);
   const n = q.options!.length;
   // A KaTeX option counts as a number only when it is one ("$-4$", not "$2x$").
@@ -153,7 +160,7 @@ function pickV2(dashboardHref: string, lang?: TestLanguage, topic?: TryTopic): L
     correctIndex: order.indexOf(q.correct![0]),
     optionOrder: order.map((i) => LETTERS6[i]).join(""),
     explanation: relabelChoices(q.explanation, order),
-    practiceHref: v2Routes(exam).drillQuestions(drill.key),
+    practiceHref: v2Routes(exam).drillQuestions(drill.key) + languageQuery,
     v2: {
       drillKey: drillKey(exam.id, drill.key), domain: q.domain, order,
       ...(drill.legacyKey ? { carryOver: {

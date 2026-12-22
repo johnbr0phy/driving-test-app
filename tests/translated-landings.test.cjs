@@ -26,6 +26,10 @@ test("each selectable registry translation has a matching, reciprocal landing", 
   });
   global.React = require("react");
   t.after(() => { delete global.React; });
+  const { translatedLandingCurrency } = require("../components/exam/TranslatedExamLanding.tsx");
+  assert.equal(translatedLandingCurrency("CA"), "CAD");
+  assert.equal(translatedLandingCurrency("AU"), "AUD");
+  assert.equal(translatedLandingCurrency("US"), "USD");
   const sitemap = (await buildSegment("exams")).map(entry => entry.url);
   for (const exam of EXAMS.filter(e => e.translations)) {
     const choices = examPracticeLanguages(exam);
@@ -49,10 +53,11 @@ test("each selectable registry translation has a matching, reciprocal landing", 
       assert.equal(sitemap.filter(link => link === url).length, isHeld(path) ? 0 : 1, path);
       if (isHeld(path)) {
         assert.equal(metadata.robots?.index, false, path);
-        continue;
+        assert.equal(metadata.alternates.languages, undefined, path);
+      } else {
+        assert.deepEqual(metadata.alternates.languages, alternates, path);
+        assert.notEqual(metadata.robots?.index, false, path);
       }
-      assert.deepEqual(metadata.alternates.languages, alternates, path);
-      assert.notEqual(metadata.robots?.index, false, path);
       assert.ok(metadata.title && metadata.description, path);
       assert.equal(getExamRoutes(exam.id, lang).examLabel, localizeExam(exam, lang).examLabel, path);
       if (i) {

@@ -8,6 +8,7 @@ import { v1BankForAccess } from "@/lib/server/v1BankAccess";
 import { getDmvBank } from "@/lib/server/dmvBank";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 import { getV2BankForAccess } from "@/lib/v2/bankAccess";
+import { v2Languages } from "@/lib/v2/languages";
 
 // An optimization only. A different server instance may send the full
 // response again. Never honor a revision before verifying access.
@@ -42,10 +43,10 @@ export async function POST(request: Request) {
     }
     if (kind === "v2") {
       const exam = EXAMS_V2.find(e => e.id === id);
-      if (!exam) return invalid();
+      if (!exam || (language !== undefined && !v2Languages(exam).includes(language))) return invalid();
       const fullAccess = !exam.premium || await canReadFullBank(request.headers, id);
       if (fullAccess && body.revision === revision) return respond({ unchanged: true });
-      return respond({ revision, publicBank: !exam.premium, bank: await getV2BankForAccess(exam, fullAccess), fullAccess });
+      return respond({ revision, publicBank: !exam.premium, bank: await getV2BankForAccess(exam, fullAccess, language), fullAccess });
     }
     return invalid();
   } catch {

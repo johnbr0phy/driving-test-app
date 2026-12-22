@@ -17,7 +17,7 @@ export function optionOrderFor(q: QuestionV2): number[] {
   const n = q.options?.length ?? 0;
   const identity = Array.from({ length: n }, (_, i) => i);
   if (n === 0 || q.lockedOrder) return identity;
-  if (q.options!.some((o) => /\b(all|none) of the above\b|\b(both|either|neither)\b.*\b[A-E]\b|\b[A-E]\s+(and|or)\s+[A-E]\b/i.test(o))) return identity;
+  if (q.options!.some((o) => /\b(all|none) of the above\b|\b(both|either|neither)\b.*\b[A-F]\b|\b[A-F]\s+(and|or|y|o)\s+[A-F]\b|\b(tod[ao]s?|ningun[ao]) (?:de )?l[ao]s? (?:opciones )?anterior(?:es)?\b/i.test(o))) return identity;
   return shuffle(identity);
 }
 
@@ -98,6 +98,7 @@ export function createSession(exam: ExamV2Config, bank: QuestionV2[], testNumber
   return {
     key: sessionKey(exam.id, testNumber),
     examId: exam.id,
+    ...(exam.language ? { language: exam.language } : {}),
     testNumber,
     startedAt: new Date().toISOString(),
     stage: 0,
@@ -188,6 +189,7 @@ export function scoreSession(exam: ExamV2Config, session: TestSessionV2, byId: M
   return {
     key: session.key,
     examId: exam.id,
+    ...(session.language ? { language: session.language } : {}),
     testNumber: session.testNumber,
     timing: session.timing ?? "standard",
     ...(session.length === "half" || session.length === "blocks" ? { length: session.length } : {}),

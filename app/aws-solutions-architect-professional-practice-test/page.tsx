@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/awssap";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -48,6 +50,7 @@ export const metadata: Metadata = {
   keywords:
     "AWS Solutions Architect Professional practice test, SAP-C03 practice exam, AWS SAP practice questions, AWS solutions architect professional exam prep 2026, SAP-C03 questions",
   alternates: {
+    languages: v2LandingAlternates("awssap"),
     canonical: `${siteUrl}/aws-solutions-architect-professional-practice-test`,
   },
   openGraph: {
@@ -120,12 +123,14 @@ export default function AwsSapLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="awssap" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free AWS Solutions Architect Professional Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/aws-solutions-architect-professional/dashboard"
+            lang="en"
+            dashboardHref="/aws-solutions-architect-professional/dashboard?lang=en"
             shortName="AWS SAP"
             subtitle="200 scenario questions weighted to the SAP-C03 exam guide, eight drills and two full practice tests. Free to start, no account needed."
             shots={{ mobile: "/landing/awssap-mobile.png", desktop: "/landing/awssap-desktop.png" }}
@@ -278,7 +283,7 @@ export default function AwsSapLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Start Your AWS Solutions Architect Professional Practice</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 original questions across the five SAP-C03 domains.</p>
-          <ExamLandingCTA dashboardHref="/aws-solutions-architect-professional/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/aws-solutions-architect-professional/dashboard?lang=en" />
         </div>
       </div>
     </div>

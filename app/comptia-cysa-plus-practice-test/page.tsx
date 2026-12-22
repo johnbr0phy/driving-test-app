@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/cysa";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -53,6 +55,7 @@ export const metadata: Metadata = {
   keywords:
     "CySA+ practice test, CompTIA CySA+ CS0-004 practice exam, free CySA+ questions, CySA+ exam prep 2026, CS0-003 practice test, CySA+ sample questions, cybersecurity analyst practice exam",
   alternates: {
+    languages: v2LandingAlternates("cysa"),
     canonical: `${siteUrl}/comptia-cysa-plus-practice-test`,
   },
   openGraph: {
@@ -124,12 +127,14 @@ export default function CysaPlusLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="cysa" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free CompTIA CySA+ Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/comptia-cysa-plus/dashboard"
+            lang="en"
+            dashboardHref="/comptia-cysa-plus/dashboard?lang=en"
             shortName="CySA+"
             subtitle="194 CySA+ questions weighted to the CS0-004 exam objectives. Free to start, no account needed."
             shots={{ mobile: "/landing/cysa-mobile.png", desktop: "/landing/cysa-desktop.png" }}
@@ -282,7 +287,7 @@ export default function CysaPlusLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass CySA+?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 194 questions across all four domains.</p>
-          <ExamLandingCTA dashboardHref="/comptia-cysa-plus/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/comptia-cysa-plus/dashboard?lang=en" />
         </div>
       </div>
     </div>

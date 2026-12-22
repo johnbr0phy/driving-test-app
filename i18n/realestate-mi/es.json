@@ -1,0 +1,922 @@
+{
+ "REMI-PROP-001": {
+  "question": "En una vivienda se instala una lámpara de araña con cableado a medida. Si el contrato de compraventa no la menciona, ¿cómo se clasifica?",
+  "optionA": "Accesorio fijo que se transmite al comprador",
+  "optionB": "Bien mueble que el vendedor puede retirar",
+  "optionC": "Accesorio comercial que conserva el vendedor",
+  "optionD": "Cultivo que conserva el propietario",
+  "explanation": "La lámpara está adaptada a la casa y conectada permanentemente a su instalación eléctrica. Se considera un accesorio fijo y se transmite con el inmueble salvo que el contrato la excluya. Los accesorios comerciales son los que instalan los arrendatarios para su negocio."
+ },
+ "REMI-PROP-014": {
+  "question": "¿Qué método de descripción legal del terreno empieza y termina en el mismo punto de partida?",
+  "optionA": "Lote y manzana",
+  "optionB": "Levantamiento rectangular",
+  "optionC": "Rumbos y distancias",
+  "optionD": "Registro Torrens",
+  "explanation": "La descripción por rumbos y distancias traza los límites desde un punto de partida y debe regresar a ese mismo punto para cerrar el perímetro. El sistema rectangular utiliza municipios de agrimensura y secciones."
+ },
+ "REMI-PROP-017": {
+  "question": "¿Cuántos acres tiene el cuarto noreste del cuarto suroeste de una sección?",
+  "optionA": "de 40 acres",
+  "optionB": "de 160 acres",
+  "optionC": "de 10 acres",
+  "optionD": "de 80 acres",
+  "explanation": "Una sección tiene 640 acres. Su cuarto suroeste mide 640 ÷ 4 = 160 acres. El cuarto noreste de esa porción mide 160 ÷ 4 = 40 acres. La respuesta de 160 acres omite la segunda división."
+ },
+ "REMI-PROP-021": {
+  "question": "Un gobierno toma tierras agrícolas por una carretera y paga un valor de mercado justo. ¿Qué poder ejerce?",
+  "optionA": "Dominio eminente",
+  "optionB": "Poder policial",
+  "optionC": "Reversión al estado por falta de herederos",
+  "optionD": "Tributación",
+  "explanation": "El dominio eminente es el poder del gobierno de tomar propiedad privada para uso público con justa compensación, realizada mediante condenación. El poder policial regula el uso a través de la zonificación y códigos sin tener título ni pagar compensación."
+ },
+ "REMI-PROP-022": {
+  "question": "La forma irregular de un lote impide separar el garaje 10 pies del lindero, como exige la norma. ¿Qué excepción debe solicitar el propietario?",
+  "optionA": "Reconocimiento de uso no conforme",
+  "optionB": "Zonificación puntual",
+  "optionC": "Excepción a la norma de zonificación",
+  "optionD": "Permiso de uso condicional",
+  "explanation": "La excepción de zonificación permite apartarse de un requisito como la distancia al lindero si las condiciones especiales del terreno hacen difícil cumplirlo. Un permiso de uso condicional autoriza un uso especial del terreno, sin modificar las dimensiones exigidas."
+ },
+ "REMI-PROP-023": {
+  "question": "Una tienda de comestibles legal permanece después de rezonear al uso residencial. ¿Cuál es su estado?",
+  "optionA": "Uso legal no conforme",
+  "optionB": "Zonificación puntual",
+  "optionC": "Uso condicional",
+  "optionD": "Excepción a la norma de zonificación",
+  "explanation": "Un uso que era legal antes de que un cambio de zonificación pueda continuar como un uso legal no conforme (abuelo), aunque generalmente no puede ser expandido o reconstruido después de la destrucción mayor. Spot zoning está rezoning una sola parcela inconsistente con el plan circundante y es a menudo inválido."
+ },
+ "REMI-PROP-025": {
+  "question": "Los pactos registrados prohíben los techos de metal, pero la zonificación les permite. ¿Qué restricción debe seguir un propietario?",
+  "optionA": "Pacto más restrictivo",
+  "optionB": "Zoning, que anula los pactos",
+  "optionC": "Condiciones de permiso",
+  "optionD": "Ni después de diez años",
+  "explanation": "Cuando las restricciones privadas de escritura y la zonificación pública difieren, el requisito más restrictivo generalmente gobierna, y el HOA u otros propietarios pueden imponer CC CENTRs por orden judicial. Zoning establece reglas públicas mínimas pero no cancela restricciones privadas válidas."
+ },
+ "REMI-PROP-026": {
+  "question": "Un acceso al lago registrado beneficios de la facilidad de acceso del propietario A. Un paquete vende ese paquete. ¿Qué le pasa al aliviado?",
+  "optionA": "Termina a la venta",
+  "optionB": "Corre con la tierra",
+  "optionC": "Sigue siendo personal a A",
+  "optionD": "Se requiere una nueva subvención",
+  "explanation": "Este es un aprendiz de alivianamiento: El paquete de A es el arrendamiento dominante, el lote vecino que cruza es el tenimiento serviente, y el aliviado corre con la tierra a nuevos propietarios. Un aliviado en bruto, como una línea de utilidad, beneficia a una persona o empresa en lugar de un paquete."
+ },
+ "REMI-PROP-028": {
+  "question": "Un garaje se extiende a dos pies más allá del límite del propietario. ¿Qué es esta condición?",
+  "optionA": "Servidumbre por necesidad",
+  "optionB": "Licencia",
+  "optionC": "Invasión de la propiedad colindante",
+  "optionD": "Aprobación",
+  "explanation": "Una invasión es una mejora que se extiende a tierra adyacente sin derecho, y es típicamente revelada por una encuesta en lugar de una búsqueda de título. Una licencia es permiso personal y revocable para usar tierra y no se crea por construir sin consentimiento."
+ },
+ "REMI-MISPC-004": {
+  "question": "Un apartamento de Michigan alquila por $1,600 mensuales. ¿Cuál es el depósito máximo de seguridad?",
+  "optionA": "$1,600",
+  "optionB": "$3,200",
+  "optionC": "$800",
+  "optionD": "$2,400",
+  "explanation": "MCL 554.602 limita un depósito de seguridad a 1 1/2 meses de alquiler, por lo que 1,5 x $1,600 = $2,400. Dos meses de alquiler, $3,200, excede la tapa."
+ },
+ "REMI-MISPC-005": {
+  "question": "¿Qué disposición de arrendamiento es nula bajo la Ley de la Verdad en el Alquiler de Michigan?",
+  "optionA": "La confesión del inquilino de juicio",
+  "optionB": "Alquiler mensual en el primer",
+  "optionC": "No fumando en el interior",
+  "optionD": "Electricidad pagada por los arrendatarios",
+  "explanation": "MCL 554.633(1)(d) prohíbe un acuerdo de alquiler que prevea una confesión de sentencia por una parte, y el MCL 554.633 (3) invalida dicha disposición. Los términos ordinarios sobre la fecha de vencimiento del alquiler, fumar o los servicios públicos no están en la lista prohibida."
+ },
+ "REMI-MISPC-008": {
+  "question": "Antes de la transportación, un comprador de Michigan que no ha renunciado a la cancelación puede retirarse de una compra de condominio desarrollador dentro de:",
+  "optionA": "3 días hábiles después de firmar",
+  "optionB": "10 días naturales después de firmar",
+  "optionC": "15 días después de recibir documentos",
+  "optionD": "9 días hábiles después de los documentos",
+  "explanation": "MCL 559.184 (2) permite a un comprador de un desarrollador retirar sin causa ni sanción antes de la transmisión y dentro de los 9 días hábiles después de recibir los documentos requeridos por MCL 559.184a, contando el día de recepción si es un día hábil. El desarrollador debe devolver los fondos dentro de 3 días hábiles de retiro."
+ },
+ "REMI-MISPC-010": {
+  "question": "Una escritura para tierra de Michigan sin chapar, ejecutada después del 31 de marzo de 1997, debe advertir que la propiedad:",
+  "optionA": "Realización de inspecciones bien y sépticas",
+  "optionB": "Puede estar cerca de las operaciones agrícolas",
+  "optionC": "Está dentro de una zona de peligro de inundaciones",
+  "optionD": "Se realizó un estudio en un plazo de un año",
+  "explanation": "MCL 560.109(4) requiere la afirmación de que la propiedad puede estar cerca de la tierra de cultivo o una operación de granja cuyas prácticas generalmente aceptadas están protegidas por la Ley de Derecho a la Agricultura de Michigan. Ese acto protege una granja conformada de los trajes de molestia bajo MCL 286.473."
+ },
+ "REMI-OWN-001": {
+  "question": "Los copropietarios tienen acciones desiguales que pasan a sus herederos. ¿Qué forma de propiedad es esta?",
+  "optionA": "Tenacidad conjunta",
+  "optionB": "Copropiedad matrimonial por la totalidad",
+  "optionC": "Copropiedad en común",
+  "optionD": "Propiedad en varias",
+  "explanation": "Los inquilinos en común pueden tener intereses desiguales y cada uno puede vender o compartir, sin derecho de sobrevivencia. La adolescencia conjunta requiere intereses iguales y pasa la parte del propietario fallecido a los sobrevivientes, y la variedad es propiedad de una sola persona."
+ },
+ "REMI-OWN-003": {
+  "question": "Dos cónyuges son propietarios de un inmueble. Ninguno puede transmitirlo por separado y, al fallecer uno, el otro adquiere la totalidad. ¿Qué forma de propiedad es?",
+  "optionA": "Copropiedad con derecho de supervivencia",
+  "optionB": "Copropiedad matrimonial por la totalidad",
+  "optionC": "Copropiedad en común",
+  "optionD": "Régimen de bienes gananciales",
+  "explanation": "La adolescencia por todo el país, reconocida en algunos estados por parejas casadas, lleva sobrevivencia y no puede ser cortada o transmitida por un solo cónyuge. Un inquilino conjunto, por contraste, puede cortar la tenacidad conjunta mediante la transmisión de una parte sin el consentimiento de los demás."
+ },
+ "REMI-OWN-011": {
+  "question": "Al vencer el contrato, el inquilino permanece en el inmueble sin el consentimiento del arrendador. ¿Qué tipo de tenencia existe?",
+  "optionA": "Arrendamiento a voluntad",
+  "optionB": "Arrendamiento de mes a mes",
+  "optionC": "Arrendamiento por plazo fijo",
+  "optionD": "Ocupación tras el vencimiento sin consentimiento",
+  "explanation": "Al quedarse sin permiso después de vencer el contrato, el inquilino pasa a ocupar el inmueble sin consentimiento (tenancy at sufferance). Si el arrendador aceptara el pago de la renta, podría crearse un arrendamiento periódico."
+ },
+ "REMI-OWN-013": {
+  "question": "Un arrendatario paga alquiler fijo; el propietario paga impuestos, seguros y mantenimiento. ¿Qué contrato de arrendamiento es este?",
+  "optionA": "Contrato neto",
+  "optionB": "Contrato porcentual",
+  "optionC": "Alquiler de terreno",
+  "optionD": "Arrendamiento bruto",
+  "explanation": "Bajo un contrato de arrendamiento bruto el arrendatario paga alquiler fijo y el propietario paga los gastos de funcionamiento de la propiedad, que es común para el espacio residencial y de oficina. En un arrendamiento neto el arrendatario paga algunos o todos los impuestos, seguros y mantenimiento además de alquiler."
+ },
+ "REMI-OWN-015": {
+  "question": "Un tejador no pagado registra el puesto de un mecánico contra la casa mejorada. ¿Cómo está clasificado el mimbre?",
+  "optionA": "General e involuntario",
+  "optionB": "Específico y voluntario",
+  "optionC": "Específico e involuntario",
+  "optionD": "General y voluntario",
+  "explanation": "El mimbre mecánico se adhiere únicamente a la propiedad donde se realizó el trabajo, haciéndolo específico, y surge por ley sin el consentimiento del propietario, haciéndolo involuntario. Una hipoteca es un verdadero derecho voluntario, mientras que un juicio es general e involuntario."
+ },
+ "REMI-OWN-017": {
+  "question": "¿Qué es innecesario para una escritura válida?",
+  "optionA": "Firma del beneficiario",
+  "optionB": "Grantor competente",
+  "optionC": "Descripción jurídica",
+  "optionD": "Cláusula de concesión",
+  "explanation": "Una escritura válida necesita un otorgante competente, un otorgante identificable, consideración, una cláusula de concesión, una descripción legal, la firma del otorgante, y entrega y aceptación. El concesionario generalmente no firma, y la grabación no es necesaria para la validez entre las partes."
+ },
+ "REMI-OWN-018": {
+  "question": "El propietario firma una escritura y la guarda para entregarla el año siguiente. ¿Cuándo se transmite la propiedad?",
+  "optionA": "Al entregar y aceptar la escritura",
+  "optionB": "Al firmarla con intención de transmitir la propiedad",
+  "optionC": "Al formalizarla ante notario",
+  "optionD": "Al inscribirla en el registro",
+  "explanation": "El título se transmite cuando el adquirente recibe y acepta la escritura en vida del otorgante. La firma por sí sola no transfiere el título mientras el otorgante conserve el control de la escritura, aunque piense entregarla más adelante."
+ },
+ "REMI-OWN-020": {
+  "question": "¿Qué escritura garantiza el título únicamente frente a defectos surgidos durante el período en que el otorgante fue propietario?",
+  "optionA": "Escritura con garantía general",
+  "optionB": "Escritura de renuncia de derechos",
+  "optionC": "Escritura del fiduciario",
+  "optionD": "Escritura con garantía especial",
+  "explanation": "La garantía especial cubre los defectos surgidos durante el período en que el otorgante fue propietario. La garantía general cubre también defectos de titulares anteriores e incluye garantías de titularidad, ausencia de gravámenes, disfrute pacífico y defensa permanente del título."
+ },
+ "REMI-OWN-024": {
+  "question": "¿Qué cobertura protege a un comprador y herederos contra defectos de título cubierto?",
+  "optionA": "Política de título de Lender",
+  "optionB": "Política de título del propietario",
+  "optionC": "Resumen del título",
+  "optionD": "Garantía de casa",
+  "explanation": "La política de un propietario protege al comprador y a sus herederos durante el tiempo que tengan título, hasta el monto de la política. La política del prestamista protege solamente la hipoteca y disminuye mientras el préstamo se paga, mientras que un resumen es simplemente un resumen de los documentos registrados."
+ },
+ "REMI-VAL-001": {
+  "question": "Un comprador pagó $410,000 por una propiedad, pero las ventas comparables indican $395,000. ¿Qué representa la cifra de $395,000?",
+  "optionA": "Precio de compra",
+  "optionB": "Costo de construcción",
+  "optionC": "Valor de mercado",
+  "optionD": "Valor tasado a efectos fiscales",
+  "explanation": "El valor de mercado es el precio más probable en un mercado abierto y competitivo con partes informadas. Aquí se estima en $395,000. El precio de compra fue de $410,000. El costo es lo que supondría construir las mejoras."
+ },
+ "REMI-VAL-003": {
+  "question": "Un comprador se niega a pagar $450,000 porque puede adquirir una propiedad equivalente por $420,000. ¿Qué principio de valoración se aplica?",
+  "optionA": "Contribución",
+  "optionB": "Conformidad",
+  "optionC": "Anticipación",
+  "optionD": "Sustitución",
+  "explanation": "Según el principio de sustitución, el comprador no pagará más de lo que cuesta adquirir otra propiedad igualmente deseable. El principio de contribución mide cuánto valor aporta un componente del inmueble."
+ },
+ "REMI-VAL-014": {
+  "question": "Después de desarrollar los enfoques de valoración aplicables, ¿qué debe hacer un evaluador después?",
+  "optionA": "Promedio de los valores indicados",
+  "optionB": "Definir el problema de evaluación",
+  "optionC": "Reconcile las indicaciones de valor",
+  "optionD": "Recopilar datos comparables de venta",
+  "explanation": "La reconciliación pesa cada enfoque según su fiabilidad para el tipo de propiedad y produce una opinión final de valor, que se reporta entonces. Un promedio simple es incorrecto porque los enfoques no se dan igual peso, y la definición del problema y la recopilación de datos vienen antes."
+ },
+ "REMI-VAL-020": {
+  "question": "Una casa de cuatro dormitorios tiene un único baño al que solo se accede por un dormitorio. ¿A qué se debe esta pérdida de valor?",
+  "optionA": "Obsolescencia externa",
+  "optionB": "Deterioro físico subsanable",
+  "optionC": "Obsolescencia funcional",
+  "optionD": "Mantenimiento aplazado",
+  "explanation": "La obsolescencia funcional reduce el valor por un diseño deficiente o características anticuadas del propio inmueble, como una mala distribución. La obsolescencia externa surge de factores ajenos al inmueble."
+ },
+ "REMI-VAL-026": {
+  "question": "Un banco pide a un agente para una estimación rápida de valor de propiedad de hipoteca. ¿Qué es esto generalmente llamado?",
+  "optionA": "Análisis comparativo del mercado",
+  "optionB": "Broker opinión sobre el precio",
+  "optionC": "Evaluación autorizada",
+  "optionD": "Evaluación fiscal",
+  "explanation": "La opinión de precio de un corredor (BPO) es una estimación del valor que prepara el corredor para un prestamista u otro tercero, a menudo para una propiedad con problemas financieros. El análisis comparativo de mercado (CMA) ayuda al vendedor o comprador a fijar o evaluar el precio. Ninguno de los dos constituye una tasación."
+ },
+ "REMI-VAL-027": {
+  "question": "Un refinamiento requiere una evaluación federalmente confiable. ¿Qué debe decir un vendedor que no es un evaluador del propietario?",
+  "optionA": "Un análisis comparativo del mercado (CMA) cumple el requisito",
+  "optionB": "Un BPO satisface a FIRREA",
+  "optionC": "Se necesita un evaluador de credenciales",
+  "optionD": "La firma de un corredor es suficiente",
+  "explanation": "Para préstamos federales por encima del umbral, FIRREA requiere un evaluador certificado o licenciado por el estado. Un CMA o BPO es una herramienta de precios valiosa pero no es una evaluación y no puede sustituir a uno."
+ },
+ "REMI-CON-002": {
+  "question": "Un propietario promete pagar honorarios si el corredor encuentra un comprador dispuesto a pagar $400,000. El corredor no promete nada. ¿Qué tipo de acuerdo es?",
+  "optionA": "Contrato bilateral",
+  "optionB": "Contrato implícito",
+  "optionC": "Acuerdo nulo por falta de contraprestación",
+  "optionD": "Contrato unilateral",
+  "explanation": "El contrato es unilateral porque solo el propietario hace una promesa. El corredor gana los honorarios cuando cumple la tarea. Un contrato bilateral requiere una promesa de cada parte."
+ },
+ "REMI-CON-004": {
+  "question": "¿Qué elemento NO se exige para que un contrato de compraventa de bienes raíces sea válido?",
+  "optionA": "Partes con capacidad legal",
+  "optionB": "Oferta y aceptación",
+  "optionC": "Contraprestación",
+  "optionD": "Inscripción en los registros públicos",
+  "explanation": "La inscripción en el registro da aviso legal a terceros, pero no determina la validez del contrato entre las partes. Son esenciales la capacidad legal de las partes, la oferta, la aceptación y la contraprestación."
+ },
+ "REMI-CON-005": {
+  "question": "Después de acordar oralmente una venta de 250.000 dólares en casa, el vendedor se niega a firmar. El acuerdo es generalmente:",
+  "optionA": "Vódida por falta de consideración",
+  "optionB": "Aplicable porque se acordó el precio",
+  "optionC": "Anulable únicamente a petición del comprador",
+  "optionD": "No se puede aplicar en virtud del Estatuto de los Fraudes",
+  "explanation": "El Estatuto de Fraudes exige que los contratos de venta de bienes raíces se apliquen por escrito ante los tribunales, y no es nulo por falta de consideración porque se acordó el precio."
+ },
+ "REMI-CON-006": {
+  "question": "De conformidad con el Estatuto de Fraudes, ¿qué contrato de arrendamiento generalmente requiere que la escritura sea ejecutable?",
+  "optionA": "Alquiler de viviendas de mes a mes",
+  "optionB": "Alquiler de apartamentos de seis meses",
+  "optionC": "Más de un año",
+  "optionD": "Todo contrato de arrendamiento que requiera un depósito de seguridad",
+  "explanation": "El Estatuto de Fraudes cubre las ventas y arrendamientos de bienes raíces durante más de un año. Un depósito de seguridad no activa por sí mismo el requisito de escritura."
+ },
+ "REMI-CON-007": {
+  "question": "Una persona de 17 años acepta comprarle un condominio a un adulto. Según las normas generales de contratación, ¿qué validez tiene el contrato?",
+  "optionA": "Nulo desde el principio",
+  "optionB": "Anulable a petición del vendedor",
+  "optionC": "Anulable a petición del menor",
+  "optionD": "Plenamente exigible por ambas partes",
+  "explanation": "El menor carece de plena capacidad legal y puede dejar sin efecto el contrato. El adulto sigue obligado. El contrato es anulable porque el menor también puede optar por cumplirlo."
+ },
+ "REMI-CON-009": {
+  "question": "Ambas partes contratan a sabiendas para vender un edificio para una operación ilegal de juego. El contrato es:",
+  "optionA": "Vódido por falta de propósito legal",
+  "optionB": "Vódese por el comprador",
+  "optionC": "Valide pero no se puede aplicar",
+  "optionD": "Valida hasta que un tribunal lo ordene ilegal",
+  "explanation": "Un contrato debe tener un propósito legal, por lo que uno formado para un objetivo ilegal no tiene efecto legal desde el principio. No es meramente vacuno porque ninguna parte puede elegir para ejecutarlo."
+ },
+ "REMI-CON-010": {
+  "question": "La semana pasada se firmó un contrato de compra válido; el cierre es el mes próximo. El contrato es actualmente:",
+  "optionA": "Ejecutados",
+  "optionB": "Vacío",
+  "optionC": "Unilaterales",
+  "optionD": "Ejecución",
+  "explanation": "Un contrato es ejecutable mientras que las obligaciones permanecen por cumplir, como aquí antes de cerrar. Se ejecuta sólo después de que ambas partes hayan cumplido plenamente."
+ },
+ "REMI-CON-014": {
+  "question": "Un vendedor viola un contrato válido para una oferta superior. El comprador quiere la casa. ¿Qué remedio cabe?",
+  "optionA": "Rescisión",
+  "optionB": "Daños líquidos",
+  "optionC": "Ejecución específica",
+  "optionD": "Daños compensatorios y punitivos",
+  "explanation": "Debido a que cada parcela de tierra es única, un tribunal puede ordenar al vendedor que traslade la propiedad. La rescisión cancelaría el contrato, lo contrario de lo que el comprador quiere."
+ },
+ "REMI-CON-015": {
+  "question": "¿Qué requiere una cláusula de \"tiempo es de la esencia\" en un contrato de ventas inmobiliarias?",
+  "optionA": "Cerrar dentro de un tiempo razonable después de",
+  "optionB": "Permitir al comprador una prórroga de plazo",
+  "optionC": "Cumplir los plazos exactamente para evitar incumplimientos",
+  "optionD": "Registro rápido para evitar la caducidad",
+  "explanation": "La cláusula hace que las fechas declaradas sean estrictas, por lo que falta una violación. Sin la cláusula, los tribunales a menudo permiten el desempeño dentro de un plazo razonable."
+ },
+ "REMI-CON-017": {
+  "question": "Bajo E-SIGN y UETA, ¿cómo se compara una firma electrónica de contrato de compra con una firma manuscrita?",
+  "optionA": "Válido sólo con la notarización",
+  "optionB": "Válido sólo para arrendamientos cortos",
+  "optionC": "Igualdad de eficacia jurídica",
+  "optionD": "Sólo después de la grabación de escritura",
+  "explanation": "E-SIGN y UETA dan firmas electrónicas y registran el mismo efecto legal que los papeles. No se requiere la notarización para que un contrato de ventas sea firmado electrónicamente."
+ },
+ "REMI-CON-018": {
+  "question": "Un comprador rechaza una contraoferta de $310,000. El vendedor firma después la oferta original de $300,000. ¿Qué efecto tiene esa firma?",
+  "optionA": "Contrato vinculante por $300,000",
+  "optionB": "Contrato vinculante por $310,000",
+  "optionC": "Contrato anulable a petición del comprador",
+  "optionD": "No se forma ningún contrato",
+  "explanation": "La contraoferta pone fin a la oferta inicial, por lo que el vendedor ya no puede aceptarla. Al firmarla después, hace una nueva oferta que el comprador puede aceptar o rechazar."
+ },
+ "REMI-CON-019": {
+  "question": "Antes de firmar o comunicar la aceptación, un comprador telefonea al agente de lista para retirar una oferta. Es:",
+  "optionA": "Vinculación porque el vendedor pretendía aceptar",
+  "optionB": "Ajustando hasta su fecha de vencimiento",
+  "optionC": "Revocable sólo con el consentimiento del vendedor",
+  "optionD": "Revoque antes de la aceptación",
+  "explanation": "Un oferente puede revocar una oferta en cualquier momento antes de que se comunique la aceptación. Una fecha de vencimiento declarada no hace una oferta ordinaria irrevocable a menos que se haya pagado la consideración por una opción."
+ },
+ "REMI-CON-020": {
+  "question": "Después de firmar un contrato de compraventa válido y antes del cierre, ¿qué tipo de título tiene el comprador?",
+  "optionA": "Título en equidad",
+  "optionB": "Título legal",
+  "optionC": "Derecho de arrendamiento",
+  "optionD": "Derecho vitalicio",
+  "explanation": "La firma del contrato otorga al comprador un título en equidad, es decir, un derecho sobre la propiedad que puede exigir ante un tribunal. El vendedor conserva el título legal hasta entregar la escritura en el cierre."
+ },
+ "REMI-CON-021": {
+  "question": "Un prestamista niega una aplicación de buena fe antes del plazo de financiación-contingencia. ¿Qué puede hacer el comprador?",
+  "optionA": "Cerrar el uso de efectivo en su lugar",
+  "optionB": "Cancelar y recuperar dinero serio",
+  "optionC": "Prohibido dinero serio como daños",
+  "optionD": "Dele el agente de aviso para la negación",
+  "explanation": "Una contingencia de financiación permite al comprador retirarse sin penalización si el préstamo es negado a pesar de los esfuerzos de buena fe. El dinero serio no se pierde porque el comprador no ha infringido."
+ },
+ "REMI-CON-022": {
+  "question": "Después de una venta fallida, ambas partes exigen el depósito de garantía bloqueada. ¿Qué debe hacer el corredor en general?",
+  "optionA": "Sostener un acuerdo pendiente o decisión judicial",
+  "optionB": "Reembolso del comprador inmediatamente",
+  "optionC": "Pagar el vendedor daños líquidos",
+  "optionD": "Dividir por igual entre las partes",
+  "explanation": "Bajo R 339.22134(9) un depósito en disputa permanece en la cuenta de confianza del corredor hasta que una acción civil decide quién lo recibe o el comprador y vendedor aceptan por escrito, y el corredor puede interponerlo con el tribunal. El corredor no puede resolver la disputa pagando a cualquiera de las partes."
+ },
+ "REMI-CON-026": {
+  "question": "El cliente comprador de un agente quiere el listado del agente. ¿Dónde está permitido la agencia dual, qué debe obtener el agente primero?",
+  "optionA": "El aviso escrito del vendedor sólo",
+  "optionB": "Consentimiento escrito informado por ambas partes",
+  "optionC": "Remisión a otro corretaje",
+  "optionD": "Aprobación por el organismo estatal de concesión de licencias",
+  "explanation": "Michigan permite la doble agencia sólo con el conocimiento y el consentimiento escrito informado tanto del vendedor como del comprador, como el formulario de divulgación de la agencia en MCL 339.2517 estados, y MCL 339.2512(1((a) barras que actúan para más de 1 parte sin su conocimiento. Decir sólo el vendedor deja al comprador sin darse cuenta de la lealtad dividida."
+ },
+ "REMI-CON-027": {
+  "question": "Un corredor nombra a vendedores independientes dentro de la empresa para representar comprador y vendedor. Este arreglo es:",
+  "optionA": "Suborganismo",
+  "optionB": "Indisclosed dual agency",
+  "optionC": "Representación designada",
+  "optionD": "Agencia universal",
+  "explanation": "Bajo MCL 339.2517(6) a (8) un corredor puede nombrar un agente designado separado para cada cliente, y dos agentes designados afiliados en la misma venta no se consideran agentes duales. El corredor y sus corredores de supervisión, sin embargo, se convierten en agentes duales consensuales revelados para esa transacción."
+ },
+ "REMI-CON-031": {
+  "question": "Un listado firmado autoriza a un corredor a comercializar una casa. ¿Cómo fue creado la agencia, y qué tipo es?",
+  "optionA": "Ratificación; agente general",
+  "optionB": "Acuerdo exprés; agente especial",
+  "optionC": "Acuerdo implícito; agente especial",
+  "optionD": "Acuerdo expreso; agente universal",
+  "explanation": "Una lista firmada es un acuerdo expreso, y la autoridad limitada a una tarea hace que el corredor sea un agente especial. Un agente universal puede actuar para el principal en todos los asuntos."
+ },
+ "REMI-CON-032": {
+  "question": "Un vendedor negocia sin autoridad; el propietario entonces acepta la oferta y acepta pagar. ¿Cómo fue creado la agencia?",
+  "optionA": "Ratificación",
+  "optionB": "Impedimento legal (estoppel)",
+  "optionC": "Acuerdo exprés",
+  "optionD": "Acuerdo implícito",
+  "explanation": "La ratificación ocurre cuando un director aprueba actos no autorizados después del hecho. Estoppel en cambio surge cuando un director conduce a un tercero a creer que existe una agencia y no puede negarla más tarde."
+ },
+ "REMI-CON-033": {
+  "question": "El vendedor muere tres semanas en un listado de seis meses, antes de que un comprador sea encontrado. ¿Qué pasa?",
+  "optionA": "Continúa hasta la expiración",
+  "optionB": "Pasa automáticamente a los herederos",
+  "optionC": "Se convierte en un listado abierto",
+  "optionD": "Terminados por el funcionamiento de la ley",
+  "explanation": "La muerte o incapacidad del director o del corredor termina una relación de agencia. Los herederos o la finca deben firmar un nuevo listado si desean vender."
+ },
+ "REMI-CON-035": {
+  "question": "Un vendedor dice en privado que aceptaría $20,000 abajo lista. Un comprador pide al agente por lo mínimo. ¿Qué debe hacer el agente?",
+  "optionA": "Discúlpelo como un hecho material",
+  "optionB": "Discúlpese sólo a un comprador aprobado",
+  "optionC": "Mantenga la figura confidencial",
+  "optionD": "Estimación en lugar de nombrar la figura",
+  "explanation": "El deber de confidencialidad protege la posición de negociación del cliente. La disposición del vendedor a tomar menos no es un hecho material sobre la propiedad, por lo que no es necesario divulgarla."
+ },
+ "REMI-CON-036": {
+  "question": "¿Qué exige el deber fiduciario de contabilidad un agente que haga?",
+  "optionA": "Salvaguardia e informe de los fondos de clientes",
+  "optionB": "Preparar la declaración de impuestos del cliente",
+  "optionC": "Obtener el precio más alto posible",
+  "optionD": "Discutar los hechos relevantes al cliente",
+  "explanation": "La contabilidad significa manejar los fondos y documentos de los clientes correctamente, como los depósitos de cuenta de confianza y la presentación de informes sobre ellos. La divulgación de los hechos pertinentes es el deber separado de la divulgación en el OLD CAR."
+ },
+ "REMI-CON-039": {
+  "question": "¿Qué deberes tiene el agente del vendedor debe un comprador no representado que es un cliente?",
+  "optionA": "Fidelidad y obediencia plenas",
+  "optionB": "Honestidad y divulgación conocida de los hechos materiales",
+  "optionC": "Confidencialidad sin divulgación",
+  "optionD": "Sin cargo sin agencia",
+  "explanation": "Los clientes tienen honestidad y divulgación de hechos materiales conocidos incluso sin una relación de agencia. La lealtad y las otras obligaciones fiduciarias pertenecen sólo al cliente."
+ },
+ "REMI-CON-040": {
+  "question": "Un visitante no representado comienza a revelar su límite de gasto. ¿Qué debe hacer el agente del vendedor primero?",
+  "optionA": "Discúlpese su relación con la agencia",
+  "optionB": "Solicitar su precio máximo por escrito",
+  "optionC": "Oferta representación comprador",
+  "optionD": "Solicitar una oferta de compra firmada",
+  "explanation": "MCL 339.2517(1) requiere que un licenciatario de Michigan divulgue las relaciones de agencia disponibles, por escrito, antes de que un comprador potencial divulgue cualquier información confidencial. Recopilar su precio máximo primero le permitiría revelar información que el agente del vendedor debe compartir con su cliente."
+ },
+ "REMI-MIACT-006": {
+  "question": "Un agente de Michigan recibe una oferta de compra escrita firmada. ¿Cuándo debe entregarla al vendedor?",
+  "optionA": "24 horas",
+  "optionB": "2 días hábiles",
+  "optionC": "5 días hábiles",
+  "optionD": "3 días calendario",
+  "explanation": "R 339.22132(3) requiere que un licenciatario presente todas las ofertas firmadas por escrito para comprar al vendedor dentro de 2 días hábiles después de la recepción, en persona, por correo o electrónico como aceptan las partes. El licenciatario también debe dar al comprador una copia firmada."
+ },
+ "REMI-MIAGY-001": {
+  "question": "¿Cuándo debe un licenciatario de Michigan dar a los compradores potenciales revelación por escrito de las relaciones de agencia disponibles?",
+  "optionA": "Antes de que el comprador comparta información confidencial",
+  "optionB": "Cuando el comprador firma una oferta",
+  "optionC": "En la primera propiedad que muestra",
+  "optionD": "Antes de que la compra se cierre",
+  "explanation": "MCL 339.2517(1) y (3) requieren que el licenciatario divulgue, por escrito, los tipos de relaciones de agencia disponibles y los deberes que cada uno crea antes de que el comprador potencial o vendedor revele cualquier información confidencial. Esperar una oferta o una demostración puede llegar demasiado tarde."
+ },
+ "REMI-MIAGY-002": {
+  "question": "Un licenciatario de Michigan ayuda a ambas partes a completar una venta sin representar tampoco. ¿Qué es este papel?",
+  "optionA": "Agente doble declarado",
+  "optionB": "Coordinador de las transacciones",
+  "optionC": "Agente del vendedor designado",
+  "optionD": "Cooperando subagente",
+  "explanation": "MCL 339.2517(11)(k) define a un coordinador de transacción como licenciatario que no actúa como agente del comprador o del vendedor, y MCL 339. 2517(5) permite el papel en el aviso adecuado a todas las partes. Un agente dual representa a ambas partes."
+ },
+ "REMI-MIAGY-003": {
+  "question": "Un vendedor de Michigan firma un listado sin un acuerdo interinstitucional designado por escrito. ¿Quién representa al vendedor?",
+  "optionA": "Lista de vendedores por sí solos",
+  "optionB": "Sólo los directores de oficina y los encargados de la coordinación",
+  "optionC": "Broker y todas las licencias afiliadas",
+  "optionD": "Nadie hasta que llegue una oferta",
+  "explanation": "MCL 339.2517(6) establece que, a falta de un acuerdo de agencia designado por escrito, un cliente tiene una relación de agencia con el corredor y cada licenciatario afiliado. Un acuerdo de agencia designado es lo que limita la relación con un agente nombrado."
+ },
+ "REMI-MIAGY-004": {
+  "question": "Dos agentes designados en una firma de Michigan representan a partes opuestas en una venta. Estos agentes son:",
+  "optionA": "Agentes duales no revelados",
+  "optionB": "Subagentes del vendedor",
+  "optionC": "Dos coordinadores de transacciones",
+  "optionD": "No se consideran agentes duales",
+  "explanation": "Bajo MCL 339.2517(8), dos agentes designados afiliados pueden representar a una parte diferente en la misma transacción y no se consideran agentes duales. MCL 339.2517(7) hace que los corredores de corretaje y supervisión divulguen agentes duales consensuales, y los agentes deben decirle a sus clientes antes de que una oferta sea hecha o presentada."
+ },
+ "REMI-MIAGY-005": {
+  "question": "Un vendedor de Michigan firma un listado de servicios limitados. ¿Qué servicio puede renunciar?",
+  "optionA": "Presentación de ofertas y contraofertas",
+  "optionB": "Contabilidad de fondos para clientes",
+  "optionC": "Mantener la confidencialidad",
+  "optionD": "Permaneciendo leal al cliente",
+  "explanation": "En virtud de MCL 339.2512d(5) y 339.2517(4), un acuerdo de servicio limitado puede renunciar sólo a los servicios en MCL 339. 2512d(3)(b), c) y (d): presentar ofertas, ayudar a negociarlos y ayudar después del acuerdo de compra. No se pueden renunciar a los deberes mínimos, incluida la lealtad, la confidencialidad y la contabilidad."
+ },
+ "REMI-MIACT-001": {
+  "question": "Un corredor de Michigan aprende que la oferta fue aceptada y tiene dinero serio pagadero a la corretaje. ¿Cuándo debe ser depositado?",
+  "optionA": "2 días bancarios después de la notificación de aceptación",
+  "optionB": "5 días hábiles después de la oferta",
+  "optionC": "1 día hábil después de la recepción",
+  "optionD": "7 días naturales después de la aceptación",
+  "explanation": "MCL 339.2512(1)(k)(v) requiere que el corredor deposite dinero de otros a pagar en una cuenta de garantía o garantía bloqueada a más tardar 2 días después de recibir aviso de que la oferta fue aceptada por todas las partes. R 339.22134(3) añade que la cuenta debe ser una cuenta de demanda no portadora de interés."
+ },
+ "REMI-MIACT-002": {
+  "question": "Una vendedora de Michigan vende su casa de alquiler a través de su corredor. ¿Cuándo debe revelar la propiedad y la licencia por escrito?",
+  "optionA": "A o antes del cierre",
+  "optionB": "Antes de que se firme una oferta",
+  "optionC": "Sólo si el comprador pregunta sobre ello",
+  "optionD": "Dentro de 5 días después de la aceptación",
+  "explanation": "MCL 339.2502b(3) requiere un licenciatario que vende propiedad el licenciatario posee o tiene interés en revelar ese interés y la licencia al comprador, por escrito, antes de que se firme una oferta de compra. La revelación al cierre llega demasiado tarde, y como la casa no es su residencia principal, MCL 339.2502b(1)(d) la vende a través de un corredor."
+ },
+ "REMI-MIACT-003": {
+  "question": "Después de cerrar, un vendedor ofrece al vendedor de Michigan comprador un bono de $1,000. ¿Cómo puede el vendedor aceptarlo?",
+  "optionA": "Directamente, con el consentimiento del comprador",
+  "optionB": "Directamente, como regalo personal",
+  "optionC": "Sólo a través de su corredor de empleo",
+  "optionD": "Directamente, por cantidades inferiores a 500 dólares",
+  "explanation": "MCL 339.2510(1) impide que un vendedor acepte una comisión o una consideración valiosa para los actos de bienes raíces de cualquier otra persona que no sea el corredor de empleo. Cualquier pago debe pasar por su corredor."
+ },
+ "REMI-MIACT-004": {
+  "question": "Un anuncio de Michigan nombra a un vendedor. ¿Cuánto debe aparecer el nombre de negocio del corredor que emplea?",
+  "optionA": "Cualquier tamaño, en cualquier lugar del anuncio",
+  "optionB": "Tipo más pequeño debajo de la suya",
+  "optionC": "Sólo si aparece un precio",
+  "optionD": "Escribe al menos tan grande como la suya",
+  "explanation": "MCL 339.2512e(3) requiere un anuncio que nombre a un vendedor para mostrar el nombre de negocio del corredor que emplea en igual o mayor tamaño que el nombre del vendedor, más el número de teléfono o dirección de la calle del corredor."
+ },
+ "REMI-MIACT-005": {
+  "question": "¿Cuándo puede un vendedor de Michigan anunciar una propiedad en venta únicamente bajo su propio nombre?",
+  "optionA": "Su propia residencia principal",
+  "optionB": "Lista de más de 90 días",
+  "optionC": "Autorización escrita del vendedor",
+  "optionD": "Tierras desocupadas que copropie",
+  "explanation": "MCL 339.2512e(4) permite a un vendedor anunciar propiedad en venta en su propio nombre solamente si es su residencia principal; todos los demás anuncios se ejecutan bajo la supervisión y el nombre de empresa del corredor de empleo. El consentimiento del vendedor no cambia esa regla."
+ },
+ "REMI-MIACT-007": {
+  "question": "¿Cuánto tiempo deben los corredores de Michigan conservar los registros de cuenta de confianza?",
+  "optionA": "1 año después de cerrar",
+  "optionB": "5 años después de cerrar",
+  "optionC": "3 años desde la creación de registros",
+  "optionD": "7 años desde la creación de registros",
+  "explanation": "R 339.22134(8) requiere que todos los registros de cuentas de fideicomiso o garantía bloqueadas se mantengan durante no menos de 3 años después de la fecha en que comenzaron los registros."
+ },
+ "REMI-MIACT-009": {
+  "question": "Un corredor de Michigan ofrece un dibujo de coche precio a los visitantes para visitar un listado. Esta promoción es:",
+  "optionA": "Prohibido vender ese hogar",
+  "optionB": "Se permite si el vendedor acepta",
+  "optionC": "Permitido si el premio es divulgado",
+  "optionD": "Permitido en casas abiertas solamente",
+  "explanation": "MCL 339.2511 impide que un corredor o vendedor use una lotería, concurso, juego, premio o dibujo para vender o promover la venta de bienes raíces. Una promoción legal de juegos bajo MCL 750.372a puede ser utilizado sólo para fines distintos de la promoción directa de una propiedad específica."
+ },
+ "REMI-MIBRD-001": {
+  "question": "¿Cuál es la multa administrativa máxima de Michigan para la violación del Código Ocupacional de un licenciatario inmobiliario?",
+  "optionA": "$10,000",
+  "optionB": "$5,000",
+  "optionC": "$25,000",
+  "optionD": "$1,000",
+  "explanation": "MCL 339.602(e) capsula la multa administrativa para un licenciatario a $10,000, junto con sanciones como limitación, suspensión, revocación, censura, libertad condicional y restitución. Los $5,000 a $25,000 multas en MCL 339.601(6) aplican a constructores residenciales sin licencia, no licencias inmobiliarias."
+ },
+ "REMI-MIBRD-002": {
+  "question": "Un residente de Michigan sin licencia negocia las ventas de otros para pagar honorarios. Una primera convicción es:",
+  "optionA": "Un delito, hasta 4 años de prisión",
+  "optionB": "Un delito menor, hasta $500 o 90 días",
+  "optionC": "Una infracción civil con multa solamente",
+  "optionD": "Un delito menor, hasta $1,000 o 1 año",
+  "explanation": "En virtud de la Ley 339.601 (1) y (4), la práctica de una ocupación regulada sin licencia es un delito menor punible con una multa no superior a 500 dólares, hasta 90 días de cárcel, o ambas. La pena de $1,000 o 1 año en MCL 339.601(5) se aplica a una segunda o posterior ofensa."
+ },
+ "REMI-MIBRD-003": {
+  "question": "Un licenciatario de Michigan viola las reglas prohibidas de conducto durante una venta. ¿Cuánto tiempo después de cerrar puede presentar una denuncia de penalización?",
+  "optionA": "6 meses después del cierre",
+  "optionB": "1 año después de la violación",
+  "optionC": "18 meses después del cierre",
+  "optionD": "3 años después de la violación",
+  "explanation": "MCL 339.2512(2) requiere una queja que solicita una pena que se presente dentro de 18 meses después de la violación o, si se produjo en una transacción inmobiliaria, la fecha en que se completó la transacción, lo que sea más tarde. Aquí el cierre es la fecha posterior."
+ },
+ "REMI-MILIC-001": {
+  "question": "¿Cuántas horas aprobadas del curso de preliquia deben completar un solicitante de ventas de Michigan?",
+  "optionA": "40 horas, incluidas 4 horas sobre derechos civiles",
+  "optionB": "90 horas, incluidas 9 horas sobre derechos civiles",
+  "optionC": "60 horas, incluidas 6 horas sobre vivienda justa",
+  "optionD": "18 horas, incluyendo 2 en derecho de licencia",
+  "explanation": "MCL 339.2504(2) y R 339.22111(4) requieren 40 horas de horario de cursos de preliquia aprobados, incluyendo al menos 4 horas sobre derecho civil y vivienda justa, completados dentro de 36 meses antes de la aplicación. Las 90 horas con 9 sobre derechos civiles es el requisito de corredor."
+ },
+ "REMI-MILIC-002": {
+  "question": "Dentro del ciclo CE de 18 horas de Michigan, ¿qué curso se requiere cada año?",
+  "optionA": "6 horas sobre cualquier tema del curso aprobado",
+  "optionB": "2 horas de derecho y 1 de vivienda justa",
+  "optionC": "3 horas de ética y 1 de licencia",
+  "optionD": "1 hora de derecho y 2 de vivienda justa",
+  "explanation": "R 339.22161(1) y MCL 339.2504a(2)(a) requieren al menos 2 horas al año sobre leyes, reglas y casos judiciales y al menos 1 hora al año sobre el cumplimiento de una vivienda justa. Las horas restantes pueden tomarse en cualquier momento del ciclo."
+ },
+ "REMI-MILIC-003": {
+  "question": "Un vendedor de Michigan da aviso por escrito de salir. ¿Cuándo debe su corredor devolver su licencia al departamento?",
+  "optionA": "2 días hábiles",
+  "optionB": "30 días",
+  "optionC": "5 días",
+  "optionD": "45 días",
+  "explanation": "Según MCL 339.2507(1), el corredor tiene 5 días para entregar al departamento la licencia del vendedor que se retira, en persona o por correo certificado. Incumplir el plazo es una infracción de MCL 339.2512(1)(f). Los 45 días corresponden a la validez de la tarjeta como prueba de licencia durante un traslado según MCL 339.2506(5)."
+ },
+ "REMI-MILIC-004": {
+  "question": "¿Cuánto tiempo dura la puntuación de examen de un vendedor de Michigan para solicitar licencia?",
+  "optionA": "90 días",
+  "optionB": "6 meses",
+  "optionC": "2 años",
+  "optionD": "1 año",
+  "explanation": "Bajo MCL 339.2505(6)(b), una puntuación que pasa en el examen, o en una parte de él si se da en partes, es válida durante 1 año desde la fecha del examen. Después de eso el candidato debe pasar de nuevo."
+ },
+ "REMI-MILIC-005": {
+  "question": "¿Quién puede realizar actividad inmobiliaria en Michigan sin licencia?",
+  "optionA": "Un propietario vendiendo su propia casa",
+  "optionB": "Un vecino pagó una cuota para encontrar un comprador",
+  "optionC": "Un inquilino pagó para negociar una venta",
+  "optionD": "Un pariente pagado para mostrar el hogar",
+  "explanation": "MCL 339.2503 (1) exime a un propietario que actúe con referencia a la propiedad que posee, a menos que se haga como una vocación principal sin corredor. Cualquier persona que negocie o encuentre compradores para otros por una cuota cumpla con las definiciones en MCL 339.2501 y necesite una licencia."
+ },
+ "REMI-MISPC-001": {
+  "question": "¿Qué protección de la vivienda añade Elliott-Larsen Act a las clases de la Ley federal de vivienda justa?",
+  "optionA": "Estado civil",
+  "optionB": "Situación familiar",
+  "optionC": "Origen nacional",
+  "optionD": "Religión",
+  "explanation": "MCL 37.2502(1) prohíbe la discriminación por motivos de estado civil y edad, entre otros, que la Ley federal de vivienda justa no enumera. El estado familiar, el origen nacional y la religión están protegidos por ambas leyes."
+ },
+ "REMI-MISPC-002": {
+  "question": "Un propietario ocupa una unidad y alquila a los demás. ¿La exención de vivienda de Elliott-Larsen permite en la mayoría de las unidades?",
+  "optionA": "4 unidades",
+  "optionB": "2 unidades",
+  "optionC": "6 unidades",
+  "optionD": "10 unidades",
+  "explanation": "MCL 37.2503(1)(a) exime a un edificio ocupado por el propietario con vivienda para no más de 2 familias. La Ley federal de vivienda justa exime a los edificios ocupados por el propietario de hasta 4 unidades, por lo que un edificio de 3 o 4 unidades todavía está cubierto por la ley de Michigan."
+ },
+ "REMI-MISPC-003": {
+  "question": "Un propietario de Michigan con 20 unidades rechaza un solicitante de cambio de vivienda elegible únicamente para usar un vale. El propietario:",
+  "optionA": "Actúa legalmente en virtud de la ley estatal",
+  "optionB": "Viola solamente la ley federal de vivienda justa",
+  "optionC": "Viola la prohibición de la fuente de ingresos",
+  "optionD": "Actúa legalmente si se rechazan todos los vales",
+  "explanation": "MCL 37.2502(3), añadido por 2024 PA 180 efectivo Abril 2, 2025, impide a un propietario negar a un arrendatario elegible debido a la fuente de ingresos, que MCL 554.601 define incluir vales de opción de vivienda. La prohibición no se aplica a un propietario con menos de 5 unidades de alquiler en Michigan."
+ },
+ "REMI-MISPC-006": {
+  "question": "Bajo la ley antimonopolio de Michigan, ¿qué máximo daño puede un partido privado recuperarse por fijación de precios flagrante?",
+  "optionA": "Daños reales únicamente",
+  "optionB": "3 veces daños reales",
+  "optionC": "Dos veces los daños reales",
+  "optionD": "10 veces daños reales",
+  "explanation": "MCL 445.778(2) permite a una persona lesionada recuperar daños reales, intereses, costos y honorarios de abogado, y si la violación es flagrante el trier de hecho puede aumentar la recuperación a no más de 3 veces daños reales. La fijación de precios es un contrato de restricción del comercio bajo MCL 445.772."
+ },
+ "REMI-PRAC-002": {
+  "question": "Un vendedor recibe un cheque de dinero serio con la oferta del viernes. ¿Qué deben hacer con él?",
+  "optionA": "Sostenlo hasta que la aceptación de oferta",
+  "optionB": "Devuélvalo hasta que la aceptación de oferta",
+  "optionC": "Entregalo al corredor al cierre",
+  "optionD": "Entregalo rápidamente al corredor",
+  "explanation": "De acuerdo con MCL 339.2512(1)(k)(ii) a Michigan salesperson debe entregar un depósito al corredor de empleo en recepción, y el corredor lo deposita en una cuenta de confianza dentro de 2 días después de la aceptación de la oferta. Entregarlo al vendedor o mantenerlo personalmente viola el deber de contabilizar el dinero de otros."
+ },
+ "REMI-PRAC-003": {
+  "question": "Un corredor mezcla los depósitos de buena fe con los fondos de operación del negocio. ¿Qué infracción comete?",
+  "optionA": "Mezcla indebida de fondos",
+  "optionB": "Conversión",
+  "optionC": "Novación",
+  "optionD": "Constitución de garantía sin entregar la posesión",
+  "explanation": "Mezclar los fondos del cliente con el dinero del corredor constituye una mezcla indebida de fondos (commingling). Usar el dinero del cliente para fines propios del corredor constituye una infracción más grave llamada conversión."
+ },
+ "REMI-PRAC-005": {
+  "question": "¿Quién supervisa a un vendedor que trabaja como contratista independiente?",
+  "optionA": "Comisión Estatal de Bienes Inmuebles",
+  "optionB": "Servicio local de listados múltiples (MLS)",
+  "optionC": "El corredor que lo emplea",
+  "optionD": "Ventas solas",
+  "explanation": "Un vendedor puede actuar sólo bajo la licencia de un corredor de empleo, que debe supervisar las actividades inmobiliarias de ese vendedor. El estado del contratista independiente es una clasificación fiscal y no elimina el deber de supervisión del corredor."
+ },
+ "REMI-PRAC-006": {
+  "question": "Un propietario encuentra un comprador de $400.000 durante un anuncio exclusivo de 5 % de derecho a vender. ¿Qué comisión se debe?",
+  "optionA": "$20,000",
+  "optionB": "Sólo gastos reembolsados",
+  "optionC": "$10,000",
+  "optionD": "$12,000",
+  "explanation": "Un listado exclusivo de derecha a venta paga al corredor sin importar quién encuentre al comprador: $400.000 x 0.05 = $20,000. Pagar nada más allá de los gastos describiría un listado exclusivo de agencia cuando el propietario vende."
+ },
+ "REMI-PRAC-014": {
+  "question": "Un propietario rechaza a un solicitante embarazada porque la unidad no es adecuada para los niños. ¿Qué protección se viola?",
+  "optionA": "Estado civil",
+  "optionB": "Discapacidad",
+  "optionC": "Situación familiar",
+  "optionD": "Fuente de ingresos",
+  "explanation": "La condición familiar protege a los hogares con niños menores de 18 años y mujeres embarazadas. El estado civil no es una clase protegida en virtud de la Ley federal de vivienda justa, aunque algunas leyes estatales y locales lo agregan."
+ },
+ "REMI-PRAC-015": {
+  "question": "Unos compradores hispanos piden ver todas las propiedades disponibles. Un agente solo les muestra viviendas en barrios hispanos. ¿Cómo se llama esta práctica?",
+  "optionA": "Inducir ventas por temor a cambios demográficos (blockbusting)",
+  "optionB": "Excluir del crédito a determinadas zonas (redlining)",
+  "optionC": "Exageración publicitaria",
+  "optionD": "Dirigir a los compradores a ciertos barrios por discriminación (steering)",
+  "explanation": "El steering consiste en orientar a los compradores hacia ciertas zonas o alejarlos de ellas por una característica protegida. El redlining ocurre cuando un prestamista rechaza préstamos en una zona por la raza u otra característica protegida de sus residentes."
+ },
+ "REMI-PRAC-016": {
+  "question": "Los volantes de un agente afirman que las minorías que llegan bajarán los valores e instan a los propietarios a vender. ¿Qué es esta práctica?",
+  "optionA": "Dirigir a los compradores a ciertos barrios por discriminación (steering)",
+  "optionB": "Inducir ventas por temor a cambios demográficos (blockbusting)",
+  "optionC": "Excluir del crédito a determinadas zonas (redlining)",
+  "optionD": "Provocación legítima",
+  "explanation": "Bloquear, o inducir a los propietarios a vender, alegando que personas de una clase protegida se están moviendo. Dirección en lugar de dirigir a los compradores hacia o lejos de los barrios."
+ },
+ "REMI-PRAC-017": {
+  "question": "Un prestamista rechaza préstamos basados en la composición racial de un barrio. ¿Qué es esta práctica?",
+  "optionA": "Dirigir a los compradores a ciertos barrios por discriminación (steering)",
+  "optionB": "Excluir del crédito a determinadas zonas (redlining)",
+  "optionC": "Inducir ventas por temor a cambios demográficos (blockbusting)",
+  "optionD": "Pista de locos",
+  "explanation": "La Redlining rechaza préstamos o seguros en una zona basada en las características protegidas de sus residentes, y viola la Ley de vivienda justa. La dirección es hecha por agentes que dirigen a los compradores, no por los prestamistas que niegan crédito."
+ },
+ "REMI-PRAC-020": {
+  "question": "Un inquilino con discapacidad necesita un animal de apoyo emocional en viviendas sin mascotas. ¿Qué es esta solicitud?",
+  "optionA": "Alojamiento razonable",
+  "optionB": "Solicitud que requiere un depósito de mascotas",
+  "optionC": "Solicitud desprovista sin un perro de servicio",
+  "optionD": "Solicitud de certificación de instructores",
+  "explanation": "Un animal de asistencia no es una mascota, por lo que el propietario debe renunciar a la regla de no-pets como un alojamiento razonable y puede no cobrar un depósito de mascotas. La vivienda justa cubre los animales de apoyo emocional aunque no sean perros de servicio entrenados."
+ },
+ "REMI-PRAC-023": {
+  "question": "Dos corredores competidores acuerdan repartirse las propiedades en venta de las zonas este y oeste. ¿Qué infracción de las leyes antimonopolio cometen?",
+  "optionA": "Fijación de precios",
+  "optionB": "Reparto del mercado",
+  "optionC": "Boicot colectivo",
+  "optionD": "Venta vinculada",
+  "explanation": "Repartirse territorios o clientes entre competidores constituye un reparto del mercado prohibido por la Ley Sherman. La fijación de precios consiste en acordar las tasas de comisión entre competidores. Cada corredor debe negociar su comisión con el cliente."
+ },
+ "REMI-PRAC-024": {
+  "question": "Una corretaje planea llamadas frías a los propietarios. ¿Qué requiere la regla Nacional No Llamar?",
+  "optionA": "Llamar sólo los días de semana",
+  "optionB": "Obtenga consentimiento escrito antes de cada llamada",
+  "optionC": "Compruebe el registro al menos cada 31 días",
+  "optionD": "Registrarse primero con HUD",
+  "explanation": "Los telemarketers, incluyendo licencias inmobiliarias que hacen llamadas frías, deben revisar sus listas de llamadas contra el Registro Nacional No Llamar al Registro al menos cada 31 días. Las reglas federales permiten llamadas entre 8 de la mañana y 9 de la noche en cualquier día, no sólo días de semana."
+ },
+ "REMI-DISC-001": {
+  "question": "Antes de alquilar un apartamento construido en 1970, ¿qué debe entregar el arrendador según las normas federales de divulgación de riesgos del plomo?",
+  "optionA": "Retirar toda la pintura con plomo",
+  "optionB": "Analizar el apartamento para detectar plomo",
+  "optionC": "Entregar el folleto de la EPA e informar de los riesgos conocidos",
+  "optionD": "Entregar un certificado del HUD que garantice la ausencia de plomo",
+  "explanation": "Para las viviendas construidas antes de 1978, los vendedores y arrendadores deben entregar el folleto de la EPA e informar de la presencia y los riesgos conocidos de pintura con plomo. Esta norma no exige hacer pruebas ni retirar la pintura."
+ },
+ "REMI-DISC-004": {
+  "question": "Las pruebas de radón muestran 3.2 y 5.6 pCi/L. Usando su nivel de acción promedio y de EPA, ¿qué debe hacer el propietario?",
+  "optionA": "No tome ninguna medida; un resultado fue inferior a 4",
+  "optionB": "Instala la mitigación del radón",
+  "optionC": "Retesta después de diez años",
+  "optionD": "Sellos de ático y techo",
+  "explanation": "El promedio es (3.2 + 5.6) / 2 = 4.4 pCi/L, por encima del nivel de acción de EPA de 4 pCi/L , por lo que se recomienda la mitigación . Una lectura baja no cancela un promedio alto, y el radón entra desde el suelo, no el ático."
+ },
+ "REMI-DISC-009": {
+  "question": "Una hipoteca respaldada federalmente financia un hogar en un área especial de peligro de inundaciones. ¿Qué necesitará el prestamista?",
+  "optionA": "Seguro de inundaciones",
+  "optionB": "Evaluación del sitio de la fase I",
+  "optionC": "Permiso de llenado de humedales",
+  "optionD": "Garantía de casa",
+  "explanation": "La ley federal requiere un seguro de inundación, normalmente a través del NFIP, para préstamos respaldados federalmente en propiedad en un área especial de peligro de inundaciones. Una póliza de propietarios estándar y una garantía de vivienda no cubren los daños causados por inundaciones."
+ },
+ "REMI-DISC-011": {
+  "question": "Antes de comprar una vieja parcela industrial, ¿qué paso ayuda a preservar la defensa inocente de los propietarios de CERCLA?",
+  "optionA": "Política de título del propietario extendido",
+  "optionB": "Evaluación de los sitios ambientales de la fase I",
+  "optionC": "Garantía de residencia",
+  "optionD": "Prueba de radón a corto plazo",
+  "explanation": "Una evaluación acorde de la fase I apoya la pre-purchase necesaria todas las preguntas apropiadas. La defensa inocente del propietario tampoco requiere conocimiento o razón para conocer la contaminación y las obligaciones continuas; el seguro de título no proporciona esta protección."
+ },
+ "REMI-DISC-016": {
+  "question": "Un vendedor pide al agente de la lista que oculte las inundaciones del sótano durante la lluvia pesada. ¿Qué debe hacer el agente?",
+  "optionA": "Informar a los posibles compradores",
+  "optionB": "Mantener la confidencialidad según las instrucciones",
+  "optionC": "Informar solo si se le pregunta",
+  "optionD": "Dejar que el inspector lo descubra",
+  "explanation": "Los agentes deben revelar los defectos materiales conocidos a los compradores cualquier cosa que el vendedor instruya, y R 339.22139 bloquea un licenciatario de Michigan de la representación errónea de hechos materiales directa o indirectamente. La confidencialidad cubre cosas como la motivación del vendedor, no defectos físicos."
+ },
+ "REMI-DISC-017": {
+  "question": "Sin chequear, un agente describe un techo de 15 años como de dos años. ¿Qué responsabilidad puede resultar?",
+  "optionA": "Declaración falsa por negligencia",
+  "optionB": "Exageración publicitaria",
+  "optionC": "No responsabilidad; los compradores deben verificar",
+  "optionD": "Mezcla indebida de fondos",
+  "explanation": "Estar es un hecho material falso que el agente debe haber verificado es una tergiversación negligente. El engaño es una opinión exagerada, como \"unas vistas hermosas\", no una declaración falsa de hecho, y el empuje cavernícola no protege a los agentes."
+ },
+ "REMI-MIACT-008": {
+  "question": "Un comprador de Michigan demanda al agente por no revelar un suicidio que no causa daños físicos.",
+  "optionA": "Succedidos, ya que es un hecho material",
+  "optionB": "Sólo se admite si el agente lo sabía",
+  "optionC": "Debe presentarse dentro de 2 años",
+  "optionD": "No puede ser llevado bajo el estatuto",
+  "explanation": "MCL 339.2518(b) prohíbe una acción contra un corredor o vendedor por no revelar que un inmueble era, o se sospechaba, el lugar de un homicidio, suicidio u otro delito que no tenía ningún efecto material en su condición. El esquema lo llama la norma de propiedad estigmatizada."
+ },
+ "REMI-MISPC-009": {
+  "question": "Un vendedor de Michigan enumera terrenos vacantes no incorporados en una carretera nunca aceptados como públicos. ¿Qué aviso se requiere?",
+  "optionA": "Separar la notificación escrita al comprador",
+  "optionB": "Aceptación por condado de la carretera",
+  "optionC": "Bono de mantenimiento de la carretera",
+  "optionD": "Descanso de la carretera privada registrado",
+  "explanation": "MCL 560.261 requiere que el vendedor declare, en un instrumento separado adjunto a la transportación, que la carretera es privada y la comisión de carretera del condado no necesita mantenerla. Una venta hecha sin ese aviso es nula a la opción del comprador."
+ },
+ "REMI-MISPC-011": {
+  "question": "Un comprador de Michigan recibe información de vendedor en persona después de firmar un contrato vinculante. El plazo de prescripción por escrito es:",
+  "optionA": "48 horas",
+  "optionB": "120 horas",
+  "optionC": "72 horas",
+  "optionD": "7 días",
+  "explanation": "MCL 565.954(3)(a) da al comprador 72 horas después de la entrega en persona para terminar, y MCL 565.954(3 (b) permite 120 horas cuando la declaración se entrega por correo certificado. El derecho termina una vez que la propiedad es transportada por escrituras o contratos de tierra."
+ },
+ "REMI-FIN-003": {
+  "question": "En un estado de la teoría de la mentira, ¿qué pasa con el título cuando un comprador firma una hipoteca?",
+  "optionA": "El título legal pasa al prestamista",
+  "optionB": "El prestatario conserva el título y el prestamista obtiene una garantía",
+  "optionC": "El título legal pasa a un fiduciario",
+  "optionD": "El prestatario conserva únicamente el título en equidad",
+  "explanation": "En los estados de la teoría de la hipoteca crea sólo un lencería, y el prestatario (mortgagor) mantiene el título legal. En los estados de la Teoría de título el prestamista tiene título legal hasta que el préstamo es pagado, que es la respuesta tentadora pero errónea aquí."
+ },
+ "REMI-FIN-004": {
+  "question": "Un banco vende a Fannie Mae préstamos recién concedidos que cumplen sus requisitos para obtener fondos y seguir prestando. ¿En qué mercado se realiza esta operación?",
+  "optionA": "Mercado hipotecario primario",
+  "optionB": "Mercado de descuento de la Reserva Federal",
+  "optionC": "Mercado de papel comercial",
+  "optionD": "Mercado hipotecario secundario",
+  "explanation": "Fannie Mae, Freddie Mac y Ginnie Mae operan en el mercado secundario y compran o garantizan préstamos para reponer los fondos de los prestamistas. El banco concedió los préstamos originales a los prestatarios en el mercado primario."
+ },
+ "REMI-FIN-006": {
+  "question": "El propietario vende el inmueble sin liquidar el préstamo y el prestamista exige el pago total. ¿Qué cláusula se aplica?",
+  "optionA": "Cláusula de extinción de la garantía",
+  "optionB": "Cláusula de vencimiento por venta",
+  "optionC": "Cláusula de subordinación",
+  "optionD": "Cláusula de pago anticipado",
+  "explanation": "La cláusula de vencimiento por venta permite al prestamista exigir el pago anticipado de la deuda al transferirse el inmueble. La cláusula de extinción de la garantía obliga al prestamista a cancelar el gravamen una vez pagado todo el préstamo."
+ },
+ "REMI-FIN-008": {
+  "question": "Un veterano con pleno derecho al beneficio quiere un préstamo sin pago inicial ni seguro hipotecario mensual. ¿Qué préstamo le conviene?",
+  "optionA": "Préstamo asegurado por la FHA",
+  "optionB": "Préstamo convencional por el 97 % del valor",
+  "optionC": "Préstamo convencional jumbo",
+  "optionD": "Préstamo garantizado por el VA",
+  "explanation": "Los préstamos del VA no exigen pago inicial ni seguro hipotecario mensual. Suele cobrarse una tarifa de financiación y se exige un certificado de elegibilidad. Los préstamos de la FHA exigen un pago inicial mínimo del 3.5 % y primas de seguro hipotecario iniciales y anuales."
+ },
+ "REMI-FIN-010": {
+  "question": "Un constructor anuncia «¡Solo $1,500 al mes!». ¿Qué información adicional exige divulgar el Reglamento Z?",
+  "optionA": "Solo la tasa porcentual anual (APR) en un lugar destacado",
+  "optionB": "El pago inicial, las condiciones de pago y la APR",
+  "optionC": "El número de licencia del constructor",
+  "optionD": "La tasa del impuesto sobre la propiedad",
+  "explanation": "Anunciar un pago mensual concreto obliga a indicar también el pago inicial, las condiciones de pago y la tasa porcentual anual (APR). La APR por sí sola puede bastar si el anuncio no incluye un dato que active estas obligaciones."
+ },
+ "REMI-FIN-012": {
+  "question": "Según la norma TRID, ¿cuándo debe recibir el prestatario la declaración de cierre (Closing Disclosure)?",
+  "optionA": "Tres días hábiles después de la solicitud",
+  "optionB": "Siete días hábiles después de la solicitud",
+  "optionC": "Tres días hábiles antes de formalizar el préstamo",
+  "optionD": "El día del cierre",
+  "explanation": "El prestatario debe recibir la declaración de cierre al menos tres días hábiles antes de formalizar el préstamo. Los tres días hábiles posteriores a la solicitud son el plazo para entregar la estimación del préstamo."
+ },
+ "REMI-FIN-013": {
+  "question": "Una empresa de títulos ofrece $200 por remisión de compradores. Bajo RESPA, ¿puede un vendedor aceptar?",
+  "optionA": "Sí, a través del corredor de empleo",
+  "optionB": "Sí, con la aprobación del corredor",
+  "optionC": "Sí, si se informa por escrito al comprador",
+  "optionD": "No, es un pago indebido por remitir clientes",
+  "explanation": "La sección 8 de la ley RESPA prohíbe ofrecer dinero u objetos de valor por remitir clientes a servicios de cierre en préstamos vinculados al gobierno federal. Divulgar el pago no lo legaliza. Solo se permiten pagos legítimos por servicios realmente prestados."
+ },
+ "REMI-FIN-014": {
+  "question": "Un prestamista se niega a considerar los ingresos fiables y continuos de asistencia pública de un solicitante. ¿Cómo califica esa decisión la ley ECOA?",
+  "optionA": "Se permite para ingresos ajenos al trabajo",
+  "optionB": "Se permite si se aplica el mismo criterio a todos",
+  "optionC": "Se permite en préstamos que superen los límites convencionales",
+  "optionD": "Es discriminación crediticia ilegal",
+  "explanation": "La Ley de Igualdad de Oportunidades de Crédito prohíbe discriminar por raza, color, religión, origen nacional, sexo, estado civil, edad o percepción de asistencia pública. El prestamista puede evaluar la fiabilidad de los ingresos, pero no rechazarlos por proceder de la asistencia pública."
+ },
+ "REMI-FIN-016": {
+  "question": "Después de que el comprador acepta la escritura entregada, ¿qué es lo que la grabación logra principalmente?",
+  "optionA": "Validar la escritura entre las partes",
+  "optionB": "Posición de transferencia",
+  "optionC": "Dar aviso constructivo de propiedad",
+  "optionD": "Libera la hipoteca del vendedor",
+  "explanation": "El título pasa en la entrega y aceptación, por lo que la escritura ya es válida entre las partes; la grabación da el aviso constructivo público y protege al comprador contra reclamaciones posteriores. Transferencias de posesión como el contrato de ventas proporciona, no mediante la grabación."
+ },
+ "REMI-MIACT-010": {
+  "question": "Un corredor de Michigan asiste a un cierre sin una compañía de títulos más cerca. ¿Qué debe dar el corredor a ambas partes?",
+  "optionA": "El libro de confianza de Broker",
+  "optionB": "Declaración de clausura",
+  "optionC": "Valoración de bienes",
+  "optionD": "Acuerdo de la Comisión",
+  "explanation": "MCL 339.2512d(3)(e) requiere un corredor involucrado en el cierre para proporcionar a ambas partes un estado de cierre completo y detallado firmado por el corredor que muestra todos los recibos y desembolsos. El deber no se aplica cuando una compañía de seguros de título o su agente lleva a cabo el cierre."
+ },
+ "REMI-MISPC-012": {
+  "question": "La Autoridad Estatal de Desarrollo de la Vivienda de Michigan fue creada principalmente para:",
+  "optionA": "Créditos hipotecarios de licencia",
+  "optionB": "Establecer valores fiscales de propiedad",
+  "optionC": "Asegurar a los prestamistas contra el incumplimiento",
+  "optionD": "Financiar viviendas asequibles",
+  "explanation": "En 1966 PA 346, MCL 125.1401, la legislatura creó MSHDA para financiar viviendas para familias de bajos y moderados ingresos y personas que no podían permitir viviendas adecuadas. Los prestamistas hipotecarios están autorizados en virtud de la Ley de licencias de corredores de hipoteca, prestamistas y proveedores de servicios, 1987 PA 173, no por MSHDA."
+ },
+ "REMI-MATH-004": {
+  "question": "El ingreso bruto potencial es de 120.000 dólares, el 5% de vacantes, gastos de funcionamiento $42.000 y el porcentaje de gorra 8%. ¿Cuál es el valor?",
+  "optionA": "$975,000",
+  "optionB": "$1,425,000",
+  "optionC": "$900,000",
+  "optionD": "$1,500,000",
+  "explanation": "El ingreso bruto efectivo es de 120.000 dólares - 5% (6.000 dólares) = 114.000 dólares; la tasa de tasa de desempleo es de 114.000 dólares - 42.000 dólares = 72.000 dólares; el valor es de 72.000 dólares / 0,08 = 900.000 dólares. La pérdida de vacantes da 78.000 dólares / 0,08 = 975.000 dólares, y los gastos de escaneo de 1.425.000 dólares."
+ },
+ "REMI-MATH-008": {
+  "question": "Una vivienda de $380,000 tiene una hipoteca original de $300,000 cuyo saldo actual es de $262,000, además de un préstamo sobre el valor acumulado de $28,000. ¿Cuál es el valor neto que le queda al propietario?",
+  "optionA": "$118,000",
+  "optionB": "$52,000",
+  "optionC": "$90,000",
+  "optionD": "$80,000",
+  "explanation": "Resta todas las deudas vigentes del valor de mercado. El resultado es $380,000 − $262,000 − $28,000 = $90,000. Omitir el segundo préstamo da $118,000. Restar la hipoteca original de $300,000 en lugar del saldo actual da $52,000."
+ },
+ "REMI-MATH-011": {
+  "question": "Una venta de $289,000 incurre en comisión del 6%, un pago hipotecario de $172,400, y $3,260 otros costos. ¿Cuál es la red del vendedor?",
+  "optionA": "$113,340",
+  "optionB": "$99,260",
+  "optionC": "$96,000",
+  "optionD": "$268,400",
+  "explanation": "La Comisión es de $289,000 x 0.06 = $17,340, y $289,000 - $17,340 - $172,400 - $3,260 = $96.000. Dejando fuera de la comisión da $113,340, y dejar fuera los $3,260 en costos de cierre da $99,260."
+ },
+ "REMI-MATH-013": {
+  "question": "Una compra de $350,000 tiene un préstamo de 90% LTV cargando 1,5 puntos. ¿Qué cuestan los puntos?",
+  "optionA": "$4,725",
+  "optionB": "$5,250",
+  "optionC": "$47,250",
+  "optionD": "$525",
+  "explanation": "El préstamo es de 350.000 dólares x 0,90 = 315.000 dólares, y 1,5 puntos es el 1,5% del préstamo: 315.000 dólares x 0,015 = 4.725 dólares. Los puntos se calculan en el importe del préstamo, no en el precio, por lo que 350.000 dólares x 0,015 = 5.250 dólares está mal."
+ },
+ "REMI-MATH-015": {
+  "question": "Los impuestos a nivel de calendario de $4,320 son prepagados. El cierre es el 20 de abril; el vendedor es dueño de la jornada de cierre. Utilizando un año de 360 días, el comprador debe al vendedor:",
+  "optionA": "$1,320",
+  "optionB": "$3,000",
+  "optionC": "$2,958.90",
+  "optionD": "$3,012",
+  "explanation": "El impuesto diario es de $4,320 / 360 = $12; el comprador posee Abril 21-30 (10 días) más Mayo a Diciembre (8 x 30 = 240 días), o 250 días, por lo que 250 x $12 = $3,000 se acredita al vendedor. Usando una tasa de 365 días da $2,958.90, y dando al comprador el día de cierre da 251 días, o $3,012."
+ },
+ "REMI-MATH-017": {
+  "question": "En una compra de $325,000, el préstamo es de $260,000 y los gastos de cierre son de $9,750. Ya se entregaron $10,000 como depósito de buena fe. ¿Cuánto dinero falta aportar al cierre?",
+  "optionA": "$74,750",
+  "optionB": "$55,000",
+  "optionC": "$324,750",
+  "optionD": "$64,750",
+  "explanation": "El pago inicial es de $325,000 − $260,000 = $65,000. Al sumar los $9,750 de gastos se obtienen $74,750. Tras restar el depósito de buena fe de $10,000 ya pagado, quedan $64,750. Omitir ese depósito daría $74,750 y omitir los gastos de cierre daría $55,000."
+ },
+ "REMI-MISPC-007": {
+  "question": "Una casa de Michigan vende por $300.000. ¿Qué impuesto estatal de transferencia de bienes raíces es debido?",
+  "optionA": "$330",
+  "optionB": "$2,580",
+  "optionC": "$2,250",
+  "optionD": "$1,125",
+  "explanation": "MCL 207.525 establece el impuesto estatal en $3.75 por cada $500, por lo que $300,000 / $500 = 600 unidades x $3.75 = $2,250. El $330 es el impuesto de condado en 55 centavos por $500 bajo MCL 207.504 (el condado de Wayne puede cobrar hasta 75 centavos), y $2,580 es ambos impuestos juntos."
+ }
+}

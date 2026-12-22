@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/pmp";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "PMP practice test, PMP practice exam 2026, free PMP questions, PMP exam prep, new PMP exam July 2026, PMP situational questions, PMP earned value practice, project management professional practice test",
   alternates: {
+    languages: v2LandingAlternates("pmp"),
     canonical: `${siteUrl}/pmp-practice-test`,
   },
   openGraph: {
@@ -119,12 +122,14 @@ export default function PmpLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="pmp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free PMP Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/pmp/dashboard"
+            lang="en"
+            dashboardHref="/pmp/dashboard?lang=en"
             shortName="PMP"
             subtitle="210 situational PMP questions on the July 2026 exam outline. Free to start, no account needed."
             shots={{ mobile: "/landing/pmp-mobile.png", desktop: "/landing/pmp-desktop.png" }}
@@ -277,7 +282,7 @@ export default function PmpLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the PMP?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 210 questions across all three domains.</p>
-          <ExamLandingCTA dashboardHref="/pmp/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/pmp/dashboard?lang=en" />
         </div>
       </div>
     </div>

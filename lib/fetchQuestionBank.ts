@@ -2,10 +2,17 @@ import { createBankWindow, type BankReply } from "./bankWindow";
 import { auth } from "@/lib/firebase";
 import { getMemberships } from "@/lib/classProgress";
 import { CLASS_PROOF_HEADER } from "@/lib/quizzes";
+import { hasSpanishV2 } from "./v2/languages";
 
 export type BankRequest =
-  | { kind: "v1" | "v2"; id: string; family?: string }
+  | { kind: "v1"; id: string; family?: string }
+  | { kind: "v2"; id: string; language?: "es" }
   | { kind: "dmv"; id: "dmv"; state: string; language: string };
+
+/** Keep the original cache key for English and for single-language exams. */
+export function v2BankRequest(id: string, language?: string | null): BankRequest {
+  return language === "es" && hasSpanishV2(id) ? { kind: "v2", id, language } : { kind: "v2", id };
+}
 
 const recent = createBankWindow();
 if (typeof window !== "undefined") window.addEventListener("pagehide", recent.clear);

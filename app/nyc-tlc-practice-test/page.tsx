@@ -11,7 +11,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { usPremiumPriceText } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "NYC TLC practice test, TLC driver license exam, New York City taxi exam, TLC PSI practice questions",
   alternates: {
     canonical: `${siteUrl}/nyc-tlc-practice-test`,
+    languages: examLandingAlternates("nyctlc"),
   },
   openGraph: {
     title,

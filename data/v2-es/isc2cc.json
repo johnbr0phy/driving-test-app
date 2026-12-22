@@ -1,0 +1,2263 @@
+{
+ "questions": {
+  "ISC2CC-T1-001": {
+   "stem": "Un usuario escribe su nombre de usuario en una pantalla de inicio de sesión. ¿Qué paso está realizando?",
+   "options": [
+    "Contabilidad (Accounting)",
+    "Autenticación",
+    "Autorización",
+    "Identificación"
+   ],
+   "explanation": "Reclamar una identidad, como introducir un nombre de usuario, es identificación. Probarla con una contraseña o señalización es autenticación."
+  },
+  "ISC2CC-T1-002": {
+   "stem": "¿Qué significa la C en GRC?",
+   "options": [
+    "Cumplimiento",
+    "Confidencialidad",
+    "Control",
+    "Continuidad"
+   ],
+   "explanation": "El GRC es la gobernanza, el riesgo y el cumplimiento: establecer dirección, gestionar riesgos y cumplir leyes, reglamentos y políticas internas."
+  },
+  "ISC2CC-T1-003": {
+   "stem": "Una clínica encripta archivos de pacientes para que sólo el personal con la clave pueda leerlos. ¿Qué objetivo de seguridad sirve principalmente?",
+   "options": [
+    "Integridad",
+    "Confidencialidad",
+    "No repudiación",
+    "Disponibilidad"
+   ],
+   "explanation": "Mantener la información legible sólo por personas autorizadas es confidencial. La cifrado también puede apoyar cheques de integridad, pero ocultar el contenido es su trabajo principal aquí."
+  },
+  "ISC2CC-T1-004": {
+   "stem": "Un servidor web ejecuta software con un defecto conocido sin parche. En términos de riesgo, ¿cuál es el defecto sin parche?",
+   "options": [
+    "Un impacto",
+    "Una amenaza",
+    "Una vulnerabilidad",
+    "Un control compensatorio"
+   ],
+   "explanation": "Una vulnerabilidad es una debilidad que podría explotarse.El atacante que podría explotarla es la amenaza, y el daño que seguiría es el impacto."
+  },
+  "ISC2CC-T1-005": {
+   "stem": "Poner estas capas de OSI en orden desde el fondo (capa 1) hasta la parte superior.",
+   "options": [
+    "Transporte",
+    "Red",
+    "Enlace de datos",
+    "Físico",
+    "Aplicación"
+   ],
+   "explanation": "El modelo OSI funciona Físico (1), Enlace de datos (2), Red (3), Transporte (4), Sesión (5), Presentación (6) y Aplicación (7)."
+  },
+  "ISC2CC-T1-006": {
+   "stem": "Una empresa pone sus sistemas de pago en su propio segmento de red con un cortafuegos entre ellos y PCs del personal. ¿Cuál es el principal beneficio?",
+   "options": [
+    "Los servidores de pago ya no necesitan registros",
+    "El tráfico de pago se cifra automáticamente",
+    "Los PC del personal ya no pueden ser eliminados",
+    "Un PC hackeado no puede llegar directamente a ellos"
+   ],
+   "explanation": "La segmentación limita hasta qué punto un atacante puede moverse de un dispositivo comprometido. Los sistemas de pago todavía necesitan parche; segmentación es una capa entre varios."
+  },
+  "ISC2CC-T1-007": {
+   "stem": "¿Por qué los equipos de seguridad envían registros de muchos sistemas a una plataforma central?",
+   "options": [
+    "Para reducir el almacenamiento total de troncos",
+    "Reemplazar la protección de puntos finales",
+    "Vincular eventos a través de sistemas",
+    "Para detener a los anfitriones escribiendo registros locales"
+   ],
+   "explanation": "La colección central, como en un SIEM, permite a los analistas vincular eventos relacionados de diferentes sistemas, como un registro VPN y una descarga de archivos, y mantiene los registros seguros si un host está comprometido."
+  },
+  "ISC2CC-T1-008": {
+   "stem": "¿Por qué las organizaciones clasifican sus datos?",
+   "options": [
+    "Para igualar la protección a la sensibilidad",
+    "Para decidir qué archivos se copia de seguridad primero",
+    "Para cifrar cada archivo de la misma manera",
+    "Para dejar que elija quién es el dueño de cada archivo"
+   ],
+   "explanation": "La clasificación clasifica los datos por sensibilidad y valor, por lo que cada nivel obtiene los controles adecuados de manejo, almacenamiento y acceso."
+  },
+  "ISC2CC-T1-009": {
+   "stem": "Poner estas etapas de ciclo de vida de identidad para un nuevo contrato que más tarde sale.",
+   "options": [
+    "Deprovisionar la cuenta",
+    "Definir el acceso del papel",
+    "Disposición de la cuenta",
+    "Revisar el acceso periódicamente"
+   ],
+   "explanation": "El acceso se define para el papel, se proporciona cuando la persona se une, se revisa mientras trabaja allí y se retira rápidamente cuando se va."
+  },
+  "ISC2CC-T1-010": {
+   "stem": "¿Cuál es el principal beneficio de la gestión de gobierno, riesgo y cumplimiento como un programa?",
+   "options": [
+    "Cada equipo puede establecer sus propias reglas de riesgo",
+    "Las decisiones utilizan una visión compartida del riesgo",
+    "Las auditorías sólo tienen que suceder una vez",
+    "El cumplimiento reemplaza la gestión del riesgo"
+   ],
+   "explanation": "Un programa integrado de la Comisión de Reforma y Gestión de Recursos Humanos proporciona a los dirigentes una imagen coherente de los riesgos, los controles y las obligaciones, por lo que las decisiones se coordinan y no eliminan el riesgo ni la necesidad de auditorías."
+  },
+  "ISC2CC-T1-011": {
+   "stem": "Un empleado de nómina cambia la figura de salario de un empleado sin aprobación. ¿Qué parte de la tríada de la CIA ha sido dañada?",
+   "options": [
+    "Integridad",
+    "Confidencialidad",
+    "Autenticación",
+    "Disponibilidad"
+   ],
+   "explanation": "La integridad significa que los datos son exactos y cambiados sólo de manera autorizada. Una edición no aprobada rompe la integridad incluso si ningún extraño nunca leyó la figura."
+  },
+  "ISC2CC-T1-012": {
+   "stem": "¿Qué par de factores se combinan para juzgar el nivel de riesgo?",
+   "options": [
+    "Costo y calendario",
+    "Prelidad e impacto",
+    "Valor de activos y propietario de activos",
+    "Amenaza y control"
+   ],
+   "explanation": "El riesgo se juzga por lo probable que es un evento y cuánto daño causaría. Un evento raro con un impacto enorme y un menor frecuente puede ambos calificar de alto."
+  },
+  "ISC2CC-T1-013": {
+   "stem": "¿Qué práctica mejor es apoyar la provisión segura de una cuenta de nuevo contrato?",
+   "options": [
+    "Dar acceso completo, luego recortarlo más tarde",
+    "Copiar el acceso de la última persona contratada",
+    "Conceder el acceso aprobado del papel",
+    "Deje que el nuevo contrato solicite cualquier sistema"
+   ],
+   "explanation": "El suministro de un papel aprobado da el acceso correcto desde el primer día. Copiar a otro usuario a menudo pasa por derechos extra que recogieron con el tiempo."
+  },
+  "ISC2CC-T1-014": {
+   "stem": "Un dispositivo lee la dirección IP de destino de cada paquete para elegir el siguiente tubo hacia otra red. ¿En qué capa OSI está funcionando?",
+   "options": [
+    "Capa 4, Transporte",
+    "Capa 2, Enlace de datos",
+    "Capa 7, Aplicación",
+    "Capa 3, Red"
+   ],
+   "explanation": "Los routers trabajan en la capa de red, seleccionando caminos por dirección IP. Los interruptores trabajan principalmente en la capa 2 con direcciones MAC."
+  },
+  "ISC2CC-T1-015": {
+   "stem": "Un auditor comprueba si los controles de una empresa cumplen con los requisitos de una regulación. ¿Qué parte de GRC es esta?",
+   "options": [
+    "Cumplimiento",
+    "Transferencia de riesgos",
+    "Gobernanza",
+    "Continuidad"
+   ],
+   "explanation": "El cumplimiento muestra que la organización cumple con las reglas externas y sus propias políticas. Las auditorías son una forma común de probarlo."
+  },
+  "ISC2CC-T1-016": {
+   "stem": "¿Dónde debería sentarse un servidor web de cara pública?",
+   "options": [
+    "En la red interna de usuarios",
+    "En la subred del servidor de bases de datos",
+    "Directamente en el VLAN de administrador",
+    "En una subred (DMZ) de pantalla"
+   ],
+   "explanation": "Un DMZ (subred de pantalla) tiene servidores que el Internet debe alcanzar, separado por firewalls de la red interna, por lo que una brecha del servidor web no aterriza dentro."
+  },
+  "ISC2CC-T1-017": {
+   "stem": "Dos alertas llegan a la vez: un registro fallido en un portátil de repuesto y el comportamiento ransomware en un servidor de archivos. ¿Cómo se deben triaged?",
+   "options": [
+    "Póngalos a su llegada",
+    "Alerta de servidor de archivos primero",
+    "Cerrar la alerta de la computadora portátil sin leer",
+    "Esperar una tercera alerta para decidir"
+   ],
+   "explanation": "El ransomware activo en un servidor compartido amenaza a muchos usuarios; un registro fallido es bajo riesgo, aunque todavía se revisa."
+  },
+  "ISC2CC-T1-018": {
+   "stem": "Un empleado es despedido en 3 p. m. ¿Cuándo deben desactivarse sus cuentas?",
+   "options": [
+    "Después del próximo examen trimestral",
+    "Una vez que su gerente presenta un ticket de ayuda",
+    "En o antes de la fecha en que se le dice",
+    "Al final de su semana final"
+   ],
+   "explanation": "El acceso debe ser eliminado en el momento de la terminación, idealmente como se le dice, por lo que no puede actuar en una queja. Esperar una revisión o boleto deja una ventana abierta."
+  },
+  "ISC2CC-T1-019": {
+   "stem": "¿Cuál es el objetivo principal de un plan de continuidad de las operaciones?",
+   "options": [
+    "Restaurar los sistemas de TI después de un outage",
+    "Proteger datos de cambio no autorizado",
+    "Dejar de ocurrir incidentes",
+    "Mantener el trabajo crítico en una perturbación"
+   ],
+   "explanation": "La continuidad de las operaciones mantiene funciones empresariales esenciales durante y después de una perturbación. La recuperación ante desastres es el trabajo más estrecho de restaurar los sistemas de TI."
+  },
+  "ISC2CC-T1-020": {
+   "stem": "Ransomware bloquea el sistema de reservas de una clínica, así que el personal no puede programar pacientes por un día. ¿Cuál objetivo de seguridad falló?",
+   "options": [
+    "Rendición de cuentas",
+    "Confidencialidad",
+    "Disponibilidad",
+    "Integridad"
+   ],
+   "explanation": "Disponibilidad significa que los usuarios autorizados pueden llegar a los sistemas y datos cuando los necesitan. La bloqueo de datos para que no pueda utilizarse es un ataque a la disponibilidad, incluso cuando nada se lee o cambie."
+  },
+  "ISC2CC-T1-021": {
+   "stem": "El contrato de un hospital hace que su firma de facturación externa pague los costos de cualquier violación que causa la firma. ¿Qué tratamiento de riesgo es este?",
+   "options": [
+    "Transferencia de riesgos",
+    "Evitación del riesgo",
+    "Reducción del riesgo",
+    "Aceptación de riesgos"
+   ],
+   "explanation": "La transferencia cambia parte del impacto financiero a otra parte por contrato o seguro. El hospital sigue siendo dueño del riesgo de daño a sus pacientes y reputación."
+  },
+  "ISC2CC-T1-022": {
+   "stem": "¿Qué capa modelo TCP/IP es donde operan TCP y UDP?",
+   "options": [
+    "Internet",
+    "Transporte",
+    "Acceso a la red",
+    "Aplicación"
+   ],
+   "explanation": "TCP y UDP son protocolos de capa de transporte tanto en los modelos TCP/IP como OSI. IP en sí mismo se sienta en la capa de Internet."
+  },
+  "ISC2CC-T1-023": {
+   "stem": "Un informe es estampado 'Confidential' en su cabecera y calzado. ¿Cuál es el propósito de esta marca?",
+   "options": [
+    "Detengan a alguien más abriendo",
+    "Dile a los lectores cómo manejarlo",
+    "Encriptar el informe automáticamente",
+    "Probar quién escribió el informe"
+   ],
+   "explanation": "Las etiquetas hacen visible la clasificación de un documento para que la gente y las herramientas lo manejen correctamente. La etiqueta no encripta nada."
+  },
+  "ISC2CC-T1-024": {
+   "stem": "Un funcionario que pasó por tres departamentos todavía tiene acceso a todos ellos. ¿Cuál es el problema llamado?",
+   "options": [
+    "Privilegio se arrastra",
+    "Mínimo privilegio",
+    "Función de la minería",
+    "Federación"
+   ],
+   "explanation": "Privilege Creep es la consolidación de derechos ya que las personas cambian de roles sin que se remueva el acceso antiguo."
+  },
+  "ISC2CC-T1-025": {
+   "stem": "¿Qué hace un VLAN?",
+   "options": [
+    "Asignaciones IP públicas a hosts",
+    "Cifra todo el tráfico entre dos oficinas",
+    "Dividirá un interruptor en redes lógicas",
+    "Bloquea el malware en archivos adjuntos de correo electrónico"
+   ],
+   "explanation": "Un VLAN agrupa puertos en dominios de transmisión separados en el mismo interruptor físico. El tráfico entre VLAN debe pasar por un router o cortafuegos, donde se puede filtrar."
+  },
+  "ISC2CC-T1-026": {
+   "stem": "¿Qué agente de la amenaza es motivado más a menudo por el dinero?",
+   "options": [
+    "Hacktivistas",
+    "Unidades estatales nacionales",
+    "Curiosos interiores",
+    "Crimen organizado"
+   ],
+   "explanation": "Los grupos criminales buscan mayormente ganancias a través de ransomware, fraude y robo de datos. Los Hacktivistas actúan por causas, y los estados nación principalmente por espionaje o perturbación."
+  },
+  "ISC2CC-T1-027": {
+   "stem": "¿Cómo se relaciona la recuperación en casos de desastre con la continuidad de las operaciones?",
+   "options": [
+    "DR restaura IT que la continuidad se basa en",
+    "El DR es el plan más amplio; la continuidad es parte de él",
+    "DR reemplaza la necesidad de un plan de continuidad",
+    "DR está escrito después de un final de salida"
+   ],
+   "explanation": "La recuperación en casos de desastre se centra en recuperar tecnología y datos después de un desastre, que apoya el plan de continuidad de las operaciones más amplio."
+  },
+  "ISC2CC-T1-028": {
+   "stem": "¿Cuál es el propósito principal de un examen periódico de acceso de los usuarios?",
+   "options": [
+    "Prueba el proceso de restauración de la copia de seguridad",
+    "Cuenta cuántas cuentas existen",
+    "Reiniciar la contraseña de cada usuario",
+    "Se necesita confirmación de acceso"
+   ],
+   "explanation": "Las opiniones de acceso (recertificación) tienen administradores o propietarios confirman que los derechos de cada persona siguen en consonancia con su trabajo y eliminan el resto."
+  },
+  "ISC2CC-T1-029": {
+   "stem": "Un usuario escribe un nombre de usuario, luego introduce un código de una aplicación en su teléfono. ¿Qué proceso está llevando a cabo el sistema?",
+   "options": [
+    "Aprovisionamiento",
+    "Autenticación",
+    "Autorización",
+    "Contabilidad (Accounting)"
+   ],
+   "explanation": "La autenticación demuestra una identidad reclamada, aquí con algo que ella sabe y algo que ella tiene. La autorización viene después, cuando el sistema decide lo que puede hacer."
+  },
+  "ISC2CC-T1-030": {
+   "stem": "Una firma deja caer una característica planificada que almacenaría números de tarjetas porque no puede asegurarlos a tiempo. ¿Qué tratamiento de riesgo es este?",
+   "options": [
+    "Transferencia de riesgos",
+    "Aceptación de riesgos",
+    "Evitación del riesgo",
+    "Reducción del riesgo"
+   ],
+   "explanation": "La evitación elimina el riesgo al no hacer la actividad arriesgada en absoluto. La mitigación habría mantenido la característica y los controles añadidos para reducir el riesgo."
+  },
+  "ISC2CC-T1-031": {
+   "stem": "¿Qué declaración sobre TCP es verdad?",
+   "options": [
+    "Envía datos sin cheques de entrega en absoluto",
+    "Funciona sólo en redes inalámbricas",
+    "asigna direcciones IP a los anfitriones",
+    "Se establece una conexión con un apretón de manos"
+   ],
+   "explanation": "TCP abre una conexión con un apretón de manos de tres vías (SYN, SYN-ACK, ACK) y confirma la entrega. UDP es sin conexión y no confirma la entrega."
+  },
+  "ISC2CC-T1-032": {
+   "stem": "¿Cuál actividad identifica los procesos de negocio más críticos y cuánto tiempo cada uno puede estar abajo?",
+   "options": [
+    "Una prueba de continuidad de las operaciones",
+    "Un ejercicio de mesa (tabletop)",
+    "Un análisis de impacto empresarial",
+    "Un escaneo de vulnerabilidad"
+   ],
+   "explanation": "Un análisis de impacto empresarial (BIA) clasifica los procesos por la crítica y establece objetivos de recuperación. Es el punto de partida para la continuidad y planificación de la recuperación."
+  },
+  "ISC2CC-T1-033": {
+   "stem": "Un agente de asistencia técnica necesita restablecer contraseñas sólo. Bajo mínimo privilegio, ¿qué acceso debe tener?",
+   "options": [
+    "Derechos de administrador de dominio completo",
+    "Sólo el derecho a restablecer contraseñas",
+    "Derechos que corresponden a la cuenta de su gerente",
+    "Lea el acceso a cada sistema"
+   ],
+   "explanation": "El privilegio mínimo da a los usuarios sólo el acceso a sus necesidades de trabajo. Una cuenta de administración completa permitiría un error o una contraseña robada hacer mucho más daño."
+  },
+  "ISC2CC-T1-034": {
+   "stem": "La microseguración difiere de la segmentación tradicional porque:",
+   "options": [
+    "Controla el tráfico por volumen de trabajo",
+    "Usa VLANs sólo en el interruptor físico",
+    "Dividir la red en algunas zonas grandes",
+    "Filtros de tráfico sólo en el borde de internet"
+   ],
+   "explanation": "La micro-seguración aplica una política de grano fino en torno a cargas de trabajo individuales o aplicaciones, a menudo en software, por lo que incluso los servidores en la misma subnet no pueden hablar libremente."
+  },
+  "ISC2CC-T1-035": {
+   "stem": "¿Qué hace que la inteligencia de la amenaza cibernética sea útil para un equipo de seguridad?",
+   "options": [
+    "bloquea cada ataque automáticamente",
+    "Sustituye a la vigilancia interna",
+    "Guía las prioridades de defensa",
+    "Pruebas que atacaron a la compañía"
+   ],
+   "explanation": "La inteligencia de la amenaza es evidencia sobre los adversarios, sus métodos e indicadores, utilizados para priorizar las defensas y detectar ataques temprano."
+  },
+  "ISC2CC-T1-036": {
+   "stem": "Un empleado puede confirmar un callador por los últimos cuatro dígitos de un número de identificación, mientras que el resto sólo muestra como símbolos. ¿Qué técnica es esta?",
+   "options": [
+    "Enmascaramiento de datos",
+    "Hashing",
+    "Etiquetas de datos",
+    "Tokenización de la red"
+   ],
+   "explanation": "Masking oculta parte de los datos para que el personal pueda confirmar un registro sin ver el valor completo."
+  },
+  "ISC2CC-T1-037": {
+   "stem": "Un investigador necesita saber qué cuenta cambió una regla de cortafuegos el martes pasado. ¿Qué parte de AAA proporciona esto?",
+   "options": [
+    "Identificación",
+    "Autorización",
+    "Autenticación",
+    "Contabilidad (Accounting)"
+   ],
+   "explanation": "La contabilidad (también llamada auditoría) mantiene un registro de las acciones de los usuarios para que puedan ser rastreadas más adelante. La autenticación prueba quién es alguien; la autorización establece lo que pueden hacer."
+  },
+  "ISC2CC-T1-038": {
+   "stem": "Un equipo remplaza un servidor y apreta su cortafuegos, pero queda una pequeña oportunidad de ataque. ¿Cuál es el riesgo de sobra llamado?",
+   "options": [
+    "Riesgo inherente",
+    "Riesgo residual",
+    "Exposición total",
+    "Riesgo de apetito"
+   ],
+   "explanation": "El riesgo residual es lo que queda después de los controles. El riesgo inherente es el nivel antes de cualquier control; la administración decide si el nivel residual es aceptable."
+  },
+  "ISC2CC-T1-039": {
+   "stem": "En una farmacia hospitalaria, la persona que ordena medicamentos controlados no puede también comprobar y contar el parto. ¿Cuál es el principio?",
+   "options": [
+    "Principio de mínimo privilegio",
+    "Separación de funciones",
+    "Necesita saber",
+    "Defensa en profundidad"
+   ],
+   "explanation": "La separación de funciones divide una tarea sensible para que ninguna persona pueda completar el robo o el fraude solo. Ordenar y recibir se mantienen con diferentes personas."
+  },
+  "ISC2CC-T1-040": {
+   "stem": "¿Cuánto tiempo tiene una dirección IPv4?",
+   "options": [
+    "de 32 bits",
+    "de 48 bits",
+    "de 64 bits",
+    "de 128 bits"
+   ],
+   "explanation": "Las direcciones IPv4 son 32 bits, escritas como cuatro números decimales como 192.168.1.10. Las direcciones IPv6 son 128 bits, y las direcciones MAC son 48 bits."
+  },
+  "ISC2CC-T1-041": {
+   "stem": "El objetivo de recuperación de un sistema de nómina es de 4 horas. ¿Qué significa eso?",
+   "options": [
+    "No se pueden perder más de 4 horas de datos",
+    "Los refuerzos deben mantenerse durante 4 horas",
+    "El personal tiene 4 horas para declarar un desastre",
+    "El sistema debe estar de vuelta en 4 horas"
+   ],
+   "explanation": "El objetivo de punto de recuperación es la pérdida de datos máxima aceptable medida en el tiempo, lo que impulsa con qué frecuencia funcionan las copias de seguridad. El objetivo de tiempo de recuperación es cuán rápido debe regresar el sistema."
+  },
+  "ISC2CC-T1-042": {
+   "stem": "Abrir una bóveda de llaves maestras requiere que dos oficiales estén presentes de inmediato. ¿Qué control es este?",
+   "options": [
+    "Rotación de empleo",
+    "Política de vacaciones obligatoria",
+    "Integridad de dos personas",
+    "Firma única"
+   ],
+   "explanation": "La integridad de dos personas (control dual) requiere de dos personas para una acción crítica. La separación de deberes divide pasos entre las personas con el tiempo; el doble control las necesita en el mismo momento."
+  },
+  "ISC2CC-T1-043": {
+   "stem": "¿Qué sitio de recuperación tiene energía y red en su lugar pero necesita equipo enviado y establecido antes de su uso?",
+   "options": [
+    "Un sitio caliente",
+    "Un sitio cálido",
+    "Un sitio espejo",
+    "Un sitio frío"
+   ],
+   "explanation": "Un sitio frío es una instalación básica con energía y conectividad pero poco o ningún equipo, por lo que toma más tiempo para subir. Un sitio caliente está listo para funcionar casi a la vez."
+  },
+  "ISC2CC-T1-044": {
+   "stem": "Un centro de datos tiene una cerca perímetro, un vestíbulo vigilado, puertas controladas por placas y jaulas cerradas alrededor de cada rack. ¿Qué principio hace este show?",
+   "options": [
+    "Punto único de confianza",
+    "Separación de funciones",
+    "Defensa en profundidad",
+    "Mínimo privilegio"
+   ],
+   "explanation": "La defensa en capas de profundidad controla para que si uno falla, el siguiente aún protege el activo. Aquí las capas son físicas, desde la valla en el rack."
+  },
+  "ISC2CC-T1-045": {
+   "stem": "Un equipo mapea tácticas y técnicas de ataque vistos en un incidente a una base de conocimiento público de comportamiento de adversario. ¿Qué marco son los que más probablemente utilizan?",
+   "options": [
+    "NIST SP 800-88",
+    "ISO 9001",
+    "El modelo OSI",
+    "MITRE ATT&CK"
+   ],
+   "explanation": "MITRE ATT limitadaCK cataloga tácticas y técnicas de adversarios del mundo real. SP 800-88 cubre la sanitización de los medios, y ISO 9001 cubre la gestión de calidad."
+  },
+  "ISC2CC-T1-046": {
+   "stem": "Un comprador afirma que nunca aprobó un pedido grande. ¿Qué propiedad, proporcionado por su firma digital en el orden, hace que esa reclamación sea difícil de sostener?",
+   "options": [
+    "No repudiación",
+    "Confidencialidad",
+    "Disponibilidad",
+    "Mínimo privilegio"
+   ],
+   "explanation": "La no repetición significa que una persona no puede negar creíblemente una acción que tomaron. Una firma digital hecha con una clave privada sólo tiene vínculos con la aprobación de ella."
+  },
+  "ISC2CC-T1-047": {
+   "stem": "Un consejo declara que aceptará un riesgo moderado para lanzar productos rápidamente pero sin riesgo para la seguridad del paciente. ¿Qué es la junta que describe?",
+   "options": [
+    "Su registro de riesgos",
+    "Su apetito de riesgo",
+    "Su riesgo residual",
+    "Su modelo de amenaza"
+   ],
+   "explanation": "El apetito por el riesgo es la cantidad y el tipo de riesgo que una organización está dispuesta a asumir para cumplir sus objetivos. Guia qué riesgos se tratan y cuáles son aceptados."
+  },
+  "ISC2CC-T1-048": {
+   "stem": "¿Qué dirección está en un rango IPv4 privado que no se enrutiza en Internet público?",
+   "options": [
+    "8.8.4.4",
+    "172.32.0.5",
+    "203.0.113.9",
+    "10.20.30.40"
+   ],
+   "explanation": "10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16 son rangos privados. 172.32.0.5 está justo fuera de la cuadra 172.16 a 172.31."
+  },
+  "ISC2CC-T1-049": {
+   "stem": "¿En qué modelo de control de acceso puede el propietario de un archivo decidir quién más puede leerlo?",
+   "options": [
+    "Control de acceso discrecional",
+    "Control de acceso obligatorio",
+    "Control de acceso basado en normas",
+    "Control de acceso basado en atributos"
+   ],
+   "explanation": "En DAC, el propietario establece permisos en objetos que poseen, como en la mayoría de los sistemas de archivos de escritorio. MAC utiliza etiquetas establecidas por el sistema, que los propietarios no pueden anular."
+  },
+  "ISC2CC-T1-050": {
+   "stem": "Un equipo ejecuta una copia de seguridad completa el domingo y una copia de seguridad diferencial el otro día. Para restaurar el jueves, ¿qué respaldos se necesitan?",
+   "options": [
+    "Cada respaldo de domingo a jueves",
+    "Domingo lleno y diferencial del jueves",
+    "Sólo el diferencial del jueves",
+    "Domingo lleno y diferencial del miércoles"
+   ],
+   "explanation": "Una copia de seguridad diferencial mantiene todos los cambios desde la última copia de seguridad completa, por lo que sólo se necesita todo y la última diferencia."
+  },
+  "ISC2CC-T1-051": {
+   "stem": "Los viejos discos que guardan datos secretos se recortan en piezas pequeñas antes de la eliminación. ¿Cuál categoría de sanitización NIST es esta?",
+   "options": [
+    "Purga",
+    "Despejado",
+    "Destrucción",
+    "Archivo"
+   ],
+   "explanation": "NIST SP 800-88 define clara, purga y destruya. La destrucción hace que los medios físicamente inutilizables, como por trituración, derretido o incineración."
+  },
+  "ISC2CC-T1-052": {
+   "stem": "Un sistema militar compara la autorización de cada usuario con la etiqueta de clasificación de cada archivo, y los usuarios no pueden cambiar las etiquetas. ¿Qué modelo es este?",
+   "options": [
+    "Control de acceso discrecional",
+    "Control de acceso basado en normas",
+    "Control de acceso basado en roles",
+    "Control de acceso obligatorio"
+   ],
+   "explanation": "MAC impone el acceso mediante etiquetas y autorizaciones establecidas por el sistema o administradores. Es común en los casos en que se manejan datos clasificados."
+  },
+  "ISC2CC-T1-053": {
+   "stem": "¿Cómo difiere la privacidad de la confidencialidad?",
+   "options": [
+    "Privacidad cubre cualquier información de negocios secreto",
+    "La privacidad es sobre los datos propios de una persona",
+    "La privacidad sólo se aplica una vez que se roban los datos",
+    "La privacidad es sólo otra palabra para el secreto"
+   ],
+   "explanation": "La privacidad es sobre el derecho de un individuo a controlar cómo se recopila y utiliza la información sobre ellos. La confidencialidad es el deber más amplio de mantener cualquier información sensible de ojos no autorizados."
+  },
+  "ISC2CC-T1-054": {
+   "stem": "Un mapa de calor coloca cada riesgo en una escala de 1 a 5 para la probabilidad y para el impacto, sin cifras de dinero. ¿Qué tipo de análisis es este?",
+   "options": [
+    "Cualitativo",
+    "Estadística",
+    "Financiera",
+    "Cuantitativo"
+   ],
+   "explanation": "El análisis cualitativo utiliza calificaciones y categorías en lugar de cifras de dólares. El análisis cuantitativo asigna números, como la pérdida anual prevista en dinero."
+  },
+  "ISC2CC-T1-055": {
+   "stem": "¿Qué puerto utiliza HTTPS por defecto?",
+   "options": [
+    "22",
+    "80",
+    "443",
+    "3389"
+   ],
+   "explanation": "HTTPS utiliza TCP 443. Port 80 es HTTP, 22 es SSH y 3389 es el escritorio remoto."
+  },
+  "ISC2CC-T1-056": {
+   "stem": "¿Cuál es la idea central de Zero Trust?",
+   "options": [
+    "Ver la identidad sólo una vez por día de trabajo",
+    "Confianza en cualquier dispositivo dentro de la red de oficinas",
+    "No hay solicitud basada en la ubicación sola",
+    "Dispositivos de confianza una vez que se unen a la VPN"
+   ],
+   "explanation": "Zero Trust trata cada solicitud como no confiada hasta que se autentique y autorice, basada en identidad, dispositivo y contexto, dondequiera que venga (NIST SP 800-207)."
+  },
+  "ISC2CC-T1-057": {
+   "stem": "Una infección de malware se confirma en varios PCs. Poner estos pasos de respuesta en orden.",
+   "options": [
+    "Quitar el malware",
+    "Restaurar y ver los sistemas",
+    "Aislar los PC infectados",
+    "Realizar una revisión con resultados obtenidos"
+   ],
+   "explanation": "La retención viene primero para detener la propagación, luego la erradicación elimina la causa, luego los sistemas de recuperación devuelve el servicio bajo vigilancia, y una revisión después mejora el plan."
+  },
+  "ISC2CC-T1-058": {
+   "stem": "Un correo electrónico que parece que es de un banco le pide al lector que confirme los detalles de la cuenta en un sitio conectado. ¿Qué tipo de ataque es este?",
+   "options": [
+    "Tailgating",
+    "Buceo de buceador",
+    "Surfismo de hombro",
+    "Phishing"
+   ],
+   "explanation": "Phishing usa mensajes falsos para engañar a la gente a renunciar a la información o hacer clic en enlaces maliciosos. Los otros son técnicas físicas o en persona."
+  },
+  "ISC2CC-T1-059": {
+   "stem": "Cuando se promueve un representante de ventas, un administrador mueve su cuenta del grupo de Reemplazamiento de Ventas al grupo Gerente de Ventas y sus permisos cambian con él. ¿Qué modelo es este?",
+   "options": [
+    "Control de acceso basado en roles",
+    "Control de acceso discrecional",
+    "Control de acceso obligatorio",
+    "Acceso basado en la identidad"
+   ],
+   "explanation": "RBAC asigna permisos a los roles y a las personas a los roles. Cambiar el trabajo de alguien entonces sólo significa cambiar su papel."
+  },
+  "ISC2CC-T1-060": {
+   "stem": "Una persona que llama afirma ser de soporte informático y pide a un empleado su contraseña para solucionar un problema de cuenta. ¿Qué técnica es la persona que llama?",
+   "options": [
+    "Baiting con medios USB",
+    "Pretexto por teléfono",
+    "Watering hole",
+    "Suplantación de identidad por SMS (smishing)"
+   ],
+   "explanation": "El callador inventa una historia creíble (un pretexto) por teléfono, una forma de vishing. Smishing utiliza mensajes de texto, y cebo de hojas de medios infectados para alguien que encuentre."
+  },
+  "ISC2CC-T1-061": {
+   "stem": "Una empresa instala lectores de placas en cada puerta a su sala de servidores. ¿Qué tipo de control es este?",
+   "options": [
+    "Correctivo",
+    "Técnico",
+    "Físico",
+    "Administrativos"
+   ],
+   "explanation": "Los lectores de placas, cerraduras, cercas y guardias son controles físicos. Los controles técnicos funcionan en hardware o software en sistemas, como cortafuegos; los controles administrativos son políticas y procedimientos."
+  },
+  "ISC2CC-T1-062": {
+   "stem": "Poner estos pasos de gestión de riesgos en un orden razonable.",
+   "options": [
+    "Identificar los riesgos",
+    "Supervisión y examen",
+    "Evaluar la probabilidad y el impacto",
+    "Elija un tratamiento"
+   ],
+   "explanation": "Los riesgos se identifican, luego se evalúan, luego se tratan (evitar, mitigar, transferir o aceptar), y se supervisan con el tiempo porque las amenazas y los activos cambian."
+  },
+  "ISC2CC-T1-063": {
+   "stem": "Una política permite el acceso a los datos de nóminas sólo para el personal financiero, en un portátil de la empresa, durante horas de negocio. ¿Qué modelo se ajusta mejor?",
+   "options": [
+    "Control de acceso basado en atributos",
+    "Control de acceso obligatorio",
+    "Control de acceso discrecional",
+    "Control de acceso basado en roles"
+   ],
+   "explanation": "ABAC decide el acceso desde varios atributos del usuario, dispositivo, recurso y contexto, como departamento, tipo de dispositivo y tiempo. RBAC mira el papel solo."
+  },
+  "ISC2CC-T1-064": {
+   "stem": "Un cortafuegos permite un paquete de entrada sólo porque pertenece a una sesión que un huésped interior comenzó. ¿Qué tipo de cortafuegos es este?",
+   "options": [
+    "Un interruptor de red",
+    "Filtro de paquete apátridas",
+    "Un balanceador de carga",
+    "Un cortafuegos de estado"
+   ],
+   "explanation": "Un cortafuegos apasionado recuerda las conexiones que ha visto, por lo que puede permitir el tráfico de retorno para las sesiones iniciadas dentro. Un filtro de paquete básico juzga cada paquete por sí mismo."
+  },
+  "ISC2CC-T1-065": {
+   "stem": "Un archivo está bloqueado con una llave secreta, y la persona que lo recibe necesita esa misma llave para abrirlo. ¿Qué tipo de criptografía es este?",
+   "options": [
+    "Hashing",
+    "Cifrado simétrico",
+    "Cifrado asimétrico",
+    "Firma digital"
+   ],
+   "explanation": "Cifras simétricas como AES usan una clave secreta compartida. Son rápidas, pero la clave debe ser compartida de forma segura."
+  },
+  "ISC2CC-T1-066": {
+   "stem": "Un equipo debe elegir el sistema operativo y cargar sus propios controladores en sus servidores de nube. ¿Qué modelo de servicio de nube le da ese control?",
+   "options": [
+    "PaaS",
+    "FaaS",
+    "IaaaS",
+    "SaaS"
+   ],
+   "explanation": "En IaaS el proveedor suministra compute, storage y networking, y el cliente administra el sistema operativo y todo lo que está por encima."
+  },
+  "ISC2CC-T1-067": {
+   "stem": "Durante un incidente, un manejador copia un archivo sospechoso para su análisis. ¿Qué debe garantizar la política de manejo de datos del plan de respuesta al incidente?",
+   "options": [
+    "El archivo se abre en el propio PC del manejador",
+    "El original se elimina una vez copiado",
+    "La evidencia se mantiene intacta",
+    "Cualquiera en el equipo de TI puede verlo"
+   ],
+   "explanation": "Los planes IR establecen cómo se recopilan, almacenan, acceden y comparten datos de incidentes, por lo que se protegen datos intactos y sensibles."
+  },
+  "ISC2CC-T1-068": {
+   "stem": "Una enfermera se registra una vez cada mañana, luego abre las aplicaciones de la gráfica, el laboratorio y la farmacia sin volver a iniciar sesión. ¿Qué es esto?",
+   "options": [
+    "Separación de funciones",
+    "Rotación de contraseña",
+    "Acceso a tiempo parcial",
+    "Firma única"
+   ],
+   "explanation": "SSO permite que una autenticación permita el acceso a muchas aplicaciones conectadas. Reduce la fatiga de contraseña, pero la cuenta única entonces necesita una fuerte protección, como el MFA."
+  },
+  "ISC2CC-T1-069": {
+   "stem": "Un correo electrónico enviado sólo al personal en un laboratorio de investigación nombra su proyecto actual y el jefe de equipo, y les pide que se inscriban en una parte de archivo falsa. ¿Cómo se describe esto mejor?",
+   "options": [
+    "Fraude de masas",
+    "Spear phishing",
+    "Whaling",
+    "Fase de clonación"
+   ],
+   "explanation": "El phishing de Spear apunta a una persona específica o grupo pequeño con detalles a medida. Whaling es la aparición de phishing dirigido a ejecutivos de alto nivel, que el personal de laboratorio no son."
+  },
+  "ISC2CC-T1-070": {
+   "stem": "¿Cuál de ellos es un control administrativo?",
+   "options": [
+    "Capacitación anual necesaria para la seguridad",
+    "Una jaula cerrada alrededor de la red de engranajes",
+    "Un cortafuegos basado en hosts en todos los portátiles",
+    "Cifrado de cintas de respaldo"
+   ],
+   "explanation": "Los controles administrativos (managerial) son políticas, procedimientos y entrenamiento que guían a la gente. Un cortafuegos y cifrado son controles técnicos, y una jaula es física."
+  },
+  "ISC2CC-T1-071": {
+   "stem": "¿Qué documento da instrucciones paso a paso para restablecer la contraseña de un usuario en el mostrador de ayuda?",
+   "options": [
+    "Una directriz",
+    "Una política",
+    "Un reglamento",
+    "Procedimiento"
+   ],
+   "explanation": "Los procedimientos son los pasos detallados para hacer una tarea. Una política indica lo que debe ser alcanzado y por qué; una directriz es el consejo que no es obligatorio."
+  },
+  "ISC2CC-T1-072": {
+   "stem": "¿Qué firewall puede bloquear una solicitud web específica que lleva un intento de inyección SQL aunque llegue a un puerto permitido?",
+   "options": [
+    "Un firewall de aplicaciones web",
+    "Un filtro de puerto de estado",
+    "Un filtro básico de paquetes",
+    "Un traductor de dirección de red"
+   ],
+   "explanation": "Una aplicación web cortafuegos inspecciona el contenido HTTP en la capa de aplicación. Los filtros basados en puertos permiten cualquier cosa en el puerto 443 si el puerto está abierto."
+  },
+  "ISC2CC-T1-073": {
+   "stem": "Empleados de una empresa asociada acceden al portal de un proveedor usando sus propias cuentas de la empresa. ¿Qué hace posible esto?",
+   "options": [
+    "Control de acceso obligatorio",
+    "Separación de funciones",
+    "Identidad federada",
+    "Traducción de direcciones de red"
+   ],
+   "explanation": "La Federación es una confianza entre las organizaciones para que se acepten identidades verificadas por el otro. El propio sistema de la pareja autentica a sus usuarios."
+  },
+  "ISC2CC-T1-074": {
+   "stem": "¿Cuál es el signo más fuerte de una cultura de seguridad saludable?",
+   "options": [
+    "No se han denunciado incidentes",
+    "El personal informa de correos electrónicos sospechosos",
+    "Sólo el personal de TI recibe capacitación",
+    "Los usuarios nunca hacen preguntas de seguridad"
+   ],
+   "explanation": "Cuando la gente informa mensajes sospechosos sin miedo a la culpa, las amenazas se capturan temprano. Un reporte de cero generalmente significa que los problemas van desapercibidos."
+  },
+  "ISC2CC-T1-075": {
+   "stem": "Los usuarios pueden agregar almacenamiento a través de un portal web a cualquier hora sin llamar al proveedor. ¿Qué característica de la nube NIST es esta?",
+   "options": [
+    "Servicio de medición",
+    "Reembolso de recursos",
+    "Servicio a pedido por cuenta propia",
+    "Acceso a la red"
+   ],
+   "explanation": "El autoservicio a pedido significa que los clientes pueden proporcionar recursos sin interacción humana con el proveedor (NIST SP 800-145)."
+  },
+  "ISC2CC-T1-076": {
+   "stem": "Una empresa todavía administra un sistema operativo que su proveedor dejó de apoyar el año pasado. ¿Cuál es el principal riesgo de seguridad?",
+   "options": [
+    "Los nuevos defectos nunca serán reparados",
+    "Su licencia se hace ilegal para usar",
+    "Dejará de funcionar de inmediato",
+    "Sus datos se vuelven insensibles"
+   ],
+   "explanation": "El software de fin de vida ya no recibe actualizaciones de seguridad, así que cada defecto recién encontrado permanece abierto. Debe ser actualizado, reemplazado o aislado."
+  },
+  "ISC2CC-T1-077": {
+   "stem": "Un administrador lee correo electrónico y navega por la web mientras se firma con los derechos de administración de dominio. ¿Cuál es el riesgo principal?",
+   "options": [
+    "Su buzón de correo se llenará más rápido",
+    "Un mal enlace podría funcionar con los derechos de administración",
+    "Su correo electrónico será almacenado sin cifrar",
+    "El navegador saltará sus actualizaciones"
+   ],
+   "explanation": "Los enlaces de correo electrónico y web son donde se encuentran phishing y malware. Done como administrador, un mal clic se ejecuta con derechos de administración, por lo que los administradores utilizan una cuenta diaria para el correo electrónico y la navegación y la cuenta de administrador sólo cuando sea necesario."
+  },
+  "ISC2CC-T1-078": {
+   "stem": "Una empresa publica una clave en su sitio web para que los clientes puedan enviarle archivos que sólo la empresa puede abrir. ¿Qué clave publica?",
+   "options": [
+    "Una llave privada del cliente",
+    "Una clave simétrica compartida",
+    "Su llave privada",
+    "Su clave pública"
+   ],
+   "explanation": "Cualquier cosa encriptada con la clave pública de la compañía puede ser descifrada sólo con su clave privada, que mantiene en secreto. La clave privada nunca se publica."
+  },
+  "ISC2CC-T1-079": {
+   "stem": "¿Cuáles son los controles técnicos? (Elija dos.)",
+   "options": [
+    "Cámaras de seguridad que cubren las puertas del vestíbulo",
+    "Política de uso aceptable",
+    "Un libro de registro de visitantes",
+    "autenticación multifactorial en el correo electrónico",
+    "Sistema de detección de intrusiones"
+   ],
+   "explanation": "Los controles técnicos (lógicos) se aplican mediante hardware o software, como MFA y un IDS. Un libro de registro y cámaras son controles físicos, y una política es administrativa."
+  },
+  "ISC2CC-T1-080": {
+   "stem": "¿Qué tipo de documento es recomendado pero no obligatorio?",
+   "options": [
+    "Una política",
+    "Un estándar",
+    "Un reglamento",
+    "Una directriz"
+   ],
+   "explanation": "Las directrices ofrecen asesoramiento y buenas prácticas que el personal puede adaptarse. Las políticas, normas y leyes son obligatorias."
+  },
+  "ISC2CC-T1-081": {
+   "stem": "¿Qué proporciona una VPN principalmente para un trabajador remoto en Wi-Fi público?",
+   "options": [
+    "Un túnel encriptado a la red de la empresa",
+    "Una dirección IP pública permanente",
+    "Una conexión más rápida a Internet",
+    "Protección contra el malware ya en su portátil"
+   ],
+   "explanation": "Un VPN cifra el tráfico entre el dispositivo y la puerta de entrada VPN para que otros en el Wi-Fi no puedan leerlo. No detiene el malware ya en el portátil."
+  },
+  "ISC2CC-T1-082": {
+   "stem": "¿Qué hábito mejor protege las contraseñas del personal?",
+   "options": [
+    "Cambiar una contraseña por un dígito cada mes",
+    "Usando un gestor de contraseñas con contraseñas únicas",
+    "Reutilizar una contraseña fuerte en cada sitio",
+    "Escribir contraseñas en una nota bajo el teclado"
+   ],
+   "explanation": "Un gestor de contraseña hace que las contraseñas únicas sean prácticas largas, por lo que una brecha en un sitio no desbloquea a otros. Reutilizar incluso una contraseña fuerte difunde el daño."
+  },
+  "ISC2CC-T1-083": {
+   "stem": "¿Qué práctica es mejor para una cuenta de servicio que una aplicación utiliza para llegar a una base de datos?",
+   "options": [
+    "Deje que el personal se inscriba con él para probar aplicaciones",
+    "Utilice la misma contraseña que otras aplicaciones",
+    "Darlo sólo los derechos de base que necesita",
+    "Hazlo miembro del grupo de administración"
+   ],
+   "explanation": "Las cuentas de servicio deben seguir menos privilegios como las personas, y no deben ser utilizados para los registros interactivos. contraseñas compartidas y derechos de administración amplían cualquier violación."
+  },
+  "ISC2CC-T1-084": {
+   "stem": "Una nube es construida y compartida sólo por un grupo de sindicatos de crédito que enfrentan los mismos reguladores. ¿Qué modelo de implementación es este?",
+   "options": [
+    "Nube híbrida",
+    "Nube privada",
+    "Nube comunitaria",
+    "Nube pública"
+   ],
+   "explanation": "Una nube comunitaria sirve a un grupo de organizaciones con preocupaciones compartidas, como la regulación. Una nube pública está abierta a cualquiera."
+  },
+  "ISC2CC-T1-085": {
+   "stem": "¿Cuál es el propósito principal de un proceso de gestión del cambio?",
+   "options": [
+    "Activos de hardware de seguimiento por etiqueta",
+    "Acelerar cada cambio en la producción",
+    "Reemplazar las pruebas antes de una liberación",
+    "Cambios de Vet antes de que se hagan"
+   ],
+   "explanation": "La gestión del cambio asegura que se soliciten cambios, se evalúen para el riesgo, se apruebe, se pruebe, documente y se puedan revertir, lo que evita los desvíos no planificados y las deficiencias de seguridad."
+  },
+  "ISC2CC-T1-086": {
+   "stem": "¿Cómo difiere un indicador clave de riesgo (KRI) de un indicador clave de rendimiento (KPI)?",
+   "options": [
+    "Un KRI muestra lo bien que un equipo cumplió sus objetivos",
+    "Un KRI advierte que el riesgo está aumentando",
+    "Un KRI cuenta incidentes ya cerrados",
+    "Un KRI reemplaza el registro de riesgo"
+   ],
+   "explanation": "Los KRI son señales de alerta temprana que la exposición está creciendo, como un creciente número de servidores no parpachados. Los KPI miden lo bien que un proceso está funcionando contra sus objetivos."
+  },
+  "ISC2CC-T1-087": {
+   "stem": "Las cámaras de seguridad registran un allanamiento por la noche, y el vídeo se revisa la mañana siguiente. ¿Cuál es la función principal de las cámaras en este caso?",
+   "options": [
+    "De detección",
+    "Correctivo",
+    "Preventivo",
+    "Compensatorio"
+   ],
+   "explanation": "Un control que identifica o graba un evento después de que comience es detective. Las cámaras visibles también pueden disuadir, pero grabar el allanamiento para posterior revisión es detección."
+  },
+  "ISC2CC-T1-088": {
+   "stem": "Siguiendo la política de parche, un gerente tiene su equipo instalando los parches de seguridad de cada mes en cada servidor. ¿Qué concepto hace este show?",
+   "options": [
+    "Debida diligencia",
+    "Debido cuidado",
+    "Riesgo de apetito",
+    "Separación de funciones"
+   ],
+   "explanation": "El cuidado adecuado es hacer lo que una persona razonable haría para proteger activos, como llevar a cabo el parche. La diligencia debida es la investigación y la comprobación que le dice qué cuidado es necesario."
+  },
+  "ISC2CC-T1-089": {
+   "stem": "Un ingeniero obtiene derechos de administración en un servidor durante dos horas después de la aprobación, y los derechos entonces expiran. ¿Qué es este enfoque?",
+   "options": [
+    "Acceso privilegiado permanente",
+    "Acceso privilegiado discrecional",
+    "Acceso privilegiado justo a tiempo",
+    "Acceso privilegiado compartido"
+   ],
+   "explanation": "El acceso justo a tiempo otorga derechos elevados sólo cuando es necesario y sólo para un tiempo establecido, por lo que no hay acceso permanente de administración para robar."
+  },
+  "ISC2CC-T1-090": {
+   "stem": "Un nuevo router de oficinas ofrece varios modos de seguridad inalámbricos. ¿Cuál debería elegir la oficina?",
+   "options": [
+    "WPA3",
+    "WPA con TKIP",
+    "Una red abierta",
+    "WEP"
+   ],
+   "explanation": "WPA3 es el estándar de seguridad Wi-Fi actual. WEP y TKIP están rotos, y una red abierta envía tráfico en el claro."
+  },
+  "ISC2CC-T1-091": {
+   "stem": "¿Quién es un panel de seguridad de alto nivel que muestra algunas líneas de tendencia y clasificaciones rojas, ámbares y verdes principalmente para?",
+   "options": [
+    "Ingenieros de red",
+    "Analistas de malware",
+    "Ayudar a los agentes de escritorio",
+    "Altos dirigentes"
+   ],
+   "explanation": "Los paneles ejecutivos resumen la postura de riesgo a un vistazo para que los líderes puedan decidir y financiar. Los equipos técnicos necesitan los datos detallados debajo."
+  },
+  "ISC2CC-T1-092": {
+   "stem": "¿Qué declaraciones de la OMPI sobre el control de acceso basado en roles son verdaderas? (Elija dos.)",
+   "options": [
+    "Los usuarios obtienen acceso al ser dado un papel",
+    "Las misiones se asignan a funciones",
+    "El acceso depende sólo del tiempo del día",
+    "Cada objeto lleva una etiqueta de clasificación",
+    "Los propietarios establecen permisos en sus propios archivos"
+   ],
+   "explanation": "En RBAC, los permisos pertenecen a roles y los usuarios los heredan por la membresía de funciones. Los permisos de propiedad describen DAC y las etiquetas de clasificación describen MAC."
+  },
+  "ISC2CC-T1-093": {
+   "stem": "¿Qué declaración sobre una función de hash es verdad?",
+   "options": [
+    "Necesita una clave para producir su producción",
+    "Su longitud de salida crece con la entrada",
+    "Es igual que encriptación simétrica",
+    "No se puede revertir para obtener la entrada"
+   ],
+   "explanation": "Un hash criptográfico es un digesto de una sola vía, de longitud fija. Un pequeño cambio a la entrada da un hash muy diferente, por lo que los hashes verifican la integridad."
+  },
+  "ISC2CC-T1-094": {
+   "stem": "En una aplicación de Software como Servicio, ¿quién es el responsable principal de cada artículo?",
+   "rows": [
+    "Que usuarios obtienen acceso a la aplicación",
+    "Pasear los servidores de la aplicación",
+    "Los usuarios de datos se pusieron en la aplicación",
+    "La seguridad física del centro de datos"
+   ],
+   "columns": [
+    "Cliente",
+    "Proveedor"
+   ],
+   "explanation": "En SaaS el proveedor ejecuta todo hasta la aplicación, mientras que el cliente siempre posee sus datos y decide quién obtiene acceso."
+  },
+  "ISC2CC-T1-095": {
+   "stem": "¿Qué equipo simula a los verdaderos atacantes para probar las defensas de una organización?",
+   "options": [
+    "El tablero de cambio",
+    "El equipo púrpura",
+    "El equipo rojo",
+    "El equipo azul"
+   ],
+   "explanation": "El equipo rojo juega al atacante. El equipo azul defiende, y un ejercicio de equipo púrpura ha trabajado juntos para mejorar la detección."
+  },
+  "ISC2CC-T1-096": {
+   "stem": "¿Qué técnica permite a un usuario comprobar que un archivo descargado no fue alterado en el camino?",
+   "options": [
+    "Coincidiendo con su hah publicado",
+    "Descarga el archivo por segunda vez",
+    "Abrir el archivo en modo sólo lectura",
+    "Revisando la fecha de creación del archivo"
+   ],
+   "explanation": "Si el hash del archivo descargado coincide con el hash publicado, el archivo no se ha cambiado, lo que confirma la integridad. Descarga dos veces no demuestra nada si la fuente fue manipulada."
+  },
+  "ISC2CC-T1-097": {
+   "stem": "¿Qué canon viene primero en el Código de Ética ISC2?",
+   "options": [
+    "Avance y protección de la profesión",
+    "Proteger la sociedad y la infraestructura",
+    "Actúa honorablemente, honestamente, justamente y legalmente",
+    "Servir a los directores diligentemente"
+   ],
+   "explanation": "Los cánones funcionan para proteger a la sociedad, al bien común y a la infraestructura; actuar de manera honorable, honesta, justa, responsable y legal; servir a los principales diligente y competentemente; avanzar y proteger la profesión."
+  },
+  "ISC2CC-T1-098": {
+   "stem": "¿Por qué los sistemas de control industrial son a menudo difíciles de parchear rápidamente?",
+   "options": [
+    "Usan solamente nuevos sistemas operativos",
+    "Sus proveedores prohíben cualquier cambio de seguridad",
+    "Nunca se conectan a ninguna red",
+    "El tiempo de inactividad puede detener los procesos físicos"
+   ],
+   "explanation": "El ICS ejecuta procesos físicos como el poder y el agua, por lo que llevarlos a parche puede ser costoso o inseguro. A menudo están protegidos con segmentación y monitoreo en su lugar."
+  },
+  "ISC2CC-T1-099": {
+   "stem": "¿Cuál es la métrica más útil de si el entrenamiento de phishing está funcionando?",
+   "options": [
+    "La duración del vídeo de entrenamiento",
+    "Los correos electrónicos enviados cada día",
+    "Parte de los phishes de los exámenes de presentación de informes del personal",
+    "El número de diapositivas en la cubierta de entrenamiento"
+   ],
+   "explanation": "El cambio de comportamiento muestra las obras de entrenamiento: más personas que informan de phishing simulado, y menos clic. Conteos de diapositivas y esfuerzo de medición de la longitud de vídeo, no resultados."
+  },
+  "ISC2CC-T1-100": {
+   "stem": "Un gerente tiene la máxima autorización secreta pero se le niega un archivo secreto superior fuera de su proyecto. ¿Qué principio se aplica?",
+   "options": [
+    "Necesita saber",
+    "Debida diligencia",
+    "Rotación de empleo",
+    "Separación de funciones"
+   ],
+   "explanation": "La claridad por sí sola no es suficiente: el acceso también requiere una necesidad de conocer la información específica para sus deberes."
+  },
+  "ISC2CC-T2-001": {
+   "stem": "¿Qué paso demuestra que un usuario es quien ella afirma ser?",
+   "options": [
+    "Autorización",
+    "Autenticación",
+    "Identificación",
+    "Aprovisionamiento"
+   ],
+   "explanation": "La autenticación verifica una identidad reclamada usando un factor como una contraseña, token o huella dactilar."
+  },
+  "ISC2CC-T2-002": {
+   "stem": "¿Qué parte del GRC establece dirección, asigna responsabilidad y responsabiliza a las personas por la seguridad?",
+   "options": [
+    "Cumplimiento",
+    "Supervisión",
+    "Gobernanza",
+    "Recuperación"
+   ],
+   "explanation": "La gobernanza es cómo el liderazgo dirige y supervisa la seguridad mediante estrategias, políticas y roles. El cumplimiento verifica que se cumplen las normas."
+  },
+  "ISC2CC-T2-003": {
+   "stem": "Un empleado lee el salario de un colega en una hoja de cálculo compartida que nunca fue destinada a ver. ¿Cuál objetivo de seguridad fue roto?",
+   "options": [
+    "Confidencialidad",
+    "Integridad",
+    "Disponibilidad",
+    "No repudiación"
+   ],
+   "explanation": "La revelación a alguien sin autorización es una pérdida de confidencialidad. Nada fue cambiado o no estaba disponible."
+  },
+  "ISC2CC-T2-004": {
+   "stem": "¿Un ex empleado descontento que todavía sabe una contraseña compartida es mejor descrito como qué?",
+   "options": [
+    "Una salvaguardia",
+    "Una vulnerabilidad",
+    "Un activo",
+    "Una amenaza"
+   ],
+   "explanation": "Una amenaza es cualquiera o cualquier cosa que pueda causar daño. La contraseña compartida que nunca se cambió es la vulnerabilidad que la amenaza podría explotar."
+  },
+  "ISC2CC-T2-005": {
+   "stem": "Interruptores de marcos de avance utilizando direcciones MAC. ¿En qué capa OSI esto sucede?",
+   "options": [
+    "Red",
+    "Enlace de datos",
+    "Físico",
+    "Presentación"
+   ],
+   "explanation": "Las direcciones y marcos de MAC pertenecen a la capa de enlace de datos (capa 2). La capa de red (capa 3) utiliza direcciones IP."
+  },
+  "ISC2CC-T2-006": {
+   "stem": "¿Qué arreglo mejor protege una base de datos interna de Internet?",
+   "options": [
+    "Una red plana sin cortafuegos internos",
+    "Base de datos directamente en el borde de Internet",
+    "Internet, laminado web DMZ, luego una zona interna",
+    "Base de datos sentada en la misma zona que el tier web"
+   ],
+   "explanation": "Las zonas a capas permiten que cada nivel acepte tráfico sólo desde el nivel delante de él. La base de datos entonces acepta conexiones sólo desde la aplicación, nunca desde el Internet."
+  },
+  "ISC2CC-T2-007": {
+   "stem": "¿Por qué los servidores de registro deben mantener tiempo preciso y sincronizado?",
+   "options": [
+    "Así que los eventos se alinean correctamente",
+    "Así que los registros no pueden ser alterados",
+    "Así que almacenamiento de troncos es más barato",
+    "Así que cada registro está encriptado"
+   ],
+   "explanation": "Sin relojes sincronizados, los eventos de diferentes sistemas no pueden ser puestos en un orden confiable, lo que arruina la correlación y debilita la evidencia."
+  },
+  "ISC2CC-T2-008": {
+   "stem": "Un director de ventas decide que el pronóstico del próximo año debe ser marcado Confidencial. ¿En qué papel de datos está actuando?",
+   "options": [
+    "Titular de los datos",
+    "Procesador de datos",
+    "Custodio de datos",
+    "Propietario de datos"
+   ],
+   "explanation": "El propietario de los datos es responsable de los datos y decide su clasificación. Los custodios como IT aplican y ejecutan los controles que el propietario requiere."
+  },
+  "ISC2CC-T2-009": {
+   "stem": "Antes de que una empresa pueda automatizar la provisión de cuentas por trabajo, ¿qué debe hacer primero?",
+   "options": [
+    "Ejecute una revisión de acceso para cada usuario",
+    "Definir el acceso que cada función necesita",
+    "Comprar una herramienta de gobernanza de identidad",
+    "Dar a cada usuario el mismo acceso base"
+   ],
+   "explanation": "La definición de papel enumera el acceso que cada trabajo necesita. Aprovisionamiento automatizado entonces asigna el conjunto cuando alguien se coloca en el papel."
+  },
+  "ISC2CC-T2-010": {
+   "stem": "Una empresa mantiene sus riesgos, controles, políticas y resultados de auditoría en un sistema con flujos de trabajo e informes. ¿Qué es este tipo de sistema?",
+   "options": [
+    "Un balanceador de carga",
+    "Un hipervisor",
+    "Una plataforma GRC",
+    "A SIEM"
+   ],
+   "explanation": "Las plataformas GRC siguen los riesgos, controles, políticas y auditorías en un solo lugar. Un SIEM recopila y correlaciona los registros de seguridad en su lugar."
+  },
+  "ISC2CC-T2-011": {
+   "stem": "¿Qué medida más apoya directamente la disponibilidad?",
+   "options": [
+    "Redundant fuentes de alimentación en servidores",
+    "Cifrar toda la base de datos del cliente",
+    "Reglas de contraseña sólidas",
+    "Firmas digitales en contratos"
+   ],
+   "explanation": "La redundancia mantiene sistemas funcionando cuando una parte falla, que es disponibilidad. Las firmas admiten no-repudiación, y el cifrado y contraseñas principalmente apoyan la confidencialidad."
+  },
+  "ISC2CC-T2-012": {
+   "stem": "Los gerentes revisan un riesgo de bajo impacto y deciden el costo de arreglarlo supera el daño. Se firman y no toman ninguna acción. ¿Qué hicieron?",
+   "options": [
+    "Transfirió el riesgo",
+    "Evitar el riesgo",
+    "Mitigó el riesgo",
+    "Aceptado el riesgo"
+   ],
+   "explanation": "La aceptación es una decisión consciente y documentada de vivir con un riesgo. Ignorar un riesgo que nadie miró no es aceptación."
+  },
+  "ISC2CC-T2-013": {
+   "stem": "Un contador se traslada al equipo de marketing. ¿Qué debe pasar con su sistema financiero?",
+   "options": [
+    "Déjalo hasta su próxima revisión",
+    "Retirelo mientras se mueve",
+    "Mantenlo en caso de que regrese",
+    "Convertirlo en sólo lectura por un año"
+   ],
+   "explanation": "Cuando la gente cambia de roles, el acceso antiguo debe ser eliminado como nuevo acceso es concedido. Mantenerlo 'justo en caso' es cómo comienza el privilegio de arrastrar."
+  },
+  "ISC2CC-T2-014": {
+   "stem": "¿En qué capa OSI funciona HTTP, DNS y SMTP?",
+   "options": [
+    "Transporte",
+    "Enlace de datos",
+    "Presentación",
+    "Aplicación"
+   ],
+   "explanation": "Estos son protocolos de capa de aplicación (capa 7). Ellos viajan en protocolos de transporte como TCP y UDP."
+  },
+  "ISC2CC-T2-015": {
+   "stem": "¿Qué valor indica cuán rápido debe estar un sistema de vuelta en servicio después de una salida?",
+   "options": [
+    "Objetivo de tiempo de recuperación",
+    "Tiempo medio entre fallas",
+    "Objetivo de punto de recuperación",
+    "Esperanza anual de pérdida"
+   ],
+   "explanation": "El objetivo del tiempo de recuperación (RTO) es el tiempo de recuperación de un sistema. El objetivo del punto de recuperación (RPO) es cuántos datos, medidos en el tiempo, pueden perderse."
+  },
+  "ISC2CC-T2-016": {
+   "stem": "Un atacante pasa del filtro de correo electrónico, pero la protección de endpoint detiene el malware. ¿Cuál principio funcionó?",
+   "options": [
+    "Mínimo privilegio",
+    "Necesita saber",
+    "Defensa en profundidad",
+    "Seguridad mediante la oscuridad"
+   ],
+   "explanation": "Con defensas estratificadas, un fallo en un control (el filtro de correo electrónico) es atrapado por otro (protección de extremo)."
+  },
+  "ISC2CC-T2-017": {
+   "stem": "Un SIEM marca a un usuario que se registra desde dos países en diez minutos. ¿Qué clase de regla produjo esta alerta?",
+   "options": [
+    "Un programa de respaldo",
+    "Un caso de uso de correlación",
+    "Una regla de NAT de cortafuegos",
+    "Política de retención de datos"
+   ],
+   "explanation": "Los casos de uso definen patrones que valen la pena alerta; éste correlaciona los inicios de sesión por lugar y tiempo para detectar ' viajes imposibles', un signo de credenciales robadas."
+  },
+  "ISC2CC-T2-018": {
+   "stem": "Seis meses después de que un contratista se fuera, su cuenta VPN todavía funciona. ¿Qué paso de vida de la identidad falló?",
+   "options": [
+    "Identificación",
+    "Deprovisionamiento",
+    "Aprovisionamiento",
+    "Definición de la función"
+   ],
+   "explanation": "Deprovisionar elimina o desactiva el acceso cuando alguien sale. Cuentas orfanas como esta son una forma común en las redes."
+  },
+  "ISC2CC-T2-019": {
+   "stem": "¿Qué sitio de recuperación está totalmente equipado con datos actuales y puede hacerse cargo casi a la vez?",
+   "options": [
+    "Una jaula de colocación",
+    "Un sitio frío",
+    "Un sitio cálido",
+    "Un sitio caliente"
+   ],
+   "explanation": "Un sitio caliente refleja el primario con equipo listo y datos cercanos a la corriente, por lo que la conmutación es rápida. También es la opción más cara."
+  },
+  "ISC2CC-T2-020": {
+   "stem": "Un banco quiere asegurarse de que nadie puede editar silenciosamente los registros de transacciones una vez que estén escritos. ¿Cuál es el objetivo de proteger?",
+   "options": [
+    "Privacidad",
+    "Confidencialidad",
+    "Integridad",
+    "Disponibilidad"
+   ],
+   "explanation": "Proteger datos de cambio no autorizado o no detectado es integridad. Quien puede leer los registros es una cuestión de confidencialidad."
+  },
+  "ISC2CC-T2-021": {
+   "stem": "¿Agregar un firewall de aplicación web frente a un sitio vulnerable es un ejemplo de qué tratamiento?",
+   "options": [
+    "Mitigación",
+    "Evitación",
+    "Transferencia",
+    "Aceptación"
+   ],
+   "explanation": "La mitigación reduce la probabilidad o el impacto de un riesgo con controles. El sitio sigue funcionando, por lo que el riesgo no se evitó."
+  },
+  "ISC2CC-T2-022": {
+   "stem": "¿Qué capas OSI cubren la capa de aplicación del modelo TCP/IP?",
+   "options": [
+    "Capas 1 a 3",
+    "Capas 3 a 5",
+    "Capas 5 a 7",
+    "Capas 2 a 4"
+   ],
+   "explanation": "El modelo TCP/IP dobla las capas OSI 5, 6 y 7 en su capa de aplicación única. Su capa de acceso a la red cubre las capas 1 y 2."
+  },
+  "ISC2CC-T2-023": {
+   "stem": "Una empresa planea reutilizar las unidades de auto-encriptación dentro de su propio centro de datos. ¿Qué enfoque de la sanitización destruye los datos almacenados rápidamente mientras mantiene las unidades utilizables?",
+   "options": [
+    "Eliminar los archivos",
+    "Rematar las unidades",
+    "Formato una vez",
+    "Eras crioptográficas"
+   ],
+   "explanation": "La erada críptográfica destruye la clave que encriptó los datos, dejando sólo un cifertexto inleable, y NIST SP 800-88 la cuenta como purga. Eliminar o un formato rápido deja los datos recuperables."
+  },
+  "ISC2CC-T2-024": {
+   "stem": "Una revisión de acceso lista a todos los que pueden utilizar el sistema de reclamaciones. ¿Quién mejor muestra que cada persona necesita ese acceso?",
+   "options": [
+    "El administrador del usuario o el propietario de los datos",
+    "Cualquier miembro del mostrador de ayuda",
+    "El proveedor que vendió el software de aplicación",
+    "La propia usuaria, por autoaprobación"
+   ],
+   "explanation": "Los gerentes y propietarios de datos saben lo que el trabajo y los datos requieren. La autoaprobación derrota el propósito, y el mostrador de ayuda carece del contexto de negocio."
+  },
+  "ISC2CC-T2-025": {
+   "stem": "En un diseño Zero Trust, un portátil en la red de oficinas pide una aplicación interna. ¿Qué debe pasar?",
+   "options": [
+    "Permitirlo si la solicitud utiliza puerto 443",
+    "Compruebe el usuario y el dispositivo antes de conceder acceso",
+    "Bloquearlo porque todo acceso interno está prohibido",
+    "Permitirlo porque está en la red de oficinas"
+   ],
+   "explanation": "Zero Trust no da confianza implícita por estar en la red interna. Cada solicitud se verifica contra la identidad, la salud y la política de los dispositivos."
+  },
+  "ISC2CC-T2-026": {
+   "stem": "Un grupo filtra los correos electrónicos internos de una empresa minera para avergonzarlo sobre un escándalo de contaminación. ¿Qué tipo de agente de amenazas es este?",
+   "options": [
+    "Hacktivistas",
+    "Delitos organizados",
+    "Niños de script",
+    "Organismos estatales"
+   ],
+   "explanation": "Los hacktivistas atacan para promover una causa política o social, a menudo por desfavoramiento, fugas o negación del servicio."
+  },
+  "ISC2CC-T2-027": {
+   "stem": "La RTO de una firma es de tres días y su presupuesto es ajustado. ¿Cuál es el sitio de recuperación más probable que sea el adecuado?",
+   "options": [
+    "No hay sitio alternativo",
+    "Un sitio cálido",
+    "Un sitio caliente",
+    "Un sitio móvil frío"
+   ],
+   "explanation": "Un sitio cálido tiene equipo listo pero necesita datos cargados y algunos de configuración, por lo que generalmente puede cumplir un tiempo de recuperación de unos días a menor costo que un sitio caliente. Un sitio frío puede tomar semanas para equipar."
+  },
+  "ISC2CC-T2-028": {
+   "stem": "¿Qué añade una herramienta de gobernanza de identidad principalmente a un directorio de cuentas de usuario?",
+   "options": [
+    "Consultas más rápidas de las cuentas de usuario",
+    "Un lugar para almacenar contraseñas de usuario",
+    "Solicitud, examen y eliminación de los flujos de trabajo",
+    "Un solo signo en aplicaciones de nube"
+   ],
+   "explanation": "Las herramientas de gobernanza de identidad automatizan las solicitudes y aprobaciones de acceso, revisiones periódicas y desprovisionamiento en sistemas. El directorio sólo almacena las cuentas."
+  },
+  "ISC2CC-T2-029": {
+   "stem": "Después de firmar, una enfermera puede abrir los diagramas de pacientes pero no puede cambiar la lista de medicamentos. ¿Qué función AAA establece ese límite?",
+   "options": [
+    "Identificación",
+    "Autenticación",
+    "Contabilidad (Accounting)",
+    "Autorización"
+   ],
+   "explanation": "La autorización decide qué permite hacer un usuario autenticado. La enfermera ya está autenticada; el límite de sus acciones es la autorización."
+  },
+  "ISC2CC-T2-030": {
+   "stem": "¿Qué es el riesgo inherente?",
+   "options": [
+    "Riesgo que una junta está dispuesta a tomar",
+    "Riesgo antes de que se apliquen controles",
+    "Riesgo que se le pasa a un asegurador",
+    "Riesgo que queda después de que todos los controles estén en marcha"
+   ],
+   "explanation": "El riesgo inherente es el nivel bruto de riesgo sin controles. El riesgo residual es lo que queda después de los controles; el apetito de riesgo es lo que tolerará la junta."
+  },
+  "ISC2CC-T2-031": {
+   "stem": "¿Qué tipo de tráfico utiliza generalmente UDP?",
+   "options": [
+    "Entrega por correo electrónico",
+    "Transferencias de archivos por SFTP",
+    "Inicias de sesión de página web",
+    "Voz en vivo"
+   ],
+   "explanation": "Voz y videollamadas favor UDP porque un paquete tardío es inútil y el reenviamiento añadiría retraso. Los accesos, correo electrónico y transferencia de archivos necesitan la entrega confiable de TCP."
+  },
+  "ISC2CC-T2-032": {
+   "stem": "¿Qué tipo de copia de seguridad copias sólo los archivos cambiaron desde la última copia de seguridad de cualquier tipo?",
+   "options": [
+    "Incrementable",
+    "Total",
+    "Diferencial",
+    "Espejo"
+   ],
+   "explanation": "Un backup incremental copias de cambios desde la copia de seguridad más reciente, completa o incremental, por lo que cada carrera es pequeña. A restaurar entonces necesita el total más cada incremental desde."
+  },
+  "ISC2CC-T2-033": {
+   "stem": "¿Qué opción sigue mejor el principio de menos privilegio para un usuario que sólo necesita ver los informes?",
+   "options": [
+    "Editar el acceso a los archivos del informe",
+    "Acceso de los administradores al servidor de informes",
+    "Acceso solo lectura a los informes",
+    "Acceso completo a la base de datos del informe"
+   ],
+   "explanation": "El mínimo privilegio significa los derechos mínimos necesarios para hacer el trabajo. Ver los informes necesita acceso leído y nada más."
+  },
+  "ISC2CC-T2-034": {
+   "stem": "¿Qué suposición es parte de una mentalidad Zero Trust?",
+   "options": [
+    "El cortafuegos perímetro detiene todos los ataques",
+    "Un atacante puede estar ya dentro",
+    "Encriptación sólo es necesaria en Internet",
+    "Los usuarios internos siempre son confiables"
+   ],
+   "explanation": "Zero Trust asume la brecha, por lo que limita y verifica cada acceso y encripta el tráfico incluso dentro de la red."
+  },
+  "ISC2CC-T2-035": {
+   "stem": "¿Qué tipo de actor de amenaza está más asociado con campañas largas, bien financiadas y robadas para robar secretos?",
+   "options": [
+    "Organismos estatales",
+    "Inquietos sin cuidado",
+    "Ataques no calificados",
+    "Hacktivistas"
+   ],
+   "explanation": "Los actores estatales nacionales tienen recursos para amenazas persistentes avanzadas: intrusiones largas y paciente orientadas al espionaje o la perturbación."
+  },
+  "ISC2CC-T2-036": {
+   "stem": "Los desarrolladores necesitan datos realistas de clientes para probar pero no deben ver detalles personales reales. ¿Qué técnica encaja?",
+   "options": [
+    "Archivar los datos de prueba",
+    "Compresibilidad de los datos de prueba",
+    "Más información sobre los datos de prueba",
+    "Etiqueta de los datos de prueba"
+   ],
+   "explanation": "El enmascaramiento reemplaza o oculta valores sensibles manteniendo los datos realistas en forma. El etiquetado solo marca los datos; no lo oculta."
+  },
+  "ISC2CC-T2-037": {
+   "stem": "Un sistema pide una contraseña y luego un PIN. ¿Cuántos tipos de factor de autenticación utiliza?",
+   "options": [
+    "Dos",
+    "Cuatro",
+    "Tres",
+    "Uno"
+   ],
+   "explanation": "Una contraseña y un PIN son algo que usted sabe, por lo que este es un tipo de factor utilizado dos veces. La autenticación multifactor necesita factores de diferentes tipos, tales como saber, tienen y son."
+  },
+  "ISC2CC-T2-038": {
+   "stem": "Un solo robo de portátil cuesta unos 2.000 dólares, y la compañía espera 5 robos al año. ¿Cuál es la pérdida anual esperada?",
+   "options": [
+    "400 dólares",
+    "2.500 dólares",
+    "7.000 dólares",
+    "10.000 dólares"
+   ],
+   "explanation": "La pérdida anual esperada es el costo de un evento veces cuán a menudo sucede en un año: 2.000 veces 5 es 10.000 dólares. Análisis cuantitativo pone el riesgo en términos monetarios como este."
+  },
+  "ISC2CC-T2-039": {
+   "stem": "En un pequeño equipo, un desarrollador escribe código y también lo empuja a la producción sin nadie más involucrado. ¿Qué principio falta?",
+   "options": [
+    "No repudiación",
+    "Principio de menor funcionalidad",
+    "Necesita saber",
+    "Segregación de funciones"
+   ],
+   "explanation": "Falta la separación de funciones. La separación del desarrollo de la liberación a la producción significa que una persona no puede deslizarse en un cambio no revisado. Revisión del código o un aprólogo separado restaura la división."
+  },
+  "ISC2CC-T2-040": {
+   "stem": "¿Cuánto tiempo tiene una dirección IPv6?",
+   "options": [
+    "de 32 bits",
+    "de 64 bits",
+    "de 128 bits",
+    "de 256 bits"
+   ],
+   "explanation": "Las direcciones IPv6 son 128 bits, escritas como ocho grupos de cuatro dígitos hexadecimales. El espacio más grande elimina la necesidad de NAT para estirar direcciones."
+  },
+  "ISC2CC-T2-041": {
+   "stem": "Un equipo de continuidad quiere probar su plan sin perturbar las operaciones en vivo o mover a cualquier personal. ¿Qué prueba mejor se ajusta?",
+   "options": [
+    "Un paseo en la azotea",
+    "Una prueba de procesamiento paralelo",
+    "Un simulacro de failover en vivo",
+    "Una prueba de interrupción completa"
+   ],
+   "explanation": "En un paseo en la mesa, el equipo habla a través de un escenario paso a paso sin impacto en la producción. Una prueba de interrupción completa cierra el sitio principal."
+  },
+  "ISC2CC-T2-042": {
+   "stem": "¿Por qué la separación de funciones controla el riesgo de fraude?",
+   "options": [
+    "Cada usuario puede aprobar su propio trabajo",
+    "Cada usuario vería más de los datos",
+    "Fraude entonces necesita dos personas para colisionar",
+    "Cada usuario necesitaría una contraseña más larga"
+   ],
+   "explanation": "Cuando nadie controla un proceso sensible, el fraude requiere una colusión, que es más difícil y más probable que se vea atrapado."
+  },
+  "ISC2CC-T2-043": {
+   "stem": "Alguien sigue a un empleado a través de una puerta segura sin inculpar. ¿Cómo se llama esto?",
+   "options": [
+    "Surfismo de hombro",
+    "Tailgating",
+    "Vishing",
+    "Phishing"
+   ],
+   "explanation": "El acoplamiento (retrocedimiento de perros) está entrando en un área segura siguiendo a una persona autorizada. Mantraps y el personal dispuesto a desafiar a extraños ayudan a prevenirlo."
+  },
+  "ISC2CC-T2-044": {
+   "stem": "Un equipo se registra para una aplicación de contabilidad en línea. Nunca ve un servidor y sólo añade sus usuarios y datos. ¿Qué modelo de servicio es este?",
+   "options": [
+    "Software como servicio",
+    "Plataforma como Servicio",
+    "Escritorio como un Servicio",
+    "Infraestructura como servicio"
+   ],
+   "explanation": "Con SaaS el proveedor ofrece una aplicación completa. El cliente la configura y gestiona sus usuarios y datos."
+  },
+  "ISC2CC-T2-045": {
+   "stem": "Una amenaza de alimentación lista direcciones IP y archivos hashes vinculados a una campaña de malware. ¿Cómo puede el equipo utilizarlos mejor?",
+   "options": [
+    "Compártelos sólo después de una violación",
+    "Bloquear sólo el indicador más nuevo",
+    "Caza y bloquea esos indicadores",
+    "Añádalos al inventario de activos"
+   ],
+   "explanation": "Los indicadores de compromiso pueden ser introducidos en herramientas de detección y bloqueistas y utilizados para buscar actividades pasadas en los registros."
+  },
+  "ISC2CC-T2-046": {
+   "stem": "¿Qué TWO son ejemplos de 'algo que tienes'? (Elija dos.)",
+   "options": [
+    "Una llave de seguridad de hardware",
+    "Un escaneo de huellas dactilares",
+    "Una impresión de voz",
+    "Una tarjeta inteligente",
+    "Una larga contraseña memorizada"
+   ],
+   "explanation": "Los factores de posesión son elementos físicos o digitales que el usuario tiene, como una llave de seguridad o una tarjeta inteligente. Las huellas digitales y las impresiones de voz son algo que usted es; una contraseña es algo que usted sabe."
+  },
+  "ISC2CC-T2-047": {
+   "stem": "¿Dónde suele registrar cada riesgo identificado con su propietario, calificación y tratamiento?",
+   "options": [
+    "Una etiqueta de activo",
+    "Un registro de riesgos",
+    "Una política de cortafuegos",
+    "Un registro de cambio"
+   ],
+   "explanation": "Un registro de riesgos enumera riesgos, que los posee, sus calificaciones y los tratamientos acordados para que puedan ser rastreados y revisados."
+  },
+  "ISC2CC-T2-048": {
+   "stem": "¿Qué declaración sobre seguridad IPv6 es verdad?",
+   "options": [
+    "El tráfico IPv6 no puede ser filtrado",
+    "IPv6 funciona sólo en redes cableadas",
+    "IPv6 siempre esconde la dirección real de cada host",
+    "IPsec es parte del diseño IPv6"
+   ],
+   "explanation": "IPv6 fue diseñado con soporte IPsec, aunque el uso de ella es todavía opcional en la práctica. Firewalls debe filtrar IPv6 así como IPv4, o puede convertirse en un punto ciego."
+  },
+  "ISC2CC-T2-049": {
+   "stem": "El traslado de personal a través de diferentes tareas en un horario ayuda a la seguridad principalmente porque:",
+   "options": [
+    "Un sucesor puede detectar faltas ocultas",
+    "Los gastos de capacitación disminuyen cada año",
+    "Hay que crear cuentas menores",
+    "Cada persona mantiene menos derechos de acceso"
+   ],
+   "explanation": "Cuando una nueva persona toma un rol, las irregularidades que deja el último tienden a salir a la superficie. La rotación también construye habilidades de respaldo, pero la detección es su principal valor de seguridad."
+  },
+  "ISC2CC-T2-050": {
+   "stem": "Un correo electrónico falso dirigido al CEO le pide que apruebe una transferencia urgente de alambre. ¿Qué tipo de ataque es este?",
+   "options": [
+    "Smishing",
+    "Vishing",
+    "Engaño mediante un señuelo",
+    "Whaling"
+   ],
+   "explanation": "Whaling es un ataque de phishing dirigido a ejecutivos de alto nivel, que puede aprobar grandes pagos. Smishing utiliza textos y utiliza llamadas de voz."
+  },
+  "ISC2CC-T2-051": {
+   "stem": "¿Por qué las sesiones web seguras utilizan encriptación asimétrica al principio y encriptación simétrica para el resto?",
+   "options": [
+    "Las teclas simétricas nunca necesitan ser compartidas",
+    "Las acciones asimétricas de una llave; simétrica es más rápida",
+    "Asymmetric es más rápido en la cifra de datos de vracs",
+    "Simétrico es más seguro; asimétrico es más nuevo"
+   ],
+   "explanation": "La criptografía asimétrica establece una clave de sesión compartida, y luego la encriptación simétrica rápida protege los datos de la cúrcuma."
+  },
+  "ISC2CC-T2-052": {
+   "stem": "¿Qué característica es típica del control de acceso obligatorio?",
+   "options": [
+    "Los propietarios de archivos conceden derechos a cualquiera",
+    "Derechos siguen el título de trabajo del usuario",
+    "Los usuarios no pueden cambiar las etiquetas de seguridad",
+    "El acceso es establecido por el desarrollador de cada aplicación"
+   ],
+   "explanation": "En el MAC, el sistema aplica etiquetas y autorizaciones y los usuarios no pueden alterarlos. Los derechos reconocidos por los propietarios son DAC; los derechos basados en el empleo son RBAC."
+  },
+  "ISC2CC-T2-053": {
+   "stem": "Dos empleados comparten una cuenta de administración. Después de un mal cambio, tampoco se puede demostrar que lo haya hecho. ¿Qué propiedad se pierde?",
+   "options": [
+    "Integridad de los datos",
+    "No repudiación",
+    "Confidencialidad",
+    "Disponibilidad"
+   ],
+   "explanation": "Con una cuenta compartida, las acciones no pueden estar vinculadas a una persona, así que cualquiera puede negarlas. Cuentas únicas más registro dan no-repudiación y rendición de cuentas."
+  },
+  "ISC2CC-T2-054": {
+   "stem": "¿Cómo difieren las regulaciones de las propias políticas de una organización?",
+   "options": [
+    "Están escritos por el equipo de TI",
+    "Se aplican sólo a un departamento",
+    "Un cuerpo exterior los impone",
+    "Siempre son consejos opcionales"
+   ],
+   "explanation": "Las leyes y reglamentos proceden de gobiernos o reguladores y llevan sanciones legales. La organización misma establece políticas, a menudo para cumplir con esas leyes."
+  },
+  "ISC2CC-T2-055": {
+   "stem": "Un administrador abre un firewall para sesiones de línea de comandos remotas encriptadas usando SSH. ¿Cuál puerto TCP es ese por defecto?",
+   "options": [
+    "22",
+    "23",
+    "25",
+    "53"
+   ],
+   "explanation": "SSH utiliza TCP 22. Port 23 es Telnet, 25 es SMTP y 53 es DNS."
+  },
+  "ISC2CC-T2-056": {
+   "stem": "Una startup ejecuta su aplicación en una Plataforma como una oferta de Servicio. ¿Qué tarea se mantiene con la startup?",
+   "options": [
+    "Actualización del tiempo de ejecución del idioma",
+    "Replacing fallidos discos de servidor",
+    "Patching el sistema operativo",
+    "Securing su propio código de aplicación"
+   ],
+   "explanation": "En PaaS el proveedor corre y remplaza el sistema operativo, el tiempo de funcionamiento y el hardware. El cliente sigue siendo responsable de su propio código, sus datos y quién puede utilizarlos."
+  },
+  "ISC2CC-T2-057": {
+   "stem": "¿Cuál es el valor principal de ejecutar ejercicios de respuesta a incidentes antes de un incidente real?",
+   "options": [
+    "Gaps en la superficie del plan temprano",
+    "Los incidentes son menos probables",
+    "Los registros ya no necesitan revisión",
+    "El plan ya no necesita actualizaciones"
+   ],
+   "explanation": "Los ejercicios, desde discusiones de mesa hasta pruebas completas, muestran roles poco claros, contactos perdidos y pasos débiles mientras hay tiempo para corregirlos. No previenen incidentes."
+  },
+  "ISC2CC-T2-058": {
+   "stem": "Un texto afirma que la cuenta bancaria del lector está congelada y da un enlace para 'verificar' su identidad. ¿Qué es esto?",
+   "options": [
+    "Vishing",
+    "Whaling",
+    "Smishing",
+    "Tailgating"
+   ],
+   "explanation": "Smishing es phishing por SMS mensaje de texto. El enlace conduce a una página de banco falsa que captura sus credenciales."
+  },
+  "ISC2CC-T2-059": {
+   "stem": "Un usuario comparte un documento de su carpeta de trabajo personal con dos colegas de su elección. ¿Qué modelo de control de acceso hace este show?",
+   "options": [
+    "Base de celos",
+    "Función basada en el papel",
+    "Obligatorio",
+    "Discrecional"
+   ],
+   "explanation": "DAC permite al propietario de un recurso decidir quién puede acceder a él. Es flexible pero depende de los propietarios para tomar buenas decisiones."
+  },
+  "ISC2CC-T2-060": {
+   "stem": "Un archivo de 'gapa del juego' gratis compartido en un grupo de chat de personal instala malware cuando alguien lo ejecuta. ¿Qué técnica de ingeniería social es esta?",
+   "options": [
+    "Surfismo de hombro",
+    "Engaño mediante un señuelo",
+    "Spear phishing",
+    "Pretexting"
+   ],
+   "explanation": "Baiting teme algo tentador, como software libre o una unidad USB encontrada, por lo que la víctima ejecuta el malware ella misma. El pretexto depende de una historia de maquillaje en su lugar."
+  },
+  "ISC2CC-T2-061": {
+   "stem": "El manual del personal dice que los visitantes deben ser escoltados en todo momento. ¿Qué tipo de control es esta regla?",
+   "options": [
+    "Administrativos",
+    "De detección",
+    "Técnico",
+    "Físico"
+   ],
+   "explanation": "Una regla escrita es un control administrativo. Las puertas cerradas y el recepcionista que la lleva a cabo son controles físicos."
+  },
+  "ISC2CC-T2-062": {
+   "stem": "¿Cuál función NIST CSF 2.0 cubre la definición de la estrategia, roles y política de riesgo de ciberseguridad de la organización?",
+   "options": [
+    "Proteger",
+    "Identificar",
+    "Govern",
+    "Responder"
+   ],
+   "explanation": "CSF 2.0 añadió Govern, que cubre la estrategia de riesgo, expectativas, políticas, roles y supervisión. Identificar es sobre entender los riesgos actuales a los activos."
+  },
+  "ISC2CC-T2-063": {
+   "stem": "Un sistema impide a cada usuario entrar en la aplicación de nóminas entre la medianoche y 5 a. m. ¿Qué modelo de control de acceso es este?",
+   "options": [
+    "Control de acceso basado en identidad",
+    "Control de acceso basado en normas",
+    "Control de acceso discrecional",
+    "Control de acceso basado en roles"
+   ],
+   "explanation": "El control de acceso basado en reglas aplica el mismo conjunto de reglas a todos los sujetos, como reglas de cortafuegos o límites de tiempo de día. No depende de quién es el usuario."
+  },
+  "ISC2CC-T2-064": {
+   "stem": "Un administrador todavía administra los interruptores sobre Telnet. ¿Qué cambio mejor protege esas sesiones?",
+   "options": [
+    "Reemplazar Telnet con SSH",
+    "Mueva Telnet a un puerto superior",
+    "Usar una contraseña más larga de Telnet",
+    "Permitir a Telnet sólo por la noche"
+   ],
+   "explanation": "Telnet envía todo, incluyendo contraseñas, en texto claro. SSH cifra la sesión; un nuevo puerto o una contraseña más larga no."
+  },
+  "ISC2CC-T2-065": {
+   "stem": "Un lector quiere comprobar la firma digital que Bob puso en un contrato. ¿Qué clave utiliza para verificarlo?",
+   "options": [
+    "Su propia llave privada",
+    "La llave privada de Bob",
+    "Una sesión compartida clave",
+    "La clave pública de Bob"
+   ],
+   "explanation": "Bob firma con su llave privada, y cualquiera puede verificar la firma con su llave pública. Un cheque válido muestra que Bob firmó y el contrato no fue cambiado."
+  },
+  "ISC2CC-T2-066": {
+   "stem": "Un servicio de streaming agrega servidores automáticamente cuando un gran partido comienza y los libera cuando termina. ¿Qué característica es esta?",
+   "options": [
+    "Reembolso de recursos",
+    "elasticidad rápida",
+    "Servicio a pedido por cuenta propia",
+    "Servicio de medición"
+   ],
+   "explanation": "La elasticidad rápida es la capacidad de escalar los recursos y en forma rápida, a menudo automática, para hacer frente a la demanda."
+  },
+  "ISC2CC-T2-067": {
+   "stem": "Un analista confirma que un atacante sigue activo en un servidor. ¿Qué debería venir antes de limpiarlo y reconstruirlo?",
+   "options": [
+    "Conteniéndolo y preservando pruebas",
+    "Restablecerlo directamente desde la última copia de seguridad",
+    "Publicación sobre ello en redes sociales",
+    "Eliminar sus registros para salvar el espacio"
+   ],
+   "explanation": "El mantenimiento detiene más daños y preserva pruebas permite que el equipo sepa cómo entró el atacante. La reconstrucción primero puede destruir esa evidencia y dejar abierto el punto de entrada."
+  },
+  "ISC2CC-T2-068": {
+   "stem": "Coincide cada ejemplo con el modelo de control de acceso que muestra.",
+   "rows": [
+    "Un propietario de archivos comparte una carpeta con un amigo",
+    "Acceso compara la limpieza con una etiqueta de clasificación",
+    "Todos los empleados de nómina reciben los mismos permisos",
+    "Un usuario otorga derechos de edición a un colega en su documento"
+   ],
+   "columns": [
+    "DAC",
+    "MAC",
+    "RBAC"
+   ],
+   "explanation": "El intercambio elegido por el propietario es DAC, las comprobaciones de etiqueta y de limpieza son MAC, y los permisos por función de trabajo son RBAC."
+  },
+  "ISC2CC-T2-069": {
+   "stem": "¿Por qué los líderes mayores deben participar visiblemente en el programa de sensibilización sobre seguridad?",
+   "options": [
+    "Elimina la necesidad de capacitación del personal",
+    "Son el único personal que ataca a los phish",
+    "Les permite saltar reglas de política",
+    "Su ejemplo muestra cuestiones de seguridad del personal"
+   ],
+   "explanation": "El liderazgo de seguridad pone el tono: cuando los ejecutivos siguen las reglas y hablan de seguridad, el personal lo toma en serio. Los líderes son objetivos también, pero esa no es la razón principal."
+  },
+  "ISC2CC-T2-070": {
+   "stem": "¿Cuál de estos es un control técnico?",
+   "options": [
+    "Verificación de antecedentes para nuevos funcionarios",
+    "Una política de escritorio limpio",
+    "Cifrado de disco completo en las laptops",
+    "Saliendo alrededor del estacionamiento"
+   ],
+   "explanation": "El cifrado se aplica por software, por lo que es un control técnico. Una política y los controles de fondo son administrativos; una valla es física."
+  },
+  "ISC2CC-T2-071": {
+   "stem": "Antes de firmar con un proveedor de nube, una empresa revisa los informes de auditoría y las prácticas de seguridad del proveedor. ¿Qué concepto es este?",
+   "options": [
+    "No repudiación",
+    "Transferencia de riesgos",
+    "Debida diligencia",
+    "Debido cuidado"
+   ],
+   "explanation": "La diligencia debida es investigar y verificar antes de actuar, como comprobar un proveedor. El cuidado adecuado se realiza entonces las protecciones que la comprobación mostró eran necesarias."
+  },
+  "ISC2CC-T2-072": {
+   "stem": "¿Un conjunto de reglas de cortafuegos debe terminar con qué regla predeterminada?",
+   "options": [
+    "Permitir que no se deniegue explícitamente",
+    "Negar cualquier cosa que no se permita explícitamente",
+    "Permitir el tráfico de cualquier host interno",
+    "Tráfico de registros pero permitir todo"
+   ],
+   "explanation": "Negación por defecto (implicit deny) significa sólo tráfico una regla permite pasar. Default permite entrar en cualquier cosa que el escritor de reglas olvidó."
+  },
+  "ISC2CC-T2-073": {
+   "stem": "¿Qué registro utiliza dos tipos diferentes de factores?",
+   "options": [
+    "Una contraseña y una huella dactilar",
+    "Una PIN y una contraseña",
+    "Una contraseña y una pregunta de seguridad",
+    "Una tarjeta inteligente y una placa de identificación"
+   ],
+   "explanation": "Una contraseña es algo que sabes y una huella dactilar es algo que eres. Los otros pares usan dos del mismo tipo."
+  },
+  "ISC2CC-T2-074": {
+   "stem": "Se pide a un empleado que elija una nueva contraseña. ¿Cuál es la opción más fuerte?",
+   "options": [
+    "Una breve palabra con letras como números",
+    "Contraseña1 con un símbolo añadido",
+    "Su perro se llama más el año",
+    "Una larga frase de palabras aleatorias"
+   ],
+   "explanation": "La longitud importa más, y una contraseña de palabras no relacionadas es larga y fácil de recordar. Los nombres, fechas y sustituciones simples están en cada lista de palabras de cracking."
+  },
+  "ISC2CC-T2-075": {
+   "stem": "¿Qué característica de la nube NIST explica por qué un proveedor puede facturar a un cliente sólo para el almacenamiento que realmente usó?",
+   "options": [
+    "Reembolso de recursos",
+    "Servicio de medición",
+    "elasticidad rápida",
+    "Acceso a la red"
+   ],
+   "explanation": "El servicio medido significa que el uso se mide y se reporta, lo que soporta la facturación de pago por uso y permite a ambas partes ver el consumo."
+  },
+  "ISC2CC-T2-076": {
+   "stem": "Un equipo mantiene una configuración estándar aprobada y documentada para cada nuevo servidor. ¿Cómo se llama esto?",
+   "options": [
+    "Un registro de riesgos",
+    "Un plan de devolución de cambios",
+    "Base de referencia para la seguridad",
+    "Una amenaza de alimentación"
+   ],
+   "explanation": "Una línea de referencia es la configuración segura aprobada. Sistemas de control de configuración contra ella y banderas deriva."
+  },
+  "ISC2CC-T2-077": {
+   "stem": "¿Cuál es el principal riesgo de seguridad que viene con un solo signo-on?",
+   "options": [
+    "Bloquea la autenticación multifactorial",
+    "Las aplicaciones ya no pueden iniciar sesión",
+    "Los usuarios deben recordar muchas más contraseñas",
+    "Un registro robado abre muchos sistemas"
+   ],
+   "explanation": "Con SSO, una credencial comprometida desbloquea cada aplicación conectada, por lo que debe estar emparejado con MFA y monitoreo. Reduce el número de contraseñas, no lo aumenta."
+  },
+  "ISC2CC-T2-078": {
+   "stem": "¿Por qué hay un empujón para adoptar la criptografía resistente al cuántico (post-quantum)?",
+   "options": [
+    "Las computadoras cuánticas podrían romper las llaves públicas de hoy",
+    "Los ciferos simétricos de hoy ya están rotos",
+    "Las llaves públicas son ahora demasiado largas para almacenar",
+    "Computadoras cuánticas hacen reversible la piratería"
+   ],
+   "explanation": "Grandes computadoras cuánticas podrían romper algoritmos de clave pública ampliamente utilizados como RSA. NIST publicó sus primeros estándares post-quantum, como FIPS 203 (ML-KEM), en 2024 para que las organizaciones puedan migrar."
+  },
+  "ISC2CC-T2-079": {
+   "stem": "Después de los éxitos de ransomware, un equipo restaura los archivos de la copia de seguridad de anoche. ¿Qué función sirve la copia de seguridad aquí?",
+   "options": [
+    "Correctivo",
+    "Preventivo",
+    "De detección",
+    "Disuasorio"
+   ],
+   "explanation": "Controles correctivos restauran los sistemas después de un incidente. La copia de seguridad no detuvo el ataque o lo detectó; repara el daño."
+  },
+  "ISC2CC-T2-080": {
+   "stem": "Un miembro certificado aprende otro miembro mintió en una solicitud de examen. ¿Bajo el Código de Ética ISC2, que más directamente se sirve al canon reportándolo?",
+   "options": [
+    "Mantener información del empleador privada",
+    "Brindar un servicio diligente a los directores",
+    "Avance y protección de la profesión",
+    "Proteger la infraestructura común"
+   ],
+   "explanation": "Mantener la integridad de la certificación protege la profesión, que es el cuarto canon. El deber de los directores se refiere a los empleadores y clientes."
+  },
+  "ISC2CC-T2-081": {
+   "stem": "¿Cuál es el principal riesgo de dejar Bluetooth descubtable en un teléfono de trabajo en público?",
+   "options": [
+    "Sus datos móviles dejarán de funcionar",
+    "Sus claves de encriptación almacenadas serán borradas",
+    "Su batería se vaciará en minutos",
+    "Extraños cercanos pueden intentar emparejarse con él"
+   ],
+   "explanation": "Un dispositivo descubierta se anuncia a cualquiera en rango, invitando a emparejar y atacar a fallas Bluetooth. Apagando la descubribilidad cuando no emparejando cortes que la exposición."
+  },
+  "ISC2CC-T2-082": {
+   "stem": "Un marcador de seguridad compara la tasa de parche de cada unidad de negocio y la terminación de entrenamiento contra objetivos. ¿Para qué se utiliza principalmente?",
+   "options": [
+    "Datos cifrados en tránsito",
+    "Seguimiento del desempeño en relación con los objetivos",
+    "Bloqueo de tráfico malicioso",
+    "Asignar permisos de usuario en cada aplicación"
+   ],
+   "explanation": "Los Scorecards miden los resultados contra los objetivos establecidos para que los líderes puedan ver qué unidades están en camino."
+  },
+  "ISC2CC-T2-083": {
+   "stem": "Una empresa almacena contraseñas de administración en una cámara que las revisa a petición, registra la sesión y gira la contraseña después de su uso. ¿Qué es esto?",
+   "options": [
+    "Gestión de accesos con privilegios",
+    "Gobernanza y administración de identidad",
+    "Prevención de pérdida de datos",
+    "Control de acceso a la red"
+   ],
+   "explanation": "Controles, monitores y rotas de administración de alto riesgo para que nunca se dejen acostados o compartidos."
+  },
+  "ISC2CC-T2-084": {
+   "stem": "Una universidad vincula su propia nube local con una nube pública para que los trabajos de investigación puedan moverse entre ellos. ¿Qué modelo de implementación es este?",
+   "options": [
+    "Nube privada",
+    "Nube pública",
+    "Nube comunitaria",
+    "Nube híbrida"
+   ],
+   "explanation": "Una nube híbrida combina dos o más infraestructuras cloud distintas, como privadas y públicas, vinculadas para que los datos o aplicaciones puedan moverse entre ellas."
+  },
+  "ISC2CC-T2-085": {
+   "stem": "En cada commit, una herramienta lee el código en el repositorio y marca una copia de cadena insegura antes de que el programa sea construido. ¿Qué tipo de pruebas es este?",
+   "options": [
+    "Análisis dinámico",
+    "Análisis estadístico",
+    "Pruebas de carga",
+    "Fuzzing la aplicación en vivo"
+   ],
+   "explanation": "Pruebas de seguridad de aplicación estática (SAST) revisa el código en reposo. Análisis dinámico (DAST) prueba la aplicación de funcionamiento desde fuera."
+  },
+  "ISC2CC-T2-086": {
+   "stem": "¿Cuál sería el mejor indicador clave de riesgo para la exposición al ransomware?",
+   "options": [
+    "Horas de horas extraordinarias en el equipo de TI",
+    "Total de almacenamiento comprado este año",
+    "Servidores que faltan parches críticos",
+    "Número de nuevos alquileres este trimestre"
+   ],
+   "explanation": "Los defectos críticos no pareados son una forma común en el ransomware, por lo que una creciente participación indica un riesgo creciente. Los otros no rastrean esa exposición directamente."
+  },
+  "ISC2CC-T2-087": {
+   "stem": "¿Qué práctica mejor apoya la privacidad de los datos personales de los clientes?",
+   "options": [
+    "Mantener todos los datos en caso de que resulte útil",
+    "Compartir datos libremente con los asociados",
+    "Guardar datos sin límite de retención",
+    "Recopilar sólo los datos que un servicio necesita"
+   ],
+   "explanation": "La minimización de datos, la recogida de sólo lo que se necesita para un propósito declarado, es un principio básico de privacidad. Mantener todo aumenta indefinidamente el daño si se filtra."
+  },
+  "ISC2CC-T2-088": {
+   "stem": "Un consejo acepta perder hasta dos horas de ventas online por trimestre, pero no más. ¿Qué describe este límite?",
+   "options": [
+    "Tolerancia al riesgo",
+    "Nivel de amenaza",
+    "Transferencia de riesgos",
+    "Riesgo inherente"
+   ],
+   "explanation": "La tolerancia al riesgo es la variación aceptable en torno a un objetivo específico, un límite mensurable. El apetito por el riesgo es la declaración más amplia de cuánto riesgo está dispuesto a asumir la organización."
+  },
+  "ISC2CC-T2-089": {
+   "stem": "¿Por qué se desaniman las cuentas compartidas?",
+   "options": [
+    "Necesitan contraseñas más largas",
+    "Las acciones no pueden ser trazadas a una persona",
+    "Son más lentos para firmar",
+    "No pueden recibir ningún permiso"
+   ],
+   "explanation": "Las cuentas compartidas rompen la rendición de cuentas porque los registros muestran sólo la cuenta, no la persona. Las cuentas individuales son necesarias para las rutas de auditoría."
+  },
+  "ISC2CC-T2-090": {
+   "stem": "¿Qué paso más mejora la seguridad de las cámaras inteligentes añadidas a una red de oficinas?",
+   "options": [
+    "Darles direcciones IP internas fijas",
+    "Dar a cada cámara una dirección IP pública",
+    "Cambiar contraseñas predeterminadas y aislarlas",
+    "Conectarlos a la subred del equipo financiero"
+   ],
+   "explanation": "Las credenciales predeterminadas son la forma más común de tomar dispositivos IoT. Cambiarlos y colocar dispositivos en su propio segmento de red limita lo que un dispositivo comprometido puede alcanzar."
+  },
+  "ISC2CC-T2-091": {
+   "stem": "¿Qué práctica da la mayor confianza de que los respaldos pueden ser utilizados en un desastre?",
+   "options": [
+    "Comprando más almacenamiento de respaldo cada año",
+    "Revisar que los trabajos de copia de seguridad reportan éxito",
+    "Restaurar de ellos en un horario regular",
+    "Mantener cada copia de seguridad en el mismo servidor"
+   ],
+   "explanation": "Sólo una restauración de prueba prueba prueba que los datos pueden ser recuperados. Un trabajo que reporta éxito todavía puede producir copias que son corruptas o incompletas."
+  },
+  "ISC2CC-T2-092": {
+   "stem": "¿Qué tipo de factor de autenticación es un escaneo de venas de palma?",
+   "options": [
+    "Algo que tienes",
+    "En algún lugar donde estés",
+    "Algo que sabes",
+    "Algo que eres"
+   ],
+   "explanation": "Biometría como huellas, caras y venas de palma son factores de inherencia, algo que eres."
+  },
+  "ISC2CC-T2-093": {
+   "stem": "¿Cómo debe un sistema almacenar contraseñas de usuario?",
+   "options": [
+    "Como hachís salados",
+    "Como texto llano",
+    "Como texto enmascarado",
+    "Como texto cifrado"
+   ],
+   "explanation": "El almacenamiento de un hachís salado significa que incluso el sistema no puede leer las contraseñas, y la sal derrota las tablas de búsqueda precomputadas. Las contraseñas cifradas pueden ser descifradas si la clave es robada."
+  },
+  "ISC2CC-T2-094": {
+   "stem": "En cada modelo de servicio de nube, ¿qué responsabilidad siempre se mantiene con el cliente?",
+   "options": [
+    "Patching el hipervisor y el firmware host",
+    "Sus datos y quién puede acceder a él",
+    "Enfriamiento del centro de datos",
+    "Reemplazar discos fallidos"
+   ],
+   "explanation": "Sin embargo, mucho que el proveedor maneja, el cliente siempre es responsable de sus propios datos y de otorgar acceso a él. El proveedor maneja las capas físicas y de virtualización."
+  },
+  "ISC2CC-T2-095": {
+   "stem": "Un probador autorizado plantea como conductor de entrega para entrar en un área restringida. ¿Qué tipo de prueba es este?",
+   "options": [
+    "Una prueba de penetración física",
+    "Un escáner de vulnerabilidad credencial",
+    "Una revisión de código estática",
+    "Un ejercicio de mesa (tabletop)"
+   ],
+   "explanation": "Las pruebas de penetración física verifican a las personas y controles físicos usando tácticas como la impersonación y la sastrería, siempre bajo autorización escrita."
+  },
+  "ISC2CC-T2-096": {
+   "stem": "¿Qué control detecta cambios no autorizados en los archivos del sistema crítico?",
+   "options": [
+    "Enmascaramiento de datos",
+    "Monitoreo de integridad de archivos",
+    "Encriptación de disco completo",
+    "Equilibrio de carga"
+   ],
+   "explanation": "El monitoreo de integridad de archivos compara archivos contra los hashes y alertas conocidos sobre cambios. Encryption protege la confidencialidad y el equilibrio de carga soporta la disponibilidad."
+  },
+  "ISC2CC-T2-097": {
+   "stem": "¿Qué documento establece la intención de alto nivel de la administración, como \"todos los datos del cliente deben ser protegidos\", sin nombrar herramientas específicas?",
+   "options": [
+    "Un estándar",
+    "Un archivo de configuración",
+    "Una política de seguridad",
+    "Procedimiento"
+   ],
+   "explanation": "Una política establece dirección e intención y es aprobada por la administración. Las normas entonces nombren los instrumentos o ajustes necesarios, y los procedimientos dan los pasos."
+  },
+  "ISC2CC-T2-098": {
+   "stem": "¿Por qué la red Wi-Fi de invitados en una oficina debe mantenerse separada de la red de personal?",
+   "options": [
+    "Los huéspedes pueden llegar a las impresoras de personal de forma segura",
+    "El tráfico de invitados puede saltarse la encriptación",
+    "Los dispositivos del personal obtienen velocidades más rápidas",
+    "Los dispositivos invitados no funcionan en sistemas internos"
+   ],
+   "explanation": "Los dispositivos invitados no son gestionados, por lo que ponerlos en su propia red les impide llegar a servidores internos. Ambas redes deben seguir utilizando un fuerte cifrado Wi-Fi."
+  },
+  "ISC2CC-T2-099": {
+   "stem": "¿Por qué al menos una copia de seguridad debe mantenerse fuera de línea o fuera del sitio?",
+   "options": [
+    "Permite que los respaldos salten encriptación",
+    "Elimina la necesidad de probar restauraciones",
+    "Mantiene los datos más recientes rápidos para restaurar",
+    "Ransomware o un fuego no puede alcanzarlo"
+   ],
+   "explanation": "Una copia aislada sobrevive a un ataque o desastre que destruye los sistemas en vivo y copias de seguridad en línea. Todavía necesita ser probado."
+  },
+  "ISC2CC-T2-100": {
+   "stem": "¿Qué fuente debe desencadenar cambios de cuenta cuando la gente se une, se mueve o se va?",
+   "options": [
+    "El registro de cambio de firewall",
+    "El programa de copia de seguridad",
+    "El sistema de registro de los derechos humanos",
+    "Las solicitudes de correo electrónico del usuario"
+   ],
+   "explanation": "La vinculación de los créditos a los eventos de RRH hace que la creación de cuentas, cambios y eliminación sean puntuales y completas. La solución de las solicitudes especiales conduce a los que no tienen permiso."
+  },
+  "ISC2CC-D-001": {
+   "stem": "¿Qué elemento soporta la rendición de cuentas al mostrar qué usuario borró una carpeta y cuándo?",
+   "options": [
+    "Un registro de auditoría",
+    "Una copia de seguridad",
+    "Una política de contraseña",
+    "Una regla de cortafuegos"
+   ],
+   "explanation": "Los registros de auditoría registran quién hizo qué y cuándo, que es la parte contable de la AAA y la base de la rendición de cuentas."
+  },
+  "ISC2CC-D-002": {
+   "stem": "Una empresa requiere que cada laptop use una herramienta de cifrado aprobada específica en una fuerza de conjunto. ¿Qué tipo de documento establece esto?",
+   "options": [
+    "Procedimiento",
+    "Un estándar",
+    "Una directriz",
+    "Un informe de referencia"
+   ],
+   "explanation": "Las normas establecen políticas específicas con tecnologías o ajustes obligatorios. El procedimiento describiría los pasos para instalar y habilitar la herramienta."
+  },
+  "ISC2CC-D-003": {
+   "stem": "Durante un corte de energía regional, el personal se traslada a una segunda oficina y sigue tomando pedidos de clientes. ¿Qué plan hizo posible esto?",
+   "options": [
+    "El plan de control del cambio",
+    "Plan de gestión de la vulnerabilidad",
+    "El plan de continuidad de las operaciones",
+    "Plan de retención de datos"
+   ],
+   "explanation": "Mantener procesos de negocio críticos durante una interrupción es el propósito de la planificación de la continuidad de las operaciones."
+  },
+  "ISC2CC-D-004": {
+   "stem": "Una nueva interna pide que los derechos de administración \"para instalar herramientas más rápido\". Bajo menos privilegio, ¿cuál es la mejor respuesta?",
+   "options": [
+    "Conceder sólo los derechos que sus tareas necesitan",
+    "Derechos de administración de subvenciones si firma un formulario",
+    "Comparte la cuenta de otro administrador",
+    "Derechos de administración de subvenciones a largo plazo"
+   ],
+   "explanation": "El privilegio mínimo limita los derechos a lo que necesita el trabajo. Si se necesita una herramienta, puede instalarse para ella o un derecho estrecho se puede conceder."
+  },
+  "ISC2CC-D-005": {
+   "stem": "¿Qué puerto utiliza el Protocolo de Escritorio remoto por defecto?",
+   "options": [
+    "443",
+    "445",
+    "3389",
+    "8080"
+   ],
+   "explanation": "RDP escucha en TCP 3389. Exponerlo directamente a Internet es una forma común de entrar los atacantes, por lo que generalmente se llega a través de una VPN o puerta de entrada."
+  },
+  "ISC2CC-D-006": {
+   "stem": "Muchas cargas de trabajo de los clientes se ejecutan en el mismo hardware físico, con el proveedor asignando la capacidad según sea necesario. ¿Qué característica es esta?",
+   "options": [
+    "elasticidad rápida",
+    "Reembolso de recursos",
+    "Servicio a pedido por cuenta propia",
+    "Servicio de medición"
+   ],
+   "explanation": "La agrupación de recursos significa que el proveedor sirve a muchos clientes de recursos físicos compartidos asignados dinámicamente, un modelo de múltiples componentes."
+  },
+  "ISC2CC-D-007": {
+   "stem": "Sobreescribir el almacenamiento de un dispositivo con datos nuevos para que no pueda ser leído por herramientas normales ¿Cuál es la categoría NIST?",
+   "options": [
+    "Retener",
+    "Destrucción",
+    "Purga",
+    "Despejado"
+   ],
+   "explanation": "Clear utiliza comandos estándar de lectura y escritura para sobreescribir datos, protegiendo contra la simple recuperación. Purge protege contra técnicas de laboratorio incluso."
+  },
+  "ISC2CC-D-008": {
+   "stem": "En un ejercicio de equipo púrpura, ¿qué pasa?",
+   "options": [
+    "Los atacantes y los defensores trabajan juntos",
+    "Políticas de examen de los auditores por sí solas",
+    "Los usuarios externos prueban el sitio web público",
+    "Sólo los defensores dirigen los ejercicios"
+   ],
+   "explanation": "El equipo púrpura se une a las técnicas de ataque rojo y azul, por lo que se comparten abiertamente y las detecciones se sintonizan en el lugar."
+  },
+  "ISC2CC-D-009": {
+   "stem": "Una compañía contrata a un guardia para comprobar las insignias en la entrada principal. ¿Qué tipo de control es el guardia?",
+   "options": [
+    "Administrativos",
+    "Físico",
+    "Técnico",
+    "Lógica"
+   ],
+   "explanation": "Guardias, cerraduras y cercas protegen el sitio físico, por lo que son controles físicos, aunque una persona lleva a cabo el cheque."
+  },
+  "ISC2CC-D-010": {
+   "stem": "Una pequeña tienda mueve sus pagos de tarjetas a un procesador de pago así que los números de tarjetas nunca tocan sus propios sistemas. ¿Qué tratamiento es esto principalmente?",
+   "options": [
+    "Aceptación",
+    "Detección",
+    "Transferir",
+    "La disuasión"
+   ],
+   "explanation": "El manejo de la tarjeta a un procesador cambia mucho de ese riesgo a una parte equipada para llevarla. La tienda todavía tiene deberes, pero la exposición principal se mueve."
+  },
+  "ISC2CC-D-011": {
+   "stem": "Una llamada de voz automatizada dice que el oyente tiene una devolución de impuestos esperando y le pide que le clave en los detalles de su banco. ¿Qué ataque es este?",
+   "options": [
+    "Tailgating",
+    "Whaling",
+    "Smishing",
+    "Vishing"
+   ],
+   "explanation": "Vishing es el phishing de voz, por llamadas telefónicas en vivo o grabadas. A menudo se hace pasar por bancos, oficinas de impuestos o soporte de TI."
+  },
+  "ISC2CC-D-012": {
+   "stem": "¿Qué modelo de control de acceso puede tener en cuenta la ubicación del usuario y la salud de los dispositivos en cada solicitud?",
+   "options": [
+    "Atributos",
+    "Discrecional",
+    "Función basada en el papel",
+    "Obligatorio"
+   ],
+   "explanation": "ABAC evalúa los atributos del usuario, recurso, acción y medio ambiente, como ubicación y estado de dispositivo. Esa flexibilidad se adapta a los diseños Zero Trust."
+  },
+  "ISC2CC-D-013": {
+   "stem": "En el modelo OSI clásico, ¿qué capa encripta y descifra datos para la capa de aplicación encima?",
+   "options": [
+    "Período de sesiones",
+    "Transporte",
+    "Presentación",
+    "Físico"
+   ],
+   "explanation": "La capa de presentación (capa 6) maneja formatos de datos, codificación y cifrado. La capa de sesión administra diálogos entre los anfitriones."
+  },
+  "ISC2CC-D-014": {
+   "stem": "Bajo IaaS, ¿quién es responsable de remplazar el sistema operativo invitado en una máquina virtual?",
+   "options": [
+    "El proveedor de la nube",
+    "El cliente",
+    "El fabricante de hardware",
+    "El proveedor de Internet"
+   ],
+   "explanation": "En IaaS el proveedor asegura los hosts físicos y el hipervisor, y el cliente asegura el sistema operativo de invitados, aplicaciones y datos."
+  },
+  "ISC2CC-D-015": {
+   "stem": "Una herramienta de pérdida de datos bloquea un email porque el archivo adjunto lleva una etiqueta 'Restricted'. ¿Qué hizo esto posible?",
+   "options": [
+    "Desminado de datos",
+    "Enmascaramiento de datos",
+    "Hashing",
+    "Etiquetas de datos"
+   ],
+   "explanation": "Las etiquetas legibles por máquina permiten que las herramientas apliquen reglas de manejo automáticamente, como bloquear archivos restringidos de salir."
+  },
+  "ISC2CC-D-016": {
+   "stem": "¿Qué hace un análisis de vulnerabilidad?",
+   "options": [
+    "Entrena personal para detectar phishing",
+    "Explota fallas para obtener acceso de administrador",
+    "Encripta archivos en cada host",
+    "Sistemas de control para debilidades conocidas"
+   ],
+   "explanation": "Un análisis de vulnerabilidad busca fallas conocidas y parches perdidos e informa de ellas. Explotarlas es lo que hace una prueba de penetración."
+  },
+  "ISC2CC-D-017": {
+   "stem": "Coincide cada control a su tipo.",
+   "rows": [
+    "Autorizaciones basadas en el papel en una aplicación",
+    "Procedimiento de manejo de datos",
+    "Una puerta cerrada de la habitación del servidor",
+    "Cierre de la cuenta después de los registros fallidos"
+   ],
+   "columns": [
+    "Técnico",
+    "Administrativos",
+    "Físico"
+   ],
+   "explanation": "Las permisos y el bloqueo son aplicados por el software, por lo que son técnicos. Un procedimiento es administrativo, y una puerta cerrada es física."
+  },
+  "ISC2CC-D-018": {
+   "stem": "En NIST CSF 2.0, ¿qué función cubre encontrar y analizar posibles ataques y compromisos?",
+   "options": [
+    "Responder",
+    "Detectar",
+    "Recuperar",
+    "Identificar"
+   ],
+   "explanation": "Detectar es encontrar y analizar posibles ataques y compromisos. La respuesta cubre las acciones tomadas una vez que se detecta un incidente."
+  },
+  "ISC2CC-D-019": {
+   "stem": "¿Un informe mensual de seguridad para la junta directiva debería hacer principalmente qué?",
+   "options": [
+    "Lista cada cambio de reglas de cortafuegos",
+    "Mostrar cuentas de registro en bruto por servidor",
+    "Riesgos de arrendamiento para el impacto empresarial",
+    "Explicar algoritmos de cifrado"
+   ],
+   "explanation": "Las juntas deben entender el riesgo en términos empresariales para tomar decisiones y financiar prioridades. El detalle técnico bruto pertenece a los informes operacionales."
+  },
+  "ISC2CC-D-020": {
+   "stem": "¿Qué riesgo provoca la desprovisión de los levaduras más reducir?",
+   "options": [
+    "Ex staff misusing old access",
+    "Correos electrónicos de phishing que llegan al personal",
+    "Usuarios olvidando sus contraseñas",
+    "Los refuerzos no terminan de la noche a la mañana"
+   ],
+   "explanation": "Desactivar cuentas cuando la gente deja que el antiguo personal, o cualquiera que roba sus credenciales, use el viejo acceso."
+  },
+  "ISC2CC-D-021": {
+   "stem": "¿Qué hace que muchos dispositivos integrados e IoT sean riesgosos en una red?",
+   "options": [
+    "Memoria y almacenamiento muy grandes",
+    "Encriptación de disco completo incorporada por defecto",
+    "Debilidad de los defectos y actualizaciones de seguridad raras",
+    "Reseñas de acceso estricto de los usuarios"
+   ],
+   "explanation": "Muchos dispositivos incrustados envían con credenciales predeterminadas y obtienen pocos o ningún parche en su vida, por lo que son fáciles de tomar y permanecer vulnerables."
+  },
+  "ISC2CC-D-022": {
+   "stem": "¿Qué diseño limita la mayoría de un brote de ransomware de propagarse a través de una red de oficinas grande?",
+   "options": [
+    "Cuentas de administración compartidas en todos los servidores",
+    "segmentos internos con filtrado",
+    "Un solo cortafuegos en el borde de internet",
+    "Una red plana para cada dispositivo"
+   ],
+   "explanation": "La segmentación interna con filtrado impide que el malware se mueva libremente entre grupos de sistemas. Un cortafuegos de bordes por sí solo no hace nada una vez que la amenaza está dentro."
+  },
+  "ISC2CC-D-023": {
+   "stem": "En el cifrado asimétrico, ¿qué clave puede ser compartida abiertamente?",
+   "options": [
+    "La clave pública",
+    "Ni llave",
+    "Ambas llaves",
+    "La clave privada"
+   ],
+   "explanation": "La clave pública está destinada a ser compartida; la clave privada debe mantenerse en secreto con su propietario."
+  },
+  "ISC2CC-D-024": {
+   "stem": "¿Cuándo es la modelación de amenazas más útil para construir una aplicación?",
+   "options": [
+    "Después de que la aplicación se retire",
+    "En la auditoría anual",
+    "Después de que se encuentre una brecha",
+    "Diseño temprano"
+   ],
+   "explanation": "El modelado de amenazas identifica cómo un diseño podría ser atacado para que los controles puedan construirse a principios, cuando los cambios son más baratos."
+  }
+ },
+ "stimuli": {}
+}

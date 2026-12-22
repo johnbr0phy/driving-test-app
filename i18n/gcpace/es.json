@@ -1,0 +1,1602 @@
+{
+ "GCPACE-SET-001": {
+  "question": "¿Cuántos caracteres puede ser un ID de proyecto de Google Cloud?",
+  "optionA": "6 a 30 caracteres",
+  "optionB": "3 a 63 caracteres",
+  "optionC": "4 a 30 caracteres",
+  "optionD": "6 a 63 caracteres",
+  "explanation": "Un ID de proyecto debe ser de 6 a 30 caracteres de largo. 4 a 30 caracteres es el rango para el nombre del proyecto, que puede ser cambiado más adelante."
+ },
+ "GCPACE-SET-002": {
+  "question": "¿Cuál de estos podría ser un ID válido de proyecto de Google Cloud?",
+  "optionA": "42-inventory-app",
+  "optionB": "inv-tracker-42",
+  "optionC": "Billing-Prod-01",
+  "optionD": "sales-reports-",
+  "explanation": "Un ID de proyecto comienza con una letra de minúscula, contiene sólo letras minúsculas, dígitos e hifén, y no termina con un hifeno. Los otros comienzan con un dígito, terminan con un hifeno o usan capitales."
+ },
+ "GCPACE-SET-003": {
+  "question": "Un equipo intenta crear un proyecto con el ID shop-backend-. ¿Qué regla rompe?",
+  "optionA": "Debe incluir un dígito",
+  "optionB": "Debe comenzar con un dígito",
+  "optionC": "No puede terminar en un hiphen",
+  "optionD": "No puedo soportar dos hipnosis",
+  "explanation": "Un ID de proyecto no puede terminar con un hifeno. Se admiten las hifens dentro del ID, debe comenzar con una letra de la minúscula, y los dígitos son opcionales."
+ },
+ "GCPACE-SET-004": {
+  "question": "Después de que se crea un proyecto, ¿cuál de ellos puede su propietario todavía cambiar?",
+  "optionA": "ID del proyecto",
+  "optionB": "Número de proyecto",
+  "optionC": "ID y nombre del proyecto",
+  "optionD": "Nombre del proyecto",
+  "explanation": "El nombre del proyecto puede cambiarse en cualquier momento. El ID del proyecto se fija una vez que se crea el proyecto, y el número del proyecto es asignado por Google."
+ },
+ "GCPACE-SET-005": {
+  "question": "Dos proyectos en una organización reciben el mismo nombre del proyecto. ¿Qué sucede?",
+  "optionA": "Permitido; los nombres pueden repetir",
+  "optionB": "Rechazado; los nombres deben ser únicos",
+  "optionC": "Permitido sólo en diferentes carpetas",
+  "optionD": "Se permite hasta que uno esté vinculado a la facturación",
+  "explanation": "Un nombre de proyecto no necesita ser único. Es el ID de proyecto que debe ser único y nunca puede cambiar."
+ },
+ "GCPACE-SET-006": {
+  "question": "Un proyecto borrado tenía el ID acme-data-01. ¿Cuándo puede un nuevo proyecto utilizar ese ID?",
+  "optionA": "Después de 30 días",
+  "optionB": "Nunca más",
+  "optionC": "Una vez que la eliminación completa",
+  "optionD": "Sólo en la misma organización",
+  "explanation": "Un ID de proyecto nunca puede ser utilizado de nuevo, incluso después del proyecto que lo tenía se elimina."
+ },
+ "GCPACE-SET-007": {
+  "question": "Un proyecto está cerrado hoy. ¿Después de cuántos días se elimina completamente?",
+  "optionA": "7 días",
+  "optionB": "14 días",
+  "optionC": "30 días",
+  "optionD": "90 días",
+  "explanation": "Un proyecto de cierre se elimina completamente después de 30 días."
+ },
+ "GCPACE-SET-008": {
+  "question": "Una organización cercana a su cuota de proyecto cierra 5 proyectos no utilizados. ¿Cuándo dejan de contar con la cuota?",
+  "optionA": "Tan pronto como la apagada comience",
+  "optionB": "Una vez que la facturación no está vinculada con ellos",
+  "optionC": "Después de la próxima actualización de cuota",
+  "optionD": "Después de que se eliminan completamente",
+  "explanation": "Un proyecto de cierre sigue contando con la cuota del proyecto hasta que se elimina por completo, 30 días después de la clausura."
+ },
+ "GCPACE-SET-009": {
+  "question": "Se crea un nuevo recurso de organización. ¿Qué funciones permite su concesión de políticas a todo el dominio?",
+  "optionA": "Project Creator y Billing Account Creator",
+  "optionB": "Organization Administrator y Project Creator",
+  "optionC": "Project Creator y Billing Account User",
+  "optionD": "Billing Account Creator y Folder Creator",
+  "explanation": "Cuando se crea un recurso de organización, su política permite otorgar Project Creator y Billing Account Creator a todo el espacio de trabajo o dominio Cloud Identity."
+ },
+ "GCPACE-SET-010": {
+  "question": "¿Quién puede crear un proyecto de Google Cloud que no tiene organización como padre?",
+  "optionA": "Organization Administrators solamente",
+  "optionB": "Prueba gratuita o usuarios de tier gratis",
+  "optionC": "Cualquier usuario gestionado en el dominio",
+  "optionD": "Usuarios con Project Creator en cualquier lugar",
+  "explanation": "Un proyecto sin padre de organización puede ser creado sólo por un usuario de prueba gratuita o de nivel libre. Una vez que un dominio tiene una organización, sus usuarios gestionados crean proyectos dentro de ella."
+ },
+ "GCPACE-SET-011": {
+  "question": "¿Una cuenta de Google Workspace o Cloud Identity está asociada con cuántos recursos de organización?",
+  "optionA": "Hasta cinco",
+  "optionB": "Una por cuenta de facturación",
+  "optionC": "Exactamente uno",
+  "optionD": "Una por carpeta de nivel superior",
+  "explanation": "Una cuenta de Google Workspace o Cloud Identity está asociada con exactamente un recurso de organización."
+ },
+ "GCPACE-SET-012": {
+  "question": "En un dominio Cloud Identity con una nueva organización, ¿cuál es el principal deber Google Cloud del super admin?",
+  "optionA": "Crear proyectos del dominio",
+  "optionB": "Enlace de proyectos a cuentas de facturación",
+  "optionC": "Escribir todas las políticas de organización",
+  "optionD": "Conceder el rol Organization Administrator",
+  "explanation": "El principal deber Google Cloud del super admin del Workspace o Cloud Identity es otorgar el papel Organization Administrator a los usuarios adecuados, que luego administran la organización."
+ },
+ "GCPACE-SET-013": {
+  "question": "¿Qué control puede restringir las regiones donde se pueden crear nuevos recursos?",
+  "optionA": "Organization Policy",
+  "optionB": "IAM permití la política",
+  "optionC": "Política de denegación de IAM",
+  "optionD": "Reglas de cortafuegos VPC",
+  "explanation": "Organization Policy restringe los recursos de configuraciones que pueden tener, como su ubicación. IAM controla quién puede actuar sobre los recursos."
+ },
+ "GCPACE-SET-014": {
+  "question": "Una política de organización permite sólo ubicaciones EU. Un propietario del proyecto trata de crear un bucket en nosotros-east1. ¿Qué sucede?",
+  "optionA": "Permitido, ya que el Propietario tiene cada permiso",
+  "optionB": "Rechazada, ya que la política se aplica a los propietarios también",
+  "optionC": "Permitido, pero registrado como una violación de la política",
+  "optionD": "Rechazado a menos que el propietario sea otorgado en la organización",
+  "explanation": "IAM decide quién puede actuar, mientras que Organization Policy restringe las configuraciones permitidas. Los permisos de un propietario no levantan una restricción en la ubicación de bucket."
+ },
+ "GCPACE-SET-015": {
+  "question": "Una nueva política de organización prohíbe un entorno que ya utilizan algunos VMs existentes. En el caso habitual, ¿qué sucede con esos VM?",
+  "optionA": "Detenido hasta que cumplan",
+  "optionB": "Cambios para cumplir automáticamente",
+  "optionC": "Se mantuvo hasta que se fijó a mano",
+  "optionD": "Suprimido en el próximo control de políticas",
+  "explanation": "Una nueva política de organización no suele ser retroactiva. Los recursos existentes que la rompen se mantienen en su lugar y deben ser fijados a mano."
+ },
+ "GCPACE-SET-016": {
+  "question": "Una carpeta tiene una política de organización, y un proyecto en ella no tiene política propia. ¿Qué política se aplica al proyecto?",
+  "optionA": "No hay política hasta que se establezca uno",
+  "optionB": "Organización, saltando la carpeta",
+  "optionC": "Por defecto de Google para cada servicio",
+  "optionD": "La política de la carpeta, heredada",
+  "explanation": "Las carpetas y los proyectos heredan una política de organización de sus padres por defecto."
+ },
+ "GCPACE-SET-017": {
+  "question": "Un proyecto hereda una política de organización de su carpeta, pero necesita un entorno diferente. ¿Qué se puede hacer?",
+  "optionA": "Establecer una política sobre el proyecto en sí",
+  "optionB": "Conceder el equipo del proyecto Propietario",
+  "optionC": "Apaga la herencia en la organización",
+  "optionD": "Editar el valor predeterminado del limite",
+  "explanation": "Un recurso infantil puede anular una política de organización heredada con su propia política. La concesión de funciones de IAM como el Propietario no cambia las configuraciones permitidas."
+ },
+ "GCPACE-SET-018": {
+  "question": "¿Cómo puede una limitación de política de organización aplicarse sólo a algunos recursos, sin moverlos a otra carpeta?",
+  "optionA": "Condicione en etiquetas de recursos",
+  "optionB": "Condicionarlo en las etiquetas de recursos",
+  "optionC": "Condicionarlo en las etiquetas de red",
+  "optionD": "Condicione en los roles de IAM",
+  "explanation": "Las etiquetas sobre los recursos pueden hacer que una restricción de la política de organización se aplique sólo a los recursos que llevan una etiqueta dada. Las etiquetas y las etiquetas de red son características diferentes."
+ },
+ "GCPACE-SET-019": {
+  "question": "Un presupuesto mensual tiene una regla de umbral del 90% con la base de gasto predeterminado. El gasto real es del 85% y el gasto previsto es del 95%. ¿Qué sucede?",
+  "optionA": "Una alerta de previsión sólo",
+  "optionB": "Una alerta de altavoz solo",
+  "optionC": "No hay alerta para esta regla",
+  "optionD": "Ambos tipos de alertas",
+  "explanation": "Reglas de Umbral predeterminadas para el gasto actual. El gasto real permanece por debajo del 90%, por lo que el pronóstico más alto no activa esta alerta."
+ },
+ "GCPACE-SET-020": {
+  "question": "Se crea un nuevo presupuesto con ajustes predeterminados. ¿En qué porcentajes de gasto real lo alerta?",
+  "optionA": "25%, 50% y 75%",
+  "optionB": "50%, 75% y 100%",
+  "optionC": "80%, 90% y 100%",
+  "optionD": "50%, 90% y 100%",
+  "explanation": "Un nuevo presupuesto obtiene reglas de umbral predeterminadas al 50%, 90% y 100% del monto presupuestario, medido en gasto real."
+ },
+ "GCPACE-SET-021": {
+  "question": "Un presupuesto de $1,000 mantiene sus umbrales predeterminados. ¿En qué gasto real sale la primera alerta?",
+  "optionA": "$500",
+  "optionB": "$250",
+  "optionC": "$750",
+  "optionD": "$900",
+  "explanation": "Los umbrales predeterminados son el 50%, el 90% y el 100% de gasto real, por lo que la primera alerta es del 50% de $1,000."
+ },
+ "GCPACE-SET-022": {
+  "question": "Un presupuesto utiliza un rango de fechas personalizado. ¿Qué tipo de alerta puede no enviar?",
+  "optionA": "Alertas reales de la alta",
+  "optionB": "Alertas de altavoz preestablecidas",
+  "optionC": "Alertas a administradores de facturación",
+  "optionD": "Alertas al umbral del 50%",
+  "explanation": "Un presupuesto con un rango de tiempo personalizado no puede enviar alertas de alta velocidad prevista. Todavía puede alertar sobre gasto real."
+ },
+ "GCPACE-SET-023": {
+  "question": "Un equipo quiere una alerta cuando se proyecta que el gasto pase su presupuesto. ¿Qué período presupuestario descarta?",
+  "optionA": "Recurrir mensualmente",
+  "optionB": "Recurriendo trimestralmente",
+  "optionC": "Custom fecha rango",
+  "optionD": "Recurriendo anualmente",
+  "explanation": "Las alertas de la palabra preestablecida no están disponibles en un presupuesto con un rango de tiempo personalizado."
+ },
+ "GCPACE-SET-024": {
+  "question": "Por defecto, ¿quién recibe los correos de alerta de presupuesto de una cuenta de facturación?",
+  "optionA": "Project Owners y editores",
+  "optionB": "Billing Account Viewers y Admins",
+  "optionC": "Organization Administrators solamente",
+  "optionD": "Billing Account Admins y Usuarios",
+  "explanation": "Por defecto, los correos electrónicos de alerta presupuestaria van a la Billing Account Administrators y Billing Account Users de la cuenta de facturación."
+ },
+ "GCPACE-SET-025": {
+  "question": "Un equipo quiere que un programa reaccione automáticamente cuando un presupuesto pasa el 90%. ¿A qué se debe conectar el presupuesto?",
+  "optionA": "Tema de Pub/Sub",
+  "optionB": "Receptor de Cloud Logging",
+  "optionC": "Conjunto de datos de exportación de BigQuery",
+  "optionD": "Trabajo de Cloud Scheduler",
+  "explanation": "Las notificaciones presupuestarias programáticas van a un tema Pub/Sub, al que un programa puede suscribirse."
+ },
+ "GCPACE-SET-026": {
+  "question": "Se establece una cantidad presupuestaria para el gasto del período anterior. ¿Qué períodos presupuestarios pueden usar eso?",
+  "optionA": "Custom fecha rangos sólo",
+  "optionB": "Mensual, trimestral o anual",
+  "optionC": "Sólo mensual",
+  "optionD": "Cualquier período, los personalizados también",
+  "explanation": "Una cantidad presupuestaria basada en el gasto del último período está disponible sólo para presupuestos mensuales, trimestrales o anuales recurrentes, no rangos de fechas personalizados."
+ },
+ "GCPACE-SET-027": {
+  "question": "Un Cloud Billing cuesta los filtros de presupuesto por el equipo de etiquetas=web. ¿Qué alcance debe usar el presupuesto?",
+  "optionA": "Un proyecto sólo",
+  "optionB": "Una carpeta y sus proyectos",
+  "optionC": "Cuenta de facturación completa",
+  "optionD": "Algunos proyectos elegidos",
+  "explanation": "Un presupuesto filtrado por etiqueta debe ser cubierto por toda la cuenta de facturación."
+ },
+ "GCPACE-SET-028": {
+  "question": "¿Cuántas etiquetas pueden filtrar el presupuesto de Cloud Billing?",
+  "optionA": "Dos",
+  "optionB": "Cinco",
+  "optionC": "Hasta 64",
+  "optionD": "Uno",
+  "explanation": "Un presupuesto filtrado por etiqueta puede usar sólo una etiqueta, y debe cubrir toda la cuenta de facturación."
+ },
+ "GCPACE-SET-029": {
+  "question": "¿Qué papel permite que un usuario cree un presupuesto en una cuenta de facturación?",
+  "optionA": "Billing Account Costs Manager",
+  "optionB": "Billing Account User",
+  "optionC": "Billing Account Viewer",
+  "optionD": "Project Billing Manager",
+  "explanation": "Crear un presupuesto en una cuenta de facturación necesita Billing Account Costs Manager o Billing Account Administrator."
+ },
+ "GCPACE-SET-030": {
+  "question": "La exportación de costes de uso Standard a BigQuery se activa por primera vez con un conjunto de datos multiregión US. ¿Qué datos anteriores aparecen?",
+  "optionA": "Sólo datos nuevos",
+  "optionB": "El mes pasado",
+  "optionC": "Los últimos 7 días",
+  "optionD": "Los últimos 12 meses",
+  "explanation": "Al activar por primera vez la exportación de costos de uso estándar para un conjunto de datos multirregional US o EU, se cargan los datos desde el inicio del mes anterior. La exportación de precios no carga datos anteriores."
+ },
+ "GCPACE-SET-031": {
+  "question": "La exportación de facturación a BigQuery se activa por primera vez con un conjunto de datos en la región nosotros-central1. ¿Qué datos anteriores se han recubierto?",
+  "optionA": "Los últimos 30 días",
+  "optionB": "Inicio del mes pasado en adelante",
+  "optionC": "Sólo datos de ahora en adelante",
+  "optionD": "Mes actual sólo",
+  "explanation": "Sólo un conjunto de datos multiregión US o EU obtiene el backfill. Un conjunto de datos regional como el us-central1 no obtiene ningún backfill."
+ },
+ "GCPACE-SET-032": {
+  "question": "La exportación de facturación se cambia a un conjunto de datos en otro proyecto. ¿Qué tiene el nuevo conjunto de datos al principio?",
+  "optionA": "Todos los datos de facturación anteriores",
+  "optionB": "Datos del mes pasado",
+  "optionC": "Últimos 30 días de datos",
+  "optionD": "No hay datos de facturación anteriores",
+  "explanation": "Cambiar el proyecto o conjunto de datos de la exportación de facturación no copia ni rellena datos anteriores a la nueva ubicación."
+ },
+ "GCPACE-SET-033": {
+  "question": "Google dice que un papel de cuenta de facturación puede ser concedido ampliamente. ¿Cuál?",
+  "optionA": "Billing Account User",
+  "optionB": "Billing Account Administrator",
+  "optionC": "Billing Account Costs Manager",
+  "optionD": "Billing Account Creator",
+  "explanation": "Billing Account User solo permite a un usuario vincular proyectos a la cuenta de facturación, por lo que Google dice que puede ser otorgada ampliamente."
+ },
+ "GCPACE-SET-034": {
+  "question": "Un desarrollador debe vincular el proyecto P a la cuenta de facturación B. ¿Qué par de roles es suficiente?",
+  "optionA": "Billing Account User en P, Project Billing Manager en B",
+  "optionB": "Project Billing Manager en P y Billing Account User en B",
+  "optionC": "Editor en P, Billing Account Viewer en B",
+  "optionD": "Project Billing Manager en P y Billing Account Viewer en B",
+  "explanation": "Vincular las necesidades Project Billing Manager o Propietario en el proyecto y Billing Account User en la cuenta de facturación."
+ },
+ "GCPACE-SET-035": {
+  "question": "Un proyecto Propietario sin papel de cuenta de facturación intenta vincular el proyecto a una cuenta de facturación. ¿Qué falta?",
+  "optionA": "Billing Account Viewer en la cuenta",
+  "optionB": "Project Billing Manager en el proyecto",
+  "optionC": "Billing Account User en la cuenta",
+  "optionD": "Folder Admin en la carpeta padre",
+  "explanation": "El propietario cubre el lado del proyecto. El enlace también necesita Billing Account User en la cuenta de facturación."
+ },
+ "GCPACE-SET-036": {
+  "question": "¿Dónde debería una empresa otorgar el papel Billing Account Creator para permitir que su líder financiero abra otra cuenta de facturación?",
+  "optionA": "Cuenta de facturación existente",
+  "optionB": "Nuevo proyecto",
+  "optionC": "Carpeta de pariente",
+  "optionD": "Organización",
+  "explanation": "El rol Billing Account Creator se concede en el nivel de la organización. En ese nivel otorga el permiso billing.accounts.create."
+ },
+ "GCPACE-SET-037": {
+  "question": "¿Qué papel de facturación puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios?",
+  "optionA": "Billing Account Costs Manager",
+  "optionB": "Billing Account Viewer",
+  "optionC": "Billing Account Administrator",
+  "optionD": "Billing Account User",
+  "explanation": "Billing Account Costs Manager puede gestionar presupuestos y datos de costos de exportación, pero no puede ver datos de precios."
+ },
+ "GCPACE-SET-038": {
+  "question": "Un usuario tiene Project Billing Manager en un proyecto. ¿Qué pueden hacer con ese papel?",
+  "optionA": "Crear VMs en el proyecto",
+  "optionB": "Enlazarlo a una cuenta de facturación",
+  "optionC": "Crear presupuestos para la cuenta",
+  "optionD": "Ver los precios de la cuenta",
+  "explanation": "Project Billing Manager puede vincular un proyecto a una cuenta de facturación pero no tiene derechos sobre los recursos del proyecto."
+ },
+ "GCPACE-SET-039": {
+  "question": "Un líder financiero tiene Billing Account User en B. ¿Qué subvención adicional permite el proyecto de enlace principal P a B?",
+  "optionA": "Project Billing Manager en B",
+  "optionB": "Billing Account User en P",
+  "optionC": "Project Billing Manager en P",
+  "optionD": "Billing Account Viewer en B",
+  "explanation": "Project Billing Manager ofrece el permiso del proyecto para crear una asignación de facturación. Billing Account User proporciona el permiso de coincidencia en la cuenta."
+ },
+ "GCPACE-SET-040": {
+  "question": "Un usuario es Billing Account Administrator en la cuenta que paga para el proyecto P. ¿Qué acceso en P da eso?",
+  "optionA": "Visor en el proyecto P",
+  "optionB": "Propietario en el proyecto P",
+  "optionC": "Editor sobre el proyecto P",
+  "optionD": "No hay acceso a proyectos",
+  "explanation": "Una cuenta de facturación no es un padre de IAM de los proyectos que paga, por lo que los proyectos no heredan roles otorgados en él."
+ },
+ "GCPACE-CMP-001": {
+  "question": "Un VM Spot se crea sin un conjunto de acción de terminación. ¿Qué le sucede cuando está predefinido?",
+  "optionA": "Se detiene",
+  "optionB": "Se elimina",
+  "optionC": "Migraciones en vivo",
+  "optionD": "Recreado en otra zona",
+  "explanation": "La acción predeterminada al finalizar una VM Spot es STOP. Se puede seleccionar DELETE en su lugar."
+ },
+ "GCPACE-CMP-002": {
+  "question": "¿Qué acciones de terminación se pueden establecer en un VM Spot?",
+  "optionA": "STOP o SUSPEND",
+  "optionB": "STOP o DELETE",
+  "optionC": "DELETE o MIGRATE",
+  "optionD": "STOP o RESTART",
+  "explanation": "Un VM Spot se detiene cuando está predefinido a menos que el DELETE sea elegido como su acción de terminación."
+ },
+ "GCPACE-CMP-003": {
+  "question": "Un VM Spot no tiene un límite de duración de ejecución fijado. ¿Cuánto tiempo puede ejecutar antes de que Google termine?",
+  "optionA": "Hasta 24 horas",
+  "optionB": "Al menos 1 hora, al menos 24",
+  "optionC": "No se establece mínimo o máximo",
+  "optionD": "Hasta 30 días",
+  "explanation": "Los VM Spot no tienen un tiempo mínimo o máximo de duración a menos que establezca un límite de duración de ejecución. Todavía pueden ser predefinidos en cualquier momento."
+ },
+ "GCPACE-CMP-004": {
+  "question": "Un evento host afecta al servidor que ejecuta un Spot VM. ¿Qué característica carece el Spot VM?",
+  "optionA": "Discos persistentes",
+  "optionB": "Direcciones IP externas",
+  "optionC": "Etiquetas de red",
+  "optionD": "Migración en vivo",
+  "explanation": "Spot VMs no tienen SLA y no pueden vivir migrar o reiniciar automáticamente durante los eventos de host."
+ },
+ "GCPACE-CMP-005": {
+  "question": "¿Cómo se relaciona el rendimiento Persistent Disk con el tamaño de disco?",
+  "optionA": "Montones con tamaño de disco",
+  "optionB": "Se distingue del tamaño",
+  "optionC": "Igual que todos los tamaños",
+  "optionD": "Caídas a medida que crecen los discos",
+  "explanation": "El rendimiento Persistent Disk aumenta con el tamaño disco, mientras que el rendimiento de Hyperdisk se establece independientemente de su tamaño."
+ },
+ "GCPACE-CMP-006": {
+  "question": "Un VM con Local SSD se cierra desde el interior de su OS invitado. ¿Qué pasa con los datos Local SSD?",
+  "optionA": "Se mantuvo hasta que el VM se reinicia",
+  "optionB": "Se pierde",
+  "optionC": "Se mantuvo durante 24 horas",
+  "optionD": "Guardado en una instantánea",
+  "explanation": "Parar un VM de su huésped OS descarte sus datos Local SSD a menos que los datos se apoyen primero. Una parada de Google Cloud ofrece una opción Vista previa para preservarlo en su lugar."
+ },
+ "GCPACE-CMP-007": {
+  "question": "Un grupo de instancia gestionado ejecuta Spot VMs, y varios están predefinidos. ¿Qué hace el grupo?",
+  "optionA": "Los elimina del grupo",
+  "optionB": "Los sábanas para los VM estándar",
+  "optionC": "Recrea los recursos que permiten",
+  "optionD": "Espera a que un administrador los reinicie",
+  "explanation": "Un grupo de instancia gestionado intenta recrear los VMs de Spot predefinidos de su plantilla una vez que los recursos están disponibles."
+ },
+ "GCPACE-CMP-008": {
+  "question": "Un grupo regional de instancia gestionada Compute Engine debe utilizar tres zonas específicas. ¿Dónde están las zonas incluidas?",
+  "optionA": "Política de actualización del Grupo",
+  "optionB": "Política de automatización",
+  "optionC": "Política de auto-sanación",
+  "optionD": "Política de distribución de grupos",
+  "explanation": "La política de distribución enumera las zonas en las que un grupo regional de instancias gestionadas crea y administra las MV."
+ },
+ "GCPACE-CMP-009": {
+  "question": "Un equipo debe lanzar una nueva plantilla a un grupo de VMs con una actualización de onda. ¿Qué tipo de grupo apoya eso?",
+  "optionA": "Grupo de instancia gestionada solamente",
+  "optionB": "Grupo de instancia no gestionado únicamente",
+  "optionC": "Cualquier tipo de grupo",
+  "optionD": "Ni un grupo",
+  "explanation": "Los grupos de instancia no gestionados no soportan actualizaciones de rodaje, autoescalamiento, autosanación o diseminación multi-zona. Un grupo de instancia gestionado lo hace."
+ },
+ "GCPACE-CMP-010": {
+  "question": "Un VM en un grupo de instancias gestionadas falla el cheque de salud del grupo. ¿Qué le pasa?",
+  "optionA": "Sacado de tráfico sólo",
+  "optionB": "Se vuelve a crear",
+  "optionC": "Reiniciado en su lugar",
+  "optionD": "Izquierda para un administrador para arreglar",
+  "explanation": "El cheque de salud auto-sanación de un MIG recrea las VM que lo fallan. Un cheque de salud de balanceador de carga sólo deja de enviarles tráfico."
+ },
+ "GCPACE-CMP-011": {
+  "question": "Un VM falla sólo el control de salud del balanceador de carga, y el grupo no tiene autosanación. ¿Qué le pasa?",
+  "optionA": "Recreado por el grupo",
+  "optionB": "Suprimido después de 10 minutos",
+  "optionC": "No tiene tráfico nuevo",
+  "optionD": "Mudiéndose a otra zona",
+  "explanation": "Un control de salud de balanceador de carga sólo detiene el envío de tráfico a VMs fallando. Recrearlos es lo que hace auto-sanación."
+ },
+ "GCPACE-CMP-012": {
+  "question": "Una plantilla de instancia necesita un tipo de máquina más grande. ¿Qué debe hacerse?",
+  "optionA": "Editar la plantilla existente",
+  "optionB": "Editar el tipo de máquina de cada VM",
+  "optionC": "Cambiar el autoescaladero del grupo",
+  "optionD": "Crear una nueva plantilla",
+  "explanation": "Una plantilla de instancia no puede cambiarse después de que se crea. Para cambiar la configuración se crea una nueva plantilla."
+ },
+ "GCPACE-CMP-013": {
+  "question": "¿Cuál es el período de inicialización predeterminado del autoescalador para un nuevo VM?",
+  "optionA": "60 segundos",
+  "optionB": "10 segundos",
+  "optionC": "5 minutos",
+  "optionD": "10 minutos",
+  "explanation": "El autoescalador ignora el uso de un nuevo VM durante su período de inicialización, que se desfavorece a 60 segundos."
+ },
+ "GCPACE-CMP-014": {
+  "question": "Los nuevos VM de un grupo tardan 4 minutos en iniciar su aplicación, y el autoescalador añade demasiados. ¿Qué configuración debe ser levantado?",
+  "optionA": "Período de estabilización",
+  "optionB": "Período de iniciación",
+  "optionC": "Intervalo de comprobación de salud",
+  "optionD": "Tamaño mínimo del grupo",
+  "explanation": "Durante el período de inicialización el autoescalador ignora el uso de un nuevo VM. Su defecto de 60 segundos es demasiado corto para una aplicación que tarda 4 minutos en comenzar."
+ },
+ "GCPACE-CMP-015": {
+  "question": "Cada VM en un grupo de instancias gestionadas debe conservar su disco de datos durante la autosanación. ¿Qué configuración de grupo proporciona esa protección?",
+  "optionA": "Política de actualización",
+  "optionB": "Política de redistribución de la instalación",
+  "optionC": "Política estatal",
+  "optionD": "Política de automatización",
+  "explanation": "Una política de estado identifica discos para preservar. Esos discos sobreviven auto-sanación y la recreación de instancia."
+ },
+ "GCPACE-CMP-016": {
+  "question": "Un grupo de instancias gestionadas debe mantener un disco en particular cuando se recrea un VM. ¿Qué identifica el disco en la política de grupo?",
+  "optionA": "ID de recursos de disco",
+  "optionB": "Punto de montaje del sistema de archivos",
+  "optionC": "Nombre de imagen fuente",
+  "optionD": "Nombre del dispositivo de disco",
+  "explanation": "Los mapas de políticas disqueten por nombre del dispositivo. El grupo conserva los discos configurados durante la recreación."
+ },
+ "GCPACE-CMP-017": {
+  "question": "Con ajustes predeterminados y sin controles de escala, carga gotas al mediodía. ¿Cuánto tiempo espera el autoescalador antes de que se escala?",
+  "optionA": "10 minutos",
+  "optionB": "60 segundos",
+  "optionC": "2 minutos",
+  "optionD": "30 minutos",
+  "explanation": "Por defecto el autoescalador tamaño el grupo para la carga máxima de los últimos 10 minutos (el período de estabilización), por lo que el escalado en lags una caída en carga en unos 10 minutos. 60 segundos es el período de inicialización predeterminado."
+ },
+ "GCPACE-CMP-018": {
+  "question": "Un disco recibe una instantánea todos los días. ¿Qué hace la segunda tienda de instantáneas?",
+  "optionA": "Otra copia completa del disco",
+  "optionB": "Sólo datos nuevos o cambiados",
+  "optionC": "Sólo los metadatos del disco",
+  "optionD": "Copia completa, comprimida",
+  "explanation": "La primera instantánea de un disco es una copia completa, y las instantáneas posteriores almacenan sólo datos que son nuevos o cambiados."
+ },
+ "GCPACE-CMP-019": {
+  "question": "Las instantáneas S1, S2 y S3 existen para un disco. S1 se elimina. ¿Qué le pasa a S2 y S3?",
+  "optionA": "Ambos se vuelven inválidos",
+  "optionB": "Sólo S3 permanece usable",
+  "optionC": "Ambos manténganse usables",
+  "optionD": "Ambos deben ser retomados",
+  "explanation": "Eliminar una instantánea mueve cualquier dato que luego instantáneas todavía necesitan en la siguiente instantánea, por lo que esas instantáneas permanecen utilizables."
+ },
+ "GCPACE-CMP-020": {
+  "question": "Un horario de instantáneas se adjunta a dos discos. ¿Qué debe suceder antes de que el horario se puede eliminar?",
+  "optionA": "Eliminar sus instantáneas primero",
+  "optionB": "Pare ambos VMs",
+  "optionC": "Pausa el horario",
+  "optionD": "Desprendiéndolo de ambos discos",
+  "explanation": "Un horario de instantáneas que se adjunta a un disco no puede ser eliminado hasta que se desprenda."
+ },
+ "GCPACE-CMP-021": {
+  "question": "Los respaldos de disco deben mantenerse durante 5 años al costo más bajo, y las restauraciones más lentas están bien. ¿Qué tipo de instantánea encaja?",
+  "optionA": "Instantáneas Archive",
+  "optionB": "Instantáneas estándar",
+  "optionC": "Instantáneas instantáneas",
+  "optionD": "Imágenes de máquina",
+  "explanation": "Las instantáneas Archive cuestan menos para la retención a largo plazo pero se recuperan más lentamente. Un horario de instantáneas no puede crearlas."
+ },
+ "GCPACE-CMP-022": {
+  "question": "Se elimina un disco que tiene instantáneas instantáneas. ¿Qué sucede con esas instantáneas instantáneas?",
+  "optionA": "Se mantuvo durante 30 días",
+  "optionB": "Suprimido con el disco",
+  "optionC": "Convertido en instantáneas estándar",
+  "optionD": "Se mantuvo hasta que se retiró a mano",
+  "explanation": "Una instantánea existe sólo hasta que se elimina su disco fuente."
+ },
+ "GCPACE-CMP-023": {
+  "question": "Un equipo necesita una copia de seguridad de un VM con tres discos. ¿Qué recurso captura los tres discos?",
+  "optionA": "Snapshot",
+  "optionB": "Plantilla de instalación",
+  "optionC": "Imagen de la máquina",
+  "optionD": "Imagen Custom",
+  "explanation": "Una imagen de la máquina respalda un VM entero con todos sus discos, mientras que una instantánea respalda un solo disco."
+ },
+ "GCPACE-CMP-024": {
+  "question": "¿Se puede tomar una instantánea de un disco mientras se adjunta a un VM en funcionamiento?",
+  "optionA": "Sí, una vez que el disco escribe para",
+  "optionB": "No, detenga el VM primero",
+  "optionC": "Sólo como instantánea",
+  "optionD": "Sí, mientras el VM corre",
+  "explanation": "Una instantánea se puede tomar de un disco que se adjunta a un VM en funcionamiento."
+ },
+ "GCPACE-CMP-025": {
+  "question": "¿Qué modo de operación GKE recomienda Google para la mayoría de las cargas de trabajo?",
+  "optionA": "Autopilot",
+  "optionB": "Standard",
+  "optionC": "Estándar con autoprovisionamiento de nodos",
+  "optionD": "Estándar con nodos zonales",
+  "explanation": "Google recomienda GKE Autopilot para la mayoría de las cargas de trabajo, a menos que una aplicación necesite privilegios o ajustes que Autopilot no permita."
+ },
+ "GCPACE-CMP-026": {
+  "question": "Un equipo necesita un grupo de GKE zonal. ¿Qué modo debe usar el cluster?",
+  "optionA": "Autopilot",
+  "optionB": "Standard",
+  "optionC": "Cualquier modo",
+  "optionD": "Autopilot con clase de computación",
+  "explanation": "Los racimos de GKE Autopilot son siempre regionales, mientras que los racimos estándar pueden ser regionales o zonales."
+ },
+ "GCPACE-CMP-027": {
+  "question": "En un grupo GKE Standard, ¿cómo se facturan los costos de cálculo de nodos?",
+  "optionA": "Para las solicitudes de Pod sólo",
+  "optionB": "Para CPU que los Pods usan",
+  "optionC": "Para toda la capacidad de los nodos",
+  "optionD": "Para nodos con Pods sólo",
+  "explanation": "En un grupo GKE Standard pagas por la capacidad de nodo, ya sea que los Pods la usen o no."
+ },
+ "GCPACE-CMP-028": {
+  "question": "Los ganglios del grupo GKE Standard funcionan en un 30% de capacidad. ¿Cuánto de la capacidad del nodo se factura?",
+  "optionA": "30% de ella",
+  "optionB": "Sólo las solicitudes de Pod",
+  "optionC": "70% de ella",
+  "optionD": "Todo",
+  "explanation": "En GKE Standard usted paga por la capacidad de los nodos si Pods lo usa o no, por lo que la capacidad ociosa también se factura."
+ },
+ "GCPACE-CMP-029": {
+  "question": "Una carga de trabajo necesita Pods que se ejecutan en modo privilegiado. ¿Qué modo GKE les permite?",
+  "optionA": "Estándar solamente",
+  "optionB": "Autopilot sólo",
+  "optionC": "Ambos modos",
+  "optionD": "Ni modo",
+  "explanation": "GKE Autopilot evita Pods privilegiados, mientras que un clúster estándar le permite ejecutar Pods en modo privilegiado."
+ },
+ "GCPACE-CMP-030": {
+  "question": "¿Cuál de estos es preconfigurado en GKE Autopilot y no puede ser apagado?",
+  "optionA": "Binary Authorization",
+  "optionB": "Nodo auto-reparación",
+  "optionC": "Backup for GKE",
+  "optionD": "Cloud Service Mesh",
+  "explanation": "En GKE Autopilot, auto-aceleración de nodo, auto-reparador de nodo y Shielded GKE Nodes son pre-configurados y no pueden ser apagados."
+ },
+ "GCPACE-CMP-031": {
+  "question": "Se crea un nuevo grupo GKE Standard con ajustes predeterminados. ¿Cuál es el estado de Workload Identity Federation para GKE?",
+  "optionA": "Siempre",
+  "optionB": "No apoyado",
+  "optionC": "Fuera, pero puede encenderse",
+  "optionD": "Encendida, pero puede ser apagada",
+  "explanation": "Workload Identity Federation for GKE está siempre en los clusters Autopilot, pero opcional y apagado por defecto en los clusters Standard."
+ },
+ "GCPACE-CMP-032": {
+  "question": "Un grupo de nodos de GKE Standard en una sola zona tiene cuatro nodos y el ajuste automático de escala está desactivado. ¿Qué valor de nodeCount necesita setSize para agregar dos nodos?",
+  "optionA": "2",
+  "optionB": "4",
+  "optionC": "8",
+  "optionD": "6",
+  "explanation": "La API toma el tamaño deseado de el grupo. Añadiendo dos nodos a cuatro requiere un objetivo de 6."
+ },
+ "GCPACE-CMP-033": {
+  "question": "Un grupo GKE Standard debe ejecutar una carga de trabajo en modo Autopilot. ¿Cómo puede hacerlo?",
+  "optionA": "Autopilot clase de computación",
+  "optionB": "Grupo de nodos de Autopilot",
+  "optionC": "Convertir el cluster entero",
+  "optionD": "Segundo espacio de nombres de Autopilot",
+  "explanation": "Un grupo GKE Standard puede ejecutar cargas de trabajo elegido en modo Autopilot a través de una clase de computación."
+ },
+ "GCPACE-CMP-034": {
+  "question": "Un nuevo grupo GKE mantiene su configuración predeterminada. ¿En qué canal de liberación está inscrito?",
+  "optionA": "Rapid",
+  "optionB": "Regular",
+  "optionC": "Stable",
+  "optionD": "No canal",
+  "explanation": "Los nuevos grupos GKE Autopilot y Standard están inscritos en el canal de liberación regular por defecto."
+ },
+ "GCPACE-CMP-035": {
+  "question": "Una mala revisión de Cloud Run está sirviendo tráfico. ¿Qué comando de servicios de gestión de gcloud envía todo el tráfico a revisión api-00007?",
+  "optionA": "update-traffic --to-latest",
+  "optionB": "deploy --revision api-00007",
+  "optionC": "update-traffic --to-revisions api-00007=100",
+  "optionD": "revisions rollback api-00007",
+  "explanation": "Para revertir un servicio de Cloud Run, dirige todo el tráfico a una revisión anterior con gcloud run services update-traffic --to-revisions REVISION=100."
+ },
+ "GCPACE-CMP-036": {
+  "question": "Antes de que un Cloud Run reenvíe el tráfico a una revisión anterior, ¿recorrirá los controles de salud del despliegue?",
+  "optionA": "Sí, les espera",
+  "optionB": "Sólo cuando el 100% se mueve",
+  "optionC": "No, pero espera 60 segundos",
+  "optionD": "No, cambios de enrutamiento a la vez",
+  "explanation": "Un rollback Cloud Run cambia de ruta a la vez y no reelabora primero los controles de salud de implementación."
+ },
+ "GCPACE-CMP-037": {
+  "question": "Un servicio Cloud Run divide el tráfico 90/10 entre dos revisiones. Se implementa una nueva revisión. ¿Qué obtiene el tráfico?",
+  "optionA": "Viejas estancias divididas 90/10",
+  "optionB": "Nueva revisión consigue 100%",
+  "optionC": "Nueva revisión obtiene 10%",
+  "optionD": "El tráfico se divide en tres formas",
+  "explanation": "Una vez repartido el tráfico entre revisiones, las implementaciones posteriores conservan esa distribución hasta que se envía todo el tráfico a la revisión más reciente con --to-latest."
+ },
+ "GCPACE-CMP-038": {
+  "question": "Un equipo quiere probar una nueva revisión de Cloud Run en su propia URL sin tráfico de producción. ¿Qué deben usar?",
+  "optionA": "1 % de tráfico dividido",
+  "optionB": "Etiqueta de revisión",
+  "optionC": "Cartografía de dominio",
+  "optionD": "Casos mínimos de 0",
+  "explanation": "Una etiqueta de revisión Cloud Run le da a esa revisión su propia URL, por lo que puede ser probado sin servirle ningún tráfico de producción."
+ },
+ "GCPACE-CMP-039": {
+  "question": "Una revisión de Cloud Run consigue la etiqueta verde. ¿Cuánto tráfico de producción envía la etiqueta solo a ella?",
+  "optionA": "10%",
+  "optionB": "50%",
+  "optionC": "0%",
+  "optionD": "100%",
+  "explanation": "Una etiqueta de revisión da a la revisión su propia URL. No mueve ningún tráfico de producción a la revisión."
+ },
+ "GCPACE-CMP-040": {
+  "question": "¿Qué utilización de CPU hace Cloud Run autoescalar el objetivo por defecto?",
+  "optionA": "50%",
+  "optionB": "70%",
+  "optionC": "80%",
+  "optionD": "60%",
+  "explanation": "Cloud Run autoscaling targets 60% de utilización de CPU y 60% solicitar concurrencia por defecto."
+ },
+ "GCPACE-CMP-041": {
+  "question": "Un servicio Cloud Run permite 100 solicitudes simultáneas por ejemplo. Por defecto, ¿cuántos apuntan al autoescalamiento por ejemplo?",
+  "optionA": "60",
+  "optionB": "50",
+  "optionC": "80",
+  "optionD": "100",
+  "explanation": "Cloud Run objetivos de autocalificación 60% solicitar consentimiento por defecto, que es 60 de un máximo de 100."
+ },
+ "GCPACE-CMP-042": {
+  "question": "¿Cuánto tiempo puede Cloud Run mantener una instancia ociosa para reducir los arranques de frío?",
+  "optionA": "Hasta 60 segundos",
+  "optionB": "Hasta 15 minutos",
+  "optionC": "Hasta 1 hora",
+  "optionD": "Hasta 5 minutos",
+  "explanation": "Cloud Run puede mantener una instancia de ocio durante hasta 15 minutos para reducir los arranques de frío."
+ },
+ "GCPACE-CMP-043": {
+  "question": "Un servicio Cloud Run establece casos mínimos a 2 y no recibe solicitudes durante la noche. ¿Qué se factura durante la noche?",
+  "optionA": "Nada, sin solicitudes",
+  "optionB": "Primera petición del día",
+  "optionC": "Ambos casos inactivos",
+  "optionD": "Tiempo de la CPU durante las solicitudes",
+  "explanation": "Las instancias mínimas de Cloud Run reducen los inicios del frío, pero se facturan incluso mientras el servicio no sirve ninguna solicitud."
+ },
+ "GCPACE-CMP-044": {
+  "question": "Un servicio Cloud Run utiliza facturación basada en instancias y ha escalado a cero instancias. ¿Qué lo hace escalar?",
+  "optionA": "Su objetivo de la CPU se ha cumplido",
+  "optionB": "Temporizador de las posiciones mínimas",
+  "optionC": "Finalización de la jornada de ocio",
+  "optionD": "Solicitud de admisión",
+  "explanation": "Con facturación basada en instancias, un servicio Cloud Run a cero instancias puede escalar sólo cuando llega una solicitud."
+ },
+ "GCPACE-DAT-001": {
+  "question": "¿Cuál es la duración mínima de almacenamiento para objetos en la clase de almacenamiento Coldline?",
+  "optionA": "90 días",
+  "optionB": "30 días",
+  "optionC": "180 días",
+  "optionD": "365 días",
+  "explanation": "Las duración mínima de almacenamiento son de 30 días para Nearline, 90 días para Coldline y 365 días para Archive. Standard no tiene ninguno."
+ },
+ "GCPACE-DAT-002": {
+  "question": "¿Qué clase Cloud Storage no cobra ningún cargo de recuperación cuando se leen los datos?",
+  "optionA": "Nearline",
+  "optionB": "Standard",
+  "optionC": "Coldline",
+  "optionD": "Archive",
+  "explanation": "Nearline, Coldline y Archive cobran una cuota de recuperación cuando se leen los datos, y Standard no."
+ },
+ "GCPACE-DAT-003": {
+  "question": "Los respaldos se leen al menos una vez al trimestre. ¿A qué clase de almacenamiento apunta la guía de acceso de Google?",
+  "optionA": "Nearline",
+  "optionB": "Archive",
+  "optionC": "Coldline",
+  "optionD": "Estándar en una doble lista",
+  "explanation": "La guía de Google es Nearline para los datos leídos una vez al mes, Coldline a la vez un cuarto, y Archive menos de una vez al año."
+ },
+ "GCPACE-DAT-004": {
+  "question": "¿Cuán rápido se pueden leer los datos almacenados en la clase de almacenamiento Archive?",
+  "optionA": "Hasta 12 horas",
+  "optionB": "Hasta 1 hora",
+  "optionC": "Hasta 48 horas",
+  "optionD": "Milisegundos",
+  "explanation": "Los datos de la clase de almacenamiento Archive están disponibles en milisegundos, no horas."
+ },
+ "GCPACE-DAT-005": {
+  "question": "La clase de almacenamiento predeterminada de bucket se cambia de Standard a Nearline. ¿Qué pasa con los objetos ya en él?",
+  "optionA": "Se quedan en Standard",
+  "optionB": "Se mudó a Nearline de inmediato",
+  "optionC": "Mudanzas dentro de 24 horas",
+  "optionD": "Supresión temprana acusada",
+  "explanation": "Cambiar la clase de almacenamiento predeterminada de bucket no cambia la clase de objetos ya en el bucket."
+ },
+ "GCPACE-DAT-006": {
+  "question": "¿Qué cambio puede hacer un ciclo de vida SetStorageClass acción?",
+  "optionA": "Archive a Coldline",
+  "optionB": "Coldline a Archive",
+  "optionC": "Nearline a Standard",
+  "optionD": "Coldline a Nearline",
+  "explanation": "La acción SetStorageClass del ciclo de vida solo puede trasladar objetos a una clase de almacenamiento de acceso menos frecuente, por ejemplo, de Coldline a Archive."
+ },
+ "GCPACE-DAT-007": {
+  "question": "Un objeto pasó 20 días en Nearline, luego una regla del ciclo de vida lo movió a Coldline. ¿Cuántos días más hasta que se cumpla el mínimo de Coldline?",
+  "optionA": "90 días",
+  "optionB": "60 días",
+  "optionC": "70 días",
+  "optionD": "110 días",
+  "explanation": "Con un cambio de clase de ciclo de vida, el tiempo ya pasado en la vieja clase cuenta con el mínimo de la nueva clase. El mínimo de Coldline es de 90 días, por lo que quedan 70 días."
+ },
+ "GCPACE-DAT-008": {
+  "question": "Un ciclo de vida Eliminar la acción y una acción SetStorageClass se aplican a un objeto. ¿Qué sucede?",
+  "optionA": "Cambios de clase primero",
+  "optionB": "Ninguna acción funciona",
+  "optionC": "Primera regla listada",
+  "optionD": "El objeto es eliminado",
+  "explanation": "Cuando un ciclo de vida Borrar y una acción SetStorageClass se aplican a un objeto, Eliminar tiene precedencia."
+ },
+ "GCPACE-DAT-009": {
+  "question": "Object Versioning está en. Un ciclo de vida Eliminar coincide con la versión en vivo de un objeto. ¿Qué pasa con esa versión?",
+  "optionA": "Se convierte en no corriente",
+  "optionB": "Retirado para bien",
+  "optionC": "Salteada por la regla",
+  "optionD": "Mudado a Archive",
+  "explanation": "En un bucket con Object Versioning en encendido, un ciclo de vida Borrar de la versión en vivo lo hace no actual en lugar de eliminarlo."
+ },
+ "GCPACE-DAT-010": {
+  "question": "Un objeto de Nearline se elimina después de 10 días. ¿Cuántos días de almacenamiento se cargan en total?",
+  "optionA": "10 días",
+  "optionB": "30 días",
+  "optionC": "20 días",
+  "optionD": "40 días",
+  "explanation": "Eliminar un objeto antes de que su duración mínima de almacenamiento se carga como si hubiera sido almacenado por el mínimo total, que es de 30 días para Nearline."
+ },
+ "GCPACE-DAT-011": {
+  "question": "Un objeto de Nearline se traslada a Coldline después de 10 días. ¿Qué método evita un cargo de eliminación anticipada?",
+  "optionA": "Reescribir el objeto",
+  "optionB": "Copiado, luego borrado",
+  "optionC": "Regla de ciclo de vida",
+  "optionD": "Descarga y recarga",
+  "explanation": "Cambiar la clase de un objeto reescribiéndolo cuenta como eliminación temprana, pero un cambio de clase de ciclo de vida no."
+ },
+ "GCPACE-DAT-012": {
+  "question": "Un bucket utiliza Autoclass. Un objeto MB 5 no se accede durante 30 días. ¿A qué clase se mueve?",
+  "optionA": "Coldline",
+  "optionB": "Archive",
+  "optionC": "Permanecer en Standard",
+  "optionD": "Nearline",
+  "explanation": "Autoclass mueve un objeto de 128 KiB o más que no se accede durante 30 días a Nearline. Coldline y Archive siguen a 90 y 365 días si Archive es la clase terminal; objetos más pequeños permanecen en Standard."
+ },
+ "GCPACE-DAT-013": {
+  "question": "El acceso uniforme bucket-level fue encendido hace 100 días. ¿Puede ser apagado ahora?",
+  "optionA": "No, ahora es permanente",
+  "optionB": "Sí, en cualquier momento",
+  "optionC": "Sí, dentro de 180 días",
+  "optionD": "No, sólo Google puede apoyar",
+  "explanation": "El acceso uniforme bucket-nivel puede ser apagado de nuevo sólo dentro de los 90 días consecutivos de encenderlo. Después de eso es permanente."
+ },
+ "GCPACE-DAT-014": {
+  "question": "Un equipo quiere usar carpetas administradas en un bucket. ¿En qué configuración bucket debe estar?",
+  "optionA": "Object Versioning",
+  "optionB": "Acceso uniforme bucket",
+  "optionC": "Acceso a gran escala con ACLs",
+  "optionD": "Cierre de la política de retención",
+  "explanation": "Las carpetas administradas y IAM Conditions en un bucket necesitan acceso uniforme bucket a nivel encendido."
+ },
+ "GCPACE-DAT-015": {
+  "question": "Un bucket tiene una política de retención cerrada de 1 año. ¿Qué cambio se puede hacer?",
+  "optionA": "Acortarlo a 6 meses",
+  "optionB": "Eliminar la política",
+  "optionC": "Largo a 2 años",
+  "optionD": "Desbloquear la política",
+  "explanation": "Una vez que se bloquea una política de retención, puede ser alargada pero nunca acortada o eliminada."
+ },
+ "GCPACE-DAT-016": {
+  "question": "Un bucket tiene una política de retención cerrada. ¿Cuándo se puede eliminar el bucket en sí?",
+  "optionA": "Cuando se quita la cerradura",
+  "optionB": "En cualquier momento, por un propietario",
+  "optionC": "Después de 30 días",
+  "optionD": "Cuando cada objeto ha envejecido",
+  "explanation": "Un bucket con una política de retención bloqueada no se puede eliminar hasta que cada objeto en ella haya cumplido el período de retención."
+ },
+ "GCPACE-DAT-017": {
+  "question": "Un objeto subido el día 0 tiene un agarre basado en eventos hasta el día 20. ¿Cuándo expira su período de retención bucket de 30 días?",
+  "optionA": "El día 50",
+  "optionB": "El día 30",
+  "optionC": "El día 40",
+  "optionD": "El día 20",
+  "explanation": "La retención comienza cuando se libera la retención basada en el evento. Los 30 días pasan del día 20 al mismo tiempo el día 50."
+ },
+ "GCPACE-DAT-018": {
+  "question": "¿Dónde coloca una instancia de alta disponibilidad de Cloud SQL su standby?",
+  "optionA": "Otra región",
+  "optionB": "Otra zona, misma región",
+  "optionC": "La misma zona, en otro anfitrión",
+  "optionD": "Zona o región",
+  "explanation": "Una instancia de alta disponibilidad Cloud SQL tiene una prioridad y una reserva en dos zonas diferentes de la misma región."
+ },
+ "GCPACE-DAT-019": {
+  "question": "Una aplicación necesita una capacidad de lectura extra de un ejemplo de alta disponibilidad de Cloud SQL. ¿Cuánto tráfico de lectura puede tomar la reserva?",
+  "optionA": "Hasta la mitad de todo lo leído",
+  "optionB": "Lea desde su propia zona",
+  "optionC": "Cero",
+  "optionD": "Todo lo que se lee, si se enrutaba allí",
+  "explanation": "La reserva de una instancia de alta disponibilidad de Cloud SQL no puede servir a las consultas de lectura."
+ },
+ "GCPACE-DAT-020": {
+  "question": "Después de una falla de alta disponibilidad de Cloud SQL, ¿dónde se conectan las aplicaciones?",
+  "optionA": "Dirección IP de Standby",
+  "optionB": "Nuevo IP desde una actualización DNS",
+  "optionC": "Dirección IP de la réplica",
+  "optionD": "La misma dirección IP que antes",
+  "explanation": "Después de una falla, las aplicaciones se reconectan a la misma dirección IP, porque la principal y reserva la comparten."
+ },
+ "GCPACE-DAT-021": {
+  "question": "Durante una falla de Cloud SQL, ¿cuánto tiempo falta para la instancia?",
+  "optionA": "Cerca de 60 segundos",
+  "optionB": "Unos 10 segundos",
+  "optionC": "Unos 10 minutos",
+  "optionD": "Aproximadamente 1 hora",
+  "explanation": "Una falla de Cloud SQL cierra las conexiones existentes y deja la instancia indisponible durante unos 60 segundos."
+ },
+ "GCPACE-DAT-022": {
+  "question": "Una región entera de Google Cloud falla. ¿Qué protege los datos de una instancia de alta disponibilidad de Cloud SQL en ese caso?",
+  "optionA": "Failover a la espera",
+  "optionB": "Preparación para la recuperación en casos de desastre",
+  "optionC": "Fallo de la región automática",
+  "optionD": "Sincronía escribiendo",
+  "explanation": "La alta disponibilidad de Cloud SQL protege contra una salida de zona. Una subida de la región necesita una configuración de recuperación de desastres separada."
+ },
+ "GCPACE-DAT-023": {
+  "question": "Una consulta sobre una tabla de BigQuery no incluida añade LIMIT 10. ¿Cómo cambia eso los bytes leen?",
+  "optionA": "Sólo se leen 10 hileras",
+  "optionB": "Cortar alrededor del 90%",
+  "optionC": "No hay cambio",
+  "optionD": "Sólo se lee una manzana",
+  "explanation": "En una tabla de BigQuery no incluida, una cláusula LIMIT no reduce los datos leídos. En una tabla agrupada puede."
+ },
+ "GCPACE-DAT-024": {
+  "question": "Una consulta de BigQuery calcula que los bytes superan su configuración máxima facturada. ¿Qué pasa?",
+  "optionA": "Corres, facturado al máximo",
+  "optionB": "Corre, luego devuelve el exceso",
+  "optionC": "Corre en ranuras reservadas",
+  "optionD": "Fallas sin cargo",
+  "explanation": "Una consulta de BigQuery cuyos bytes estimados superan su configuración máxima facturada falla sin ningún cargo."
+ },
+ "GCPACE-NET-001": {
+  "question": "Una nueva red VPC de modo personalizado no tiene reglas de cortafuegos propias. ¿Qué pasa con el tráfico?",
+  "optionA": "Ingresos negados, egresos permitidos",
+  "optionB": "Ingresos y egresos negados",
+  "optionC": "Ingresos y egresos permitidos",
+  "optionD": "Ingresos permitidos, egresos negados",
+  "explanation": "El tráfico que no coincide con ninguna regla de cortafuegos VPC cumple con las reglas implícitas: se niega todo el ingreso y se permite todo el egreso."
+ },
+ "GCPACE-NET-002": {
+  "question": "Regla de cortafuegos A tiene prioridad 100 y la regla B tiene prioridad 1000. Ambos coinciden con un paquete. ¿Qué regla aplica?",
+  "optionA": "Artículo B",
+  "optionB": "Artículo A",
+  "optionC": "Cualquier cosa que uno niega",
+  "optionD": "Cualquiera fue creado primero",
+  "explanation": "La prioridad de la regla de la regla de los cortafuegos VPC va de 0 a 65535, y el número más bajo tiene la máxima prioridad, así que la prioridad 100 supera 1000."
+ },
+ "GCPACE-NET-003": {
+  "question": "Una regla de permiso y una regla de denegación ambos tienen prioridad 500 y coinciden con el mismo tráfico. ¿Qué sucede?",
+  "optionA": "Permitir ganar la regla",
+  "optionB": "La nueva regla gana",
+  "optionC": "Negar la regla gana",
+  "optionD": "Ambos se aplican a su vez",
+  "explanation": "Cuando una regla de permiso y una regla de denegación coinciden con la misma prioridad, la regla de denegación gana."
+ },
+ "GCPACE-NET-004": {
+  "question": "¿Qué prioridad tienen las reglas prepobladas de firewall de la red prepoblada, como predeterminado-allow-ssh, tienen?",
+  "optionA": "1000",
+  "optionB": "65535",
+  "optionC": "0",
+  "optionD": "65534",
+  "explanation": "Las reglas prepobladas de la red por defecto, default-llow-internal, -ssh, -rdp y -icmp, tienen prioridad 65534."
+ },
+ "GCPACE-NET-005": {
+  "question": "Una regla de entrada permite a los clientes alcanzar un VM en el puerto TCP 443. ¿Qué es necesario para las respuestas del VM?",
+  "optionA": "Nada; las reglas son estatusas",
+  "optionB": "Regla de Egress para el puerto 443",
+  "optionC": "Regla de Egress para puertos altos",
+  "optionD": "Regla de entrada para el cliente",
+  "explanation": "Las reglas de cortafuegos VPC son apátridas: se permite el tráfico de respuesta para una conexión permitida, y ninguna regla puede bloquearla."
+ },
+ "GCPACE-NET-006": {
+  "question": "VPC-A tiene una regla de cortafuegos que permite SSH y es pareado con VPC-B. ¿A qué VMs aplica la regla?",
+  "optionA": "VMs en ambas redes",
+  "optionB": "Sólo VMs en VPC-A",
+  "optionC": "Sólo VMs en VPC-B",
+  "optionD": "Ambos, si las rutas se exportan",
+  "explanation": "Una regla de cortafuegos VPC pertenece a una red VPC y no se aplica en redes conectadas a ella por el avistamiento o VPN."
+ },
+ "GCPACE-NET-007": {
+  "question": "¿Qué objetivos pueden usar una regla de cortafuegos VPC?",
+  "optionA": "Cuentas de servicios y de etiquetas juntas",
+  "optionB": "Etiquetas de red sólo",
+  "optionC": "Etiquetas o cuentas de servicio, no ambos",
+  "optionD": "Cuentas de servicios solamente",
+  "explanation": "Una regla de cortafuegos puede utilizar etiquetas de red o cuentas de servicio como objetivos, pero no ambos."
+ },
+ "GCPACE-NET-008": {
+  "question": "Una regla de cortafuegos VPC permite el tráfico de entrada. La regla no tiene conjunto de fuente. ¿Qué direcciones de origen coincide?",
+  "optionA": "Todas las direcciones IPv4 y IPv6",
+  "optionB": "Sólo los subredes de VPC",
+  "optionC": "No hay direcciones de origen",
+  "optionD": "Todas las direcciones IPv4 sólo",
+  "explanation": "Una regla de ingreso de cortafuegos sin conjunto de fuente utiliza 0.0.0.0/0, que cubre IPv4 pero no direcciones IPv6."
+ },
+ "GCPACE-NET-009": {
+  "question": "Una regla de cortafuegos VPC sólo da el número 80 para protocolos y puertos. ¿Cómo se lee 80?",
+  "optionA": "Protocolo No 80",
+  "optionB": "Puerto TCP 80",
+  "optionC": "Puerto TCP y UDP 80",
+  "optionD": "Puerto 80 en cualquier protocolo",
+  "explanation": "Un número descalzo como 80 se lee como un número de protocolo, no tcp:80. Las reglas de cortafuegos VPC también no pueden filtrar en los puertos fuente."
+ },
+ "GCPACE-NET-010": {
+  "question": "En Google Cloud, ¿cuál es el alcance de una subred VPC?",
+  "optionA": "Global",
+  "optionB": "Regionales",
+  "optionC": "Zonal",
+  "optionD": "Multirregional",
+  "explanation": "Una red VPC con sus rutas y reglas de cortafuegos es global, mientras que cada subred es regional."
+ },
+ "GCPACE-NET-011": {
+  "question": "Se crea una nueva red VPC de modo auto. ¿Qué subred tiene?",
+  "optionA": "Ninguno al principio",
+  "optionB": "Uno en cada zona",
+  "optionC": "Uno en cada región",
+  "optionD": "Uno en la región predeterminada",
+  "explanation": "Una red VPC de modo auto crea una subred en cada región dentro de 10.128.0.0/9, mientras que una red de modo personalizado no crea ninguna."
+ },
+ "GCPACE-NET-012": {
+  "question": "¿Qué cambio de modo de red VPC es posible?",
+  "optionA": "Modo Custom al modo auto",
+  "optionB": "Cualquier dirección",
+  "optionC": "Ni dirección",
+  "optionD": "Modo automático al modo personalizado",
+  "explanation": "Una red de modo automotriz puede ser convertido a modo personalizado, pero una red de modo personalizado no puede ser convertido a modo auto."
+ },
+ "GCPACE-NET-013": {
+  "question": "El rango IPv4 primario de una subred es de 10.0.0.0/28, que tiene 16 direcciones. ¿Cuántos pueden utilizar los recursos?",
+  "optionA": "12",
+  "optionB": "14",
+  "optionC": "15",
+  "optionD": "16",
+  "explanation": "Cada subred IPv4 primario tiene cuatro direcciones que no pueden ser asignadas a los recursos, por lo que 16 menos 4 hojas 12."
+ },
+ "GCPACE-NET-014": {
+  "question": "La red VPC A es pareada con la red B y con la red C. ¿Qué conectividad B y C obtienen a través de A?",
+  "optionA": "Completamente, a través de A",
+  "optionB": "Ni llega al otro",
+  "optionC": "Rutas subnet sólo",
+  "optionD": "Lo que sea que una exportación",
+  "explanation": "VPC Network Peering no es transitivo: si A pares con B y con C, B y C no pueden alcanzarse entre sí a través de A."
+ },
+ "GCPACE-NET-015": {
+  "question": "VPC red A utiliza la subnet 10.1.0.0/16. ¿Qué subred en la red B bloquearía el pareado con A?",
+  "optionA": "10.2.0.0/16",
+  "optionB": "192.168.1.0/24",
+  "optionC": "10.1.4.0/24",
+  "optionD": "172.16.0.0/16",
+  "explanation": "Dos redes de pares no pueden tener un rango de subred que coincida, contiene o encaja dentro de un rango de subred del otro. 10.1.4.0/24 encaja dentro de 10.1.0.0/16."
+ },
+ "GCPACE-NET-016": {
+  "question": "Dos redes VPC pares deben usar las rutas estáticas. ¿Qué debe establecerse en el aparejo?",
+  "optionA": "Nada; todas las rutas son compartidas",
+  "optionB": "Cloud Router en ambos lados",
+  "optionC": "Exportación de ruta subnet solamente",
+  "optionD": "Exportación e importación de la ruta Custom",
+  "explanation": "En el caso de VPC Network Peering, las rutas subnet siempre se intercambian, mientras que las rutas estáticas y dinámicas se intercambian sólo cuando se activan las exportaciones e importaciones."
+ },
+ "GCPACE-NET-017": {
+  "question": "¿Qué configuración Shared VPC es NOT permitida?",
+  "optionA": "Un proyecto como host y servicio",
+  "optionB": "Hosting con muchos proyectos de servicio",
+  "optionC": "Proyecto de host dentro de una carpeta",
+  "optionD": "Proyecto de servicio utilizando muchas subredes",
+  "explanation": "Un proyecto no puede ser un proyecto de host Shared VPC y un proyecto de servicio al mismo tiempo."
+ },
+ "GCPACE-NET-018": {
+  "question": "¿Cuántos proyectos de host Shared VPC pueden adjuntar un proyecto de servicio?",
+  "optionA": "Dos",
+  "optionB": "Uno",
+  "optionC": "Hasta cinco",
+  "optionD": "Cualquier número",
+  "explanation": "Un proyecto de servicio Shared VPC se puede adjuntar a un solo proyecto de host."
+ },
+ "GCPACE-NET-019": {
+  "question": "Un administrador de proyecto de servicio necesita todos los subredes actuales y futuros de un Shared VPC. ¿Dónde se debe otorgar Network User?",
+  "optionA": "En cada subred a su vez",
+  "optionB": "En el proyecto de servicio",
+  "optionC": "En el proyecto host",
+  "optionD": "En el proyecto de servicio VMs",
+  "explanation": "Network User concedido en el proyecto anfitrión cubre todas sus subredes actuales y futuros. Concedido en una subred, sólo cubre esa subred."
+ },
+ "GCPACE-NET-020": {
+  "question": "Un equipo Shared VPC tiene Network Admin. ¿Cuál papel debe gestionar sus reglas VPC firewall en su lugar?",
+  "optionA": "Network User",
+  "optionB": "Visualizador de red",
+  "optionC": "Shared VPC Admin",
+  "optionD": "Administrador de seguridad",
+  "explanation": "Network Admin controla los recursos de red excepto las reglas de cortafuegos y certificados SSL, que Security Admin gestiona."
+ },
+ "GCPACE-NET-021": {
+  "question": "Una VM del proyecto de servicio S utiliza una subred del proyecto host H de Shared VPC. ¿A qué proyecto se le factura el uso de la VM?",
+  "optionA": "Proyecto de servicios S",
+  "optionB": "Proyecto de hostia H",
+  "optionC": "Dividir entre ambos",
+  "optionD": "Proyecto del creador del VM",
+  "explanation": "Un VM en un proyecto de servicio que utiliza una red Shared VPC se factura al proyecto de servicio, no al proyecto host."
+ },
+ "GCPACE-NET-022": {
+  "question": "Una VM solo tiene una IP interna y debe llamar a la API de Cloud Storage. ¿Dónde se habilita el acceso privado a Google (Private Google Access)?",
+  "optionA": "En toda la red VPC",
+  "optionB": "En la subred de la VM",
+  "optionC": "En el VM en sí",
+  "optionD": "Sobre el proyecto",
+  "explanation": "Private Google Access permite que las VMs con direcciones IP internas alcancen las API de Google, y se activa en subnet por subnet."
+ },
+ "GCPACE-NET-023": {
+  "question": "Los VM no tienen direcciones IPv4 externas y usan Cloud NAT. ¿Qué conexiones permite Cloud NAT?",
+  "optionA": "Conexións de entrada solamente",
+  "optionB": "Ambas direcciones",
+  "optionC": "Conexións de salida solamente",
+  "optionD": "Google API sólo llama",
+  "explanation": "Cloud NAT permite que las VM sin direcciones IPv4 externas abran conexiones a Internet, pero no permite conexiones inbound no solicitadas."
+ },
+ "GCPACE-NET-024": {
+  "question": "Los subnetes en nosotros-east1 necesitan Cloud NAT. ¿Dónde está configurada la puerta de entrada NAT?",
+  "optionA": "Cloud Router global",
+  "optionB": "VM de proxy en us-east1",
+  "optionC": "Interfaz de red de cada VM",
+  "optionD": "Cloud Router en nosotros-east1",
+  "explanation": "Una puerta de entrada Cloud NAT es regional y está configurada en un Cloud Router en la región de los subredes que lo necesitan. No utiliza VM proxy."
+ },
+ "GCPACE-OPS-001": {
+  "question": "¿Qué receptores de registros crea el sistema para cada proyecto nuevo de Google Cloud?",
+  "optionA": "_Required y _Default",
+  "optionB": "_Default y _Audit",
+  "optionC": "Solo _Required",
+  "optionD": "_Admin y _Default",
+  "explanation": "Cada proyecto, carpeta, organización y cuenta de facturación tiene dos receptores de registros, _Required y _Default."
+ },
+ "GCPACE-OPS-002": {
+  "question": "¿Qué receptor del sistema dirige los registros de auditoría de Admin Activity de un proyecto?",
+  "optionA": "_Default",
+  "optionB": "_Required",
+  "optionC": "_Audit",
+  "optionD": "_System",
+  "explanation": "El receptor _Required gestiona los registros de Admin Activity, System Event y Access Transparency. El receptor _Default gestiona las demás entradas de registro."
+ },
+ "GCPACE-OPS-003": {
+  "question": "Se genera una entrada de auditoría de Data Access en un proyecto. ¿Qué receptor del sistema la dirige?",
+  "optionA": "_Required",
+  "optionB": "_DataAccess",
+  "optionC": "_Default",
+  "optionD": "_Required y _Default",
+  "explanation": "El receptor _Required solo gestiona registros de Admin Activity, System Event y Access Transparency. La entrada de Data Access pasa por _Default."
+ },
+ "GCPACE-OPS-004": {
+  "question": "¿Cuáles de los receptores de registros que el sistema crea para un proyecto se pueden inhabilitar?",
+  "optionA": "Solo _Required",
+  "optionB": "Los dos",
+  "optionC": "Ninguno de los dos",
+  "optionD": "Solo _Default",
+  "explanation": "No se puede modificar ni eliminar el receptor _Required. El receptor _Default sí se puede modificar o inhabilitar."
+ },
+ "GCPACE-OPS-005": {
+  "question": "Un administrador quiere cambiar el filtro del receptor de registros _Required. ¿Es posible?",
+  "optionA": "No se permite",
+  "optionB": "Se permite con el rol Owner",
+  "optionC": "Solo si primero se inhabilita",
+  "optionD": "Se permite con el rol Logging Admin",
+  "explanation": "No se puede modificar ni eliminar el receptor _Required."
+ },
+ "GCPACE-OPS-006": {
+  "question": "¿Durante cuánto tiempo conserva las entradas el bucket de registros _Required?",
+  "optionA": "30 días",
+  "optionB": "400 días",
+  "optionC": "365 días",
+  "optionD": "3.650 días",
+  "explanation": "El bucket de registros _Required conserva las entradas durante 400 días. Este plazo no se puede cambiar."
+ },
+ "GCPACE-OPS-007": {
+  "question": "El bucket de registros _Default no tiene un período de retención personalizado. ¿Cuánto tiempo conserva las entradas?",
+  "optionA": "7 días",
+  "optionB": "90 días",
+  "optionC": "30 días",
+  "optionD": "400 días",
+  "explanation": "El bucket _Default conserva las entradas durante 30 días, salvo que se configure otro período de retención."
+ },
+ "GCPACE-OPS-008": {
+  "question": "Un receptor de Cloud Logging debe exportar entradas directamente para analizarlas con SQL. ¿Qué destino admite?",
+  "optionA": "Base de datos de Cloud SQL",
+  "optionB": "Base de datos de Spanner",
+  "optionC": "Clúster de AlloyDB",
+  "optionD": "Conjunto de datos de BigQuery",
+  "explanation": "Un conjunto de datos de BigQuery es un destino admitido. Los demás servicios de bases de datos que se mencionan no permiten la exportación directa desde Cloud Logging."
+ },
+ "GCPACE-OPS-009": {
+  "question": "Una herramienta externa como Splunk debe recibir entradas de Cloud Logging. ¿Qué destino se debe configurar en el receptor?",
+  "optionA": "Tema de Pub/Sub",
+  "optionB": "Conjunto de datos de BigQuery",
+  "optionC": "Bucket de Cloud Storage",
+  "optionD": "Bucket de registros",
+  "explanation": "Las herramientas externas como Splunk reciben entradas de Cloud Logging a través de un receptor que las dirige a un tema de Pub/Sub."
+ },
+ "GCPACE-OPS-010": {
+  "question": "Hoy se crea un receptor que envía datos a BigQuery. ¿Qué sucede con las entradas de registro de la semana pasada?",
+  "optionA": "El receptor las importa retroactivamente",
+  "optionB": "El receptor no las envía",
+  "optionC": "Se envían en 24 horas",
+  "optionD": "Se envían si tienen menos de 30 días",
+  "explanation": "El receptor solo dirige las entradas que llegan después de su creación. No puede enviar las entradas anteriores."
+ },
+ "GCPACE-OPS-011": {
+  "question": "¿Con qué frecuencia se procesan los receptores de registros que envían datos a Cloud Storage?",
+  "optionA": "Cada minuto",
+  "optionB": "Cada 15 minutos",
+  "optionC": "Cada hora",
+  "optionD": "Cada día",
+  "explanation": "Los receptores que envían datos a Cloud Storage se procesan cada hora. Un receptor nuevo puede tardar varias horas en empezar a enviar datos."
+ },
+ "GCPACE-OPS-012": {
+  "question": "Un receptor nuevo envía datos a un bucket de Cloud Storage. Al cabo de 30 minutos aún no hay archivos. ¿Cuál es la causa más probable?",
+  "optionA": "Los receptores de almacenamiento necesitan Pub/Sub",
+  "optionB": "Hay que volver a escribir el filtro",
+  "optionC": "El bucket debe estar en BigQuery",
+  "optionD": "Puede tardar horas en iniciar el envío",
+  "explanation": "Estos receptores se procesan cada hora. Un receptor nuevo puede tardar varias horas en empezar a enviar datos a Cloud Storage."
+ },
+ "GCPACE-OPS-013": {
+  "question": "Una organización agrega un receptor agregado con intercepción. ¿Qué sucede con las entradas de los proyectos secundarios que no cumplen sus filtros?",
+  "optionA": "Las dirigen los receptores del propio proyecto",
+  "optionB": "Las dirige el receptor con intercepción",
+  "optionC": "Las dirige el receptor _Default de la organización",
+  "optionD": "No se envían hasta que se quite el receptor",
+  "explanation": "El receptor agregado con intercepción solo afecta a las entradas que cumplen sus filtros. Las demás siguen su ruta a través de los receptores del proyecto de origen."
+ },
+ "GCPACE-OPS-014": {
+  "question": "Un receptor agregado con intercepción abarca una carpeta. ¿Adónde siguen llegando las entradas de Admin Activity de sus proyectos?",
+  "optionA": "Solo al receptor agregado",
+  "optionB": "Al receptor _Required de cada proyecto",
+  "optionC": "Al receptor _Default de cada proyecto",
+  "optionD": "A ningún destino hasta que se quite el receptor",
+  "explanation": "El receptor con intercepción evita que las entradas que cumplen sus filtros lleguen a los receptores de los recursos secundarios, salvo a _Required. El receptor _Required del proyecto de origen sigue recibiendo las entradas de Admin Activity."
+ },
+ "GCPACE-OPS-015": {
+  "question": "¿Se puede eliminar el bucket de registros _Default que creó el sistema?",
+  "optionA": "Sí, si está vacío",
+  "optionB": "Sí, con el rol Owner del proyecto",
+  "optionC": "No se puede eliminar",
+  "optionD": "Sí, después de 30 días",
+  "explanation": "Los buckets de registros _Required y _Default que crea el sistema no se pueden eliminar."
+ },
+ "GCPACE-OPS-016": {
+  "question": "Un usuario tiene el rol Logs Viewer. ¿Qué tipo de registro de auditoría NO puede leer?",
+  "optionA": "Admin Activity",
+  "optionB": "System Event",
+  "optionC": "Policy Denied",
+  "optionD": "Data Access",
+  "explanation": "Logs Viewer permite leer los registros de auditoría de Admin Activity, System Event y Policy Denied. Para leer los de Data Access hace falta Private Logs Viewer."
+ },
+ "GCPACE-OPS-017": {
+  "question": "¿Qué rol permite a un auditor leer los registros de auditoría de Data Access?",
+  "optionA": "Private Logs Viewer",
+  "optionB": "Logs Viewer",
+  "optionC": "Logs Writer",
+  "optionD": "Monitoring Viewer",
+  "explanation": "Para leer los registros de Data Access hace falta Private Logs Viewer. Logs Viewer permite leer los demás tipos de registros de auditoría."
+ },
+ "GCPACE-OPS-018": {
+  "question": "¿Es posible inhabilitar los registros de auditoría de Admin Activity o excluirlos con un filtro?",
+  "optionA": "Se permiten las dos acciones",
+  "optionB": "No se permite ninguna de las dos",
+  "optionC": "Solo se puede usar un filtro de exclusión",
+  "optionD": "Solo en el nivel de la organización",
+  "explanation": "Los registros de Admin Activity siempre se generan. No se pueden configurar, excluir ni inhabilitar."
+ },
+ "GCPACE-OPS-019": {
+  "question": "¿Qué servicio genera registros de auditoría de Data Access de forma predeterminada, sin configuración previa?",
+  "optionA": "Cloud Storage",
+  "optionB": "Compute Engine",
+  "optionC": "BigQuery",
+  "optionD": "Cloud SQL",
+  "explanation": "Los registros de auditoría de Data Access están desactivados de forma predeterminada en todos los servicios salvo en BigQuery."
+ },
+ "GCPACE-OPS-020": {
+  "question": "Un equipo necesita registrar cada lectura de un objeto de Cloud Storage. ¿Qué debe hacer primero?",
+  "optionA": "Nada, ya están activados",
+  "optionB": "Asignar el rol Private Logs Viewer",
+  "optionC": "Crear un receptor _Required",
+  "optionD": "Activar los registros de Data Access",
+  "explanation": "Los registros de auditoría de Data Access están desactivados de forma predeterminada en todos los servicios salvo en BigQuery. Por eso hay que activarlos para Cloud Storage."
+ },
+ "GCPACE-OPS-021": {
+  "question": "¿Qué tipo de registro de auditoría de Data Access corresponde a una llamada a getIamPolicy de IAM?",
+  "optionA": "ADMIN_READ",
+  "optionB": "DATA_READ",
+  "optionC": "ADMIN_WRITE",
+  "optionD": "DATA_WRITE",
+  "explanation": "Leer una política de IAM es una operación de lectura administrativa. DATA_READ cubre la lectura de datos de usuarios y ADMIN_WRITE cubre los cambios de configuración."
+ },
+ "GCPACE-OPS-022": {
+  "question": "Un autoescalador añade VMs a un grupo de instancias gestionadas. ¿Qué tipo de registro de auditoría registra esto?",
+  "optionA": "Admin Activity",
+  "optionB": "System Event",
+  "optionC": "Data Access",
+  "optionD": "Access Transparency",
+  "explanation": "Registros de auditoría de System Event registran cambios de configuración hechos por sistemas de Google, como el autoscaling agregando VMs a un grupo de instancias gestionadas."
+ },
+ "GCPACE-OPS-023": {
+  "question": "¿Cómo puede Policy Denied registros de auditoría mantenerse fuera de Cloud Logging?",
+  "optionA": "Discapacidades",
+  "optionB": "Edición _Required",
+  "optionC": "Filtros de exclusión",
+  "optionD": "Política de organización",
+  "explanation": "Policy Denied registros de auditoría no puede desactivarse, pero los filtros de exclusión pueden mantenerlos fuera de Cloud Logging."
+ },
+ "GCPACE-OPS-024": {
+  "question": "¿Cómo se maneja Policy Denied registros de auditoría por defecto?",
+  "optionA": "Escrito, pero no acusado",
+  "optionB": "No escrito hasta que se encienda",
+  "optionC": "Escrito a _Required sólo",
+  "optionD": "Escrito y acusado",
+  "explanation": "Policy Denied registros de auditoría se escribe por defecto y se carga para el almacenamiento."
+ },
+ "GCPACE-OPS-025": {
+  "question": "Ningún agente está instalado en un VM de Motor de Computación. ¿Qué métrica puede Compute Engine todavía mostrar para él?",
+  "optionA": "Utilización de la CPU",
+  "optionB": "Utilización de la memoria",
+  "optionC": "Espacio de disco utilizado",
+  "optionD": "Tasa de solicitud de Apache",
+  "explanation": "Sin un agente, Compute Engine muestra el uso de CPU y el tráfico de red de una VM. Para ver el uso de memoria y de espacio en disco hace falta Ops Agent. Las métricas de Apache requieren además su integración de terceros."
+ },
+ "GCPACE-OPS-026": {
+  "question": "Un equipo necesita la utilización de la memoria para su Compute Engine VM. ¿Qué debe instalarse?",
+  "optionA": "Que no hay nada; está incorporado",
+  "optionB": "Ops Agent",
+  "optionC": "Agente de OS Config",
+  "optionD": "Cloud SQL Auth Proxy",
+  "explanation": "La memoria y la utilización del espacio disco necesitan el Ops Agent. Sin un agente, sólo se muestran métricas como CPU y tráfico de red."
+ },
+ "GCPACE-OPS-027": {
+  "question": "Una aplicación en un Compute Engine VM expone métricas Prometheus. ¿Qué herramienta en el VM puede recogerlos?",
+  "optionA": "Agente de OS Config",
+  "optionB": "Receptor de Log Router",
+  "optionC": "Ops Agent",
+  "optionD": "Consola de puerto serie",
+  "explanation": "El Ops Agent puede recoger métricas Prometheus de aplicaciones que se ejecutan en Compute Engine VM."
+ },
+ "GCPACE-OPS-028": {
+  "question": "¿Dónde está el Ops Agent apoyado?",
+  "optionA": "Amazon EC2 casos",
+  "optionB": "Servidores en locales",
+  "optionC": "EC2 y locales",
+  "optionD": "Compute Engine VM",
+  "explanation": "El Ops Agent funciona en Compute Engine VM. No está soportado en las instancias de Amazon EC2 o en las máquinas locales."
+ },
+ "GCPACE-IAM-001": {
+  "question": "¿Qué papel básico puede otorgar a otros usuarios roles en un proyecto?",
+  "optionA": "Owner",
+  "optionB": "Editor",
+  "optionC": "Viewer",
+  "optionD": "Browser",
+  "explanation": "De los papeles básicos, sólo el propietario puede gestionar roles y permisos en un proyecto y establecer su facturación."
+ },
+ "GCPACE-IAM-002": {
+  "question": "Entre los papeles básicos, ¿qué añade Editor a Viewer?",
+  "optionA": "Gestión de funciones y permisos",
+  "optionB": "Acciones que cambian el estado",
+  "optionC": "Configuración de la facturación de proyectos",
+  "optionD": "Lea el acceso a todos los datos",
+  "explanation": "Editor añade acciones de cambio de estado a Viewer. Gestionar roles y permisos y establecer la necesidad de facturación Propietario."
+ },
+ "GCPACE-IAM-003": {
+  "question": "¿Dónde se puede crear un rol personalizado de IAM?",
+  "optionA": "Carpeta o proyecto",
+  "optionB": "Organización o carpeta",
+  "optionC": "Organización o proyecto",
+  "optionD": "Cualquier nivel, carpetas también",
+  "explanation": "Un papel personalizado puede crearse en una organización o en un proyecto, nunca en una carpeta."
+ },
+ "GCPACE-IAM-004": {
+  "question": "Un equipo quiere un papel personalizado para todos los proyectos en una carpeta. ¿Dónde se puede crear ese único papel?",
+  "optionA": "En la carpeta",
+  "optionB": "En un grupo Cloud Identity",
+  "optionC": "En la cuenta de facturación",
+  "optionD": "En la organización",
+  "explanation": "Los roles Custom no pueden crearse en una carpeta. Un papel creado en la organización puede ser otorgado en cualquiera de sus proyectos."
+ },
+ "GCPACE-IAM-005": {
+  "question": "Un papel personalizado se crea en un proyecto. ¿Qué permisos no puede incluir?",
+  "optionA": "Carpetas- o solos org",
+  "optionB": "Compute Engine permisos",
+  "optionC": "Cloud Storage permisos",
+  "optionD": "Permisos en TESTING",
+  "explanation": "Un papel personalizado creado en un proyecto no puede contener permisos que se aplican sólo a nivel de carpeta o organización."
+ },
+ "GCPACE-IAM-006": {
+  "question": "Una etapa de lanzamiento personalizada está en DISABLED. ¿Qué pasa con el papel?",
+  "optionA": "Nada; el escenario es una etiqueta",
+  "optionB": "Detiene el efecto",
+  "optionC": "Suprimidos después de 7 días",
+  "optionD": "Sólo se bloquean nuevas subvenciones",
+  "explanation": "Una etapa de lanzamiento personalizada es informativo, excepto DISABLED, que detiene el papel que está teniendo efecto."
+ },
+ "GCPACE-IAM-007": {
+  "question": "Un usuario tiene Viewer en una carpeta y Editor en un proyecto en esa carpeta. ¿Cuál es su acceso en el proyecto?",
+  "optionA": "Sólo Editor, el papel del proyecto",
+  "optionB": "Sólo el Visor, desde la carpeta",
+  "optionC": "Ambos roles se aplican",
+  "optionD": "Cualquier cosa que se haya concedido el último",
+  "explanation": "La política de un recurso que permite es la unión de su propia política de permitir y las políticas que hereda de sus antepasados."
+ },
+ "GCPACE-IAM-008": {
+  "question": "Storage Admin se otorga a un usuario en la organización. La propia política de un proyecto permite no nombrar a ese usuario. ¿Qué acceso tiene el usuario allí?",
+  "optionA": "Ninguno en ese proyecto",
+  "optionB": "Visor por defecto",
+  "optionC": "Storage Admin, si está habilitado",
+  "optionD": "Storage Admin, heredado",
+  "explanation": "La política de un proyecto que permite incluye las políticas que hereda de sus antepasados, por lo que la subvención de organización se aplica en el proyecto."
+ },
+ "GCPACE-IAM-009": {
+  "question": "Dos administradores leen una política de permiso, luego ambos escriben cambios. El etag de la segunda escritura ya no coincide. ¿Qué pasa?",
+  "optionA": "Segundo escrito falla",
+  "optionB": "Segunda escritura sobreescrituras",
+  "optionC": "Los cambios se fusionan",
+  "optionD": "Primero escribir es deshacer",
+  "explanation": "Una política de protección de etiquetas permite actualizaciones de lectura-modificar-escritura: si el etag ya no coincide, la actualización falla."
+ },
+ "GCPACE-IAM-010": {
+  "question": "Un script permite que la actualización de políticas falla porque el etag cambió. ¿Qué debe hacer el script después?",
+  "optionA": "Reenviar la misma solicitud",
+  "optionB": "Redoble el texto-modificar-escritura",
+  "optionC": "Aumentar la versión de política",
+  "optionD": "Espera 7 minutos, y luego vuelve a enviar",
+  "explanation": "Cuando el etag ya no coincida, todo el texto debe repetirse con una copia nueva de la política."
+ },
+ "GCPACE-IAM-011": {
+  "question": "Un papel vinculante utiliza una condición IAM. ¿Qué permite la versión de política necesita la política?",
+  "optionA": "1",
+  "optionB": "2",
+  "optionC": "3",
+  "optionD": "4",
+  "explanation": "Un papel vinculante con las necesidades de IAM Condition permite la versión de política 3."
+ },
+ "GCPACE-IAM-012": {
+  "question": "¿Qué característica hace que una versión 3 de la política permita la necesidad de política?",
+  "optionA": "Negar reglas en la política",
+  "optionB": "Más de 100 enlaces",
+  "optionC": "Miembros de la cuenta de servicio",
+  "optionD": "IAM Conditions",
+  "explanation": "Un papel vinculante con las necesidades de IAM Condition permite la versión de política 3."
+ },
+ "GCPACE-IAM-013": {
+  "question": "Se elimina un usuario, pero un papel vinculante todavía los nombres. ¿Cómo aparece ese miembro en la unión?",
+  "optionA": "Prefijado con deleted:",
+  "optionB": "Retirada de la unión",
+  "optionC": "Se sustituye por allUsers",
+  "optionD": "Se muestra como un numérico ID",
+  "explanation": "Un principal eliminado se queda en los enlaces con el prefijo deleted:."
+ },
+ "GCPACE-IAM-014": {
+  "question": "Un usuario se elimina, entonces un nuevo usuario se crea con el mismo email. ¿Qué enlaces antiguos obtiene el nuevo usuario?",
+  "optionA": "Todos ellos",
+  "optionB": "Ninguno de ellos",
+  "optionC": "Únicamente las de nivel de proyecto",
+  "optionD": "Los menores de 30 días",
+  "explanation": "Un nuevo director creado con el mismo nombre no consigue las ligaduras de la eliminada."
+ },
+ "GCPACE-IAM-015": {
+  "question": "Un usuario tiene Propietario en un proyecto, pero una deniega política bloquea un permiso para ellos. ¿Pueden utilizarlo?",
+  "optionA": "Sí, el dueño anula",
+  "optionB": "Sí, a través de la subvención del proyecto",
+  "optionC": "No, negar victorias",
+  "optionD": "No, a menos que el dueño esté en la org",
+  "explanation": "Un permiso bloqueado por una política de denegación se mantiene bloqueado cualquier papel que le conceda, a menos que el principal sea listado como un principio de excepción."
+ },
+ "GCPACE-IAM-016": {
+  "question": "Una política de denegación bloquea un permiso para todos los usuarios en un proyecto. ¿Quién puede todavía utilizar el permiso?",
+  "optionA": "Organization Administrators",
+  "optionB": "Project Owners",
+  "optionC": "Usuarios con roles personalizados",
+  "optionD": "Principales excepciones enumeradas",
+  "explanation": "Un permiso bloqueado por una política de denegación se mantiene bloqueado cualquier papel que le conceda, a menos que el principal sea listado como un principio de excepción."
+ },
+ "GCPACE-IAM-017": {
+  "question": "¿Dónde puede adjuntarse una política de denegación de IAM?",
+  "optionA": "Organización, carpeta o proyecto",
+  "optionB": "Todo recurso individual",
+  "optionC": "Proyecto únicamente",
+  "optionD": "Organización únicamente",
+  "explanation": "Negar políticas se adhieren a una organización, carpeta o proyecto y son heredadas por los recursos que se encuentran debajo de ella."
+ },
+ "GCPACE-IAM-018": {
+  "question": "Una política de denegación de IAM se adjunta a una carpeta. ¿Qué recursos cubre?",
+  "optionA": "Carpeta sólo",
+  "optionB": "Carpeta y todo debajo de ella",
+  "optionC": "Organización de los padres también",
+  "optionD": "Sólo proyectos realizados más tarde",
+  "explanation": "Negar políticas son heredadas por los recursos que están por debajo de la organización, carpeta o proyecto a los que están apegados."
+ },
+ "GCPACE-IAM-019": {
+  "question": "Una VM del proyecto B debe usar una cuenta de servicio del proyecto A. ¿Dónde se debe desactivar disableCrossProjectServiceAccountUsage?",
+  "optionA": "Sobre el proyecto B",
+  "optionB": "En la organización",
+  "optionC": "Sobre el proyecto A",
+  "optionD": "En ambos proyectos",
+  "explanation": "El iam.disableCrossProjectServiceAccountUsage limitt se establece sólo a nivel de proyecto y debe ser apagado en el proyecto que tiene la cuenta de servicio."
+ },
+ "GCPACE-IAM-020": {
+  "question": "Un administrador cambia la identidad asociada a una VM de Compute Engine ya existente. ¿Qué par de valores se incluye en el cuerpo de la solicitud instances.setServiceAccount?",
+  "optionA": "ID numérico y alcances de acceso",
+  "optionB": "Dirección de correo electrónico y enlaces IAM",
+  "optionC": "ID numérico y ligaduras IAM",
+  "optionD": "Dirección de correo electrónico y alcances de acceso",
+  "explanation": "El VM existente puede utilizar una cuenta de servicio diferente. El cuerpo de solicitud especifica la cuenta por correo electrónico y enumera sus alcances de acceso."
+ },
+ "GCPACE-IAM-021": {
+  "question": "Una organización fue creada en junio de 2024. ¿Qué bloquea la creación clave de la cuenta de servicio en ella por defecto?",
+  "optionA": "Limitaciones de referencia",
+  "optionB": "IAM deniega política de Google",
+  "optionC": "Función de propietario desaparecida",
+  "optionD": "Cantidad clave de cero",
+  "explanation": "En una organización creada el 3 de mayo de 2024, las restricciones de política de la organización de referencia bloquean la creación y subiendo las claves de la cuenta de servicio por defecto."
+ },
+ "GCPACE-IAM-022": {
+  "question": "¿Qué dirección de correo electrónico pertenece a la cuenta de servicio predeterminada del Compute Engine?",
+  "optionA": "PROJECT_ID-compute@developer.gserviceaccount.com",
+  "optionB": "PROJECT_NUMBER-compute@developer.gserviceaccount.com",
+  "optionC": "compute@PROJECT_ID.iam.gserviceaccount.com",
+  "optionD": "PROJECT_NUMBER@cloudservices.gserviceaccount.com",
+  "explanation": "La cuenta de servicio predeterminada del Compute Engine es PROJECT_NUMBER-compute@developer.gserviceaccount.com."
+ },
+ "GCPACE-IAM-023": {
+  "question": "¿Qué cuenta de servicio tiene el email PROJECT_ID@appspot.gserviceaccount.com?",
+  "optionA": "Compute Engine default",
+  "optionB": "Agente de servicio Cloud Build",
+  "optionC": "App Engine default",
+  "optionD": "Cuenta gestionada por el usuario",
+  "explanation": "La cuenta de servicio predeterminada del App Engine es PROJECT_ID@appspot.gserviceaccount.com."
+ },
+ "GCPACE-IAM-024": {
+  "question": "Una cuenta de servicio gestionada por el usuario llamada backup se crea en el proyecto acme-prod. ¿Cuál es su correo electrónico?",
+  "optionA": "backup@acme-prod.gserviceaccount.com",
+  "optionB": "acme-prod@backup.iam.gserviceaccount.com",
+  "optionC": "backup-compute@developer.gserviceaccount.com",
+  "optionD": "backup@acme-prod.iam.gserviceaccount.com",
+  "explanation": "El correo electrónico de una cuenta de servicio gestionada por el usuario es NAME@PROJECT_ID.iam.gserviceaccount.com."
+ },
+ "GCPACE-IAM-025": {
+  "question": "¿Qué recomienda Google para que el Editor automático conceda a cuentas de servicio predeterminadas?",
+  "optionA": "Apaga la subvención",
+  "optionB": "Mantenerlo así que APIs funcionan",
+  "optionC": "Muévete a la organización",
+  "optionD": "Déjalo; el editor solo es leído",
+  "explanation": "El Compute Engine y App Engine cuentas de servicio predeterminados pueden ser concedidos editor automáticamente, y Google recomienda que se desactive esa subvención automática."
+ },
+ "GCPACE-IAM-026": {
+  "question": "¿Qué cuentas de servicio se pueden otorgar automáticamente el papel del Editor?",
+  "optionA": "Todas las cuentas de servicio gestionadas por los usuarios",
+  "optionB": "Compute y App Engine predeterminados",
+  "optionC": "Cada agente de servicio de Google",
+  "optionD": "Cuentas de nodos de Cloud Run y GKE",
+  "explanation": "El Compute Engine y App Engine cuentas de servicio predeterminados se pueden otorgar editor automáticamente."
+ },
+ "GCPACE-IAM-027": {
+  "question": "Un desarrollador debe crear VMs que funcionen como una cuenta de servicio. ¿Qué papel en esa cuenta necesitan?",
+  "optionA": "Service Account Token Creator",
+  "optionB": "Service Account Admin",
+  "optionC": "Service Account User",
+  "optionD": "Service Account Key Admin",
+  "explanation": "El papel Service Account User permite que un usuario adjunte una cuenta de servicio a recursos como VM."
+ },
+ "GCPACE-IAM-028": {
+  "question": "Un auditor llama a getIamPolicy en la cuenta de servicio de desplegadores. ¿Qué información proporciona el resultado?",
+  "optionA": "Projects otorgando funciones al desplegador",
+  "optionB": "El despliegue de cuentas de servicio puede utilizar",
+  "optionC": "El implementador de Buckets puede leer",
+  "optionD": "Los directores otorgaron funciones al desembolso",
+  "explanation": "La política de devolución muestra subvenciones en la cuenta de servicio misma. Para inspeccionar subvenciones para el despliegue de otro recurso, solicite la política de recursos."
+ },
+ "GCPACE-IAM-029": {
+  "question": "¿La guía de la cuenta de servicio de Google dice que los administradores no deben revocar los roles concedidos a un agente de servicio, excepto en qué caso?",
+  "optionA": "Una recomendación sobre la función lo sugiere",
+  "optionB": "Un Propietario del Proyecto lo aprueba",
+  "optionC": "El proyecto se mueve a una nueva carpeta",
+  "optionD": "Un presupuesto de facturación alerta incendios",
+  "explanation": "La página de Google tipos de cuenta de servicio advierte no revocar los roles concedidos a los agentes de servicio a menos que una recomendación de rol lo sugiera, porque algunos servicios de Google Cloud pueden dejar de funcionar."
+ },
+ "GCPACE-IAM-030": {
+  "question": "¿Quién crea y administra agentes de servicio?",
+  "optionA": "Project Owners",
+  "optionB": "Google",
+  "optionC": "Organization Administrators",
+  "optionD": "Service Account Admins",
+  "explanation": "Los agentes de servicio son creados y gestionados por Google, y no aparecen en la lista de cuentas de servicio del proyecto."
+ },
+ "GCPACE-IAM-031": {
+  "question": "Cuenta de servicio Delegados a B, que impersona C. ¿Qué papel debe tener B en C para la cadena de delegación de credenciales de la IAM?",
+  "optionA": "Service Account User",
+  "optionB": "Service Account Admin",
+  "optionC": "Service Account Token Creator",
+  "optionD": "Service Account Key Admin",
+  "explanation": "Cada delegado necesita Service Account Token Creator en la siguiente cuenta en la cadena. B es el último delegado y necesita ese papel en C."
+ },
+ "GCPACE-IAM-032": {
+  "question": "Por defecto, ¿cuál es la vida más larga de una cuenta de servicio OAuth acceso token?",
+  "optionA": "12 horas",
+  "optionB": "24 horas",
+  "optionC": "15 minutos",
+  "optionD": "1 hora",
+  "explanation": "Una cuenta de servicio OAuth acceso token dura a la mayoría de 1 hora por defecto."
+ },
+ "GCPACE-IAM-033": {
+  "question": "Un lote trabajo necesita acceso de 8 horas tokens para una cuenta de servicio. ¿Qué deja que su tokens dure tanto tiempo?",
+  "optionA": "Lista de limitaciones en una política de org",
+  "optionB": "Conceder al Creador Token en la org",
+  "optionC": "Crear una clave gestionada por el usuario para ella",
+  "optionD": "Dar Service Account User en él",
+  "explanation": "El acceso tokens puede durar hasta 12 horas sólo para cuentas de servicio enumerados en el límite de la política de la organización iam.allowServiceAccountCredentialLifetimeExtension. El acceso de Token Creator y Service Account User no es una vida más larga."
+ },
+ "GCPACE-IAM-034": {
+  "question": "Sin Workload Identity Federation for GKE, ¿qué identidad comparten todos los pods de un nodo?",
+  "optionA": "Cuenta de administración Kubernetes de Cluster",
+  "optionB": "Cuenta de servicio de Node",
+  "optionC": "Cuenta App Engine del proyecto",
+  "optionD": "La cuenta propia de cada pod",
+  "explanation": "Sin Workload Identity Federation for GKE, los pods de un mismo nodo comparten la cuenta de servicio de Compute Engine del nodo."
+ },
+ "GCPACE-IAM-035": {
+  "question": "Con Workload Identity Federation para GKE, ¿qué obtiene su propia identidad?",
+  "optionA": "Las VM de cada grupo de nodos",
+  "optionB": "Los nodos de cada grupo",
+  "optionC": "Cada ServiceAccount de Kubernetes",
+  "optionD": "Cada espacio de nombres Kubernetes",
+  "explanation": "Workload Identity Federation for GKE asigna una identidad propia a cada ServiceAccount de Kubernetes."
+ },
+ "GCPACE-IAM-036": {
+  "question": "El proyecto acme-prod utiliza Workload Identity Federation para GKE. ¿Cuál es su grupo de identidad carga de trabajo?",
+  "optionA": "acme-prod.iam.gserviceaccount.com",
+  "optionB": "acme-prod.svc.cluster.local",
+  "optionC": "acme-prod.id.goog",
+  "optionD": "acme-prod.svc.id.goog",
+  "explanation": "Workload Identity Federation for GKE utiliza un grupo de identidad de carga fija por proyecto, llamado PROJECT_ID.svc.id.goog."
+ },
+ "GCPACE-IAM-037": {
+  "question": "¿Cuántos grupos de identidad carga de trabajo utiliza Workload Identity Federation para GKE en un proyecto?",
+  "optionA": "Un único grupo fijo",
+  "optionB": "Uno por grupo",
+  "optionC": "Uno por espacio de nombre",
+  "optionD": "Uno por grupo de nodos",
+  "explanation": "Workload Identity Federation for GKE utiliza un grupo de identidad de carga fija por proyecto."
+ },
+ "GCPACE-IAM-038": {
+  "question": "Con Workload Identity Federation for GKE, ¿qué componente responde cuando un pod solicita credenciales?",
+  "optionA": "Servidor de la API de Kubernetes",
+  "optionB": "Servidor de metadatos de GKE",
+  "optionC": "Compute Engine servidor de metadatos",
+  "optionD": "IAM API de credenciales directamente",
+  "explanation": "Con Workload Identity Federation for GKE, el servidor de metadatos de GKE de cada nodo responde a las solicitudes de credenciales de los pods."
+ },
+ "GCPACE-IAM-039": {
+  "question": "Al usar Workload Identity Federation for GKE, ¿a qué entidad puede otorgar roles directamente una política de permisos?",
+  "optionA": "Sólo una cuenta de Google vinculada",
+  "optionB": "Sólo la cuenta del nodo",
+  "optionC": "Kubernetes ServiceAccount",
+  "optionD": "Sólo el proyecto del cluster",
+  "explanation": "Una política de permisos de IAM puede identificar una ServiceAccount de Kubernetes directamente como entidad de seguridad, sin una cuenta de servicio de Google intermediaria."
+ },
+ "GCPACE-IAM-040": {
+  "question": "¿Cómo se identifica directamente una ServiceAccount de Kubernetes en una política de permisos de IAM?",
+  "optionA": "serviceAccount: correo electrónico",
+  "optionB": "user: correo electrónico",
+  "optionC": "group: correo electrónico",
+  "optionD": "Identificador principal://",
+  "explanation": "Una política de permisos de IAM puede hacer referencia directa a una ServiceAccount de Kubernetes mediante un identificador principal://."
+ }
+}

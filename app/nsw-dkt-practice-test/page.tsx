@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/aunsw";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "NSW DKT practice test, driver knowledge test NSW, DKT practice test 2026, NSW learner licence test, free DKT practice questions, Road User Handbook test, NSW L plates test, Service NSW DKT",
   alternates: {
     canonical: `${siteUrl}/nsw-dkt-practice-test`,
+    languages: examLandingAlternates("aunsw"),
   },
   openGraph: {
     title,

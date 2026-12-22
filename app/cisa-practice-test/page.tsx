@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "cisa practice test, cisa exam questions, isaca cisa practice exam, certified information systems auditor practice test, cisa 2026, it audit certification practice questions",
   alternates: {
     canonical: `${siteUrl}/cisa-practice-test`,
+    languages: examLandingAlternates("cisa"),
   },
   openGraph: {
     title,

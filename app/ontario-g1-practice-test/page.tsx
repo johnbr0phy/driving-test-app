@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/caon";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Ontario G1 practice test, G1 test, G1 knowledge test, G1 practice test 2026, MTO practice test, DriveTest G1, Ontario driver's licence test, Ontario road signs test, free G1 practice questions",
   alternates: {
     canonical: `${siteUrl}/ontario-g1-practice-test`,
+    languages: examLandingAlternates("caon"),
   },
   openGraph: {
     title,

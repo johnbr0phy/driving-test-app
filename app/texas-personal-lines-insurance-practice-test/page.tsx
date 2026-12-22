@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "Texas personal lines insurance practice test, personal lines property and casualty agent exam, InsTX-PersPC55, Texas personal auto insurance licensing questions",
   alternates: {
     canonical: `${siteUrl}/texas-personal-lines-insurance-practice-test`,
+    languages: examLandingAlternates("txpersonal"),
   },
   openGraph: {
     title,

@@ -1,0 +1,1605 @@
+{
+ "questions": {
+  "ITIL-T1-001": {
+   "stem": "¿Cómo se priorizarán los incidentes?",
+   "options": [
+    "Por el equipo de apoyo que los manejará, así que la cola de cada equipo está equilibrada",
+    "En el orden en que se les informa al mostrador de servicios, de modo que cada usuario sea tratado de manera justa e igual",
+    "Por la antigüedad de la persona que informó el incidente al mostrador de servicios",
+    "Basado en una clasificación acordada, para que aquellos con mayor impacto empresarial se resuelvan primero"
+   ],
+   "explanation": "Los incidentes se priorizan según una clasificación acordada, normalmente basada en el impacto y la urgencia, de modo que los incidentes con mayor impacto empresarial se resuelvan primero."
+  },
+  "ITIL-T1-002": {
+   "stem": "¿Cuál es el primer paso del modelo de mejora continua?",
+   "options": [
+    "¿Cómo llegamos allí?",
+    "¿Dónde estamos ahora?",
+    "¿Cuál es la visión?",
+    "¿Dónde queremos estar?"
+   ],
+   "explanation": "Los pasos del modelo son: ¿Cuál es la visión? ¿Dónde estamos ahora? ¿Dónde queremos estar? ¿Cómo llegamos allí? Tomar acción. ¿Llegamos allí? ¿Cómo mantenemos el impulso?"
+  },
+  "ITIL-T1-003": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de la seguridad de la información?",
+   "options": [
+    "Planificar y gestionar el ciclo de vida completo de todos los activos de TI utilizados por la organización",
+    "Para hacer nuevos y modificados servicios y características disponibles para su uso por la organización",
+    "Para asegurar que los proveedores de la organización y su rendimiento se gestionan adecuadamente",
+    "Proteger la información necesaria por la organización para llevar a cabo su actividad"
+   ],
+   "explanation": "La gestión de la seguridad de la información protege la información que la organización necesita para llevar a cabo su negocio, lo que incluye la gestión de riesgos a la confidencialidad, la integridad y la disponibilidad."
+  },
+  "ITIL-T1-004": {
+   "stem": "¿Qué es un principio guía?",
+   "options": [
+    "Una métrica utilizada para juzgar si un servicio ha cumplido los objetivos establecidos en su acuerdo",
+    "Una recomendación que guía a una organización en todas las circunstancias, independientemente de los cambios en sus objetivos, estrategias o estructura",
+    "Un proceso que describe los pasos necesarios para mover un servicio del diseño a la operación en vivo",
+    "Una norma obligatoria que debe seguirse exactamente como está escrita en cada iniciativa de gestión de servicios, sea cual sea el contexto de la organización"
+   ],
+   "explanation": "Los principios rectores son universales, recomendaciones duraderas que pueden guiar a una organización en todas las circunstancias, no son reglas ni procesos, y son adoptados y adaptados a cada contexto."
+  },
+  "ITIL-T1-005": {
+   "stem": "¿Cuál es la definición de servicio ITIL?",
+   "options": [
+    "Una descripción formal de uno o más productos y recursos, diseñados para atender las necesidades de un grupo determinado de consumidores",
+    "Una configuración de los recursos de una organización diseñada para ofrecer valor para un consumidor",
+    "Un medio de creación de valor favorable facilitando resultados que los clientes quieren, sin que ellos controlen costos y riesgos específicos",
+    "Cooperación entre un proveedor de servicios y un consumidor de servicios para ofrecer productos acordados"
+   ],
+   "explanation": "Un servicio permite la co-creación de valor facilitando los resultados que los clientes quieren mientras el proveedor toma costos y riesgos específicos. Una oferta de servicio es la descripción formal, un producto es una configuración de recursos, y una relación de servicio es la cooperación."
+  },
+  "ITIL-T1-006": {
+   "stem": "¿Cuál es una de las cuatro dimensiones de la gestión de servicios?",
+   "options": [
+    "Productos y servicios",
+    "Flujos y procesos de valor",
+    "Gobernanza, riesgo y cumplimiento",
+    "Planifica, haz, comprueba, actúa"
+   ],
+   "explanation": "Las cuatro dimensiones son organizaciones y personas; información y tecnología; socios y proveedores; y corrientes de valor y procesos; se aplican a todo el sistema de valor de servicio."
+  },
+  "ITIL-T1-007": {
+   "stem": "Un incidente complejo no encaja en la experiencia de un equipo. Varios especialistas de diferentes equipos trabajan juntos hasta que está claro quién está mejor colocado para continuar. ¿Cómo se llama esta técnica?",
+   "options": [
+    "Escala",
+    "Control de errores",
+    "Enjambre",
+    "Triaje"
+   ],
+   "explanation": "El intercambio reúne a muchos interesados para trabajar en un incidente al principio, hasta que se deje claro cuál de ellos está mejor colocado para continuar y que puede volver a otro trabajo."
+  },
+  "ITIL-T1-008": {
+   "stem": "Un equipo de mejora realiza una evaluación de base de los tiempos actuales de satisfacción del cliente y resolución de incidentes. ¿En qué etapa del modelo de mejora continua es en?",
+   "options": [
+    "¿Dónde estamos ahora?",
+    "¿Cuál es la visión?",
+    "¿Llegamos allí?",
+    "Adoptar medidas"
+   ],
+   "explanation": "'¿Dónde estamos ahora?' evalúa el estado actual, a menudo con una evaluación de base, para que el progreso posterior pueda ser medido en contra de él."
+  },
+  "ITIL-T1-009": {
+   "stem": "¿Qué práctica establece y nutre los vínculos entre la organización y sus partes interesadas a nivel estratégico y táctico?",
+   "options": [
+    "Gestión de las relaciones",
+    "Gestión de nivel de servicios",
+    "Gestión de proveedores",
+    "Servicio de recepción"
+   ],
+   "explanation": "La gestión de relaciones establece y fomenta vínculos con los interesados a nivel estratégico y táctico. La gestión de nivel de servicio establece objetivos basados en empresas; el servicio es el único punto de contacto para los usuarios."
+  },
+  "ITIL-T1-010": {
+   "stem": "Una organización quiere sustituir su herramienta de escritorio de servicio. Antes de diseñar algo nuevo, el equipo observa cómo los agentes utilizan la herramienta actual y cuáles características dependen. ¿Qué principio guía aplica?",
+   "options": [
+    "Optimizar y automatizar",
+    "Centrarse en el valor",
+    "Mantenerlo sencillo y práctico",
+    "Comience donde está"
+   ],
+   "explanation": "Comience donde se dice que no se debe empezar desde cero: evalúe el estado actual directamente, observándolo, para encontrar lo que se puede reutilizar. Ver la herramienta existente en uso es observación directa."
+  },
+  "ITIL-T1-011": {
+   "stem": "¿Qué declaración sobre los tiempos de resolución de incidentes es CORRECT?",
+   "options": [
+    "Cada incidente debe tener el mismo tiempo de destino, cualquiera sea su impacto",
+    "Los plazos de destino deben fijarse sólo después de que se haya resuelto el incidente",
+    "Los tiempos de resolución no deben compartirse con los usuarios, para evitar quejas cuando el equipo de apoyo no tenga un objetivo",
+    "Los plazos de solución de objetivos deben acordarse, documentarse y comunicarse para establecer expectativas realistas"
+   ],
+   "explanation": "El ITIL recomienda acordar, documentar y comunicar los plazos de resolución de objetivos para que los usuarios tengan expectativas realistas."
+  },
+  "ITIL-T1-012": {
+   "stem": "En una empresa que compra un servicio de nómina, el director financiero acepta el presupuesto, el gerente de RRH define los requisitos y es responsable de los resultados, y los empleados de RRHH utilizan el servicio todos los días. ¿Qué papel juega el gerente de RRRHH?",
+   "options": [
+    "Usuario",
+    "Proveedor",
+    "Cliente",
+    "Patrocinadores"
+   ],
+   "explanation": "El cliente define los requisitos para un servicio y se hace responsable de los resultados de su consumo. El patrocinador autoriza el presupuesto y los usuarios utilizan el servicio."
+  },
+  "ITIL-T1-013": {
+   "stem": "Una organización está decidiendo si se debe ejecutar su centro de datos en sí o utilizar un proveedor de nube, y considera costos, su enfoque estratégico y la experiencia disponible. ¿Qué dimensión de la gestión de servicios es MAINLY abordando?",
+   "options": [
+    "Información y tecnología",
+    "Organizaciones y personas",
+    "Socios y proveedores",
+    "Flujos y procesos de valor"
+   ],
+   "explanation": "La dimensión de los socios y proveedores abarca las relaciones con otras organizaciones y la estrategia de contratación. Entre los factores que se indican en esa elección figuran el enfoque estratégico, la cultura, la escasez de recursos, las preocupaciones en materia de costos, los conocimientos especializados, las limitaciones externas y las modalidades de demanda."
+  },
+  "ITIL-T1-014": {
+   "stem": "¿Qué declaración sobre el registro continuo de mejora (CIR) es CORRECT?",
+   "options": [
+    "Se utiliza para rastrear y gestionar ideas de mejora de la identificación a la acción final",
+    "Es una lista de todos los cambios que se han autorizado y programado para su aplicación",
+    "Se registran únicamente las mejoras sugeridas por el personal directivo superior, que se financiarán en el próximo ejercicio financiero",
+    "Es la base de datos de los elementos de configuración y las relaciones entre ellos"
+   ],
+   "explanation": "Un CIR rastrea y gestiona ideas de mejora de identificación a acción final, y ayuda a priorizarlas. Una organización puede tener varios CIRs a diferentes niveles."
+  },
+  "ITIL-T1-015": {
+   "stem": "¿Cuál es la definición de ITIL de un evento?",
+   "options": [
+    "Un problema que se ha analizado pero que aún no ha sido resuelto por una solución permanente",
+    "Cualquier cambio de estado que tenga importancia para la gestión de un servicio u otro elemento de configuración",
+    "Interrupción no planificada a un servicio, o reducción de la calidad de un servicio que los usuarios han reportado",
+    "La adición, modificación o eliminación de cualquier cosa que pueda afectar a los servicios"
+   ],
+   "explanation": "Un evento es cualquier cambio de estado que tenga importancia para la gestión de un servicio u otro elemento de configuración, generalmente reconocido a través de notificaciones de herramientas de monitoreo. Los otros definen un incidente, un error conocido y un cambio."
+  },
+  "ITIL-T1-016": {
+   "stem": "¿Qué actividad es parte de la identificación de problemas?",
+   "options": [
+    "Reevaluar el estado de errores conocidos que no se resuelven",
+    "Documentando un recorrido en el registro de errores conocido",
+    "Cómo hacer un cambio de solicitud para implementar una solución permanente",
+    "Análisis de tendencias de los registros de incidentes"
+   ],
+   "explanation": "La identificación de problemas incluye el análisis de tendencias de registros de incidentes, la detección de problemas duplicados y recurrentes, y el uso de información de incidentes importantes, proveedores, desarrolladores y testers. Documentar soluciones de trabajo es el control de problemas; los otros son el control de errores."
+  },
+  "ITIL-T1-017": {
+   "stem": "¿Qué declaración BEST describe el principio 'progresa iterativamente con la retroalimentación'?",
+   "options": [
+    "Sólo se obtienen mejoras cuando cada parte interesada haya aprobado oficialmente el alcance completo por adelantado",
+    "Espera hasta que una solución completa esté diseñada y probada antes de entregar cualquier cosa, de modo que los clientes vean sólo un resultado terminado en una fecha de lanzamiento única",
+    "Organizar el trabajo en secciones más pequeñas y manejables que puedan completarse de manera oportuna, con comentarios antes, durante y después de cada una",
+    "Recoger la retroalimentación de los clientes una vez al año y utilizarla para establecer el plan de mejora del año siguiente"
+   ],
+   "explanation": "Este principio resiste hacer todo de inmediato. Incluso una gran iniciativa se hace iterativamente, en pequeñas secciones, con bucles de retroalimentación que permiten que el trabajo sea re-evaluado y cambiado como las circunstancias cambian."
+  },
+  "ITIL-T1-018": {
+   "stem": "¿Qué tipo de cambio es de bajo riesgo, preautorizado, bien entendido y documentado, y puede ser implementado sin más autorización?",
+   "options": [
+    "Cambio normal",
+    "Cambio estándar",
+    "Cambio de menores",
+    "Cambio de emergencia"
+   ],
+   "explanation": "Los cambios estándar son cambios de bajo riesgo, preautorizados que son bien entendidos y documentados. A menudo se inician como solicitudes de servicio. Su riesgo se evalúa cuando se crea el procedimiento, no cada vez."
+  },
+  "ITIL-T1-019": {
+   "stem": "Un equipo de formación ofrece un conjunto de lecciones de vídeo. Como resultado, el nuevo personal puede procesar órdenes sin ayuda de un supervisor. ¿Cuál es la capacidad de procesar pedidos sin necesidad de evitar?",
+   "options": [
+    "Una oferta de servicio",
+    "Resultado",
+    "Una utilidad",
+    "Un producto"
+   ],
+   "explanation": "Un producto es un material o intangible entregable de una actividad (los vídeos). Un resultado es un resultado para un interesado habilitado por uno o más productos (staff que funciona sin necesidad de ayuda)."
+  },
+  "ITIL-T1-020": {
+   "stem": "¿Cuáles son las entradas al sistema de valor de servicio ITIL?",
+   "options": [
+    "Oportunidad y demanda",
+    "Utilidad y garantía",
+    "Productos y resultados",
+    "Costos y riesgos"
+   ],
+   "explanation": "La oportunidad y las actividades de activación de la demanda en el sistema de valor de servicio, y la producción del sistema es valor. La oportunidad es una oportunidad para añadir valor o mejorar; la demanda es la necesidad de productos y servicios."
+  },
+  "ITIL-T1-021": {
+   "stem": "¿Qué práctica mueve hardware, software, documentación, procesos o cualquier otro componente a entornos vivos?",
+   "options": [
+    "Cambio de habilitación",
+    "Gestión del despliegue",
+    "Gestión de la configuración de los servicios",
+    "Gestión de la liberación"
+   ],
+   "explanation": "La gestión del despliegue mueve componentes nuevos o cambiados a entornos vivos, y también puede desplegarse en pruebas o estadificación. La gestión de la liberación hace disponibles servicios y características para su uso."
+  },
+  "ITIL-T1-022": {
+   "stem": "Los usuarios no pueden imprimir a una impresora de red. Mientras se investiga la causa, el mostrador de servicios le dice a los usuarios que envíen documentos a una segunda impresora en el mismo piso. ¿Qué es esto?",
+   "options": [
+    "Un cambio estándar",
+    "Solicitud de servicio",
+    "Un trabajo",
+    "Un error conocido"
+   ],
+   "explanation": "Un recorrido de trabajo es una solución que reduce o elimina el impacto de un incidente o problema para el cual no se dispone de una resolución completa. Se puede documentar en un registro de errores conocido."
+  },
+  "ITIL-T1-023": {
+   "stem": "Se está explotando activamente una vulnerabilidad crítica de seguridad y se debe aplicar un parche inmediatamente. ¿Qué declaración sobre este cambio es CORRECT?",
+   "options": [
+    "Es un cambio estándar, por lo que no necesita evaluación o autorización",
+    "No hace falta que se registre, porque no hay tiempo para la documentación",
+    "Es un cambio de emergencia, por lo que se agiliza la evaluación y autorización",
+    "Es un cambio normal, por lo que debe esperar a la próxima reunión de examen programada"
+   ],
+   "explanation": "Los cambios de emergencia deben implementarse lo antes posible, por ejemplo para resolver un incidente o aplicar un parche de seguridad. La evaluación y autorización se agilizan, a veces con una autoridad de cambio separada, pero el cambio sigue siendo gestionado."
+  },
+  "ITIL-T1-024": {
+   "stem": "Un equipo planea automatizar un proceso de aprobación manual que tiene once pasos, cuatro de los cuales no añaden valor. ¿Qué debe hacer PRIMER, según los principios rectores?",
+   "options": [
+    "Simplifique y optimice el proceso, y luego automatice lo que queda",
+    "Deja el manual del proceso, porque la automatización reduce la visibilidad",
+    "Automatizar todos los once pasos para que el proceso funcione más rápido inmediatamente",
+    "Automatizar los cuatro pasos que no añaden valor, ya que son los más fáciles"
+   ],
+   "explanation": "Optimizar y automatizar dice optimizar el trabajo lo más posible antes de automatizarlo; automatizar un proceso pobre sólo hace que falle más rápido. Mantenerlo sencillo y práctico también apunta a eliminar pasos que no añaden valor."
+  },
+  "ITIL-T1-025": {
+   "stem": "¿Qué declaración sobre el control de errores es CORRECT?",
+   "options": [
+    "Es la primera fase de gestión de problemas, en la que se detectan nuevos problemas a partir de las tendencias de los registros de incidentes",
+    "Restaura la operación de servicio normal lo más rápido posible después de una interrupción",
+    "Se realiza sólo por el mostrador de servicio cuando los usuarios reportan una falla",
+    "Gestiona errores conocidos e identifica posibles soluciones permanentes, lo que puede llevar a una solicitud de cambio"
+   ],
+   "explanation": "El control de errores gestiona errores conocidos, identifica posibles soluciones permanentes (que pueden resultar en una solicitud de cambio) y re-evalua regularmente errores conocidos que no se resuelven, incluyendo mejorar sus soluciones de trabajo."
+  },
+  "ITIL-T1-026": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de la configuración de servicio?",
+   "options": [
+    "Para observar sistemáticamente los servicios y registrar determinados cambios de estado como eventos",
+    "Para maximizar el número de cambios exitosos evaluando los riesgos y autorizandolos",
+    "Planificar y gestionar el ciclo de vida financiero y contractual de cada activo informático que la organización posee, desde la compra hasta la eliminación",
+    "Para garantizar información precisa y fiable sobre los servicios y las CI que los apoyan están disponibles cuando y donde sea necesario"
+   ],
+   "explanation": "La gestión de la configuración de servicio mantiene información precisa y fiable sobre la configuración de los servicios y los elementos de configuración que los apoyan, incluyendo cómo se relacionan.El ciclo de vida financiero es la gestión de activos de TI."
+  },
+  "ITIL-T1-027": {
+   "stem": "¿Qué declaración sobre el horario de cambio es CORRECT?",
+   "options": [
+    "Enumera cada cambio estándar preautorizado y cómo implementarlo paso a paso",
+    "Contiene sólo cambios de emergencia, porque se planean cambios normales en otros lugares",
+    "Es utilizado sólo por la autoridad del cambio y no es compartido con otras prácticas",
+    "Ayuda a planificar cambios, ayudar a la comunicación, evitar conflictos y asignar recursos"
+   ],
+   "explanation": "El calendario de cambio se utiliza para ayudar a planificar cambios, ayudar a la comunicación, evitar conflictos y asignar recursos. También proporciona información para la gestión de incidentes, la gestión de problemas y la planificación de mejoras."
+  },
+  "ITIL-T1-028": {
+   "stem": "Identificar la palabra que falta en la siguiente frase. Garantía es el [?] que un producto o servicio cumplirá los requisitos acordados.",
+   "options": [
+    "Garantía",
+    "funcionalidad",
+    "resultados",
+    "valor"
+   ],
+   "explanation": "Garantía es la garantía de que un producto o servicio cumplirá los requisitos acordados, a menudo descritos como 'cómo funciona el servicio'. Funcionalidad ofrecida para satisfacer una necesidad es utilidad."
+  },
+  "ITIL-T1-029": {
+   "stem": "¿Qué actividad de cadena de valor proporciona una buena comprensión de las necesidades de los interesados, transparencia, compromiso continuo y buenas relaciones con todos los interesados?",
+   "options": [
+    "Diseño y transición",
+    "Prestación y apoyo",
+    "Plan del Plan",
+    "Participación"
+   ],
+   "explanation": "El objetivo de la participación es proporcionar una buena comprensión de las necesidades de los interesados, transparencia, compromiso continuo y buenas relaciones con todos los interesados. Es el punto principal de contacto con los clientes, usuarios y proveedores."
+  },
+  "ITIL-T1-030": {
+   "stem": "¿Qué es un ejemplo de una solicitud de servicio?",
+   "options": [
+    "Una herramienta de monitoreo muestra un llenado de disco",
+    "Un servidor falla y el sistema de nóminas detiene",
+    "Un usuario pide un reinicio de contraseña",
+    "Una falla de red recurrente necesita análisis de causa raíz"
+   ],
+   "explanation": "Las solicitudes de servicio son solicitudes iniciadas por el usuario, predefinidas que son una parte normal de la prestación de servicios, como un reset de contraseña, un ordenador portátil, información o acceso. Un fracaso es un incidente; una investigación de causa es la gestión de problemas."
+  },
+  "ITIL-T1-031": {
+   "stem": "Un equipo de cambio trabaja en una habitación cerrada y no comparte sus planes. Otros equipos comienzan a resistir el cambio y propagan rumores sobre ello. ¿Qué principio guía podría ayudar MOST?",
+   "options": [
+    "Piensa y trabaja holísticamente",
+    "Comience donde está",
+    "Colaborar y promover la visibilidad",
+    "Optimizar y automatizar"
+   ],
+   "explanation": "Colaborar y promover la visibilidad dice que cuando el trabajo está oculto, la gente toma suposiciones y resiste. Hacer visible el trabajo y las decisiones, y involucrar a la gente adecuada, construye confianza y apoyo."
+  },
+  "ITIL-T1-032": {
+   "stem": "¿Cuál es la definición ITIL de un error conocido?",
+   "options": [
+    "Un trabajo que se ha documentado en la base de conocimientos",
+    "Un incidente cuya causa se ha encontrado y se ha fijado permanentemente",
+    "Un evento que muestra un elemento de configuración está operando fuera de sus límites",
+    "Un problema que se ha analizado pero no se ha resuelto"
+   ],
+   "explanation": "Un error conocido es un problema que se ha analizado pero no se ha resuelto. Se registra con frecuencia con un trabajo en la solución mientras se busca una solución permanente."
+  },
+  "ITIL-T1-033": {
+   "stem": "¿Cuál es un requisito clave para un acuerdo de nivel de servicio exitoso?",
+   "options": [
+    "Debe incluir cada métrica que las herramientas de monitoreo puedan recoger",
+    "Debe referirse a los resultados definidos y no a las métricas operacionales",
+    "Debe ser decidido por el proveedor solo, basado en su propia capacidad",
+    "Debe estar escrito en un lenguaje técnico detallado para que los ingenieros puedan medirlo"
+   ],
+   "explanation": "Los SLA exitosos se refieren a un servicio definido en el catálogo de servicios, se refieren a resultados definidos en lugar de sólo métricas operativas, reflejan un acuerdo entre proveedor y consumidor, y son simplemente escritos y fáciles de entender."
+  },
+  "ITIL-T1-034": {
+   "stem": "¿Qué recomendación se aplica a la gestión de solicitudes de servicio?",
+   "options": [
+    "Cada solicitud de servicio debe ser autorizada por el gerente de línea del solicitante antes de que cualquier trabajo comience en él",
+    "Las solicitudes de servicios y su cumplimiento deben ser estandarizadas y automatizadas en la medida de lo posible",
+    "Cada solicitud de servicio debe diseñarse individualmente cuando se reciba",
+    "Las solicitudes de servicios deben tratarse como incidentes, por lo que se fijan rápidamente"
+   ],
+   "explanation": "Las solicitudes de servicios son predefinidas y previsibles, por lo que su cumplimiento debe ser estandarizado y automatizado en la medida de lo posible. Las políticas deben indicar qué solicitudes necesitan poca o ninguna aprobación adicional."
+  },
+  "ITIL-T1-035": {
+   "stem": "Una empresa mueve su correo electrónico al servicio de acogida de un proveedor. ¿Qué es un ejemplo de un costo REMOVED del consumidor?",
+   "options": [
+    "La actualización de ancho de banda necesaria para llegar al centro de datos del proveedor",
+    "El cargo mensual de suscripción pagado al proveedor por el buzón de correo de cada usuario",
+    "Los sueldos del personal que solía mantener los servidores de correo interno",
+    "El tiempo que el personal pasa en entrenamiento en el nuevo cliente de correo electrónico del proveedor"
+   ],
+   "explanation": "Los costos eliminados del consumidor son parte de la propuesta de valor, como el personal y el hardware ya no son necesarios. La suscripción, el tiempo de entrenamiento y el ancho de banda adicional son costos impuestos al consumidor mediante el uso del servicio."
+  },
+  "ITIL-T1-036": {
+   "stem": "¿Qué declaración sobre la cadena de valor de servicio es CORRECT?",
+   "options": [
+    "Sus actividades se pueden combinar en diferentes secuencias para formar flujos de valor para diferentes situaciones",
+    "Cada actividad se realiza por una práctica que le pertenece",
+    "Se aplica únicamente a los nuevos servicios, no a los cambios en los servicios existentes",
+    "Sus actividades deben realizarse siempre en el mismo orden fijo, desde el plan hasta la entrega y el apoyo"
+   ],
+   "explanation": "Las seis actividades están interconectadas y pueden combinarse en muchas secuencias, formando corrientes de valor para escenarios específicos. Cada actividad utiliza varias prácticas, y cada práctica puede contribuir a varias actividades."
+  },
+  "ITIL-T1-037": {
+   "stem": "Un equipo mejora la velocidad de su registro de incidentes, pero la mejora causa un atraso para los equipos de segunda línea que manejan los incidentes. ¿Qué principio guía NO se aplicó?",
+   "options": [
+    "Comience donde está",
+    "Progresos iterativamente con la retroalimentación",
+    "Piensa y trabaja holísticamente",
+    "Mantenerlo sencillo y práctico"
+   ],
+   "explanation": "Piensa y trabaja holísticamente dice que ningún servicio o elemento se mantiene solo; los resultados sufren a menos que la organización trabaje en su conjunto, no sólo sus partes. Optimizar un paso creó un problema en otro lugar del flujo de valor."
+  },
+  "ITIL-T1-038": {
+   "stem": "Una empresa encuentra que uno de sus proveedores de software pierde repetidamente las fechas de entrega acordadas, afectando varios servicios. ¿Cuál es la práctica responsable de gestionar esta situación?",
+   "options": [
+    "Gestión de las relaciones",
+    "Gestión de nivel de servicios",
+    "Gestión de proveedores",
+    "Gestión de la liberación"
+   ],
+   "explanation": "La gestión de proveedores garantiza que los proveedores de la organización y su desempeño se gestionan adecuadamente para apoyar la provisión sin fisuras de productos y servicios de calidad."
+  },
+  "ITIL-T1-039": {
+   "stem": "Un proveedor cumple todos sus objetivos de SLA cada mes, pero los clientes dicen que son infelices con el servicio. ¿Cómo se llama esta situación?",
+   "options": [
+    "Solicitud de servicio fatiga",
+    "Un error conocido",
+    "El efecto sandía SLA",
+    "Una violación de la garantía de servicio"
+   ],
+   "explanation": "El efecto sandía describe SLAs que se ven verdes en el exterior (objetos encontrados) pero son rojos dentro (los clientes insatisfechos). Sucede cuando SLA mide métricas operativas en lugar de los resultados valor de los clientes."
+  },
+  "ITIL-T1-040": {
+   "stem": "¿Qué habilidad es MOST importante para el personal de servicio, según ITIL?",
+   "options": [
+    "Conocimiento profundo del código fuente de las aplicaciones",
+    "La capacidad de diseñar la arquitectura de red",
+    "Empatía y buen servicio al cliente",
+    "Contratos de proveedores de negociación de experiencias"
+   ],
+   "explanation": "El personal de servicio no necesita ser altamente técnico. Las habilidades clave incluyen servicio al cliente, empatía, análisis de incidentes y priorización, comunicación efectiva e inteligencia emocional."
+  },
+  "ITIL-T2-001": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de incidentes?",
+   "options": [
+    "Reducir al mínimo el impacto negativo de los incidentes mediante la restauración de la operación de servicio normal lo antes posible",
+    "Para asegurarse de que cada incidente sea resuelto por el mostrador de servicio en el primer punto de contacto",
+    "Para registrar cada incidente con precisión para que los registros de configuración estén actualizados",
+    "Reducir la probabilidad y el impacto de futuros incidentes identificando y eliminando sus causas reales y potenciales"
+   ],
+   "explanation": "La gestión de incidentes minimiza el impacto negativo de los incidentes restableciendo la operación normal de servicio lo antes posible. Encontrar causas para reducir futuros incidentes es la gestión de problemas."
+  },
+  "ITIL-T2-002": {
+   "stem": "¿Qué declaración sobre la mejora continua es CORRECT?",
+   "options": [
+    "Se aplica únicamente a la actividad de la cadena de valor de entrega y soporte",
+    "Es responsabilidad de todos en la organización, aunque un pequeño equipo puede dirigir el esfuerzo",
+    "Sólo debe comenzar una vez que un servicio ha estado funcionando sin incidentes durante un año completo",
+    "Es responsabilidad de un equipo de mejora dedicado, y otros funcionarios no deben participar en él"
+   ],
+   "explanation": "La mejora continua se realiza en todas las áreas de la organización y a todos los niveles, y es responsabilidad de todos. Un pequeño equipo dedicado puede liderarlo, defenderlo y coordinar actividades."
+  },
+  "ITIL-T2-003": {
+   "stem": "¿Cuál es la definición ITIL de un activo IT?",
+   "options": [
+    "Una configuración de recursos diseñados para ofrecer valor para un consumidor",
+    "Cualquier componente que necesite ser gestionado para ofrecer un servicio de TI",
+    "Una versión de un servicio u otro elemento de configuración que se ha puesto a disposición de los consumidores",
+    "Cualquier componente económicamente valioso que pueda contribuir a la entrega de un producto o servicio de TI"
+   ],
+   "explanation": "Un activo de TI es cualquier componente económicamente valioso que pueda contribuir a la entrega de un producto o servicio de TI. \"Cualquier componente que necesite ser gestionado para entregar un servicio\" es un elemento de configuración."
+  },
+  "ITIL-T2-004": {
+   "stem": "¿Qué principio rector dice que todo lo que hace la organización debe vincular, directa o indirectamente, a valor para sí mismo, sus clientes y otros interesados?",
+   "options": [
+    "Mantenerlo sencillo y práctico",
+    "Centrarse en el valor",
+    "Colaborar y promover la visibilidad",
+    "Piensa y trabaja holísticamente"
+   ],
+   "explanation": "Centrarse en el valor dice que todas las actividades deben vincular, directa o indirectamente, al valor para los interesados. Aplicar comienza con saber quién es el consumidor de servicio y cómo perciben el valor."
+  },
+  "ITIL-T2-005": {
+   "stem": "¿Cómo define el valor ITIL?",
+   "options": [
+    "La cantidad de dinero que un consumidor paga por un producto o servicio",
+    "La funcionalidad ofrecida por un producto o servicio para satisfacer una necesidad",
+    "Un resultado para un interesado habilitado por uno o más productos",
+    "Los beneficios percibidos, utilidad e importancia de algo"
+   ],
+   "explanation": "El valor es los beneficios percibidos, la utilidad y la importancia de algo. Es subjetivo y depende del interesado. La funcionalidad es la utilidad y un resultado permitido por los productos es un resultado."
+  },
+  "ITIL-T2-006": {
+   "stem": "¿Qué tema pertenece a la dimensión de las 'organizaciones y personas'?",
+   "options": [
+    "Funciones, responsabilidades, cultura y competencia del personal",
+    "Las herramientas de flujo de trabajo y las bases de conocimiento utilizadas por el servicio",
+    "Los contratos y acuerdos con el proveedor de nube de la organización",
+    "La secuencia de pasos utilizados para cumplir una solicitud de un nuevo portátil"
+   ],
+   "explanation": "Las organizaciones y las personas abarcan estructuras, funciones y responsabilidades oficiales, cultura y competencias y aptitudes del personal. Los instrumentos son la información y la tecnología, los contratos son socios y proveedores, y los flujos de trabajo son corrientes de valor y procesos."
+  },
+  "ITIL-T2-007": {
+   "stem": "¿Qué información debería contener un registro de incidentes para apoyar el diagnóstico y la resolución futuros?",
+   "options": [
+    "El calendario de cambio completo para el mes en que ocurrió el incidente",
+    "Sólo el nombre del usuario que lo informó y la fecha en la que fue cerrada por el mostrador de servicio",
+    "Los síntomas, impacto empresarial, elementos de configuración afectados, acciones tomadas y resolución",
+    "El costo del incidente, por lo que puede ser facturado al departamento que lo informó"
+   ],
+   "explanation": "Los registros de incidentes deben mantenerse con información sobre síntomas, impacto empresarial, CI afectados, acciones completadas y acciones planificadas, con marcas temporales y detalles de las personas involucradas."
+  },
+  "ITIL-T2-008": {
+   "stem": "¿Qué paso del modelo de mejora continua verifica si se ha logrado la mejora prevista?",
+   "options": [
+    "¿Cómo mantenemos el impulso?",
+    "¿Llegamos allí?",
+    "¿Dónde estamos ahora?",
+    "¿Dónde queremos estar?"
+   ],
+   "explanation": "'¿Hemos llegado allí?' verifica el progreso contra los objetivos mensurables establecidos en '¿Dónde queremos estar?', utilizando la línea de referencia de '¿Dónde estamos ahora?'."
+  },
+  "ITIL-T2-009": {
+   "stem": "¿Cuál es el propósito de la práctica de monitoreo y gestión de eventos?",
+   "options": [
+    "Para observar sistemáticamente los servicios y los componentes de servicio, y registrar e informar determinados cambios de estado identificados como eventos",
+    "Para asegurar que se disponga de información precisa sobre la configuración de los servicios cuando sea necesario",
+    "Para capturar la demanda de resolución de incidentes y solicitudes de servicios de todos los usuarios",
+    "Para restaurar la operación normal de servicio lo más rápido posible después de una interrupción no planificada a un componente de servicio o servicio se produce"
+   ],
+   "explanation": "La supervisión y gestión de eventos observa sistemáticamente los servicios y sus componentes, y registra e informa determinados cambios de estado identificados como eventos, de modo que la respuesta correcta puede seguir."
+  },
+  "ITIL-T2-010": {
+   "stem": "Un equipo que revisa un proceso encuentra un informe que tarda dos horas en producir cada semana y que nadie lee. ¿Qué recomienda 'mantenerlo simple y práctico'?",
+   "options": [
+    "Sigue produciendo el informe cada semana en caso de que un auditor pida verlo en el futuro",
+    "Eliminar el informe, porque un paso que no proporciona valor debe ser eliminado",
+    "Automatizar el informe para que tome menos tiempo para producir",
+    "Pedir a un consultor externo que rediseñe la distribución del informe"
+   ],
+   "explanation": "Mantenga que es simple y práctico dice utilizar el número mínimo de pasos necesarios y eliminar cualquier proceso, servicio, acción o métrica que no proporciona valor. Automatizar un informe nadie lee todavía esfuerzo de desperdicio."
+  },
+  "ITIL-T2-011": {
+   "stem": "¿Qué declaración sobre incidentes importantes es CORRECT?",
+   "options": [
+    "Un incidente importante se maneja de la misma manera que cualquier otro incidente con alta urgencia",
+    "Los incidentes importantes sólo pueden ser reportados por un gerente superior",
+    "Se transmiten incidentes importantes directamente a la gestión de problemas para tratarlos en lugar de la gestión de incidentes",
+    "Debería haber un proceso separado para los incidentes importantes, y a veces se forma un equipo temporal"
+   ],
+   "explanation": "El Instituto recomienda un proceso separado para incidentes importantes, que puede requerir un equipo temporal de varios grupos de interesados, y que en casos extremos se puedan invocar planes de recuperación en casos de desastre."
+  },
+  "ITIL-T2-012": {
+   "stem": "Un operador móvil ofrece un plan que incluye un teléfono, 20 GB de datos cada mes y soporte técnico por teléfono. ¿Cuál es el teléfono en esta oferta de servicio?",
+   "options": [
+    "Un buen",
+    "Una acción de servicio",
+    "Acceso a un recurso",
+    "Una relación de servicio"
+   ],
+   "explanation": "Una oferta de servicios puede incluir bienes (transferencias de propiedad al consumidor, como el teléfono), acceso a recursos (el subsidio de datos) y acciones de servicio (el soporte telefónico)."
+  },
+  "ITIL-T2-013": {
+   "stem": "¿Qué declaración sobre los factores externos que afectan las cuatro dimensiones es CORRECT?",
+   "options": [
+    "Los factores externos afectan sólo a la dimensión de los socios y proveedores y ninguno de los otros",
+    "Sólo los factores tecnológicos afectan las cuatro dimensiones, porque las dimensiones describen cómo funcionan los servicios de TI en la práctica",
+    "Los factores externos no son objeto de la gestión de los servicios y deben ignorarse",
+    "Factores políticos, económicos, sociales, tecnológicos, jurídicos y ambientales todos los limitan o influyen en ellos"
+   ],
+   "explanation": "Los proveedores de servicios operan en un entorno cambiante, que se ve influenciado por factores externos a menudo agrupados como PESTLE: político, económico, social, tecnológico, jurídico y ambiental."
+  },
+  "ITIL-T2-014": {
+   "stem": "Una mejora ha alcanzado sus objetivos. El equipo ahora comparte los resultados en toda la organización y busca la próxima mejora. ¿Cuál es el paso del modelo?",
+   "options": [
+    "¿Cómo mantenemos el impulso?",
+    "¿Cuál es la visión?",
+    "¿Llegamos allí?",
+    "Adoptar medidas"
+   ],
+   "explanation": "'¿Cómo mantenemos el impulso?' refuerza nuevos comportamientos, comunica éxitos y busca nuevas oportunidades de mejora, de modo que la mejora sea sostenida."
+  },
+  "ITIL-T2-015": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de la liberación?",
+   "options": [
+    "Para asegurar que la información de la organización esté protegida",
+    "Para hacer nuevos y cambiados servicios y características disponibles para uso",
+    "Para mover hardware y software nuevo o cambiado para ambientes en vivo",
+    "Autorizar cambios y gestionar el calendario de cambio"
+   ],
+   "explanation": "La gestión de la liberación hace disponibles nuevos y variados servicios y características. El despliegue puede ocurrir por separado de la liberación, por ejemplo cuando se implementan funciones pero se activan más tarde."
+  },
+  "ITIL-T2-016": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de problemas?",
+   "options": [
+    "Establecer objetivos basados en las empresas para el desempeño de los servicios y supervisar y gestionar la ejecución en su contra",
+    "Reducir la probabilidad y el impacto de los incidentes identificando causas reales y potenciales, y gestionando los cambios de trabajo y errores conocidos",
+    "Reducir al mínimo el impacto negativo de los incidentes mediante la restauración de la operación de servicio normal lo antes posible",
+    "Para captar la demanda de resolución de incidentes y solicitudes de servicios, y actuar como punto de entrada y punto de contacto único para todos los usuarios"
+   ],
+   "explanation": "La gestión de problemas reduce la probabilidad y el impacto de los incidentes identificando causas reales y potenciales y gestionando los problemas y errores conocidos."
+  },
+  "ITIL-T2-017": {
+   "stem": "Al aplicar 'comienza donde estás', ¿qué es un riesgo conocido de confiar sólo en la medición?",
+   "options": [
+    "Las mediciones siempre son precisas y completas, por lo que no hay necesidad de observar directamente el estado actual del trabajo",
+    "Medir algo puede cambiar el comportamiento que se mide, por lo que los datos deben ser revisados contra la observación directa",
+    "La medición tarda tanto en que debe ser saltada a favor de diseñar una nueva solución",
+    "Medir el estado actual elimina la necesidad de involucrar a las personas que hacen el trabajo"
+   ],
+   "explanation": "Comience donde usted es notas que la medición soporta el análisis pero no debe reemplazar la observación, porque el acto de medición puede afectar los resultados. Los datos deben ser validados yendo hacia donde sucede el trabajo."
+  },
+  "ITIL-T2-018": {
+   "stem": "¿Qué declaración sobre los cambios normales es CORRECT?",
+   "options": [
+    "Se aplican inmediatamente, sin que se les añada el calendario de cambio",
+    "Deben programarse, evaluarse y autorizarse tras un proceso",
+    "Están preautorizados y pueden aplicarse sin más aprobación",
+    "Siempre deben ser autorizados por el máximo directivo de la organización"
+   ],
+   "explanation": "Los cambios normales se programan, evalúan y autorizan después de un proceso. Los modelos de cambio basados en el tipo determinan los roles para la evaluación y autorización: un cambio de bajo riesgo puede ser autorizado por alguien que puede tomar decisiones rápidas."
+  },
+  "ITIL-T2-019": {
+   "stem": "¿Qué actividades constituyen una relación de servicio?",
+   "options": [
+    "Prestación de servicios, consumo de servicios y gestión de las relaciones de servicio",
+    "Plan, mejora, participación, diseño y transición, obtención o construcción, entrega y apoyo",
+    "Diseño de servicios, transición de servicios y funcionamiento de servicios",
+    "Demanda, oportunidad y valor"
+   ],
+   "explanation": "ITIL describe una relación de servicio como una cooperación entre un proveedor y un consumidor que incluye la prestación de servicios, el consumo de servicios y la gestión de relaciones de servicio."
+  },
+  "ITIL-T2-020": {
+   "stem": "¿Cuál es el propósito del sistema de valor de servicio ITIL?",
+   "options": [
+    "Para describir los pasos que sigue un servicio de asistencia para registrar, clasificar, priorizar y cerrar todos los incidentes y solicitudes de servicios de sus usuarios",
+    "Para establecer los objetivos para el rendimiento de servicio que se convengan con cada cliente",
+    "Asegurar que la organización co-crea continuamente valor con todos los interesados mediante el uso y la gestión de productos y servicios",
+    "Para asegurar que cada cambio sea autorizado por una junta asesora sobre cambio antes de que se despliegue"
+   ],
+   "explanation": "El sistema de valor de los servicios describe cómo todos los componentes y actividades de la organización trabajan juntos como un sistema para permitir la creación de valor, asegurando una co-creación continua de valor con los interesados."
+  },
+  "ITIL-T2-021": {
+   "stem": "¿Cuál es la definición ITIL de un elemento de configuración?",
+   "options": [
+    "Cualquier cambio de estado que tenga significado para la gestión de un servicio",
+    "Cualquier versión de un servicio que se pone a disposición de sus consumidores",
+    "Cualquier componente económicamente valioso que contribuya a un producto o servicio de TI",
+    "Cualquier componente que necesite ser gestionado para ofrecer un servicio de TI"
+   ],
+   "explanation": "Un elemento de configuración (CI) es cualquier componente que necesite ser gestionado para ofrecer un servicio de TI. Un componente económicamente valioso es un activo de TI."
+  },
+  "ITIL-T2-022": {
+   "stem": "¿Qué actividad es parte del control de problemas?",
+   "options": [
+    "Detectar problemas duplicados y recurrentes de las tendencias en los registros de incidentes",
+    "Implementar una solución permanente en el ambiente en vivo",
+    "Registro y clasificación de un nuevo incidente reportado por un usuario",
+    "Análisis de problemas, y documentar los cambios de trabajo y errores conocidos"
+   ],
+   "explanation": "El control de problemas abarca el análisis de problemas y la documentación de los problemas y errores conocidos. Los problemas se priorizan por el riesgo que plantean. Detectar problemas recurrentes es la identificación de problemas."
+  },
+  "ITIL-T2-023": {
+   "stem": "Un equipo trabaja en un modelo DevOps y despliega pequeños cambios varias veces al día. ¿Qué enfoque para cambiar autoridad sugiere que es MOST apropiado?",
+   "options": [
+    "Deja de grabar los cambios, porque el equipo se despliega con demasiada frecuencia para que cada uno sea rastreado y grabado",
+    "Tratar cada despliegue como un cambio de emergencia, por lo que es aprobado rápidamente",
+    "Descentralización de la autorización, por ejemplo para el examen entre pares, para los cambios que el equipo entiende bien",
+    "Envía cada cambio a una sola junta central que se reúne una vez por semana"
+   ],
+   "explanation": "La autoridad de cambio debe ser apropiada para el tipo y modelo de cambio. En organizaciones de alta velocidad es común descentralizar la aprobación del cambio, por ejemplo para el examen entre pares, en lugar de enviar cada cambio a una junta central."
+  },
+  "ITIL-T2-024": {
+   "stem": "¿Qué declaración sobre los principios rectores es CORRECT?",
+   "options": [
+    "Interaccionan y dependen unos de otros, y una organización debe considerar cuáles son relevantes en cada situación",
+    "Sólo se debe aplicar un principio rector a cualquier iniciativa única para evitar confusiones",
+    "Siempre deben ser aplicados en un orden fijo, empezando por 'enfoque en el valor' y terminando con 'optimizar y automatizar'",
+    "Se aplican únicamente a los departamentos de TI y no a la organización más amplia o a sus asociados"
+   ],
+   "explanation": "Los principios interactúan y dependen unos de otros; por ejemplo, progresar iterativamente requiere pensar holísticamente. Una organización no debe usar sólo uno o dos, sino considerar cuáles son relevantes y cómo se aplican juntos."
+  },
+  "ITIL-T2-025": {
+   "stem": "La gestión de problemas ha encontrado una solución permanente para un error conocido. ¿Qué debe suceder después?",
+   "options": [
+    "Se debe plantear una solicitud de cambio para que la solución sea evaluada y autorizada mediante la habilitación del cambio",
+    "Los registros de incidentes deben cerrarse y la solución izquierda indocumentada",
+    "El mostrador de servicio debe aplicar la fijación en el dispositivo de cada usuario afectado a medida que lleguen nuevos incidentes relacionados",
+    "El analista del problema debe implementar la solución en producción inmediatamente"
+   ],
+   "explanation": "La gestión de problemas no implementa las correcciones. El control de errores puede identificar una solución permanente, lo que resulta en una solicitud de cambio que se gestiona mediante la habilitación del cambio."
+  },
+  "ITIL-T2-026": {
+   "stem": "Una organización quiere saber cuántas licencias de software posee, que están en uso y cuándo el hardware debe ser retirado y eliminado. ¿Qué práctica debe utilizar?",
+   "options": [
+    "Gestión de la configuración de los servicios",
+    "Supervisión y gestión de eventos",
+    "Gestión del despliegue",
+    "Gestión de activos informáticos"
+   ],
+   "explanation": "La gestión de activos de TI y gestiona el ciclo de vida completo de los activos de TI, ayudando a maximizar el valor, los costos de control, gestionar riesgos, apoyar decisiones sobre compra, reutilización y jubilación, y cumplir requisitos reglamentarios y contractuales como la concesión de licencias."
+  },
+  "ITIL-T2-027": {
+   "stem": "¿Qué declaración sobre los cambios estándar es CORRECT?",
+   "options": [
+    "A menudo se inician como solicitudes de servicios",
+    "Se utilizan sólo para resolver los incidentes importantes",
+    "Necesitan una evaluación completa de riesgos cada vez que se hacen",
+    "Deben ser autorizados por la autoridad de cambio cada vez"
+   ],
+   "explanation": "Una vez se realiza una evaluación completa del riesgo, cuando se crea el procedimiento estándar de cambio, y después de ello, los cambios estándar se inician a menudo como solicitudes de servicios y se pueden aplicar sin más autorización."
+  },
+  "ITIL-T2-028": {
+   "stem": "Una nueva aplicación de gastos permite al personal fotografiar recibos y presentar reclamaciones, que es exactamente lo que pidieron. Sin embargo, no está disponible la mayoría de las mañanas y disminuye al final del mes. ¿Qué declaración es CORRECT?",
+   "options": [
+    "La aplicación tiene garantía pero carece de utilidad",
+    "La aplicación carece tanto de utilidad como de garantía",
+    "La aplicación tiene utilidad y garantía",
+    "La aplicación tiene utilidad pero carece de garantía"
+   ],
+   "explanation": "Utilidad es lo que hace el servicio (según propósito): la aplicación tiene las características necesarias. Garantía es cómo se ejecuta (según uso), incluyendo disponibilidad y capacidad, que falta aquí."
+  },
+  "ITIL-T2-029": {
+   "stem": "¿Qué actividad de cadena de valor asegura que los componentes de servicio estén disponibles cuando y dónde se necesitan y cumplan las especificaciones acordadas?",
+   "options": [
+    "Mejorar",
+    "Obtenga o construya",
+    "Diseño y transición",
+    "Prestación y apoyo"
+   ],
+   "explanation": "Obtain or build asegura que los componentes de servicio estén disponibles cuando y donde sea necesario y cumplan las especificaciones acordadas. Diseño y transición asegura que los productos y servicios cumplan las expectativas de calidad, costo y tiempo para el mercado."
+  },
+  "ITIL-T2-030": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de solicitudes de servicio?",
+   "options": [
+    "Para poner a disposición servicios y características nuevos y modificados para su uso una vez que se hayan desplegado",
+    "Para restaurar el funcionamiento normal del servicio lo más rápido posible después de que un usuario reporte una interrupción",
+    "Apoyar la calidad acordada de un servicio mediante la tramitación de todas las solicitudes de servicios predefinidas e iniciadas por el usuario de manera eficaz y fácil de utilizar",
+    "Para capturar la demanda de resolución de incidentes y solicitudes de servicio, actuando como punto de entrada y punto de contacto único para todos los usuarios del proveedor de servicios"
+   ],
+   "explanation": "La gestión de solicitudes de servicios apoya la calidad acordada de un servicio mediante la tramitación de todas las solicitudes de servicios predefinidas e iniciadas por el usuario de manera eficaz y de forma fácil de utilizar."
+  },
+  "ITIL-T2-031": {
+   "stem": "Al aplicar 'enfoque en el valor', ¿por qué una organización debería prestar atención a la experiencia del cliente?",
+   "options": [
+    "Debido a que la experiencia del consumidor de interactuar con el proveedor forma el valor que perciben",
+    "Debido a que la experiencia del cliente sólo importa a clientes externos y puede ser ignorada de forma segura para los internos",
+    "Debido a que la experiencia del cliente es la única medida de valor que se permite al proveedor utilizar",
+    "Debido a que una buena experiencia de cliente garantiza que el servicio cumple con sus objetivos de garantía"
+   ],
+   "explanation": "La experiencia del cliente (CX) es la totalidad de las interacciones que un cliente tiene con una organización y sus productos. Puede determinar cómo se siente el consumidor sobre el proveedor y el valor que percibe, por lo que es parte de centrarse en el valor."
+  },
+  "ITIL-T2-032": {
+   "stem": "¿Cuál es la definición de un problema de ITIL?",
+   "options": [
+    "Un posible evento que podría causar daño o pérdida a la organización",
+    "Una interrupción no planificada a un servicio, o reducción de su calidad",
+    "Un problema que se ha analizado pero no se ha resuelto",
+    "Causa o causa potencial de uno o más incidentes"
+   ],
+   "explanation": "Un problema es una causa, o causa potencial, de uno o más incidentes. Un error conocido es un problema que se ha analizado pero no se ha resuelto."
+  },
+  "ITIL-T2-033": {
+   "stem": "¿Qué actividad es una fuente de información para la gestión de nivel de servicio que va más allá de las métricas operativas?",
+   "options": [
+    "Número de cambios desplegados por la práctica de gestión de la liberación",
+    "Registros automáticos de eventos de las herramientas de monitoreo en cada servidor",
+    "El recuento total de los elementos de configuración registrados en el sistema de gestión de configuración",
+    "Compromiso de clientes, como escuchar inicial y discutir los progresos con los clientes"
+   ],
+   "explanation": "La gestión de nivel de servicio utiliza el compromiso de los clientes (escucha, descubrimiento, medición y discusión inicial), la retroalimentación de los clientes (supervisas, medidas clave de negocio), métricas operativas y métricas de negocios."
+  },
+  "ITIL-T2-034": {
+   "stem": "¿Qué declaración sobre la aprobación de solicitudes de servicio es CORRECT?",
+   "options": [
+    "Cada solicitud de servicio debe ser aprobada por la autoridad de cambio antes de que se cumpla, cualquiera que sea la solicitud",
+    "Las solicitudes de servicio nunca necesitan ningún tipo de aprobación, porque están predefinidas",
+    "Algunas solicitudes necesitan autorización según políticas financieras, de seguridad u otras políticas, mientras que otras no necesitan ninguna autorización",
+    "Las solicitudes de servicio son un tipo de incidente y se manejan con el mismo flujo de trabajo"
+   ],
+   "explanation": "La tramitación de solicitudes de servicios puede incluir cambios en los servicios o sus componentes, generalmente cambios estándar. Algunas solicitudes necesitan autorización en virtud de políticas financieras o de otro tipo; otras no necesitan ninguna."
+  },
+  "ITIL-T2-035": {
+   "stem": "¿Qué declaración sobre una organización en ITIL es CORRECT?",
+   "options": [
+    "Siempre es el proveedor de servicios, nunca el consumidor de servicio",
+    "Debe ser una entidad jurídica con una dirección comercial registrada",
+    "Es un equipo dentro de una empresa que informa al departamento de TI",
+    "Puede ser una persona única o un grupo complejo de entidades jurídicas"
+   ],
+   "explanation": "ITIL define a una organización como persona o grupo de personas con sus propias funciones, responsabilidades, autoridades y relaciones para alcanzar sus objetivos. Va desde una persona a una red compleja, y puede actuar como proveedor, consumidor o ambos."
+  },
+  "ITIL-T2-036": {
+   "stem": "¿Qué actividad de cadena de valor garantiza una comprensión compartida de la visión, el estado actual y la dirección de mejora para las cuatro dimensiones y todos los productos y servicios en toda la organización?",
+   "options": [
+    "Participación",
+    "Plan del Plan",
+    "Diseño y transición",
+    "Mejorar"
+   ],
+   "explanation": "El objetivo del plan es comprender la visión, el estado actual y la orientación de mejora para las cuatro dimensiones y todos los productos y servicios. Mejorar se centra en la mejora continua de los productos, servicios y prácticas."
+  },
+  "ITIL-T2-037": {
+   "stem": "Un equipo está construyendo un portal de autoservicio en pequeñas versiones. Después de la segunda versión, la información de los usuarios muestra que una suposición clave fue errónea. ¿Qué debe hacer el equipo?",
+   "options": [
+    "Ignora la retroalimentación hasta que terminen todas las versiones planificadas, y luego reviséalo al final",
+    "Reevaluar el trabajo y cambiar su dirección, porque existen bucles de retroalimentación para que las iteraciones puedan responder a lo que se aprende",
+    "Parar la iniciativa y reiniciarla una vez que se haya acordado un diseño completo con cada participante",
+    "Continuar con el plan original, porque cambiar de dirección ahora perdería el trabajo y el dinero que ya se ha gastado"
+   ],
+   "explanation": "Progresar iterativamente con la retroalimentación significa buscar y utilizar la retroalimentación antes, durante y después de cada iteración. La retroalimentación que muestra una suposición errónea es una razón para revaluar y, si es necesario, cambiar el trabajo."
+  },
+  "ITIL-T2-038": {
+   "stem": "Identificar las palabras que faltan en la siguiente frase. Un cambio es la adición, modificación o eliminación de cualquier cosa que pueda tener [?] en los servicios.",
+   "options": [
+    "a efectos directos o indirectos",
+    "a efectos financieros negativos",
+    "un efecto en los niveles de servicio acordados con el cliente",
+    "un efecto significativo en la infraestructura de TI"
+   ],
+   "explanation": "Un cambio es la adición, modificación o eliminación de cualquier cosa que pueda tener un efecto directo o indirecto en los servicios. La definición es deliberadamente amplia, no limitada a la infraestructura o los niveles de servicio acordados."
+  },
+  "ITIL-T2-039": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de nivel de servicio?",
+   "options": [
+    "Para maximizar el número de cambios exitosos en el servicio y el producto evaluando el riesgo, autorizando cambios y gestionando el calendario",
+    "Para asegurar que los proveedores de la organización y su rendimiento se gestionan adecuadamente",
+    "Establecer y fomentar los vínculos entre la organización y sus interesados a nivel estratégico",
+    "Para establecer objetivos claros basados en las empresas para el desempeño de los servicios, se puede evaluar, supervisar y gestionar la prestación de servicios en su contra"
+   ],
+   "explanation": "La gestión de los servicios establece objetivos claros basados en las empresas para el desempeño de los servicios, de manera que la prestación de un servicio pueda evaluarse, supervisarse y gestionarse adecuadamente contra ellos."
+  },
+  "ITIL-T2-040": {
+   "stem": "¿Qué declaración sobre el escritorio de servicio es CORRECT?",
+   "options": [
+    "Se utiliza únicamente para cuestiones técnicas comunicadas por el personal de TI",
+    "Sólo maneja incidentes; solicitudes y consultas van a otros equipos",
+    "Proporciona un camino claro para que los usuarios informen sobre cuestiones, consultas y solicitudes a través de diversos canales",
+    "Debe ser un equipo físico situado en el mismo edificio que sus usuarios, para que puedan entrar y obtener ayuda en persona"
+   ],
+   "explanation": "El servicio de escritorio es el único punto de contacto para los usuarios y ofrece muchos canales: teléfono, portales de servicio, chat, email, walk-in, texto y redes sociales. Puede ser virtual, con personal en varios lugares."
+  },
+  "ITIL-D-001": {
+   "stem": "¿En qué medida del modelo de mejora continua son objetivos mensurables para la mejora definida?",
+   "options": [
+    "¿Cuál es la visión?",
+    "¿Dónde estamos ahora?",
+    "¿Dónde queremos estar?",
+    "Adoptar medidas"
+   ],
+   "explanation": "'¿Dónde queremos estar?' define el estado objetivo, con objetivos mensurables, basado en la visión y la brecha encontrada en '¿Dónde estamos ahora?'."
+  },
+  "ITIL-D-002": {
+   "stem": "¿Qué declaración sobre quién resuelve los incidentes es CORRECT?",
+   "options": [
+    "Sólo se permite que el servicio de asistencia resuelva los incidentes",
+    "Los incidentes deben ser resueltos siempre por el proveedor o proveedor del componente fallido, en virtud de los términos de su contrato",
+    "Los incidentes pueden ser resueltos por los propios usuarios, el servicio, los equipos de apoyo o los proveedores",
+    "Sólo el equipo de gestión de problemas puede resolver incidentes"
+   ],
+   "explanation": "Los incidentes pueden ser diagnosticados y resueltos por personas de muchos grupos: usuarios con autoayuda, servicio, equipos de apoyo, proveedores o socios, o equipos temporales para casos complejos."
+  },
+  "ITIL-D-003": {
+   "stem": "¿Qué función autoriza el presupuesto para el consumo de servicios?",
+   "options": [
+    "Usuario",
+    "Propietario del servicio",
+    "Patrocinadores",
+    "Cliente"
+   ],
+   "explanation": "El patrocinador es el papel que autoriza el presupuesto para el consumo de servicios. El cliente define los requisitos y asume la responsabilidad de los resultados; el usuario utiliza el servicio."
+  },
+  "ITIL-D-004": {
+   "stem": "¿Cuál de estos es uno de los siete principios rectores del ITIL?",
+   "options": [
+    "Entrega a tiempo",
+    "Optimizar y automatizar",
+    "Diseño para escala",
+    "Medir todo"
+   ],
+   "explanation": "Los siete principios rectores son: centrarse en el valor; empezar donde estás; avanzar iterativamente con la retroalimentación; colaborar y promover la visibilidad; pensar y trabajar holísticamente; mantenerlo sencillo y práctico; optimizar y automatizar."
+  },
+  "ITIL-D-005": {
+   "stem": "Una organización revisa qué información gestionan sus servicios, cómo protege esa información y qué tecnologías apoyan su servicio. ¿Qué dimensión se está abordando?",
+   "options": [
+    "Información y tecnología",
+    "Socios y proveedores",
+    "Organizaciones y personas",
+    "Flujos y procesos de valor"
+   ],
+   "explanation": "La información y la tecnología abarcan la información y los conocimientos necesarios para gestionar los servicios y las tecnologías que apoyan la gestión de los servicios, incluida la seguridad y el cumplimiento de esa información."
+  },
+  "ITIL-D-006": {
+   "stem": "¿Cuál es la definición de un incidente de ITIL?",
+   "options": [
+    "Cualquier cambio de estado que tenga significado para la gestión de un servicio o CI",
+    "Una causa, o causa potencial, de una o más interrupciones a un servicio",
+    "Interrupción no planificada a un servicio o reducción de la calidad de un servicio",
+    "Solicitud de información, asesoramiento o acceso a un servicio por parte de un usuario"
+   ],
+   "explanation": "Un incidente es una interrupción sin planear a un servicio o reducción de la calidad de un servicio. Una causa de incidentes es un problema; la solicitud de un usuario es una solicitud de servicio; un cambio de estado es un evento."
+  },
+  "ITIL-D-007": {
+   "stem": "Un equipo ha definido su estado objetivo y ahora crea un plan, eligiendo hacer la mejora a través de varias pequeñas iteraciones. ¿Cuál es el paso del modelo de mejora continua es este?",
+   "options": [
+    "¿Llegamos allí?",
+    "¿Cómo llegamos allí?",
+    "Adoptar medidas",
+    "¿Dónde queremos estar?"
+   ],
+   "explanation": "'¿Cómo llegamos allí?' define el plan para cerrar la brecha entre los estados actuales y los objetivos. El plan puede ser un camino simple, directo o una serie de iteraciones."
+  },
+  "ITIL-D-008": {
+   "stem": "Un servidor web se bloquea y el escritorio de servicio lo reinicie, restaurando el servicio. El accidente ha ocurrido tres veces este mes. ¿Qué declaración es CORRECT?",
+   "options": [
+    "Gestión de incidentes restaurado el servicio; la gestión de problemas debe investigar la causa de los repetidos accidentes",
+    "Los fallos repetidos deben ser manejados como un cambio estándar",
+    "El reinicio formaba parte de la gestión de problemas, y la gestión de incidentes debería investigar ahora la causa de los accidentes",
+    "Debido a que el servicio fue restaurado, ninguna acción adicional es necesaria por cualquier práctica"
+   ],
+   "explanation": "El servicio de restauración es rápidamente la gestión de incidentes. Los incidentes recurrentes apuntan a una causa subyacente, que es investigada por la gestión de problemas para reducir los incidentes futuros."
+  },
+  "ITIL-D-009": {
+   "stem": "¿Qué papel de consumidor de servicio describe a una persona que utiliza el servicio?",
+   "options": [
+    "Portámara de apuestas",
+    "Cliente",
+    "Usuario",
+    "Patrocinadores"
+   ],
+   "explanation": "Un usuario es el papel que utiliza los servicios. Una persona puede tener los tres roles de consumo (cliente, usuario y patrocinador) al mismo tiempo, por ejemplo un software de compra freelancer."
+  },
+  "ITIL-D-010": {
+   "stem": "Al aplicar 'enfoque en el valor', ¿qué debería identificar una organización primero?",
+   "options": [
+    "Quien es el consumidor de servicio",
+    "Que herramientas el equipo debe automatizar",
+    "¿Cuántos cambios se hicieron el mes pasado?",
+    "Que proveedores tienen los precios más bajos"
+   ],
+   "explanation": "El primer paso en centrarse en el valor es saber quién está siendo servido: el consumidor de servicios, y otros interesados cuando sea pertinente. Sólo entonces puede la organización entender lo que valoran."
+  },
+  "ITIL-D-011": {
+   "stem": "¿Cuál es la definición de ITIL de un flujo de valor?",
+   "options": [
+    "Una serie de pasos que una organización se compromete a crear y entregar productos y servicios a los consumidores",
+    "Un acuerdo formal que define el valor que un proveedor de servicios entregará a un cliente durante un período establecido",
+    "Un conjunto de actividades interrelacionadas que transforman los insumos en productos para un solo equipo",
+    "Una lista de todas las ideas de mejora registradas para que puedan ser priorizadas y gestionadas"
+   ],
+   "explanation": "Una corriente de valor es una serie de pasos para crear y entregar productos y servicios a los consumidores. Un conjunto de actividades interrelacionadas que transforman insumos en productos es un proceso."
+  },
+  "ITIL-D-012": {
+   "stem": "¿Qué aspectos tiene como objetivo principal la gestión de la seguridad de la información?",
+   "options": [
+    "Utilidad, garantía y valor de los servicios de la organización",
+    "Precisión de los registros de configuración de cada CI",
+    "Velocidad, costo y calidad de los cambios en los servicios de la organización",
+    "Confidencialidad, integridad y disponibilidad de información"
+   ],
+   "explanation": "La gestión de la seguridad de la información equilibra la prevención, detección y corrección para proteger la confidencialidad, la integridad y la disponibilidad, junto con aspectos como la autenticación y la no repetición."
+  },
+  "ITIL-D-013": {
+   "stem": "¿Qué es el paso '¿Cuál es la visión?' del modelo de mejora continua apunta a hacer?",
+   "options": [
+    "Medir el desempeño actual del servicio y sus prácticas con una evaluación de base",
+    "Asegurar que la iniciativa de mejora se ajuste a la visión y objetivos de la organización",
+    "Comprobación de si se han alcanzado los objetivos acordados",
+    "Realizar el trabajo de mejora previsto en las iteraciones"
+   ],
+   "explanation": "El primer paso define la visión de la mejora en el contexto de la visión y objetivos de la organización, de modo que la iniciativa apoye objetivos de alto nivel."
+  },
+  "ITIL-D-014": {
+   "stem": "Un usuario resuelve un problema de correo electrónico común siguiendo un artículo en el portal de servicio. ¿Qué declaración es CORRECT?",
+   "options": [
+    "El usuario realizó control de problemas",
+    "El usuario realizó un cambio normal",
+    "El usuario hizo una solicitud de servicio para información",
+    "El usuario resolvió un incidente a través de autoayuda"
+   ],
+   "explanation": "Algunos incidentes son resueltos por los propios usuarios con herramientas de autoayuda como artículos de conocimiento. El registro de uso de autoayuda sigue siendo valioso para la medición y mejora."
+  },
+  "ITIL-D-015": {
+   "stem": "¿Cuál es la definición ITIL de un producto?",
+   "options": [
+    "Cualquier componente que necesite ser gestionado para ofrecer un servicio de TI",
+    "Una configuración de los recursos de una organización diseñada para ofrecer valor para un consumidor",
+    "Una descripción formal de los servicios diseñados para un grupo de consumidores objetivo",
+    "Una entrega tangible o intangible producida por una actividad para un interesado interno"
+   ],
+   "explanation": "Un producto es una configuración de los recursos de una organización diseñados para ofrecer valor para un consumidor. Las ofertas de servicio se basan en productos. Un entregable tangible es una salida, y un componente gestionado es un elemento de configuración."
+  },
+  "ITIL-D-016": {
+   "stem": "¿Qué declaración sobre 'abrir donde estás' es CORRECT?",
+   "options": [
+    "Los servicios, procesos e instrumentos existentes deben evaluarse para lo que puede ser reutilizado antes de construir algo nuevo",
+    "El estado actual debe evaluarse sólo leyendo informes y nunca observando el trabajo",
+    "Todo lo que ya existe debe ser eliminado primero, de modo que la nueva solución no se vea afectada por errores pasados",
+    "Comenzar desde cero es siempre la forma más confiable de construir un servicio mejorado"
+   ],
+   "explanation": "Comenzando sin considerar lo que ya existe, los desechos funcionan. Gran parte del estado actual puede ser reutilizado, adaptado o construido sobre, y debe ser evaluado por observación directa."
+  },
+  "ITIL-D-017": {
+   "stem": "¿Cuál es la definición de ITIL de un proceso?",
+   "options": [
+    "Un conjunto de recursos de organización diseñados para realizar trabajos o lograr un objetivo",
+    "Una serie de pasos utilizados para crear y entregar productos y servicios a los consumidores",
+    "Un conjunto de actividades interrelacionadas o de interacción que transforman los insumos en productos",
+    "Una recomendación que guíe a una organización en todas las circunstancias"
+   ],
+   "explanation": "Un proceso es un conjunto de actividades interrelacionadas o de interacción que transforman los insumos en productos. Una corriente de valor es la serie de pasos finales a finales; una práctica es un conjunto de recursos para el trabajo; un principio rector es una recomendación."
+  },
+  "ITIL-D-018": {
+   "stem": "Se nombra un nuevo jefe de una unidad de negocio. La organización IT organiza reuniones para comprender sus prioridades y explicar cómo sus servicios pueden apoyarlos. ¿Qué práctica es esta?",
+   "options": [
+    "Gestión de solicitudes de servicios",
+    "Gestión de las relaciones",
+    "Gestión de proveedores",
+    "Servicio de recepción"
+   ],
+   "explanation": "La gestión de las relaciones establece y fomenta los vínculos entre la organización y sus interesados a nivel estratégico y táctico, entre ellos la determinación y el análisis de los interesados y la comprensión de sus prioridades."
+  },
+  "ITIL-D-019": {
+   "stem": "¿Qué declaración sobre el modelo de mejora continua es CORRECT?",
+   "options": [
+    "Debe utilizarse únicamente para grandes iniciativas estratégicas que necesiten aprobación del consejo de administración",
+    "Sus pasos deben completarse completamente, en orden, sin iteraciones",
+    "Se aplica sólo a la infraestructura de TI de la organización",
+    "Puede aplicarse a mejoras de cualquier tamaño, desde una pequeña fijación a toda una organización"
+   ],
+   "explanation": "El modelo de mejora continua es una guía de alto nivel que se aplica al sistema de valor de servicio en su conjunto y a los productos, servicios, prácticas y componentes individuales, en cualquier escala, que refleja los principios rectores, incluido el progreso iterativamente."
+  },
+  "ITIL-D-020": {
+   "stem": "¿Qué declaración sobre la gestión de incidentes y la gestión de problemas es CORRECT?",
+   "options": [
+    "La gestión de problemas debe terminar antes de que se pueda resolver un incidente",
+    "Son la misma práctica, con la gestión de problemas como su paso final",
+    "Están estrechamente vinculados, pero son prácticas separadas con diferentes propósitos",
+    "La gestión de incidentes encuentra las causas profundas y la gestión de problemas restaura el servicio"
+   ],
+   "explanation": "La gestión de incidentes restaura el servicio; la gestión de problemas encuentra y gestiona causas. Un problema puede ser investigado mucho después de que se resuelva el incidente, y los arreglos de gestión de problemas ayudan a la gestión de incidentes."
+  },
+  "ITIL-D-021": {
+   "stem": "¿Qué es una oferta de servicio?",
+   "options": [
+    "Un acuerdo escrito entre un proveedor de servicios y un cliente que indica los niveles de servicio esperados",
+    "Una solicitud de un usuario que inicia una acción de servicio que se ha acordado como parte normal de la entrega",
+    "Una descripción formal de uno o más servicios, diseñado para atender las necesidades de un grupo de consumidores objetivo",
+    "Una lista de cada producto que una organización ha construido, con los recursos que cada uno utiliza"
+   ],
+   "explanation": "Una oferta de servicios es una descripción formal de uno o más servicios diseñados para un grupo de consumidores objetivo, y puede incluir bienes, acceso a recursos y acciones de servicio.El acuerdo sobre los niveles de servicio es un SLA."
+  },
+  "ITIL-D-022": {
+   "stem": "Al aplicar 'colaborar y promover la visibilidad', ¿quién debería estar involucrado en una iniciativa de mejora?",
+   "options": [
+    "Las personas adecuadas, en las funciones correctas, incluidas las que están fuera del equipo inmediato, donde se ven afectadas",
+    "Todos en la organización, en cada etapa, sean afectados o no",
+    "Sólo los directivos superiores, porque adoptarán todas las decisiones sobre el alcance y los resultados de la iniciativa",
+    "Sólo el personal de TI, porque los interesados empresariales no entienden las cuestiones técnicas"
+   ],
+   "explanation": "La colaboración implica a las personas adecuadas en los roles adecuados, que pueden incluir clientes, proveedores, desarrolladores y usuarios. La participación de todos en cada etapa es poco práctica; involucrar demasiados crea silos."
+  },
+  "ITIL-D-023": {
+   "stem": "¿Qué es un componente del sistema de valor de servicio ITIL?",
+   "options": [
+    "Acuerdos de nivel de servicios",
+    "Gobernanza",
+    "El mostrador de servicios",
+    "El calendario de cambio"
+   ],
+   "explanation": "Los componentes del sistema de valor de los servicios son los principios rectores, la gobernanza, la cadena de valor de los servicios, las prácticas y la mejora continua."
+  },
+  "ITIL-D-024": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de proveedores?",
+   "options": [
+    "Establecer metas claras basadas en las empresas para el desempeño de los servicios y evaluar la ejecución en su contra",
+    "Para hacer nuevos y modificados servicios y características disponibles para uso por los consumidores de la organización",
+    "Establecer y nutrir los vínculos entre la organización y sus clientes a nivel estratégico y táctico",
+    "Para asegurar que los proveedores de la organización y su desempeño se gestionan adecuadamente para apoyar la provisión de productos y servicios de calidad"
+   ],
+   "explanation": "La gestión de proveedores garantiza que los proveedores y su desempeño se gestionan adecuadamente para apoyar la prestación sin problemas de productos y servicios de calidad, incluso creando relaciones más estrechas con los proveedores clave."
+  },
+  "ITIL-D-025": {
+   "stem": "Una organización ha recogido muchas ideas de mejora pero recursos limitados. ¿Cómo debe decidir en qué trabajar?",
+   "options": [
+    "Implementar todos ellos de inmediato, así que no se pierde idea",
+    "Aplicar las ideas estrictamente en el orden en que fueron recibidas, de modo que cada contribuyente sea tratado con justicia",
+    "Implementar sólo las ideas que están libres de coste",
+    "Grabar y priorizarlos en un registro de mejora continua, basado en el valor que cada uno puede entregar"
+   ],
+   "explanation": "Las ideas se registran en un CIR y se priorizan como nuevas se documentan, sobre la base de factores como el valor, el costo y la urgencia. Las ideas se reevaluan como las circunstancias cambian."
+  },
+  "ITIL-D-026": {
+   "stem": "¿Cuál es una fuente que la gestión de problemas utiliza para identificar problemas?",
+   "options": [
+    "Marcas de satisfacción del cliente para el servicio",
+    "Presupuesto para el próximo ejercicio económico",
+    "La lista de cambios estándar aprobados y programados para su aplicación en el próximo trimestre",
+    "Información de proveedores, socios, desarrolladores y testers sobre cuestiones conocidas"
+   ],
+   "explanation": "La identificación de problemas utiliza análisis de tendencias de incidentes, problemas recurrentes, exámenes de incidentes importantes e información de proveedores, socios, desarrolladores y testadores sobre posibles causas."
+  },
+  "ITIL-D-027": {
+   "stem": "¿Cuál es la definición de un resultado de ITIL?",
+   "options": [
+    "La cantidad de dinero gastado en una actividad o recurso específico",
+    "Los beneficios percibidos, utilidad e importancia de algo",
+    "Un resultado para un interesado habilitado por uno o más productos",
+    "Una entrega tangible o intangible de una actividad"
+   ],
+   "explanation": "Un resultado es un resultado para un interesado habilitado por uno o más productos. Un producto es un rendimiento, el valor se percibe beneficio, y el costo es dinero gastado."
+  },
+  "ITIL-D-028": {
+   "stem": "¿Qué resultado \"colabora y promueve la visibilidad\" apunta a?",
+   "options": [
+    "Menos personas involucradas para que las decisiones puedan tomarse más rápido",
+    "Mejor compra, más relevancia y mayor probabilidad de éxito a largo plazo",
+    "Equipos que trabajan independientemente para que cada uno pueda optimizar su propia parte del trabajo",
+    "Información sobre la base de la necesidad de conocer para evitar confusiones"
+   ],
+   "explanation": "Trabajar juntos en los límites produce resultados con mayor entrada, mayor relevancia para los objetivos y una mejor oportunidad de éxito a largo plazo. La información de embarque y equipos aislados conducen a supuestos y silos."
+  },
+  "ITIL-D-029": {
+   "stem": "¿Qué declaración sobre la gobernanza en el sistema de valor de servicio es CORRECT?",
+   "options": [
+    "Es la práctica que autoriza los cambios antes de que se desplieguen",
+    "Es el medio por el cual una organización está dirigida y controlada",
+    "Es la actividad de cadena de valor que se involucra con proveedores externos",
+    "Es el conjunto de objetivos que mide el rendimiento de cada servicio"
+   ],
+   "explanation": "La gobernanza es el medio por el cual una organización está dirigida y controlada. El órgano rector evalúa, dirige y supervisa las actividades de la organización."
+  },
+  "ITIL-D-030": {
+   "stem": "Una herramienta de monitoreo informa que el disco de un servidor ha pasado 75 por ciento lleno. No se afecta ningún servicio todavía, pero actuar ahora pararía el llenado del disco y causaría un outage. ¿Cómo es este evento BEST clasificado?",
+   "options": [
+    "Un evento de advertencia",
+    "Un evento informativo",
+    "Un evento de excepción",
+    "Un incidente"
+   ],
+   "explanation": "La supervisión y la gestión de eventos distingue los acontecimientos informativos (no es necesario adoptar medidas), los acontecimientos de alerta (a continuación, la acción antes de que surjan efectos negativos) y los acontecimientos de excepción (un incumplimiento de una norma que exige la adopción de medidas)."
+  },
+  "ITIL-D-031": {
+   "stem": "Identificar las palabras que faltan en la siguiente frase. La persona o grupo responsable de autorizar un cambio se llama la [?].",
+   "options": [
+    "propietario del servicio",
+    "cambio de gerente",
+    "autoridad de cambio",
+    "solicitud de cambio"
+   ],
+   "explanation": "ITIL llama a la persona o grupo que autoriza un cambio de autoridad del cambio. Debe ser apropiado al tipo de cambio, y diferentes tipos de cambio pueden tener diferentes autoridades de cambio."
+  },
+  "ITIL-D-032": {
+   "stem": "¿Cómo prioriza el control de problemas?",
+   "options": [
+    "Sobre la base del riesgo que plantean a la organización",
+    "Sobre la base de los equipos disponibles para analizarlos",
+    "Basado en la fecha en que se registró el primer incidente relacionado",
+    "Basado en cuántos usuarios llaman al mostrador de servicios sobre ellos en un día"
+   ],
+   "explanation": "En el control de problemas, los problemas se priorizan para la investigación y el análisis según el riesgo que plantean, considerando la probabilidad y el impacto."
+  },
+  "ITIL-D-033": {
+   "stem": "¿Cuál es la definición de riesgo ITIL?",
+   "options": [
+    "Interrupción no planificada a un servicio o reducción de la calidad de un servicio",
+    "Cualquier cambio de estado que tenga significado para la gestión de un servicio",
+    "La causa, o causa potencial, de uno o más incidentes que afectan a un servicio y a los usuarios que dependen de él",
+    "Un posible acontecimiento que podría causar daño o pérdida, o dificultar la consecución de objetivos"
+   ],
+   "explanation": "Un riesgo es un posible evento que podría causar daño o pérdida, o dificultar la consecución de objetivos; también puede considerarse como incertidumbre de resultados. Las otras opciones definen un incidente, un problema y un evento."
+  },
+  "ITIL-D-034": {
+   "stem": "Una organización diseña un nuevo servicio y considera sus habilidades de personal, la tecnología necesaria, sus contratos de proveedores y las corrientes de valor implicadas. ¿Qué principio rector está aplicando?",
+   "options": [
+    "Piensa y trabaja holísticamente",
+    "Mantenerlo sencillo y práctico",
+    "Comience donde está",
+    "Progresos iterativamente con la retroalimentación"
+   ],
+   "explanation": "Pensar holísticamente significa tomar una visión final a fin del servicio y cómo todas sus partes trabajan juntas, lo que incluye las cuatro dimensiones de la gestión de servicios."
+  },
+  "ITIL-D-035": {
+   "stem": "¿Por qué el sistema de valor de servicio está diseñado para funcionar como un sistema único?",
+   "options": [
+    "Para evitar silos organizativos que reduzcan la flexibilidad y la agilidad",
+    "Para eliminar la necesidad de gobernanza en toda la organización",
+    "Permitir a cada departamento optimizar su propio trabajo independientemente",
+    "Para asegurar que cada equipo siga la misma secuencia fija de actividades"
+   ],
+   "explanation": "Silos hace difícil responder a cambios y ralentizar el trabajo en equipos. El sistema de valor de servicio está diseñado para permitir la integración y coordinación en toda la organización."
+  },
+  "ITIL-D-036": {
+   "stem": "¿Qué práctica observa sistemáticamente componentes de servicio y registra cambios de estado que necesitan atención?",
+   "options": [
+    "Supervisión y gestión de eventos",
+    "Gestión de problemas",
+    "Gestión de incidentes",
+    "Gestión de la configuración de los servicios"
+   ],
+   "explanation": "La supervisión y gestión de eventos observa los servicios y componentes y registros e informes seleccionados cambios de estado como eventos. Algunos eventos pueden iniciar la gestión de incidentes."
+  },
+  "ITIL-D-037": {
+   "stem": "¿Qué declaración sobre los cambios de emergencia es CORRECT?",
+   "options": [
+    "Nunca necesitan autorización porque deben hacerse inmediatamente",
+    "Deben esperar a la próxima reunión programada de la autoridad de cambio",
+    "Los exámenes pueden reducirse o en casos extremos saltados, si se juzga un riesgo necesario el despliegue del cambio inmediatamente.",
+    "Son preautorizados y documentados de antemano como procedimientos estándar, por lo que nunca necesitan ser evaluados o probados de nuevo"
+   ],
+   "explanation": "Se agilizan los cambios de emergencia, se puede completar una documentación después de la aplicación, y se pueden reducir los ensayos o, en casos extremos, se salta cuando se juzga un riesgo necesario, pero el cambio todavía necesita una autoridad adecuada."
+  },
+  "ITIL-D-038": {
+   "stem": "¿Qué declaración sobre el análisis de problemas es CORRECT?",
+   "options": [
+    "Está completo tan pronto como se ha encontrado un recorrido",
+    "Debe considerar sólo la tecnología implicada, ya que los problemas siempre son causados por fallas técnicas en componentes de hardware o software",
+    "Debe considerar las cuatro dimensiones de la gestión de servicios, porque las causas pueden estar en personas, procesos, proveedores o tecnología",
+    "La persona que primero informó del incidente debe hacer el informe"
+   ],
+   "explanation": "Los problemas pueden ser causados por cualquier combinación de las cuatro dimensiones, por ejemplo un problema de proveedor o una brecha de proceso, por lo que el análisis de problemas debe considerarlos todos."
+  },
+  "ITIL-D-039": {
+   "stem": "Una pequeña empresa mueve su almacenamiento de archivos a un servicio de nube. ¿Cuál es un riesgo IMPOSED en la empresa utilizando el servicio?",
+   "options": [
+    "Se agota el espacio de disco en el servidor de archivos de la oficina",
+    "Un ladrón robando el servidor de la oficina y todas sus cintas de respaldo",
+    "Perder archivos cuando fallan los discos de un servidor de oficina envejecido",
+    "Perder el acceso a archivos durante un outage en el proveedor de la nube"
+   ],
+   "explanation": "Utilizar un servicio elimina algunos riesgos del consumidor (faltar discos locales, robo de hardware, funcionamiento sin capacidad) e impone a otros, como la dependencia de la disponibilidad del proveedor."
+  },
+  "ITIL-D-040": {
+   "stem": "¿Qué enfoque 'mantenerlo simple y práctico' recomienda al diseñar un proceso?",
+   "options": [
+    "Añadir pasos adicionales de aprobación a cada proceso para que los riesgos estén siempre controlados",
+    "Escribe un procedimiento separado para cada excepción que pudiera suceder, para que nada se deje nunca al juicio del personal",
+    "Diseño para el caso normal y manejar excepciones de una manera general, en lugar de escribir una regla para cada excepción",
+    "Copiar el proceso más detallado disponible de otra organización sin cambio"
+   ],
+   "explanation": "Mantenerlo sencillo y práctico favorece el pensamiento basado en resultados y el número mínimo de pasos. Tratar de proporcionar una solución para cada excepción conduce a la sobrecomplicación."
+  },
+  "ITIL-D-041": {
+   "stem": "¿Cuántas actividades hay en la cadena de valor de servicio ITIL?",
+   "options": [
+    "Siete",
+    "Cinco",
+    "Cuatro",
+    "Seis"
+   ],
+   "explanation": "Las seis actividades de cadena de valor son plan, mejora, participación, diseño y transición, obtener o construir, y entregar y apoyar."
+  },
+  "ITIL-D-042": {
+   "stem": "Un equipo copia una nueva versión de una aplicación a los servidores de producción el lunes, pero gira las nuevas funciones para los usuarios sólo el viernes, después del entrenamiento. ¿Qué declaración es CORRECT?",
+   "options": [
+    "Despliegue y liberación ambos sucedieron el lunes",
+    "Despliegue y liberación ambos sucedieron el viernes",
+    "La liberación ocurrió el lunes y el despliegue ocurrió el viernes",
+    "El despliegue ocurrió el lunes y la liberación ocurrió el viernes"
+   ],
+   "explanation": "La gestión del despliegue mueve componentes a entornos vivos; la gestión de la liberación hace disponibles nuevas o modificadas características para su uso. Los dos pueden ser separados, por ejemplo con banderas de características."
+  },
+  "ITIL-D-043": {
+   "stem": "Una actualización de la política de contraseña mensual de rutina se ha llevado a cabo muchas veces sin problemas, sigue un procedimiento documentado y fue aprobado como modelo. ¿Qué tipo de cambio es?",
+   "options": [
+    "Cambio de emergencia",
+    "Cambios importantes",
+    "Cambio estándar",
+    "Cambio normal"
+   ],
+   "explanation": "Un cambio bien entendido, de bajo riesgo con un procedimiento documentado y preautorizado es un cambio estándar."
+  },
+  "ITIL-D-044": {
+   "stem": "¿Qué declaración sobre los arreglos es CORRECT?",
+   "options": [
+    "Son soluciones permanentes que eliminan la causa de un problema",
+    "Sólo se les permite después de que una solicitud de cambio para ellos haya sido evaluada y autorizada por la autoridad de cambio",
+    "Reducir o eliminar el impacto de un incidente o problema hasta que se disponga de una resolución completa",
+    "No deben ser documentados, porque son temporales"
+   ],
+   "explanation": "Un recorrido reduce o elimina el impacto de un incidente o problema para el cual no se dispone de resolución completa. Los resultados se documentan en los registros de problemas o en los registros de errores conocidos y mejoran con el tiempo."
+  },
+  "ITIL-D-045": {
+   "stem": "Identificar la palabra que falta en la siguiente frase. Utilidad es el [?] ofrecido por un producto o servicio para satisfacer una necesidad particular.",
+   "options": [
+    "Garantía",
+    "capacidad",
+    "disponibilidad",
+    "funcionalidad"
+   ],
+   "explanation": "Utilidad es la funcionalidad ofrecida por un producto o servicio para satisfacer una necesidad particular, a menudo resumida como 'lo que hace el servicio'. La disponibilidad y la capacidad son aspectos de la garantía."
+  },
+  "ITIL-D-046": {
+   "stem": "¿Qué declaración sobre 'optimizar y automatizar' es CORRECT?",
+   "options": [
+    "Cada actividad manual debe automatizarse lo antes posible, sea cual sea el valor que contribuya, para reducir el costo del personal",
+    "No se necesita la optimización si un proceso va a ser automatizado",
+    "La automatización debe sustituir todo juicio humano, incluso para decisiones complejas",
+    "Usar la intervención humana sólo donde realmente añade valor y utiliza la automatización para liberar a las personas para ese trabajo"
+   ],
+   "explanation": "Este principio tiene como objetivo maximizar el valor del trabajo realizado por personas y tecnología. La tecnología ayuda con tareas frecuentes y repetitivas, liberando a las personas para la toma de decisiones complejas, y el trabajo debe optimizarse antes de que sea automatizado."
+  },
+  "ITIL-D-047": {
+   "stem": "¿Qué actividad de cadena de valor asegura que los servicios se prestan y apoyan de acuerdo con las especificaciones acordadas y las expectativas de los interesados?",
+   "options": [
+    "Obtenga o construya",
+    "Plan del Plan",
+    "Participación",
+    "Prestación y apoyo"
+   ],
+   "explanation": "Entrega y soporte asegura que los servicios se prestan y apoyan de acuerdo a las especificaciones acordadas y las expectativas de los interesados. La mayoría de la manipulación de incidentes y la solicitud de cumplimiento ocurre aquí."
+  },
+  "ITIL-D-048": {
+   "stem": "¿Cuál es la definición de liberación de ITIL?",
+   "options": [
+    "El movimiento de hardware o software nuevo o cambiado en un entorno en vivo por primera vez",
+    "Autorización formal para un cambio a seguir en el calendario de cambio",
+    "Una versión de un servicio u otro elemento de configuración, o una colección de ellos, disponible para su uso",
+    "Una interrupción prevista a un servicio para instalar un nuevo componente"
+   ],
+   "explanation": "Una versión es una versión de un servicio u otro elemento de configuración, o una colección de elementos de configuración, disponible para su uso."
+  },
+  "ITIL-D-049": {
+   "stem": "¿Qué cambia el equilibrio de habilitación al gestionar los cambios?",
+   "options": [
+    "Número de cambios solicitados por los usuarios en relación con el número de funcionarios técnicos disponibles para construirlos y desplegarlos",
+    "El costo de cada cambio con cargo al presupuesto del departamento que lo solicitó",
+    "La necesidad de hacer cambios beneficiosos con la necesidad de proteger a los clientes y usuarios de sus efectos adversos",
+    "La velocidad del servicio de asistencia contra la velocidad del equipo de despliegue"
+   ],
+   "explanation": "El cambio de habilitación equilibra la necesidad de realizar cambios beneficiosos que ofrezcan valor adicional con la necesidad de proteger a los clientes y usuarios del efecto adverso de los cambios."
+  },
+  "ITIL-D-050": {
+   "stem": "¿Cuál de estas es una solicitud de servicio?",
+   "options": [
+    "Respondiendo a una alerta de cortafuegos sobre un ataque",
+    "Investigando por qué una base de datos sigue funcionando tan lentamente",
+    "Proporcionar un nuevo usuario con acceso a una unidad compartida",
+    "Restaurar un sitio web que ha dejado de responder"
+   ],
+   "explanation": "Las solicitudes de acceso a un recurso o servicio son solicitudes de servicios. Las bases de datos y los outages lentos son incidentes (y posiblemente problemas), y una alerta de ataque se maneja mediante procesos de seguridad e incidentes."
+  },
+  "ITIL-D-051": {
+   "stem": "Un proveedor garantiza que su sistema de reservas estará disponible el 99,9% del tiempo, manejará 5.000 usuarios de inmediato y será restaurado dentro de cuatro horas después de un desastre. ¿Qué son estas garantías?",
+   "options": [
+    "Garantía",
+    "Utilidad",
+    "Productos",
+    "Consumo de servicios"
+   ],
+   "explanation": "La garantía generalmente se relaciona con los niveles de servicio para la disponibilidad, capacidad, seguridad y continuidad. Estas garantías describen cómo se realizará el servicio, no lo que hace."
+  },
+  "ITIL-D-052": {
+   "stem": "Una organización planea una transformación de dos años de su gestión de servicios. ¿Cómo se debe aplicar 'progresar iterativamente con la retroalimentación'?",
+   "options": [
+    "Completar el plan de dos años completo antes de buscar cualquier opinión de los interesados",
+    "Tratar la iniciativa como demasiado grande para las iteraciones y ejecutarla como una sola fase de proyecto",
+    "Rompe la transformación en pequeñas iteraciones, cada una entrega algo que se puede evaluar",
+    "Entregar todos los cambios en una fecha al final para que los usuarios sólo necesiten adaptarse una vez"
+   ],
+   "explanation": "Incluso las grandes iniciativas deben ser hechas iterativamente. Romper el trabajo en piezas más pequeñas y manejables, cada una con retroalimentación, mantiene el enfoque y permite que se adapte a circunstancias cambiantes."
+  },
+  "ITIL-D-053": {
+   "stem": "¿Qué actividad de cadena de valor garantiza que los productos y servicios satisfagan continuamente las expectativas de los interesados por la calidad, los costos y el tiempo para el mercado?",
+   "options": [
+    "Obtenga o construya",
+    "Diseño y transición",
+    "Prestación y apoyo",
+    "Mejorar"
+   ],
+   "explanation": "El diseño y la transición garantiza que los productos y servicios satisfagan continuamente las expectativas de los interesados en cuanto a calidad, costos y tiempo para el mercado."
+  },
+  "ITIL-D-054": {
+   "stem": "Durante un viaje, los ingenieros necesitan saber qué servicios dependen de un servidor de bases de datos fallido. ¿Qué práctica proporciona esta información?",
+   "options": [
+    "Gestión del despliegue",
+    "Gestión de la seguridad de la información",
+    "Gestión de la configuración de los servicios",
+    "Gestión de activos informáticos"
+   ],
+   "explanation": "La gestión de la configuración de servicio mantiene información sobre las CIs y las relaciones entre ellas, a menudo en un sistema de gestión de la configuración, de modo que se pueda entender el impacto de un componente fallido."
+  },
+  "ITIL-D-055": {
+   "stem": "¿Qué es un acuerdo de nivel de servicio?",
+   "options": [
+    "Un acuerdo documentado entre un proveedor de servicios y un cliente que identifica tanto los servicios necesarios como el nivel esperado de servicio",
+    "Contrato entre un proveedor de servicios y uno de sus proveedores externos que define las penas para la entrega tardía o incompleta de bienes y servicios",
+    "Una lista de todos los servicios que ofrece el proveedor, con precios y descripciones",
+    "Un registro de cada incidente que violó un objetivo en el mes anterior"
+   ],
+   "explanation": "Un SLA es un acuerdo documentado entre un proveedor de servicios y un cliente que identifica ambos servicios requeridos y el nivel de servicio esperado. Una lista de todos los servicios es un catálogo de servicios."
+  },
+  "ITIL-D-056": {
+   "stem": "¿Qué declaración sobre solicitudes de servicio es CORRECT?",
+   "options": [
+    "Sólo pueden ser criados por el cliente que paga por el servicio",
+    "Siempre son causados por un fracaso del servicio y por lo tanto deben ser manejados como incidentes",
+    "No están planificados y no pueden describirse con antelación",
+    "Son una parte normal de la prestación de servicios y no son un fracaso o degradación del servicio"
+   ],
+   "explanation": "Cada solicitud de servicio es una parte normal de la prestación de servicios, iniciada por un usuario, que se ha acordado con antelación. No es un fracaso o degradación, que sería un incidente."
+  },
+  "ITIL-D-057": {
+   "stem": "¿Qué declaración sobre el valor en ITIL es CORRECT?",
+   "options": [
+    "El valor se fija una vez que el servicio ha sido diseñado y acordado",
+    "El valor es creado sólo por el proveedor y luego entregado al consumidor",
+    "El valor se mide sólo por el precio que el consumidor está dispuesto a pagar",
+    "El valor es co-creado por el proveedor y el consumidor trabajando juntos"
+   ],
+   "explanation": "ITIL 4 pasó de un modelo en el que los proveedores ofrecen valor a uno en el que el valor se co-crea mediante la colaboración activa entre los proveedores y los consumidores, y con otros interesados."
+  },
+  "ITIL-D-058": {
+   "stem": "¿Qué principio rector recomienda utilizar el número mínimo de pasos para lograr un objetivo?",
+   "options": [
+    "Mantenerlo sencillo y práctico",
+    "Optimizar y automatizar",
+    "Piensa y trabaja holísticamente",
+    "Centrarse en el valor"
+   ],
+   "explanation": "Mantenga que es simple y práctico dice utilizar el número mínimo de pasos necesarios y eliminar cualquier cosa que no proporcione valor. Optimizar y automatizar es acerca de maximizar el valor del trabajo, a menudo después de simplificar."
+  },
+  "ITIL-D-059": {
+   "stem": "¿Qué actividad de cadena de valor garantiza una mejora continua de los productos, servicios y prácticas en todas las actividades de cadena de valor y las cuatro dimensiones?",
+   "options": [
+    "Mejorar",
+    "Participación",
+    "Plan del Plan",
+    "Diseño y transición"
+   ],
+   "explanation": "El objetivo de mejorar es garantizar la mejora continua de los productos, servicios y prácticas en todas las actividades de cadena de valor y las cuatro dimensiones de la gestión de servicios."
+  },
+  "ITIL-D-060": {
+   "stem": "¿Cuál es el propósito de la práctica de gestión de activos de TI?",
+   "options": [
+    "Planificar y gestionar el ciclo de vida completo de todos los activos de TI",
+    "Protección de los activos de información de la organización",
+    "Para gestionar la configuración y las relaciones de cada CI",
+    "Para mover software nuevo o cambiado en entornos en vivo"
+   ],
+   "explanation": "La gestión de activos de TI planea y gestiona el ciclo de vida completo de todos los activos de TI, para maximizar el valor, los costos de control, gestionar riesgos y apoyar decisiones sobre compra, reutilización, jubilación y eliminación."
+  },
+  "ITIL-D-061": {
+   "stem": "¿Qué habilidades son MOST importantes para el personal que trabaja en la gestión de nivel de servicio?",
+   "options": [
+    "Contratación de equipo pesado y eliminación de activos",
+    "Gestión de relaciones, enlace empresarial y análisis de empresas",
+    "Profundas habilidades técnicas en redes, servidores, almacenamiento y bases de datos",
+    "Desarrollo de software y pruebas automatizadas"
+   ],
+   "explanation": "La gestión de nivel de servicio necesita gestión de relaciones, enlace empresarial, análisis de negocios y aptitudes comerciales o de gestión de proveedores, de manera que los objetivos reflejen las necesidades de las empresas."
+  },
+  "ITIL-D-062": {
+   "stem": "¿Qué debe hacer la administración de la solicitud de servicio sobre los tiempos de cumplimiento?",
+   "options": [
+    "Establecer expectativas claras de los tiempos de cumplimiento, basadas en lo que la organización puede ofrecer de manera realista",
+    "Use el mismo tiempo de cumplimiento para cada solicitud, sea cual sea su complejidad",
+    "Evite decirle a los usuarios cuánto tiempo tardarán sus solicitudes, de modo que cualquier retraso no cause quejas al servicio de asistencia.",
+    "Deje que cada técnico decida cuánto tiempo debe tomar una solicitud"
+   ],
+   "explanation": "Las expectativas de los tiempos de cumplimiento deben establecerse claramente, sobre la base de lo que la organización puede ofrecer de manera realista, y las solicitudes deben utilizar modelos de flujo de trabajo con pasos estándar."
+  },
+  "ITIL-D-063": {
+   "stem": "¿Qué actividad forma parte de la PROVISIÓN SERVICIO en lugar de consumo de servicios?",
+   "options": [
+    "Gestión de los propios recursos del consumidor que se necesitan para utilizar el servicio",
+    "Usuarios que realizan acciones que utilizan el servicio",
+    "El consumidor que recibe y reconoce bienes",
+    "Gestión de los recursos del proveedor necesarios para entregar el servicio"
+   ],
+   "explanation": "La provisión de servicios cubre lo que hace el proveedor, incluyendo la gestión de sus recursos, dando acceso a los usuarios y cumpliendo acciones de servicio acordadas. Gestionar los propios recursos del consumidor, utilizando el servicio y los bienes de recepción son consumo de servicios."
+  },
+  "ITIL-D-064": {
+   "stem": "Un equipo de servicio utiliza una tabla que muestra cada trabajo en progreso, que la posee y donde está bloqueada. ¿Cuál principio guía apoya directamente este MOST?",
+   "options": [
+    "Colaborar y promover la visibilidad",
+    "Centrarse en el valor",
+    "Comience donde está",
+    "Optimizar y automatizar"
+   ],
+   "explanation": "Hacer visible el trabajo, por ejemplo en una tabla o en una herramienta de flujo de trabajo, ayuda a identificar los cuellos de botella, los desechos y los objetos bloqueados, y apoya mejores decisiones. Esa es la parte de visibilidad de este principio."
+  },
+  "ITIL-D-065": {
+   "stem": "Un usuario pide al mostrador de servicios que tenga acceso a una nueva herramienta de presentación de informes. ¿Qué es esta solicitud, desde el punto de vista del sistema de valor de servicio?",
+   "options": [
+    "Oportunidad",
+    "Valor",
+    "Gobernanza",
+    "Demanda"
+   ],
+   "explanation": "La demanda es la necesidad o deseo de productos y servicios entre consumidores internos y externos. La oportunidad es una opción o posibilidad de añadir valor o mejorar de otra manera la organización."
+  },
+  "ITIL-D-066": {
+   "stem": "¿Qué práctica armoniza las prácticas y servicios de la organización con las cambiantes necesidades empresariales mediante la mejora continua de productos, servicios y prácticas?",
+   "options": [
+    "Mejora continua",
+    "Cambio de habilitación",
+    "Gestión de las relaciones",
+    "Gestión de nivel de servicios"
+   ],
+   "explanation": "El objetivo de una mejora continua es alinear las prácticas y servicios de la organización con las cambiantes necesidades empresariales mediante la mejora continua de productos, servicios, prácticas o cualquier elemento involucrado en la gestión de los mismos."
+  },
+  "ITIL-D-067": {
+   "stem": "¿Qué declaración sobre la gestión del nivel de servicio es CORRECT?",
+   "options": [
+    "Debe medir la disponibilidad de cada servidor por separado e ignorar la vista de negocio del servicio",
+    "Es responsable de fijar incidentes que causen que un objetivo sea violado",
+    "Necesita una visión de los servicios basada en los resultados y de fin, no sólo el desempeño de los componentes individuales",
+    "Se utiliza sólo cuando un servicio es diseñado por primera vez y no después de que se va en vivo"
+   ],
+   "explanation": "La gestión de nivel de servicio proporciona visibilidad de extremo a extremo de los servicios de la organización y debe captar la experiencia global del cliente, no sólo métricas de componentes. Continúa durante toda la vida del servicio."
+  },
+  "ITIL-D-068": {
+   "stem": "¿Qué declaración sobre un escritorio virtual de servicio es CORRECT?",
+   "options": [
+    "No está permitido bajo ITIL porque los usuarios necesitan un escritorio físico",
+    "Sus agentes pueden trabajar desde varios lugares y aparecer a los usuarios como un equipo",
+    "Está dotada por completo de chatbots y herramientas automatizadas, sin agentes humanos en absoluto",
+    "Sólo se puede contactar por correo electrónico"
+   ],
+   "explanation": "Un escritorio virtual permite a los agentes trabajar desde múltiples lugares, geográficamente dispersos, apoyados por la tecnología para que el escritorio siga actuando como un punto de contacto."
+  },
+  "ITIL-D-069": {
+   "stem": "Un equipo de proyecto produce un nuevo conjunto de diagramas de red para un equipo de operaciones. ¿Cuáles son los diagramas?",
+   "options": [
+    "Un servicio",
+    "Una secuencia de valor",
+    "Resultado",
+    "Un producto"
+   ],
+   "explanation": "Un producto es un material o intangible entregable de una actividad. El resultado sería el resultado que el equipo de operaciones logra utilizar los diagramas, como el diagnóstico de fallas más rápido."
+  },
+  "ITIL-D-070": {
+   "stem": "¿Qué declaración sobre cómo se utilizan los principios rectores es CORRECT?",
+   "options": [
+    "Se utilizan sólo cuando se diseñan nuevos servicios de marca, y nunca al mejorar los servicios o prácticas existentes",
+    "Pueden adoptarse y adaptarse para orientar las decisiones en cualquier iniciativa y en todas las relaciones con los interesados",
+    "Reemplazan la necesidad de gobernanza, prácticas y la cadena de valor de los servicios",
+    "Son utilizados sólo por el escritorio de servicio cuando se trata directamente con los usuarios"
+   ],
+   "explanation": "Los principios rectores se aplican a casi cualquier iniciativa y relación, a cada nivel de la organización, que son un componente del sistema de valor de los servicios y trabajan junto con la gobernanza, las prácticas y la cadena de valor."
+  },
+  "ITIL-D-071": {
+   "stem": "¿Qué declaración sobre las cuatro dimensiones de la gestión de servicios es CORRECT?",
+   "options": [
+    "Cada dimensión es gestionada por un equipo separado que no necesita trabajar con los demás",
+    "Reemplazan la necesidad de principios rectores en el sistema de valor de servicio",
+    "Se aplican al sistema de valor de servicio en su conjunto y a cada producto y servicio",
+    "Se aplican sólo al diseño de nuevos servicios, no a su funcionamiento"
+   ],
+   "explanation": "Las cuatro dimensiones deben ser consideradas para todo el sistema de valor de servicio y para cada producto y servicio. La falta de atención a los cuatro puede conducir a servicios que no ofrecen valor según se desee."
+  },
+  "ITIL-D-072": {
+   "stem": "¿Qué práctica capta la demanda de resolución de incidentes y solicitudes de servicio, y es el punto de entrada y el punto de contacto único para los usuarios?",
+   "options": [
+    "Gestión de las relaciones",
+    "Gestión de solicitudes de servicios",
+    "Gestión de incidentes",
+    "Servicio de recepción"
+   ],
+   "explanation": "El mostrador de servicios capta la demanda de resolución de incidentes y solicitudes de servicio, y es el punto de entrada y punto de contacto único para el proveedor de servicios con todos sus usuarios."
+  },
+  "ITIL-D-073": {
+   "stem": "Un proveedor envía una encuesta corta a los usuarios después de cada interacción de soporte y revisa los resultados con el cliente cada trimestre. ¿Qué práctica utiliza esta información para gestionar los objetivos de servicio?",
+   "options": [
+    "Gestión de nivel de servicios",
+    "Gestión del despliegue",
+    "Supervisión y gestión de eventos",
+    "Cambio de habilitación"
+   ],
+   "explanation": "La información de los clientes, de encuestas y de las principales medidas empresariales, es una de las fuentes de información para la gestión de los servicios, junto con la participación de los clientes, las métricas operativas y las métricas de negocios."
+  },
+  "ITIL-D-074": {
+   "stem": "¿Por qué el personal de servicio debe entender la organización más amplia y sus procesos de negocio?",
+   "options": [
+    "Para que puedan entender la situación del usuario y el impacto de un problema en el negocio",
+    "Así pueden resolver cada falla técnica sin involucrar a ninguno de los equipos de apoyo",
+    "Para que puedan establecer los objetivos en los acuerdos de nivel de servicio",
+    "Para que puedan autorizar los cambios solicitados por los usuarios de negocios"
+   ],
+   "explanation": "Un aspecto clave de un buen servicio es la comprensión práctica de la organización más amplia, sus procesos de negocio y usuarios, de modo que pueda entender el impacto, priorizar y comunicar bien."
+  },
+  "ITIL-D-075": {
+   "stem": "¿Qué declaración sobre los costos en una relación de servicio es CORRECT?",
+   "options": [
+    "Los costos impuestos al consumidor no son parte de la evaluación de valor del consumidor",
+    "Un servicio siempre elimina todos los costos del consumidor",
+    "Un servicio puede eliminar algunos costos del consumidor e imponer otros en él",
+    "Sólo el proveedor necesita entender los costos de un servicio"
+   ],
+   "explanation": "Desde el punto de vista del consumidor se eliminan los costos (parte de la propuesta de valor) y los costos impuestos (como los honorarios, la capacitación y la infraestructura). Ambos se pesan cuando el consumidor juzga el valor del servicio."
+  },
+  "ITIL-D-076": {
+   "stem": "Un equipo de TI construye herramientas de reportaje para el departamento financiero de su propia empresa. ¿Qué declaración sobre 'enfoque en el valor' es CORRECT?",
+   "options": [
+    "Finanzas es un consumidor de servicios, por lo que el equipo debe entender qué valores financieros",
+    "El enfoque en el valor se aplica sólo a los clientes externos, pagando a la empresa y no a los equipos internos",
+    "El valor es irrelevante porque ningún dinero cambia las manos dentro de la empresa",
+    "El equipo debe decidir lo que es valioso sin consultar las finanzas"
+   ],
+   "explanation": "Los consumidores de servicios pueden ser internos o externos. Centrarse en el valor significa entender qué valor de cada consumidor, si hay o no un pago directo."
+  },
+  "ITIL-D-077": {
+   "stem": "¿Qué declaración sobre prácticas y actividades de cadena de valor es CORRECT?",
+   "options": [
+    "Las actividades de cadena de valor se realizan sin utilizar prácticas",
+    "Las prácticas se utilizan únicamente en la actividad de entrega y apoyo",
+    "Cada práctica contribuye a una actividad de cadena de valor",
+    "Una práctica puede contribuir a muchas actividades de cadena de valor"
+   ],
+   "explanation": "Las actividades de cadena de valor utilizan diferentes combinaciones de prácticas, y una práctica como el servicio de oficina o la gestión de relaciones puede contribuir a varias actividades, como la participación, la entrega y el apoyo."
+  },
+  "ITIL-D-078": {
+   "stem": "¿Cuál es el propósito de la práctica de habilitación del cambio?",
+   "options": [
+    "Para maximizar los cambios exitosos evaluando los riesgos, autorizando cambios y gestionando el calendario de cambio",
+    "Reducir la probabilidad y el impacto de los incidentes encontrando sus causas",
+    "Para mover nuevos o cambiados hardware, software, documentación y procesos en los entornos en vivo de la organización",
+    "Para hacer nuevos y cambiados servicios y características disponibles para uso"
+   ],
+   "explanation": "La habilitación para el cambio maximiza el número de cambios exitosos en el servicio y los productos asegurando que los riesgos se evalúan adecuadamente, autorizando cambios para proceder y gestionar el calendario de cambio."
+  },
+  "ITIL-D-079": {
+   "stem": "¿Qué paso del modelo de mejora continua lleva a cabo el plan para la mejora?",
+   "options": [
+    "¿Dónde queremos estar?",
+    "¿Cómo llegamos allí?",
+    "Adoptar medidas",
+    "¿Llegamos allí?"
+   ],
+   "explanation": "\"Acción de acción\" ejecuta el plan para la mejora, que puede seguir una cascada o un enfoque ágil, y permanece abierto a la retroalimentación y circunstancias cambiantes."
+  },
+  "ITIL-D-080": {
+   "stem": "¿Qué declaración sobre la automatización en el escritorio de servicio es CORRECT?",
+   "options": [
+    "Automatización significa que un servicio no necesita más agentes humanos",
+    "Automatización y autoservicio de ayuda, pero la gente sigue siendo necesaria para problemas complejos y empatía",
+    "La automatización se utiliza sólo para registrar incidentes, nunca para satisfacer solicitudes",
+    "La automatización debe evitarse en el mostrador de servicios, porque los usuarios siempre prefieren hablar con una persona real"
+   ],
+   "explanation": "Con más automatización, chatbots y portales de autoservicio, los escritorios de servicio pueden centrarse en apoyar a las personas y el negocio. Problemas complejos y situaciones que necesitan empatía todavía necesitan gente."
+  }
+ },
+ "stimuli": {}
+}

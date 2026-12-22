@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/istqb";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "ISTQB practice test, ISTQB Foundation Level practice exam, CTFL practice test, CTFL v4.0 mock exam, ISTQB CTFL questions, ISTQB Foundation 2026, ISTQB sample questions, software testing certification practice",
   alternates: {
+    languages: v2LandingAlternates("istqb"),
     canonical: `${siteUrl}/istqb-ctfl-practice-test`,
   },
   openGraph: {
@@ -121,12 +124,14 @@ export default function IstqbLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="istqb" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free ISTQB CTFL Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/istqb-ctfl/dashboard"
+            lang="en"
+            dashboardHref="/istqb-ctfl/dashboard?lang=en"
             shortName="ISTQB CTFL"
             subtitle="200 Foundation Level questions and two full 40-question mock exams. Free to start, no account needed."
             shots={{ mobile: "/landing/istqb-mobile.png", desktop: "/landing/istqb-desktop.png" }}
@@ -279,7 +284,7 @@ export default function IstqbLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass ISTQB Foundation Level?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across the whole syllabus.</p>
-          <ExamLandingCTA dashboardHref="/istqb-ctfl/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/istqb-ctfl/dashboard?lang=en" />
         </div>
       </div>
     </div>

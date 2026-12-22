@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/auvic";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "VicRoads learners test, Victoria learner permit practice test, VicRoads practice test, learners test Victoria, Road to Solo Driving questions, VIC learner permit test 2026, free Ls test Victoria, VicRoads knowledge test",
   alternates: {
     canonical: `${siteUrl}/vic-learner-permit-practice-test`,
+    languages: examLandingAlternates("auvic"),
   },
   openGraph: {
     title,

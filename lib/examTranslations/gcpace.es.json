@@ -1,0 +1,51 @@
+{
+  "landingPath": "/es/examen-google-associate-cloud-engineer",
+  "name": "Examen de práctica de Google Associate Cloud Engineer",
+  "shortName": "Google Associate Cloud Engineer",
+  "examLabel": "Examen de Google Associate Cloud Engineer",
+  "fullName": "Examen de administración de recursos en Google Cloud",
+  "trainingSets": {
+    "1": {
+      "name": "Proyectos, políticas y facturación",
+      "weightLabel": "10 de 50 preguntas"
+    },
+    "2": {
+      "name": "Compute Engine, GKE y Cloud Run",
+      "weightLabel": "11 de 50 preguntas"
+    },
+    "3": {
+      "name": "Almacenamiento, datos y redes",
+      "weightLabel": "12 de 50 preguntas"
+    },
+    "4": {
+      "name": "IAM y cuentas de servicio",
+      "weightLabel": "10 de 50 preguntas"
+    },
+    "5": {
+      "name": "Supervisión, registros y herramientas",
+      "weightLabel": "7 de 50 preguntas"
+    }
+  },
+  "categoryLabels": {
+    "gcpaceSetup": "Proyectos, políticas y facturación",
+    "gcpaceCompute": "Máquinas virtuales, GKE y Cloud Run",
+    "gcpaceStorage": "Almacenamiento y datos",
+    "gcpaceNetwork": "Redes",
+    "gcpaceOps": "Supervisión, registros y herramientas",
+    "gcpaceAccess": "IAM y cuentas de servicio"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso y repasar tus errores",
+    "trainingHeading": "Práctica por temas",
+    "trainingSub": "Elige uno de los 5 grupos y repasa las respuestas con sus explicaciones.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas por examen",
+    "heroSubs": [
+      "Empieza con «Proyectos, políticas y facturación».",
+      "Sigue practicando por temas o haz un examen.",
+      "Pon a prueba lo que sabes con 50 preguntas.",
+      "Revisa los errores y vuelve a intentarlo.",
+      "Has completado la práctica de Google Associate Cloud Engineer. Repasa tus respuestas."
+    ],
+    "sourceLine": "Preguntas originales de Tigertest sobre administración de recursos en Google Cloud. El resultado del simulacro es orientativo."
+  }
+}

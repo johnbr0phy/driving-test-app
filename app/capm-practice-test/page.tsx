@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/capm";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "CAPM practice test, CAPM practice exam, free CAPM questions, CAPM exam prep, certified associate in project management practice test, CAPM exam questions 2026, PMI CAPM mock exam",
   alternates: {
+    languages: v2LandingAlternates("capm"),
     canonical: `${siteUrl}/capm-practice-test`,
   },
   openGraph: {
@@ -120,12 +123,14 @@ export default function CapmLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="capm" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free CAPM Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/capm/dashboard"
+            lang="en"
+            dashboardHref="/capm/dashboard?lang=en"
             shortName="CAPM"
             subtitle="180 questions on the current CAPM exam outline. Free to start, no account needed."
             shots={{ mobile: "/landing/capm-mobile.png", desktop: "/landing/capm-desktop.png" }}
@@ -278,7 +283,7 @@ export default function CapmLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the CAPM?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 180 questions across all four domains.</p>
-          <ExamLandingCTA dashboardHref="/capm/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/capm/dashboard?lang=en" />
         </div>
       </div>
     </div>

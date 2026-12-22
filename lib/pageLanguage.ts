@@ -6,7 +6,9 @@
 // have their own language (hooks/useTestLanguage.ts).
 // contexts/LanguageContext.tsx applies this.
 
+import { spanishV2Exam, spanishV2Path } from "@/lib/v2/spanishLandings";
 import { getExamV2ByPath } from "@/lib/v2/registry";
+import { v2Language } from "@/lib/v2/languages";
 import { DMV_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
 import {
   examBaseLanguage, examLandingPath, examPracticeLanguages, getExamByPath,
@@ -59,11 +61,13 @@ export function examForAppPath(family: ExamConfig, pathname: string): ExamConfig
  *  whether `preferred` is the person's own pick or only their country's. */
 export function pageLanguage(pathname: string | null | undefined, preferred: Language, chosen = true): TestLanguage {
   if (!pathname) return preferred;
+  if (pathname.startsWith("/es/practica/") && spanishV2Exam(pathname)) return "es";
   const exam = getExamByPath(pathname);
   if (exam) return examLandingLanguage(exam, pathname) ?? preferred;
   // A native-language v2 exam (Högskoleprovet, the Italian A2 test) runs in
   // its own language on its landing and app pages, like a v1 exam's.
   const v2 = getExamV2ByPath(pathname);
+  if (v2?.landingPath === pathname && spanishV2Path(v2)) return "en";
   if (v2?.language) return v2.language;
   // The DMV landing and state pages have one URL per DMV language.
   if (isDmvLandingPath(pathname)) return DMV_LANGUAGES.includes(preferred) ? preferred : "en";
@@ -92,7 +96,7 @@ export function testPageLanguage(
   }
   const v2 = getExamV2ByPath(pathname);
   // Match V2Shell, including exams whose default language is English.
-  if (v2 && pathname !== v2.landingPath) return v2.language ?? "en";
+  if (v2 && pathname !== v2.landingPath) return v2Language(v2, testLanguages[v2.id]);
   if (DMV_BASES.some((b) => pathname === b || pathname.startsWith(`${b}/`))) {
     return testLanguageFor(testLanguages.dmv, dmvLanguagesFor(dmvState), preferred, "en");
   }

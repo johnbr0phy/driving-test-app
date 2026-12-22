@@ -1,0 +1,160 @@
+require("tsx/cjs");
+require("tsx/esm/api").register();
+const { test, after } = require("node:test");
+const assert = require("node:assert/strict");
+const { renderToStaticMarkup } = require("react-dom/server");
+const { EXAMS_V2, getExamV2, v2Routes, drillFromParam } = require("../lib/v2/registry.ts");
+const { getV2BankForAccess } = require("../lib/v2/bankAccess.ts");
+const { getBank } = require("../lib/v2/bank.ts");
+const { drillQuestions, heldOutTests } = require("../lib/v2/training.ts");
+const { getCatalogEntry, landingIn } = require("../lib/testCatalog.ts");
+const { getShareCard } = require("../lib/shareCards.ts");
+const { pageLanguage } = require("../lib/pageLanguage.ts");
+const { isChildPath } = require("../lib/privacyRegion.ts");
+const { isHeld, HELD_FROM_INDEX } = require("../lib/indexHold.ts");
+const { SITE_URL } = require("../lib/siteUrl.ts");
+const { SPANISH_LANDING_CONTENT } = require("../lib/v2/spanishLandingContent.ts");
+const { spanishV2Path, spanishV2Exam, v2LandingAlternates } = require("../lib/v2/spanishLandings.ts");
+const ids = require("../lib/v2/spanishIds.json");
+
+const css = require.extensions[".css"];
+require.extensions[".css"] = () => {};
+global.React = require("react");
+after(() => {
+  if (css) require.extensions[".css"] = css;
+  else delete require.extensions[".css"];
+  delete global.React;
+});
+const page = require("../app/es/practica/[slug]/page.tsx");
+const { LandingLanguageLink } = require("../components/v2/LandingLanguageLink.tsx");
+const { SampleCardsV2 } = require("../components/v2/SampleQuestionsV2.tsx");
+const { ExamLandingHeroClient, ExamLandingCTA } = require("../components/exam/ExamLandingHeroClient.tsx");
+const { ExamLandingHero } = require("../components/exam/ExamLandingHero.tsx");
+
+function elements(tree) {
+  if (!React.isValidElement(tree)) return [];
+  return [tree, ...React.Children.toArray(tree.props.children).flatMap(elements)];
+}
+
+test("the Spanish route publishes only registered exams and preserves MAP Growth privacy", async () => {
+  assert.ok(ids.length);
+  const params = page.generateStaticParams();
+  assert.equal(params.length, ids.length);
+  assert.deepEqual(params.map(({ slug }) => spanishV2Exam("/es/practica/" + slug)?.id).sort(), [...ids].sort());
+  assert.equal(page.dynamicParams, false);
+  assert.equal(isChildPath("/es/practica/map-growth"), true);
+  for (const exam of EXAMS_V2.filter(e => !ids.includes(e.id))) {
+    assert.equal(spanishV2Path(exam), undefined);
+    assert.equal(v2LandingAlternates(exam), undefined);
+    assert.equal(landingIn(getCatalogEntry(exam.id), "es"), exam.landingPath);
+  }
+  await assert.rejects(page.default({ params: Promise.resolve({ slug: "not-an-exam" }) }), /404/);
+});
+
+test("Spanish and English pages share reciprocal links, catalog entries and language metadata", async () => {
+  for (const id of ids) {
+    const exam = getExamV2(id);
+    const catalog = getCatalogEntry(id);
+    const path = spanishV2Path(exam);
+    const url = SITE_URL + path;
+    assert.equal(landingIn(catalog, "es"), path, id);
+    assert.equal(landingIn(catalog, "en"), exam.landingPath);
+    assert.deepEqual(catalog.languages, ["en", "es"]);
+    assert.equal(pageLanguage(path, "en"), "es");
+    assert.equal(pageLanguage(exam.landingPath, "es"), "en");
+    const copy = SPANISH_LANDING_CONTENT[id];
+    assert.equal(getShareCard(id, "es").description, copy.intro);
+    const es = await page.generateMetadata({ params: Promise.resolve({ slug: path.split("/").at(-1) }) });
+    const en = require("../app" + exam.landingPath + "/page.tsx");
+    assert.equal(es.alternates.canonical, url);
+    assert.equal(es.openGraph.url, url);
+    assert.match(es.twitter.images[0], /lang=es/);
+    assert.ok(es.title.includes(copy.name));
+    assert.ok(es.description.includes(copy.intro));
+    assert.equal(es.robots?.index === false, isHeld(path));
+    const enUrl = SITE_URL + exam.landingPath;
+    assert.equal(en.metadata.alternates.canonical, enUrl);
+    const alternates = isHeld(path) || isHeld(enUrl) ? undefined : { en: enUrl, es: url, "x-default": enUrl };
+    assert.deepEqual(en.metadata.alternates.languages, alternates);
+    assert.deepEqual(es.alternates.languages, alternates);
+    const nodes = elements(en.default());
+    const link = nodes.find(e => e.type === LandingLanguageLink);
+    assert.equal(LandingLanguageLink(link.props).props.children.props.href, path);
+    const hero = nodes.find(e => e.type === ExamLandingHero);
+    assert.equal(hero.props.dashboardHref, v2Routes(exam).dashboard + "?lang=en");
+    assert.match(ExamLandingHero(hero.props).props.tryQuestion.practiceHref, /&lang=en$/);
+  }
+});
+
+test("holding a Spanish page suppresses alternate URLs on both sides", async () => {
+  const exam = getExamV2(ids[0]);
+  const path = spanishV2Path(exam);
+  HELD_FROM_INDEX.push(path);
+  try {
+    const meta = await page.generateMetadata({ params: Promise.resolve({ slug: path.split("/").at(-1) }) });
+    assert.equal(meta.robots.index, false);
+    assert.equal(meta.alternates.languages, undefined);
+    assert.equal(v2LandingAlternates(exam.id), undefined);
+  } finally {
+    HELD_FROM_INDEX.pop();
+  }
+});
+
+test("the playable question, printed samples and Quiz schema only use Spanish guest items", async () => {
+  for (const id of ids) {
+    const exam = getExamV2(id);
+    const path = spanishV2Path(exam);
+    const element = await page.default({ params: Promise.resolve({ slug: path.split("/").at(-1) }) });
+    const tree = await element.type(element.props);
+    const nodes = elements(tree);
+    const link = nodes.find(e => e.type === LandingLanguageLink);
+    assert.equal(LandingLanguageLink(link.props).props.children.props.href, exam.landingPath);
+    const hero = nodes.find(e => e.type === ExamLandingHeroClient).props;
+    const cta = nodes.find(e => e.type === ExamLandingCTA).props;
+    assert.equal(hero.lang, "es");
+    assert.equal(cta.lang, "es");
+    assert.equal(hero.dashboardHref, v2Routes(exam).dashboard + "?lang=es");
+    assert.equal(cta.dashboardHref, hero.dashboardHref);
+
+    const first = hero.tryQuestion;
+    const bank = await getV2BankForAccess(exam, false, "es");
+    const guest = new Map(bank.questions.filter(q => !q.redacted && !heldOutTests(exam).includes(q.test)).map(q => [q.id, q]));
+    const row = guest.get(first.questionId);
+    assert.ok(row, id);
+    assert.equal(first.stem, row.stem);
+    assert.deepEqual(first.options, first.v2.order.map(i => row.options[i]));
+    assert.equal(first.options[first.correctIndex], row.options[row.correct[0]]);
+    const drill = drillFromParam(exam, first.practiceHref.split("?")[0].split("/").at(-1));
+    assert.equal(first.practiceHref, v2Routes(exam).drillQuestions(drill.key) + "&lang=es");
+    assert.ok(!exam.premium?.lockedDrills.includes(drill.key));
+    assert.ok(drillQuestions(bank.questions, drill, exam).includes(row));
+    const cards = nodes.find(e => e.type === SampleCardsV2);
+    const html = renderToStaticMarkup(tree);
+    assert.ok(html.includes('href="' + hero.dashboardHref + '"'));
+    assert.ok(html.includes('href="' + exam.landingPath + '"'));
+    assert.match(html, /Empezar a practicar/);
+    assert.match(html, /¿Cómo es el examen de/);
+    assert.match(html, /Respuesta/);
+    assert.match(html, /Consulta la guía oficial/);
+    assert.equal(html.includes("activa la traducción"), ["netplus", "secplus"].includes(id));
+    for (const drill of exam.drills) {
+      const href = v2Routes(exam).drillQuestions(drill.key) + "&amp;lang=es";
+      const visible = !exam.premium?.lockedDrills.includes(drill.key) && !(id === "mapgrowth" && drill.section === "language");
+      assert.equal(html.includes('href="' + href + '"'), visible, id + " " + drill.key);
+    }
+    assert.ok(cards.props.sample.length > 0);
+    const state = JSON.parse(nodes.find(e => e.type === "script").props.dangerouslySetInnerHTML.__html);
+    const quiz = state["@graph"].find(s => s["@type"] === "Quiz");
+    assert.equal(quiz.inLanguage, "es");
+    assert.equal(quiz.hasPart.length, cards.props.sample.length);
+    for (const q of cards.props.sample) {
+      assert.notEqual(q.id, first.questionId);
+      assert.equal(q.stem, guest.get(q.id)?.stem, id);
+      assert.equal(q.explanation, guest.get(q.id)?.explanation, id);
+      assert.equal(q.stimulusId, undefined, "shared English stimulus must not be fetched");
+      if (id === "mapgrowth") assert.notEqual(q.section, "language");
+    }
+    assert.equal(getBank(id).spanishCopy, undefined);
+    assert.ok(!getBank(id).questions.some(q => q.redacted));
+  }
+});

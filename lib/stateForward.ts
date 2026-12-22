@@ -1,4 +1,5 @@
 import type { TestLanguage } from "@/i18n";
+import { getExamRoutes } from "@/lib/examRoutes";
 import { ExamConfig, examPracticeLanguages, examSetBase, examTestIds } from "@/lib/exams";
 
 // When a family's dashboard (/cna, /security-guard, /real-estate...) sends someone on to their
@@ -38,4 +39,11 @@ export function mayForwardToVariant(family: ExamConfig, variant: ExamConfig | un
   if (!variant || variant.variantOf !== family.id) return false;
   if (!examPracticeLanguages(variant).includes(lang)) return false;
   return !examHasWork(family, work) || examHasWork(variant, work);
+}
+
+/** Preserve Spanish when moving between national and state practice. An
+ * English-only destination keeps its own language and saved preference. */
+export function stateDashboardHref(target: ExamConfig, lang: TestLanguage): string {
+  const url = getExamRoutes(target.id).dashboard;
+  return lang === "es" && target.translations?.es ? `${url}?lang=es` : url;
 }

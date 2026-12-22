@@ -1,0 +1,2053 @@
+{
+ "questions": {
+  "CRISC-T1-001": {
+   "stem": "¿Por qué debería evaluarse el riesgo de TI contra objetivos empresariales en lugar de contrar los objetivos de TI?",
+   "options": [
+    "Los objetivos de TI se auditan con más frecuencia que los objetivos de negocio",
+    "Los objetivos de las empresas son demasiado amplios para evaluarlos contra",
+    "Los objetivos de TI ya incluyen todos los riesgos empresariales",
+    "Cuestiones de riesgo mediante su efecto en los resultados"
+   ],
+   "explanation": "Un profesional de riesgo corre el riesgo de que la empresa pueda detener sus objetivos, un objetivo de TI es sólo un medio para lograr un resultado empresarial."
+  },
+  "CRISC-T1-002": {
+   "stem": "¿Por qué debería gestionarse el riesgo de TI dentro de la gestión del riesgo empresarial en lugar de separarlo?",
+   "options": [
+    "Para permitir que la TI se apetezca por sí misma para los riesgos tecnológicos",
+    "Para mantenerlo dentro del proceso presupuestario anual de TI solo",
+    "Mantener los riesgos tecnológicos fuera de la presentación de informes de los usuarios",
+    "Para compararlo con otros riesgos comerciales"
+   ],
+   "explanation": "El riesgo de la tecnología de la información en la opinión de la GRI permite a los líderes sopesarla contra el riesgo financiero, operacional y estratégico de una base común."
+  },
+  "CRISC-T1-003": {
+   "stem": "Los pasajes siguen recurriendo a una causa desconocida. ¿Qué proceso debe encontrar y eliminarlo?",
+   "options": [
+    "Gestión de la capacidad",
+    "Gestión de incidentes",
+    "Gestión de la liberación",
+    "Gestión de problemas"
+   ],
+   "explanation": "La gestión de incidentes restaura el servicio cada vez. La gestión de problemas investiga la causa subyacente para que los outages detengan."
+  },
+  "CRISC-T1-004": {
+   "stem": "¿Qué elementos constituyen un escenario completo de riesgo de TI?",
+   "options": [
+    "Amenaza, vulnerabilidad y control solamente",
+    "Fecha de entrada, propietario, presupuesto, control y auditoría",
+    "Actor, amenaza, evento, activo y tiempo",
+    "Servidor, red y centro de datos"
+   ],
+   "explanation": "Un escenario describe quién o qué actos, el tipo de amenaza, el evento, el activo o el recurso afectado y cuando sucede, para que se pueda juzgar su probabilidad y su impacto."
+  },
+  "CRISC-T1-005": {
+   "stem": "Ransomware destruiría el 30% del valor de una base de datos de clientes que vale \\$500,000. ¿Cuál es la única pérdida en dólares?",
+   "options": [
+    "150000",
+    "350000",
+    "500000",
+    "1666667"
+   ],
+   "explanation": "SLE = valor de activo x factor de exposición = 500.000 x 0.30 = 150.000 dólares. 350.000 es el valor que sobreviviría; dividir por 0.30 da 1.666.667."
+  },
+  "CRISC-T1-006": {
+   "stem": "Un riesgo está bien dentro del apetito y tratarlo costaría más de lo que ahorra. ¿Qué respuesta encaja?",
+   "options": [
+    "Mitigación",
+    "Transferir",
+    "Evitación",
+    "Aceptación"
+   ],
+   "explanation": "Cuando la exposición está dentro del apetito y el tratamiento no vale la pena su costo, el propietario puede aceptar el riesgo formalmente y mantener el control de él."
+  },
+  "CRISC-T1-007": {
+   "stem": "¿Qué método de prueba da a la evidencia más contundente que funciona un control?",
+   "options": [
+    "Reperformance por el probador",
+    "Leyendo el documento de política escrito",
+    "Investigación del propietario y el equipo del control",
+    "Una encuesta de opinión de los usuarios"
+   ],
+   "explanation": "Repercuperando el control muestra directamente si produce el resultado correcto. La investigación y la revisión de políticas sólo muestran lo que debería suceder."
+  },
+  "CRISC-T1-008": {
+   "stem": "¿Qué es lo que mide un indicador clave de control (KCI)?",
+   "options": [
+    "Cuánta riesgo residual tiene la empresa",
+    "¿Qué tan bien funciona un control?",
+    "Qué provechoso es una unidad",
+    "Lo probable es que una amenaza tenga éxito este año"
+   ],
+   "explanation": "Un KCI rastrea el rendimiento de un control, como la parte de las opiniones de acceso realizadas a tiempo. Un KRI rastrea el nivel de riesgo."
+  },
+  "CRISC-T1-009": {
+   "stem": "Un control de seguridad es fuerte, pero deja al personal haciendo trabajo rutinario. ¿Cuál es el resultado probable del MOST?",
+   "options": [
+    "El personal encuentra formas de hacerlo",
+    "Auditoría cierra el riesgo relacionado",
+    "La productividad aumenta una vez que el personal se ajusta",
+    "El riesgo cae a cero para ese proceso"
+   ],
+   "explanation": "Controles que bloquean el trabajo normal invitan a los trabajos, que pueden dejar el riesgo más alto que un control equilibrado. La usabilidad es parte del diseño de control."
+  },
+  "CRISC-T1-010": {
+   "stem": "¿Quién es responsable de decidir cuánto riesgo tomará la empresa?",
+   "options": [
+    "El practicante de riesgo que ejecuta el programa de riesgo",
+    "Gestores de líneas en cada unidad de negocio",
+    "Oficial de información jefe actuando solo",
+    "Junta y personal directivo superior"
+   ],
+   "explanation": "Establecer el nivel de riesgo que acepta la empresa es una decisión de gobernanza para la junta directiva y el personal directivo superior."
+  },
+  "CRISC-T1-011": {
+   "stem": "En el modelo de tres líneas, ¿qué línea posee y administra riesgos día a día?",
+   "options": [
+    "Gestión operacional",
+    "Reguladores que supervisan la empresa",
+    "Presentación de informes de auditoría interna a la Junta",
+    "Funciones de gestión y cumplimiento de los riesgos"
+   ],
+   "explanation": "Los directores de empresas y operacionales son dueños de los riesgos en sus zonas y controlan las funciones de segunda línea y se enfrentan a problemas; la auditoría interna da garantías independientes."
+  },
+  "CRISC-T1-012": {
+   "stem": "¿En qué fase SDLC está arreglando un defecto de seguridad generalmente más barato?",
+   "options": [
+    "Requisitos y diseño",
+    "Pruebas de aceptación del usuario",
+    "Operación de producción",
+    "Pruebas de codificación y unidad"
+   ],
+   "explanation": "Cambiar un diseño cuesta poco comparado con el código de reworking que se construye, se prueba y se utiliza."
+  },
+  "CRISC-T1-013": {
+   "stem": "¿Cuál es la fuerza MAIN de un enfoque de arriba hacia abajo para construir escenarios de riesgo?",
+   "options": [
+    "Escenarios de los escenarios a los objetivos de negocio",
+    "Utiliza datos de incidentes anteriores por sí solos",
+    "Atacadas de todos los defectos técnicos en cada sistema",
+    "No necesita ninguna aportación de los gerentes de negocios"
+   ],
+   "explanation": "La parte superior comienza por objetivos y pregunta qué podría detenerlos, por lo que los escenarios siguen siendo relevantes para los líderes. La base comienza por activos y amenazas y captura detalles técnicos."
+  },
+  "CRISC-T1-014": {
+   "stem": "¿Cuál es la debilidad MAIN de un mapa de calor construido a partir de calificaciones cualitativas?",
+   "options": [
+    "Las clasificaciones son difíciles de comparar con precisión",
+    "Necesita cifras exactas de dólares para todos los riesgos empresariales",
+    "Sólo los especialistas pueden leerlo",
+    "No puede mostrar probabilidad e impacto juntos"
+   ],
+   "explanation": "Las etiquetas como media y alta son subjetivas y gruesas, por lo que dos riesgos en una celda pueden diferir enormemente. Los mapas de calor todavía ayudan a priorizar."
+  },
+  "CRISC-T1-015": {
+   "stem": "¿Qué factor debería influir en la elección entre las respuestas de riesgo?",
+   "options": [
+    "Facilidad de redactar el informe",
+    "Fit con el apetito de riesgo y el costo",
+    "Preferencia del equipo de operaciones de TI",
+    "La respuesta que una compañía pare escogió para un riesgo similar"
+   ],
+   "explanation": "Una respuesta debe traer riesgo dentro del apetito a un costo que el negocio acepta. El hábito o la imitación no es una base sólida."
+  },
+  "CRISC-T1-016": {
+   "stem": "Una pantalla de inicio de sesión que bloquea el acceso después de una contraseña incorrecta es ¿qué tipo de control?",
+   "options": [
+    "Correctivo",
+    "De detección",
+    "Preventivo",
+    "Directiva"
+   ],
+   "explanation": "Detiene la acción no deseada antes de que tenga éxito. Un control de detectives sólo registraría o alertaría el intento."
+  },
+  "CRISC-T1-017": {
+   "stem": "¿Qué hace que un KRI sea un indicador líder en lugar de un lagging?",
+   "options": [
+    "Cuenta los incidentes del último trimestre",
+    "Cambios antes de que ocurran pérdidas",
+    "Se informa a la junta cada año",
+    "Está establecido por el comité de riesgo"
+   ],
+   "explanation": "Los indicadores principales indican que la exposición aumenta temprano, como los retrasos en el crecimiento de parches."
+  },
+  "CRISC-T1-018": {
+   "stem": "¿Cuál es el papel de la MAIN del practicante de riesgo en una decisión de riesgo tomada por un propietario de negocios?",
+   "options": [
+    "Fondo de la respuesta elegida",
+    "Destruir al propietario si es necesario",
+    "Aprobar la decisión final",
+    "Análisis de la oferta para informarlo"
+   ],
+   "explanation": "El practicante reúne y analiza información de riesgo para que el propietario pueda decidir. La decisión y su financiación se mantienen con el negocio."
+  },
+  "CRISC-T1-019": {
+   "stem": "¿Cuál es el papel de MAIN de la segunda línea en el riesgo de TI?",
+   "options": [
+    "Aprobando cada compra de TI",
+    "Garantía independiente al comité de auditoría",
+    "Funcionamiento diario de operaciones y controles de TI",
+    "Supervisión y desafío de la primera línea"
+   ],
+   "explanation": "La segunda línea, como la gestión y el cumplimiento de riesgos, establece marcos, monitores y desafíos de cómo la primera línea gestiona el riesgo."
+  },
+  "CRISC-T1-020": {
+   "stem": "Un equipo de marketing quiere mantener cada campo de clientes en caso de que resulte útil más adelante. ¿Qué riesgo plantea este MAINLY?",
+   "options": [
+    "Menos informes para el negocio",
+    "Campañas de marketing más lentas",
+    "Tasas de licencia más elevadas para el CRM",
+    "Más daño si los datos son violados"
+   ],
+   "explanation": "Datos personales mantenidos sin necesidad de añadir exposición: una violación o uso indebido puede dañar a más personas. La minimización de datos limita la recogida y el mantenimiento de lo que el propósito necesita."
+  },
+  "CRISC-T1-021": {
+   "stem": "¿Cómo ayuda una hoja de ruta tecnológica al practicante de riesgo?",
+   "options": [
+    "Sustituye el registro de riesgo",
+    "Establece el apetito de riesgo para TI",
+    "Actos que se aceptaron los riesgos el año pasado",
+    "Muestra los cambios que se están produciendo para evaluar temprano"
+   ],
+   "explanation": "Una hoja de ruta muestra los sistemas previstos y las jubilaciones, por lo que los riesgos como software no compatible pueden evaluarse antes de llegar."
+  },
+  "CRISC-T1-022": {
+   "stem": "¿Qué salida de modelado de amenazas es útil para el registro de riesgos?",
+   "options": [
+    "Una lista de desarrolladores en el proyecto",
+    "Casos de prueba para el diseño de interfaz de usuario",
+    "Amenazas creíbles a cada componente",
+    "La hoja de precios del proveedor de alojamiento"
+   ],
+   "explanation": "El modelado de amenazas denomina las amenazas que podrían afectar de forma realista cada parte de un sistema. Se convierten en escenarios de riesgo que pueden ser valorados y poseídos."
+  },
+  "CRISC-T1-023": {
+   "stem": "Un riesgo se valora antes de que se consideren los controles. ¿Qué es esta calificación?",
+   "options": [
+    "Riesgo residual después del tratamiento",
+    "Riesgo secundario de una respuesta",
+    "Riesgo de control del proceso",
+    "Riesgo inherente"
+   ],
+   "explanation": "El riesgo inherente es la exposición sin controles en su lugar. El riesgo residual es lo que permanece una vez que se cuentan los controles."
+  },
+  "CRISC-T1-024": {
+   "stem": "¿Cuál es la diferencia entre un propietario de riesgo y un propietario de control?",
+   "options": [
+    "El propietario de riesgo decide; el propietario de control opera",
+    "Siempre son la misma persona",
+    "El propietario de riesgos opera controles; los auditores deciden",
+    "El propietario de control decide; el propietario de riesgo prueba el control"
+   ],
+   "explanation": "El responsable del riesgo es responsable del riesgo y de su respuesta. El propietario del control se asegura de que un control específico funcione día a día."
+  },
+  "CRISC-T1-025": {
+   "stem": "Se selecciona un control para un riesgo. ¿Qué debe confirmarse antes de que se construya?",
+   "options": [
+    "No necesita dueño",
+    "Utiliza la tecnología más nueva",
+    "Se refiere a la causa del riesgo",
+    "Es la opción más costosa"
+   ],
+   "explanation": "Un control que no actúa sobre la causa o efecto del riesgo no lo reducirá, sin embargo avanzado es."
+  },
+  "CRISC-T1-026": {
+   "stem": "Una RK se cae afiladamente después de que se conecta un nuevo alimento de datos. ¿Qué debe ser comprobado PRIMERO?",
+   "options": [
+    "Ya sea para reducir el apetito",
+    "Si los datos son exactos",
+    "Ya sea que el riesgo haya desaparecido",
+    "Ya sea para cerrar el KRI"
+   ],
+   "explanation": "Un cambio repentino después de que cambie una fuente de datos puede ser un error de recogida. Las métricas deben ser validadas antes de que conduzcan las decisiones."
+  },
+  "CRISC-T1-027": {
+   "stem": "El personal teme la culpa de los fallos de control de la denuncia. ¿Cuál es el efecto MAIN en la gestión de riesgos?",
+   "options": [
+    "Los riesgos se presentan tarde o no en absoluto",
+    "El apetito de riesgo aumenta por sí mismo",
+    "Las auditorías no encuentran nada que probar",
+    "Las pruebas de control se volverán más frecuentes"
+   ],
+   "explanation": "Una cultura que castiga las malas noticias mantiene los problemas ocultos, por lo que el perfil de riesgo se ve más saludable que él."
+  },
+  "CRISC-T1-028": {
+   "stem": "¿Cuál es el propósito MAIN de establecer una tolerancia al riesgo para un objetivo específico?",
+   "options": [
+    "Para fijar el costo de cada control",
+    "Para mostrar cuándo una desviación necesita acción",
+    "Reemplazar la declaración del apetito de riesgo",
+    "Para aumentar las calificaciones de riesgo inherentes"
+   ],
+   "explanation": "La tolerancia es la variación aceptable para un objetivo o medida específico. La competencia es la cantidad más amplia de riesgo que la empresa está dispuesta a perseguir y una violación de banderas de tolerancia cuando se debe la acción."
+  },
+  "CRISC-T1-029": {
+   "stem": "¿Qué etapa del ciclo de vida de datos conlleva el riesgo de que se registra sobrevivir su necesidad legal?",
+   "options": [
+    "Retención",
+    "Uso",
+    "Creación",
+    "Compartir"
+   ],
+   "explanation": "Mantener datos más largos de lo requerido aumenta la violación y la exposición legal. Los horarios de retención deciden cuándo deben destruirse los datos."
+  },
+  "CRISC-T1-030": {
+   "stem": "¿Qué debería arriesgar la formación de conciencia para los administradores estrés MOST?",
+   "options": [
+    "Cómo se dibujan las muestras de auditoría y tamaño",
+    "Sintaxis y registro de reglas de cortafuegos detallados",
+    "Cómo se escribe el malware",
+    "Sus deberes como propietarios de riesgos"
+   ],
+   "explanation": "Los administradores tienen riesgos en sus áreas, por lo que su formación cubre cómo identificar, informar y responder al riesgo."
+  },
+  "CRISC-T1-031": {
+   "stem": "Los atacantes comienzan a explotar un defecto en un producto de transferencia de archivos ampliamente utilizado. ¿Qué debe hacer el practicante PRIMER?",
+   "options": [
+    "Aumentar la calificación de cada riesgo de transferencia de archivos",
+    "Prohibir todas las transferencias de archivos de inmediato hasta que se rellene",
+    "Espera un informe de proveedores",
+    "Compruebe si la firma lo utiliza"
+   ],
+   "explanation": "La primera pregunta es la exposición: si el producto se ejecuta en la empresa y dónde. Valoraciones y respuestas siguen de eso."
+  },
+  "CRISC-T1-032": {
+   "stem": "¿Por qué un BIA estima impacto en varias longitudes de tiempo de inactividad, como una hora, un día y una semana?",
+   "options": [
+    "Los refuerzos funcionan en esos momentos",
+    "Los reguladores muestran esos períodos",
+    "El daño generalmente crece con el tiempo de inactividad",
+    "Los patrones de cambio siguen esos períodos"
+   ],
+   "explanation": "Las pérdidas a menudo aumentan marcadamente después de algún punto, como una nómina perdida. El impacto de la fijación con el tiempo muestra cuando un proceso se vuelve crítico."
+  },
+  "CRISC-T1-033": {
+   "stem": "¿Qué proveedores deben obtener la evaluación más profunda del riesgo?",
+   "options": [
+    "Los contratos más grandes por valor anual",
+    "Aquellos que han sido proveedores el tiempo más largo",
+    "Aquellos con acceso crítico o datos",
+    "Los ubicados en otros países de la firma"
+   ],
+   "explanation": "El esfuerzo de evaluación sigue el riesgo que un proveedor trae, que depende de los datos y sistemas que toca y cuánto se basa en él el negocio."
+  },
+  "CRISC-T1-034": {
+   "stem": "¿Por qué los usuarios de negocios deben probar un nuevo control antes de que se haga realidad?",
+   "options": [
+    "Para establecer el apetito de riesgo de negocio",
+    "Para reemplazar las pruebas de control posteriores",
+    "Para confirmar el contrato del vendedor se cumplió con sus condiciones de contrato",
+    "Para atrapar la interrupción temprana"
+   ],
+   "explanation": "Las pruebas de usuario muestran si el control bloquea el trabajo legítimo o invita a los arreglos de trabajo, lo que lo debilitaría en la práctica."
+  },
+  "CRISC-T1-035": {
+   "stem": "¿Qué debe incluir cada plan de acción de riesgo?",
+   "options": [
+    "Historial de la calificación de riesgo y enlaces a hallazgos anteriores",
+    "Dirección de red y nombre de host de cada sistema relacionado",
+    "Propietario, pasos, fechas y recursos",
+    "Declaración de misión y valores de la unidad de negocio"
+   ],
+   "explanation": "Un plan sólo puede ser rastreado si declara quién actúa, qué se hará, cuándo y con qué recursos."
+  },
+  "CRISC-T1-036": {
+   "stem": "Se elabora una nueva política de riesgo de TI. ¿Qué le da autoridad en toda la empresa?",
+   "options": [
+    "Aprobación por personal directivo superior",
+    "Firma del analista de riesgo",
+    "Publicación en la intranet",
+    "Comentario del mostrador de ayuda"
+   ],
+   "explanation": "La política tiene peso cuando el liderazgo lo aprueba y espera que se cumpla. Publicar un borrador no le da un mandato."
+  },
+  "CRISC-T1-037": {
+   "stem": "¿Cómo difiere la capacidad de riesgo del apetito de riesgo?",
+   "options": [
+    "La capacidad es la mayor parte de la capacidad que puede absorber",
+    "La capacidad es el riesgo que queda después de todos los controles",
+    "La capacidad está establecida por el comité de riesgo",
+    "La capacidad se aplica únicamente a los riesgos de TI"
+   ],
+   "explanation": "La capacidad es la mayor pérdida que la empresa podría sobrevivir. Appetite, establecido por el liderazgo, debe sentarse bien dentro de ese límite."
+  },
+  "CRISC-T1-038": {
+   "stem": "Un equipo de proyecto evita la revisión del riesgo para cumplir una fecha de lanzamiento. ¿Cuál es la preocupación MAIN?",
+   "options": [
+    "El equipo aprende más rápido",
+    "Las tasas de auditoría aumentarán el año siguiente",
+    "El proyecto costará más ejecutar",
+    "Los riesgos van a vivir sin evaluar"
+   ],
+   "explanation": "La revisión de riesgo de paso pone en producción sistemas con exposición desconocida que el negocio no ha aceptado."
+  },
+  "CRISC-T1-039": {
+   "stem": "¿Por qué los gerentes de negocios, no solo IT, tienen el plan de continuidad de las operaciones?",
+   "options": [
+    "Ellos saben qué trabajo debe continuar",
+    "Elimina la necesidad de recuperación en casos de desastre",
+    "El personal de TI no puede seguir el plan",
+    "Los reguladores prohíben la planificación de la tecnología"
+   ],
+   "explanation": "La continuidad mantiene en marcha procesos de negocio críticos, por lo que las personas que dirigen esos procesos deciden prioridades y soluciones de trabajo. IT lo apoya restaurando la tecnología."
+  },
+  "CRISC-T1-040": {
+   "stem": "¿Qué muestra el perfil de riesgo de TI empresarial?",
+   "options": [
+    "Presupuesto aprobado para el proyecto",
+    "Riesgos actuales y sus niveles generales",
+    "Cada comprobación de cuentas abierta",
+    "Riesgos aceptados por cada propietario en los últimos años"
+   ],
+   "explanation": "El perfil de riesgo da una imagen del riesgo de TI de la empresa en un momento en el tiempo, por lo que los líderes pueden ver dónde se encuentra la exposición."
+  },
+  "CRISC-T1-041": {
+   "stem": "¿Por qué se deben autenticar los escaneos de vulnerabilidad cuando sea posible?",
+   "options": [
+    "No necesitan aprobación",
+    "Terminan en menos tiempo",
+    "Ellos ven más defectos instalados",
+    "Ellos ocultan los resultados de los atacantes"
+   ],
+   "explanation": "Los escaneos de carga pueden inspeccionar el software instalado y la configuración, por lo que encuentran defectos una vista exterior falla."
+  },
+  "CRISC-T1-042": {
+   "stem": "¿Qué campo en un registro de riesgos MOST ayuda a rastrear si la acción está sucediendo?",
+   "options": [
+    "Nombre del servidor de bases de datos",
+    "Estado de tratamiento y fecha de vencimiento",
+    "Fecha en que se creó el registro",
+    "Fuente utilizada en el informe"
+   ],
+   "explanation": "El estado y las fechas debidas para cada tratamiento muestran si los propietarios están actuando sobre los riesgos que tienen."
+  },
+  "CRISC-T1-043": {
+   "stem": "Un proveedor clave depende de un subcontratista que la empresa nunca haya evaluado. ¿Cuál es este riesgo llamado?",
+   "options": [
+    "Riesgo residual",
+    "Riesgo inherente",
+    "Riesgo de cuartas partes",
+    "Riesgo de mercado"
+   ],
+   "explanation": "Las cuartas partes son los vendedores de sus proveedores. Sus fallas pueden llegar a usted aunque no tenga contrato con ellos."
+  },
+  "CRISC-T1-044": {
+   "stem": "Dos controles cubren el mismo riesgo y ambos trabajan completamente. ¿Qué debería considerar el practicante?",
+   "options": [
+    "Añadiendo un tercer control para la cobertura completa",
+    "Remoción del propietario",
+    "Aumentar la calificación de riesgo inherente del escenario",
+    "Retirar uno para ahorrar costo"
+   ],
+   "explanation": "Los controles de Redundant cuestan dinero para correr. Cuando no se necesita capa para la defensa en profundidad, se puede quitar."
+  },
+  "CRISC-T1-045": {
+   "stem": "¿Qué formato de informe BEST muestra la tabla de cómo los riesgos principales se movían este trimestre?",
+   "options": [
+    "Producción de exploración de vulnerabilidad",
+    "Lista completa de todos los riesgos en el registro",
+    "Panel de mando con flechas de tendencia",
+    "Billetes de incidentes sin surtido"
+   ],
+   "explanation": "Los líderes necesitan una visión concisa de los principales riesgos y su dirección."
+  },
+  "CRISC-T1-046": {
+   "stem": "¿Qué control da no aprobación para una solicitud de pago aprobada?",
+   "options": [
+    "Firma digital",
+    "Contraseña de administración compartida",
+    "Serie de sesiones de red",
+    "Respaldo nocturno"
+   ],
+   "explanation": "Una firma atada a la llave privada de una persona demuestra quién los aprobó y los detiene más tarde negándolo. Las credenciales compartidas no pueden mostrar quién actuó."
+  },
+  "CRISC-T1-047": {
+   "stem": "¿Por qué probar restaurar de copias de seguridad, no sólo hacerlas?",
+   "options": [
+    "Los respaldos pueden no restaurar",
+    "Reduce los costos de almacenamiento",
+    "Los testers ejecutan cada restauración",
+    "Pruebas hace que los respaldos más rápido"
+   ],
+   "explanation": "Una copia de seguridad que no puede ser restaurada no da protección. Restaurar pruebas prueban los datos y el trabajo de proceso."
+  },
+  "CRISC-T1-048": {
+   "stem": "¿Por qué los valores de activos en el inventario reflejan el impacto de las empresas, no sólo el precio de compra?",
+   "options": [
+    "Los precios de compra rara vez se registran",
+    "Reduce las primas de seguro",
+    "Los daños pueden exceder mucho el costo",
+    "Los contables requieren valores de impacto"
+   ],
+   "explanation": "Un servidor barato puede contener datos cuya pérdida detendrá las ventas o traerá multas. Valuar activos por impacto pone protección donde el daño sería mayor."
+  },
+  "CRISC-T1-049": {
+   "stem": "Un regulador añade una nueva regla de retención de datos. ¿Cómo debe introducir el programa de riesgo?",
+   "options": [
+    "Como una práctica óptima el negocio puede adoptar",
+    "Como requisito mapeado para los controles",
+    "Sólo después de la primera multa",
+    "Como cuestión para el personal de TI solo"
+   ],
+   "explanation": "Las obligaciones jurídicas se convierten en requisitos que deben cumplir los controles."
+  },
+  "CRISC-T1-050": {
+   "stem": "Un cubo de almacenamiento mal configurado expone datos durante una semana pero nadie lo accede. ¿Cómo debe ser tratado?",
+   "options": [
+    "Como violación confirmada",
+    "Como un hallazgo sólo",
+    "Como una casi perdida para aprender de",
+    "Como nada"
+   ],
+   "explanation": "Una falta cercana muestra una brecha de control sin daño esta vez. Grabar ayuda a arreglar la causa antes de una pérdida real."
+  },
+  "CRISC-T1-051": {
+   "stem": "¿Qué publicación NIST da orientación sobre la realización de evaluaciones de riesgos?",
+   "options": [
+    "SP 800-63",
+    "SP 800-30",
+    "SP 800-61",
+    "SP 800-88"
+   ],
+   "explanation": "SP 800-30 es la guía para realizar evaluaciones de riesgos. SP 800-61 cubre la respuesta a incidentes, SP 800-88 sanitización de medios y SP 800-63 identidad digital."
+  },
+  "CRISC-T1-052": {
+   "stem": "¿Cómo suele variar una excepción de una exención?",
+   "options": [
+    "La exención es temporal; excepción permanente",
+    "La excepción es temporal; la exención permanente",
+    "Quieren decir lo mismo",
+    "La excepción no necesita aprobación alguna"
+   ],
+   "explanation": "Una excepción es una salida de un requisito con plazos fijos mientras se hace una solución. Una exención es una liberación duradera cuando el requisito no se aplica razonablemente."
+  },
+  "CRISC-T1-053": {
+   "stem": "¿Por qué controles de mapas a un marco común como COBIT?",
+   "options": [
+    "Para evitar pruebas de control",
+    "Para eliminar todos los controles personalizados",
+    "Para fijar el presupuesto para el bien",
+    "Para encontrar lagunas y superposiciones"
+   ],
+   "explanation": "La presentación de modelos muestra cuáles objetivos de control están cubiertos, desaparecidos o duplicados, lo que apoya la planificación y la presentación de informes."
+  },
+  "CRISC-T1-054": {
+   "stem": "¿Por qué es preferible el monitoreo continuo de controles donde es práctico?",
+   "options": [
+    "Los fracasos se encuentran antes",
+    "Elimina el riesgo residual de los sistemas supervisados",
+    "Ya no se necesitan exámenes periódicos independientes",
+    "Los propietarios no necesitan entrenamiento en sus controles"
+   ],
+   "explanation": "Los controles automáticos y continuos detectan una falla de control cercana a la fecha en que sucede, en lugar del próximo examen periódico."
+  },
+  "CRISC-T1-055": {
+   "stem": "Un negocio quiere poner un modelo de aprendizaje automático en decisiones de crédito. ¿Qué riesgo es específico para esta elección?",
+   "options": [
+    "Decisiones más lentas para cada solicitante",
+    "Baja facturas de electricidad",
+    "Resultados parciales o inexplicables",
+    "Gastos de almacenamiento más altos para los datos de capacitación"
+   ],
+   "explanation": "Los modelos pueden aprender sesgo de los datos de entrenamiento y dar resultados que son difíciles de explicar, lo que aumenta el riesgo de equidad, legal y de reputación."
+  },
+  "CRISC-T1-056": {
+   "stem": "¿Qué entrada es útil cuando el profesional de riesgo estudia primero un proceso de negocios?",
+   "options": [
+    "Último informe de auditoría",
+    "Lista de contacto de ventas de proveedores",
+    "Plan de comercialización",
+    "Mapa de procesos con sus sistemas clave"
+   ],
+   "explanation": "Comprender cómo funciona el proceso y qué sistemas y datos depende de los espectáculos donde el riesgo de TI puede afectarlo."
+  },
+  "CRISC-T1-057": {
+   "stem": "¿Por qué una empresa basa su programa de riesgo en un marco reconocido como COSO ERM?",
+   "options": [
+    "Elimina todas las obligaciones legales",
+    "Los reguladores entonces saltan el programa",
+    "Pone el apetito de riesgo para ti",
+    "Términos compartidos y estructura comprobada"
+   ],
+   "explanation": "Un marco proporciona un lenguaje común y una estructura probada. Los líderes todavía establecen el apetito y los propietarios todavía manejan los riesgos."
+  },
+  "CRISC-T1-058": {
+   "stem": "Un equipo quiere reutilizar las llamadas de apoyo registradas para entrenar un modelo de IA de ventas. ¿Qué debe comprobar el riesgo de controlador primero?",
+   "options": [
+    "Si el nuevo uso se ajusta al propósito declarado",
+    "Ya sea que el equipo de ventas tenga suficiente personal",
+    "Ya sea que las grabaciones se sientan en almacenamiento rápido",
+    "Si el vendedor modelo ofrece un descuento"
+   ],
+   "explanation": "Los datos personales deben utilizarse sólo para los fines de los que se les informó, a menos que se aplique una nueva base legal. Un nuevo uso necesita que se comprueba antes de que se inicie cualquier compilación."
+  },
+  "CRISC-T1-059": {
+   "stem": "¿Quién debería ayudar a validar escenarios de riesgo para una plataforma de ventas?",
+   "options": [
+    "Revisores externos del año pasado",
+    "El mostrador de soporte del vendedor de plataformas",
+    "La agencia de marketing",
+    "Gerentes de ventas y propietarios de TI"
+   ],
+   "explanation": "Las personas que corren y apoyan el proceso saben si un escenario es realista y qué costaría el negocio."
+  },
+  "CRISC-T1-060": {
+   "stem": "¿Por qué puede ser útil expresar las pérdidas como un intervalo, por ejemplo, entre \\$1 millón y \\$4 millones?",
+   "options": [
+    "Para cumplir una norma de presentación de informes para los aseguradores",
+    "Para ocultar la figura real",
+    "Para mostrar la incertidumbre honestamente",
+    "Para evitar la revisión por el propietario del riesgo"
+   ],
+   "explanation": "Los rangos y las estimaciones de probabilidad muestran lo incierto que es el análisis, que un solo número preciso se ocultaría."
+  },
+  "CRISC-T1-061": {
+   "stem": "Una comprobación de auditoría tiene una respuesta de la administración pero no tiene fecha de vencimiento. ¿Qué debe pedir el profesional?",
+   "options": [
+    "Eliminación de la constatación del registro de problemas",
+    "Una segunda revisión para confirmar la constatación es válida",
+    "Una nueva taxonomía de riesgo para la unidad de negocio",
+    "Fecha de destino y nombre de propietario"
+   ],
+   "explanation": "Se rastrea una conclusión para cerrarla a través de un propietario y una fecha. Sin ellos, no se puede seguir el progreso."
+  },
+  "CRISC-T1-062": {
+   "stem": "Poner estas medidas de control en orden:",
+   "options": [
+    "Definir el requisito de control",
+    "Diseñar y construir el control",
+    "Pruébalo con el negocio",
+    "Ponlo en funcionamiento",
+    "Supervisa su rendimiento"
+   ],
+   "explanation": "Un control comienza por el requisito que debe cumplir, está diseñado y construido, probado antes de usar, puesto en funcionamiento y luego monitoreado."
+  },
+  "CRISC-T1-063": {
+   "stem": "El personal comienza a pegar datos de la empresa en herramientas de chat de AI públicas. ¿Cómo debe tratar esto el practicante de riesgo?",
+   "options": [
+    "Como fuera del ámbito de riesgo de TI",
+    "Como riesgo emergente para evaluar",
+    "Como cuestión de formación para el servicio de asistencia",
+    "Como evento cerrado pasado"
+   ],
+   "explanation": "Una nueva tecnología utilizada de nuevas maneras puede exponer datos, que deben añadirse a la vigilancia, evaluación e información."
+  },
+  "CRISC-T1-064": {
+   "stem": "Los equipos de DevOps se despliegan muchas veces al día. ¿Cómo se debe gestionar el riesgo de cambio?",
+   "options": [
+    "Comprobaciones automatizadas en el proceso",
+    "Aprobación mensual de la junta de cambio sobre papel",
+    "Pausando todas las implementaciones hasta una ventana trimestral",
+    "Pruebas de saltar"
+   ],
+   "explanation": "La construcción de pruebas, escaneos y aprobaciones en el proceso de despliegue mantiene el control sobre cambios frecuentes sin frenarlo hasta detenerlo."
+  },
+  "CRISC-T1-065": {
+   "stem": "¿Cuáles dos características hacen que la función de riesgo de una empresa sea eficaz MOST? (Elija dos.)",
+   "options": [
+    "Mandato claro del liderazgo",
+    "Personal extraído únicamente de la TI",
+    "Acceso a todas las unidades de negocio",
+    "Presentación de informes a través del mostrador de ayuda",
+    "Presupuesto establecido por los auditores"
+   ],
+   "explanation": "Una función de riesgo necesita autoridad de liderazgo y acceso para ver el riesgo dondequiera que se presente. Las líneas de presentación de informes mediante operaciones o auditoría debilitan su independencia y alcance."
+  },
+  "CRISC-T1-066": {
+   "stem": "Una unidad de negocio mantiene su propia lista de riesgos en un formato que nadie más utiliza. ¿Cuál es el problema MAIN?",
+   "options": [
+    "La lista contiene demasiado detalle técnico",
+    "Los controles en esa unidad costarán menos para funcionar",
+    "Los riesgos no pueden ser agregados",
+    "Los propietarios de otras unidades se negarán a votar"
+   ],
+   "explanation": "Sin escalas y formatos comunes, los riesgos de la unidad no pueden combinarse con otros en una visión empresarial."
+  },
+  "CRISC-T1-067": {
+   "stem": "¿Qué define una base de referencia de seguridad?",
+   "options": [
+    "Lista de incidentes anteriores",
+    "Mejores configuraciones que cada usuario puede elegir",
+    "Los sistemas de configuración mínimos deben cumplir",
+    "Presupuesto más alto permitido"
+   ],
+   "explanation": "Una línea de referencia establece la configuración mínima para un tipo de sistema, por lo que se pueden encontrar y corregir las desviaciones."
+  },
+  "CRISC-T1-068": {
+   "stem": "Un parche corría un defecto serio, pero las pruebas muestran que rompe una aplicación clave. ¿Cuál es la mejor acción?",
+   "options": [
+    "Aceptar el defecto sin revisión",
+    "Eliminar la aplicación clave",
+    "Instala el parche de inmediato y arregla la aplicación más tarde",
+    "Aplicar controles y seguimiento de compensación"
+   ],
+   "explanation": "Cuando la solución no se puede aplicar todavía, otros controles como aislamiento o supervisión extra reducen la exposición mientras se resuelve el conflicto."
+  },
+  "CRISC-T1-069": {
+   "stem": "El riesgo residual es mayor de lo esperado después de que entran nuevos controles. ¿Qué debe ser comprobado PRIMERO?",
+   "options": [
+    "Ya sea que los controles funcionen como diseñados",
+    "Si el propietario del riesgo ha cambiado de empleo",
+    "Si los riesgos comerciales se re-calaron",
+    "Ya sea que se haya levantado el apetito"
+   ],
+   "explanation": "Controles que están mal diseñados o no funcionan dejan más riesgo de lo planeado. Probando ellos muestra de dónde viene la brecha."
+  },
+  "CRISC-T1-070": {
+   "stem": "Una empresa mueve un proceso arriesgado a un proveedor pero mantiene la responsabilidad por el daño del cliente. ¿Qué sigue siendo cierto?",
+   "options": [
+    "El riesgo se vuelve inherente",
+    "El proveedor es responsable",
+    "Todo riesgo dejó la firma",
+    "La rendición de cuentas se mantiene con la empresa"
+   ],
+   "explanation": "La contratación externa comparte parte del trabajo y la pérdida, pero la rendición de cuentas a los clientes y reguladores se mantiene con la empresa."
+  },
+  "CRISC-T1-071": {
+   "stem": "Un equipo de relojes de un equipo de control de un paso de respaldo. ¿Qué método es este?",
+   "options": [
+    "Investigación del operador",
+    "Observación",
+    "Inspección de registros de copia de seguridad",
+    "Reeminencia de la copia de seguridad"
+   ],
+   "explanation": "La observación significa observar el control. La inspección examina los registros, la investigación pide a la gente y el reperformance repite el control."
+  },
+  "CRISC-T1-072": {
+   "stem": "¿Qué dos pasos hacen que los datos de riesgo de muchas unidades se ajusten a combinar? (Elija dos.)",
+   "options": [
+    "Cada unidad está anotando",
+    "Definiciones de datos compartidas",
+    "Datos de una unidad solamente",
+    "Informes en cualquier formato",
+    "Escalas comunes de clasificación"
+   ],
+   "explanation": "La agregación funciona sólo cuando las unidades evalúan y definen el riesgo de la misma manera. Escalas y formatos mixtos no pueden ser agregados de forma fiable."
+  },
+  "CRISC-T1-073": {
+   "stem": "¿Por qué el software de fin de vida genera riesgo?",
+   "options": [
+    "No puede funcionar con hardware más nuevo en absoluto",
+    "Los vendedores dejan de emitir correcciones",
+    "Licencias para que se haga libre a todos los usuarios",
+    "No puede almacenar datos de negocios fiables"
+   ],
+   "explanation": "Una vez que el soporte termina, los nuevos defectos permanecen sin parche, por lo que la exposición crece con el tiempo."
+  },
+  "CRISC-T1-074": {
+   "stem": "¿Qué es lo que un código de ética proporciona al personal que se enfrenta a un dilema de riesgo?",
+   "options": [
+    "Asesoramiento jurídico sobre cada decisión",
+    "Reglas de bonificación para un buen comportamiento",
+    "Pasos de acción para cada caso",
+    "Normas de conducta previstas"
+   ],
+   "explanation": "Un código de ética establece la conducta esperada de todos, que guía el juicio en lugar de enumerar un procedimiento para cada situación."
+  },
+  "CRISC-T1-075": {
+   "stem": "Un contrato de cliente requiere un aviso de incumplimiento dentro de las 24 horas. ¿Dónde debe ser rastreado?",
+   "options": [
+    "Obligaciones trazadas a medidas de respuesta",
+    "En el calendario de marketing",
+    "Sólo en el archivo de contrato firmado",
+    "En el inventario de activos"
+   ],
+   "explanation": "Los derechos contractuales son requisitos como leyes. Vincularlos a pasos de respuesta a incidentes hace que se cumplan cuando sea necesario."
+  },
+  "CRISC-T2-001": {
+   "stem": "Una empresa planea expandirse en un nuevo país. ¿Qué debe evaluar el médico de riesgo primero?",
+   "options": [
+    "Cómo cambia el plan el perfil de riesgo",
+    "Qué herramientas de seguridad comprar para la nueva oficina",
+    "Condiciones de arrendamiento de la oficina",
+    "Calendarios de vacaciones de personal local"
+   ],
+   "explanation": "Un cambio estratégico trae nuevas leyes, amenazas y dependencias. El practicante primero trabaja cómo cambia la posición de riesgo general de la empresa."
+  },
+  "CRISC-T2-002": {
+   "stem": "¿Por qué la auditoría interna no debería diseñar los controles que posteriormente audita?",
+   "options": [
+    "Los reguladores prohíben a los auditores de cualquier trabajo de diseño",
+    "Los controles no necesitan diseño una vez que se compran",
+    "Perdería la independencia",
+    "Falta de habilidades técnicas para diseñar controles"
+   ],
+   "explanation": "La auditoría de su propio trabajo debilitaría la objetividad de la garantía que la tercera línea da a la junta."
+  },
+  "CRISC-T2-003": {
+   "stem": "Un cambio de emergencia se hizo de la noche a la mañana sin aprobación. ¿Qué debe seguir?",
+   "options": [
+    "Reversión del cambio sin revisión alguna",
+    "Examen y aprobación después del hecho",
+    "No hay acción, ya que era una emergencia",
+    "Desestimación del ingeniero"
+   ],
+   "explanation": "Los procesos de cambio de emergencia permiten velocidad pero requieren documentación y revisión después, por lo que el cambio sigue siendo controlado."
+  },
+  "CRISC-T2-004": {
+   "stem": "¿Qué método amenaza como la lucha, manipulación, repudiación, revelación, denegación de servicio y privilegios?",
+   "options": [
+    "OCTAVE",
+    "STRIDE",
+    "PASTA",
+    "DREAD"
+   ],
+   "explanation": "STRIDE nombra a esos seis tipos de amenazas. DREAD anota amenazas, OCTAVE es un método de evaluación de riesgos y PASTA es un proceso de modelado de amenazas."
+  },
+  "CRISC-T2-005": {
+   "stem": "Un fallo le cuesta a \\$50,000 cada vez y ocurre dos veces al año. Un control lo cortaría una vez cada dos años. ¿Cuánta ALE elimina el control, en dólares?",
+   "options": [
+    "25000",
+    "50000",
+    "75000",
+    "100000"
+   ],
+   "explanation": "ALE antes = 50.000 x 2 = 100.000. ALE después = 50.000 x 0,5 = 25.000. El control elimina 100.000 - 25.000 = 75.000 dólares al año."
+  },
+  "CRISC-T2-006": {
+   "stem": "El liderazgo considera la caída de una función de pago móvil planificada para evitar su riesgo. ¿Cuál es el coste MAIN de esa elección?",
+   "options": [
+    "Registro más grande",
+    "Beneficios perdidos de la característica",
+    "Más controles para el funcionamiento de la empresa",
+    "Las primas de seguro más altas para la empresa"
+   ],
+   "explanation": "La evitación elimina el riesgo al no realizar la actividad, por lo que el valor que habría traído también se pierde. Ese intercambio se pesa contra el apetito."
+  },
+  "CRISC-T2-007": {
+   "stem": "¿Una política de uso aceptable que le dice al personal lo que puede hacer es qué tipo de control?",
+   "options": [
+    "Correctivo",
+    "De detección",
+    "Compensatorio",
+    "Directiva"
+   ],
+   "explanation": "Un control de directiva guía el comportamiento al indicar lo que se requiere o se permite. Funciona sólo si la gente lo sigue."
+  },
+  "CRISC-T2-008": {
+   "stem": "¿Cuál es el mejor KRI para el riesgo de que el antiguo personal mantenga acceso al sistema?",
+   "options": [
+    "Total de licencias de software propiedad",
+    "Ayudar a la mesa de espera",
+    "Cuentas que siguen activas después de salir",
+    "Número de reiniciamientos de contraseña cada mes"
+   ],
+   "explanation": "Las cuentas activas de los licenciantes miden la exposición directamente. Las otras cifras no están relacionadas con ese riesgo."
+  },
+  "CRISC-T2-009": {
+   "stem": "¿Qué evalúa una evaluación de impacto de privacidad MAINLY?",
+   "options": [
+    "Riesgos que el procesamiento plantea a las personas",
+    "Ya sea que el sistema cumpla con su presupuesto",
+    "Que proveedor da el mejor precio",
+    "Cuán rápida carga de páginas para usuarios"
+   ],
+   "explanation": "Un PIA mira cómo la recolección y el uso de datos personales pueden dañar a las personas que describe, y qué controles reducen ese daño."
+  },
+  "CRISC-T2-010": {
+   "stem": "¿Cuál es el papel que BEST coloca para explicar cómo un fallo de control haría daño a un proceso de negocio?",
+   "options": [
+    "Auditor externo",
+    "Ingeniero de red",
+    "Proveedor de la cuenta de proveedores",
+    "Procesador"
+   ],
+   "explanation": "El propietario del proceso sabe lo que el proceso entrega y qué costes de perturbación. El personal técnico puede explicar el fracaso pero no el daño comercial."
+  },
+  "CRISC-T2-011": {
+   "stem": "¿Qué grupo debería aprobar la declaración de riesgo de la empresa?",
+   "options": [
+    "El profesional del riesgo, que redacta la declaración",
+    "Cada administrador de sistemas para sus sistemas",
+    "Jefes de la oficina de asistencia y de las operaciones de TI",
+    "Junta de Directores"
+   ],
+   "explanation": "El apetito por el riesgo es una elección de gobierno. La junta lo aprueba, a menudo a propuesta de la dirección superior."
+  },
+  "CRISC-T2-012": {
+   "stem": "¿Qué práctica en el desarrollo MOST reduce el riesgo de que el código inseguro llegue a los usuarios?",
+   "options": [
+    "Equipos de desarrollo más grandes",
+    "Revisión del código con pruebas de seguridad",
+    "Notas de lanzamiento detalladas para cada versión",
+    "Servidores de construcción más rápido"
+   ],
+   "explanation": "Las pruebas de seguridad y revisión de los pares encuentran fallos antes de la liberación. El tamaño del equipo y la velocidad de la herramienta no se refieren a la calidad del código."
+  },
+  "CRISC-T2-013": {
+   "stem": "Una lista de escenarios ha crecido a 400 artículos. ¿Cuál es el siguiente paso mejor?",
+   "options": [
+    "Eliminar la mitad al azar",
+    "Califiquen todos iguales para ahorrar tiempo",
+    "Grupo y enfoque en la más relevante",
+    "Añadir más para que la lista esté completa"
+   ],
+   "explanation": "No se pueden analizar demasiados escenarios bien. agrupar otros similares y enfocarse en aquellos que más importan a objetivos mantiene útil el trabajo."
+  },
+  "CRISC-T2-014": {
+   "stem": "¿Quién debería aprobar las prioridades de recuperación que salen de un BIA?",
+   "options": [
+    "Operaciones de TI y equipos de respaldo",
+    "Ingenieros de red",
+    "Ayuda al equipo de escritorio",
+    "Gestión empresarial superior"
+   ],
+   "explanation": "Las prioridades de recuperación deciden dónde el dinero y el esfuerzo van tras una perturbación, por lo que los líderes empresariales que poseen los procesos los aprueban."
+  },
+  "CRISC-T2-015": {
+   "stem": "Nadie está de acuerdo en que tiene un riesgo que abarca dos unidades de negocio. ¿Quién debe resolverlo?",
+   "options": [
+    "El gerente de la unidad más barata",
+    "El practicante de riesgo, que posee riesgos de unidad cruzada",
+    "Administración superior por encima de ambos",
+    "El oficial de cumplimiento"
+   ],
+   "explanation": "Las disputas de propiedad van al nivel de gestión con autoridad sobre ambas unidades. El practicante facilita pero no toma la propiedad."
+  },
+  "CRISC-T2-016": {
+   "stem": "¿Por qué un control automatizado prefiere a menudo a un manual?",
+   "options": [
+    "No necesita un propietario nombrado una vez que esté configurado",
+    "Corre de la misma manera cada vez",
+    "Nunca necesita mantenimiento, revisión o control de cambio",
+    "Elimina todos los riesgos comerciales que cubre"
+   ],
+   "explanation": "La automatización elimina la variación y fatiga humanas, aunque los controles automatizados todavía necesitan propietarios, control de cambios y monitoreo."
+  },
+  "CRISC-T2-017": {
+   "stem": "¿Cuál es el papel de MAIN de KPI en comparación con un KRI?",
+   "options": [
+    "Medición de los cambios en la exposición a la pérdida",
+    "Medición de la actuación hacia una meta",
+    "Medición de la fuerza del diseño de control",
+    "Medición de la cobertura de riesgos comerciales"
+   ],
+   "explanation": "Los KPI muestran lo bien que está funcionando un proceso o actividad. Los KRI muestran cambios en el riesgo; los KCI muestran el rendimiento del control."
+  },
+  "CRISC-T2-018": {
+   "stem": "La gestión del riesgo se encuentra dentro del departamento de TI e informa al CIO. ¿Cuál es la preocupación MAIN?",
+   "options": [
+    "El riesgo de TI puede estar subestimado",
+    "Los proyectos terminarán muy pronto",
+    "El personal de riesgo carecerá de conocimientos técnicos",
+    "La auditoría se negará a revisarla"
+   ],
+   "explanation": "Una función que informa a la zona cuyo riesgo juzga puede suavizar malas noticias. La independencia permite que reporte riesgos claramente a los líderes."
+  },
+  "CRISC-T2-019": {
+   "stem": "Un riesgo se encuentra por encima de la tolerancia pero dentro del apetito general. ¿Qué debe hacer el practicante del riesgo?",
+   "options": [
+    "Cerrar el riesgo en el registro",
+    "Informe de la acción de su propietario",
+    "Déjalo solo porque el apetito no se excede",
+    "Aumentar la tolerancia en silencio"
+   ],
+   "explanation": "La tolerancia es el límite para esa medida, por lo que una brecha necesita atención incluso cuando la exposición total sigue dentro del apetito."
+  },
+  "CRISC-T2-020": {
+   "stem": "¿Por qué deben establecerse requisitos de seguridad mediante la clasificación de datos en lugar de por tipo de sistema?",
+   "options": [
+    "Clasificación elimina la necesidad de cifrado",
+    "Todos los datos obtienen los mismos controles",
+    "Sistemas entonces no necesitan un nombre de propietario",
+    "La protección sigue el valor de los datos"
+   ],
+   "explanation": "Clasificación clasifica los datos por el daño que causaría su pérdida, por lo que los controles más fuertes van donde los datos son más sensibles, cualquier sistema los sostiene."
+  },
+  "CRISC-T2-021": {
+   "stem": "¿Por qué debería participar el practicante de riesgo en las revisiones de arquitectura empresarial?",
+   "options": [
+    "Para establecer presupuestos y topcount de equipo de arquitectura",
+    "Aprobar las facturas de proveedores para cada nuevo sistema",
+    "Para escribir el código de aplicación para nuevos sistemas",
+    "Para detectar riesgos en los diseños temprano"
+   ],
+   "explanation": "Las opciones de arquitectura corren muchos riesgos. La participación temprana permite que los controles sean diseñados en lugar de atornillarse."
+  },
+  "CRISC-T2-022": {
+   "stem": "¿Qué cambio en el paisaje de amenaza es probable que MOST aumente el riesgo de cadena de suministro?",
+   "options": [
+    "Menos campañas de phishing contra el personal",
+    "Precios más baratos portatil portátil",
+    "Reglas de contraseña más largas",
+    "Ataques a través de actualizaciones de software"
+   ],
+   "explanation": "Compromisar el canal de actualización de un proveedor permite que los atacantes lleguen a muchos clientes de inmediato, lo que aumenta el riesgo de proveedores de confianza."
+  },
+  "CRISC-T2-023": {
+   "stem": "Dos entradas en el registro describen el mismo riesgo en diferentes palabras. ¿Cuál es el problema MAIN?",
+   "options": [
+    "Las clasificaciones para ambas entradas se predeterminarán a cero",
+    "La exposición puede ser doble contada",
+    "El registro será demasiado corto para el tablero",
+    "Los propietarios estarán demasiado ocupados para actualizar ambas entradas"
+   ],
+   "explanation": "Las entradas duplicadas inflan o dividen la imagen de un riesgo y pueden conducir a tratamientos que se solapan o se contraponen."
+  },
+  "CRISC-T2-024": {
+   "stem": "¿Qué plazo de contrato BEST admite la vigilancia del riesgo de proveedores en curso?",
+   "options": [
+    "Derecho a los informes de evaluación",
+    "Cláusula de suministro exclusiva para la unidad de negocio",
+    "Precio fijo para los primeros cinco años de servicio",
+    "Licencias de usuario ilimitadas en todas las filiales"
+   ],
+   "explanation": "Los derechos a los informes de auditoría, certificaciones o cuestionarios permiten que la empresa siga comprobando los controles del proveedor durante el contrato."
+  },
+  "CRISC-T2-025": {
+   "stem": "¿Cuál es el objetivo MAIN de probar el diseño de un control por separado de su operación?",
+   "options": [
+    "Para reducir la muestra necesaria para las pruebas de funcionamiento",
+    "Para evitar la entrada de negocio",
+    "Para ver si podría funcionar en absoluto",
+    "Para saltar el registro de riesgo"
+   ],
+   "explanation": "Una prueba de diseño pregunta si el control, si se realiza como escrito, cumpliría su objetivo. Las pruebas de funcionamiento preguntan si realmente se ejecutó."
+  },
+  "CRISC-T2-026": {
+   "stem": "Un mapa de calor muestra un riesgo de moverse de media a alta. ¿Qué debe dar el informe también?",
+   "options": [
+    "Los códigos de color utilizados",
+    "El software que lo dibujó",
+    "Razones para el cambio y la acción",
+    "Historia completa de cada calificación desde que se abrió"
+   ],
+   "explanation": "Los líderes necesitan saber por qué cambió la calificación y qué se está haciendo, no sólo que cambió."
+  },
+  "CRISC-T2-027": {
+   "stem": "Un estándar requiere encriptación, pero un sistema legado no puede cumplir. ¿Qué debe pasar?",
+   "options": [
+    "Reescribir la política de excluir ese sistema",
+    "Salvo aprobado con fecha final",
+    "Ignora el sistema hasta la próxima revisión",
+    "Suprímase la norma"
+   ],
+   "explanation": "Una excepción documentada y limitada por tiempo mantiene intacta la norma mientras la brecha se rastrea y trata."
+  },
+  "CRISC-T2-028": {
+   "stem": "¿Cuándo debe actualizarse el perfil de riesgo de TI?",
+   "options": [
+    "Sólo después de que un examen externo reporte sobre él",
+    "Sólo una vez por década",
+    "Cuando los riesgos o el cambio de negocio",
+    "Cuando el logotipo cambia"
+   ],
+   "explanation": "El perfil es útil sólo si es actual, por lo que sigue cambios en las amenazas, sistemas, estrategia y resultados de control."
+  },
+  "CRISC-T2-029": {
+   "stem": "¿Cuál es la mejor manera de disponer de datos en unidades que salen de la empresa?",
+   "options": [
+    "Renombrar las carpetas",
+    "Eliminar los archivos normalmente",
+    "Sanitarias a una norma reconocida",
+    "Reforma el disco una vez antes de que salga"
+   ],
+   "explanation": "La eliminación normal y los formatos rápidos dejan los datos recuperables. La sanitización siguiendo un estándar como NIST SP 800-88 hace que la recuperación infeasible."
+  },
+  "CRISC-T2-030": {
+   "stem": "¿Cómo puede el profesional de riesgo BEST decir si la formación de conciencia redujo el riesgo?",
+   "options": [
+    "Evaluaciones de cursos superiores",
+    "Más funcionarios que asisten a los períodos de sesiones",
+    "Menos incidentes relacionados y casi faltas",
+    "Módulos más largos"
+   ],
+   "explanation": "Asistencia y calificación muestran actividad, no efecto. Una caída en incidentes relacionados y errores muestra el comportamiento cambiado."
+  },
+  "CRISC-T2-031": {
+   "stem": "¿Por qué es necesario un inventario preciso de activos para la gestión de la vulnerabilidad?",
+   "options": [
+    "Los escáneres necesitan que se fije su cuota de licencia",
+    "Lista cada riesgo de negocio",
+    "Los sistemas no incluidos nunca se escanean",
+    "Sustituye el parche de sistemas de negocio"
+   ],
+   "explanation": "Un escáner solo cubre lo que se señala. Los sistemas que faltan del inventario llevan fallas que nadie está rastreando."
+  },
+  "CRISC-T2-032": {
+   "stem": "¿Cuándo es el análisis cuantitativo de riesgo MOST apropiado?",
+   "options": [
+    "Cuando no existen datos",
+    "Cuando los propietarios se niegan a reunirse",
+    "Cuando existen datos fiables de pérdida",
+    "Cuando el tiempo es corto y las cifras son escasas"
+   ],
+   "explanation": "Los métodos cuantitativos necesitan cifras creíbles para la frecuencia y la pérdida. Sin ellos, los métodos cualitativos dan un resultado más rápido y más honesto."
+  },
+  "CRISC-T2-033": {
+   "stem": "Las excepciones al estándar de parche han sido renovadas durante tres años. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Renovarlos de nuevo por otros tres años",
+    "Eliminar el estándar de parche para esos sistemas",
+    "Escalada como riesgo no gestionado",
+    "Cerrarlos sin revisión como largo"
+   ],
+   "explanation": "Las renovaciones reiteradas significan que el riesgo nunca se trata. La escalación permite que el liderazgo decida financiar una solución o aceptar formalmente el riesgo."
+  },
+  "CRISC-T2-034": {
+   "stem": "Los controles se documentan y siguen pero no se miden. ¿Qué paso aumentaría su madurez?",
+   "options": [
+    "Dejándolos a cada usuario",
+    "Eliminación de su documentación",
+    "Probando sólo una vez",
+    "Monitorearlos con métricas"
+   ],
+   "explanation": "Los modelos de maduración aumentan de ad hoc a definidos a medida y optimizados. Añadiendo movimientos de medición definidos controles."
+  },
+  "CRISC-T2-035": {
+   "stem": "Un plan de acción está marcado completo, pero la calificación de riesgo no ha cambiado. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Aumentar el apetito de riesgo",
+    "Cerrar el riesgo de una vez desde que se realiza el plan",
+    "Validar que la respuesta funcionó",
+    "Quitar la KRI"
+   ],
+   "explanation": "La terminación de tareas no prueba que el riesgo cayó. El practicante verifica si la respuesta se llevó a cabo según lo previsto y tuvo el efecto previsto."
+  },
+  "CRISC-T2-036": {
+   "stem": "¿Qué debe impulsar el orden en el que aparecen los procesos en el plan de continuidad?",
+   "options": [
+    "El número de personas que cada proceso emplea",
+    "La edad y el proveedor de los sistemas que utilizan",
+    "Orden alfabético",
+    "Su criticidad al negocio"
+   ],
+   "explanation": "La planificación continua restaura primero los procesos más críticos, sobre la base del daño que causaría su pérdida."
+  },
+  "CRISC-T2-037": {
+   "stem": "¿Qué es lo que una taxonomía de riesgo común puede dar una empresa?",
+   "options": [
+    "Menos riesgos propietarios en las unidades de negocio",
+    "Nombres consistentes de tipos de riesgo",
+    "Las primas inferiores de los aseguradores de la empresa",
+    "Más rápidos lanzamientos de software en cada departamento"
+   ],
+   "explanation": "Una taxonomía clasifica riesgos en categorías acordadas, por lo que las unidades describen y desarrollan riesgos similares de la misma manera."
+  },
+  "CRISC-T2-038": {
+   "stem": "En un proyecto Agile, ¿cuándo debe revisarse el riesgo?",
+   "options": [
+    "Sólo en el inicio del proyecto",
+    "Sólo al final del proyecto",
+    "Nunca, Agile no tiene riesgo",
+    "Cada iteración"
+   ],
+   "explanation": "El trabajo ágil cambia cada iteración, por lo que los riesgos se revisitan como el cambio de diseño y atraso."
+  },
+  "CRISC-T2-039": {
+   "stem": "Los servidores desconocidos siguen apareciendo en la red. ¿Qué muestra este MAINLY?",
+   "options": [
+    "Demasiados propietarios de riesgos",
+    "apetito de bajo riesgo",
+    "Control fuerte de cambio",
+    "Gestión de activos débiles"
+   ],
+   "explanation": "Los activos que faltan del inventario no tienen dueño, ni clasificación ni controles asegurados, lo que constituye una brecha en la gestión de activos."
+  },
+  "CRISC-T2-040": {
+   "stem": "¿Qué marco se construye alrededor de las funciones Govern, Identificar, Proteger, Detectar, Responder y Recover?",
+   "options": [
+    "COBIT 2019",
+    "NIST CSF 2.0",
+    "ITIL 4",
+    "ISO 31000"
+   ],
+   "explanation": "El Marco de Seguridad Cibernética de NIST 2.0 añadió Govern a sus cinco funciones anteriores. COBIT es un marco de gobernanza, ISO 31000 una directriz de riesgo y ITIL un marco de servicio."
+  },
+  "CRISC-T2-041": {
+   "stem": "¿Por qué debería el practicante de riesgo revisar los incidentes que sucedieron en las empresas pares?",
+   "options": [
+    "Reemplazan la necesidad de datos internos de pérdida",
+    "Ellos revelan nuevos escenarios plausibles",
+    "Establecen presupuestos",
+    "Demuestan que los propios controles de la firma son sólidos"
+   ],
+   "explanation": "Los eventos externos muestran lo que puede suceder con empresas similares y ayudan a crear escenarios realistas incluso sin pérdidas locales."
+  },
+  "CRISC-T2-042": {
+   "stem": "¿Qué fórmula mejor describe el riesgo residual?",
+   "options": [
+    "Riesgo hereditario menor efecto de control",
+    "Costo de control menos valor de activo",
+    "Total de tiempo de riesgo de auditoría",
+    "Riesgo hereditario más el costo de los controles"
+   ],
+   "explanation": "El riesgo residual es lo que queda una vez que el efecto de los controles se toma de riesgo inherente. Se compara con el apetito para decidir si se necesita más."
+  },
+  "CRISC-T2-043": {
+   "stem": "Muchos hallazgos abiertos comparten una causa raíz. ¿Cuál es la mejor respuesta?",
+   "options": [
+    "Fijar la causa común",
+    "Cierra cada uno por separado",
+    "Pedir a los auditores que dejen de informar",
+    "Aumentar el apetito de riesgo"
+   ],
+   "explanation": "El abordar la causa compartida resuelve varios hallazgos de inmediato y los impide regresar."
+  },
+  "CRISC-T2-044": {
+   "stem": "¿Qué fuente enumera un catálogo de controles de seguridad y privacidad para sistemas de información?",
+   "options": [
+    "NIST SP 800-30",
+    "COSO ERM",
+    "ISO 31000",
+    "NIST SP 800-53"
+   ],
+   "explanation": "SP 800-53 es un catálogo de control. ISO 31000 y COSO ERM cubren la gestión de riesgos en general, y SP 800-30 cubre la evaluación de riesgos."
+  },
+  "CRISC-T2-045": {
+   "stem": "¿Qué fuente proporciona los datos objetivos del MOST para monitorizar el control de acceso?",
+   "options": [
+    "Reclamaciones de comercialización de proveedores",
+    "Registros e informes de sistemas",
+    "Encuestas de opinión del personal",
+    "Propietarios auto-ratings"
+   ],
+   "explanation": "Los registros generados por el sistema muestran lo que realmente sucedió. Las autoevaluaciónes y encuestas dependen de la opinión."
+  },
+  "CRISC-T2-046": {
+   "stem": "¿Qué normas establece requisitos para un sistema de gestión de la seguridad de la información?",
+   "options": [
+    "ISO 31000",
+    "ISO/IEC 27001",
+    "ISO 9001",
+    "ISO 22301"
+   ],
+   "explanation": "ISO/IEC 27001 especifica los requisitos de ISMS. ISO 9001 es gestión de calidad, orientación de riesgo ISO 31000 y continuidad de negocio ISO 22301."
+  },
+  "CRISC-T2-047": {
+   "stem": "Una prueba de recuperación restaura un sistema correctamente pero toma tres días, y su RTO es un día. ¿Qué muestra?",
+   "options": [
+    "La OCR debe elevarse a tres días",
+    "Los fondos deben tomarse con menos frecuencia",
+    "La recuperación no cumple con los requisitos",
+    "El software de copia de seguridad falló la prueba"
+   ],
+   "explanation": "La restauración funcionó, pero no dentro del tiempo que el negocio se establece. La brecha es un riesgo de reportar y tratar, no una razón para cambiar silenciosamente el objetivo."
+  },
+  "CRISC-T2-048": {
+   "stem": "¿Qué acción de los líderes MOST construye una cultura de conciencia de riesgo?",
+   "options": [
+    "Siguiendo las reglas que establecen",
+    "Escribir políticas más largas y detalladas",
+    "Recortar el presupuesto de capacitación para financiar controles",
+    "Añadiendo más revisores a cada unidad de negocio"
+   ],
+   "explanation": "Los líderes que siguen los controles y discutan el riesgo ponen abiertamente el tono para todos los demás."
+  },
+  "CRISC-T2-049": {
+   "stem": "Dos países donde opera la firma establecen reglas de datos contradictorias. ¿Quién debe resolver el enfoque?",
+   "options": [
+    "Técnicos locales de TI",
+    "El proveedor de la nube",
+    "Asesor jurídico con dirigentes empresariales",
+    "El analista de riesgo solo"
+   ],
+   "explanation": "Los derechos legales en conflicto necesitan interpretación jurídica y decisión empresarial. El practicante evalúa el riesgo de un enfoque elegido."
+  },
+  "CRISC-T2-050": {
+   "stem": "¿Por qué incluir escenarios con baja probabilidad pero impacto severo?",
+   "options": [
+    "Son fáciles de tratar",
+    "Los reguladores requieren exactamente diez",
+    "Pueden amenazar la supervivencia",
+    "Reducen los riesgos generales"
+   ],
+   "explanation": "Los acontecimientos graves como un desastre regional pueden superar la capacidad de la empresa, por lo que necesitan planificación incluso cuando es poco probable."
+  },
+  "CRISC-T2-051": {
+   "stem": "Un BIA muestra que un proceso puede perder un día de datos pero debe reanudarse dentro de dos horas. ¿Cuáles dos valores fueron establecidos?",
+   "options": [
+    "RPO un día, RTO dos horas",
+    "RTO un día, RPO dos horas",
+    "MTD un día, RPO dos horas",
+    "RTO un día, MTD dos horas"
+   ],
+   "explanation": "La pérdida de datos tolerable es el objetivo de punto de recuperación; el tiempo de reanudación es el objetivo de tiempo de recuperación."
+  },
+  "CRISC-T2-052": {
+   "stem": "Agregar un control a un riesgo crea un nuevo riesgo en otro lugar. ¿Cuál es el nuevo llamado?",
+   "options": [
+    "Riesgo de capacidad",
+    "Riesgo inherente",
+    "Riesgo secundario",
+    "Riesgos aceptados"
+   ],
+   "explanation": "El riesgo secundario surge directamente de la realización de una respuesta, y debe evaluarse como cualquier otro riesgo."
+  },
+  "CRISC-T2-053": {
+   "stem": "El costo de un control supera la reducción de la pérdida esperada que trae. ¿Qué sugiere esto?",
+   "options": [
+    "No puede justificarse",
+    "Es la mejor opción disponible",
+    "Debe fortalecerse aún más",
+    "No necesita revisión"
+   ],
+   "explanation": "Una vista costo-beneficio compara el costo de un control con el riesgo que elimina. Un control que cuesta más de lo que ahorra necesidades repensar a menos que la ley lo requiera."
+  },
+  "CRISC-T2-054": {
+   "stem": "Una unidad de negocio informa de resultados perfectos de KRI que nadie puede rastrear los datos de origen. ¿Cuál es la preocupación MAIN?",
+   "options": [
+    "La unidad tiene demasiadas personas en su equipo de riesgo",
+    "El apetito de riesgo de la unidad está demasiado alto",
+    "Los KRI ya no son necesarios en esa unidad",
+    "Los resultados pueden ser inconfiables"
+   ],
+   "explanation": "Las métricas que no pueden ser rastreadas y verificadas pueden ser erróneas o masajeadas, por lo que no deben ser confiadas en hasta validarse."
+  },
+  "CRISC-T2-055": {
+   "stem": "Muchos sensores conectados a Internet se añaden a una fábrica. ¿Qué riesgo aumenta el MOST?",
+   "options": [
+    "Volumen de datos inferior",
+    "Superficie de ataque más grande",
+    "Menos necesidad de vigilancia",
+    "Menos dispositivos para parche"
+   ],
+   "explanation": "Cada dispositivo conectado es otro punto de entrada, a menudo con seguridad predeterminada débil y parche limitado."
+  },
+  "CRISC-T2-056": {
+   "stem": "¿Por qué el programa de gestión de riesgos tiene sus propios objetivos?",
+   "options": [
+    "Para establecer el presupuesto de TI",
+    "Para medir si añade valor",
+    "Reemplazar los objetivos empresariales con objetivos de riesgo",
+    "Limitar el alcance de la auditoría"
+   ],
+   "explanation": "Los objetivos del programa vinculados a los objetivos institucionales permiten que el liderazgo vea si la gestión del riesgo está funcionando y vale su costo."
+  },
+  "CRISC-T2-057": {
+   "stem": "¿Qué dos funciones suelen sentarse en la segunda línea? (Elija dos.)",
+   "options": [
+    "Gestión de riesgos",
+    "Operaciones de nómina",
+    "Cumplimiento",
+    "Auditoría interna",
+    "Desarrollo de programas"
+   ],
+   "explanation": "La gestión del riesgo y el cumplimiento supervisan y cuestionan la primera línea. La auditoría interna es la tercera línea; el desarrollo y la nómina de sueldos son operaciones de primera línea."
+  },
+  "CRISC-T2-058": {
+   "stem": "Los datos personales son reemplazados por códigos, y la clave se almacena separadamente. ¿Qué es esta técnica?",
+   "options": [
+    "Copia de seguridad tokenizada",
+    "Cifrado en reposo",
+    "Máscara de datos para pantalla",
+    "Pseudónimomization"
+   ],
+   "explanation": "Los datos plisonizados pueden vincularse de nuevo a una persona sólo con la clave separada, que reduce la exposición pero todavía cuenta como datos personales."
+  },
+  "CRISC-T2-059": {
+   "stem": "¿Qué dos elementos deben incluir un modelo de amenaza de una aplicación web? (Elija dos.)",
+   "options": [
+    "Calendario de vacaciones del personal",
+    "Corrientes de datos y límites de confianza",
+    "Plan de oficinas",
+    "Objetivos de venta de proveedores",
+    "Los atacantes de puntos de entrada podrían usar"
+   ],
+   "explanation": "Mapas de modelación de amenazas cómo se mueven los datos, donde cambia la confianza y donde un atacante podría entrar. Los planos y planos del piso no describen la superficie de ataque de la aplicación."
+  },
+  "CRISC-T2-060": {
+   "stem": "¿Qué método se basa en talleres estructurados con el personal para identificar activos y amenazas críticos?",
+   "options": [
+    "Monte Carlo",
+    "Seis sigma",
+    "OCTAVE",
+    "STRIDE"
+   ],
+   "explanation": "OCTAVE es un método de evaluación de riesgos autodirigido y basado en talleres. STRIDE clasifica amenazas, Monte Carlo simula los resultados y Six Sigma es un método de calidad."
+  },
+  "CRISC-T2-061": {
+   "stem": "¿Qué dos pasos pertenecen al final de una relación de proveedor? (Elija dos.)",
+   "options": [
+    "Ampliar su contrato por un año",
+    "Dale nuevas cuentas de administración",
+    "Aumentar la calificación de riesgo del vendedor",
+    "Los datos de confirmación se devuelven o se destruyen",
+    "Rechazar el acceso del vendedor"
+   ],
+   "explanation": "Offboarding elimina el acceso y se asegura de que los datos de la empresa no se queden con el proveedor. Calificaciones y nuevas cuentas no se aplican una vez que el trabajo haya terminado."
+  },
+  "CRISC-T2-062": {
+   "stem": "¿Qué dos opciones aumentan la confianza en una prueba de control basada en muestras? (Elija dos.)",
+   "options": [
+    "Selección aleatoria de los elementos",
+    "Sólo artículos de un día",
+    "Pruebas de casos fáciles",
+    "Tamaño de muestra más grande",
+    "Muestras elegidas por el propietario"
+   ],
+   "explanation": "Una muestra más grande y dibujada aleatoriamente representa mejor a toda la población. Las muestras cortadas por el propietario o estrechas pueden ocultar fallos."
+  },
+  "CRISC-T2-063": {
+   "stem": "¿Qué práctica BEST ayuda a la función de riesgo a detectar riesgos emergentes temprano?",
+   "options": [
+    "Recortar los piensos de amenaza para reducir el ruido de alerta",
+    "Reimpresión de la política establecida una vez cada año",
+    "Escaneo del horizonte regular",
+    "Liberar el registro de riesgo entre las opiniones"
+   ],
+   "explanation": "El escaneo horizontal examina sistemáticamente las tendencias de tecnología, jurídica, de mercado y de amenaza para los cambios que podrían crear nuevos riesgos."
+  },
+  "CRISC-T2-064": {
+   "stem": "¿Qué visión de riesgo añade la gestión de cartera que la gestión de cada proyecto carece por sí sola?",
+   "options": [
+    "Riesgo combinado en todos los proyectos",
+    "La carga semanal de cada desarrollador",
+    "Listas de precios de vendedor",
+    "Resultados detallados de la revisión de código"
+   ],
+   "explanation": "Mirando a través de la cartera muestra dependencias compartidas, concentración en las mismas personas o proveedores, y exposición total, que ningún plan de proyecto muestra."
+  },
+  "CRISC-T2-065": {
+   "stem": "Un procedimiento contradice la política de riesgo aprobada de TI. ¿Qué debe prevalecer?",
+   "options": [
+    "La política, hasta que haya cambiado formalmente",
+    "El procedimiento, ya que es más detallado",
+    "Lo que sea que haya escrito más recientemente",
+    "Lo que el equipo prefiera"
+   ],
+   "explanation": "La política lleva la intención aprobada del liderazgo y los procedimientos lo llevan a cabo. Se debe corregir un procedimiento conflictivo, o la política cambió por aprobación."
+  },
+  "CRISC-T2-066": {
+   "stem": "¿Por qué debe indicarse el apetito en términos mensurables cuando sea posible?",
+   "options": [
+    "Así que las unidades de negocio pueden establecer sus propios límites",
+    "Así que se pueden detectar las brechas",
+    "Así que nunca necesita revisión",
+    "Así que todos los riesgos se vuelven cero"
+   ],
+   "explanation": "Los límites mensurables permiten mostrar el monitoreo cuando la exposición se mueve fuera de lo que el liderazgo aceptó."
+  },
+  "CRISC-T2-067": {
+   "stem": "¿Qué KRI BEST indica el creciente riesgo de disponibilidad para un servicio de pedidos en línea?",
+   "options": [
+    "Cuenta de excepciones de política abierta",
+    "Carga de pico como una parte de la capacidad",
+    "Tasa de terminación de la capacitación en materia de concienciación",
+    "Número de reiniciamientos de contraseña cada mes"
+   ],
+   "explanation": "A medida que la carga máxima se acerca a la capacidad, la posibilidad de una salida aumenta antes de que ocurra cualquier fallo. Las otras medidas siguen diferentes riesgos."
+  },
+  "CRISC-T2-068": {
+   "stem": "¿Qué debe decidir qué tan rápido debe fijarse una vulnerabilidad encontrada?",
+   "options": [
+    "El orden en el que los escaneos lo encontraron",
+    "La marca de escáner que lo reportó",
+    "El tamaño del equipo que posee el sistema",
+    "Su riesgo para el negocio"
+   ],
+   "explanation": "Los plazos de rehabilitación siguen el riesgo: gravedad, explotación, valor de activos y exposición conjunta."
+  },
+  "CRISC-T2-069": {
+   "stem": "¿Qué añade una simulación Monte Carlo a un análisis cuantitativo de riesgo?",
+   "options": [
+    "Una pérdida exacta",
+    "Una clasificación de las aptitudes del personal",
+    "Una lista de agentes de amenazas",
+    "Una gama de resultados probables"
+   ],
+   "explanation": "La ejecución de muchos ensayos aleatorios sobre rangos de insumos produce una distribución de pérdidas, mostrando tanto resultados típicos como extremos."
+  },
+  "CRISC-T2-070": {
+   "stem": "¿Por qué un responsable de riesgos debe ser un gerente con autoridad sobre el área afectada?",
+   "options": [
+    "Son independientes del área que supervisan",
+    "Conocen cada detalle técnico",
+    "Revisan todos los riesgos comerciales anuales",
+    "Pueden financiar y dirigir la respuesta"
+   ],
+   "explanation": "Un propietario de riesgos debe poder tomar y llevar a cabo decisiones sobre el riesgo, que necesita autoridad y recursos."
+  },
+  "CRISC-T2-071": {
+   "stem": "Se instala un control pero nadie se le dice cómo usarlo. ¿Qué es lo más probable?",
+   "options": [
+    "Le costará menos",
+    "Pasará cada prueba",
+    "No funcionará como se pretendía",
+    "Bajará el riesgo inherente a la vez"
+   ],
+   "explanation": "La gente debe saber su papel en un control. Sin entrenamiento y comunicación, un diseño de sonido falla en funcionamiento."
+  },
+  "CRISC-T2-072": {
+   "stem": "¿Qué característica hace que un marcador de riesgo MOST sea útil para un jefe de unidad de negocio?",
+   "options": [
+    "Sus riesgos contra los límites",
+    "Registros de troncos crudos de sus sistemas",
+    "El cargo del auditor",
+    "Cada riesgo en la empresa en una tabla"
+   ],
+   "explanation": "Un marcador centrado en los propios riesgos de la unidad y cómo se comparan con la tolerancia ayuda a su cabeza a decidir en qué actuar."
+  },
+  "CRISC-T2-073": {
+   "stem": "¿Qué dos prácticas reducen el riesgo de la malconfiguración de la nube? (Elija dos.)",
+   "options": [
+    "Registro de nubes deshabilitadas",
+    "Configuración manual cada vez",
+    "Derechos de aduana para todos los usuarios",
+    "Controles de configuración automatizados",
+    "Plantillas con ajustes aprobados"
+   ],
+   "explanation": "Las plantillas estándar y los controles automatizados mantienen la configuración consistente y capturan la deriva. Los derechos de administración y la configuración manual hacen errores más probable."
+  },
+  "CRISC-T2-074": {
+   "stem": "Un proceso clave depende de un proveedor sin respaldo. ¿Qué debilidad de resistencia es esta?",
+   "options": [
+    "Exceso de redundancia",
+    "Reglas de contraseña débiles",
+    "Pobres cambios de registro",
+    "Punto único de falla"
+   ],
+   "explanation": "Cuando un proveedor puede detener el proceso, su fracaso se convierte en el fracaso del proceso. La planificación de la resiliencia busca estas dependencias."
+  },
+  "CRISC-T2-075": {
+   "stem": "Antes de firmar, ¿qué debería comprobar el practicante de riesgo en un contrato de nube?",
+   "options": [
+    "Número de funcionarios de ventas",
+    "Funciones de seguridad que cada parte tiene",
+    "Esquema de color del portal",
+    "Localizaciones de oficina del proveedor sólo"
+   ],
+   "explanation": "Contratos establecidos que es responsable de qué controles. Los beneficios entre el proveedor y las obligaciones del cliente se convierten en riesgos no gestionados."
+  },
+  "CRISC-D-001": {
+   "stem": "¿Qué significa que un gerente sea responsable de un riesgo?",
+   "options": [
+    "Ellos realizan cada tarea relacionada con ellos mismos",
+    "Califican todos los riesgos comerciales",
+    "Ellos responden por cómo se trata",
+    "Aproban las compras de TI"
+   ],
+   "explanation": "La rendición de cuentas significa poseer el resultado y las decisiones. Las tareas pueden ser delegadas a otros responsables de llevarlas a cabo."
+  },
+  "CRISC-D-002": {
+   "stem": "¿Cuál es el beneficio MAIN de un registro de riesgo de una sola empresa en muchas listas locales?",
+   "options": [
+    "Una visión de los riesgos conexos",
+    "Menos riesgos reportados a la junta directiva",
+    "No es necesario que los propietarios de riesgos en unidades",
+    "Menos necesidad de controles"
+   ],
+   "explanation": "Un registro compartido permite a los líderes ver los riesgos superpuestos y relacionados entre las dependencias y establecer prioridades de una sola base."
+  },
+  "CRISC-D-003": {
+   "stem": "¿Qué es un evento de riesgo?",
+   "options": [
+    "Un registro en la lista de activos",
+    "Un cheque de control diario",
+    "Una reunión del comité de riesgo",
+    "Algo que sucede y causa pérdida"
+   ],
+   "explanation": "Un evento de riesgo es un hecho que puede afectar objetivos, como un outage, una brecha o un cambio fallido."
+  },
+  "CRISC-D-004": {
+   "stem": "¿Quién debe mantener el registro de riesgo de TI actual?",
+   "options": [
+    "Cada usuario para sus propios riesgos",
+    "Función de riesgo con entrada de los propietarios",
+    "Unidades de negocios sin vista central",
+    "El proveedor de herramientas"
+   ],
+   "explanation": "La función de riesgo mantiene el registro, pero los propietarios suministran actualizaciones sobre sus riesgos y tratamientos."
+  },
+  "CRISC-D-005": {
+   "stem": "¿Qué es un ejemplo de mitigación de riesgos?",
+   "options": [
+    "Firmando el riesgo",
+    "Comprar una política cibernética",
+    "Añadiendo inicio de sesión multifactorial",
+    "Parar un servicio en línea"
+   ],
+   "explanation": "El acceso multifactorial reduce la probabilidad de que se tome cuenta. El seguro comparte el riesgo, parar un servicio lo evita y firmar lo acepta."
+  },
+  "CRISC-D-006": {
+   "stem": "¿Qué es un control disuasivo?",
+   "options": [
+    "Bandera de advertencia en el inicio de sesión",
+    "Alerta de intrusión email",
+    "Restaurar imagen",
+    "Copia de seguridad de datos nocturnos"
+   ],
+   "explanation": "Un disuasivo desalienta a una persona de intentar el acto. Respaldos y restaura las imágenes recuperarse, y alertas detectar."
+  },
+  "CRISC-D-007": {
+   "stem": "¿Por qué cada RK debería tener un umbral fijado por adelantado?",
+   "options": [
+    "Así que el indicador nunca necesita cambiar",
+    "Así que viola la acción inmediata",
+    "Así que los revisores pueden ignorarlo entre las auditorías",
+    "Así que sólo muestra buenas noticias para el consejo"
+   ],
+   "explanation": "Los puntos de contacto a la tolerancia convierten una métrica en un desencadenante para la escalada y la respuesta."
+  },
+  "CRISC-D-008": {
+   "stem": "¿Dónde deben registrarse las causas y los métodos de trabajo conocidos para incidentes recurrentes?",
+   "options": [
+    "Declaración de riesgo del apetito",
+    "Registro de eliminación de activos",
+    "Contrato de vendedor",
+    "Base de datos de error conocida"
+   ],
+   "explanation": "Los registros de gestión de problemas registran errores conocidos con sus soluciones de trabajo, por lo que los mostradores de servicios resuelven los incidentes repetidos más rápido hasta que se fije la causa."
+  },
+  "CRISC-D-009": {
+   "stem": "¿Qué significa la privacidad por diseño?",
+   "options": [
+    "Dejar todas las opciones de privacidad al usuario",
+    "Agregar controles de privacidad después del lanzamiento si es necesario",
+    "Anuncios de privacidad",
+    "Construir la privacidad desde el principio"
+   ],
+   "explanation": "Las protecciones de privacidad son parte de los requisitos y diseño de un sistema, no añadido después de que aparezcan problemas."
+  },
+  "CRISC-D-010": {
+   "stem": "¿Con qué frecuencia se deben revisar las políticas de riesgo de TI?",
+   "options": [
+    "En un ciclo de juego y después de grandes cambios",
+    "Nunca una vez aprobado",
+    "Sólo cuando un auditor lo pide",
+    "Cada vez que un usuario se queja"
+   ],
+   "explanation": "Las políticas siguen siendo pertinentes mediante exámenes programados más exámenes después de cambios importantes en el negocio, las leyes o la tecnología."
+  },
+  "CRISC-D-011": {
+   "stem": "Una startup acepta más riesgo de crecer rápidamente. ¿Qué describe esto?",
+   "options": [
+    "Una taxonomía de riesgo perdida",
+    "Un apetito de riesgo más alto",
+    "Una capacidad de riesgo menor",
+    "Un diseño de control más débil"
+   ],
+   "explanation": "Appetite refleja cuánto riesgo una empresa está dispuesta a asumir en la búsqueda de sus objetivos, y varía con la estrategia y la cultura."
+  },
+  "CRISC-D-012": {
+   "stem": "¿Qué fuente da al practicante de riesgo la visión oportuna de MOST de campañas de ataque activas?",
+   "options": [
+    "Folletos de productos",
+    "Amenazas de inteligencia",
+    "Informes anuales sobre riesgos comerciales",
+    "Pasado minutos de la junta"
+   ],
+   "explanation": "Inteligencia de amenazas informa lo que los atacantes están haciendo ahora. Informes anuales y minutos de la tabla miran hacia atrás."
+  },
+  "CRISC-D-013": {
+   "stem": "Un riesgo tiene una ALE de \\$90,000 y se produce tres veces al año. ¿Cuál es su única pérdida en dólares?",
+   "options": [
+    "30000",
+    "45000",
+    "90000",
+    "270000"
+   ],
+   "explanation": "SLE = ALE / ARO = 90,000 / 3 = 30,000 dólares. Multiplicar en lugar de dividir da 270,000."
+  },
+  "CRISC-D-014": {
+   "stem": "¿Quién debería aprobar una excepción a una norma de seguridad?",
+   "options": [
+    "Cualquier miembro del equipo de seguridad de TI",
+    "El colega del solicitante",
+    "El proveedor de software",
+    "Propietario de riesgo en la autoridad correcta"
+   ],
+   "explanation": "La persona responsable del riesgo, a un nivel que coincide con su tamaño, aprueba la excepción y acepta lo que trae."
+  },
+  "CRISC-D-015": {
+   "stem": "La investigación por sí sola es una evidencia débil porque:",
+   "options": [
+    "Se basa en lo que la gente dice",
+    "Costos más que reperformance del control",
+    "Necesita software especial para realizarlo",
+    "Toma demasiado tiempo para actuar en la práctica"
+   ],
+   "explanation": "Preguntar al propietario le dice lo que creen que sucede, no prueba de que lo hace. Generalmente se combina con otros métodos."
+  },
+  "CRISC-D-016": {
+   "stem": "¿Cuál es la debilidad MAIN de autoevaluación de control?",
+   "options": [
+    "Los propietarios pueden calificarse demasiado amablemente",
+    "Necesita costosos consultores externos",
+    "Elimina la propiedad de los administradores",
+    "No puede cubrir los controles manuales"
+   ],
+   "explanation": "Las personas que revisan sus propios controles pueden pasar por alto o minimizar los fallos, por lo que los resultados de autoevaluación necesitan controles independientes."
+  },
+  "CRISC-D-017": {
+   "stem": "¿Por qué no se deben copiar datos de producción en sistemas de prueba desenmascarados?",
+   "options": [
+    "Los exámenes se ejecutarían más lentamente con datos reales",
+    "La producción pararía",
+    "Los desarrolladores pierden acceso",
+    "Los sistemas de ensayo están menos protegidos"
+   ],
+   "explanation": "Los entornos de prueba suelen tener controles más débiles y un acceso más amplio, por lo que los datos personales reales están expuestos."
+  },
+  "CRISC-D-018": {
+   "stem": "¿Por qué los mensajes de conciencia explican por qué existe una regla?",
+   "options": [
+    "Los reguladores requieren razones en cada mensaje",
+    "Elimina todos los errores",
+    "Longúa mensajes",
+    "La gente sigue las reglas que entienden"
+   ],
+   "explanation": "Explicar el riesgo detrás de una regla construye apoyo y ayuda al personal a aplicarlo en situaciones que la regla no deletrea."
+  },
+  "CRISC-D-019": {
+   "stem": "¿Por qué los datos y el software deben estar en el inventario de activos, no sólo hardware?",
+   "options": [
+    "Datos no tiene propietario",
+    "A menudo llevan el valor más alto",
+    "El software no puede perderse",
+    "Hardware nunca necesita ser rastreado en absoluto"
+   ],
+   "explanation": "La información y las aplicaciones son a menudo lo que la empresa más necesita proteger. Un inventario de dispositivos por sí solo los extraña."
+  },
+  "CRISC-D-020": {
+   "stem": "¿Quién da al órgano rector garantías independientes sobre la gestión del riesgo?",
+   "options": [
+    "Auditoría interna",
+    "Gestores de líneas en cada unidad",
+    "Operadores de control en cada equipo",
+    "Los propietarios de riesgos para cada riesgo"
+   ],
+   "explanation": "La auditoría interna es independiente de la gestión y los informes al órgano rector, generalmente por conducto del comité de auditoría."
+  },
+  "CRISC-D-021": {
+   "stem": "¿Por qué la gestión de la vulnerabilidad debe cubrir configuraciones débiles, no sólo parches perdidos?",
+   "options": [
+    "Las configuraciones no pueden ser escaneadas",
+    "Los auditores sólo tienen ajustes de prueba",
+    "Patches nunca arreglan los defectos reales",
+    "Los ajustes de debilidad también se pueden explotar"
+   ],
+   "explanation": "Las contraseñas predeterminadas, los servicios abiertos y los permisos sueltos dan a los atacantes una manera tan segura como un defecto inigualable, por lo que pertenecen al mismo proceso."
+  },
+  "CRISC-D-022": {
+   "stem": "¿Qué entrada es MOST importante cuando un BIA clasifica los procesos?",
+   "options": [
+    "Número de servidores que utilizan",
+    "Tamaño de su oficina",
+    "Impacto de su pérdida en el negocio",
+    "Edad de su software"
+   ],
+   "explanation": "El ranking se basa en el daño causado por la inactividad: pérdida de ingresos, exposición legal, efectos del cliente y seguridad."
+  },
+  "CRISC-D-023": {
+   "stem": "¿Cuándo se debe evaluar primero el riesgo de un vendedor?",
+   "options": [
+    "En la primera renovación del contrato",
+    "Antes de firmar el contrato",
+    "Después del primer incidente",
+    "Cuando el vendedor pregunte"
+   ],
+   "explanation": "Evaluar antes de firmar permite que la empresa elija otro proveedor o negocie controles en el contrato."
+  },
+  "CRISC-D-024": {
+   "stem": "¿Qué es un control clave?",
+   "options": [
+    "Un control anual",
+    "Un control de la tabla se ejecuta",
+    "Cualquier control con contraseña",
+    "Uno cuyo fracaso deja el riesgo sin tratar"
+   ],
+   "explanation": "Los controles clave son los que la respuesta al riesgo depende principalmente, por lo que se acercan a las pruebas y el monitoreo."
+  },
+  "CRISC-D-025": {
+   "stem": "¿Por qué se debe documentar la fuente de cada métrica de riesgo?",
+   "options": [
+    "Así que los informes a la junta parecen más completos",
+    "Así que los propietarios pueden cambiarlo cuando necesitan",
+    "Así que los resultados pueden ser verificados",
+    "Así que los datos permanecen privados al equipo de riesgo"
+   ],
+   "explanation": "Saber de dónde provienen los datos permite a otros comprobar la exactitud y repetir la medición."
+  },
+  "CRISC-D-026": {
+   "stem": "¿Qué establece un objetivo de tiempo de recuperación?",
+   "options": [
+    "¿Con qué frecuencia retroceder?",
+    "¿Cuántos datos se pueden perder en un outage",
+    "Cuánto tiempo trabaja el personal",
+    "Qué rápido debe estar el sistema de vuelta"
+   ],
+   "explanation": "La RTO es el tiempo objetivo para restaurar un sistema o proceso después de la interrupción. La RPO establece la pérdida de datos tolerable."
+  },
+  "CRISC-D-027": {
+   "stem": "Una cuota de archivo mezcla datos clasificados como internos con datos clasificados como restringidos. ¿Cuál es el riesgo MAIN?",
+   "options": [
+    "Los respaldos de la parte tardan más",
+    "Los usuarios no pueden encontrar sus archivos",
+    "Los datos internos se restringen por ley",
+    "Datos restringidos obtienen sólo protección interna"
+   ],
+   "explanation": "Un lugar compartido generalmente está protegido a un nivel. A menos que se separan los datos restringidos o se eleva toda la parte, se obtienen controles más débiles de lo que su clase requiere."
+  },
+  "CRISC-D-028": {
+   "stem": "Se está diseñando un nuevo proceso. ¿Cuándo se debe considerar el riesgo?",
+   "options": [
+    "Una vez que se contrata personal",
+    "Después de su primer fracaso",
+    "Durante su diseño",
+    "En la próxima auditoría anual"
+   ],
+   "explanation": "El pensamiento de riesgo de construcción en el diseño es más barato y más eficaz que añadir controles después de que el proceso es en vivo."
+  },
+  "CRISC-D-029": {
+   "stem": "¿Qué norma ofrece directrices generales para gestionar cualquier tipo de riesgo?",
+   "options": [
+    "SOC 2 Tipo II",
+    "ISO 31000",
+    "PCI DSS v4.0",
+    "ISO/IEC 27002"
+   ],
+   "explanation": "ISO 31000 establece principios, un marco y un proceso de gestión de riesgos de cualquier tipo. Los otros cubren controles de seguridad, datos de tarjetas o seguridad de servicio."
+  },
+  "CRISC-D-030": {
+   "stem": "¿Por qué se deben revisar regularmente los escenarios de riesgo?",
+   "options": [
+    "Los escenarios expiran por ley después de cada año",
+    "Los propietarios deben girar a una nueva unidad cada año",
+    "Los escenarios antiguos cuestan dinero para mantener en el registro",
+    "Cambio de amenazas y sistemas"
+   ],
+   "explanation": "Nueva tecnología, cambios de negocio y métodos de atacante hacen que algunos escenarios se estancan y crean nuevos."
+  },
+  "CRISC-D-031": {
+   "stem": "¿Por qué es el riesgo inherente que vale la pena grabar cuando ya existen controles?",
+   "options": [
+    "Muestra la exposición si los controles fallan",
+    "Sustituye el riesgo residual en los informes",
+    "Establece el programa de copia de seguridad",
+    "Reduce las tasas de seguro"
+   ],
+   "explanation": "El riesgo inherente muestra cuánto depende de los controles, lo que ayuda a decidir cuán cerca de ellos."
+  },
+  "CRISC-D-032": {
+   "stem": "¿Dónde deben rastrearse los resultados de la auditoría abierta para la función de riesgo?",
+   "options": [
+    "Registro de emisión vinculado al registro",
+    "Sistema de venta de billetes",
+    "Carpetas personales de correo electrónico",
+    "Un carpeta impreso"
+   ],
+   "explanation": "Vincular los hallazgos a los riesgos en un registro central muestra cómo las brechas de control afectan la exposición y permiten que los propietarios sean perseguidos."
+  },
+  "CRISC-D-033": {
+   "stem": "¿Qué compara un análisis de brecha de control?",
+   "options": [
+    "Precios de dos proveedores",
+    "Controles obligatorios con los en su lugar",
+    "Disposiciones de oficinas",
+    "Personalización con sus sueldos"
+   ],
+   "explanation": "Análisis de gap muestra qué controles requeridos faltan o son débiles, guiando dónde actuar."
+  },
+  "CRISC-D-034": {
+   "stem": "Un plan de acción sigue deslizándose su fecha de vencimiento. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Suprimir el plan",
+    "Escalar al administrador del propietario del riesgo",
+    "Cambiar el estado de riesgo para cerrar por ahora",
+    "Esperar el próximo examen para informar de la demora"
+   ],
+   "explanation": "Las demoras reiteradas dejan sin tratar el riesgo. La escalada dentro de la gobernanza hace que el liderazgo sea consciente y les permite actuar."
+  },
+  "CRISC-D-035": {
+   "stem": "¿Por qué la computación cuántica debería estar en la lista de riesgo a largo plazo?",
+   "options": [
+    "Se prolonga las contraseñas",
+    "Baja los costos de la nube",
+    "Hace que la detección actual de malware obsolete",
+    "Puede romper la encriptación de clave pública"
+   ],
+   "explanation": "Un equipo cuántico lo suficientemente grande podría romper algoritmos de clave pública ampliamente usados, por lo que los datos con una vida de secreto larga puede necesitar nuevos métodos."
+  },
+  "CRISC-D-036": {
+   "stem": "¿Por qué un marco no reemplaza una evaluación de riesgo?",
+   "options": [
+    "Los marcos no tienen controles",
+    "Las evaluaciones son ilegales",
+    "Los controles deben ajustarse a los riesgos de la firma",
+    "Los marcos siempre están fuera de la fecha"
+   ],
+   "explanation": "Un marco ofrece un amplio conjunto de controles, la evaluación decide qué aplica, qué tan fuerte deben ser y dónde enfocarse."
+  },
+  "CRISC-D-037": {
+   "stem": "Un gerente presiona al personal para que registre un cheque de control fallido como eficaz. ¿Qué debe hacer el personal?",
+   "options": [
+    "Eliminar el registro de prueba",
+    "Informarlo a través de canales de ética",
+    "Reembolsa el cheque hasta que tenga éxito",
+    "Grabarlo como efectivo como se dijo"
+   ],
+   "explanation": "Los resultados falsificadores rompen los estándares éticos y ocultan un riesgo real. Existen canales de ética o denuncia para este tipo de presión."
+  },
+  "CRISC-D-038": {
+   "stem": "¿Cuál es el primer paso mejor cuando una nueva regulación afecta a TI?",
+   "options": [
+    "Espera",
+    "Comprar una nueva herramienta de seguridad que dice cubrirla",
+    "Compare con los controles actuales",
+    "Reescribir cada política de una vez para que coincida con ella"
+   ],
+   "explanation": "Una evaluación de las diferencias muestra cuáles son los requisitos ya cumplidos y que necesitan controles nuevos o modificados."
+  },
+  "CRISC-D-039": {
+   "stem": "¿Para qué se usa un árbol de ataque?",
+   "options": [
+    "Usuarios de clasificación por antigüedad y nivel de acceso",
+    "Planificación de red de cableado en sitios",
+    "Licencias",
+    "Cambia caminos hacia la meta de un atacante"
+   ],
+   "explanation": "Un árbol de ataque rompe el objetivo de un atacante en los pasos que podrían lograrlo, mostrando dónde los controles bloquearían un camino."
+  },
+  "CRISC-D-040": {
+   "stem": "¿Qué parte de una evaluación de riesgos calcula con qué frecuencia una amenaza podría causar pérdidas?",
+   "options": [
+    "Análisis de impacto",
+    "Pruebas de control",
+    "Análisis de probabilidad",
+    "Valoración de activos"
+   ],
+   "explanation": "Análisis de probabilidad juzga con qué frecuencia una amenaza podría explotar una debilidad. Análisis de impacto juzga el tamaño de la pérdida."
+  },
+  "CRISC-D-041": {
+   "stem": "Un propietario de riesgos deja la compañía. ¿Qué debe pasar con sus riesgos?",
+   "options": [
+    "Déjalos sin propiedad",
+    "Cierralos en el registro hasta que se haga un contrato",
+    "Pásalos a auditoría interna para mantenerlos",
+    "Reasignarlos a un nuevo propietario"
+   ],
+   "explanation": "Cada riesgo necesita un propietario actual, así que la propiedad se mueve a otro responsable gerente sin demora."
+  },
+  "CRISC-D-042": {
+   "stem": "¿Qué marco describe el control interno a través de cinco componentes, incluyendo el entorno de control y las actividades de vigilancia?",
+   "options": [
+    "COSO Control interno",
+    "NIST CSF 2.0",
+    "ISO 22301",
+    "ITIL 4"
+   ],
+   "explanation": "El marco de Control Interno de COSO tiene cinco componentes: control ambiental, evaluación de riesgos, actividades de control, información y comunicación y actividades de monitoreo."
+  },
+  "CRISC-D-043": {
+   "stem": "¿Por qué informes de riesgo a medida para cada audiencia?",
+   "options": [
+    "Los informes deben ser los mismos",
+    "Cada uno necesita diferentes detalles",
+    "Los líderes prefieren datos brutos",
+    "Reduce el riesgo inherente"
+   ],
+   "explanation": "Las juntas necesitan resúmenes y tendencias; los equipos operacionales necesitan detalles para actuar. Un informe rara vez sirve a ambos."
+  },
+  "CRISC-D-044": {
+   "stem": "¿Qué riesgo crea un esguince de aplicaciones superpuestas?",
+   "options": [
+    "Más sistemas para asegurar y apoyar",
+    "Gastos de concesión de licencias inferiores",
+    "Menos copias de datos para proteger",
+    "Control de acceso más sencillo"
+   ],
+   "explanation": "Los sistemas duplicados multiplican el trabajo de parche, acceso e integración, y a menudo contienen copias de los mismos datos."
+  },
+  "CRISC-D-045": {
+   "stem": "Una persona pide a una empresa una copia de los datos que contiene sobre ellos. ¿Cuál es el derecho?",
+   "options": [
+    "Derecho a oponerse",
+    "Derecho de acceso",
+    "Derecho al olvido",
+    "Derecho a la portabilidad"
+   ],
+   "explanation": "El derecho de acceso permite a las personas obtener sus propios datos personales. La portabilidad se trata de trasladarlo a otro servicio en un formato utilizable."
+  },
+  "CRISC-D-046": {
+   "stem": "¿Qué declaración BEST describe el propósito de la gestión del riesgo de TI?",
+   "options": [
+    "Reguladores sádicos",
+    "Eliminar todo el riesgo de TI",
+    "Cortar el presupuesto de TI",
+    "Ayudar a la empresa a cumplir sus objetivos"
+   ],
+   "explanation": "La gestión del riesgo mantiene el riesgo dentro de los límites para que la empresa pueda alcanzar sus objetivos. La eliminación de todo riesgo no es posible ni deseable."
+  },
+  "CRISC-D-047": {
+   "stem": "¿Qué es el riesgo agregado?",
+   "options": [
+    "Efecto combinado de los riesgos conexos",
+    "Riesgo sin dueño",
+    "Un riesgo se recuperó dos veces",
+    "Riesgo que queda después del tratamiento"
+   ],
+   "explanation": "Varios pequeños riesgos que comparten una causa o afectan al mismo objetivo pueden agregar a una exposición que importa a nivel empresarial."
+  },
+  "CRISC-D-048": {
+   "stem": "Un empleado envía una lista de clientes a una cuenta personal. ¿Qué tipo de amenaza es esta?",
+   "options": [
+    "Denegación del servicio",
+    "Amenaza interior",
+    "Riesgo natural",
+    "Ataque de la cadena de suministro"
+   ],
+   "explanation": "Una persona dentro de la empresa que malinterpreta el acceso legítimo es una amenaza interior, ya sea que la intención sea maliciosa o descuidada."
+  },
+  "CRISC-D-049": {
+   "stem": "Un registro de riesgos lista riesgos pero no propietarios. ¿Cuál es el resultado probable MOST?",
+   "options": [
+    "Los riesgos son demasiado altos",
+    "No se necesitan auditorías",
+    "Los riesgos no se aplican",
+    "Los controles cuestan demasiado poco"
+   ],
+   "explanation": "Sin propietarios nombrados nadie es responsable de decidir o llevar a cabo una respuesta, por lo que los riesgos permanecen abiertos."
+  },
+  "CRISC-D-050": {
+   "stem": "¿Por qué se deben seguir revisando los riesgos aceptados?",
+   "options": [
+    "La aceptación expira automáticamente cada día",
+    "Los examinadores cierran los riesgos aceptados cada año",
+    "Las condiciones pueden elevarlas",
+    "Los riesgos aceptados ya no existen en el registro"
+   ],
+   "explanation": "Un riesgo aceptado hoy puede crecer como amenazas, sistemas o cambio de negocio, por lo que permanece en la lista de monitoreo."
+  },
+  "CRISC-D-051": {
+   "stem": "¿Cuándo se debe volver a probar un control fuera del plan normal?",
+   "options": [
+    "Cuando los riesgos de negocio se renombran",
+    "Cuando su propietario toma licencia",
+    "Después de un cambio significativo",
+    "Cada vez que informa imprimir"
+   ],
+   "explanation": "Un cambio en el control o el sistema que protege puede romperlo, por lo que las pruebas confirman que todavía funciona."
+  },
+  "CRISC-D-052": {
+   "stem": "Se propone una nueva ley sobre el uso de AI. ¿Cuándo debe comenzar a evaluarlo el practicante de riesgo?",
+   "options": [
+    "Aunque todavía se propone",
+    "Sólo una vez que se hayan emitido las primeras multas",
+    "Sólo después de que surta efecto y se aplica a la empresa",
+    "Nunca, como el cambio legal está fuera de alcance de riesgo"
+   ],
+   "explanation": "La evaluación temprana da tiempo para planificar los controles. La vigilancia de las leyes propuestas es parte de la vigilancia de los riesgos emergentes."
+  },
+  "CRISC-D-053": {
+   "stem": "Un propietario del sistema acepta un riesgo residual por encima del apetito sin escalar. ¿Cuál es el problema MAIN?",
+   "options": [
+    "El proyecto costará menos",
+    "Los exámenes tardarán más",
+    "Excede su autoridad",
+    "El registro será demasiado largo"
+   ],
+   "explanation": "El riesgo por encima del apetito necesita una decisión a un nivel que pueda aceptarlo, generalmente el personal directivo superior. Un propietario no puede aceptarlo solo."
+  },
+  "CRISC-D-054": {
+   "stem": "¿Qué grupo BEST ayuda a llevar la conciencia de riesgo a la labor diaria de negocios?",
+   "options": [
+    "Campeones de riesgo en cada unidad",
+    "Proveedores de software",
+    "Miembros de la Junta solos",
+    "Consultores externos"
+   ],
+   "explanation": "Los campeones dentro de las unidades de negocio traducen mensajes de riesgo en práctica local y transmiten preocupaciones de vuelta a la función de riesgo."
+  }
+ },
+ "stimuli": {}
+}

@@ -97,8 +97,8 @@ export function isCorrect(question: QuestionV2, answer: AnswerValue | undefined)
 /** Letter for an option in its presented position. */
 export const OPTION_LETTERS = ["A", "B", "C", "D", "E", "F"];
 
-const CHOICE_REF = /\b((?:[Cc]hoices?|[Oo]ptions?|[Aa]nswers?)\s+\(?)([A-F](?:\)?(?:,\s*(?:and\s+|or\s+)?|\s+(?:and|or)\s+)\(?[A-F])*)(?=\)?(?![\w']))/g;
-const PAREN_REF = /(?<![\w$\\])\(([A-F])\)/g;
+// One pass so a reference such as "opción (B)" is relabelled only once.
+const CHOICE_REF = /\b((?:[Cc]hoices?|[Oo]ptions?|[Aa]nswers?|[Oo]pci(?:ón|ones)|[Rr]espuestas?)\s+\(?)([A-F](?:\)?(?:,\s*(?:(?:and|or|y|o)\s+)?|\s+(?:and|or|y|o)\s+)\(?[A-F])*)(?=\)?(?![\w']))|(?<![\w$\\])\(([A-F])\)/g;
 
 /**
  * Explanations name options by their letter in the bank ("Choice B", "(C)").
@@ -111,7 +111,6 @@ export function relabelChoices(text: string, order: number[]): string {
     const pos = order.indexOf(letter.charCodeAt(0) - 65);
     return pos < 0 ? letter : OPTION_LETTERS[pos];
   };
-  return text
-    .replace(CHOICE_REF, (_m, lead: string, letters: string) => lead + letters.replace(/[A-F]/g, shown))
-    .replace(PAREN_REF, (_m, letter: string) => `(${shown(letter)})`);
+  return text.replace(CHOICE_REF, (_m, lead: string, letters: string, single: string) =>
+    single ? `(${shown(single)})` : lead + letters.replace(/[A-F]/g, shown));
 }

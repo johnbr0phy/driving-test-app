@@ -1,0 +1,3115 @@
+{
+  "ged": {
+    "name": "Examen de práctica del GED",
+    "shortName": "GED",
+    "fullName": "Examen de equivalencia de secundaria GED",
+    "tagline": "Practica las cuatro materias del GED con tiempo limitado y ejercicios de repaso.",
+    "domainLabels": {
+      "gedReading": "Comprensión lectora",
+      "gedLanguage": "Lenguaje y corrección de textos",
+      "gedQuant": "Problemas cuantitativos",
+      "gedAlgebra": "Problemas algebraicos",
+      "gedScience": "Ciencias",
+      "gedSocial": "Estudios sociales"
+    },
+    "goalNotes": {
+      "55": "Meta del 55 % de aciertos en la práctica",
+      "60": "Meta del 60 % de aciertos en la práctica",
+      "65": "Meta del 65 % de aciertos en la práctica",
+      "70": "Meta del 70 % de aciertos en la práctica",
+      "75": "Meta del 75 % de aciertos en la práctica",
+      "80": "Meta del 80 % de aciertos en la práctica"
+    },
+    "testLength": "3 h 20 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en la guía para educadores de GED Testing Service de octubre de 2020. Tigertest no está afiliado a GED Testing Service.",
+      "scoreNote": "Aquí ves el porcentaje de aciertos por materia. En el GED oficial, cada materia se califica de 100 a 200 puntos y se aprueba con 145. La puntuación se calcula en una escala y no equivale a un porcentaje fijo de aciertos."
+    },
+    "compositeName": "Puntuación global",
+    "sections": [
+      {
+        "name": "Razonamiento a través de las artes del lenguaje",
+        "shortName": "Lenguaje",
+        "directions": "Lee los textos e identifica ideas principales, detalles, inferencias, significados y argumentos. Después corrige la gramática, la puntuación y la redacción de varios borradores. Algunas preguntas piden dos respuestas o una palabra de una lista. Esta práctica no incluye el ensayo de respuesta extensa del GED."
+      },
+      {
+        "name": "Razonamiento matemático",
+        "shortName": "Matemáticas",
+        "directions": "Resuelve problemas de aritmética, fracciones, porcentajes, razones, medidas, datos y álgebra. Puedes usar la calculadora en todas las preguntas de práctica. En el GED oficial se permite la TI-30XS salvo en cinco preguntas. Para una respuesta numérica, escribe un entero, un decimal o una fracción como 3/4, sin unidades ni separadores de miles."
+      },
+      {
+        "name": "Ciencias",
+        "shortName": "Ciencias",
+        "directions": "Lee textos breves, descripciones de experimentos y tablas de datos sobre ciencias de la vida, física, química, la Tierra y el espacio. Interpreta los datos, evalúa el diseño experimental y saca conclusiones. Puedes usar la calculadora."
+      },
+      {
+        "name": "Estudios sociales",
+        "shortName": "Estudios sociales",
+        "directions": "Responde preguntas sobre educación cívica y gobierno, historia de Estados Unidos, economía y geografía. Usa los fragmentos de texto y las descripciones de mapas y gráficos que acompañan a las preguntas. No se permite la calculadora."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Comprensión lectora",
+        "blurb": "Ideas principales, detalles, inferencias y argumentos en textos literarios, científicos, laborales e históricos."
+      },
+      {
+        "name": "Lenguaje y corrección de textos",
+        "blurb": "Corrección de oraciones, concordancia, puntuación y uso del vocabulario."
+      },
+      {
+        "name": "Problemas cuantitativos",
+        "blurb": "Fracciones, porcentajes, medidas, probabilidad y datos. Representan el 45 % de matemáticas."
+      },
+      {
+        "name": "Problemas algebraicos",
+        "blurb": "Ecuaciones, desigualdades, funciones y exponentes. Representan el 55 % de matemáticas."
+      },
+      {
+        "name": "Ciencias",
+        "blurb": "Interpretación de datos, diseño de experimentos y conclusiones científicas."
+      },
+      {
+        "name": "Estudios sociales",
+        "blurb": "Gobierno, historia de Estados Unidos, economía y geografía a partir de textos, gráficos y mapas."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ]
+  },
+  "hiset": {
+    "name": "Examen de práctica del HiSET",
+    "shortName": "HiSET",
+    "fullName": "Examen de equivalencia de secundaria HiSET",
+    "tagline": "Practica las cinco materias del HiSET al ritmo del examen en español.",
+    "domainLabels": {
+      "hisetLiterary": "Textos literarios",
+      "hisetInformational": "Textos informativos",
+      "hisetOrganization": "Organización de ideas",
+      "hisetLanguage": "Dominio del lenguaje",
+      "hisetConventions": "Normas de escritura",
+      "hisetNumber": "Números y operaciones",
+      "hisetGeometry": "Medidas y geometría",
+      "hisetData": "Datos, probabilidad y estadística",
+      "hisetAlgebra": "Conceptos algebraicos",
+      "hisetLife": "Ciencias de la vida",
+      "hisetPhysical": "Ciencias físicas",
+      "hisetEarth": "Ciencias de la Tierra",
+      "hisetHistory": "Historia",
+      "hisetCivics": "Educación cívica y gobierno",
+      "hisetEconomics": "Economía",
+      "hisetGeography": "Geografía"
+    },
+    "goalNotes": {
+      "45": "Mínimo total para aprobar con 8 o más en cada prueba y 2 o más en el ensayo",
+      "50": "Cinco puntos por encima del mínimo total",
+      "55": "Diez puntos por encima del mínimo total",
+      "60": "Promedio de 12 puntos por prueba",
+      "75": "Promedio de 15 puntos por prueba"
+    },
+    "testLength": "2 h 43 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en las categorías de HiSET Test at a Glance, de PSI. Tigertest no está afiliado a PSI Services ni a ETS.",
+      "scoreNote": "Tigertest estima una puntuación de 1 a 20 por materia y suma los cinco resultados. PSI no publica una tabla de conversión. El HiSET exige al menos 8 puntos en cada prueba, 2 de 6 en el ensayo y 45 en total. La estimación de escritura solo incluye las preguntas de opción múltiple."
+    },
+    "compositeName": "Puntuación total estimada",
+    "sections": [
+      {
+        "name": "Artes del lenguaje - Lectura",
+        "shortName": "Lectura",
+        "directions": "Tienes 32 minutos para responder 20 preguntas sobre cinco textos, dos literarios y tres informativos. Identifica detalles, ideas principales, significados, inferencias y la intención del autor. Algunas preguntas comparan dos textos. La prueba oficial en español tiene textos más largos y da 80 minutos para 50 preguntas."
+      },
+      {
+        "name": "Artes del lenguaje - Escritura",
+        "shortName": "Escritura",
+        "directions": "Lee dos borradores con partes subrayadas y referencias numeradas como [3]. Elige la mejor forma de corregir cada parte o la opción que deja el texto sin cambios. Revisa la organización, el vocabulario, la estructura de las oraciones, la gramática y la puntuación. El ensayo del HiSET oficial queda fuera de esta práctica."
+      },
+      {
+        "name": "Matemáticas",
+        "shortName": "Matemáticas",
+        "directions": "Resuelve problemas de operaciones, medidas, geometría, datos, probabilidad y álgebra. El álgebra representa el 45 % de esta prueba. En las herramientas encontrarás una calculadora y una hoja de fórmulas. En el centro de examen puedes pedir una calculadora. Memoriza $d = rt$, el teorema de Pitágoras y la fórmula cuadrática, ya que no figuran en la hoja oficial.",
+        "reference": "**Área**\nRectángulo $A = lw$\nTriángulo $A = \\frac{1}{2}bh$\nCírculo $A = \\pi r^2$\nTrapecio $A = \\frac{1}{2}(b_1 + b_2)h$\n\n**Longitud de la circunferencia**\n$C = 2\\pi r = \\pi d$\n\n**Volumen**\nPrisma rectangular $V = lwh$\nCilindro $V = \\pi r^2 h$\nCono $V = \\frac{1}{3}\\pi r^2 h$\nEsfera $V = \\frac{4}{3}\\pi r^3$\n\n**Pendiente** de la recta que pasa por $(x_1, y_1)$ y $(x_2, y_2)$\n$m = \\frac{y_2 - y_1}{x_2 - x_1}$\n\n**Interés simple**\n$I = Prt$\n\n**Fórmulas que debes memorizar**\nDistancia $d = rt$\nTeorema de Pitágoras $a^2 + b^2 = c^2$\nFórmula cuadrática $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$\n\nEste resumen de Tigertest incluye fórmulas que no aparecen en la hoja oficial del HiSET."
+      },
+      {
+        "name": "Ciencias",
+        "shortName": "Ciencias",
+        "directions": "Cerca de la mitad de las preguntas trata sobre ciencias de la vida. El resto abarca ciencias físicas y de la Tierra. Lee las investigaciones y las tablas para identificar variables y controles, interpretar datos, evaluar conclusiones o elegir el siguiente paso."
+      },
+      {
+        "name": "Estudios sociales",
+        "shortName": "Estudios sociales",
+        "directions": "Historia y educación cívica y gobierno ocupan cerca de un tercio cada una. También hay preguntas de economía y geografía. Lee los documentos, las tablas, los artículos de opinión y las descripciones de mapas. Distingue los hechos de las opiniones y valora qué conclusiones permite cada fuente."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Textos literarios",
+        "blurb": "Cuentos y poemas. Analiza la trama, los personajes, el tono y el lenguaje figurado."
+      },
+      {
+        "name": "Textos informativos",
+        "blurb": "Artículos, cartas y textos relacionados. Identifica la idea principal y distingue hechos de opiniones."
+      },
+      {
+        "name": "Organización de ideas",
+        "blurb": "Introducciones, conclusiones, transiciones y pertinencia de las oraciones."
+      },
+      {
+        "name": "Dominio del lenguaje",
+        "blurb": "Precisión, concisión, estructuras paralelas y tono."
+      },
+      {
+        "name": "Normas de escritura",
+        "blurb": "Concordancia, tiempos verbales, pronombres y puntuación."
+      },
+      {
+        "name": "Números y operaciones",
+        "blurb": "Fracciones, porcentajes, razones, potencias, notación científica y problemas de dinero."
+      },
+      {
+        "name": "Medidas y geometría",
+        "blurb": "Área, perímetro, volumen, ángulos, triángulos y teorema de Pitágoras."
+      },
+      {
+        "name": "Datos, probabilidad y estadística",
+        "blurb": "Media, mediana, tablas de doble entrada, diagramas de dispersión y probabilidad."
+      },
+      {
+        "name": "Conceptos algebraicos",
+        "blurb": "Ecuaciones, desigualdades, sistemas, pendientes, funciones y modelos exponenciales."
+      },
+      {
+        "name": "Ciencias de la vida",
+        "blurb": "Células, genética, sistemas del cuerpo y ecosistemas."
+      },
+      {
+        "name": "Ciencias físicas",
+        "blurb": "Movimiento, fuerzas, materia, energía, luz, electricidad y reacciones químicas."
+      },
+      {
+        "name": "Ciencias de la Tierra",
+        "blurb": "Rocas, clima, tectónica de placas, ciclo del agua, sistema solar y estrellas."
+      },
+      {
+        "name": "Historia",
+        "blurb": "Historia estadounidense y mundial a partir de fuentes primarias."
+      },
+      {
+        "name": "Educación cívica y gobierno",
+        "blurb": "Constitución, enmiendas, poderes del Estado, federalismo, derechos y ciudadanía."
+      },
+      {
+        "name": "Economía y geografía",
+        "blurb": "Oferta y demanda, crédito, mapas, población y migración."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ]
+  },
+  "mapgrowth": {
+    "name": "Examen de práctica de MAP Growth",
+    "shortName": "MAP Growth",
+    "fullName": "Evaluación MAP Growth de NWEA",
+    "tagline": "Practica matemáticas y lectura en español. La sección de uso del idioma se realiza en inglés.",
+    "domainLabels": {
+      "mapMathNBT": "Números y operaciones",
+      "mapMathMD": "Medidas y datos",
+      "mapMathOA": "Operaciones y pensamiento algebraico",
+      "mapMathGeo": "Geometría",
+      "mapReadLit": "Textos literarios",
+      "mapReadInfo": "Textos informativos",
+      "mapReadVocab": "Vocabulario",
+      "mapLangWriting": "Propósito y destinatarios del texto",
+      "mapLangGrammar": "Gramática y uso del inglés",
+      "mapLangMechanics": "Mayúsculas, puntuación y ortografía"
+    },
+    "goalNotes": {
+      "60": "Meta del 60 % de aciertos en la práctica",
+      "65": "Meta del 65 % de aciertos en la práctica",
+      "70": "Meta del 70 % de aciertos en la práctica",
+      "75": "Meta del 75 % de aciertos en la práctica",
+      "80": "Meta del 80 % de aciertos en la práctica",
+      "85": "Meta del 85 % de aciertos en la práctica",
+      "90": "Meta del 90 % de aciertos en la práctica"
+    },
+    "testLength": "Sin límite de tiempo. De 45 a 60 minutos por materia, aproximadamente.",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en las áreas de aprendizaje y el plan de MAP Growth publicados por NWEA, consultados en noviembre de 2026. Tigertest no está afiliado a NWEA ni a HMH.",
+      "scoreNote": "El resultado indica el porcentaje de aciertos por materia. El MAP Growth oficial adapta la dificultad a cada respuesta y compara la puntuación RIT con las normas nacionales. Esta práctica usa preguntas fijas de tercero a quinto grado y permite identificar qué temas conviene repasar. No predice una puntuación RIT."
+    },
+    "compositeName": "Puntuación media",
+    "sections": [
+      {
+        "name": "Matemáticas",
+        "shortName": "Matemáticas",
+        "directions": "Resuelve 40 preguntas sobre números, fracciones, problemas escritos, medidas, gráficos y figuras. No hay límite de tiempo. Usa papel para hacer tus cálculos. Algunas preguntas piden dos respuestas o un número."
+      },
+      {
+        "name": "Lectura",
+        "shortName": "Lectura",
+        "directions": "Responde 39 preguntas sobre cuentos, poemas, artículos y el significado de las palabras. El texto queda junto a las preguntas. Puedes volver a leerlo cuando quieras, sin límite de tiempo."
+      },
+      {
+        "name": "Uso del idioma en inglés",
+        "shortName": "Uso del idioma",
+        "directions": "Esta sección se presenta en inglés. Responde 39 preguntas sobre gramática, mayúsculas, puntuación, ortografía y redacción. Lee cada oración o borrador con calma antes de elegir. No hay límite de tiempo."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Números y operaciones",
+        "blurb": "Valor posicional, sumas, restas, multiplicaciones, divisiones, decimales y fracciones."
+      },
+      {
+        "name": "Operaciones y pensamiento algebraico",
+        "blurb": "Problemas escritos, números que faltan, factores, múltiplos y patrones."
+      },
+      {
+        "name": "Medidas y datos",
+        "blurb": "Tiempo, dinero, medidas, área, perímetro, volumen y gráficos."
+      },
+      {
+        "name": "Geometría",
+        "blurb": "Figuras, rectas, ángulos, simetría y plano de coordenadas."
+      },
+      {
+        "name": "Textos literarios",
+        "blurb": "Cuentos, fábulas, poemas y obras de teatro. Reconoce personajes y puntos de vista."
+      },
+      {
+        "name": "Textos informativos",
+        "blurb": "Artículos e instrucciones. Busca las ideas principales, los detalles y la estructura."
+      },
+      {
+        "name": "Vocabulario",
+        "blurb": "Pistas del contexto, prefijos, sufijos, raíces y sinónimos."
+      },
+      {
+        "name": "Redacción en inglés",
+        "blurb": "Ejercicios en inglés sobre el orden de las ideas, las transiciones y el vocabulario."
+      },
+      {
+        "name": "Gramática y uso del inglés",
+        "blurb": "Ejercicios en inglés sobre sustantivos, pronombres, verbos y concordancia."
+      },
+      {
+        "name": "Ortografía y puntuación en inglés",
+        "blurb": "Ejercicios en inglés sobre mayúsculas, comas, apóstrofos, comillas y ortografía."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ]
+  },
+  "lsat": {
+    "name": "Examen de práctica del LSAT",
+    "shortName": "LSAT",
+    "fullName": "Examen de admisión a las facultades de Derecho (LSAT)",
+    "tagline": "Practica dos secciones de razonamiento lógico y una de comprensión lectora, con 35 minutos por sección.",
+    "domainLabels": {
+      "lsatStructure": "Estructura de los argumentos",
+      "lsatAssumption": "Supuestos",
+      "lsatStrengthen": "Refuerzo, refutación y explicación",
+      "lsatFlaw": "Errores de razonamiento",
+      "lsatInference": "Inferencias",
+      "lsatParallel": "Razonamiento paralelo y principios",
+      "lsatRcMain": "Idea principal y estructura",
+      "lsatRcDetail": "Detalles e inferencias",
+      "lsatRcComparative": "Lectura comparativa"
+    },
+    "goalNotes": {
+      "150": "Punto medio de la escala",
+      "155": "Por encima del punto medio",
+      "160": "Puntuación competitiva para muchas facultades",
+      "165": "Meta exigente para facultades selectivas",
+      "170": "Entre las puntuaciones más altas",
+      "175": "Cerca del máximo de la escala"
+    },
+    "testLength": "1 h 45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en la descripción del LSAT de LSAC. LSAT es una marca de LSAC. Tigertest no está afiliado a LSAC ni cuenta con su respaldo. Las estimaciones son orientativas.",
+      "scoreNote": "Tigertest estima una puntuación de 120 a 180 a partir de tus aciertos en 77 preguntas. Cada versión oficial tiene su propia conversión. Esta práctica omite la sección variable sin puntuación y la prueba de escritura argumentativa."
+    },
+    "breakNote": "El LSAT oficial incluye un descanso de 10 minutos entre la segunda y la tercera sección.",
+    "compositeName": "Puntuación estimada del LSAT",
+    "sections": [
+      {
+        "name": "Razonamiento lógico",
+        "shortName": "Razonamiento lógico",
+        "directions": "Hay dos secciones de 25 preguntas y 35 minutos cada una. Lee el argumento o las afirmaciones. Elige la opción que responda a la pregunta con mayor precisión y de forma más completa. Evita supuestos injustificados. Una afirmación verdadera puede no responder a la pregunta. Hay cinco opciones y una sola respuesta correcta. Los errores no restan puntos."
+      },
+      {
+        "name": "Comprensión lectora",
+        "shortName": "Lectura",
+        "directions": "Tienes 35 minutos para responder 27 preguntas sobre tres textos individuales y dos textos breves relacionados, A y B. Basa cada respuesta en lo que los textos dicen o dan a entender. Hay cinco opciones y una sola respuesta correcta. Los errores no restan puntos."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Estructura de los argumentos",
+        "blurb": "Conclusión principal, función de las afirmaciones, método de razonamiento y puntos de desacuerdo."
+      },
+      {
+        "name": "Supuestos",
+        "blurb": "Supuestos necesarios y suficientes para conectar las pruebas con la conclusión."
+      },
+      {
+        "name": "Refuerzo, refutación y explicación",
+        "blurb": "Efecto de nuevas pruebas, evaluación de argumentos y resolución de paradojas."
+      },
+      {
+        "name": "Errores de razonamiento",
+        "blurb": "Confusión entre correlación y causalidad, muestras sesgadas y condiciones necesarias o suficientes."
+      },
+      {
+        "name": "Inferencias",
+        "blurb": "Distingue lo que debe ser cierto, lo que tiene mayor respaldo y lo que resulta imposible."
+      },
+      {
+        "name": "Idea principal y estructura",
+        "blurb": "Idea principal, propósito, organización del texto y actitud del autor."
+      },
+      {
+        "name": "Detalles e inferencias",
+        "blurb": "Información explícita, inferencias, significados en contexto y aplicación a casos nuevos."
+      },
+      {
+        "name": "Razonamiento paralelo y principios",
+        "blurb": "Reconoce patrones, identifica errores equivalentes y aplica principios."
+      },
+      {
+        "name": "Lectura comparativa",
+        "blurb": "Compara dos textos relacionados e identifica coincidencias y desacuerdos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de LSAT, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de inferencias",
+      "Ejercicios de idea principal y estructura",
+      "Ejercicios de detalles e inferencias",
+      "Ejercicios de razonamiento paralelo y principios",
+      "Ejercicios de lectura comparativa",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "secplus": {
+    "name": "Examen de práctica de Security+",
+    "shortName": "Security+",
+    "fullName": "Examen de CompTIA Security+ (SY0-701)",
+    "tagline": "Practica Security+ con 90 preguntas en 90 minutos. Elige respuestas, relaciona conceptos y ordena pasos.",
+    "domainLabels": {
+      "secConcepts": "Conceptos generales de seguridad",
+      "secThreats": "Amenazas, vulnerabilidades y mitigación",
+      "secArchitecture": "Arquitectura de seguridad",
+      "secOperations": "Operaciones de seguridad",
+      "secGovernance": "Gestión y supervisión del programa de seguridad"
+    },
+    "goalNotes": {
+      "75": "Meta inicial",
+      "80": "Meta intermedia",
+      "85": "Meta recomendada para practicar",
+      "90": "Meta avanzada",
+      "95": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en los objetivos de CompTIA Security+ SY0-701. Los ejercicios de asociación y ordenación representan el componente práctico del examen. Tigertest no está afiliado a CompTIA.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. CompTIA usa una escala de 100 a 900 y exige 750 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 85 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Security+ SY0-701",
+        "shortName": "Security+",
+        "directions": "Responde 90 preguntas de las cinco áreas del SY0-701 en 90 minutos. En algunas preguntas debes elegir dos respuestas, relacionar elementos u ordenar pasos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos generales de seguridad",
+        "blurb": "Controles, confidencialidad, integridad, disponibilidad, confianza cero, cambios y criptografía."
+      },
+      {
+        "name": "Amenazas y mitigación",
+        "blurb": "Actores, tipos de ataque, indicadores y medidas de mitigación."
+      },
+      {
+        "name": "Arquitectura de seguridad",
+        "blurb": "Nube, diseño de redes, protección de datos y resiliencia."
+      },
+      {
+        "name": "Protección de sistemas y activos",
+        "blurb": "Protección de servidores, redes inalámbricas, dispositivos móviles y aplicaciones."
+      },
+      {
+        "name": "Gestión del programa de seguridad",
+        "blurb": "Gobierno, riesgos, terceros, cumplimiento y auditorías."
+      },
+      {
+        "name": "Supervisión y respuesta a incidentes",
+        "blurb": "Gestión de vulnerabilidades, supervisión, análisis de registros e informática forense."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de Security+, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de protección de sistemas y activos",
+      "Ejercicios de gestión del programa de seguridad",
+      "Ejercicios de supervisión y respuesta a incidentes",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "cysa": {
+    "name": "Examen de práctica de CySA+",
+    "shortName": "CySA+",
+    "fullName": "Examen de CompTIA CySA+ (CS0-004)",
+    "tagline": "Practica CySA+ con 85 preguntas en 165 minutos. Elige respuestas, relaciona conceptos y ordena pasos.",
+    "domainLabels": {
+      "cysaSecArch": "Arquitectura, registros y automatización",
+      "cysaThreat": "Actividad maliciosa e inteligencia de amenazas",
+      "cysaVulnScan": "Análisis de vulnerabilidades y herramientas",
+      "cysaVulnPrior": "Priorización y corrección de vulnerabilidades",
+      "cysaIrFrame": "Marcos de ataque y preparación ante incidentes",
+      "cysaIrHandle": "Detección, contención y recuperación",
+      "cysaVulnReport": "Informes y métricas de vulnerabilidades",
+      "cysaIrReport": "Informes y comunicación de incidentes"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h 45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en los objetivos de CompTIA CySA+ CS0-004. Los ejercicios de asociación y ordenación representan el componente práctico del examen. Tigertest no está afiliado a CompTIA.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. CompTIA usa una escala de 100 a 900 y exige 750 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CySA+ CS0-004",
+        "shortName": "CySA+",
+        "directions": "Responde 85 preguntas de las cuatro áreas del CS0-004 en 165 minutos. En algunas preguntas debes elegir dos respuestas, relacionar elementos u ordenar pasos. También tendrás que interpretar registros. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Arquitectura y automatización",
+        "blurb": "Registros, sincronización horaria, segmentación, confianza cero, IAM, SOAR e IA en el SOC."
+      },
+      {
+        "name": "Búsqueda de amenazas",
+        "blurb": "Indicadores de red y de aplicaciones, SIEM, EDR, tráfico y análisis de correo."
+      },
+      {
+        "name": "Análisis de vulnerabilidades",
+        "blurb": "Inventario de activos, análisis con credenciales o agentes y lectura de resultados."
+      },
+      {
+        "name": "Priorización de vulnerabilidades",
+        "blurb": "CVSS, EPSS, KEV, controles, parches y respuesta al riesgo."
+      },
+      {
+        "name": "Preparación ante incidentes",
+        "blurb": "Kill Chain, modelo del diamante, ATT&CK, procedimientos y simulacros."
+      },
+      {
+        "name": "Gestión de incidentes",
+        "blurb": "Pruebas, cadena de custodia, alcance, contención, erradicación y recuperación."
+      },
+      {
+        "name": "Informes de vulnerabilidades",
+        "blurb": "Prioridades, plazos de corrección, acuerdos de servicio y partes interesadas."
+      },
+      {
+        "name": "Informes de incidentes",
+        "blurb": "Resúmenes ejecutivos, cronologías, notificaciones, causa raíz y lecciones aprendidas."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CySA+, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de preparación ante incidentes",
+      "Ejercicios de gestión de incidentes",
+      "Ejercicios de informes de vulnerabilidades",
+      "Ejercicios de informes de incidentes",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "cissp": {
+    "name": "Examen de práctica de CISSP",
+    "shortName": "CISSP",
+    "fullName": "Examen de ISC2 CISSP (Certified Information Systems Security Professional)",
+    "tagline": "Practica las ocho áreas de CISSP con 100 preguntas de gestión de la seguridad en 120 minutos.",
+    "domainLabels": {
+      "cisspRisk": "Seguridad y gestión de riesgos",
+      "cisspAsset": "Seguridad de los activos",
+      "cisspArch": "Arquitectura e ingeniería de seguridad",
+      "cisspNetwork": "Seguridad de redes y comunicaciones",
+      "cisspIam": "Gestión de identidades y accesos",
+      "cisspAssess": "Evaluación y pruebas de seguridad",
+      "cisspOps": "Operaciones de seguridad",
+      "cisspSoftware": "Seguridad en el desarrollo de software"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en el temario de ISC2 CISSP vigente desde el 15 de abril de 2024. Las 100 preguntas de esta práctica tienen dificultad fija. Tigertest no está afiliado a ISC2.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. ISC2 usa una escala de 0 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %. El examen oficial es adaptativo."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CISSP",
+        "shortName": "CISSP",
+        "directions": "Tienes 120 minutos para responder 100 preguntas en orden. Una vez que avances, no podrás volver a la pregunta anterior. Algunas preguntas piden relacionar elementos u ordenar pasos. Piensa como responsable de seguridad y prioriza las necesidades de la organización al elegir la mejor medida o la primera que debes tomar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Seguridad y gestión de riesgos",
+        "blurb": "Ética, gobierno, cálculo de riesgos, continuidad, privacidad y modelado de amenazas."
+      },
+      {
+        "name": "Seguridad de los activos",
+        "blurb": "Clasificación, funciones, estados de los datos, conservación y borrado seguro."
+      },
+      {
+        "name": "Arquitectura e ingeniería de seguridad",
+        "blurb": "Modelos de seguridad, diseño, criptografía, PKI, nube e instalaciones."
+      },
+      {
+        "name": "Seguridad de redes y comunicaciones",
+        "blurb": "OSI, TCP/IP, IPsec, TLS, segmentación, redes inalámbricas, DNS y correo."
+      },
+      {
+        "name": "Gestión de identidades y accesos",
+        "blurb": "Factores de autenticación, biometría, federación, Kerberos y ciclo de vida de la identidad."
+      },
+      {
+        "name": "Evaluación y pruebas de seguridad",
+        "blurb": "Evaluaciones, revisión de código, informes SOC, auditorías y métricas."
+      },
+      {
+        "name": "Operaciones de seguridad",
+        "blurb": "Investigación de incidentes, cambios, parches, copias de seguridad y recuperación."
+      },
+      {
+        "name": "Seguridad en el desarrollo de software",
+        "blurb": "Ciclo de desarrollo seguro, DevSecOps, errores de código y seguridad de bases de datos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CISSP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de gestión de identidades y accesos",
+      "Ejercicios de evaluación y pruebas de seguridad",
+      "Ejercicios de operaciones de seguridad",
+      "Ejercicios de seguridad en el desarrollo de software",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "cism": {
+    "name": "Examen de práctica de CISM",
+    "shortName": "CISM",
+    "fullName": "Examen de ISACA CISM (Certified Information Security Manager)",
+    "tagline": "Practica con 75 preguntas sobre gobierno de la seguridad, gestión de riesgos, programas de seguridad y respuesta a incidentes.",
+    "domainLabels": {
+      "cismGov": "Gobierno corporativo",
+      "cismStrategy": "Estrategia de seguridad de la información",
+      "cismRiskAssess": "Identificación y evaluación de riesgos",
+      "cismRiskResponse": "Respuesta al riesgo",
+      "cismProgDev": "Desarrollo del programa de seguridad",
+      "cismProgMgmt": "Gestión del programa de seguridad",
+      "cismIrReady": "Preparación ante incidentes",
+      "cismIrOps": "Operaciones de gestión de incidentes"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en el temario de ISACA CISM vigente desde noviembre de 2026. Tigertest no está afiliado a ISACA.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. ISACA usa una escala de 200 a 800 y exige 450 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CISM",
+        "shortName": "CISM",
+        "directions": "Responde 75 preguntas de las cuatro áreas de CISM en 120 minutos. Piensa como responsable de seguridad y elige la medida que mejor responda a los objetivos de la organización. Ten en cuenta las prioridades de toda la organización al elegir una medida técnica. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Gobierno corporativo",
+        "blurb": "Responsabilidades, estructura jerárquica, cultura, obligaciones, matriz RACI y separación de funciones."
+      },
+      {
+        "name": "Estrategia de seguridad de la información",
+        "blurb": "Análisis de brechas, arquitectura empresarial, ISO/IEC 27001, COBIT, NIST CSF 2.0 y recursos."
+      },
+      {
+        "name": "Identificación y evaluación de riesgos",
+        "blurb": "Activos, amenazas, vulnerabilidades, ALE, SLE y riesgos emergentes."
+      },
+      {
+        "name": "Respuesta al riesgo",
+        "blurb": "Prevención, mitigación, transferencia, aceptación, responsables e indicadores de riesgo."
+      },
+      {
+        "name": "Desarrollo del programa de seguridad",
+        "blurb": "Políticas, procedimientos, clasificación, selección de controles y métricas."
+      },
+      {
+        "name": "Gestión del programa de seguridad",
+        "blurb": "Implantación y prueba de controles, formación, proveedores e informes."
+      },
+      {
+        "name": "Preparación ante incidentes",
+        "blurb": "Plan de respuesta, BIA, RTO, RPO, MTD, continuidad y pruebas del plan."
+      },
+      {
+        "name": "Operaciones de gestión de incidentes",
+        "blurb": "Clasificación inicial, contención, custodia de pruebas, notificación, recuperación y lecciones aprendidas."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CISM, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de desarrollo del programa de seguridad",
+      "Ejercicios de gestión del programa de seguridad",
+      "Ejercicios de preparación ante incidentes",
+      "Ejercicios de operaciones de gestión de incidentes",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "crisc": {
+    "name": "Examen de práctica de CRISC",
+    "shortName": "CRISC",
+    "fullName": "Examen de ISACA CRISC (Certified in Risk and Information Systems Control)",
+    "tagline": "Practica con 75 preguntas sobre gobierno, evaluación de riesgos de TI, respuesta e informes de riesgos, tecnología y seguridad.",
+    "domainLabels": {
+      "criscOrgGov": "Gobierno de la organización",
+      "criscRiskGov": "Gobierno del riesgo",
+      "criscRiskId": "Identificación de riesgos",
+      "criscRiskAnalysis": "Análisis de riesgos",
+      "criscRiskResponse": "Respuesta al riesgo",
+      "criscControls": "Diseño e implementación de controles",
+      "criscMonitoring": "Seguimiento e informes de riesgos",
+      "criscTech": "Tecnología y seguridad",
+      "criscInfoSec": "Principios de seguridad de la información"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en el temario de ISACA CRISC vigente desde noviembre de 2025. Tigertest no está afiliado a ISACA.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. ISACA usa una escala de 200 a 800 y exige 450 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CRISC",
+        "shortName": "CRISC",
+        "directions": "Responde 75 preguntas de las cuatro áreas de CRISC en 120 minutos. Piensa como especialista en riesgos y elige la medida que mejor responda a los objetivos de la organización. Recuerda que las áreas de negocio son responsables de sus riesgos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Gobierno de la organización",
+        "blurb": "Estrategia, responsabilidades, ética, políticas, continuidad y gestión de activos."
+      },
+      {
+        "name": "Gobierno del riesgo",
+        "blurb": "ERM, modelo de las tres líneas, perfil de riesgo, apetito, tolerancia y capacidad."
+      },
+      {
+        "name": "Identificación de riesgos",
+        "blurb": "Eventos de riesgo, amenazas, vulnerabilidades y elaboración de escenarios."
+      },
+      {
+        "name": "Análisis de riesgos",
+        "blurb": "SLE, ALE, métodos cualitativos y cuantitativos, BIA, riesgo inherente y residual."
+      },
+      {
+        "name": "Respuesta al riesgo",
+        "blurb": "Aceptación, prevención, transferencia, mitigación y riesgo de proveedores."
+      },
+      {
+        "name": "Diseño de controles",
+        "blurb": "Selección, implementación y evaluación de controles mediante inspección, observación y repetición."
+      },
+      {
+        "name": "Seguimiento e informes de riesgos",
+        "blurb": "KRI, KCI, KPI, validación de datos, paneles, mapas de calor y riesgos emergentes."
+      },
+      {
+        "name": "Tecnología",
+        "blurb": "Operaciones, cambios, desarrollo de software, ciclo de vida de datos y resiliencia."
+      },
+      {
+        "name": "Seguridad y privacidad",
+        "blurb": "Marcos de seguridad, concienciación, minimización de datos y limitación de la finalidad."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CRISC, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de respuesta al riesgo",
+      "Ejercicios de diseño de controles",
+      "Ejercicios de seguimiento e informes de riesgos",
+      "Ejercicios de tecnología",
+      "Ejercicios de seguridad y privacidad",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "netplus": {
+    "name": "Examen de práctica de Network+",
+    "shortName": "Network+",
+    "fullName": "Examen de CompTIA Network+ (N10-009)",
+    "tagline": "Practica Network+ con 90 preguntas en 90 minutos. Elige respuestas, relaciona conceptos y ordena pasos.",
+    "domainLabels": {
+      "netModels": "Modelo OSI, puertos y protocolos",
+      "netInfra": "Dispositivos, nube, medios y direccionamiento",
+      "netSwitchRoute": "Enrutamiento y conmutación",
+      "netWireless": "Redes inalámbricas e instalación física",
+      "netOps": "Operaciones de red",
+      "netSecurity": "Seguridad de redes",
+      "netTroubleMethod": "Diagnóstico, cableado y herramientas",
+      "netTroubleServices": "Diagnóstico de servicios y rendimiento"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en los objetivos de CompTIA Network+ N10-009. Los ejercicios de asociación y ordenación representan el componente práctico del examen. Tigertest no está afiliado a CompTIA.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. CompTIA usa una escala de 100 a 900 y exige 720 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Network+ N10-009",
+        "shortName": "Network+",
+        "directions": "Responde 90 preguntas de las cinco áreas del N10-009 en 90 minutos. En algunas preguntas debes elegir dos respuestas, relacionar elementos u ordenar pasos. En algunos cálculos debes escribir un número. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Modelo OSI, puertos y protocolos",
+        "blurb": "Capas OSI, encapsulación, puertos frecuentes, TCP, UDP y tipos de tráfico."
+      },
+      {
+        "name": "Dispositivos, nube, medios y direccionamiento",
+        "blurb": "Dispositivos de red, nube, cableado, transceptores, topologías, subredes IPv4, SD-WAN y VXLAN."
+      },
+      {
+        "name": "Enrutamiento y conmutación",
+        "blurb": "Rutas, OSPF, BGP, NAT, VLAN, enlaces troncales, árbol de expansión y agregación de enlaces."
+      },
+      {
+        "name": "Redes inalámbricas e instalación física",
+        "blurb": "Estándares 802.11, canales, WPA3, antenas, bastidores, alimentación y sala de servidores."
+      },
+      {
+        "name": "Operaciones de red",
+        "blurb": "Documentación, cambios, DHCP, DNS, sincronización horaria, recuperación y acceso remoto."
+      },
+      {
+        "name": "Seguridad de redes",
+        "blurb": "AAA, 802.1X, amenazas de capa 2, segmentación y control de acceso."
+      },
+      {
+        "name": "Diagnóstico, cableado y herramientas",
+        "blurb": "Metodología de CompTIA, fallas de cable y fibra, PoE y contadores de interfaz."
+      },
+      {
+        "name": "Diagnóstico de servicios y rendimiento",
+        "blurb": "Problemas de direccionamiento, DHCP, DNS, VLAN, rutas, latencia, variación del retardo y Wi-Fi."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de Network+, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de operaciones de red",
+      "Ejercicios de seguridad de redes",
+      "Ejercicios de diagnóstico, cableado y herramientas",
+      "Ejercicios de diagnóstico de servicios y rendimiento",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "snowpro": {
+    "name": "Examen de práctica de SnowPro Core",
+    "shortName": "SnowPro Core",
+    "fullName": "Examen de Snowflake SnowPro Core Certification (COF-C03)",
+    "tagline": "Responde 50 preguntas en 58 minutos. Esta práctica cubre la mitad de la extensión del COF-C03 al ritmo del examen oficial.",
+    "domainLabels": {
+      "spArch": "Arquitectura y funciones",
+      "spObjects": "Objetos, tipos de datos y Time Travel",
+      "spAccess": "Cuentas, roles y acceso",
+      "spGovern": "Gobierno de datos y supervisión",
+      "spLoad": "Carga, descarga y conectividad",
+      "spPerf": "Optimización del rendimiento",
+      "spTransform": "Consultas y transformación",
+      "spShare": "Colaboración con datos"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "58 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las cinco áreas del COF-C03 publicadas por Snowflake en noviembre de 2026. Los nombres de las funciones corresponden a esa fecha. Tigertest no está afiliado a Snowflake Inc.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Snowflake usa una escala de 0 a 1000 y exige 750 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "SnowPro Core COF-C03",
+        "shortName": "COF-C03",
+        "directions": "Tienes 58 minutos para responder 50 preguntas sobre las cinco áreas de SnowPro Core COF-C03. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Arquitectura y funciones",
+        "blurb": "Capas, microparticiones, ediciones, Snowsight, Snowpark y servicios de Cortex."
+      },
+      {
+        "name": "Objetos, tipos de datos y Time Travel",
+        "blurb": "Tipos de tablas, VARIANT, Time Travel, Fail-safe, UNDROP y clonación."
+      },
+      {
+        "name": "Cuentas, roles y acceso",
+        "blurb": "Jerarquía de roles, privilegios, permisos futuros, MFA, SSO y políticas de red."
+      },
+      {
+        "name": "Gobierno de datos y supervisión",
+        "blurb": "Enmascaramiento, acceso por fila, clasificación, ACCOUNT_USAGE, monitores y presupuestos."
+      },
+      {
+        "name": "Carga, descarga y conectividad",
+        "blurb": "Áreas de preparación, PUT, GET, COPY INTO, Snowpipe, tablas Iceberg y controladores."
+      },
+      {
+        "name": "Optimización del rendimiento",
+        "blurb": "Almacenes, créditos, escalado, caché, agrupación, Query Profile y optimización de búsqueda."
+      },
+      {
+        "name": "Consultas y transformación",
+        "blurb": "FLATTEN, PARSE_JSON, flujos, tareas, tablas dinámicas, funciones y MERGE."
+      },
+      {
+        "name": "Colaboración con datos",
+        "blurb": "Secure Data Sharing, Marketplace, replicación, conmutación por error y Native Apps."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de SnowPro Core, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de carga, descarga y conectividad",
+      "Ejercicios de optimización del rendimiento",
+      "Ejercicios de consultas y transformación",
+      "Ejercicios de colaboración con datos",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "az900": {
+    "name": "Examen de práctica de AZ-900",
+    "shortName": "AZ-900",
+    "fullName": "Examen de Microsoft Azure Fundamentals (AZ-900)",
+    "tagline": "Practica los conceptos y servicios básicos de Azure con 50 preguntas en 45 minutos.",
+    "domainLabels": {
+      "azCloud": "Computación en la nube y ventajas",
+      "azServiceTypes": "Tipos de servicios en la nube",
+      "azCore": "Componentes básicos de la arquitectura",
+      "azComputeNet": "Proceso y redes",
+      "azStorage": "Servicios de almacenamiento",
+      "azIdentity": "Identidad, acceso y seguridad",
+      "azCostGov": "Gestión de costos y gobierno",
+      "azManage": "Administración, implementación y supervisión"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en AZ-900 según Microsoft Learn a fecha del 20 de julio de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Azure Fundamentals AZ-900",
+        "shortName": "AZ-900",
+        "directions": "Tienes 45 minutos para responder 50 preguntas sobre las tres áreas de AZ-900. Algunas preguntas piden indicar si varias afirmaciones son correctas o relacionar elementos. Cuando haya varias respuestas correctas, se indicará cuántas debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Computación en la nube",
+        "blurb": "Modelos de nube, responsabilidad compartida, precios y servicios sin servidor."
+      },
+      {
+        "name": "IaaS, PaaS y SaaS",
+        "blurb": "Qué tareas asume Microsoft en cada modelo y cuándo elegir IaaS, PaaS o SaaS."
+      },
+      {
+        "name": "Arquitectura básica",
+        "blurb": "Regiones, zonas de disponibilidad, grupos de recursos y suscripciones."
+      },
+      {
+        "name": "Proceso y redes",
+        "blurb": "Máquinas virtuales, conjuntos de escalado, contenedores, Functions, VPN Gateway y ExpressRoute."
+      },
+      {
+        "name": "Almacenamiento",
+        "blurb": "Servicios de almacenamiento, niveles de acceso, redundancia y migración."
+      },
+      {
+        "name": "Identidad y seguridad",
+        "blurb": "Microsoft Entra ID, MFA, acceso condicional, RBAC, confianza cero y Defender for Cloud."
+      },
+      {
+        "name": "Costos y gobierno",
+        "blurb": "Calculadora de precios, Cost Management, etiquetas, Azure Policy, bloqueos y Purview."
+      },
+      {
+        "name": "Administración y supervisión",
+        "blurb": "Portal de Azure, Cloud Shell, CLI, PowerShell, Arc, plantillas ARM y supervisión."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de AZ-900, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de almacenamiento",
+      "Ejercicios de identidad y seguridad",
+      "Ejercicios de costos y gobierno",
+      "Ejercicios de administración y supervisión",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "az104": {
+    "name": "Examen de práctica de AZ-104",
+    "shortName": "AZ-104",
+    "fullName": "Examen de Microsoft AZ-104 Azure Administrator",
+    "tagline": "Practica Microsoft Entra ID, gobierno, almacenamiento, proceso, redes y supervisión de Azure con 50 preguntas en 100 minutos.",
+    "domainLabels": {
+      "az104Identity": "Usuarios y grupos de Entra y roles de Azure",
+      "az104Governance": "Directivas, bloqueos, etiquetas y costos",
+      "az104StorageAccess": "Acceso y seguridad del almacenamiento",
+      "az104StorageData": "Cuentas de almacenamiento, archivos y blobs",
+      "az104Deploy": "Plantillas, contenedores y App Service",
+      "az104Vms": "Máquinas virtuales y conjuntos de escalado",
+      "az104Vnet": "Redes virtuales, emparejamiento y rutas",
+      "az104NetSecure": "NSG, Bastion, DNS y equilibrio de carga",
+      "az104Monitor": "Azure Monitor, Backup y Site Recovery"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 40 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en AZ-104 según Microsoft Learn a fecha del 17 de abril de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "AZ-104 Azure Administrator",
+        "shortName": "AZ-104",
+        "directions": "Tienes 100 minutos para responder 50 preguntas sobre las cinco áreas de AZ-104. Las preguntas incluyen configuraciones, rutas y reglas. Esta práctica omite los laboratorios y los casos prácticos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Usuarios, grupos y roles",
+        "blurb": "Microsoft Entra ID, pertenencia dinámica a grupos, licencias, invitados, SSPR, roles y permisos heredados."
+      },
+      {
+        "name": "Gobierno y costos",
+        "blurb": "Azure Policy, grupos de recursos, suscripciones, presupuestos y Advisor."
+      },
+      {
+        "name": "Acceso al almacenamiento",
+        "blurb": "Firewalls, reglas de red virtual, SAS, claves de acceso y Azure Files."
+      },
+      {
+        "name": "Archivos y blobs",
+        "blurb": "Redundancia, replicación, cifrado, AzCopy, niveles de acceso, versiones e instantáneas."
+      },
+      {
+        "name": "Plantillas y App Service",
+        "blurb": "Plantillas ARM, Bicep, servicios de contenedores, planes de App Service, escalado y TLS."
+      },
+      {
+        "name": "Máquinas virtuales",
+        "blurb": "Disponibilidad, tamaños, discos, cifrado, traslados y conjuntos de escalado."
+      },
+      {
+        "name": "Redes virtuales",
+        "blurb": "Subredes, emparejamiento, puertas de enlace, direcciones IP públicas, rutas y conectividad."
+      },
+      {
+        "name": "Seguridad de redes y equilibrio de carga",
+        "blurb": "Reglas de NSG, grupos de seguridad, Azure Bastion, puntos de conexión, Azure DNS y equilibradores."
+      },
+      {
+        "name": "Supervisión y copias de seguridad",
+        "blurb": "Métricas, registros, KQL, alertas, Network Watcher, Azure Backup y Site Recovery."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de AZ-104, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de plantillas y App Service",
+      "Ejercicios de máquinas virtuales",
+      "Ejercicios de redes virtuales",
+      "Ejercicios de seguridad de redes y equilibrio de carga",
+      "Ejercicios de supervisión y copias de seguridad",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "dp900": {
+    "name": "Examen de práctica de DP-900",
+    "shortName": "DP-900",
+    "fullName": "Examen de Microsoft DP-900 Azure Data Fundamentals",
+    "tagline": "Practica formatos de datos, SQL, Azure SQL, Blob Storage, Cosmos DB, Fabric, Databricks y Power BI con 50 preguntas en 45 minutos.",
+    "domainLabels": {
+      "dp900Data": "Formatos y almacenes de datos",
+      "dp900Workloads": "Cargas de trabajo y roles de datos",
+      "dp900Relational": "Conceptos relacionales y SQL",
+      "dp900AzureSql": "Azure SQL y bases de datos de código abierto",
+      "dp900Storage": "Blob Storage, archivos y tablas",
+      "dp900Cosmos": "Azure Cosmos DB",
+      "dp900Analytics": "Análisis a gran escala y en tiempo real",
+      "dp900PowerBI": "Power BI y visualización de datos"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en DP-900 según Microsoft Learn a fecha del 21 de julio de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "DP-900 Azure Data Fundamentals",
+        "shortName": "DP-900",
+        "directions": "Tienes 45 minutos para responder 50 preguntas sobre las cuatro áreas de DP-900. Algunas preguntas piden indicar si varias afirmaciones son correctas o relacionar elementos. Cuando haya varias respuestas correctas, se indicará cuántas debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Formatos y almacenes de datos",
+        "blurb": "Tipos de datos, CSV, JSON, XML, Parquet, Avro, Delta Lake y almacenamiento en Azure."
+      },
+      {
+        "name": "Cargas de trabajo y roles de datos",
+        "blurb": "OLTP, ACID, procesamiento analítico, lagos y almacenes de datos y funciones del equipo."
+      },
+      {
+        "name": "Conceptos relacionales y SQL",
+        "blurb": "Tablas, claves, normalización, DDL, DCL, DML, vistas, procedimientos e índices."
+      },
+      {
+        "name": "Azure SQL y código abierto",
+        "blurb": "SQL Server, Azure SQL Managed Instance, Azure SQL Database, MySQL y PostgreSQL."
+      },
+      {
+        "name": "Azure Storage",
+        "blurb": "Tipos de blobs, niveles de acceso, Data Lake Storage Gen2, Azure Files y Table Storage."
+      },
+      {
+        "name": "Azure Cosmos DB",
+        "blurb": "Cuentas, contenedores, particiones, coherencia, unidades de solicitud y API."
+      },
+      {
+        "name": "Análisis en tiempo real",
+        "blurb": "Microsoft Fabric, Azure Databricks, procesos por lotes, flujos y Stream Analytics."
+      },
+      {
+        "name": "Power BI",
+        "blurb": "Power BI Desktop, modelos semánticos, hechos, dimensiones, jerarquías, Direct Lake y gráficos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de DP-900, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de Azure Storage",
+      "Ejercicios de Azure Cosmos DB",
+      "Ejercicios de análisis en tiempo real",
+      "Ejercicios de Power BI",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "sc900": {
+    "name": "Examen de práctica de SC-900",
+    "shortName": "SC-900",
+    "fullName": "Examen de Microsoft Security, Compliance, and Identity Fundamentals (SC-900)",
+    "tagline": "Practica seguridad, cumplimiento e identidad en Microsoft con 50 preguntas en 45 minutos.",
+    "domainLabels": {
+      "sc900Concepts": "Seguridad, cumplimiento e identidad",
+      "sc900Identity": "Entra ID, tipos de identidad y autenticación",
+      "sc900Access": "Acceso, gobierno y protección en Entra",
+      "sc900Infra": "Seguridad de la infraestructura de Azure",
+      "sc900CloudSec": "Defender for Cloud y Microsoft Sentinel",
+      "sc900Xdr": "Microsoft Defender XDR",
+      "sc900Compliance": "Cumplimiento, eDiscovery y auditoría",
+      "sc900InfoProt": "Protección de la información y ciclo de vida de los datos"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en SC-900 según Microsoft Learn a fecha del 21 de octubre de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Security, Compliance, and Identity Fundamentals SC-900",
+        "shortName": "SC-900",
+        "directions": "Tienes 45 minutos para responder 50 preguntas sobre las cuatro áreas de SC-900. Algunas preguntas piden indicar si varias afirmaciones son correctas o relacionar elementos. Cuando haya varias respuestas correctas, se indicará cuántas debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos básicos",
+        "blurb": "Responsabilidad compartida, defensa en profundidad, confianza cero, cifrado, identidad y federación."
+      },
+      {
+        "name": "Entra ID e inicio de sesión",
+        "blurb": "Microsoft Entra ID, identidades híbridas, autenticación multifactor y protección de contraseñas."
+      },
+      {
+        "name": "Acceso y gobierno",
+        "blurb": "Acceso condicional, roles, RBAC, revisiones de acceso y Privileged Identity Management."
+      },
+      {
+        "name": "Seguridad de la infraestructura de Azure",
+        "blurb": "DDoS Protection, Azure Firewall, Web Application Firewall, segmentación, NSG, Bastion y Key Vault."
+      },
+      {
+        "name": "Defender for Cloud y Sentinel",
+        "blurb": "Postura de seguridad en la nube, protección de cargas de trabajo y Microsoft Sentinel como SIEM y SOAR."
+      },
+      {
+        "name": "Defender XDR",
+        "blurb": "Defender for Office 365, Endpoint, Cloud Apps e Identity, Vulnerability Management y portal de Defender."
+      },
+      {
+        "name": "Gestión del cumplimiento",
+        "blurb": "Service Trust Portal, privacidad, Compliance Manager, riesgos internos, eDiscovery y auditoría."
+      },
+      {
+        "name": "Protección de la información",
+        "blurb": "Clasificación, etiquetas de confidencialidad, DLP, gestión de registros y conservación."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de SC-900, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de Defender for Cloud y Sentinel",
+      "Ejercicios de Defender XDR",
+      "Ejercicios de gestión del cumplimiento",
+      "Ejercicios de protección de la información",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "ccst": {
+    "name": "Examen de práctica de CCST Networking",
+    "shortName": "CCST Networking",
+    "fullName": "Examen de Cisco Certified Support Technician (CCST) Networking 100-150",
+    "tagline": "Repasa modelos de red, IPv4 e IPv6, cableado, Wi-Fi, conmutadores, enrutadores, resolución de problemas y seguridad.",
+    "domainLabels": {
+      "ccstStandards": "Estándares y conceptos",
+      "ccstAddressing": "Direccionamiento y subredes",
+      "ccstMedia": "Dispositivos finales y medios de transmisión",
+      "ccstInfra": "Infraestructura",
+      "ccstDiagnose": "Diagnóstico de problemas",
+      "ccstSecurity": "Seguridad"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "50 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en los objetivos de Cisco CCST Networking 100-150. Tigertest no está afiliado a Cisco ni a Certiport.",
+      "scoreNote": "Cisco comunica si aprobaste CCST Networking sin publicar una puntuación mínima. La meta del 80 % de aciertos en esta práctica es una recomendación de Tigertest."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CCST Networking",
+        "shortName": "CCST",
+        "directions": "Responde 45 preguntas sobre las seis áreas de CCST Networking en 50 minutos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Estándares y conceptos",
+        "blurb": "Modelos OSI y TCP/IP, ancho de banda, latencia, tipos de red, topologías y protocolos."
+      },
+      {
+        "name": "Direccionamiento y subredes",
+        "blurb": "Direcciones públicas y privadas, NAT, máscaras, cálculo de subredes e IPv6."
+      },
+      {
+        "name": "Dispositivos finales y medios de transmisión",
+        "blurb": "Cables y conectores, Wi-Fi, redes móviles y comprobación de la conectividad."
+      },
+      {
+        "name": "Infraestructura",
+        "blurb": "Puertos, diagramas de cableado, puertas de enlace, rutas, tablas MAC y VLAN."
+      },
+      {
+        "name": "Diagnóstico de problemas",
+        "blurb": "Prioridades, capturas de Wireshark, ping, tracert, nslookup y comandos show de Cisco."
+      },
+      {
+        "name": "Seguridad",
+        "blurb": "Reglas de firewall, AAA, MFA, certificados, Active Directory, WPA2 y WPA3."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CCST Networking, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de infraestructura",
+      "Ejercicios de diagnóstico de problemas",
+      "Ejercicios de seguridad",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "ai901": {
+    "name": "Examen de práctica de AI-901",
+    "shortName": "AI-901",
+    "fullName": "Examen de Microsoft Azure AI Fundamentals (AI-901)",
+    "tagline": "Practica los fundamentos de la inteligencia artificial en Azure con 50 preguntas en 45 minutos.",
+    "domainLabels": {
+      "ai901Rai": "Principios de IA responsable",
+      "ai901Models": "Modelos, implementaciones y parámetros de IA",
+      "ai901Workloads": "Cargas de trabajo de IA",
+      "ai901GenApps": "Instrucciones, modelos y SDK de Foundry",
+      "ai901Agents": "Agentes en Foundry",
+      "ai901TextSpeech": "Soluciones de texto y voz",
+      "ai901Vision": "Visión y generación de imágenes",
+      "ai901Extract": "Extracción de información con Content Understanding"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en AI-901 según Microsoft Learn a fecha del 15 de abril de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Azure AI Fundamentals AI-901",
+        "shortName": "AI-901",
+        "directions": "Tienes 45 minutos para responder 50 preguntas sobre las dos áreas de AI-901. Algunas preguntas piden indicar si varias afirmaciones son correctas o relacionar elementos. Cuando haya varias respuestas correctas, se indicará cuántas debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "IA responsable",
+        "blurb": "Equidad, fiabilidad, seguridad, privacidad, inclusión, transparencia y responsabilidad."
+      },
+      {
+        "name": "Modelos e implementación",
+        "blurb": "Modelos generativos, tokens, contexto, tipos de implementación, temperatura y top_p."
+      },
+      {
+        "name": "Cargas de trabajo de IA",
+        "blurb": "IA generativa, agentes, texto, voz, visión artificial, generación de imágenes y extracción de datos."
+      },
+      {
+        "name": "Instrucciones y SDK de Foundry",
+        "blurb": "Instrucciones del sistema y del usuario, ejemplos, contexto y aplicaciones de chat con el SDK de Foundry."
+      },
+      {
+        "name": "Agentes de Foundry",
+        "blurb": "Instrucciones, herramientas, pruebas, seguimiento, publicación y aplicaciones cliente."
+      },
+      {
+        "name": "Texto y voz",
+        "blurb": "Azure Language, Voice Live y Azure Speech en Foundry Tools."
+      },
+      {
+        "name": "Visión e imágenes",
+        "blurb": "Modelos multimodales, niveles de detalle, límites, generación y edición con modelos gpt-image."
+      },
+      {
+        "name": "Content Understanding",
+        "blurb": "Analizadores, extracción de campos, clasificación, confianza y fuentes de información."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de AI-901, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de agentes de Foundry",
+      "Ejercicios de texto y voz",
+      "Ejercicios de visión e imágenes",
+      "Ejercicios de Content Understanding",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "pl900": {
+    "name": "Examen de práctica de PL-900",
+    "shortName": "PL-900",
+    "fullName": "Examen de Microsoft Power Platform Fundamentals (PL-900)",
+    "tagline": "Practica los fundamentos de Microsoft Power Platform con 50 preguntas en 45 minutos.",
+    "domainLabels": {
+      "pl900Value": "Valor empresarial de Power Platform",
+      "pl900Dataverse": "Microsoft Dataverse",
+      "pl900Admin": "Administración y gobierno",
+      "pl900Apps": "Funciones de Power Apps",
+      "pl900FlowsUse": "Usos de Power Automate",
+      "pl900FlowsBuild": "Creación de flujos",
+      "pl900AgentBuild": "Creación de agentes en Copilot Studio",
+      "pl900AgentManage": "Administración de agentes"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "45 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en PL-900 según Microsoft Learn a fecha del 24 de julio de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Power Platform Fundamentals PL-900",
+        "shortName": "PL-900",
+        "directions": "Tienes 45 minutos para responder 50 preguntas sobre las cinco áreas de PL-900. Algunas preguntas piden indicar si varias afirmaciones son correctas o relacionar elementos. Cuando haya varias respuestas correctas, se indicará cuántas debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Valor empresarial",
+        "blurb": "Power Apps, Power Automate, Dataverse, conectores, Power Pages y Copilot Studio."
+      },
+      {
+        "name": "Dataverse",
+        "blurb": "Tablas, columnas, relaciones, formularios, vistas, reglas de negocio y Power Fx."
+      },
+      {
+        "name": "Administración y gobierno",
+        "blurb": "Entornos, roles de seguridad, permisos, directivas de datos, privacidad y supervisión."
+      },
+      {
+        "name": "Power Apps",
+        "blurb": "Aplicaciones de lienzo, basadas en modelos y de código, planes y creación con Copilot."
+      },
+      {
+        "name": "Casos de uso de los flujos",
+        "blurb": "Flujos de nube y escritorio, aprobaciones, Teams, Outlook, SharePoint, Forms y facturas."
+      },
+      {
+        "name": "Creación de flujos",
+        "blurb": "Desencadenadores, acciones y creación y edición de flujos con Copilot."
+      },
+      {
+        "name": "Creación de agentes",
+        "blurb": "Temas, nodos, fuentes de conocimiento, servidores MCP, flujos de agente y publicación."
+      },
+      {
+        "name": "Administración de agentes",
+        "blurb": "Microsoft Agent 365, supervisión en Copilot Studio y evaluaciones de agentes."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de PL-900, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de casos de uso de los flujos",
+      "Ejercicios de creación de flujos",
+      "Ejercicios de creación de agentes",
+      "Ejercicios de administración de agentes",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "sc200": {
+    "name": "Examen de práctica de SC-200",
+    "shortName": "SC-200",
+    "fullName": "Examen de Microsoft SC-200 Security Operations Analyst",
+    "tagline": "Practica Defender XDR, Microsoft Sentinel y la búsqueda de amenazas con KQL con 50 preguntas en 100 minutos.",
+    "domainLabels": {
+      "sc200Automation": "Automatización en Defender XDR y Sentinel",
+      "sc200Platform": "Roles, retención y libros de Sentinel",
+      "sc200Ingest": "Ingesta de datos en Sentinel",
+      "sc200Detect": "Detecciones personalizadas y reglas de análisis",
+      "sc200XdrRespond": "Respuesta en Defender XDR",
+      "sc200Endpoint": "Respuesta en Defender for Endpoint",
+      "sc200M365": "Investigación de actividad en Microsoft 365",
+      "sc200HuntXdr": "Búsqueda de amenazas con KQL en Defender XDR",
+      "sc200HuntSentinel": "Búsqueda de amenazas en Sentinel"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 40 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en las aptitudes evaluadas en SC-200 según Microsoft Learn a fecha del 21 de octubre de 2026. Tigertest no está afiliado a Microsoft.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. Microsoft usa una escala de 1 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "SC-200 Security Operations Analyst",
+        "shortName": "SC-200",
+        "directions": "Tienes 100 minutos para responder 50 preguntas sobre las tres áreas de SC-200. Las preguntas incluyen consultas KQL, registros y configuraciones. Esta práctica omite los laboratorios y los casos prácticos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Automatización",
+        "blurb": "Ajuste de alertas, reglas ASR, grupos de dispositivos, automatización y procedimientos."
+      },
+      {
+        "name": "Plataforma Sentinel",
+        "blurb": "Roles, niveles de almacenamiento, retención, libros y optimización del SOC."
+      },
+      {
+        "name": "Ingesta de datos",
+        "blurb": "Conectores, eventos de Windows, AMA, WEF, Syslog, CEF, actividad de Azure y tablas personalizadas."
+      },
+      {
+        "name": "Detecciones",
+        "blurb": "Detección personalizada, reglas de análisis de Sentinel, cobertura MITRE ATT&CK y anomalías."
+      },
+      {
+        "name": "Respuesta en Defender XDR",
+        "blurb": "Alertas de Defender y Purview, riesgos en Entra ID, Security Copilot y gestión de incidentes."
+      },
+      {
+        "name": "Respuesta en dispositivos",
+        "blurb": "Cronología, aislamiento y contención de dispositivos, paquetes de investigación y respuesta en tiempo real."
+      },
+      {
+        "name": "Actividad de Microsoft 365",
+        "blurb": "Purview Audit, búsqueda de contenido en eDiscovery y registros de actividad de Microsoft Graph."
+      },
+      {
+        "name": "Búsqueda con KQL en Defender",
+        "blurb": "Selección de tablas, lectura y corrección de consultas KQL, análisis de amenazas y alcance del impacto."
+      },
+      {
+        "name": "Búsqueda de amenazas en Sentinel",
+        "blurb": "Consultas, marcadores, tareas KQL, reglas de resumen, cuadernos y servidor MCP de Sentinel."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de SC-200, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de respuesta en Defender XDR",
+      "Ejercicios de respuesta en dispositivos",
+      "Ejercicios de actividad de Microsoft 365",
+      "Ejercicios de búsqueda con KQL en Defender",
+      "Ejercicios de búsqueda de amenazas en Sentinel",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "gcdl": {
+    "name": "Examen de práctica de Google CDL",
+    "shortName": "Google CDL",
+    "fullName": "Examen de Google Cloud Digital Leader",
+    "tagline": "Practica las seis áreas de Cloud Digital Leader con 60 preguntas en 90 minutos.",
+    "domainLabels": {
+      "gcdlTransform": "Transformación digital",
+      "gcdlData": "Transformación de datos",
+      "gcdlAI": "Innovación con IA",
+      "gcdlModernize": "Infraestructura y aplicaciones",
+      "gcdlSecurity": "Confianza y seguridad",
+      "gcdlOps": "Operaciones a escala"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de Google Cloud Digital Leader publicada el 12 de agosto de 2026. Los nombres de los productos corresponden a 2026. Tigertest no está afiliado a Google.",
+      "scoreNote": "Google comunica si aprobaste sin publicar una puntuación mínima. Te sugerimos alcanzar el 80 % de aciertos en esta práctica."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Cloud Digital Leader",
+        "shortName": "CDL",
+        "directions": "Responde 60 preguntas sobre las seis áreas de Cloud Digital Leader en 90 minutos. Las preguntas con varias respuestas correctas indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Transformación digital",
+        "blurb": "Ventajas de la nube, agentes de IA, entornos híbridos y multinube, regiones, zonas y tipos de servicio."
+      },
+      {
+        "name": "Transformación de datos",
+        "blurb": "Tipos de datos, BigQuery, Spanner, Cloud SQL, AlloyDB, almacenamiento, Looker y canalizaciones."
+      },
+      {
+        "name": "Innovación con IA",
+        "blurb": "Aprendizaje automático, IA generativa y responsable, calidad de datos, Agent Platform, API y BigQuery ML."
+      },
+      {
+        "name": "Infraestructura y aplicaciones",
+        "blurb": "Migración, máquinas virtuales, contenedores, GKE, Cloud Run, soluciones híbridas y Apigee."
+      },
+      {
+        "name": "Confianza y seguridad",
+        "blurb": "Amenazas, cifrado, IAM, confianza cero, Security Command Center, SecOps y Model Armor."
+      },
+      {
+        "name": "Operaciones a escala",
+        "blurb": "CapEx, OpEx, jerarquía de recursos, presupuestos, cuotas, observabilidad y SRE."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de Google CDL, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de infraestructura y aplicaciones",
+      "Ejercicios de confianza y seguridad",
+      "Ejercicios de operaciones a escala",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "pmp": {
+    "name": "Examen de práctica de PMP",
+    "shortName": "PMP",
+    "fullName": "Examen de PMI Project Management Professional (PMP)",
+    "tagline": "Practica con 90 preguntas sobre situaciones de gestión de proyectos, incluido un caso práctico inicial.",
+    "domainLabels": {
+      "pmpTeam": "Visión, conflictos y liderazgo de equipos",
+      "pmpStakeholders": "Partes interesadas y comunicación",
+      "pmpPlanning": "Planificación, alcance y valor",
+      "pmpScheduleCost": "Cronograma, finanzas y estado del proyecto",
+      "pmpDelivery": "Recursos, adquisiciones, calidad y cierre",
+      "pmpGovernance": "Gobierno, cumplimiento y cambio",
+      "pmpRisk": "Riesgos, problemas e impedimentos"
+    },
+    "goalNotes": {
+      "65": "Meta inicial",
+      "70": "Referencia de Tigertest para la práctica",
+      "75": "Por encima de la meta de práctica",
+      "80": "Meta avanzada",
+      "85": "Meta más exigente"
+    },
+    "testLength": "2 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario de PMP de julio de 2026. Tigertest no está afiliado al PMI ni cuenta con su respaldo.",
+      "scoreNote": "El PMI no publica una puntuación mínima para aprobar PMP. El informe oficial indica si aprobaste y evalúa tu desempeño en cada área. Te sugerimos superar el 70 % de aciertos en esta práctica."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "PMP",
+        "shortName": "PMP",
+        "directions": "Tienes 120 minutos para responder 90 preguntas. Las primeras cinco se basan en un caso práctico. Las preguntas abarcan personas, procesos y entorno empresarial en proyectos predictivos, ágiles e híbridos. Algunas piden elegir dos respuestas, relacionar elementos en una tabla o escribir el resultado de un cálculo. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Liderazgo de equipos",
+        "blurb": "Visión compartida, conflictos, reglas del equipo, estilos de liderazgo y autoorganización."
+      },
+      {
+        "name": "Partes interesadas y comunicación",
+        "blurb": "Participación, expectativas, transferencia de conocimiento e informes adaptados."
+      },
+      {
+        "name": "Planificación, alcance y valor",
+        "blurb": "Enfoque del proyecto, plan integrado, alcance, trabajo pendiente y entrega de valor."
+      },
+      {
+        "name": "Cronograma, finanzas y estado del proyecto",
+        "blurb": "Ruta crítica, estimaciones, reservas, valor ganado y métricas ágiles."
+      },
+      {
+        "name": "Recursos, adquisiciones y calidad",
+        "blurb": "Contratos, proveedores, recursos, herramientas de calidad y cierre del proyecto."
+      },
+      {
+        "name": "Gobierno y cambio",
+        "blurb": "Control de cambios, cumplimiento, ética, cambio organizativo y entorno externo."
+      },
+      {
+        "name": "Riesgos e impedimentos",
+        "blurb": "Respuestas al riesgo, valor monetario esperado, problemas, escalamiento y eliminación de impedimentos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de PMP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de cronograma, finanzas y estado del proyecto",
+      "Ejercicios de recursos, adquisiciones y calidad",
+      "Ejercicios de gobierno y cambio",
+      "Ejercicios de riesgos e impedimentos",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "pmiacp": {
+    "name": "Examen de práctica de PMI-ACP",
+    "shortName": "PMI-ACP",
+    "fullName": "Examen de PMI Agile Certified Practitioner (PMI-ACP)",
+    "tagline": "Practica la mentalidad ágil, el liderazgo, el producto y la entrega con 60 preguntas en 90 minutos.",
+    "domainLabels": {
+      "acpMindsetTeam": "Experimentación, mentalidad ágil y equipos",
+      "acpMindsetFlow": "Transparencia, seguridad, retroalimentación y cambio",
+      "acpLeadTeams": "Autonomía de los equipos y conflictos",
+      "acpLeadVision": "Problemas, conocimiento y visión",
+      "acpProduct": "Producto",
+      "acpDeliveryValue": "Retroalimentación, métricas y clientes",
+      "acpDeliveryFlow": "Riesgo, desperdicio, mejora y flujo"
+    },
+    "goalNotes": {
+      "65": "Meta inicial",
+      "70": "Referencia de Tigertest para la práctica",
+      "75": "Por encima de la meta de práctica",
+      "80": "Meta avanzada",
+      "85": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario de PMI-ACP de noviembre de 2024, revisado en marzo de 2026. Tigertest no está afiliado al PMI ni cuenta con su respaldo.",
+      "scoreNote": "El PMI no publica una puntuación mínima para aprobar PMI-ACP. El examen oficial tiene 120 preguntas y 100 cuentan para la puntuación. Te sugerimos superar el 70 % de aciertos en esta práctica."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "PMI-ACP",
+        "shortName": "PMI-ACP",
+        "directions": "Responde 60 preguntas en 90 minutos. La práctica dura la mitad del examen oficial y mantiene el mismo ritmo. Las preguntas abarcan mentalidad ágil, liderazgo, producto y entrega. Algunas piden elegir dos respuestas o relacionar elementos en una tabla. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Mentalidad ágil y equipos",
+        "blurb": "Experimentación temprana, Manifiesto Ágil, complejidad, acuerdos de trabajo y coordinación."
+      },
+      {
+        "name": "Transparencia y cambio",
+        "blurb": "Información visible, seguridad psicológica, ciclos breves de retroalimentación y adaptación al cambio."
+      },
+      {
+        "name": "Autonomía de los equipos",
+        "blurb": "Confianza, formación, mentoría, inteligencia emocional y gestión de conflictos."
+      },
+      {
+        "name": "Problemas, conocimiento y visión",
+        "blurb": "Análisis de causa raíz, comunidades de práctica, valores ágiles y visión compartida."
+      },
+      {
+        "name": "Producto y trabajo pendiente",
+        "blurb": "Refinamiento y estimación del trabajo pendiente, incrementos, visualización y valor."
+      },
+      {
+        "name": "Retroalimentación, métricas y clientes",
+        "blurb": "Opiniones de clientes, velocidad, métricas de flujo, gráficos de avance y criterios de aceptación."
+      },
+      {
+        "name": "Riesgo, desperdicio y flujo",
+        "blurb": "Investigaciones breves, gestión del riesgo, flujos de valor, mejora continua y límites de trabajo en curso."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de PMI-ACP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de problemas, conocimiento y visión",
+      "Ejercicios de producto y trabajo pendiente",
+      "Ejercicios de retroalimentación, métricas y clientes",
+      "Ejercicios de riesgo, desperdicio y flujo",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "capm": {
+    "name": "Examen de práctica de CAPM",
+    "shortName": "CAPM",
+    "fullName": "Examen de PMI Certified Associate in Project Management (CAPM)",
+    "tagline": "Practica los fundamentos de la gestión de proyectos, los métodos predictivos y ágiles y el análisis de negocio.",
+    "domainLabels": {
+      "capmLifecycle": "Ciclos de vida, ética y planificación",
+      "capmRoles": "Funciones, comunicación y resolución de problemas",
+      "capmPredictive": "Métodos predictivos basados en planes",
+      "capmAgile": "Marcos y metodologías ágiles",
+      "capmBaRequirements": "Análisis de negocio, funciones y requisitos",
+      "capmBaDelivery": "Hojas de ruta y validación"
+    },
+    "goalNotes": {
+      "65": "Meta inicial",
+      "70": "Referencia de Tigertest para la práctica",
+      "75": "Por encima de la meta de práctica",
+      "80": "Meta avanzada",
+      "85": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario de CAPM de 2023, vigente en 2026. Tigertest no está afiliado al PMI ni cuenta con su respaldo.",
+      "scoreNote": "El PMI no publica una puntuación mínima para aprobar CAPM. El informe oficial indica si aprobaste y evalúa tu desempeño en cada área. Te sugerimos superar el 70 % de aciertos en esta práctica."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "CAPM",
+        "shortName": "CAPM",
+        "directions": "Tienes 90 minutos para responder 75 preguntas. Las preguntas abarcan fundamentos de la gestión de proyectos, métodos predictivos y ágiles y análisis de negocio. Algunas piden elegir dos respuestas, relacionar elementos en una tabla o escribir el resultado de un cálculo. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Ciclos de vida, ética y planificación",
+        "blurb": "Proyectos, programas, portafolios, ciclos de vida, riesgos, ética y planes principales."
+      },
+      {
+        "name": "Funciones y resolución de problemas",
+        "blurb": "Funciones del patrocinador, la PMO y el equipo, liderazgo, comunicación y resolución de problemas."
+      },
+      {
+        "name": "Métodos predictivos",
+        "blurb": "Desglose del trabajo, ruta crítica, compresión del cronograma, líneas base, cambios y valor ganado."
+      },
+      {
+        "name": "Marcos ágiles",
+        "blurb": "Scrum, Kanban, XP, historias de usuario, velocidad y gráficos de avance."
+      },
+      {
+        "name": "Análisis de negocio y requisitos",
+        "blurb": "Papel del analista, tipos de requisitos, técnicas de obtención y comunicación con las partes interesadas."
+      },
+      {
+        "name": "Hojas de ruta y validación",
+        "blurb": "Hojas de ruta del producto, enfoques de análisis, criterios de aceptación y validación."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de CAPM, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de marcos ágiles",
+      "Ejercicios de análisis de negocio y requisitos",
+      "Ejercicios de hojas de ruta y validación",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "itil": {
+    "name": "Examen de práctica de ITIL 4",
+    "shortName": "ITIL 4",
+    "fullName": "Examen de ITIL 4 Foundation",
+    "tagline": "Responde 40 preguntas en 60 minutos. El mínimo para aprobar es de 26 aciertos (65 %).",
+    "domainLabels": {
+      "itilConcepts": "Conceptos de gestión de servicios",
+      "itilPrinciples": "Principios rectores",
+      "itilSystem": "Cuatro dimensiones y sistema de valor del servicio",
+      "itilPracticePurpose": "Propósito de las prácticas de ITIL",
+      "itilChangeImprove": "Mejora, cambios y niveles de servicio",
+      "itilSupport": "Incidentes, problemas, solicitudes y mesa de servicio"
+    },
+    "goalNotes": {
+      "65": "Mínimo para aprobar (26 de 40)",
+      "70": "Meta intermedia",
+      "75": "Meta recomendada para practicar",
+      "80": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario de ITIL 4 Foundation. ITIL es una marca registrada de AXELOS Limited. Tigertest no está afiliado a PeopleCert ni a AXELOS, ni cuenta con su respaldo.",
+      "scoreNote": "El examen oficial se aprueba con 26 aciertos de 40 (65 %). Los errores no restan puntos. En esta práctica te sugerimos alcanzar el 75 % para tener margen el día del examen."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "ITIL 4 Foundation",
+        "shortName": "ITIL 4",
+        "directions": "Tienes 60 minutos para responder 40 preguntas de opción múltiple con una sola respuesta correcta. Haz la práctica sin consultar material de apoyo. Necesitas 26 aciertos para aprobar. Los errores no restan puntos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos básicos",
+        "blurb": "Servicio, valor, resultados, utilidad, garantía y funciones del consumidor."
+      },
+      {
+        "name": "Principios rectores",
+        "blurb": "Los siete principios rectores y su aplicación conjunta."
+      },
+      {
+        "name": "Dimensiones y cadena de valor",
+        "blurb": "Las cuatro dimensiones, el sistema de valor del servicio y las seis actividades de la cadena de valor."
+      },
+      {
+        "name": "Propósito de las prácticas",
+        "blurb": "Objetivos de 15 prácticas y conceptos de activos, eventos, configuración, cambios e incidentes."
+      },
+      {
+        "name": "Mejora, cambios y niveles de servicio",
+        "blurb": "Mejora continua, cambios estándar, normales y de emergencia y acuerdos de nivel de servicio."
+      },
+      {
+        "name": "Incidentes, problemas y solicitudes",
+        "blurb": "Gestión de incidentes y problemas, solicitudes de servicio y mesa de servicio."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de ITIL 4, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de propósito de las prácticas",
+      "Ejercicios de mejora, cambios y niveles de servicio",
+      "Ejercicios de incidentes, problemas y solicitudes",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "istqb": {
+    "name": "Examen de práctica de ISTQB CTFL",
+    "shortName": "ISTQB CTFL",
+    "fullName": "Examen de ISTQB Certified Tester Foundation Level (CTFL v4.0)",
+    "tagline": "Responde 40 preguntas en 60 minutos. El mínimo para aprobar es de 26 aciertos (65 %).",
+    "domainLabels": {
+      "istqbFundamentals": "Fundamentos y principios",
+      "istqbTestProcess": "Actividades, productos de prueba y funciones",
+      "istqbLifecycle": "Pruebas en el ciclo de vida del software",
+      "istqbStatic": "Pruebas estáticas y revisiones",
+      "istqbBlackBox": "Técnicas de caja negra",
+      "istqbTechniques": "Caja blanca, experiencia y colaboración",
+      "istqbPlanning": "Planificación y estimación de pruebas",
+      "istqbManaging": "Riesgos, seguimiento, defectos y herramientas"
+    },
+    "goalNotes": {
+      "65": "Mínimo para aprobar (26 de 40)",
+      "70": "Meta intermedia",
+      "75": "Meta recomendada para practicar",
+      "80": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario ISTQB Certified Tester Foundation Level v4.0.1. ISTQB es una marca registrada de International Software Testing Qualifications Board. Tigertest no está afiliado a ISTQB, sus comités o proveedores de exámenes, ni cuenta con su respaldo.",
+      "scoreNote": "El examen oficial se aprueba con 26 aciertos de 40 (65 %). Los errores no restan puntos. En esta práctica te sugerimos alcanzar el 75 % para tener margen el día del examen."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "ISTQB Foundation Level",
+        "shortName": "CTFL",
+        "directions": "Tienes 60 minutos para responder 40 preguntas de opción múltiple con una sola respuesta correcta. Cada pregunta vale un punto. Necesitas 26 aciertos para aprobar. Los errores no restan puntos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Fundamentos y principios",
+        "blurb": "Objetivos, errores, defectos, fallos, siete principios, competencias e independencia."
+      },
+      {
+        "name": "Actividades, productos de prueba y funciones",
+        "blurb": "Planificación, ejecución, cierre, productos de prueba, trazabilidad y funciones."
+      },
+      {
+        "name": "Pruebas en el ciclo de vida del software",
+        "blurb": "TDD, ATDD, BDD, DevOps, pruebas tempranas, niveles, regresión y mantenimiento."
+      },
+      {
+        "name": "Pruebas estáticas y revisiones",
+        "blurb": "Pruebas estáticas y dinámicas, proceso de revisión, participantes y tipos de revisión."
+      },
+      {
+        "name": "Técnicas de caja negra",
+        "blurb": "Particiones de equivalencia, valores límite, tablas de decisión y transiciones de estado."
+      },
+      {
+        "name": "Caja blanca, experiencia y colaboración",
+        "blurb": "Cobertura de sentencias y ramas, predicción de errores, pruebas exploratorias, historias de usuario y ATDD."
+      },
+      {
+        "name": "Planificación y estimación de pruebas",
+        "blurb": "Planes, criterios de entrada y salida, cálculos de estimación, prioridades, pirámide y cuadrantes."
+      },
+      {
+        "name": "Riesgos, seguimiento, defectos y herramientas",
+        "blurb": "Riesgos de producto y proyecto, métricas, informes de defectos y automatización."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de ISTQB CTFL, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de técnicas de caja negra",
+      "Ejercicios de caja blanca, experiencia y colaboración",
+      "Ejercicios de planificación y estimación de pruebas",
+      "Ejercicios de riesgos, seguimiento, defectos y herramientas",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "prince2": {
+    "name": "Examen de práctica de PRINCE2",
+    "shortName": "PRINCE2",
+    "fullName": "Examen de PRINCE2 7 Foundation",
+    "tagline": "Responde 60 preguntas en 60 minutos. El mínimo para aprobar es de 36 aciertos (60 %).",
+    "domainLabels": {
+      "p2Concepts": "Proyectos y conceptos de PRINCE2",
+      "p2Principles": "Principios y adaptación",
+      "p2People": "Personas",
+      "p2BusinessCase": "Justificación de negocio",
+      "p2Organizing": "Organización",
+      "p2Plans": "Planes",
+      "p2Quality": "Calidad",
+      "p2Risk": "Riesgo",
+      "p2Issues": "Incidencias",
+      "p2Progress": "Progreso",
+      "p2Processes": "Procesos"
+    },
+    "goalNotes": {
+      "60": "Mínimo para aprobar (36 de 60)",
+      "65": "Meta intermedia",
+      "70": "Meta recomendada para practicar",
+      "75": "Meta avanzada",
+      "80": "Meta más exigente"
+    },
+    "testLength": "1 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales basadas en el temario de PRINCE2 7 Foundation. PRINCE2 es una marca registrada del grupo PeopleCert. Tigertest no está afiliado a PeopleCert ni cuenta con su respaldo.",
+      "scoreNote": "El examen oficial se aprueba con 36 aciertos de 60 (60 %). Los errores no restan puntos. En esta práctica te sugerimos alcanzar el 70 % para tener margen el día del examen."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "PRINCE2 7 Foundation",
+        "shortName": "PRINCE2",
+        "directions": "Tienes 60 minutos para responder 60 preguntas de opción múltiple con una sola respuesta correcta. Haz la práctica sin consultar material de apoyo. Necesitas 36 aciertos para aprobar. Los errores no restan puntos. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Principios y adaptación",
+        "blurb": "Cinco elementos integrados, siete principios y adaptación al proyecto."
+      },
+      {
+        "name": "Personas",
+        "blurb": "Entorno, partes interesadas, cambios, liderazgo, equipos y comunicación."
+      },
+      {
+        "name": "Justificación de negocio y organización",
+        "blurb": "Productos, resultados, beneficios, justificación de negocio y responsabilidades del proyecto."
+      },
+      {
+        "name": "Planes y calidad",
+        "blurb": "Tipos de planes, planificación basada en productos, criterios de aceptación y control de calidad."
+      },
+      {
+        "name": "Riesgos e incidencias",
+        "blurb": "Conceptos y respuestas al riesgo, incidencias, líneas base y control de cambios."
+      },
+      {
+        "name": "Progreso",
+        "blurb": "Tolerancias, controles por eventos o por tiempo, informes, registros y excepciones."
+      },
+      {
+        "name": "Procesos",
+        "blurb": "Propósito, objetivos y contexto de los siete procesos de PRINCE2."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de PRINCE2, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de planes y calidad",
+      "Ejercicios de riesgos e incidencias",
+      "Ejercicios de progreso",
+      "Ejercicios de procesos",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "isc2cc": {
+    "name": "Examen de práctica de ISC2 CC",
+    "shortName": "ISC2 CC",
+    "fullName": "Examen de ISC2 Certified in Cybersecurity (CC)",
+    "tagline": "Practica las cinco áreas de CC con 100 preguntas de fundamentos de ciberseguridad en 100 minutos.",
+    "domainLabels": {
+      "ccConcepts": "Conceptos y controles de seguridad",
+      "ccRisk": "Riesgo, gobierno y ética",
+      "ccGovern": "Gobierno de la seguridad",
+      "ccIam": "Gestión de identidades y accesos",
+      "ccNetwork": "Seguridad de redes",
+      "ccArchCloud": "Arquitectura de red y nube",
+      "ccData": "Seguridad de los datos",
+      "ccOps": "Operaciones de seguridad y respuesta a incidentes"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 40 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en el temario de ISC2 CC vigente desde el 1 de septiembre de 2026. Las 100 preguntas de esta práctica tienen dificultad fija. Tigertest no está afiliado a ISC2.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. ISC2 usa una escala de 0 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %. El examen oficial es adaptativo."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "Certified in Cybersecurity",
+        "shortName": "CC",
+        "directions": "Tienes 100 minutos para responder 100 preguntas en orden. Una vez que avances, no podrás volver a la pregunta anterior. Algunas preguntas piden relacionar elementos u ordenar pasos."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos y controles",
+        "blurb": "Confidencialidad, integridad, disponibilidad, AAA, no repudio, privacidad y tipos de control."
+      },
+      {
+        "name": "Riesgo y ética",
+        "blurb": "Tratamiento de riesgos, apetito y tolerancia, políticas, NIST CSF 2.0 y código ético de ISC2."
+      },
+      {
+        "name": "Gobierno de la seguridad",
+        "blurb": "GRC, continuidad, recuperación ante desastres, copias de seguridad, formación e indicadores de riesgo."
+      },
+      {
+        "name": "Identidad y acceso",
+        "blurb": "Identidades, privilegio mínimo, separación de funciones, DAC, MAC, RBAC, ABAC, SSO y federación."
+      },
+      {
+        "name": "Seguridad de redes",
+        "blurb": "OSI, TCP/IP, IPv4, IPv6, puertos, firewalls, VPN, Wi-Fi, Bluetooth, ICS e IoT."
+      },
+      {
+        "name": "Arquitectura y nube",
+        "blurb": "Segmentación, DMZ, VLAN, defensa en profundidad, confianza cero y responsabilidad compartida."
+      },
+      {
+        "name": "Seguridad de los datos",
+        "blurb": "Clasificación, etiquetado, enmascaramiento, borrado seguro, cifrado y funciones hash."
+      },
+      {
+        "name": "Operaciones y respuesta",
+        "blurb": "Registros, clasificación de alertas, inteligencia de amenazas, gestión de incidentes y cambios."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de ISC2 CC, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de seguridad de redes",
+      "Ejercicios de arquitectura y nube",
+      "Ejercicios de seguridad de los datos",
+      "Ejercicios de operaciones y respuesta",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "sscp": {
+    "name": "Examen de práctica de SSCP",
+    "shortName": "SSCP",
+    "fullName": "ISC2 Systems Security Certified Practitioner (SSCP)",
+    "tagline": "Practica la seguridad operativa en siete áreas con preguntas de opción múltiple de dificultad fija.",
+    "domainLabels": {
+      "sscpConcepts": "Conceptos y prácticas de seguridad",
+      "sscpAccess": "Controles de acceso",
+      "sscpRisk": "Identificación, seguimiento y análisis de riesgos",
+      "sscpIncident": "Respuesta a incidentes y recuperación",
+      "sscpCrypto": "Criptografía",
+      "sscpNetwork": "Seguridad de redes y comunicaciones",
+      "sscpSystems": "Seguridad de sistemas y aplicaciones"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Preguntas originales sobre las siete áreas del temario ISC2 SSCP de octubre de 2025. La práctica tiene una extensión fija y no cubre todas las tecnologías ni los formatos avanzados. Tigertest no está afiliado a ISC2.",
+      "scoreNote": "ISC2 comunica si aprobaste y establece un mínimo de 700 puntos sobre 1000 en su escala. Ese mínimo no equivale a un 70 % de aciertos. La meta del 80 % en Tigertest sirve para orientar el estudio y no predice el resultado de la certificación."
+    },
+    "compositeName": "Porcentaje de aciertos",
+    "sections": [
+      {
+        "name": "SSCP",
+        "shortName": "SSCP",
+        "directions": "Responde 100 preguntas en 120 minutos. Hay una única respuesta correcta por pregunta. Puedes marcar preguntas y volver a ellas durante esta práctica. El SSCP oficial es adaptativo, tiene de 100 a 125 preguntas, incluye formatos avanzados y preguntas sin puntuación, y no permite revisar las respuestas confirmadas."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos y prácticas de seguridad",
+        "blurb": "Ética, propiedades de la seguridad, controles, activos y gestión de cambios."
+      },
+      {
+        "name": "Controles de acceso",
+        "blurb": "Identidad, autenticación, autorización, federación y privilegio mínimo."
+      },
+      {
+        "name": "Identificación, seguimiento y análisis de riesgos",
+        "blurb": "Tratamiento del riesgo, evaluaciones, indicios de detección y seguimiento."
+      },
+      {
+        "name": "Respuesta a incidentes y recuperación",
+        "blurb": "Decisiones de respuesta, custodia de pruebas, copias de seguridad y objetivos de recuperación."
+      },
+      {
+        "name": "Criptografía",
+        "blurb": "Usos de la criptografía, certificados, canales seguros y ciclo de vida de claves."
+      },
+      {
+        "name": "Seguridad de redes y comunicaciones",
+        "blurb": "Controles de red, acceso remoto, redes inalámbricas, IoT y gestión de dispositivos."
+      },
+      {
+        "name": "Seguridad de sistemas y aplicaciones",
+        "blurb": "Equipos, dispositivos móviles, nube, virtualización y controles de aplicaciones."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "benefits": [
+      "Examen de práctica 2 de SSCP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de seguridad de sistemas y aplicaciones",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "aws": {
+    "name": "Examen de práctica de AWS Cloud Practitioner",
+    "shortName": "AWS CCP",
+    "fullName": "Examen AWS Certified Cloud Practitioner (CLF-C02)",
+    "tagline": "Practica los conceptos de la nube, los servicios de AWS, la seguridad y los precios con 65 preguntas en 90 minutos.",
+    "domainLabels": {
+      "cloudConcepts": "Conceptos de la nube",
+      "securityCompliance": "Seguridad y cumplimiento",
+      "technologyServices": "Tecnología y servicios en la nube",
+      "billingPricing": "Facturación, precios y soporte"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de AWS para el examen CLF-C02. Los nombres y las funciones de los servicios corresponden a 2026. Tigertest no está afiliado a Amazon Web Services.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. AWS usa una escala de 100 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "sections": [
+      {
+        "name": "Cloud Practitioner CLF-C02",
+        "shortName": "CLF-C02",
+        "directions": "Responde 65 preguntas de las cuatro áreas de CLF-C02 en 90 minutos. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Conceptos de la nube",
+        "blurb": "Ventajas de la nube, AWS Well-Architected Framework y migración."
+      },
+      {
+        "name": "Seguridad y cumplimiento",
+        "blurb": "Responsabilidad compartida, controles de red, cifrado y auditoría."
+      },
+      {
+        "name": "Infraestructura y aplicaciones",
+        "blurb": "Selección de servicios de cómputo, redes, implementación y aplicaciones."
+      },
+      {
+        "name": "Facturación y precios",
+        "blurb": "Modelos de precios, herramientas de costos y planes de soporte."
+      },
+      {
+        "name": "Identidad y acceso",
+        "blurb": "Roles de IAM, permisos de cuenta, credenciales e inicio de sesión seguro."
+      },
+      {
+        "name": "Almacenamiento, análisis e IA",
+        "blurb": "Protección de datos, análisis y selección de servicios de IA de AWS."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "compositeName": "Porcentaje de aciertos",
+    "benefits": [
+      "Examen de práctica 2 de AWS CCP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de facturación y precios",
+      "Ejercicios de identidad y acceso",
+      "Ejercicios de almacenamiento, análisis e IA",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "awsaif": {
+    "name": "Examen de práctica de AWS AI Practitioner",
+    "shortName": "AWS AI Practitioner",
+    "fullName": "Examen AWS Certified AI Practitioner (AIF-C01)",
+    "tagline": "Practica los conceptos de aprendizaje automático y el uso responsable de la IA en AWS con 65 preguntas en 90 minutos.",
+    "domainLabels": {
+      "aifBasics": "Conceptos y aplicaciones de IA y aprendizaje automático",
+      "aifLifecycle": "Ciclo de desarrollo de IA y aprendizaje automático",
+      "aifGenai": "Conceptos de IA generativa",
+      "aifGenaiAws": "Funciones de IA generativa y servicios de AWS",
+      "aifDesign": "Diseño de aplicaciones con modelos fundacionales e instrucciones",
+      "aifTuneEval": "Entrenamiento y evaluación de modelos fundacionales",
+      "aifResponsible": "IA responsable",
+      "aifSecurity": "Seguridad, cumplimiento y gobierno"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "1 h 30 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de AWS para el examen AIF-C01. Los nombres y las funciones de los servicios corresponden a 2026. Tigertest no está afiliado a Amazon Web Services.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. AWS usa una escala de 100 a 1000 y exige 700 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "sections": [
+      {
+        "name": "AI Practitioner AIF-C01",
+        "shortName": "AIF-C01",
+        "directions": "Responde 65 preguntas de las cinco áreas de AIF-C01 en 90 minutos. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Fundamentos de IA y aprendizaje automático",
+        "blurb": "Tipos de aprendizaje e inferencia, Amazon Transcribe, Polly, Comprehend, Lex y Textract."
+      },
+      {
+        "name": "Ciclo de vida del aprendizaje automático",
+        "blurb": "Etapas de desarrollo, selección y alojamiento de modelos, MLOps y métricas."
+      },
+      {
+        "name": "Conceptos de IA generativa",
+        "blurb": "Tokens, fragmentación, vectores, transformadores, modelos de difusión, contexto y agentes."
+      },
+      {
+        "name": "IA generativa en AWS",
+        "blurb": "Limitaciones de modelos, Amazon Bedrock, SageMaker AI, AgentCore y Strands Agents."
+      },
+      {
+        "name": "Aplicaciones e instrucciones",
+        "blurb": "Parámetros, RAG, bases de conocimiento, almacenamiento vectorial e instrucciones."
+      },
+      {
+        "name": "Ajuste y evaluación de modelos",
+        "blurb": "Preentrenamiento, ajuste de instrucciones, RLHF, ROUGE, BLEU, BERTScore y métricas de negocio."
+      },
+      {
+        "name": "IA responsable",
+        "blurb": "Equidad, solidez, sesgo, explicabilidad, Bedrock Guardrails y fichas de modelos."
+      },
+      {
+        "name": "Seguridad y gobierno",
+        "blurb": "IAM, KMS, PrivateLink, Macie, AgentCore Identity y Policy, CloudTrail, Config y Artifact."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "compositeName": "Porcentaje de aciertos",
+    "benefits": [
+      "Examen de práctica 2 de AWS AI Practitioner, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de aplicaciones e instrucciones",
+      "Ejercicios de ajuste y evaluación de modelos",
+      "Ejercicios de IA responsable",
+      "Ejercicios de seguridad y gobierno",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "awsdva": {
+    "name": "Examen de práctica de AWS Developer Associate",
+    "shortName": "AWS Developer Associate",
+    "fullName": "Examen AWS Certified Developer - Associate (DVA-C03)",
+    "tagline": "Practica el desarrollo, la seguridad y el despliegue de aplicaciones en AWS con 65 preguntas en 130 minutos.",
+    "domainLabels": {
+      "dvaCode": "Desarrollo de código para AWS",
+      "dvaLambda": "Desarrollo con AWS Lambda",
+      "dvaData": "Almacenes de datos",
+      "dvaAuth": "Autenticación y autorización",
+      "dvaEncrypt": "Cifrado y datos confidenciales",
+      "dvaAiSec": "Protección de servicios de IA",
+      "dvaBuild": "Artefactos y pruebas",
+      "dvaDeploy": "Despliegue con CI/CD",
+      "dvaObserve": "Diagnóstico y observabilidad",
+      "dvaOptimize": "Optimización"
+    },
+    "goalNotes": {
+      "70": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h 10 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de AWS para el examen DVA-C03. Los nombres y las funciones de los servicios corresponden a 2026. Tigertest no está afiliado a Amazon Web Services.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. AWS usa una escala de 100 a 1000 y exige 720 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "sections": [
+      {
+        "name": "Developer Associate DVA-C03",
+        "shortName": "DVA-C03",
+        "directions": "Responde 65 preguntas de las cuatro áreas de DVA-C03 en 130 minutos. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Código para AWS",
+        "blurb": "Desacoplamiento, operaciones síncronas y asíncronas, reintentos y validación de API."
+      },
+      {
+        "name": "AWS Lambda",
+        "blurb": "Configuración de funciones, invocaciones, eventos, reintentos y colas de mensajes fallidos."
+      },
+      {
+        "name": "Almacenes de datos",
+        "blurb": "DynamoDB, claves, índices, coherencia, TTL, ciclo de vida de S3 y caché."
+      },
+      {
+        "name": "Autenticación y acceso",
+        "blurb": "Roles, credenciales temporales, federación, Cognito, SigV4 y evaluación de políticas."
+      },
+      {
+        "name": "Cifrado y secretos",
+        "blurb": "Claves de datos, cifrado del lado del servidor, ACM, Secrets Manager y Parameter Store."
+      },
+      {
+        "name": "Seguridad de servicios de IA",
+        "blurb": "Acceso a modelos, privacidad en Bedrock, Guardrails, AgentCore Policy y supervisión."
+      },
+      {
+        "name": "Artefactos y pruebas",
+        "blurb": "Etiquetas de ECR, AppConfig, pruebas locales con SAM, CDK y eventos de prueba."
+      },
+      {
+        "name": "Despliegue con CI/CD",
+        "blurb": "CodeDeploy, CodePipeline, CloudFormation, SAM, ECS, EKS y reversión de despliegues."
+      },
+      {
+        "name": "Resolución de problemas",
+        "blurb": "Logs Insights, trazas de X-Ray, métricas, alarmas y comprobaciones de estado."
+      },
+      {
+        "name": "Optimización",
+        "blurb": "Concurrencia aprovisionada, SnapStart, RDS Proxy, SNS, SQS, CloudFront, DAX y ElastiCache."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "compositeName": "Porcentaje de aciertos",
+    "benefits": [
+      "Examen de práctica 2 de AWS Developer Associate, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de seguridad de servicios de IA",
+      "Ejercicios de artefactos y pruebas",
+      "Ejercicios de despliegue con CI/CD",
+      "Ejercicios de resolución de problemas",
+      "Ejercicios de optimización",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "awssaa": {
+    "name": "Examen de práctica de AWS Solutions Architect Associate",
+    "shortName": "AWS SAA",
+    "fullName": "Examen AWS Certified Solutions Architect - Associate (SAA-C03)",
+    "tagline": "Practica el diseño de arquitecturas seguras, escalables y rentables en AWS con 65 preguntas en 130 minutos.",
+    "domainLabels": {
+      "saaAccess": "Acceso seguro",
+      "saaWorkloads": "Protección de cargas de trabajo",
+      "saaData": "Seguridad de los datos",
+      "saaDecoupling": "Escalabilidad y bajo acoplamiento",
+      "saaAvailability": "Alta disponibilidad y recuperación ante desastres",
+      "saaStorageCompute": "Rendimiento del almacenamiento y del cómputo",
+      "saaDataNetwork": "Bases de datos, redes y datos",
+      "saaCost": "Optimización de costos"
+    },
+    "goalNotes": {
+      "72": "Meta inicial",
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "2 h 10 min",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de AWS para el examen SAA-C03. Los nombres y las funciones de los servicios corresponden a 2026. Tigertest no está afiliado a Amazon Web Services.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. AWS usa una escala de 100 a 1000 y exige 720 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "sections": [
+      {
+        "name": "Solutions Architect Associate SAA-C03",
+        "shortName": "SAA-C03",
+        "directions": "Responde 65 preguntas de las cuatro áreas de SAA-C03 en 130 minutos. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Acceso seguro",
+        "blurb": "Roles y políticas de IAM, Identity Center, Organizations y acceso entre cuentas."
+      },
+      {
+        "name": "Protección de cargas de trabajo",
+        "blurb": "Seguridad en VPC, WAF, Shield, puntos de conexión, secretos y detección de amenazas."
+      },
+      {
+        "name": "Seguridad de los datos",
+        "blurb": "KMS, CloudHSM, cifrado en S3, Object Lock, RDS y EBS."
+      },
+      {
+        "name": "Escalabilidad y bajo acoplamiento",
+        "blurb": "SQS, SNS, EventBridge, Step Functions, Lambda y Auto Scaling."
+      },
+      {
+        "name": "Alta disponibilidad y recuperación",
+        "blurb": "Multi-AZ, datos globales en Aurora y DynamoDB, Route 53 y estrategias de recuperación."
+      },
+      {
+        "name": "Almacenamiento y cómputo",
+        "blurb": "Volúmenes de EBS, EFS, FSx, rendimiento de S3, familias de instancias y Lambda."
+      },
+      {
+        "name": "Bases de datos y redes",
+        "blurb": "Caché, bases de datos especializadas, CloudFront, Transit Gateway y canalizaciones de datos."
+      },
+      {
+        "name": "Optimización de costos",
+        "blurb": "Clases de almacenamiento de S3, Savings Plans, instancias de spot y transferencia de datos."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "compositeName": "Porcentaje de aciertos",
+    "benefits": [
+      "Examen de práctica 2 de AWS SAA, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de alta disponibilidad y recuperación",
+      "Ejercicios de almacenamiento y cómputo",
+      "Ejercicios de bases de datos y redes",
+      "Ejercicios de optimización de costos",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  },
+  "awssap": {
+    "name": "Examen de práctica de AWS Solutions Architect Professional",
+    "shortName": "AWS SAP",
+    "fullName": "Examen AWS Certified Solutions Architect - Professional (SAP-C03)",
+    "tagline": "Practica la arquitectura avanzada de AWS, la migración y la resiliencia de sistemas con 75 preguntas en 180 minutos.",
+    "domainLabels": {
+      "sapCloudNative": "Diseño nativo en la nube",
+      "sapAiHybrid": "IA e integración híbrida",
+      "sapNetworkData": "Redes y datos",
+      "sapIdentity": "Identidad y cifrado",
+      "sapGovernance": "Gobierno y cumplimiento",
+      "sapCost": "Optimización de costos",
+      "sapResilience": "Migración y resiliencia",
+      "sapOps": "Operaciones y automatización"
+    },
+    "goalNotes": {
+      "75": "Meta intermedia",
+      "80": "Meta recomendada para practicar",
+      "85": "Meta avanzada",
+      "90": "Meta más exigente"
+    },
+    "testLength": "3 h",
+    "copy": {
+      "heroSubs": [
+        "Elige un tema para practicar o empieza un examen.",
+        "Lee las explicaciones y vuelve a intentar las preguntas que fallaste.",
+        "Comprueba lo que has aprendido con un examen de práctica.",
+        "Repasa los temas que más te cuestan y vuelve a intentarlo.",
+        "Has completado todos los pasos. Revisa tus resultados para decidir qué repasar."
+      ],
+      "sourceLine": "Basado en la guía de AWS para el examen SAP-C03. Los nombres y las funciones de los servicios corresponden a 2026. Tigertest no está afiliado a Amazon Web Services.",
+      "scoreNote": "Aquí ves tu porcentaje de aciertos. AWS usa una escala de 100 a 1000 y exige 750 puntos para aprobar. Ese mínimo no equivale a un porcentaje fijo de aciertos. En esta práctica te sugerimos alcanzar el 80 %."
+    },
+    "sections": [
+      {
+        "name": "Solutions Architect Professional SAP-C03",
+        "shortName": "SAP-C03",
+        "directions": "Responde 75 preguntas de las cinco áreas de SAP-C03 en 180 minutos. Las preguntas de respuesta múltiple indican cuántas opciones debes elegir. Puedes marcar preguntas y volver a ellas antes de terminar."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Diseño nativo en la nube",
+        "blurb": "Arquitecturas por eventos y sin servidor, flujos de trabajo, contenedores y aislamiento entre clientes."
+      },
+      {
+        "name": "IA e integración híbrida",
+        "blurb": "Bedrock, RAG, agentes, SageMaker AI y conexiones, DNS y cómputo híbridos."
+      },
+      {
+        "name": "Redes y datos",
+        "blurb": "Diseños con varias VPC, inspección, enrutamiento global, lagos de datos, bases de datos y caché."
+      },
+      {
+        "name": "Identidad y cifrado",
+        "blurb": "Federación, privilegio mínimo entre cuentas, perímetros de datos, KMS, certificados y CloudHSM."
+      },
+      {
+        "name": "Gobierno y cumplimiento",
+        "blurb": "Organizations, Control Tower, SCP, RCP, registros centralizados, cumplimiento e IA responsable."
+      },
+      {
+        "name": "Optimización de costos",
+        "blurb": "Modelos de precios, transferencia de datos, asignación de costos, almacenamiento y bases de datos."
+      },
+      {
+        "name": "Migración y resiliencia",
+        "blurb": "Estrategias de migración, RTO, RPO, copias de seguridad, inmutabilidad y pruebas de fallos."
+      },
+      {
+        "name": "Operaciones y automatización",
+        "blurb": "Infraestructura como código, CI/CD, DevSecOps, observabilidad y recuperación automatizada."
+      }
+    ],
+    "tests": [
+      {
+        "name": "Examen de práctica 1"
+      },
+      {
+        "name": "Examen de práctica 2"
+      }
+    ],
+    "compositeName": "Porcentaje de aciertos",
+    "benefits": [
+      "Examen de práctica 2 de AWS SAP, con preguntas que no aparecen en los ejercicios",
+      "Ejercicios de gobierno y cumplimiento",
+      "Ejercicios de optimización de costos",
+      "Ejercicios de migración y resiliencia",
+      "Ejercicios de operaciones y automatización",
+      "Acceso a las demás series de ejercicios y pruebas de todos los exámenes de Tigertest",
+      "Pago único sin suscripción"
+    ]
+  }
+}

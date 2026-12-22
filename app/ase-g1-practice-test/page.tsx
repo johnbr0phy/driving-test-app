@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "ase g1 practice test, ase g1 test, auto maintenance and light repair practice test, ase g1 certification, ase g1 practice questions, ase entry level certification, maintenance and light repair test, g1 ase study guide",
   alternates: {
     canonical: `${siteUrl}/ase-g1-practice-test`,
+    languages: examLandingAlternates("aseg1"),
   },
   openGraph: {
     title,

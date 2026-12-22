@@ -11,7 +11,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { usPremiumPriceText } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Florida 2-14 practice test, Florida Life Agent exam, life-only insurance license, 214 license questions",
   alternates: {
     canonical: `${siteUrl}/florida-life-agent-practice-test`,
+    languages: examLandingAlternates("fllifeonly"),
   },
   openGraph: {
     title,

@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/lsat";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -53,6 +55,7 @@ export const metadata: Metadata = {
   keywords:
     "LSAT practice test, free LSAT practice test 2026, LSAT logical reasoning practice, LSAT reading comprehension practice, LSAT practice questions, law school admission test practice, LSAT comparative reading",
   alternates: {
+    languages: v2LandingAlternates("lsat"),
     canonical: `${siteUrl}/lsat-practice-test`,
   },
   openGraph: {
@@ -123,12 +126,14 @@ export default function LsatLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="lsat" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free LSAT Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/lsat/dashboard"
+            lang="en"
+            dashboardHref="/lsat/dashboard?lang=en"
             shortName="LSAT"
             subtitle="203 Logical Reasoning and Reading Comprehension questions, LSAT format. Free to start, no account needed."
             shots={{ mobile: "/landing/lsat-mobile.png", desktop: "/landing/lsat-desktop.png" }}
@@ -281,7 +286,7 @@ export default function LsatLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Take On the LSAT?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 203 questions across both question types.</p>
-          <ExamLandingCTA dashboardHref="/lsat/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/lsat/dashboard?lang=en" />
         </div>
       </div>
     </div>

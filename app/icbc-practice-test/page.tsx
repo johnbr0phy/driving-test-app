@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/cabc";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "ICBC practice test, ICBC knowledge test, BC learners test, Class 7L knowledge test, BC driving test practice, Learn to Drive Smart test, free ICBC practice questions 2026, BC L test",
   alternates: {
     canonical: `${siteUrl}/icbc-practice-test`,
+    languages: examLandingAlternates("cabc"),
   },
   openGraph: {
     title,

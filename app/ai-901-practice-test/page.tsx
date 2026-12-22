@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/ai901";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "AI-901 practice test, AI-901 practice exam, AI-901 questions, AI-900 practice test, Azure AI Fundamentals practice test, Microsoft Azure AI Fundamentals exam prep 2026, free AI-901 practice test, Microsoft Foundry practice questions",
   alternates: {
+    languages: v2LandingAlternates("ai901"),
     canonical: `${siteUrl}/ai-901-practice-test`,
   },
   openGraph: {
@@ -114,12 +117,14 @@ export default function Ai901LandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="ai901" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free AI-901 Azure AI Fundamentals Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/ai-901/dashboard"
+            lang="en"
+            dashboardHref="/ai-901/dashboard?lang=en"
             shortName="AI-901"
             subtitle="198 questions weighted to the AI-901 study guide. Free to start, no account needed."
             shots={{ mobile: "/landing/ai901-mobile.png", desktop: "/landing/ai901-desktop.png" }}
@@ -272,7 +277,7 @@ export default function Ai901LandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass AI-901?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 198 questions across both skill areas.</p>
-          <ExamLandingCTA dashboardHref="/ai-901/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/ai-901/dashboard?lang=en" />
         </div>
       </div>
     </div>

@@ -5,7 +5,7 @@ import { TEST_CATALOG, landingIn, relatedTests } from "@/lib/testCatalog";
 import { CommunityUpsell } from "@/components/CommunityUpsell";
 import { regionHomePath, regionInfo, regionOfTest } from "@/lib/region";
 import { TEST_LANGUAGES, type Language, type TestLanguage } from "@/i18n";
-import { translatedLandings, examBaseLanguage, getExamById } from "@/lib/exams";
+import { translatedLandings, examBaseLanguage, examLandingPath, getExamById } from "@/lib/exams";
 import { TOPIC_ALSO, examTopics, hasTopicPages, topicPath } from "@/lib/topicPages";
 import { examTopicsV2, topicExamV2, topicPathV2 } from "@/lib/v2/topicPages";
 import { COUNTRY_NAMES } from "@/components/home/homeCopy";
@@ -189,7 +189,7 @@ export function ExamLanguageLinks({ examId, lang }: { examId: string; lang: Test
   if (!exam) return null;
   const base = examBaseLanguage(exam);
   const pages = [
-    ...(exam.landingPath ? [{ code: base, path: exam.landingPath }] : []),
+    ...(exam.landingPath ? [{ code: base, path: examLandingPath(exam) }] : []),
     ...translatedLandings(exam).map(([code, tr]) => ({ code, path: tr.landingPath })),
   ].filter((p) => p.code !== lang && p.path);
   if (pages.length === 0) return null;

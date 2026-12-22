@@ -11,7 +11,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { usPremiumPriceText } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "CSLB law and business practice test, California contractor license exam, CSLB law questions, California contractor law test",
   alternates: {
     canonical: `${siteUrl}/california-contractor-law-practice-test`,
+    languages: examLandingAlternates("cslblaw"),
   },
   openGraph: {
     title,

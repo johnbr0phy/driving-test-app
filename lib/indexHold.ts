@@ -1,3 +1,5 @@
+import spanishRelease from "./spanishRelease.json";
+
 /**
  * New pages held back from search until they are ready (docs/claude/seo.md,
  * "Index hold").
@@ -19,6 +21,8 @@
  * each entry.
  */
 export const HELD_FROM_INDEX: readonly string[] = [
+  // Practice and direct links work in every batch, including those awaiting indexing.
+  ...spanishRelease.batches.slice(spanishRelease.publishedBatches).flat(),
   // Dec 13 2026, held at launch: each has under 21 questions of its own (the
   // rest come from the national bank). Release when the state bank grows.
   "/life-health-insurance-practice-test/new-hampshire",

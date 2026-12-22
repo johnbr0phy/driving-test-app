@@ -1,0 +1,50 @@
+{
+  "landingPath": "/es/examen-cisa",
+  "name": "Examen de práctica de CISA",
+  "shortName": "CISA",
+  "examLabel": "Examen de CISA",
+  "fullName": "Examen de auditoría de sistemas de información",
+  "trainingSets": {
+    "1": {
+      "name": "Proceso de auditoría",
+      "weightLabel": "9 de 50 preguntas"
+    },
+    "2": {
+      "name": "Gobernanza y gestión de TI",
+      "weightLabel": "9 de 50 preguntas"
+    },
+    "3": {
+      "name": "Adquisición y desarrollo",
+      "weightLabel": "6 de 50 preguntas"
+    },
+    "4": {
+      "name": "Operaciones y resiliencia",
+      "weightLabel": "13 de 50 preguntas"
+    },
+    "5": {
+      "name": "Protección de la información",
+      "weightLabel": "13 de 50 preguntas"
+    }
+  },
+  "categoryLabels": {
+    "cisaAudit": "Proceso de auditoría de sistemas",
+    "cisaGovernance": "Gobernanza y gestión de TI",
+    "cisaAcquisition": "Adquisición, desarrollo e implementación",
+    "cisaOperations": "Operaciones y resiliencia empresarial",
+    "cisaProtection": "Protección de la información"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso y repasar tus errores",
+    "trainingHeading": "Práctica por temas",
+    "trainingSub": "Elige uno de los 5 grupos y repasa las respuestas con sus explicaciones.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas por examen",
+    "heroSubs": [
+      "Empieza con «Proceso de auditoría».",
+      "Sigue practicando por temas o haz un examen.",
+      "Pon a prueba lo que sabes con 50 preguntas.",
+      "Revisa los errores y vuelve a intentarlo.",
+      "Has completado la práctica de CISA. Repasa tus respuestas."
+    ],
+    "sourceLine": "Preguntas originales de Tigertest sobre auditoría de sistemas de información. El resultado del simulacro es orientativo."
+  }
+}

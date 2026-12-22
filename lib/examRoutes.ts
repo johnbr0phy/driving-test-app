@@ -87,6 +87,10 @@ export function routesForExam(exam: ExamConfig, lang: TestLanguage = examBaseLan
     stateTestLabel: exam.statePracticeCount
       ? (id) => {
           const n = id - exam.idBase;
+          if (lang === "es") {
+            if (n === 1) return exam.statePapers ? "Simulacro combinado" : "Examen completo";
+            return statePaperAt(exam, n)?.label ?? `Examen de práctica ${n - 1}`;
+          }
           if (n === 1) return exam.statePapers ? "Combined practice" : "Full-length exam";
           return statePaperAt(exam, n)?.label ?? `Practice test ${n - 1}`;
         }

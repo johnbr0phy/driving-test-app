@@ -5,7 +5,7 @@ import { TEST_LANGUAGES } from "@/i18n";
 import type { TranslationReport } from "@/lib/gscTranslations";
 
 type Page = TranslationReport["pages"][number];
-const order = { pilot: 0, base: 1, existing: 2 };
+const order: Record<Page["kind"], number> = { pilot: 0, base: 1, spanish: 2, existing: 3 };
 
 function SearchValues({ values }: { values: Page["current"] }) {
   if (!values) return <span className="text-gray-500 dark:text-gray-400">No row</span>;
@@ -21,7 +21,7 @@ function SearchValues({ values }: { values: Page["current"] }) {
 
 export function TranslationSearchCard({ report }: { report?: TranslationReport | null }) {
   const rows = [...(report?.pages ?? [])].sort((a, b) =>
-    order[a.kind] - order[b.kind] || (b.current?.clicks ?? -1) - (a.current?.clicks ?? -1)
+    order[a.kind] - order[b.kind] || (b.batch ?? 0) - (a.batch ?? 0) || (b.current?.clicks ?? -1) - (a.current?.clicks ?? -1)
   );
   const { shown, hidden, all, toggle } = useTopN(rows);
   return (
@@ -33,7 +33,7 @@ export function TranslationSearchCard({ report }: { report?: TranslationReport |
         <>
           <p className="mt-1 mb-3 text-sm text-gray-600 dark:text-gray-300">
             Google Search Console, {report.start} to {report.end}. The second line compares {report.prevStart} to {report.prevEnd}.
-            {" "}NYC Food Protection appears first, followed by other translated pages. A lower average position is better.
+            {" "}NYC Food Protection appears first, then the latest Spanish batches and earlier translations. A lower average position is better.
           </p>
           <TableScroll>
             <table className="w-full text-xs">
@@ -53,7 +53,7 @@ export function TranslationSearchCard({ report }: { report?: TranslationReport |
                 {shown.map(page => (
                   <tr key={page.path} className={`${ROW} border-t border-gray-100 dark:border-gray-800`}>
                     <td className={`${STICKY_COL} py-3 pr-3`}>
-                      <span className="font-semibold">{TEST_LANGUAGES.find(item => item.code === page.lang)?.englishName ?? page.lang}{page.kind === "base" && " (base)"}</span>
+                      <span className="font-semibold">{TEST_LANGUAGES.find(item => item.code === page.lang)?.englishName ?? page.lang}{page.kind === "base" && " (base)"}{page.batch && ` (batch ${page.batch})`}</span>
                       <div className="max-w-[210px] break-words">{page.path}</div>
                     </td>
                     <td className="py-3 px-2">Current<div className="text-gray-500 dark:text-gray-400">Previous</div></td>

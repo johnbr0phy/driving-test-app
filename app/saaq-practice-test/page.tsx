@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/caqc";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "SAAQ practice test, SAAQ knowledge test, Quebec driving test, Quebec Class 5 knowledge test, SAAQ test in English, Quebec learner's licence test, SAAQ practice questions 2026, free SAAQ test",
   alternates: {
     canonical: `${siteUrl}/saaq-practice-test`,
+    languages: examLandingAlternates("caqc"),
   },
   openGraph: {
     title,

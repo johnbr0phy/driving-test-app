@@ -40,7 +40,8 @@ export function Footer() {
   const isZh = language === "zh";
   const v1Exam = getExamByPath(themePath);
   const v2Exam = getExamV2ByPath(themePath);
-  const exam = v1Exam ?? (v2Exam ? { id: v2Exam.id } : undefined);
+  // State pages have their own language URLs but share their family's theme and related tests.
+  const examId = v1Exam?.variantOf ?? v1Exam?.id ?? v2Exam?.id;
   const isHomepage = pathname === "/dmv-practice-test";
   const isQuizPage =
     pathname === "/q" || !!pathname?.startsWith("/q/") || pathname === "/quizzes" || pathname === "/create";
@@ -69,7 +70,7 @@ export function Footer() {
   const onDmvLanding = isHomepage || !!isSeoPage;
   // A hub landing (lib/examHubs.ts) lists its member tests; a member's landing adds the hub.
   const onHub = hubByPath(pathname);
-  const examHub = onExamLanding && exam ? hubOfExam(exam.id) : undefined;
+  const examHub = onExamLanding && examId ? hubOfExam(examId) : undefined;
 
   // The picker sets the person's own language (lib/language.ts), which every
   // page follows except landings whose URL is in a language (they have their
@@ -102,7 +103,7 @@ export function Footer() {
   const link = "hover:text-gray-900 dark:hover:text-gray-50 hover:underline";
 
   return (
-    <footer className="relative mt-auto border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900" data-theme={exam?.id}>
+    <footer className="relative mt-auto border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900" data-theme={examId}>
       <div className="px-4 py-5 sm:px-6 space-y-3 text-sm text-gray-500 dark:text-gray-400">
         {onDmvLanding && (
           <nav aria-label={t("footer.allStates")} className="flex flex-wrap justify-center md:justify-start gap-x-3 gap-y-1">
@@ -118,12 +119,12 @@ export function Footer() {
             </Link>
           </nav>
         )}
-        {onExamLanding && exam && (
+        {onExamLanding && examId && (
           <nav aria-label={t("footer.practiceTests")} className="flex flex-wrap justify-center md:justify-start items-center gap-x-3 gap-y-1">
             <span className="font-medium text-gray-700 dark:text-gray-200">{t("footer.practiceTests")}:</span>
-            {relatedTests(exam.id, 8).map((test) => (
-              <Link key={test.id} href={language === "hu" ? landingIn(test, language) : test.href} className={link}>
-                {language === "hu" ? catalogShortName(test, language) : test.shortName}
+            {relatedTests(examId, 8).map((test) => (
+              <Link key={test.id} href={language === "hu" || isEs ? landingIn(test, language) : test.href} className={link}>
+                {language === "hu" || isEs ? catalogShortName(test, language) : test.shortName}
               </Link>
             ))}
             {examHub && (

@@ -46,3 +46,30 @@ test("exact URL metrics keep zero clicks, missing periods and Google's selected 
   assert.ok(md.includes("0 / 7 / 0.0% / 14.1 | No row | PASS | " + second));
   assert.ok(md.includes("No row | 1 / 4 / 25.0% / 3.0 | No result"));
 });
+
+test("Spanish release batches match actual practice pages, the sitemap and Search Console", async () => {
+  const { publishedBatches, batches } = require("../lib/spanishRelease.json");
+  const { buildSegment, buildSegmentAll, SITE_URL } = require("../lib/sitemaps.ts");
+  const { isHeld } = require("../lib/indexHold.ts");
+  const paths = batches.flat();
+  assert.equal(paths.length, 164);
+  assert.equal(new Set(paths).size, paths.length);
+  assert.ok(Number.isInteger(publishedBatches) && publishedBatches >= 0 && publishedBatches <= batches.length);
+  for (const batch of batches) assert.ok(batch.length > 0 && batch.length <= 8);
+  const batchPaths = targets => targets.filter(t => t.kind === "spanish").map(t => t.path).sort();
+  const available = batches.slice(0, publishedBatches).flat().sort();
+  assert.deepEqual(batchPaths(translationTargets([])), [...paths].sort());
+  assert.deepEqual(batchPaths(translationTargets()), available);
+  for (const target of translationTargets([]).filter(t => t.kind === "spanish")) {
+    assert.equal(target.lang, "es");
+    assert.ok(batches[target.batch - 1].includes(target.path));
+  }
+  const listed = new Set((await buildSegment("exams")).map(entry => entry.url));
+  const all = (await buildSegmentAll("exams")).map(entry => entry.url);
+  for (const path of paths) {
+    assert.match(path, /^\/es\//);
+    assert.equal(all.filter(url => url === SITE_URL + path).length, 1, path);
+    assert.equal(isHeld(path), !available.includes(path), path);
+    assert.equal(listed.has(SITE_URL + path), available.includes(path), path);
+  }
+});

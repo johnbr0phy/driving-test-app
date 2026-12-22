@@ -1,0 +1,1602 @@
+{
+ "CISA-AUD-001": {
+  "question": "¿Cuál es el propósito principal de una carta de auditoría de la IS?",
+  "optionA": "Para definir la autoridad y el alcance de la auditoría",
+  "optionB": "Para enumerar los compromisos de auditoría previstos del año",
+  "optionC": "Para describir las medidas de prueba de cada auditoría",
+  "optionD": "Para registrar la respuesta de la administración a los hallazgos",
+  "explanation": "La carta es el mandato: establece el propósito, autoridad, responsabilidad y responsabilidad de la función de auditoría. El plan anual, no la carta, enumera los compromisos."
+ },
+ "CISA-AUD-002": {
+  "question": "¿Quién debería aprobar la carta de auditoría interna de IS?",
+  "optionA": "Oficial Jefe de Información",
+  "optionB": "Junta o su comité de auditoría",
+  "optionC": "El jefe de la función de auditoría del IS",
+  "optionD": "Auditor externo",
+  "explanation": "La aprobación por la junta o comité de auditoría otorga a la función de auditoría su autoridad y protege su independencia de la gestión que audita."
+ },
+ "CISA-AUD-003": {
+  "question": "¿Qué debería impulsar la selección de áreas para un plan anual de auditoría de la IS?",
+  "optionA": "Orden utilizada en el plan de auditoría del año pasado",
+  "optionB": "Solicitudes de personal de operaciones de TI",
+  "optionC": "Evaluación del riesgo de las esferas auditables",
+  "optionD": "Áreas más baratas a auditar",
+  "explanation": "Un plan basado en el riesgo pone horas limitadas de auditoría donde el riesgo a los objetivos empresariales es mayor, y luego vuelve a examinar la clasificación como cambio de riesgos."
+ },
+ "CISA-AUD-004": {
+  "question": "Un auditor de IS ayudó a diseñar los controles del sistema de nóminas el año pasado y ahora se le pide que lo audite. ¿Cuál es el mejor curso de acción?",
+  "optionA": "Comprobarlo, ya que el diseño es bien conocido",
+  "optionB": "Comprobarlo, pero salta los controles de la nómina",
+  "optionC": "Pida a los desarrolladores que revisen el trabajo",
+  "optionD": "Discúlpese el conflicto y apártese",
+  "explanation": "La auditoría de su propio trabajo de diseño perjudica la independencia de hecho y en apariencia. El auditor debe revelarlo para que la auditoría pueda ser reasignada."
+ },
+ "CISA-AUD-005": {
+  "question": "Durante el trabajo de campo un auditor de la IS encuentra señales de que un gerente puede estar cometiendo fraude. ¿Qué debe hacer el auditor primero?",
+  "optionA": "Informe al nivel adecuado de gestión",
+  "optionB": "Preguntar al gerente sobre las entradas del sospechoso",
+  "optionC": "Ampliar las pruebas para probar el fraude",
+  "optionD": "Notificar a la policía de inmediato",
+  "explanation": "Las normas exigen una comunicación rápida de presunto fraude a un nivel adecuado de gestión o de los encargados de la gobernanza, generalmente por encima de la persona sospechosa. La investigación por sí sola puede dar lugar al sospechoso y a las pruebas de daños."
+ },
+ "CISA-AUD-006": {
+  "question": "Un auditor de IS necesita evidencia de que las reglas de la longitud de contraseña se aplican en un servidor. ¿Cuál fuente es más fiable?",
+  "optionA": "Captura de Pantalla enviada por el administrador",
+  "optionB": "Ajustes de las vistas del auditor en el servidor",
+  "optionC": "Cuenta verbal del administrador",
+  "optionD": "Documento de política de contraseñas en sí mismo",
+  "explanation": "La evidencia que obtiene el auditor es más fiable que la evidencia retransmitida por el audido, y una política muestra sólo lo que debe suceder, no lo que está configurado."
+ },
+ "CISA-AUD-007": {
+  "question": "Una reconciliación de fin de mes que marca diferencias entre dos libros después de la publicación es ¿qué tipo de control?",
+  "optionA": "Preventivo",
+  "optionB": "Disuasorio",
+  "optionC": "De detección",
+  "optionD": "Directiva",
+  "explanation": "La reconciliación encuentra errores después de que ocurran, por lo que es detective. Un control preventivo, como una edición de entrada, evitaría que el error se publicara."
+ },
+ "CISA-AUD-008": {
+  "question": "En un pequeño departamento de TI una persona desarrolla y implementa código. ¿Qué control compensatorio es más efectivo?",
+  "optionA": "Formación anual de codificación segura para el desarrollador",
+  "optionB": "contraseña más fuerte para esa persona",
+  "optionC": "Política de uso aceptable firmada",
+  "optionD": "Examen de los registros de despliegue",
+  "explanation": "Cuando las funciones no pueden separarse, un control detective realizado por otra persona, como un supervisor que revisa lo que se movió a la producción, reduce el riesgo de cambios no autorizados."
+ },
+ "CISA-AUD-009": {
+  "question": "Un auditor de IS espera casi ninguna excepción y quiere encontrar al menos uno si existe, como en una revisión de fraude. ¿Qué método de muestreo se ajusta mejor?",
+  "optionA": "Selladoras Discovery",
+  "optionB": "Sellador variable estratificado",
+  "optionC": "Selladora de Haphazard",
+  "optionD": "Muestra de unidad monetaria",
+  "explanation": "El muestreo Discovery es una forma de muestreo de atributos utilizado cuando la tasa de desviación esperada es muy baja; tamaño la muestra para dar una oportunidad de conjunto de encontrar una ocurrencia."
+ },
+ "CISA-AUD-010": {
+  "question": "¿Qué enfoque de muestreo permite que un auditor termine de probar temprano cuando los primeros resultados muestran muy pocas desviaciones?",
+  "optionA": "Muestra Judgmental",
+  "optionB": "Detener o ir de muestreo",
+  "optionC": "Selladora de racimo",
+  "optionD": "Muestra sistemática",
+  "explanation": "Pruebas de muestreo de alto o de marcha (secuencial) en etapas y permite que el auditor pare una vez que los resultados apoyen una conclusión, evitando el sobresampling cuando aparecen pocos errores."
+ },
+ "CISA-AUD-011": {
+  "question": "¿Cuál es la principal ventaja de muestreo estadístico sobre muestreo crítico?",
+  "optionA": "Siempre necesita una muestra más pequeña",
+  "optionB": "Elimina la necesidad de juicio de auditor",
+  "optionC": "El riesgo de muestreo puede cuantificarse",
+  "optionD": "Examina cada tema de la población",
+  "explanation": "El muestreo estadístico permite al auditor cuantificar la probabilidad de que la muestra representa erróneamente a la población. El juicio todavía es necesario para establecer confianza y error tolerable."
+ },
+ "CISA-AUD-012": {
+  "question": "Un auditor de la IS ejecutará software de auditoría directamente contra una base de datos de producción. ¿Qué acceso debería darse al auditor?",
+  "optionA": "Derechos de actualización completa a cada tabla",
+  "optionB": "Cuenta propia del administrador de bases de datos",
+  "optionC": "Cuenta compartida utilizada por el equipo de TI",
+  "optionD": "Acceso solo lectura a los datos necesarios",
+  "explanation": "La auditoría de la labor no debe cambiar los datos de producción. El acceso solo a lectura, limitado a lo que la auditoría necesita y registrado bajo el propio nombre del auditor, protege tanto los datos como las pruebas."
+ },
+ "CISA-AUD-013": {
+  "question": "¿Qué técnica de auditoría procesa transacciones ficticias para una entidad muñeca junto con datos en vivo en el sistema de producción?",
+  "optionA": "Instalación integrada de ensayos",
+  "optionB": "Simulación paralela",
+  "optionC": "Técnica de inyección",
+  "optionD": "Software de auditoría generalizado (GAS)",
+  "explanation": "Una instalación de prueba integrada establece una entidad ficticia en archivos en vivo y realiza transacciones de prueba contra ella, por lo que los resultados pueden compararse con los valores esperados. Las entradas de borracheras deben ser revertidas para que no afecten a informes reales."
+ },
+ "CISA-AUD-014": {
+  "question": "¿Qué técnica de auditoría continua incorpora rutinas en una aplicación para capturar transacciones que cumplan con criterios de comprobación de cuentas?",
+  "optionA": "Instalación integrada de ensayos",
+  "optionB": "Módulo de auditoría integrado",
+  "optionC": "Simulación paralela",
+  "optionD": "Evaluación del sistema de casos de base",
+  "explanation": "Un módulo de auditoría integrado, a veces llamado archivo de revisión de auditoría de control de sistemas, se encuentra en la aplicación y escribe transacciones seleccionadas a un archivo de auditoría para su posterior revisión."
+ },
+ "CISA-AUD-015": {
+  "question": "¿Las técnicas de auditoría continuas son más útiles en qué entorno?",
+  "optionA": "Sistemas con pocas transacciones de alto valor",
+  "optionB": "Sistemas de contracción se ejecutan una vez al trimestre",
+  "optionC": "Sistemas de alto volumen y sin papel",
+  "optionD": "Procesos manuales con registros completos de papel",
+  "explanation": "Cuando las transacciones son muchas y las pruebas existen sólo electrónicamente, técnicas continuas permiten que el auditor se pruebe como el procesamiento ocurre en lugar de después de que el rastro se haya ido."
+ },
+ "CISA-AUD-016": {
+  "question": "Un auditor de IS escribe un programa que recalcula la comisión de datos de ventas reales y compara el resultado con la producción. ¿Cómo se llama esta técnica?",
+  "optionA": "Datos de prueba",
+  "optionB": "Etiqueta y rastreo",
+  "optionC": "Comparación de códigos",
+  "optionD": "Simulación paralela",
+  "explanation": "En simulación paralela se comparan los datos reales del programa del auditor y las salidas. El método de datos de prueba hace lo contrario: los datos de auditor a través del programa de producción."
+ },
+ "CISA-AUD-017": {
+  "question": "La administración discrepa con una constatación de auditoría durante la reunión de clausura. ¿Qué debe hacer el auditor de la IS?",
+  "optionA": "Informe con la respuesta de la administración",
+  "optionB": "Retirar el hallazgo del informe",
+  "optionC": "Retrasar el informe hasta que ambas partes acuerden",
+  "optionD": "Suavizar el hallazgo para llegar a un acuerdo",
+  "explanation": "El auditor sigue siendo objetivo: se reporta una constatación apoyada por evidencia, y la opinión de la administración se incluye para que los lectores vean ambos. Evidencia, no acuerdo, decide lo que se reporta."
+ },
+ "CISA-AUD-018": {
+  "question": "¿Cuál es el objetivo principal de una reunión de salida al final de la auditoría de los trabajos sobre el terreno?",
+  "optionA": "Acordar el alcance y plan de auditoría del próximo año",
+  "optionB": "Para confirmar los hechos tras los resultados",
+  "optionC": "Recopilar las pruebas de auditoría restantes",
+  "optionD": "Aprobar el presupuesto de auditoría final",
+  "explanation": "La divulgación de los resultados antes de que se publique el informe permite al audido corregir errores de hecho y comenzar a planificar medidas correctivas, lo que hace que el informe final sea preciso."
+ },
+ "CISA-AUD-019": {
+  "question": "¿Quién es el responsable de aplicar las medidas correctivas acordadas en respuesta a un informe de auditoría del IS?",
+  "optionA": "El equipo de auditoría de la IS",
+  "optionB": "Auditor externo",
+  "optionC": "Gestión de los auditores",
+  "optionD": "Comité de Auditoría",
+  "explanation": "La dirección posee sus controles y sus soluciones. El papel del auditor es el seguimiento e informe sobre si se adoptaron medidas acordadas, lo que mantiene al auditor independiente."
+ },
+ "CISA-AUD-020": {
+  "question": "La administración decide no fijar una auditoría de alto riesgo y aceptar el riesgo. ¿Qué debe hacer el auditor de la IS?",
+  "optionA": "Arregla el control en nombre de la administración",
+  "optionB": "Cerrar la conclusión sin más medidas",
+  "optionC": "Repita la auditoría hasta que se arregle",
+  "optionD": "Que el personal directivo de la dirección se firme en él",
+  "explanation": "La administración puede aceptar riesgos, pero la decisión debe ser documentada por alguien con autoridad para hacerlo. Si el riesgo excede el apetito, el auditor lo escala al comité de auditoría."
+ },
+ "CISA-AUD-021": {
+  "question": "El audidor se niega a dar acceso a un auditor de la IS a los archivos de configuración de un servidor crítico. ¿Qué debe hacer el auditor?",
+  "optionA": "Informe de la limitación de alcance",
+  "optionB": "Deje el servidor fuera sin comentario",
+  "optionC": "Confíe en la palabra del administrador",
+  "optionD": "Obtenga los archivos sin permiso",
+  "explanation": "Una limitación de alcance puede afectar a la opinión de auditoría, por lo que se plantea con la administración y el comité de auditoría y se consigna en el informe."
+ },
+ "CISA-AUD-022": {
+  "question": "¿Cuál es el principal beneficio de un programa de autoevaluación de control?",
+  "optionA": "Sustituye a la función de auditoría interna",
+  "optionB": "Los propietarios se encargan de sus controles",
+  "optionC": "Elimina la necesidad de auditoría externa",
+  "optionD": "Desplaza los deberes de control a los auditores",
+  "explanation": "Control autoevaluación ha los propietarios de procesos evalúan sus propios controles, conciencian y capturan problemas temprano. Apoya el trabajo de auditoría pero no lo reemplaza."
+ },
+ "CISA-AUD-023": {
+  "question": "¿Qué evidencia es más débil cuando se basa en sí sola?",
+  "optionA": "Registro de auditoría generado por el sistema",
+  "optionB": "Resultado de la reperformidad del auditor",
+  "optionC": "Descripción verbal del miembro del personal",
+  "optionD": "Confirmación firmada de un tercero",
+  "explanation": "La investigación por sí sola es una evidencia débil porque puede no reflejar lo que sucede. Debe ser corroborada por la observación, la inspección o la reperformidad."
+ },
+ "CISA-AUD-024": {
+  "question": "¿Cuál es la principal limitación de observar un control que se está realizando?",
+  "optionA": "No puede ser documentado en los documentos de trabajo",
+  "optionB": "Siempre necesita que el auditor vuelva a funcionar",
+  "optionC": "No produce pruebas que el auditor pueda utilizar",
+  "optionD": "Sólo muestra el control en ese momento",
+  "explanation": "La gente puede actuar de manera diferente mientras se observa, y la observación cubre sólo el punto en el tiempo visto. Se necesitan otras pruebas para el resto del período."
+ },
+ "CISA-AUD-025": {
+  "question": "Un auditor de IS es asignado una auditoría de una plataforma de nube pero no tiene experiencia con la tecnología de la nube. ¿Qué requieren los estándares de auditoría de ISACA?",
+  "optionA": "Obtenga las habilidades o utilice a un experto",
+  "optionB": "Adelante y anota en el informe",
+  "optionC": "Deje que el audido realice las pruebas",
+  "optionD": "Deducir cada auditoría futura de la nube",
+  "explanation": "La norma de competencia de ISACA requiere que los auditores tengan o obtengan los conocimientos y habilidades que necesita un compromiso. Formación o apoyo de un experto cualificado, cuyo trabajo el auditor evalúa, cierra la brecha."
+ },
+ "CISA-AUD-026": {
+  "question": "¿Comprobando que una muestra de solicitudes de acceso de usuario lleva la firma de un aprólogo es qué tipo de prueba?",
+  "optionA": "Prueba sustantiva",
+  "optionB": "Prueba de cumplimiento",
+  "optionC": "Prueba de carga",
+  "optionD": "Prueba de recuperación",
+  "explanation": "Un examen de cumplimiento comprueba si se aplica un control como se diseñó. Un examen sustantivo verifica los datos en sí, como si los saldos son correctos."
+ },
+ "CISA-AUD-027": {
+  "question": "Las pruebas de cumplimiento muestran que los controles de entrada en un sistema de facturación a menudo fallan. ¿Cómo debe responder el auditor de la IS?",
+  "optionA": "Reducir los ensayos sustantivos",
+  "optionB": "En pocas formas de control",
+  "optionC": "Aumento de los ensayos sustantivos",
+  "optionD": "Parar la auditoría en ese momento",
+  "explanation": "Cuando los controles no pueden basarse, el riesgo de errores en los datos aumenta, por lo que el auditor reúne pruebas más directas sobre los datos en sí."
+ },
+ "CISA-AUD-028": {
+  "question": "¿Cuál es la calidad más importante de los documentos de trabajo de auditoría de IS?",
+  "optionA": "Sólo se almacenan en papel",
+  "optionB": "Se comparten en su totalidad con el audido",
+  "optionC": "Ellos siguen el diseño del año pasado",
+  "optionD": "Apoyan las conclusiones de la auditoría",
+  "explanation": "Los documentos de trabajo deben tener pruebas suficientes de que otro auditor calificado podría llegar a la misma conclusión. Formato y almacenamiento menos que suficiencia."
+ },
+ "CISA-AUD-029": {
+  "question": "Un auditor de la IS planea utilizar un informe de prueba de penetración de una firma externa. ¿Qué debe hacer el auditor primero?",
+  "optionA": "Evaluar las habilidades y la independencia de la firma",
+  "optionB": "Copiar sus conclusiones directamente en el informe",
+  "optionC": "Reaccionar toda la prueba de penetración",
+  "optionD": "Pedir a la firma que firme el informe de auditoría",
+  "explanation": "Antes de depender del trabajo de otra parte, el auditor evalúa su competencia, objetividad y alcance, y decide cuánto de la obra puede ser utilizada."
+ },
+ "CISA-AUD-030": {
+  "question": "¿Cuál es el objetivo principal de una revisión de la garantía de calidad de las auditorías de la IS completadas?",
+  "optionA": "Para probar los controles del audidor de nuevo",
+  "optionB": "Para confirmar el trabajo cumplió las normas",
+  "optionC": "Para aprobar los planes de acción del audido",
+  "optionD": "Para medir las hojas de tiempo de auditor sólo",
+  "explanation": "Garantía de calidad verifica que los compromisos siguieron estándares profesionales y la metodología de la función, y alimenta mejoras de nuevo en el proceso de auditoría."
+ },
+ "CISA-AUD-031": {
+  "question": "¿Cuándo una debilidad de control del EI se vuelve material?",
+  "optionA": "Cuando cuesta más que una cantidad fija",
+  "optionB": "Cuando el audido acepta que es grave",
+  "optionC": "Cuando podría derrotar a un objetivo de control",
+  "optionD": "Cuando se encontró en una auditoría previa",
+  "explanation": "La materialidad en la auditoría de la EI se juzga por el impacto en los objetivos de control, a menudo por el efecto combinado de las debilidades, no sólo por una figura monetaria."
+ },
+ "CISA-AUD-032": {
+  "question": "Un auditor de IS obtiene datos personales de los clientes durante una auditoría. ¿Qué requiere el Código de Ética Profesional de la ISACA?",
+  "optionA": "Suprimirlo tan pronto como termine el trabajo de campo",
+  "optionB": "Compártelo con cualquier gerente que pregunte",
+  "optionC": "Publicar un resumen en el informe",
+  "optionD": "Úsalo sólo para el propósito de la auditoría",
+  "explanation": "El Código exige que los auditores mantengan la información confidencial a menos que la divulgación sea legalmente necesaria y no la utilicen para beneficio personal."
+ },
+ "CISA-AUD-033": {
+  "question": "Analytics muestra 40 registros de proveedores que comparten detalles bancarios con registros de nómina de empleados. ¿Qué debe hacer el auditor de la IS a continuación?",
+  "optionA": "Validar los partidos antes de informar",
+  "optionB": "Reportar los 40 casos confirmados de fraude",
+  "optionC": "Eliminar los registros de proveedores encontrados",
+  "optionD": "Pida la nómina para detener todos los pagos",
+  "explanation": "Análisis produce excepciones, no conclusiones. Algunos partidos pueden ser legítimos, por lo que el auditor los valida antes de informar."
+ },
+ "CISA-AUD-034": {
+  "question": "Una debilidad de control encontrada durante el trabajo sobre el terreno se fija por la administración antes de que se publique el informe. ¿Cómo debe tratar el auditor de la IS?",
+  "optionA": "Déjalo fuera del informe",
+  "optionB": "Informe y note que se arregló",
+  "optionC": "Retrasar el informe hasta que se repita",
+  "optionD": "Informarlo como abierto",
+  "explanation": "La debilidad existía durante el período examinado, por lo que se informa. Observando que se corrigió da a los lectores la imagen completa."
+ },
+ "CISA-AUD-035": {
+  "question": "El tiempo de auditoría se reduce en un tercer medio a través del plan. ¿Qué debe hacer el auditor de la IS?",
+  "optionA": "Suelta las auditorías al final de la lista",
+  "optionB": "Acortar cada auditoría por un tercero",
+  "optionC": "Cubrir primero las áreas de mayor riesgo",
+  "optionD": "Efectivos auditados el año pasado",
+  "explanation": "Un enfoque basado en el riesgo significa que las horas restantes van a las zonas de mayor riesgo, con la menor cobertura comunicada al comité de auditoría."
+ },
+ "CISA-AUD-036": {
+  "question": "¿Qué debe vincular un informe de auditoría de la IS a cada hallazgo?",
+  "optionA": "Auditor que lo encontró",
+  "optionB": "Costo de la auditoría",
+  "optionC": "Software de auditoría utilizado",
+  "optionD": "Su riesgo para el negocio",
+  "explanation": "Los lectores actúan sobre hallazgos que explican el impacto en los objetivos empresariales, junto con la causa, los criterios y una recomendación."
+ },
+ "CISA-GOV-001": {
+  "question": "¿Quién tiene la responsabilidad final por la gobernanza de la TI empresarial?",
+  "optionA": "Junta de Directores",
+  "optionB": "Oficial Jefe de Información",
+  "optionC": "Miembros del comité directivo de TI",
+  "optionD": "Director de auditoría interna",
+  "explanation": "La gobernanza es una responsabilidad de la junta: la junta directiva y supervisa el desempeño, mientras que la dirección ejecutiva administra la TI día a día."
+ },
+ "CISA-GOV-002": {
+  "question": "¿Cuál es el papel principal de un comité de estrategia de TI?",
+  "optionA": "Aprobar cada solicitud de cambio de proyecto",
+  "optionB": "Asesorar a la junta sobre estrategia de TI",
+  "optionC": "Para ejecutar operaciones diarias de servicio de TI",
+  "optionD": "Para revisar las reglas individuales del cortafuegos",
+  "explanation": "Un comité de estrategia de TI trabaja a nivel de la junta sobre cuestiones estratégicas de TI. Un comité directivo de TI, a nivel de gestión, prioriza y supervisa proyectos y recursos."
+ },
+ "CISA-GOV-003": {
+  "question": "¿Cuál es la mejor evidencia de que IT está alineado con el negocio?",
+  "optionA": "El gasto en TI aumentó más rápido que el año pasado",
+  "optionB": "El mostrador de ayuda cierra la mayoría de las entradas rápidamente",
+  "optionC": "Los planes de TI se derivan de los planes de negocio",
+  "optionD": "El personal de TI posee muchas certificaciones",
+  "explanation": "La alineación significa que los objetivos de TI provienen de objetivos empresariales. Operaciones eficientes o personal cualificado no muestran que la TI está trabajando en lo que el negocio necesita."
+ },
+ "CISA-GOV-004": {
+  "question": "¿Qué añade un marcador balanceado de TI a medidas puramente financieras?",
+  "optionA": "Ranking de sueldos del personal de TI",
+  "optionB": "Lista completa de cada licencia de software que se celebra",
+  "optionC": "Códigos de costos detallados del proyecto",
+  "optionD": "Vistas al cliente, proceso y crecimiento",
+  "explanation": "El marcador equilibrado mide la TI en varias perspectivas, como la contribución al negocio, los usuarios, los procesos internos y la preparación futura, no sólo el costo."
+ },
+ "CISA-GOV-005": {
+  "question": "En COBIT 2019, ¿qué conjunto de actividades pertenece a la gobernanza en lugar de a la gestión?",
+  "optionA": "Evaluar, dirigir y monitorear",
+  "optionB": "Plan, construcción y ejecución",
+  "optionC": "Entrega, servicio y apoyo",
+  "optionD": "Armario, plan y organización",
+  "explanation": "COBIT separa la gobernanza, el dominio Evaluate, Direct y Monitor propiedad de la junta, de los dominios de gestión que planifican, construyen, ejecutan y monitorean TI."
+ },
+ "CISA-GOV-006": {
+  "question": "¿Qué documento es más probable que necesite actualizar cuando un equipo adopta una nueva herramienta de copia de seguridad?",
+  "optionA": "Política de seguridad de la información",
+  "optionB": "Procedimiento de revocación",
+  "optionC": "Plan estratégico de tecnología de la información",
+  "optionD": "Comité de Auditoría",
+  "explanation": "Los procedimientos describen cómo se realizan tareas con herramientas específicas, por lo que cambian con más frecuencia. Políticas de la intención de la administración estatal y rara vez debe necesitar cambiar para una herramienta."
+ },
+ "CISA-GOV-007": {
+  "question": "Al revisar las políticas de TI, ¿qué debería un cheque de auditor de IS primero?",
+  "optionA": "Que cada política encaja en una sola página",
+  "optionB": "Que el personal de TI escribió todas las políticas",
+  "optionC": "Que sean aprobados y comunicados",
+  "optionD": "Que las políticas nombren productos específicos",
+  "explanation": "Una política tiene fuerza sólo cuando el personal directivo superior lo ha aprobado y el personal lo sabe. El contenido y el formato se revisan después de eso."
+ },
+ "CISA-GOV-008": {
+  "question": "¿Cuál es la principal ventaja de desarrollar políticas de arriba hacia abajo en lugar de abajo?",
+  "optionA": "Siempre son más rápidos para escribir",
+  "optionB": "No necesitan revisión de la gestión",
+  "optionC": "Cubren sólo los detalles operacionales cotidianos",
+  "optionD": "Se mantienen en consonancia con la estrategia",
+  "explanation": "Las políticas de arriba abajo comienzan con objetivos organizativos, por lo que son consistentes en toda la empresa. Las políticas de base pueden ser prácticas pero pueden ser conflictivas o dejar lagunas."
+ },
+ "CISA-GOV-009": {
+  "question": "¿Cuál es la mayor segregación de los deberes?",
+  "optionA": "Desarrollador que promueve código propio",
+  "optionB": "Analista de escritorio de ayuda para restablecer contraseñas",
+  "optionC": "Operador programando trabajos de lote",
+  "optionD": "Escribir scripts de prueba de la escritura del probador",
+  "explanation": "Si la persona que escribe código también lo mueve a la producción, los cambios no autorizados o no probados pueden ir en directo sin que nadie más los vea."
+ },
+ "CISA-GOV-010": {
+  "question": "En el marco de ciberseguridad NIST 2.0, ¿qué describen los Tiers (Partial, Riesgo Aplicado, Repetible, Adaptante)?",
+  "optionA": "Que controla un vendedor debe comprar",
+  "optionB": "La gobernanza de riesgos es rigurosa",
+  "optionC": "Cuán sensible es cada conjunto de datos",
+  "optionD": "Orden de medidas de respuesta a incidentes",
+  "explanation": "CSF 2.0 Tiers caracteriza el rigor de las prácticas de gestión y gobernanza de riesgo de ciberseguridad de una organización. Perfiles, no Tiers, describen los resultados actuales y objetivos."
+ },
+ "CISA-GOV-011": {
+  "question": "Un banco subcontrata su centro de datos a un proveedor. ¿Quién sigue siendo responsable de la seguridad de los datos del cliente?",
+  "optionA": "Proveedor",
+  "optionB": "Auditor del proveedor",
+  "optionC": "Banco",
+  "optionD": "Regulador",
+  "explanation": "La responsabilidad de las operaciones puede ser subcontratada, pero la rendición de cuentas no puede. El banco debe supervisar al proveedor a través del contrato y la supervisión."
+ },
+ "CISA-GOV-012": {
+  "question": "¿Qué cláusula de contrato importa más a un auditor de la IS revisando un nuevo acuerdo de servicio en la nube?",
+  "optionA": "Descuento para pagar tres años de ventaja",
+  "optionB": "Cláusula que nombra la oficina del proveedor",
+  "optionC": "Cláusula sobre los derechos de comercialización del proveedor",
+  "optionD": "Derecho a auditar o a recibir garantías",
+  "explanation": "Sin derecho a auditoría, o a informes independientes de seguridad, la organización no puede comprobar que los controles del proveedor cumplan sus requisitos."
+ },
+ "CISA-GOV-013": {
+  "question": "Un proveedor sigue perdiendo los niveles de servicio en su contrato. ¿Qué plazo de contrato le da al cliente un remedio directo?",
+  "optionA": "Créditos o penas de servicio",
+  "optionB": "Clause nombrando al administrador de la cuenta",
+  "optionC": "Lista de otros clientes del proveedor",
+  "optionD": "Descripción de la historia del proveedor",
+  "explanation": "Los créditos o sanciones de servicio ligados a cada nivel de servicio dan al proveedor una razón financiera para realizar y al cliente un remedio corto de terminar el contrato. Las faltas reiteradas también pueden desencadenar derechos de terminación."
+ },
+ "CISA-GOV-014": {
+  "question": "Antes de firmar con un nuevo proveedor de TI crítico, ¿qué debe evaluarse primero?",
+  "optionA": "Su material de marketing y logotipo de marca",
+  "optionB": "Su salud financiera y sus controles",
+  "optionC": "El número de oficinas que tiene",
+  "optionD": "Tamaño de su equipo de ventas",
+  "explanation": "La diligencia debida comprueba que el proveedor puede mantener la entrega y proteger los datos. Un proveedor que falla financieramente o tiene controles débiles se convierte en el problema del cliente."
+ },
+ "CISA-GOV-015": {
+  "question": "El personal de TI concede acceso a los datos de los clientes bajo petición, sin señalización de negocios. ¿Cuál es la preocupación principal?",
+  "optionA": "El acceso se concede demasiado lentamente",
+  "optionB": "Las solicitudes son enviadas por correo electrónico, no por entradas",
+  "optionC": "El propietario de datos nunca aprueba el acceso",
+  "optionD": "El personal de TI trabaja demasiados horas",
+  "explanation": "El propietario de los datos debe decidir quién puede utilizarlo. Cuando IT concede acceso por sí solo, no hay garantía de acceso que coincida con la necesidad de negocio."
+ },
+ "CISA-GOV-016": {
+  "question": "¿Cuál es el propósito principal de la arquitectura empresarial?",
+  "optionA": "Para documentar el diseño de cableado de red",
+  "optionB": "Para elegir el hardware más barato",
+  "optionC": "Para fijar las categorías de remuneración del personal de TI",
+  "optionD": "Para alinear la TI con los objetivos de negocio",
+  "explanation": "La arquitectura empresarial describe las capas de negocio, datos, aplicaciones y tecnología y cómo encajan, de modo que las inversiones de TI apoyen la estrategia y eviten la duplicación."
+ },
+ "CISA-GOV-017": {
+  "question": "La junta nunca ha declarado un apetito de riesgo. ¿Cuál es el efecto principal en la gestión del riesgo de TI?",
+  "optionA": "No hay patrón para aceptar el riesgo",
+  "optionB": "Los registros de riesgos no pueden mantenerse en absoluto",
+  "optionC": "IT debe transferir cada riesgo que encuentre",
+  "optionD": "Los auditores deben establecer niveles de riesgo en su lugar",
+  "explanation": "Sin un apetito acordado, los administradores no tienen una base consistente para decidir qué riesgos aceptar y qué tratar, por lo que las decisiones varían por persona."
+ },
+ "CISA-GOV-018": {
+  "question": "Un riesgo sigue por encima del apetito después de los controles existentes. ¿Qué debe hacer la administración?",
+  "optionA": "Regístrelo como aceptado por defecto",
+  "optionB": "Tratarlo más o escalarlo",
+  "optionC": "Retire el registro de riesgo",
+  "optionD": "Pedir auditoría para aceptar el riesgo",
+  "explanation": "El riesgo residual por encima del apetito necesita más tratamiento, como nuevos controles o transferencias, o una decisión formal de alguien con autoridad. Los auditores nunca aceptan el riesgo de manejo."
+ },
+ "CISA-GOV-019": {
+  "question": "Cada entrada en un registro de riesgo debe nombrar un propietario de riesgo. ¿Por qué?",
+  "optionA": "Así que el auditor puede contactar con el vendedor",
+  "optionB": "Así que el riesgo se puede eliminar más tarde",
+  "optionC": "Así que alguien responde a la respuesta",
+  "optionD": "Así que los costos pueden ser facturados por TI",
+  "explanation": "Un propietario nombrado con autoridad se asegura de que el riesgo se monitorice y se lleve a cabo el tratamiento acordado. Los riesgos no propiedad tienden a ser olvidados."
+ },
+ "CISA-GOV-020": {
+  "question": "¿Cuándo se debe realizar una evaluación del impacto de la privacidad para un nuevo sistema?",
+  "optionA": "Después del primer año de funcionamiento en vivo",
+  "optionB": "Sólo después de que se produzca una violación de datos",
+  "optionC": "Cuando el sistema se retira",
+  "optionD": "Antes de que se procesan datos personales",
+  "explanation": "Evaluar el riesgo de privacidad temprano permite que los controles sean construidos por diseño. Hacerlo después de go-live significa trabajo costoso o vivir con riesgo evitable."
+ },
+ "CISA-GOV-021": {
+  "question": "Un formulario web pide a los clientes su fecha de nacimiento, que el servicio nunca utiliza. ¿Qué principio de privacidad hace que esto se rompa?",
+  "optionA": "Reducción al mínimo de los datos",
+  "optionB": "portabilidad de los datos",
+  "optionC": "Rendición de cuentas",
+  "optionD": "Limitación de almacenamiento",
+  "explanation": "La minimización de datos significa recoger sólo los datos personales necesarios para el propósito declarado."
+ },
+ "CISA-GOV-022": {
+  "question": "¿Cuál es la manera más eficaz a largo plazo de mejorar la calidad de los datos en toda la organización?",
+  "optionA": "Ejecutar un proyecto de limpieza de datos de una sola vez",
+  "optionB": "Asignar propietarios de datos y administradores",
+  "optionC": "Comprar un servidor de base de datos más grande",
+  "optionD": "Limitar los informes al personal de TI",
+  "explanation": "La gobernanza de datos da a la gente la responsabilidad de definir y mantener la calidad de los datos. Las limpiezas de un solo paso fijan los errores de hoy, pero no sus causas."
+ },
+ "CISA-GOV-023": {
+  "question": "¿Qué medida muestra si se ha logrado un objetivo de TI, después del hecho?",
+  "optionA": "Indicador clave de desempeño",
+  "optionB": "Indicador clave de riesgo",
+  "optionC": "Indicador clave del objetivo",
+  "optionD": "Control de autoevaluación",
+  "explanation": "Los indicadores clave de los objetivos son la reducción de las medidas de resultados. Los indicadores clave del desempeño son las medidas principales de la eficacia de los procesos hacia el objetivo."
+ },
+ "CISA-GOV-024": {
+  "question": "¿Cuál es el objetivo principal de establecer un índice de rendimiento de TI en contra de los pares?",
+  "optionA": "Para fijar la cuota de auditoría externa cada año",
+  "optionB": "Para cumplir con un archivo regulatorio",
+  "optionC": "Para elegir a los miembros de la junta directiva",
+  "optionD": "Para encontrar dónde pueden mejorar los procesos",
+  "explanation": "Benchmarking compara los procesos y costos de la organización con otros para encontrar lagunas y buenas prácticas que vale la pena adoptar."
+ },
+ "CISA-GOV-025": {
+  "question": "Una organización cobra cada unidad de negocio para los servicios de TI que utiliza. ¿Cuál es el principal beneficio?",
+  "optionA": "Respuesta de las unidades para su uso de TI",
+  "optionB": "Ya no necesita un presupuesto",
+  "optionC": "Gastos de seguridad van a cero",
+  "optionD": "Los proyectos no necesitan ningún caso de negocios",
+  "explanation": "Chargeback vincula el consumo a los costos, lo que alienta a las unidades de negocio a utilizar los recursos de TI de manera sensata y ayuda a justificar la inversión."
+ },
+ "CISA-GOV-026": {
+  "question": "¿Dónde debería la función de garantía de calidad de TI ser más eficaz?",
+  "optionA": "Dentro del equipo de desarrollo se comprueba",
+  "optionB": "Independiente del equipo de desarrollo",
+  "optionC": "Bajo el gerente del proyecto",
+  "optionD": "Dentro del personal del proveedor",
+  "explanation": "La garantía de calidad debe juzgar el trabajo objetivamente. Si informa a las personas cuyo trabajo se comprueba, se pueden resolver problemas."
+ },
+ "CISA-GOV-027": {
+  "question": "Un auditor de IS encuentra que las cuentas de los licenciantes a menudo permanecen activas durante semanas porque RRHE emails IT tarde. ¿Cuál es la mejor solución?",
+  "optionA": "Cartel de recordatorio en la oficina de RRHH",
+  "optionB": "Examen anual de todas las cuentas de usuario",
+  "optionC": "Alimentación de RRHH automatizada para desprovisionamiento",
+  "optionD": "contraseñas más largas para cada cuenta",
+  "explanation": "Vincular el registro de los usuarios de derechos humanos directamente para eliminar cuentas toma el manual despachado del proceso, por lo que el acceso termina en la fecha de salida. Un examen anual encontraría las cuentas demasiado tarde."
+ },
+ "CISA-GOV-028": {
+  "question": "¿Cuál es el objetivo principal de un acuerdo de no divulgación firmado cuando el personal se une?",
+  "optionA": "Para enumerar sus deberes de trabajo",
+  "optionB": "Para fijar su pago, beneficios y licencia",
+  "optionC": "Para grabar su formación",
+  "optionD": "Para atarlos a la confidencialidad",
+  "explanation": "Un acuerdo de no divulgación crea la obligación jurídica de no revelar información confidencial, durante y después del empleo."
+ },
+ "CISA-GOV-029": {
+  "question": "¿Cómo puede una organización mostrar mejor que gestiona las leyes y regulaciones que se aplican a su TI?",
+  "optionA": "Registro actual con los propietarios nombrados",
+  "optionB": "Copia única de cada ley en la biblioteca",
+  "optionC": "Recordatorio anual del correo electrónico al personal",
+  "optionD": "Cláusula en cada contrato de proveedor",
+  "explanation": "Un registro de requisitos aplicables, mantenido actual y con un propietario para cada uno, permite a la organización mostrar que conoce sus obligaciones y rastrea el cumplimiento."
+ },
+ "CISA-GOV-030": {
+  "question": "¿Cuál es la forma más eficaz de detectar software sin licencia en toda la finca?",
+  "optionA": "Pida a los usuarios que declaren todo su propio software",
+  "optionB": "Reconcile instala en los registros de licencias",
+  "optionC": "Lea los términos de licencia de cada proveedor",
+  "optionD": "Revisar el presupuesto de compras de TI",
+  "explanation": "Un inventario automatizado de software instalado reconciliado con los registros de compra y licencia encuentra instalaciones sin licencia detrás de ellos."
+ },
+ "CISA-GOV-031": {
+  "question": "Los contratistas reciben cuentas de red para un proyecto de seis meses. ¿Qué control más importa?",
+  "optionA": "Cuentas sin contraseña",
+  "optionB": "Cuentas compartidas para todo el equipo del proyecto",
+  "optionC": "Cuentas que expiran con el contrato",
+  "optionD": "Cuentas examinadas cada cinco años",
+  "explanation": "La fijación de una fecha de vencimiento atada al contrato garantiza que el acceso termina cuando el trabajo lo hace, incluso si nadie recuerda solicitar la eliminación."
+ },
+ "CISA-GOV-032": {
+  "question": "¿Cuál es el principal beneficio de la gestión de cartera de TI?",
+  "optionA": "Elimina la necesidad de presupuestos",
+  "optionB": "Aprueba cada solicitud de proyecto que reciba",
+  "optionC": "Sustituye a la gestión de proyectos",
+  "optionD": "Coordina las inversiones por valor y riesgo",
+  "explanation": "La gestión de cartera examina todas las inversiones propuestas y actuales, así que los fondos limitados van a aquellas con el mejor valor para un riesgo aceptable."
+ },
+ "CISA-GOV-033": {
+  "question": "Las unidades de negocio han comprado herramientas de nube sin el conocimiento de TI. ¿Cuál es la principal preocupación de gobernanza?",
+  "optionA": "Los datos se ubican fuera de los controles conocidos",
+  "optionB": "El personal de TI tendrá menos trabajo que hacer",
+  "optionC": "Las herramientas pueden parecer diferentes",
+  "optionD": "Los usuarios pueden necesitar nuevas contraseñas",
+  "explanation": "Shadow IT pone datos organizativos en los servicios que la organización no ha evaluado, por lo que los riesgos de seguridad, privacidad y continuidad no se gestionan."
+ },
+ "CISA-GOV-034": {
+  "question": "¿Por qué muchas organizaciones tienen el informe de CISO fuera de la línea de operaciones de TI?",
+  "optionA": "Para reducir el presupuesto del equipo de seguridad",
+  "optionB": "Mantener la supervisión de la seguridad independiente",
+  "optionC": "Para evitar escribir políticas de seguridad por completo",
+  "optionD": "Para dejar que la seguridad funcione el escritorio de ayuda",
+  "explanation": "Si se informa de seguridad al jefe de la zona que supervisa, las conclusiones pueden ser intercambiadas contra los objetivos de la ejecución. Una línea separada reduce ese conflicto."
+ },
+ "CISA-GOV-035": {
+  "question": "¿Cuál es el factor más importante en un programa exitoso de gobernanza de TI?",
+  "optionA": "Software de gobernanza más reciente",
+  "optionB": "Gran superávit del presupuesto de TI",
+  "optionC": "Soporte visible desde arriba",
+  "optionD": "Lista larga de nuevas políticas",
+  "explanation": "La gobernanza depende de la dirección del liderazgo y de la necesidad de que la gente tenga en cuenta. Las herramientas y políticas ayudan, pero sin el apoyo desde arriba son ignoradas."
+ },
+ "CISA-GOV-036": {
+  "question": "Un proveedor clave se basa en un subcontratista para acoger los datos de la organización. ¿Qué debe hacer la organización?",
+  "optionA": "Supongamos que el subcontratista está fuera de alcance por completo",
+  "optionB": "Contacta con los clientes del subcontratista",
+  "optionC": "Pídale al proveedor que deje caer el subcontratista",
+  "optionD": "Supervisión de la investigación del subcontratista",
+  "explanation": "El riesgo pasa por la cadena de suministro. Los contratos deben exigir al proveedor que administre subcontratistas a la misma norma y que informe sobre ellos."
+ },
+ "CISA-ACQ-001": {
+  "question": "¿Cuál es el objetivo principal de un estudio de viabilidad al inicio de una adquisición de sistema?",
+  "optionA": "Juzgar si se justifica una solución",
+  "optionB": "Para escribir las especificaciones detalladas del programa",
+  "optionC": "Para capacitar a los usuarios en el nuevo sistema",
+  "optionD": "Para probar los tiempos de respuesta del sistema",
+  "explanation": "Un estudio de viabilidad pesa factores técnicos, económicos y operacionales y las alternativas, como construir, comprar o cambiar nada, por lo que la administración puede decidir si el proyecto debe continuar."
+ },
+ "CISA-ACQ-002": {
+  "question": "Se invita a un auditor de la IS a unirse a un equipo de proyectos de desarrollo. ¿Cómo debe participar el auditor sin perder la independencia?",
+  "optionA": "Aprobar el sistema para el go-live",
+  "optionB": "Advise en controles, no diseñarlos",
+  "optionC": "Escriba el código de control de acceso",
+  "optionD": "Cerrar los resultados de aceptación del usuario",
+  "explanation": "El auditor puede revisar y recomendar, pero diseñar o aprobar controles significaría una auditoría posterior de su propio trabajo."
+ },
+ "CISA-ACQ-003": {
+  "question": "A través de un proyecto, los beneficios esperados caen muy por debajo del costo de terminar. ¿Qué debe pasar?",
+  "optionA": "Terminar el proyecto como estaba planeado",
+  "optionB": "Cortar las pruebas para ahorrar el presupuesto",
+  "optionC": "Revisar el caso de negocios antes de continuar",
+  "optionD": "Esconder el cambio del patrocinador",
+  "explanation": "El caso de negocio debe ser revisado en cada puerta de etapa. Si ya no lo sostiene, el patrocinador y el órgano de gobierno deciden si cambiar de curso o parar."
+ },
+ "CISA-ACQ-004": {
+  "question": "¿Quién es responsable del caso de negocio y los beneficios de un proyecto de TI?",
+  "optionA": "Desarrollador de software líder",
+  "optionB": "El auditor de la IS",
+  "optionC": "Responsable de pruebas",
+  "optionD": "Patrocinador del proyecto",
+  "explanation": "El patrocinador, generalmente un gerente de negocios de categoría superior, posee el caso de negocio, proporciona financiación y es responsable para el proyecto que ofrece sus beneficios."
+ },
+ "CISA-ACQ-005": {
+  "question": "El análisis de valor añadido muestra que el valor ganado del trabajo terminado es inferior a su costo real. ¿Qué significa esto?",
+  "optionA": "El proyecto se ha sobrepuesto",
+  "optionB": "El proyecto está en el presupuesto",
+  "optionC": "El proyecto está por delante del plan",
+  "optionD": "El alcance se ha reducido",
+  "explanation": "Un índice de rendimiento de los costos inferior a 1, valor ganado dividido por costo real, significa que el trabajo realizado tiene más costo que el previsto para ese trabajo."
+ },
+ "CISA-ACQ-006": {
+  "question": "Los usuarios siguen agregando características a un proyecto después de que se acordaron los requisitos. ¿Qué control aborda esto?",
+  "optionA": "Más desarrolladores en el equipo",
+  "optionB": "Control de cambio formal para el alcance",
+  "optionC": "días de trabajo más largos para los testadores",
+  "optionD": "Pasar por la revisión del diseño",
+  "explanation": "Los cambios de alcance deben pasar por un proceso de aprobación que pesa costos, horarios y riesgos, por lo que el proyecto no se desvía sin una decisión."
+ },
+ "CISA-ACQ-007": {
+  "question": "Un equipo utiliza huellas ágiles con poca documentación escrita. ¿Qué debería comprobar un auditor de la IS más de cerca?",
+  "optionA": "Cada sprint tiene su propia carta escrita",
+  "optionB": "Los desarrolladores llenan las hojas de tiempo",
+  "optionC": "Los controles están en la definición de hecho",
+  "optionD": "El equipo utiliza el modelo de cascada",
+  "explanation": "El ágil está bien si los requisitos de control como las rutas de seguridad y auditoría son parte de lo que cuenta como completo. De lo contrario se bajan bajo presión de tiempo."
+ },
+ "CISA-ACQ-008": {
+  "question": "¿Qué es un riesgo clave de construir un sistema prototipando?",
+  "optionA": "Los usuarios nunca ven el sistema temprano",
+  "optionB": "Los requisitos se vuelven demasiado formales",
+  "optionC": "El proyecto siempre se encuentra muy retrasado",
+  "optionD": "Los controles se dejan fuera de la construcción final",
+  "explanation": "Los prototipos se centran en lo que los usuarios ven. Si se promueve un prototipo a la producción, los controles y la documentación que nunca se construyen pueden faltar."
+ },
+ "CISA-ACQ-009": {
+  "question": "¿El análisis de puntos de función se utiliza para estimar qué?",
+  "optionA": "Tamaño de un sistema de software",
+  "optionB": "Velocidad de los enlaces de red",
+  "optionC": "Número de usuarios",
+  "optionD": "Costo del hardware",
+  "explanation": "Los puntos de función miden el tamaño del software de los insumos, salidas, preguntas, archivos e interfaces que proporciona, lo que alimenta el esfuerzo y las estimaciones de costos."
+ },
+ "CISA-ACQ-010": {
+  "question": "¿Quién debe realizar pruebas de aceptación de usuario de una nueva aplicación?",
+  "optionA": "Desarrolladores en producción",
+  "optionB": "Usuarios de negocios en un entorno de prueba",
+  "optionC": "Auditor sobre datos en vivo",
+  "optionD": "Vendor solo en su propio sitio de prueba",
+  "explanation": "Las pruebas de aceptación del usuario confirman que el sistema satisface las necesidades de negocio, por lo que las personas que lo utilizarán lo probarán contra criterios acordados, lejos de la producción."
+ },
+ "CISA-ACQ-011": {
+  "question": "Los desarrolladores quieren copiar datos de producción de clientes en el entorno de prueba. ¿Qué se necesita?",
+  "optionA": "Copiar exactamente como es",
+  "optionB": "Dar derechos de administración a los testadores",
+  "optionC": "Enmascarar los datos personales primero",
+  "optionD": "Eliminar los registros de prueba después de cada carrera",
+  "explanation": "Los entornos de prueba están menos protegidos, por lo que los datos personales deben enmascararse o sustituirse por datos sintéticos antes de que se utilice allí."
+ },
+ "CISA-ACQ-012": {
+  "question": "¿Qué enfoque de cambio conlleva el menor riesgo pero el mayor costo?",
+  "optionA": "Corte directo",
+  "optionB": "Cambio gradual",
+  "optionC": "Cambio de sitio piloto",
+  "optionD": "Cambio paralelo",
+  "explanation": "El funcionamiento de sistemas antiguos y nuevos lado a lado permite comparar los resultados y el sistema antiguo se mantuvo como un retroceso, a costa de doble procesamiento."
+ },
+ "CISA-ACQ-013": {
+  "question": "¿Qué control de conversión de datos muestra mejor que todos los registros se trasladaron al nuevo sistema intacto?",
+  "optionA": "Contaciones de reacondicionamiento y totales de control",
+  "optionB": "Revisando los nuevos diseños de pantalla",
+  "optionC": "Preguntar a los usuarios si los datos se ven bien",
+  "optionD": "Tiempo de cuánto tiempo se realizó la conversión",
+  "explanation": "Comparando los registros, los totales de hash y los equilibrios clave entre los sistemas antiguos y nuevos muestra que nada se perdió, añadió o cambió."
+ },
+ "CISA-ACQ-014": {
+  "question": "¿Qué debe estar en su lugar antes de que un sistema importante se vaya a vivir?",
+  "optionA": "Nueva campaña de marketing",
+  "optionB": "Plan de reversión probado",
+  "optionC": "Equipo de escritorio de ayuda más grande",
+  "optionD": "Reducir el calendario de copia de seguridad",
+  "explanation": "Si el go-live falla, la organización debe poder regresar al sistema anterior de forma rápida y segura. Un retroceso no probado puede no funcionar cuando sea necesario."
+ },
+ "CISA-ACQ-015": {
+  "question": "¿Cuándo se debería llevar a cabo normalmente una revisión posterior a la ejecución?",
+  "optionA": "El día que va en vivo",
+  "optionB": "Antes de comenzar las pruebas de aceptación del usuario",
+  "optionC": "Una vez que el sistema se haya instalado en uso",
+  "optionD": "Sólo si el proyecto fracasara",
+  "explanation": "Esperando hasta que se establezca el sistema, el juez de revisión podrá determinar si se han logrado beneficios y se han cumplido los requisitos, en lugar de medir los problemas de lanzamiento."
+ },
+ "CISA-ACQ-016": {
+  "question": "Un campo acepta cualquier valor, pero las horas extras por semana nunca deben exceder un techo establecido. ¿Qué control de entrada encaja?",
+  "optionA": "Control de secuencias",
+  "optionB": "Comprobación de integridad",
+  "optionC": "Comprobación duplicada",
+  "optionD": "Control de límite",
+  "explanation": "Un control límite rechaza o marca valores arriba o debajo de un límite establecido. Un control de secuencia busca brechas o repite en elementos numerados."
+ },
+ "CISA-ACQ-017": {
+  "question": "Un sistema de pago rechaza una segunda factura con el mismo proveedor y número de factura. ¿Qué control es este?",
+  "optionA": "Comprobación duplicada",
+  "optionB": "Verificación de la razonabilidad",
+  "optionC": "Control de rango",
+  "optionD": "Verificación de formato",
+  "explanation": "Un cheque duplicado compara la nueva entrada con los registros existentes para detener la misma transacción que se entra o paga dos veces."
+ },
+ "CISA-ACQ-018": {
+  "question": "¿Qué control de procesamiento confirma que la salida de un trabajo de lote coincide con la entrada de la siguiente?",
+  "optionA": "Ediciones de formato de campo",
+  "optionB": "Totales de ejecución",
+  "optionC": "Listas de distribución de informes",
+  "optionD": "Instrucciones de pantalla para usuarios",
+  "explanation": "Los totales de ejecución a ejecución llevan cifras de control de un paso a otro, mostrando que no se perdieron ni alteraron los datos entre sí."
+ },
+ "CISA-ACQ-019": {
+  "question": "¿Cuál es el objetivo principal de un registro de distribución de salida para los informes de nóminas impresas?",
+  "optionA": "Para comprobar la velocidad de la impresora",
+  "optionB": "Para guardar una copia del informe para siempre",
+  "optionC": "Para mostrar quién recibió cada informe",
+  "optionD": "Para cambiar el formato del informe",
+  "explanation": "La distribución de los productos de registro es compatible con la confidencialidad y la rendición de cuentas: registra que los informes confidenciales sólo llegaron a los destinatarios autorizados."
+ },
+ "CISA-ACQ-020": {
+  "question": "El código es trasladado a la producción por un equipo de liberación. ¿Qué debe confirmar el equipo sobre cada liberación?",
+  "optionA": "Fue escrito en un solo idioma",
+  "optionB": "Fue probado sólo por el desarrollador que lo escribió",
+  "optionC": "Fue copiado de un ordenador portátil desarrollador",
+  "optionD": "Fue construido a partir del código fuente aprobado",
+  "explanation": "La gestión de la liberación se basa en la versión controlada y aprobada de la fuente, por lo que el código en la producción es exactamente lo que se revisó y probó."
+ },
+ "CISA-ACQ-021": {
+  "question": "Una empresa compra software envasado de un pequeño proveedor. ¿Qué arreglo lo protege si el vendedor se va de negocios?",
+  "optionA": "Código fuente de acuerdo de garantía bloqueada",
+  "optionB": "Plazo de licencia de usuario más largo",
+  "optionC": "Descuento de volumen más grande",
+  "optionD": "Logo Vendor en la cubierta del contrato",
+  "explanation": "Escrow presenta el código fuente con un tercero, lanzado al cliente si el proveedor falla, por lo que el software todavía se puede mantener."
+ },
+ "CISA-ACQ-022": {
+  "question": "¿Quién debería aceptar formalmente el riesgo residual de un nuevo sistema antes de que entre en producción?",
+  "optionA": "Desarrollador que lo construyó",
+  "optionB": "Propietario del sistema",
+  "optionC": "El auditor de la IS que lo revisó",
+  "optionD": "Prueba de plomo que firmaron scripts",
+  "explanation": "La acreditación es una decisión de gestión: el propietario del sistema acepta el riesgo restante basado en los resultados de pruebas y seguridad."
+ },
+ "CISA-ACQ-023": {
+  "question": "Un equipo se despliega a través de un conducto CI/CD automatizado muchas veces al día. ¿Qué control mejor mantiene la segregación de funciones?",
+  "optionA": "Señal manual mensual de todas las versiones",
+  "optionB": "Menos despliegues cada semana",
+  "optionC": "Aprobación obligatoria de pares en el proceso",
+  "optionD": "Acceso de desarrolladores a la producción",
+  "explanation": "En la entrega continua, la segregación se aplica por el propio proceso, como las puertas obligatorias de revisión y aprobación de códigos independientes antes del despliegue."
+ },
+ "CISA-ACQ-024": {
+  "question": "Una organización está construyendo un modelo de aprendizaje automático para aprobar préstamos. ¿Qué debería comprobar un auditor de la IS sobre sus datos de entrenamiento?",
+  "optionA": "Sus nombres de archivos y carpetas",
+  "optionB": "Formato de sus informes de salida",
+  "optionC": "Velocidad del servidor de entrenamiento",
+  "optionD": "Su calidad y potencial sesgo",
+  "explanation": "Un modelo aprende de sus datos. Los datos de formación incompletos o parciales pueden producir decisiones injustas o erróneas, por lo que la calidad de los datos y la prueba de sesgos necesitan controles y pruebas."
+ },
+ "CISA-OPS-001": {
+  "question": "¿Qué debe ser primero cuando se establezca la gestión de activos de TI?",
+  "optionA": "Inventario completo de activos",
+  "optionB": "Plan para reemplazar cada portátil",
+  "optionC": "Nueva categoría de tickets de helpdesk",
+  "optionD": "Trato de descuento con un proveedor",
+  "explanation": "Los activos que no se conocen no pueden ser protegidos, parcheados, licenciados o retirados adecuadamente. El inventario, con un propietario para cada activo, es la base para todo lo demás."
+ },
+ "CISA-OPS-002": {
+  "question": "Los servidores antiguos son enviados a un reciclador. ¿Qué evidencia debería esperar un auditor de IS ver?",
+  "optionA": "Formulario de transferencia de activos firmado únicamente",
+  "optionB": "Certificados de destrucción de datos",
+  "optionC": "Política de privacidad general de Reciclador",
+  "optionD": "Un correo electrónico diciendo que los servidores fueron enviados",
+  "explanation": "La organización necesita pruebas de que los medios de almacenamiento fueron limpiados o destruidos, coincidiendo con el inventario de activos, por lo que no hay datos sobre el equipo retirado."
+ },
+ "CISA-OPS-003": {
+  "question": "Los operadores pueden cambiar los parámetros de trabajo en el programador de lotes sin aprobación. ¿Qué debe revisar el auditor IS?",
+  "optionA": "Registros de permisos de los operarios",
+  "optionB": "Plano de planta del centro de datos",
+  "optionC": "Registros de cambio de agenda",
+  "optionD": "Órdenes de suministro de impresoras",
+  "explanation": "Los cambios no aprobados en los horarios de trabajo o parámetros pueden ejecutar los programas o datos incorrectos. Los registros de cambios de programador, ajustados a solicitudes aprobadas, muestran si esto sucede."
+ },
+ "CISA-OPS-004": {
+  "question": "Un operador reinicie un trabajo de la noche pasada por sobreponer un paso de control. ¿Qué control más importa?",
+  "optionA": "Reaccionar el trabajo dos veces para estar seguro",
+  "optionB": "Retirando el paso del trabajo",
+  "optionC": "Correo electrónico de usuarios después del reinicio",
+  "optionD": "Registro y revisión de la anulación",
+  "explanation": "A veces se necesitan anulaciones, pero cada una debe ser registrada y revisada por alguien independiente, por lo que se notan errores o usos errados."
+ },
+ "CISA-OPS-005": {
+  "question": "Las órdenes pasan de una tienda web al sistema de almacén a través de una interfaz. ¿Qué control muestra mejor que ninguno se perdió?",
+  "optionA": "La conciliación cuenta con ambos lados",
+  "optionB": "Revisión de la especificación de la interfaz",
+  "optionC": "Revisar el informe de tiempo de funcionamiento de la interfaz",
+  "optionD": "Leyendo las notas de diseño de la interfaz",
+  "explanation": "Comparando conteos y totales enviados con los recibidos confirma la transferencia completa. Los registros rechazados deben aterrizar en una cola de error que se trabaja y se aclara."
+ },
+ "CISA-OPS-006": {
+  "question": "Los registros rechazados por una interfaz van a una cola de error. ¿Cuál es la preocupación principal del control?",
+  "optionA": "La cola se ejecuta en una base de datos compatible",
+  "optionB": "La cola es monitoreada y limpiada",
+  "optionC": "La cola está respaldada cada noche",
+  "optionD": "La cola guarda artículos para un año completo",
+  "explanation": "Una cola de error sin vigilancia significa transacciones silenciosamente desactivadas del procesamiento. Alguien debe poseer la cola, fijar y volver a presentar artículos, y seguir su edad."
+ },
+ "CISA-OPS-007": {
+  "question": "Una hoja de cálculo mantenida por un analista calcula las cifras utilizadas en los estados financieros. ¿Cuál es el riesgo principal?",
+  "optionA": "El archivo se guarda en una unidad de red",
+  "optionB": "Otros funcionarios no pueden abrir el archivo",
+  "optionC": "Los errores no se detectan sin controles",
+  "optionD": "La hoja de cálculo no puede imprimirse en su totalidad",
+  "explanation": "Las herramientas de cálculo de usuarios finales a menudo carecen de control de cambio, pruebas y protección de acceso. Las hojas de cálculo crítica deben ser inventoried, protegidas e independientes verificadas."
+ },
+ "CISA-OPS-008": {
+  "question": "Los equipos financieros usan varias herramientas de nube no aprobadas. ¿Qué debe hacer la TI primero?",
+  "optionA": "Bloquear cada herramienta de nube para los usuarios financieros",
+  "optionB": "Deja que las finanzas sigan usándolas como están",
+  "optionC": "Pida a los proveedores que firmen nuevos contratos",
+  "optionD": "Encontrar los instrumentos y evaluar su riesgo",
+  "explanation": "El primer paso es la visibilidad: encontrar lo que está en uso y qué datos contiene, luego aprobar, reemplazar o retirar cada herramienta bajo una gobernanza normal."
+ },
+ "CISA-OPS-009": {
+  "question": "¿Qué actividad mejor ayuda a Plan IT para la capacidad futura?",
+  "optionA": "Análisis de tendencias de los datos de utilización",
+  "optionB": "Compra del servidor más grande disponible",
+  "optionC": "Esperar a los usuarios para informar de la lentitud",
+  "optionD": "Reducción del número de copias de seguridad",
+  "explanation": "El monitoreo del uso con el tiempo y proyectarlo hacia adelante muestra cuando se alcanzarán los límites de procesamiento, almacenamiento o red, por lo que las actualizaciones pueden planificarse antes de que el servicio sufra."
+ },
+ "CISA-OPS-010": {
+  "question": "Un servidor de base no tiene fuente de alimentación redundante o enlace de red. ¿Qué preocupación plantea esto?",
+  "optionA": "Gastos excesivos en materia de licencias",
+  "optionB": "Punto único de falla",
+  "optionC": "Complejidad de contraseña débil",
+  "optionD": "Demasiados registros de auditoría",
+  "explanation": "Un componente fallido bajaría el servicio. La gestión de disponibilidad busca tales puntos y añade redundancia donde el impacto empresarial lo justifica."
+ },
+ "CISA-OPS-011": {
+  "question": "Los boletos de incidentes suelen cerrarse sin ningún código de causa o resolución. ¿Cuál es la preocupación principal?",
+  "optionA": "Los boletos tardarán más tiempo en cerrar",
+  "optionB": "Los usuarios registrarán menos incidentes",
+  "optionC": "No se pueden analizar las causas recurrentes",
+  "optionD": "El servicio de asistencia técnica necesitará más personal",
+  "explanation": "Sin datos de causa y resolución, la gestión de problemas no puede detectar tendencias ni encontrar la causa raíz de incidentes repetidos."
+ },
+ "CISA-OPS-012": {
+  "question": "¿Cómo debería un servicio de TI establecer la prioridad de un incidente?",
+  "optionA": "Por orden de llegada de los billetes",
+  "optionB": "Por el título de trabajo del callador",
+  "optionC": "Por la longitud del billete",
+  "optionD": "Por su impacto y urgencia",
+  "explanation": "La prioridad combina la cantidad de negocio se ve afectada con la rapidez en que crece el daño, por lo que los incidentes más dañinos se manejan primero."
+ },
+ "CISA-OPS-013": {
+  "question": "¿Para qué se usa un registro de error conocido?",
+  "optionA": "Causa documentada con un recorrido",
+  "optionB": "Lista de funcionarios que causaron interrupciones",
+  "optionC": "Un registro de cambios fallidos y sus propietarios",
+  "optionD": "Cuenta de incidentes por mes",
+  "explanation": "Cuando se encuentra una causa de problema pero no se ha fijado, el registro de errores conocido permite que el escritorio de servicio aplique el trabajo rápidamente cuando el incidente se repite."
+ },
+ "CISA-OPS-014": {
+  "question": "Para probar la gestión del cambio, ¿de qué población debería seleccionar un auditor de IS?",
+  "optionA": "Cambio de entradas marcados con la aprobación",
+  "optionB": "Cambios encontrados en el sistema de producción",
+  "optionC": "Cambios elegidos por el gerente de cambio",
+  "optionD": "Cambios realizados en el sistema de prueba",
+  "explanation": "A partir de lo que realmente cambió en la producción, luego rastrear de nuevo a las aprobaciones, encuentra cambios no autorizados. A partir de los boletos aprobados perdería cambios que nunca tuvieron uno."
+ },
+ "CISA-OPS-015": {
+  "question": "Los desarrolladores tienen acceso permanente a la producción. ¿Cuál es el riesgo principal?",
+  "optionA": "La producción se desarrollará más lentamente en general",
+  "optionB": "Los billetes de cambio tardarán más tiempo en cerrar",
+  "optionC": "Cambios no aprobados alcanzan la producción",
+  "optionD": "Los datos de prueba se volverán fuera de la fecha",
+  "explanation": "El acceso a la escritura permite cambios de bypass de pruebas y aprobación. El acceso a la producción debe ir al personal de operaciones, con cualquier acceso a desarrolladores temporal, conectado y revisado."
+ },
+ "CISA-OPS-016": {
+  "question": "Un parche de proveedores no puede ser aplicado a un sistema de control heredado. ¿Qué debe hacer la organización?",
+  "optionA": "Aceptar el riesgo sin ninguna otra acción",
+  "optionB": "Aplicar el parche a la producción sin probar",
+  "optionC": "Reemplazar el sistema dentro de la semana",
+  "optionD": "Aisla y agrega otros controles",
+  "explanation": "Si una solución es imposible, el riesgo se reduce de otras maneras, como la segmentación de redes, el acceso estricto y la vigilancia, y el riesgo residual se acepta formalmente."
+ },
+ "CISA-OPS-017": {
+  "question": "¿Cuál es el valor principal de una base de datos de gestión de configuración precisa?",
+  "optionA": "Muestra componentes y dependencias",
+  "optionB": "Registra los derechos de acceso de cada usuario",
+  "optionC": "Sustituye la necesidad de aprobación del cambio",
+  "optionD": "Planifica todos los trabajos de producción por lotes",
+  "explanation": "El CMDB registra elementos de configuración y cómo se relacionan, de modo que el impacto de un cambio o fallo puede ser juzgado antes de que ocurra."
+ },
+ "CISA-OPS-018": {
+  "question": "¿Qué control mejor protege los registros del sistema de ser alterados por los administradores que registran?",
+  "optionA": "Almacenar registros en el disco local de cada servidor",
+  "optionB": "Proceder registros a un servidor separado",
+  "optionC": "Dejando a los administradores archivar sus propios registros",
+  "optionD": "Mantener registros durante un período más largo",
+  "explanation": "Enviar registros en tiempo real a los administradores del sistema no puede cambiarlos los mantiene como evidencia fiable de lo que hicieron esos administradores."
+ },
+ "CISA-OPS-019": {
+  "question": "¿Quién debería revisar los registros de actividad de los administradores de bases de datos?",
+  "optionA": "DBAs que los generaban",
+  "optionB": "Usuarios de negocios de la aplicación",
+  "optionC": "Alguien independiente de los DBA",
+  "optionD": "Provedor de software de base de datos",
+  "explanation": "Los usuarios privilegiados podrían ocultar su propio uso indebido si revisaron sus propios registros. Revisión por seguridad u otra parte independiente da seguridad."
+ },
+ "CISA-OPS-020": {
+  "question": "Una tabla de pedidos contiene números de clientes que no existen en la tabla de clientes. ¿Qué control de bases de datos habría impedido esto?",
+  "optionA": "Cifrado de nivel de campo",
+  "optionB": "Aumento del índice",
+  "optionC": "Máscara de entrada",
+  "optionD": "Integridad de la religión",
+  "explanation": "La integridad de la religión requiere una llave extranjera para que coincida con una clave primaria existente, por lo que no se pueden crear registros huérfanos."
+ },
+ "CISA-OPS-021": {
+  "question": "Dos usuarios actualizan el mismo registro de cuenta en el mismo momento y se pierde un cambio. ¿Qué control impide esto?",
+  "optionA": "Grabación de discos",
+  "optionB": "Reflexión de datos",
+  "optionC": "Respaldos diarios",
+  "optionD": "Registro de auditoría",
+  "explanation": "Controles de coincidencia como bloqueo hacen que una actualización espere hasta que el otro complete, así que ninguno sobrescribe el otro."
+ },
+ "CISA-OPS-022": {
+  "question": "Una transacción actualiza bases de datos en dos ciudades. ¿Qué mecanismo se asegura de que se cometa en ambas o en ninguna de ellas?",
+  "optionA": "Programación de la plataforma redonda",
+  "optionB": "Dos fases comprometer",
+  "optionC": "Equilibrio de carga",
+  "optionD": "Partición de datos",
+  "explanation": "En dos fases de confirmación, cada sitio confirma primero que está listo, luego todos se comprometen juntos. Si cualquier sitio no puede, todos retrocedan, manteniendo los datos consistentes."
+ },
+ "CISA-OPS-023": {
+  "question": "Un largo trabajo de lote de la noche a la mañana falla cerca de su final y debe ser repetida desde el principio, faltando el plazo de la mañana. ¿Qué control habría evitado la repetición completa?",
+  "optionA": "Impresora más grande para informes de lote",
+  "optionB": "Cambios de contraseña más frecuentes",
+  "optionC": "Procedimientos de control y reiniciación",
+  "optionD": "Una segunda copia del horario de trabajo",
+  "explanation": "Los puntos de control guardan el estado del trabajo en los puntos de juego, así que después de que un procesamiento de fallos se reinicia desde el último punto de control en lugar de desde el principio."
+ },
+ "CISA-OPS-024": {
+  "question": "Una base de datos es denormalizada para acelerar los informes. ¿Qué riesgo aumenta?",
+  "optionA": "Control de acceso de Weaker en cada mesa",
+  "optionB": "Respaldos más lentos de toda la base de datos",
+  "optionC": "Pérdida de los archivos índice de la base de datos",
+  "optionD": "Copias inconsistentes de un hecho",
+  "explanation": "Llevar el mismo hecho en varios lugares significa que una actualización puede cambiar una copia y perder otra, por lo que se necesitan controles adicionales para mantener copias en el paso."
+ },
+ "CISA-OPS-025": {
+  "question": "¿Para qué se utiliza un diccionario de datos principalmente?",
+  "optionA": "Definir el significado de cada elemento de datos",
+  "optionB": "Mantener el programa de copia de seguridad de la base de datos",
+  "optionC": "Guardar contraseñas de usuario de forma segura",
+  "optionD": "Registro de cada consulta usuarios",
+  "explanation": "Un diccionario de datos registra el nombre, definición, formato y propietario de cada elemento, por lo que los sistemas y usuarios interpretan los datos de la misma manera."
+ },
+ "CISA-OPS-026": {
+  "question": "Un análisis de impacto empresarial establece un tiempo máximo tolerable de 24 horas para un proceso. ¿Qué debe ser cierto de su objetivo de tiempo de recuperación?",
+  "optionA": "Debe ser más de 24 horas",
+  "optionB": "Debe ser más corto que 24 horas",
+  "optionC": "Debe igualar el objetivo del punto de recuperación",
+  "optionD": "Puede establecerse sin tener en cuenta el MTD",
+  "explanation": "El tiempo máximo tolerable es el mayor gasto que puede sobrevivir el negocio. Los sistemas deben ser restaurados dentro de la RTO con el tiempo que queda para verificar y ponerse al día en el trabajo antes de que se llegue a ese límite."
+ },
+ "CISA-OPS-027": {
+  "question": "Muchas máquinas virtuales funcionan en un host, y algunos nadie reconoce. ¿Cuál es la preocupación principal?",
+  "optionA": "El anfitrión necesita una licencia más grande",
+  "optionB": "Los respaldos del anfitrión tardan más",
+  "optionC": "VMs no gestionados que pierden parcheando",
+  "optionD": "Los usuarios notan tiempos de respuesta más lentos",
+  "explanation": "VM sprawl deja máquinas sin propietarios, parches o monitorización, cada una un punto débil que también comparte el host con sistemas críticos."
+ },
+ "CISA-OPS-028": {
+  "question": "¿Qué control importa más para un hipervisor que alberga servidores de producción?",
+  "optionA": "Colocarlo en el mismo VLAN que los usuarios",
+  "optionB": "Lo ejecutan en el hardware más nuevo sólo",
+  "optionC": "Compartir su cuenta de administración entre el equipo",
+  "optionD": "Hardening y acceso de administración ajustado",
+  "explanation": "Un hipervisor comprometido expone a cada huésped en él, por lo que necesita una configuración endurecida, parche rápido y acceso administrativo limitado."
+ },
+ "CISA-OPS-029": {
+  "question": "El informe mensual de un proveedor dice que el tiempo de trabajo alcanzó el nivel de servicio, pero los usuarios reportan muchos outages. ¿Qué debe hacer el auditor de IS?",
+  "optionA": "Compare con datos de outage interno",
+  "optionB": "Aceptar el informe del proveedor según se haya dado",
+  "optionC": "Pídale al proveedor que reanude sus cifras",
+  "optionD": "Bajar el objetivo de nivel de servicio",
+  "explanation": "Las cifras del proveedor pueden medir algo diferente o estar mal. Datos independientes de la propia supervisión de la organización y los tickets prueban la reclamación."
+ },
+ "CISA-OPS-030": {
+  "question": "Una empresa se ha fusionado con otro y ha movido varios procesos. ¿Cuál es el documento de continuidad que más necesita refrescar primero?",
+  "optionA": "Registro de eliminación de activos",
+  "optionB": "Análisis de impacto en el negocio",
+  "optionC": "Ayudar a los scripts de llamada de escritorio",
+  "optionD": "Registro de licencias de software",
+  "explanation": "Las prioridades y objetivos de recuperación provienen del análisis de impacto empresarial, por lo que un cambio importante a los procesos significa rehacerlo antes de los planes que dependen de él."
+ },
+ "CISA-OPS-031": {
+  "question": "¿Quién está mejor colocado para juzgar qué tan crítico es un proceso de negocios durante un análisis de impacto empresarial?",
+  "optionA": "Gestión de la infraestructura de TI",
+  "optionB": "El administrador de auditoría de la IS",
+  "optionC": "Procesadores de procesos empresariales",
+  "optionD": "Proveedor de software",
+  "explanation": "Los propietarios de empresas entienden los efectos financieros, legales y de clientes de perder sus procesos. Puede decir lo que es técnicamente posible, no lo que el negocio necesita."
+ },
+ "CISA-OPS-032": {
+  "question": "Un negocio necesita un objetivo de punto de recuperación cerca de cero para su sistema de comercio. ¿Qué enfoque es necesario?",
+  "optionA": "Copia de seguridad semanalmente completa enviado fuera de sitio",
+  "optionB": "Copia de seguridad incremental nocturna",
+  "optionC": "instantáneas mensuales se mantienen durante un año",
+  "optionD": "Sincronía de replicación",
+  "explanation": "Para perder casi ningún dato, cada escritura debe llegar al segundo sitio antes de que se confirme. Respaldos periódicos siempre pierden los cambios realizados desde la última copia."
+ },
+ "CISA-OPS-033": {
+  "question": "¿Cómo un objetivo de tiempo de recuperación más corto generalmente afecta el costo?",
+  "optionA": "Aumento de los costos de recuperación",
+  "optionB": "Gastos de recuperación",
+  "optionC": "Los costos siguen siendo los mismos",
+  "optionD": "Los respaldos necesitan menos almacenamiento",
+  "explanation": "Recuperar más rápido necesita más capacidad lista, como equipo de reserva y datos replicados, por lo que el costo de la solución de recuperación aumenta."
+ },
+ "CISA-OPS-034": {
+  "question": "¿Qué es lo más importante para mantener un plan de continuidad de las operaciones eficaz con el tiempo?",
+  "optionA": "Mantenerlo en la oficina del gerente de TI",
+  "optionB": "Pruebas y actualización periódicas",
+  "optionC": "Limitarla al personal de TI sólo",
+  "optionD": "Escribirlo en gran detalle una vez",
+  "explanation": "Los sistemas, personas y proveedores cambian. Las pruebas regulares y las revisiones después de cambios mantienen el plan viable cuando es necesario."
+ },
+ "CISA-OPS-035": {
+  "question": "Acaba de terminar una prueba de recuperación de desastres. ¿Cuál es la salida más importante?",
+  "optionA": "Lista de funcionarios que asistieron a la prueba",
+  "optionB": "Lista del hardware utilizado en el sitio",
+  "optionC": "Resultados comparados con objetivos",
+  "optionD": "Proyecto de presupuesto para la próxima prueba",
+  "explanation": "Los resultados de los exámenes deben compararse con los objetivos de tiempo y puntos de recuperación, las lagunas registradas y las correcciones asignadas, por lo que la próxima recuperación real va mejor."
+ },
+ "CISA-OPS-036": {
+  "question": "¿Qué elemento pertenece a la sección de comunicaciones del plan de continuidad de las operaciones?",
+  "optionA": "Registro completo de activos",
+  "optionB": "Calendario de retención de datos",
+  "optionC": "Ayudar al escritorio atraso en el ticket",
+  "optionD": "Árbol de llamada actualizado",
+  "explanation": "Una lista de llamadas y contactos actual permite que la organización llegue al personal, proveedores y clientes rápidamente cuando los canales normales se interrumpen."
+ },
+ "CISA-OPS-037": {
+  "question": "Bajo un esquema de abuelo-padre-hijo, ¿qué representan los respaldos del 'abuelo' generalmente?",
+  "optionA": "Ciclo más antiguo guardado, a menudo mensual",
+  "optionB": "Más reciente copia incremental nocturna",
+  "optionC": "Copias guardadas en el mismo servidor",
+  "optionD": "Copias hechas después de cada cambio",
+  "explanation": "El esquema mantiene todos los días (hijo), semanal (padre) y mensual (abuelo), por lo que los puntos de restauración más antiguos permanecen disponibles mientras los medios son reutilizados."
+ },
+ "CISA-OPS-038": {
+  "question": "Los respaldos están encriptados antes de salir de la página.¿Para qué riesgo de recuperación debe planearse?",
+  "optionA": "Tapes que tardan más en escribir",
+  "optionB": "Las claves no están disponibles en la recuperación",
+  "optionC": "Los respaldos ya no necesitan etiquetas",
+  "optionD": "Los usuarios que ven restauraciones más lentas a veces",
+  "explanation": "Si las claves de cifrado se pierden con el sitio primario, no se pueden leer las copias de seguridad. Las claves deben mantenerse de forma segura y estar disponibles en el sitio de recuperación."
+ },
+ "CISA-OPS-039": {
+  "question": "¿Qué medida de respaldo mejor protege contra ransomware que también apunta a copias de seguridad?",
+  "optionA": "Más frecuentes copias de seguridad completas en línea",
+  "optionB": "Copias de seguridad en el mismo servidor de archivos",
+  "optionC": "Copias de tráfico ilícito o fuera de línea",
+  "optionD": "Respaldos mantenidos durante un período más largo",
+  "explanation": "Ransomware a menudo busca copias de seguridad accesibles. Las copias que no pueden ser cambiadas o están desconectadas de la red sobreviven al ataque."
+ },
+ "CISA-OPS-040": {
+  "question": "Dos empresas aceptan acogerse a los sistemas del otro después de un desastre. ¿Cuál es la debilidad principal?",
+  "optionA": "Siempre cuesta más que un sitio caliente",
+  "optionB": "No se puede poner por escrito",
+  "optionC": "Necesita un tercero para ejecutarlo",
+  "optionD": "La capacidad no puede estar allí",
+  "explanation": "Los sistemas y las cargas de trabajo de cada socio cambian con el tiempo, y en un desastre regional ambos pueden necesitar ayuda. La compatibilidad y la capacidad de repuesto son difíciles de garantizar."
+ },
+ "CISA-OPS-041": {
+  "question": "Una organización contrata un sitio comercial caliente compartido por muchos clientes. ¿Qué debe comprobar el auditor IS?",
+  "optionA": "¿Cuántos clientes podrían invocarlo de inmediato?",
+  "optionB": "Ya sea que el sitio tenga sus propios guardias de seguridad",
+  "optionC": "Número de personal de ventas del proveedor",
+  "optionD": "Edad de los edificios del sitio",
+  "explanation": "Si muchos suscriptores de una región declaran un desastre juntos, el sitio puede ser sobresubscrito. Los contratos y datos de proveedores muestran cómo se gestiona."
+ },
+ "CISA-OPS-042": {
+  "question": "¿Qué nivel de RAID refleja datos para que cada disco tenga una copia idéntica?",
+  "optionA": "RAID 0",
+  "optionB": "RAID 1",
+  "optionC": "RAID 5",
+  "optionD": "RAID 6",
+  "explanation": "RAID 1 escribe los mismos datos a dos discos, por lo que puede fallar sin pérdida de datos. RAID 0 tiras sin redundancia."
+ },
+ "CISA-OPS-043": {
+  "question": "¿Qué proporciona el agrupamiento de dos servidores de aplicaciones principalmente?",
+  "optionA": "Protección contra la corrupción de datos",
+  "optionB": "Cuentas de licencia de software más bajos",
+  "optionC": "Failover si un servidor se detiene",
+  "optionD": "Reemplazamiento para copias de seguridad fuera del sitio",
+  "explanation": "En un grupo, un nodo sobreviviente se encarga de la carga de trabajo, mejorando la disponibilidad. Los grupos no protegen contra la corrupción de datos, por lo que todavía se necesitan copias de seguridad."
+ },
+ "CISA-OPS-044": {
+  "question": "¿Qué seguro cubre los ingresos perdidos mientras las operaciones se detienen después de un desastre?",
+  "optionA": "Cubierta de desglose del equipo",
+  "optionB": "Fideicomiso de Fidelidad para robo de empleados",
+  "optionC": "Cubierta de reconstrucción de medios de comunicación y datos",
+  "optionD": "Cifras de interrupción de la actividad",
+  "explanation": "La cobertura de la interrupción de la actividad paga los ingresos perdidos y gastos extras durante el desembolso. El seguro apoya la planificación de la continuidad pero no restaura el servicio."
+ },
+ "CISA-OPS-045": {
+  "question": "¿Quién debería ser el dueño del programa de continuidad de negocios?",
+  "optionA": "Gestión superior",
+  "optionB": "Servicio de asistencia técnica",
+  "optionC": "El auditor de la IS",
+  "optionD": "Equipo de instalaciones",
+  "explanation": "La continuidad es un riesgo de negocio, por lo que el personal directivo superior establece prioridades, aprueba recursos y es responsable del programa."
+ },
+ "CISA-OPS-046": {
+  "question": "Sólo un ingeniero sabe cómo restaurar un sistema crítico. ¿Qué debe la dirección del plan de continuidad?",
+  "optionA": "El salario más alto para el ingeniero",
+  "optionB": "Capacitación y documentación cruzadas",
+  "optionC": "Rotación en la cabina para el ingeniero",
+  "optionD": "Eliminación del sistema del plan",
+  "explanation": "La dependencia de la persona clave es un riesgo de continuidad. Procedimientos documentados y copias de seguridad capacitadas significa que la recuperación no depende de que una persona esté disponible."
+ },
+ "CISA-OPS-047": {
+  "question": "Una aplicación básica se ejecuta en una plataforma de nube. ¿Cómo debería la organización obtener seguridad sobre su recuperación?",
+  "optionA": "Suponga que el SLA del proveedor lo cubre todo",
+  "optionB": "Pregúntele al administrador de la cuenta del proveedor",
+  "optionC": "Revisar la prueba de recuperación del proveedor",
+  "optionD": "Confiar en la cifra de disponibilidad del contrato",
+  "explanation": "La resiliencia se comparte: la organización revisa la seguridad independiente sobre la capacidad de recuperación del proveedor y todavía planea sus propios datos y configuraciones."
+ },
+ "CISA-OPS-048": {
+  "question": "¿Dónde deben guardarse copias del plan de recuperación en casos de desastre?",
+  "optionA": "Sólo en el servidor de archivos del sitio primario",
+  "optionB": "En la sala de servidores del centro de datos",
+  "optionC": "Con el administrador de recuperación sólo",
+  "optionD": "In situ y accesible en un outage",
+  "explanation": "Un plan almacenado sólo en el sitio afectado puede perderse con él. Copias fuera del sitio, o en un sistema que no depende del sitio primario, se puede utilizar en un desastre."
+ },
+ "CISA-OPS-049": {
+  "question": "¿Qué debe decidir cuándo se declara oficialmente un desastre?",
+  "optionA": "Establecer criterios y autoridad nombrada",
+  "optionB": "El primer gerente que llega al sitio",
+  "optionC": "Voto del equipo de TI entero",
+  "optionD": "Proveedor del sitio caliente",
+  "explanation": "Borrar los umbrales y nombrar a personas con autoridad para declarar evitar demoras y confusión sobre si invocar el plan de recuperación."
+ },
+ "CISA-OPS-050": {
+  "question": "¿Por qué deberían incluirse los proveedores clave en la planificación de la continuidad de las operaciones?",
+  "optionA": "Los proveedores deben aprobar el plan",
+  "optionB": "La recuperación puede depender de ellos",
+  "optionC": "Reduce el precio de sus servicios",
+  "optionD": "Se mueve el costo de recuperación a los proveedores",
+  "explanation": "Un proceso sólo puede recuperarse si los servicios y partes en los que se basa también están disponibles, por lo que los arreglos de recuperación de proveedores y contactos pertenecen al plan."
+ },
+ "CISA-OPS-051": {
+  "question": "¿Qué prueba permite a los miembros del equipo hablar a través de sus funciones de recuperación paso a paso, sin mover ningún sistema?",
+  "optionA": "Prueba de interrupción completa del sitio",
+  "optionB": "Prueba de paralelo",
+  "optionC": "Caminata estructurada",
+  "optionD": "Fallo en vivo",
+  "explanation": "En un paseo por el equipo se reúne y se pasos a través del plan para encontrar brechas y papeles de verificación. Es bajo costo y no perturba las operaciones."
+ },
+ "CISA-OPS-052": {
+  "question": "¿Cuál es el riesgo principal si el hardware no se mantiene en el horario que recomienda el fabricante?",
+  "optionA": "Gastos más altos de licencias",
+  "optionB": "Velocidad de procesamiento más lenta",
+  "optionC": "Ventanas de respaldo más cortas",
+  "optionD": "Fallos más no planeados",
+  "explanation": "El mantenimiento preventivo evitado aumenta la posibilidad de fallas y puede anular contratos de apoyo, perjudicando la disponibilidad."
+ },
+ "CISA-PRO-001": {
+  "question": "¿Cuál es la mejor prueba de si se elimina el acceso al sistema de los levaduras?",
+  "optionA": "Listas de los licenciadores de RRHHP coinciden con las cuentas activas",
+  "optionB": "Pregúntele si elimina el acceso rápidamente",
+  "optionC": "Lea la política de gestión de acceso",
+  "optionD": "Cuenta las cuentas creadas este año",
+  "explanation": "La comparación de personas que se fueron con cuentas todavía habilitadas da evidencia directa. La investigación o la lectura de la política muestra sólo lo que debe suceder."
+ },
+ "CISA-PRO-002": {
+  "question": "Los administradores aprueban a cada usuario en cada revisión de acceso sin un solo cambio, año tras año. ¿Qué debe el sospechoso de auditor de IS?",
+  "optionA": "El acceso se gestiona sin falta",
+  "optionB": "Las opiniones son de goma",
+  "optionC": "La herramienta de revisión funciona muy lentamente",
+  "optionD": "Los usuarios tienen muy pocos permisos",
+  "explanation": "En un cambio de la fuerza de trabajo se debe eliminar un cierto acceso cada ciclo. Las revisiones sin cambios sugieren que los revisores no están comprobando, por lo que el auditor prueba una muestra de aprobaciones."
+ },
+ "CISA-PRO-003": {
+  "question": "Los administradores comparten una cuenta de emergencia de \"call\" en servidores críticos. ¿Qué control da la mejor rendición de cuentas?",
+  "optionA": "La contraseña cambió una vez al año",
+  "optionB": "Lista de todos los que conocen la contraseña",
+  "optionC": "Verificación por defecto con una razón registrada",
+  "optionD": "Regla que sólo los ancianos lo usan",
+  "explanation": "Una bóveda de acceso privilegiado libera la contraseña a una persona llamada a la vez, registra por qué y cuándo, y puede rotarla después de su uso, por lo que cada uso es rastreable."
+ },
+ "CISA-PRO-004": {
+  "question": "Se están instalando nuevos interruptores de red. ¿Qué debe comprobar el auditor de la IS primero?",
+  "optionA": "Los interruptores vinieron de un proveedor",
+  "optionB": "Los interruptores son el modelo más nuevo",
+  "optionC": "Los interruptores de repuesto se mantienen en stock",
+  "optionD": "Se han cambiado las contraseñas predeterminadas",
+  "explanation": "Las credenciales predeterminadas del vendedor se publican y se conocen ampliamente, por lo que dejarlas en su lugar le da a cualquiera una manera fácil de entrar."
+ },
+ "CISA-PRO-005": {
+  "question": "¿Cuál es el control más importante al inscribir personal en un sistema de acceso biométrico?",
+  "optionA": "Verificación de identidad antes de la inscripción",
+  "optionB": "Usando el lector con la tasa de error más baja",
+  "optionC": "Inscribir a todos el mismo día",
+  "optionD": "Que el personal se inscriba",
+  "explanation": "Un biométrico sólo prueba que la persona coincide con la plantilla. Si la persona equivocada está inscrita bajo un nombre, cada partido posterior también es incorrecto."
+ },
+ "CISA-PRO-006": {
+  "question": "Las cuentas bloquean después de algunos intentos fallidos de inicio de sesión. ¿Qué ataque hace esto principalmente lento?",
+  "optionA": "Frases para credenciales",
+  "optionB": "Conjetura de contraseñas en línea",
+  "optionC": "Robo de contraseñas",
+  "optionD": "Secuestramiento de las cookies de sesión",
+  "explanation": "Lockout limita cuántas adivinaciones puede hacer un atacante contra un login en vivo. No hace nada contra los hashes robados que se han roto fuera de línea o las credenciales entregadas a una página de phishing."
+ },
+ "CISA-PRO-007": {
+  "question": "Un auditor de IS quiere encontrar usuarios que pueden crear proveedores y aprobar pagos en un sistema de planificación de los recursos institucionales. ¿Cuál es el mejor enfoque?",
+  "optionA": "Entrevista a algunos administradores de finanzas",
+  "optionB": "Lea las descripciones de trabajo realizadas en archivo",
+  "optionC": "Ejecutar un análisis de conflictos basado en normas",
+  "optionD": "Revisión del informe de auditoría del año pasado",
+  "explanation": "Analizar los permisos reales de todos los usuarios contra una matriz de deberes incompatibles encuentra cada conflicto, no sólo los que la gente recuerda."
+ },
+ "CISA-PRO-008": {
+  "question": "Los registros de placas muestran quién entró en el centro de datos. ¿Cómo se deben utilizar como control?",
+  "optionA": "Mantenlos sin leer a menos que haya un robo",
+  "optionB": "Suprímalos al final de cada semana",
+  "optionC": "Compártelos con todo el personal cada mes",
+  "optionD": "Comparar las entradas con la lista autorizada",
+  "explanation": "El examen periódico de las entradas en contra de las personas con acceso aprobado encuentra el intercambio de insignias, la entrada no autorizada y el acceso que debe eliminarse."
+ },
+ "CISA-PRO-009": {
+  "question": "El enfriamiento de una sala de servidores falló durante la noche y el equipo se recalcó antes de que alguien se diera cuenta. ¿Qué control faltaba?",
+  "optionA": "Alarmas de temperatura para el personal en guardia",
+  "optionB": "Unidad de refrigeración más grande en la habitación",
+  "optionC": "Verificación semanal del termostato",
+  "optionD": "Firme pidiendo al personal que cierre la puerta",
+  "explanation": "Sensores ambientales que alertan a alguien a cualquier hora dejan que el personal actúe antes de que ocurra el daño. Una unidad más grande todavía puede fallar, y cheques semanales no atraparían una falla de la noche a la mañana."
+ },
+ "CISA-PRO-010": {
+  "question": "¿Dónde son los detectores de agua más útiles en un centro de datos con un piso elevado?",
+  "optionA": "En las baldosas de techo",
+  "optionB": "Bajo la planta alta",
+  "optionC": "En la zona de recepción",
+  "optionD": "En el panel frontal de cada servidor",
+  "explanation": "Los lÃ¡pices de tuberías de refrigeración o de ingreso de agua recogen los invisibles debajo del suelo, cerca de cables y energía, por lo que los sensores dan alerta temprana."
+ },
+ "CISA-PRO-011": {
+  "question": "¿Por qué los sistemas de gas de agente limpio son elegidos a menudo para proteger las salas de ordenador?",
+  "optionA": "Son más baratos que cualquier aspersor",
+  "optionB": "No necesitan mantenimiento en absoluto",
+  "optionC": "No dejan residuos en el equipo",
+  "optionD": "También enfrian el aire de la habitación",
+  "explanation": "Los agentes limpios apagan fuego sin agua o polvo, por lo que la electrónica no está dañada por el supresor. Las habitaciones todavía necesitan procedimientos de evacuación."
+ },
+ "CISA-PRO-012": {
+  "question": "¿Dónde debe colocarse un interruptor de encendido de emergencia en un centro de datos?",
+  "optionA": "Junto a la barra principal del servidor",
+  "optionB": "En la oficina del gerente de la instalación",
+  "optionC": "Fuera de la puerta principal del edificio",
+  "optionD": "Cerca de salidas, detrás de una cubierta protectora",
+  "explanation": "El personal debe llegar rápidamente mientras se va, pero una cubierta detiene que ser presionado por accidente y cerrar todo."
+ },
+ "CISA-PRO-013": {
+  "question": "¿Cuál es el propósito principal de una fuente de alimentación ininterrumpida en un centro de datos?",
+  "optionA": "Para puentear la energía hasta que el generador se agote",
+  "optionB": "Para reemplazar el generador de respaldo por completo",
+  "optionC": "Para cortar la factura de poder del edificio cada mes",
+  "optionD": "Para enfriar los servidores durante un incendio",
+  "explanation": "Una UPS suministra energía limpia durante minutos, cubriendo los bajos y el tiempo que un generador necesita para empezar. Los largos outages dependen del generador."
+ },
+ "CISA-PRO-014": {
+  "question": "¿Qué ubicación es generalmente mejor para un centro de datos dentro de un edificio multi-story?",
+  "optionA": "Base de referencia",
+  "optionB": "Planta baja",
+  "optionC": "Planta superior",
+  "optionD": "Planta baja junto a la calle",
+  "explanation": "Los pisos medios evitan los riesgos de inundación en sótanos y las fugas de techo o un acceso más fácil desde arriba, y son más difíciles de llegar desde la calle."
+ },
+ "CISA-PRO-015": {
+  "question": "¿Qué debería buscar un auditor de la IS primero en una revisión de la base de reglas de cortafuegos?",
+  "optionA": "La última versión de firmware del vendedor",
+  "optionB": "Número de administradores",
+  "optionC": "Normas excesivamente amplias o no utilizadas",
+  "optionD": "Edad del hardware de cortafuegos",
+  "explanation": "Reglas que permiten cualquier fuente o cualquier servicio, o que ya no sirven un propósito, los atacantes pueden usar caminos abiertos. Cada regla debe rastrear una necesidad aprobada."
+ },
+ "CISA-PRO-016": {
+  "question": "Un minorista separa sus sistemas de pago de tarjetas del resto de la red. ¿Cuál es el principal beneficio?",
+  "optionA": "Elimina la necesidad de cifrar datos de tarjetas",
+  "optionB": "Acelera todos los pagos de tarjetas",
+  "optionC": "Permite al personal utilizar los logins compartidos",
+  "optionD": "Limita la exposición y el alcance de cumplimiento",
+  "explanation": "La segmentación mantiene los datos de la tarjeta en una zona más pequeña y bien controlada, reduciendo el número de sistemas que un atacante puede alcanzar y que debe cumplir con las reglas de la industria de la tarjeta."
+ },
+ "CISA-PRO-017": {
+  "question": "Un sistema de prevención de intrusiones se cambia a modo de bloqueo antes de que se ajuste. ¿Cuál es el riesgo principal?",
+  "optionA": "Tráfico legítimo se bloquea",
+  "optionB": "Los ataques se registran dos veces",
+  "optionC": "El IPS detiene los ataques de registro que ve",
+  "optionD": "Los archivos de registro crecen demasiado pequeños",
+  "explanation": "Un IPS no estudiado produce falsos positivos, y en modo de bloqueo que detienen el tráfico de negocios real. El ajuste en modo de detección reduce primero ese riesgo."
+ },
+ "CISA-PRO-018": {
+  "question": "El personal remoto utiliza una VPN con túneles divididos encendidos. ¿Cuál es la preocupación principal?",
+  "optionA": "El VPN se vuelve más lento para cada usuario",
+  "optionB": "Tráfico de Internet salta controles corporativos",
+  "optionC": "Los usuarios no pueden llegar a sistemas internos en absoluto",
+  "optionD": "El VPN deja de cifrar tráfico",
+  "explanation": "Con túneles divididos, un dispositivo habla directamente a Internet mientras se conecta a la red corporativa, pasando por filtrado web y monitorización."
+ },
+ "CISA-PRO-019": {
+  "question": "¿Cómo puede una organización encontrar mejor puntos de acceso inalámbrico no autorizados en sus locales?",
+  "optionA": "Pedir al personal que les informe",
+  "optionB": "Cambiar el nombre de Wi-Fi",
+  "optionC": "Escaneo inalámbrico regular",
+  "optionD": "Apagando el Wi-Fi de los huéspedes",
+  "explanation": "Los puntos de acceso de rogue pueden ser establecidos por personal o atacantes y controles de red de bypass. Los escaneos inalámbricos programados o continuos los detectan."
+ },
+ "CISA-PRO-020": {
+  "question": "Los laptops que contienen datos de clientes se pierden a menudo. ¿Qué control mejor protege los datos?",
+  "optionA": "Cerradura de cable para cada portátil",
+  "optionB": "Etiquetas de activos en el caso",
+  "optionC": "contraseña de BIOS fuerte",
+  "optionD": "Cifrado de disco completo",
+  "explanation": "La cifración mantiene los datos inalcanzables en un dispositivo perdido. Una contraseña de BIOS puede ser evitada eliminando la unidad."
+ },
+ "CISA-PRO-021": {
+  "question": "El personal lee correo electrónico de trabajo en sus propios teléfonos. ¿Qué capacidad importa más si se pierde un teléfono?",
+  "optionA": "Borre remoto de los datos de trabajo",
+  "optionB": "Pantalla de teléfono más grande",
+  "optionC": "Más rápidos planes de datos móviles",
+  "optionD": "Caso de teléfono con logo",
+  "explanation": "La gestión de dispositivos móviles permite que la organización limpie el contenedor de trabajo o el dispositivo de forma remota, por lo que los teléfonos perdidos no exponen los datos de la empresa."
+ },
+ "CISA-PRO-022": {
+  "question": "Los routers y los conmutadores se administran sobre Telnet. ¿Cuál es la preocupación principal?",
+  "optionA": "Las sesiones de Telnet tiempo fuera demasiado rápido",
+  "optionB": "Las contraseñas cruzan la red en texto claro",
+  "optionC": "Telnet no puede llegar a sitios remotos",
+  "optionD": "Telnet usa demasiado ancho de banda",
+  "explanation": "Telnet envía todo lo que no está encriptado, incluyendo los logins, para que cualquiera que pueda capturar el tráfico obtenga las credenciales de administrador. SSH debe reemplazarlo."
+ },
+ "CISA-PRO-023": {
+  "question": "Se está implementando una nueva herramienta de prevención de la pérdida de datos. ¿Cómo debería empezar normalmente?",
+  "optionA": "Bloquear todos los archivos adjuntos de correo electrónico de inmediato",
+  "optionB": "Sólo en los propios dispositivos del equipo de TI",
+  "optionC": "En modo solo monitor para sintonizar reglas",
+  "optionD": "Con cada regla apagada",
+  "explanation": "Ver primero el tráfico muestra cómo los datos realmente se mueven y qué reglas causan falsas alarmas, por lo que el bloqueo puede encenderse sin interrumpir el negocio."
+ },
+ "CISA-PRO-024": {
+  "question": "¿Dónde deben almacenarse las claves utilizadas para encriptar una base de datos de clientes?",
+  "optionA": "En el mismo cuadro que los datos",
+  "optionB": "En el archivo de configuración de la aplicación",
+  "optionC": "En el escritorio del servidor de bases de datos",
+  "optionD": "Separadamente de los datos cifrados",
+  "explanation": "Si las teclas se sientan junto a los datos, cualquiera que roba los datos también obtiene las claves. Un sistema de gestión clave o módulo de seguridad de hardware las mantiene separadas."
+ },
+ "CISA-PRO-025": {
+  "question": "Un servidor web no verifica el estado de revocación de certificados. ¿Cuál es el riesgo principal?",
+  "optionA": "Se puede confiar en certificados revocados",
+  "optionB": "Los certificados caducan demasiado rápido",
+  "optionC": "La cifración deja de funcionar por completo",
+  "optionD": "El servidor rechaza todos los certificados",
+  "explanation": "Un certificado revocado después de que el compromiso se vea válido a menos que se revise la revocación, por lo que un atacante que sostiene su clave podría confiarse."
+ },
+ "CISA-PRO-026": {
+  "question": "¿Qué servicio de seguridad hace una firma digital que proporciona un código de autenticación de mensajes compartido-key no?",
+  "optionA": "Confidencialidad",
+  "optionB": "No repudiación",
+  "optionC": "Disponibilidad",
+  "optionD": "Compresión",
+  "explanation": "Sólo el firmante tiene la llave privada, por lo que el firmante no puede negarse a firmar. Con una llave compartida, cualquiera de las partes podría haber producido el código."
+ },
+ "CISA-PRO-027": {
+  "question": "¿Cómo puede el personal confirmar que un archivo de software descargado no ha sido alterado?",
+  "optionA": "Compruebe el nombre y el tamaño del archivo del partido",
+  "optionB": "Ábrelo para ver si funciona",
+  "optionC": "Compare su hash con el publicado",
+  "optionD": "Pregúntele a un colega si parece correcto",
+  "explanation": "Un hash criptográfico cambia si incluso un bit cambia. Combinarlo con el valor que el vendedor publica sobre un canal de confianza muestra integridad."
+ },
+ "CISA-PRO-028": {
+  "question": "En un arreglo SaaS, ¿qué tarea normalmente se mantiene con el cliente?",
+  "optionA": "Pasear el código de aplicación",
+  "optionB": "Mantener el hardware del servidor físico",
+  "optionC": "Funcionando la energía del centro de datos",
+  "optionD": "Conceder y eliminar el acceso de los usuarios",
+  "explanation": "Bajo el modelo de responsabilidad compartida, el proveedor ejecuta la plataforma y la aplicación, pero el cliente decide quién puede utilizar el servicio y qué datos se inscriben."
+ },
+ "CISA-PRO-029": {
+  "question": "Una organización ejecuta servidores en una plataforma de infraestructura como servicio. ¿Quién remplaza los sistemas operativos invitados?",
+  "optionA": "Cliente",
+  "optionB": "Proveedor de nube",
+  "optionC": "Hardware fabricante",
+  "optionD": "Proveedor de Internet",
+  "explanation": "Con IaaS el proveedor asegura las capas físicas y de virtualización; todo desde el sistema operativo hasta arriba es el trabajo del cliente."
+ },
+ "CISA-PRO-030": {
+  "question": "¿Qué debe venir primero en un programa para proteger datos sensibles?",
+  "optionA": "Comprar y desplegar un producto de cifrado",
+  "optionB": "Encontrar y clasificar los datos",
+  "optionC": "Bloquear todos los medios extraíbles",
+  "optionD": "Escribir un plan de respuesta de incumplimiento de datos",
+  "explanation": "Los datos no pueden ser protegidos en proporción a su valor hasta que la organización sepa dónde es y qué tan sensible es."
+ },
+ "CISA-PRO-031": {
+  "question": "Los registros llegan al final de su período de retención, pero se espera una demanda. ¿Qué debe pasar?",
+  "optionA": "Suprimirlos como se ha programado",
+  "optionB": "Muévanlos a las computadoras portátiles del personal",
+  "optionC": "Mantenerlos bajo un control legal",
+  "optionD": "Imprimalos y desgarra los archivos",
+  "explanation": "Un embargo legal suspende la supresión normal, por lo que se conservan las pruebas. Destruir los registros pertinentes una vez que se espera que el litigio pueda producir graves penas."
+ },
+ "CISA-PRO-032": {
+  "question": "¿Qué enfoque de la capacitación en sensibilización en materia de seguridad es más eficaz?",
+  "optionA": "Un largo curso cuando el personal se une",
+  "optionB": "Poster en cada sala de descanso",
+  "optionC": "Correo electrónico anual con la política completa",
+  "optionD": "Formación continua equipada para cada función",
+  "explanation": "La formación periódica basada en el papel mantiene los riesgos frescos y pertinentes. Pronto se olvida una sola sesión de contratación."
+ },
+ "CISA-PRO-033": {
+  "question": "Un programador añade código que mueve las fracciones de un centavo de muchas cuentas en una cuenta. ¿Cómo se llama este ataque?",
+  "optionA": "Técnica de salami",
+  "optionB": "Bomba lógica",
+  "optionC": "Manipulación de datos",
+  "optionD": "Puerta trasera",
+  "explanation": "El corte de salami toma pequeñas cantidades de muchas transacciones, lo suficientemente pequeña para escapar de aviso individualmente."
+ },
+ "CISA-PRO-034": {
+  "question": "Un empleado cambia las cifras de los documentos fuente antes de que se claven en el sistema. ¿Cómo se llama esto?",
+  "optionA": "Acceso no autorizado aprovechando el de otra persona",
+  "optionB": "Manipulación de datos",
+  "optionC": "Secuestro de sesión",
+  "optionD": "Posición IP",
+  "explanation": "El tratamiento de datos altera los datos antes o durante el ingreso. Los controles de entrada y los controles independientes de los documentos de origen ayudan a detectarlos."
+ },
+ "CISA-PRO-035": {
+  "question": "Un programa está escrito para eliminar los archivos de nómina si el nombre de su autor es eliminado de la nómina. ¿Qué es esto?",
+  "optionA": "Lombriz autocopiadora",
+  "optionB": "Spyware",
+  "optionC": "Bomba lógica",
+  "optionD": "Rootkit",
+  "explanation": "Una bomba lógica está inactiva hasta que se produce una condición establecida. El control de códigos y cambios son las principales defensas."
+ },
+ "CISA-PRO-036": {
+  "question": "Alguien conduce alrededor de un parque de oficinas buscando redes inalámbricas para entrar. ¿Cómo se llama esto?",
+  "optionA": "Surfismo de hombro",
+  "optionB": "Buceo de buceador",
+  "optionC": "Vishing",
+  "optionD": "Conduciendo guerra",
+  "explanation": "La conducción de la guerra busca redes inalámbricas de un vehículo en movimiento, a menudo para encontrar debilidad asegurada."
+ },
+ "CISA-PRO-037": {
+  "question": "Una persona que dice ser del mostrador de ayuda de TI pide a un usuario su contraseña para solucionar un problema urgente. ¿Qué es esto?",
+  "optionA": "Pretexting",
+  "optionB": "Tailgating",
+  "optionC": "Engaño mediante un señuelo",
+  "optionD": "Typosquatting",
+  "explanation": "El pretexto utiliza una historia inventada para obtener información de confianza y extraída. Los usuarios deben saber que el personal de TI nunca pide contraseñas."
+ },
+ "CISA-PRO-038": {
+  "question": "Un empleado de finanzas recibe una llamada en la voz del CEO pidiendo una transferencia urgente. ¿Cuál es el mejor control?",
+  "optionA": "Transfiera de inmediato si la voz coincide",
+  "optionB": "Llame a un número conocido para confirmar",
+  "optionC": "Pregúntele al solicitante por su número de empleado",
+  "optionD": "Respuesta por correo electrónico a la dirección del callador",
+  "explanation": "Las voces pueden ser clonadas con AI. Verificando a través de un canal separado y conocido antes de pagar las derrotas la impersonación."
+ },
+ "CISA-PRO-039": {
+  "question": "¿Qué control es más efectivo contra el scripting cruzado?",
+  "optionA": "Períodos de sesiones más largos",
+  "optionB": "Ajustes de cifrado TLS más fuertes",
+  "optionC": "Incodificación de salida antes de la pantalla",
+  "optionD": "Encriptación de disco más fuerte en servidores",
+  "explanation": "La codificación de datos suministrados por el usuario antes de que se muestre en una página impide que el navegador ejecute como script, junto con validación de entrada."
+ },
+ "CISA-PRO-040": {
+  "question": "Una empresa inicia un programa de recompensas de fallos públicos. ¿Qué debe definir primero?",
+  "optionA": "Tamaño de su presupuesto de marketing",
+  "optionB": "Que personal puede presentar errores",
+  "optionC": "Duración de su aviso de privacidad",
+  "optionD": "Reglas de cobertura y seguridad del puerto",
+  "explanation": "Los investigadores necesitan saber qué sistemas pueden probar y que las pruebas de buena fe no serán procesadas, mientras que la empresa establece límites que protegen la producción."
+ },
+ "CISA-PRO-041": {
+  "question": "Un SIEM levanta miles de alertas al día, casi todas falsas. ¿Qué se debe hacer?",
+  "optionA": "Sintonizar las reglas de correlación",
+  "optionB": "Apaga el SIEM",
+  "optionC": "Contratar personal para leer cada alerta",
+  "optionD": "Deja de recoger los registros",
+  "explanation": "La fatiga de alerta significa que los ataques reales se pierden. Las reglas de ajuste al medio ambiente corta el ruido para que los analistas puedan actuar en lo que importa."
+ },
+ "CISA-PRO-042": {
+  "question": "Ransomware se encuentra encriptando archivos en dos estaciones de trabajo. ¿Qué debe hacer el equipo de respuesta primero?",
+  "optionA": "Paga el rescate de inmediato",
+  "optionB": "Aislar las máquinas afectadas",
+  "optionC": "Restaurar cada servidor desde la copia de seguridad",
+  "optionD": "Correo electrónico a todo el personal la nota de rescate",
+  "explanation": "La retención detiene la propagación a más sistemas. La erradicación y recuperación siguen una vez que se conoce el alcance."
+ },
+ "CISA-PRO-043": {
+  "question": "¿Cuándo se debe probar el plan de respuesta a incidentes de una organización?",
+  "optionA": "Sólo después de que se haya producido una violación",
+  "optionB": "Una vez, cuando se escribe por primera vez",
+  "optionC": "Regularmente, antes de un incidente real",
+  "optionD": "Cuando los auditores piden verlo",
+  "explanation": "Los ejercicios revelan lagunas en roles, contactos e instrumentos mientras hay tiempo para corregirlos, por lo que el plan funciona bajo presión."
+ },
+ "CISA-PRO-044": {
+  "question": "¿Cuál es el propósito principal de una revisión con lecciones aprendidas después de un incidente?",
+  "optionA": "Atribuir la culpa a las personas involucradas",
+  "optionB": "Para cerrar el ticket de incidente rápidamente",
+  "optionC": "Para emitir un comunicado de prensa",
+  "optionD": "Mejorar los controles y la respuesta",
+  "explanation": "La revisión analiza lo que sucedió, lo que funcionó y lo que no lo hizo, y alimenta los cambios en los controles y el plan de respuesta."
+ },
+ "CISA-PRO-045": {
+  "question": "¿Cómo debe un investigador copiar el disco duro de un sospechoso para el análisis forense?",
+  "optionA": "Imagen de bit-stream a través de un bloqueador de escritura",
+  "optionB": "Copiar todos los archivos a un palo USB",
+  "optionC": "Coloque la unidad y ejecute una copia de seguridad normal",
+  "optionD": "Enviar los archivos al analista",
+  "explanation": "Una imagen de bit-stream captura todo, incluyendo datos borrados, y un bloqueador de escritura impide que el original sea cambiado."
+ },
+ "CISA-PRO-046": {
+  "question": "Después de imaginar una unidad, ¿cómo muestra el investigador la copia es exacta?",
+  "optionA": "Comparando los dos conteos de archivos de las unidades",
+  "optionB": "Hachas de imagen y original",
+  "optionC": "Consultar la fecha de creación de archivos de la imagen",
+  "optionD": "Pedir al propietario que confirme",
+  "explanation": "Los valores de hash índrico prueban que la imagen es una copia verdadera. El análisis se hace en la copia, manteniendo el original como evidencia."
+ },
+ "CISA-PRO-047": {
+  "question": "Los datos personales de los clientes han sido expuestos en una violación. ¿Quién debería participar en la decisión temprana de la notificación?",
+  "optionA": "Equipo de comercialización",
+  "optionB": "Auditor externo",
+  "optionC": "Asesor jurídico",
+  "optionD": "Personal de asistencia",
+  "explanation": "Los derechos y plazos de notificación dependen de las leyes aplicables, por lo que se necesita asesoramiento jurídico antes de cumplirlos."
+ },
+ "CISA-PRO-048": {
+  "question": "La administración dice que su certificado ISO/IEC 27001 significa que el auditor de la IS no necesita controles de prueba sobre un nuevo sistema de pagos. ¿Qué debe hacer el auditor primero?",
+  "optionA": "Aceptar el certificado y saltar el trabajo",
+  "optionB": "Solicitar al organismo certificado por sus honorarios",
+  "optionC": "Repita la auditoría completa de certificación",
+  "optionD": "Compruebe lo que cubre el alcance del certificado",
+  "explanation": "Un certificado cubre únicamente el alcance del sistema de gestión que se evaluó en ese momento. El auditor comprueba si el nuevo sistema cae dentro de él antes de decidir hasta qué punto depende de él."
+ },
+ "CISA-PRO-049": {
+  "question": "¿Bajo ISO/IEC 27001, que documento enumera los controles que una organización eligió y por qué?",
+  "optionA": "Declaración de aplicabilidad",
+  "optionB": "Resumen del plan de tratamiento de riesgos",
+  "optionC": "Comité de Auditoría",
+  "optionD": "Plan de continuidad de las operaciones",
+  "explanation": "La Declaración de registros de aplicabilidad que se aplican controles de referencia, ya estén en vigor y la razón de cualquier exclusión."
+ },
+ "CISA-PRO-050": {
+  "question": "¿Quién debería aprobar la política de seguridad de la información de la organización?",
+  "optionA": "Jefe del equipo de operaciones de seguridad",
+  "optionB": "Administración superior o junta",
+  "optionC": "Oficial de información jefe solo",
+  "optionD": "Proveedor de software",
+  "explanation": "La aprobación en la parte superior muestra la política refleja la intención de la administración y le da autoridad en toda la organización."
+ },
+ "CISA-PRO-051": {
+  "question": "¿Cómo debe almacenar una contraseña de usuario de la aplicación?",
+  "optionA": "En texto llano",
+  "optionB": "Texto de la base64",
+  "optionC": "Como hachís salados",
+  "optionD": "Como códigos reversibles",
+  "explanation": "No se puede revertir un hachís salado, y la sal detiene contraseñas idénticas que producen los mismos hahes, que derrota las tablas precomputadas."
+ },
+ "CISA-PRO-052": {
+  "question": "El personal está pegando registros de clientes en una herramienta publica generativa de IA para redactar letras. ¿Cuál es el mejor primer control?",
+  "optionA": "Formación sólo para el equipo de TI",
+  "optionB": "Supervisión de la historia de la navegación del personal",
+  "optionC": "Mayor cuota de almacenamiento de email",
+  "optionD": "Política con una herramienta AI aprobada",
+  "explanation": "Las personas utilizan herramientas de inteligencia artificial porque ayudan. Darles una herramienta aprobada con protección de datos, además de una política clara sobre lo que puede ser ingresado, reduce la fuga."
+ }
+}

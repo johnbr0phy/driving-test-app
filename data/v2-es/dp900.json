@@ -1,0 +1,2074 @@
+{
+ "questions": {
+  "DP900-T1-001": {
+   "stem": "¿Qué Microsoft ofrece es una plataforma de análisis SaaS unificada con ingeniería de datos, almacenamiento y Power BI en un espacio de trabajo?",
+   "options": [
+    "Microsoft Fabric",
+    "Azure Stream Analytics",
+    "Azure SQL Database",
+    "Azure Databricks"
+   ],
+   "explanation": "Microsoft Fabric reúne almacenamiento, ingeniería de datos, almacenamiento de datos, análisis en tiempo real y Power BI juntos como una plataforma SaaS en OneLake. Azure Databricks es una plataforma Spark que ejecuta en su propia suscripción."
+  },
+  "DP900-T1-002": {
+   "stem": "Una tabla almacena a cada cliente con exactamente las mismas columnas. ¿Qué tipo de datos es este?",
+   "options": [
+    "No estructurados",
+    "Vector",
+    "Semiestructurados",
+    "Estructurados"
+   ],
+   "explanation": "Los datos estructurados siguen un esquema fijo, por lo que cada registro tiene los mismos campos, generalmente como filas y columnas. Los datos semiestructurados permiten que los campos varían de un registro a otro."
+  },
+  "DP900-T1-003": {
+   "stem": "El sistema de checkout de una tienda registra miles de ventas por minuto. ¿Qué tipo de carga es esta?",
+   "options": [
+    "Procesamiento analítico en línea",
+    "Extracto, transformación y procesamiento de carga",
+    "Visualización de datos",
+    "Procesamiento de transacciones en línea"
+   ],
+   "explanation": "Registrar muchas unidades de trabajo pequeñas y discretas rápidamente es OLTP. OLAP sirve consultas agregadas y leídas sobre datos históricos."
+  },
+  "DP900-T1-004": {
+   "stem": "En una tabla relacional, ¿qué representa cada fila?",
+   "options": [
+    "Una consulta",
+    "Un tipo de datos",
+    "Un caso de una entidad",
+    "Un atributo de una entidad"
+   ],
+   "explanation": "Una tabla modela un tipo de entidad, cada fila es una instancia (un cliente, un pedido) y cada columna es un atributo."
+  },
+  "DP900-T1-005": {
+   "stem": "Una empresa debe mantener el acceso a nivel de OS a su motor de base de datos y levantarlo y cambiarlo sin cambios. ¿Qué opción cabe?",
+   "options": [
+    "Azure SQL Managed Instance",
+    "Azure SQL Database",
+    "Azure Cosmos DB",
+    "SQL Server en Azure VMs"
+   ],
+   "explanation": "SQL Server en Azure Virtual Machines es IaaS: compatibilidad completa y control completo del OS, pero usted administra parchear y copias de seguridad usted mismo."
+  },
+  "DP900-T1-006": {
+   "stem": "¿En qué herramienta Power BI hace un autor de informe generalmente importa datos, construye un modelo y un diseño reportes?",
+   "options": [
+    "Power BI Desktop",
+    "Power BI aplicación de teléfono",
+    "Servicio de Power BI",
+    "Azure Data Studio"
+   ],
+   "explanation": "Power BI Desktop, una aplicación Windows, es donde los autores importan datos, modelan y construyen informes, que luego publican al servicio Power BI para compartir."
+  },
+  "DP900-T1-007": {
+   "stem": "¿Qué tipo de bloque se utiliza para los discos virtuales de Azure VMs?",
+   "options": [
+    "Página blob",
+    "Apéndice blob",
+    "Archivo bloque",
+    "Blob de bloque"
+   ],
+   "explanation": "Los bloques de página están hechos de páginas de 512 bytes para lecturas y escrituras aleatorias, que se adapta a discos virtuales. Blobs bloque se adaptan a archivos grandes que cambian de forma infrecuente."
+  },
+  "DP900-T1-008": {
+   "stem": "Los controladores de base de documentos existentes de una aplicación y las consultas MQL deben seguir trabajando en Cosmos DB. ¿Qué API encaja?",
+   "options": [
+    "Azure Cosmos DB for MongoDB",
+    "Azure Cosmos DB for Table",
+    "Azure Cosmos DB for NoSQL",
+    "Azure Cosmos DB for Apache Gremlin"
+   ],
+   "explanation": "Cada Cosmos DB API es compatible con el protocolo cable con su motor, por lo que la API para MongoDB permite que los controladores y consultas existentes de MongoDB sigan funcionando."
+  },
+  "DP900-T1-009": {
+   "stem": "Un almacén de datos tiene una tabla central de cantidades de ventas vinculadas a tablas de productos, fechas y tiendas. ¿Cómo se llama este diseño?",
+   "options": [
+    "Un esquema estrella",
+    "Un modelo gráfico",
+    "Un esquema de copo de nieve",
+    "Un modelo de valor clave"
+   ],
+   "explanation": "Un esquema estrella tiene una tabla de hechos de medidas numéricas unidas a tablas de dimensión. Un esquema de copo de nieve añade tablas adicionales para jerarquías de dimensión."
+  },
+  "DP900-T1-010": {
+   "stem": "Algunos registros de clientes tienen dos direcciones de correo electrónico y otros no tienen ninguno. ¿Qué formato se adapta mejor?",
+   "options": [
+    "Un archivo CSV",
+    "Una imagen de mapa de bits",
+    "Documentos de JSON",
+    "Texto de ancho fijo"
+   ],
+   "explanation": "JSON permite que cada documento lleve su propio conjunto de campos y colecciones anidadas, que se ajusta a datos semiestructurados. CSV y archivos de ancho fijo esperan que cada fila comparta los mismos campos."
+  },
+  "DP900-T1-011": {
+   "stem": "Una transferencia debita una cuenta, entonces falla antes de acreditar el otro, y el débito es deshecho. ¿Cuál propiedad ACID es esta?",
+   "options": [
+    "Durabilidad",
+    "Aislamiento",
+    "Atomicidad",
+    "Consistencia"
+   ],
+   "explanation": "La atómicotica trata una transacción como una unidad única que tiene éxito o falla por completo, por lo que una transferencia de medio acabado se reenrolla."
+  },
+  "DP900-T1-012": {
+   "stem": "Los detalles del cliente se repiten en cada fila de pedidos. ¿Qué hace la normalización al respecto?",
+   "options": [
+    "Los guarda como JSON",
+    "Los mueve a su propia tabla",
+    "Añade un índice a las órdenes",
+    "Comprende el texto duplicado"
+   ],
+   "explanation": "La normalización pone a cada entidad en su propia tabla y vincula tablas con llaves, por lo que los detalles del cliente se almacenan una vez más que en cada pedido."
+  },
+  "DP900-T1-013": {
+   "stem": "¿Qué opción PaaS ofrece una compatibilidad cercana al 100 % con SQL Server local para realizar una migración con pocos cambios de código?",
+   "options": [
+    "Azure SQL Database Hyperscale",
+    "Azure SQL Managed Instance",
+    "Azure SQL Database",
+    "Azure Database for MySQL"
+   ],
+   "explanation": "SQL Managed Instance es PaaS con compatibilidad SQL Server casi completa y varias bases de datos por ejemplo, por lo que se adapta a la mayoría de las migraciones. SQL Database es compatible con la mayoría, pero no con todas las funciones de instancia."
+  },
+  "DP900-T1-014": {
+   "stem": "Un informe debe mostrar cómo se levantó la pisada semanal de una tienda y cayó durante un año. ¿Qué visual encaja mejor?",
+   "options": [
+    "Tarjeta",
+    "Mapa lleno",
+    "Gráfico de piezas",
+    "Gráfico de línea"
+   ],
+   "explanation": "Los gráficos muestran las tendencias a lo largo del tiempo. Los gráficos de los pedazos muestran partes de un todo, y una tarjeta muestra una sola figura clave."
+  },
+  "DP900-T1-015": {
+   "stem": "Un equipo quiere que Fabric lea archivos en Amazon S3 sin copiarlos en OneLake. ¿Qué debe usar?",
+   "options": [
+    "Espejo de Fabric",
+    "Ataque OneLake",
+    "Un flujo de eventos",
+    "Un flujo de datos Gen2"
+   ],
+   "explanation": "Un acceso directo a OneLake es una referencia en directo a los datos en Data Lake Storage Gen2, Amazon S3, Google Cloud Storage u otra ubicación OneLake, sin copia."
+  },
+  "DP900-T1-016": {
+   "stem": "¿Qué nivel de acceso de bloque mantiene los datos fuera de línea, por lo que un bloque no puede ser leído hasta que se mueve a otro nivel?",
+   "options": [
+    "Cold",
+    "Cool",
+    "Archive",
+    "Hot"
+   ],
+   "explanation": "Archivo es el único nivel sin conexión: tiene el menor costo de almacenamiento, y un bloque debe ser rehidratado a caliente, fresco o frío, que puede tomar hasta 15 horas, antes de que pueda ser leído."
+  },
+  "DP900-T1-017": {
+   "stem": "Coincide cada elemento con el tipo de datos que es:",
+   "rows": [
+    "Un video de una demostración de producto",
+    "Una fila de pedidos en una tabla de ventas",
+    "Entrada de registro JSON con campos opcionales"
+   ],
+   "columns": [
+    "Semiestructurados",
+    "No estructurados",
+    "Estructurados"
+   ],
+   "explanation": "El vídeo no tiene estructura de campo, por lo que no está estructurado. Una fila en una tabla con columnas fijas está estructurada, y una entrada JSON cuyos campos pueden variar es semiestructurada."
+  },
+  "DP900-T1-018": {
+   "stem": "Un juego almacena perfiles de jugador que deben leerse y escribirse con baja latencia en muchas regiones. ¿Qué servicio es adecuado?",
+   "options": [
+    "Azure Data Explorer",
+    "Azure Cosmos DB",
+    "Azure Files",
+    "Azure SQL Managed Instance"
+   ],
+   "explanation": "Cosmos DB es una base de datos NoSQL distribuida a nivel mundial: puede agregar regiones en cualquier momento, escribir en varias regiones y obtener lecturas y escritos de un solo dígito milisegundos."
+  },
+  "DP900-T1-019": {
+   "stem": "¿Qué motor de código abierto es Azure Databricks construidos en?",
+   "options": [
+    "Apache Spark",
+    "Apache Kafka",
+    "Apache Cassandra",
+    "Apache Gremlin"
+   ],
+   "explanation": "Azure Databricks está construido en Apache Spark para ingeniería de datos a gran escala, ciencia de datos y analítica SQL sobre formatos de la casa de lagos, principalmente Delta Lake."
+  },
+  "DP900-T1-020": {
+   "stem": "Después de que una transacción se compromete, el servidor pierde energía. En reiniciar el cambio sigue ahí. ¿Qué propiedad es esta?",
+   "options": [
+    "Durabilidad",
+    "Consistencia",
+    "Aislamiento",
+    "Atomicidad"
+   ],
+   "explanation": "La durabilidad significa que una transacción comprometida permanece comprometida y se persiste, incluso si el sistema se apaga."
+  },
+  "DP900-T1-021": {
+   "stem": "Coincide cada declaración a su grupo de SQL:",
+   "rows": [
+    "CREATE TABLE",
+    "GRANT",
+    "UPDATE"
+   ],
+   "columns": [
+    "DCL",
+    "DML",
+    "DDL"
+   ],
+   "explanation": "El lenguaje de definición de datos (CREATE, ALTER, DROP, RENAME) define objetos; el lenguaje de control de datos (GRANT, DENY, REVOKE) administra permisos; el lenguaje de manipulación de datos (SELECT, INSERT, UPDATE, DELETE) funciona con filas."
+  },
+  "DP900-T1-022": {
+   "stem": "Varias bases de datos pequeñas alcanzan su pico en diferentes épocas del mes. ¿Qué opción Azure SQL Database les permite compartir recursos?",
+   "options": [
+    "Base de datos única sin servidor",
+    "réplica de lectura",
+    "Hiperescala",
+    "Grupo elástica"
+   ],
+   "explanation": "Un grupo elástico permite que múltiples bases de datos compartan un conjunto de recursos, que se adapta a bases de datos cuyos períodos ocupados no superponen."
+  },
+  "DP900-T1-023": {
+   "stem": "En un modelo semántico, ¿qué es una tabla de valores numéricos registrada para cada venta llamada?",
+   "options": [
+    "Una tabla de dimensiones",
+    "Una jerarquía",
+    "Una rodaja",
+    "Una tabla de hechos"
+   ],
+   "explanation": "Las tablas de datos contienen medidas numéricas, típicamente una fila por evento. Las tablas de dimensión describen las entidades que agrega, como el producto o la fecha."
+  },
+  "DP900-T1-024": {
+   "stem": "¿Qué formato de archivo almacena datos por columna y es ampliamente utilizado en lagos de datos y lagos?",
+   "options": [
+    "XML",
+    "Avro",
+    "CSV",
+    "Parquet"
+   ],
+   "explanation": "El Parquet es un formato columnar: los valores de cada columna se almacenan juntos en grupos de filas, que se adapta a las consultas analíticas. Avro almacena datos por fila con un encabezado JSON."
+  },
+  "DP900-T1-025": {
+   "stem": "¿Qué protocolo permite a los clientes de Windows, Linux y macOS montar un archivo compartido de Azure?",
+   "options": [
+    "NFS",
+    "Rango HTTP",
+    "SMB",
+    "FTP"
+   ],
+   "explanation": "Server Message Block (SMB) comparte trabajo de Windows, Linux y macOS. Las acciones de NFS son para clientes de Linux y necesitan el nivel SSD."
+  },
+  "DP900-T1-026": {
+   "stem": "Una señal de alarma de humo debe desencadenar acción en segundos. ¿Qué enfoque de procesamiento encaja?",
+   "options": [
+    "Proceso de tramitación de la corriente",
+    "Exportación manual",
+    "Presentación de informes mensuales",
+    "Procesamiento de lotes"
+   ],
+   "explanation": "El procesamiento de corriente maneja cada evento cuando llega, con latencia de segundos o milisegundos, que las alertas críticos de tiempo necesitan. El procesamiento de lotes espera para procesar datos juntos."
+  },
+  "DP900-T1-027": {
+   "stem": "Una aplicación AI encuentra documentos con un significado similar a una pregunta. ¿Qué tipo de datos compara?",
+   "options": [
+    "Claves de relacion",
+    "Texto delimitado",
+    "Objetos grandes binarios",
+    "Incrustaciones vectoriales"
+   ],
+   "explanation": "Los datos vectoriales, también llamados embeddings, son una representación numérica de contenidos como texto o imágenes, que las aplicaciones AI comparan con encontrar contenido semánticamente similar."
+  },
+  "DP900-T1-028": {
+   "stem": "¿Qué describe una carga de trabajo analítica?",
+   "options": [
+    "Muchas pequeñas entradas y actualizaciones",
+    "CRUD de fila por hoja de una aplicación web",
+    "Consultas más históricas",
+    "Filas de bloqueo durante cada venta"
+   ],
+   "explanation": "Los sistemas analíticos son sólo lectura o lectura-en su mayoría y contienen grandes volúmenes de datos históricos para la presentación de informes. Los escritos pequeños frecuentes son típicos de la OLTP."
+  },
+  "DP900-T1-029": {
+   "stem": "¿Qué objeto de base de datos es una tabla virtual basada en el resultado de una consulta SELECT?",
+   "options": [
+    "Un disparador",
+    "Procedimiento almacenado",
+    "Una vista",
+    "Un índice"
+   ],
+   "explanation": "Una vista es una tabla virtual definida por una consulta; puede seleccionarla y filtrarla como una tabla. Un procedimiento almacenado ejecuta las declaraciones SQL en el comando."
+  },
+  "DP900-T1-030": {
+   "stem": "Un equipo ejecuta una aplicación web de la pila LAMP y quiere una base de datos gestionada sin cambiar la aplicación. ¿Qué servicio es adecuado?",
+   "options": [
+    "Azure Database for PostgreSQL",
+    "Azure SQL Database",
+    "Azure Database for MySQL",
+    "Azure Cosmos DB"
+   ],
+   "explanation": "LAMP es Linux, Apache, MySQL y PHP, por lo que Azure Database for MySQL permite que la aplicación se mueva sin cambios significativos."
+  },
+  "DP900-T1-031": {
+   "stem": "Los usuarios quieren perforar de año a mes en un informe. ¿Qué debe definir el modelo?",
+   "options": [
+    "Una jerarquía",
+    "Un marcador",
+    "Medida",
+    "Una relación"
+   ],
+   "explanation": "Una jerarquía, como el año, el mes y el día, permite a los usuarios perforar y bajar entre niveles de una dimensión."
+  },
+  "DP900-T1-032": {
+   "stem": "¿Qué servicio Azure ingiere grandes volúmenes de eventos y los mantiene en orden dentro de cada partición?",
+   "options": [
+    "Azure Files",
+    "Azure Data Factory",
+    "Azure SQL Database",
+    "Azure Event Hubs"
+   ],
+   "explanation": "Azure Event Hubs ingiere grandes secuencias de eventos, entregando eventos en orden dentro de una partición con entrega al menos una vez."
+  },
+  "DP900-T1-033": {
+   "stem": "En Cosmos DB, ¿a qué nivel se encuentra la clave de partición y el conjunto de rendimiento?",
+   "options": [
+    "Cuenta",
+    "Tema",
+    "Región",
+    "Contenedor"
+   ],
+   "explanation": "El contenedor es la unidad de almacenamiento y escalado, donde se establece la clave de la partición, la póliza de rendimiento e indexación."
+  },
+  "DP900-T1-034": {
+   "stem": "¿Qué dos categorías amplias de almacén de datos son de uso común?",
+   "options": [
+    "Caliente y fresco",
+    "Almacenes de archivos y bases de datos",
+    "Mensajes y colas",
+    "Cuadros y opiniones"
+   ],
+   "explanation": "Los datos se guardan generalmente como archivos en una tienda de archivos o como registros en una base de datos. Las tablas y las vistas son objetos dentro de una base de datos relacional, no categorías de almacén."
+  },
+  "DP900-T1-035": {
+   "stem": "En Azure Table Storage, ¿cuáles dos valores juntos identifican una fila única?",
+   "options": [
+    "Llavero de la marca y la fila",
+    "llave de partición y llave de fila",
+    "Clave primaria y clave exterior",
+    "Nombre de contenedor y bloque"
+   ],
+   "explanation": "Cada fila de almacenamiento de tablas se identifica por su clave de partición más su tecla de fila. Una columna de timetamp registra el último cambio pero no es parte de la clave."
+  },
+  "DP900-T1-036": {
+   "stem": "Para cada declaración sobre las tiendas de datos analíticos, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Un lago de datos aplica el esquema cuando se leen los datos.",
+    "Un almacén de datos es principalmente una tienda de archivos no estructurados.",
+    "Un Lakehouse Fabric obtiene un endpoint de analítica SQL automáticamente."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Un lago de datos es una tienda de archivos con esquema-on-read. Un almacén de datos es relacional. Un Lakehouse Fabric crea automáticamente un punto final de análisis SQL sobre sus tablas Delta."
+  },
+  "DP900-T1-037": {
+   "stem": "Coincide cada tarea con el papel que normalmente lo hace:",
+   "rows": [
+    "Restaurar una base de datos después de un fracaso",
+    "Construir un proceso que limpie los datos de origen",
+    "Diseño de un panel de tendencias de ventas"
+   ],
+   "columns": [
+    "Ingeniero de datos",
+    "Analista de datos",
+    "Administrador de bases de datos"
+   ],
+   "explanation": "Los administradores de bases de datos manejan copias de seguridad, recuperación, disponibilidad y permisos. Los ingenieros de datos construyen canalizaciones de ingestión y transformación."
+  },
+  "DP900-T1-038": {
+   "stem": "Una tabla de pedidos sostiene un CustomerID que apunta a la tabla de clientes. ¿Qué es CustomerID en pedidos?",
+   "options": [
+    "Una llave compuesta",
+    "Una llave extranjera",
+    "Una vista",
+    "Una clave primaria"
+   ],
+   "explanation": "Una llave extranjera en una tabla hace referencia a la clave principal de una tabla relacionada, que vincula una orden al cliente que la puso."
+  },
+  "DP900-T1-039": {
+   "stem": "Para cada declaración sobre la familia Azure SQL, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Azure SQL Database es plataforma como servicio.",
+    "En Azure SQL Managed Instance usted mismo remplaza el sistema operativo.",
+    "Las tres opciones Azure SQL utilizan el motor SQL Server."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "SQL Database y Gestioned Instance son PaaS, por lo que Microsoft parche el OS y SQL Server. Toda la familia está construida en el motor de base de datos SQL Server."
+  },
+  "DP900-T1-040": {
+   "stem": "¿Qué visual muestra si dos medidas, como el gasto de anuncios y las ventas, están relacionadas?",
+   "options": [
+    "Cuadro",
+    "Gráfico de piezas",
+    "Gráfico de columnas",
+    "Parcela de ladrillo"
+   ],
+   "explanation": "Una trama de dispersión compara dos medidas numéricas y muestra una relación o correlación entre ellas."
+  },
+  "DP900-T1-041": {
+   "stem": "Un equipo necesita una tienda para millones de fotos de productos que las aplicaciones buscan sobre HTTP. ¿Qué servicio Azure encaja?",
+   "options": [
+    "Azure Cosmos DB for Gremlin",
+    "Azure Table Storage",
+    "Azure Blob Storage",
+    "Azure SQL Database"
+   ],
+   "explanation": "Blob Storage contiene objetos binarios no estructurados como imágenes, vídeos y documentos. Table Storage mantiene entidades de valor clave, no archivos binarios grandes."
+  },
+  "DP900-T1-042": {
+   "stem": "En Fabric Real-Time Intelligence, ¿qué artículo almacena datos de transmisión en bases de datos KQL para consultas rápidas?",
+   "options": [
+    "Flujo de datos Gen2",
+    "Eventstream",
+    "Activador",
+    "Casa de eventos"
+   ],
+   "explanation": "Un hostal de eventos alberga bases de datos KQL para consultas de datos de secuencias de secuencias y de tiempo. Un eventostream captura y recorre los eventos, y Activator activa acciones."
+  },
+  "DP900-T1-043": {
+   "stem": "Coincide cada modelo de datos con la API de Cosmos DB construida para ella:",
+   "rows": [
+    "Nodos y bordes",
+    "Familias de columna",
+    "Documentos de JSON"
+   ],
+   "columns": [
+    "Apache Gremlin",
+    "NoSQL",
+    "Apache Cassandra"
+   ],
+   "explanation": "La API de Gremlin almacena gráficos de vertices y bordes, los datos de columnas de Cassandra API y las tiendas nativas de API de NoSQL JSON."
+  },
+  "DP900-T1-044": {
+   "stem": "Para cada declaración sobre Azure Data Lake Storage Gen2, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Está habilitado girando en el espacio jerárquico de nombres.",
+    "Soporta listas de control de acceso al estilo POSIX en carpetas.",
+    "Una vez habilitado, el espacio jerárquico de nombres puede ser apagado de nuevo."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Data Lake Storage Gen2 es Blob Storage con un espacio de nombres jerárquico, que añade carpetas y POSIX ACLs. Actualizar una cuenta a ella es de una sola dirección."
+  },
+  "DP900-T1-045": {
+   "stem": "En una arquitectura medallón, ¿qué capa contiene datos brutos exactamente como llegó de sistemas de origen?",
+   "options": [
+    "Oro",
+    "Bronce",
+    "Plata",
+    "Platino"
+   ],
+   "explanation": "El bronce mantiene los datos ingeridos sin cambios para que pueda ser reprocesado. Silver mantiene datos limpios, conformados y oro contiene datos agregados, listos para el negocio."
+  },
+  "DP900-T1-046": {
+   "stem": "Un administrador maneja un UPDATE sin cláusula WHERE. ¿Qué pasa?",
+   "options": [
+    "Sólo cambia la primera fila",
+    "La base de datos le pide que confirme",
+    "La declaración es rechazada",
+    "Cada fila en la tabla cambia"
+   ],
+   "explanation": "UPDATE, DELETE y SELECT se aplican a cada fila a menos que una cláusula WHERE los filtra, y SQL no pide confirmación."
+  },
+  "DP900-T1-047": {
+   "stem": "¿Dónde administra reglas de firewall, logins y auditorías para un grupo de bases de datos Azure SQL?",
+   "options": [
+    "El bloqueo de recursos",
+    "Cada tabla",
+    "El servidor lógico",
+    "La cuenta de almacenamiento"
+   ],
+   "explanation": "Un servidor lógico de Azure SQL Database es el punto central de administración de sus bases de datos, logins, reglas de cortafuegos, reglas de auditoría y grupos de failover."
+  },
+  "DP900-T1-048": {
+   "stem": "Para cada declaración sobre Power BI, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Los informes se publican desde el Escritorio hasta el servicio Power BI para compartir.",
+    "El servicio Power BI puede programar actualizaciones de datos.",
+    "Los informes sólo pueden ser vistos en Power BI Desktop."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los autores publican desde el Escritorio al servicio Power BI, que programa actualizaciones y comparte informes, paneles y aplicaciones. La gente los ve en un navegador o en la aplicación del teléfono también."
+  },
+  "DP900-T1-049": {
+   "stem": "Para cada declaración sobre formatos de archivo, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "CSV es legible por personas sin software especial.",
+    "Avro es un formato basado en columnas.",
+    "XML utiliza etiquetas en los soportes de ángulo para marcar elementos."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "CSV es texto claro que las personas y muchas herramientas pueden leer. Avro está basado en fila, con un encabezado JSON que describe los registros binarios. Marcas XML elementos y atributos con etiquetas en los soportes de ángulo."
+  },
+  "DP900-T1-050": {
+   "stem": "¿Qué dos elementos de Fabric almacenan datos que puede consultar con SQL? (Elija dos.)",
+   "options": [
+    "Eventstream",
+    "canalización de datos",
+    "Fabric Lakehouse",
+    "Fabric Warehouse"
+   ],
+   "explanation": "Un almacén de Fabric es un almacén relacional que se ha buscado con T-SQL, y un Lakehouse expone sus tablas Delta a través de un endpoint de analítica SQL. Eventstreams y procesos mueven datos en lugar de almacenarlo."
+  },
+  "DP900-T2-001": {
+   "stem": "Un equipo de Fabric quiere una transformación de datos de código bajo con Power Query. ¿Qué artículo encaja?",
+   "options": [
+    "Flujo de datos Gen2",
+    "Cuaderno",
+    "Casa de eventos",
+    "Fin de endpoint de análisis SQL"
+   ],
+   "explanation": "Los flujos de datos Gen2 son transformaciones de código bajo construidas con Power Query. Los cuadernos proporcionan el primer control de código con Spark."
+  },
+  "DP900-T2-002": {
+   "stem": "Una firma mantiene miles de contratos PDF escaneados. ¿Cómo se clasifican estos datos generalmente?",
+   "options": [
+    "No estructurados",
+    "Estructurados",
+    "Semiestructurados",
+    "Relación"
+   ],
+   "explanation": "Documentos, imágenes, audio, vídeo y otros archivos binarios no tienen estructura específica de campo, por lo que no están estructurados. CSV y tablas están estructuradas, y JSON está semiestructurado."
+  },
+  "DP900-T2-003": {
+   "stem": "Mientras se realiza una transferencia, un control de saldo no debe ver una cuenta actualizada y la otra no. ¿Qué propiedad asegura esto?",
+   "options": [
+    "Durabilidad",
+    "Disponibilidad",
+    "Aislamiento",
+    "Atomicidad"
+   ],
+   "explanation": "La solución impide que las transacciones concurrentes interfieran, por lo que otra consulta ve el estado antes de la transferencia o el estado después de ella, nunca una mezcla."
+  },
+  "DP900-T2-004": {
+   "stem": "Una fila LineItem es única sólo por OrderNo y ItemNo juntos. ¿Cómo se llama ese par?",
+   "options": [
+    "Una familia de columnas",
+    "Una llave extranjera",
+    "Una llave compuesta",
+    "Un índice de surrogativas"
+   ],
+   "explanation": "Una clave compuesta es una combinación única de columnas. Las filas de LineItem se identifican por el número de pedido más el número de artículo juntos."
+  },
+  "DP900-T2-005": {
+   "stem": "Una base de datos está ocupada por unas horas al día y ocio de otra manera. ¿Qué opciones de computación facturas para el cálculo usado y puede pausar?",
+   "options": [
+    "Serverless",
+    "Hiperescala",
+    "Business Critical",
+    "Grupo elástica"
+   ],
+   "explanation": "Las escalas de nivel de computación sin servidor dentro de un rango, facturas para el cálculo que utiliza y puede auto-pausa cuando se encaje en el Propósito General."
+  },
+  "DP900-T2-006": {
+   "stem": "Un gerente quiere un gran número mostrando ventas totales en un panel de control. ¿Qué ajuste visual?",
+   "options": [
+    "Gráfico de línea",
+    "Tarjeta",
+    "Parcela de ladrillo",
+    "Matriz"
+   ],
+   "explanation": "Una tarjeta muestra una sola figura clave, como ventas totales. Los gráficos de línea y scatter muestran tendencias y relaciones."
+  },
+  "DP900-T2-007": {
+   "stem": "Una aplicación escribe una nueva línea a un bloque de registro cada pocos segundos y nunca cambia líneas anteriores. ¿Qué tipo de bloque encaja?",
+   "options": [
+    "Blob de bloque",
+    "Blob de almacenamiento en frío",
+    "Página blob",
+    "Apéndice blob"
+   ],
+   "explanation": "Los bloques de apéndice son bloques optimizados para operaciones de apéndice: sólo se pueden añadir bloques al final, que se adapta a los registros."
+  },
+  "DP900-T2-008": {
+   "stem": "¿Cuál es el Cosmos DB API nativo que consulta documentos JSON con una sintaxis similar a SQL?",
+   "options": [
+    "Azure Cosmos DB for Apache Cassandra",
+    "Azure Cosmos DB for NoSQL",
+    "Azure Cosmos DB for MongoDB",
+    "Azure Cosmos DB for Table"
+   ],
+   "explanation": "La API para NoSQL, una vez llamada SQL API, es la API nativa de Cosmos DB: almacena documentos JSON y los consulta con sintaxis similar a SQL."
+  },
+  "DP900-T2-009": {
+   "stem": "¿Qué característica de Fabric replica continuamente una Azure SQL Database en OneLake en tiempo real cercano sin un proceso?",
+   "options": [
+    "Activador",
+    "Espejo",
+    "Atajos",
+    "Políticas de ciclo de vida"
+   ],
+   "explanation": "El espejo de Fabric mantiene una copia casi real de fuentes como Azure SQL Database, Azure Cosmos DB y Snowflake en OneLake, sin canalización para construir."
+  },
+  "DP900-T2-010": {
+   "stem": "En un modelo de datos para clientes, ¿cuál es el número de teléfono de un cliente?",
+   "options": [
+    "Un atributo",
+    "Una transacción",
+    "Un esquema",
+    "Una entidad"
+   ],
+   "explanation": "Una entidad es una cosa que la organización rastrea, como un cliente, y los atributos son sus características, como el nombre, dirección y número de teléfono."
+  },
+  "DP900-T2-011": {
+   "stem": "¿Cuál es la diferencia entre ETL y ELT?",
+   "options": [
+    "Cuantas veces se actualizan los datos",
+    "Cuando los datos se transforman",
+    "¿Qué herramienta funciona el trabajo?",
+    "Ya sea que los datos estén cifrados"
+   ],
+   "explanation": "ETL transforma los datos antes de cargarlos en la tienda analítica; ELT lo carga primero y lo transforma después, un patrón común en los lagos."
+  },
+  "DP900-T2-012": {
+   "stem": "¿Qué objeto acelera las consultas que se filtran en una columna pero retrasa los insertos y actualizaciones?",
+   "options": [
+    "Una vista",
+    "Un esquema",
+    "Un sinónimo",
+    "Un índice"
+   ],
+   "explanation": "Un índice mantiene una copia ordenada de los valores de columna con punteros a filas, lo que ayuda a las consultas con cláusulas WHERE pero debe mantenerse en cada inserción, actualización y eliminación."
+  },
+  "DP900-T2-013": {
+   "stem": "¿Qué nivel de servicio de Azure SQL Database admite bases de datos de hasta 128 TB con escala rápida y restauraciones?",
+   "options": [
+    "General Purpose",
+    "Basic",
+    "Hiperescala",
+    "Grupo elástica"
+   ],
+   "explanation": "Hyperscale admite bases de datos de hasta 128 TB con escala rápida y respaldo rápido y restauración. Un grupo elástico es una forma de compartir recursos, no un nivel de tamaño."
+  },
+  "DP900-T2-014": {
+   "stem": "¿Qué visual compara las ventas en un puñado de categorías de productos con mayor claridad?",
+   "options": [
+    "Tarjeta",
+    "Gráfico de barras o columnas",
+    "Parcela de ladrillo",
+    "Gráfico de línea con marcadores"
+   ],
+   "explanation": "Los gráficos de barras y columnas comparan valores entre categorías discretas. Los gráficos de líneas se adaptan a las tendencias en tiempo continuo."
+  },
+  "DP900-T2-015": {
+   "stem": "Un equipo SQL quiere una tienda relacional totalmente gestionada en Fabric con estrictos esfuerzos de schema y T-SQL. ¿Qué artículo cabe?",
+   "options": [
+    "Fabric Warehouse",
+    "Fabric Lakehouse",
+    "Casa de eventos",
+    "Ataque OneLake"
+   ],
+   "explanation": "Un almacén de Fabric es un almacén relacional gestionado queried con T-SQL y con fuerte aplicación de esquemas. Un Lakehouse se adapta a datos mixtos y semiestructurados y trabajo de Spark."
+  },
+  "DP900-T2-016": {
+   "stem": "¿Qué nivel online tiene un mínimo de 90 días y trajes rara vez leen datos que deben ser legibles de inmediato?",
+   "options": [
+    "Hot",
+    "Cold",
+    "Cool",
+    "Premium"
+   ],
+   "explanation": "El tier frío está en línea con un mínimo de 90 días. Cool tiene un mínimo de 30 días y un archivo, que está fuera de línea, 180 días."
+  },
+  "DP900-T2-017": {
+   "stem": "¿Qué formato agrega un registro de transacción a los archivos de Parquet para dar transacciones y versionado de ACID en almacenamiento de archivos?",
+   "options": [
+    "Delta Lake",
+    "Líneas JSON",
+    "ORC",
+    "Avro"
+   ],
+   "explanation": "Delta Lake es un formato de almacenamiento de código abierto construido en Parquet. Su registro de transacciones permite transacciones ACID, versionación de datos y actualizaciones confiables en archivos en un lago de datos."
+  },
+  "DP900-T2-018": {
+   "stem": "¿Cuál carga de trabajo es un mal ajuste para Cosmos DB, según la orientación DP-900 de Microsoft?",
+   "options": [
+    "Perfiles de usuario para una gran aplicación móvil",
+    "Telemetría de IoT desde dispositivos",
+    "Carros de compra para una tienda web",
+    "Complejo se une a través de muchas tablas"
+   ],
+   "explanation": "Cosmos DB se adapta a IoT, juegos, minoristas y aplicaciones web o móviles. Los equipos de trabajo con complejas conexiones multi-tabla encajan en un servicio relacional como Azure SQL Database mejor."
+  },
+  "DP900-T2-019": {
+   "stem": "¿Qué componente Azure Databricks maneja la gobernanza, el control de acceso y el linaje para datos?",
+   "options": [
+    "Lakeflow",
+    "Databricks SQL",
+    "Unity Catalog",
+    "Genio"
+   ],
+   "explanation": "El catálogo Unity proporciona gobernanza, control de acceso, linaje y descubrimiento en Azure Databricks. Los canalizaciones Lakeflow manejan la ingestión y transformación."
+  },
+  "DP900-T2-020": {
+   "stem": "Los científicos de datos deben ejecutar Spark en las mismas tablas que los analistas consultan con SQL, en una tienda. ¿Qué tipo de tienda encaja?",
+   "options": [
+    "Tienda de valor clave",
+    "Casa del lago de datos",
+    "Mart de datos",
+    "Base de datos OLTP"
+   ],
+   "explanation": "Un lagos de datos almacena archivos en un lago de datos pero expone tablas que puede consultar con SQL, combinando las fortalezas de ambos."
+  },
+  "DP900-T2-021": {
+   "stem": "¿Qué declaración elimina un permiso que se dio antes?",
+   "options": [
+    "REVOKE",
+    "DENY",
+    "DELETE",
+    "DROP"
+   ],
+   "explanation": "REVOKE elimina un permiso otorgado previamente. DENY rechaza explícitamente un permiso, DROP elimina un objeto y DELETE elimina las filas."
+  },
+  "DP900-T2-022": {
+   "stem": "Una aplicación almacena datos geométricos como polígonos y utiliza una base de datos de relación con objetos. ¿Qué servicio Azure cabe?",
+   "options": [
+    "Azure Database for PostgreSQL",
+    "Azure Database for MySQL",
+    "Azure Table Storage",
+    "Azure SQL Managed Instance"
+   ],
+   "explanation": "PostgreSQL es una base de datos de objetos relacionales híbridos que admite tipos de datos personalizados y geométricos como líneas, círculos y polígonos."
+  },
+  "DP900-T2-023": {
+   "stem": "¿La mayoría de los modelos semánticos incluyen una tabla de dimensión para qué atributo común?",
+   "options": [
+    "Fuente",
+    "Tema de color",
+    "Hora",
+    "Contraseña"
+   ],
+   "explanation": "Casi todos los modelos analíticos tienen una dimensión temporal, por lo que las medidas pueden ser agregadas por día, mes, cuarto o año."
+  },
+  "DP900-T2-024": {
+   "stem": "Un archivo Avro comienza con un encabezado que describe sus datos. ¿En qué formato es ese encabezado?",
+   "options": [
+    "XML",
+    "JSON",
+    "Parquet",
+    "CSV simple"
+   ],
+   "explanation": "Avro es un formato basado en filas cuyo encabezado, almacenado como JSON, describe la estructura; los propios registros se almacenan como bloques binarios."
+  },
+  "DP900-T2-025": {
+   "stem": "¿Blobs se almacenan dentro de qué, que también establece el nivel donde el acceso es controlado?",
+   "options": [
+    "Contenedores",
+    "Particiones",
+    "Cargos",
+    "Compartir archivos"
+   ],
+   "explanation": "Blobs viven en contenedores, y el acceso se controla a nivel de contenedores. Carpetas en Blob simple Almacenamiento son sólo virtuales."
+  },
+  "DP900-T2-026": {
+   "stem": "Una compañía de tarjetas de crédito imprime la factura de cada cliente una vez al mes de todas las compras de ese mes. ¿Qué enfoque es este?",
+   "options": [
+    "Cambio de datos",
+    "Contratación de eventos",
+    "Procesamiento de lotes",
+    "Proceso de tramitación de la corriente"
+   ],
+   "explanation": "El procesamiento de lotes recopila datos y lo procesa en un calendario, como una factura mensual. Maneja grandes volúmenes de manera eficiente pero añade retraso."
+  },
+  "DP900-T2-027": {
+   "stem": "¿Cuáles dos características describen datos estructurados? (Elija dos.)",
+   "options": [
+    "Un esquema fijo compartido por todos los registros",
+    "Normalmente se sostiene como filas y columnas",
+    "Principalmente imágenes y archivos de audio",
+    "Campos que varían de un registro a otro"
+   ],
+   "explanation": "Los datos estructurados tienen un esquema fijo, por lo que todos los registros tienen los mismos campos, más a menudo en tablas de filas y columnas. Los campos de carga marcan datos semiestructurados, y las imágenes no se estructuran."
+  },
+  "DP900-T2-028": {
+   "stem": "¿Quién es generalmente responsable de conceder y negar el acceso de los usuarios a una base de datos?",
+   "options": [
+    "Administrador de bases de datos",
+    "Científicos de datos",
+    "Informe al consumidor",
+    "Analista de datos"
+   ],
+   "explanation": "Los administradores de bases de datos gestionan la seguridad, otorgan y niegan privilegios, junto con la disponibilidad, el rendimiento y las copias de seguridad."
+  },
+  "DP900-T2-029": {
+   "stem": "¿Qué dialecto SQL es utilizado por Azure SQL Database y SQL Server?",
+   "options": [
+    "PL/pgSQL",
+    "PL/SQL",
+    "Cifra",
+    "Transact-SQL"
+   ],
+   "explanation": "Transact-SQL (T-SQL) es el dialecto para SQL Server, Azure SQL Database, Azure SQL Gestionó la Instance y SQL Server en Azure VMs. PL/pgSQL es PostgreSQL y PL/SQL es de Oracle."
+  },
+  "DP900-T2-030": {
+   "stem": "¿Qué opción mejor se adapta a la construcción de una nueva aplicación de nube que quiere las últimas funciones estables SQL Server?",
+   "options": [
+    "SQL Server en Azure VMs",
+    "Azure SQL Database",
+    "Azure Database for MySQL",
+    "Azure SQL Managed Instance"
+   ],
+   "explanation": "Azure SQL Database es la opción PaaS recomendada para nuevas soluciones en la nube. Gestionado Instance se dirige principalmente a las migraciones que necesitan características de instancia."
+  },
+  "DP900-T2-031": {
+   "stem": "¿Qué modo Power BI carga las tablas Delta de OneLake en memoria sin importar una copia?",
+   "options": [
+    "Importación",
+    "Doble",
+    "Direct Lake",
+    "DirectQuery a SQL"
+   ],
+   "explanation": "El lago directo carga tablas Delta de OneLake directamente en memoria sin copia de importación separada. El modo de importación copia los datos en el motor VertiPaq."
+  },
+  "DP900-T2-032": {
+   "stem": "¿Qué elemento de Inteligencia en tiempo real de Fabric observa datos y activa una alerta o acción cuando se cumple una condición?",
+   "options": [
+    "Centro en tiempo real",
+    "Casa de eventos",
+    "Eventstream",
+    "Activador"
+   ],
+   "explanation": "El activador convierte la información en acciones, como alertas, cuando los datos cumplen una condición. El hub en tiempo real es el catálogo para descubrir datos de streaming."
+  },
+  "DP900-T2-033": {
+   "stem": "¿Cuál es el nivel de consistencia de Cosmos DB más utilizado?",
+   "options": [
+    "Estabilidad en ruinas",
+    "Continguida",
+    "Período de sesiones",
+    "Fuerte"
+   ],
+   "explanation": "Cosmos DB ofrece cinco niveles: fuerte, firmeza, sesión, prefijo consistente y eventual. La sesión es la más utilizada."
+  },
+  "DP900-T2-034": {
+   "stem": "Un sistema legado envía registros donde cada campo toma un número de caracteres conjunto. ¿Qué formato es este?",
+   "options": [
+    "Parquet",
+    "Texto de ancho fijo",
+    "JSON",
+    "Valores separados por pestañas"
+   ],
+   "explanation": "En datos de ancho fijo cada campo se asigna un número fijo de caracteres, por lo que no se necesita delimitador. TSV separa campos con pestañas."
+  },
+  "DP900-T2-035": {
+   "stem": "Las oficinas de la rama quieren un acceso rápido a una cuota de nube. ¿Qué servicio lo engancha en sus servidores locales?",
+   "options": [
+    "Atajos de OneLake",
+    "Azure Data Factory",
+    "AzCopy",
+    "Azure File Sync"
+   ],
+   "explanation": "Azure File Sync caches Azure comparte el archivo en los servidores locales de Windows y los mantiene sincronizados. AzCopy copia archivos pero no guarda un caché en sincronización."
+  },
+  "DP900-T2-036": {
+   "stem": "Para cada rasgo, seleccione si describe el procesamiento de lotes o de la secuencia:",
+   "rows": [
+    "Latencia de segundos o menos",
+    "Procesa todos los datos del conjunto",
+    "Usa una ventana de tiempo de rodadura"
+   ],
+   "columns": [
+    "Bata",
+    "Corriente"
+   ],
+   "explanation": "La transmisión de obras en los datos más recientes o una ventana de rodadura con muy baja latencia. El procesamiento de lotes cubre todo el conjunto de datos y su latencia es típicamente horas."
+  },
+  "DP900-T2-037": {
+   "stem": "¿Cuáles dos rasgos describen un sistema OLTP? (Elija dos.)",
+   "options": [
+    "Apoyo a las operaciones de CRUD",
+    "Optimizado para lecturas y escritos",
+    "Almacenes en su mayoría de los totales preaglobados",
+    "Refresca una vez cada noche"
+   ],
+   "explanation": "Las bases de datos OLTP se ajustan tanto para lecturas como para escribir para que las aplicaciones de línea de negocio en vivo puedan crear, recuperar, actualizar y eliminar registros."
+  },
+  "DP900-T2-038": {
+   "stem": "Para cada declaración sobre la normalización, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Cada atributo discreto va en su propia columna.",
+    "El cambio de dirección de un cliente se hace en una fila.",
+    "La normalización agrega valores duplicados para acelerar las escrituras."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los esquemas normalizados mantienen cada atributo en su propia columna y cada hecho en un lugar, por lo que una actualización toca una fila. La normalización elimina la duplicación en lugar de añadirla."
+  },
+  "DP900-T2-039": {
+   "stem": "Coincide cada opción Azure SQL a su modelo de servicio o mejor uso:",
+   "rows": [
+    "SQL Server en Azure VMs",
+    "Azure SQL Managed Instance",
+    "Azure SQL Database"
+   ],
+   "columns": [
+    "PaaS para nuevas aplicaciones de nube",
+    "PaaS, por ejemplo, migraciones",
+    "IaaS con control OS completo"
+   ],
+   "explanation": "SQL Server en VMs es IaaS con control completo. Managed Instance es PaaS con compatibilidad casi completa para las migraciones. SQL Database es PaaS adecuado para nuevas soluciones de nube."
+  },
+  "DP900-T2-040": {
+   "stem": "Coincide cada pregunta al visual que mejor responde:",
+   "rows": [
+    "¿Qué parte de las ventas proviene de cada región?",
+    "¿Dónde están ubicados nuestros clientes?",
+    "¿Qué valores exactos reportaron cada tienda?"
+   ],
+   "columns": [
+    "Cuadro",
+    "Gráfico de piezas",
+    "Mapa"
+   ],
+   "explanation": "Los gráficos de piezas muestran proporciones de un total, mapas comparan valores por geografía y tablas enumeran valores exactos."
+  },
+  "DP900-T2-041": {
+   "stem": "¿Qué servicio Azure mantiene los datos como archivos en las acciones con carpetas, en lugar de como bloques o entidades de tabla?",
+   "options": [
+    "Azure Cosmos DB",
+    "Azure SQL Database",
+    "Azure Files",
+    "Azure Event Hubs"
+   ],
+   "explanation": "Azure Files proporciona acciones de archivo en la nube alcanzadas sobre SMB (o NFS de Linux), por lo que puede reemplazar un servidor de archivos en locales. Blob Storage contiene objetos en contenedores y almacenamiento de tabla contiene entidades de valor clave."
+  },
+  "DP900-T2-042": {
+   "stem": "Una empresa fuera de Fabric necesita un trabajo PaaS que ejecuta una consulta como SQL perpetua sobre un flujo de eventos. ¿Qué servicio es adecuado?",
+   "options": [
+    "Azure Data Factory",
+    "Microsoft Purview",
+    "Azure Stream Analytics",
+    "Azure SQL Managed Instance"
+   ],
+   "explanation": "Azure Stream Analytics opera trabajos de streaming con una consulta perpetua de entradas a salidas, y se adapta a soluciones independientes o híbridas fuera de Fabric."
+  },
+  "DP900-T2-043": {
+   "stem": "Para cada declaración sobre Azure Cosmos DB, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Indice cada propiedad de cada artículo por defecto.",
+    "Los artículos en un contenedor deben compartir el mismo esquema.",
+    "Las regiones pueden ser agregadas a una cuenta en cualquier momento."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Cosmos DB es esquema-agnostic, por lo que los elementos en un contenedor pueden diferir. Indice automáticamente todas las propiedades por defecto, y puede añadir regiones cuando las necesite."
+  },
+  "DP900-T2-044": {
+   "stem": "Coincide cada necesidad al servicio de Azure Storage que se ajusta:",
+   "rows": [
+    "Participación en la red de una oficina",
+    "Renglones de valor clave para la configuración de la aplicación",
+    "Imágenes servidas a un sitio web"
+   ],
+   "columns": [
+    "Azure Blob Storage",
+    "Azure Files",
+    "Azure Table Storage"
+   ],
+   "explanation": "Azure Files proporciona acciones de archivos de red, Table Storage posee entidades de valor clave, y Blob Storage tiene objetos no estructurados como imágenes."
+  },
+  "DP900-T2-045": {
+   "stem": "Los usuarios de negocios exploran los totales de ventas por región, luego perforan hacia la ciudad. ¿Qué tipo de tienda soporta esto mejor?",
+   "options": [
+    "Una base de datos OLTP",
+    "Una cuota de archivo",
+    "Un modelo semántico",
+    "Una cola de mensaje"
+   ],
+   "explanation": "Un modelo semántico (OLAP) preagregantes medidas a través de jerarquías de dimensión, por lo que los usuarios pueden perforar y bajar rápidamente."
+  },
+  "DP900-T2-046": {
+   "stem": "Un equipo quiere una lógica reutilizable que toma un parámetro y ejecuta varias declaraciones SQL bajo demanda. ¿Qué debe crear?",
+   "options": [
+    "Un índice",
+    "Una vista",
+    "Una llave extranjera",
+    "Procedimiento almacenado"
+   ],
+   "explanation": "Un procedimiento almacenado contiene las declaraciones SQL que se ejecutan en el comando, puede tomar parámetros y encapsula la lógica. Una vista sólo devuelve el resultado de una consulta."
+  },
+  "DP900-T2-047": {
+   "stem": "En Azure Database for MySQL, ¿cuál es la retención de respaldo predeterminada para la restauración puntual?",
+   "options": [
+    "7 días",
+    "14 días",
+    "35 días",
+    "90 días"
+   ],
+   "explanation": "Soporte automático de respaldos de punto a tiempo restaurado por hasta 35 días, con 7 días fijados por defecto."
+  },
+  "DP900-T2-048": {
+   "stem": "¿Power BI es una carga de trabajo básica de la que la plataforma de análisis de Microsoft?",
+   "options": [
+    "Microsoft Fabric",
+    "Azure Stream Analytics",
+    "Microsoft Purview",
+    "Azure Databricks"
+   ],
+   "explanation": "Power BI es una carga de trabajo básica de Microsoft Fabric, y en Fabric se construye en modelos semánticos sobre datos de OneLake."
+  },
+  "DP900-T2-049": {
+   "stem": "Coincide cada formato de archivo en cómo almacena datos:",
+   "rows": [
+    "Parquet",
+    "Avro",
+    "CSV"
+   ],
+   "columns": [
+    "Texto delimitado",
+    "Base de fila binaria",
+    "Columna binaria"
+   ],
+   "explanation": "El parquet agrupa los valores de cada columna juntos; Avro almacena registros binarios fila por fila; CSV es texto legible por humanos con delimitadores de coma."
+  },
+  "DP900-T2-050": {
+   "stem": "¿Microsoft Fabric almacena todos sus datos en qué lago de datos lógico único?",
+   "options": [
+    "Unity Catalog",
+    "OneLake",
+    "Azure Files",
+    "Azure Data Explorer"
+   ],
+   "explanation": "Cada inquilino de Fabric consigue OneLake, un único lago de datos lógico. Artículos de Fabric como casas de lagos y almacenes almacenan sus tablas allí en formato Delta."
+  },
+  "DP900-D-001": {
+   "stem": "Un equipo de Fabric debe orquestar varios pasos de copia y transformar en secuencia en un horario. ¿Qué artículo cabe?",
+   "options": [
+    "Un endpoint de analítica SQL",
+    "Un proceso de datos",
+    "Un panel en tiempo real",
+    "Un modelo semántico"
+   ],
+   "explanation": "Pipelines en Fabric Data Factory orquestar actividades multi-paso en secuencia o en paralelo. Los modelos y paneles semánticos sirven análisis, no orquestación."
+  },
+  "DP900-D-002": {
+   "stem": "En un documento JSON, ¿qué encierra una colección de objetos?",
+   "options": [
+    "Patrocinadores cuadrados",
+    "Brazos curvos",
+    "Patrocinadores angostos",
+    "Doble comillas"
+   ],
+   "explanation": "JSON envuelve un objeto en los frenos rizados y una colección (un array) entre corchetes. Los corchetes Angle marcan etiquetas XML."
+  },
+  "DP900-D-003": {
+   "stem": "Una aplicación de valor clave construida sobre claves de partición y teclas de fila ahora necesita distribución global. ¿Qué API encaja?",
+   "options": [
+    "Azure Cosmos DB for Apache Cassandra",
+    "Azure Cosmos DB for NoSQL",
+    "Azure Cosmos DB for Apache Gremlin",
+    "Azure Cosmos DB for Table"
+   ],
+   "explanation": "La API para Table utiliza el modelo de almacenamiento de tablas de partición y teclas de fila, y añade la distribución global llave en mano y el indexado automático."
+  },
+  "DP900-D-004": {
+   "stem": "¿Qué propiedad ACID dice que una transacción sólo puede mover la base de datos de un estado válido a otro?",
+   "options": [
+    "Consistencia",
+    "Integridad",
+    "Atomicidad",
+    "Aislamiento"
+   ],
+   "explanation": "La coherencia significa que cada transacción completa deja datos en un estado válido, como el dinero movido de una cuenta y añadido a la otra."
+  },
+  "DP900-D-005": {
+   "stem": "¿Qué identifica singularmente cada fila en una tabla relacional?",
+   "options": [
+    "La primera columna",
+    "La clave principal",
+    "Tipo de datos",
+    "El número de filas"
+   ],
+   "explanation": "Cada fila es identificada por su clave principal, que otros cuadros pueden referirse como una clave extranjera."
+  },
+  "DP900-D-006": {
+   "stem": "En SQL Server en Azure VMs, ¿quién es responsable de aplicar actualizaciones SQL Server?",
+   "options": [
+    "El cliente",
+    "El proveedor SQL Server",
+    "Microsoft",
+    "La región de Azure"
+   ],
+   "explanation": "Con IaaS usted administra el sistema operativo, actualizaciones SQL Server y copias de seguridad usted mismo. Las opciones PaaS le dan esas tareas a Microsoft."
+  },
+  "DP900-D-007": {
+   "stem": "¿Cuál nivel de acceso es el predeterminado para los datos leídos con frecuencia?",
+   "options": [
+    "Cool",
+    "Cold",
+    "Hot",
+    "Archive"
+   ],
+   "explanation": "El calentador es el nivel predeterminado, con el mayor coste de almacenamiento y el menor costo de acceso, para los datos leídos a menudo."
+  },
+  "DP900-D-008": {
+   "stem": "En Power BI Desktop, ¿dónde creas relaciones entre tablas?",
+   "options": [
+    "Vista modelo",
+    "Vista del informe",
+    "Servicio de Power BI",
+    "Aplicación del teléfono"
+   ],
+   "explanation": "Vista modelo en Power BI Desktop muestra tablas y le permite definir relaciones, jerarquías, tipos de datos y formatos de visualización."
+  },
+  "DP900-D-009": {
+   "stem": "Un equipo que no utiliza Fabric necesita canalizaciones entre Azure y sistemas en locales. ¿Qué servicio es adecuado?",
+   "options": [
+    "Azure Event Hubs",
+    "Power BI Desktop",
+    "Fabric Data Factory",
+    "Azure Data Factory"
+   ],
+   "explanation": "Standalone Azure Data Factory, que utiliza servicios vinculados, trajes de destino fuera de Fabric y híbrido en el trabajo local. Fabric Data Factory se construye en Fabric."
+  },
+  "DP900-D-010": {
+   "stem": "¿Cómo difieren los datos semiestructurados de los datos estructurados?",
+   "options": [
+    "Debe ser almacenado en tablas",
+    "Sólo tiene valores numéricos",
+    "No tiene nombres de campo en absoluto",
+    "Los campos pueden variar entre los registros"
+   ],
+   "explanation": "Los datos semiestructurados tienen alguna organización, como campos denominados, pero los registros individuales pueden agregar o soltar campos. Las columnas fijas describen datos estructurados."
+  },
+  "DP900-D-011": {
+   "stem": "Un equipo de fraude necesita seguir cadenas de relaciones entre cuentas y dispositivos. ¿Qué API encaja?",
+   "options": [
+    "Azure Cosmos DB for Apache Gremlin",
+    "Azure Cosmos DB for Apache Cassandra",
+    "Azure Cosmos DB for Table",
+    "Azure Cosmos DB for MongoDB"
+   ],
+   "explanation": "Gremlin almacena gráficos de vértices y bordes, que se adapta a las redes sociales, recomendaciones y detección de fraude."
+  },
+  "DP900-D-012": {
+   "stem": "¿Qué significan las cartas en CRUD?",
+   "options": [
+    "Computar, replicar, usar, destruir",
+    "Crear, recuperar, actualizar, eliminar",
+    "¡En marcha, vuelta, deshacer, caída!",
+    "Copiar, leer, subir, desplegar"
+   ],
+   "explanation": "CRUD es crear, recuperar (read), actualizar y eliminar, las operaciones un sistema OLTP se aplica transaccionalmente."
+  },
+  "DP900-D-013": {
+   "stem": "Un cliente no tiene nombre medio. ¿Qué valor tiene esa columna en la fila?",
+   "options": [
+    "Una tabla vacía",
+    "Cero",
+    "Una clave predeterminada",
+    "NULL"
+   ],
+   "explanation": "Cada fila tiene las mismas columnas, pero puede faltar un valor, que una base de datos relacional registra como NULL."
+  },
+  "DP900-D-014": {
+   "stem": "Un equipo de prueba necesita una función de base de datos que solo funciona con el acceso del sistema operativo. ¿Qué opción encaja?",
+   "options": [
+    "SQL Server en Azure VMs",
+    "Azure SQL Database",
+    "Azure SQL Managed Instance",
+    "Grupo elástica"
+   ],
+   "explanation": "Sólo la opción de máquina virtual proporciona acceso a nivel de OS, que se adapta al trabajo de devoto y prueba y características que dependen del sistema operativo."
+  },
+  "DP900-D-015": {
+   "stem": "¿Qué debe pasar antes de que pueda leer un bloque en el tier de archivo?",
+   "options": [
+    "Debe ser copiado a los archivos",
+    "Debe ser descifrado",
+    "Debe ser reindexado",
+    "Debe ser rehidratado"
+   ],
+   "explanation": "El archivo está fuera de línea. Rehidrata el bloque cambiando su nivel a caliente, fresco o frío, que puede tomar horas."
+  },
+  "DP900-D-016": {
+   "stem": "En modo de importación, ¿qué motor columnar en memoria contiene los datos de un modelo semántico?",
+   "options": [
+    "Kusto",
+    "Delta Lake",
+    "Chispa",
+    "VertiPaq"
+   ],
+   "explanation": "El modo de importación carga los datos en la tienda de columnas de VertiPaq y las agregaciones se computan en el momento de la consulta."
+  },
+  "DP900-D-017": {
+   "stem": "Un ingeniero de datos debe limpiar datos de una manera que no se admite conector incorporado. ¿Qué elemento de Fabric da el control de código primero?",
+   "options": [
+    "Un flujo de datos Gen2",
+    "Un cuaderno",
+    "Espejo",
+    "Ataque OneLake"
+   ],
+   "explanation": "Los cuadernos de Fabric ejecutan código Spark en PySpark, Python, Scala, R o SQL, que se adapta a la labor de herramientas de código bajo y conectores no pueden manejar."
+  },
+  "DP900-D-018": {
+   "stem": "Una consulta lee 3 de 200 columnas a través de miles de millones de filas. ¿Qué diseño de archivos se adapta mejor?",
+   "options": [
+    "Columna, como Parquet",
+    "Texto delimitado, como CSV",
+    "Basado en fila, como Avro",
+    "Marcado, como XML"
+   ],
+   "explanation": "Un formato columnar lee sólo las columnas una consulta necesita y comprime bien cada columna, así que las consultas analíticas sobre algunas columnas funcionan rápidamente. Los formatos de fila deben leer registros enteros."
+  },
+  "DP900-D-019": {
+   "stem": "¿Qué idioma de consulta utiliza la API de Cosmos DB para Apache Cassandra?",
+   "options": [
+    "MQL",
+    "CQL",
+    "DAX",
+    "KQL"
+   ],
+   "explanation": "La API de Cassandra utiliza el lenguaje de consulta de Cassandra (CQL), que tiene una sintaxis similar a SQL. MQL es el lenguaje de consulta de MongoDB."
+  },
+  "DP900-D-020": {
+   "stem": "¿Cuáles son las aplicaciones en vivo que los sistemas OLTP suelen soportar llamadas a menudo?",
+   "options": [
+    "Lagos de datos",
+    "Trabajos de pila",
+    "Aplicaciones de línea de negocio",
+    "Modelos semánticos"
+   ],
+   "explanation": "Los sistemas OLTP suelen volver a las aplicaciones de línea de negocio (LOB) que procesan los datos de negocios diarios."
+  },
+  "DP900-D-021": {
+   "stem": "¿Qué impide que la base de datos acepte un pedido para un cliente que no existe?",
+   "options": [
+    "Una vista",
+    "Denormalización",
+    "Integridad de la religión",
+    "Un índice"
+   ],
+   "explanation": "A través de claves extranjeras, una base de datos relacional impone integridad referencial, por lo que un pedido sólo puede hacer referencia a un cliente que existe."
+  },
+  "DP900-D-022": {
+   "stem": "¿Qué herramienta ayuda a mover bases de datos SQL Server en el local a Azure SQL Managed Instance?",
+   "options": [
+    "Azure Stream Analytics",
+    "Azure Data Explorer",
+    "Azure File Sync",
+    "Azure Database Migration Service"
+   ],
+   "explanation": "Azure Database Migration Service migra bases de datos para administrar la instalación con mínimos cambios en el código."
+  },
+  "DP900-D-023": {
+   "stem": "¿Cuál es el período mínimo de almacenamiento para el nivel de refrigeración?",
+   "options": [
+    "7 días",
+    "30 días",
+    "90 días",
+    "180 días"
+   ],
+   "explanation": "Cool tiene un mínimo de 30 días, frío 90 días y archivo 180 días. Mover o eliminar un bloque antes trae un cargo prorrateado de eliminación temprana."
+  },
+  "DP900-D-024": {
+   "stem": "En un modelo de ventas, ¿qué tipo de tabla es Producto, con una clave única y atributos descriptivos?",
+   "options": [
+    "Medida",
+    "Una tabla de dimensiones",
+    "Una tabla de hechos",
+    "Una imagen"
+   ],
+   "explanation": "Las tablas de dimensión tienen una clave única y atributos descriptivos para una entidad, como el nombre y la categoría de un producto."
+  },
+  "DP900-D-025": {
+   "stem": "En un esquema de copos de nieve, ¿qué se añade más allá de un esquema estrella?",
+   "options": [
+    "Una segunda clave primaria",
+    "Tablas de hechos adicionales por día",
+    "Tablas para jerarquías de dimensión",
+    "Columnas adicionales para cada medida en el hecho"
+   ],
+   "explanation": "Un esquema de copo de nieve divide dimensiones en tablas extra para jerarquías, como el producto vinculado a la categoría. Un esquema estrella mantiene cada dimensión en una tabla."
+  },
+  "DP900-D-026": {
+   "stem": "¿Qué llaman los profesionales de datos archivos binarios crudos como imágenes y audio?",
+   "options": [
+    "Esquemas",
+    "Delimitadores",
+    "Particiones",
+    "BLOBs"
+   ],
+   "explanation": "Los objetos binarios grandes (BLOBs) son archivos almacenados como binarios brutos que las aplicaciones deben interpretar, típicos de imágenes, vídeo, audio y documentos de aplicación."
+  },
+  "DP900-D-027": {
+   "stem": "¿Cuándo es elegida la API para una cuenta de Cosmos DB?",
+   "options": [
+    "Cuando se agrega una región",
+    "Cuando se crea la cuenta",
+    "Cuando una consulta corre",
+    "Cuando se crea el primer contenedor"
+   ],
+   "explanation": "Usted elige la API cuando crea la cuenta, y se fija cómo las aplicaciones hablan con esa cuenta."
+  },
+  "DP900-D-028": {
+   "stem": "¿Quién suele trabajar directamente con archivos en un lago de datos para explorar y modelar datos?",
+   "options": [
+    "Personal de asistencia",
+    "Administradores de bases de datos",
+    "Científicos de datos",
+    "Usuarios de negocios"
+   ],
+   "explanation": "Los científicos de datos a menudo trabajan con archivos crudos en un lago de datos, mientras que los analistas querían tablas de almacén y usuarios de negocios leyeron los informes construidos sobre modelos."
+  },
+  "DP900-D-029": {
+   "stem": "¿Qué declaración elimina permanentemente una tabla y sus filas de una base de datos?",
+   "options": [
+    "REVOKE",
+    "DROP TABLE",
+    "DELETE",
+    "TRUNCATE TABLE"
+   ],
+   "explanation": "DROP elimina el objeto en sí, y sus filas se pierden a menos que haya una copia de seguridad. DELETE elimina las filas pero mantiene la tabla."
+  },
+  "DP900-D-030": {
+   "stem": "Muchas pequeñas instancias administradas deben compartir recursos para reducir el costo. ¿Qué característica hace esto?",
+   "options": [
+    "Grupos de instalación",
+    "trabajos elásticos",
+    "Grupos de failover",
+    "Leer escala-out"
+   ],
+   "explanation": "Los grupos de instalación permiten que varios SQL Managed Instances más pequeños compartan recursos preprovisionados. Los grupos elásticos hacen lo mismo para bases de datos individuales en SQL Database."
+  },
+  "DP900-D-031": {
+   "stem": "¿Qué característica mueve los bloques a las planchas más frías automáticamente basado en días desde que fueron modificados por última vez?",
+   "options": [
+    "Eliminación temporal",
+    "Políticas de gestión del ciclo de vida",
+    "Replicación de objetos entre las cuentas",
+    "Azure File Sync"
+   ],
+   "explanation": "Las reglas de gestión del ciclo de vida pueden mover los bloques de caliente a frío, frío y archivo por edad, y eliminar los bloques anticuados."
+  },
+  "DP900-D-032": {
+   "stem": "En un modelo semántico, ¿cuáles son valores como los ingresos totales que se agregan en dimensiones llamadas?",
+   "options": [
+    "Medidas",
+    "Jerarquías",
+    "Llaves",
+    "Dimensiones"
+   ],
+   "explanation": "Las medidas son los valores numéricos a agregado. Las dimensiones son las entidades, como el cliente o la fecha, las agregas."
+  },
+  "DP900-D-033": {
+   "stem": "¿Qué tienda se adapta a archivos estructurados, semiestructurados y no estructurados analizados con Apache Spark?",
+   "options": [
+    "Un lago de datos",
+    "Una base de datos OLTP",
+    "Un modelo semántico",
+    "Un almacén de datos"
+   ],
+   "explanation": "Un lago de datos es una tienda de archivos en un sistema de archivos distribuido que contiene cualquier tipo de datos y se procesa comúnmente con Spark."
+  },
+  "DP900-D-034": {
+   "stem": "¿Qué formato es de base en fila y bueno para comprimir datos para cortar el almacenamiento y el uso de la red?",
+   "options": [
+    "Avro",
+    "Texto de ancho fijo",
+    "Parquet",
+    "XML"
+   ],
+   "explanation": "Avro almacena registros binarios en bloques después de un encabezado JSON, que comprime bien y reduce el almacenamiento y ancho de banda. Parquet es columnar en lugar de basado en filas."
+  },
+  "DP900-D-035": {
+   "stem": "¿Qué unidad mide la entrada en Azure Cosmos DB?",
+   "options": [
+    "vCore segundos",
+    "Unidades de transacción de bases de datos",
+    "Unidades de solicitud por segundo",
+    "IOPS por contenedor"
+   ],
+   "explanation": "Cosmos DB throughput se mide en unidades de solicitud por segundo (RU/s); una RU es aproximadamente el costo de leer un artículo de 1 KB por su clave de identificación y partición."
+  },
+  "DP900-D-036": {
+   "stem": "¿El trabajo de un ingeniero de datos se centra más a menudo en qué?",
+   "options": [
+    "Respaldos, restauraciones y trabajos de afinación de índices",
+    "Pipelines que mueven y dan forma a datos",
+    "Gráficos finales para ejecutivos",
+    "Conceder los logins de la base de datos"
+   ],
+   "explanation": "Los ingenieros de datos construyen y gestionan los procesos y procesos que ingieren, limpian y transforman los datos en tiendas analíticas."
+  },
+  "DP900-D-037": {
+   "stem": "¿Qué declaración añade una nueva columna a una tabla existente?",
+   "options": [
+    "INSERT INTO",
+    "ALTER TABLE",
+    "CREATE TABLE",
+    "UPDATE"
+   ],
+   "explanation": "ALTER es una declaración DDL que cambia la definición de un objeto existente, como agregar una columna. INSERT añade filas, no columnas."
+  },
+  "DP900-D-038": {
+   "stem": "¿Qué dos tareas tiene Microsoft para Azure SQL Database? (Elija dos.)",
+   "options": [
+    "Tomando copias de seguridad automatizadas",
+    "Diseñando su esquema de tabla",
+    "Escribir sus consultas de T-SQL",
+    "Pasear el software de la base de datos"
+   ],
+   "explanation": "Como PaaS, SQL Database se parchea y toma copias de seguridad automatizadas, con la restauración puntual. Diseño de esquemas y consultas permanecen su trabajo."
+  },
+  "DP900-D-039": {
+   "stem": "Un equipo almacena grandes archivos de vídeo que rara vez cambian una vez subidos. ¿Qué tipo de bloque encaja?",
+   "options": [
+    "Entidad de la tabla",
+    "Apéndice blob",
+    "Blob de bloque",
+    "Página blob"
+   ],
+   "explanation": "Blobs bloque están hechos de bloques subidos por separado y se adaptan a objetos binarios grandes y discretos que cambian de forma infrecuente."
+  },
+  "DP900-D-040": {
+   "stem": "¿Qué idioma se utiliza para escribir medidas en un modelo semántico Power BI?",
+   "options": [
+    "DAX",
+    "KQL",
+    "CQL",
+    "XML"
+   ],
+   "explanation": "Las medidas en un modelo semántico tabular están escritas en DAX. KQL consulta Eventhouse y datos Azure Data Explorer."
+  },
+  "DP900-D-041": {
+   "stem": "En un almacén de datos, ¿qué suele tener una tabla de hechos?",
+   "options": [
+    "Valores numéricos para eventos",
+    "Autorizaciones de usuario",
+    "Atributos descriptivos de cada producto",
+    "Presentación de informes"
+   ],
+   "explanation": "Las tablas de datos contienen valores numéricos, como las cantidades de ventas, una fila por evento. Las tablas de dimensión contienen los atributos descriptivos, como detalles del producto."
+  },
+  "DP900-D-042": {
+   "stem": "¿Qué formato legible para humanos fue popular en los años 1990 y 2000 pero ha dado lugar en gran medida a JSON?",
+   "options": [
+    "XML",
+    "Parquet",
+    "Delta",
+    "Avro"
+   ],
+   "explanation": "XML utiliza etiquetas en los soportes de ángulo y es más verbosa que JSON, que en gran medida lo ha reemplazado, aunque algunos sistemas todavía utilizan XML."
+  },
+  "DP900-D-043": {
+   "stem": "Una aplicación tiene cortos, impredecibles ráfagas de tráfico y corre en una región. ¿Qué opción de entrada factura sólo para RUs utilizado?",
+   "options": [
+    "Disposición de recursos",
+    "Rendimiento compartido de la base de datos",
+    "Serverless",
+    "Multi-región escribe"
+   ],
+   "explanation": "Las facturas sin servidor por RU consumidas y se adaptan al tráfico intermitente, pero sólo es una sola lista."
+  },
+  "DP900-D-044": {
+   "stem": "¿Qué función utiliza servicios como Microsoft Foundry para agregar características como chat sobre datos de la empresa a aplicaciones?",
+   "options": [
+    "Ingeniero de red",
+    "Analista de datos",
+    "Ingeniero de inteligencia",
+    "Administrador de bases de datos"
+   ],
+   "explanation": "El DP-900 caminos de aprendizaje denomina ingenieros de inteligencia artificial, que construyen características de inteligencia artificial y flujos de trabajo que funcionan con datos, utilizando servicios como Microsoft Foundry."
+  },
+  "DP900-D-045": {
+   "stem": "¿Qué cláusula clasifica las filas que un SELECT regresa?",
+   "options": [
+    "WHERE",
+    "GROUP BY",
+    "ORDER BY",
+    "JOIN"
+   ],
+   "explanation": "ORDER BY ordena los resultados. WHERE filtra las filas y JOIN combina filas de tablas relacionadas."
+  },
+  "DP900-D-046": {
+   "stem": "¿Qué característica le alerta a posibles ataques de inyección SQL en Azure SQL Database?",
+   "options": [
+    "Microsoft Defender for SQL",
+    "Replicación geo",
+    "Encriptación de datos transparentes",
+    "Grupo elástica"
+   ],
+   "explanation": "Microsoft Defender for SQL incluye evaluación de vulnerabilidad y protección de amenazas avanzadas, que marca la inyección SQL y el acceso anómalo."
+  },
+  "DP900-D-047": {
+   "stem": "¿Qué añade RA-GRS al almacenamiento geo-redundante (GRS)?",
+   "options": [
+    "Una tercera zona de disponibilidad",
+    "Lea el acceso a la región secundaria",
+    "Escribe en ambas regiones de inmediato",
+    "Copias sincronizadas en la secundaria"
+   ],
+   "explanation": "GRS copia los datos de forma asincrónica a una región secundaria; RA-GRS añade acceso a la lectura de esa copia secundaria. Tampoco le permite escribir a ambas regiones."
+  },
+  "DP900-D-048": {
+   "stem": "¿Quién utiliza principalmente la aplicación Power BI?",
+   "options": [
+    "Datos de modelado de autores",
+    "Administradores de parcheo servidores",
+    "Personas que consumen informes",
+    "Ingenieros escribiendo canalizaciones"
+   ],
+   "explanation": "La aplicación de teléfono es para consumir informes y paneles. Los autores construyen modelos e informes en Power BI Desktop."
+  },
+  "DP900-D-049": {
+   "stem": "¿Qué característica de Azure Databricks funciona las consultas SQL para herramientas de BI en el computador sin servidor, pro o clásico?",
+   "options": [
+    "canalizaciones de lagos",
+    "Almacenes SQL",
+    "Cuadernos de notas",
+    "Unity Catalog"
+   ],
+   "explanation": "Databricks SQL proporciona almacenes SQL, en tipos sin servidor, pro y clásicos, para análisis BI y SQL."
+  },
+  "DP900-D-050": {
+   "stem": "Para cada declaración, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "JSON puede contener datos estructurados y semiestructurados.",
+    "Los datos vectoriales son una representación numérica del contenido.",
+    "Los datos no estructurados siempre se almacenan en tablas relacionales."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los documentos flexibles de JSON se adaptan a ambos tipos de datos. Los vectores (embeddings) son números que representan texto o imágenes. Datos no estructurados como el vídeo se suelen conservar como archivos o bloques, no en tablas."
+  },
+  "DP900-D-051": {
+   "stem": "¿Con el equipo de rendimiento compartido en el nivel de base de datos, hasta cuántos contenedores pueden compartirlo?",
+   "options": [
+    "5",
+    "25",
+    "100",
+    "500"
+   ],
+   "explanation": "La entrada de base de datos compartida puede ser distribuida en hasta 25 contenedores. La entrada dedicada pertenece a un solo contenedor."
+  },
+  "DP900-D-052": {
+   "stem": "Un equipo ya utiliza Spark en varias nubes y quiere cuadernos de código primero. ¿Qué plataforma sugiere Microsoft?",
+   "options": [
+    "Azure Databricks",
+    "Fabric Warehouse",
+    "Azure SQL Database",
+    "Azure Stream Analytics"
+   ],
+   "explanation": "Microsoft apunta equipos que quieren código-primer Spark, portabilidad multicloud o habilidades Databricks existentes a Azure Databricks."
+  },
+  "DP900-D-053": {
+   "stem": "¿Qué dos tareas pertenecen a un analista de datos? (Elija dos.)",
+   "options": [
+    "Encuentre las tendencias en los datos de negocios",
+    "Construir reportes y visuales",
+    "Patch el servidor de bases de datos",
+    "Configurar los calendarios de copia de seguridad"
+   ],
+   "explanation": "Los analistas de datos exploran y analizan datos para encontrar tendencias y crear informes y visualizaciones. Los patrones y copias de seguridad son trabajo de administrador de bases de datos."
+  },
+  "DP900-D-054": {
+   "stem": "Una consulta debe enumerar cada pedido con el nombre de su cliente. ¿Qué vincula las dos tablas en la consulta?",
+   "options": [
+    "Un ORDER BY clause",
+    "A JOIN en las columnas clave",
+    "Un GROUP BY en nombre del cliente",
+    "Declaración de la DROP"
+   ],
+   "explanation": "A JOIN combina filas de tablas relacionadas, generalmente combinando una llave extranjera en una tabla a la clave principal en la otra."
+  },
+  "DP900-D-055": {
+   "stem": "¿Qué característica de Azure SQL Database mantiene una copia legible de una base de datos en otra región?",
+   "options": [
+    "Grupo elástica",
+    "Titular sin servidor",
+    "Replicación geo",
+    "Tienda de Query"
+   ],
+   "explanation": "La reproducción de la geometría mantiene una copia secundaria en otra región para la disponibilidad y recuperación en casos de desastre."
+  },
+  "DP900-D-056": {
+   "stem": "¿Qué lago de datos se construye en Azure Data Lake Storage Gen2 y se crea automáticamente con cada inquilino de Microsoft Fabric?",
+   "options": [
+    "Azure Files",
+    "OneLake",
+    "Azure Table Storage",
+    "Azure SQL Database"
+   ],
+   "explanation": "OneLake es el único lago lógico de datos para un inquilino de Fabric, construido en Data Lake Storage Gen2 y proporcionado automáticamente."
+  },
+  "DP900-D-057": {
+   "stem": "En Fabric, ¿qué permite que varios informes reutilizan las mismas medidas y relaciones?",
+   "options": [
+    "Atajo de OneLake a los datos",
+    "Un modelo semántico compartido",
+    "Un eventostream",
+    "Un flujo de datos Gen2"
+   ],
+   "explanation": "En Fabric, los modelos semánticos sostienen medidas, relaciones y jerarquías que muchos informes pueden compartir."
+  },
+  "DP900-D-058": {
+   "stem": "Una aplicación mantiene documentos JSON flexibles y necesita lecturas rápidas en varias regiones. ¿Qué servicio se ajusta?",
+   "options": [
+    "Azure SQL Managed Instance",
+    "Azure Files",
+    "Azure Data Factory",
+    "Azure Cosmos DB"
+   ],
+   "explanation": "Azure Cosmos DB es una base de datos NoSQL distribuida a nivel mundial para documentos JSON y otros datos no relacionados. SQL Managed Instance espera un esquema relacional."
+  },
+  "DP900-D-059": {
+   "stem": "¿Qué hace una buena partición Cosmos DB clave?",
+   "options": [
+    "Un valor utilizado por todos los elementos",
+    "La fecha de creación del artículo sólo",
+    "Muchos valores con una difusión uniforme",
+    "Un valor que cambia en cada actualización"
+   ],
+   "explanation": "Una buena clave de partición tiene muchos valores distintos y difunde datos y solicitudes uniformemente, ya que una partición lógica puede mantener a la mayoría de 20 GB."
+  },
+  "DP900-D-060": {
+   "stem": "¿Qué arquitectura no tiene capa de lote y trata todos los datos como un flujo que se puede reproducir?",
+   "options": [
+    "Lambda",
+    "Kappa",
+    "Estrella",
+    "Medalunión"
+   ],
+   "explanation": "Una arquitectura kappa procesa todos los datos como un flujo. Una arquitectura de lambda corre una capa de lote y una capa de streaming lado a lado."
+  },
+  "DP900-D-061": {
+   "stem": "¿Qué tienda es relacional, optimizada para las consultas de lectura, y utilizada durante mucho tiempo para la presentación de informes?",
+   "options": [
+    "Tienda de valor clave",
+    "Mensaje de cola",
+    "Lago de datos",
+    "Almacen de datos"
+   ],
+   "explanation": "Un almacén de datos almacena datos en un esquema relacional optimizado para lecturas, principalmente consultas para la presentación y visualización. Un lago de datos es una tienda de archivos."
+  },
+  "DP900-D-062": {
+   "stem": "Coincide cada declaración a lo que hace:",
+   "rows": [
+    "INSERT",
+    "DELETE",
+    "SELECT"
+   ],
+   "columns": [
+    "Quita filas",
+    "Añade filas",
+    "Lee filas"
+   ],
+   "explanation": "INSERT añade nuevas filas, DELETE elimina filas y SELECT lee filas. Los tres son lenguaje de manipulación de datos."
+  },
+  "DP900-D-063": {
+   "stem": "¿Qué característica le permite recuperar una base de datos de cómo se veía hace dos días?",
+   "options": [
+    "Reparación puntual",
+    "Seguridad a nivel de fila",
+    "Hiperescala",
+    "Grupo elástica"
+   ],
+   "explanation": "Azure SQL Database mantiene copias de seguridad automatizadas para que pueda restaurar a un punto en el tiempo dentro del período de retención."
+  },
+  "DP900-D-064": {
+   "stem": "Un equipo de Linux quiere una cuota de archivo NFS en Azure. ¿Qué necesita?",
+   "options": [
+    "El nivel de los medios SSD",
+    "El tier del archivo",
+    "Un blob de página",
+    "Un controlador de dominio de Windows"
+   ],
+   "explanation": "Las acciones de NFS son para clientes de Linux y requieren el nivel SSD, alcanzado a través de un endpoint privado o de servicio en una red virtual."
+  },
+  "DP900-D-065": {
+   "stem": "Selección de una barra en un Power BI visual resalta datos relacionados en los otros. ¿Cómo se llama esto?",
+   "options": [
+    "Rasgos cruzados",
+    "Partición",
+    "Normalización",
+    "Rehidratación"
+   ],
+   "explanation": "Power BI visuals interact: seleccionando un punto de datos en un cross-filters visuales o destacando a los demás en la página."
+  },
+  "DP900-D-066": {
+   "stem": "Un sistema de pedidos necesita tablas, llaves extranjeras y transacciones en un servicio gestionado. ¿Qué se ajusta?",
+   "options": [
+    "Azure Blob Storage",
+    "Azure Stream Analytics",
+    "Azure SQL Database",
+    "Azure Table Storage"
+   ],
+   "explanation": "Azure SQL Database es una base de datos relacional gestionada con claves y transacciones ACID. Table Storage es una tienda de valor clave sin claves o relaciones extranjeras."
+  },
+  "DP900-D-067": {
+   "stem": "¿Cuál es el nivel de consistencia de Cosmos DB el más débil y proporciona la mayor disponibilidad?",
+   "options": [
+    "Fuerte",
+    "Continguida",
+    "Período de sesiones",
+    "Prefijo consistente"
+   ],
+   "explanation": "La consistencia eventual es la más débil de los cinco niveles y ofrece la mayor disponibilidad y latencia más baja. Fuerte es el más estricto."
+  },
+  "DP900-D-068": {
+   "stem": "Ponga las partes de un flujo de procesamiento de flujo en orden:",
+   "options": [
+    "Se genera un evento",
+    "Alcanza una fuente",
+    "Una consulta perpetua lo procesa",
+    "Los resultados se envían a un destino"
+   ],
+   "explanation": "Los eventos se capturan en un origen como Event Hubs. Una consulta continua los filtra o agrupa y escribe los resultados en un destino, por ejemplo una tabla o un panel."
+  },
+  "DP900-D-069": {
+   "stem": "En una arquitectura de medallón, ¿qué capa contiene datos agregados configurados para informes específicos?",
+   "options": [
+    "Bronce",
+    "Plata",
+    "Oro",
+    "Crudo"
+   ],
+   "explanation": "El oro es la capa de datos agregados que se encuentran en el negocio para la presentación de informes. La plata está limpia y conformada pero aún no agregada."
+  },
+  "DP900-D-070": {
+   "stem": "¿Qué dialecto SQL procesal pertenece a PostgreSQL?",
+   "options": [
+    "PL/SQL",
+    "MQL",
+    "Transact-SQL",
+    "PL/pgSQL"
+   ],
+   "explanation": "El lenguaje procesal de PostgreSQL es PL/pgSQL. PL/SQL es Oracle y Transact-SQL es Microsoft."
+  },
+  "DP900-D-071": {
+   "stem": "¿En qué edición MySQL se basa Azure Database for MySQL?",
+   "options": [
+    "Edición comunitaria",
+    "Edición de clúster",
+    "Edición empresarial",
+    "Edición estándar"
+   ],
+   "explanation": "Azure Database for MySQL es un servicio PaaS basado en la edición gratuita de MySQL Community Edition."
+  },
+  "DP900-D-072": {
+   "stem": "¿Qué dos declaraciones sobre Azure Table Storage son verdaderas? (Elija dos.)",
+   "options": [
+    "Las filas en una tabla pueden tener diferentes columnas",
+    "Las tablas apoyan las llaves extranjeras",
+    "Los cuadros apoyan los procedimientos almacenados",
+    "Los datos generalmente se desnormalizan"
+   ],
+   "explanation": "El almacenamiento de tabla es una tienda de valor clave NoSQL: las columnas pueden variar por fila y los datos generalmente se denormalizan. No tiene claves extranjeras, relaciones, vistas o procedimientos almacenados."
+  },
+  "DP900-D-073": {
+   "stem": "¿Qué visual de AI muestra los factores que más afectan a un resultado, como el cliente churn?",
+   "options": [
+    "Divulgación inteligente",
+    "Tarjeta",
+    "Árbol de descomposición",
+    "Principales influencers"
+   ],
+   "explanation": "Los influencers visuales claves clasifican los factores que conducen una métrica. Un árbol de descomposición rompe una medida en las dimensiones."
+  },
+  "DP900-D-074": {
+   "stem": "¿Qué dos factores guían la elección del formato de archivo para los datos almacenados? (Elija dos.)",
+   "options": [
+    "Región de la cuenta de almacenamiento",
+    "¿Cuántos usuarios se registran en",
+    "Si la gente debe leerlo",
+    "Aplicaciones que deben leer los datos"
+   ],
+   "explanation": "La elección de formato depende del tipo de datos, las aplicaciones y servicios que lo lean y lo escriben, y si debe ser legible por el ser humano o optimizado para el almacenamiento y procesamiento."
+  },
+  "DP900-D-075": {
+   "stem": "Ordena estos recursos del Cosmos DB desde lo más externo hasta lo más interior:",
+   "options": [
+    "Cuenta",
+    "Base de datos",
+    "Contenedor",
+    "Tema"
+   ],
+   "explanation": "Una cuenta tiene bases de datos, una base de datos es un espacio de nombres para contenedores, y un contenedor contiene elementos como documentos, filas o nodos de gráficos."
+  },
+  "DP900-D-076": {
+   "stem": "¿Qué servicio está optimizado para la ingestión de datos de dispositivos IoT?",
+   "options": [
+    "Azure SQL Database",
+    "Microsoft Purview",
+    "Azure Files",
+    "Azure IoT Hub"
+   ],
+   "explanation": "Azure IoT Hub es una fuente de streaming optimizada para dispositivos IoT. Event Hubs es el servicio general de ingestión de eventos de alto volumen."
+  },
+  "DP900-D-077": {
+   "stem": "¿Por qué se desnormalizarían las tablas analíticas en comparación con la fuente OLTP?",
+   "options": [
+    "Para permitir más escritos",
+    "Para que las consultas se ejecuten más rápido",
+    "Para guardar espacio de almacenamiento",
+    "Para hacer cumplir las llaves extranjeras"
+   ],
+   "explanation": "Los esquemas analíticos a menudo añaden una cierta duplicación para que las consultas necesitan menos ensamblas y se ejecutan más rápido. La normalización, por contraste, se adapta a las escrituras de OLTP."
+  },
+  "DP900-D-078": {
+   "stem": "Una tabla tiene 30 filas. ¿Por qué el optimizador de la consulta puede ignorar un índice en ella?",
+   "options": [
+    "El índice ha sido reducido",
+    "Los índices sólo funcionan con vistas",
+    "Escaneando la tabla es tan rápido",
+    "Las pequeñas tablas no pueden ser indexadas"
+   ],
+   "explanation": "Un índice da poco beneficio en una tabla pequeña, por lo que el optimizador puede simplemente escanearlo. Un índice ayuda la mayoría cuando las tablas son grandes y las consultas son selectivas."
+  },
+  "DP900-D-079": {
+   "stem": "¿Cuál opción de implementación es la opción actual para Azure Database for PostgreSQL?",
+   "options": [
+    "servidor único",
+    "Grupo elástica",
+    "Servidor flexible",
+    "Grupo de instalación"
+   ],
+   "explanation": "El servidor flexible Azure Database for PostgreSQL está totalmente gestionado y ofrece más control sobre la configuración y el costo."
+  },
+  "DP900-D-080": {
+   "stem": "¿Por qué incluir la clave de partición en una consulta de almacenamiento de tablas?",
+   "options": [
+    "Permite unirse",
+    "Se clasifican las filas de resultado por su timetamp",
+    "Se reduce la búsqueda a una partición",
+    "Cierra la tabla"
+   ],
+   "explanation": "Particiones filas relacionadas grupo. Una consulta que nombre la clave de partición lee sólo esa partición, que reduce I/O."
+  },
+  "DP900-D-081": {
+   "stem": "Un usuario quiere romper las ventas totales por región, luego almacenar, luego el producto, elegir cada nivel a medida que van. ¿Qué ajuste visual?",
+   "options": [
+    "Principales influencers",
+    "Tarjeta",
+    "Árbol de descomposición",
+    "Gráfico de piezas"
+   ],
+   "explanation": "Un árbol de descomposición permite a los usuarios dividir una medida a través de dimensiones un nivel a la vez, eligiendo el siguiente desglose interactivo."
+  },
+  "DP900-D-082": {
+   "stem": "En un archivo CSV típico, ¿qué contiene la primera línea a menudo?",
+   "options": [
+    "Una cuenta de fila",
+    "Un encabezado JSON",
+    "Nombres de campo",
+    "Una suma de comprobación"
+   ],
+   "explanation": "Un archivo CSV puede comenzar opcionalmente con una fila de encabezados de nombres de campo. Un encabezado JSON describiendo los datos es una característica de Avro, no CSV."
+  },
+  "DP900-D-083": {
+   "stem": "¿Qué carga de trabajo es un clásico adecuado para Azure Cosmos DB?",
+   "options": [
+    "Una cuota de archivo de Windows",
+    "Informes mensuales sobre la nómina de sueldos",
+    "Telemetría de IoT a escala mundial",
+    "Un almacén de esquema estrella para los informes BI"
+   ],
+   "explanation": "IoT y telemetría, juegos, tiendas y aplicaciones web o móviles son los casos de uso típico de Cosmos DB. La presentación de informes a gran escala pertenece a una plataforma de análisis."
+  },
+  "DP900-D-084": {
+   "stem": "En Fabric, ¿cuál es el catálogo central para encontrar y compartir datos de streaming?",
+   "options": [
+    "Centro en tiempo real",
+    "Unity Catalog",
+    "Mapa de datos de Purview",
+    "Lakeflow"
+   ],
+   "explanation": "El centro en tiempo real de la Inteligencia en tiempo real de Fabric es un catálogo centralizado para descubrir y compartir datos de transmisión."
+  },
+  "DP900-D-085": {
+   "stem": "Poner estos pasos de un flujo de análisis de empresas comunes en orden:",
+   "options": [
+    "Extracto de los datos operacionales de los sistemas de fuentes",
+    "Carga y forma en las tablas de almacén",
+    "Aggreguelo en un modelo semántico",
+    "Quererlo en reportajes y salpicaderos"
+   ],
+   "explanation": "Los datos operativos se extraen y se cargan en el lago o almacén, configurados en tablas, agregados en un modelo semántico, y luego se preguntan para los informes."
+  },
+  "DP900-D-086": {
+   "stem": "¿Qué dos declaraciones sobre tablas relacionales son verdaderas? (Elija dos.)",
+   "options": [
+    "Cada columna tiene un tipo de datos",
+    "Cada fila tiene las mismas columnas",
+    "Las tablas no pueden referirse a las otras",
+    "Las filas pueden tener cada una de las columnas diferentes"
+   ],
+   "explanation": "Todas las filas de una tabla comparten las mismas columnas, y cada columna tiene valores de un tipo de datos. Las tablas se refieren entre sí a través de las teclas."
+  },
+  "DP900-D-087": {
+   "stem": "Microsoft retiró Azure Database for MariaDB en septiembre de 2025. ¿Qué servicio apunta a los usuarios de MariaDB?",
+   "options": [
+    "Azure SQL Managed Instance",
+    "Azure Database for PostgreSQL",
+    "Azure Database for MySQL",
+    "SQL Server en Azure VMs"
+   ],
+   "explanation": "Azure Database for MariaDB fue retirado el 19 de septiembre de 2025, y Microsoft dirige sus usuarios al servidor flexible Azure Database for MySQL, el motor más compatible."
+  },
+  "DP900-D-088": {
+   "stem": "Dentro de una partición de una tabla de almacenamiento de tabla, ¿en qué orden se guardan las filas?",
+   "options": [
+    "Orden aleatoria",
+    "Orden de llave de fila",
+    "Orden de Timestamp",
+    "Introducir orden"
+   ],
+   "explanation": "Las filas se almacenan en orden de clave de fila dentro de una partición, lo que hace que las consultas de puntos y las consultas de rango eficiente."
+  },
+  "DP900-D-089": {
+   "stem": "¿Qué visual añade un resumen escrito de los datos en oraciones simples a un informe?",
+   "options": [
+    "Mapa",
+    "Divulgación inteligente",
+    "Parcela de ladrillo",
+    "Slicer"
+   ],
+   "explanation": "La narrativa inteligente (Narrativa) visual escribe un resumen de texto de los datos que se muestran en el informe."
+  },
+  "DP900-D-090": {
+   "stem": "¿Los datos estructurados se guardan a menudo en tablas que se refieren entre sí a través de qué?",
+   "options": [
+    "Valores clave",
+    "Carriles de archivo",
+    "Inserción",
+    "Etiquetas"
+   ],
+   "explanation": "Tablas en un modelo relacional se unen entre sí a través de valores clave, por lo que una fila de pedidos puede apuntar a la fila del cliente que pertenece."
+  },
+  "DP900-D-091": {
+   "stem": "¿Qué disponibilidad SLA ofrece Microsoft una cuenta de Cosmos DB con escritos de multiregión?",
+   "options": [
+    "99.999%",
+    "99.95%",
+    "99.99%",
+    "99.9%"
+   ],
+   "explanation": "Con multiregión escribe Cosmos DB ofrece una disponibilidad de 99,999% SLA, junto con lecturas y escritos bajo 10 ms en el percentil 99."
+  },
+  "DP900-D-092": {
+   "stem": "¿Por qué es útil Delta Lake para la transmisión en Spark?",
+   "options": [
+    "Elimina la necesidad de cualquier esquema de tabla en absoluto",
+    "Sustituye a Event Hubs",
+    "Almacena datos sólo en memoria",
+    "Una tabla puede ser destino de un flujo y origen de un proceso por lotes"
+   ],
+   "explanation": "Delta Lake unifica el lote y la transmisión: la misma tabla puede recibir escrituras de streaming y servir lecturas de lote, con la aplicación del esquema y los escritos confiables."
+  },
+  "DP900-D-093": {
+   "stem": "Para cada declaración sobre el procesamiento analítico, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Antes se llamaba cubo a un modelo OLAP.",
+    "El análisis puede basarse en una instantánea de datos en un momento en el tiempo.",
+    "Los modelos OLAP están optimizados para actualizaciones frecuentes de una sola hoja."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los modelos OLAP, antes llamados cubos y ahora generalmente modelos semánticos, agregan los datos de antemano para agilizar las consultas. El análisis se puede realizar sobre una o varias instantáneas. Las actualizaciones frecuentes de una sola fila son características de OLTP."
+  },
+  "DP900-D-094": {
+   "stem": "¿Qué grupo de estados SQL hacen los administradores de bases de datos principalmente para gestionar permisos?",
+   "options": [
+    "Extensiones de las consultas de datos",
+    "Idioma de control de datos",
+    "Idioma de manipulación de datos",
+    "Definición de datos"
+   ],
+   "explanation": "El lenguaje de control de datos (GRANT, DENY, REVOKE) administra quién puede hacer qué y generalmente es utilizado por los administradores de bases de datos."
+  },
+  "DP900-D-095": {
+   "stem": "Para cada declaración sobre los servicios de base de datos de código abierto de Azure, seleccione Sí si es verdad o No si es falso:",
+   "rows": [
+    "Azure Database for MySQL puede fallar automáticamente para obtener una alta disponibilidad.",
+    "Azure Database for PostgreSQL admite cada extensión PostgreSQL.",
+    "Ambos servicios te permiten establecer reglas de cortafuegos."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los servicios ofrecen una alta disponibilidad con reglas automáticas de failover y firewall, pero sólo hay disponible un conjunto de extensiones PostgreSQL compatibles."
+  },
+  "DP900-D-096": {
+   "stem": "¿Qué método de inicio de sesión recomienda Microsoft para acceder a datos de bloque?",
+   "options": [
+    "Claves de cuenta compartidas",
+    "Un archivo de contraseña compartido",
+    "Acceso anónimo público leído para contenedores",
+    "Microsoft Entra ID con Azure RBAC"
+   ],
+   "explanation": "Microsoft Entra ID con control de acceso basado en el rol Azure es la forma recomendada para autorizar el acceso a datos bloqueados."
+  },
+  "DP900-D-097": {
+   "stem": "¿Qué dos cosas puedes hacer en el servicio Power BI? (Elija dos.)",
+   "options": [
+    "Compartir tableros de datos y aplicaciones",
+    "Actualizaciones de datos programados",
+    "Patch el motor SQL Server",
+    "Editar los niveles de almacenamiento OneLake"
+   ],
+   "explanation": "El servicio Power BI es el lado de la nube de Power BI: comparte informes, paneles y aplicaciones y programa actualizaciones de datos."
+  },
+  "DP900-D-098": {
+   "stem": "Un ingeniero de datos necesita una tienda escalable para archivos de análisis con carpetas y permisos de archivo. ¿Qué servicio se ajusta?",
+   "options": [
+    "Azure Files en HDD",
+    "Data Lake Storage Gen2",
+    "Azure Table Storage",
+    "Azure SQL Database"
+   ],
+   "explanation": "Azure Data Lake Storage Gen2 añade un espacio de nombres jerárquicos con operaciones de carpetas y ACLs de estilo POSIX a Blob Storage, que se adapta a los lagos de datos."
+  },
+  "DP900-D-099": {
+   "stem": "¿Qué dos ajustes se definen en un contenedor de Cosmos DB? (Elija dos.)",
+   "options": [
+    "Cuenta API",
+    "Indización de la política",
+    "Regiones contables",
+    "Clave de partición"
+   ],
+   "explanation": "La clave de partición, rendimiento, política de indexación y tiempo opcional para vivir se establecen en el contenedor. La API y las regiones pertenecen a la cuenta."
+  },
+  "DP900-D-100": {
+   "stem": "¿Qué servicio Azure es un servicio de análisis de datos de gran tamaño independiente para datos de registro y telemetría con un timetamp?",
+   "options": [
+    "Azure SQL Database",
+    "Azure Data Factory",
+    "Azure Table Storage",
+    "Azure Data Explorer"
+   ],
+   "explanation": "Azure Data Explorer ofrece consultas de alto rendimiento sobre datos de registro y telemetría, donde los registros tienen un atributo de timetamp."
+  }
+ },
+ "stimuli": {}
+}

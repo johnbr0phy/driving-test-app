@@ -1,0 +1,54 @@
+{
+  "landingPath": "/es/examen-dp-700",
+  "name": "Examen de práctica de Microsoft DP-700",
+  "shortName": "Microsoft DP-700",
+  "examLabel": "Examen de Microsoft DP-700",
+  "fullName": "Examen de ingeniería de datos con Microsoft Fabric",
+  "trainingSets": {
+    "1": {
+      "name": "Áreas de trabajo, ciclo de vida y seguridad",
+      "weightLabel": "14 de 50 preguntas"
+    },
+    "2": {
+      "name": "Orquestación e ingesta por lotes",
+      "weightLabel": "10 de 50 preguntas"
+    },
+    "3": {
+      "name": "Transformación y flujos de datos",
+      "weightLabel": "10 de 50 preguntas"
+    },
+    "4": {
+      "name": "Supervisión y errores",
+      "weightLabel": "10 de 50 preguntas"
+    },
+    "5": {
+      "name": "Optimización del rendimiento",
+      "weightLabel": "6 de 50 preguntas"
+    }
+  },
+  "categoryLabels": {
+    "dp700Manage": "Áreas de trabajo y ciclo de vida",
+    "dp700Security": "Seguridad y gobernanza",
+    "dp700Orchestrate": "Orquestación",
+    "dp700Ingest": "Patrones de carga e ingesta por lotes",
+    "dp700Transform": "Transformación por lotes",
+    "dp700Streaming": "Flujos de datos",
+    "dp700Monitor": "Supervisión y alertas",
+    "dp700Errors": "Diagnóstico y corrección de errores",
+    "dp700Optimize": "Optimización del rendimiento"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso y repasar tus errores",
+    "trainingHeading": "Práctica por temas",
+    "trainingSub": "Elige uno de los 5 grupos y repasa las respuestas con sus explicaciones.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas por examen",
+    "heroSubs": [
+      "Empieza con «Áreas de trabajo, ciclo de vida y seguridad».",
+      "Sigue practicando por temas o haz un examen.",
+      "Pon a prueba lo que sabes con 50 preguntas.",
+      "Revisa los errores y vuelve a intentarlo.",
+      "Has completado la práctica de Microsoft DP-700. Repasa tus respuestas."
+    ],
+    "sourceLine": "Preguntas originales de Tigertest sobre ingeniería de datos con Microsoft Fabric. El resultado del simulacro es orientativo."
+  }
+}

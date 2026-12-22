@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "nsca cpt practice test, nsca-cpt practice test, nsca personal trainer exam questions, nsca certified personal trainer exam, national strength and conditioning association exam, nsca cpt 2026",
   alternates: {
     canonical: `${siteUrl}/nsca-cpt-practice-test`,
+    languages: examLandingAlternates("nscacpt"),
   },
   openGraph: {
     title,

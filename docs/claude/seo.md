@@ -11,6 +11,14 @@ A full practice translation gets one stable URL. A translated menu, a PDF, a stu
 - **Hold incomplete translations.** Keep unfinished banks out of `ExamConfig.translations`. When a full test is ready but its new landing needs work, put that path in `HELD_FROM_INDEX`. It stays usable with noindex and is absent from hreflang, the sitemap and IndexNow. Keep published pages available. Avoid cosmetic date changes or automatic publication of generated drafts.
 - **Review a small release.** Run `node --test tests/translated-landings.test.cjs tests/translated-banks.test.cjs` and verify the rendered page and practice flow. After release, inspect representative URLs in Search Console. Check the selected canonical, index status, impressions and clicks by language and visits that lead to practice. Pause expansion if pages are treated as duplicates, point to the wrong language, or fail to help learners start practice. Check the Manual Actions report before expanding. No release cadence guarantees indexing.
 
+#### Spanish releases
+
+All 164 Spanish pages in `lib/spanishRelease.json` are available for practice. The first eight become eligible for indexing on the initial deployment. The remaining batches stay out of search through `lib/indexHold.ts`. This keeps the original URL available, omits the held translation from both sides of hreflang and keeps it out of the sitemap, IndexNow and the weekly inspection sample. Existing Spanish pages and the four NYC pages are outside the queue.
+
+Use `npm run release:spanish -- --dry-run` to preview the next batch. Run `npm run release:spanish` once and include the resulting JSON change in a normal deployment to advance by up to eight pages. Leave the batch order intact so earlier pages stay indexed. There is no date-based switch or external submission. Update landing dates when the copy or bank changes.
+
+The weekly Search Console report groups these URLs as `spanish`. Compare the same URLs across both 28-day windows, including impressions, clicks, CTR and Google's selected canonical. The NYC comparison stays separate. A missing data row is different from a measured zero. Use `node --test tests/gsc-translations.test.cjs tests/translated-*.test.cjs tests/state-spanish.test.cjs tests/v2-spanish*.test.cjs` to check coverage before deployment.
+
 Google's guidance covers [localized pages](https://developers.google.com/search/docs/specialty/international/localized-versions), [AI-assisted content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content) and [scaled content and doorway abuse](https://developers.google.com/search/docs/essentials/spam-policies).
 
 ### SEO conventions

@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/sscp";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -35,6 +37,7 @@ export const metadata: Metadata = {
   keywords:
     "SSCP practice test, ISC2 SSCP, Systems Security Certified Practitioner, operational security certification",
   alternates: {
+    languages: v2LandingAlternates("sscp"),
     canonical: `${siteUrl}/isc2-sscp-practice-test`,
   },
   openGraph: {
@@ -107,12 +110,14 @@ export default function SSCPLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="sscp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free ISC2 SSCP Practice Test
           </h1>
           <ExamLandingHero
-            dashboardHref="/isc2-sscp/dashboard"
+            lang="en"
+            dashboardHref="/isc2-sscp/dashboard?lang=en"
             shortName="SSCP"
             subtitle="260 MCQs, seven drills and two fixed practice tests. CAT is not simulated. Free to start, no account needed."
             shots={{ mobile: "/landing/sscp-mobile.png", desktop: "/landing/sscp-desktop.png" }}
@@ -265,7 +270,7 @@ export default function SSCPLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Start SSCP Practice</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start with Security Concepts and Practices, then work through the seven domains.</p>
-          <ExamLandingCTA dashboardHref="/isc2-sscp/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/isc2-sscp/dashboard?lang=en" />
         </div>
       </div>
     </div>

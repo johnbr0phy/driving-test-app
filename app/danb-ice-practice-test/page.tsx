@@ -11,7 +11,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -55,6 +55,7 @@ export const metadata: Metadata = {
     "danb ice practice test, ice practice test, danb infection control practice test, danb ice exam questions, dental infection control test, dental assistant infection control exam, danb ice 2026",
   alternates: {
     canonical: `${siteUrl}/danb-ice-practice-test`,
+    languages: examLandingAlternates("danbice"),
   },
   openGraph: {
     title,

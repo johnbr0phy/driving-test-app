@@ -1,0 +1,2071 @@
+{
+ "questions": {
+  "PMIACP-T1-001": {
+   "stem": "Un artículo atrasado es demasiado grande para terminar dentro de una iteración. ¿Qué debe hacer el equipo?",
+   "options": [
+    "Carízalo sobre varias iteraciones",
+    "Dividirlo en pequeñas rebanadas de valor",
+    "Dividirlo en tareas de diseño, construcción y prueba",
+    "Alargar la iteración para que se ajuste"
+   ],
+   "explanation": "La refinamiento descompone los elementos atrasados según sea necesario para que cada uno pueda ser terminado y entregar valor dentro de una iteración. La división por diseño, construcción y prueba da piezas sin valor por su cuenta."
+  },
+  "PMIACP-T1-002": {
+   "stem": "¿Por qué construir un producto mínimo viable antes de la solución completa?",
+   "options": [
+    "Para probar el mercado necesita barato",
+    "Para demostrar un enfoque técnico",
+    "Para reunir los requisitos en el frente",
+    "Para liberar la menor rodaja comercializable"
+   ],
+   "explanation": "Un MVP es la construcción más pequeña que permite al equipo saber si la solución satisface una necesidad real, antes de una inversión más grande. Probar un enfoque técnico es un pico, y la menor rodaja comercializable es un MMF."
+  },
+  "PMIACP-T1-003": {
+   "stem": "Un equipo no está seguro de si una nueva base de datos puede manejar la carga esperada. ¿Qué debe hacer?",
+   "options": [
+    "Añadir una prueba de carga a la definición de hecho",
+    "Añádalo al atraso ajustado por riesgo",
+    "Ejecutar un pico de tiempo",
+    "Pregunte a la comunidad de la práctica"
+   ],
+   "explanation": "Un pico arquitectónico o basado en el riesgo es un experimento corto, con tiempo de caja que responde a un técnico desconocido antes de que el equipo se comprometa a ello. Un tema o consejo atrasado no responde a la pregunta ahora."
+  },
+  "PMIACP-T1-004": {
+   "stem": "¿Qué herramienta hace visibles los avances y obstáculos de un equipo para alguien que pase?",
+   "options": [
+    "Mapa de ruta del producto",
+    "Acuerdo de trabajo",
+    "Mapa de la historia",
+    "radiador de información"
+   ],
+   "explanation": "Un radiador de información es una gran muestra visible de estado, progreso e impedimentos."
+  },
+  "PMIACP-T1-005": {
+   "stem": "Un desarrollador necesita aprender rápidamente las características básicas de una nueva herramienta de prueba. ¿Qué enfoque se ajusta?",
+   "options": [
+    "Revisión de pares",
+    "Mentoring",
+    "Capacitación",
+    "Coaching"
+   ],
+   "explanation": "Entrenamiento transfiere una habilidad definida o un cuerpo de conocimiento. Entrenamiento ayuda a las personas a encontrar sus propias respuestas, y mentoría es una guía a largo plazo de alguien experimentado."
+  },
+  "PMIACP-T1-006": {
+   "stem": "¿Qué práctica da la primera señal de si los clientes están satisfechos?",
+   "options": [
+    "Entregar pequeños incrementos a menudo",
+    "Informes semanales de progreso a los clientes",
+    "Encuestas mensuales de satisfacción",
+    "Una junta asesora al cliente"
+   ],
+   "explanation": "Entregar trabajo en pequeños incrementos pone el producto de trabajo delante de los clientes temprano, por lo que la satisfacción puede ser verificada en uso real. Encuestas, tableros e informes reúnen opiniones sobre los planes."
+  },
+  "PMIACP-T1-007": {
+   "stem": "Una construcción sigue fallando. ¿Por qué la técnica pide \"por qué\" repetidamente para alcanzar la causa subyacente?",
+   "options": [
+    "Estimación de la afinidad",
+    "Cinco por qué",
+    "MoSCoW",
+    "Planificación de póquer"
+   ],
+   "explanation": "Las cinco razones siguen preguntando por qué la respuesta anterior sucedió hasta que alcanza una causa raíz. Las otras son técnicas de estimación y priorización."
+  },
+  "PMIACP-T1-008": {
+   "stem": "¿Qué técnica ha revelado todos sus tarjetas de cálculo en el mismo momento?",
+   "options": [
+    "Estimación de la base",
+    "Estimación de la afinidad",
+    "Tiempo ideal",
+    "Planificación de póquer"
+   ],
+   "explanation": "En la planificación del póquer cada estimador elige una tarjeta privadamente y todo revela a la vez, que limita el anclaje, entonces el equipo discute diferencias."
+  },
+  "PMIACP-T1-009": {
+   "stem": "Un equipo reforma el plan del mes que viene después de una demostración del cliente. ¿Qué valor manifiesto hace este show?",
+   "options": [
+    "Programa de trabajo",
+    "Colaboración con el cliente",
+    "Respondiendo a cambios",
+    "Individuos e interacciones"
+   ],
+   "explanation": "El Manifiesto Agil valora responder a cambios después de un plan. La demo proporcionó retroalimentación y el equipo adaptado, que es ese valor en acción."
+  },
+  "PMIACP-T1-010": {
+   "stem": "¿Qué es un atraso ajustado por riesgo?",
+   "options": [
+    "Backlog ordenados por valor por esfuerzo",
+    "Backlog tamaño en los puntos de historia",
+    "Rebanadas de reinicio divididas en rebanadas de liberación",
+    "Backlog con respuestas a riesgos clasificadas"
+   ],
+   "explanation": "Un atraso ajustado por riesgo añade trabajo de respuesta al riesgo como elementos atrasados y los ordena junto con características, por lo que la reducción del riesgo ocurre pronto."
+  },
+  "PMIACP-T1-011": {
+   "stem": "Un equipo se divide en tres zonas horarias. ¿Qué mejor es la transparencia?",
+   "options": [
+    "Una tabla en línea compartida",
+    "Una tabla en cada sitio",
+    "Un correo electrónico de estado diario",
+    "Una llamada de video semanal"
+   ],
+   "explanation": "Los equipos distribuidos necesitan una estrategia de comunicación que ponga a disposición de todos la misma información actualizada, como una junta digital compartida."
+  },
+  "PMIACP-T1-012": {
+   "stem": "Un miembro del equipo se ve tenso y silencioso cuando se anuncia un plan. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Note para la siguiente retrospectiva",
+    "Entrada privada después",
+    "Pide al equipo que te oponga ahora",
+    "Explique nuevamente el plan en detalle"
+   ],
+   "explanation": "Leer las indicaciones no verbales y seguir de forma privada es parte de la aplicación de la inteligencia emocional. Pedir objeciones frente a todos o esperar la retrospectiva puede no obtener una respuesta honesta."
+  },
+  "PMIACP-T1-013": {
+   "stem": "¿Qué evento ofrece a los interesados una oportunidad regular de dar retroalimentación sobre el producto?",
+   "options": [
+    "Retrospectiva",
+    "Refinación de la acumulación de retraso",
+    "Presión diaria",
+    "Examen de la cuestión"
+   ],
+   "explanation": "El examen de la iteración demuestra el aumento a los interesados cada iteración, por lo que su opinión se recoge periódicamente."
+  },
+  "PMIACP-T1-014": {
+   "stem": "¿Para qué se utiliza un diagrama de pómulo principalmente?",
+   "options": [
+    "Agrupar posibles causas de un problema",
+    "Clasificación de los artículos atrasados por valor de negocio",
+    "Pronunció una fecha de lanzamiento",
+    "Seguimiento de la labor en curso"
+   ],
+   "explanation": "Un diagrama de columna de pescado (Ishikawa) establece posibles causas por categoría para que un equipo pueda investigar la causa raíz de un problema."
+  },
+  "PMIACP-T1-015": {
+   "stem": "¿Qué estiman los puntos de historia?",
+   "options": [
+    "Orden de valor comercial",
+    "Tamaño relativo de la labor",
+    "Tiempo transcurrido para terminar",
+    "Moda sin interrupciones"
+   ],
+   "explanation": "Los puntos de historia son una unidad de tamaño relativa que compara los artículos entre sí. El esfuerzo sin interrupciones es el tiempo ideal, y el tiempo transcurrido se mide después del trabajo, no estimado en relación con otros artículos."
+  },
+  "PMIACP-T1-016": {
+   "stem": "En un nuevo mercado, la causa y el efecto se vuelven claros sólo en la vista trasera. ¿Qué enfoque encaja?",
+   "options": [
+    "Actúa inmediatamente para estabilizarlo",
+    "Aplicar la mejor práctica documentada",
+    "Ejecutar pequeñas sondas seguras para la cara",
+    "Traiga expertos para analizarlo"
+   ],
+   "explanation": "En un sistema complejo la única manera de entender que es interactuar con él, por lo que el equipo ejecuta pequeños experimentos y amplifica qué funciona. Análisis de expertos se adapta a problemas ordenados; acción inmediata se adapta al caos."
+  },
+  "PMIACP-T1-017": {
+   "stem": "Un riesgo tiene un 20% de probabilidad de ocurrir y costaría 15 días. ¿Cuál es su impacto esperado en días?",
+   "options": [
+    "3",
+    "12",
+    "15",
+    "35"
+   ],
+   "explanation": "El impacto esperado es el impacto de los tiempos de probabilidad: 0,2 veces 15 es 3 días. 15 ignora la probabilidad."
+  },
+  "PMIACP-T1-018": {
+   "stem": "En una retrospectiva, un miembro culpa a un colega por una liberación fallida. ¿Qué debe hacer el facilitador?",
+   "options": [
+    "Refocus en el proceso, no la persona",
+    "Tomar la discusión fuera de línea",
+    "Deje que el colega explique lo que pasó",
+    "Pida al equipo que vote por la causa"
+   ],
+   "explanation": "Una cultura no blanca mantiene el objetivo de discusión y el sistema que permitió el fracaso. Pedir al colega que responda al cargo lo convierte en un juicio."
+  },
+  "PMIACP-T1-019": {
+   "stem": "¿Qué construye un ambiente de confianza en un equipo ágil?",
+   "options": [
+    "Eventos periódicos de creación de equipos",
+    "Intercambio de información abierto",
+    "Definiciones claras de función",
+    "Objetivos de desempeño compartidos del equipo"
+   ],
+   "explanation": "El esquema proporciona una comunicación transparente como ejemplo de establecer confianza. Los objetivos, roles y eventos tienen otros propósitos."
+  },
+  "PMIACP-T1-020": {
+   "stem": "Las tres últimas iteraciones de un equipo entregaron 20, 24 y 22 puntos. Quedan 132 puntos. ¿Sobre cuántas iteraciones quedan?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "explanation": "La velocidad media es (20 + 24 + 22) dividida por 3, que es 22. 132 dividida por 22 es 6 iteraciones. Usando la mejor iteración sola (24) da 5.5, un pronóstico optimista: 5 iteraciones a ese ritmo todavía dejarían el trabajo."
+  },
+  "PMIACP-T1-021": {
+   "stem": "¿Qué técnica clasifica los requisitos en debe tener, debe tener, podría tener y no tendrá?",
+   "options": [
+    "Planificación de póquer",
+    "Análisis de Kano",
+    "Votación",
+    "MoSCoW"
+   ],
+   "explanation": "MoSCoW es una técnica de priorización basada en el valor llamada por sus cuatro categorías."
+  },
+  "PMIACP-T1-022": {
+   "stem": "El equipo tiene tres maneras de arreglar un defecto recurrente. ¿Cómo debe elegir?",
+   "options": [
+    "Agregue la solución más barata",
+    "De acuerdo con la solución más rápida",
+    "Concuerda con la solución más valiosa",
+    "Concuerda con la solución más segura"
+   ],
+   "explanation": "El esquema dice que para determinar con el equipo las estrategias de resolución que añadirán el mayor valor. Costo, velocidad y seguridad materia, pero valor decide."
+  },
+  "PMIACP-T1-023": {
+   "stem": "Un cheque de idoneidad muestra que uno entregable tiene requisitos fijos y regulados. ¿Qué es una respuesta razonable?",
+   "options": [
+    "Entregalo en cortos de todos modos",
+    "Planea esa parte de forma predictiva",
+    "Añadir un punto para explorarlo",
+    "Usa Kanban para esa parte"
+   ],
+   "explanation": "Las herramientas de idoneidad muestran dónde encaja el ágil y dónde no. Los requisitos fijados y regulados son un mal ajuste para la iteración, por lo que un híbrido planea que parte predictivamente y ejecuta el resto de forma adaptativa."
+  },
+  "PMIACP-T1-024": {
+   "stem": "¿Qué muestra un riesgo quema el gráfico?",
+   "options": [
+    "Exposición total de riesgo con el tiempo",
+    "Trabajos que quedan con el tiempo",
+    "Trabajar en cada estado con el tiempo",
+    "Alcance completado con el tiempo"
+   ],
+   "explanation": "Un riesgo quema trama la exposición total del riesgo del equipo cada iteración, que debe caer como los riesgos se mitiguen. Los otros describen un descomposición, un diagrama de flujo acumulativo y un quemadura."
+  },
+  "PMIACP-T1-025": {
+   "stem": "¿Qué técnica talla muchas historias rápidamente colocandolas en una pared junto a otras similares?",
+   "options": [
+    "Ancha Delphi",
+    "Estimación de tres puntos",
+    "Estimación de la afinidad",
+    "Punto de función contando"
+   ],
+   "explanation": "Afinidad estimando grupos de elementos de tamaño similar juntos, que es una manera rápida de tamaño un gran atraso."
+  },
+  "PMIACP-T1-026": {
+   "stem": "¿Qué describe el diálogo en lugar de debate?",
+   "options": [
+    "Persuadir a otros con pruebas",
+    "Alcanzar una decisión rápida",
+    "Elegir entre dos posiciones",
+    "Explorar ideas para entenderlas"
+   ],
+   "explanation": "El esquema pide a los practicantes que fomenten el diálogo sobre el debate. El diálogo explora las opiniones juntas; la persuadir y elegir entre posiciones son debates."
+  },
+  "PMIACP-T1-027": {
+   "stem": "¿Qué clase de líder describe la Guía de Escrúpulos al Maestro de Escrúmenes como?",
+   "options": [
+    "Uno que sirve",
+    "Uno que asigna",
+    "Uno que audita",
+    "Uno que manda"
+   ],
+   "explanation": "La Guía de Escrúpulos 2020 describe a los Maestros de Escrúmenes como verdaderos líderes que sirven al Equipo de Escrúmina y a la organización más grande."
+  },
+  "PMIACP-T1-028": {
+   "stem": "Un comité directivo pregunta cuándo estará listo una liberación. ¿Qué métrica se adapta a ese público?",
+   "options": [
+    "Ordenación de la tarea Sprint",
+    "Gráfico de encendido de liberación",
+    "Desarrollamiento diario de la huella",
+    "Gráfico de edad del artículo del trabajo"
+   ],
+   "explanation": "La medición debe ajustarse al público. Un encendido de liberación muestra el alcance completo contra el alcance total con el tiempo, lo que responde a una pregunta de pronóstico; los gráficos de nivel de impresión no llegan a la liberación."
+  },
+  "PMIACP-T1-029": {
+   "stem": "Un nuevo equipo sigue discutiendo sobre cuándo deberían ocurrir las revisiones de código. ¿Qué deberían crear?",
+   "options": [
+    "Definición de hecho",
+    "Plan de lanzamiento",
+    "Acuerdo de trabajo",
+    "Visión de flete de equipo"
+   ],
+   "explanation": "Un acuerdo de trabajo es el propio conjunto de reglas del equipo para cómo funciona juntos, como cuando ocurren las revisiones. La definición de hecho establece la barra de calidad para el trabajo terminado, no hábitos de equipo."
+  },
+  "PMIACP-T1-030": {
+   "stem": "¿Qué práctica permite a la gente de muchos equipos compartir el conocimiento sobre un tema regularmente?",
+   "options": [
+    "Examen de la impresión",
+    "Presión diaria",
+    "Escrúpulos de escrúpulos",
+    "Comunidad de práctica"
+   ],
+   "explanation": "Las comunidades de práctica reúnen a personas con un interés compartido entre los equipos para aprender de los demás. Un escrutinio de escrumas coordina las dependencias, no un tema."
+  },
+  "PMIACP-T1-031": {
+   "stem": "Para obtener la respuesta temprana, ¿quién debería ver un aumento terminado?",
+   "options": [
+    "El equipo QA",
+    "Interesados y clientes",
+    "Todo el equipo de desarrollo",
+    "El propietario del producto primero"
+   ],
+   "explanation": "Los incrementos de valor se demuestran para la retroalimentación temprana de las personas que utilizarán o pagarán por el producto."
+  },
+  "PMIACP-T1-032": {
+   "stem": "¿Qué técnica mapa cada paso de la solicitud a la entrega para encontrar retrasos?",
+   "options": [
+    "Taller de a medida de procesos",
+    "Cartografía de la mente",
+    "Clasificación de secuencias de valor",
+    "Cartografía de historia"
+   ],
+   "explanation": "El mapeo de flujo de valor visualiza el flujo de valor final a extremo, separando el valor añadido del tiempo no con valor añadido."
+  },
+  "PMIACP-T1-033": {
+   "stem": "¿Qué habilitador de esbozo para acortar los lazos de retroalimentación se refiere a los interesados?",
+   "options": [
+    "Criterios de validación con ellos",
+    "Demostrar aumentos a ellos",
+    "Metrícula radiada para ellos",
+    "Incluirlos desde el primer día"
+   ],
+   "explanation": "Bajo Retroalimentación Corta los bucles del esquema dice incluir a los interesados desde el primer día. Las métricas radiantes, demostrando incrementos y validando criterios de aceptación pertenecen a otras tareas."
+  },
+  "PMIACP-T1-034": {
+   "stem": "Un equipo sigue esperando que el practicante tome todas las decisiones. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Hacer preguntas que les permitan decidir",
+    "Decisiones de mano para el propietario del producto",
+    "Configurar un giro de los decisores",
+    "Tomar la decisión y explicar por qué"
+   ],
+   "explanation": "Empoderar a un equipo significa entrenarlo para tomar sus propias decisiones. Decidir por ello, incluso con razones, lo mantiene dependiente, y mover decisiones a otra persona no construye esa capacidad."
+  },
+  "PMIACP-T1-035": {
+   "stem": "La velocidad cae agudamente por dos iteraciones y nadie sabe por qué. ¿Qué debería pasar?",
+   "options": [
+    "Analizarlo juntos en la retrospectiva",
+    "Compare con la velocidad de otros equipos",
+    "Pregúntele al propietario del producto para analizarlo",
+    "Que el facilitador audite las estimaciones"
+   ],
+   "explanation": "El equipo revisa y analiza las métricas, y la retrospectiva es donde examina lo que cambió. La velocidad no es comparable en todos los equipos."
+  },
+  "PMIACP-T1-036": {
+   "stem": "¿Qué debería establecer el objetivo para un aumento?",
+   "options": [
+    "La velocidad del equipo",
+    "El plan de proyecto original",
+    "Los elementos más grandes que quedan",
+    "Prioridades institucionales actuales"
+   ],
+   "explanation": "Los objetivos del incremento se definen de modo que se alinea con las prioridades de negocio como son ahora. La velocidad limita cuánto encaja, no cuál es el objetivo."
+  },
+  "PMIACP-T1-037": {
+   "stem": "Cinco equipos construyen un producto y siguen bloqueando el uno al otro. ¿Qué práctica los coordina?",
+   "options": [
+    "Retrospectivas conjuntas cada mes",
+    "Una revisión de la huella combinada",
+    "Escrúpulos de escrúpulos",
+    "Una definición compartida de hecho"
+   ],
+   "explanation": "Un escrúpulo de escrúpulos se reúne a menudo para gestionar dependencias y bloqueadores de equipo cruzado. Una definición compartida de las retrospectivas conjuntas y revisiones combinadas ayudan a alinear, pero ninguna se ocupa de bloquear día a día."
+  },
+  "PMIACP-T1-038": {
+   "stem": "¿Un mapa de flujo de valor separa qué dos tipos de tiempo?",
+   "options": [
+    "Tiempo ideal y transcurrido",
+    "Tiempo de espera y amortiguado",
+    "Tiempo de impresión y liberación",
+    "Tiempo transcurrido previsto y real"
+   ],
+   "explanation": "El mapeo de flujo de valor visualiza el flujo de valor final a extremo, separando el valor añadido del tiempo no con valor añadido, como la espera."
+  },
+  "PMIACP-T1-039": {
+   "stem": "Un nuevo equipo construirá un sistema como el otro equipo construido el año pasado. ¿Qué debe hacer primero?",
+   "options": [
+    "Habla con el equipo que lo construyó",
+    "Estudie el código del sistema",
+    "Revisa el atraso del equipo",
+    "Lea el informe final del proyecto"
+   ],
+   "explanation": "Aprovechar los conocimientos organizativos significa aprovechar iniciativas similares, su gente y procesos. Las personas que hicieron el trabajo tienen mucho más que cualquier informe, código o atraso."
+  },
+  "PMIACP-T1-040": {
+   "stem": "¿Qué tabla muestra trabajo moviendo a través de columnas como Hacer, Hacer y Hacer?",
+   "options": [
+    "Mapa de ruta del producto",
+    "Gráfico de grabación",
+    "Mapa de la historia",
+    "Tablero de Kanban"
+   ],
+   "explanation": "Un Kanban o tablero de tareas visualiza los elementos de trabajo y su estado en columnas que siguen el flujo de trabajo."
+  },
+  "PMIACP-T1-041": {
+   "stem": "¿Qué técnica prueba una idea de negocio rápidamente a través de un lazo de construcción, medida y aprendizaje?",
+   "options": [
+    "Diseño de pensamiento",
+    "Clasificación de secuencias de valor",
+    "Arranca magra",
+    "Kaizen"
+   ],
+   "explanation": "La puesta en marcha de Lean se construye en ciclos de construcción corta, medida y aprendizaje que validan ideas con usuarios reales. El diseño comienza por la empatía del usuario y prototipos."
+  },
+  "PMIACP-T1-042": {
+   "stem": "Un desacuerdo entre dos desarrolladores se ha convertido en comentarios personales. ¿Qué debe ser primero?",
+   "options": [
+    "Recuérdalos del acuerdo de trabajo",
+    "Comprender lo que realmente está detrás de él",
+    "Traigan a ambos juntos para hablar de ello",
+    "Déjalo para la próxima retrospectiva"
+   ],
+   "explanation": "El esquema dice identificar la causa raíz y el nivel del conflicto antes de elegir cómo responder. Hablar o señalar el acuerdo son respuestas, y vienen después de ese paso."
+  },
+  "PMIACP-T1-043": {
+   "stem": "¿Cómo confirma un equipo que los entregables de una iteración son aceptables?",
+   "options": [
+    "Revisa la velocidad del equipo",
+    "Compruebe las horas registradas",
+    "Revisa la quemadura de la huella",
+    "Comprobación contra los criterios de aceptación"
+   ],
+   "explanation": "El esquema dice validar que los entregables de iteración cumplen con los criterios de aceptación. La velocidad, los quemaduras y horas muestran progreso y esfuerzo, no si el entregable satisface la necesidad del cliente."
+  },
+  "PMIACP-T1-044": {
+   "stem": "Una retrospectiva encuentra que los desvíos a las pruebas causan retrasos. ¿Cuál es el mejor próximo paso?",
+   "options": [
+    "Créelo en la próxima reunión de revisión de la sprint",
+    "Seguimiento de la hora de entrega y volver a visitar más tarde",
+    "Elige un cambio para probar la próxima iteración",
+    "Añada el problema al producto atraso"
+   ],
+   "explanation": "Los resultados retrospectivos se utilizan aceptando una pequeña mejora concreta y probandola en la próxima iteración. La revisión de la huella inspecciona el producto, el atraso del producto tiene trabajo de producto, y el seguimiento por sí solo no cambia nada."
+  },
+  "PMIACP-T1-045": {
+   "stem": "¿Qué término describe mejoras continuas y pequeñas en cómo se realiza el trabajo?",
+   "options": [
+    "Muda",
+    "Kaizen",
+    "Kanban",
+    "Jidoka"
+   ],
+   "explanation": "Kaizen significa mejora continua a través de pequeños cambios. Está en la lista de técnicas de mejora de procesos del esquema."
+  },
+  "PMIACP-T1-046": {
+   "stem": "En una tabla de Kanban, una columna tiene mucho más elementos que su límite de la IP. ¿Qué es esta señal?",
+   "options": [
+    "Una limitación en esa etapa",
+    "Capacidad de ocio en esa etapa",
+    "Retrabaja en una etapa posterior",
+    "Bajo demanda aguas arriba"
+   ],
+   "explanation": "El trabajo que se acumula más allá del límite de la IP en una columna muestra que el escenario no puede mantenerse, un obstáculo. Visualizar el trabajo hace que esto sea visible para que el equipo pueda actuar."
+  },
+  "PMIACP-T1-047": {
+   "stem": "Un equipo arregla silenciosamente un problema de proceso sin ser preguntado. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Gracias en privado",
+    "Pídeles que lo levanten contigo primero",
+    "Reconocer el comportamiento abiertamente",
+    "Añádalo a los docs de proceso del equipo"
+   ],
+   "explanation": "Reconocer y celebrar el comportamiento ágil lo refuerza. La mejora autoorganizada es exactamente el comportamiento para alentar."
+  },
+  "PMIACP-T1-048": {
+   "stem": "¿Qué es un especialista en generalización?",
+   "options": [
+    "Coordinador de varios especialistas",
+    "Equilibrio en todo",
+    "Experto en una habilidad estrecha",
+    "Profundo en una habilidad, capaz en otros"
+   ],
+   "explanation": "Un especialista en generalización tiene profundidad en una zona más habilidad de trabajo en otros, para que puedan ayudar donde sea que el trabajo del equipo lo necesite."
+  },
+  "PMIACP-T1-049": {
+   "stem": "¿Qué enfoque generalmente resuelve mejor un conflicto de equipo?",
+   "options": [
+    "Colaborar en una solución compartida",
+    "Compromiso para que ambos ganar un poco",
+    "Que el facilitador proponga una solución",
+    "Acompañe la vista del otro lado"
+   ],
+   "explanation": "El esquema pide a los profesionales que promuevan un enfoque colaborativo para el conflicto, donde ambas partes trabajen una solución que satisfaga sus intereses compartidos."
+  },
+  "PMIACP-T1-050": {
+   "stem": "¿Qué técnica ayuda a un equipo a aprender quiénes son sus clientes y qué necesitan?",
+   "options": [
+    "Clasificación de secuencias de valor",
+    "Entrevistas de clientes",
+    "Planificación de póquer",
+    "Retrospectivas"
+   ],
+   "explanation": "Identificar y analizar clientes y sus necesidades comienzan con hablar con ellos. Los otros miran el proceso o estimaciones del equipo."
+  },
+  "PMIACP-T1-051": {
+   "stem": "Un desarrollador discutió por otro marco pero el equipo eligió diferente. ¿Qué deberían hacer ahora?",
+   "options": [
+    "Prototipo de la otra opción para comparar",
+    "Pide un nuevo giro de la siguiente sprint",
+    "Levantenlo de nuevo en la retrospectiva",
+    "Retroceda la decisión plenamente"
+   ],
+   "explanation": "El esquema pide a los practicantes que se comprometan a las decisiones del equipo incluso en desacuerdo. Un nuevo voto, reabrirlo en la retrospectiva o un prototipo lateral mantiene vivo el desacuerdo."
+  },
+  "PMIACP-T1-052": {
+   "stem": "¿Qué es lo que un límite de la OMPI anima a un equipo a hacer?",
+   "options": [
+    "Acabar los elementos antes de tomar más",
+    "Hacer trabajo visible para todos",
+    "Tamaño de los artículos relativos entre sí",
+    "Artículos de pedido por valor de negocio"
+   ],
+   "explanation": "Limitar el trabajo en curso hace que el equipo termine lo que tiene antes de hacer un nuevo trabajo, que acorta el tiempo del ciclo. El tamaño, visualización y el orden de valor relativos son prácticas separadas."
+  },
+  "PMIACP-T1-053": {
+   "stem": "¿Cuál es la mejor manera de definir qué valor se verá como una característica?",
+   "options": [
+    "Acordar la definición de hecho",
+    "Acordar el alcance de la característica",
+    "Criterios de éxito convenidos",
+    "Criterios de aceptación de acuerdo"
+   ],
+   "explanation": "El esquema dice definir cómo será el valor, como criterios de éxito. Criterios de aceptación y definición de hecho dicen cuando el trabajo está completo, no si éste entregó valor."
+  },
+  "PMIACP-T1-054": {
+   "stem": "Los interesados describen el propósito del producto de maneras muy diferentes. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Adoptar la versión del patrocinador",
+    "Construir un entendimiento común de él",
+    "Combina todas las versiones en un documento",
+    "Dejar que el dueño del producto elija uno"
+   ],
+   "explanation": "El practicante define y asegura un entendimiento común del propósito y la visión con todos los actores. Elegir o fusionar versiones deja a las personas que no lo comparten."
+  },
+  "PMIACP-T1-055": {
+   "stem": "Un cliente clave cambia las prioridades en medio de una liberación. ¿Qué debe hacer el equipo?",
+   "options": [
+    "Re-ranque el atraso con ellos",
+    "Administrar una solicitud formal de cambio",
+    "Termina el lanzamiento, luego re-plan",
+    "Añádalo a la actual sprint"
+   ],
+   "explanation": "Los equipos ágiles responden a las prioridades cambiantes reordenando el atraso con el cliente para que el próximo trabajo los refleje. Empujar el trabajo en una huella en marcha o esperar un proceso de cambio ralentiza la respuesta."
+  },
+  "PMIACP-T1-056": {
+   "stem": "¿Qué dos acciones motivan a los miembros del equipo a experimentar y a asumir riesgos? (Elija dos.)",
+   "options": [
+    "El conde falló en los exámenes",
+    "Aprobar cada idea con antelación",
+    "Recompensar sólo ideas exitosas",
+    "Dar tiempo para experimentos",
+    "Celebrar lecciones de intentos fallidos"
+   ],
+   "explanation": "La gente experimenta cuando el fracaso se trata como aprendizaje y el tiempo se reserva para él. Penalizar el fracaso o recompensar sólo el éxito desalienta la toma de riesgos."
+  },
+  "PMIACP-T1-057": {
+   "stem": "Un proyecto ágil tiene un valor ganado de 90.000 y un costo real de 100.000. ¿Cuál es el CPI?",
+   "options": [
+    "0.1",
+    "0.9",
+    "1.11",
+    "10"
+   ],
+   "explanation": "El IPC se gana valor dividido por costo real: 90.000 divididos por 100.000 es 0.9, por lo que cada unidad gastado gana 0,9 de valor planificado. 1.11 divide el otro camino redondo."
+  },
+  "PMIACP-T1-058": {
+   "stem": "¿Qué dos rasgos ayudan a un grupo a convertirse en un equipo ágil de alto rendimiento? (Elija dos.)",
+   "options": [
+    "Propiedad compartida de los objetivos",
+    "Miembros estables con el tiempo",
+    "Trabajo asignado por un gerente",
+    "Funciones fijadas por título de trabajo",
+    "Miembros se dividieron en muchos equipos"
+   ],
+   "explanation": "Los equipos de alto rendimiento crecen de la membresía estable y la propiedad colectiva de los objetivos. Los papeles fijos, la asignación de arriba abajo y los miembros se extienden delgados en todos los equipos trabajan contra ambos."
+  },
+  "PMIACP-T1-059": {
+   "stem": "Los interesados siguen sacando a los desarrolladores a las solicitudes de lado. ¿Qué ayuda a proteger el flujo?",
+   "options": [
+    "Acortar la longitud de la iteración",
+    "Agregue una rotación de apoyo en el equipo",
+    "Enviar solicitudes a través de un contacto",
+    "Mantenga una capacidad de amortiguar cada sprint"
+   ],
+   "explanation": "El esquema dice que escudriñar al equipo de interrupciones, por ejemplo creando interfaces de equipo como un contacto para solicitudes entrantes. Un búfer o rotación absorbe interrupciones en lugar de proteger al equipo de ellos."
+  },
+  "PMIACP-T1-060": {
+   "stem": "Una característica cuesta 20.000 para construir y devuelve 50.000 en beneficios. ¿Cuál es su ROI como porcentaje?",
+   "options": [
+    "30%",
+    "60%",
+    "150%",
+    "250%"
+   ],
+   "explanation": "ROI es beneficio neto dividido por costo: (50.000 menos 20.000) dividido por 20.000 es 1,5, o 150 por ciento. 250 por ciento divide beneficios por costo sin subcontratar el costo."
+  },
+  "PMIACP-T2-001": {
+   "stem": "¿Quién ordena los elementos atrasados con entrada del cliente y los interesados?",
+   "options": [
+    "Patrocinador del proyecto",
+    "Desarrolladores solos",
+    "Facilitador del equipo",
+    "Propietario del producto"
+   ],
+   "explanation": "El propietario del producto ordena el atraso, priorizando artículos con clientes e interesados. Desarrolladores estiman y planifican su trabajo pero no establecen prioridad de negocio."
+  },
+  "PMIACP-T2-002": {
+   "stem": "Un equipo no está seguro de que los usuarios quieren una nueva característica. ¿Cuál es la manera más rápida de aprender?",
+   "options": [
+    "Ejecute una encuesta de usuarios destinatarios",
+    "Libera una rebanada fina, luego mide",
+    "Mantenga un taller de diseño con ventas",
+    "Escribe personas de usuario para la función"
+   ],
+   "explanation": "Construir un pequeño aumento y ver el uso real valida la necesidad con evidencia. Encuestas, personas y opiniones de ventas dicen lo que la gente espera, no lo que hacen."
+  },
+  "PMIACP-T2-003": {
+   "stem": "¿Qué gráfico, revisado cada iteración, muestra si el riesgo del equipo está cayendo?",
+   "options": [
+    "Gráfico de quemados de impresión",
+    "Diagrama de flujo acumulativo",
+    "Gráfico de encendido de liberación",
+    "Riesgo quema de mapa"
+   ],
+   "explanation": "Un riesgo quema parcelas exposición total de riesgo cada iteración, por lo que el equipo puede monitorear el riesgo durante todo el parto."
+  },
+  "PMIACP-T2-004": {
+   "stem": "¿Qué dos elementos pertenecen al radiador de información de un equipo? (Elija dos.)",
+   "options": [
+    "Notas privadas del administrador",
+    "Impedidos actuales",
+    "Ranking de desarrolladores",
+    "Horas de cada persona",
+    "Quema de sprint"
+   ],
+   "explanation": "Un radiador muestra el estado, progreso, riesgos e impedimentos del equipo. Horas y clasificaciones individuales lo convierten en vigilancia y socavan la confianza."
+  },
+  "PMIACP-T2-005": {
+   "stem": "Un ingeniero superior guía a un junior a través de las opciones de carrera durante varios meses. ¿Qué es esto?",
+   "options": [
+    "Supervisión",
+    "Mentoring",
+    "Coaching",
+    "Capacitación"
+   ],
+   "explanation": "La mentoría es una guía continua de alguien con más experiencia, a menudo sobre carrera y artesanía. La formación enseña una habilidad definida."
+  },
+  "PMIACP-T2-006": {
+   "stem": "Un cliente encuentra una pantalla entregada difícil de usar. ¿Qué evento debería hacer esto?",
+   "options": [
+    "Refinación de la acumulación de retraso",
+    "La retrospectiva del equipo",
+    "Examen de ese aumento",
+    "Planificación de la información"
+   ],
+   "explanation": "Buscar comentarios tempranos significa mostrar cada aumento a los clientes en su revisión, mientras que una solución es todavía barato."
+  },
+  "PMIACP-T2-007": {
+   "stem": "¿Qué herramienta clasifica posibles causas en categorías como personas, procesos y herramientas?",
+   "options": [
+    "Diagrama de Ishikawa",
+    "Gráfico de grabación",
+    "Modelo de Kano",
+    "Mapa de la historia"
+   ],
+   "explanation": "Un grupo de diagramas de Ishikawa o de hueso de pescado causa en categorías a lo largo de la columna vertebral de un problema. Es una herramienta de causa raíz en el esquema."
+  },
+  "PMIACP-T2-008": {
+   "stem": "¿Qué hace principalmente la refinamiento atrasado?",
+   "options": [
+    "Clarify, elementos de división y tamaño",
+    "Planifique el trabajo para la iteración",
+    "Mejorar cómo funciona el equipo",
+    "Inspeccionar el incremento con los interesados"
+   ],
+   "explanation": "La refinamiento aclara los elementos atrasados, les prioriza, los descompone como es necesario y los tamaños colectivamente. Los otros describen una revisión, planificación de la iteración y una retrospectiva."
+  },
+  "PMIACP-T2-009": {
+   "stem": "¿Qué medida los principios del Manifiesto Agil llaman la medida primaria del progreso?",
+   "options": [
+    "Conversación cara a cara",
+    "Satisfacción de clientes",
+    "Excelencia técnica",
+    "Programa de trabajo"
+   ],
+   "explanation": "El principio dice que el software de trabajo es la medida primaria de progreso. Las otras frases provienen de otros principios."
+  },
+  "PMIACP-T2-010": {
+   "stem": "Dos impedimentos bloquean al equipo de inmediato. ¿Cómo deben manejarse?",
+   "options": [
+    "Los arregle por costo para eliminar",
+    "Los atrapó por cuánto tiempo esperó",
+    "Los arrancó por impacto en el objetivo",
+    "Los arrancó por votación de equipo"
+   ],
+   "explanation": "El esbozo dice que priorice las actividades de eliminación de obstáculos y mitigación de riesgos, lo que significa clasificación por impacto en el objetivo."
+  },
+  "PMIACP-T2-011": {
+   "stem": "¿Qué proporciona una sincronización de equipo diario corta principalmente?",
+   "options": [
+    "Reflexión en el proceso del equipo",
+    "Progresos y bloqueos en vista",
+    "Revisión del aumento terminado",
+    "Un plan para todo el sprint"
+   ],
+   "explanation": "La sincronización diaria hace visibles los avances y los obstáculos para todo el equipo. La planificación de la impresión, la revisión y la retrospectiva cubren a los demás."
+  },
+  "PMIACP-T2-012": {
+   "stem": "¿Qué habilidad de inteligencia emocional ayuda más cuando un compañero de equipo está frustrado?",
+   "options": [
+    "Automoción",
+    "Capacidad social",
+    "Autorregulación",
+    "Empatía"
+   ],
+   "explanation": "Las técnicas de inteligencia emocional aumentan la empatía, lo que permite al practicante entender la frustración antes de intentar resolverla."
+  },
+  "PMIACP-T2-013": {
+   "stem": "¿Qué dos prácticas ayudan a evaluar la satisfacción del cliente durante el parto? (Elija dos.)",
+   "options": [
+    "Releer el contrato original",
+    "Contando líneas de código",
+    "Encuestas cortas después del uso",
+    "Horas de seguimiento del desarrollador",
+    "Demos regulares a los clientes"
+   ],
+   "explanation": "Demos y encuestas cortas preguntan directamente a los clientes cómo funciona el producto para ellos. Tamaño del código, horas y el contrato no dicen nada sobre satisfacción."
+  },
+  "PMIACP-T2-014": {
+   "stem": "Un bloqueador se ha sentado en la junta durante una semana sin dueño. ¿Qué habilitador de contorno no se está cumpliendo?",
+   "options": [
+    "Refiniendo el atraso del producto",
+    "Resolución de problemas temporales",
+    "Metrícula radiante para todos",
+    "Limitación de la labor en curso"
+   ],
+   "explanation": "Facilitar la resolución de problemas incluye asegurar que los problemas se resuelvan oportunamente. Un bloqueador de la semana no reconocido falla en eso."
+  },
+  "PMIACP-T2-015": {
+   "stem": "¿Qué técnica de estimación utiliza rondas anónimas de estimaciones con discusión entre?",
+   "options": [
+    "Camiseta de tamaño",
+    "Planificación de póquer",
+    "Ancha Delphi",
+    "Días ideales"
+   ],
+   "explanation": "Wideband Delphi recoge estimaciones anónimamente, discute la propagación y repite hasta que convergen."
+  },
+  "PMIACP-T2-016": {
+   "stem": "Una salchicha en vivo se está propagando y nadie sabe por qué. ¿Cuál respuesta encaja primero?",
+   "options": [
+    "Acto para estabilizarse, luego evaluar",
+    "Esperar el informe de la causa raíz",
+    "Reúne expertos para analizarlo",
+    "Ejecutar varios experimentos pequeños"
+   ],
+   "explanation": "Una situación caótica necesita una acción estabilizadora inmediata antes de cualquier otra cosa. Los experimentos y el análisis de expertos vienen una vez que la situación está bajo control."
+  },
+  "PMIACP-T2-017": {
+   "stem": "¿Qué hace un equipo en una pre-mortem?",
+   "options": [
+    "Reseña lo que pasó la última sprint",
+    "Imagina el fracaso y pregunta por qué",
+    "Pregunta por qué cinco veces seguidas",
+    "Mapa los pasos de la idea al cliente"
+   ],
+   "explanation": "Un pre-mortem pide al equipo que imagine que el proyecto ha fracasado y que se descifra por qué, por lo que los riesgos superficiales antes de que ocurran. Los otros describen una retrospectiva, las cinco razones y el mapeo de flujo de valor."
+  },
+  "PMIACP-T2-018": {
+   "stem": "Un desarrollador junior ve un defecto en el diseño de un senior pero se mantiene en silencio. ¿Qué sugiere esto?",
+   "options": [
+    "Baja seguridad psicológica",
+    "Papeles de equipo sucio",
+    "Proceso de revisión de diseño débil",
+    "Bajo compromiso de equipo"
+   ],
+   "explanation": "Cuando la gente tiene miedo de hablar sobre un problema que han visto, el equipo carece de seguridad psicológica. Un proceso de revisión o roles no explicaría el silencio."
+  },
+  "PMIACP-T2-019": {
+   "stem": "La autoevaluación de un equipo muestra habilidades de prueba débiles. ¿Quién debería poseer el plan para mejorarlas?",
+   "options": [
+    "El gerente de pruebas, con RRHH",
+    "El entrenador, con la entrada del equipo",
+    "El propietario del producto, con el equipo",
+    "El equipo, con la ayuda del entrenador"
+   ],
+   "explanation": "La producción de autoevaluación se utiliza para ayudar al equipo a desarrollar sus propias capacidades, por lo que el equipo posee el plan y el profesional lo apoya."
+  },
+  "PMIACP-T2-020": {
+   "stem": "¿Qué métrica es la cuenta de los artículos de trabajo terminados por unidad de tiempo?",
+   "options": [
+    "Edad del trabajo",
+    "Tiempo de arrendamiento",
+    "Throughput (rendimiento real)",
+    "Hora del ciclo"
+   ],
+   "explanation": "La Guía Kanban define la entrada como el número de artículos de trabajo terminados por unidad de tiempo."
+  },
+  "PMIACP-T2-021": {
+   "stem": "Una historia es vaga y el equipo no puede tallarla. ¿Qué debería pasar?",
+   "options": [
+    "Clarúcelo con el propietario",
+    "Talla como una épica",
+    "Dividirlo en historias más pequeñas",
+    "Ejecutar un punto para explorarlo"
+   ],
+   "explanation": "Aclarar el elemento atraso viene antes de dimensionar o dividirlo. Cuando la necesidad misma es poco clara, el propietario del producto puede aclararlo directamente, que es más rápido que un pico."
+  },
+  "PMIACP-T2-022": {
+   "stem": "¿Cuándo el intercambio de conocimientos funciona mejor en un equipo ágil?",
+   "options": [
+    "Cuando sucede en cada liberación",
+    "Cuando el tiempo se reserva para él",
+    "Cuando los expertos lo dirigen",
+    "Cuando se salva para el final"
+   ],
+   "explanation": "El esquema pide a los practicantes que asigne tiempo para compartir conocimientos y las actualizaciones que necesita. Compartir exprimido en tiempo libre rara vez ocurre."
+  },
+  "PMIACP-T2-023": {
+   "stem": "Un proyecto regulado necesita documentos de cumplimiento fijo pero tiene características de software inciertas. ¿Qué enfoque se ajusta?",
+   "options": [
+    "Scrum",
+    "Kanban",
+    "Enfoque híbrido",
+    "Enfoque predictivo"
+   ],
+   "explanation": "Los practicantes integran modelos basados en la necesidad: trabajo impulsado por el plan para los entregables fijos y regulados y trabajo iterativo para las características inciertas."
+  },
+  "PMIACP-T2-024": {
+   "stem": "Un riesgo en el atraso tiene una probabilidad del 40% y costaría 25 puntos de historia. ¿Cuál es su exposición en puntos?",
+   "options": [
+    "10",
+    "15",
+    "25",
+    "65"
+   ],
+   "explanation": "La exposición al riesgo es un impacto de tiempos de probabilidad: 0.4 veces 25 es 10 puntos, que es cómo un riesgo ajustado de filas de riesgo corre el riesgo de trabajar contra las características. 25 ignora la probabilidad."
+  },
+  "PMIACP-T2-025": {
+   "stem": "¿Cómo debe un equipo medir la entrega de valor de sus incrementos?",
+   "options": [
+    "Puntos entregados por sprint",
+    "Características que los usuarios pidieron",
+    "Defectos encontrados después de la liberación",
+    "Resultados para los usuarios"
+   ],
+   "explanation": "El valor se mide por resultados como la satisfacción del cliente o el aumento de ventas, no por lo que se construyó o lo rápido."
+  },
+  "PMIACP-T2-026": {
+   "stem": "¿Cómo se debe dar una retroalimentación constructiva?",
+   "options": [
+    "Se ha ahorrado una reunión única",
+    "Por escrito, así que hay un registro",
+    "Equilibrado, con elogio alrededor de él",
+    "Específico, oportuno y sobre comportamiento"
+   ],
+   "explanation": "La retroalimentación útil es específica, cercana al evento y sobre comportamiento en lugar de personalidad. La agitación en elogio lo borre, y guardarlo o escribirlo retrasa."
+  },
+  "PMIACP-T2-027": {
+   "stem": "¿Qué práctica promueve la propiedad colectiva de los objetivos?",
+   "options": [
+    "Una matriz de habilidades de equipo",
+    "Rotación de funciones por equipo",
+    "Compromiso de un equipo único",
+    "Objetivos de velocidad de todo el equipo"
+   ],
+   "explanation": "La propiedad colectiva proviene de todo el equipo que se compromete a un objetivo. Los objetivos de la velocidad, matrices de habilidades y rotación de roles sirven a otros propósitos."
+  },
+  "PMIACP-T2-028": {
+   "stem": "¿Por qué un equipo debe irradiar sus métricas a la audiencia relevante?",
+   "options": [
+    "Así que las decisiones utilizan los mismos datos",
+    "Así que el equipo puede autoorganizarse",
+    "Así que los interesados confían en el plan",
+    "Así que la velocidad puede compararse"
+   ],
+   "explanation": "La métrica radiante hace visible la misma información a todos los que deciden, de modo que las ideas métricas pueden impulsar las decisiones. La velocidad no es comparable en todos los equipos."
+  },
+  "PMIACP-T2-029": {
+   "stem": "Un equipo nuevo en ágil quiere dejar retrospectivas en su segunda semana. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Acortarlos a quince minutos cada uno",
+    "Mantenlos y explícales su propósito",
+    "Sostenlos todos los otros sprint",
+    "Deja que el equipo los ejecute sin ti"
+   ],
+   "explanation": "El practicante evalúa el entendimiento y la adaptación del equipo, y un equipo de dos semanas en no ha visto todavía el valor de la reflexión. Acortar, saltar o alejarse antes de comprender que debilita el circuito de aprendizaje."
+  },
+  "PMIACP-T2-030": {
+   "stem": "¿Qué es un ejemplo de un activo de conocimiento organizativo?",
+   "options": [
+    "El acuerdo de trabajo del equipo",
+    "Esta carta de descomposición de huellas",
+    "El atraso actual de la huella",
+    "Lecciones derivadas de trabajos similares"
+   ],
+   "explanation": "Los activos de conocimiento organizativo incluyen lecciones, personas y procesos de iniciativas similares que un equipo puede reutilizar."
+  },
+  "PMIACP-T2-031": {
+   "stem": "¿Qué es una característica mínima de mercado?",
+   "options": [
+    "Rebanada más pequeña con valor real del mercado",
+    "menor que se construye que prueba una hipótesis",
+    "Usuario Ficcional de pie para un grupo",
+    "Breve experimento sobre un técnico desconocido"
+   ],
+   "explanation": "Un MMF es la unidad más pequeña de funcionalidad que tiene valor para el mercado por sí mismo. Los otros describen un MVP, un pico y una persona."
+  },
+  "PMIACP-T2-032": {
+   "stem": "¿Qué es un ejemplo de trabajo no valorado?",
+   "options": [
+    "Demoing al cliente",
+    "Prueba una nueva característica antes de la liberación",
+    "Esperando firmas de aprobación",
+    "Escribir códigos que un cliente necesita"
+   ],
+   "explanation": "El tiempo gastado espera no añade nada los valores del cliente. Construyendo, probando y demostrando el producto."
+  },
+  "PMIACP-T2-033": {
+   "stem": "¿Qué técnica comienza de las necesidades de los usuarios, prototipos de ideas y pruebas con los usuarios rápidamente?",
+   "options": [
+    "Clasificación de secuencias de valor",
+    "Diseño de pensamiento",
+    "Kanban",
+    "Arranca magra"
+   ],
+   "explanation": "El diseño de nombres de contorno de diseño como una manera de acortar la retroalimentación: empatía con los usuarios, prototipo y prueba rápidamente. Los centros de startups de Lean se centran en construir, medir y aprender para una idea de negocio."
+  },
+  "PMIACP-T2-034": {
+   "stem": "¿Qué hace un entrenador principalmente que un entrenador no lo hace?",
+   "options": [
+    "Compartir lecciones de su propia carrera",
+    "Mostrar a la gente la técnica correcta",
+    "Enseñar un curso definido de contenido",
+    "Ayuda a la gente a encontrar sus propias respuestas"
+   ],
+   "explanation": "El entrenamiento saca el pensamiento y las soluciones propias de la persona. Un entrenador enseña contenido definido o muestra la técnica, y compartir lecciones de carrera está más cerca de la mentoría."
+  },
+  "PMIACP-T2-035": {
+   "stem": "Cinco artículos tardaron 2, 4, 3, 6 y 5 días desde el principio hasta el final. ¿Cuál es el tiempo promedio del ciclo en días?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "20"
+   ],
+   "explanation": "El tiempo medio del ciclo es el total, 20 días, dividido por 5 artículos, que es de 4 días. 20 es el total, no el promedio."
+  },
+  "PMIACP-T2-036": {
+   "stem": "Las prioridades de negocio cambian después de que se termine un aumento. ¿Qué debe pasar después?",
+   "options": [
+    "Reiniciar la fecha de lanzamiento",
+    "Reiniciar el siguiente objetivo del aumento",
+    "Reiniciar la visión general del producto",
+    "Reiniciar la velocidad del equipo"
+   ],
+   "explanation": "Los incrementos se mantienen alineados con las prioridades de negocio, por lo que el objetivo del próximo es redefinido cuando las prioridades cambian. La visión y la velocidad no necesitan cambiar."
+  },
+  "PMIACP-T2-037": {
+   "stem": "¿Qué práctica de colaboración mejor descompone un silo entre desarrolladores y testers?",
+   "options": [
+    "Una junta diaria",
+    "Un ambiente de prueba compartido",
+    "Programadores de par con testadores",
+    "Un sincronizado de integración semanal"
+   ],
+   "explanation": "El emparejamiento tiene desarrolladores y testadores que hacen el trabajo juntos, que construye la propiedad compartida. Las capacidades, entornos y sincronizaciones mantienen a dos grupos dando trabajo."
+  },
+  "PMIACP-T2-038": {
+   "stem": "¿Qué métrica de flujo Kanban sigue creciendo mientras que en parte el trabajo hecho se sienta intacto?",
+   "options": [
+    "Edad del trabajo",
+    "Throughput (rendimiento real)",
+    "Velocidad",
+    "Hora del ciclo"
+   ],
+   "explanation": "La edad del artículo del trabajo es el tiempo desde que se inició un artículo sin terminar, por lo que crece cada día el artículo espera. El tiempo del ciclo sólo se conoce una vez que el artículo termina."
+  },
+  "PMIACP-T2-039": {
+   "stem": "Un practicante explica el manifiesto a un nuevo departamento. ¿Qué habilitador de esquema es éste?",
+   "options": [
+    "Mejora continua",
+    "Crear conciencia sobre los valores ágiles",
+    "Reconocer y celebrar el comportamiento ágil",
+    "Promover una cultura no blanca"
+   ],
+   "explanation": "Bajo la promoción de principios y prácticas de la mente ágil, el esquema enumera la creación de conciencia sobre los valores y principios ágiles, fomentando la mejora continua y reconociendo el comportamiento ágil."
+  },
+  "PMIACP-T2-040": {
+   "stem": "Los datos de seguimiento de un equipo se actualizan sólo al final del mes. ¿Qué habilitador de contorno está desaparecido?",
+   "options": [
+    "Un proceso para mantener la corriente de datos",
+    "Medición de la entrega de valor",
+    "Limitación de la labor en curso",
+    "Metrómetros radiantes para el público"
+   ],
+   "explanation": "Bajo Visualizar Trabajar el esquema dice establecer un proceso para actualizar los datos y estadísticas, por lo que la imagen visual permanece actual."
+  },
+  "PMIACP-T2-041": {
+   "stem": "Seis semanas de presupuesto quedan. El artículo A da 30 puntos de valor para 10 esfuerzos, B da 24 para 6, C da 40 para 20. ¿Cuál es el valor más alto por punto de esfuerzo?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "explanation": "Valor por esfuerzo es A 30 / 10 = 3, B 24 / 6 = 4 y C 40 / 20 = 2, por lo que B va primero con 4. Tomando el elemento más valioso, C, primero gasta el presupuesto en el rendimiento más bajo."
+  },
+  "PMIACP-T2-042": {
+   "stem": "Los miembros del equipo están tomando partido y se niegan a trabajar juntos. ¿Qué muestra esto sobre el conflicto?",
+   "options": [
+    "Es un debate saludable sobre las ideas",
+    "Es un malentendido menor",
+    "Es un problema normal para resolver",
+    "Ha alcanzado un alto nivel"
+   ],
+   "explanation": "El conflicto que se ha extendido a los campamentos y la cooperación rota es a un nivel elevado y necesita una facilitación más directa que un problema cotidiano."
+  },
+  "PMIACP-T2-043": {
+   "stem": "Un gerente compara dos equipos por su velocidad. ¿Cuál es el problema?",
+   "options": [
+    "La escasez es una medida de costo",
+    "La velocidad cuenta sólo horas trabajadas",
+    "Cada tamaño de equipo apunta su propia manera",
+    "La velocidad debe permanecer dentro del equipo"
+   ],
+   "explanation": "Los puntos de historia son relativos al equipo que los estima, por lo que la velocidad no se compara entre los equipos."
+  },
+  "PMIACP-T2-044": {
+   "stem": "Las acciones retrospectivas de un equipo nunca se llevan a cabo. ¿Qué debe cambiar?",
+   "options": [
+    "Que el facilitador sea el dueño de las acciones",
+    "Elige menos acciones y rastrealas",
+    "Añada las acciones al equipo de alquiler",
+    "Mantenga la retrospectiva más a menudo"
+   ],
+   "explanation": "Es más probable que ocurra un pequeño número de acciones visibles que una larga lista. Más reuniones, acciones de propiedad del facilitador o una entrada de alquiler no consiguen el trabajo realizado."
+  },
+  "PMIACP-T2-045": {
+   "stem": "Un equipo intentó una nueva regla de revisión de código última iteración. ¿Dónde debería juzgar si la regla ayudó?",
+   "options": [
+    "En la retrospectiva",
+    "En la posición diaria",
+    "Atraso en la refinamiento",
+    "En la revisión de la sprint"
+   ],
+   "explanation": "La mejora continua incluye evaluar cada cambio de proceso, y la retrospectiva es donde el equipo inspecciona su propio proceso."
+  },
+  "PMIACP-T2-046": {
+   "stem": "¿Cuál es el objetivo principal de visualizar el trabajo?",
+   "options": [
+    "Seguimiento de las horas trabajadas de cada persona",
+    "Grabar las estimaciones del equipo",
+    "Mostrar el patrocinador del plan",
+    "Exponer flujo, colas y bloqueadores"
+   ],
+   "explanation": "La visualización hace visible el estado de trabajo, las colas y los bloqueadores para que el equipo pueda actuar en ellos."
+  },
+  "PMIACP-T2-047": {
+   "stem": "Una nueva solicitud de características no encaja en la visión del producto. ¿Qué tarea de perfil guía la respuesta?",
+   "options": [
+    "Reconocer y eliminar los desechos",
+    "Realizar mejoras continuas",
+    "Promover la visión y el propósito compartidos",
+    "Gestionar los impedimentos y el riesgo"
+   ],
+   "explanation": "Promover la visión y el propósito compartido incluye asegurar que el producto esté siempre alineado con la visión y objetivos organizativos, por lo que la solicitud se pesa en contra de la visión primero."
+  },
+  "PMIACP-T2-048": {
+   "stem": "Un equipo aprende que los usuarios ignoran la mitad de las características planificadas. ¿Qué debe hacer?",
+   "options": [
+    "Terminar las características planificadas primero",
+    "Usuarios de encuesta en la próxima versión",
+    "Adaptar el producto a cómo se utiliza",
+    "Añadir a bordo para las características no utilizadas"
+   ],
+   "explanation": "El cambio de bloqueo incluye la adaptación a las necesidades de productos basadas en el aprendizaje y la retroalimentación. Terminar o promover características que los usuarios ignoran añade desechos y esperar que una encuesta retrasa la respuesta."
+  },
+  "PMIACP-T2-049": {
+   "stem": "Dos miembros discrepan sobre un enfoque técnico. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Pida al equipo que vote entre ellos",
+    "Ayúdalos a pesar ambos por el objetivo",
+    "Pídeles que fusionen ambas ideas",
+    "Pídales que acepten un compromiso"
+   ],
+   "explanation": "Un enfoque colaborativo hace que ambas personas evalúen las opciones juntos contra lo que el equipo está tratando de lograr. Un voto, un compromiso o un fusión salta esa evaluación."
+  },
+  "PMIACP-T2-050": {
+   "stem": "Un cliente rara vez asiste a las críticas. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Encontrar un formato que pueden unirse",
+    "Pregúntele a un proxy que se quede",
+    "En lugar de enviar demos grabados",
+    "Sostenga opiniones con menos frecuencia"
+   ],
+   "explanation": "El esquema dice que se fomente la colaboración entre cliente y equipo. Encontrar un formato que funcione para el cliente los mantiene comprometidos; un proxy o la grabación es un retroceso, no el primer movimiento."
+  },
+  "PMIACP-T2-051": {
+   "stem": "¿Qué factor importa más al elegir cómo se coordinan varios equipos?",
+   "options": [
+    "Donde cada equipo se encuentra",
+    "Cuán maduro es cada equipo",
+    "¿Con qué frecuencia cada equipo libera",
+    "Dependencias en su labor"
+   ],
+   "explanation": "El esquema enumera factores clave para elegir un enfoque inter-team como un escrutinio de escrúpulos o equipo de equipos; cuán ajustadamente el trabajo de los equipos depende de cada uno de los otros impulsos de la coordinación que se necesita."
+  },
+  "PMIACP-T2-052": {
+   "stem": "¿Qué métrica ayuda a un equipo a ver si su flujo está mejorando?",
+   "options": [
+    "Tendencia de la velócica",
+    "Quema de sprint",
+    "Puntos de historia planeados",
+    "Tendencia del tiempo del ciclo"
+   ],
+   "explanation": "El esquema dice que use métricas para analizar y mejorar el flujo. Un tiempo de ciclo de caída muestra que los elementos se mueven a través de más rápido; velocidad y quemaduras de seguimiento capacidad y progreso."
+  },
+  "PMIACP-T2-053": {
+   "stem": "Un equipo está construyendo una función de registro de pacientes. ¿Cuáles pertenecen a su definición de valor? (Elija dos.)",
+   "options": [
+    "El idioma favorito del equipo",
+    "Ubicación de la oficina",
+    "Protección de la privacidad",
+    "Cumplimiento normativo",
+    "Longitud de la impresión"
+   ],
+   "explanation": "El esquema enumera los criterios de éxito, sostenibilidad, seguridad, privacidad, regulación y cumplimiento como parte del valor definido."
+  },
+  "PMIACP-T2-054": {
+   "stem": "¿Qué dos prácticas mantienen viva una visión de producto durante el parto? (Elija dos.)",
+   "options": [
+    "Cambien cada sprint",
+    "Llévalo en la carta original",
+    "Compártelo sólo con el patrocinador",
+    "Mostrarlo donde trabaja el equipo",
+    "Revisarlo en cada sesión de planificación"
+   ],
+   "explanation": "La comunicación continua de la visión la mantiene guía de decisiones. Una visión archivada o cambiada cada sprint deja de guiar cualquier cosa."
+  },
+  "PMIACP-T2-055": {
+   "stem": "¿Qué declaración refleja una mentalidad de crecimiento?",
+   "options": [
+    "El talento está principalmente arreglado para contratar",
+    "Los expertos ya no necesitan retroalimentación",
+    "Las habilidades mejoran con esfuerzo y retroalimentación",
+    "Los errores muestran una falta de capacidad natural"
+   ],
+   "explanation": "Una mentalidad de crecimiento trata la capacidad como algo que se desarrolla a través del esfuerzo y la retroalimentación, por lo que los equipos ágiles pueden responder al cambio."
+  },
+  "PMIACP-T2-056": {
+   "stem": "Un desarrollador duda en probar una nueva técnica por miedo a ralentizar la huella. ¿Cómo debe responder el practicante?",
+   "options": [
+    "Pásalos con un primer alumno",
+    "Que lo prueben esta sprint",
+    "Sugerir un pico de la próxima sprint",
+    "Pídale al equipo que lo acuerden primero"
+   ],
+   "explanation": "Motivar a las personas a experimentar significa darles espacio para probar ahora, aceptando un coste a corto plazo para aprender. Delayar o agregar condiciones desalenta el riesgo."
+  },
+  "PMIACP-T2-057": {
+   "stem": "¿Quién debería escribir los criterios de aceptación para una historia?",
+   "options": [
+    "Cliente, con el equipo",
+    "Testers, antes de la codificación",
+    "Maestro de Escrúpulos, en la planificación",
+    "Desarrolladores, durante la sprint"
+   ],
+   "explanation": "Los criterios de aceptación describen lo que el cliente necesita, por lo que están escritos por el cliente o su representante junto con el equipo antes de comenzar el trabajo."
+  },
+  "PMIACP-T2-058": {
+   "stem": "¿Qué dos acciones ayudan a un equipo a construir una visión compartida? (Elija dos.)",
+   "options": [
+    "Convenir la visión con los interesados",
+    "Copiar la carta de otro equipo",
+    "Escribir una declaración de propósito breve juntos",
+    "Deja que el plomo lo ponga solo",
+    "Espera hasta la primera liberación"
+   ],
+   "explanation": "Una visión compartida viene de escribir el propósito juntos y confirmarlo con los interesados. Una visión entregada, prestada o retrasada no es compartida."
+  },
+  "PMIACP-T2-059": {
+   "stem": "¿Qué dos prácticas mejoran el flujo? (Elija dos.)",
+   "options": [
+    "Añádase los desvíos entre los papeles",
+    "Comience más artículos a la vez",
+    "Trabajos limitados en marcha",
+    "Multitask en proyectos",
+    "Reducir tamaños de lote"
+   ],
+   "explanation": "Los lotes más pequeños y los límites de la WIP mantienen los elementos en movimiento."
+  },
+  "PMIACP-T2-060": {
+   "stem": "Una liberación cumple todos los criterios de aceptación, pero las ventas permanecen planas contra el objetivo. ¿Qué muestra esto?",
+   "options": [
+    "El producto necesita una nueva hoja de ruta",
+    "Todavía no se han alcanzado los resultados previstos",
+    "El equipo debe volver a probar la liberación",
+    "La liberación alcanzó su objetivo de valor"
+   ],
+   "explanation": "Los criterios de aceptación de la reunión muestran que el trabajo se construyó según lo acordado. La entrega de valores se confirma sólo cuando se logran resultados específicos como las ventas."
+  },
+  "PMIACP-D-001": {
+   "stem": "Coincide cada situación con la respuesta que se ajuste a ella.",
+   "rows": [
+    "Causa y efecto son obvios para todos",
+    "Los expertos pueden resolver la causa",
+    "Los patrones sólo muestran por probar cosas",
+    "Crisis sin tiempo para pensar"
+   ],
+   "columns": [
+    "Aplicar la práctica conocida",
+    "Analyze, entonces actúa",
+    "Probe con experimentos",
+    "Ley de estabilización"
+   ],
+   "explanation": "Los problemas ordenados son claros o descubribles mediante el análisis, los complejos se entienden sólo interactuando con ellos, y el caos necesita una acción estabilizadora inmediata."
+  },
+  "PMIACP-D-002": {
+   "stem": "¿La comunicación osmótica funciona mejor cuando el equipo está trabajando en qué escenario?",
+   "options": [
+    "Usando una tabla en línea compartida",
+    "Escribir todo",
+    "Sentarse juntos en un espacio",
+    "Mantener una posición diaria"
+   ],
+   "explanation": "La comunicación osmótica es información recogida en el fondo por personas que trabajan cerca de sí, por lo que depende de la ubicación conjunta."
+  },
+  "PMIACP-D-003": {
+   "stem": "Coincide cada necesidad con el enfoque que se ajuste a él.",
+   "rows": [
+    "Aprender una nueva habilidad específica",
+    "Encuentra su propia manera a través de un problema",
+    "Orientación a largo plazo de alguien experimentado"
+   ],
+   "columns": [
+    "Capacitación",
+    "Coaching",
+    "Mentoring"
+   ],
+   "explanation": "El esquema pide a los practicantes que reconozcan la diferencia entre la formación, el entrenamiento y la mentoría y cuándo utilizar cada uno."
+  },
+  "PMIACP-D-004": {
+   "stem": "Después de encontrar la causa raíz de un defecto, ¿qué acción impide que vuelva?",
+   "options": [
+    "Cambiar el proceso que lo dejó entrar",
+    "Cambiar quién revisa ese código",
+    "Cambiar la prueba que se perdió",
+    "Cambiar la prioridad del defecto"
+   ],
+   "explanation": "La eliminación de la causa es lo que impide que el problema regrese. Una mejor prueba captura una repetición, y un nuevo revisor mueve el problema, pero ninguno elimina la causa."
+  },
+  "PMIACP-D-005": {
+   "stem": "Coincide cada técnica de estimación a su descripción.",
+   "rows": [
+    "Tarjetas mostradas a la vez, luego discutidas",
+    "Artículos agrupados por tamaño en una pared",
+    "Tallas como S, M, L y XL"
+   ],
+   "columns": [
+    "Planificación de póquer",
+    "Estimación de la afinidad",
+    "Camiseta de tamaño"
+   ],
+   "explanation": "Estas son técnicas de dimensionamiento relativas de la lista de estimación ágil del contorno."
+  },
+  "PMIACP-D-006": {
+   "stem": "¿Qué muestra un gráfico descompuesto?",
+   "options": [
+    "Alcance completado contra el alcance total",
+    "Artículos en cada estado de flujo de trabajo",
+    "Exposición de riesgo por iteración",
+    "Trabajos que quedan con el tiempo"
+   ],
+   "explanation": "Un diagrama de quemaduras traza el trabajo que queda en contra del tiempo. Un quemadura muestra completado contra el alcance total, un diagrama de flujo acumulativo muestra estados, y un riesgo quemadura muestra exposición."
+  },
+  "PMIACP-D-007": {
+   "stem": "¿Qué es un pico arquitectónico?",
+   "options": [
+    "Taller que imagina fracaso",
+    "Función más pequeña con valor de mercado",
+    "Producto más pequeño que prueba demanda",
+    "Experimento corto para probar un diseño"
+   ],
+   "explanation": "Un pico arquitectónico es un corto experimento para probar o descartar un enfoque técnico. Los otros describen un MVP, un MMF y un pre-mortem."
+  },
+  "PMIACP-D-008": {
+   "stem": "¿Qué llaman los principios del manifiesto la simplicidad?",
+   "options": [
+    "Maximización del trabajo no realizado",
+    "Acogiendo con beneplácito los cambios tardíos",
+    "Satisfacer al cliente temprano",
+    "Reflejando a intervalos regulares"
+   ],
+   "explanation": "El principio define la simplicidad como el arte de maximizar la cantidad de trabajo no realizado. Las otras frases provienen de otros principios."
+  },
+  "PMIACP-D-009": {
+   "stem": "Un equipo distribuido mantiene las decisiones perdidas tomadas en chats de pasillo. ¿Qué ayuda más?",
+   "options": [
+    "Enviar un resumen de decisión semanal",
+    "Decisiones de registro en un canal compartido",
+    "Pedir al personal remoto que se una por video",
+    "Mueva las conversaciones claves a la posición diaria"
+   ],
+   "explanation": "Una estrategia de comunicación para los equipos distribuidos hace visibles decisiones donde todos pueden verlos, como se hacen. Las llamadas de vídeo y las standups pierden las conversaciones de los pasillos de posibilidades, y un resumen semanal llega tarde."
+  },
+  "PMIACP-D-010": {
+   "stem": "¿Los brazos cruzados y ningún contacto visual durante la planificación son ejemplos de qué?",
+   "options": [
+    "Escuchar activo",
+    "Normas de equipo",
+    "Cuestiones no verbales",
+    "Comunicación osmotica"
+   ],
+   "explanation": "Interpretar cues no verbales durante la interacción con el equipo es uno de los habilitadores de potenciación en el esquema."
+  },
+  "PMIACP-D-011": {
+   "stem": "¿Quién debería participar en la elección de cómo resolver un problema que enfrenta el equipo?",
+   "options": [
+    "Los gerentes del equipo juntos",
+    "El equipo en sí",
+    "Los entrenadores ágiles como grupo",
+    "El propietario del producto y los interesados"
+   ],
+   "explanation": "El esquema dice que las estrategias de resolución están determinadas con el equipo, que conoce el trabajo mejor y los llevará a cabo."
+  },
+  "PMIACP-D-012": {
+   "stem": "¿Qué es el tiempo ideal en la estimación ágil?",
+   "options": [
+    "Tiempo de calendario transcurrido",
+    "Puntos de historia por sprint",
+    "Tiempo de solicitud a entrega",
+    "Tiempo sin interrupciones"
+   ],
+   "explanation": "El tiempo ideal es cuánto tiempo se necesitaría el trabajo sin interrupciones u otros deberes, por lo que difiere del tiempo transcurrido."
+  },
+  "PMIACP-D-013": {
+   "stem": "¿Cuál métrica es el tiempo transcurrido desde cuando un artículo comienza hasta que termina?",
+   "options": [
+    "Throughput (rendimiento real)",
+    "Velocidad",
+    "Hora del ciclo",
+    "Tiempo de takt"
+   ],
+   "explanation": "La Guía Kanban define el tiempo de ciclo como el tiempo transcurrido entre cuando se inició un artículo de trabajo y cuando terminó."
+  },
+  "PMIACP-D-014": {
+   "stem": "Un impedimento está fuera del control del equipo. ¿Qué debe hacer el practicante?",
+   "options": [
+    "Obtener ayuda de fuera del equipo",
+    "Enséñalo como un equipo",
+    "Póngalo en el tablero y espere",
+    "Levantenla en la retrospectiva"
+   ],
+   "explanation": "La gestión de los impedimentos incluye el monitoreo y control de los mismos; cuando uno está fuera del control del equipo, eliminando que necesita gente fuera del equipo. El intercambio funciona sólo en los impedimentos dentro del control del equipo."
+  },
+  "PMIACP-D-015": {
+   "stem": "¿Cómo trata el Manifiesto ágil la documentación completa?",
+   "options": [
+    "Valorado menos que la colaboración",
+    "Valorado menos que responder a cambios",
+    "Valorado menos que los individuos",
+    "Valorado menos que el software de trabajo"
+   ],
+   "explanation": "El software de trabajo de los valores de manifiesto sobre la documentación completa. La colaboración se valora sobre la negociación de contratos, respondiendo a cambios en un plan, y las personas sobre procesos e instrumentos."
+  },
+  "PMIACP-D-016": {
+   "stem": "¿Por qué establecer un bucle de retroalimentación regular dentro del equipo?",
+   "options": [
+    "Para atrapar problemas temprano",
+    "Mantener a los interesados al día",
+    "Para refinar el producto atraso",
+    "Para medir la salida de cada persona"
+   ],
+   "explanation": "Reacción frecuente dentro del equipo se enfrenta a problemas temprano, cuando son baratos para arreglar."
+  },
+  "PMIACP-D-017": {
+   "stem": "¿Asignar tareas a miembros de un equipo autoorganizador socava directamente qué habilitador de esquemas?",
+   "options": [
+    "Establecer un bucle de retroalimentación",
+    "Promover la implicación colectiva de los objetivos",
+    "Trabajos limitados en marcha",
+    "Metrómetros radiales al equipo"
+   ],
+   "explanation": "Cuando alguien más hace el trabajo, los miembros dejan de poseerlo. Promover la propiedad colectiva de los objetivos es un habilitador de equipos de potencia."
+  },
+  "PMIACP-D-018": {
+   "stem": "Un análisis de causa raíz sigue parando en 'error humano'. ¿Qué debe preguntar el facilitador?",
+   "options": [
+    "Si se necesita más capacitación",
+    "Quien cometió el error",
+    "Lo que hizo que el error fuera fácil de hacer",
+    "Ya sea para añadir un paso de paso de paso de paso"
+   ],
+   "explanation": "El error humano es un síntoma. Preguntar qué en el sistema hizo el error probablemente conduce a la causa; entrenamiento y desvíos son fijados elegidos antes de que se conozca la causa."
+  },
+  "PMIACP-D-019": {
+   "stem": "¿Cómo un mapa de historias de usuario arregla historias?",
+   "options": [
+    "A lo largo del viaje de usuario",
+    "Grupos por tamaño similar",
+    "En columnas por estado de flujo de trabajo",
+    "En el deber, debería, podría, no lo hará"
+   ],
+   "explanation": "Un mapa de historia pone historias a lo largo de los pasos que toma un usuario, con prioridad mostrada arriba a abajo. columnas de flujo de trabajo son una junta Kanban, los cuatro grupos son MoSCoW, y los grupos de tamaño son estimación de afinidad."
+  },
+  "PMIACP-D-020": {
+   "stem": "¿Qué es la edad de trabajar?",
+   "options": [
+    "Temas terminados por semana",
+    "Tiempo desde que un artículo abierto comenzó",
+    "Tiempo de solicitud a entrega",
+    "Tiempo de inicio a fin"
+   ],
+   "explanation": "La Guía Kanban define la edad de los artículos de trabajo como el tiempo transcurrido entre cuando se inició un artículo de trabajo y la fecha actual. Comience a terminar es el tiempo de ciclo, la solicitud de entrega es el tiempo de entrega, y los artículos por semana es la entrada."
+  },
+  "PMIACP-D-021": {
+   "stem": "¿Qué controlador de esquema cubre el uso de problemas pasados para evitar que los riesgos se repitan?",
+   "options": [
+    "Riesgos de control y vigilancia",
+    "Priorizar la mitigación de los riesgos",
+    "Determinar los riesgos de manera proactiva",
+    "Utilizar las lecciones aprendidas para evitar la recurrencia"
+   ],
+   "explanation": "Bajo el manejo de los problemas y el riesgo, el esquema dice utilizar las lecciones aprendidas para evitar riesgos e impedimentos recurrentes."
+  },
+  "PMIACP-D-022": {
+   "stem": "El experimento de un miembro del equipo falla. ¿Cómo debe responder el practicante?",
+   "options": [
+    "Busque la aprobación antes del siguiente",
+    "Pruebe una versión mejor inmediatamente",
+    "Comparte lo que se aprendió con el equipo",
+    "Añada el resultado al registro de riesgo"
+   ],
+   "explanation": "Crear un entorno para innovar y aprender significa tratar un experimento fallido como aprender a compartir primero. Hacer otro, registrarlo como un riesgo o agregar aprobación salta eso."
+  },
+  "PMIACP-D-023": {
+   "stem": "¿Qué es una cultura no blanca destinada a fomentar?",
+   "options": [
+    "Fijación más rápida de errores",
+    "Costo inferior de los errores",
+    "Menos errores en general",
+    "Presentación abierta de informes sobre errores"
+   ],
+   "explanation": "Una cultura no blanca significa que la gente no es castigada por errores honestos, por lo que los reportan temprano. Menos errores, más rápidos o más baratos pueden seguir, pero la presentación de informes abiertos es lo que alienta."
+  },
+  "PMIACP-D-024": {
+   "stem": "¿Qué dicen los principios manifiestos para hacer por individuos motivados?",
+   "options": [
+    "Hablar cara a cara",
+    "Reflejar a intervalos regulares",
+    "Dar apoyo y confiar en ellos",
+    "Mantener un ritmo constante"
+   ],
+   "explanation": "El principio dice construir proyectos en torno a individuos motivados, darles el medio ambiente y el apoyo que necesitan, y confiar en ellos para hacer el trabajo. Los otros provienen de otros principios."
+  },
+  "PMIACP-D-025": {
+   "stem": "¿Qué evento utiliza un equipo ágil para captar las lecciones aprendidas?",
+   "options": [
+    "Presión diaria",
+    "Retrospectiva",
+    "Refinación de la acumulación de retraso",
+    "Examen de la impresión"
+   ],
+   "explanation": "El esquema denomina retrospectivas como un entorno para captar y compartir conocimientos, como lecciones aprendidas para una mejora continua."
+  },
+  "PMIACP-D-026": {
+   "stem": "¿Por qué todos los que hagan el trabajo deben participar en la toma de la misma?",
+   "options": [
+    "Diferentes vistas superficie trabajo oculto",
+    "Las estimaciones se ajustan al presupuesto",
+    "El propietario del producto puede establecer el tamaño",
+    "La velocidad se vuelve comparable entre los equipos"
+   ],
+   "explanation": "El tamaño colectivo saca lo que cada persona sabe sobre el trabajo, así que el esfuerzo oculto y el riesgo se ponen a la luz. La velocidad nunca es comparable entre los equipos."
+  },
+  "PMIACP-D-027": {
+   "stem": "Los desarrolladores están decidiendo qué elemento pegado para ayudar con hoy. ¿Qué métrica les sirve mejor?",
+   "options": [
+    "Tendencia trimestral de rendimiento",
+    "Gráfico de encendido de liberación",
+    "Edad de trabajo del artículo en el tablero",
+    "Velocidad media"
+   ],
+   "explanation": "La métrica debe adaptarse a su audiencia. La edad del artículo del trabajo muestra qué elementos se están haciendo viejos ahora mismo, lo que es lo que necesitan los desarrolladores."
+  },
+  "PMIACP-D-028": {
+   "stem": "¿Qué tarea de esbozo incluye priorizar las actividades de reducción de desechos?",
+   "options": [
+    "Reconocer y eliminar los desechos",
+    "Realizar mejoras continuas",
+    "Optimizar el flujo",
+    "Gestionar los impedimentos y el riesgo"
+   ],
+   "explanation": "Priorizar las actividades de reducción de desechos es un habilitador de la tarea de entrega Reconozca y elimine los desechos, junto con la visualización de la corriente de valor y la iteración de desechos."
+  },
+  "PMIACP-D-029": {
+   "stem": "¿Cuál es el objetivo principal de entregar un incremento de trabajo temprano en un proyecto?",
+   "options": [
+    "Fijar el alcance para las iteraciones posteriores",
+    "Validar la solución con usuarios reales",
+    "Mostrar progreso al patrocinador",
+    "Probar las obras de arquitectura elegidas"
+   ],
+   "explanation": "Un incremento temprano permite al equipo validar la solución y la necesidad del mercado con usuarios reales."
+  },
+  "PMIACP-D-030": {
+   "stem": "¿Qué habilitador de contorno se trata de cuestionar la forma en que el equipo ya funciona?",
+   "options": [
+    "Reflexión constructiva",
+    "Promover una cultura no blanca",
+    "Alentar el diálogo sobre el debate",
+    "Alentar a desafiar el statu quo"
+   ],
+   "explanation": "Los cuatro son habilitadores de la Seguridad Psicológica de Foster; alentar a las personas a desafiar el status quo es el que se trata de cuestionar cómo se hacen las cosas."
+  },
+  "PMIACP-D-031": {
+   "stem": "Un miembro del equipo está luchando pero demasiado orgulloso para pedir ayuda. ¿Qué habilidad ayuda a los practicantes a darse cuenta?",
+   "options": [
+    "Autorregulación",
+    "Autoconciencia",
+    "Sensibilización social",
+    "Automoción"
+   ],
+   "explanation": "La conciencia social es la parte de la inteligencia emocional que lee cómo se sienten los demás. Los otros tres se trata de manejarse y conocerse."
+  },
+  "PMIACP-D-032": {
+   "stem": "Un especialista es la única persona que entiende los scripts de implementación. ¿Qué reduce este riesgo?",
+   "options": [
+    "Dales una copia de seguridad a la llamada",
+    "Congelar los cambios en los scripts",
+    "Documenta los scripts en detalle",
+    "Pare a otros con ellos en él"
+   ],
+   "explanation": "El emparejar se extiende el conocimiento de trabajo para que el equipo no dependa de una persona. Los documentos ayudan pero se estancan, y una copia de seguridad o congelación deja la brecha en su lugar."
+  },
+  "PMIACP-D-033": {
+   "stem": "¿Para qué se usa un personaje en análisis ágil?",
+   "options": [
+    "Describa una necesidad desde la vista del usuario",
+    "Representando un tipo de usuario",
+    "Prueba una idea de diseño rápidamente",
+    "Mostrando los pasos de un usuario en orden"
+   ],
+   "explanation": "Un personaje es un usuario ficticio que representa a un grupo de usuarios reales. Una historia de usuario describe una necesidad, un viaje o mapa de historias muestra pasos, y un prototipo prueba una idea."
+  },
+  "PMIACP-D-034": {
+   "stem": "El valor previsto es de 50.000 y el valor ganado es de 40.000. ¿Cuál es el SPI?",
+   "options": [
+    "0.2",
+    "0.8",
+    "1.25",
+    "10"
+   ],
+   "explanation": "SPI se gana valor dividido por valor planificado: 40.000 divididos por 50.000 es 0.8, lo que significa que el proyecto está detrás de la programación."
+  },
+  "PMIACP-D-035": {
+   "stem": "¿Qué es lo que reconoce y elimina el facilitador de residuos es acerca de mantener el trabajo en marcha con el tiempo?",
+   "options": [
+    "Iterato en la búsqueda y reducción de residuos",
+    "Priorizar la reducción de los desechos",
+    "Use métricas para identificar los desechos",
+    "Visualizar el flujo final a extremo"
+   ],
+   "explanation": "El esquema enumera cuatro habilitadores para esta tarea; iterar sobre la identificación y reducción de los desechos es el que lo hace en curso."
+  },
+  "PMIACP-D-036": {
+   "stem": "¿Qué comportamiento muestra mejor una mentalidad ágil?",
+   "options": [
+    "Cambio de curso sobre nuevas pruebas",
+    "Terminar lo que se cometió",
+    "Mantener el proceso acordado",
+    "Mantener intacto el plan de sprint"
+   ],
+   "explanation": "Una mentalidad ágil se adapta al aprendizaje y a la retroalimentación, incluso cuando significa dejar un plan o proceso acordado."
+  },
+  "PMIACP-D-037": {
+   "stem": "El equipo le dice a un practicante que sus reuniones duran mucho. ¿Qué habilitador de seguridad psicológica cubre lo que el practicante hace después?",
+   "options": [
+    "Alentar el diálogo sobre el debate",
+    "Promover una cultura no blanca",
+    "Ley sobre las opiniones recibidas",
+    "Reto del status quo"
+   ],
+   "explanation": "Bajo la Seguridad Psicológica de Foster el esquema dice que solicita y proporciona comentarios constructivos y actuar en él, por lo que el practicante ahora cambia las reuniones y comprueba si ayudó. Diálogo sobre el debate es sobre cómo se desarrollan las discusiones, no sobre la respuesta a la retroalimentación."
+  },
+  "PMIACP-D-038": {
+   "stem": "¿Cuál es el primer paso en la gestión de un conflicto de equipo?",
+   "options": [
+    "Traigan a ambas personas de inmediato",
+    "Establecer reglas básicas para el equipo",
+    "Recuérdalos del acuerdo de trabajo",
+    "Encontrar su causa raíz y nivel"
+   ],
+   "explanation": "El esquema pone en primer lugar la identificación de la causa raíz y el nivel del conflicto, luego promoviendo una forma de colaboración para resolverlo."
+  },
+  "PMIACP-D-039": {
+   "stem": "Un equipo quiere lecciones de sus retrospectivas para llegar a otros equipos. ¿Qué más ayuda?",
+   "options": [
+    "Póngalos en el boletín de la empresa",
+    "Compartirlos en una comunidad de prácticas",
+    "Envíelos a todos los líderes del equipo",
+    "Presentarlos en la revisión de la sprint"
+   ],
+   "explanation": "Una comunidad de práctica es un entorno para captar y compartir conocimientos entre equipos, donde la gente lo discute y lo aplica. Newsletters, reseñas y correos electrónicos lo transmiten una vez."
+  },
+  "PMIACP-D-040": {
+   "stem": "¿Qué declaración encaja en un aumento en la entrega ágil?",
+   "options": [
+    "La lista ordenada de todo trabajo",
+    "El plan para una iteración",
+    "La barra de calidad para el trabajo hecho",
+    "Usable y de valor por sí mismo"
+   ],
+   "explanation": "Un incremento es una pieza de trabajo, usable del producto que añade valor. Los otros describen un atraso de iteración, el atraso del producto y la definición de hecho."
+  },
+  "PMIACP-D-041": {
+   "stem": "La tasa de defectos de un equipo aumenta cada iteración. ¿Qué debe hacer con esa métrica?",
+   "options": [
+    "Añadir un artículo de calidad cada sprint",
+    "Úsalo para elegir una mejora",
+    "Compare con otros equipos",
+    "Enséñalo en el radiador de información"
+   ],
+   "explanation": "Las ideas métricas se utilizan para tomar decisiones. Radiar ayuda, pero sólo una decisión sobre una mejora cambia la tendencia."
+  },
+  "PMIACP-D-042": {
+   "stem": "¿Qué patrón en un diagrama de flujo acumulativo apunta a una cola creciente?",
+   "options": [
+    "Una banda estrecha de Progreso",
+    "Una banda Done que se levanta constantemente",
+    "Una banda que sigue ensanchando",
+    "Paralelo, incluso bandas"
+   ],
+   "explanation": "Una banda de ensanche significa que los elementos entran en ese estado más rápido de lo que lo dejan, así que el trabajo está en pis."
+  },
+  "PMIACP-D-043": {
+   "stem": "Según los principios manifiestos, ¿dónde emergen las mejores arquitecturas y diseños?",
+   "options": [
+    "Equipos de autoorganización",
+    "Modelos iniciales detallados",
+    "Juntas de revisión de arquitectura",
+    "Arquitectos individuales de categoría superior"
+   ],
+   "explanation": "El principio dice que las mejores arquitecturas, requisitos y diseños emergen de equipos autoorganizadores."
+  },
+  "PMIACP-D-044": {
+   "stem": "¿Cuál es el principal beneficio de las iteraciones más cortas?",
+   "options": [
+    "Reacción más rápida del producto",
+    "Planes más precisos de largo alcance",
+    "Velocidad del equipo superior",
+    "Menos pruebas por lanzamiento"
+   ],
+   "explanation": "Las cortas iteraciones ponen el producto de trabajo delante de los actores más a menudo, por lo que el equipo aprende antes si está en camino. No elevan velocidad o hacen planes de largo alcance exacto."
+  },
+  "PMIACP-D-045": {
+   "stem": "¿Cuándo debería el practicante intervenir directamente en un desacuerdo dentro del equipo?",
+   "options": [
+    "Cuando ralentiza la huella",
+    "Cuando se atrasa una decisión",
+    "Cuando se vuelve personal o dañino",
+    "Cuando dos personas no estén de acuerdo"
+   ],
+   "explanation": "El desacuerdo sobre las ideas es saludable y el equipo puede manejarlo. Conflicto que se vuelve personal o perjudica a la gente necesita que el practicante facilite."
+  },
+  "PMIACP-D-046": {
+   "stem": "¿Cómo debe un practicante fomentar una mejora continua?",
+   "options": [
+    "Cambios una vez que la gota de métricas",
+    "Programas de mejora trimestral",
+    "Una implantación de un marco completo",
+    "Cambios pequeños y frecuentes en el equipo"
+   ],
+   "explanation": "Mejora continua significa ajustes frecuentes, pequeños realizados por el equipo, no programas previstos, despliegues o cambios realizados sólo después de que las cosas empeoren."
+  },
+  "PMIACP-D-047": {
+   "stem": "¿Cuál es el propósito de una hoja de ruta de producto?",
+   "options": [
+    "Mostrar el viaje de cada usuario",
+    "Mostrar la dirección planificada con el tiempo",
+    "Mostrar el trabajo en cada estado",
+    "Mostrar el trabajo que queda en una sprint"
+   ],
+   "explanation": "Una hoja de ruta comunica dónde se dirige el producto y aproximadamente cuándo. Juntas, quemaduras y mapas de historias muestran otras cosas."
+  },
+  "PMIACP-D-048": {
+   "stem": "¿Por qué entregar trabajo en pequeños incrementos?",
+   "options": [
+    "Cada uno es más fácil de estimar",
+    "Cada uno recibe comentarios antes de la siguiente",
+    "Cada uno reduce el costo de las pruebas",
+    "Cada uno encaja en un contrato fijo"
+   ],
+   "explanation": "Pequeños incrementos permiten que el equipo aprenda de cada uno antes de construir el siguiente, por lo que el contorno los empareja con la búsqueda de la retroalimentación temprana."
+  },
+  "PMIACP-D-049": {
+   "stem": "¿Qué es una intraspectiva?",
+   "options": [
+    "Reflexión realizada en la mitad de la composición",
+    "Un uno a uno con un gerente",
+    "Examen realizado después de la liberación",
+    "Una demostración de los interesados"
+   ],
+   "explanation": "Una intraspectiva es una breve reflexión que se realiza durante la iteración, cuando el equipo necesita mejorar sin esperar la retrospectiva."
+  },
+  "PMIACP-D-050": {
+   "stem": "Un grupo recién formado es educado y nunca vuelve a empujar las ideas. ¿Qué ayuda a desarrollar?",
+   "options": [
+    "Planifique un sitio de creación de equipo",
+    "Normas del equipo de acuerdo para las reuniones",
+    "Aclarar el papel de cada miembro",
+    "Debate facilitado de cuestiones reales"
+   ],
+   "explanation": "Un equipo que evita el desacuerdo todavía no ha construido suficiente confianza para realizar bien. Facilitar el debate honesto lo ayuda a través de esa etapa; las normas, los roles y un fuera de sitio no lo hacen por sí mismos."
+  },
+  "PMIACP-D-051": {
+   "stem": "Un interesado verá el producto sólo en la versión final. ¿Qué riesgo crea esto?",
+   "options": [
+    "Crecimiento de la magnitud al final",
+    "Una caída en la moral del equipo",
+    "El descubrimiento tardío del trabajo equivocado",
+    "Defectos de integración tardíos"
+   ],
+   "explanation": "Sin exámenes tempranos, errores en lo que se construyó superficie sólo al final, cuando son más caros para arreglar."
+  },
+  "PMIACP-D-052": {
+   "stem": "Una disputa sobre prioridades sigue regresando. ¿Qué busca un enfoque colaborativo?",
+   "options": [
+    "Una división justa del trabajo",
+    "El dictamen del dueño del producto",
+    "Intereses ambos lados comparten",
+    "Posición declarada de cada lado"
+   ],
+   "explanation": "La colaboración parece posiciones anteriores a los intereses subyacentes que ambas partes comparten, lo que hace posible una solución duradera."
+  },
+  "PMIACP-D-053": {
+   "stem": "¿Qué comportamiento debería celebrar un practicante para reforzar los valores ágiles?",
+   "options": [
+    "Contratando cada estimación de la huella",
+    "Tomando historias extra",
+    "Terminando por delante de los otros",
+    "Entregar una pequeña rebanada temprano"
+   ],
+   "explanation": "Entrega anticipada de valor es un comportamiento ágil que vale la pena reforzar. Sobrecarga, compañeros de equipo de carreras o estimaciones de persecución no son."
+  },
+  "PMIACP-D-054": {
+   "stem": "¿Qué muestra un diagrama de flujo acumulativo?",
+   "options": [
+    "Trabajar en cada estado con el tiempo",
+    "Puntos terminados por iteración",
+    "Alcance adoptado contra el alcance total",
+    "Trabajo que queda en la sprint por día"
+   ],
+   "explanation": "Un diagrama de flujo acumulativo apila el recuento de elementos en cada estado de flujo de trabajo con el tiempo, por lo que las bandas de ensanche revelan colas."
+  },
+  "PMIACP-D-055": {
+   "stem": "La retroalimentación de un interesado contradice el plan del propietario del producto. ¿Qué debe pasar?",
+   "options": [
+    "Sugerencia en la próxima revisión",
+    "Pesa y ajusta el atraso",
+    "Pídale al patrocinador que gobierne sobre él",
+    "Añádalo como una historia de máxima prioridad"
+   ],
+   "explanation": "La retroalimentación se recoge e incorpora. El propietario del producto lo pesa y cambia el atraso donde agrega valor, en lugar de aplazarlo o añadirlo sin herir."
+  },
+  "PMIACP-D-056": {
+   "stem": "¿Qué límites de control de una tabla de correr ayudan a un equipo a ver?",
+   "options": [
+    "Trabajos en progreso por columna",
+    "Tiempo de sobra en la iteración",
+    "Temas terminados por semana",
+    "Variación de proceso inusual"
+   ],
+   "explanation": "Los límites de control marcan el rango de variación normal, por lo que los puntos fuera de ellos indican un cambio que vale la pena investigar."
+  },
+  "PMIACP-D-057": {
+   "stem": "¿Quién debería escribir el acuerdo de trabajo para un grupo de desarrolladores?",
+   "options": [
+    "El equipo y el propietario del producto",
+    "El equipo y su manager",
+    "Todo el mundo que se aplica a",
+    "Los miembros mayores del equipo"
+   ],
+   "explanation": "Los acuerdos de trabajo son creados por las personas que los seguirán, así que los poseen y los mantienen."
+  },
+  "PMIACP-D-058": {
+   "stem": "¿Con qué frecuencia los principios manifiestos dicen que el software de trabajo debe ser entregado?",
+   "options": [
+    "A un ritmo constante y sostenible",
+    "Semanas a meses, más corto preferido",
+    "A intervalos regulares, para reflejar",
+    "Diario, con gente de negocios"
+   ],
+   "explanation": "El principio dice que se puede entregar el software de trabajo con frecuencia, de un par de semanas a un par de meses, con preferencia por el corto plazo. Las otras frases provienen de otros principios."
+  },
+  "PMIACP-D-059": {
+   "stem": "¿Qué significa el empoderamiento de un equipo en la práctica?",
+   "options": [
+    "Decide cómo hacer su trabajo",
+    "Establece sus propias prioridades empresariales",
+    "No tiene limitaciones de trabajo",
+    "Escoge a sus propios clientes"
+   ],
+   "explanation": "Los equipos habilitados deciden cómo hacen su trabajo dentro de los objetivos y limitaciones que se les dan. Prioridades empresariales y clientes se mantienen con el propietario del producto y la organización."
+  },
+  "PMIACP-D-060": {
+   "stem": "¿Quién debería compartir una comprensión del propósito y visión de un producto?",
+   "options": [
+    "El propietario y patrocinador del producto",
+    "Todo el equipo de entrega",
+    "Todos los interesados",
+    "Todo el personal interno sólo"
+   ],
+   "explanation": "El esquema dice que se asegure de que el propósito y la visión sean comunes con todos los interesados, dentro y fuera de la organización."
+  },
+  "PMIACP-D-061": {
+   "stem": "¿Quién debería poder ver la junta de trabajo de un equipo?",
+   "options": [
+    "El equipo y sus directivos",
+    "El equipo de desarrollo sólo",
+    "El equipo y el propietario del producto",
+    "Cualquiera con interés en él"
+   ],
+   "explanation": "Compartir continuamente información significa que el consejo está abierto a todos con interés en el trabajo."
+  },
+  "PMIACP-D-062": {
+   "stem": "¿Cómo dicen los principios manifiestos que las personas de negocios y los desarrolladores deben trabajar?",
+   "options": [
+    "Juntos diariamente",
+    "A intervalos regulares",
+    "Cara a cara",
+    "A un ritmo sostenible"
+   ],
+   "explanation": "El principio dice que las personas de negocios y los desarrolladores deben trabajar juntos diariamente en todo el proyecto. Las otras frases provienen de otros principios."
+  },
+  "PMIACP-D-063": {
+   "stem": "¿Qué habilitador de esquemas dice qué debe impulsar mejoras continuas?",
+   "options": [
+    "Aplicación de medidas de mejora",
+    "Obtenga métricas y comentarios",
+    "Visualizar el flujo de valor",
+    "Evaluar la eficacia de la mejora"
+   ],
+   "explanation": "Bajo Realización Mejoras continuas el esquema dice obtener métricas y retroalimentación para impulsar mejoras continuas, luego implementar acciones y evaluarlas."
+  },
+  "PMIACP-D-064": {
+   "stem": "¿Qué dos prácticas ayudan a descomponer silos entre equipos? (Elija dos.)",
+   "options": [
+    "Documentos de despido formales",
+    "Atrasos de equipo separados",
+    "Pares de equipo cruzado",
+    "Demos de trabajo compartido",
+    "Cerrando el alcance de cada equipo"
+   ],
+   "explanation": "La unión entre equipos y la demostración de trabajo entre sí construyen comprensión compartida. Los atrasos separados, documentos de entrega y alcances cerrados mantienen a los equipos separados."
+  },
+  "PMIACP-D-065": {
+   "stem": "Últimamente en el desarrollo, aparece un nuevo requisito valioso. ¿Qué dicen los principios del manifiesto?",
+   "options": [
+    "Rechazarlo para proteger el calendario acordado",
+    "Diferirlo a un proyecto posterior",
+    "Bienvenido para la ventaja del cliente",
+    "Úsalo sólo con un cambio de contrato"
+   ],
+   "explanation": "El principio dice que se acogen con satisfacción los cambios necesarios, incluso tarde en el desarrollo, porque los procesos ágiles arnésan el cambio para la ventaja competitiva del cliente."
+  },
+  "PMIACP-D-066": {
+   "stem": "¿Entrenar a un equipo en prácticas ágiles apunta a qué estado final?",
+   "options": [
+    "El equipo corre Scrum por el libro",
+    "El equipo ya no necesita el entrenador",
+    "El entrenador facilita cada evento",
+    "La velocidad del equipo aumenta"
+   ],
+   "explanation": "Buen entrenamiento construye la propia capacidad del equipo, así que con el tiempo necesita menos al entrenador."
+  },
+  "PMIACP-D-067": {
+   "stem": "¿Asegurar que el producto permanezca alineado con los objetivos de organización pertenece a qué tarea de esbozo?",
+   "options": [
+    "Promover la visión y el propósito compartidos",
+    "Facilitar la resolución del problema",
+    "Facilitar la gestión de los conflictos",
+    "Promover el intercambio de conocimientos"
+   ],
+   "explanation": "La tarea de liderazgo para promover la visión y el propósito compartidos incluye asegurar que el producto esté siempre alineado con la visión y los objetivos organizativos."
+  },
+  "PMIACP-D-068": {
+   "stem": "Una característica funciona como diseñado pero deja a los datos del cliente expuesto. ¿Qué parte de su valor está faltando?",
+   "options": [
+    "Usabilidad",
+    "Escalabilidad",
+    "Ejecución",
+    "Seguridad"
+   ],
+   "explanation": "El esquema incluye seguridad y privacidad en cómo se ve el valor, por lo que una característica con una exposición conocida no lo ha entregado."
+  },
+  "PMIACP-D-069": {
+   "stem": "Un nuevo grupo de clientes comienza a utilizar el producto. ¿Cómo debe el equipo involucrarlos?",
+   "options": [
+    "Pregunte a las ventas lo que necesitan",
+    "Analizar sus necesidades con ellos",
+    "Añada sus solicitudes al atraso",
+    "Recuérdalos después de la liberación"
+   ],
+   "explanation": "Los clientes activos comienzan con identificarlos y analizar sus necesidades directamente, antes de decidir qué construir."
+  },
+  "PMIACP-D-070": {
+   "stem": "Según la Guía Kanban, ¿qué crea el control de la OMPI?",
+   "options": [
+    "Un diagrama de flujo acumulativo",
+    "Una definición del flujo de trabajo",
+    "Un sistema de tirada",
+    "Una expectativa de nivel de servicio"
+   ],
+   "explanation": "La Guía Kanban dice que controlar la OMPI debe crear un sistema de tirado, donde el trabajo comienza sólo cuando hay capacidad. La definición de flujo de trabajo y SLE son establecidas por el equipo, no creada por el control de la OMPI."
+  },
+  "PMIACP-D-071": {
+   "stem": "Un cheque de idoneidad muestra requisitos poco claros y un cliente altamente comprometido. ¿Qué sugiere eso?",
+   "options": [
+    "Predictivo es el mejor ajuste",
+    "Un híbrido cerrado encaja mejor",
+    "El alcance debe fijarse primero",
+    "El ágil es un buen ajuste"
+   ],
+   "explanation": "Los requisitos inciertos más un cliente capaz de dar retroalimentación frecuente son condiciones en las que los enfoques adaptables funcionan bien. Un alcance híbrido cerrado o fijo se adapta a requisitos estables y bien entendidos."
+  },
+  "PMIACP-D-072": {
+   "stem": "¿Los miembros del equipo de matar a los cruzados reducen principalmente el problema?",
+   "options": [
+    "Botellas individuales",
+    "Errores en las estimaciones de equipo",
+    "Alcance de la trama hasta tarde en la entrega",
+    "Sobrecarga de reuniones"
+   ],
+   "explanation": "Los miembros con conocimientos cruzados pueden recoger cualquier trabajo que esté bloqueando el flujo, lo que elimina los cuellos de botella individuales."
+  },
+  "PMIACP-D-073": {
+   "stem": "¿Qué dos señales sugieren que un equipo está listo para más autonomía? (Elija dos.)",
+   "options": [
+    "Se salta sus retrospectivas",
+    "Pide listas de tareas diarias",
+    "Elimina sus propios impedimentos",
+    "Espera que la aprobación comience",
+    "Cumple con fiabilidad sus objetivos de sprint"
+   ],
+   "explanation": "Un equipo que limpia sus propios bloqueadores y entrega de forma fiable en sus objetivos está mostrando autogestión. Esperar tareas o aprobación muestra lo contrario."
+  },
+  "PMIACP-D-074": {
+   "stem": "¿Cuál es la mejor manera de comunicar una visión de producto?",
+   "options": [
+    "Presentarlo bien en el kickoff",
+    "Ponlo en el equipo wiki",
+    "Repita con frecuencia en muchos ajustes",
+    "Escríbalo en la carta del equipo"
+   ],
+   "explanation": "El esquema pide a los practicantes que comuniquen continuamente la visión y el propósito. Una vez se ve una página de inicio, carta o wiki."
+  },
+  "PMIACP-D-075": {
+   "stem": "¿Qué medida de priorización basada en el valor en el esquema de descuentos futuros flujos de efectivo al valor de hoy?",
+   "options": [
+    "Valor neto actual",
+    "Período de pago",
+    "Regreso de la inversión",
+    "Valor añadido"
+   ],
+   "explanation": "El ROI compara el beneficio neto con el costo sin descuento y el progreso de las medidas de valor ganadas, no priorización."
+  },
+  "PMIACP-D-076": {
+   "stem": "Una iteración entregable pierde uno de sus criterios de aceptación. ¿Qué le pasa?",
+   "options": [
+    "Nave con una nota conocida",
+    "Se remonta al atraso",
+    "Es dividido y medio aceptado",
+    "Se acepta con una historia de seguimiento"
+   ],
+   "explanation": "Un entregable es aceptado cuando cumple con sus criterios de aceptación. Trabajo que no se remonta al atraso."
+  },
+  "PMIACP-D-077": {
+   "stem": "¿Qué es una expectativa de nivel de servicio en Kanban?",
+   "options": [
+    "Tiempo desde que un artículo abierto comenzó",
+    "Artículos terminados por unidad de tiempo",
+    "Conde de artículos comenzados, no terminados",
+    "Previsión del tiempo del ciclo con una probabilidad"
+   ],
+   "explanation": "La Guía Kanban define el SLE como una previsión de cuánto tiempo debe tomar un artículo, con un tiempo transcurrido y una probabilidad, basado en el tiempo del ciclo histórico. Los otros son la edad de rendimiento, el trabajo y el WIP."
+  },
+  "PMIACP-D-078": {
+   "stem": "El trabajo de un equipo de Scrum ahora llega principalmente como pasajes de apoyo urgentes y no planificados. ¿Qué debería considerar?",
+   "options": [
+    "Mantener un búfer en cada sprint",
+    "Mantener el refinamiento con más frecuencia",
+    "Haciendo sus huellas más largas",
+    "Moviéndose a un método basado en el flujo"
+   ],
+   "explanation": "Los practicantes integran modelos ágiles basados en necesidades. Cuando la mayoría de los trabajos llegan sin planear, un método basado en flujo como Kanban encaja mejor que los compromisos de impresión; un búfer sólo ayuda cuando las interrupciones son la excepción."
+  },
+  "PMIACP-D-079": {
+   "stem": "Una retrospectiva muestra el método de estimación del equipo ya no funciona. ¿Cuál es la respuesta ágil?",
+   "options": [
+    "Pregunte al entrenador para elegir uno",
+    "Adoptar el método de otro equipo",
+    "Adaptar el método y revisarlo",
+    "Mantenlo hasta que termine la liberación"
+   ],
+   "explanation": "El cambio de bloqueo incluye la adaptación del proceso en sí mismo cuando ya no sirve al equipo, y luego comprobar si el cambio ayudó."
+  },
+  "PMIACP-D-080": {
+   "stem": "Dos equipos argumentan sobre quién es dueño de un componente compartido. ¿Qué ayuda más?",
+   "options": [
+    "Dividir la propiedad por característica",
+    "Facilitar un acuerdo conjunto sobre el mismo",
+    "Pásalo a un equipo de plataformas",
+    "Pregunte a ambos propietarios de productos para decidir"
+   ],
+   "explanation": "Llevar a ambos equipos para acordar la propiedad aborda la causa. Manejo de la decisión o el componente en otro lugar deja en marcha el desacuerdo de los equipos."
+  },
+  "PMIACP-D-081": {
+   "stem": "¿Qué dos acciones fomentan un ambiente para una mejora continua? (Elija dos.)",
+   "options": [
+    "Recompensa sólo volumen de salida",
+    "Arregla el proceso para el año",
+    "El proceso de Treat como cambiante",
+    "Skip reviews in occupied weeks",
+    "Proteger tiempo para retrospectivas"
+   ],
+   "explanation": "La mejora necesita tiempo protegido para la reflexión y la libertad de cambiar cómo se hace el trabajo."
+  },
+  "PMIACP-D-082": {
+   "stem": "Característica A da 8 puntos de valor para 4 puntos de esfuerzo.Característica B da 9 para 3. ¿Cuál es el valor de B por punto de esfuerzo?",
+   "options": [
+    "2",
+    "3",
+    "12",
+    "27"
+   ],
+   "explanation": "El valor por punto de esfuerzo para B es 9 dividido por 3, que es 3. Característica A da 2, por lo que B va primero."
+  },
+  "PMIACP-D-083": {
+   "stem": "¿Cuáles son dos de las métricas de flujo obligatorias de la Guía Kanban? (Elija dos.)",
+   "options": [
+    "Throughput (rendimiento real)",
+    "Velocidad",
+    "Edad del trabajo",
+    "Historias",
+    "Valor añadido"
+   ],
+   "explanation": "Las cuatro métricas de flujo obligatorio son la WIP, la rentabilidad, la edad de los artículos de trabajo y el tiempo de ciclo."
+  },
+  "PMIACP-D-084": {
+   "stem": "¿Dónde debe limitarse el trabajo en curso?",
+   "options": [
+    "A todos los niveles de trabajo",
+    "Por persona en el equipo",
+    "En la etapa de prueba",
+    "En el nivel de tareas del equipo"
+   ],
+   "explanation": "El esquema dice limitar el trabajo en progreso a todos los niveles, desde tareas hasta iniciativas."
+  }
+ },
+ "stimuli": {}
+}

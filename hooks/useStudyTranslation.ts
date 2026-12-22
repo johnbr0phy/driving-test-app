@@ -13,7 +13,7 @@ import {
 
 // Check once on entry, also covering students who joined before the teacher
 // enabled the setting. A shared drill reports to every class for this exam.
-function useGuidedSpanish(examId: string, supported: boolean) {
+export function useGuidedSpanish(examId: string, supported: boolean) {
   const [mode, setMode] = useState<{ examId: string; guided: boolean } | null>(null);
   useEffect(() => {
     if (!supported) return;
@@ -60,7 +60,7 @@ function useGuidedSpanish(examId: string, supported: boolean) {
 }
 
 export function useStudyTranslation(examId: string) {
-  const language: StudyLanguage | null = studyLanguages(examId)[0] ?? null;
+  const language: StudyLanguage | null = getBank(examId).spanishCopy ? null : studyLanguages(examId)[0] ?? null;
   const guided = useGuidedSpanish(examId, language === "es");
   const [preferred, setPreferred] = useState(false);
   const [shown, setShown] = useState(false);

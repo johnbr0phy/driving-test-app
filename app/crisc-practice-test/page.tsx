@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/crisc";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -53,6 +55,7 @@ export const metadata: Metadata = {
   keywords:
     "CRISC practice test, CRISC practice exam, ISACA CRISC questions, free CRISC questions, CRISC exam prep 2026, Certified in Risk and Information Systems Control practice test",
   alternates: {
+    languages: v2LandingAlternates("crisc"),
     canonical: `${siteUrl}/crisc-practice-test`,
   },
   openGraph: {
@@ -123,12 +126,14 @@ export default function CriscLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="crisc" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free CRISC Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/crisc/dashboard"
+            lang="en"
+            dashboardHref="/crisc/dashboard?lang=en"
             shortName="CRISC"
             subtitle="204 risk practitioner questions weighted to the CRISC job practice, from risk governance to control monitoring. Free to start, no account needed."
             shots={{ mobile: "/landing/crisc-mobile.png", desktop: "/landing/crisc-desktop.png" }}
@@ -281,7 +286,7 @@ export default function CriscLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass CRISC?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 204 questions across all four domains.</p>
-          <ExamLandingCTA dashboardHref="/crisc/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/crisc/dashboard?lang=en" />
         </div>
       </div>
     </div>

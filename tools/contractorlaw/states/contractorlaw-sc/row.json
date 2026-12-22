@@ -1,0 +1,69 @@
+{
+ "code": "SC",
+ "name": "South Carolina",
+ "examLabel": "South Carolina Business Management and Law exam",
+ "fullName": "South Carolina Business Management and Law for Commercial Contractors exam",
+ "total": 50,
+ "general": 11,
+ "passPct": 70,
+ "blueprint": {
+  "scCblBusiness": 2,
+  "scCblEstimate": 10,
+  "scCblContract": 12,
+  "scCblProject": 5,
+  "scCblInsurance": 2,
+  "scCblSafety": 1,
+  "scCblLabor": 3,
+  "scCblFinance": 7,
+  "scCblTax": 3,
+  "scCblLien": 3,
+  "scCblEnvironment": 2
+ },
+ "categoryLabels": {
+  "scCblBusiness": "Business Management",
+  "scCblEstimate": "Estimating and Bidding",
+  "scCblContract": "Contracts and Agreements",
+  "scCblProject": "Project Management",
+  "scCblInsurance": "Insurance and Bonding",
+  "scCblSafety": "Safety Recordkeeping and Reporting",
+  "scCblLabor": "Labor Laws and Employment Regulations",
+  "scCblFinance": "Financial Management",
+  "scCblTax": "Tax Laws",
+  "scCblLien": "Liens",
+  "scCblEnvironment": "Environmental Laws and Regulations"
+ },
+ "vendor": "PSI",
+ "sourceLine": "Based on the PSI South Carolina commercial contractor bulletin (updated September 15, 2026), South Carolina statutes and regulations, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+ "trainingCovers": "South Carolina contract, payment and lien law, license groups and bidding, finance, taxes, labor, safety and environmental rules",
+ "setNames": {
+  "1": "South Carolina Contracts & Liens",
+  "2": "License Groups & Bidding",
+  "3": "Business, Finance & Tax",
+  "4": "Projects, Labor & Safety"
+ },
+ "setCategories": {
+  "1": [
+   "scCblContract",
+   "scCblLien"
+  ],
+  "2": [
+   "scCblEstimate"
+  ],
+  "3": [
+   "scCblBusiness",
+   "scCblFinance",
+   "scCblTax"
+  ],
+  "4": [
+   "scCblProject",
+   "scCblInsurance",
+   "scCblSafety",
+   "scCblLabor",
+   "scCblEnvironment"
+  ]
+ },
+ "heroLead": "Practice the 50-question South Carolina exam for commercial contractors. The real exam is open book and allows 125 minutes.",
+ "testsHeading": "Full practice exam with 50 questions",
+ "passLine": "You need 35 of 50 correct (70%) to pass.",
+ "note": "South Carolina Business Management and Law for Commercial Contractors, PSI bulletin updated 9/15/2026: 50 questions, 125 minutes, 35 correct (70%), open book. The state's own outline (2/10/12/5/2/1/3/7/3/3/2) has no licensing subject, so license facts sit under the listed subjects they fit. Unscored experimental questions, the trade exams, the Alarm Code of Laws exam and the residential builder exams are not modelled. 11 adapted national items and 39 new items. Dashboard: four training sets (15, 10, 12 and 13 questions), three short tests and the full exam, eight steps."
+}

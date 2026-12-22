@@ -1,0 +1,658 @@
+{
+  "author": "builder-contractorlaw-sc",
+  "novice": "novice-contractorlaw-sc",
+  "choices": "options-contractorlaw-sc",
+  "reviewer": "reader-contractorlaw-sc",
+  "items": {
+    "CBLSC-SCBUS-001": {
+      "mistakes": {
+        "0": "Confuses the 15 days allowed for sending the notice with the time the license then stays good.",
+        "1": "Assumes a one-month grace period, as is common for lapsed paperwork such as insurance certificates.",
+        "2": "Thinks the replacement window is the same 60 days a contractor has to answer a defect claim."
+      },
+      "defence": "",
+      "revision": "01f4f485467d1c6ca044400c2c3f01def6576471bc50e6713f70adbfe481d72a",
+      "novice": "knowledge",
+      "rule": "Must know the grace period after losing the qualifying party.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-ORG-006": {
+      "mistakes": {
+        "0": "Thinks every LLC corporate election goes on Form 2553, which is the S corporation election.",
+        "2": "Believes the LLC picks its tax treatment by the return it files and mistakes the partnership return for the election form.",
+        "3": "Mixes up Form W-4 with Form W-9, on which an LLC writes its tax classification code."
+      },
+      "defence": "",
+      "revision": "429e7fea7d7652c741c566d2797475f673a5767e0cf947c8b341310da56d046c",
+      "novice": "knowledge",
+      "rule": "Must know Form 8832 is the entity classification election and 2553 is for S corporations.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLSC-SCEST-001": {
+      "mistakes": {
+        "0": "Thinks the second tier already reaches multi-million jobs and does not know it stops at $400,000.",
+        "1": "Believes Group Three runs to $3,000,000, placing each dollar limit one group too low.",
+        "3": "Assumes any job above one million dollars needs the unlimited group."
+      },
+      "defence": "",
+      "revision": "76d09566aef9ef64486fd5bbf1e8d878b8041b0d3c44567737e61d29f9060998",
+      "novice": "knowledge",
+      "rule": "Must know each group's bid limit to place $2,500,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCEST-002": {
+      "mistakes": {
+        "0": "Reads the limit of the next mechanical group up, Group Four, as that of Group Three.",
+        "1": "Applies the general contractor Group Three limit to a mechanical license.",
+        "3": "Takes the general contractor Group Four limit and thinks the groups are the same for both kinds of license."
+      },
+      "defence": "",
+      "revision": "3ad14eb809ca5d63fea6be17b0b1d1f8cdc6b0bda9ae871a118054775df231fe",
+      "novice": "knowledge",
+      "rule": "Must know the mechanical contractor Group Three job limit; the figures give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCEST-003": {
+      "mistakes": {
+        "0": "Believes a joint venture is held to the limit of its weakest member.",
+        "1": "Thinks the two members' limits are averaged to give the venture's limit.",
+        "3": "Adds the two limits together as if the partners pooled their license capacity."
+      },
+      "defence": "The options are the lower limit, the average, the higher limit and the sum, and the informed blind reader chose the sum, so knowing both the group limits and the joint venture rule is necessary.",
+      "revision": "6bd91583260d98bd4d34a20380079417a4df9c4b77eb9d98b15d2376b9a94312",
+      "novice": "knowledge",
+      "rule": "Must know the joint venture limit rule and the dollar limits of Groups Two and Three; the stem gives no figures to combine.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCEST-004": {
+      "mistakes": {
+        "0": "Uses a 2 percent bid deposit in place of the statutory 5 percent.",
+        "2": "Assumes bid security is always 10 percent of the bid.",
+        "3": "Carries over the 20 percent bid guarantee used on many federal jobs."
+      },
+      "defence": "",
+      "revision": "3b83a78a33850b83da8d0a707e034cde06fc4ab9831dfcd91996727780c0f4fb",
+      "novice": "knowledge",
+      "rule": "Must know the bid security is 5 percent of the bid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCEST-005": {
+      "mistakes": {
+        "1": "Expects a few days to reissue a bond and does not know the cure period ends the next working day.",
+        "2": "Confuses the cure period with the five business days the State waits after notice of award before contracting.",
+        "3": "Confuses the cure period with the ten working days the agency has to send out the bid tabulation."
+      },
+      "defence": "",
+      "revision": "5f77b483602161ed123242e6d72fd09947df1c5a29381f8755e92d38de964750",
+      "novice": "knowledge",
+      "rule": "Must know the cure window for an insufficient bid bond; one, three, five and ten working days are all credible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCEST-006": {
+      "mistakes": {
+        "1": "Mixes up the listing threshold with the 5 percent bid security minimum.",
+        "2": "Thinks only major subcontracts of a tenth of the bid need to be named.",
+        "3": "Believes listing is meant for the few largest trades and sets the cut-off at 15 percent."
+      },
+      "defence": "",
+      "revision": "3457204498447479abd84c3553f6fc12fdf1ca1236b34c0e1baa97d44d12a910",
+      "novice": "knowledge",
+      "rule": "Must know the subcontractor listing threshold of 3 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCEST-007": {
+      "mistakes": {
+        "0": "Assumes a very short notice window like the few days used for bid mistakes.",
+        "1": "Applies the five-business-day notice that covers sole source and emergency procurements.",
+        "2": "Confuses the notice of intent with the fifteen days allowed for the protest itself."
+      },
+      "defence": "",
+      "revision": "caa283b94657816d1260018a138e78c73c9064fb9aa66e4fbcbc13411f33bcad",
+      "novice": "knowledge",
+      "rule": "Must know the protest notice period after award posting; several business-day counts are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCEST-008": {
+      "mistakes": {
+        "0": "Applies the 51 percent majority share that is set for specialty and mechanical licensees.",
+        "1": "Thinks a sole prime must hold a clear majority of the work in its own trade.",
+        "3": "Believes a sole prime may sub out only a quarter of the job outside its classification."
+      },
+      "defence": "",
+      "revision": "7e736f10685391c74d6de75f3ee7d65647021fbf33959fe4183f7b3844103f3a",
+      "novice": "knowledge",
+      "rule": "Must know the sole prime minimum share of 40 percent; a novice would likely guess 51 percent.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLSC-SCEST-009": {
+      "mistakes": {
+        "0": "Turns the 30 percent margin into a markup the wrong way round, dividing by 1.30 to get 23.1 percent and adding that to cost.",
+        "1": "Adds 30 percent to cost, treating a margin on price as if it were a markup on cost.",
+        "3": "Divides the cost by 0.30, using the margin share where the 70 percent cost share belongs."
+      },
+      "defence": "",
+      "revision": "f15e6614b108d6baa303e22c49f841848d9dc9ecdbbf66c23027bbf8c11a508f",
+      "novice": "knowledge",
+      "rule": "Must know margin divides cost by (1 - 0.30) to get $390,000; a beginner tends to add 30% markup and pick $354,900.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLSC-EST-011": {
+      "mistakes": {
+        "0": "Uses the older $50,000 trigger, which now only marks where performance and payment bonds may be waived.",
+        "2": "Assumes bid security starts at a federal-style small purchase ceiling of $250,000.",
+        "3": "Believes only large projects of half a million dollars or more need bid security."
+      },
+      "defence": "The $50,000 option was the statutory trigger until 2019 and still appears in the section for bond waivers, so choosing $100,000 needs the current rule. The blind reader was unsure for that reason.",
+      "revision": "9a1ca846176fc86b2fb02cb1f4a1499be441f5f1db3cbaf38599a35996411cef",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina bid security threshold of $100,000; the four round amounts are all plausible and the stem gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCCON-001": {
+      "mistakes": {
+        "0": "Applies the seven-day limit that binds a contractor paying its subcontractor.",
+        "1": "Expects a two-week payment cycle and does not know the statute allows three weeks.",
+        "3": "Assumes the ordinary net-30 invoice term applies when a contract is silent."
+      },
+      "defence": "",
+      "revision": "b7756ea03545c6adfb44614cffb072136651ecffdea0fd8ed84d5504de7e407b",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina prompt-pay default for owners when the contract is silent; 7, 14, 21 and 30 days all look plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLSC-SCCON-002": {
+      "mistakes": {
+        "1": "Confuses progress payments with the ten days for passing on released retainage on state work.",
+        "2": "Assumes the prime may hold the money for a two-week pay cycle.",
+        "3": "Gives the prime the 21 days that the owner has to pay the prime."
+      },
+      "defence": "",
+      "revision": "a2cbe478da49ffd89294f276e4ddd10ba92d7ab8731378bb012ab25e6170f946",
+      "novice": "knowledge",
+      "rule": "Must know the prime-to-sub payment deadline of 7 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCCON-003": {
+      "mistakes": {
+        "0": "Uses the 1.5 percent monthly finance charge often printed on supplier invoices.",
+        "2": "Thinks prompt payment law punishes lateness with a 2 percent monthly penalty rate.",
+        "3": "Believes the statutory rate is a heavy penalty of 3 percent a month."
+      },
+      "defence": "",
+      "revision": "b094132481718a7bb44ce9b08a6d50d71d7e80eed0563fd102489026d82a4583",
+      "novice": "knowledge",
+      "rule": "Must know the statutory late interest of 1 percent a month; 1.5 percent is a likely novice guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCCON-004": {
+      "mistakes": {
+        "0": "Believes a pay-if-paid clause is valid and shifts the risk of owner default to the sub.",
+        "1": "Thinks the sub is limited to recovering its costs when the owner defaults on the prime.",
+        "2": "Believes the sub's claim passes to the owner, although its contract is only with the prime."
+      },
+      "defence": "The pay-if-paid wording points a beginner to \"Nothing until the owner pays\". Choosing the full price needs the state rule that voids the condition and makes the prime liable whether or not the owner pays.",
+      "revision": "528ac4199ca194ab7b0a7aeddd6c0a86d129eb7d14afc61a993b6fb993d7edbf",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina voids pay-if-paid conditions so the full price is owed; the pay-if-paid wording leads a beginner to 'Nothing until the owner pays'.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLSC-SCCON-005": {
+      "mistakes": {
+        "1": "Uses the four-year period for sales of goods in place of the period for a construction contract.",
+        "2": "Relies on the old six-year contract period, which was reduced to three in 1988.",
+        "3": "Confuses the contract limitation period with the eight-year outside limit on construction defect suits."
+      },
+      "defence": "",
+      "revision": "83f3dafb7a06427a693a5cb5191fd170c77d4f84670fbba45bc5778b2d09e705",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina period for unsealed contracts is 3 years; 3, 4, 6 and 8 years all sound reasonable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCCON-006": {
+      "mistakes": {
+        "0": "Confuses the outside limit with the three-year period for ordinary contract and property damage claims.",
+        "1": "Assumes a five-year repose period such as some insurers and warranties use.",
+        "2": "Recalls the old six-year contract period and takes it for the outside limit."
+      },
+      "defence": "",
+      "revision": "b5c66fa919665bafb962749b7fbdc93565cb3fe739df57d571ff4363bc50093b",
+      "novice": "knowledge",
+      "rule": "Must know the eight-year statute of repose.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCCON-007": {
+      "mistakes": {
+        "0": "Confuses the full response with the 15 days for saying the claim is not clear enough.",
+        "1": "Assumes a 30-day answer period like the one for a court complaint.",
+        "3": "Confuses the answer with the 90-day point at which an unsettled claim counts as denied."
+      },
+      "defence": "",
+      "revision": "6957a3658850ecca520dcbe65f4742742e9a2f4b96149f4de3bf9a11d864f492",
+      "novice": "knowledge",
+      "rule": "Must know the response period under the right-to-cure law for nonresidential defect claims.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCCON-008": {
+      "mistakes": {
+        "1": "Uses the 5 percent retainage common in other public contracts, or the bid security rate.",
+        "2": "Thinks the cap is halfway between the usual 5 and 10 percent customs.",
+        "3": "Assumes the traditional 10 percent retainage of private contracts is allowed on state work."
+      },
+      "defence": "",
+      "revision": "577d69d58518e84bd257aa9b9930e43a335e4ecbf3908d8c53e6b6d99c8bb4e3",
+      "novice": "knowledge",
+      "rule": "Must know the state retainage cap of 3.5 percent; a novice would guess 5 or 10 percent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCCON-009": {
+      "mistakes": {
+        "0": "Thinks released retainage must be passed on almost at once, within three days.",
+        "1": "Assumes the prime has one working week to pass the retainage on.",
+        "2": "Applies the seven-day prompt payment rule for ordinary periodic payments to retainage."
+      },
+      "defence": "",
+      "revision": "cf6371f07b5e48c1ff34723ddbb0914b7f99ebda92716633483f4aaca9ffdd0c",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for passing released retainage to the sub.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCCON-010": {
+      "mistakes": {
+        "0": "Thinks licensing begins with small repair jobs of a few thousand dollars.",
+        "2": "Believes jobs up to $25,000 count as minor work that needs no license.",
+        "3": "Confuses the license threshold with the $50,000 public contract figure used for bond waivers."
+      },
+      "defence": "Each amount could be a small-job limit and nothing in the stem points to one, so the figure in the current licensing section has to be known.",
+      "revision": "465e9e6209346cebfcbb5c2568d9e6abd08a88aab3cef9eeb4fc8e7b1121a5f7",
+      "novice": "knowledge",
+      "rule": "Must know the general contractor licensing cost threshold that bars suit; several dollar figures are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-CON-003": {
+      "mistakes": {
+        "1": "Confuses payment for a benefit conferred with enforcing a promise someone relied on.",
+        "2": "Thinks a court makes the other side perform the deal, although that needs an enforceable contract.",
+        "3": "Believes that without a contract the court awards only a token amount."
+      },
+      "defence": "A Latin name does not reveal its meaning. Promissory estoppel is also a remedy used where no contract is enforceable, so the reader must know that reasonable value of work, not reliance on a promise, is quantum meruit.",
+      "revision": "6293ccfc56cd1d43872bd54d11ab80a9dc39fa16a2bed067cc5456365fd086b8",
+      "novice": "knowledge",
+      "rule": "Must know the term quantum meruit; promissory estoppel is a plausible rival.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-CON-022": {
+      "mistakes": {
+        "0": "Thinks assigning a contract also releases the party who hands it over.",
+        "1": "Believes swapping a party means cancelling the contract altogether.",
+        "3": "Confuses the parties' consent to a new party with approval of an unauthorised act."
+      },
+      "defence": "All four are real contract terms, and assignment is the familiar word for changing a party. Only knowledge that a release by all parties makes it a novation separates them.",
+      "revision": "489dd790955ad94739a6dbe26b0efc18434db30fcbfcd5b526fb5d6348ee0dfb",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as distinct from assignment, which a novice could easily pick.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCPRJ-001": {
+      "mistakes": {
+        "0": "Remembers older one-call habits of calling a day or two before digging.",
+        "2": "Mixes the notice window with the fifteen working days for which a notice stays valid.",
+        "3": "Applies the longer window that is set for facilities under water."
+      },
+      "defence": "",
+      "revision": "f0bdb1022a8178ccdba50b617e5382aeffb2e5c201a66122c93f88a87e446ccb",
+      "novice": "knowledge",
+      "rule": "Must know the notice window of 3 to 12 full working days.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLSC-SCPRJ-002": {
+      "mistakes": {
+        "0": "Adds half the diameter to a 12-inch clearance and does not know the clearance is 24 inches.",
+        "1": "Measures the 24 inches from the center line and leaves out half the pipe diameter.",
+        "3": "Adds the full 12-inch diameter to 24 inches where only half belongs."
+      },
+      "defence": "18, 24, 30 and 36 inches are evenly spaced and each follows from a different way of treating the pipe diameter, so 30 is reached only by knowing that half the diameter is added to 24 inches.",
+      "revision": "d0fc510a5efb1d50aa754c4d6308c2110f4c69069bba795b8145fb19e8c8fc12",
+      "novice": "knowledge",
+      "rule": "Must know the tolerance zone formula (half the diameter plus 24 inches for a marked water main); 18, 24, 30 and 36 are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCPRJ-003": {
+      "mistakes": {
+        "1": "Assumes each contractor permits its own scope, as separate trade permits often work.",
+        "2": "Thinks the prime with the biggest contract acts as lead contractor for permits.",
+        "3": "Believes the designer who files the drawings must also take out the permit."
+      },
+      "defence": "",
+      "revision": "c6f080a4eef18de67f214a23f98984a01e3b3c167f3794b713daf7a93a67b2d2",
+      "novice": "knowledge",
+      "rule": "Must know the permit rule for multiple primes without a construction manager; owner and each-prime are both reasonable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLSC-SCPRJ-004": {
+      "mistakes": {
+        "0": "Confuses the substitution request with the one working day to cure deficient bid security.",
+        "1": "Assumes clerical errors must be raised within two days, as some bid mistake rules require.",
+        "2": "Recalls a short working-day window but takes it to be three days."
+      },
+      "defence": "",
+      "revision": "fe15bc15684225b652cf164c39748e76703d4239dfdb543558fe206a7602003c",
+      "novice": "knowledge",
+      "rule": "Must know the substitution request window for clerical error.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-PRJ-004": {
+      "mistakes": {
+        "0": "Takes the activity's own duration as its float.",
+        "1": "Takes the duration of the parallel critical activity as the float.",
+        "2": "Thinks W is critical because it leads directly to Z."
+      },
+      "defence": "",
+      "revision": "c6d9ce33bb5c707b98f2f3b204b06af6960f220c00ffb8609a9214ed38636f7d",
+      "novice": "knowledge",
+      "rule": "Must know what float means and compare the two paths (7 minus 3 days).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCINS-001": {
+      "mistakes": {
+        "0": "Thinks the threshold is three workers and misses that fewer than four are exempt.",
+        "2": "Uses the five-employee figure from the state wage notice rule.",
+        "3": "Believes only a business of ten or more needs coverage, as with the partial OSHA recordkeeping exemption."
+      },
+      "defence": "The options reader marked this pick a guess. Three, five and ten are all head counts used by some employment rule, and the payroll in the stem does not hint at the number, so the state threshold must be known.",
+      "revision": "0401e7f4f022ab6b617a0e8d066bc785810cd1ef29fc4995365ccc314bd83ef8",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina threshold is 4 regular employees; 3, 4 and 5 are all common thresholds and the payroll figure does not reveal it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCINS-002": {
+      "mistakes": {
+        "0": "Uses the Group Three working capital figure for a Group Four bond.",
+        "1": "Uses the Group Three net worth figure, one group too low.",
+        "2": "Thinks the bond matches the working capital requirement and not the net worth."
+      },
+      "defence": "",
+      "revision": "cdeff71bda41bcba42a7c473170c85d7ab74f031672c1fa438388ae0f46b2db3",
+      "novice": "knowledge",
+      "rule": "Must know the Group Four surety bond amount; the four figures give no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SAF-003": {
+      "mistakes": {
+        "0": "Confuses logging a case with the 24-hour phone report of a hospitalization or amputation.",
+        "2": "Assumes the log is brought up to date once a month.",
+        "3": "Confuses entering a case with preparing the annual summary of the log."
+      },
+      "defence": "",
+      "revision": "a3a2f1d109d00fffd9a2eca18e1f432c08a8438f1377de4ce5030750f68f430f",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA 300 entry deadline of 7 calendar days; 24 hours and 30 days also sound like OSHA deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCLAB-001": {
+      "mistakes": {
+        "1": "Thinks the notice must cover a longer ten-day period such as a state contract deadline.",
+        "2": "Assumes notice must cover one full two-week pay period.",
+        "3": "Believes a pay cut needs a month's notice like a change in a lease or benefit plan."
+      },
+      "defence": "",
+      "revision": "1a9eb08679353bf59004f2e574b6ca77e5bd3f37c7c7caa90bc134b07738feeb",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for a wage reduction is seven calendar days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCLAB-002": {
+      "mistakes": {
+        "0": "Thinks the next payday must fall within a two-week pay cycle to count.",
+        "1": "Believes the employer may skip a payday to settle final deductions.",
+        "3": "Assumes final pay follows a monthly closing of the books."
+      },
+      "defence": "",
+      "revision": "6492997d96a2d66f6a9f1c372ad62afd35f2e4d322379ca25129519215bdea54",
+      "novice": "knowledge",
+      "rule": "Must know the final wage rule of next regular payday but no more than 30 days.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLSC-SCLAB-003": {
+      "mistakes": {
+        "0": "Thinks the worker can recover only the unpaid wages themselves.",
+        "1": "Applies the overtime factor of one and a half to the unpaid sum.",
+        "2": "Uses the federal rule of an equal amount in liquidated damages, which doubles the wages."
+      },
+      "defence": "",
+      "revision": "c3859d8d77759b28e5a37acd9a6bb33e95d070107138591f94775c1d971a98e9",
+      "novice": "knowledge",
+      "rule": "Must know the South Carolina wage remedy is treble damages ($6,000), not double.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCFIN-001": {
+      "mistakes": {
+        "0": "Gives the working capital alternative in place of the net worth.",
+        "2": "Uses the net worth set for a general contractor in Group Five.",
+        "3": "Assumes a license with no job limit needs half a million dollars of net worth."
+      },
+      "defence": "The informed blind reader missed it. $200,000 and $350,000 are true Group Five figures for another test or another license, so the mechanical net worth must be known.",
+      "revision": "0f6bbf6d0d10f88ca5e36c415e703979c41e8ccc608d3d6940b3bd1b8a3db44e",
+      "novice": "knowledge",
+      "rule": "Must know the mechanical Group Five net worth requirement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCFIN-002": {
+      "mistakes": {
+        "0": "Thinks renewal is a formality for which the owner-prepared statement of the lower groups is enough.",
+        "1": "Believes the audit needed for the first application is needed again at each renewal.",
+        "3": "Applies the compiled statement that Groups Three and Four may use."
+      },
+      "defence": "All four are real levels of statement in the same section, and the audit is what Group Five needs at first application. The middle position is no proof, since the reader must know that renewal drops to a review and not to a compilation.",
+      "revision": "0092a78dc3a6f07c646c1947e9d230ab635efdf6edcc5d9a8736726159146d0f",
+      "novice": "knowledge",
+      "rule": "Must know which level of CPA assurance Group Five renewal requires; audited, reviewed and compiled are all plausible, and picking the strictest is only a guess.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLSC-SCFIN-003": {
+      "mistakes": {
+        "0": "Looks only at net worth, sees it below $150,000 and drops to Group Two.",
+        "2": "Takes the $310,000 of current assets as working capital, which would clear Group Four.",
+        "3": "Compares gross current assets with the Group Five $250,000 working capital figure."
+      },
+      "defence": "",
+      "revision": "d4fe2899d158f5f542c6ae45504708a60c84b9f48a697b94569e185cbfadbebd",
+      "novice": "knowledge",
+      "rule": "Must know the net worth required for each group and how working capital or net worth is measured.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-FIN-009": {
+      "mistakes": {
+        "1": "Divides the full cost by eight and forgets to take off salvage value.",
+        "2": "Gives the accumulated depreciation in place of the remaining book value.",
+        "3": "Takes off only one year of depreciation, or gives the depreciable base as book value."
+      },
+      "defence": "",
+      "revision": "5099971233157e27db99946b9b69e888a0afb5252c953cf52fac02c4014ff4f8",
+      "novice": "knowledge",
+      "rule": "Must know straight-line subtracts salvage before dividing by life and that book value is cost less accumulated depreciation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLSC-FIN-013": {
+      "mistakes": {
+        "0": "Divides by the variable cost share of 70 percent in place of the contribution margin.",
+        "1": "Adds 30 percent to the fixed costs as if the margin were a markup.",
+        "2": "Multiplies the fixed costs by three, treating a 30 percent margin as a factor of 3."
+      },
+      "defence": "",
+      "revision": "d3cca17b610ec0f1c7dcf5e5c7510bd85ceffc71da1b03152d820bc5556dc2d4",
+      "novice": "knowledge",
+      "rule": "Must know break-even is fixed costs divided by the contribution margin ratio.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLSC-FIN-014": {
+      "mistakes": {
+        "0": "Reads 0.8 as debt over assets and takes the remaining 20 percent of assets as equity.",
+        "1": "Works out the split correctly but gives the liabilities in place of the equity.",
+        "3": "Multiplies total assets by the ratio and calls the result equity."
+      },
+      "defence": "From the options alone the figures cannot be ranked. $200,000 and $250,000 are the two halves of the same balance sheet, so the reader must know that debt-to-equity makes assets 1.8 times equity and which half is asked for.",
+      "revision": "56962069d7cb38e724cfd863eead20cecc5cb555e89f437e7e60d9bc04be383d",
+      "novice": "knowledge",
+      "rule": "Must know assets = debt + equity and debt-to-equity = debt/equity, so equity = 450k/1.8 = 250k. Multiplying 450k by 0.8 or 0.2 leads to the wrong options.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-FIN-015": {
+      "mistakes": {
+        "0": "Finds the $25,000 difference but books overbilling as something the contractor owns.",
+        "1": "Compares billings with cost only and also treats the excess as an asset.",
+        "2": "Compares billings with cost only and leaves out the profit earned to date."
+      },
+      "defence": "",
+      "revision": "a9287fc82113cbb8be1bb6cdedd0d1d720b8b6ee3eed8de1460f19e393d25837",
+      "novice": "knowledge",
+      "rule": "Must know percentage of completion: 100k/400k = 25% earns 125k of revenue, and billing 150k against it is a 25k overbilling carried as a liability. A beginner is drawn to 150k minus 100k = 50k.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCTAX-001": {
+      "mistakes": {
+        "1": "Uses a 4 percent nonresident contractor rate that applies elsewhere, not here.",
+        "2": "Applies the 5 percent rate used for nonresident partners and corporations receiving rents.",
+        "3": "Applies the old 7 percent rate that used to cover rents and royalties paid to nonresidents."
+      },
+      "defence": "",
+      "revision": "e5f27b985eadf28e70fb8bad79161ba9cc2c35485bce6e784436dd60abf8d8d1",
+      "novice": "knowledge",
+      "rule": "Must know the nonresident withholding rate of 2 percent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCTAX-002": {
+      "mistakes": {
+        "0": "Thinks a monthly return is due within ten days of the month's end.",
+        "1": "Uses the income tax or federal payroll deposit date of the 15th.",
+        "3": "Assumes the whole following month is allowed, as for quarterly payroll returns."
+      },
+      "defence": "",
+      "revision": "b084201f6038dd8cfa6963d5f343fe94bba7b99950632e1e418fc0e9965bfe9c",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's monthly sales tax due date is the 20th.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLSC-TAX-018": {
+      "mistakes": {
+        "1": "Believes a monthly depositor keeps the 15th of the next month whatever the amount.",
+        "2": "Applies the usual semiweekly gap of about three banking days to a one-day $100,000 liability.",
+        "3": "Thinks large liabilities can be paid with Form 941, as very small ones can."
+      },
+      "defence": "Each option is a genuine deposit timing for some employer, so the reader must know that $100,000 in one day overrides the normal schedule.",
+      "revision": "4d56c34d4ac831965cdbfa5570ed24b75f900d28eb27299182930c9d8212d169",
+      "novice": "knowledge",
+      "rule": "Must know the $100,000 next-day deposit rule; three banking days and monthly or quarterly schedules compete.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-001": {
+      "mistakes": {
+        "0": "Assumes a four-month filing window as used in some other lien laws.",
+        "2": "Confuses filing the lien with the six months allowed for starting the suit.",
+        "3": "Confuses filing the lien with the one-year limit for suing on a payment bond."
+      },
+      "defence": "",
+      "revision": "9baa9b91f693b531e2b6756ffe42735efae3659308c9e4f8cac41dbf9f2c0f1d",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day lien service and filing deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-002": {
+      "mistakes": {
+        "0": "Knows the six months but starts the clock at the filing of the lien.",
+        "1": "Thinks a recorded lien lasts for one year from its filing.",
+        "2": "Uses the one-year period of a payment bond suit, which also runs from the last work."
+      },
+      "defence": "",
+      "revision": "922791bb133ff7c9df05f006555c5395c5c0a0999c3186a10152d8b8b4dcbd57",
+      "novice": "knowledge",
+      "rule": "Must know both the six-month period and that it runs from last work, not filing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLSC-SCLIE-003": {
+      "mistakes": {
+        "0": "Thinks the bond only has to match the lien amount.",
+        "2": "Uses one and a half times the claim, a factor found in many lien bond laws.",
+        "3": "Assumes the bond must be double the lien claim."
+      },
+      "defence": "",
+      "revision": "431bd8bca43f9e3a1cb7508d7d0362dab3c3ddb6bf70c6c6bbea1513930cd139",
+      "novice": "knowledge",
+      "rule": "Must know the lien discharge bond multiple (133 percent); face amount, 150 percent and double are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCENV-001": {
+      "mistakes": {
+        "0": "Uses the quarter-inch storm trigger of the federal construction permit.",
+        "2": "Thinks only a full inch of rain is heavy enough to call for an inspection.",
+        "3": "Confuses the inspection trigger with a larger design storm used to size controls."
+      },
+      "defence": "The options reader marked this pick a guess. Four rainfall depths show nothing about which is the trigger, and 0.25 inches is a real trigger under the federal permit, so the state figure must be known.",
+      "revision": "ca41ad844804aff647522bf4cc575dbd898dcf7b1f527a94e3be6db68b2ee94d",
+      "novice": "knowledge",
+      "rule": "Must know South Carolina's rainfall trigger is 0.5 inches; all four depths are plausible and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SAF-004": {
+      "mistakes": {
+        "0": "Uses the former 660-gallon single-container trigger that was removed from the rule.",
+        "1": "Assumes only bulk tanks of several thousand gallons need a spill plan.",
+        "2": "Uses the threshold for completely buried tanks in place of the aboveground one."
+      },
+      "defence": "The uneven figure may look like a regulation, but 660 and 42,000 are also real SPCC figures and equally specific. The reader must know which one is the aboveground total and not the old single-tank or the buried limit.",
+      "revision": "4d5d586ec338f4f84b1b24483529913f2d7364485d0c47dcec835d9657ef0e39",
+      "novice": "knowledge",
+      "rule": "Must know the SPCC aboveground threshold is over 1,320 gallons; neither the order of values nor the stem singles it out from 660.",
+      "pick": 3,
+      "why": "K"
+    }
+  }
+}

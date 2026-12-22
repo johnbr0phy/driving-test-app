@@ -104,6 +104,7 @@ const SCORE = {
   type: 'object',
   properties: {
     complete: { type: 'boolean', description: 'copied from the script' },
+    missing: { type: 'object', description: 'copied from the script when complete is false', additionalProperties: { type: 'integer' } },
     pass: { type: 'boolean' },
     overall: { type: 'string' },
     overCeiling: { type: 'boolean' },
@@ -164,7 +165,10 @@ if (!BUILD_IDS.length && !PREBUILT.length) return { ready: [], failed: DROPPED }
 
 // One set of reads on the packets of a round. The options-only read also serves as the choices
 // read of the difficulty record (docs/difficulty.md), so nobody reads the options twice.
-const optsRead = (dir, file, label, phase) => agent(`Options-only review. Read ONLY ${dir}/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${dir}/${file}.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. Return "done".`,
+// Dec 22 2026: the blind readers of uscgab and awsdop typed 200 picks as one string of letters, lost
+// count, and said "done" in the same step as the write that failed. Nothing was saved, twice each.
+const SAVE = (questions, answers) => `Save as you go, about 50 items per write, and write each answer next to its item id; never type the picks as one run of letters to be matched up by position. Then run ${REVIEW} answered ${questions} ${answers} from ${REPO} and answer what it lists until it prints COMPLETE. Read its output before you finish: return "done" in a later step, never together with a write or that command.`
+const optsRead = (dir, file, label, phase) => agent(`Options-only review. Read ONLY ${dir}/blind.json (never private-key.json or any other file). Do not use web tools. For each item pick the option a test-wise candidate would pick without the stem and tag why: K (you recognise a true fact), S (a surface cue: length, tone, odd one out, most complete, safest, repeated wording) or G (guess). Write ${dir}/${file}.json as {"X001": {"pick": "C", "why": "K"}}, one entry per item. ${SAVE(`${dir}/blind.json`, `${dir}/${file}.json`)}`,
   { label, phase, model: SURFACE_MODEL })
 const optsReader = (id, n, file, label) => optsRead(`${WORK(id, n)}/opts`, file, `${label}:${id}:${n}`, 'Options-only gate')
 const sampleReader = (id, n, file) => optsRead(`/tmp/fastbuild/${id}/sample/opts`, file, `sample-read:${id}:${n}`, 'Sample')
@@ -178,9 +182,9 @@ const READERS = {
   opts: (id, n) => optsReader(id, n, 'answers', 'opts-read'),
   'scout-1': (id, n) => optsReader(id, n, 'scout-1', 'opts-scout'),
   'scout-2': (id, n) => optsReader(id, n, 'scout-2', 'opts-scout'),
-  novice: (id, n) => agent(`Read ONLY ${WORK(id, n)}/novice/questions.json; open no other file. Do not use web tools. You are reading as a test-wise beginner who has not studied this subject. For each question ask whether that beginner could pick the right choice without the knowledge it tests: by paraphrasing the stem, spotting the only relevant choice, ruling out three unreasonable ones or the order of the values. Judge one item at a time; most sound recall questions are "knowledge". Write ${WORK(id, n)}/novice/answers.json as {"N001": {"novice": "giveaway|ambiguous|knowledge", "rule": "the exact shortcut, the exact ambiguity, or the specific thing one has to know"}}, one entry per item, each rule written for that item. Return "done".`,
+  novice: (id, n) => agent(`Read ONLY ${WORK(id, n)}/novice/questions.json; open no other file. Do not use web tools. You are reading as a test-wise beginner who has not studied this subject. For each question ask whether that beginner could pick the right choice without the knowledge it tests: by paraphrasing the stem, spotting the only relevant choice, ruling out three unreasonable ones or the order of the values. Judge one item at a time; most sound recall questions are "knowledge". Write ${WORK(id, n)}/novice/answers.json as {"N001": {"novice": "giveaway|ambiguous|knowledge", "rule": "the exact shortcut, the exact ambiguity, or the specific thing one has to know"}}, one entry per item, each rule written for that item. ${SAVE(`${WORK(id, n)}/novice/questions.json`, `${WORK(id, n)}/novice/answers.json`)}`,
     { label: `novice-read:${id}:${n}`, phase: 'Reads', model: SURFACE_MODEL }),
-  blind: (id, n) => agent(`Answer a multiple-choice exam. Read ONLY ${WORK(id, n)}/blind/rev/questions.json; open no other file. Do not use web tools. For each item pick the best option from subject knowledge and write ${WORK(id, n)}/blind/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread", "note": "why, if the item looks flawed, has two defensible answers or needed a reread"}}, one entry per item. Recompute every number. Set read to "reread" when the stem or an option made you read it twice. Return "done".`,
+  blind: (id, n) => agent(`Answer a multiple-choice exam. Read ONLY ${WORK(id, n)}/blind/rev/questions.json; open no other file. Do not use web tools. For each item pick the best option from subject knowledge and write ${WORK(id, n)}/blind/rev/answers.json as {"Q001": {"pick": "B", "conf": "high|med|low", "read": "ok|reread", "note": "why, if the item looks flawed, has two defensible answers or needed a reread"}}, one entry per item. Recompute every number. Set read to "reread" when the stem or an option made you read it twice. ${SAVE(`${WORK(id, n)}/blind/rev/questions.json`, `${WORK(id, n)}/blind/rev/answers.json`)}`,
     { label: `blind-read:${id}:${n}`, phase: 'Reads', model: BLIND_MODEL }),
 }
 // `need`: the reads to run now. `have`: reads of the same packets that an earlier step finished.
@@ -190,15 +194,17 @@ async function readRound(id, bankFile, n, need, have = []) {
   // Surface tags are noisy: on Dec 4 2026 one reader flagged 10 ukpts items and the next flagged
   // 29 mostly different ones on a nearly unchanged bank. The checker confirms every flag.
   const check = () => agent(`${COMMON} Change nothing under the repo.
-1. Run ${REVIEW} score tools/next100/${id} --round ${n} --reads ${all.join(',')}. If "complete" is false, return that and stop.
+1. Run ${REVIEW} score tools/next100/${id} --round ${n} --reads ${all.join(',')}. If "complete" is false, return "complete" and "missing" as printed and stop.
 2. If "confirm" lists questionIds, read each of those whole questions in ${bankFile} and decide strictly: ${CUE_TEST} Write ${WORK(id, n)}/opts/confirm.json as {"<questionId>": {"cue": true|false, "why": "one line"}} for every one of them, keeping entries already there, and run the score command again.
 3. Return the fields of the last output as printed. In flagged, list the questionIds whose note says the item is flawed or has two defensible answers.`,
     { label: `read-check:${id}:${n}`, phase: 'Reads', schema: SCORE, model: SURFACE_MODEL })
   let s = await check()
   // A reader that wrote no answers, or half of them, is not a review (Nov 30 2026, uksiaguard:
   // 59 "disagreements" came from a missing answers file). Read once more, then give up.
+  // Only the unfinished readers run again.
   if (s && s.complete === false) {
-    await parallel(need.map((k) => () => READERS[k](id, n)))
+    const left = need.filter((k) => s.missing?.[k])
+    await parallel((left.length ? left : need).map((k) => () => READERS[k](id, n)))
     s = await check()
   }
   return s && s.complete ? s : null

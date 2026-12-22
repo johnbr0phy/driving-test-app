@@ -164,6 +164,20 @@ class ReviewTests(unittest.TestCase):
         self.judge(1)
         self.assertEqual(r.lint(self.exam, 1, 1), [])
 
+    def test_a_packet_reader_can_check_its_own_answers(self):
+        folder = self.root / "round-1/blind/rev"
+        folder.mkdir(parents=True)
+        questions, answers = folder / "questions.json", folder / "answers.json"
+        options = dict(A="1", B="2", C="3", D="4")
+        verify.write(questions, [dict(id=f"Q00{i}", question="Which limit?", options=options) for i in (1, 2, 3)])
+        self.assertEqual(r.answered(questions, answers), ["Q001", "Q002", "Q003"])  # nothing saved
+        verify.write(answers, dict(Q001=dict(pick="B", conf="high"), Q002=dict(pick="Z")))
+        self.assertEqual(r.answered(questions, answers), ["Q002", "Q003"])
+        verify.write(answers, {f"Q00{i}": dict(pick="B", conf="high") for i in (1, 2, 3)})
+        self.assertEqual(r.answered(questions, answers), [])
+        with self.assertRaises(ValueError):
+            r.answered(questions, self.root / "answers.json")
+
     def test_score_reports_unfinished_reads_and_keeps_unfixed_items_open(self):
         r.packets(self.exam, 1, True)
         self.answer(1, skip=("blind",))

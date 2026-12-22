@@ -8080,6 +8080,71 @@
         "google cloud devops engineer"
       ],
       "note": "Confirm on the Google Cloud certification page that the exam is still offered."
+    },
+    {
+      "id": "dp600",
+      "name": "Microsoft DP-600: Fabric Analytics Engineer Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [
+        "dp700"
+      ],
+      "sells": 1.0,
+      "search": [
+        "dp-600",
+        "fabric analytics engineer"
+      ],
+      "note": "Confirm on Microsoft Learn that the exam is still offered and use the current skills outline. Its skills are semantic models, DAX and analytics; DP-700 covers data engineering."
+    },
+    {
+      "id": "sc401",
+      "name": "Microsoft SC-401: Information Security Administrator Associate",
+      "owner": "Microsoft",
+      "region": "GLOBAL",
+      "engine": "v1",
+      "siblings": [],
+      "sells": 1.0,
+      "search": [
+        "sc-401",
+        "information security administrator"
+      ],
+      "notDuplicate": "The match is an Australian security guard licence course. SC-401 is a Microsoft Purview exam on data protection, retention and insider risk.",
+      "note": "Successor of the retired SC-400. Confirm on Microsoft Learn that the exam is still offered and use the current skills outline."
+    },
+    {
+      "id": "faacfii",
+      "name": "FAA Flight Instructor Instrument Airplane (FII) Knowledge Test",
+      "owner": "FAA",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "faaifr",
+        "faafoi"
+      ],
+      "sells": 1.0,
+      "search": [
+        "cfii",
+        "flight instructor instrument",
+        "fii"
+      ],
+      "note": "Confirm the test code, question count and standard (FAA-S-8081-9E or its successor) on faa.gov."
+    },
+    {
+      "id": "uscgoiler",
+      "name": "USCG QMED Oiler (Q804 and Q805)",
+      "owner": "US Coast Guard National Maritime Center",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "uscgab"
+      ],
+      "sells": 1.0,
+      "search": [
+        "qmed oiler",
+        "qmed"
+      ],
+      "note": "Confirm the two modules, question counts and pass mark on the National Maritime Center site. Never copy its posted sample questions."
     }
   ]
 }

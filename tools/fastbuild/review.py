@@ -8,6 +8,7 @@
     python3 -I tools/fastbuild/review.py subject <dir> --round N
     python3 -I tools/fastbuild/review.py lint    <dir> --round N --part K
     python3 -I tools/fastbuild/review.py record  <dir>
+    python3 -I tools/fastbuild/review.py answered <questions file> <answers file>
 
 <dir> is tools/next100/<id>. Private work goes in /tmp/fastbuild/<id>/round-N/, never in the repo.
 
@@ -34,6 +35,10 @@ subject  Check every quote and calculation, then write read-1.json, read-2.json 
 lint     Tell subject reader K what its verdicts-K.json still lacks. Prints COMPLETE when done.
 record   Join the reads into audits/evidence/<bank> and audits/difficulty/<bank>, then verify the
          whole bank. Anything unread, changed since its read or objected to fails.
+
+answered Tell an options-only, novice or blind reader which items its answers file still lacks. It
+         reads only the packet that reader was given and prints ids, never a key. Prints COMPLETE
+         when done.
 
 The options-only read is used twice, for its own gate and as the choices read of the difficulty
 record (docs/difficulty.md). Reads are matched to a question by a hash of its wording, options and
@@ -135,6 +140,15 @@ def reads(folder, name, path=None):
                 got["pick"] = meta["options"][a["pick"]]
             out[meta["id"]] = dict(got, revision=meta["revision"])
     return out, len(private) - len(out)
+
+
+def answered(questions, answers):
+    """Ids a reader has not answered properly, from its own packet alone."""
+    questions, answers = Path(questions).resolve(), Path(answers).resolve()
+    name = {"opts": "opts", "novice": "novice", "rev": "blind"}.get(questions.parent.name)
+    require(name and questions.parent == answers.parent, "answers go beside the questions they answer")
+    got = _answers(None, name, answers)
+    return [q["id"] for q in read(questions) if not _valid(name, got.get(q["id"]), q["options"])]
 
 
 def latest(exam, name, views):
@@ -544,7 +558,14 @@ def main():
             p.add_argument("--part", type=int, required=True)
         if name == "score":
             p.add_argument("--reads", required=True)
+    p = commands.add_parser("answered")
+    p.add_argument("questions", type=Path)
+    p.add_argument("answers", type=Path)
     args = parser.parse_args()
+    if args.action == "answered":
+        left = answered(args.questions, args.answers)
+        print(f"{len(left)} not answered: {' '.join(left[:60])}" if left else "COMPLETE")
+        return not left
     exam = Exam(args.dir)
     if args.action == "quotes":
         return quotes(exam)

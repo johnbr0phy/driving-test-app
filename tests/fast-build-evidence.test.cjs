@@ -111,6 +111,16 @@ test("a bank far off its source is deferred before anyone fixes it, an unfinishe
   assert.equal((await scenario({ ids: ["demo"], checks: [half, half] })).ready.length, 0);
 });
 
+test("a reader saves by item id, checks its file, and only an unfinished reader runs again", async () => {
+  const run = await scenario({ ids: ["demo"], checks: [{}, { complete: false, missing: { blind: 200 } }] });
+  assert.equal(run.ready.length, 1);
+  assert.equal(run.calls.filter(c => c === "blind-read").length, 2);
+  assert.equal(run.calls.filter(c => c === "novice-read").length, 1);
+  for (const step of ["opts-read", "opts-scout", "sample-read", "novice-read", "blind-read"]) {
+    for (const prompt of run.prompts[step]) assert.match(prompt, /review\.py answered \S+\.json \S+\.json .*until it prints COMPLETE/, step);
+  }
+});
+
 test("a resumed exam gates only its new facts, keeps its questions and skips no later gate", async () => {
   const fresh = await scenario({ ids: ["demo"], added: "F201" });
   assert.match(fresh.prompts["fact-gate"][0], /Read every fact/);

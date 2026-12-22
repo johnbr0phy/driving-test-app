@@ -452,6 +452,10 @@ strictness is not calibrated. If it sends sound recall questions back, sharpen i
   came from this missing step, none from the banks. Both resume at the reads (`resume` and
   `factsReady`).
 
+  Done on Dec 22 2026. The cause: the reader typed 200 picks as one string of letters, lost count, and
+  said "done" in the same step as the write that failed. Every packet reader now saves about 50
+  answers at a time next to their item ids and runs `review.py answered` until it prints COMPLETE,
+  and a retry runs only the reader that is unfinished.
 - The Learn step sees at most 40 faults per exam, fact cuts first, so an exam with 40 or more cuts
   shows none of its question faults (sgsecurity on Dec 7 2026: three blind fix rounds, no reason
   given; nodrosje on Dec 8 2026: 36 cuts left room for four question faults). Pass a count of cuts per level test with a few examples, and every question fault.

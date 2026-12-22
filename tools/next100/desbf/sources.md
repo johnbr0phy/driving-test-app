@@ -105,15 +105,25 @@ Rechecked the following items against the primary sources listed below.
 
 https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1
 
-https://www.gesetze-im-internet.de/seestro_1972/KVR.pdf
+https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40004881/NOR40004881.pdf
 
-https://www.gesetze-im-internet.de/seeschstro_1971/SeeSchStrO.pdf
+https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40004882/NOR40004882.pdf
+
+https://www.deutsche-flagge.de/de/redaktion/dokumente/rechtsvorschriften/seeschstro_engl.pdf
+
+https://www.luebecker-bucht-ostsee.de/files/downloads/sehen_erleben/wasserport/wassersportangebote_luebecker-bucht_2026.pdf
 
 - ELWIS, BinSchStrO, Erster und Dritter Teil und Anlagen, read 2026-12-21. https://www.elwis.de/DE/Schifffahrtsrecht/Verzeichnis-Rechtsverordnungen-Gesetze-Richtlinien/BinSchStrO-Erster-Dritter-Teil-Anlagen.pdf?__blob=publicationFile&v=1
   DESBF-BVR-028, DESBF-BVR-031, DESBF-BVR-041, DESBF-BZE-042, DESBF-BAS-023, DESBF-BVR-032, DESBF-BZE-002
 
-- Kollisionsverhütungsregeln (KVR), Bundesministerium der Justiz, konsolidierte PDF-Fassung, Stand 16. März 2023, read 2026-12-22. https://www.gesetze-im-internet.de/seestro_1972/KVR.pdf
-  DESBF-SVR-014, DESBF-SVR-018
+- Regeln zur Verhütung von Zusammenstößen auf See (KVR), deutscher Text, BGBl. Nr. 529/1977, RIS, Regel 17, read 2026-12-22. https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40004881/NOR40004881.pdf
+  DESBF-SVR-014
 
-- Seeschifffahrtsstraßen-Ordnung, Bundesministerium der Justiz, konsolidierte PDF-Fassung, read 2026-12-22. https://www.gesetze-im-internet.de/seeschstro_1971/SeeSchStrO.pdf
+- Regeln zur Verhütung von Zusammenstößen auf See (KVR), deutscher Text, BGBl. Nr. 529/1977, RIS, Regel 18, read 2026-12-22. https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40004882/NOR40004882.pdf
+  DESBF-SVR-018
+
+- BSH, German Traffic Regulations for Navigable Maritime Waterways (SeeSchStrO), amended to 26 July 2024, read 2026-12-22. https://www.deutsche-flagge.de/de/redaktion/dokumente/rechtsvorschriften/seeschstro_engl.pdf
+  DESBF-SVR-028
+
+- Wasserschutzpolizeirevier Lübeck und Tourismus-Agentur Lübecker Bucht, Hinweise für den Wassersport, 2026, read 2026-12-22. https://www.luebecker-bucht-ostsee.de/files/downloads/sehen_erleben/wasserport/wassersportangebote_luebecker-bucht_2026.pdf
   DESBF-SVR-028

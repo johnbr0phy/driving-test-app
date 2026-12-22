@@ -30,4 +30,16 @@
 
 - `barber-co` (`/barber/co/dashboard`, landing `/barber-practice-test/colorado`): state `BARBER_CO`, block 12718400, prefix `BARBERCO-`, pass at 70%. Uses the PSI national outline of the [PSI Colorado Barber Test Taker Guide](../barber-state-sources/co.md) (v1.6, effective June 23, 2026): 85 scored plus 10 unscored questions in 120 minutes, no state law section. 20 questions are adapted from the national bank and 65 were written for this version. The rules come from 4 CCR 731-1 on www.sos.state.co.us, which was down for about 90 minutes on December 22, 2026.
 
-All five offer four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/barber/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py barber`. Sources checked for national questions that these forms reuse are in `tools/barber/sources.md`.
+## Maryland Barber Theory exam
+
+- `barber-md` (`/barber/md/dashboard`, landing `/barber-practice-test/maryland`): state `BARBER_MD`, block 12076750, prefix `BARBERMD-`, pass at 70%. Follows the outline of the [PSI Maryland bulletin](../barber-state-sources/md.md) (updated July 29, 2026), 120 minutes plus 10 unscored questions. The bulletin leaves out the scored count, so 100 is our practice length, never an official count. Maryland law is 10%. 10 questions are adapted from the national bank and 90 were written for this version. Master Barber and Barber Stylist are separate exams and are not covered.
+
+## North Carolina apprentice barber written exam
+
+- `barber-nc` (`/barber/nc/dashboard`, landing `/barber-practice-test/north-carolina`): state `BARBER_NC`, block 10306450, prefix `BARBERNC-`. The board gives this exam itself for the apprentice licence: 10 questions on state rules and 110 NIC theory questions, 10 of them unweighted, in 90 minutes, with at least 70 on each part. The practice exam has the 110 scored questions and one overall score. See the [sources](../barber-state-sources/nc.md). 7 questions are adapted from the national bank and 103 were written for this version. The registered barber exam is clinical only and is not covered.
+
+## Indiana Barber written exam
+
+- `barber-in` (`/barber/in/dashboard`, landing `/barber-practice-test/indiana`): state `BARBER_IN`, block 10305250, prefix `BARBERIN-`, pass at 75%. Follows Indiana's own outline in the [PSI Indiana bulletin](../barber-state-sources/in.md) (effective May 27, 2025): 100 general and 10 state questions plus 10 unscored, in 120 minutes. 22 questions are adapted from the national bank and 88 were written for this version. On July 20, 2026 the board discussed moving to the PSI national exam; no adoption was found by December 22, 2026, so recheck the outline at each change scan.
+
+All of these versions offer four training sets, three short tests and the full practice exam. The unscored questions and the practical test are omitted. Edit `tools/barber/states/<st>.json`, then rebuild with `python3 -I tools/statefamily/build.py barber`. Sources checked for national questions that these forms reuse are in `tools/barber/sources.md`.

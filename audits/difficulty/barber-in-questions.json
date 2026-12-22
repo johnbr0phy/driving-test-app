@@ -1,0 +1,1438 @@
+{
+  "author": "builder-barber-in",
+  "novice": "novice-barber-in",
+  "choices": "choices-barber-in",
+  "reviewer": "reader-barber-in",
+  "items": {
+    "BARBERIN-LAW-001": {
+      "mistakes": {
+        "1": "Assumes licenses renew every year like a business permit",
+        "2": "Applies the two-year limit on initial provisional licenses to a full license",
+        "3": "Confuses the renewal term with the three-year reinstatement window"
+      },
+      "defence": "",
+      "revision": "22b364a0b326dd4e0001fc83e11a6489a4fb93b89e29d31e7a049a8bd2708b98",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's renewal cycle.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-LAW-002": {
+      "mistakes": {
+        "0": "Thinks a one-year grace period decides which reinstatement path applies",
+        "1": "Uses the provisional license limit as the reinstatement cutoff",
+        "3": "Assumes the easier path stays open for longer than one renewal term"
+      },
+      "defence": "",
+      "revision": "c92f58e9fa65ebbb2ab3089d9eebbf5785ab7cf0e38b92f84c7008aa8d8af4c0",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's reinstatement cutoff.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-LAW-003": {
+      "mistakes": {
+        "0": "Treats the provisional license as a short stopgap like a temporary permit",
+        "1": "Assumes provisional status is reviewed after a single year",
+        "2": "Gives the provisional license the full license term"
+      },
+      "defence": "",
+      "revision": "2cc1e6996c29909ff0bf18ce9c2a6cd44a613f3e0cfd7fca1a57c7dda35253ea",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's provisional license length.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-LAW-004": {
+      "mistakes": {
+        "0": "Uses the minimum education figure from the out-of-state applicant rule",
+        "2": "Assumes barbering needs somewhat fewer hours than a full cosmetology course",
+        "3": "Carries over a higher requirement used in some other states"
+      },
+      "defence": "All four are hour totals used for barber or beauty programs somewhere. Only the Indiana statute picks 1,500.",
+      "revision": "c651244273c781f22d237847e7e4c54456e9828fad61081ff2173fbd878ae17c",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's school training hours.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-LAW-005": {
+      "mistakes": {
+        "0": "Confuses the licensing age with a common age for starting training or a job",
+        "1": "Knows the general minimum but not the exception for high school graduates",
+        "2": "Assumes a professional license needs full adult age"
+      },
+      "defence": "",
+      "revision": "d7c99c61028f3ed6a89889aafa7c6442370b914b231ed6de5e583aa81e006733",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's minimum age for this route.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-LAW-006": {
+      "mistakes": {
+        "0": "Thinks experience earns only a token credit",
+        "2": "Assumes four years of practice should make up a 1,000 hour gap",
+        "3": "Assumes one year covers the whole gap between 1,000 and 1,500 hours"
+      },
+      "defence": "",
+      "revision": "489cf13c081e2c1b67d01cdb46bb83ae2f798f4c12cdfb535bfca7acff4af880",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's experience-to-hours credit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-LAW-007": {
+      "mistakes": {
+        "1": "Knows it is an infraction but assumes the most serious class",
+        "2": "Has the class right but treats unlicensed work as a crime",
+        "3": "Assumes unlicensed practice is a serious criminal offense, as in some other states"
+      },
+      "defence": "",
+      "revision": "112253779c285760caaeb288f135356d269d5f4dd6eee9026f93dfd2619ccece",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana offense class.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-LAW-008": {
+      "mistakes": {
+        "0": "Thinks chemical waving belongs only to cosmetologists",
+        "1": "Thinks facial work belongs only to estheticians",
+        "3": "Thinks coloring is outside a barber license"
+      },
+      "defence": "All four are ordinary salon services, and waving, coloring and facials are often thought to belong to other licenses. The learner must know which one the definition leaves out.",
+      "revision": "674fbac51fa82a8f466eed93621cd3348b9eb23675ee11130d95407dfbd14b75",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's statutory definition excludes natural hair braiding; facial massage and the chemical services could also seem non-barbering.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-LAW-009": {
+      "mistakes": {
+        "1": "Confuses it with the three-month limit on a temporary shop license",
+        "2": "Assumes veterans get a full year after discharge",
+        "3": "Applies a two-year limit like the provisional license cap"
+      },
+      "defence": "",
+      "revision": "48ccdcda8a9fc380f3dc4e7a81b9ad710d4ffc9fb60db0de368913a986734753",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's discharge age limit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-LAW-010": {
+      "mistakes": {
+        "0": "Stretches the 15-day review trigger into a one-month license",
+        "1": "Assumes a half-year stopgap, or borrows the military discharge limit",
+        "2": "Assumes a temporary license runs for a full year"
+      },
+      "defence": "",
+      "revision": "5faaeb39ada21fa98073df12a00d0c2428936454b7135f49f0cd34862f652eac",
+      "novice": "knowledge",
+      "rule": "Must know the Indiana temporary shop license limit.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-001": {
+      "mistakes": {
+        "0": "Counts a half dozen as enough for a small shop",
+        "1": "Assumes two dozen are needed for a full working day",
+        "3": "Assumes the rule wants several days of laundry on hand"
+      },
+      "defence": "",
+      "revision": "d2e7154d32b3ac282873bf907bcf1cc6de605b21c575cbffbe15fb43ea59e564",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's towel minimum.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-SAF-002": {
+      "mistakes": {
+        "0": "Remembers the two numbers but swaps the tools",
+        "2": "Assumes equal numbers of each tool are required",
+        "3": "Uses the towel minimum for the combs"
+      },
+      "defence": "",
+      "revision": "88f3f7e622168caddd87d8c5073b1f6021d37950f88694151b4d134d96fd6434",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's comb and brush minimum.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-SAF-003": {
+      "mistakes": {
+        "1": "Thinks blood calls for a basic germ-killing claim that other tools lack",
+        "2": "Knows blood carries hepatitis B and HIV and assumes the virus claim is the extra one",
+        "3": "Thinks the fungus claim is reserved for the higher level"
+      },
+      "defence": "The virus claim is the tempting pick because bloodborne diseases are viral. The learner must know that it is already in the ordinary list.",
+      "revision": "b2534cea085ec5d8b38dd412e7b36376cf8652398e634abe698767f52f906bf7",
+      "novice": "knowledge",
+      "rule": "Must know Indiana requires a tuberculocidal claim for blood.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-SAF-004": {
+      "mistakes": {
+        "0": "Thinks half alcohol is strong enough to clean hands",
+        "1": "Uses the general public health minimum in place of the Indiana rule",
+        "3": "Thinks the strongest alcohol must be the required one"
+      },
+      "defence": "60 percent is the widely known minimum for sanitizer. The Indiana rule must be known to go higher.",
+      "revision": "d2a406560daeb033e778d185b6ea1fcd68bbcc135580d46db45e0a6d2315df3a",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's sanitizer alcohol minimum.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-SAF-005": {
+      "mistakes": {
+        "0": "Thinks residue left on the comb keeps killing germs",
+        "1": "Thinks a second disinfectant must follow the first",
+        "2": "Knows the closed container rule but skips rinsing and drying"
+      },
+      "defence": "Leaving disinfectant on the tool sounds safer to a beginner. The rinse must be known as a step of the rule.",
+      "revision": "ef689d9ff31bbcf659fd3e21015ef8a68e17f28c45e8028a2b1f7777ab7f667d",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's handling step after disinfection.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-SAF-006": {
+      "mistakes": {
+        "0": "Thinks damp towels need air to prevent mildew",
+        "2": "Treats used towels like blood-soiled waste",
+        "3": "Applies the clean towel storage rule to soiled towels"
+      },
+      "defence": "",
+      "revision": "831ddcc7b1f65dcbe481006a9989c30bc3e5989b9423e199db2c10d020de6f8b",
+      "novice": "knowledge",
+      "rule": "Must know the exact Indiana storage wording; hamper, cabinet, bin and bag are all reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-SAF-007": {
+      "mistakes": {
+        "0": "Applies the whole-premises minimum to each workstation",
+        "1": "Applies the esthetics sterilizer rule to barber stations",
+        "3": "Thinks wet disinfection always needs a sterilizer beside it"
+      },
+      "defence": "The premises rule asks for both receptacles, which is the natural trap. The learner must separate it from the workstation rule.",
+      "revision": "50bef8042ea5d3f9cd967e3d8b96e946e3f99a2c5d9e8743b136a8b718bb824e",
+      "novice": "knowledge",
+      "rule": "Must know Indiana's workstation equipment minimum among similar combinations.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-008": {
+      "mistakes": {
+        "0": "Thinks of a low-pressure household steamer",
+        "1": "Confuses the setting with ordinary car tire pressure",
+        "2": "Assumes killing spores needs extreme pressure"
+      },
+      "defence": "All four are numerical pressure ranges with no wording cue. The working setting has to be known.",
+      "revision": "dcee912c3c3b39b4d10d7b2652f3a5e53639d1cb9f19dcf1fd291384e393e626",
+      "novice": "knowledge",
+      "rule": "Must know autoclave pressure of 15 to 20 psi.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-SAF-009": {
+      "mistakes": {
+        "1": "Thinks blood viruses die as soon as blood dries",
+        "2": "Thinks the virus is gone by the next working day",
+        "3": "Overstates how long a dried virus lasts, treating it like a spore"
+      },
+      "defence": "",
+      "revision": "a831ec2445ab77553a774cce9df8c85780151827789eb64ee1f54769d9323bdb",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives about 7 days dried.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-SAF-010": {
+      "mistakes": {
+        "0": "Links protection with the first-aid section",
+        "2": "Links gloves with cleaning up a spill",
+        "3": "Links gloves with the information on toxic effects"
+      },
+      "defence": "",
+      "revision": "c54686ced7c1ed79722d5e241fa791c11f636e66ef783c453e0ff110658abf25",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 8 covers PPE.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-011": {
+      "mistakes": {
+        "0": "Thinks any effect on health takes the health hazard icon",
+        "1": "Thinks this icon covers every toxic effect, mild or severe",
+        "2": "Confuses skin irritation with corrosive skin damage"
+      },
+      "defence": "Health hazard also covers acute effects, so the name misleads. The learner must know which icon marks the lower end of the scale.",
+      "revision": "6438010f41e60231b8f304b6e23412fe87b66f5647ce64c24eda496b3592f1b2",
+      "novice": "knowledge",
+      "rule": "Must know the GHS exclamation mark covers irritants and narcotic effects; health hazard is a plausible lure because it sounds like it covers irritation and dizziness.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-SAF-012": {
+      "mistakes": {
+        "0": "Thinks the exemption lasts for the working week",
+        "2": "Assumes a label is needed only for long storage",
+        "3": "Thinks a bottle used by one person never needs a label"
+      },
+      "defence": "",
+      "revision": "dc3c557130f3f818fed1058a811bb0a9ae1c2c993e9acad8fbe86388713761a4",
+      "novice": "knowledge",
+      "rule": "Must know the federal immediate-use exemption lasts only the work shift.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-013": {
+      "mistakes": {
+        "1": "Matches retention to the yearly training cycle",
+        "2": "Uses a common retention period for business records",
+        "3": "Applies the medical record rule to training records"
+      },
+      "defence": "The 30-year figure is in the same section for another record type. The learner must match each period to its record.",
+      "revision": "d520a3526a3e3617f4427ce978d4e706864141cd47b350afd9435540c398c80d",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA retention period for training records is 3 years, not the longer period that applies to medical records.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-SAF-014": {
+      "mistakes": {
+        "0": "Thinks blood hazards call for a twice-yearly review",
+        "1": "Assumes a review every other year is enough",
+        "3": "Treats the plan as a long-term policy"
+      },
+      "defence": "Each choice is a normal review cycle. The stem gives no clue to the federal one.",
+      "revision": "b7303588b822a9721f31a8d72aaed8b8e315349786f08ea545459036424a3482",
+      "novice": "knowledge",
+      "rule": "Must know the review is at least annual.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SAF-015": {
+      "mistakes": {
+        "1": "Reads a curved line in the skin as the ring of a fungal infection",
+        "2": "Thinks any contagious itchy rash is the bacterial one",
+        "3": "Confuses scaly plaques with tunnels in the skin"
+      },
+      "defence": "",
+      "revision": "4d2773ef1d58ee13b1c12089cdbbb2d7061322aa48a1d1deeb00c1797c75a4fa",
+      "novice": "knowledge",
+      "rule": "Must know burrows indicate scabies.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SAF-016": {
+      "mistakes": {
+        "0": "Gives alcohol the action of iodine",
+        "1": "Gives alcohol the action of aldehydes and similar agents",
+        "2": "Gives alcohol the action of hydrogen peroxide"
+      },
+      "defence": "Every option is a real mode of action of another disinfectant. The learner has to match the right one to alcohol.",
+      "revision": "8c6688f42310b0dc05485cfd42d72c5a6ec9644075da9981fbc8736f35d870f7",
+      "novice": "knowledge",
+      "rule": "Must know alcohol's mode of action is protein denaturation, as opposed to oxidation, alkylation or free radicals used by other disinfectants.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-SAF-017": {
+      "mistakes": {
+        "0": "Groups quats with soaps and ordinary cleansing detergents",
+        "1": "Thinks a mild disinfectant carries no charge",
+        "3": "Confuses quats with the gentle surfactants of baby shampoo"
+      },
+      "defence": "",
+      "revision": "90e1bbcaea9d3d3df6e9f9922473711fb1acf755021028fe7fbe5ef4fe59acc0",
+      "novice": "knowledge",
+      "rule": "Must know quats are cationic detergents.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SAF-018": {
+      "mistakes": {
+        "0": "Thinks fungi are the hardest microbes to kill because infections linger",
+        "2": "Does not know that active cells are the easier form to kill",
+        "3": "Thinks an outer envelope protects the virus"
+      },
+      "defence": "An envelope sounds protective and fungi are known as stubborn. The learner needs to know what an endospore is.",
+      "revision": "8b1d571d3f9769d4e3bd9db31c6e9f802283fd7596623d58760cd72f043ba7af",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores resist ordinary disinfection.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-SAF-019": {
+      "mistakes": {
+        "0": "Confuses the interrupter with a circuit breaker",
+        "1": "Thinks it guards against weak supply",
+        "3": "Thinks it senses overheating like a thermal cutoff"
+      },
+      "defence": "Overload is the everyday reason power trips, so it is the natural guess. The learner must know what this device compares.",
+      "revision": "600d80b9e1832930910b4b2734c86204f22ccf231d8dea938a6ced72cbb42314",
+      "novice": "knowledge",
+      "rule": "Must know a GFCI senses current imbalance.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-020": {
+      "mistakes": {
+        "0": "Thinks stopping the return path is the safe way to cut power",
+        "1": "Thinks all safety devices belong on the ground",
+        "2": "Thinks the hot wire must stay unbroken while the others are protected"
+      },
+      "defence": "",
+      "revision": "767ba6a1b1cd522b57e0c94e6dc2dfa1aafc93aa5ab40020b1e4bcf17a52efcf",
+      "novice": "knowledge",
+      "rule": "Must know that overcurrent devices go in the hot (ungrounded) conductor; all four wire options read as possible to a beginner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-SAF-021": {
+      "mistakes": {
+        "1": "Mixes up the chain and cluster groupings",
+        "2": "Knows these are round but not that they form pairs",
+        "3": "Does not know that this name means a spiral shape"
+      },
+      "defence": "",
+      "revision": "b32d09de792882d5e17a3df0a64e73b0798a3a669baaec699793fbe4e640babf",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci form grape-like clusters.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SAF-022": {
+      "mistakes": {
+        "0": "Uses the insect or animal term for anything that moves germs",
+        "2": "Takes the everyday sense of carrying germs as the technical term",
+        "3": "Thinks any place holding germs is a reservoir"
+      },
+      "defence": "The stem says the towel carries germs, which draws a beginner to carrier. The technical term must be known.",
+      "revision": "5557b481913fc2fe2a9d41ae2afa47930090607c1b32f70b10ff578dc69664c7",
+      "novice": "knowledge",
+      "rule": "Must know fomite versus vector, carrier and reservoir.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-SAF-023": {
+      "mistakes": {
+        "0": "Confuses two ingredients that both end in glycol",
+        "1": "Thinks any syrupy ingredient breaks down into formaldehyde",
+        "2": "Links the strongest-smelling salon chemical with formaldehyde gas"
+      },
+      "defence": "",
+      "revision": "db792288afb212037cf4fccc1b4e2bf22d57d078c67c291667b20c15edd70ae7",
+      "novice": "knowledge",
+      "rule": "Must know methylene glycol releases formaldehyde.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SAF-024": {
+      "mistakes": {
+        "0": "Thinks the limit is just above room temperature",
+        "2": "Assumes the limit is a hot summer day",
+        "3": "Assumes a metal can withstands higher heat"
+      },
+      "defence": "",
+      "revision": "127a55d9060fc9d9bf532cfbdba355943043d9e554bca8a080633526204234a7",
+      "novice": "knowledge",
+      "rule": "Must know the warning says 120 F.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SAF-025": {
+      "mistakes": {
+        "0": "Reads the flame as the flammable symbol and the circle as gas",
+        "1": "Reads the circle as a bomb",
+        "3": "Confuses it with the corrosion icon"
+      },
+      "defence": "A flame suggests flammable to anyone guessing. The circle must be recognized as the oxidizer sign.",
+      "revision": "2fd075f08db6a248db79e494a2500a1e8507a0f98e75a60533fba07e7f9d10f5",
+      "novice": "knowledge",
+      "rule": "Must know the flame over circle means oxidizer, not flammable.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SAF-026": {
+      "mistakes": {
+        "1": "Classes the fire by the plastic case, not the live current",
+        "2": "Mixes up the letters for liquid and electrical fires",
+        "3": "Thinks metal parts or a battery make it a metal fire"
+      },
+      "defence": "",
+      "revision": "0153ef27b513397ee3ca8f8e14d6645b83ca1fb0fdaf55e52e4060e267260e79",
+      "novice": "knowledge",
+      "rule": "Must know energized electrical fires are Class C.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-SAF-027": {
+      "mistakes": {
+        "0": "Assumes it must be offered in the first working week",
+        "1": "Assumes a month for new-hire paperwork",
+        "2": "Thinks it can wait for the end of a probation period"
+      },
+      "defence": "All four are plausible new-hire deadlines, and a guesser cannot derive the federal number.",
+      "revision": "e798c7e5aa48a97aa743357a66a01129d5ae5f8512e688b8132109fd568b11ff",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day vaccine deadline.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-SAF-028": {
+      "mistakes": {
+        "0": "Thinks ringworm-type rashes are bacterial",
+        "1": "Thinks a contagious itch must come from bacteria",
+        "3": "Thinks crusted sores near the mouth are bacterial"
+      },
+      "defence": "",
+      "revision": "3f6d7175ae662820d15674277b027448cc7e8de9d4e5aaac1023698ee58284cf",
+      "novice": "knowledge",
+      "rule": "Must know impetigo is bacterial.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-SAF-029": {
+      "mistakes": {
+        "1": "Thinks strong-smelling disinfectants are all phenolics",
+        "2": "Confuses bleach with formaldehyde-type disinfectants",
+        "3": "Groups bleach with peroxide because both lighten color"
+      },
+      "defence": "",
+      "revision": "06b7d12d12fcf8bdcd44999a4e77f5e6463e6b824137b64f9c7c6b46b1c3bc32",
+      "novice": "knowledge",
+      "rule": "Must know chlorine and iodine are halogens.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-SAF-030": {
+      "mistakes": {
+        "0": "Thinks a liquid gives off vapor only when it boils",
+        "2": "Mixes up terms for physical changes",
+        "3": "Confuses vapor that can be lit with vapor that lights by itself"
+      },
+      "defence": "Auto-ignition sounds just as close to the definition. The learner must know that flash point concerns an ignitable mixture only.",
+      "revision": "9a55a5038e3ebf44be47b123041821698c03e9b7e07ccc85272f5f021c301283",
+      "novice": "knowledge",
+      "rule": "Must know the term flash point versus auto-ignition point.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-HAI-001": {
+      "mistakes": {
+        "0": "Does not know that anagen is the growing phase itself",
+        "1": "Does not know that telogen is the resting phase itself",
+        "3": "Takes the shedding stage for the change between growth and rest"
+      },
+      "defence": "",
+      "revision": "d5393e39a3c9e9f706f7413db2e7f9c7e95140c31b85d87cc0e7ad3094610c84",
+      "novice": "knowledge",
+      "rule": "Must know catagen is the transition phase.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-HAI-002": {
+      "mistakes": {
+        "0": "Uses the shape of straight hair",
+        "1": "Uses the shape of curly hair",
+        "2": "Thinks a bent strand must have a curved cross-section"
+      },
+      "defence": "",
+      "revision": "adc2cfa50db62f7974eeca7bf0415ad495d6d3c2edbe38c8ffd7b392c24b1639",
+      "novice": "knowledge",
+      "rule": "Must know wavy hair has an oval cross-section.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-HAI-003": {
+      "mistakes": {
+        "0": "Thinks one melanin makes every hair color",
+        "2": "Links the orange-red of carrots with red hair",
+        "3": "Links the red of blood with red hair"
+      },
+      "defence": "",
+      "revision": "df7a3eb002feedad337c6cfb428d6bf86f04584632c461701dee98cfee53c0d2",
+      "novice": "knowledge",
+      "rule": "Must know pheomelanin is the red pigment.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-HAI-004": {
+      "mistakes": {
+        "1": "Thinks dry hair hardly stretches",
+        "2": "Uses the wet hair figure",
+        "3": "Overestimates how elastic hair is"
+      },
+      "defence": "The wet hair figure is among the options and is the better known one. The learner must link 20 percent to dry hair.",
+      "revision": "43b7b36e86c70a7d3ee0ac400bfe2cd17284b80180ae58fec041fd7515d462db",
+      "novice": "knowledge",
+      "rule": "Must know dry hair stretches about 20 percent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-HAI-005": {
+      "mistakes": {
+        "0": "Thinks roughness means the cuticle is tight and hard",
+        "2": "Confuses the feel of one strand with the number of hairs",
+        "3": "Confuses the finger test with the stretch test"
+      },
+      "defence": "Rough hair could be read as resistant or thick. The learner must know that this test checks porosity.",
+      "revision": "7d492428b802a8c98e870e0d4b0fd1004803418b6202d5b68b8a0e568cf9d84e",
+      "novice": "knowledge",
+      "rule": "Must know roughness in the strand test indicates porosity.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-HAI-006": {
+      "mistakes": {
+        "0": "Confuses the term with canities",
+        "1": "Confuses the term with monilethrix",
+        "2": "Confuses the term with pityriasis steatoides"
+      },
+      "defence": "",
+      "revision": "e761613e2774ff5cdfd9c39d9eaea4d467dad84f8c1aaac279d28500b2671f75",
+      "novice": "knowledge",
+      "rule": "Must know trichoptilosis means split ends.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-HAI-007": {
+      "mistakes": {
+        "1": "Confuses the bald patches with scalp ringworm",
+        "2": "Applies the cause of pattern baldness",
+        "3": "Applies the cause of traction alopecia"
+      },
+      "defence": "",
+      "revision": "8bf717efba3c135f3d0d8e02ae0ee494e34cdc92d817351d21ce81651e8a1188",
+      "novice": "knowledge",
+      "rule": "Must know alopecia areata is thought autoimmune.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-HAI-008": {
+      "mistakes": {
+        "0": "Reverses the dry and greasy types",
+        "1": "Takes scalp ringworm scales for greasy dandruff",
+        "3": "Reads the smooth, shiny bald scalp as an oily coating"
+      },
+      "defence": "",
+      "revision": "07b11e64559d7e7991aa95c41f187af6821c0ff128d3a10d0860e74658a36964",
+      "novice": "knowledge",
+      "rule": "Must know pityriasis steatoides is the greasy type.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-HAI-009": {
+      "mistakes": {
+        "0": "Confuses conditioning agents with cleansers",
+        "1": "Thinks a mild surfactant without charge does most of the work",
+        "2": "Thinks the baby shampoo type is the usual main cleanser"
+      },
+      "defence": "All four are real surfactant classes found in shampoos. The learner must know which does the main cleansing.",
+      "revision": "4c026906239c796b931cdd227245332376adf39078f31b6bdd401414617e8f58",
+      "novice": "knowledge",
+      "rule": "Must know anionic surfactants do most cleansing.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-HAI-010": {
+      "mistakes": {
+        "1": "Reverses the start and the finish",
+        "2": "Thinks lather should spread out from the top of the head",
+        "3": "Thinks the sides are worked before the front"
+      },
+      "defence": "",
+      "revision": "7efd604aa4ce9fc4120a45c449e6c87ed8112aadd18652b53bbad61557ffc2df",
+      "novice": "knowledge",
+      "rule": "Must know where lathering begins in the standard shampoo.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-SHV-001": {
+      "mistakes": {
+        "0": "Uses the stroke for the chin just below",
+        "1": "Uses the stroke for the mouth-to-chin area",
+        "3": "Knows the stroke goes upward but picks the wrong reverse grip"
+      },
+      "defence": "",
+      "revision": "699170b3bd2d04840b58c6ba17700a61b10de16af04bc82cc774865eebb2f9a1",
+      "novice": "knowledge",
+      "rule": "Must know the stroke assigned to the area under the lower lip.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-SHV-002": {
+      "mistakes": {
+        "0": "Uses the right sideburn stroke on both sides",
+        "2": "Thinks the far side needs a turned-up razor",
+        "3": "Thinks crossing to the left side calls for the neck stroke"
+      },
+      "defence": "",
+      "revision": "567e9fa9ef999912f70d5ba3f57904d2e9f2261d58baa0e0a0172dc7363186c7",
+      "novice": "knowledge",
+      "rule": "Must know the stroke used on the left sideburn.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-SHV-003": {
+      "mistakes": {
+        "0": "Mixes up the plain and reverse versions of the stroke",
+        "1": "Does not know that freehand is the main face stroke",
+        "3": "Knows it is used on the neck but not that it also shaves under the lower lip"
+      },
+      "defence": "",
+      "revision": "3f329590bd379745951354569b8e155bf1614ce9339f37ad3b451768e2497ef8",
+      "novice": "knowledge",
+      "rule": "Must know which stroke is not used on the face.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-SHV-004": {
+      "mistakes": {
+        "0": "Thinks the whole left side and more are shaved backhand",
+        "2": "Thinks most strokes run upward against the hair",
+        "3": "Confuses a neck-only stroke with a common face stroke"
+      },
+      "defence": "Knowing that freehand exists is not enough. The learner has to know how the 14 areas divide among the strokes.",
+      "revision": "2cb51a0a13000355fc2750db7d077e2d145616fdad3406e6dbb6327c34f70927",
+      "novice": "knowledge",
+      "rule": "Must know the stroke counts across the 14 shaving areas.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-SHV-005": {
+      "mistakes": {
+        "1": "Uses the honing direction on the strop",
+        "2": "Uses the way the razor leads on the skin",
+        "3": "Confuses stropping with rubbing a blade on a stone"
+      },
+      "defence": "Edge first is right for the hone and is the natural guess for sharpening. The learner must tell the two tools apart.",
+      "revision": "a2fd574acc1def92b5ce8c2e29f0db540a99038cff3dde2e61e3b54eaa1a6d2b",
+      "novice": "knowledge",
+      "rule": "Must know stropping leads with the back.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-SHV-006": {
+      "mistakes": {
+        "0": "Uses the stropping direction on a hone",
+        "1": "Knows the edge leads but reverses the draw",
+        "2": "Reverses both the draw and the leading side"
+      },
+      "defence": "",
+      "revision": "2b47d8657cb4f539a715bceb79353b7b55bad025d0345a99d94928834fbb3d5d",
+      "novice": "knowledge",
+      "rule": "Must know honing direction.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-SHV-007": {
+      "mistakes": {
+        "0": "Applies the shaving direction to lathering",
+        "1": "Thinks lather follows the first razor strokes",
+        "3": "Thinks lather is wiped along the jaw to cover it"
+      },
+      "defence": "",
+      "revision": "0dde08bf0d81f8e4e866b7d50bfbaa8838c78d88c67674a1af546e739e610263",
+      "novice": "knowledge",
+      "rule": "Must know lather is rubbed in against the grain.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SHV-008": {
+      "mistakes": {
+        "1": "Thinks an almost flat blade is safest and closest",
+        "2": "Thinks a halfway angle works best",
+        "3": "Thinks a steeper blade cuts closer"
+      },
+      "defence": "Each angle is a plain number. The learner must know the taught 30 degree setting.",
+      "revision": "51161f1021c41c668d82a0595a0ba042ffeb3ff3170b280cded56f1f8ca9dbfa",
+      "novice": "knowledge",
+      "rule": "Must know the 30 degree blade angle.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SHV-009": {
+      "mistakes": {
+        "0": "Starts with the largest area of the beard",
+        "2": "Starts where the coarsest hair is",
+        "3": "Starts at the center and works outward"
+      },
+      "defence": "Most people would lather the cheeks first. The taught order starts at the neck.",
+      "revision": "b1af861e6af5b9bcb50a16a4d6ab260f4cf9114f5420abf0ea837ae82b4a976f",
+      "novice": "knowledge",
+      "rule": "Must know the standard lathering order starts at the neck.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-SHV-010": {
+      "mistakes": {
+        "0": "Thinks every pass needs new lather",
+        "1": "Knows lather is not used but thinks the skin must be dry",
+        "2": "Uses the finishing powder before the second pass"
+      },
+      "defence": "Fresh lather sounds right for a second pass and is one of the options. The learner must know that this pass uses only damp skin.",
+      "revision": "5628ed885ca4b4afc9d975364f97d91880e171c6edeb9268f077d821efcf0b43",
+      "novice": "knowledge",
+      "rule": "Must know the second time over is done on skin dampened with water without new lather; the four options are a balanced dry/damp and lather set.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-SHV-011": {
+      "mistakes": {
+        "1": "Mixes the shaving stroke up with the heel to point stroke on a hone",
+        "2": "Thinks the blade is pulled straight down, without a sawing motion",
+        "3": "Mixes the shaving stroke up with stropping"
+      },
+      "defence": "Heel, center and point all sound possible to a beginner, and the back leads on a strop. The learner must know the direction of the shaving stroke.",
+      "revision": "56a89de9e208a5d066b2fc3d42ca9332849c65cb36673a7555b05cbfb259f536",
+      "novice": "knowledge",
+      "rule": "One has to know that in a gliding shaving stroke the razor point leads. A beginner might drop 'The back', but heel, center of the edge and point all stay plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-SHV-012": {
+      "mistakes": {
+        "0": "Uses the backhand direction",
+        "1": "Confuses the glide with a sawing motion",
+        "2": "Confuses the razor stroke with lathering"
+      },
+      "defence": "Away and toward are both real razor directions. The learner must match one to this grip.",
+      "revision": "01b580a939253df01eb2bbd50f439abc4705512114e12d249b13fc923001ccf9",
+      "novice": "knowledge",
+      "rule": "Must know reverse freehand glides toward the barber.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-SHV-013": {
+      "mistakes": {
+        "0": "Starts at the most visible angle of the outline",
+        "2": "Works from one side all the way around to the other",
+        "3": "Uses the starting point of the upper outline"
+      },
+      "defence": "",
+      "revision": "c164c71f5e4173977a0ded6b9c4f7d1497d63443eb23a6d5a30e0ed8e3572112",
+      "novice": "knowledge",
+      "rule": "Must know where the beard outline is started.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-SHV-014": {
+      "mistakes": {
+        "0": "Thinks the pointing finger steadies the tang",
+        "1": "Thinks the center finger balances the razor",
+        "3": "Puts the thumb on the tang when it belongs on the shank"
+      },
+      "defence": "The options are ordinary fingers with no cue. The learner must know the freehand grip.",
+      "revision": "297213a46acad8486a3ac7c5dd2579a116d3dc791f280faa4e9d7149c17beda3",
+      "novice": "knowledge",
+      "rule": "Must know the freehand finger placement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-SHV-015": {
+      "mistakes": {
+        "0": "Applies the usual haircutting condition to a beard",
+        "2": "Thinks a trim should follow straight from the wash",
+        "3": "Applies shaving preparation to trimming"
+      },
+      "defence": "",
+      "revision": "a980b656ba457bc6cd1ed3f34010ac7a14d05efae0880498b4b2110739b41acb",
+      "novice": "knowledge",
+      "rule": "Must know a washed beard is trimmed completely dry.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-CUT-001": {
+      "mistakes": {
+        "0": "Reverses the effect of vertical and horizontal lines",
+        "1": "Confuses the stacked look of graduation with the weight line itself",
+        "3": "Thinks following the head shape keeps the most hair"
+      },
+      "defence": "",
+      "revision": "3677a33aebe6f549008440c5363cd05f362168629997d97a23fb16253e8930ac",
+      "novice": "knowledge",
+      "rule": "Must know horizontal lines build weight.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-CUT-002": {
+      "mistakes": {
+        "0": "Confuses the bulge at the back with the widest part",
+        "1": "Thinks the top back area is the widest",
+        "2": "Confuses the highest point with the widest area"
+      },
+      "defence": "",
+      "revision": "a20bb27fadcc1ef2f38d3c5c665c90d59a69d3701406667c6aae017b11360022",
+      "novice": "knowledge",
+      "rule": "Must know the parietal ridge is the widest point.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-CUT-003": {
+      "mistakes": {
+        "1": "Knows round faces need height but misses the jawline condition",
+        "2": "Thinks a long face needs more height",
+        "3": "Thinks the ideal shape has the most requirements"
+      },
+      "defence": "",
+      "revision": "732b46eb2ef79a6bb8b7532badc09a52245f5d3bc71011b01106cc46f29ed310",
+      "novice": "knowledge",
+      "rule": "Must know face shape styling for a round face.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-CUT-004": {
+      "mistakes": {
+        "0": "Confuses a thinning method with a tapered nape",
+        "1": "Thinks a short nape is made with blunt cuts",
+        "3": "Thinks the gradual length comes from cutting into the ends"
+      },
+      "defence": "",
+      "revision": "160098efc50765709f79861976e617a000fb5f9346f7885efbc3cd8c9eb777d0",
+      "novice": "knowledge",
+      "rule": "Must know the term shingling for close nape graduating longer upward.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-CUT-005": {
+      "mistakes": {
+        "1": "Uses the one-length setting",
+        "2": "Uses the layering setting",
+        "3": "Thinks graduation needs the hair lifted fully upward"
+      },
+      "defence": "",
+      "revision": "8fb340bef4c4cba144b69dfc3f31b23f9843cab220571340b5e0e8b88fd19eca",
+      "novice": "knowledge",
+      "rule": "Must know graduation is typically 45 degrees.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-CUT-006": {
+      "mistakes": {
+        "0": "Uses the 1/8 inch guard",
+        "1": "Counts the guards from zero and picks one too long",
+        "2": "Reads 1/4 inch as guard number 4"
+      },
+      "defence": "",
+      "revision": "28244d458e423144b1645fd709fce85c69c1c11ab1d82b08580beb2161b7a6b8",
+      "novice": "knowledge",
+      "rule": "Must know guard numbers go in 1/8 inch steps, so 1/4 inch is No. 2.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-CUT-007": {
+      "mistakes": {
+        "0": "Thinks coarse hair should be thinned close to remove bulk",
+        "2": "Uses the fine hair distance",
+        "3": "Thinks coarse hair is thinned only near the ends"
+      },
+      "defence": "",
+      "revision": "b30f9b0d50812dc0c2a34c0cff87827e02c812e6ac01584f5b0149c3a5141bd4",
+      "novice": "knowledge",
+      "rule": "Must know the thinning start distance for coarse hair.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CUT-008": {
+      "mistakes": {
+        "0": "Confuses effilating with club cutting",
+        "1": "Mixes the French trade term up with marcel waving",
+        "2": "Mixes the trade term up with burning the ends"
+      },
+      "defence": "The word gives no hint in English. The learner must know the trade term.",
+      "revision": "1458b58068036edfcf801bf5f5dbaf9d217493943c5b4f5a2d6f412c50605e2c",
+      "novice": "knowledge",
+      "rule": "Must know effilating means thinning.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERIN-CUT-009": {
+      "mistakes": {
+        "1": "Thinks removal peaks at a low middle count and drops again when there are very few teeth",
+        "2": "Takes the usual blending shear as the heaviest remover",
+        "3": "Thinks more teeth cut more hair"
+      },
+      "defence": "The common guess is that more teeth cut more hair, which gives 40. The learner must know that the relation runs the other way.",
+      "revision": "5ed007ff99c42f50cab78970b997b9f943c228ee147c7a548721faa37ea4f5e9",
+      "novice": "knowledge",
+      "rule": "One has to know how tooth count relates to hair removed on thinning shears. A beginner may guess 40 ('more teeth, more cutting') or 7 (fewest teeth, as on chunking shears), so the order of values does not settle it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-CUT-010": {
+      "mistakes": {
+        "0": "Confuses texturing the ends with layering the length",
+        "2": "Knows it keeps weight but not that it does not layer",
+        "3": "Applies a short-hair method to very long hair"
+      },
+      "defence": "",
+      "revision": "3a717a74bf09f3e706e144504d619f9b66f8f8690e6646a84f45cdd1cfd0994b",
+      "novice": "knowledge",
+      "rule": "Must know slide cutting layers long hair while retaining perimeter weight; point cutting and blunt cutting are believable lures.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-CUT-011": {
+      "mistakes": {
+        "0": "Applies the clipper condition to the razor",
+        "1": "Thinks oil helps the blade slide as in a shave",
+        "3": "Applies shave gel to a haircut"
+      },
+      "defence": "Dry hair is right for clippers, so the tool matters. The learner must know the razor rule.",
+      "revision": "7098d484820b4d33d193da56c89906d382f8b9b006124659db094a633f93dda8",
+      "novice": "knowledge",
+      "rule": "Must know razor cutting is done on wet hair; dry remains a tempting alternative.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-CUT-012": {
+      "mistakes": {
+        "0": "Uses the comb test done on the side of the head",
+        "2": "Uses the comb test done on top of the head",
+        "3": "Thinks the head curves away only at the crown"
+      },
+      "defence": "",
+      "revision": "901e489757d5968fd15184eb84246e4ac6e9c60ca56c07020d523e3a1562e225",
+      "novice": "knowledge",
+      "rule": "Must know which reference point the flat comb method locates.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CUT-013": {
+      "mistakes": {
+        "0": "Thinks pulling hair toward the forehead keeps it longer there",
+        "1": "Thinks lifting alone lengthens the front",
+        "3": "Confuses parting direction with overdirection"
+      },
+      "defence": "",
+      "revision": "91c1c0b5292d5072ad8334485c499ec045b8f950b9905f4ab1bffa16607d594e",
+      "novice": "knowledge",
+      "rule": "Must understand overdirecting back leaves the front longer; forward is the tempting error.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-CUT-014": {
+      "mistakes": {
+        "0": "Confuses two scissor methods with trade names",
+        "1": "Thinks club refers to the shape of textured ends",
+        "2": "Thinks club cutting names a special tool"
+      },
+      "defence": "Club gives no clear clue to a straight cut. The learner must know the older trade name.",
+      "revision": "e9f52a992a0f2f344c0ac4224c2da65d9dd3d26b35c95389ef97baf6b96ee3fc",
+      "novice": "knowledge",
+      "rule": "Must know club cutting equals blunt cutting.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CUT-015": {
+      "mistakes": {
+        "1": "Uses the general roller base at the hairline",
+        "2": "Thinks even sides prevent splits",
+        "3": "Uses a curved pin curl base for a roller"
+      },
+      "defence": "",
+      "revision": "2527e1b675d35e1e450f7b2f9acf05e0c5c4b1eb38e44b5c49a187b59ca03fe3",
+      "novice": "knowledge",
+      "rule": "Must know the triangular base prevents splits at the hairline.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-CUT-016": {
+      "mistakes": {
+        "0": "Takes the ridge of a finger wave as part of the curl",
+        "1": "Takes the top of a wave as part of the curl",
+        "3": "Takes the hollow of a wave as part of the curl"
+      },
+      "defence": "",
+      "revision": "79970fba6d51f3c8d78a8759e2dbddc2e10a06e61d52ad6678e152fe8a17dd6a",
+      "novice": "knowledge",
+      "rule": "Must know the pin curl parts are base, stem and circle.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-CUT-017": {
+      "mistakes": {
+        "0": "Confuses curl size with stem direction",
+        "2": "Confuses curl size with how much the stem moves",
+        "3": "Thinks a larger, smoother curl reflects more light and that this is what size sets"
+      },
+      "defence": "",
+      "revision": "14a60ba536cb7661d90f454e669e67c7bd31b36e9eed666e8eb0d585820290b3",
+      "novice": "knowledge",
+      "rule": "Must know pin curl size sets wave width.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-CUT-018": {
+      "mistakes": {
+        "0": "Holds the shears like paper scissors",
+        "1": "Uses the strongest finger, which the guide forbids",
+        "2": "Confuses the finger rest with the finger hole"
+      },
+      "defence": "",
+      "revision": "33d056c69c7f576e6b22fae427093dd619892a13e673686fdc6d393a1aee39fc",
+      "novice": "knowledge",
+      "rule": "Must know the ring finger goes in the finger hole.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-CUT-019": {
+      "mistakes": {
+        "1": "Gives the graduated result of a 45-degree angle",
+        "2": "Reverses graduation and ties it to a high angle",
+        "3": "Confuses 90 degrees with a weight-building angle"
+      },
+      "defence": "",
+      "revision": "9551209ded4c013e9a30045012dc346ebd5ecf3b0204bbc7d4527eb228c9bcdd",
+      "novice": "knowledge",
+      "rule": "Must understand that 90 degree projection gives equal lengths.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-CUT-020": {
+      "mistakes": {
+        "0": "Uses the normal hair removal grip",
+        "1": "Thinks the clipper is turned to follow the line",
+        "3": "Thinks a guard gives a clean edge safely"
+      },
+      "defence": "Blade down is the ordinary grip and also an option. The learner must know that outlining turns the clipper over.",
+      "revision": "525209105e070816fc2c00f5a8a179e1778c1b17124d10225340535de13def05",
+      "novice": "knowledge",
+      "rule": "Must know outlining with a standard clipper is done inverted, with the fixed blade facing up.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-CUT-021": {
+      "mistakes": {
+        "0": "Confuses blow drying with a permanent wave",
+        "1": "Knows they are weak bonds but not that pH changes break them",
+        "2": "Thinks water opens the main protein chain"
+      },
+      "defence": "",
+      "revision": "6029161567a94285f2c57ee7414f68fdbb8d04d2578e7974411c2e649d7b9d70",
+      "novice": "knowledge",
+      "rule": "Must know water and heat act on hydrogen bonds.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-CUT-022": {
+      "mistakes": {
+        "1": "Thinks the thickest strands must resist the most",
+        "2": "Thinks average hair is less responsive than the extremes",
+        "3": "Confuses hair that burns easily with hair that resists"
+      },
+      "defence": "Coarse hair is the natural guess for the toughest strand. The learner must know that wiry hair is a type of its own and resists the most.",
+      "revision": "e19a25771b030e54e1df483c1ce62ebc8370593ab20fb72b49c23a9eb39b4450",
+      "novice": "knowledge",
+      "rule": "Must know wiry curly hair, with its flat compact cuticle, resists pressing more than coarse hair, which is the tempting choice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CUT-023": {
+      "mistakes": {
+        "0": "Uses the word for a tuft that stands up for any odd growth",
+        "2": "Confuses hair flowing one way with hair in a circle",
+        "3": "Confuses hair falling two ways with hair in a circle"
+      },
+      "defence": "",
+      "revision": "7d5d0c68aac3223df4b553833d60b73c194ba9e9aaf8cc1873858d93e8218fb0",
+      "novice": "knowledge",
+      "rule": "Must know the term whorl and tell it apart from cowlick, hair stream and natural part; cowlick is a strong lure for a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-CUT-024": {
+      "mistakes": {
+        "0": "Uses the clipper direction with a razor",
+        "1": "Uses the clipper direction and a sweeping stroke",
+        "2": "Has the direction right but thinks one long pass is cleaner"
+      },
+      "defence": "Short strokes may be guessed, but two options use them. Up or down has to be known, and clippers go the other way.",
+      "revision": "a83cea4fca6d2941587407e4fabce14cbd86f36728dcd4bc0f3fee02e29fa488",
+      "novice": "knowledge",
+      "rule": "The options cross stroke length with direction. A beginner might guess short strokes, but has to know whether neck hair below the neckline is razored downward or upward; 'below' in the stem does not settle the direction.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CUT-025": {
+      "mistakes": {
+        "1": "Confuses the caution about cutting a whorl too short with thinning",
+        "2": "Thinks the widest area must keep all its hair",
+        "3": "Thinks thinning over the bone shows the scalp"
+      },
+      "defence": "",
+      "revision": "ea5153ed15dee131b124e42964d496733bfea18a9562266135cca50ec28d5c19",
+      "novice": "knowledge",
+      "rule": "Must know thinned short ends stick up and show along the part; all four head locations are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERIN-CHM-001": {
+      "mistakes": {
+        "0": "Uses the wrist, where perfume is tried",
+        "1": "Picks skin that is easy for the barber to see",
+        "3": "Thinks the test belongs where the color will touch"
+      },
+      "defence": "",
+      "revision": "e3ad5bc8ee57b90b51ad0b47a7e163542202df70beefd40bcf0de5b11de63814",
+      "novice": "knowledge",
+      "rule": "Must know the patch test sites; several skin spots sound plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-CHM-002": {
+      "mistakes": {
+        "0": "Uses the 10-volume strength",
+        "2": "Halves the volume number",
+        "3": "Reads the volume number as the percentage"
+      },
+      "defence": "",
+      "revision": "b70199836936d2549c6d1e02645d2342e7b253c2fd5206e04a27dacd56f74b4c",
+      "novice": "knowledge",
+      "rule": "Must know volume converts to percent (30 volume is 9 percent).",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERIN-CHM-003": {
+      "mistakes": {
+        "1": "Uses the toner for yellow hair",
+        "2": "Uses the color that cancels red",
+        "3": "Thinks a neighboring color covers orange"
+      },
+      "defence": "",
+      "revision": "32655e37e8f53e5d3e49c38f071e7bc66acaff1546fce9b353602b3c71bf5f17",
+      "novice": "knowledge",
+      "rule": "Must know blue neutralizes orange.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-CHM-004": {
+      "mistakes": {
+        "0": "Uses the retouch order, where new growth comes first",
+        "1": "Thinks the oldest hair needs the longest time",
+        "3": "Starts where the result shows the most"
+      },
+      "defence": "",
+      "revision": "de3edb756e7e2bdfa41ac162fc00219316609779a0eb8cdd28958f4efa7cfbbf",
+      "novice": "knowledge",
+      "rule": "Must know virgin lightening starts at mid-lengths.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-CHM-005": {
+      "mistakes": {
+        "0": "Thinks permanent color uses the weakest peroxide",
+        "1": "Mixes up the semi and demi types",
+        "2": "Knows it does not lighten but not that it has no peroxide"
+      },
+      "defence": "",
+      "revision": "b33cd2c6bf605211dcca66fb47be527128c614379320d5c57a2f5166e3fa3c7c",
+      "novice": "knowledge",
+      "rule": "Must know demi-permanent versus semi-permanent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERIN-CHM-006": {
+      "mistakes": {
+        "0": "Gives rod length the role of rod diameter",
+        "2": "Thinks a longer rod needs stronger lotion",
+        "3": "Thinks a longer rod needs longer processing"
+      },
+      "defence": "",
+      "revision": "61818eecd833b49b7c5cc0f5ee74f6f61483b63c408cf6cac627a51551b938e7",
+      "novice": "knowledge",
+      "rule": "Must know rod length sets main section width, not subsection.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-CHM-007": {
+      "mistakes": {
+        "0": "Thinks the curl is already fixed after rinsing",
+        "1": "Thinks shampoo is needed to stop the lotion",
+        "2": "Thinks the neutralizer needs fully dry hair"
+      },
+      "defence": "",
+      "revision": "0f3e0397546228087669b243be3c4011db6b1f59d0edc48f467fe9dc29d0f6d6",
+      "novice": "knowledge",
+      "rule": "Must know the hair is blotted before neutralizer.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-CHM-008": {
+      "mistakes": {
+        "0": "Confuses the waving lotion with the neutralizer",
+        "1": "Thinks a strong alkali neutralizes the lotion",
+        "3": "Confuses a no-lye relaxer ingredient with a neutralizer"
+      },
+      "defence": "",
+      "revision": "d7da2c02ee747c4e31ff8409802d6a947e24cb13144a049bf7ab23d1ddcd9bef",
+      "novice": "knowledge",
+      "rule": "Must know hydrogen peroxide is the usual neutralizer.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-CHM-009": {
+      "mistakes": {
+        "1": "Knows to skip shampoo but thinks damp hair spreads the product",
+        "2": "Thinks clean hair is needed and only drying matters",
+        "3": "Applies perm preparation to a hydroxide relaxer"
+      },
+      "defence": "",
+      "revision": "4d2e6e2c1054f1c2a4acb93220ac5adb7d057fff8ecab6d259a0e369e372373e",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on dry, unshampooed hair.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERIN-CHM-010": {
+      "mistakes": {
+        "0": "Uses the retouch idea that new growth comes first",
+        "2": "Thinks the ends need the longest processing",
+        "3": "Orders the service by head area, not by strand"
+      },
+      "defence": "Each pair is a workable order to a beginner. The learner must know that body heat and fragile ends change the order on hair never relaxed.",
+      "revision": "de217bfc1b01c23605b202d1d8652093739460e0b1a582d7b0721adf60af5e01",
+      "novice": "knowledge",
+      "rule": "Must know that on virgin hair the scalp area (body heat) and porous ends process faster, so the mid-lengths are relaxed first.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-SKN-001": {
+      "mistakes": {
+        "0": "Reverses the two attachments",
+        "1": "Thinks massage spreads out from the muscle belly",
+        "3": "Applies deep friction massage to the face"
+      },
+      "defence": "",
+      "revision": "e6066155c40c6863b118dddb169c7569c24a3c0b2395cf436314f14258131b40",
+      "novice": "knowledge",
+      "rule": "Must know massage runs insertion to origin.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERIN-SKN-002": {
+      "mistakes": {
+        "0": "Thinks kneading is the basic movement used throughout",
+        "2": "Thinks tapping wakes the skin and finishes the service",
+        "3": "Thinks rubbing warms the skin before and after"
+      },
+      "defence": "All four are standard movements with French or plain names. The learner must know which one opens and closes the massage.",
+      "revision": "f8cd2b4fdc932fa43c1f3a56e2518a317653a013e4a32c6404fa746a7b9a8b7a",
+      "novice": "knowledge",
+      "rule": "Must know effleurage opens and closes a massage.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERIN-SKN-003": {
+      "mistakes": {
+        "1": "Confuses the two currents named after scientists",
+        "2": "Thinks a fast current must run one way",
+        "3": "Does not know that a sine wave current reverses"
+      },
+      "defence": "",
+      "revision": "dda759c393a46e07c54d58c08e091930b0c3cf675acca8915b542a0373926a88",
+      "novice": "knowledge",
+      "rule": "Must know galvanic is the direct current.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERIN-SKN-004": {
+      "mistakes": {
+        "0": "Thinks the lotion prepares the skin for the electrode",
+        "1": "Thinks the current drives the lotion into the skin",
+        "2": "Knows the lotion can follow but not that it must not come first"
+      },
+      "defence": "Lotion before a treatment sounds normal. The learner must know the fire risk behind the order.",
+      "revision": "8531ca18d674fe6bbfc4799a89462a21f8e016d136b68e2321185f3038a86bda",
+      "novice": "knowledge",
+      "rule": "Must know alcohol lotions wait until after high-frequency current; before is a plausible error.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERIN-SKN-005": {
+      "mistakes": {
+        "1": "Gives direct current the muscle effect",
+        "2": "Thinks any small shock exercises muscles",
+        "3": "Confuses soothing heat with muscle toning"
+      },
+      "defence": "",
+      "revision": "6ae4333a2fd8ba4030dcfdc99ccb91404ac92d0637a9771a1a220a52fdf3caef",
+      "novice": "knowledge",
+      "rule": "Must know faradic current tones muscles.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERIN-SKN-006": {
+      "mistakes": {
+        "0": "Confuses a soothing additive with the absorbing clay",
+        "2": "Confuses a moisture-holding ingredient with an oil absorber",
+        "3": "Thinks a well-known mask protein draws out oil"
+      },
+      "defence": "",
+      "revision": "3fa9f45ecceafc8ed8797bc8565f3824546b3d9f625ac88afcfcc3b5c83f94f4",
+      "novice": "knowledge",
+      "rule": "Must know kaolin is a clay.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SKN-007": {
+      "mistakes": {
+        "0": "Knows blue treats acne but not that it targets bacteria",
+        "1": "Thinks green calms redness because it hides it in makeup",
+        "2": "Thinks full light combines all the benefits"
+      },
+      "defence": "",
+      "revision": "865a6b228e4e9127398fe9d479282b501ee6e239b533129090213ac2216f2ab3",
+      "novice": "knowledge",
+      "rule": "Must know red rather than blue LED is the calming color; blue is a tempting acne choice.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERIN-SKN-008": {
+      "mistakes": {
+        "0": "Believes blackheads come from unwashed skin",
+        "1": "Confuses a blackhead with a scab",
+        "3": "Confuses a blackhead with a dark spot"
+      },
+      "defence": "",
+      "revision": "8db3a01eb605f03368c9ff58347b3e8e3fd585cc578b093195239c0c2741cd04",
+      "novice": "knowledge",
+      "rule": "Must know blackheads darken by oxidation; dirt is the common misconception.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SKN-009": {
+      "mistakes": {
+        "1": "Knows it is raised but not that it is solid",
+        "2": "Confuses pus with clear liquid",
+        "3": "Confuses a flat color change with a raised spot"
+      },
+      "defence": "Papule, pustule and macule are easily mixed up. The learner has to match the liquid content to the right term.",
+      "revision": "58e7a6f938d759e3f5a8c860deb29ac9b6559876d44f5a87baa853c0100c8aa0",
+      "novice": "knowledge",
+      "rule": "Must know vesicle versus pustule, papule and macule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERIN-SKN-010": {
+      "mistakes": {
+        "0": "Thinks any mole wider than a pinhead is a warning",
+        "1": "Thinks a mole must reach about half an inch",
+        "2": "Thinks only a coin-sized mole matters"
+      },
+      "defence": "",
+      "revision": "d5f6607454595de763a8a66c9ea3301bfb60b752176c5503522c04b86be37800",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm melanoma threshold.",
+      "pick": 1,
+      "why": "S"
+    }
+  }
+}

@@ -10,3 +10,6 @@ import "./states/barber-oh";
 import "./states/barber-mi";
 import "./states/barber-va";
 import "./states/barber-co";
+import "./states/barber-md";
+import "./states/barber-nc";
+import "./states/barber-in";

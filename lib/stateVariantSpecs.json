@@ -8363,6 +8363,178 @@
       "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 85 questions",
       "note": "Colorado Barber Test Taker Guide, PSI, v1.6 effective 6/23/26, 85 scored plus 10 unscored in 120 minutes, 70% to pass. Practice matches the scored topic counts and omits unscored items. 20 adapted national items and 65 new items. The practical exam is separate and comes first."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "idBase": 12076750,
+      "examLabel": "Maryland Barber Theory Exam",
+      "fullName": "Maryland Barber Theory exam",
+      "total": 100,
+      "general": 10,
+      "passPct": 70,
+      "blueprint": {
+        "mdBarSafety": 25,
+        "mdBarConsult": 3,
+        "mdBarAnatomy": 10,
+        "mdBarShampoo": 7,
+        "mdBarStyle": 5,
+        "mdBarCut": 15,
+        "mdBarChemical": 15,
+        "mdBarShave": 10,
+        "mdBarLaw": 10
+      },
+      "categoryLabels": {
+        "mdBarSafety": "Safety, Sanitation and Disinfection",
+        "mdBarConsult": "Client Consultation and Professional Conduct",
+        "mdBarAnatomy": "Hair, Scalp and Skin Anatomy",
+        "mdBarShampoo": "Shampooing, Conditioning and Scalp Care",
+        "mdBarStyle": "Hairstyling",
+        "mdBarCut": "Haircutting",
+        "mdBarChemical": "Chemical Services",
+        "mdBarShave": "Shaving",
+        "mdBarLaw": "Maryland Laws and Regulations"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Candidate Information Bulletin for the Maryland Board of Barbers (updated July 29, 2026), Business Occupations and Professions Article Title 4 and COMAR 09.16. Independent practice, unaffiliated with the Board or PSI.",
+      "trainingCovers": "safety and sanitation, Maryland law, anatomy, haircutting, styling, chemical services and shaving",
+      "setNames": {
+        "1": "Safety & Sanitation",
+        "2": "Maryland Law, Consultation & Anatomy",
+        "3": "Cutting, Styling & Shampooing",
+        "4": "Chemical Services & Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "mdBarSafety"
+        ],
+        "2": [
+          "mdBarLaw",
+          "mdBarConsult",
+          "mdBarAnatomy"
+        ],
+        "3": [
+          "mdBarCut",
+          "mdBarStyle",
+          "mdBarShampoo"
+        ],
+        "4": [
+          "mdBarChemical",
+          "mdBarShave"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam weighted like the official outline. The real exam allows 120 minutes and includes 10 unscored questions.",
+      "testsHeading": "Full practice exam with 100 questions",
+      "note": "Maryland Barber Theory, PSI Candidate Information Bulletin updated 7/29/26: 120 minutes, 70 percent, 10 unscored items. The bulletin leaves out the scored count, so 100 is our practice length, chosen to match the outline percentages, never an official count. 10 adapted national items and 90 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 10306450,
+      "examLabel": "North Carolina Apprentice Barber Written Exam",
+      "fullName": "North Carolina apprentice barber written exam",
+      "total": 110,
+      "general": 7,
+      "passPct": 70,
+      "blueprint": {
+        "ncBarLaw": 10,
+        "ncBarScience": 35,
+        "ncBarTools": 10,
+        "ncBarHair": 40,
+        "ncBarFacial": 15
+      },
+      "categoryLabels": {
+        "ncBarLaw": "NC Rules and Regulations",
+        "ncBarScience": "Scientific Concepts",
+        "ncBarTools": "Implements and Equipment",
+        "ncBarHair": "Hair Care Services",
+        "ncBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "North Carolina Board of Barber and Electrolysis Examiners",
+      "sourceLine": "Based on the North Carolina Board of Barber and Electrolysis Examiners exam instructions and the NIC Barber Styling theory outline. Independent practice, unaffiliated with the board or NIC.",
+      "trainingCovers": "North Carolina rules, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "North Carolina Rules & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "ncBarLaw",
+          "ncBarTools"
+        ],
+        "2": [
+          "ncBarScience"
+        ],
+        "3": [
+          "ncBarHair"
+        ],
+        "4": [
+          "ncBarFacial"
+        ]
+      },
+      "heroLead": "110 scored questions cover 10 on North Carolina rules and 100 on barbering. The real exam allows 90 minutes and also includes 10 unweighted questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "North Carolina apprentice barber, board exam sheet and NIC bulletin revised March 2020. 7 adapted national items and 103 new items. Written practice only. 10 unweighted NIC items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "passLine": "The real exam requires at least 70 on each of its two parts. Practice shows one overall score."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "idBase": 10305250,
+      "examLabel": "Indiana Barber Written Exam",
+      "fullName": "Indiana Barber written exam",
+      "total": 110,
+      "general": 22,
+      "passPct": 75,
+      "blueprint": {
+        "inBarLaw": 10,
+        "inBarSafety": 30,
+        "inBarHair": 10,
+        "inBarShave": 15,
+        "inBarCut": 25,
+        "inBarChemical": 10,
+        "inBarSkin": 10
+      },
+      "categoryLabels": {
+        "inBarLaw": "Indiana License Law",
+        "inBarSafety": "Rules, Regulations and Safety",
+        "inBarHair": "Hair and Scalp Care",
+        "inBarShave": "Shaving and Beard Design",
+        "inBarCut": "Haircutting and Hairstyling",
+        "inBarChemical": "Chemical Services",
+        "inBarSkin": "Skin Care"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Indiana Candidate Information Bulletin (effective May 27, 2025), the 2026 Indiana Code and the barber sanitation rules in force since July 22, 2026. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Indiana law, safety and sanitation, hair and scalp care, shaving, cutting and styling, chemical services and skin care",
+      "setNames": {
+        "1": "Indiana Law & Shaving",
+        "2": "Safety & Sanitation",
+        "3": "Cutting & Styling",
+        "4": "Hair, Chemical Services & Skin"
+      },
+      "setCategories": {
+        "1": [
+          "inBarLaw",
+          "inBarShave"
+        ],
+        "2": [
+          "inBarSafety"
+        ],
+        "3": [
+          "inBarCut"
+        ],
+        "4": [
+          "inBarHair",
+          "inBarChemical",
+          "inBarSkin"
+        ]
+      },
+      "heroLead": "Study by topic or take a 110-question practice exam: 100 general questions and 10 Indiana law questions. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 110 questions",
+      "note": "Indiana Barber, PSI Candidate Information Bulletin, effective May 27, 2025: 100 general and 10 state scored items plus 10 experimental, 120 minutes, 75% to pass. Indiana's own outline, not NIC. 22 adapted national items and 88 new items. Recheck before release: on July 20, 2026 the board discussed replacing this exam with the PSI national exam; no adoption was found by December 22, 2026. Dashboard: four training sets, three short tests and the full exam (eight steps)."
     }
   ],
   "nailtech": [

@@ -1,0 +1,70 @@
+{
+  "code": "OH",
+  "name": "Ohio",
+  "examLabel": "Ohio Broker",
+  "fullName": "Ohio real estate broker exam",
+  "total": 115,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 9,
+    "rebTitle": 7,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebOHGovern": 4,
+    "rebOHLicense": 6,
+    "rebOHRules": 16,
+    "rebOHAgency": 14
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Ohio broker outlines (bulletin dated Jul 2026) and current Ohio law. Not affiliated with the Ohio Division of Real Estate and Professional Licensing or PSI; confirm rules in official materials.",
+  "passLine": "The real exam needs 75% on the national part and 75% on the Ohio part, each passed on its own.",
+  "trainingCovers": "Ohio law and national broker topics",
+  "setNames": {
+    "1": "Ohio License Law & Agency",
+    "2": "Contracts & Agency",
+    "3": "Property, Title, Value & Math",
+    "4": "Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebOHGovern",
+      "rebOHLicense",
+      "rebOHRules",
+      "rebOHAgency"
+    ],
+    "2": [
+      "rebAgency"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "4": [
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "75 national and 40 Ohio items, the question counts in the PSI bulletin (dated 7/1/2026). National topic counts are the published percentages of 75 items. The national part is worth 80 points because some questions score up to two; that is not modelled. 5 adapted national items and 110 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebOHGovern": "Ohio: State Governance and Discipline",
+    "rebOHLicense": "Ohio: Licensing Requirements",
+    "rebOHRules": "Ohio: License Law and Rules",
+    "rebOHAgency": "Ohio: Brokerage Relationships"
+  }
+}

@@ -1,0 +1,2608 @@
+{
+  "author": "builder-personallines",
+  "novice": "novice-personallines",
+  "choices": "choices-personallines",
+  "reviewer": "reader-personallines",
+  "items": {
+    "PLINS-GEN-001": {
+      "revision": "e9cd616291aa18821ab5b6abebc0d1123592c3c90e6f2c9d6e722f992cc362f1",
+      "novice": "knowledge",
+      "rule": "Must know insurance is unilateral, so only the insurer is bound, against the instinct that both are.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks paying premium is an enforceable promise by the insured",
+        "2": "Treats the policy as an ordinary bilateral contract with mutual promises",
+        "3": "Confuses the insurer's duty to pay after a loss with when it becomes bound"
+      },
+      "defence": "Needs the unilateral contract rule; ordinary experience of two-sided contracts points to both parties."
+    },
+    "PLINS-GEN-002": {
+      "revision": "1a2867b0816e665d5ab199816b344a1a58c54cbea00529dc83601ec31e2f235c",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority versus implied authority.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses what the agent may infer with what an outsider infers",
+        "2": "Thinks a principal's conduct counts as an express grant",
+        "3": "Picks a general word for authority handed to an agent"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-003": {
+      "revision": "ee5da8c7e98aa34adac83e61ba55ecfe56f9d8f92ba650f74d8b0ce7688efef5",
+      "novice": "knowledge",
+      "rule": "Must know hazard versus peril versus proximate cause.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses a condition with the event that causes the loss",
+        "1": "Takes the car part as the thing being insured",
+        "3": "Calls any contributing condition the legal cause of a loss"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-004": {
+      "revision": "4bde6f51784552b2ca83b777327c5563348b357ac937383d141d3d75118ee864",
+      "novice": "knowledge",
+      "rule": "Must know the FCRA notice states that the reporting agency did not decide and cannot give reasons.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes the agency that supplied the report can explain the decision",
+        "1": "Thinks the notice itself must set out every reason",
+        "2": "Invents a writing requirement for reasons from the score disclosure rule"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-005": {
+      "revision": "18d287a65e2bafc55bfeb9073e346ffd12e07530c185572fb5842466ce7e6db1",
+      "novice": "knowledge",
+      "rule": "Must know the exact federal calling hours among four close pairs.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Ends the evening window one hour too early",
+        "2": "Starts the morning window one hour too late",
+        "3": "Narrows the window at both ends as a courtesy rule"
+      },
+      "defence": "Needs both exact hours; the four options combine two plausible starts and two plausible ends."
+    },
+    "PLINS-GEN-006": {
+      "revision": "af231dc99c590d1636b595aeff1beafcc86cccbfab9e5b666f469683b0e6dd1a",
+      "novice": "knowledge",
+      "rule": "Must know the FCRA window for a free report after adverse action.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls the common 30-day notice period from other rules",
+        "2": "Mixes in a 90-day period used for fraud alerts and similar rights",
+        "3": "Doubles the correct period, assuming a longer consumer window"
+      },
+      "defence": "Needs the exact statutory number of days, which cannot be worked out from four round periods."
+    },
+    "PLINS-GEN-007": {
+      "revision": "4dd73a40426711e7b8af5001c0245a5caf97f524fa31b5a78f68b55a52596a08",
+      "novice": "knowledge",
+      "rule": "One has to know the standard list (agreement, consideration, competent parties, legal purpose) and that good faith is an insurance principle rather than a formation element; all four read as plausible requirements to a beginner.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks consideration is only the premium detail and not a formation element",
+        "1": "Reads legal object as a policy condition instead of a contract element",
+        "3": "Forgets that capacity of the parties is needed to form a contract"
+      },
+      "defence": "Needs the actual list of four elements, because good faith is also taught as a feature of insurance contracts and sounds just as essential."
+    },
+    "PLINS-GEN-008": {
+      "revision": "44b338482a0f5f17a3ec3921ef1bf6765b0262712f09844e3ac7f9e0cd4f7241",
+      "novice": "knowledge",
+      "rule": "Must know ambiguous wording is construed against the insurer that drafted it.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes the drafter's own meaning controls its contract",
+        "1": "Awards the $5,000 gap between the two readings instead of one reading",
+        "2": "Assumes a court splits the difference at the midpoint"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-009": {
+      "revision": "7d1ff13ba19034f71ba33a5de09114604ffabbe4ad4d8207e786009eccc1802e",
+      "novice": "knowledge",
+      "rule": "Must know an insurance contract is conditional, so the insurer can refuse payment but cannot compel the insured to perform.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Reverses the conditional and unilateral features of the policy",
+        "2": "Adds a power to sue for performance that the unilateral contract denies",
+        "3": "Thinks conditions have no consequence because they cannot be enforced"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-010": {
+      "revision": "cf836746ded4276462949c4907aca6cc1d7e5cd746861546459432cb55e9e097",
+      "novice": "knowledge",
+      "rule": "One must know that voiding for misrepresentation turns on materiality, not on intent, a written question, or a causal link to a loss.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Believes only a deliberate lie lets the insurer void, confusing misrepresentation with fraud, which needs intent.",
+        "2": "Believes the misstated fact must have contributed to a claim, so an unrelated loss would leave the policy safe.",
+        "3": "Believes an oral answer cannot count, so only a misstatement on a written application form can void the policy."
+      },
+      "defence": "The learner must know that the legal test is materiality to underwriting, not intent or a causal link to a loss. Intent and causation are both natural tests and are worded just like the key, so the options do not settle it."
+    },
+    "PLINS-GEN-011": {
+      "revision": "12d620ce3b72319ebf5eff4b41df514aa4af0f2eaa0a905a1a1d0a92569969d5",
+      "novice": "knowledge",
+      "rule": "Must know concealment turns on materiality to the underwriting decision, including premium, and needs no causal link to the later loss or a denial.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Drops the materiality test and treats all hidden history as concealment",
+        "1": "Thinks the hidden fact must have caused the claimed loss",
+        "3": "Thinks only facts leading to outright refusal are material"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-012": {
+      "revision": "c981a018c66dd855e0f9d979d73d6d834daad8c1b8e513b4853f9c07823cdcbe",
+      "novice": "knowledge",
+      "rule": "Must know the term estoppel.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Links any claim dispute to the principle of making the insured whole",
+        "1": "Thinks of the rule reading unclear wording against the drafter, though no wording is unclear",
+        "2": "Mixes up giving up a defense with taking over recovery rights"
+      },
+      "defence": "Needs the meaning of estoppel; the four doctrine names alone do not say which one concerns contradicting an earlier statement."
+    },
+    "PLINS-GEN-013": {
+      "revision": "eea0fdd4a526ace82af087247127f96ca9a59b330115144ff81127fc275a188e",
+      "novice": "knowledge",
+      "rule": "Must know the difference between apparent and implied authority when authority was expressly forbidden.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Overlooks that implied authority cannot cover an expressly prohibited act",
+        "2": "Thinks lack of actual authority ends the inquiry",
+        "3": "Confuses apparent authority with ratification of an unauthorized act"
+      },
+      "defence": "Needs the difference between implied and apparent authority and that a private ban does not defeat the latter."
+    },
+    "PLINS-GEN-014": {
+      "revision": "7a5004d6888dcc48b4c4b4feb20117bd329c99c80ffb726a43b7b29fa3dd516a",
+      "novice": "knowledge",
+      "rule": "Must know implied versus apparent authority when customers know nothing.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Misses that customers saw no conduct from which to infer authority",
+        "2": "Treats silence as an explicit instruction",
+        "3": "Thinks repeated practice confers authority by law"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-015": {
+      "revision": "e89091cf7145b5131b44bbfb1ed008907d512f88dd74f0afe1e0ac893b6aa608",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority arises from the principal's conduct, not the agent's claims.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an agent can create authority by claiming to have it",
+        "1": "Accepts the agent's words as an equal alternative source",
+        "3": "Adds a requirement that the agent also make a representation"
+      },
+      "defence": "Needs the rule that authority must trace to the principal; the agent is the person the customer actually deals with, so that option is tempting."
+    },
+    "PLINS-GEN-016": {
+      "revision": "8386d33a665fc8678322a3be2d0813d9e5b175667ac6f15d78d9a3cec2cbb223",
+      "novice": "knowledge",
+      "rule": "Must know that a peril is the cause of loss (wildfire) and a hazard is a condition that raises its chance or severity (dry brush).",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the two definitions",
+        "1": "Calls everything dangerous a hazard",
+        "2": "Calls everything that can contribute to a loss a peril"
+      },
+      "defence": "Needs the separate definitions of hazard and peril; the reversed pairing is offered in the same form."
+    },
+    "PLINS-GEN-017": {
+      "revision": "85f8a85a040613af5153feef571b6a2e31ab27815688bc94fb1bf65231e965d1",
+      "novice": "knowledge",
+      "rule": "Must know the law of large numbers predicts group loss frequency, not which unit suffers.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the law identifies individual losses and not just the group rate",
+        "2": "Believes pooling lowers each home's own risk",
+        "3": "Confuses better prediction with fewer losses"
+      },
+      "defence": "Needs to know that size improves prediction of the group rate and does not improve the losses themselves or single-home forecasts."
+    },
+    "PLINS-GEN-018": {
+      "revision": "ef143b18d4323cac4f725b6bf0ff6c10b92ed0cea417809dc037cb31981ca4a1",
+      "novice": "knowledge",
+      "rule": "Must know that charging a higher price because of a consumer report counts as adverse action even though the applicant was approved.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the consumer must ask before the insurer has a duty",
+        "2": "Thinks the insurer supplies the report, not the reporting agency",
+        "3": "Believes only outright denials are adverse actions"
+      },
+      "defence": "Needs to know that a higher price counts as an adverse action even when coverage is granted."
+    },
+    "PLINS-GEN-019": {
+      "revision": "4ebb8a7ef16fcfd579a902e8910118b5712fb33477c0bcdc33aebd4cc79287a8",
+      "novice": "knowledge",
+      "rule": "Must know the FCRA allows an oral adverse action notice but requires the credit score disclosure in written or electronic form.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Swaps which item needs written or electronic form",
+        "1": "Applies the oral option for the notice to the score as well",
+        "3": "Thinks all adverse action information must be in writing"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-020": {
+      "revision": "5c24f0248970ef7421b25191f5c1171edea06a080f345af7744b3352cfae835c",
+      "novice": "knowledge",
+      "rule": "Must know an investigative consumer report is built from personal interviews.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks any criminal record search is investigative",
+        "1": "Takes a physical inspection for an investigative interview",
+        "2": "Treats a claims history search as an investigation of character"
+      },
+      "defence": ""
+    },
+    "PLINS-GEN-021": {
+      "revision": "79e0e04757dbcd63b6d095dc8938b294bb9b30b9729ea6a153fa4e8699c4c381",
+      "novice": "knowledge",
+      "rule": "Must know the 31-day registry refresh rule and count from June 1.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses a 15-day refresh period",
+        "2": "Uses a 46-day period from June 1",
+        "3": "Uses a 61-day period, about two months"
+      },
+      "defence": "Needs the 31-day limit and a correct count across the end of a 30-day month."
+    },
+    "PLINS-GEN-022": {
+      "revision": "f12d6d3e85f74dd563b6f14c1415d8f363857f8f38dbb1695b9ad7bd560c12dd",
+      "novice": "knowledge",
+      "rule": "Must know 18 USC 1033 lets a person with a dishonesty felony work in insurance with the written consent of an insurance regulatory official.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the ban reaches only licensed sales producers",
+        "2": "Thinks only a pardon removes the bar",
+        "3": "Has not learned the written consent exception"
+      },
+      "defence": "Needs the consent exception and its reach to claims staff; a pardon or an absolute ban is equally believable."
+    },
+    "PLINS-GEN-023": {
+      "revision": "55fabedf0596d2cf409d27c92f452f9b66e78fd9088ca501f5bab39684d5dd4e",
+      "novice": "knowledge",
+      "rule": "Must know the 31-day registry access rule.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Adds a half-month margin to the monthly refresh",
+        "1": "Believes the list is refreshed every two months",
+        "3": "Recalls the former quarterly refresh period"
+      },
+      "defence": "Needs the current 31-day figure, since the older quarterly rule makes the longest option plausible."
+    },
+    "PLINS-GEN-024": {
+      "revision": "d228372d586fd0590fc60d3345bfef5b1d71eb62eca1d8282293c5e605d135ae",
+      "novice": "knowledge",
+      "rule": "Must know the federal 9 p.m. cutoff at the called party's local time, then convert.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Starts from an 8 p.m. cutoff and subtracts three hours",
+        "1": "Uses 8 p.m. as the cutoff on the caller's own clock",
+        "2": "Applies 9 p.m. at the caller's location, not the called person's"
+      },
+      "defence": "Needs both the 9 p.m. limit and that it follows the called person's clock before subtracting."
+    },
+    "PLINS-BAS-001": {
+      "revision": "68a2caf76c90159d6a40ce1516e9e8faeb88515c9537d932b23461aa7d3ca774",
+      "novice": "knowledge",
+      "rule": "Must know special damages are the measurable economic losses, excluding pain.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Gives the general damages figure for pain, thinking it is the special kind",
+        "2": "Adds medical bills and pain but leaves out repairs",
+        "3": "Adds every item, general damages included"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-002": {
+      "revision": "35184327253ea32a19e4ba0ac5455b0dfcc82fc6db095e02f0bc3afd60718f79",
+      "novice": "knowledge",
+      "rule": "Must know the proximate cause test is foreseeability.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the size of the damages with legal cause",
+        "2": "Takes proximate to mean close in time",
+        "3": "Mixes the breach element with causation"
+      },
+      "defence": "Needs the foreseeability test; the everyday meaning of proximate suggests nearness in time."
+    },
+    "PLINS-BAS-003": {
+      "revision": "8601d66567697843929026d0546042f745d3fcf0f794ac796b8f24412462c9c5",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 underinsurance formula and compare the proportional share with actual cash value.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes underinsured homes get actual cash value only",
+        "1": "Divides by the full replacement cost, 60% of $40,000",
+        "3": "Ignores the 80% requirement and pays the full repair cost"
+      },
+      "defence": "Needs the 80% base and the greater-of rule; each distractor is a real step of the settlement done wrongly."
+    },
+    "PLINS-BAS-004": {
+      "revision": "bc166744eaa213bae1dcd420d40f2486d5844ce4262546cd407dd498851b5baa",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 applies only the highest deductible when more than one applies.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the insured gets the benefit of the lowest deductible",
+        "1": "Averages the two deductibles",
+        "2": "Adds the deductibles together"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-005": {
+      "revision": "5ea6143a4bbd9959c3bd6ef19baa7872d17ee277d242de5549c823de238974fb",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 umpire selection period in days.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Recalls the 10-day cancellation notice period",
+        "2": "Confuses it with the 20 days to choose an appraiser",
+        "3": "Uses the 30-day period of the insurer's repair option"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-006": {
+      "revision": "154fb54f70c9102907e01624767fb5e520bd3873113a7c4b096b458a8ef8e668",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 lets an insured waive recovery in writing before a loss without losing payment.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks an insured cannot sign away the insurer's subrogation",
+        "2": "Thinks the waiver breaches the policy and voids the claim",
+        "3": "Thinks the insurer may deduct the recovery it lost"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-007": {
+      "revision": "7bdb77e11c50a2f42da9283f5964f891fddf1be562cefee2b192d444788a05b4",
+      "novice": "knowledge",
+      "rule": "Must know the substantial change of risk notice period.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the nonpayment or new policy notice",
+        "1": "Recalls a longer notice found in some state amendments",
+        "3": "Confuses the notice with the 60-day new policy window"
+      },
+      "defence": "Needs to match this reason to its notice, since the form uses both 10 and 30 days."
+    },
+    "PLINS-BAS-008": {
+      "revision": "0fa21eebee6bf54c8d5423f9325f03eadd8f6c4c518338d538637441d87a8dd4",
+      "novice": "knowledge",
+      "rule": "Must know pro rata other insurance by limits (200 of 500).",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Splits the loss equally between two insurers",
+        "1": "Gives the other insurer's share",
+        "2": "Thinks the HO-3 pays the full loss because it is under the limit"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-009": {
+      "revision": "5a5a5a21e0f815cf980b25e17a82d8ee401da446eaf5c0b473828e21bf0ab306",
+      "novice": "knowledge",
+      "rule": "Must know the term strict liability for abnormally dangerous activities.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks every injury claim requires and shows carelessness",
+        "2": "Confuses the injured person's own fault with a basis of liability",
+        "3": "Confuses liability taken on by contract with liability imposed by tort law"
+      },
+      "defence": "Needs to know which activities bring liability without fault; the words of the stem do not name it."
+    },
+    "PLINS-BAS-010": {
+      "revision": "9f65e6e5ee57334716c3f47f2e52926003bf640d8dba607635de4cda7c132aa2",
+      "novice": "knowledge",
+      "rule": "Must know negligence requires a legal duty and a stranger has none to report.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks timing of the fire, not absence of duty, is the reason",
+        "2": "Turns the ease of helping into a legal duty",
+        "3": "Thinks foreseeability alone creates liability for inaction"
+      },
+      "defence": "Needs the no-duty rule for omissions; moral intuition and foreseeability favor the yes answers."
+    },
+    "PLINS-BAS-011": {
+      "revision": "6e6b2ee523729358620e2a1531a2f60fa6135d1a66f4e3afe269043d99cda67c",
+      "novice": "knowledge",
+      "rule": "Must know the term vicarious liability for fault of an agent imputed to a principal.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Overlooks that the store itself did nothing careless",
+        "1": "Confuses fault sharing between parties with liability for another",
+        "3": "Thinks the delivery contract makes the store liable to a stranger"
+      },
+      "defence": "Needs the name for responsibility for an agent's conduct; other labels sound like bases of liability too."
+    },
+    "PLINS-BAS-012": {
+      "revision": "e131147da67f928ed44de2cf97e9e5c8e05c07f3dceeaf1ea7ead432e51127d4",
+      "novice": "knowledge",
+      "rule": "Must know proximate cause means foreseeability and distinguish it from actual cause.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an unlikely chain breaks cause-in-fact even though the dent set it off",
+        "1": "Overlooks that the stem says the dent was careless",
+        "2": "Thinks property damage to strangers is not harm"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-013": {
+      "revision": "0884935bac0b96c9a8fcc17cd63cb3495296c46106851618a2b0243120923ba3",
+      "novice": "knowledge",
+      "rule": "Must know the 80 percent insurance to value requirement.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses 70% as the insurance to value test",
+        "2": "Uses 75% as the insurance to value test",
+        "3": "Uses 90%, a common commercial coinsurance figure"
+      },
+      "defence": "Needs the 80% requirement; the options are the results of other believable percentages."
+    },
+    "PLINS-BAS-014": {
+      "revision": "4e1e039cf091932e3f3ec99fa88eb11c436ad38cb652df9f8b0d71a9e8f38ca4",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 underinsurance formula: greater of actual cash value or the proportional share of 80 percent.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes 60% of the repair cost without dividing by 80%",
+        "2": "Stops at the proportion and forgets the greater-of rule",
+        "3": "Ignores the underinsurance and pays full replacement cost"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-015": {
+      "revision": "c623b631a7ee881a3b6065f1fc2d88dc6d4adb01099edf4f8ab45cfa7c75417a",
+      "novice": "knowledge",
+      "rule": "Must know footings below the lowest floor are left out before taking 80 percent.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the footings after taking 80% of the full cost",
+        "1": "Fails to leave the footings out of the replacement cost",
+        "3": "Removes the footings but forgets to apply 80%"
+      },
+      "defence": "Needs the footings exclusion and the 80% test in the right order."
+    },
+    "PLINS-BAS-016": {
+      "revision": "0f00e29150bb04b07764d2981335e7330d02ee811ccc21790e229cc6625adb22",
+      "novice": "knowledge",
+      "rule": "Must know the small-loss percentage of the building limit under which replacement cost is paid before repair.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies 10% in place of 5%, making $4,000 seem to qualify",
+        "1": "Looks only at the $5,000 cap and ignores the percentage test",
+        "2": "Miscalculates 5% of $75,000 as more than $4,000"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-017": {
+      "revision": "e244ba45ff72fe2c811dfe40d55221c4a84baa0c2161dbbde9334cdab837fcd8",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 period for notifying intent to repair.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses it with a shorter reporting period of about two and a half months",
+        "2": "Doubles the 60-day proof of loss period",
+        "3": "Recalls about five months, short of the policy's figure"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-018": {
+      "revision": "12018748b2b8d66f43cfb80f0ae91482d561ebc5b3d61daa89e95050ad942b0b",
+      "novice": "knowledge",
+      "rule": "Must know the pair or set condition gives the choice to the insurer.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the owner chooses how to be made whole",
+        "2": "Assumes settlement options need both sides to agree",
+        "3": "Applies the appraisal process, which decides amount and not method"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-019": {
+      "revision": "a642cf80c7ea4adea5bbf054f41b01f8e7a9fb47164b02e18ebd583ee86dbb13",
+      "novice": "knowledge",
+      "rule": "Must know a valued policy pays its face amount on a total loss.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies actual cash value as an ordinary policy would",
+        "1": "Averages actual cash value and rebuilding cost",
+        "3": "Applies replacement cost at the time of loss"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-020": {
+      "revision": "8ac4605eda257b1b5a895a80b7b69f4d499f38993d1c3ab15f288a56485798a5",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 proof of loss period and that it runs from the insurer's request.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses the flood policy's starting point",
+        "1": "Has the right trigger but halves the period",
+        "2": "Gets both the length and the starting point wrong"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-021": {
+      "revision": "5357a9da6828eb54fe495e9c8ea3bfca53eb8411919f45a4e700593cb933f34f",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 20-day appraiser selection period.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Uses a 10-day period like a cancellation notice",
+        "2": "Uses the 15 days that apply to choosing an umpire",
+        "3": "Uses a 30-day period common elsewhere in the policy"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-022": {
+      "revision": "c43212f0fee28f96d3b1963a07eecb71d31fdbb524f803e55843a6401f6dbfe9",
+      "novice": "knowledge",
+      "rule": "Must know each party pays its own appraiser and half the umpire.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the insurer bears the whole umpire cost",
+        "2": "Splits all three fees equally between the parties",
+        "3": "Makes the insured bear the whole umpire cost"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-023": {
+      "revision": "236c0168ba5658d0b6fb8a376605f903e21604d0bce0bdbe2bcecf8a6aef3eda",
+      "novice": "knowledge",
+      "rule": "Must know an umpire's figure needs agreement of one appraiser to be binding.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the umpire decides alone like a judge",
+        "1": "Thinks deadlocked appraisals are split at the midpoint",
+        "3": "Thinks the three figures are averaged"
+      },
+      "defence": "Needs the any-two rule; an umpire's figure being final is the natural assumption."
+    },
+    "PLINS-BAS-024": {
+      "revision": "7eaa287c281ae740d6908bf13915dedb47768de022118097d7a5c637bf8c3ec2",
+      "novice": "knowledge",
+      "rule": "Must know the repair option period runs from receipt of the sworn proof of loss.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the clock starts when the claim is opened",
+        "1": "Thinks the insurer's inspection triggers its choice",
+        "2": "Confuses it with the reaching of an agreement that makes a loss payable"
+      },
+      "defence": "Needs the specific trigger in Our Option; every option is a real step in a claim."
+    },
+    "PLINS-BAS-025": {
+      "revision": "999789bad562d36c424b3853396ac7044bb70d50b307e77fa2eb15d8a215ba4e",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 lets insureds be examined outside the presence of another insured.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Generalizes the separation of witnesses in court",
+        "2": "Thinks the insurer's staff cannot attend its own examination",
+        "3": "Thinks the insured must appear without counsel"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-026": {
+      "revision": "6a06b7e2aea4bbc1a3997a9fdba97c83587fca577a1807b97a792ed977f6c547",
+      "novice": "knowledge",
+      "rule": "Must know the mortgagee's 60 days start when the insurer notifies it of the insured's failure.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Links the mortgagee's right to the denial mentioned in the same clause",
+        "2": "Thinks the periods run back to back without any notice",
+        "3": "Applies the insured's own trigger to the mortgagee"
+      },
+      "defence": "Needs the mortgage clause trigger; the insured's deadline passing is the logical but wrong guess."
+    },
+    "PLINS-BAS-027": {
+      "revision": "e5a1d2cf856b067656000830b1ddc79ace85b098ea469a9f879a6ca3acac2666",
+      "novice": "knowledge",
+      "rule": "Must know the number of days of mortgagee notice required for nonrenewal.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 30-day notice owed to the insured for nonrenewal",
+        "1": "Uses a 15-day notice period",
+        "3": "Uses a 5-day notice period"
+      },
+      "defence": "Needs the mortgagee's 10-day figure, which differs from the 30 days given to the insured."
+    },
+    "PLINS-BAS-028": {
+      "revision": "17b3c829c5e596481cb17dee6b102c542c4eb3df6895200dc9282cddaa83ada4",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 abandonment condition, that the insurer need not accept abandoned property.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Borrows the 30-day limit of the insurer's repair option",
+        "1": "Imports a constructive total loss idea from marine insurance",
+        "2": "Thinks a sworn proof of loss transfers the property to the insurer"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-029": {
+      "revision": "66fd1e45f6c0f8f99fbca12aa5c83f441dc6276e57e981aa3ad74d4c0fa0af42",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 no benefit to bailee condition.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks notice to the insurer makes the clause effective",
+        "2": "Thinks the insurance follows the property to whoever holds it",
+        "3": "Treats the homeowners policy as excess cover for the warehouse"
+      },
+      "defence": "Needs the no benefit to bailee condition; excess cover or notice exceptions are believable."
+    },
+    "PLINS-BAS-030": {
+      "revision": "708900c360ba01b641483b2a0905dd3525cdc8645a1c9feba9428003d4774eff",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 liberalization look-back period.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Uses a one-month look-back",
+        "2": "Uses a three-month look-back",
+        "3": "Doubles the 60-day look-back"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-031": {
+      "revision": "5c87cb01bf1e34c651faf3854a3e378c0b9bbd841c405a97aef2664ea347a3b5",
+      "novice": "knowledge",
+      "rule": "Must know the liberalization clause does not apply to a general program revision that both broadens and restricts coverage; the name alone would suggest the fire change only.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the insured always gets the broadened part",
+        "1": "Reverses the clause so that restrictions apply automatically",
+        "3": "Thinks a program revision replaces the current policy at once"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-032": {
+      "revision": "944f20e5940e1311d06ab4efda49f9e75f39ea99a47295c3c341e098de1d2518",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 nonpayment cancellation notice period.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes a shorter notice since premium is owed",
+        "1": "Mixes in the 15-day umpire period",
+        "2": "Mixes in the 20-day appraiser period"
+      },
+      "defence": "Needs the 10-day nonpayment figure and that a long-standing policy does not lengthen it."
+    },
+    "PLINS-BAS-033": {
+      "revision": "109d1b465f7b704b814f6f7bbb48dae4032a4e4406f6df0ff25caaaa3f537ca6",
+      "novice": "knowledge",
+      "rule": "Must know the new-policy window in which the HO-3 insurer may cancel for any reason.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Confuses the underwriting window with the 30-day notice",
+        "2": "Thinks the underwriting window is three months",
+        "3": "Thinks the underwriting window is four months"
+      },
+      "defence": "Needs the exact underwriting period in the form; 30 and 90 days are just as familiar."
+    },
+    "PLINS-BAS-034": {
+      "revision": "d2146141f277c929ca97bc13aa47e0c3e61a1c5856904184f6c7eabfc5304ba2",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for substantial change of risk and add it to August 1.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the 10-day notice for nonpayment",
+        "2": "Uses a 15-day notice period",
+        "3": "Uses the 60-day figure for new policies as a notice period"
+      },
+      "defence": ""
+    },
+    "PLINS-BAS-035": {
+      "revision": "0a6cf76322ff0b097c83b88bcd5625bf8399c26b8c381030e5934b2fae3cb5d1",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 is excess over a home warranty or service agreement.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the warranty payment ends the homeowners claim",
+        "1": "Shares the loss equally with the warranty",
+        "3": "Ignores the warranty payment and pays the full loss"
+      },
+      "defence": "Needs to know that the policy is excess over a warranty and does not share with it."
+    },
+    "PLINS-BAS-036": {
+      "revision": "f08f227a0bb57196901748eb583f15c589b30ce46071148d0a1db0bb83129da1",
+      "novice": "knowledge",
+      "rule": "Must know the homeowners liability other insurance share when neither policy is excess.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Shares the judgment equally by equal limits",
+        "1": "Has the homeowners policy pay its limit first",
+        "2": "Ignores both the limit and the other policy"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-001": {
+      "revision": "2c836325bbd2859ca408fdc4f91f003ce900d44b3a7c26dd63e2331e298237d7",
+      "novice": "knowledge",
+      "rule": "Must know which perils a basic DP-1 includes without added premium.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks wind and hail are basic perils in every property form",
+        "2": "Thinks vandalism is automatically included",
+        "3": "Mixes extended coverage perils with the basic ones"
+      },
+      "defence": "Needs the three basic DP-1 perils; wind and vandalism are familiar covers that many expect."
+    },
+    "PLINS-DWL-002": {
+      "revision": "9dcb81026c0cadfd4f2ffab276bc17c06d94fb7011d84a7910faba6dc33a7d54",
+      "novice": "knowledge",
+      "rule": "Must know DP-3 covers building damage by burglars but not theft of contents.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the peril, thinking burglary means the stolen goods",
+        "2": "Expects theft cover as in a homeowners policy",
+        "3": "Thinks all burglary losses are excluded"
+      },
+      "defence": "Needs to know that the dwelling form leaves out theft but not burglar damage."
+    },
+    "PLINS-DWL-003": {
+      "revision": "99aaebdef9cd2c3304cc45e4c8d214f036d87d209519ce0830157901d8d1d7a2",
+      "novice": "knowledge",
+      "rule": "Must know DP-1 other structures payments reduce the Coverage A limit.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the full 10% allowance and not the amount paid",
+        "1": "Applies the DP-3 additional insurance rule",
+        "3": "Adds the shed payment to the limit"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-004": {
+      "revision": "33ace7c758a103ac0f03ee02206173602fc09c88a81128c3fe70e381e9e1cd12",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 percentage of Coverage A shared by rental value and living expense.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the 10% other structures figure",
+        "1": "Uses 30%, adding the 10% and 20% allowances",
+        "2": "Counts 20% separately for each of the two coverages"
+      },
+      "defence": "Needs the 20% figure and that it is shared by the two coverages."
+    },
+    "PLINS-DWL-005": {
+      "revision": "1a3a103669e29ec3761136cc0ac19458d6e5c370eae531cc197e5d7185ba840a",
+      "novice": "knowledge",
+      "rule": "Must know which watercraft the DP-3 excludes from personal property.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks every boat is excluded",
+        "2": "Remembers the rowboat exception but not the canoe",
+        "3": "Thinks small unmotorized boats of all kinds are covered"
+      },
+      "defence": "Needs the two named exceptions; a sailboat without a motor seems like a natural third."
+    },
+    "PLINS-DWL-006": {
+      "revision": "bc7ebc1c6324ff0a4b491d179b4e5e02612c63281acefb68ec5a29cf36dea789",
+      "novice": "knowledge",
+      "rule": "Must know a DP-1 with fire and extended coverage includes hail but not vandalism.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks hail is not part of extended coverage",
+        "2": "Thinks vandalism, not hail, comes with extended coverage",
+        "3": "Thinks extended coverage brings in vandalism too"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-007": {
+      "revision": "e66a91a3b6c8fb3da7998f2dc66bf7cfe16f9d6eef5f97c77dac6c4b283b5418",
+      "novice": "knowledge",
+      "rule": "Must know DP-1 pays actual cash value, meaning replacement cost less depreciation.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Pays the depreciation amount instead of subtracting it",
+        "1": "Applies 80% to the replacement cost",
+        "3": "Pays replacement cost as for an insured home"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-008": {
+      "revision": "3e24e791f74d9f723fd05d2b7dd5a40158733846666b06eab95b12dc47e7b07a",
+      "novice": "knowledge",
+      "rule": "Must know DP-3 covers the building open perils but contents only for named perils.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks an insured's own accident is never covered",
+        "1": "Reverses the open and named perils parts",
+        "2": "Applies open perils to personal property too"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-009": {
+      "revision": "d5f2c31f262281098eab83a1b1dff11406475d7ab573c3e36f82a0593bc6a31c",
+      "novice": "knowledge",
+      "rule": "Must know the DP-1 smoke peril excludes fireplace smoke.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks cooking smoke is an excluded household accident",
+        "2": "Thinks smoke from an open flame lamp is excluded",
+        "3": "Thinks only furnace smoke counts among heating equipment"
+      },
+      "defence": "Needs the fireplace exception; all four are ordinary indoor smoke sources."
+    },
+    "PLINS-DWL-010": {
+      "revision": "5a3b319a14280dbcf0f415d7b88843aee5791441a59423a19ca2d50c53e6a9fe",
+      "novice": "knowledge",
+      "rule": "Must know the DP-1 vehicles peril excludes damage by vehicles driven by a resident of the described location.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks direction of travel affects the peril",
+        "2": "Thinks only the named insured's own vehicles are excluded",
+        "3": "Overlooks the owned-or-operated exception"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-011": {
+      "revision": "97a7bdd3b1bdbed86ab5b5cf5b12e42c67b32dbdca7fd85caabc6f7806182503",
+      "novice": "knowledge",
+      "rule": "Must know DP-3 other structures percentage is not additional insurance.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats the 10% as part of Coverage A, as in the DP-1",
+        "1": "Uses 5% for other structures",
+        "3": "Uses 20%, the rental value percentage"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-012": {
+      "revision": "19cb35e0b103946fd1f08f016e21418ed2d65fc4d79cfec633dc9b3ea2dca9ca",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 off-premises percentage of Coverage C.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses 5% of the Coverage C limit",
+        "1": "Overlooks the off-premises cap and pays the full loss",
+        "2": "Uses 20% of the Coverage C limit, more than the loss"
+      },
+      "defence": "Needs the 10% off-location limit; the stem gives no hint that a cap exists."
+    },
+    "PLINS-DWL-013": {
+      "revision": "d1bd25be9c3554ad0a56c5f1e8c5c821d2e04f145cb8247d4dfbe28d956ca6a1",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 tenant improvements limit and that it is based on Coverage C.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Applies the 20% rental value percentage to contents",
+        "2": "Uses the owner's building limit, which a tenant does not carry",
+        "3": "Combines the wrong percentage with the owner's building limit"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-014": {
+      "revision": "31b6ea6adbdc74dbf6240f1bc6d24e826a538d3d25f7e84afc83e53874461e4a",
+      "novice": "knowledge",
+      "rule": "Must know DP-3 lists money as property not covered.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the older homeowners money limit",
+        "2": "Applies the current homeowners money limit",
+        "3": "Treats cash as ordinary personal property"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-015": {
+      "revision": "32a9a5be486210fb55ec02d0ce5763a83577ffab5cee8a995ab98dfaa1391b5b",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 has no per-shrub cap, only an overall percentage, so the full values are paid.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the $500 cap to all three shrubs together",
+        "1": "Counts $500 for every shrub, including the cheap one",
+        "3": "Ignores the per-plant cap"
+      },
+      "defence": "Needs the $500 per-plant cap; the stem mentions only an overall limit."
+    },
+    "PLINS-DWL-016": {
+      "revision": "6b224051b0a13a8e2c38a9ca2b1c2b2bf8f0900e5a875a72372e961efb2cd9f7",
+      "novice": "knowledge",
+      "rule": "Must know fair rental value excludes expenses that stop, and that a continuing mortgage does not reduce it.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts both the utilities and the mortgage",
+        "1": "Subtracts the continuing mortgage instead of the stopped utilities",
+        "2": "Pays the gross rent without subtracting saved expenses"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-017": {
+      "revision": "26ba681d1398e17a971cb92b42c3b0a5dcf4cae623c339584745d1ffb8c98eac",
+      "novice": "knowledge",
+      "rule": "Must know DP-1 extended coverage (with wind) and vandalism each need added premium, and which is automatic.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks wind is part of the basic perils",
+        "2": "Thinks vandalism is part of the basic perils",
+        "3": "Assumes the DP-1 covers the usual homeowners perils"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-018": {
+      "revision": "658d41940ce166a9baf0fbd37006a153b84ab57df924c9d6c81d29ccb1c4ded7",
+      "novice": "knowledge",
+      "rule": "Must know DP-3 pays both fair rental value and additional living expense under its limits, so the two amounts may add.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies a 10% cap in place of 20%",
+        "2": "Pays only the larger of the two losses",
+        "3": "Ignores the cap and pays the whole loss"
+      },
+      "defence": "Needs the combined 20% cap; without it paying the full total looks right."
+    },
+    "PLINS-DWL-019": {
+      "revision": "60f217d36b30ea45446957c2a79909bdd1311f481f8079daf00704db687f63ba",
+      "novice": "knowledge",
+      "rule": "Must know DP-1 settles both building and contents at actual cash value.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Assumes dwelling policies pay replacement cost generally",
+        "1": "Applies the DP-3 and homeowners settlement rule",
+        "3": "Reverses the usual split between building and contents"
+      },
+      "defence": ""
+    },
+    "PLINS-DWL-020": {
+      "revision": "fd186ac669526504d5a6a13bdfd9aae41386af2b72f122b5765f6636d14291cf",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 off-premises personal property territory.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Carries over the United States and Canada territory of an auto policy",
+        "1": "Thinks cover follows the state of issue",
+        "2": "Borrows a mileage radius used in some other policies"
+      },
+      "defence": "Needs the World-Wide Coverage wording; limited cover suggests a limited territory."
+    },
+    "PLINS-HOM-001": {
+      "revision": "0447b7a70eddef89917a6beaa3f172c1b74c3c7b348d22c66d6b289a3820d143",
+      "novice": "knowledge",
+      "rule": "Must know HO-5 gives open perils on contents while HO-3 does not.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Names what the HO-3 already does for contents",
+        "2": "Names a feature that both forms share",
+        "3": "Thinks the HO-5 narrows the dwelling cover"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-002": {
+      "revision": "1d863c070d0cf83bb0a2a571ddca89cd17de7c9ae944042636283b26254b94db",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 student age cap for a relative who was a resident.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Assumes cover ends at legal adulthood",
+        "2": "Uses the age for a non-relative in the insured's care",
+        "3": "Uses the health insurance dependent age"
+      },
+      "defence": "Needs the policy's own student age, since 21 and 26 are familiar cutoffs elsewhere."
+    },
+    "PLINS-HOM-003": {
+      "revision": "1af07930946b90eb6e16bd6d86841d4c5038d0d1a0989152506bdca525c72b55",
+      "novice": "knowledge",
+      "rule": "Must know a structure connected only by a fence counts as another structure.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks any physical connection makes it part of the dwelling",
+        "1": "Thinks a workshop is insured with its tools as personal property",
+        "3": "Confuses the other structures letter with loss of use"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-004": {
+      "revision": "5f234313aafd087efe915184321c82e1c503da7439bab2f431957e490352bd04",
+      "novice": "knowledge",
+      "rule": "Must know the usual residence limit is a percentage of Coverage C.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes the fixed minimum even though the percentage is greater",
+        "1": "Uses 5% of the Coverage C limit",
+        "2": "Adds the fixed minimum to the 10% figure"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-005": {
+      "revision": "fffd102fa188e395d10b78c7989a1b108602f6e633d45b3d48a8192f4506bb60",
+      "novice": "knowledge",
+      "rule": "Must know the civil authority duration limit.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "1": "Cuts the period to a single week",
+        "2": "Doubles the period to about a month",
+        "3": "Assumes payment for about two months of closure"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-006": {
+      "revision": "2796d5a4a6d0d44f2fd440c454a3e6c7be45967b28b848d9f1641a2650dd91c3",
+      "novice": "knowledge",
+      "rule": "Must know debris removal gets an extra percentage of the limit once the limit is used up.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses 1% of the dwelling limit",
+        "2": "Uses 10%, the other structures percentage",
+        "3": "Uses 15% of the dwelling limit"
+      },
+      "defence": "Needs the 5% debris removal figure; the options reflect other percentages of the limit."
+    },
+    "PLINS-HOM-007": {
+      "revision": "94e3c9ecb546cbcd9622f4e9366f0a0a7771e87dcaca90a0b789ec28bbc6cbce",
+      "novice": "knowledge",
+      "rule": "Must know windstorm is left off the trees and shrubs perils list.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes theft cover is only for movable belongings, so a dug-up shrub cannot be insured",
+        "1": "Thinks lightning is a weather peril left out in the same way as wind",
+        "3": "Believes outdoor plants are too exposed to be insured against vandals"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-008": {
+      "revision": "ff3c04a85dc36b6498309e3524144e69af189a93eb48fc2a0e0e1bfdac33cf9a",
+      "novice": "knowledge",
+      "rule": "Must know windstorm covers watercraft only inside a fully enclosed building.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks boats have no windstorm cover at all under the homeowners form",
+        "1": "Reverses the test or treats the carport as the insured shelter",
+        "2": "Counts a carport roof as enough shelter, so adds both boats"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-009": {
+      "revision": "86dcc96a45a255c56db25ffb6995120170a639fd86f17f17763606b1212a27bf",
+      "novice": "knowledge",
+      "rule": "Must know the intentional loss exclusion bars every insured, including an innocent one.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "1": "Applies the innocent co-insured idea and splits the loss by ownership",
+        "2": "Thinks the innocent spouse can collect as if the arson were by a stranger",
+        "3": "Thinks the exclusion reaches only the jointly owned building"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-010": {
+      "revision": "ddeb1b969ba7923a3be915ae29a9999bee5baa0e296e9a58a865cdeab0649151",
+      "novice": "knowledge",
+      "rule": "Must know the only perils excepted from the rented property exclusion are fire, smoke and explosion.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Assumes liability for a pet extends to the insured's own rented rooms",
+        "2": "Thinks any accidental damage to a landlord's property is covered",
+        "3": "Adds water damage to the fire, smoke and explosion exceptions"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-011": {
+      "revision": "8d540c9fe6dbef188cad299deb624cca17c928fd8aecb1bb9c838492743ba206",
+      "novice": "knowledge",
+      "rule": "Must know the age threshold for intentional damage in this additional coverage.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Guesses an age at which a child is thought to understand the damage",
+        "1": "Links the cutoff to driving age",
+        "3": "Assumes the cutoff is legal adulthood"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-012": {
+      "revision": "2266bec8f878650d74bb3f36c35c6699bae40382004b77b487ca917addad7778",
+      "novice": "knowledge",
+      "rule": "Must know the endorsement's employee maximum.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks a home business may have only a single helper",
+        "1": "Guesses a rounder small-business ceiling of five",
+        "2": "Assumes a usual small-business threshold of ten"
+      },
+      "defence": "All options are simple counts, so the three-employee ceiling has to be known."
+    },
+    "PLINS-HOM-013": {
+      "revision": "55134714908586d88f930565a3b6896f01b8e242bfcf5f9cbf72906357b5ceb5",
+      "novice": "knowledge",
+      "rule": "Must know HO-3 is open perils for the building but named perils for contents.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Reverses which part of the HO-3 is open perils",
+        "2": "Applies HO-5 cover to the contents",
+        "3": "Thinks accidental breakage by the insured is never covered"
+      },
+      "defence": "Needs the split between open perils on the dwelling and listed perils on contents."
+    },
+    "PLINS-HOM-014": {
+      "revision": "e1087dd9db4ace553b58d23959e60bedad0b64759575cf4494efc2494e21f8b9",
+      "novice": "knowledge",
+      "rule": "Must know which form number is the tenants form.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Confuses the HO-2 broad form with the contents broad form",
+        "2": "Thinks the comprehensive form is about contents only",
+        "3": "Thinks the modified form drops building coverage"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-015": {
+      "revision": "3518684c248097994a1f68c07dea0480216b93aaf0d348c47e250857c0b03606",
+      "novice": "knowledge",
+      "rule": "Must know HO-8 is the modified form for homes whose replacement cost far exceeds value.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Picks the most common form without regard to the value gap",
+        "1": "Thinks a costly rebuild needs the most comprehensive form",
+        "3": "Confuses the unit-owners form with a special building form"
+      },
+      "defence": "Needs to know which form number was made for a large gap between replacement cost and actual cash value."
+    },
+    "PLINS-HOM-016": {
+      "revision": "92045656ca1f12373b2274b45253b9dc8a50b1670e791132c5f8539e025e32cc",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 age limit for a non-relative in the insured's care.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a driving-age milestone",
+        "1": "Assumes legal adulthood ends insured status",
+        "2": "Assumes cover ends after the teenage years of schooling"
+      },
+      "defence": "Needs the under-21 definition; leaving foster care at 18 makes that age tempting."
+    },
+    "PLINS-HOM-017": {
+      "revision": "6e5afc26726e5b4a2ef121b36e639615993823f8e67b0770563bb89457fad2d5",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 four-family maximum.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks only a duplex qualifies",
+        "2": "Confuses it with larger small apartment buildings",
+        "3": "Doubles the largest dwelling named in the definition"
+      },
+      "defence": "Needs the four-family ceiling in the definition of residence premises."
+    },
+    "PLINS-HOM-018": {
+      "revision": "d9577b93a5a8fce51b84de09da7ceb897c52ae4aeb784b35d402f702ca3e46c3",
+      "novice": "knowledge",
+      "rule": "Must know only HO-5 insures personal property on an open perils basis.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Takes the word broad in the HO-2 name for all-risk cover",
+        "2": "Thinks HO-3 open perils extend to contents",
+        "3": "Thinks the renters form gives wider contents cover"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-019": {
+      "revision": "bab6704f6fc9f34facb7a70e628d79da8a31fe33a12332021b8cf13f2d2fb134",
+      "novice": "knowledge",
+      "rule": "Must know whether Coverage B is an additional limit that leaves Coverage A intact.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Subtracts the full 10% Coverage B limit",
+        "1": "Subtracts the shed payment as under the DP-1",
+        "3": "Adds the payment to the Coverage A limit"
+      },
+      "defence": "Needs to know the homeowners rule differs from the DP-1, where the limit would fall."
+    },
+    "PLINS-HOM-020": {
+      "revision": "cd41f4043fdf31e73d6a0d92a10ff2807df76c8a31ac30d2a4bb38530170bc27",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 moving period length and which date starts it.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Has the right trigger but doubles the period",
+        "1": "Has the right period but starts it at the purchase",
+        "2": "Gets both the period and the trigger wrong"
+      },
+      "defence": "Needs both the 30 days and the start of the move as trigger; the purchase date is an obvious rival."
+    },
+    "PLINS-HOM-021": {
+      "revision": "832fbf3aace9e04235bb18752804ea7cfc7bf980d3aa04d1070e1350b99bf318",
+      "novice": "knowledge",
+      "rule": "Must know the 2022 HO-3 special limit on money.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Guesses a round $500 limit for cash",
+        "2": "Doubles the $300 special limit",
+        "3": "Treats cash as fully covered personal property"
+      },
+      "defence": "Needs the 2022 special limit amount for money, which the stem does not give."
+    },
+    "PLINS-HOM-022": {
+      "revision": "c0a0bbded841b3495656f1575c248c01ddb735b5b6e28607f64732449604b30f",
+      "novice": "knowledge",
+      "rule": "Must know the jewelry special limit applies to theft, not to fire.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the theft limit to a fire loss",
+        "2": "Subtracts the special limit from the value",
+        "3": "Adds the special limit to the value"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-023": {
+      "revision": "bf2b6f40f8b7d66b9171249c7ef119624d029e81d0df7001db9131b0b8ac0d66",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 keeps coverage for an unregistered vehicle used solely to service the insured location but not for a recreational go-cart.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks every motorized vehicle is excluded",
+        "1": "Reverses which vehicle meets the exception",
+        "3": "Thinks not needing registration is enough on its own"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-024": {
+      "revision": "bbbf7869b1db0f8bc32804816e9b1158c97a79df473f3dc8042d6fa946677587",
+      "novice": "knowledge",
+      "rule": "Must know the 2022 away-from-premises limit of a percentage of Coverage C or a dollar floor.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses 5% of the Coverage C limit",
+        "1": "Uses the $1,000 floor of the earlier edition",
+        "2": "Stops at the 10% figure and forgets the floor"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-025": {
+      "revision": "5d92bd1bcc725936d416761c6964b13ea08f3370b82e0ac50061a0fff4df41fa",
+      "novice": "knowledge",
+      "rule": "Must know expiration of the policy does not cut off additional living expense payments.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks all benefits end with the policy term",
+        "2": "Invents a 30-day extension after expiry",
+        "3": "Thinks renewal is needed to keep an open claim alive"
+      },
+      "defence": "Needs the rule that expiry does not cut off this benefit; many assume the contrary."
+    },
+    "PLINS-HOM-026": {
+      "revision": "230e8c485fca54dfd49669965b4cdbf5515d540e911818f2c717c19cc2853c16",
+      "novice": "knowledge",
+      "rule": "One must know that Coverage E's duty to defend applies even to groundless suits and begins without waiting for a finding of liability or a win.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Treats the defense as a reimbursement of legal costs that is owed only once the insured has been vindicated.",
+        "2": "Confuses the duty to pay damages, which needs legal liability, with the duty to defend, which starts with the suit.",
+        "3": "Reasons that a baseless suit creates no covered liability, so the insurer has nothing to respond to."
+      },
+      "defence": "The learner must know that the duty to defend is triggered by a suit alleging covered injury and is separate from the duty to pay damages. Without that, making the insured pay until liability is found, or for a meritless suit, stays plausible."
+    },
+    "PLINS-HOM-027": {
+      "revision": "469c9d6f1fc5458ae64dd86260b27b9bc7ebf36fdab7b17f4a2488cfcefc48f7",
+      "novice": "knowledge",
+      "rule": "Must know tree removal requires a blocked driveway used by registered vehicles or a handicap ramp, not a walk.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks blocked access for people on foot is what triggers removal, not blocked cars",
+        "1": "Believes any windfelled tree on the premises is hauled away at the insurer's cost",
+        "3": "Believes removal is paid only when the tree damages a covered structure"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-028": {
+      "revision": "fafd254e1b6132d0eaef0ed71ae813fd4218dba7d04d7e0d8281670f4b01dd4f",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 ordinance or law percentage of Coverage A.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes 2% of Coverage A, a share seen in wind deductibles, as the ordinance or law limit",
+        "1": "Uses the 5% share that applies to trees and extra debris removal",
+        "2": "Guesses an 8% share instead of the 10% the form gives for code costs"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-029": {
+      "revision": "a924cc856c622f4d5345dfb7a05800af96b76a8748345f85ff45092c59bace52",
+      "novice": "knowledge",
+      "rule": "Must know the day limit on HO-3 property removed coverage.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Confuses the removal period with a 10-day cancellation notice period",
+        "2": "Confuses it with the 60 days allowed for proof of loss or loss payment",
+        "3": "Picks the longest period, as evacuations after a wildfire can run for months"
+      },
+      "defence": "All four options are round day counts of the same form; the reader has to know the 30-day figure in the Property Removed clause."
+    },
+    "PLINS-HOM-030": {
+      "revision": "46fdf6d318c9f789a9f98cfef3e78101f19199d25bf762dca796b3c117ea4457",
+      "novice": "knowledge",
+      "rule": "Must know collapse does not include a part that is standing though in danger of falling.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks decay is never a covered cause, though hidden decay is one once an abrupt collapse happens",
+        "2": "Sees that hidden decay is a listed cause and overlooks that no collapse has taken place",
+        "3": "Treats imminent danger of falling as if it were a collapse"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-031": {
+      "revision": "8ab71968c58f641cfff04a3b064082810a16f6405f702fe809cee16ce187ef55",
+      "novice": "knowledge",
+      "rule": "One must know that HO-3 covers property being removed from premises endangered by an insured peril against direct loss from any cause, overriding the named-perils rule for contents.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Applies the HO-3 open perils treatment of the dwelling to personal property, which is insured for listed perils only.",
+        "1": "Correctly recalls that contents have named perils but overlooks the wider Property Removed additional coverage.",
+        "3": "Thinks the endangering peril itself must cause the damage, rather than just being the reason for the removal."
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-032": {
+      "revision": "00e920ab5e57722c880f19b950591e7e98f1acf2db7f3dbe545b11c7d3c85298",
+      "novice": "knowledge",
+      "rule": "Must know the civil authority two-week limit.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only one week of payment",
+        "1": "Counts four weeks as a one-month maximum",
+        "2": "Pays for the whole closure without a limit"
+      },
+      "defence": "Needs the two-week civil authority cap; the stem's five weeks invites paying in full."
+    },
+    "PLINS-HOM-033": {
+      "revision": "c2620247fd14ceec4af33713d936f10b57276d9a4130be294b0ae63b34549f2d",
+      "novice": "knowledge",
+      "rule": "Must know debris removal is inside the limit until exhausted, then an extra percentage applies.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Pays the damage only and leaves out debris removal",
+        "2": "Stops at the dwelling limit",
+        "3": "Pays the whole extra 5% though only $7,000 is needed"
+      },
+      "defence": "Needs the extra 5% rule and that it pays only actual expense; the policy limit is the obvious stop."
+    },
+    "PLINS-HOM-034": {
+      "revision": "1120b11a1f49ab3dd7ada097394568f941ea3b62baed6c4ce8af32a876f1e905",
+      "novice": "knowledge",
+      "rule": "Must know theft in or to a dwelling under construction is excluded until finished and occupied.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Remembers only the finished half of the test and overlooks occupancy",
+        "2": "Thinks securing the lumber in a locked place brings theft cover into effect",
+        "3": "Thinks lumber becomes insured dwelling property as soon as it is installed"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-035": {
+      "revision": "9360a460dfa9c2dfa1c1188df016ea8bafcf5865f2fc1e6ccac9593d6bc54cb5",
+      "novice": "knowledge",
+      "rule": "Must know theft of watercraft and trailers is covered only on the residence premises.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Believes theft of any boat or trailer is excluded, wherever it happens",
+        "1": "Thinks a locked garage is what counts and that an open driveway defeats cover",
+        "3": "Assumes the theft peril follows boats and trailers everywhere, like other contents"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-036": {
+      "revision": "8854ba6a7ef9d6daa032de9e1b7639caa1d04ed0d25b60ca1693fc72ff89699e",
+      "novice": "knowledge",
+      "rule": "Must know interior rain damage to contents needs wind or hail to first make an opening.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Believes rain damage to contents is never covered, missing the opening exception",
+        "1": "Thinks it is enough that wind carried the rain indoors",
+        "2": "Thinks good upkeep of the door satisfies the policy condition"
+      },
+      "defence": "Each answer is a plausible reason; the reader must know the form asks for wind damage that creates an opening, not just wind-driven rain or good maintenance."
+    },
+    "PLINS-HOM-037": {
+      "revision": "233bab0982efa374f72dcbd143881a53e3e3f183970a6d232458addb15fb2389",
+      "novice": "knowledge",
+      "rule": "Must know drain backup is excluded while a washer hose discharge is covered.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks every kind of water damage is excluded without an endorsement",
+        "2": "Reverses the two, insuring the backup and excluding the hose burst",
+        "3": "Assumes any sudden water damage inside the home is covered"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-038": {
+      "revision": "116603aa01acde6d3c3559a0210b01695a37ee60d2ed68dbd4ca12d7300957eb",
+      "novice": "knowledge",
+      "rule": "Must know earthquake is excluded but an ensuing fire is covered.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks shaking damage is a building loss that is insured while the fire traces back to an excluded cause",
+        "2": "Assumes an open perils form insures earthquake damage as well",
+        "3": "Thinks an excluded first cause also bars the fire that follows"
+      },
+      "defence": "The reader has to know both the earth movement exclusion and its exception for ensuing fire; the four options are the four plain combinations."
+    },
+    "PLINS-HOM-039": {
+      "revision": "77bb3b68bb94647227a35276c091e6eecbdb34d26aca9ab120d95faf098dd32b",
+      "novice": "knowledge",
+      "rule": "Must know the power failure exclusion applies to failures off the residence premises.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Reverses the rule and thinks failures at the insured's own property are excluded",
+        "1": "Thinks internal wiring failures are what the exclusion is aimed at",
+        "3": "Believes the place of the failure makes no difference"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-040": {
+      "revision": "639feabc493302c04d2fa386bda26d58b7f4472d66b872c80a1d8a22854df17a",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 requires reasonable care to keep heat on or shut off water, either one.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks breakdown of a furnace is itself an insured peril",
+        "1": "Reads the two precautions as both required instead of either one",
+        "2": "Thinks an empty home loses freezing cover in every case"
+      },
+      "defence": "The reader must know that the form offers heat or drained water as alternatives; a reader who thinks both are needed would choose the shut-off option."
+    },
+    "PLINS-HOM-041": {
+      "revision": "0acc8c90222eac11a7b6a093e8e3b4cd3c46023bca5a7da672cbcda04ce4efbe",
+      "novice": "knowledge",
+      "rule": "Must know the age from which intentional damage by an insured is excluded in this additional coverage.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Believes deliberate damage by any insured is excluded, whatever the age",
+        "2": "Reverses the age rule and pays for the older child",
+        "3": "Thinks children's deliberate damage is always paid, so adds both"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-042": {
+      "revision": "8f55a4a52f1e0f123653383e20bd9910a9c53af9dd070ecf7f0f3790e3e982e8",
+      "novice": "knowledge",
+      "rule": "Must know the Coverage F three-year window.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Recalls the shorter one-year period of some other medical payment provisions",
+        "2": "Confuses it with the two-year period for bringing suit against the insurer",
+        "3": "Assumes a longer period to match slow-developing injuries"
+      },
+      "defence": "All options are plain year counts; the three-year figure has to be known from Coverage F."
+    },
+    "PLINS-HOM-043": {
+      "revision": "ea3b73229a1246d9b741285ab540444fe1f0b71bb29565caf6946c914a2a758e",
+      "novice": "knowledge",
+      "rule": "Must know Coverage F excludes household residents other than residence employees.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks paying rent takes a household resident out of the exclusion",
+        "1": "Thinks a non-relative living there counts as a guest",
+        "3": "Overlooks that a live-in partner is a regular resident of the household"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-044": {
+      "revision": "20d1926a5698c1d58f5e13264f25af1e3cd38d515a7ab4082cff57a378a34e04",
+      "novice": "knowledge",
+      "rule": "Must know the 2022 per-occurrence limit for damage to property of others.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the $1,000 limit of the 2011 form",
+        "1": "Thinks the insurer pays half of the neighbor's loss",
+        "2": "Overlooks the limit and pays the full replacement cost"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-045": {
+      "revision": "5b745de11f28774b21efd5b0747379b2bf466ba0ad00f2b0f6a0fbfc0799bf91",
+      "novice": "knowledge",
+      "rule": "Must know the business exclusion exception for part-time self-employed insureds under 21.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Confuses this exception with the separate one based on low yearly business income",
+        "2": "Thinks any paid work triggers the business exclusion",
+        "3": "Thinks the exception is for minors and stops at 18"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-046": {
+      "revision": "35e3b1c478a2dcc5f5383ef9c532471d152220b706468fb3aa93e708af50c3c0",
+      "novice": "knowledge",
+      "rule": "Must know a resident relative is an insured who cannot collect under Coverage E but a boarder can.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks nobody living in the home can claim under personal liability",
+        "2": "Reverses the rule and treats the relative as the covered claimant",
+        "3": "Overlooks the exclusion for injury to resident relatives"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-047": {
+      "revision": "cf6880334376b6f7a80037e80a4ae5eb6541318a2532e3c42ab235d7a252b1aa",
+      "novice": "knowledge",
+      "rule": "Must know the HO-3 subrogation condition does not apply to Coverage F.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks building payments leave no one to recover from",
+        "1": "Thinks the waiver protects those who lose or damage belongings",
+        "3": "Thinks a liability payment ends the matter and leaves no recovery rights"
+      },
+      "defence": "The options are four bare coverage letters; the reader must know which coverage the subrogation condition exempts."
+    },
+    "PLINS-HOM-048": {
+      "revision": "f298432a28ab49b008cd26fb8f196611f73819cbfad83fd4935c10a7576c171d",
+      "novice": "knowledge",
+      "rule": "Must know Coverage E excludes damage to rented property except by fire, smoke or explosion.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the rented property exclusion without its fire exception",
+        "1": "Reverses the exception, covering the breakage and excluding the fire",
+        "2": "Thinks all accidental damage to a rental is covered, so adds the two"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-049": {
+      "revision": "99b746bc9754839d41c23836103a00514bf0bde2b27c010cec83e0410314d647",
+      "novice": "knowledge",
+      "rule": "Must know the unendorsed HO-3 settles contents at actual cash value.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Splits the difference between the two values, (200 + 700) / 2",
+        "2": "Pays the depreciation, 700 - 200, instead of the depreciated value",
+        "3": "Assumes contents are paid at replacement cost, as the dwelling is"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-050": {
+      "revision": "3205bfdd15563b8a28402def7b747d7cb2e24d3ae8175b7cf403bd7f9b9dac6a",
+      "novice": "knowledge",
+      "rule": "Must know the replacement cost endorsement excludes antiques, leaving actual cash value.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Pays only the gap between the two values, 5,000 - 3,000",
+        "2": "Averages the two values to settle on a middle figure",
+        "3": "Applies replacement cost to every item because the endorsement was bought"
+      },
+      "defence": "The stem names the endorsement, which points toward $5,000; the reader must know that antiques are on its ineligible list."
+    },
+    "PLINS-HOM-051": {
+      "revision": "71d9a852e7e7d8a67ff4a638f63975aa99cb878b6cb149fc53431b9e5c1a24f9",
+      "novice": "knowledge",
+      "rule": "Must know the home business endorsement covers premises injury but excludes professional errors.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks no client claim is covered at home, even with the endorsement",
+        "1": "Reverses the two, treating the error in the work as the insured claim",
+        "3": "Thinks a comprehensive business package includes professional errors"
+      },
+      "defence": ""
+    },
+    "PLINS-HOM-052": {
+      "revision": "d1bd8885c63215b8fbf0e1f6af18d55d7ea4e0c26cacf598ed73d4ddf65a4caf",
+      "novice": "knowledge",
+      "rule": "Must know the employee cap and that the business must be the insured's on the residence premises.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Knows the ownership and home tests but thinks four employees are allowed",
+        "1": "Checks only ownership and staff numbers, overlooking that it must run from the premises",
+        "2": "Checks only place and staff numbers, overlooking that the insured must own it"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-001": {
+      "revision": "c5227b22ede8d405354f77e82da3916d1bc98cb7c0c93879a6d9b685cbb9c1fb",
+      "novice": "knowledge",
+      "rule": "Must know the short notice period for adding collision when no listed auto has it.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Guesses a one-week grace period",
+        "2": "Uses the 14 days that apply when a listed auto already has collision",
+        "3": "Assumes a 30-day dealer or insurer grace period"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-002": {
+      "revision": "34715cde13f875a11f389fa7040134d28f6a3b322871032d81af4f6a70b9fe47",
+      "novice": "knowledge",
+      "rule": "Must know split limit notation and cap the single large award at the per person limit.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Treats the per-person limit as the limit for the whole crash",
+        "2": "Adds the full awards, 150,000 + 40,000 + 30,000, ignoring the per-person cap",
+        "3": "Pays the whole per-accident limit instead of the capped awards"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-003": {
+      "revision": "d038feb0c11f9dfcf12c275b0facb3c85438fa1545f0688217b1464f7fd84dc9",
+      "novice": "knowledge",
+      "rule": "Must know prejudgment interest is within the limit and postjudgment interest is paid in addition.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Reverses the two kinds of interest",
+        "1": "Thinks all interest is part of the damages",
+        "3": "Thinks all interest is a supplementary payment"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-004": {
+      "revision": "5aa407821cbd21db9d5e76d37435030b096593e1cf2ee708f7bcbfdb38dc8deb",
+      "novice": "knowledge",
+      "rule": "Must know auto liability is excess for a vehicle the insured does not own.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks insurance follows the driver first and the car second",
+        "1": "Thinks two policies on one loss always split it equally",
+        "2": "Applies the general pro rata rule and misses its exception for vehicles not owned"
+      },
+      "defence": "All four are recognized ways for policies to share a loss; the reader must know that non-owned vehicles are the exception to the pro rata rule."
+    },
+    "PLINS-AUT-005": {
+      "revision": "e6eae433ba2967ccfa387c74729f2c1f9183ba347a87ecc769691314b97b94c2",
+      "novice": "knowledge",
+      "rule": "Must know the exclusion starts at login to the network, not at accepting a ride.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks merely waiting for requests is still personal use",
+        "2": "Thinks carriage for a fee begins only with a passenger aboard",
+        "3": "Thinks the exclusion starts with the trip toward the rider"
+      },
+      "defence": "The options are four real stages of a ride; the reader must know that the 2018 wording reaches back to log-in."
+    },
+    "PLINS-AUT-006": {
+      "revision": "6b7101e9971f55c73d7f40407058f2cbc93a1850ba3b9035bc94987fa1451f3d",
+      "novice": "knowledge",
+      "rule": "Must know the rented property exclusion excepts a residence or private garage but not a tractor.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the rented property exclusion without its residence exception",
+        "2": "Reverses the exception, covering the tractor and excluding the house",
+        "3": "Overlooks the rented property exclusion and adds both"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-007": {
+      "revision": "8c6c80dfb1172d37d99b5c767ebdfa47e26a20f27c1513d146c126caa3b253fb",
+      "novice": "knowledge",
+      "rule": "Must know Part B covers the named insured as a pedestrian but not a non-family friend on foot.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks nobody on foot can claim medical payments",
+        "1": "Reverses the two people and pays the friend's bills",
+        "3": "Extends the named insured's pedestrian cover to companions"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-008": {
+      "revision": "aecf3e9794139817c7cd07e83258846481e36165aca1a7ae538edee073f5ad2c",
+      "novice": "knowledge",
+      "rule": "Must know that under Part C a vehicle whose liability insurer later becomes insolvent counts as an uninsured motor vehicle, even though it was insured on the crash date.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks Part C pays only above the other car's limit, like underinsured cover",
+        "1": "Thinks status is fixed at the moment of the crash",
+        "2": "Thinks the failed insurer's debt prevents a Part C claim"
+      },
+      "defence": "The other car was insured at the crash, which points to no; the reader must know that the definition includes an insurer that later becomes insolvent."
+    },
+    "PLINS-AUT-009": {
+      "revision": "208a926633bf9399beb3f135e2385166ba53b717c06d8be988a377e3570de630",
+      "novice": "knowledge",
+      "rule": "Must know hitting a deer is other than collision while swerving into a tree is collision.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks striking a deer is a collision, so nothing is covered",
+        "2": "Reverses the two, treating the tree as the other than collision loss",
+        "3": "Thinks swerving to avoid an animal also counts as contact with one"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-010": {
+      "revision": "a288e0b810eeca2508807f93796dd2858f76ba41ba7471753472485605e9dbf1",
+      "novice": "knowledge",
+      "rule": "Must know the policy's daily and maximum limits for transportation expenses.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the $20 daily cap but overlooks the $600 total",
+        "2": "Pays $30 a day for a 30-day period",
+        "3": "Pays the full 40 x 30 without either cap"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-011": {
+      "revision": "b693d1ccf655391d1b4f29afdec4995bd3aaa5326d81a39da09475bafa26a66b",
+      "novice": "knowledge",
+      "rule": "Must know the limited midterm cancellation grounds: nonpayment, license suspension, material misrepresentation.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks license suspension is a matter for the state, not a cancellation ground",
+        "1": "Thinks a missed payment only brings a late fee once the policy is established",
+        "3": "Thinks misstatements can be acted on only in the first 60 days"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-012": {
+      "revision": "57fb3ce9ad93e2cbe394a69770fb3aa6263897b6a74b82d18d183ea0a7d30604",
+      "novice": "knowledge",
+      "rule": "Must know the day and mileage limits of the Mexico endorsement.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Checks only the length of the trip and overlooks the distance",
+        "1": "Checks only the distance and overlooks the trip length",
+        "2": "Remembers both limits as a little wider than they are"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-013": {
+      "revision": "4b310044e0def40f6db9ed27c289652379bd7198eb8a6e93f23949d8d3fc0a28",
+      "novice": "knowledge",
+      "rule": "Must know the minimum lease length that counts as ownership under the auto policy.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Guesses a mid-length term, unsure of the figure",
+        "2": "Assumes a lease must run a full year to count as ownership",
+        "3": "Assumes only a longer consumer lease is treated like ownership"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-014": {
+      "revision": "6212dda43ccaefd9d2214176c3a51127ec6153346fdf3abea679c75d3fea673a",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day spouse rule.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a common 30-day notice period instead of the spouse provision",
+        "2": "Guesses a six-week grace period",
+        "3": "Confuses it with the 60 days used in the cancellation provision"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-015": {
+      "revision": "4c05651ca683f2c0a683627fed4877ae41b8ae8e369b8c95e3f57555635d4984",
+      "novice": "knowledge",
+      "rule": "Must know the 14-day notice period for an additional auto.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the four-day collision limit to liability",
+        "1": "Counts one week from purchase",
+        "3": "Allows a 30-day period from the purchase date"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-016": {
+      "revision": "9d7f5e1d6162c9ca1ac5830d4128beb61e8b32209cdf10d0bd97c62feabd47ad",
+      "novice": "knowledge",
+      "rule": "Must know a replacement auto gets liability automatically without any notice.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Applies the 14-day rule for additional autos to a replacement",
+        "1": "Applies the late-request rule, under which an additional auto is covered only from the request",
+        "2": "Believes the dealer's insurance goes on covering a sold car"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-017": {
+      "revision": "a7c9795fc4377ce28622284117fc6baf26d70b3e3d45707207282e3e1d2f5792",
+      "novice": "knowledge",
+      "rule": "Must know an owned trailer is a covered auto without listing while vans acquired long ago must be listed.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks any trailer qualifies, whether owned or rented",
+        "2": "Thinks ownership alone makes a van covered long after it was bought",
+        "3": "Thinks a rental vehicle becomes a covered auto of the renter"
+      },
+      "defence": "The options cross two vehicles with owning or renting; the reader must know that the definition singles out owned trailers."
+    },
+    "PLINS-AUT-018": {
+      "revision": "ac1131af5b1ed2b724094727765631973007dfe078fb2e96d8ddac22530b8f2c",
+      "novice": "knowledge",
+      "rule": "Must know the pickup weight rating limit.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Uses a 6,000-pound figure known from other vehicle weight rules",
+        "2": "Guesses a middle weight for a heavy pickup",
+        "3": "Uses the 8,500-pound light-duty truck cutoff"
+      },
+      "defence": "All options are plausible truck weights; the 10,000-pound limit must be known."
+    },
+    "PLINS-AUT-019": {
+      "revision": "042db67d452f9caab8e02f469483222c45aaceffadfe9b499e99358348fcaa40",
+      "novice": "knowledge",
+      "rule": "Must know Part A insures a family member for use of any auto, including a borrowed non-covered one.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the owner's consent is what makes the son an insured under his mother's policy",
+        "1": "Thinks only persons named in the Declarations are insured",
+        "3": "Thinks liability coverage follows only the listed car"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-020": {
+      "revision": "2046c5534f0478b8229676f2a321672cd2be11a8ae913efbd7b545aee6fbe24c",
+      "novice": "knowledge",
+      "rule": "Must know the bail bond supplementary payment cap.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Recalls a lower limit from some older or state forms",
+        "1": "Overestimates the bail bond limit at $500",
+        "2": "Thinks bail bonds are paid in full as a defense cost"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-021": {
+      "revision": "3f78936dc33a7e26c7e7019d49b76d5a6eb472c7864e95f8c907722432eab51d",
+      "novice": "knowledge",
+      "rule": "Must know the duty to defend ends only when the limit is exhausted by payment, not by offer.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks the duty stops as soon as demands exceed the limit",
+        "2": "Thinks an insurer can offer the limit and walk away from the defense",
+        "3": "Thinks a finding of fault ends the need for a defense"
+      },
+      "defence": "Each option is a plausible cutoff; the reader has to know that the limit must actually be paid out, not offered or exceeded by claims."
+    },
+    "PLINS-AUT-022": {
+      "revision": "61893a053c159dad769ad2e2413f823655f8d6bbd7ba6c5aac4a39cb60814d4f",
+      "novice": "knowledge",
+      "rule": "Must know the out-of-state provision raises limits to the other state's compulsory minimum.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies the Declarations limit and overlooks the out of state provision",
+        "2": "Averages the two limits or splits the shortfall",
+        "3": "Pays the whole raised limit instead of the smaller actual damages"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-023": {
+      "revision": "122cd0c6514ee3974034cc0fe656ef07347a2daf1104ebd7e2b6898b75736a17",
+      "novice": "knowledge",
+      "rule": "Must know pro rata sharing by limits between two auto policies.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Splits the claim equally between the two policies",
+        "1": "Gives the smaller policy the larger policy's 75% share",
+        "3": "Thinks the smaller policy pays first because the claim is within its limit"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-024": {
+      "revision": "5a911efc4616689c0a90ebe8690587de79e2ffb2db47332aa2e6bd2727fa6258",
+      "novice": "knowledge",
+      "rule": "Must know the unendorsed PAP transportation expense limit of $20 a day and that theft coverage starts only 48 hours after the theft, giving 8 days x $20 = $160.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts all 10 days at $20, missing the 48-hour wait",
+        "1": "Observes the wait but pays the full $30 rate for 8 days",
+        "2": "Pays the full rental for all 10 days"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-025": {
+      "revision": "31080511b48ebec8ff5829fd4d6d976038f9086551a1978efc73b5db1b9e99ca",
+      "novice": "knowledge",
+      "rule": "Must know the auto liability employee injury exclusion has an exception for domestic employees without workers compensation.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks the test is whether the injured person is related to the insured",
+        "2": "Applies the employee exclusion without its domestic employee exception",
+        "3": "Thinks payment of wages alone excludes the claim"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-026": {
+      "revision": "50fb80d8cefc5745f1ae869293ca2151c8d8205a922a53157ef2befc5e2db6d9",
+      "novice": "knowledge",
+      "rule": "Must know the exclusion for non-owned autos furnished or available for regular use, regardless of how often driven.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Mistakes daily driving over one short trip for regular use",
+        "2": "Counts a few separate loans as regular use",
+        "3": "Overlooks that a car borrowed during repairs is a temporary substitute and so a covered auto"
+      },
+      "defence": "The employer's car is described as rarely driven, which points away from it; the reader must know that being available for regular use is enough."
+    },
+    "PLINS-AUT-027": {
+      "revision": "8418603810fc151cd6ab3c8c73978b95e9ceebf7ad9b763c2802384c5b7f1a21",
+      "novice": "knowledge",
+      "rule": "Must know the specific medical emergency exception to the motorcycle exclusion rather than a disaster or repair exception.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "0": "Extends the emergency exception to disasters in general",
+        "1": "Thinks a motorcycle can be insured as a temporary substitute for the car",
+        "3": "Imagines an exception for very short trips"
+      },
+      "defence": "Natural disaster is a rival emergency; the reader must know that the form names only a medical one."
+    },
+    "PLINS-AUT-028": {
+      "revision": "b90d7728b335a2968615577e860b51e576b90d092a17e5f7ce73daaf79355210",
+      "novice": "knowledge",
+      "rule": "Must know the unauthorized use exclusion does not apply to a family member using the insured's covered auto.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks insurance on the car protects any driver, even one without permission",
+        "1": "Applies the exclusion literally and misses the family member exception",
+        "2": "Thinks a stepchild is not a family member under the definition"
+      },
+      "defence": "The lack of permission points to an exclusion that applies; the reader needs both the exception and the family definition that includes relatives by marriage."
+    },
+    "PLINS-AUT-029": {
+      "revision": "0ba214a543d33cab12442fec06dc26120f058a39fcea1f81d6c26cbfa4850fa2",
+      "novice": "knowledge",
+      "rule": "Must know the vehicle sharing exclusion turns on use through the program by someone other than the owner family.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Thinks enrolment alone removes coverage for every outside driver",
+        "2": "Thinks any use through the program is excluded, even by a family member",
+        "3": "Thinks an enrolled car loses coverage for everyone at all times"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-030": {
+      "revision": "9f681a36fb5b622083ccb036302c6ecfefc0fb0b6c2614daa9b603a7cd79047d",
+      "novice": "knowledge",
+      "rule": "Must know the Part B three-year window for services.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only six months from the accident",
+        "2": "Allows one year for medical services",
+        "3": "Allows two years, as in a common injury lawsuit deadline"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-031": {
+      "revision": "dc806df7b6f2aad7efa121a4196ed88c84e3bd868acfdc48bbb0b0dc447b328e",
+      "novice": "knowledge",
+      "rule": "Must know Part B pedestrian coverage excludes vehicles not designed mainly for public roads, such as farm tractors.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks medical payments apply only to people inside a car",
+        "1": "Reverses the test and pays for the tractor accident",
+        "3": "Thinks any motorized vehicle that hits a pedestrian qualifies"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-032": {
+      "revision": "9c2b47b488557960b91fba1d0fd2308b6088adace767a890c4189ef0aaeeb2ab",
+      "novice": "knowledge",
+      "rule": "Must know occupying is defined to include being upon the auto.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks guest status decides the matter instead of physical position",
+        "1": "Takes occupying in its everyday sense of being inside",
+        "2": "Thinks a vehicle must be in motion to be occupied"
+      },
+      "defence": "Being outside a parked car points toward no; the reader must know that the definition includes upon."
+    },
+    "PLINS-AUT-033": {
+      "revision": "226d0bb7c3369c8949a7afba759769a669134b3614d579a90ac7b5d1f1544256",
+      "novice": "knowledge",
+      "rule": "Must know standard Part C covers bodily injury only, not damage to the car.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks uninsured motorists coverage needs an identified insurer to pay",
+        "2": "Thinks the coverage is for the car and medical payments handle the injury",
+        "3": "Assumes the coverage replaces all of the other driver's missing insurance"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-034": {
+      "revision": "d6b841297031e57b088db747c4ab8300c3cf130a243b279b2890ca7f92e496c1",
+      "novice": "knowledge",
+      "rule": "Must know the policy excludes government-owned vehicles from the uninsured definition.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the driver's status as a public worker is the reason, not ownership",
+        "2": "Applies the no-insurance test and misses the list of vehicles left out",
+        "3": "Thinks fault by the driver makes the vehicle uninsured"
+      },
+      "defence": "The truck truly has no insurance, which points to yes; the reader must know the exception turns on government ownership rather than the driver."
+    },
+    "PLINS-AUT-035": {
+      "revision": "ff875167d65839929bd8af55938db62ed129b1affae37b3727f212b50b4bb594",
+      "novice": "knowledge",
+      "rule": "Must know Part C pays compensatory damages including pain but not punitive damages.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks only medical bills are paid and leaves out pain and suffering",
+        "1": "Leaves out pain and suffering but wrongly includes punitive damages, 30,000 + 25,000",
+        "3": "Adds all three amounts, missing the punitive damages exclusion"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-036": {
+      "revision": "fc3013863d7b168dd094dc7c1243aada6cb7548b7ed93978e4c7617977fcfc59",
+      "novice": "knowledge",
+      "rule": "Must know 2005 and later Part C arbitration needs both parties to agree.",
+      "pick": 3,
+      "why": "S",
+      "mistakes": {
+        "0": "Mistakes the 30 days for choosing a third arbitrator for a deadline that forces arbitration",
+        "1": "Thinks the insured can force arbitration by paying for it",
+        "2": "Mistakes the judge's role in selecting an arbitrator for a power to order arbitration"
+      },
+      "defence": "Forced arbitration by delay, payment or court order are all plausible; the reader must know that Part C requires both sides to agree."
+    },
+    "PLINS-AUT-037": {
+      "revision": "0497ca88a8885ddecf5f7a51b675de3ba5b68b6a9cac76ac47f55828c5026ca3",
+      "novice": "knowledge",
+      "rule": "Must know Part C measures low limits against the state where the covered auto is garaged.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes the law of the accident location always governs",
+        "2": "Assumes the other car is measured by its own registration state",
+        "3": "Thinks the place where the policy was issued sets the minimum"
+      },
+      "defence": "All four are real connecting places; the reader must know the definition uses the garaging state."
+    },
+    "PLINS-AUT-038": {
+      "revision": "741eab1906af0591a71d2a9b0899849cc8fea8bcd54f873bddf8676ae2d1e4f8",
+      "novice": "knowledge",
+      "rule": "Must know an overturn counts as collision, so the collision deductible applies.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes off both deductibles, 6,000 - 1,000 - 500",
+        "2": "Treats a rollover with no other vehicle as other than collision and takes off $500",
+        "3": "Overlooks the deductible altogether"
+      },
+      "defence": "The words overturns alone point toward other than collision and $5,500; the reader must know that upset is part of the collision definition."
+    },
+    "PLINS-AUT-039": {
+      "revision": "eeccd6b75d6dfd28f479a9d9814af11ca5edb0b88a60773be0e729c74f9a76b9",
+      "novice": "knowledge",
+      "rule": "Must know each car takes its own collision deductible.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Takes off both deductibles, 7,000 - 1,500",
+        "1": "Applies the lower deductible, 7,000 - 500",
+        "3": "Overlooks deductibles and pays all the damage"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-040": {
+      "revision": "5284ef64942c234799287d8f3b3ae932ceac2170f167321e23559f47a5b06a56",
+      "novice": "knowledge",
+      "rule": "Must know glass broken in a collision may be treated as part of collision so only one deductible applies.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies both deductibles, 2,500 + 150, missing the election",
+        "1": "Applies only the lower $250 deductible to the whole loss",
+        "2": "Pays the full damage without any deductible"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-041": {
+      "revision": "d223f196920e93187fa71dbe58cc42262946bd751e393afc1b8752937cea7575",
+      "novice": "knowledge",
+      "rule": "Must know theft transportation expenses begin 48 hours after the theft.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks payment starts at the moment of the theft",
+        "2": "Uses the 24-hour wait that applies to losses other than theft",
+        "3": "Adds a third day to the 48-hour wait"
+      },
+      "defence": "The options are four successive noons; the reader must know the wait for theft is 48 hours, not the 24 used for other losses."
+    },
+    "PLINS-AUT-042": {
+      "revision": "841413e379729929b2042db7bfbe469c97e16ce575fd6f8b31b4d3cd720c30e5",
+      "novice": "knowledge",
+      "rule": "Must know the unendorsed auto policy's daily and total cap on transportation expenses.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses a $30 daily limit, 10 x 30",
+        "2": "Pays the actual cost, 10 x 35, ignoring the daily limit",
+        "3": "Pays the $600 maximum instead of the daily amount"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-043": {
+      "revision": "0618b396659eb2259d2dff736973774dab5a232efccac86cb3a604d5d5f467f0",
+      "novice": "knowledge",
+      "rule": "Must know the tire and road damage exclusion has an exception tied to total theft of the covered auto.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks road damage by someone other than the insured is covered",
+        "1": "Thinks an unseen hazard makes the tire damage accidental and so covered",
+        "3": "Thinks an unavoidable detour lifts the road damage exclusion"
+      },
+      "defence": "All the other cases also seem beyond the insured's control; the reader must know that total theft is the only exception to this exclusion."
+    },
+    "PLINS-AUT-044": {
+      "revision": "915151b1e93b0e91fa42dcca3ba034be1eb26631d3bb0f8c16f9322acb06ded2",
+      "novice": "knowledge",
+      "rule": "Must know a non-owned auto gets the broadest physical damage coverage on any listed car.",
+      "pick": 3,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the narrowest listed coverage governs a borrowed car",
+        "1": "Thinks mixed listings lead to a reduced or averaged limit",
+        "2": "Thinks Part D pays only for autos the insured owns"
+      },
+      "defence": "Two listed cars with different coverage leave the outcome open; the reader must know the broadest-coverage rule for non-owned autos."
+    },
+    "PLINS-AUT-045": {
+      "revision": "7e6f991c1f391e2c289744d1ab08b0a8764f184f8584de53fb2906e98505e5b5",
+      "novice": "knowledge",
+      "rule": "Must know Canada is inside the personal auto policy territory with no time limit.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Thinks foreign travel is covered only for a short first period",
+        "2": "Thinks local insurance must respond first, as with the Mexico endorsement",
+        "3": "Thinks only liability and injury coverage crosses the border"
+      },
+      "defence": "The long foreign trip invites a limit of time or coverage; the reader must know Canada is inside the policy territory."
+    },
+    "PLINS-AUT-046": {
+      "revision": "9ea1ec57cbb0da2698e6360cac45b1fc102a857a6ff821cba025ee816fb67890",
+      "novice": "knowledge",
+      "rule": "Must know the two or more auto policies termination rule applies only to the car insured elsewhere.",
+      "pick": 1,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks buying elsewhere cancels the coverage on every listed car",
+        "2": "Thinks the older policy turns into an excess layer",
+        "3": "Thinks the two policies share by equal parts under an other insurance clause"
+      },
+      "defence": "Excess and shared cover are usual results of double insurance; the reader must know the automatic termination clause and that it is limited to that auto."
+    },
+    "PLINS-AUT-047": {
+      "revision": "a45377bd77ae5ecdf473bc9b69dd5aa54c1d7213ac7c0cf02376aa5596cce6d7",
+      "novice": "knowledge",
+      "rule": "Must know the two or more policies clause caps one insurer at the highest single limit.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks the lower limit controls when policies overlap",
+        "1": "Averages the two limits, (100,000 + 300,000) / 2",
+        "3": "Stacks the limits of the two policies"
+      },
+      "defence": "Adding the limits is the natural reading of two paid-for policies; the reader must know the two or more auto policies clause."
+    },
+    "PLINS-AUT-048": {
+      "revision": "467edacec1ecc0015e0ef298fe0d052a54a7b2d051b2ff68b6a44dc3ba2b73e0",
+      "novice": "knowledge",
+      "rule": "Must know the insurer gives up Part D recovery against a person using the covered auto with a reasonable belief of permission.",
+      "pick": 1,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks the insurer and the driver share the loss equally",
+        "1": "Applies ordinary subrogation against a careless driver and misses the exception",
+        "2": "Thinks the friend owes the part the insurer did not pay"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-049": {
+      "revision": "cb0b94849a98ea231774a6ed554c070d6aec93b5283eb65c34160df20a5f7965",
+      "novice": "knowledge",
+      "rule": "Must know the named non-owner policy gives liability but no physical damage on the rental.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks a policy without a listed car pays nothing on a rental",
+        "2": "Reverses the two, treating the policy as cover for the car driven",
+        "3": "Assumes physical damage cover for the rental is included"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-050": {
+      "revision": "163c813db7412f522533ece8d2b0e915d6aa71386adef0d0ea69f78cd5611d78",
+      "novice": "knowledge",
+      "rule": "Must know the named non-owner endorsement omits physical damage, Part D.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks liability must come from the vehicle owner's policy",
+        "2": "Thinks medical payments need a car owned by the insured",
+        "3": "Thinks uninsured motorists coverage needs a listed car"
+      },
+      "defence": ""
+    },
+    "PLINS-AUT-051": {
+      "revision": "9514ea0063a716711fcc373cc4705e5f874451a7d9bbd9fd28c086d229331580",
+      "novice": "knowledge",
+      "rule": "Must know the Mexico endorsement is excess over the Mexican policy.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the insured's own U.S. policy always pays first",
+        "1": "Thinks two policies on one loss split it evenly",
+        "3": "Applies the pro rata rule used for two policies on an owned auto"
+      },
+      "defence": "All four are normal ways for two policies to interact; the reader must know this endorsement is written as excess."
+    },
+    "PLINS-AUT-052": {
+      "revision": "24a28486075d142086a8aeaf3a7a1a886e8d5dc7a0df9618a83e12ef2f28f8b8",
+      "novice": "knowledge",
+      "rule": "One has to know that the endorsement adds motor homes (and similar motorized miscellaneous vehicles), while pickups and vans can already qualify under the unendorsed personal auto policy and a trailer is already treated as a covered auto; a beginner can drop the pickup and van as ordinary but still has to choose between the motor home and the camping trailer.",
+      "pick": 0,
+      "why": "S",
+      "mistakes": {
+        "0": "Thinks a towed camper is the special vehicle, though owned trailers already fall in the policy definition",
+        "1": "Thinks trucks fall outside a personal auto policy",
+        "2": "Thinks a van for goods can only be insured by endorsement"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-001": {
+      "revision": "ff2e9685af81b0ec1e09c3c24a8ef43fb87ef3fc1e4957136bbcf7c21deb7eab",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP two-acre flood definition.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "1": "Thinks partial flooding of an ordinary lot is enough",
+        "2": "Remembers an acreage test but recalls one acre",
+        "3": "Remembers an acreage test but overstates it"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-002": {
+      "revision": "59979d0980d4ab95b4a686abd7dd817239ff9d33ac1d798aabb3e990930a523d",
+      "novice": "knowledge",
+      "rule": "Must know NFIP applies building and contents deductibles separately.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies only the lower of the two deductibles",
+        "2": "Averages the two deductibles",
+        "3": "Applies only the highest deductible, as with one collision damaging two covered autos"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-003": {
+      "revision": "cbdbc55106d610eca0763d120390ed7c68836abd45e45dde35a34a216aee5816",
+      "novice": "knowledge",
+      "rule": "Must know an umbrella drops down as primary above a retention when nothing underlies the loss.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Knows only the usual role of an umbrella above other policies",
+        "1": "Thinks the insurer and insured share an uncovered loss equally",
+        "3": "Thinks an underlying policy has to be in place before the umbrella responds"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-004": {
+      "revision": "07938c9ffac271ecc3f9dfffef6d3d7d7786e1e7ce5ca5ad251b352887bc6092",
+      "novice": "knowledge",
+      "rule": "Must know Coverage C excludes articles separately described and specifically insured elsewhere.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks scheduling adds to Coverage C instead of replacing it",
+        "1": "Thinks the special theft limit for jewelry still applies on top of the floater",
+        "2": "Thinks Coverage C is excess over the scheduled amount"
+      },
+      "defence": "A top-up above the floater is the intuitive result; the reader must know the clause removes the article whatever the floater limit."
+    },
+    "PLINS-OTH-005": {
+      "revision": "ba416d77e1dd24bf4a20a93982581ae36087d9b13902a03dfb4ce75209ab10d8",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day NFIP waiting period and count from March 1.",
+      "pick": 0,
+      "why": "G",
+      "mistakes": {
+        "1": "Assumes coverage starts on the day it is bought, as with auto insurance",
+        "2": "Thinks the waiting period is two weeks",
+        "3": "Counts 60 days after purchase"
+      },
+      "defence": "The options are plain dates; the reader must know the wait is 30 days."
+    },
+    "PLINS-OTH-006": {
+      "revision": "2bce3af6de558b496990d9a25b3800225a1c2a15642b37e696a21c0f22676abe",
+      "novice": "knowledge",
+      "rule": "Must know loan transactions including renewal waive the NFIP waiting period while cash purchases do not.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks the home purchase, rather than the mortgage, removes the wait",
+        "2": "Thinks emergency need waives the wait, when it is exactly what the wait prevents",
+        "3": "Confuses renewal of the homeowners policy with a change made at renewal of the flood policy"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-007": {
+      "revision": "b8a9489d9c79fdd479c59bab3667a9ced4b75bd3cbe0a2b8520b84a27b0c0b24",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP residential building and contents maximums.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Counts only the building limit and forgets contents cover",
+        "1": "Caps the building but pays the contents in full, 250,000 + 120,000",
+        "3": "Adds the full losses, ignoring both limits"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-008": {
+      "revision": "94582742b4f0a34447d4294c8cf5a6931f2a2b515ae6440a0f8eb51326129564",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP 60-day proof of loss period and count from July 1.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Allows only 15 days after the loss",
+        "1": "Allows 30 days, as with the waiting period for new coverage",
+        "2": "Allows 90 days after the loss"
+      },
+      "defence": "Each date matches a round day count from July 1; the reader must know the period is 60 days."
+    },
+    "PLINS-OTH-009": {
+      "revision": "e4ef58cc033b1cb78804154efb574e649e3cfc06ee5bd3d9f29129b7c62ddcd2",
+      "novice": "knowledge",
+      "rule": "Must know NFIP replacement cost requires a principal residence.",
+      "pick": 2,
+      "why": "S",
+      "mistakes": {
+        "1": "Believes the NFIP settles every flood loss at actual cash value, missing its replacement cost method for main homes.",
+        "2": "Remembers the 80 percent insurance-to-value test but forgets that the principal residence test must be met as well.",
+        "3": "Recalls that replacement cost is for single-family dwellings and assumes that any one-family house qualifies."
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-010": {
+      "revision": "68b7dfb80d4282fe7c5834266b9fa9419067f44cd04c2a1f4474c9d772639828",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP pays no additional living expense.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Reverses the two, covering the hotel and not the building",
+        "2": "Thinks half of the living expenses are paid",
+        "3": "Assumes loss of use is covered as in a homeowners policy"
+      },
+      "defence": "A homeowners policy would pay both, which points to $45,000; the reader must know the flood policy excludes additional living expenses."
+    },
+    "PLINS-OTH-011": {
+      "revision": "92c5100fa18965e0520865a1a67d21bc220d05a0a4222f3ab6b6f3647fdac6f5",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP increased cost of compliance maximum.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Applies a 10% share to an assumed $100,000 limit",
+        "1": "Recalls a compliance limit but only half its size",
+        "3": "Recalls the earlier or a lower compliance limit"
+      },
+      "defence": ""
+    },
+    "PLINS-OTH-012": {
+      "revision": "5569cebd59b540583e977e848621f1892b6d380bd5e92b4833b1f265697983dc",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP combined special limit for valuables such as furs and artwork.",
+      "pick": 3,
+      "why": "G",
+      "mistakes": {
+        "0": "Uses the $1,500 homeowners theft limit for furs",
+        "1": "Applies $2,500 separately to the furs and the artwork",
+        "2": "Adds the full losses, unaware of the special limit"
+      },
+      "defence": "Two kinds of property invite applying the cap twice for $5,000; the reader must know that one $2,500 limit covers all of them together."
+    },
+    "PLINS-OTH-013": {
+      "revision": "402aba590640e1a6c0cfd9116deaa5cf4a42ae185ea1273bbb1c72cd2da9da58",
+      "novice": "knowledge",
+      "rule": "Must know Write Your Own companies issue the federal standard flood policy despite the program's name.",
+      "pick": 0,
+      "why": "K",
+      "mistakes": {
+        "1": "Takes the name Write Your Own to mean that the insurer writes its own terms",
+        "2": "Thinks flood is added to the homeowners contract",
+        "3": "Thinks states set flood policy wording, as they approve other forms"
+      },
+      "defence": "The name Write Your Own points toward the insurer's own form; the reader must know that the regulation fixes the federal policy."
+    },
+    "PLINS-OTH-014": {
+      "revision": "20c70545ec56baab9c3204d9bded37b5c5d8c96a3e6965cc420526dc8ac7cfeb",
+      "novice": "knowledge",
+      "rule": "Must know libel is personal injury, covered by umbrellas but not unendorsed homeowners forms.",
+      "pick": 1,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks personal liability coverage includes harm to reputation",
+        "2": "Thinks an umbrella only repeats what the homeowners policy covers",
+        "3": "Thinks defamation cannot be insured by an individual"
+      },
+      "defence": "Every combination is offered; the reader must know that libel is outside standard homeowners liability but within many umbrellas."
+    },
+    "PLINS-OTH-015": {
+      "revision": "3a9d3fe83e8b187e60c9e07ea2488b29c51f3b3b25aa9bfd45f998d4f8b38448",
+      "novice": "knowledge",
+      "rule": "Must know a scheduled personal articles floater, not a higher Coverage C limit, insures a fur fully.",
+      "pick": 2,
+      "why": "K",
+      "mistakes": {
+        "0": "Thinks an umbrella raises limits on property as well as liability",
+        "1": "Thinks raising Coverage C also raises the special limit on furs",
+        "3": "Thinks replacement cost settlement removes the special theft limit"
+      },
+      "defence": "All four are real products that add protection; the reader must know that furs have a special limit and that scheduling is the way around it."
+    },
+    "PLINS-OTH-016": {
+      "revision": "c3581672a277237133c5c551748d44a914edd5e4b7fe62a43e60e078e31f4384",
+      "novice": "knowledge",
+      "rule": "Must know the NFIP flood definition is met by two or more properties even under two acres.",
+      "pick": 2,
+      "why": "G",
+      "mistakes": {
+        "0": "Thinks any surface water on normally dry land is a flood",
+        "1": "Applies the two-acre test and misses the two-property alternative",
+        "2": "Thinks water has to reach a building before a flood exists"
+      },
+      "defence": ""
+    }
+  }
+}

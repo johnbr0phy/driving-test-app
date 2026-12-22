@@ -242,6 +242,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    plinsGeneral: "General Insurance & Federal Rules",
+    plinsBasics: "Property & Casualty Basics",
+    plinsDwelling: "Dwelling Policies",
+    plinsHome: "Homeowners Policies",
+    plinsAuto: "Personal Auto Policy",
+    plinsOther: "Flood, Umbrella & Other Coverages",
     phcpaFar: "Financial Accounting and Reporting",
     phcpaAdv: "Advanced Financial Accounting and Reporting",
     phcpaMgt: "Management Services",

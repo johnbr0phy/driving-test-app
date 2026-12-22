@@ -19,15 +19,15 @@
     },
     "ADJNC-LAW-002": {
       "mistakes": {
-        "1": "The learner assumes prompt claim handling means one working week for the inspection.",
-        "2": "The learner confuses the inspection deadline with a three-week settlement period.",
-        "3": "The learner applies the common 30-day claim decision period to the vehicle inspection."
+        "1": "Believes a vehicle must be seen within one working week, treating a common company service goal as the rule's deadline.",
+        "2": "Believes the inspection falls under a general three-week claim handling period, not its own shorter deadline in the repair estimate rule.",
+        "3": "Confuses the inspection deadline with the 30-day periods used elsewhere in claim handling for claim decisions and status."
       },
-      "defence": "",
-      "revision": "faa952695ba737f3b9699cd521ff303ef2b2eb8c5e04c7f018d121be101fe39f",
+      "defence": "The options-only pick was tagged as a guess. The four periods are all believable, two in business days and two in calendar days, and the stem gives no hint of length. Only knowing the rule on repair estimates separates 10 business days from 5; the blind reader named that same rival.",
+      "revision": "263e64a95c3f3df547f38edee03800b7470c345e63c2ef6003ec0a64cb3d6b8f",
       "novice": "knowledge",
-      "rule": "Must know the inspection deadline and whether it counts calendar or business days.",
-      "pick": 3,
+      "rule": "One has to know the North Carolina deadline to inspect a first-party vehicle claim; 5 or 10 business days and 21 or 30 calendar days are all plausible.",
+      "pick": 0,
       "why": "G"
     },
     "ADJNC-LAW-003": {
@@ -45,15 +45,15 @@
     },
     "ADJNC-LAW-004": {
       "mistakes": {
-        "1": "The learner thinks a single estimate is the claimant's only duty and that a second is already at the insurer's cost.",
-        "2": "The learner carries over the habit of getting three bids for repair work.",
-        "3": "The learner assumes the insurer has wide freedom to demand comparisons and pays only after four."
+        "1": "Believes the insurer may ask for a single estimate only and must pay for the second one.",
+        "2": "Applies the common three-bids habit from purchasing and home repair, and thinks payment starts with the fourth estimate.",
+        "3": "Believes the claimant's duty to prove the loss lets the insurer demand several estimates, and that payment starts only with the fifth."
       },
-      "defence": "",
-      "revision": "514b5cd222fa5998ff1b58b104b9285533629dd1bb823d22551c8c0bc6334da5",
+      "defence": "The options-only pick was tagged as a guess among four consecutive numbers. Three is the familiar number of bids in everyday life, so common sense leads away from the answer. The reader must know that the North Carolina rule makes the insurer pay beyond two.",
+      "revision": "0c2a3d68d113618c68b63967abcbfda3be780d4eb89dd04413944a3c5e871bef",
       "novice": "knowledge",
-      "rule": "Must know the number of estimates an insurer may require.",
-      "pick": 3,
+      "rule": "One has to know the number of estimates North Carolina lets an insurer require before it must pay for more (two); one through four are all believable.",
+      "pick": 0,
       "why": "G"
     },
     "ADJNC-LAW-005": {
@@ -162,16 +162,16 @@
     },
     "ADJNC-LAW-013": {
       "mistakes": {
-        "0": "The learner thinks a valued policy rule applies, so the stated amount is paid on a total loss.",
-        "1": "The learner believes overinsurance cancels the contract and returns the entire premium.",
-        "2": "The learner knows recovery stops at actual cash value but misses the statutory premium refund."
+        "0": "Believes the refund carries North Carolina's general legal rate of 8%, instead of the special 6% rate written into the total fire loss statute.",
+        "1": "Believes the rate is a penalty of 1% a month on an insurer that collected too much premium.",
+        "2": "Believes the statute uses a round 10% surcharge for overinsurance, instead of ordinary interest at 6%."
       },
       "defence": "",
-      "revision": "e96382b3dec4af41ec9200d196a59612119e5044658f9137399aa12effd78010",
+      "revision": "dbdd28b97d0918fb3a91188e42df251ccb385cf7d312c42d00f33008d7cc5a68",
       "novice": "knowledge",
-      "rule": "Must know the over-insurance rule returns excess premium with interest.",
-      "pick": 2,
-      "why": "G"
+      "rule": "One has to know the statutory interest rate on refunded excess premium after a total loss (6%); 6, 8, 10 and 12 percent are all plausible and the stem gives no cue.",
+      "pick": 0,
+      "why": "K"
     },
     "ADJNC-LAW-014": {
       "mistakes": {
@@ -591,15 +591,15 @@
     },
     "ADJNC-HOF-002": {
       "mistakes": {
-        "1": "The learner confuses the cap with a 2 percent wind or hail deductible.",
-        "2": "The learner confuses it with the 5 percent extra debris removal allowance.",
-        "3": "The learner uses the 10 percent of Coverage C limit for property at another residence."
+        "1": "Confuses the reasonable repairs cap with a percentage deductible of 2% of Coverage A, as used for wind or hurricane losses.",
+        "2": "Confuses the reasonable repairs cap with the 5% limit that homeowners forms apply to trees, shrubs and plants.",
+        "3": "Believes emergency repairs are limited like personal property kept at another residence, at 10% of Coverage C, although they protect the dwelling."
       },
-      "defence": "",
-      "revision": "b9fea6ecef671c180ecb8bb115edf162b3693d46e4c814d79588b2b64d26438a",
+      "defence": "The options-only pick was tagged as a guess. The amounts are four plain percentages, and 2%, 5% and 10% all occur in homeowners policies for other limits. The $3,000 figure in the stem does not show which one goes with it, so the reader must know the North Carolina endorsement.",
+      "revision": "f0dd16d984b97435a2f537fe2982b0246ef7aee6d6e7479d5a523eea08cdf6f8",
       "novice": "knowledge",
-      "rule": "Must know the percentage of Coverage A in the reasonable repairs cap.",
-      "pick": 1,
+      "rule": "One has to know the homeowners form's reasonable-repairs cap of the greater of $3,000 or 1% of Coverage A; 1%, 2% and 5% of A and 10% of C are all plausible, and the smallest-percentage guess is not a reliable cue.",
+      "pick": 0,
       "why": "G"
     },
     "ADJNC-HOM-020": {
@@ -643,16 +643,16 @@
     },
     "ADJNC-HOM-021": {
       "mistakes": {
-        "1": "The learner thinks the insured's legal liability is covered at home whatever the activity.",
-        "2": "The learner believes no-fault medical payments escape the business exclusion.",
-        "3": "The learner thinks any visitor injured at the house is covered under both parts."
+        "1": "Believes the business exclusion removes only the no-fault medical payments and leaves the homeowner's liability cover in place.",
+        "2": "Believes medical payments apply to any guest hurt on the premises regardless of fault, so the business exclusion reaches liability alone.",
+        "3": "Applies the countrywide exception for activities paying no more than $2,000 a year, not knowing that North Carolina's definition of business drops it."
       },
-      "defence": "",
-      "revision": "fb2b3dd4de24fb18c2264405668d510c0e97902d3b2aee79ac650099f8ce346b",
+      "defence": "The options-only pick was tagged as a guess among the four possible E and F combinations, which are equal in form. Choosing correctly takes knowing that the business exclusion covers both E and F and that North Carolina removes the $2,000 exception; the blind reader knew the countrywide form and still missed it.",
+      "revision": "6fb5d6c741408cd84e3bc1e6cb4a58f68364c6d3d5b67476c1b2b1364936432c",
       "novice": "knowledge",
-      "rule": "Must know the business exclusion removes both liability and medical payments for paid work at home.",
-      "pick": 3,
-      "why": "S"
+      "rule": "One has to know the homeowners form's definition of business and its prior-year income threshold, to decide whether $900 of home tax work triggers the business exclusion for Coverages E and F; all four E/F combinations are open to a novice.",
+      "pick": 0,
+      "why": "G"
     },
     "ADJNC-HOF-005": {
       "mistakes": {
@@ -968,14 +968,14 @@
     },
     "ADJNC-LIA-015": {
       "mistakes": {
-        "0": "The learner thinks the your work exclusion removes every result of faulty work.",
-        "1": "The learner thinks poor workmanship is a business risk that is never insured, whatever it damages.",
-        "3": "The learner thinks medical payments pays small customer losses of any kind."
+        "0": "Believes the CGL works like a warranty that replaces the contractor's defective part and leaves the resulting damage to the owner's insurer.",
+        "1": "Believes that once faulty work causes covered damage, the CGL also pays to redo the faulty work itself.",
+        "3": "Believes the faulty work exclusion removes every loss that flows from bad workmanship, including damage to other property."
       },
-      "defence": "Two options state exclusions that really apply to the flashing itself, so they are strong rivals. The learner must separate damage to the roofer's work from damage to other property.",
-      "revision": "dcffc643258be5fce6766134beb1db71232ca71cf0ac7de3d6ccc9f975d30018",
+      "defence": "The options are the full set of neither, both and each one alone, with no difference in tone or detail to point at the ceiling. A reader must know that the your work exclusion stops at the roofer's own completed work and leaves resulting damage covered; the novice reader found neither and both just as believable.",
+      "revision": "a3ac08cf02afc8183c865e3228aaf9831abe986081f1da9d08818d8f737917cc",
       "novice": "knowledge",
-      "rule": "Must know business risk exclusions do not reach damage to the customer's other property.",
+      "rule": "One has to know the CGL completed-operations treatment of the 'your work' exclusion: resulting damage to the ceiling is covered but the faulty flashing is not. A common-sense guess could be neither or both.",
       "pick": 2,
       "why": "S"
     },

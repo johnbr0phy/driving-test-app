@@ -34,6 +34,13 @@
       "author": "builder-adjuster-nc",
       "citations": [
         {
+          "claim": "The inspection rule applies to a damaged motor vehicle when the first-party claim is covered, or liability is established for a third-party claim.",
+          "url": "https://www.law.cornell.edu/regulations/north-carolina/11-N-C-Admin-Code-04-0419",
+          "edition": "11 NCAC 04 .0419, Cornell Legal Information Institute text read 2026-12-22",
+          "locator": "Paragraph (c)",
+          "quote": "When a motor vehicle is damaged, and the claim is either covered by an insurer for a first-party claim or liability is established for a third-party claim, the insurer shall adhere to the following procedures concerning repair estimates:"
+        },
+        {
           "claim": "Inspection is due within 10 business days of receipt of the claim.",
           "url": "https://www.law.cornell.edu/regulations/north-carolina/11-N-C-Admin-Code-04-0419",
           "edition": "11 NCAC 04 .0419, Cornell Legal Information Institute text read 2026-12-22",
@@ -50,9 +57,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "aa8d09fbfe87d3570c9be74fc4a9393bae22b77aa86a093a06283d23d0179e9a",
+        "revision": "0445c93c399468867af720e680e8a540b9308c2b6ed0fa3aa3d3f19890c8b798",
         "reviewer": "reader-adjuster-nc",
-        "reason": ".0419(c)(2) sets the inspection at 10 business days from receipt of the claim and lets the insurer miss it only with an explanation, which the stem carves out. No 5, 21 or 30 day inspection period appears in the rule.",
+        "reason": "11 NCAC 04 .0419(c)(2) as readopted October 1, 2020 requires a physical or digital inspection 'within 10 business days of receipt of the claim', and paragraph (c) covers first-party claims that are covered. The next sentence allows a miss only with a verbal or written explanation, which the stem removes with 'absent an explained delay'. No paragraph of the rule uses 5 business days, 21 days or 30 days, so those three fail. Both explanation sentences track (c)(2). No figure needs working out.",
         "math": "none",
         "official": true,
         "question": true,
@@ -97,18 +104,18 @@
       "author": "builder-adjuster-nc",
       "citations": [
         {
-          "claim": "The insurer pays for estimates beyond two.",
+          "claim": "On a covered motor vehicle damage claim, the insurer pays for estimates beyond two.",
           "url": "https://www.law.cornell.edu/regulations/north-carolina/11-N-C-Admin-Code-04-0419",
           "edition": "11 NCAC 04 .0419, Cornell Legal Information Institute text read 2026-12-22",
-          "locator": "Paragraph (c)(1)",
-          "quote": "If the insurer requires the claimant to obtain more than two estimates of property damage, any cost of the additional estimate(s) shall be paid by the insurer."
+          "locator": "Paragraphs (c) and (c)(1)",
+          "quote": "When a motor vehicle is damaged, and the claim is either covered by an insurer for a first-party claim or liability is established for a third-party claim, the insurer shall adhere to the following procedures concerning repair estimates: (1) If the insurer requires the claimant to obtain more than two estimates of property damage, any cost of the additional estimate(s) shall be paid by the insurer."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d756ce8f1d70530c1d526f0593270044897dc346c0fbfcb40e1aed4c57cff7a6",
+        "revision": "f1c304d08880e59a8699b306aca1b66a378f9ec531849296d084d70b6da0cb4a",
         "reviewer": "reader-adjuster-nc",
-        "reason": ".0419(c)(1) charges the insurer for estimates beyond two, so two may be required without paying. One is too few and three or four would already include a paid estimate.",
+        "reason": "11 NCAC 04 .0419(c)(1) makes the insurer pay any cost of the additional estimates once it requires 'more than two estimates of property damage'. Two is therefore the most it can require before paying. One is below the trigger, and at three or four the insurer is already paying for the third. Paragraph (c) limits this to damaged motor vehicles on covered first-party claims or established third-party liability, which 'covered auto claim' meets. The explanation restates (c)(1) and adds nothing. The number is read from the rule, not calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -356,25 +363,25 @@
       "author": "builder-adjuster-nc",
       "citations": [
         {
-          "claim": "On total fire loss the insurer is not liable beyond actual cash value.",
+          "claim": "Subject to G.S. 58-43-5, the insurer is not liable beyond actual cash value on a total fire loss.",
           "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-43-10.html",
           "edition": "North Carolina General Statutes, G.S. 58-43-10, web edition read 2026-12-22",
           "locator": "G.S. 58-43-10",
-          "quote": "the company is not liable beyond the actual cash value of the insured property at the time of the loss or damage"
+          "quote": "Subject to the provisions of G.S. 58-43-5, when buildings insured against loss by fire and situated within the State are totally destroyed by fire, the company is not liable beyond the actual cash value of the insured property at the time of the loss or damage"
         },
         {
-          "claim": "The insured gets back the excess premium with interest.",
+          "claim": "An insured who paid premium on more than the actual value is refunded the proportionate excess premium, with interest at 6 percent a year from the date of issue.",
           "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-43-10.html",
           "edition": "North Carolina General Statutes, G.S. 58-43-10, web edition read 2026-12-22",
           "locator": "G.S. 58-43-10",
-          "quote": "he shall be reimbursed the proportionate excess of premium paid on the difference between the amount named in the policy and the ascertained values, with interest"
+          "quote": "if it appears that the insured has paid a premium on a sum in excess of the actual value, he shall be reimbursed the proportionate excess of premium paid on the difference between the amount named in the policy and the ascertained values, with interest at six per centum (6%) per annum from the date of issue."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1276809dd7a4c3f5d7ac1839045b312b172ef00fd218a4ba174bad1ec94d550b",
+        "revision": "0ee88b4e97c661a88e0e671120ef827ce8c387ca329b68407f8429050d990896",
         "reviewer": "reader-adjuster-nc",
-        "reason": "G.S. 58-43-10 caps a total fire loss at actual cash value and reimburses the proportionate excess premium with 6 percent interest. The stem supplies the overinsurance, so nothing further is wrong, as are the full premium and the rest of the limit.",
+        "reason": "G.S. 58-43-10, read in full on the General Assembly site, applies to buildings insured against fire and totally destroyed by fire. It limits the company to actual cash value, then reimburses the proportionate excess premium 'with interest at six per centum (6%) per annum from the date of issue'. The section gives a single rate, so 8%, 10% and 12% are each wrong. I also read G.S. 58-43-5, which only adds replacement cost riders and an overinsurance ban and sets no other rate. The explanation's ACV limit, refund and issue-date start are all in the two quoted passages. The rate is stated, not computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1481,13 +1488,20 @@
           "edition": "North Carolina Rate Bureau Circular Letter P-23-3, May 26, 2023, with HO 32 32 01 24",
           "locator": "PDF page 13 (clean copy), Additional Coverages, 2. Reasonable Repairs",
           "quote": "and is limited to the greater of: (3) $3,000; or (4) 1% of your Coverage A limit of liability; unless we grant you approval within 72 hours of your request to exceed the limit."
+        },
+        {
+          "claim": "The cap can also be exceeded when the insurer does not respond to the request within 72 hours.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/circular%20letters/property/2023/P-23-3%20Property%20Program%20Changes%20Assignment%20of%20Benefits.pdf",
+          "edition": "North Carolina Rate Bureau Circular Letter P-23-3, May 26, 2023, with HO 32 32 01 24",
+          "locator": "PDF page 13 (clean copy), Additional Coverages, 2. Reasonable Repairs",
+          "quote": "If we fail to respond to you within 72 hours of your request to us and the damage is caused by a Peril Insured Against, you may exceed the amount stated above only up to the cost incurred by you for the reasonable repairs necessary to protect the covered property from further damage."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "86104d4155be74e2c8f31c6af099073fba9c5ae77b61bb7b750b4f96b01bbe27",
+        "revision": "2df7af5b1b65d5fcf40c38beb786b79a3de8de141543bd990591583affccd27a",
         "reviewer": "reader-adjuster-nc",
-        "reason": "HO 32 32 paragraph 2.c limits reasonable repairs to the greater of $3,000 or 1% of Coverage A unless approval comes within 72 hours of the request. The stem removes approval, and 2%, 5% and a Coverage C share are not in the text.",
+        "reason": "Page 13 of the P-23-3 PDF is the clean HO 32 32 01 24, effective January 1, 2024. Its 'In all forms' Reasonable Repairs text limits payment to the greater of $3,000 or '1% of your Coverage A limit of liability', unless approval is granted within 72 hours. That excludes 2% and 5% of Coverage A, and nothing in the paragraph is measured on Coverage C. The stem's 'absent a request for more' takes out the approval and no-response routes. The explanation gives those two routes as the form does; the Peril Insured Against condition is already part of this coverage under paragraph a. No calculation is asked for.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1610,11 +1624,11 @@
       "author": "builder-adjuster-nc",
       "citations": [
         {
-          "claim": "Section II excludes bodily injury arising out of a business conducted from an insured location.",
-          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
-          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
-          "locator": "Section II, Exclusions, paragraph E",
-          "quote": "\"Bodily injury\" or \"property damage\" arising out of or in connection with a \"business\" conducted from an \"insured location\" or engaged in by an \"insured\""
+          "claim": "In North Carolina, Section II excludes bodily injury arising out of a business engaged in by an insured.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/circular%20letters/property/2023/P-23-3%20Property%20Program%20Changes%20Assignment%20of%20Benefits.pdf",
+          "edition": "North Carolina Rate Bureau Circular Letter P-23-3, May 26, 2023, with HO 32 32 01 24",
+          "locator": "PDF page 17 (clean copy), Section II Exclusions, E. Coverage E and Coverage F, paragraph 2. Business",
+          "quote": "\"Bodily injury\" or \"property damage\" arising out of or in connection with a \"business\" engaged in by an \"insured\"."
         },
         {
           "claim": "The business exclusion applies to both Coverages E and F.",
@@ -1624,25 +1638,32 @@
           "quote": "Coverages E and F do not apply to the following"
         },
         {
-          "claim": "A part-time trade or occupation counts as a business.",
-          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
-          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
-          "locator": "Definitions, Business",
-          "quote": "A trade, profession or occupation engaged in on a full-time, part-time or occasional basis"
+          "claim": "In North Carolina, business includes any full- or part-time activity for economic gain, with no minimum income, so $900 of tax work counts.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/circular%20letters/property/2023/P-23-3%20Property%20Program%20Changes%20Assignment%20of%20Benefits.pdf",
+          "edition": "North Carolina Rate Bureau Circular Letter P-23-3, May 26, 2023, with HO 32 32 01 24",
+          "locator": "PDF page 11 (clean copy), Definitions, B.3. Business",
+          "quote": "Any full- or part-time activity of any kind engaged in for economic gain, including the use of any part of any premises for such purposes"
         },
         {
-          "claim": "Business exposures outside the homeowners policy are insured by a business-related policy or an endorsement.",
-          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html",
-          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
-          "locator": "Section 13.1, discussion of property not covered",
-          "quote": "A business-related policy or endorsement should be used to cover those items."
+          "claim": "North Carolina's definition replaces the countrywide definition of business, including its income exception.",
+          "url": "https://webha.ncrb.org/Portals/0/ncrb/circular%20letters/property/2023/P-23-3%20Property%20Program%20Changes%20Assignment%20of%20Benefits.pdf",
+          "edition": "North Carolina Rate Bureau Circular Letter P-23-3, May 26, 2023, with HO 32 32 01 24",
+          "locator": "PDF page 11 (clean copy), Definitions, B.3. Business",
+          "quote": "Definition B.3. is replaced by the following:"
+        },
+        {
+          "claim": "The countrywide form leaves out some activities paying no more than $2,000 a year; North Carolina replaces that definition.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Definitions, B.3.b.(1)",
+          "quote": "for which no \"insured\" receives more than $2,000 in total compensation for the 12 months before the beginning of the policy period"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "c1304687d4305839cd65e0f63c08ff7934b284e2d0648e68f5b947f123c42398",
+        "revision": "50707322b065a91cf11e63ee0146e8151cd98e38498ec7dd15a1e0489d289c23",
         "reviewer": "reader-adjuster-nc",
-        "reason": "Exclusion E.2 applies to Coverages E and F together for injury arising out of a business, and tax preparation for pay is an occupation even part time. That defeats each option in which E or F pays, and the state rewrite of E.2 leads to the same result.",
+        "reason": "HO 32 32 01 24 (PDF page 11) replaces definition B.3 so that business includes 'any full- or part-time activity of any kind engaged in for economic gain', and the replacement carries no dollar threshold. Paid tax preparation at home fits it. PDF page 17 replaces the Business exclusion under the joint Coverage E and Coverage F heading and bars bodily injury arising out of or in connection with such a business; a client hurt on a visit is in connection with it. The exceptions I read (rental of the location, minors, home-sharing) do not fit a homeowner's tax clients. So E only, F only and both all fail. The blind reader's answer rests on the $2,000 exception in HO 00 03 05 11 B.3.b(1), which the North Carolina definition removes. $900 needs no arithmetic.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1652,8 +1673,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
-        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html": "fc67a970db36399b8e34044ab1998d55d291ab26428d54f8f4ba7958ac019a2d"
+        "https://webha.ncrb.org/Portals/0/ncrb/circular%20letters/property/2023/P-23-3%20Property%20Program%20Changes%20Assignment%20of%20Benefits.pdf": "8fb290478b82599a24d32eab4e4f7cde4078b5a59470b0a80f4ba9c1702505ce",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }
     },
     "ADJNC-HOF-005": {
@@ -2506,32 +2527,53 @@
       "author": "builder-adjuster-nc",
       "citations": [
         {
-          "claim": "The form pays damages because of bodily injury or property damage.",
+          "claim": "Coverage A pays the insured's legal liability for property damage, which reaches the ceiling.",
           "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
           "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
           "locator": "Section I, Coverage A, paragraph 1.a",
           "quote": "We will pay those sums that the insured becomes legally obligated to pay as damages because of \"bodily injury\" or \"property damage\" to which this insurance applies."
         },
         {
-          "claim": "Only damage to the insured's own work is excluded.",
+          "claim": "Damage to the insured's own completed work is excluded, so the flashing is not paid for; the ceiling is other property and falls outside the exclusion.",
           "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
           "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
-          "locator": "Section I, Coverage A, Exclusion l",
-          "quote": "\"Property damage\" to \"your work\" arising out of it or any part of it and included in the"
+          "locator": "Section I, Coverage A, Exclusion l (the PDF text drops the line-break hyphen in products-completed)",
+          "quote": "\"Property damage\" to \"your work\" arising out of it or any part of it and included in the \"productscompleted operations hazard\"."
         },
         {
-          "claim": "Damage to the insured's own product is excluded too.",
+          "claim": "The exclusion's exception needs a subcontractor, and here the roofer's own crew did the work.",
           "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
           "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
-          "locator": "Section I, Coverage A, Exclusion k",
-          "quote": "\"Property damage\" to \"your product\" arising out of it or any part of it."
+          "locator": "Section I, Coverage A, Exclusion l, exception",
+          "quote": "This exclusion does not apply if the damaged work or the work out of which the damage arises was performed on your behalf by a subcontractor."
+        },
+        {
+          "claim": "Property damage means physical injury to tangible property, which the ruined ceiling is.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 17.a",
+          "quote": "Physical injury to tangible property, including all resulting loss of use of that property."
+        },
+        {
+          "claim": "Materials and parts furnished with the job, such as flashing, are part of the insured's work.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 21.b",
+          "quote": "Materials, parts or equipment furnished in connection with such work or operations."
+        },
+        {
+          "claim": "Damage away from the roofer's premises after the job is complete is in the products-completed operations hazard, so the exclusion applies.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
+          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
+          "locator": "Section V, Definition 16.a",
+          "quote": "Includes all \"bodily injury\" and \"property damage\" occurring away from premises you own or rent and arising out of \"your product\" or \"your work\" except:"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "de7eea8b27ca3fd8411cf715a6b1d5a8edfbd145d7ee6320adeaa0a0fbdfd6ae",
+        "revision": "80970bfdad137a4a7fdd781dff27f01fabd8fdda69d8d24546f414daf4cefe0b",
         "reviewer": "reader-adjuster-nc",
-        "reason": "Exclusions k and l reach only the roofer's own product and work. Furniture is other property physically damaged, so the insuring agreement applies; the your work and business risk options describe the flashing, and medical payments is for injury to people.",
+        "reason": "In CG 00 01 07 98, Coverage A pays damages for property damage, defined as physical injury to tangible property, which the ruined ceiling is. Exclusion l removes only property damage to 'your work' in the products-completed hazard. Definition 21 includes materials furnished, so the flashing is the roofer's work, and definition 16 treats the finished job as completed. The subcontractor exception is shut off by 'own crew'. A roofer's job does not include the ceiling, so it stays other property, and exclusion j(6) does not reach completed operations. Paying for the flashing, for both or for neither therefore conflicts with the form. Each explanation sentence matches a quoted passage. No sums are involved.",
         "math": "none",
         "official": true,
         "question": true,

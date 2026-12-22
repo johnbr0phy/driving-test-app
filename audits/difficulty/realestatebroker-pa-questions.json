@@ -214,16 +214,16 @@
     },
     "REBRPA-AGY-007": {
       "mistakes": {
-        "0": "Thinks any licensed co-owner will do, whatever the firm",
-        "1": "Thinks a spouse may share ownership",
-        "3": "Thinks sole ownership is enough even if the company advertises services"
+        "0": "The reader believes any co-owner with a Pennsylvania license is enough and misses that all owners must be affiliated with the same broker.",
+        "1": "The reader believes a family member may share ownership because only the salesperson earns the commission, when every owner must be a licensee.",
+        "3": "The reader believes sole ownership by the licensee settles the matter and does not know the company may not present itself to the public as a real estate provider."
       },
       "defence": "",
-      "revision": "c030e1fdbe58d05d1d0050d29b3b344ae69e19df269d92d6c1739a1bfe9dacf2",
+      "revision": "1657b837243eea56bce1f324faa39a079111259f63583d1732f820dafebabdb4",
       "novice": "knowledge",
-      "rule": "Must know the conditions for paying a salesperson's company.",
+      "rule": "Must know which ownership Pennsylvania allows for a salesperson's commission entity (who may co-own it and what it may do); a novice could as easily pick sole ownership or a same-firm co-owner as the unlicensed spouse.",
       "pick": 3,
-      "why": "G"
+      "why": "S"
     },
     "REBRPA-AGY-008": {
       "mistakes": {
@@ -305,16 +305,16 @@
     },
     "REBRPA-REG-004": {
       "mistakes": {
-        "0": "Thinks the employee's admission proves the broker's knowledge",
-        "2": "Thinks profiting shows knowledge",
-        "3": "Thinks a sworn complaint creates the presumption"
+        "0": "The reader believes a salesperson's written account of events is presumed to prove what the broker knew, when the Act attaches that effect only to a course of dealing.",
+        "2": "The reader believes that profiting from the deal legally presumes the broker knew how it was done.",
+        "3": "The reader confuses the sworn complaint that can start a Commission case with evidence that establishes the broker's knowledge."
       },
       "defence": "",
       "revision": "1df2225de86a6183d69ec566dc6e409c938e2090d316c2aebe94dd3c4d7d825e",
       "novice": "knowledge",
-      "rule": "Must know the statutory prima facie evidence is a course of dealing.",
+      "rule": "Must know the statute's wording that a persistently followed course of dealing by the salesperson is prima facie evidence of the broker's knowledge; a written statement or verified complaint sounds at least as much like evidence to a novice.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "REBRPA-REG-005": {
       "mistakes": {
@@ -422,15 +422,15 @@
     },
     "REBRPA-MSC-003": {
       "mistakes": {
-        "0": "Uses the seven-day time-share period",
-        "2": "Uses a five-day resale certificate style period",
-        "3": "Assumes a full month"
+        "0": "The reader applies the seven day cancellation period for time-share estates to an ordinary condominium unit.",
+        "2": "The reader applies the five day period that follows delivery of a resale certificate to a sale that requires a public offering statement.",
+        "3": "The reader assumes that late delivery by the developer earns the buyer a full month to cancel, a period the condominium chapter does not give."
       },
-      "defence": "",
-      "revision": "9123f60a93f152ce2b9f0d5372d665cc69e6e82935d6fb6a7c388b29e3f8abc2",
+      "defence": "The options-only reader marked its pick as a guess, and four bare day counts reveal nothing. Choosing correctly requires knowing the period for a non-time-share unit and separating it from the seven day time-share and five day resale periods.",
+      "revision": "db7685aaa903a782b53c8c5c30124bd5b74be8009f4e6049df617bbada75041b",
       "novice": "knowledge",
-      "rule": "Must know the condominium cancellation period.",
-      "pick": 3,
+      "rule": "Must know the Pennsylvania condominium resale/new-sale rescission period after receiving the public offering statement; 5, 7, 15 and 30 days are all plausible cancellation windows.",
+      "pick": 1,
       "why": "G"
     },
     "REBRPA-MSC-004": {
@@ -591,40 +591,40 @@
     },
     "REBRPA-PROP-046": {
       "mistakes": {
-        "1": "Multiplies all four fractions as one description",
-        "2": "Counts only the second parcel",
-        "3": "Counts only the first parcel"
+        "1": "The reader treats the two parcels as one nested description and multiplies all four fractions into 640 acres instead of adding two parcels.",
+        "2": "The reader overlooks the half in the first call, counts the whole southwest quarter as 160 acres and adds 40.",
+        "3": "The reader takes the second call as a full 160 acre quarter section and adds it to the 80 acres of the first."
       },
-      "defence": "",
-      "revision": "b37fc9a7f412be4eba47ef4b1bde33ef93829c169d4170fae45eac11511b0f99",
+      "defence": "The options-only reader marked its pick as a guess, since acreages without the description cannot be computed. With the stem, the taker must know that a section holds 640 acres, read each call from the inside out and see that the word and joins two parcels to be added.",
+      "revision": "8aee42595159a4fedea33a3d37d36aac90e11b64a27940539db07bc907c61530",
       "novice": "knowledge",
-      "rule": "Must know a section has 640 acres and read the legal description.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know a section is 640 acres and apply each fraction then add the two parcels (80 + 40 = 120); the other totals match plausible calculation slips.",
+      "pick": 0,
+      "why": "G"
     },
     "REBRPA-PROP-047": {
       "mistakes": {
-        "0": "Counts backwards to the neighbour on the east",
-        "1": "Thinks every row restarts at the east side, putting 12 on the west",
-        "3": "Skips a row to the next west-edge section"
+        "0": "The reader thinks numbering runs down the columns, so the section numbered just before 6 would be its neighbor to the south, when 5 lies to its east.",
+        "1": "The reader believes every row is numbered in the same direction, which would put 12 under 6, when the second row runs back east and puts 12 under 1.",
+        "3": "The reader remembers that 18 is in the same west edge column as 6 but forgets that section 7 lies between them."
       },
-      "defence": "The back-and-forth numbering must be known to place section 7.",
+      "defence": "The options-only reader marked its pick as a guess, and four section numbers alone do not show a direction or a reference section. The taker has to know the northeast start and the alternating rows; same-direction numbering leads to 12 instead.",
       "revision": "b509dee658624e777ed18adf07a967cd2694a0b06d06105c227b6e9706687038",
       "novice": "knowledge",
-      "rule": "Must know the serpentine section numbering.",
+      "rule": "Must know the serpentine section numbering (section 6 is the northwest corner and section 7 sits directly below it); without the grid, 12 or 18 are just as believable.",
       "pick": 2,
       "why": "G"
     },
     "REBRPA-PROP-048": {
       "mistakes": {
-        "0": "Confuses conditional uses with special exceptions",
-        "2": "Thinks the planning commission, which advises, decides",
-        "3": "Thinks the officer who issues permits decides"
+        "0": "The reader confuses conditional uses with special exceptions and variances, which the zoning hearing board decides.",
+        "2": "The reader mistakes the planning agency's recommendation on a conditional use for the final decision.",
+        "3": "The reader believes a conditional use is a routine permit that the officer administering the ordinance can approve."
       },
-      "defence": "The board and governing body split is a well-known confusion and needs the Code.",
+      "defence": "The options-only reader marked its pick as a guess among four real municipal bodies. The stem gives no hint, and the zoning hearing board is the natural choice for anyone who does not know that the Code splits conditional uses from special exceptions.",
       "revision": "41527d95591dac564438ee9bed146a005a9fb4d25f3e152bc611738c8aaae8b7",
       "novice": "knowledge",
-      "rule": "Must know conditional uses go to the governing body, not the zoning hearing board.",
+      "rule": "Must know that under the MPC conditional uses are decided by the governing body; the zoning hearing board (which hears special exceptions and variances) is an equally or more tempting guess, and nothing in the stem points to one body.",
       "pick": 1,
       "why": "G"
     },
@@ -1397,29 +1397,29 @@
     },
     "REBRPA-FIN-044": {
       "mistakes": {
-        "0": "Uses a 36 percent conventional ratio",
-        "1": "Uses the 29 percent housing ratio",
-        "3": "Uses a 45 percent ratio"
+        "0": "The reader applies the 36 percent total debt guideline associated with conventional loans instead of the USDA ratio.",
+        "1": "The reader applies the 29 percent housing cost ratio to a question about total debt.",
+        "3": "The reader applies a 45 percent ceiling used in other loan programs instead of the 41 percent USDA ratio."
       },
       "defence": "",
-      "revision": "79c2b58a67f43b2c807d6c77857518aa96f0e5889656cc2ac292ae5a75197e91",
+      "revision": "4e22f17f6cd1492c6f99d0b5bf83f21a770c8c74b0e6f2dab445f960c266090b",
       "novice": "knowledge",
-      "rule": "Must know the USDA 41% total debt ratio.",
+      "rule": "Must know the USDA guaranteed total debt ratio of 41% (6,000 x 0.41 = 2,460); the other figures are the results of other believable ratios (36%, 29%, 45%).",
       "pick": 0,
-      "why": "G"
+      "why": "S"
     },
     "REBRPA-FIN-045": {
       "mistakes": {
-        "1": "Thinks two weeks are required",
-        "2": "Confuses it with the three-day application deadline or the Closing Disclosure",
-        "3": "Thinks ten business days are required"
+        "1": "Believes any rise in the disclosed APR restarts the wait, not knowing that an APR within 1/8 of a percentage point still counts as accurate.",
+        "2": "Believes a large jump in the money the buyer must bring reopens the review period, when it only calls for a corrected disclosure at or before closing.",
+        "3": "Believes that any increased settlement charge on the Closing Disclosure triggers a fresh wait, confusing fee changes with the three listed loan-term triggers."
       },
-      "defence": "",
-      "revision": "e0852d6bc3f21b3a304e9938c3d599785d0376bb8fe0e6ad454b54508c2089e8",
+      "defence": "All four options are changes that make a Closing Disclosure wrong and most look costly to the buyer, so picking the penalty takes knowing the three federal triggers and that a 0.05 point APR rise is inside the 1/8 point tolerance; the options-only reader reported knowledge, not a wording cue.",
+      "revision": "962d08ea7173a86163d2a337b80424af2a9fdac1efef3a039c9562ed528758b5",
       "novice": "knowledge",
-      "rule": "Must know the seven business day Loan Estimate waiting period.",
-      "pick": 2,
-      "why": "G"
+      "rule": "One has to know that only three changes restart the three-business-day wait: the APR becoming inaccurate (more than 1/8 point on a regular loan, so 6.50% to 6.55% does not count), a change of loan product, or the addition of a prepayment penalty. Higher cash to close or title premium does not. A beginner would likely be drawn to the APR or the $2,000 figure. B being the only non-numeric option is a weak cue, not enough to settle it.",
+      "pick": 0,
+      "why": "K"
     },
     "REBRPA-FIN-046": {
       "mistakes": {
@@ -1449,14 +1449,14 @@
     },
     "REBRPA-FIN-048": {
       "mistakes": {
-        "0": "Applies the zero tolerance for lender charges",
-        "1": "Thinks the tolerance is 5 percent",
-        "2": "Thinks the tolerance is 15 percent"
+        "0": "The reader applies the general no-increase rule for the lender's own charges to recording fees and listed providers the consumer could shop for.",
+        "1": "The reader knows a limited increase is allowed but believes the federal cap is half of what it is.",
+        "2": "The reader knows these charges are allowed a cushion but believes it is wider than the federal ten percent limit."
       },
       "defence": "",
-      "revision": "0e7af5edc8c97f1050717a9188c2ae3c31e60fa7919dce5c774eb418e0820fcf",
+      "revision": "6ce1b5d00d1ddb90acc22a09b21512ca91dfd70c05a7ab14c44dd1a245b421f3",
       "novice": "knowledge",
-      "rule": "Must know the TRID 10% cumulative tolerance.",
+      "rule": "Must know the TRID 10% cumulative tolerance for recording fees and unaffiliated providers on the lender's list; 0%, 5% and 15% are all plausible limits to a novice.",
       "pick": 1,
       "why": "G"
     },

@@ -1,7 +1,7 @@
 # Pennsylvania real estate broker exam
 
 All 120 questions are original Tigertest practice material. The Pennsylvania form reuses
-2 questions from the national broker bank and adds 118 new ones. No official exam
+3 questions from the national broker bank and adds 117 new ones. No official exam
 questions, sample items, past papers or commercial prep questions were used, and none
 was taken from the salesperson banks. All references below were fetched 2026-12-22.
 
@@ -251,8 +251,12 @@ This form has one question for each scored question, to the counts of the outlin
   fetched 2026-12-22. Supports FIN-044 (7 CFR 3555.151(h)(1)(i)).
 - [12 CFR 1026.19, January 1, 2026
   edition](https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf),
-  fetched 2026-12-22. Supports FIN-045 (12 CFR 1026.19(e)(1)(iii)(B)); FIN-048 (12 CFR
+  fetched 2026-12-22. Supports FIN-045 (12 CFR 1026.19(f)(2)(ii)); FIN-045 (12 CFR
+  1026.19(f)(1)(ii)(A)); FIN-045 (12 CFR 1026.19(f)(2)(i)); FIN-048 (12 CFR
   1026.19(e)(3)(ii)(A)).
+- [12 CFR 1026.22, January 1, 2026
+  edition](https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-22.pdf),
+  fetched 2026-12-22. Supports FIN-045 (12 CFR 1026.22(a)(2)).
 - [12 CFR 1024.15, January 1, 2026
   edition](https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf),
   fetched 2026-12-22. Supports FIN-046 (12 CFR 1024.15(b)(1)).

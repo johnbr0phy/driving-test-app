@@ -49,7 +49,7 @@ questions are not modelled.
 
 The [item
 references](../../tools/realestatebroker/states/realestatebroker-pa/sources.md) give the
-source of each question. Of 120 practice questions, 2 use national questions with
-Pennsylvania overrides and 118 are new. The [editable
+source of each question. Of 120 practice questions, 3 use national questions with
+Pennsylvania overrides and 117 are new. The [editable
 rows](../../tools/realestatebroker/states/pa.json) identify the source of each inherited
 item. Rebuild with `python3 -I tools/statefamily/build.py realestatebroker`.

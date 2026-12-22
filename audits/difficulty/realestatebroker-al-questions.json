@@ -1,0 +1,1568 @@
+{
+  "author": "builder-realestatebroker-al",
+  "novice": "novice-reader-realestatebroker-al",
+  "choices": "options-reader-realestatebroker-al",
+  "reviewer": "reader-realestatebroker-al",
+  "items": {
+    "REBRAL-LIC-001": {
+      "mistakes": {
+        "0": "Believes the privilege is a one-time courtesy, so an out-of-state broker gets a single Alabama deal a year.",
+        "1": "Believes the cap is generous and only stops brokers doing regular business, confusing it with the separate dollar ceiling.",
+        "3": "Remembers that a small yearly cap exists but takes it for five transactions."
+      },
+      "defence": "Nothing in the wording points to three; the cap is a specific 2025 statutory number that sits beside a dollar cap.",
+      "revision": "c69b0228f2b8dfb05ac8c3956eae99867ca87477be76888e3240a62b012b8f6f",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's yearly limit on out-of-state co-brokerage deals.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-LIC-002": {
+      "mistakes": {
+        "1": "Confuses the filing time with the 15 days after which a cease and desist order becomes final.",
+        "2": "Applies the 30-day period used for address changes and temporary qualifying brokers to co-brokerage filings.",
+        "3": "Assumes the Commission counts filing times in business days, as many contracts do."
+      },
+      "defence": "All four times are plausible filing periods; only knowing the co-brokerage section picks 10 days.",
+      "revision": "cb2e00f49fd2b1293322964fd228f931e726d110820fa08d14f2c1ea31406094",
+      "novice": "knowledge",
+      "rule": "Must know the filing deadline for a co-brokerage agreement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-LIC-003": {
+      "mistakes": {
+        "0": "Believes a broker must show three full years of experience, taking the 36-month window for the time worked.",
+        "1": "Knows the 24 months but believes they may be spread over five years.",
+        "2": "Believes one recent year is enough, mixing this up with the one-year rule for a temporary qualifying broker."
+      },
+      "defence": "The two numbers must be remembered together; one distractor even has the right 24 months with the wrong window.",
+      "revision": "4e5b1fbf512be307f221ddb936af0fd89c3e4d01211a736692774f0712ea0ed1",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama experience window for broker applicants.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-LIC-004": {
+      "mistakes": {
+        "0": "Takes the 12 elective hours that a salesperson completes for the broker's own course.",
+        "2": "Adds the Risk Management and Broker courses together and treats all six hours as the Broker course.",
+        "3": "Swaps the nine elective hours with the Broker course hours."
+      },
+      "defence": "Two of the wrong figures are real parts of the same 15-hour rule, so the split has to be known.",
+      "revision": "c6899156197c7a0793c20502943b33942a05e3a69e86d2e473f3c4a8fa837b8b",
+      "novice": "knowledge",
+      "rule": "Must know how many of the 15 hours must be the Broker course.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-LIC-005": {
+      "mistakes": {
+        "0": "Believes renewal is on time until the license expires on September 30, so no penalty can be due before October 1.",
+        "1": "Confuses a late renewal with a status or address change that carries a small fee.",
+        "2": "Mixes up the penalty with the $200 bond posted to appeal a Commission order."
+      },
+      "defence": "The natural guess is that nothing is due before the license expires; the August 31 date must be known.",
+      "revision": "52098a3bf7cbcfec1dd2682b8ac9faa105057d47429d88d9dda65cb21e6b1b51",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's renewal deadline and late penalty dates.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-LIC-006": {
+      "mistakes": {
+        "0": "Believes anyone paid to manage rentals needs a license and misses the apartment manager exemption.",
+        "1": "Believes every paid seller of land needs a license and misses the cemetery lot exemption.",
+        "3": "Believes the family exemption covers only a person's own or a spouse's property."
+      },
+      "defence": "The apartment and condominium managers look alike; the item turns on the exception to the exception.",
+      "revision": "30da531eef0b5220fd4cda771710a814d56a0afe6668afc89afb0b3a906f4270",
+      "novice": "knowledge",
+      "rule": "Must know Alabama exemptions for cemetery lots, on-site condominium managers and family sales.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-STA-001": {
+      "mistakes": {
+        "0": "Believes the filing itself moves the license, so work can go on while the Commission processes it.",
+        "2": "Believes paying the fee completes the transfer.",
+        "3": "Believes leaving the old broker properly is all that is needed to work for the new one."
+      },
+      "defence": "All four are real steps in a move; the rule picks the last one, issue of the license.",
+      "revision": "ac16ddfddde224bb1c17048a08ab09da96c127afd4e275c1dcf17c42ecf6e5b8",
+      "novice": "knowledge",
+      "rule": "Must know work may start only once the new active license is issued, not on filing or payment.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-STA-002": {
+      "mistakes": {
+        "1": "Believes missing renewal is misconduct that the Commission punishes by suspension after a hearing.",
+        "2": "Believes a late renewal with a penalty stays open without an end date.",
+        "3": "Confuses an unrenewed license with an active one that goes inactive for missing continuing education."
+      },
+      "defence": "Expired, inactive and lapsed are all real states; the 12-month limit decides between them.",
+      "revision": "8fc307c67c973770c0488704bae6ce8b86bdd9ea9e70099001d1df70548ac403",
+      "novice": "knowledge",
+      "rule": "Must know what status follows 13 months without renewal.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-BRK-001": {
+      "mistakes": {
+        "0": "Believes one broker means one public name for both companies.",
+        "2": "Believes being close enough to supervise, in one county, is the test.",
+        "3": "Believes shared control or ownership is what allows a shared broker."
+      },
+      "defence": "Each option sounds like a sensible supervision rule; the statute picks address, not ownership or distance.",
+      "revision": "490a970f13787f1062714bfe98da5f433d487cbc8452dfbb28abe2347e7f3e26",
+      "novice": "knowledge",
+      "rule": "Must know the condition for two companies to share a qualifying broker; same owners and same address both sound right.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-BRK-002": {
+      "mistakes": {
+        "0": "Takes the six months a temporary license can run for the experience needed.",
+        "1": "Believes the temporary person must have the three-year record thought to be needed for a full broker.",
+        "3": "Applies the 24 months of experience needed for an ordinary broker license."
+      },
+      "defence": "The two closest distractors are true numbers from neighboring rules.",
+      "revision": "82db661005ae9db6e75f24fae1d7e883b534dfe226cd5c02400f225f66b3ef4f",
+      "novice": "knowledge",
+      "rule": "Must know the licensed time required for a temporary qualifying broker.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-BRK-003": {
+      "mistakes": {
+        "0": "Applies the 10-day filing time for co-brokerage agreements and address changes.",
+        "1": "Believes the company gets a full quarter to reorganize after a death.",
+        "2": "Believes the law allows two months to find a replacement."
+      },
+      "defence": "All periods are plausible for an emergency; the figure must be known.",
+      "revision": "30ae151db132c6d8c84f23cbab496c87caae5d764c8829f9b9a2c12bae1fee87",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama deadline for naming a temporary qualifying broker after a death (30 days); 10, 30, 60 and 90 are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-BRK-004": {
+      "mistakes": {
+        "1": "Believes responsibility always sits with the company's top broker.",
+        "2": "Believes the company broker is only a backup when the branch broker fails.",
+        "3": "Believes the branch broker's direct supervision relieves the company broker."
+      },
+      "defence": "A guesser has four workable systems of responsibility; only the statute says equal.",
+      "revision": "3037e7f202cd125a8d98a5beb370f07e46ca115c5b7459623c5096932a72adf3",
+      "novice": "knowledge",
+      "rule": "Must know how Alabama divides branch and company qualifying broker responsibility.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-BRK-005": {
+      "mistakes": {
+        "0": "Believes a small office may still hold one assistant licensee.",
+        "2": "Believes a home office is a family office, so licensed relatives are allowed.",
+        "3": "Believes that once an office meets the standards it works like any other place of business."
+      },
+      "defence": "The strictest answer is not obvious, because the office must otherwise meet full office standards.",
+      "revision": "f41f2b3241dc4b4a53c5e8cc94e29268d444a84d529fe3caedc4bc6c4f6fa4cd",
+      "novice": "knowledge",
+      "rule": "Must know who Alabama allows to work from a rural broker's home office; each limit on the list sounds possible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-BRK-006": {
+      "mistakes": {
+        "0": "Believes proper supervision means the broker attends every closing.",
+        "1": "Believes every listing needs the broker's own signature beside the salesperson's.",
+        "3": "Believes the rule asks for regular employee-style reviews."
+      },
+      "defence": "All four are things a careful broker might do; only one is on the rule's list.",
+      "revision": "1523288682dfb912d48b21dbf13158530a44c58379fd3299093de7e88e854741",
+      "novice": "knowledge",
+      "rule": "Must know which lapse the Alabama rule names as failure to supervise.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-FND-001": {
+      "mistakes": {
+        "1": "Uses the cap for all claims against one licensee instead of the lower cap for one transaction.",
+        "2": "Believes the $25,000 cap is counted for each injured buyer.",
+        "3": "Believes the $50,000 cap is counted for each injured buyer."
+      },
+      "defence": "Both dollar figures are real; the item needs the right cap and the right way to count it.",
+      "revision": "b99a39a81da9283c644ddcd1b40c6ab3b7fbb9d9773a653a554056172163e953",
+      "novice": "knowledge",
+      "rule": "Must know the Recovery Fund cap and that it applies per transaction, not per claimant.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-ECS-001": {
+      "mistakes": {
+        "0": "Believes any residential sale of up to four units is covered, as in many mortgage rules.",
+        "1": "Believes land meant for homes counts as residential.",
+        "2": "Believes small deals of every kind need the statement."
+      },
+      "defence": "The investor buyer is a lure away from the key; the property type is what counts, not its use by the buyer.",
+      "revision": "1b8c1656c61971a3464ac241a36ba2dc48bbda249fe5779f7eab50abdb5ea2b3",
+      "novice": "knowledge",
+      "rule": "Must know which property types Alabama's estimated closing statement rule covers; the investor's rental house and the four-unit building both look residential, so no shortcut separates them.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-ECS-002": {
+      "mistakes": {
+        "1": "Believes duties about costs are owed only to agency clients.",
+        "2": "Believes closing costs matter only once there is a contract.",
+        "3": "Believes the federal Loan Estimate makes the state form unnecessary."
+      },
+      "defence": "Two answers say yes and two say no, so both the person and the timing must be known.",
+      "revision": "8bbf3e744463357ec9b212ca37c4fc3a8ea92ff93a4e8e823f9af78956005a2d",
+      "novice": "knowledge",
+      "rule": "Must know the statement is owed to customers as well as clients, and its timing.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-TRU-001": {
+      "mistakes": {
+        "0": "Applies the three-business-day deposit rule common in other places.",
+        "2": "Believes a week after signing is the standard grace period.",
+        "3": "Applies the rule for cash, which must be deposited immediately, to a check."
+      },
+      "defence": "Prompt deposit sounds safest, but the rule sets a different event for checks.",
+      "revision": "6005831a5b4816ef20b33c3504eeccf7e42432cf54a866062a421c4cc7c88109",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's default deposit timing when the contract is silent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-TRU-002": {
+      "mistakes": {
+        "0": "Believes a larger cushion is allowed because the account is large.",
+        "1": "Believes the ban on commingling allows no company money at all above the bank minimum.",
+        "2": "Believes only a token sum to cover bank charges is allowed."
+      },
+      "defence": "A person who knows only the commingling ban picks \"none\"; the guide's tolerance has to be known.",
+      "revision": "9ee8b6eff8dd1c7ff48d1de70f3b82814f29d9d7a4722aab97be8c7f0dba1024",
+      "novice": "knowledge",
+      "rule": "Must know the Commission guide's cap on company money in a trust account.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-TRU-003": {
+      "mistakes": {
+        "0": "Applies the one-month period many people know from house rentals.",
+        "1": "Takes the 90 days after which an unclaimed deposit is forfeited for the itemizing time.",
+        "3": "Believes an itemized list is due almost at once after move-out."
+      },
+      "defence": "Two real periods, 60 and 90 days, sit in the same rule.",
+      "revision": "ce134ef85980e368f6b63164b2fad1529bc12455568f4a971916978048810a2a",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama deadline for itemizing a commercial deposit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-REC-001": {
+      "mistakes": {
+        "0": "Ties the explanation to license renewal, like continuing education.",
+        "1": "Believes the policy must be reviewed at quarterly office meetings.",
+        "2": "Believes that the signed receipt when a licensee joins ends the duty."
+      },
+      "defence": "Each interval is a normal office practice; the statute sets the year.",
+      "revision": "cdfbb377891d46ad8bcbb13530969bc7583aca98c86ac66675cf545c081bc98f",
+      "novice": "knowledge",
+      "rule": "Must know how often the rule requires office policy to be explained.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-REC-002": {
+      "mistakes": {
+        "1": "Believes an experienced investor is exempt as a sophisticated buyer.",
+        "2": "Believes the form covers homes only, not farms.",
+        "3": "Believes that people in the building trade are exempt even when buying in their own name."
+      },
+      "defence": "The trust looks like an ordinary family buyer, so a guesser tends to exempt the professional instead.",
+      "revision": "f8537846be8b6ca8e8be25413480bb9ba66f3db6f6935ebdf6a5d6cc4a26a190",
+      "novice": "knowledge",
+      "rule": "Must know which buyers Alabama excuses from the disclosure form.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-REC-003": {
+      "mistakes": {
+        "0": "Believes the form can wait until a contract is signed.",
+        "2": "Believes a first showing is only a preview and not yet a service.",
+        "3": "Believes the form is for buyers, so a seller can sign a listing first."
+      },
+      "defence": "An open house also shows a property to buyers, so the exception must be known.",
+      "revision": "f052dde8d742a05a09962315b7d4df5690b059c31a4840125723aeb5e34fa2bb",
+      "novice": "knowledge",
+      "rule": "Must know which acts are allowed before the disclosure; open house versus showing a house is not obvious.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-REC-004": {
+      "mistakes": {
+        "0": "Applies the rule for two licensees at one branch, where the branch broker may designate.",
+        "1": "Believes each branch broker must act for his or her own licensee.",
+        "3": "Believes agency status is settled by the agents' own written agreement."
+      },
+      "defence": "The rule changes with the branches involved; common sense points to the branch brokers.",
+      "revision": "bcaaf89919a605c94cf6a1625081637708f04b1b11a59ad4b876d631443e6423",
+      "novice": "knowledge",
+      "rule": "Must know which qualifying broker may designate single agents across branches.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-REC-005": {
+      "mistakes": {
+        "0": "Believes that anyone helping a buyer owes loyalty to that buyer.",
+        "1": "Believes the wide client duty to disclose all material information is owed to every party.",
+        "2": "Believes a facilitator must carry out lawful instructions as an agent would."
+      },
+      "defence": "All four are true duties of some licensee; the item asks which group each belongs to.",
+      "revision": "1ecb6f7f3a0a52326ea540ea3d83b0cf65b90c93b96a0b167f3be79cd2ac527d",
+      "novice": "knowledge",
+      "rule": "Must know which duties a transaction facilitator still owes; keeping confidences and volunteering facts both tempt.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-DIS-001": {
+      "mistakes": {
+        "1": "Uses the maximum that applied before October 2025.",
+        "2": "Believes the 2025 act raised fines to a five-figure sum.",
+        "3": "Believes regulatory fines are kept to a low four-figure sum."
+      },
+      "defence": "Older study material gives $2,500, so current law must be known.",
+      "revision": "cf5ba739b6dcd589d35e1e4fc63ef9e50644d7243a4d836706866114bfb909d4",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama maximum fine per violation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-DIS-002": {
+      "mistakes": {
+        "0": "Believes that a pending rehearing holds the penalty until it is decided.",
+        "1": "Takes the 30 days for the Commission to act on the application as a stay.",
+        "3": "Believes no penalty applies until all court review is over."
+      },
+      "defence": "Most people expect an application to pause the order, which is the wrong answer.",
+      "revision": "057bfd0da932eec5ff9a5477cffa0e8df534ae562da3d8a49af19d7bebd2a939",
+      "novice": "knowledge",
+      "rule": "Must know how a rehearing application affects the effective date of a suspension.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-DIS-003": {
+      "mistakes": {
+        "0": "Knows the court but mixes up the time with the 15 days for a cease and desist order.",
+        "2": "Believes an agency order goes straight to an appellate court.",
+        "3": "Believes an agency order goes to an appellate court on a short deadline."
+      },
+      "defence": "Both the court and the time vary across the options, so both must be known.",
+      "revision": "03dabfe61d2d76398a8dc60f4edbe68874a07b4953075b8243ad1fd6ff2e2ead",
+      "novice": "knowledge",
+      "rule": "Must know both the court and the deadline for appealing a Commission order; all pairings look alike.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-VIO-001": {
+      "mistakes": {
+        "0": "Believes any name is fine if it does not claim to be a company, and misses the required word.",
+        "1": "Believes the word \"team\" cures the barred word \"enterprise\".",
+        "3": "Believes the word \"team\" cures the barred word \"company\"."
+      },
+      "defence": "Three of the names contain a hint of a group; both halves of the rule are needed to sort them.",
+      "revision": "812ca1a378af356a0bb15a26d3ffe8e5b307b9da41f936fc373d6ac27a6cdf88",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's team name rule (Team or Group allowed, no words suggesting a company); four near-identical names.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-VIO-002": {
+      "mistakes": {
+        "0": "Believes a team leader must qualify as a broker to run a team.",
+        "2": "Believes a team is a business that must hold its own company license.",
+        "3": "Believes designating the leader to the broker means registering the team with the Commission."
+      },
+      "defence": "Registration with the regulator sounds more official than the broker's approval, so a guesser leans the wrong way.",
+      "revision": "c1c9bc26ddb8c3b98bc2dca2e03ac3bdac8481dcc43770c55cc54531b278e6e7",
+      "novice": "knowledge",
+      "rule": "Must know the team ad condition; registration, team license and leader's broker license all sound plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-VIO-003": {
+      "mistakes": {
+        "0": "Believes the client's written consent can allow payment to an unlicensed entity.",
+        "1": "Applies the general ban on paying unlicensed persons and misses the exception.",
+        "2": "Believes the LLC has to become part of the company to be paid."
+      },
+      "defence": "The general rule against paying anyone unlicensed points to no; the exception has to be known.",
+      "revision": "bbe41201d29e5247f35d99537a9ddd1568c9ff5f2e03b5d25ad8d9b32621245d",
+      "novice": "knowledge",
+      "rule": "Must know whether Alabama lets commission go to an associate broker's unlicensed LLC and on what condition.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-VIO-004": {
+      "mistakes": {
+        "1": "Uses the older view of a bad check as a violation that leads to a hearing.",
+        "2": "Skips the inactive stage and applies the six-month result at once.",
+        "3": "Believes the six-month figure is the length of a suspension."
+      },
+      "defence": "Inactive, lapsed, suspended and revoked are all real; the statute ties each to its own time.",
+      "revision": "7064d138b24ab52d886f53aa53b882399f5fb4ffdfecddc307db72ec7abc00bc",
+      "novice": "knowledge",
+      "rule": "Must know what Alabama does to a license when a declined fee stays unpaid.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-VIO-005": {
+      "mistakes": {
+        "0": "Believes a dismissal is good news that nobody needs to report.",
+        "1": "Believes court matters are disclosed on the renewal form.",
+        "2": "Applies the 30-day notice for an address change to lawsuits."
+      },
+      "defence": "A dismissal seems to need no report, and 30 days is a real Alabama notice period, so the 10-day rule itself must be known.",
+      "revision": "2b29bd7e8f737b9e576625b8d866c2190e73d1723f0de989c1583dcc5d0982ae",
+      "novice": "knowledge",
+      "rule": "One has to know Alabama's reporting deadline for a suit against a licensee and that a dismissed suit still counts; 10 and 30 days both look plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-VIO-006": {
+      "mistakes": {
+        "1": "Applies the size rule literally and misses the exception for such terms.",
+        "2": "Believes the rule looks at the logo, not the name.",
+        "3": "Believes \"prominently\" only means easy to read."
+      },
+      "defence": "Two answers say no; the reason has to match the statute.",
+      "revision": "26140315a867d693d565f730ac00b64fb403814519b2516f231acf3cef3c0772",
+      "novice": "knowledge",
+      "rule": "Must know that the Alabama size comparison leaves out terms such as 'For Sale'; a beginner would likely pick A, which restates the size rule.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-VIO-007": {
+      "mistakes": {
+        "0": "Believes that an initial is needed to tell similar names apart.",
+        "1": "Takes the full legal name required on the application as required in ads too.",
+        "3": "Believes a license number must appear in ads, as some regulators require."
+      },
+      "defence": "The full legal name is the cautious guess; the rule asks for less.",
+      "revision": "139e1a6f13866dad62bca535cb8358c06511dff10d4d027ecf94d17b1207d7d1",
+      "novice": "knowledge",
+      "rule": "Must know a listed nickname has to appear with the legal surname rather than the full name or license number.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-VIO-008": {
+      "mistakes": {
+        "0": "Believes unusual clauses are valid once the owner initials them.",
+        "2": "Believes short automatic renewals are allowed up to a limit.",
+        "3": "Knows that a fixed end date is required and believes that is the whole rule."
+      },
+      "defence": "The listing does have an end date, which satisfies the better known rule.",
+      "revision": "07023ad67a01e8dc595049663963e07c2f2b57a2b860f70196bb64a436651234",
+      "novice": "knowledge",
+      "rule": "Must know Alabama bars automatic extension clauses in listings; initialing or a 30-day cap sound just as possible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-VIO-009": {
+      "mistakes": {
+        "0": "Takes the three years that records are kept for the span of statements in the inspection list.",
+        "1": "Believes an inspector looks only at the latest quarter.",
+        "3": "Believes the inspection follows a full accounting year."
+      },
+      "defence": "The three-year record rule pulls toward 36, so the inspection list itself must be known.",
+      "revision": "62251b9bb57704e5e5f0dd79df8e85f19d28bf43bc947eb8b3bee27580915a32",
+      "novice": "knowledge",
+      "rule": "One has to know the number of months of trust account statements named in the office inspection rule; 3, 6 and 12 are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-VIO-010": {
+      "mistakes": {
+        "0": "Believes that offers must tell buyers about the Recovery Fund.",
+        "1": "Believes the location of the deposit is the required notice.",
+        "2": "Believes the commission split must be shown to the parties in the offer."
+      },
+      "defence": "All four are useful facts for a buyer; the statute picks representation.",
+      "revision": "cc6863be8225ef5e753c6bcef23a7f7352740648fb2c7741fe6bd3d78d786275",
+      "novice": "knowledge",
+      "rule": "Must know which item Alabama requires to be prominent on offers.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-VIO-011": {
+      "mistakes": {
+        "0": "Believes only unpaid judgments matter to a licensing body.",
+        "2": "Believes any judgment ends the license without a decision by the Commission.",
+        "3": "Believes disputes between businesses are outside license law."
+      },
+      "defence": "A dispute over goodwill sounds like a private matter, and unpaid judgments sound worse than paid ones, so the listed ground must be known.",
+      "revision": "0b0a454be5325deb85b10d28b9447ffe22b6df0992f13f825735d26e36f03faa",
+      "novice": "knowledge",
+      "rule": "One has to know whether Alabama license law makes a goodwill money judgment a disciplinary matter; private matter, discipline and unpaid-only are all reasonable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-VIO-012": {
+      "mistakes": {
+        "1": "Believes false filings with a state agency are the lowest felony.",
+        "2": "Knows that it is a misdemeanor but believes it is a lesser class.",
+        "3": "Believes lying to the state is always a mid-level felony."
+      },
+      "defence": "The level cannot be reasoned out; it needs the penalty section.",
+      "revision": "c1881dfcb345138ec1027170a863f8514554175e2574bd046680513cd8344297",
+      "novice": "knowledge",
+      "rule": "Must know the crime class for a false filing with the Commission.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-PROP-041": {
+      "mistakes": {
+        "0": "Believes that anything growing in the soil is attached like a fixture.",
+        "1": "Believes crops stay real property until they are physically cut.",
+        "2": "Confuses the buyer's right to come and harvest with ownership of an easement."
+      },
+      "defence": "The usual rule that attached things are real property points the wrong way.",
+      "revision": "22b6969b192366c1a5891fdbad0be10f8df6a8652efdd11b004e198a9b52897f",
+      "novice": "knowledge",
+      "rule": "Must know growing crops sold to be severed are goods before harvest.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-PROP-042": {
+      "mistakes": {
+        "1": "Believes that removal always needs a clause in the lease.",
+        "2": "Knows the trade fixture rule but believes it covers business tenants only.",
+        "3": "Believes attachment alone gives the item to the landlord."
+      },
+      "defence": "The better known trade fixture rule leads a partly informed person to answer no.",
+      "revision": "cc9e935a376a2bcb4a9ecaef912a809848c47fdccad4bb9afacc5c55b7db49e2",
+      "novice": "knowledge",
+      "rule": "Must know that a residential tenant's installed fixture may be removed during the lease if no damage results; the wired-in-fixture answer (A) and the lease-permission answer (D) are both tempting to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-PROP-043": {
+      "mistakes": {
+        "0": "Confuses a leasehold with rights that pass with land.",
+        "1": "Believes every estate in land was a freehold.",
+        "3": "Believes that a right to occupy land must be real property."
+      },
+      "defence": "An interest in land sounds like real property; the historical class is a fact to know.",
+      "revision": "e91292343baac6ed919543955d2599bca988c173dd56d09ae72a496ef64a1a65",
+      "novice": "knowledge",
+      "rule": "Must know that common law treated a leasehold as personal property (chattel real); a beginner would lean to real property.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-PROP-044": {
+      "mistakes": {
+        "0": "Believes balance means that prices even out between similar homes.",
+        "2": "Believes the owner's view of extra worth is a question of what features contribute.",
+        "3": "Believes a hoped-for price is what the anticipation principle describes."
+      },
+      "defence": "The scenario never names a substitute; the principle has to be matched to it.",
+      "revision": "2ff0dae5d490a05434c49047adfe04b16e9bedadff43e3ba2b80c6c1ba846f1b",
+      "novice": "knowledge",
+      "rule": "Must know the principle of substitution.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-PROP-045": {
+      "mistakes": {
+        "0": "Believes a correction is needed at every second township line.",
+        "1": "Takes the 36 square miles or 36 sections of a township for the spacing.",
+        "3": "Takes the six-mile spacing of township and range lines."
+      },
+      "defence": "Two wrong figures, 6 and 36, are real numbers of the same survey system.",
+      "revision": "332cc91d7e6d77e54307a8b6b4dd4721682c95f339a8dd5bf80291765d5a8997",
+      "novice": "knowledge",
+      "rule": "Must know guide meridians are spaced 24 miles apart; all the values are survey-like multiples.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-PROP-046": {
+      "mistakes": {
+        "0": "Treats the half as another quarter and divides 40 by four.",
+        "2": "Takes half of the 160-acre quarter and skips the middle step.",
+        "3": "Stops at the quarter of a quarter and ignores the half."
+      },
+      "defence": "Every wrong figure is a real parcel size, so the reduction must be done in full.",
+      "revision": "b61eb2d6c1784d25aa17f4e1dcaa9dbd939aed21d4c2b56f01d648812249a4a4",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and apply the fractions: 640/4/4/2.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-PROP-047": {
+      "mistakes": {
+        "0": "Reads the name literally as land owned by the government.",
+        "1": "Believes that it is just another name for a standard quarter of a quarter.",
+        "2": "Confuses it with a section reserved for schools."
+      },
+      "defence": "The name itself suggests the wrong answer.",
+      "revision": "767122887153756617c614183811d7ed31992f60a1d902b46a44085b000fc91e",
+      "novice": "knowledge",
+      "rule": "Must know a government lot is an irregular fractional piece in the survey; the federal-owned reading is a tempting trap.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-PROP-024": {
+      "mistakes": {
+        "1": "Applies the nonuse rule for prescriptive easements to one granted by deed.",
+        "2": "Believes that an easement is personal to the first owner.",
+        "3": "Believes a new owner of the burdened land takes it free of the easement."
+      },
+      "defence": "Long nonuse sounds like an ending; the type of easement decides.",
+      "revision": "ceeec5a69c4542261f7c82eaf43bb09401fc30b2bfc2edb8cd938411d1633e3a",
+      "novice": "knowledge",
+      "rule": "Must know merger: an easement ends when the dominant owner acquires the servient land, and that sale or nonuse of a granted easement does not end it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-PROP-018": {
+      "mistakes": {
+        "0": "Believes that every easement is tied to a parcel.",
+        "1": "Believes a right to use land without owning it is only permission.",
+        "2": "Confuses the holder of the right with the land that benefits from one."
+      },
+      "defence": "The missing neighboring land is the clue, and it helps only someone who knows the two types.",
+      "revision": "d155a16558001b349dc03375f50321197ceb096fca97f2a9892f265244aa89d5",
+      "novice": "knowledge",
+      "rule": "Must know a right held without a dominant parcel is an easement in gross.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-PROP-048": {
+      "mistakes": {
+        "0": "Confuses escheat with a tax sale.",
+        "2": "Believes that no will means no takers.",
+        "3": "Confuses escheat with abandonment or adverse possession."
+      },
+      "defence": "No will and no heirs are easily mixed up, and only one leads to the state.",
+      "revision": "d31426fecaf96d7c9f60956e01a5f58ac2b8a46f58fe4ea2cd48f0f6fe657060",
+      "novice": "knowledge",
+      "rule": "Must know escheat needs no heirs, not merely no will.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-TITLE-001": {
+      "mistakes": {
+        "1": "Believes a deed always passes full ownership and ignores the condition.",
+        "2": "Believes that a right to retake land means the town only holds at the owner's will.",
+        "3": "Believes that use subject to a condition is only permission."
+      },
+      "defence": "The seller's right to retake makes the town look like a mere user, yet it owns a fee.",
+      "revision": "da0e362f52f91bc826dbf4debca0c64e31521ae4178f69e74389dc49a4d7e052",
+      "novice": "knowledge",
+      "rule": "Must know the term fee simple defeasible for ownership that can be lost if a condition is broken; 'revocable license' echoes 'may retake' and draws a beginner the wrong way.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-TITLE-004": {
+      "mistakes": {
+        "0": "Believes possession is limited to the ownership share.",
+        "1": "Believes no one may use shared land until it is partitioned.",
+        "3": "Believes two owners split use equally."
+      },
+      "defence": "The percentages in the stem invite the wrong answer.",
+      "revision": "95f9debeec1b2c1574372deb7469beab2560a9282f0af896554307a88e003952",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession gives each tenant in common use of the whole.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-TITLE-007": {
+      "mistakes": {
+        "0": "Believes that a short lease can be ended at any time.",
+        "2": "Believes that a lease counted in months is a month-to-month tenancy.",
+        "3": "Applies the name for a tenant who stays after the lease ends."
+      },
+      "defence": "The name \"for years\" makes a 90-day lease look like something else.",
+      "revision": "a7d73853d720ec48ec4eea6b06b4157e7e906a125f0bc6f8767f6c8da6ca2745",
+      "novice": "knowledge",
+      "rule": "Must know any lease with a fixed end is an estate for years, even 90 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-TITLE-041": {
+      "mistakes": {
+        "0": "Believes the seller keeps a hold on the land for the price.",
+        "1": "Applies the remedy for breach of a condition.",
+        "3": "Believes a broken promise undoes the whole sale."
+      },
+      "defence": "Return of title is a true remedy for the neighboring idea, a condition.",
+      "revision": "aa9a68d5bf0c064a3980c37270beccb7e0a5e0ede662cbe95f666746c78849b9",
+      "novice": "knowledge",
+      "rule": "Must know that breach of a covenant gives damages or an injunction, while return of title is the remedy for breaking a condition.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRAL-TITLE-010": {
+      "mistakes": {
+        "1": "Believes that every deed promises the land is free of liens.",
+        "2": "Believes signing a deed is itself a promise of ownership.",
+        "3": "Applies the implied promise of a grant deed to a quitclaim deed."
+      },
+      "defence": "The stem asks which promise is given, so a guesser expects one.",
+      "revision": "1abf7861e5256d7be60638f22b96bf606903d428dc04ae26751c2b96e4b0c8e3",
+      "novice": "knowledge",
+      "rule": "Must know a quitclaim deed carries no title warranties.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-TITLE-013": {
+      "mistakes": {
+        "0": "Believes only what the seller says can give notice.",
+        "1": "Believes that title insurance clears unrecorded rights.",
+        "2": "Believes that an unrecorded right never binds a buyer."
+      },
+      "defence": "The recording rule suggests the wrong answer; possession is the exception.",
+      "revision": "d89d46ae7c912ad6befb61d8a1a1a11484e523b983a80db799539871f591589d",
+      "novice": "knowledge",
+      "rule": "Must know a tenant's possession gives constructive notice of an unrecorded option.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-TITLE-016": {
+      "mistakes": {
+        "0": "Believes that a past owner's mental capacity is too personal to insure.",
+        "2": "Believes that a forged deed is a crime and so not covered.",
+        "3": "Believes that taxes are always left to the owner."
+      },
+      "defence": "Three hidden risks are covered and one is not; how each could be found decides it.",
+      "revision": "88136525dfa2f3ac43e144621cffda7e95a5b4d2518b2713f5df932911d488cf",
+      "novice": "knowledge",
+      "rule": "Must know that a standard owner's policy does not cover rights of parties in possession such as an unrecorded lease, while forgery, incompetency and filed liens are covered; 'unrecorded' is a hint, but forgery and incompetency are also hidden defects, so it does not settle the choice.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-TITLE-019": {
+      "mistakes": {
+        "1": "Believes that any fight over a property deal is settled by a title suit.",
+        "2": "Believes that the court simply divides the money, as with co-owned land.",
+        "3": "Believes the suit is about making a party finish the sale."
+      },
+      "defence": "All four are real court actions, so the term must be known.",
+      "revision": "98134cec45e0ee72b67b068cb93a6854d54a47a7be6b87009a7451f2bbdbd21f",
+      "novice": "knowledge",
+      "rule": "Must know the term interpleader.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-VALUE-041": {
+      "mistakes": {
+        "0": "Reverses the two principles and names the one that helps a cheaper house.",
+        "1": "Believes the loss comes from features that add less than they cost.",
+        "3": "Believes the cheaper houses compete with it and pull it down."
+      },
+      "defence": "Progression and regression are easily reversed.",
+      "revision": "77543bd5db3afa50470361c735d44c4efdeb11be1a91811e58a6c25d11e49cc5",
+      "novice": "knowledge",
+      "rule": "Must know the term regression as against progression.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-VALUE-042": {
+      "mistakes": {
+        "0": "Believes that income value depends on fitting the neighborhood.",
+        "1": "Believes that each part's share of income is the basis.",
+        "2": "Believes that balancing income and expenses is the principle."
+      },
+      "defence": "The names give no hint of income; the link must be learned.",
+      "revision": "5e1de1a73b497e01580ff7ae32a1d97a63037b126ec02ffb83e5a51d5f498920",
+      "novice": "knowledge",
+      "rule": "Must know the income approach rests on anticipation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-VALUE-043": {
+      "mistakes": {
+        "1": "Believes usefulness is a personal view and not an element of value.",
+        "2": "Believes that scarcity affects price only, not value.",
+        "3": "Believes the power to transfer is a legal matter outside value."
+      },
+      "defence": "Cost feels central to value, so a guesser keeps it and drops transferability.",
+      "revision": "2304dfa28dc2db932dc9995ec24519b0db3b9122a83abd52c0e158a20dde36c3",
+      "novice": "knowledge",
+      "rule": "Must know the four elements are demand, utility, scarcity and transferability, not cost.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-VALUE-003": {
+      "mistakes": {
+        "0": "Confuses the date of the report with the effective date of value.",
+        "1": "Believes that value takes effect once the lender accepts it.",
+        "2": "Believes that the value is stated as of the day of closing."
+      },
+      "defence": "Four dates or events compete, and the report date is the most natural guess.",
+      "revision": "a52f532363d8d7f29cf913e02660faa2a5e9b9cf181d2b61855df1a7b584b4e6",
+      "novice": "knowledge",
+      "rule": "Must know the effective date is usually the inspection date, not the report date.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-VALUE-021": {
+      "mistakes": {
+        "0": "Believes that ordering and paying each make a client.",
+        "1": "Believes that the owner of the house is the client.",
+        "3": "Believes that whoever pays is the client."
+      },
+      "defence": "Payment by the buyer is a strong lure.",
+      "revision": "69b054086127775080d389aea0f000203ff8161b122145adc7a049f625b91677",
+      "novice": "knowledge",
+      "rule": "Must know the appraisal client is the lender who engages, not the buyer who pays or the owner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-VALUE-023": {
+      "mistakes": {
+        "0": "Believes FHA oversees appraisers because it sets appraisal rules for its loans.",
+        "2": "Confuses writing appraisal standards with watching the states.",
+        "3": "Believes the Foundation is the federal overseer, when it is the body overseen."
+      },
+      "defence": "Three names start with Appraisal, so their roles must be known.",
+      "revision": "b1811106bb4c799c310813652b3d27d7d2fa051ef554a10a915adcc9189d4970",
+      "novice": "knowledge",
+      "rule": "Must know the Appraisal Subcommittee monitors states, unlike the Foundation and its boards.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-VALUE-044": {
+      "mistakes": {
+        "0": "Subtracts both adjustments.",
+        "1": "Adds both adjustments.",
+        "3": "Reverses both signs, adding the garage and subtracting the porch."
+      },
+      "defence": "Every option is one sign pattern, so the rule must be applied to each feature.",
+      "revision": "c7914c334510cd89960274428f085640bae879e66ea596044eeb6731a67f891a",
+      "novice": "knowledge",
+      "rule": "Must know to subtract from the comparable for its garage and add for the porch it lacks: 350 - 15 + 8.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-VALUE-015": {
+      "mistakes": {
+        "0": "Believes that land is depreciated along with the building.",
+        "2": "Uses the tax method, which starts from what the owner paid.",
+        "3": "Believes the appraiser works from the owner's accounts."
+      },
+      "defence": "Each figure is a real starting point in some other calculation.",
+      "revision": "34dcc3c714a5a9241eca3464487719c6e25249b4758929587f43153c1230eb23",
+      "novice": "knowledge",
+      "rule": "Must know that cost-approach depreciation comes off the current cost of building new, excluding land; original cost and cost plus land are believable distractors.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-VALUE-017": {
+      "mistakes": {
+        "0": "Also deducts tax depreciation.",
+        "1": "Also deducts the mortgage payments.",
+        "2": "Deducts everything listed."
+      },
+      "defence": "All figures in the stem look like expenses; two must be left out.",
+      "revision": "318a42adf64428f04a9e83b6f704af1dc17e17094a4f6fa4ec9e3defe524331c",
+      "novice": "knowledge",
+      "rule": "Must know NOI excludes debt service and depreciation: 150,000 - 55,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-VALUE-045": {
+      "mistakes": {
+        "1": "Divides the actual age by the 60-year total life.",
+        "2": "Uses the actual age both on top and in the total life, 40/85.",
+        "3": "Divides the effective age by the remaining life only."
+      },
+      "defence": "The actual age is given as a lure and gives two of the wrong answers.",
+      "revision": "a3ce4b35e1a7c9d4bb39f87ac241aec7d65f95907e29a4f7c2937ab7aa0295fa",
+      "novice": "knowledge",
+      "rule": "Must use effective age over total economic life: 15 / 60, not actual age 40.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-AGENCY-041": {
+      "mistakes": {
+        "0": "Believes an agency relationship is implied from conduct.",
+        "1": "Believes that only the owner promises, as in an open listing.",
+        "2": "Confuses a signed contract with one that is fully performed."
+      },
+      "defence": "The open listing is unilateral, so the broker's promise is what decides.",
+      "revision": "5d9a4d4dd563bc2fc07b132cf24b5ab60e5c6c98f415a2450aec5a8674b85436",
+      "novice": "knowledge",
+      "rule": "Must know that a promise exchanged for a promise makes a bilateral contract, against the common belief that listings are unilateral.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-AGENCY-009": {
+      "mistakes": {
+        "0": "Believes that a signed agreement always earns the commission.",
+        "2": "Believes that money received by the seller earns the commission.",
+        "3": "Believes that the commission is due when the period is over, whatever happens."
+      },
+      "defence": "A signed and paid option looks like a finished deal.",
+      "revision": "9af264725c8a086b4a43664e8221188d58da6bdaf89c05371a2b82c469b24eba",
+      "novice": "knowledge",
+      "rule": "Must know that under an option the commission is usually earned on exercise, not when the option is signed or its fee paid.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-005": {
+      "mistakes": {
+        "0": "Believes that a promise not yet performed is defective.",
+        "1": "Believes that the freedom to back out is only implied.",
+        "3": "Believes that a free choice to withdraw is a condition."
+      },
+      "defence": "The other terms are true of many valid promises.",
+      "revision": "97e3bf2b1b2e97987101f1fc6b9dfe33c50ebcb5148c6e38e4c459909ddfd6ba",
+      "novice": "knowledge",
+      "rule": "Must know the term illusory promise among implied, conditional and executory.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-024": {
+      "mistakes": {
+        "1": "Believes that only the seller's own notice can revoke.",
+        "2": "Confuses an open offer with an option.",
+        "3": "Believes that a stated deadline keeps an offer alive."
+      },
+      "defence": "People expect that the seller must speak to end the offer.",
+      "revision": "c8cdefe8c081d65d6a722d7d559a6d88eefca4906d6eb56ac206796e2e6c61cd",
+      "novice": "knowledge",
+      "rule": "Must know that reliable indirect notice of a sale revokes an offer without word from the seller; \"until the seller tells her\" is a tempting alternative.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-036": {
+      "mistakes": {
+        "0": "Believes that the asking price fills the gap.",
+        "1": "Believes that an appraisal can replace the agreement.",
+        "3": "Believes that a court may set a fair price for land, as it can for goods."
+      },
+      "defence": "A fair market price seems a reasonable cure, but it is what courts may not do.",
+      "revision": "79d38440955d44e506010e697c89c37ce3a2bbf8ee920dbfe1f873c59d945b6d",
+      "novice": "knowledge",
+      "rule": "Must know price is an essential term, so courts will not supply it; setting fair market price tempts a novice.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-018": {
+      "mistakes": {
+        "1": "Believes that fraud only lets the signer undo a valid contract.",
+        "2": "Applies the rule for fraud about the terms of a known contract.",
+        "3": "Believes that a contract exists but a court will not act on it."
+      },
+      "defence": "Fraud usually makes a contract voidable, so the kind of fraud must be noticed.",
+      "revision": "ef4da3e5eda93fda9a387b6110806937a200977e252c1cc8535120f74fab05f2",
+      "novice": "knowledge",
+      "rule": "Must know that fraud about the nature of the document makes it void, not merely voidable; \"tricked\" pulls a beginner toward voidable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-AGENCY-010": {
+      "mistakes": {
+        "0": "Believes that the seller's later approval ends the buyer's liability.",
+        "2": "Believes that the investor's assumption frees the buyer.",
+        "3": "Believes that the buyer's duty is moved behind the investor's."
+      },
+      "defence": "Assignment and assumption sounds complete but leaves the buyer liable.",
+      "revision": "56efe9fec732b87d911304e3fe1c575bc2158df9fdbf44d0daf5acc86fffa00e",
+      "novice": "knowledge",
+      "rule": "Must know that only novation releases the original buyer, while assignment and assumption leaves her liable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-042": {
+      "mistakes": {
+        "0": "Believes that acceptance must reach the seller.",
+        "1": "Believes that a lost letter must be replaced before there is a contract.",
+        "2": "Believes a contract needs a deposit."
+      },
+      "defence": "A lost letter seems to mean no contract.",
+      "revision": "d4fcc1f03b4ef85ce7d2062dbfd781f7f8a22166278ba6b3e8099121fda231be",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule: acceptance is effective on mailing when mail is authorized, even if lost.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-AGENCY-008": {
+      "mistakes": {
+        "0": "Believes a promise to hold an offer open is always binding.",
+        "1": "Believes that breaking the promise gives a right to damages.",
+        "3": "Believes a stated period makes an option without payment."
+      },
+      "defence": "Fairness suggests the seller must wait; payment is the missing element.",
+      "revision": "2ac22a5145818b0297caf2b2d5e68774fcf298825a031b953d040367dfccadb3",
+      "novice": "knowledge",
+      "rule": "Must know an unpaid promise to hold an offer open can be revoked.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-AGENCY-020": {
+      "mistakes": {
+        "0": "Believes the broker works under some other agent of the owner.",
+        "1": "Applies the usual label for a listing broker.",
+        "2": "Believes that wide duties at one property mean unlimited authority."
+      },
+      "defence": "Brokers are usually special agents, so the usual label is wrong here.",
+      "revision": "965f07105d048d466ac734a7558f34fbcc272b2b8483b6a49fd2a57755987bc6",
+      "novice": "knowledge",
+      "rule": "Must know ongoing leasing and repair authority makes a general agent rather than special or universal.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-AGENCY-023": {
+      "mistakes": {
+        "1": "Believes the power to order repairs is implied by the job despite the limit.",
+        "2": "Believes that the owner's words to the plumber give the manager express authority.",
+        "3": "Believes the owner approved the order afterward."
+      },
+      "defence": "The secret limit rules out actual authority, and who was told what decides it.",
+      "revision": "7c1c7fb9f777b0ca00c8fb908919abc73880386f3035be9b954c1e43c46d4852",
+      "novice": "knowledge",
+      "rule": "Must know a secret limit does not bind a third party because of apparent authority.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-AGENCY-016": {
+      "mistakes": {
+        "0": "Believes that the listing passes with the property.",
+        "2": "Believes that a fixed term survives death.",
+        "3": "Believes that the listing stays in force until the heirs act."
+      },
+      "defence": "The unexpired term suggests that the listing goes on.",
+      "revision": "e95701879551c22cf1aa3e681004fb11b3a60d7b5d44099047cf117b5bfeee26",
+      "novice": "knowledge",
+      "rule": "Must know the principal's death terminates the agency.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-AGENCY-031": {
+      "mistakes": {
+        "0": "Believes that a fixed term takes away the power to revoke.",
+        "1": "Believes that money spent makes the agency irrevocable.",
+        "3": "Believes that work already done locks in the agency."
+      },
+      "defence": "The wrong options may bring a claim for breach but do not stop revocation.",
+      "revision": "dd6549ee47120bd245ccc4c6f3c566c3a192f427a9f9998c4146df304a829545",
+      "novice": "knowledge",
+      "rule": "Must know an agency coupled with an interest is irrevocable; a year left on the listing or ads already paid also tempt.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRAL-AGENCY-021": {
+      "mistakes": {
+        "0": "Believes that any handling of client money for the firm's benefit is self-dealing.",
+        "2": "Believes that moving client money to the firm's account is theft.",
+        "3": "Confuses mixing funds with using them."
+      },
+      "defence": "\"Spends none\" separates commingling from conversion only for someone who knows both.",
+      "revision": "5a05edcf8129bb15850f4d96a97fa5b3e1eb44169845dc9740ed05f420ec3d30",
+      "novice": "knowledge",
+      "rule": "Must know mixing funds without spending is commingling, not conversion or embezzlement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-AGENCY-043": {
+      "mistakes": {
+        "0": "Believes that a buyer from another office cuts out the listing broker.",
+        "1": "Applies the exclusive right-to-sell rule.",
+        "2": "Believes that the owner is free to use a second broker."
+      },
+      "defence": "The two exclusive listings have nearly the same name.",
+      "revision": "41e74f20ce124c19be4add0f3a65dd1978d90aec1196f0239d380f053157ac1a",
+      "novice": "knowledge",
+      "rule": "Must know exclusive agency reserves the owner's right to sell without commission, unlike exclusive right to sell, so \"No one\" competes with \"The owner\".",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-PRACT-041": {
+      "mistakes": {
+        "1": "Applies the common law test of who pays expenses.",
+        "2": "Believes that a tax form settles the status.",
+        "3": "Applies the common law control test."
+      },
+      "defence": "Hours and expenses matter under the general test, so the special rule must be known.",
+      "revision": "7bf08c628f1c1fb95e1d84a4e843781af2280e112d888149376060a66ba0c46d",
+      "novice": "knowledge",
+      "rule": "Must know the federal statutory nonemployee test requires a written contract saying the agent is not treated as an employee for tax purposes; hours, expenses and W-9 are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-PRACT-026": {
+      "mistakes": {
+        "0": "Believes that a liability is money still to be paid out by check.",
+        "2": "Believes that new deposits are what the firm owes.",
+        "3": "Believes that the money in the bank is what is owed."
+      },
+      "defence": "The bank balance is the figure people check first, but it is the asset side.",
+      "revision": "bdf864ef0424898b559e8a77ef7896396617dfe031962d206b2ddc2572a81e80",
+      "novice": "knowledge",
+      "rule": "Must know that in a trust reconciliation the sum of client ledgers is what the broker owes, as opposed to the bank balance, deposits or uncleared checks.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-PRACT-042": {
+      "mistakes": {
+        "1": "Believes no repair can be paid until the owner's own money arrives.",
+        "2": "Believes that expected rent can be spent before it is collected.",
+        "3": "Believes the tenant's deposit may be used for the owner's bills."
+      },
+      "defence": "Strict trust rules suggest that waiting is the only safe choice.",
+      "revision": "6ec060159463e223d8ab763cc03c68b934023b12137376d5e7487300185492d1",
+      "novice": "knowledge",
+      "rule": "Must know that one client's trust money and tenant deposits cannot cover the shortfall but the firm may advance its own funds and be repaid; waiting for the owner also looks cautious.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-PRACT-043": {
+      "mistakes": {
+        "0": "Applies the exclusive agency rule.",
+        "1": "Believes that the owner only repays the broker's costs.",
+        "2": "Believes that the commission is split when the owner finds the buyer."
+      },
+      "defence": "The owner did all the work, so nothing or half seems fair.",
+      "revision": "70b133409cbf3e0ed2861807267c98775c67cc54f6ae5a66d4448656e8ed6ad9",
+      "novice": "knowledge",
+      "rule": "Must know an exclusive right-to-sell pays the full commission even when the owner finds the buyer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-PRACT-032": {
+      "mistakes": {
+        "0": "Uses scheduled rent and ignores what was not paid.",
+        "1": "Takes expenses from scheduled rent and ignores unpaid rent.",
+        "3": "Takes both unpaid rent and expenses off before the fee."
+      },
+      "defence": "Three figures are offered; only one of them changes the base.",
+      "revision": "7f8dc1890255d3fe1026280822113d0b621dc31728339d41dedd9a57559c63fb",
+      "novice": "knowledge",
+      "rule": "Must apply the fee to collected rent only: (120,000 - 15,000) x 8%.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-PRACT-023": {
+      "mistakes": {
+        "0": "Believes that a steady guard contract makes security fixed.",
+        "2": "Believes that regular mowing makes grounds care fixed.",
+        "3": "Believes that a monthly management fee is fixed."
+      },
+      "defence": "All four can be billed monthly; the link to occupancy decides.",
+      "revision": "e71af08a7bbc8891da77a3d278c8b0e981d95db2b80930fe3318f273de952d81",
+      "novice": "knowledge",
+      "rule": "Must know insurance is a fixed expense while services and percentage fees are variable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-PRACT-044": {
+      "mistakes": {
+        "1": "Believes that different prices stay illegal under every exemption.",
+        "2": "Believes that no seller may ever refuse a family with children.",
+        "3": "Believes that a false statement stays illegal under every exemption."
+      },
+      "defence": "All four acts seem equally wrong, and only the statute separates the ad.",
+      "revision": "0b434f8afca5ca442c64d13c7a143e4d604a651f31b2e6659432640d467c0e88",
+      "novice": "knowledge",
+      "rule": "Must know discriminatory advertising stays illegal under the owner exemption; all four acts look discriminatory.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRAL-PRACT-045": {
+      "mistakes": {
+        "0": "Believes that the cost of access is shared.",
+        "1": "Believes the landlord must pay up to a reasonable limit.",
+        "2": "Confuses a physical change with a change of rules, or applies the law on public buildings."
+      },
+      "defence": "Many people expect the landlord to pay for access.",
+      "revision": "e85704613188f5fd7019974566f63817424f9ab24b8f59574ccf448b6694da7d",
+      "novice": "knowledge",
+      "rule": "Must know the tenant pays for reasonable modifications in private housing.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-PRACT-046": {
+      "mistakes": {
+        "0": "Believes that a housing complaint must be filed within two months.",
+        "1": "Applies the 180 days known from job discrimination charges.",
+        "3": "Believes that the time matches a general civil claim."
+      },
+      "defence": "All are real kinds of legal time limits.",
+      "revision": "3f0ae419f872fa382cdab3139861b904b9eb48c9fa4d7548b85f3264b7fda548",
+      "novice": "knowledge",
+      "rule": "Must know the HUD complaint deadline is one year.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-PRACT-047": {
+      "mistakes": {
+        "0": "Believes that the relationship lasts one year.",
+        "2": "Applies the period for a mere inquiry.",
+        "3": "Takes the 31-day interval for checking the registry as the calling period."
+      },
+      "defence": "The 90-day figure is real but belongs to inquiries, not deals.",
+      "revision": "4dfbc61acd077fb2cf254995e631c5ce5bcbc179d7c03f9044be5fcd0f238960",
+      "novice": "knowledge",
+      "rule": "One has to know the established business relationship window under the Telemarketing Sales Rule in days; all four periods are believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-PRACT-048": {
+      "mistakes": {
+        "0": "Uses the individual maximum from before the statute was raised.",
+        "1": "Applies the corporate maximum to a person.",
+        "3": "Applies the general federal felony fine."
+      },
+      "defence": "The corporate figure and the general felony figure are both real.",
+      "revision": "847fd49f17756c656f250ab970d263f955326ac799e1ddb72d873efd9493ecc0",
+      "novice": "knowledge",
+      "rule": "Must know the individual Sherman Act maximum is $1 million, not the $100 million corporate figure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-PRACT-049": {
+      "mistakes": {
+        "0": "Believes that calls are allowed until normal bedtime.",
+        "1": "Uses the morning start hour as the evening limit.",
+        "2": "Believes that calls must stop at dinner time."
+      },
+      "defence": "Every evening hour is plausible.",
+      "revision": "7fdca59c61a6172cb41f555d4e7b4f34928a962cc0039a2dc9f3989561253507",
+      "novice": "knowledge",
+      "rule": "Must know the telemarketing cutoff is 9:00 p.m. local time.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-ENV-015": {
+      "mistakes": {
+        "1": "Believes that a site visit goes stale after one quarter.",
+        "2": "Believes that the visit must be made just before closing.",
+        "3": "Applies the one-year limit for the inquiry as a whole."
+      },
+      "defence": "The rule has two limits, and the inspection falls under the shorter one.",
+      "revision": "7dfd07d65a474655dcb7a6fda0954fdfeac0ec88a85ad66637fec314f6701045",
+      "novice": "knowledge",
+      "rule": "Must know the site inspection must be within 180 days under all appropriate inquiries.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRAL-ENV-014": {
+      "mistakes": {
+        "0": "Believes that nearby contamination rules apply to a site bought knowingly.",
+        "2": "Believes that not causing the pollution makes a buyer innocent.",
+        "3": "Believes that a mortgage on the land gives the buyer the lender's protection."
+      },
+      "defence": "All four are real protections, and knowledge separates them.",
+      "revision": "1600b2241a21c9271f0c8789c813291edf5b7d2bda5530b8c7c4e9f32e1b8a31",
+      "novice": "knowledge",
+      "rule": "Must know only the bona fide prospective purchaser defense allows knowledge of contamination.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-ENV-024": {
+      "mistakes": {
+        "0": "Believes that a quarter of the volume is the cutoff.",
+        "1": "Believes that a tank counts as underground when most of it is buried.",
+        "3": "Reads \"underground\" literally as fully buried."
+      },
+      "defence": "Ordinary meaning points to most or all of the tank.",
+      "revision": "47423a0758c4f791937bdf1daa064824f1cc79cd8c65e30652a9b70c616c1785",
+      "novice": "knowledge",
+      "rule": "Must know the federal underground storage tank threshold of at least 10 percent of volume underground; a beginner would tend to guess more than 50 percent.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRAL-ENV-019": {
+      "mistakes": {
+        "0": "Believes that every lettered zone needs flood insurance.",
+        "1": "Believes that letters late in the list mean low risk.",
+        "2": "Believes that D is a middle step on a scale."
+      },
+      "defence": "The letter looks like a grade, but it means no determination.",
+      "revision": "4385d97ec724bb6e87faa67108672a4f03ebffc50312fb720a303d9f6810e82c",
+      "novice": "knowledge",
+      "rule": "Must know flood Zone D means undetermined risk.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-ENV-008": {
+      "mistakes": {
+        "1": "Believes that action is needed only at a very high level.",
+        "2": "Believes that EPA allows a wider margin before a fix.",
+        "3": "Takes the level at which EPA says to consider fixing as the action level."
+      },
+      "defence": "EPA gives two numbers, and 2 is a true figure for a softer advice.",
+      "revision": "b8ea782c4a5dddf21083d722cdf1a8affcc8ef712b4c7086bd748097ce86ed82",
+      "novice": "knowledge",
+      "rule": "Must know EPA's action level is 4 pCi/L.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-ENV-041": {
+      "mistakes": {
+        "0": "Believes that the agency for wildlife and public land issues them.",
+        "1": "Believes that EPA issues every Clean Water Act permit.",
+        "3": "Believes that wetlands are handled with floodplains."
+      },
+      "defence": "EPA is the natural guess for a Clean Water Act permit.",
+      "revision": "579430fb963fc62723661acf6f14f6466227efc7bd6647fcdd018b1cab39566a",
+      "novice": "knowledge",
+      "rule": "Must know the Army Corps issues Section 404 permits; EPA is a strong lure.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRAL-ENV-006": {
+      "mistakes": {
+        "1": "Applies a common period for keeping tax records.",
+        "2": "Believes that the record is needed only for a year after closing.",
+        "3": "Applies the five-year record period used in some other rules."
+      },
+      "defence": "All are usual record periods.",
+      "revision": "d73dab8f9d31b88f9bed4ab189fdfab46787d6168b1a1c22f414616db20df33e",
+      "novice": "knowledge",
+      "rule": "Must know lead disclosures are kept 3 years.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-ENV-004": {
+      "mistakes": {
+        "0": "Believes that \"as is\" ends the duty to disclose.",
+        "1": "Believes that the rule protects only people who will live there.",
+        "2": "Believes that the rule binds only brokers."
+      },
+      "defence": "Three options describe sales that people commonly think are exempt.",
+      "revision": "a99defc56b2c9973825ac5183a0258f90098b2724fd51b1bc2ace78d60551cd8",
+      "novice": "knowledge",
+      "rule": "Must know that foreclosure sales are exempt from the lead disclosure rule while as-is, investor and no-broker sales are not.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-ENV-003": {
+      "mistakes": {
+        "0": "Believes that the period is one week.",
+        "2": "Believes that the buyer gets a month, as for many contingencies.",
+        "3": "Uses the three-day period known from other consumer rules."
+      },
+      "defence": "All four are common contract periods.",
+      "revision": "58c83b9d170667de1fd143813b1ef424b747b90d3d92ef423824a9267afa892e",
+      "novice": "knowledge",
+      "rule": "Must know the default lead inspection period for pre-1978 housing is 10 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-FIN-002": {
+      "mistakes": {
+        "0": "Believes that lots leaving the loan make it open-ended.",
+        "1": "Believes that one loan around many lots is a wraparound.",
+        "3": "Believes that many lots in one loan are a package."
+      },
+      "defence": "Each wrong name sounds as if it could cover several lots.",
+      "revision": "f390d43d26ec5ad88301aad861487edc765a34896a5032d9e3e9bd0f5fb50a2b",
+      "novice": "knowledge",
+      "rule": "Must know the term blanket mortgage as against package, wraparound and open-end.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRAL-FIN-019": {
+      "mistakes": {
+        "1": "Believes that the payment is fixed, as in a fixed-rate loan.",
+        "2": "Reverses the index and the margin.",
+        "3": "Believes that the rate stays put once it has been adjusted."
+      },
+      "defence": "Index and margin are easily reversed.",
+      "revision": "2b32a0864942b62dc7129235adfaaa735738f5c770084f51847971ce989e9c65",
+      "novice": "knowledge",
+      "rule": "Must know the margin is fixed while the index moves.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-FIN-041": {
+      "mistakes": {
+        "0": "Uses the level at which the insurance ends by itself.",
+        "2": "Believes that 10 percent equity is enough.",
+        "3": "Uses the stricter level some lenders ask for on a new appraisal."
+      },
+      "defence": "80 and 78 are both in the act.",
+      "revision": "fc70148f2a1747a95099af59143736d6940645cb2eced52002a728a999e203ff",
+      "novice": "knowledge",
+      "rule": "Must know the borrower may request PMI cancellation at 80% of original value, while 78% is the automatic termination point.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRAL-FIN-042": {
+      "mistakes": {
+        "0": "Uses the older FHA figure or the lowest conventional down payment.",
+        "1": "Uses a common conventional down payment.",
+        "2": "Uses the FHA figure for borrowers with low credit scores."
+      },
+      "defence": "3 and 3.5 are close and both are used in the market.",
+      "revision": "0956b4ac19c7e5da9f18169d9c179bfa88bc206be5d2d2bda2803bcef782a3f5",
+      "novice": "knowledge",
+      "rule": "Must know the FHA minimum cash investment is 3.5%.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-FIN-014": {
+      "mistakes": {
+        "0": "Believes that any higher fee restarts the wait.",
+        "2": "Believes that needing more money restarts the wait.",
+        "3": "Believes that losing a credit restarts the wait."
+      },
+      "defence": "The wrong options cost the buyer money and so seem more serious.",
+      "revision": "e07333776345b7e9bf73e3a75f4fc6a2cb761a6e9e071bd4733dbd4c50b3ecfe",
+      "novice": "knowledge",
+      "rule": "Must know only an APR increase, loan product change or added prepayment penalty restarts the wait.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRAL-FIN-043": {
+      "mistakes": {
+        "0": "Takes the seven-business-day wait before closing as the delivery time.",
+        "1": "Believes that the estimate must go out the next day.",
+        "3": "Takes the ten business days the estimate stays open as the delivery time."
+      },
+      "defence": "Three, seven and ten all belong to Loan Estimate rules.",
+      "revision": "3cda514f662a1b027b547281604820958b8cf6d8c0009c235cd9b266fe37ef8e",
+      "novice": "knowledge",
+      "rule": "Must know the Loan Estimate is due within 3 business days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-FIN-044": {
+      "mistakes": {
+        "1": "Believes that interest is fixed by the rate and cannot change.",
+        "2": "Believes that a government fee is known exactly in advance.",
+        "3": "Believes that a quoted premium is locked."
+      },
+      "defence": "The other charges look more fixed than a fee the lender sets itself.",
+      "revision": "04aeb1d54caa4e5b2f734c16c0eeec259386272c5c206874d71dd37bc865596a",
+      "novice": "knowledge",
+      "rule": "Must know lender origination charges have zero tolerance.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRAL-FIN-045": {
+      "mistakes": {
+        "0": "Believes that the penalty is a multiple of the bribe.",
+        "1": "Believes that the penalty is far larger, to deter others.",
+        "2": "Believes that the buyer recovers just the money paid under the table."
+      },
+      "defence": "Both the multiple and the base must be known.",
+      "revision": "cdfc3267d18cb059ade0a6610a2874e1b7dc46eb53aa995922ae2a49d87dd356",
+      "novice": "knowledge",
+      "rule": "Must know RESPA damages are three times the charge for the settlement service, not the kickback.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRAL-MATH-041": {
+      "mistakes": {
+        "0": "Divides one acre by the depth and forgets that there are three.",
+        "1": "Recalls the acre as 45,360 square feet, with two digits swapped, and then works correctly.",
+        "3": "Uses 5,280, the feet in a mile, as the square feet in an acre."
+      },
+      "defence": "The acre figure is not given, so it must be recalled exactly, then multiplied and divided.",
+      "revision": "17fd1b87a35ec12d2aa6b0f55efa4d389a1f9b9620466cd73d500d0e1e446817",
+      "novice": "knowledge",
+      "rule": "One has to know an acre is 43,560 square feet: 3 x 43,560 / 360 = 363. The 121/363 triple pair is only a weak hint.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-MATH-042": {
+      "mistakes": {
+        "0": "Takes 9% off the asking price.",
+        "1": "Divides the asking price by 0.90, or raises it instead of lowering it.",
+        "2": "Multiplies the income by nine."
+      },
+      "defence": "The asking price invites a shortcut that gives a wrong figure.",
+      "revision": "3d1980363f680f3c594e63b894c5227553bb969c338585313882b4f6e372ec65",
+      "novice": "knowledge",
+      "rule": "Must know value equals net income divided by cap rate: 72,000 / 0.09.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-MATH-043": {
+      "mistakes": {
+        "0": "Uses the actual rent of both houses: 180 x 2,600.",
+        "2": "Finds the multiplier from the comparable's actual rent, then applies the subject's market rent: 180 x 3,000.",
+        "3": "Finds the right multiplier but applies it to the subject's actual rent: 150 x 2,600."
+      },
+      "defence": "The stem asks for an appraiser's market value, which takes market rent for both the multiplier and the subject.",
+      "revision": "33e5832c2363fbe36df6826ca750b47bbbc27c5dd0ebd7663c52e88f68722d31",
+      "novice": "knowledge",
+      "rule": "Need that GRM is sale price divided by monthly rent and that market value uses market rent on both sides (360,000/2,400 = 150; 150 x 3,000 = 450,000). All four values come from plausible pairings of contract and market rent, so none can be ruled out; 'market value' echoing 'market rent' is only a weak hint and does not replace knowing the method.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-MATH-044": {
+      "mistakes": {
+        "1": "Takes 30% of the whole commission and forgets the split between firms.",
+        "2": "Stops at the firm's half before paying the salesperson.",
+        "3": "Gives the salesperson's share instead of the firm's."
+      },
+      "defence": "Each wrong figure is a real step of the calculation.",
+      "revision": "940d64a0863e5bd263767c1440229f072fc6d658b84f95c1f21e2450d4ff0a88",
+      "novice": "knowledge",
+      "rule": "Must work the split: 21,000 / 2 = 10,500, firm keeps 30% or 3,150; the other options are the slip values.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-MATH-045": {
+      "mistakes": {
+        "0": "Takes 20% of the appraised value and ignores the gap to the price.",
+        "2": "Takes 20% of the price and ignores the appraisal.",
+        "3": "Adds the $10,000 gap to 20% of the price."
+      },
+      "defence": "The gap between price and appraisal must be added to the right base.",
+      "revision": "bcc03d8c490e99f04d591615bcb07280c99f29c1548df7d89ffcad7279a6bbfe",
+      "novice": "knowledge",
+      "rule": "Must know the loan uses the lower appraisal while the buyer still pays the price: 250,000 - 192,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRAL-MATH-015": {
+      "mistakes": {
+        "0": "Has the right amount but treats the tax as prepaid by the seller.",
+        "1": "Uses the buyer's 240 days and also reverses the entry.",
+        "3": "Has the right direction but uses the buyer's 240 days."
+      },
+      "defence": "Both the amount and the direction vary, so each must be worked out.",
+      "revision": "90bb4f18158f6ebbef052a718d9890ccba838a713d627b66eaabbe417f126d76",
+      "novice": "knowledge",
+      "rule": "Must know unpaid taxes are a seller debit and buyer credit, prorated as 4,800 x 120/360.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRAL-MATH-047": {
+      "mistakes": {
+        "1": "Depreciates the land instead of the building.",
+        "2": "Uses the whole cost and a 30-year life.",
+        "3": "Forgets to take out the land."
+      },
+      "defence": "The whole cost divided by 39 also gives a round figure.",
+      "revision": "1ed8553d1ce83eeac1e9ff91e4c281fcfba797ec773855a57400f525d7b323ec",
+      "novice": "knowledge",
+      "rule": "Must know land is not depreciated: 585,000 / 39 = 15,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRAL-MATH-048": {
+      "mistakes": {
+        "0": "Compares the ledgers with the bank balance and skips the reconciliation.",
+        "1": "Finds the right difference but reads it as an overage.",
+        "2": "Swaps the two adjustments to get $43,400, then reads the $1,300 difference the wrong way."
+      },
+      "defence": "The amount and the direction must both be right.",
+      "revision": "0b384941eb86700fe37c9b6b70108cee7869499b8cd6a014d4fcc1c588ba85ec",
+      "novice": "knowledge",
+      "rule": "Must know how to reconcile: 42,600 + 1,500 - 2,300 = 41,800 against ledgers of 42,100.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

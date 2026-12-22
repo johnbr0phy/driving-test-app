@@ -1,0 +1,70 @@
+{
+ "code": "AL",
+ "name": "Alabama",
+ "examLabel": "Alabama Broker",
+ "fullName": "Alabama real estate broker exam",
+ "total": 120,
+ "general": 80,
+ "passPct": 70,
+ "blueprint": {
+  "rebProperty": 10,
+  "rebTitle": 8,
+  "rebValue": 10,
+  "rebAgency": 15,
+  "rebPractice": 12,
+  "rebEnvironment": 9,
+  "rebFinance": 8,
+  "rebMath": 8,
+  "rebALLicense": 14,
+  "rebALTrust": 6,
+  "rebALRecad": 5,
+  "rebALDiscipline": 15
+ },
+ "vendor": "Pearson VUE",
+ "sourceLine": "Source-checked practice on the Pearson VUE Alabama broker outlines (Feb 2026) and current Alabama law. Not affiliated with the Alabama Real Estate Commission or Pearson VUE; confirm rules in official Commission materials.",
+ "passLine": "The real exam needs a scaled score of 70, which is not a raw percentage.",
+ "trainingCovers": "Alabama law and national broker topics",
+ "setNames": {
+  "1": "Alabama Licensing & Trust Funds",
+  "2": "Alabama RECAD & Violations",
+  "3": "Property, Title, Value & Math",
+  "4": "Agency, Practice, Disclosures & Finance"
+ },
+ "setCategories": {
+  "1": [
+   "rebALLicense",
+   "rebALTrust"
+  ],
+  "2": [
+   "rebALRecad",
+   "rebALDiscipline"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment",
+   "rebFinance"
+  ]
+ },
+ "note": "80 national and 40 Alabama items, the scored counts in the Pearson VUE Alabama outlines (02/2026; national broker outline effective Apr 1, 2025, Alabama outline effective Feb 1, 2026). 32 adapted national items and 88 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. Recheck before Act 2025-379 takes effect on Oct 1, 2028.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebALLicense": "Alabama: Licensing and Companies",
+  "rebALTrust": "Alabama: Recovery Fund, Closing Statements and Trust Funds",
+  "rebALRecad": "Alabama: RECAD",
+  "rebALDiscipline": "Alabama: Violations and Discipline"
+ }
+}

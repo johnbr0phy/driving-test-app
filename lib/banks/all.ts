@@ -684,3 +684,4 @@ import "./praxis5205";
 import "./phcpa";
 import "./soap";
 import "./personallines";
+import "./mpje";

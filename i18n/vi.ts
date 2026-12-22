@@ -242,6 +242,10 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    mpjePractice: "Pharmacy & Pharmacist Practice",
+    mpjeMedicationUse: "Medication Use Process",
+    mpjeRegulatory: "Regulatory Authority & Legal Obligations",
+    mpjeOperations: "Pharmacy Operations",
     plinsGeneral: "General Insurance & Federal Rules",
     plinsBasics: "Property & Casualty Basics",
     plinsDwelling: "Dwelling Policies",

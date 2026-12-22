@@ -45,6 +45,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  mpje: {
+    answer:
+      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+    rows: [
+      { label: "Questions", value: "120 (100 scored, 20 unscored pretest)" },
+      { label: "Time", value: "2.5 hours" },
+      { label: "Passing score", value: "Scaled 75 on a 0 to 100 scale (not a percentage)" },
+      { label: "Outline", value: "New MPJE Content Outline from March 1, 2027" },
+      { label: "This practice test", value: "Federal pharmacy law; state rules are not included" },
+    ],
+    basedOn: "NABP's MPJE Content Outline (in force March 1, 2027) and current federal statutes and regulations, checked December 2026",
+    source: { name: "NABP: MPJE Content Outline", url: "https://nabp.pharmacy/news/blog/mpje-content-outline/" },
+  },
   personallines: {
     answer:
       "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",

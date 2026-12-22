@@ -9489,6 +9489,157 @@
       "heroLead": "110 scored questions cover scientific concepts, nail procedures, hair removal and New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 110 questions",
       "note": "New Jersey Manicurist Theory Examination, Candidate Information Bulletin effective December 1, 2026: 120 items, 10 unscored, 120 minutes. N.J.A.C. 13:28-1.2 sets 75 percent on the theory portion. Practice matches the 110 scored section counts (Scientific Concepts 40, Nail Technology Procedures 60, Hair Removal 5, New Jersey State Law 5); the split inside the first two sections is ours, as the bulletin prints none. 29 adapted national items and 81 items written for this form. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "idBase": 17919000,
+      "examLabel": "Kentucky Nail Technician Theory",
+      "fullName": "Kentucky nail technician theory exam",
+      "total": 60,
+      "general": 8,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 30,
+        "psiConsult": 11,
+        "psiSkin": 6,
+        "psiNails": 13
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the September 2026 PSI Kentucky Nail Technician Test Taker Guide and the Kentucky Board of Cosmetology rules. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client consultation, skin care and nail services",
+      "setNames": {
+        "1": "Safety & Infection Control",
+        "2": "Client Consultation & Nail Analysis",
+        "3": "Skin Care",
+        "4": "Nail Care"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult"
+        ],
+        "3": [
+          "psiSkin"
+        ],
+        "4": [
+          "psiNails"
+        ]
+      },
+      "heroLead": "Study by topic or take a 60-question practice exam. The real exam allows 90 minutes and adds 5 unscored questions.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "note": "Kentucky Nail Technician, PSI National Manicurist (Nail Technician) theory test, Kentucky Nail Technician Test Taker Guide V1.3 effective 9/8/2026, 60 scored plus 5 unscored in 90 minutes, 70% to pass. No Kentucky law section. Practice matches the scored topic counts and omits unscored items and the practical test. 8 shared items and 52 items written for this form, with 21 items citing 201 KAR 12:100 or KRS 317A.020. Dashboard: four training sets (30, 11, 6 and 13 questions), three short tests and the full exam, eight steps."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "idBase": 17655950,
+      "examLabel": "Minnesota Nail Technician Exam",
+      "fullName": "Minnesota Nail Technician written exams",
+      "total": 135,
+      "general": 6,
+      "passPct": 75,
+      "blueprint": {
+        "mnNailSafety": 21,
+        "mnNailClient": 3,
+        "mnNailStructure": 9,
+        "mnNailCare": 15,
+        "mnNailArtificial": 12,
+        "mnNailGeneral": 4,
+        "mnNailLicensing": 8,
+        "mnNailPractice": 14,
+        "mnNailEnforcement": 4,
+        "mnpNailSafety": 13,
+        "mnpNailAnalysis": 7,
+        "mnpNailCare": 13,
+        "mnpNailEnhance": 12
+      },
+      "categoryLabels": {
+        "mnNailSafety": "Safety and Infection Control",
+        "mnNailClient": "Client Consultation",
+        "mnNailStructure": "Nail, Hand and Foot Anatomy",
+        "mnNailCare": "Manicures and Pedicures",
+        "mnNailArtificial": "Artificial Nails",
+        "mnNailGeneral": "Minnesota Board and Scope",
+        "mnNailLicensing": "Minnesota Licensing",
+        "mnNailPractice": "Minnesota Salon Practice",
+        "mnNailEnforcement": "Minnesota Enforcement",
+        "mnpNailSafety": "Practical: Safety",
+        "mnpNailAnalysis": "Practical: Nail Analysis",
+        "mnpNailCare": "Practical: Manicure and Pedicure",
+        "mnpNailEnhance": "Practical: Nail Enhancements"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on Minnesota Statutes chapter 155A, Minnesota Rules chapter 2105 and the PSI Minnesota cosmetology bulletin effective December 15, 2026. Independent practice, unaffiliated with the Minnesota Board of Cosmetology or PSI.",
+      "trainingCovers": "safety and infection control, Minnesota law, nail analysis, manicures, pedicures and enhancements",
+      "setNames": {
+        "1": "Minnesota Law",
+        "2": "Safety & Infection Control",
+        "3": "Nail Analysis, Manicures & Pedicures",
+        "4": "Nail Enhancements"
+      },
+      "setCategories": {
+        "1": [
+          "mnNailGeneral",
+          "mnNailLicensing",
+          "mnNailPractice",
+          "mnNailEnforcement"
+        ],
+        "2": [
+          "mnNailSafety",
+          "mnpNailSafety"
+        ],
+        "3": [
+          "mnNailClient",
+          "mnNailStructure",
+          "mnNailCare",
+          "mnpNailAnalysis",
+          "mnpNailCare"
+        ],
+        "4": [
+          "mnNailArtificial",
+          "mnpNailEnhance"
+        ]
+      },
+      "heroLead": "135 scored questions cover all three Minnesota written exams: General Theory, State and Written Practical. The real combo exam allows 4 hours and adds 20 unscored questions.",
+      "testsHeading": "Full practice exam with 135 questions",
+      "note": "PSI Minnesota cosmetology bulletin effective December 15, 2026: nail technician combo exam, 135 scored and 20 unscored questions, 4 hours, 75 percent on each part. Parts: General Theory 60 scored (90 minutes), State 30 scored (60 minutes), Written Practical 45 scored (90 minutes). Practice follows the official topic percentages, rounded to whole questions. 6 adapted national items and 129 items written for this form. Dashboard: four training sets, three short tests, three papers and the combined test, eleven steps.",
+      "statePapers": [
+        {
+          "label": "General Theory",
+          "minutes": 90,
+          "categories": [
+            "mnNailSafety",
+            "mnNailClient",
+            "mnNailStructure",
+            "mnNailCare",
+            "mnNailArtificial"
+          ]
+        },
+        {
+          "label": "State Exam",
+          "minutes": 60,
+          "categories": [
+            "mnNailGeneral",
+            "mnNailLicensing",
+            "mnNailPractice",
+            "mnNailEnforcement"
+          ]
+        },
+        {
+          "label": "Written Practical",
+          "minutes": 90,
+          "categories": [
+            "mnpNailSafety",
+            "mnpNailAnalysis",
+            "mnpNailCare",
+            "mnpNailEnhance"
+          ]
+        }
+      ],
+      "passLine": "Each of the three exams requires 75%."
     }
   ]
 }

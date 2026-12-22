@@ -4,7 +4,9 @@
 // an entry; any other reads English. The de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el and zh entries
 // are machine-translated, pending native review.
 
-import type { Language } from "@/i18n";
+import type { TestLanguage } from "@/i18n";
+import { ruUi } from "@/i18n/nycfood/ru";
+import { bnUi } from "@/i18n/nycfood/bn";
 
 export interface ExamUi {
   heroTitle: (done: number, total: number) => string;
@@ -746,10 +748,10 @@ const el: ExamUi = {
   dateLocale: "el-GR",
 };
 
-const EXAM_UI: Partial<Record<Language, ExamUi>> = { en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
-const EXAM_UI_MOCK: Partial<Record<Language, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, hu: huMock };
+const EXAM_UI: Partial<Record<TestLanguage, ExamUi>> = { ru: ruUi, bn: bnUi, en, es, vi, ko, zh, ja, de, fr, it, pl, nl, pt, sv, da, nb, fi, hu, ro, el };
+const EXAM_UI_MOCK: Partial<Record<TestLanguage, ExamUiMock>> = { en: enMock, es: esMock, ja: jaMock, hu: huMock };
 
-export function examUi(lang: Language, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
+export function examUi(lang: TestLanguage, locale: "en-US" | "en-GB" | "pt-BR" = "en-US"): ExamUiFull {
   const mock = EXAM_UI_MOCK[lang] ?? enMock;
   if (lang === "pt" && locale === "pt-BR") {
     return {

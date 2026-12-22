@@ -45,3 +45,5 @@ Raw-score registry exams (`passPct: null`) share a neutral practice-complete sco
 ### Dropdowns
 
 Every native `<select>` gets its arrow, right padding and width cap from one rule in `app/globals.css` (the browser's own arrow sits against the border whatever the padding). Give a new one only its border, colours and left padding. Radix dropdowns (`components/ui/select.tsx`) draw the same chevron. The fill-in blanks of v2 cloze questions (`components/v2/FormatInputs.tsx`) lay an unseen native select over a box that wraps, because a select cannot show a long answer on two lines. `tests/dropdown-arrows.test.cjs` guards the shared rule and the wrapping blanks.
+
+Russian and Bengali are exam-only options for NYC Food Protection. `TestLanguage` includes those codes while `Language` continues to control the site and its settings. The exam uses its own labels and document language and falls back to English for shared site controls with no localized text. See the interactive languages section of `v1-engine.md`.

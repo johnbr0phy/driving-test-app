@@ -242,6 +242,17 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    phcpaFar: "Financial Accounting and Reporting",
+    phcpaAdv: "Advanced Financial Accounting and Reporting",
+    phcpaMgt: "Management Services",
+    phcpaAud: "Auditing",
+    phcpaRfb: "Regulatory Framework for Business Transactions",
+    phcpaTax: "Taxation",
+    praxis5205Emergent: "Sound Awareness and Early Literacy",
+    praxis5205Decoding: "Phonics and Decoding",
+    praxis5205Vocabulary: "Vocabulary and Fluency",
+    praxis5205Comprehension: "Reading Comprehension",
+    praxis5205Writing: "Written Expression",
     soapGeneral: "General Probability",
     soapDiscrete: "Discrete Variables and Moments",
     soapContinuous: "Continuous Variables and Payments",

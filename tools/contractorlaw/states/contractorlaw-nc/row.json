@@ -1,0 +1,50 @@
+{
+  "code": "NC",
+  "name": "North Carolina",
+  "examLabel": "North Carolina Contractor Business and Law exam",
+  "fullName": "North Carolina general contractor Business and Law exam",
+  "total": 40,
+  "general": 3,
+  "passPct": 70,
+  "blueprint": {
+    "ncErosion": 3,
+    "ncLicense": 21,
+    "ncPay": 3,
+    "ncBond": 8,
+    "ncCall": 5
+  },
+  "categoryLabels": {
+    "ncErosion": "Erosion and Sedimentation Control",
+    "ncLicense": "Licensing",
+    "ncPay": "Subcontractor's Pay Requirements",
+    "ncBond": "Liens and Bonds",
+    "ncCall": "One Call"
+  },
+  "vendor": "PSI",
+  "sourceLine": "Based on the November 2026 PSI bulletin for the North Carolina Licensing Board for General Contractors, North Carolina statutes and board rules. Independent practice, unaffiliated with the board or PSI.",
+  "trainingCovers": "North Carolina licensing law, liens and bonds, underground utility notices, erosion control and subcontractor payments",
+  "setNames": {
+    "1": "North Carolina Licensing Law",
+    "2": "Liens & Bonds",
+    "3": "One Call",
+    "4": "Erosion Control & Subcontractor Pay"
+  },
+  "setCategories": {
+    "1": [
+      "ncLicense"
+    ],
+    "2": [
+      "ncBond"
+    ],
+    "3": [
+      "ncCall"
+    ],
+    "4": [
+      "ncErosion",
+      "ncPay"
+    ]
+  },
+  "heroLead": "40 scored questions in the five areas of the North Carolina exam, 21 of them on licensing. The real exam is open book and allows 90 minutes.",
+  "testsHeading": "Full practice exam with 40 questions",
+  "note": "North Carolina general contractor Business and Law, PSI bulletin updated 11/9/2026: 40 scored items, 90 minutes, 70%, open book. Counts are the bulletin outline. 3 adapted national items and 37 new items. Unscored items omitted. The small Business and Law area inside some trade exams is not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+}

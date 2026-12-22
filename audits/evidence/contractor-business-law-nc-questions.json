@@ -1,0 +1,1459 @@
+{
+  "bank": "data/contractor-business-law-nc-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-nc/sources.md",
+  "items": {
+    "CBLNC-LIC-001": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The threshold is $40,000 or more.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1(a)",
+          "quote": "where the cost of the undertaking is forty thousand dollars ($40,000) or more"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d1fae96e2427b664ebd69ab12616043ee4088b559532ce62c7be223f4c82a9d",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-1(a), read on the live section page, makes anyone who undertakes a building or other improvement costing forty thousand dollars or more a general contractor. $25,000 and $30,000 fall below that line and $50,000 is above it, so only $40,000 is where the duty begins. The modular building clause needs no dollar figure and does not disturb the general threshold.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html": "e329210f1c36aa65692664a36943dc2c02bc71fbdbbccdab36d26e1a6bf1470d"
+      }
+    },
+    "CBLNC-LIC-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Final price with amendments, land excluded.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0201(2)",
+          "quote": "“cost of the undertaking” means the final price of a project, excluding the cost of land, as evidenced by the contract and any subsequent amendments"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "38000+5000",
+          "result": "43,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "38000+5000",
+          "result": "43,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "d5d8e4ef256cfef52e527e8805f4415bdfc0fd437913ac756a2be415b7f3c302",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0201(2) defines cost of the undertaking as the final price excluding land, shown by the contract and any later amendments. Adding the $5,000 amendment to $38,000 and leaving out the $60,000 land gives $43,000. $38,000 omits the amendment, $98,000 omits it and adds land, and $103,000 adds land. I redid the sum by hand.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-003": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Unlimited has no value restriction; intermediate covers up to $1,500,000.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(a1)",
+          "quote": "The holder of an unlimited license shall be entitled to act as general contractor without restriction as to value of any single project; the holder of an intermediate license shall be entitled to act as general contractor for any single project with a value of up to one million five hundred thousand dollars ($1,500,000)"
+        },
+        {
+          "claim": "Limited covers up to $750,000.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(a1)",
+          "quote": "the holder of a limited license shall be entitled to act as general contractor for any single project with a value of up to seven hundred fifty thousand dollars ($750,000)"
+        },
+        {
+          "claim": "The license value limits leave out the cost of land.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(a1)",
+          "quote": "up to one million five hundred thousand dollars ($1,500,000), excluding the cost of land and any ancillary costs to improve the land"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f0a1cf2d2ee1bb78091d0ad335037802170071a20116bde7fadfcb751c73de5",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10(a1) lets a limited licensee take a project up to $750,000, an intermediate licensee up to $1,500,000 and an unlimited licensee any value, with land left out. $1,200,000 exceeds the first ceiling and is under the second, so intermediate is the lowest that works. Unlimited would cover it but is not lowest, and unclassified describes classifications held, not project value.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html": "150769e47a5153ddd1cb9005d064f66315c5b324f8461ad324c2ea87e30057b9"
+      }
+    },
+    "CBLNC-LIC-004": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The 12-month presumption.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1(b)(2)",
+          "quote": "If the building is not occupied solely by the person and his family, firm, or corporation for at least 12 months following completion, it shall be presumed that the person, firm, or corporation did not intend the building solely for occupancy by that person and his family, firm, or corporation."
+        },
+        {
+          "claim": "The owner exemption requires a building intended solely for the owner and family.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1(b)(2)",
+          "quote": "the building is intended solely for occupancy by that person and his family, firm, or corporation after completion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9f2f3df2e604d56b75d13de77a9023e9a97e4e975aa26c32a86cff052f218c6",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-1(b)(2), reread on the live section page, presumes the owner did not intend sole family occupancy if the building is not so occupied for at least 12 months following completion. The stem now asks how long that period lasts, so the earlier double answer is gone: at 6 months the presumption still applies, and by 24 or 36 months it has already ended. The explanation restates the statute's sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.html": "e329210f1c36aa65692664a36943dc2c02bc71fbdbbccdab36d26e1a6bf1470d"
+      }
+    },
+    "CBLNC-LIC-005": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Working capital of $17,000 or net worth of $80,000.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0204(b)(2)",
+          "quote": "have current assets that exceed the total current liabilities by at least seventeen thousand dollars ($17,000) or have a total net worth of at least eighty thousand dollars ($80,000)"
+        },
+        {
+          "claim": "Intermediate applicants need $75,000 in working capital.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0204(c)(2)",
+          "quote": "have current assets that exceed the total current liabilities by at least seventy-five thousand dollars ($75,000)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "391bae2cc71699efa82dd740747c2492c2b22d4eb5bf6df8b02503a62401ff05",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0204(b)(2) in the 2026 book accepts working capital of at least $17,000 or total net worth of at least $80,000 for a limited license. The stem now asks for the minimum, so $150,000, which would also satisfy the test, is not the answer; $50,000 and $75,000 fall short. Paragraphs (c)(2) and (d)(2) show $75,000 and $150,000 are working capital tests for higher licenses, and the surety bond route in (e) is not a net worth figure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-006": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Bond amounts by limitation.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0204(e)",
+          "quote": "The applicant shall maintain the bond in the amount of one hundred seventy-five thousand dollars ($175,000) for a limited license, five hundred thousand dollars ($500,000) for an intermediate license, and one million dollars ($1,000,000) for an unlimited license."
+        },
+        {
+          "claim": "The bond is in lieu of working capital.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0204(e)",
+          "quote": "In lieu of demonstrating the level of working capital as required in Subparagraphs (c)(2) and (d)(2) of this Rule"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c35017811e9a1b9a689f9eea4f578014f4b5ce9c7a245cec6e041573f20bd14",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0204(e) allows a surety bond in lieu of the working capital in (c)(2), which is the intermediate test, and fixes the amount at $500,000 for that license. The same sentence gives $175,000 to the limited and $1,000,000 to the unlimited license, which removes two options; $750,000 is no bond amount in the rule but the limited project ceiling.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-007": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "90 days in force, then invalidated.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(c1)",
+          "quote": "then the license shall remain in full force and effect for a period of 90 days. After 90 days, the license shall be invalidated"
+        },
+        {
+          "claim": "No additional bids or contracts in the period.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(c1)",
+          "quote": "during the 90-day period described in this subsection, the licensee shall not bid on or undertake any additional contracts"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c342b80927bb6717211a4b9204c53d7f499e2e5df220f98601f8fb861e49fa4b",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10(c1) keeps the license in full force for 90 days once the qualifier ceases to be connected and invalidates it afterwards; the same subsection bars new bids and contracts in that time, as the explanation says. The stem says the departed qualifier was the only one, which fits Rule .0205(c). The statute leaves no room for 30, 60 or 120 days.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html": "150769e47a5153ddd1cb9005d064f66315c5b324f8461ad324c2ea87e30057b9"
+      }
+    },
+    "CBLNC-LIC-008": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Notice within 10 days, with the date.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0205(c)",
+          "quote": "The notice shall include the date on which the qualifier was last connected with the licensee and shall be submitted no later than 10 days after the date of separation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d58cd7d5afd3b678ec1669acdd449e70196855465dda4bc824f64cd5ffbcb21c",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0205(c) requires the licensee's written notice, with the date the qualifier was last connected, no later than 10 days after separation. The 90 days in the statute is how long the license survives, not the notice time, and neither 5 nor 30 days appears for this duty.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-009": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Limit of two licenses.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0205(a)",
+          "quote": "A person may serve as a qualifier for no more than two licenses."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff0707ba64ef376d1391bbca485a19e7bf70ee0b1fc45c22de8f0afce823f989",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0205(a) states that a person may serve as a qualifier for no more than two licenses. That makes one too few as a maximum and three or five prohibited. No exception in the rule raises the number.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-010": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Expires January 1, invalid 60 days later.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(e)",
+          "quote": "A license shall expire on the first day of January following its issuance or renewal and shall become invalid 60 days from that date unless renewed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e8a5d005d35f4105455bc411608d62618bf8ab990ae55dc89b4653b181adfb7b",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10(e) says a license expires on the first day of January and becomes invalid 60 days from that date unless renewed. The stem fixes the January 1 expiry and nonrenewal, so 60 days is the only match. The 90-day periods in the Article concern a departed qualifier and the education grace period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html": "150769e47a5153ddd1cb9005d064f66315c5b324f8461ad324c2ea87e30057b9"
+      }
+    },
+    "CBLNC-LIC-011": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Archived after four years.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(f)",
+          "quote": "After a license has been invalid for four years, a licensee shall not be permitted to renew the license, and the license shall be deemed archived."
+        },
+        {
+          "claim": "New applicant requirements apply.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(f)",
+          "quote": "the licensee shall fulfill all requirements of a new applicant as set forth in this section"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d8bb3bc0e9b38cbfdf6dfe84fab113c3694adbd017c59869fae10c36b283d88",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10(f) bars renewal once a license has been invalid for four years, deems it archived, and requires the holder to meet all requirements of a new applicant. Two, three and six years have no support in the subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html": "150769e47a5153ddd1cb9005d064f66315c5b324f8461ad324c2ea87e30057b9"
+      }
+    },
+    "CBLNC-LIC-012": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Carry forward up to four elective hours.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10.2(b)",
+          "quote": "may accumulate and carry forward up to four hours of elective course credit to the next calendar year"
+        },
+        {
+          "claim": "Two mandatory and six elective hours.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10.2(b)",
+          "quote": "Of the eight hours of annual continuing education required by this section, two hours shall be a mandatory course approved by the Board and the remaining six hours shall be elective courses approved by the Board."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ae938cd788dd0cc365cdb9409147d99a2678d90763cdf2ad9a1e865e90a770ae",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10.2(b) lets each qualifier carry forward up to four hours of elective credit to the next calendar year, and sets the yearly eight hours as two mandatory plus six elective. Two, six and eight are the other numbers in or implied by that subsection, not the carryover cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html": "d41da588f7311b21b1af1ac8f12a303d4fdc728a0203dea3dbe14ba84cda68db"
+      }
+    },
+    "CBLNC-LIC-013": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The three classifications that need CE.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10.2(a)",
+          "quote": "at least one qualifier or qualifying party of a licensee holding a building contractor, residential contractor, or unclassified contractor license classification shall complete, on an annual basis, eight hours of continuing education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "732ca4f64a73577a90ea949f61262abe3cfe3f2636d265c4de8535e0c52956b0",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10.2(a) places the eight-hour yearly requirement on licensees holding a building, residential or unclassified contractor classification. Residential is the only one of those offered; highway, public utilities and specialty are separate classifications in G.S. 87-10(b) that the section does not list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html": "d41da588f7311b21b1af1ac8f12a303d4fdc728a0203dea3dbe14ba84cda68db"
+      }
+    },
+    "CBLNC-LIC-014": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "16 hours after more than two years.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10.2(h)(2)",
+          "quote": "If the licensee seeks reinstatement more than two years after the license becomes inactive, the qualifier or qualifying party shall complete 16 hours of continuing education, including the mandatory course"
+        },
+        {
+          "claim": "Eight hours in the first two years.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10.2(h)(1)",
+          "quote": "If the licensee seeks reinstatement during the first two years after the license becomes inactive, the qualifier or qualifying party shall complete eight hours of continuing education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d76c81351b8bf660f39dec01bc3a3eff66b715eadee95a8214ddaf10af3f33e8",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-10.2(h)(2) requires 16 hours, including the mandatory course, when reinstatement is sought more than two years after the license became inactive; (h)(1) requires eight in the first two years. Three years falls under the first of these. Twelve and 24 hours are in neither subdivision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.2.html": "d41da588f7311b21b1af1ac8f12a303d4fdc728a0203dea3dbe14ba84cda68db"
+      }
+    },
+    "CBLNC-LIC-015": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Any felony or misdemeanor conviction is reported.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0508(a)",
+          "quote": "Any licensee who is convicted of any felony or misdemeanor, or who is disciplined by"
+        },
+        {
+          "claim": "The form is due within 60 days.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0508(a)",
+          "quote": "of such conviction or action within 60 days of the final judgment, order, or disposition in the case"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "57abb38b0a6cf2cdfaacd3190e371f6a130a05922c14d4f50bca26f9e3001750",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0508(a) covers any felony or misdemeanor conviction of a licensee and requires the Board form within 60 days of the final judgment, order or disposition. I also checked the state's published rule text, which matches the 2026 book. A shorter 30-day answer comes from memory of other duties and is not in this rule; 10 and 180 days are not either.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-016": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Unlicensed contracting or bidding is covered.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-13.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-13",
+          "quote": "Any person, firm, or corporation not being duly authorized who shall contract for or bid upon the construction of any of the projects or works enumerated in G.S. 87-1"
+        },
+        {
+          "claim": "The offense class.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-13.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-13",
+          "quote": "shall be deemed guilty of a Class 2 misdemeanor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5f858aa9debafc9645cca34f39b581908b609b698dac6f455f4e9878f0dfbb8",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-13 deems a person not duly authorized who contracts for or bids on the works listed in G.S. 87-1 guilty of a Class 2 misdemeanor. The section names no other class for the contractor; the Class 3 offense in G.S. 87-14 is for a permit official, and no felony is created.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-13.html": "8482478395d835077d9ba67d7f463e8b26198324ad3c0d5120a7d31126984a3d"
+      }
+    },
+    "CBLNC-LIC-017": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Workers' Compensation proof is required.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-14.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-14(a)(2)",
+          "quote": "Furnish proof that the applicant has in effect Workers' Compensation insurance as required by Chapter 97 of the General Statutes."
+        },
+        {
+          "claim": "The rule starts at $40,000.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-14.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-14(a)",
+          "quote": "where the cost is to be forty thousand dollars ($40,000) or more, shall, before being entitled to a permit, satisfy the following"
+        },
+        {
+          "claim": "The first proof is of licensing, or an exemption.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-14.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-14(a)(1)",
+          "quote": "Furnish satisfactory proof to the inspector or authority that the applicant seeking the permit or another person contracting to superintend or manage the construction is licensed under this Article"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "75ce4e8918da690b7b29a10816f196e47f7bdc262ebcba9e2102f344fe086dc6",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-14(a) applies where the cost is $40,000 or more, which a $60,000 job meets, and lists two proofs: licensing or exemption, and Workers' Compensation insurance in effect as Chapter 97 requires. Liability insurance, builder's risk cover and a performance bond do not appear in the section. The separate lien agent details in (a1) are information, not one of the options.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-14.html": "f51159a51f6089258e9630ff010514c02d778c18d8d991092cc2f91f480a0ac9"
+      }
+    },
+    "CBLNC-LIC-018": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "One year after proceedings end.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0904(a)",
+          "quote": "Applicants seeking recovery from the fund shall be forever barred unless application is made within one year after termination of all proceedings, including appeals, in connection with an unsatisfied judgment obtained against a general contractor."
+        },
+        {
+          "claim": "Three years for bankruptcy, death or dissolution.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0904(a)",
+          "quote": "Claims based upon the bankruptcy, death, or dissolution of the general contractor shall be forever barred unless application is made within three years from the date of discovery"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af58b1c178ea13d53659f88798803b83b6b05c8d3ed4ef27087189903ef391fe",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0904(a) bars an application not made within one year after termination of all proceedings, including appeals, on an unsatisfied judgment. The three-year period is for bankruptcy, death or dissolution claims and runs from discovery, with a six-year outer limit the explanation leaves out without misstating the rule. Six months and two years are not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-019": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The unclassified designation.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0202(b)",
+          "quote": "who meets the qualifications for all of the classifications set forth in the rules of this Section shall be designated “unclassified.”"
+        },
+        {
+          "claim": "Unlimited refers to project value.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-10(a1)",
+          "quote": "The holder of an unlimited license shall be entitled to act as general contractor without restriction as to value of any single project"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bde685bda2215e059f346fb819ad03f6bff5fc5583d672c9777ce557bc225336",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0202(b) says a license granted to an applicant qualified in all the classifications shall be designated unclassified; the current published rule text says the same. G.S. 87-10(a1) shows that unlimited and intermediate are about project value, and specialty is one single classification.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-10.html": "150769e47a5153ddd1cb9005d064f66315c5b324f8461ad324c2ea87e30057b9"
+      }
+    },
+    "CBLNC-LIC-020": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "With no license of its own, a joint venture needs every member licensed in the classification and at least one with the limitation.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0207",
+          "quote": "A joint venture may practice general contracting in North Carolina if every principal or member of the joint venture is licensed to practice general contracting in North Carolina with the appropriate classification and at least one principal has the appropriate limitation, or if the joint venture obtains a general contracting license in its own name"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f37f40f383c898c11f7867100f41f8de637077a0e216c5c7fcfd6ed03b95c3c4",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0207 allows a joint venture without its own license if every member is licensed in the appropriate classification and at least one principal has the appropriate limitation. The stem supplies the first condition and asks only about the second, so one is enough. A majority, two or all would be stricter than the rule for an ordinary member; the LLC sentence concerns the members inside an LLC, which the stem does not raise.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa"
+      }
+    },
+    "CBLNC-LIC-021": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The 25% cap.",
+          "url": "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf",
+          "edition": "North Carolina Licensing Board for General Contractors, 2026 Laws and Regulations book (December 3, 2025)",
+          "locator": "21 NCAC 12A .0210",
+          "quote": "If a building project is performed pursuant to G.S. 87-1.1, the total amount of work to be performed by all licensed general contractors shall not exceed 25% of the total bid price."
+        },
+        {
+          "claim": "The exception is for Article 2 and Article 4 licensees who contract directly with the owner.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1.1",
+          "quote": "when the licensee is bidding and contracting directly with the owner of a building project if all of the following apply"
+        },
+        {
+          "claim": "Electrical contractors are licensed under Article 4, which holds G.S. 87-43.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-43.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-43",
+          "quote": "No person, partnership, firm or corporation shall engage, or offer to engage, in the business of electrical contracting within the State of North Carolina without having received a license in the applicable classification described in G.S. 87-43.3 from the State Board of Examiners of Electrical Contractors in compliance with the provisions of this Article"
+        },
+        {
+          "claim": "The statute caps general contracting work at a percentage of the total bid price set by Board rule.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1.1(2)",
+          "quote": "The total amount of the general contracting work so classified does not exceed a percentage of the total bid price pursuant to rules established by the Board."
+        },
+        {
+          "claim": "The exception covers a licensed electrical contractor (Article 4).",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.1.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-1.1",
+          "quote": "G.S. 87-1 shall not apply to a licensee under Article 2 or 4 of this Chapter of the General Statutes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e505376fa5ee13dd297869c408efb47bf7c961337643fc5075f8fd2e3205214",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Rule .0210 limits the work of all licensed general contractors to 25% of the total bid price on a project under G.S. 87-1.1, and that section exempts an Article 2 or 4 licensee bidding directly to the owner. The last claim now correctly places electrical contractors in Article 4. The 10%, 40% and 50% figures are in neither text, and the Board rule for the other trades' share does not change this cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://nclbgc.org/wp-content/uploads/2025/12/2026-Laws-And-Regulations-Book-DEC-3-2025_final-1.pdf": "95167a722049560377dd2f968987ad8c02a438204cd171ff90f09b25950531fa",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-1.1.html": "444be1d4611ac6e9990cdabcf2413ff19a2ab57634b094584b959393ec75822a",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-43.html": "9e962b71c431254da20c1a9d341072b3545f94cde626bb449bd5a470503d4209"
+      }
+    },
+    "CBLNC-BON-001": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Filing deadline of 120 days.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-12(b)",
+          "quote": "not later than 120 days after the last furnishing of labor or materials at the site of the improvement by the person claiming the lien"
+        },
+        {
+          "claim": "Enforcement deadline of 180 days.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-13.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-13(a)",
+          "quote": "No such action may be commenced later than 180 days after the last furnishing of labor or materials at the site of the improvement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "80c5aa940ef27fd1a6ee1ef5fe528731183771a07ba593cdad876b7d17839975",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-12(b) sets the filing limit at not later than 120 days after the claimant's last furnishing at the site. G.S. 44A-13(a) uses 180 days for the enforcement action, which is why that option is wrong here. Sixty and 90 days are in neither section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html": "8ee794c90d8292bfad2ebd4ab36342d00c3feed9a444b1b78f4b00f8e712e9e9",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-13.html": "06f8c175af45eb1bb2afaa1f1e3b0abde53448cec47a506e6c1a13fddf77bf82"
+      }
+    },
+    "CBLNC-BON-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Place of filing.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-12(a)",
+          "quote": "must be filed in the office of the clerk of superior court in each county where the real property subject to the claim of lien on real property is located"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bc3a87c24f6f2389e8ddac862444dff7ecff3f9506a940f392d58c5c9d3f2ca6",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-12(a) requires filing in the office of the clerk of superior court in each county where the property lies. The register of deeds records conveyances, the Secretary of State takes personal property financing filings and the tax office has no role in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-12.html": "8ee794c90d8292bfad2ebd4ab36342d00c3feed9a444b1b78f4b00f8e712e9e9"
+      }
+    },
+    "CBLNC-BON-003": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The lien relates to the first furnishing.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-10.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-10",
+          "quote": "shall relate to and take effect from the time of the first furnishing of labor or materials at the site of the improvement by the person claiming the claim of lien on real property"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "de168c70b2940cf28f3ec2c0a397efacbc27db9a03c77704ca82fb44ef69d3a2",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-10 says the lien relates to and takes effect from the time of the first furnishing of labor or materials at the site by the claimant. Last furnishing only starts the filing and suit clocks, and neither the contract date nor the filing date is mentioned as the effective time.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-10.html": "fce9c179c8c85879d1aa91407f627f839fa7fd50ea68337c2b02d819b6b5d535"
+      }
+    },
+    "CBLNC-BON-004": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The 15-day condition.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-11.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-11.2(l)(1)",
+          "quote": "has received a Notice to Lien Agent from the potential lien claimant no later than 15 days after the first furnishing of labor or materials by the potential lien claimant"
+        },
+        {
+          "claim": "Meeting one condition allows perfection.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-11.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-11.2(l)",
+          "quote": "a potential lien claimant may perfect a claim of lien on real property only if at least one of the following conditions is met"
+        },
+        {
+          "claim": "A later notice protects the claimant only if it arrives before a sale is recorded.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-11.2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-11.2(l)(2)a",
+          "quote": "prior to the date of recordation of a conveyance of the property interest in the real property to a bona fide purchaser for value"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d7f703dafbefbd6c6ff5bf55426507c20698516290e031eec8d942e0c842c39",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-11.2(l) lets a claimant perfect if one listed condition is met, and (l)(1) is a notice received by the lien agent no later than 15 days after first furnishing, with no link to a sale. The later-notice route in (l)(2) works only before a conveyance is recorded, so 30 or 45 days would not protect after a sale. The stem asks for the deadline, so 7 days, though timely, is not it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-11.2.html": "6f2608b8077a5b0fa75994c711e52af33bec349156d00f03c4f5e7b4dcc5eb08"
+      }
+    },
+    "CBLNC-BON-005": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The $300,000 project and $50,000 contract figures.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-26.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-26(a)",
+          "quote": "When the total amount of construction contracts awarded for any one project exceeds three hundred thousand dollars ($300,000), a performance and payment bond as set forth in (1) and (2) is required by the contracting body from any contractor or construction manager at risk with a contract more than fifty thousand dollars ($50,000)"
+        },
+        {
+          "claim": "State agencies use $500,000.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-26.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-26(a)",
+          "quote": "for State departments, State agencies, and The University of North Carolina and its constituent institutions, a performance and payment bond is required in accordance with this subsection if the total amount of construction contracts awarded for any one project exceeds five hundred thousand dollars ($500,000)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a10ed8b3b59c0bb0d949c81d50e1864ef4262a845040d16dc956d6ac0ac534b4",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-26(a) requires performance and payment bonds when construction contracts for one project exceed $300,000, from contractors with more than $50,000. The $500,000 figure is reserved to State departments, agencies and the university, so a county falls under $300,000. The $50,000 option is the single contract size and $100,000 is not in the section. A body may demand bonds below this by choice, but the stem asks when they are mandatory.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-26.html": "4f080e8d144f534d3f74a7ea800d2d21d7c830cc59408108f4600259e0386466"
+      }
+    },
+    "CBLNC-BON-006": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The bond is 1.25 times the claim.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-16.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-16(a)(6)",
+          "quote": "Whenever a corporate surety bond, in a sum equal to one and one-fourth times the amount of the claim or claims of lien on real property claimed"
+        },
+        {
+          "claim": "A deposit equals the claim.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-16.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 44A-16(a)(5)",
+          "quote": "Whenever a sum equal to the amount of the claim or claims of lien on real property claimed is deposited with the clerk of court"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40000*1.25",
+          "result": "50,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000*1.25",
+          "result": "50,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "597ebfd29ecac4fe3cd64402d9ac3927e183ee5c5af8d37bcfb4efb28b16eb57",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 44A-16(a)(6) calls for a corporate surety bond equal to one and one-fourth times the lien claimed: 40,000 times 1.25 is 50,000, which I recomputed. Subdivision (a)(5) uses the bare claim amount for money deposited with the clerk, so $40,000 is the cash figure. $60,000 and $80,000 would be multiples of 1.5 and 2.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_44A/GS_44A-16.html": "4972cd9e8087f79947766caf372cfe716cf6aab4bed35556931678dfc261fb8d"
+      }
+    },
+    "CBLNC-RSK-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The obligee is the party the guarantee is made to, normally the owner on a performance bond.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The guarantee promised by the bond is made to an entity called the obligee. In the case of bid bonds and performance bonds furnished by the prime construction contractor, the owner of the project being constructed is the obligee."
+        },
+        {
+          "claim": "The contractor furnishing the bond is the principal and the guarantor is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The entity that actually furnishes the bond is called the principal. The surety is the entity that furnishes the guarantee that the bond promises."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfdc8884d5b42a3c78f1e96555233db8b4f95ec414a8cb9ce52e615fea090dda",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "Chapter 9 of the textbook says the guarantee is made to the obligee and that for a performance bond furnished by the prime contractor the project owner is the obligee. It names the furnishing contractor as principal, the guarantor as surety and the person promising to repay the surety as indemnitor, so each other term belongs to someone else.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLNC-RSK-007": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The principal must repay a surety that has paid.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s31-04-suretyship.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Reimbursement",
+          "quote": "If the surety must pay the creditor because the principal has defaulted, the principal is obligated to reimburse the surety."
+        },
+        {
+          "claim": "The party furnishing the bond is the principal.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The entity that actually furnishes the bond is called the principal. The surety is the entity that furnishes the guarantee that the bond promises."
+        },
+        {
+          "claim": "The obligee is the party the guarantee is made to, normally the owner on a performance bond.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The guarantee promised by the bond is made to an entity called the obligee. In the case of bid bonds and performance bonds furnished by the prime construction contractor, the owner of the project being constructed is the obligee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79efa7720ee69c58c2a4ec19320bc98c0ea320cf78564cb750b1745504623eb7",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "The Saylor text states that when the surety must pay because the principal defaulted, the principal is obligated to reimburse it. The bond chapter confirms that the principal furnishes the bond and is always an indemnitor, while the obligee receives the protection. A bonding agent is not a party that owes the loss, and the chapter distinguishes the guarantee from insurance.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s31-04-suretyship.html": "ff2b1560c08a86431a9f9227eac34837579b449a799b7c5342ea7118d5c837ff",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLNC-CALL-001": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Three full working days.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-122(a)",
+          "quote": "Notice for any excavation or demolition that does not involve a subaqueous facility must be given no less than three full working days before the proposed commencement date of the excavation or demolition."
+        },
+        {
+          "claim": "Subaqueous notice.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-122(a)",
+          "quote": "in the vicinity of a subaqueous facility must be given no less than 10 to 20 full working days before the proposed commencement date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3cff23f8a98dfac3fa59bca2e90fde0a79afd2792d820c65b019c82605de87f1",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-122(a) requires no less than three full working days before the start for digging that does not involve a subaqueous facility, and the stem excludes underwater facilities. Two days is short of that. Ten is the minimum of the subaqueous range, as the explanation says, and five is not in the subsection.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html": "af02b052108c4e3673c8274760ee1564e9ca52e980362a6c464c156732a3327a"
+      }
+    },
+    "CBLNC-CALL-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The 28-day life and the new notice.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-122(a)",
+          "quote": "shall expire 28 calendar days after the work start date. No excavation or demolition may continue after this 28-day period unless the person responsible for the excavation or demolition provides a subsequent notice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86b13faa4e6f37b0539ca08de940dfc7574f9221bc6e0c3d326379b8b7fd5435",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-122(a) says the notice expires 28 calendar days after the work start date and that work may not continue past that without a subsequent notice. The subsection counts from the start date exactly as the stem does. Ten, 15 and 45 days are not notice lives in this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html": "af02b052108c4e3673c8274760ee1564e9ca52e980362a6c464c156732a3327a"
+      }
+    },
+    "CBLNC-CALL-003": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The tolerance zone without a marked diameter.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-117.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-117(22)",
+          "quote": "if the diameter of the facility is not marked, 24 inches on either side of the outside edge of the mark indicating a facility"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "965a4b0e743ace518c75885b46e56c16ab2918c8738b57c159b0b2c382ba1144",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-117(22) sets the zone at 24 inches on either side of the outside edge of the mark when the diameter is not marked, which is the stem's case. The 15-foot rule is for facilities under water, not a buried line on land, and 12, 18 and 36 inches are not in the definition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-117.html": "1806ff5af3b46cf5b951c0236eb6320c3277d61e60154c9c5543c8ae768cf5fd"
+      }
+    },
+    "CBLNC-CALL-004": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Three hours from the additional notice.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-121.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-121(b)(5)",
+          "quote": "the operator shall arrange for the facility to be marked within three hours from the time the additional notice is received by the Notification Center"
+        },
+        {
+          "claim": "The additional notice is the one an excavator gives about an unmarked facility.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-122(c)(6)",
+          "quote": "if the excavator is aware of or observes indications of an unmarked facility at the proposed excavation or demolition area, the excavator shall not begin excavation or demolition until an additional notice is made to the Notification Center"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e1f901650012c09faf7bc5079269727d4defd309a019e2f5255eb19860570b13",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-122(c)(6) describes the additional notice about an unmarked facility and G.S. 87-121(b)(5) requires the operator to arrange marking within three hours of the Notification Center's receipt of it. One, 12 and 24 hours are not in either section, and the ordinary three working days is not offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-121.html": "2094d7e48d129a073391d3f9c6369f045947640c05515c25a54f6b890c3b1343",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html": "af02b052108c4e3673c8274760ee1564e9ca52e980362a6c464c156732a3327a"
+      }
+    },
+    "CBLNC-CALL-005": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "White is the premarking color.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 87-122(c)(1)",
+          "quote": "Premarking shall be made with soluble white paint, white flags, or white stakes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4217cf76ba716afd5ed12c29298f794aaff7718a8905f3897b1e27f101fcea58",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 87-122(c)(1) requires premarking with soluble white paint, white flags or white stakes. Yellow and orange are colors operators use for gas and communication lines, and pink marks survey points, so none is allowed for the excavator's own outline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_87/GS_87-122.html": "af02b052108c4e3673c8274760ee1564e9ca52e980362a6c464c156732a3327a"
+      }
+    },
+    "CBLNC-ERO-001": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "The Act's 21-day limit for stabilizing exposed slopes.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113A/GS_113A-57.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 113A-57(2)",
+          "quote": "slopes left exposed will, within 21 calendar days of completion of any phase of grading, be planted or otherwise provided with temporary or permanent ground cover, devices, or structures sufficient to restrain erosion"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "79194f76b9fbde13cb59510b76541ab176af05cd810b7ef97ff5532fed4b7528",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 113A-57(2) requires slopes left exposed to be planted or otherwise protected within 21 calendar days of completing any phase of grading. The stem names the Act, so shorter limits in a stormwater permit are not in play and are not offered. Twenty-eight, 30 and 90 days are not in the subdivision.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113A/GS_113A-57.html": "6c75b4d6dec83bb905cf385cf2461d0348e832de50679f1658ca8b8b9d417634"
+      }
+    },
+    "CBLNC-ERO-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Plan filed 30 or more days before.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113A/GS_113A-57.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 113A-57(4)",
+          "quote": "No person shall initiate any land-disturbing activity that will disturb more than one acre on a tract unless, 30 or more days prior to initiating the activity, an erosion and sedimentation control plan for the activity is filed"
+        },
+        {
+          "claim": "The express permit exception.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113A/GS_113A-57.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 113A-57(4)",
+          "quote": "may be filed less than 30 days prior to initiation of a land-disturbing activity if the plan is submitted under an approved express permit program"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e3638d20837b1873ca55aa61fe7dd829d1273aca2f51cba7228e800018824eb9",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 113A-57(4) bars disturbing more than one acre unless a plan is filed 30 or more days before and approved, and allows less only under an approved express permit program, which the stem excludes. Three acres is over the one-acre trigger. Ten and 15 days are too late and 45 is more than the statute asks.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_113A/GS_113A-57.html": "6c75b4d6dec83bb905cf385cf2461d0348e832de50679f1658ca8b8b9d417634"
+      }
+    },
+    "CBLNC-SAF-020": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Construction disturbing one acre or more is covered, and smaller sites in a larger plan that will disturb one acre.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec122-26.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 122.26(b)(15)(i)",
+          "quote": "Construction activities including clearing, grading, and excavating that result in land disturbance of equal to or greater than one acre and less than five acres. Small construction activity also includes the disturbance of less than one acre of total land area that is part of a larger common plan of development or sale if the larger common plan will ultimately disturb equal to or greater than one and less than five acres."
+        },
+        {
+          "claim": "Small construction activity needs an NPDES permit.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec122-26.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 122.26(a)(9)(i)(B)",
+          "quote": "The discharge is a storm water discharge associated with small construction activity pursuant to paragraph (b)(15) of this section"
+        },
+        {
+          "claim": "Larger sites of five acres or more are covered as construction activity too.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec122-26.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 122.26(b)(14)(x)",
+          "quote": "Construction activity including clearing, grading and excavation, except operations that result in the disturbance of less than five acres of total land area."
+        },
+        {
+          "claim": "Both kinds of discharger must have permit coverage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec122-26.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 122.26(c)(1)",
+          "quote": "with small construction activity are required to apply for an individual permit or seek coverage under a promulgated storm water general permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d0f112b9f145b2d1e09cda681f18f70bcbaa7790480b66c48c2d4358be3dd88",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "40 CFR 122.26(b)(15)(i) defines small construction activity from one acre up, (a)(9)(i)(B) and (c)(1) require a permit or general permit coverage for it, and (b)(14)(x) covers five acres or more. The stem excludes a larger common plan, so half an acre is not covered, while five and ten acres are above where the duty starts. The explanation states the common plan rule as the regulation does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec122-26.pdf": "aacfd1704e57cd58c27c4c3dcbdb10aa7852aa75af06bf21a53105a23225a22f"
+      }
+    },
+    "CBLNC-PAY-001": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Payment within seven days of receipt.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-3.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-3",
+          "quote": "within seven days of receipt by the contractor or subcontractor of each periodic or final payment"
+        },
+        {
+          "claim": "The subcontractor must have performed.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-3.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-3",
+          "quote": "When a subcontractor has performed in accordance with the provisions of his contract, the contractor shall pay to his subcontractor"
+        },
+        {
+          "claim": "Chapter 22C does not apply to residential contractors or small residential projects, so the question is limited to commercial work.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "The provisions of this Chapter shall not be applicable to residential contractors as defined in G.S. 87 10(1a)"
+        },
+        {
+          "claim": "Residential improvements of 12 or fewer units are outside the Chapter.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "or to improvements to real property intended for residential purposes which consist of 12 or fewer residential units"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e46877ed97110ed71dcbba185919b91810fd137b853abb225dd2a009534e6353",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 22C-3 requires the contractor to pay a subcontractor that has performed within seven days of receiving each periodic or final payment. G.S. 22C-6 excludes residential contractors and small residential projects, and the stem says commercial. Ten, 14 and 21 days are all later than the statute allows.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-3.html": "9dd9abdfbb00cce1678f988a26a2a045dba21796b593823a4c33ee9f36305cf4",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html": "8319ff378c1661aaebc2643fb7d684dc0525df896296a4feaaae40ffa47940bf"
+      }
+    },
+    "CBLNC-PAY-002": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Interest applies after more than seven days.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-5.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-5",
+          "quote": "Should any periodic or final payment to a subcontractor be delayed by more than seven days after receipt of periodic or final payment by the contractor or subcontractor"
+        },
+        {
+          "claim": "One percent per month from the eighth day.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-5.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-5",
+          "quote": "shall pay his subcontractor interest, beginning on the eighth day, at the rate of one percent (1%) per month or a fraction thereof on such unpaid balance as may be due"
+        },
+        {
+          "claim": "Chapter 22C does not apply to residential contractors or small residential projects, so the question is limited to commercial work.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "The provisions of this Chapter shall not be applicable to residential contractors as defined in G.S. 87 10(1a)"
+        },
+        {
+          "claim": "Residential improvements of 12 or fewer units are outside the Chapter.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "or to improvements to real property intended for residential purposes which consist of 12 or fewer residential units"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "438c1593cdab387fbc20894625681e0daf9fbe07e2083bae60989a602e1a0e7e",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 22C-5 gives interest from the eighth day at one percent per month or fraction on the unpaid balance once payment is delayed more than seven days after the contractor's receipt; the explanation states that starting point. The commercial limit fits G.S. 22C-6. Half, one and a half and two percent are not the statutory rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-5.html": "44e6b6b205025a75b6cfc0012bea11bc61d148e730f860d30c12d5ae5eae043e",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html": "8319ff378c1661aaebc2643fb7d684dc0525df896296a4feaaae40ffa47940bf"
+      }
+    },
+    "CBLNC-PAY-003": {
+      "author": "builder-contractorlaw-nc",
+      "citations": [
+        {
+          "claim": "Pay-if-paid terms are unenforceable.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-2",
+          "quote": "Payment by the owner to a contractor is not a condition precedent for payment to a subcontractor and payment by a contractor to a subcontractor is not a condition precedent for payment to any other subcontractor, and an agreement to the contrary is unenforceable."
+        },
+        {
+          "claim": "A subcontractor that performs is entitled to payment.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-2.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-2",
+          "quote": "Performance by a subcontractor in accordance with the provisions of its contract shall entitle it to payment from the party with whom it contracts."
+        },
+        {
+          "claim": "Chapter 22C does not apply to residential contractors or small residential projects, so the question is limited to commercial work.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "The provisions of this Chapter shall not be applicable to residential contractors as defined in G.S. 87 10(1a)"
+        },
+        {
+          "claim": "Residential improvements of 12 or fewer units are outside the Chapter.",
+          "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html",
+          "edition": "North Carolina General Statutes, section page read 2026-12-22",
+          "locator": "G.S. 22C-6",
+          "quote": "or to improvements to real property intended for residential purposes which consist of 12 or fewer residential units"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "578d90dafadcec632dc79926b5d1d1281e4f4e220fa1951d255978435d09c8b4",
+        "reviewer": "reader-contractorlaw-nc",
+        "reason": "G.S. 22C-2 says the owner's payment is not a condition precedent to paying a subcontractor and that an agreement to the contrary is unenforceable, while performance entitles the subcontractor to payment. That defeats both enforceable options, and since a signed agreement is exactly what the section voids, signature cannot save the term. The commercial premise keeps the case inside G.S. 22C-6.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-2.html": "f2119a0949b69f23f68dc230d2b79e72aeaae914d842013cd05904155e5045ab",
+        "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_22C/GS_22C-6.html": "8319ff378c1661aaebc2643fb7d684dc0525df896296a4feaaae40ffa47940bf"
+      }
+    }
+  }
+}

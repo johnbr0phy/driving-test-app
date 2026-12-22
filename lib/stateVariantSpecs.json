@@ -13204,6 +13204,406 @@
         "taNCRights": "Easements, Liens & Unit Ownership",
         "taNCTransfers": "Deeds, Foreclosure & Other Transfers"
       }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 10898750,
+      "examLabel": "Florida Title Agent",
+      "fullName": "Florida title insurance agent exam",
+      "total": 70,
+      "general": 9,
+      "passPct": 70,
+      "blueprint": {
+        "flTitleRules": 10,
+        "flTitlePolicy": 10,
+        "flTitleSearch": 8,
+        "flTitleExam": 14,
+        "flTitleClosing": 15,
+        "flTitleEscrow": 7,
+        "flTitleLicense": 6
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Based on the Florida title insurance outline effective January 1, 2027, current Florida law and the 2021 ALTA forms filed in Florida. Independent practice, not affiliated with Pearson VUE, ALTA or the Florida Department of Financial Services.",
+      "passLine": "The real exam needs 70% of the 70 scored questions.",
+      "trainingCovers": "Florida title rules, licensing, policies, title examination, closing and escrow",
+      "setNames": {
+        "1": "Florida Rules & Licensing",
+        "2": "Policies, Commitments & Searches",
+        "3": "Florida Title Examination",
+        "4": "Closing & Escrow"
+      },
+      "setCategories": {
+        "1": [
+          "flTitleRules",
+          "flTitleLicense"
+        ],
+        "2": [
+          "flTitlePolicy",
+          "flTitleSearch"
+        ],
+        "3": [
+          "flTitleExam"
+        ],
+        "4": [
+          "flTitleClosing",
+          "flTitleEscrow"
+        ]
+      },
+      "heroLead": "Florida title rules, policies, searches, closing and escrow.",
+      "testsHeading": "Full-length practice exam · 70 questions weighted to the 2027 outline",
+      "note": "70 items on the seven area percentages of the Florida title outline (Pearson VUE #121003, effective January 1, 2027), largest remainder. 70 scored plus 5 pretest questions, 90 minutes, 70% to pass; the practice leaves the pretest items out. 9 adapted national items and 61 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "flTitleRules": "Rules, Regulations & Statutes",
+        "flTitlePolicy": "Policies & Commitments",
+        "flTitleSearch": "Florida: Title Searches",
+        "flTitleExam": "Florida: Examination of Title",
+        "flTitleClosing": "Florida: Closing Procedures",
+        "flTitleEscrow": "Florida: Escrow Handling",
+        "flTitleLicense": "Florida: Agent & Agency Licensing"
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "idBase": 19374950,
+      "examLabel": "South Carolina Title Agent",
+      "fullName": "South Carolina title insurance producer exam",
+      "total": 60,
+      "general": 8,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "taSCLaw": 9,
+        "taSCProperty": 20,
+        "taSCPolicy": 13,
+        "taSCClearing": 18
+      },
+      "vendor": "Pearson VUE",
+      "sourceLine": "Source-checked practice on the Pearson VUE South Carolina title insurance producer outline (effective Sep 15, 2026), current South Carolina law and the 2021 ALTA forms. Not affiliated with the South Carolina Department of Insurance, ALTA or Pearson VUE; confirm rules in official materials.",
+      "passLine": "Aim for 70% in practice. The real exam needs a reported score of 70, which is not a percentage of questions correct.",
+      "trainingCovers": "state insurance law, real property, title policies and clearing title",
+      "setNames": {
+        "1": "South Carolina Insurance Law",
+        "2": "Real Property & Recording",
+        "3": "Title Policies & Principles",
+        "4": "Exceptions & Clearing Title"
+      },
+      "setCategories": {
+        "1": [
+          "taSCLaw"
+        ],
+        "2": [
+          "taSCProperty"
+        ],
+        "3": [
+          "taSCPolicy"
+        ],
+        "4": [
+          "taSCClearing"
+        ]
+      },
+      "heroLead": "South Carolina license law, deeds, title policies, liens and foreclosure.",
+      "testsHeading": "Full-length practice exam · 60 questions weighted to the Pearson VUE outline",
+      "note": "60 items at the exact topic counts of the Pearson VUE South Carolina title insurance producer outline (publication 125010, effective September 15, 2026): laws and regulations 9, real property 20, title and general insurance principles 13, exceptions and clearing title 18. Exam InsSC-Title10: 60 questions, 65 minutes (handbook 125000). The pass mark is a reported score of 70 on a 0 to 100 scale that the handbook says is not a percentage correct, so 70 is a practice target. 8 adapted national items and 52 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "taSCLaw": "South Carolina Insurance Law",
+        "taSCProperty": "Real Property",
+        "taSCPolicy": "Title and General Insurance Principles",
+        "taSCClearing": "Title Exceptions and Clearing Title"
+      }
+    }
+  ],
+  "pesticide": [
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "idBase": 19207450,
+      "examLabel": "North Carolina Pesticide Core Exam",
+      "fullName": "North Carolina pesticide applicator core exam",
+      "total": 100,
+      "general": 70,
+      "passPct": 70,
+      "blueprint": {
+        "pestNCLicense": 9,
+        "pestNCSupervise": 9,
+        "pestNCRules": 12,
+        "pestLaws": 5,
+        "pestLabel": 10,
+        "pestMgmt": 8,
+        "pestForm": 8,
+        "pestHazard": 10,
+        "pestPpe": 7,
+        "pestEnv": 9,
+        "pestStore": 5,
+        "pestApply": 8
+      },
+      "vendor": "NCDA&CS",
+      "sourceLine": "Based on the federal core standards North Carolina adopts (40 CFR 171.103), the North Carolina Pesticide Law of 1971 and the state rules amended November 1, 2024. Independent practice, unaffiliated with NCDA&CS.",
+      "trainingCovers": "North Carolina licensing, supervision and records, federal law and labels, pests, hazards and PPE, the environment, storage and application",
+      "setNames": {
+        "1": "North Carolina Pesticide Law",
+        "2": "Federal Law, Labels & Formulations",
+        "3": "Pests, Hazards & PPE",
+        "4": "Environment, Storage & Application"
+      },
+      "setCategories": {
+        "1": [
+          "pestNCLicense",
+          "pestNCSupervise",
+          "pestNCRules"
+        ],
+        "2": [
+          "pestLaws",
+          "pestLabel",
+          "pestForm"
+        ],
+        "3": [
+          "pestMgmt",
+          "pestHazard",
+          "pestPpe"
+        ],
+        "4": [
+          "pestEnv",
+          "pestStore",
+          "pestApply"
+        ]
+      },
+      "heroLead": "Study by topic or take a 100-question practice exam. The real core exam is closed book and includes North Carolina's updated rules. The state publishes no question count.",
+      "testsHeading": "Full practice exam with 100 questions, our choice of length",
+      "passLine": "The passing grade is 70. The 100-question length and topic split are our practice choices.",
+      "note": "North Carolina pesticide Core exam, given by NCDA&CS in person or online with Everblue proctoring, closed book (exam page and online guidelines checked 2026-12-22). Passing grade 70 (02 NCAC 09L .0517). NCDA&CS publishes no question count, no core time limit, no topic weights and no state-law share, so 100 questions, the topic split and the 30 North Carolina items are Tigertest's practice choices, not official figures. The outline is 02 NCAC 09L .0531(a)-(b), which adopts the core standards of 40 CFR 171.103. The exam page says all Core exams after 7/1/2025 include questions on the state's updated rules. 31 adapted national items and 69 new items. Written core exam only; category exams are not modelled. Dashboard: four training sets, three short tests and the full exam (eight steps).",
+      "categoryLabels": {
+        "pestNCLicense": "North Carolina Licensing & Certification",
+        "pestNCSupervise": "North Carolina Supervision of Noncertified Applicators",
+        "pestNCRules": "North Carolina Records, Storage & Application Rules",
+        "pestLaws": "Federal Pesticide Laws",
+        "pestLabel": "Labels & Labeling",
+        "pestMgmt": "Pests & Pest Management",
+        "pestForm": "Pesticides & Formulations",
+        "pestHazard": "Pesticide Hazards & First Aid",
+        "pestPpe": "Personal Protective Equipment",
+        "pestEnv": "Pesticides in the Environment",
+        "pestStore": "Transport, Storage, Disposal & Spills",
+        "pestApply": "Equipment, Calibration & Application"
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "idBase": 17361150,
+      "examLabel": "Virginia Commercial Core Exam",
+      "fullName": "Virginia commercial pesticide applicator core exam",
+      "total": 100,
+      "general": 71,
+      "passPct": 70,
+      "passIsTarget": true,
+      "blueprint": {
+        "pestVALicense": 14,
+        "pestVARecords": 8,
+        "pestVAUse": 7,
+        "pestLaws": 6,
+        "pestLabel": 11,
+        "pestMgmt": 10,
+        "pestForm": 5,
+        "pestHazard": 9,
+        "pestPpe": 7,
+        "pestEnv": 11,
+        "pestStore": 5,
+        "pestApply": 7
+      },
+      "categoryLabels": {
+        "pestVALicense": "Virginia: Certification & Licensing",
+        "pestVARecords": "Virginia: Records & Accident Reports",
+        "pestVAUse": "Virginia: Containers, Products & Penalties",
+        "pestLaws": "Federal Pesticide Laws",
+        "pestLabel": "Pesticide Labeling",
+        "pestMgmt": "Pest Management & IPM",
+        "pestForm": "Formulations & Adjuvants",
+        "pestHazard": "Hazards & First Aid",
+        "pestPpe": "Personal Protective Equipment",
+        "pestEnv": "Pesticides in the Environment",
+        "pestStore": "Transport, Storage & Spills",
+        "pestApply": "Mixing, Calibration & Application"
+      },
+      "vendor": "VDACS",
+      "sourceLine": "Source-checked practice on the seven areas of 2VAC5-685-90, Virginia pesticide law and the National Pesticide Applicator Certification Core Manual. Not affiliated with the Virginia Department of Agriculture and Consumer Services (VDACS); confirm rules in official VDACS materials.",
+      "passLine": "VDACS materials we checked state no passing score, so aim for 70% as a practice target.",
+      "trainingCovers": "Virginia pesticide law, federal law, labels, pests, safety, the environment and application",
+      "setNames": {
+        "1": "Virginia Pesticide Law",
+        "2": "Federal Laws, Labels & Formulations",
+        "3": "Pests, Hazards & Protective Equipment",
+        "4": "Environment, Storage & Application"
+      },
+      "setCategories": {
+        "1": [
+          "pestVALicense",
+          "pestVARecords",
+          "pestVAUse"
+        ],
+        "2": [
+          "pestLaws",
+          "pestLabel",
+          "pestForm"
+        ],
+        "3": [
+          "pestMgmt",
+          "pestHazard",
+          "pestPpe"
+        ],
+        "4": [
+          "pestEnv",
+          "pestStore",
+          "pestApply"
+        ]
+      },
+      "heroLead": "Virginia pesticide law plus the core safety topics every commercial applicator needs.",
+      "testsHeading": "Full-length practice exam · 100 questions, our choice of length, 71 core and 29 Virginia",
+      "note": "VDACS Office of Pesticide Services Commercial Core examination. The VDACS page and commercial packet (opened 2026-12-22) state no question count, time limit or passing score, so 100 questions, the split by topic and the 70% target are Tigertest's choice. Outline: 2VAC5-685-90 B, seven areas without weights. 18 adapted national items and 82 new items, 29 of them in the Virginia law categories. The Registered Technician and category exams are not modelled. Dashboard: four training sets (29, 22, 26 and 23 questions), three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "idBase": 18232500,
+      "examLabel": "Georgia General Standards Exam",
+      "fullName": "Georgia pesticide applicator General Standards exam",
+      "total": 100,
+      "general": 77,
+      "passPct": 70,
+      "blueprint": {
+        "pestGALicense": 9,
+        "pestGASupervise": 6,
+        "pestGARecords": 8,
+        "pestLaws": 4,
+        "pestMgmt": 8,
+        "pestLabel": 10,
+        "pestForm": 10,
+        "pestHazard": 10,
+        "pestPpe": 6,
+        "pestEnv": 10,
+        "pestStore": 7,
+        "pestApply": 12
+      },
+      "categoryLabels": {
+        "pestGALicense": "Georgia: Licensing & Contractors",
+        "pestGASupervise": "Georgia: Supervising Uncertified Applicators",
+        "pestGARecords": "Georgia: Records, Posting & Vehicle Marking",
+        "pestLaws": "Federal Pesticide Laws",
+        "pestMgmt": "Pest Management & IPM",
+        "pestLabel": "Pesticide Labeling",
+        "pestForm": "Formulations & Adjuvants",
+        "pestHazard": "Pesticide Hazards & First Aid",
+        "pestPpe": "Personal Protective Equipment",
+        "pestEnv": "Pesticides in the Environment",
+        "pestStore": "Transport, Storage & Emergencies",
+        "pestApply": "Mixing, Calibration & Application"
+      },
+      "vendor": "Georgia Department of Agriculture",
+      "sourceLine": "Based on Georgia's pesticide rules (Chapter 40-21, versions effective December 21, 2026), Georgia pesticide law, 40 CFR and the National Pesticide Applicator Certification Core Manual. Independent practice, unaffiliated with the Georgia Department of Agriculture.",
+      "passLine": "The real exam requires 70 percent. You also need to pass at least one category exam, which is not covered here.",
+      "trainingCovers": "Georgia and federal pesticide law, labels, formulations, safety, the environment and application",
+      "setNames": {
+        "1": "Georgia & Federal Pesticide Law",
+        "2": "Pests, Labels & Formulations",
+        "3": "Hazards, PPE & Storage",
+        "4": "Environment & Application"
+      },
+      "setCategories": {
+        "1": [
+          "pestGALicense",
+          "pestGASupervise",
+          "pestGARecords",
+          "pestLaws"
+        ],
+        "2": [
+          "pestMgmt",
+          "pestLabel",
+          "pestForm"
+        ],
+        "3": [
+          "pestHazard",
+          "pestPpe",
+          "pestStore"
+        ],
+        "4": [
+          "pestEnv",
+          "pestApply"
+        ]
+      },
+      "heroLead": "Practice 23 questions on Georgia rules and 77 on the general standards. The real exam allows 2.5 hours.",
+      "testsHeading": "Full practice exam with 100 questions, a length we chose because Georgia does not publish one",
+      "note": "Georgia Department of Agriculture General Standards exam for commercial applicators, taken by computer at technical colleges (gapestexam.com). Official: 70 percent (exam page and Rule 40-21-3-.01), 2.5 hour limit, $45 testing center fee, ten outline areas in Rule 40-21-3-.01(a), effective December 21, 2026. Not published: the number of questions and the weight of each area, so the 100 questions and their split are Tigertest's practice choices. 13 adapted national items and 87 new items. Category exams and the structural pest control exams are not modelled. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "idBase": 10921850,
+      "examLabel": "Pennsylvania Pesticide Applicator Core Exam",
+      "fullName": "Pennsylvania commercial and public pesticide applicator Core exam",
+      "total": 50,
+      "general": 36,
+      "passPct": 70,
+      "blueprint": {
+        "pestPALicense": 6,
+        "pestPARules": 8,
+        "pestLaws": 3,
+        "pestLabel": 6,
+        "pestForm": 3,
+        "pestApply": 5,
+        "pestHazard": 4,
+        "pestPpe": 4,
+        "pestMgmt": 4,
+        "pestEnv": 4,
+        "pestStore": 3
+      },
+      "categoryLabels": {
+        "pestPALicense": "Pennsylvania Certification & Licensing",
+        "pestPARules": "Pennsylvania Records, Notices & Use Rules",
+        "pestLaws": "Label Law & Federal Rules",
+        "pestLabel": "Pesticide Labeling",
+        "pestForm": "Formulations & Adjuvants",
+        "pestApply": "Equipment, Calibration & Application",
+        "pestHazard": "Hazards & First Aid",
+        "pestPpe": "Personal Protective Equipment",
+        "pestMgmt": "Pest Management & IPM",
+        "pestEnv": "Pesticides in the Environment",
+        "pestStore": "Storage & Spills"
+      },
+      "vendor": "Pennsylvania Department of Agriculture",
+      "sourceLine": "Based on the Pennsylvania Department of Agriculture's exam page, 7 Pa. Code Chapter 128, federal pesticide rules and the National Pesticide Applicator Certification Core Manual. Independent practice, unaffiliated with the department.",
+      "trainingCovers": "Pennsylvania pesticide law, labels, formulations, application, hazards, protective equipment, pests, the environment and storage",
+      "setNames": {
+        "1": "Pennsylvania & Federal Pesticide Law",
+        "2": "Labels, Formulations & Application",
+        "3": "Hazards, First Aid & PPE",
+        "4": "Pests, Environment & Storage"
+      },
+      "setCategories": {
+        "1": [
+          "pestPALicense",
+          "pestPARules",
+          "pestLaws"
+        ],
+        "2": [
+          "pestLabel",
+          "pestForm",
+          "pestApply"
+        ],
+        "3": [
+          "pestHazard",
+          "pestPpe"
+        ],
+        "4": [
+          "pestMgmt",
+          "pestEnv",
+          "pestStore"
+        ]
+      },
+      "heroLead": "The real Core exam has 50 multiple choice questions, and so does this form. Start with Pennsylvania pesticide law.",
+      "testsHeading": "Full practice exam with 50 questions",
+      "passLine": "You need 35 of 50 (70%) on the Core exam.",
+      "note": "Pennsylvania commercial/public applicator Core exam, PDA exam page read 2026-12-22: 50 multiple choice questions, 35 to pass. No time limit is published for one exam (PDA sessions last 3 hours and may cover several exams). 7 Pa. Code 128.43(a) lists the areas of knowledge without weights, so the split is Tigertest's practice choice. 12 adapted national items and 38 new items, 14 of them on Pennsylvania rules. Category exams and the private applicator exam are not modelled. Dashboard: four training sets (17, 14, 8 and 11 questions), three short tests and the full exam, eight steps."
     }
   ]
 }

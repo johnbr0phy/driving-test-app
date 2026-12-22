@@ -21,6 +21,7 @@ const FAMILIES = {
   realestatebroker: ['realestatebroker', 'realestatebroker'],
   adjuster: ['adjuster', 'adjuster'],
   titleagent: ['titleagent', 'title-agent'],
+  pesticide: ['pesticide', 'pesticide-applicator'],
 };
 // State banks built elsewhere (notary CA and NY come from tools/fastbuild/build_bank.py).
 const BUILT_ELSEWHERE = { notary: ['ca', 'ny'] };

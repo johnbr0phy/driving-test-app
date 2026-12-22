@@ -20,9 +20,8 @@ concurrency:
 jobs:
   checks:
     runs-on: ubuntu-latest
-    # The evidence step reloads every source changed since production, 17 minutes
-    # after a day without a release (Dec 22 2026). A timeout blocks the release,
-    # which makes the next run longer still, so leave plenty of room.
+    # On main the evidence step re-reads every bank changed since the last release. After a
+    # few blocked releases that alone took 16 minutes, and 20 was not enough (Dec 22 2026).
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4

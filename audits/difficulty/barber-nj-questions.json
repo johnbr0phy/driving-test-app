@@ -1,0 +1,1373 @@
+{
+  "author": "builder-barber-nj",
+  "novice": "novice-reader-barber-nj",
+  "choices": "choices-reader-barber-nj",
+  "reviewer": "subject-reviewer-barber-nj",
+  "items": {
+    "BARBERNJ-LAW-001": {
+      "mistakes": {
+        "1": "Uses the base figure and forgets the extra space for added stations",
+        "2": "Adds 50 square feet once instead of once per extra station",
+        "3": "Adds 50 square feet for all five stations instead of only those over two"
+      },
+      "defence": "",
+      "revision": "e24ef5daa25d40846fa068f96e8c364610648ff982f849ce1d53091ef250d372",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey floor space rule per number of stations.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-LAW-002": {
+      "mistakes": {
+        "0": "Groups relaxing with permanent waving as one chemical service barred to barbers",
+        "1": "Thinks lightening hair is salon work outside the barbering definition",
+        "2": "Assumes massage belongs only to skin care or cosmetology licenses"
+      },
+      "defence": "",
+      "revision": "987a4cb098ed168d1829377668a8366134471f04089567b93e100e59ac2efed0",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey statutory difference between barbering and cosmetology services.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERNJ-LAW-003": {
+      "mistakes": {
+        "1": "Thinks one full year of licensed work is enough to manage others",
+        "2": "Guesses a middle figure, as for a supervisor in many trades",
+        "3": "Confuses the overseer with board members, who need at least five years in practice"
+      },
+      "defence": "",
+      "revision": "7363edfed9ea1bc8242e447c1c05111a77fa2286e5b8d76cfd842325553ae40b",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey experience requirement for the overseeing barber.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-LAW-004": {
+      "mistakes": {
+        "0": "Believes singeing is an outdated flame service that the state has banned",
+        "1": "Thinks color work is reserved for cosmetologists",
+        "2": "Assumes wigs are goods and fall outside a barber's license"
+      },
+      "defence": "",
+      "revision": "0b477b1021a38fd581edcff47aa6ba52b23fe4028cc00826e040931cadaa87f2",
+      "novice": "knowledge",
+      "rule": "Must know the limits of the New Jersey barber license.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERNJ-LAW-005": {
+      "mistakes": {
+        "0": "Uses the skin care specialty course length",
+        "2": "Uses the beauty culture course length",
+        "3": "Uses the cosmetology and hairstyling course length"
+      },
+      "defence": "All four are real New Jersey course lengths, so the figures give no hint. The learner must match 900 to barbering.",
+      "revision": "ec05e125a3c7df43aebfa13acfca351b35d2a663e32c807bbee4954f7cb853d4",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey barber course hours.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-001": {
+      "mistakes": {
+        "0": "Focuses on ringworm as the main barbershop risk",
+        "1": "Mixes up disinfecting tools with sterilizing them",
+        "3": "Thinks killing common bacteria is all the rule asks for"
+      },
+      "defence": "All four are real label claims. Only the New Jersey rule tells the learner that the tuberculocidal claim is the one demanded.",
+      "revision": "0a63828c5217e9cb312b1f042d11b61a5a5471110c011a87f1d76481b27f8e40",
+      "novice": "knowledge",
+      "rule": "Must know the kill claim New Jersey requires; several claims sound plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-002": {
+      "mistakes": {
+        "1": "Carries over the idea of acid-balanced shampoo to tool cleaning",
+        "2": "Knows enzyme cleaners from medical instrument care and assumes the shop rule matches",
+        "3": "Assumes blood calls for the strongest cleaner"
+      },
+      "defence": "",
+      "revision": "66b19056ff33494138712b635e1fc59597229a1688effcb935443a9122e4850d",
+      "novice": "knowledge",
+      "rule": "Must know which detergent the New Jersey rule names for pre-cleaning.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-003": {
+      "mistakes": {
+        "0": "Thinks boiling-point heat is enough to sterilize",
+        "1": "Uses a hot-water sanitizing temperature",
+        "2": "Uses a dry-heat oven temperature for steam"
+      },
+      "defence": "Each figure belongs to a real heat method. The learner must know that pressure takes autoclave steam above boiling but not to oven heat.",
+      "revision": "90baecdbb34c0e099aef740ce7e37e94f0f70f66025096b89bf768f6bb5b2590",
+      "novice": "knowledge",
+      "rule": "Must know the autoclave temperature; 100, 121 and 177 C all look reasonable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-004": {
+      "mistakes": {
+        "0": "Assumes a vaccine must be offered almost at once",
+        "1": "Thinks of a one-month new-hire window",
+        "3": "Applies a usual 90-day probation period to the vaccine offer"
+      },
+      "defence": "",
+      "revision": "890e2cd5dce5dfb49e315503d672b7bba951d7ab2f7c05420ac7b95fbcc6242f",
+      "novice": "knowledge",
+      "rule": "Must know the federal 10 working day deadline for offering the vaccine.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-005": {
+      "mistakes": {
+        "0": "Links the hazard symbol with the yellow of general caution signs",
+        "2": "Thinks any bright fluorescent safety color is used for biohazards",
+        "3": "Confuses the biohazard label with blue mandatory-action or information signs"
+      },
+      "defence": "All options are bright sign colors. The learner must know the biohazard label from caution signs.",
+      "revision": "ccc23506122c398ef4cb81fd81226ac5ff437dc7e3a45eb3a195b957f4a19f28",
+      "novice": "knowledge",
+      "rule": "Must know the federal biohazard label color.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-006": {
+      "mistakes": {
+        "1": "Treats all hepatitis viruses as spread the same way",
+        "2": "Knows hepatitis C harms the liver and assumes it comes from tainted food",
+        "3": "Thinks HIV passes through ordinary contact with unwashed hands"
+      },
+      "defence": "",
+      "revision": "d2526fafc014fe8608af71f366edf9c82202b2f562a483b2f08f4e7eab2b849c",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis A spreads by the fecal-oral route while B, C and HIV are bloodborne.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERNJ-SCI-007": {
+      "mistakes": {
+        "0": "Thinks first aid sits with the hazard warnings",
+        "2": "Confuses treating a person with cleaning up a spill",
+        "3": "Confuses steps after exposure with gear that prevents it"
+      },
+      "defence": "All four sections deal with safety after or before contact. The number for first aid must be known from the sheet's fixed order.",
+      "revision": "090a2a6a58cdeaf066425db8c9f6c454e481b795d0890f8ecbd5913b27d490cf",
+      "novice": "knowledge",
+      "rule": "Must know the safety data sheet section numbering.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-INF-023": {
+      "mistakes": {
+        "0": "Thinks common staph skin infections are hard to clear because of spores",
+        "1": "Takes the hardiness of tuberculosis or the lasting course of syphilis for spores",
+        "3": "Confuses fungal spores and mite eggs with bacterial endospores"
+      },
+      "defence": "",
+      "revision": "c8bc0ee3fc623acd4f298c2a003dd8f22172df097595028ebf6b1ff7ed31377b",
+      "novice": "knowledge",
+      "rule": "Must know which bacteria form endospores.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-008": {
+      "mistakes": {
+        "0": "Mixes up the prefixes for cluster and chain",
+        "2": "Takes linked cells to mean cells joined in twos",
+        "3": "Knows some bacteria form chains but forgets that bacilli are rods"
+      },
+      "defence": "",
+      "revision": "5b0f21f9cc8428f322b3443530e224b47a9fbb8a765a029bafbfc0c89ba4edf0",
+      "novice": "knowledge",
+      "rule": "Must know strepto means chains versus staphylo clusters.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-009": {
+      "mistakes": {
+        "1": "Confuses the sheets with safety notices that must be posted",
+        "2": "Assumes the federal allowance for electronic access also satisfies New Jersey's wording",
+        "3": "Thinks each sheet must stay with its container, like a label"
+      },
+      "defence": "A computer file is allowed under federal practice, so common sense does not exclude it. The learner needs New Jersey's own binder rule.",
+      "revision": "5b8095415836b6644ec4eefb4838dea1093143b8dc09b96e0839751a966cbe9b",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey requirement on how safety data sheets are kept; computer file and beside product are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERNJ-SCI-010": {
+      "mistakes": {
+        "0": "Uses vector for anything that moves germs",
+        "2": "Takes carrier in its everyday sense of something that carries",
+        "3": "Thinks a surface where germs sit is a host"
+      },
+      "defence": "All four are infection-control terms for part of the transmission chain. The learner must know which one means an object.",
+      "revision": "dc2ec8db2a0d9f2a6a5f6859e82567db78394ee00538225720a57c49a208758e",
+      "novice": "knowledge",
+      "rule": "Must know the term fomite versus vector, carrier and reservoir.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-INF-003": {
+      "mistakes": {
+        "0": "Thinks FDA covers disinfectants as it does drugs and cosmetics",
+        "1": "Assumes the workplace safety agency registers products used at work",
+        "3": "Believes the agency that gives infection advice also approves the products"
+      },
+      "defence": "All four agencies touch shop health. The learner must know which one registers products rather than advises or inspects.",
+      "revision": "264168311f60858ac9ee48c619ea57be3eb5308aec07dda8256a8e4e685c92e9",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants rather than FDA, OSHA or CDC.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-011": {
+      "mistakes": {
+        "0": "Thinks of oily laundry and picks the liquid and grease class",
+        "1": "Assumes a shop fire starts in electrical equipment",
+        "2": "Does not know Class D is for metals and takes it as a leftover class"
+      },
+      "defence": "",
+      "revision": "010e75356957733080319d75b4e25cd043ecbeccb9a82828c29f9b8a185bf5ce",
+      "novice": "knowledge",
+      "rule": "Must know the fire class letters, cloth being Class A.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-026": {
+      "mistakes": {
+        "1": "Sees occipital in the name and thinks it turns the back of the head",
+        "2": "Confuses a cheek muscle with one that moves the side of the head",
+        "3": "Assumes a muscle on the side of the head turns it"
+      },
+      "defence": "All four names sound like head muscles. The learner must know which runs from breastbone and collarbone to the skull.",
+      "revision": "80cc0d9364fca483f0b24d7aa140490e2d4b0f13a4c1f21b8686f3367b80dafb",
+      "novice": "knowledge",
+      "rule": "Must know the sternocleidomastoid rotates the head.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-012": {
+      "mistakes": {
+        "0": "Takes the facial nerve to be the nerve that feels the face",
+        "1": "Links chewing with the tongue nerve",
+        "3": "Confuses the neck and shoulder nerve with the jaw nerve"
+      },
+      "defence": "",
+      "revision": "2276c36d33214fbddcdeb953a1d452509e8ad6c418883b75fcf5c2d0d91fe5a7",
+      "novice": "knowledge",
+      "rule": "Must know the trigeminal nerve is both facial sensory and chewing motor; facial nerve is the trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-013": {
+      "mistakes": {
+        "0": "Knows the lower jaw is curved and lies under the tongue",
+        "2": "Places the upper jaw bone near the mouth floor",
+        "3": "Confuses a skull bone with an uncommon name for a throat bone"
+      },
+      "defence": "",
+      "revision": "a17024be5d520511e94bd81931560dc40e9e526db1c0a8671e2a6831e45944a2",
+      "novice": "knowledge",
+      "rule": "Must know the hyoid bone.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-014": {
+      "mistakes": {
+        "0": "Mixes up the inner branch to the brain with the outer branch",
+        "1": "Thinks the artery under the collarbone feeds the face directly",
+        "3": "Assumes the artery that runs up through the neck bones supplies the neck and jaw"
+      },
+      "defence": "All four arteries pass through or near the neck. The learner must know which carotid branch stays outside the skull.",
+      "revision": "6bc6e669eaf772b1dbae335f70e35a625742d0777907ff3c1dc966008825eaf8",
+      "novice": "knowledge",
+      "rule": "Must know the external carotid supplies the face, unlike the internal carotid.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-015": {
+      "mistakes": {
+        "0": "Feels the jaw muscle in the cheek and assumes it presses the cheek",
+        "1": "Confuses the ring muscle of the eye with a cheek muscle",
+        "2": "Does not know this is a neck muscle that turns the head"
+      },
+      "defence": "",
+      "revision": "a65e609039e457d4e95e9d7f6543c56460ce2e335e2cdac70f141e03c169b721",
+      "novice": "knowledge",
+      "rule": "Must know the buccinator among facial muscles; masseter is a tempting cheek muscle.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-004": {
+      "mistakes": {
+        "0": "Thinks the short middle phase is short because cells divide fast",
+        "2": "Believes the hair rebuilds during its rest",
+        "3": "Thinks shedding is driven by rapid growth beneath"
+      },
+      "defence": "The four phase names give no clue to function. The learner must know which one means growth.",
+      "revision": "658eebf8e7a8916a936f25416cd857b2e16a0e7a76aaa68d3375e4d44ae29cc0",
+      "novice": "knowledge",
+      "rule": "Must know anagen is the growth phase.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-001": {
+      "mistakes": {
+        "0": "Thinks color sits on the visible outer layer",
+        "1": "Assumes the innermost core holds the pigment",
+        "3": "Confuses the source of nourishment with the place where pigment sits"
+      },
+      "defence": "All options are real hair structures. The learner must place pigment in the middle layer, not the outer one that is seen.",
+      "revision": "4ddcf90714a6d0e40f32656a3322f7d4a42a960bc6252beef38d796f66f0672f",
+      "novice": "knowledge",
+      "rule": "Must know pigment is in the cortex rather than medulla or cuticle.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-016": {
+      "mistakes": {
+        "1": "Thinks skin color is made where it is seen, at the surface",
+        "2": "Takes the granules in this layer for pigment",
+        "3": "Confuses the layer just above, which receives pigment, with where it is made"
+      },
+      "defence": "",
+      "revision": "976ace56b4fa7b4b25088e21f5f6ac40767256c04852b530c41f7230d8e8c1f1",
+      "novice": "knowledge",
+      "rule": "Must know melanocytes sit in the stratum basale.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-017": {
+      "mistakes": {
+        "0": "Reverses the order of the layers",
+        "1": "Skips the granular layer when listing the order",
+        "2": "Forgets that the clear layer is present only in thick skin"
+      },
+      "defence": "",
+      "revision": "5902c8bfee72a1cb328812f2e7c3feec0203b7d688c0fa8a44b3695b6e1b6ddf",
+      "novice": "knowledge",
+      "rule": "Must know thin skin lacks the stratum lucidum, putting granulosum next.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-003": {
+      "mistakes": {
+        "0": "Thinks the oil gland feeds the hair",
+        "1": "Confuses the muscle attached to the follicle with its supply line",
+        "3": "Assumes the layer wrapped round the root feeds it"
+      },
+      "defence": "",
+      "revision": "7ce2c7f93adcbc026845d6d128ced5101a2b366fce216a8af0a128d006ecd012",
+      "novice": "knowledge",
+      "rule": "Must know the dermal papilla supplies the growing hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-018": {
+      "mistakes": {
+        "0": "Swaps origin and insertion",
+        "1": "Confuses the middle of the muscle with an end",
+        "2": "Thinks ligaments, not muscle ends, attach muscle to bone"
+      },
+      "defence": "",
+      "revision": "ebff8a54ed0e6d2ab42f33bef19ab0120317d0f6aaa42735814f46f803b5d07f",
+      "novice": "knowledge",
+      "rule": "Must know insertion versus origin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-019": {
+      "mistakes": {
+        "0": "Confuses a sebaceous cyst with an infected boil",
+        "1": "Thinks any firm raised lump is a boil",
+        "3": "Confuses a small blister with a pus-filled boil"
+      },
+      "defence": "The four are all raised skin lesions. The learner must know which medical name goes with an infected follicle.",
+      "revision": "2d97fbe8eeed888cbf1701938b9856d49aa192390c5ebb9dbe8432e0f7e5406d",
+      "novice": "knowledge",
+      "rule": "Must know furuncle means boil.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-020": {
+      "mistakes": {
+        "0": "Picks the general word for a raised spot and misses that it is solid and lasts",
+        "1": "Confuses a flat color change with a raised mark",
+        "2": "Assumes swelling means pus"
+      },
+      "defence": "",
+      "revision": "f740513575bcbb5fe7566f37226bc808edb31bde4460ed84bb63372ed70b0ff8",
+      "novice": "knowledge",
+      "rule": "Must know wheal versus papule and macule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-021": {
+      "mistakes": {
+        "0": "Confuses a raised wart with a raised scar",
+        "2": "Takes a firm cyst under the skin for overgrown scar tissue",
+        "3": "Thinks a lasting acne lesion is a scar"
+      },
+      "defence": "",
+      "revision": "f79f7005f527afe7c912d6eace1a304cef22cddaf1c2acb5c96f75d3a53ba5ff",
+      "novice": "knowledge",
+      "rule": "Must know keloid is the raised excess scar.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-022": {
+      "mistakes": {
+        "1": "Mixes up lack of oil with lack of sweat",
+        "2": "Thinks this gland disorder concerns sweat rather than oil",
+        "3": "Knows the ending refers to sweat but misses that it means odor"
+      },
+      "defence": "",
+      "revision": "aec08bb3d21492c89f57c46494bc2c50b79b415d41de401df13d824ca795bf25",
+      "novice": "knowledge",
+      "rule": "Must know anhidrosis versus asteatosis (lack of oil) and bromhidrosis.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-023": {
+      "mistakes": {
+        "0": "Confuses splitting along the strand with beading",
+        "1": "Links an unfamiliar hair term with an odd strand shape, not extra growth",
+        "2": "Does not know this term refers only to color"
+      },
+      "defence": "",
+      "revision": "29693626e3b0ca6ed1f8220f707e593956538fa6339ca1265a2e6b14f3e0aa25",
+      "novice": "knowledge",
+      "rule": "Must know the term monilethrix for beaded hair.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-012": {
+      "mistakes": {
+        "0": "Confuses canities with trichoptilosis",
+        "2": "Confuses canities with alopecia",
+        "3": "Confuses canities with pityriasis"
+      },
+      "defence": "",
+      "revision": "b163cfbff32416f4cd3b44348920d3d234be3b87c74dee2103026a279e0fcab5",
+      "novice": "knowledge",
+      "rule": "Must know canities means gray hair.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-024": {
+      "mistakes": {
+        "1": "Mixes up the two parasites, mites and lice",
+        "2": "Thinks an itchy scalp problem in children is always ringworm",
+        "3": "Confuses a secondary skin infection from scratching with the infestation"
+      },
+      "defence": "",
+      "revision": "d0d19d57e86226ff650ff56bd458c4fe5ad750d100ef384ae6e5f169181bb036",
+      "novice": "knowledge",
+      "rule": "Must know pediculosis means lice infestation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-013": {
+      "mistakes": {
+        "0": "Thinks any patchy loss comes from pulling or friction",
+        "2": "Assumes all male hair loss is hereditary pattern loss",
+        "3": "Expects a skin rash of the beard to leave the patch"
+      },
+      "defence": "",
+      "revision": "ea7a29f607bc50043bac4b697be0c02ed66da3cb77f33792c303e0e14593b160",
+      "novice": "knowledge",
+      "rule": "Must know alopecia areata presents as sudden smooth round patches.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-SCI-025": {
+      "mistakes": {
+        "1": "Swaps reducing and oxidizing agents",
+        "2": "Thinks of carbon as a fuel that is added in reactions",
+        "3": "Links reduction in perms with the sulfur bonds it breaks"
+      },
+      "defence": "",
+      "revision": "4fe6a36584f5f9048f0dbcc5d512563943225ac5b12ce5cdde1c10cfd1d2fc23",
+      "novice": "knowledge",
+      "rule": "Must know reducing agents add hydrogen (item 3a54227c, \"adding hydrogen\" with option Reduction, can hint at this).",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-CHE-008": {
+      "mistakes": {
+        "0": "Thinks any solid put in a liquid makes a solution",
+        "1": "Confuses settled solids with oil and water that separate",
+        "3": "Confuses a physical mixture with a chemical joining"
+      },
+      "defence": "",
+      "revision": "78cd1dbb0fc4bd2765a5d3c9ab924620785d43bd0e60d081f9b086c1ad077101",
+      "novice": "knowledge",
+      "rule": "Must know the definition of a suspension versus emulsion and solution.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-CHE-003": {
+      "mistakes": {
+        "0": "Thinks each pH step doubles the strength",
+        "1": "Treats pH as a mild linear scale",
+        "2": "Uses the figure for two whole steps"
+      },
+      "defence": "",
+      "revision": "1ab7876d268478978d90ac0034a88d1ecfb9ec52f296b9dd3c256cfee36d327a",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, tenfold per unit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-001": {
+      "mistakes": {
+        "0": "Counts guard numbers in quarter inches, so two makes a half",
+        "1": "Remembers one guard size too short",
+        "3": "Thinks the guard number needed is higher because half an inch looks long"
+      },
+      "defence": "The numbers do not print the length. The learner must know the guard scale, where No. 4 is a half inch.",
+      "revision": "ae03826c23306e91c616c271d9179b2de5c954fb6d1a8c84e3b1d2f374cbb4de",
+      "novice": "knowledge",
+      "rule": "Must know clipper guard lengths by number.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-002": {
+      "mistakes": {
+        "0": "Confuses the finger in the hole with the one on the brace",
+        "2": "Holds shears like household scissors with the middle finger",
+        "3": "Thinks the pointing finger steadies the tool from the brace"
+      },
+      "defence": "",
+      "revision": "38d644ce16391e7901a8e9ebcaa91d83c0e50f0371d69f5c6ad820956cc46115",
+      "novice": "knowledge",
+      "rule": "Must know the little finger rests on the brace in the shear grip.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-003": {
+      "mistakes": {
+        "1": "Thinks a guard is fitted with the clipper turned over",
+        "2": "Assumes turning the clipper gives a deeper cut",
+        "3": "Links the turned clipper with following a comb"
+      },
+      "defence": "",
+      "revision": "8304177f32a506656320d33ffea977dd8d576f7b76ad3ba7d5d9188fbdcee7a4",
+      "novice": "knowledge",
+      "rule": "Must know the inverted clipper position is used for outlining; blending or bulk removal are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-TOO-006": {
+      "mistakes": {
+        "0": "Knows the edge leads but starts the stroke at the wrong end of the blade",
+        "1": "Uses the stropping direction, back leading, for the hone",
+        "2": "Mixes honing up with stropping and also reverses the ends"
+      },
+      "defence": "The four options pair the same two choices, so the wording gives no hint. The learner must know that the edge leads on the hone, unlike on the strop, and that the stroke starts at the heel.",
+      "revision": "160ab20902cd5278bfafd525bf26783f56c005e0d7c2c3363437a8ed87c0044b",
+      "novice": "knowledge",
+      "rule": "Must know that honing leads with the edge and draws from heel to point (stropping is the reverse, back first). The four options cross both variables evenly, so wording and elimination do not help.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERNJ-TOO-016": {
+      "mistakes": {
+        "0": "Places the little finger where the thumb goes",
+        "1": "Confuses the heel of the blade with the tail end of the razor",
+        "3": "Thinks the finger supports the blade from its back"
+      },
+      "defence": "All four are named razor parts. The learner must know the grip, in which the tang is a finger rest.",
+      "revision": "1a992cf4f2345bbb7b028a075d7c9f9dfa30dad1d0a2b8437de1598da02ce262",
+      "novice": "knowledge",
+      "rule": "Must know razor part names and the freehand grip; tang, heel, shank and back are indistinguishable to a novice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-004": {
+      "mistakes": {
+        "0": "Thinks a dangerous shock current is the trip setting",
+        "2": "Assumes the device trips at about half an amp",
+        "3": "Confuses the leakage setting with a fuse or breaker size"
+      },
+      "defence": "The options span a thousandfold range and mix units. The learner must know that the trip level is set at a harmless shock.",
+      "revision": "fe29a84707c145ecec6aa9557b3874cb849db073ef09785b0e4b0c85c33ba9b2",
+      "novice": "knowledge",
+      "rule": "Must know the ground fault trip current.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-005": {
+      "mistakes": {
+        "0": "Thinks the finger in the hole must be freed to hold the comb",
+        "1": "Thinks lifting off the brace is what palms the shears",
+        "2": "Believes the middle finger sits in a grip and is withdrawn"
+      },
+      "defence": "",
+      "revision": "c20bfc666926a1d7da4192cda83d51ee2b89ac76310acd072afdf3ae76045363",
+      "novice": "knowledge",
+      "rule": "Must know how shears are palmed; thumb and ring finger are both believable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-006": {
+      "mistakes": {
+        "1": "Assumes one unit serves two stations",
+        "2": "Thinks the first station is covered and each further station needs a unit",
+        "3": "Applies the per-station storage rule to the cleaning unit"
+      },
+      "defence": "",
+      "revision": "35bd43f9ed35135174ce743889339143d0fc0fb93448cf02f24cee2093b358d8",
+      "novice": "knowledge",
+      "rule": "Must know the New Jersey rule on how many ultrasonic units per number of stations; 4, 2 and 1 are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-007": {
+      "mistakes": {
+        "0": "Picks a fine-toothed shear without checking for a higher count",
+        "1": "Thinks a middle count makes the lightest cut",
+        "2": "Thinks fewer teeth means fewer hairs cut"
+      },
+      "defence": "",
+      "revision": "41080d643e05c3c82410e22bdc510278f9fd0bdf0468fe909cc4cd4239b4f07c",
+      "novice": "knowledge",
+      "rule": "One has to know which direction the tooth-count rule runs (more teeth meaning less hair removed, or the reverse); a guesser can narrow to the extremes, 7 or 40, but cannot choose between them from the stem or the order of the numbers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-TOOL-008": {
+      "mistakes": {
+        "0": "Takes the name ground fault to mean the ground wire is measured",
+        "2": "Thinks the two wires that should carry no voltage are compared",
+        "3": "Thinks leakage is measured against a cable shield"
+      },
+      "defence": "The device's name points toward the ground wire, which is wrong. The learner must know that it compares the two current-carrying wires.",
+      "revision": "83046183dc7bd16c15004d3d28ed284a8ee2e8022204242f1002e7fce23c96b5",
+      "novice": "knowledge",
+      "rule": "Must know a GFI compares hot and neutral current; hot and ground is an equally tempting pair given the device's name.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERNJ-CON-014": {
+      "mistakes": {
+        "1": "Reverses the meaning of a smooth feel",
+        "2": "Confuses the finger slide with the stretch test",
+        "3": "Thinks the feel of a strand shows how many hairs there are"
+      },
+      "defence": "",
+      "revision": "51f7db0472cf9d27c5c6bd619dc9aae03b72b8732b90511d26be89e69a7eba30",
+      "novice": "knowledge",
+      "rule": "Must know the finger test reads smoothness as low porosity rather than density or elasticity.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-001": {
+      "mistakes": {
+        "0": "Thinks front and back are enough",
+        "2": "Leaves out one of the four areas",
+        "3": "Thinks every section of the head must be sampled"
+      },
+      "defence": "",
+      "revision": "4ed56aac400650d851b2aaf06cd173141439b72cb7fbd85bd70ec0f76faceff0",
+      "novice": "knowledge",
+      "rule": "Must know the number of sample areas in the finger porosity test.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-002": {
+      "mistakes": {
+        "0": "Thinks dark hair looks fuller and so has more hairs",
+        "1": "Assumes the most common color has the most hairs",
+        "3": "Takes the coarse, thick look of red hair for a high count"
+      },
+      "defence": "",
+      "revision": "dd0dade7cc3183fd26710a6f08c8843bb32b4bb3b78c0efb8a1435bcf41aa84d",
+      "novice": "knowledge",
+      "rule": "Must know which natural color has the highest density.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-003": {
+      "mistakes": {
+        "1": "Thinks layers always add fullness",
+        "2": "Thinks stacked weight at the back is the standard advice for fine hair",
+        "3": "Thinks softened ends make fine hair look fuller"
+      },
+      "defence": "",
+      "revision": "592631a7b6cf2a196786344ba5a57b5db51e71ec935e25c5bddf14f77b392e1e",
+      "novice": "knowledge",
+      "rule": "Must know a blunt cut makes fine hair look thicker; a novice may well pick the layered cut.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-004": {
+      "mistakes": {
+        "0": "Links all hair damage with the outer layer",
+        "2": "Assumes the core of the hair gives it spring",
+        "3": "Thinks strand strength is set at the root"
+      },
+      "defence": "All four are real structures. The learner must link stretch and return with the bonds in the cortex.",
+      "revision": "b735ec224be0e81d1d5562869c037f9946dd6b983a23f32199d44668d8ec25ae",
+      "novice": "knowledge",
+      "rule": "Must know elasticity comes from the cortex.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-005": {
+      "mistakes": {
+        "0": "Thinks dry hair hardly stretches at all",
+        "1": "Uses the wet hair figure for dry hair",
+        "3": "Overestimates the stretch of healthy hair"
+      },
+      "defence": "The wet figure is among the options and looks right to anyone who remembers one number. The learner must match 20 percent to dry hair.",
+      "revision": "335d8976b880563a23e3d1b6eba23b83eaa19c01dd7da33e7fa5c16cc425a46c",
+      "novice": "knowledge",
+      "rule": "Must know the elasticity figure of about 50 percent for dry hair.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERNJ-HAIR-006": {
+      "mistakes": {
+        "0": "Confuses a tuft that stands up with a line where hair falls both ways",
+        "1": "Confuses hair that swirls with hair that divides",
+        "2": "Confuses a hairline shape with a growth direction"
+      },
+      "defence": "",
+      "revision": "4f5c20b950a53c4be4401bedba432be273b850453ed2d16ab15861098d94ece0",
+      "novice": "knowledge",
+      "rule": "Must know the textbook term for follicles sloping in opposite directions; natural part, cowlick and whorl all sound plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-007": {
+      "mistakes": {
+        "0": "Overstates how acid the skin is",
+        "2": "Assumes the body is neutral like water",
+        "3": "Thinks soap-like alkalinity is natural to hair"
+      },
+      "defence": "",
+      "revision": "abcefadc954ee1f5fd188a6d175f41a4bb0653d47c7c165427cf9a6ce1528529",
+      "novice": "knowledge",
+      "rule": "Must know the skin and hair pH of about 5.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-008": {
+      "mistakes": {
+        "1": "Reverses the start and end of the routine",
+        "2": "Thinks the shampoo is poured on and worked up at the top",
+        "3": "Thinks lathering begins at the sides, near the hands"
+      },
+      "defence": "",
+      "revision": "f5974e0be9d362c66c335251a6a37b40d65b3d89c1e777961021fac93bad93a4",
+      "novice": "knowledge",
+      "rule": "Must know the standard shampoo procedure starts lathering at the front hairline; all four locations are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-009": {
+      "mistakes": {
+        "0": "Mixes up the dry and greasy forms",
+        "1": "Thinks scalp flakes mean ringworm",
+        "2": "Uses the name for an oily scalp for dry flakes"
+      },
+      "defence": "Two options share the first word, so the name alone does not decide. The learner must know which second term means simple and dry.",
+      "revision": "cc84856de43ebe57e520dbf83d65cf39060dfaf2450ae640771e5b04b82b6963",
+      "novice": "knowledge",
+      "rule": "Must know that pityriasis capitis simplex is dry dandruff and steatoides is the greasy form.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-CON-019": {
+      "mistakes": {
+        "0": "Mixes up too little and too much oil",
+        "1": "Confuses the sweat glands with the oil glands",
+        "3": "Links any scalp condition with psoriasis scale"
+      },
+      "defence": "Asteatosis is the exact opposite and concerns the same gland. The learner must know which name means too much.",
+      "revision": "195d315954b61ab0a589e69db42808ccdd909e692716f40681c8c41a65d1fbb2",
+      "novice": "knowledge",
+      "rule": "Must know seborrhea is oil overproduction as against the other gland terms.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-010": {
+      "mistakes": {
+        "0": "Confuses conditioning agents with cleansing agents",
+        "2": "Assumes an uncharged agent does the main work because it is mild",
+        "3": "Assumes baby shampoo surfactants are the usual main cleanser"
+      },
+      "defence": "",
+      "revision": "dd801229d7df277fdb8f89a531e7c6d992ec2c05e5e653a16fbb5086d0b4ff01",
+      "novice": "knowledge",
+      "rule": "Must know anionic surfactants are the main cleansers.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-011": {
+      "mistakes": {
+        "0": "Thinks club cutting takes out bulk at the roots",
+        "1": "Confuses club cutting with tapering",
+        "2": "Confuses club cutting with angle cutting or slicing"
+      },
+      "defence": "",
+      "revision": "47d71e25c7f6623b68e80a19863ed1a7a0686667b352ea6c93311b99e099601c",
+      "novice": "knowledge",
+      "rule": "Must know club cutting means blunt cutting straight across.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-012": {
+      "mistakes": {
+        "1": "Thinks coarse, bulky hair needs thinning nearer the root to take out more bulk",
+        "2": "Thinks one distance suits every texture",
+        "3": "Confuses thinning with softening or texturizing the ends"
+      },
+      "defence": "Coarse hair looks bulkier, so going closer to the scalp seems sensible. The learner must know that stubby coarse ends stick out through the top layer.",
+      "revision": "972c9d258769d2c43377219e83802f8b7bea6084065e8c74e2919f236bb74ee6",
+      "novice": "knowledge",
+      "rule": "One has to know that coarse hair is thinned farther from the scalp than fine hair because short coarse ends stick up; 'Closer' and 'Farther' are both plausible to a beginner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-013": {
+      "mistakes": {
+        "0": "Thinks only the top of the hair may be thinned, when bulk is taken from inside",
+        "1": "Confuses the area at the occipital bone with the hairline at the nape",
+        "3": "Thinks the widest part of the head must keep all its weight"
+      },
+      "defence": "All four are areas a barber works on. The learner must know that thinning at the part leaves short ends in plain view.",
+      "revision": "8f5a003b09d132e805521f4d016be0d115ded5ca02a86aca1cbf94e2b3da3b5e",
+      "novice": "knowledge",
+      "rule": "One has to know that hair at the part is not thinned, since short ends would show there; the occipital area, inner layers and parietal ridge all sound like possible exclusions to a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERNJ-CUT-023": {
+      "mistakes": {
+        "1": "Does not know that a blunt line is cut with no elevation",
+        "2": "Knows that layers need lifted hair but not that they need 90 degrees or more",
+        "3": "Thinks hair must be lifted partway to make it even"
+      },
+      "defence": "Two options name the same cut, which rules them out for an expert only. A choice between graduated and layered still needs the 45 degree figure.",
+      "revision": "91ba4cef99d32b74b69959db5278852157186ef912fe2be7a552224b98c05839",
+      "novice": "knowledge",
+      "rule": "Must know graduated cuts use about 45 degrees; layered is tempting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-014": {
+      "mistakes": {
+        "0": "Reverses the effect of horizontal and vertical lines",
+        "1": "Thinks a slanted line removes weight because it blends",
+        "3": "Thinks following the head's curve takes out bulk"
+      },
+      "defence": "",
+      "revision": "c4df19d8b2704be9c8dd11ed84cd9b0a9535d95381de338f2d87acdd155c0dfa",
+      "novice": "knowledge",
+      "rule": "Must know which cutting lines remove weight.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-015": {
+      "mistakes": {
+        "0": "Confuses highest with widest",
+        "1": "Thinks the bone that sticks out marks the widest place",
+        "2": "Thinks the broad top back area is the widest"
+      },
+      "defence": "Ridge can suggest something that sticks out, but so can the occipital bone. The learner must know which point is the widest.",
+      "revision": "17725ee5ecd713b523cf62ab6bea645b74f0d15ee3bd53f524d23e98b555efc1",
+      "novice": "knowledge",
+      "rule": "Must know the parietal ridge is the widest part of the head; crown, apex and occipital are all plausible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-CUT-005": {
+      "mistakes": {
+        "1": "Remembers the comb method but places it on the wrong side",
+        "2": "Thinks the comb leaves the head as high as the crown",
+        "3": "Confuses the comb laid on top of the head with the one at the nape"
+      },
+      "defence": "Three of the points are found with a comb. The learner must match the nape position to the right one.",
+      "revision": "ff8354ac3d68de965eae6f0c0dccfef334b812255821957cb330b6e9fe1d5394",
+      "novice": "knowledge",
+      "rule": "Must know the term for the point where a flat comb leaves the head at the nape is the occipital bone versus the parietal ridge, which is found by the same comb method; the word 'nape' hints at occipital to someone who knows that bone is at the back of the head, but that is itself anatomy knowledge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-016": {
+      "mistakes": {
+        "0": "Reverses the direction of travel",
+        "1": "Uses the small-section method for a large section",
+        "2": "Confuses turning the comb to pick up hair with its movement while cutting"
+      },
+      "defence": "Holding the comb still is correct on sideburns. The learner must know that large sections need a moving comb.",
+      "revision": "ecc385a723077683ad5fd7ec735e18e4153a17b7b965603f8cc1f5348347fec1",
+      "novice": "knowledge",
+      "rule": "Must know how the comb is handled on a large back section; still and moving upward are both believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-017": {
+      "mistakes": {
+        "0": "Thinks a blunt cut keeps perimeter weight and can also layer",
+        "1": "Thinks a comb method suits any length",
+        "3": "Takes shingling to mean layering long hair"
+      },
+      "defence": "",
+      "revision": "ecfa2e0c68221ff1ad7b78d3ab9e7b8e0d7dc8dc2ec692967aec34731829705e",
+      "novice": "knowledge",
+      "rule": "One has to know that slide cutting removes length and builds layers in long hair while leaving perimeter weight, and that shingling and shear-over-comb are short-hair tapering methods and club cutting cuts blunt ends; nothing in the stem names or points to the answer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-018": {
+      "mistakes": {
+        "0": "Confuses the graduated angle with the even one",
+        "1": "Thinks a low, steady comb angle keeps the length even",
+        "2": "Thinks no projection means no change in length"
+      },
+      "defence": "",
+      "revision": "4d52192422e4c9ebdfb3ed19c8ac0634e478e087f73e20ed74f35a12bf794ea4",
+      "novice": "knowledge",
+      "rule": "Must know which projection angle gives uniform length (90 degrees); 0 degrees is a tempting guess for 'same'.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-019": {
+      "mistakes": {
+        "0": "Thinks fine hair slips away from the comb and resists",
+        "2": "Thinks average hair resists because it is the most common type",
+        "3": "Thinks bleached hair becomes rough and hard to press"
+      },
+      "defence": "All four types are curly, so curl does not decide. The learner must know that wiry texture is the resistant one.",
+      "revision": "a7728cd36183be31889790dc703ef8efe74832881fd0bfa52c8579bf2a8cba51",
+      "novice": "knowledge",
+      "rule": "Must know wiry curly hair resists pressing most; 'wiry' sounds tough, but fine or medium could be weighed and it depends on knowing the term.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERNJ-HAIR-020": {
+      "mistakes": {
+        "1": "Confuses the top of a finger wave with part of a pin curl",
+        "2": "Confuses a razor part with a curl part",
+        "3": "Confuses the raised line of a finger wave with a pin curl part"
+      },
+      "defence": "",
+      "revision": "3f1343023d4af67fd38bf9c0ce6c2a51910b2e261098c6e9a1a47e4259b01a85",
+      "novice": "knowledge",
+      "rule": "Must know the pin curl parts (stem) as against wave terms ridge and crest.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-ANA-011": {
+      "mistakes": {
+        "0": "Thinks all changes of shape come from the strongest side bonds",
+        "2": "Knows salt bonds are weak but not that they depend on pH",
+        "3": "Thinks water breaks the main chain of the hair"
+      },
+      "defence": "",
+      "revision": "0f56aec335e715426fa46ceb48d1269b380fd5257e48565b13147bd57b97b5e7",
+      "novice": "knowledge",
+      "rule": "Must know water breaks hydrogen bonds and not salt or disulfide bonds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-021": {
+      "mistakes": {
+        "1": "Thinks any visible mark comes from the outer skin",
+        "2": "Confuses a surface scrape, which heals without a scar, with deeper damage",
+        "3": "Thinks only the deepest injuries leave scars"
+      },
+      "defence": "A scar is seen at the surface, which points the untrained reader to the epidermis. The learner must know that scarring starts in the dermis.",
+      "revision": "db9d5940ea805d695ce1c654aa894e50611c65ed4d6736a9c93eb46c8ea9a868",
+      "novice": "knowledge",
+      "rule": "Must know scarring means the dermis was damaged.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-022": {
+      "mistakes": {
+        "0": "Confuses a way of thinning a strand with a way of shaping the nape",
+        "2": "Thinks a blunt, straight cut is what makes the nape short",
+        "3": "Confuses softening the ends with building length from nape to crown"
+      },
+      "defence": "All four are named cutting techniques and none describes the shape. The learner must know the trade term for a close nape that lengthens upward.",
+      "revision": "e355c353edc11e48694c3f652a3885ea473ca4a37a953f10eb230713a7c4a487",
+      "novice": "knowledge",
+      "rule": "Must know that shingling is the name for cutting very short at the nape and gradually longer toward the crown; all four options are real-sounding cutting terms and the stem does not paraphrase any of them.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-023": {
+      "mistakes": {
+        "0": "Thinks the strongest-known ingredient causes most allergies",
+        "1": "Thinks the ammonia substitute is the allergen",
+        "2": "Confuses irritation from ammonia with an allergy"
+      },
+      "defence": "All four are found in haircolor. The learner must tell the dye allergen from ingredients that only irritate.",
+      "revision": "49b34b2e0ad98876c216e94ad713719655954d8a37a75a403c3d85b5f7422164",
+      "novice": "knowledge",
+      "rule": "Must know paraphenylenediamine is the dye allergen.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-024": {
+      "mistakes": {
+        "0": "Confuses levels of lift with percent strength",
+        "1": "Uses the strength of 30-volume developer",
+        "3": "Takes the volume number as a percentage"
+      },
+      "defence": "",
+      "revision": "a4b5b1828299f77f9a7c31dc97e629d256518713bd947d9a833f12ac815fe72a",
+      "novice": "knowledge",
+      "rule": "Must know the volume to percentage conversion (40 volume is 12 percent).",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-025": {
+      "mistakes": {
+        "0": "Thinks gray coverage is deposit only",
+        "1": "Thinks resistant gray hair needs extra strength",
+        "2": "Thinks the strongest developer always covers best"
+      },
+      "defence": "Gray hair is known to resist color, so a stronger developer looks sensible. The learner must know that coverage needs balance.",
+      "revision": "1f53fd17ec31c5534cc7eaeff966e5ec002c8dd8fdd7ca940bd5c3349228d545",
+      "novice": "knowledge",
+      "rule": "Must know 20 volume is recommended for gray coverage.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-026": {
+      "mistakes": {
+        "0": "Uses the tone that corrects yellow",
+        "1": "Uses the tone that corrects red",
+        "3": "Thinks a warm tone blends out another warm tone"
+      },
+      "defence": "",
+      "revision": "b6ed0b177c0607f5c58bcd9b595da9e17359ccfb7e1c36f225e5ca654cbef676",
+      "novice": "knowledge",
+      "rule": "Must apply the color wheel: blue opposes orange.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-CHM-005": {
+      "mistakes": {
+        "0": "Thinks a rinse needs a mild developer",
+        "2": "Knows permanent color uses peroxide but not that it lightens",
+        "3": "Mixes up semi-permanent and demi-permanent color"
+      },
+      "defence": "Demi and semi sound nearly alike. The learner must know that only demi-permanent color is mixed with a weak developer.",
+      "revision": "d2d54ba7ba38d24547607c422c26a0bde5657565a5a428a3d2e632702a68c7aa",
+      "novice": "knowledge",
+      "rule": "Must know demi-permanent uses low peroxide with deposit only, against semi-permanent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-027": {
+      "mistakes": {
+        "1": "Swaps the lead and copper reactions",
+        "2": "Swaps the silver and copper reactions",
+        "3": "Thinks iron reacts violently because it rusts with peroxide"
+      },
+      "defence": "Three of the metals have their own reaction in this test. The learner must match boiling to copper.",
+      "revision": "841d39c55c97764923e67fe9027de435041faf738c36c997f7c580405cd73309",
+      "novice": "knowledge",
+      "rule": "Must know which metallic salt makes the peroxide-ammonia test boil (versus lead or silver reactions).",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-028": {
+      "mistakes": {
+        "0": "Uses the retouch method, which begins at the regrowth",
+        "1": "Thinks the oldest hair needs the longest time",
+        "3": "Starts where the hair is most visible"
+      },
+      "defence": "",
+      "revision": "45253249073d14541193158af38b85c67c8cd0c5bd07b0b212e03fd1513abe57",
+      "novice": "knowledge",
+      "rule": "Must know virgin lightening starts at mid-lengths because of scalp heat and porous ends.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-029": {
+      "mistakes": {
+        "1": "Thinks neutralizing means adding an acid",
+        "2": "Confuses the alkali in the waving lotion with the neutralizer",
+        "3": "Confuses a relaxer ingredient with the neutralizer"
+      },
+      "defence": "The word neutralizer suggests an acid. The learner must know that this one works by oxidation.",
+      "revision": "e83b88cc2dbb551560bebc120532d65564b894c4b7b3b49f24e50a6b20f2a32e",
+      "novice": "knowledge",
+      "rule": "Must know thio neutralizer is hydrogen peroxide; citric acid is a tempting neutralizer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-CHM-014": {
+      "mistakes": {
+        "0": "Thinks chemicals need clean, damp hair as in a perm",
+        "1": "Knows the hair must be dry but thinks it must be washed first",
+        "2": "Knows not to shampoo but thinks damp hair spreads the relaxer"
+      },
+      "defence": "Two options get half of the rule right. The learner must know both that the hair is unwashed and that it is dry.",
+      "revision": "81c1e55e570496ef5719e81e113b42605f09734a22c905233dbfafbae23ea19e",
+      "novice": "knowledge",
+      "rule": "Must know that no shampoo is given before a hydroxide relaxer and the hair goes in dry; a beginner would likely guess shampooing first.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-030": {
+      "mistakes": {
+        "0": "Swaps the section's width with its depth",
+        "2": "Thinks longer hair needs deeper subsections",
+        "3": "Thinks thick hair sets the subsection size"
+      },
+      "defence": "Rod length is used for the other measurement of the section. The learner must know which dimension goes with depth.",
+      "revision": "07abb84ca2bf11c5a902acde70ee619d2625c5ba395bd06a0f852fc5b0318f31",
+      "novice": "knowledge",
+      "rule": "Must know subsection depth follows rod diameter and not rod length or density.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-031": {
+      "mistakes": {
+        "0": "Swaps reduction and oxidation",
+        "1": "Confuses the hydroxide relaxer reaction with the cold wave",
+        "2": "Confuses mixing oil and water with breaking bonds"
+      },
+      "defence": "Oxidation is the other half of the same service. The learner must know which half adds hydrogen.",
+      "revision": "936b5ac6aa0dc00e3fd83b8906cd16cded63145a8c2f4ce48ae428bb84f10c45",
+      "novice": "knowledge",
+      "rule": "Must know adding hydrogen is called reduction (item 759b7bff names a \"reducing agent\" and can hint at the link).",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-HAIR-032": {
+      "mistakes": {
+        "1": "Thinks gentler on the scalp means gentler on the hair",
+        "2": "Reverses which type irritates the scalp more",
+        "3": "Thinks no lye means no alkali"
+      },
+      "defence": "",
+      "revision": "46a4739cfcdb4898749e9496b3a6a29c4d046a9bc83a453bd97f1b37e20af73a",
+      "novice": "knowledge",
+      "rule": "Must know no-lye relaxers are drier on the hair; the common belief is that they do less damage or irritate more.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERNJ-HAIR-033": {
+      "mistakes": {
+        "0": "Uses what a thio neutralizer does",
+        "1": "Thinks more alkali is needed to stop the relaxer",
+        "3": "Confuses neutralizing with the reducing step"
+      },
+      "defence": "Rebuilding bonds is true of the other neutralizer. The learner must know that broken bonds stay broken after hydroxide.",
+      "revision": "29ebe24039a6c54c1beefb3f7c8303349d88235c0b32d37d2f2e52b77840b30b",
+      "novice": "knowledge",
+      "rule": "One has to know that a hydroxide relaxer leaves the hair very alkaline, so its neutralizer lowers pH, and that unlike a perm neutralizer it does not rebuild disulfide bonds; the word neutralizer alone leaves a beginner torn between that and rebuilding bonds or changing pH either way.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERNJ-FAC-006": {
+      "mistakes": {
+        "0": "Mixes up direct and alternating current",
+        "1": "Groups all facial machine currents as high-frequency",
+        "2": "Links the name with static electricity"
+      },
+      "defence": "All four are types of electricity met in class. The learner must know that galvanic is the old name for direct current.",
+      "revision": "5a79c1fb3e5801d98ad726b455be7418944d637b78a6d5833c6e38fae369c7e3",
+      "novice": "knowledge",
+      "rule": "Must know galvanic current is direct current.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-FAC-003": {
+      "mistakes": {
+        "0": "Reverses the rule",
+        "2": "Thinks strokes should spread out from the thickest part",
+        "3": "Thinks crossing the fibers relaxes them best"
+      },
+      "defence": "Origin sounds like a place to start, which favors the wrong direction. The learner must know that strokes run toward it.",
+      "revision": "00a67acfa2bb1679336b73e0cbdb5514743ce26e42551794912be64a5e81f036",
+      "novice": "knowledge",
+      "rule": "Must know massage runs from insertion toward origin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-FAC-002": {
+      "mistakes": {
+        "1": "Mixes up stroking and kneading",
+        "2": "Mixes up tapping and kneading",
+        "3": "Thinks working the tissue quickly is vibration"
+      },
+      "defence": "",
+      "revision": "1718d86a69736cd3099e824cdecc24e1fc6ac5269f258237f96bb2084241a456",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is the kneading movement among the French terms.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-001": {
+      "mistakes": {
+        "0": "Knows red light is used for acne but not that it calms swelling",
+        "1": "Thinks green light, used for redness, kills germs",
+        "3": "Thinks yellow light, used for tone, treats bacteria"
+      },
+      "defence": "",
+      "revision": "12b23dbc2f50e2f6c441d50e015049492cc52d928f1edfb4d9bb2e9f5fd1e63f",
+      "novice": "knowledge",
+      "rule": "Must know blue LED is the antibacterial color, against red for skin.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-002": {
+      "mistakes": {
+        "1": "Thinks galvanic current contracts muscles",
+        "2": "Links the strongest-sounding machine with muscle work",
+        "3": "Thinks a static charge makes muscles contract"
+      },
+      "defence": "",
+      "revision": "304d23776a56648c52baaafc5c45fff4d0f008f1c97b7e841bd85e08839591f0",
+      "novice": "knowledge",
+      "rule": "Must know faradic current is linked to muscle tone.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-003": {
+      "mistakes": {
+        "0": "Leaves out the lather that is taken off with the towel",
+        "1": "Adds a third lathering for the second pass",
+        "3": "Thinks lather is renewed for each part of the face before starting"
+      },
+      "defence": "Many shaves at home use one lather. The learner must know the barber's preparation, with a towel between two latherings.",
+      "revision": "a4aaad0db7f42f9df743b0452f6eb387221efb8376841506ac66f31d58b0afe0",
+      "novice": "knowledge",
+      "rule": "Must know the standard shave procedure for number of latherings.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-004": {
+      "mistakes": {
+        "0": "Reverses the ends of the blade",
+        "1": "Thinks the middle of the edge must lead for an even shave",
+        "2": "Confuses shaving with stropping, where the back leads"
+      },
+      "defence": "",
+      "revision": "20a78df9ece8a9553ce17e9f3a63f074a368b20137e49a7a1bdc29f5063c95c6",
+      "novice": "knowledge",
+      "rule": "Must know the point leads the shaving stroke; heel and center are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-005": {
+      "mistakes": {
+        "0": "Thinks the lip area above the mouth needs upward strokes for closeness",
+        "1": "Thinks the cheeks are shaved upward for a close result",
+        "3": "Thinks the hard-to-reach chin is shaved upward"
+      },
+      "defence": "The general rule is never to shave against the grain on this pass. The learner must know the one exception.",
+      "revision": "c98dce524bfa059fe459b5bee9e8ae9419bdc6b2903758af82271931f955679d",
+      "novice": "knowledge",
+      "rule": "Must know the first-time-over stroke plan.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-006": {
+      "mistakes": {
+        "0": "Uses the stroke for the left sideburn",
+        "2": "Uses the stroke for the neck below the jaw",
+        "3": "Uses the stroke for the side of the neck behind the ear"
+      },
+      "defence": "All four are real strokes with their own areas. The learner must match the near sideburn to freehand.",
+      "revision": "95d256af1eeeeb03ab14f7298a353476f14e9dfc4253b81ec5fd72dcb7cc5906",
+      "novice": "knowledge",
+      "rule": "Must know the stroke assigned to the first shaving area.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-007": {
+      "mistakes": {
+        "1": "Thinks the basic stroke is kept for the easier neck area",
+        "2": "Mixes up backhand, used on the far cheek, with its reverse",
+        "3": "Knows reverse strokes are special but forgets this one shaves under the lower lip"
+      },
+      "defence": "",
+      "revision": "6ad29c12d5fd9a120cb6e0e3c8e51865a6282ecb7b889ba58c50ab516b273ae3",
+      "novice": "knowledge",
+      "rule": "Must know the razor strokes by name and that the face shave uses freehand, backhand and reverse freehand, leaving reverse backhand for the sides of the neck; the stem gives no cue and all four options are parallel stroke names, two of them Reverse forms.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-008": {
+      "mistakes": {
+        "0": "Thinks the first preparation is repeated in full",
+        "2": "Thinks the towel leaves the skin dry for the second pass",
+        "3": "Thinks aftershave goes on between the passes"
+      },
+      "defence": "Repeating the lather seems the safe choice. The learner must know that the second pass is done without it.",
+      "revision": "809d124654ab0d7c85c87d639aceabd57f079f5a28ac8c8728ecc4ab92529086",
+      "novice": "knowledge",
+      "rule": "Must know the second-time-over preparation is dampening without lather; 'Lathered as before' is the natural novice pick.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-009": {
+      "mistakes": {
+        "1": "Knows to lengthen the chin but not that full sides add width",
+        "2": "Thinks a square face needs width at the jaw and less at the chin",
+        "3": "Knows to trim the sides but not to add length at the chin"
+      },
+      "defence": "Two options get half of the advice right. The learner must join close sides with a longer chin.",
+      "revision": "c6c8a23b6815bd265bef644fff23f927b58d47d9d08eac820337ac78649f7c23",
+      "novice": "knowledge",
+      "rule": "Must know to keep the sides close and lengthen the chin to slim a square face; visual reasoning helps, but it is the styling principle being tested.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-010": {
+      "mistakes": {
+        "0": "Thinks clay is the soothing part of the mask",
+        "1": "Links talcum powder with soothing",
+        "3": "Takes the cooling feel of alcohol for soothing"
+      },
+      "defence": "",
+      "revision": "330f02b05f2b53eef5507fec7c7b750972aadbcb979008be8393cd9736e859ef",
+      "novice": "knowledge",
+      "rule": "Must know allantoin is a soothing ingredient.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERNJ-FACE-011": {
+      "mistakes": {
+        "0": "Believes blackheads are dirt from poor washing",
+        "1": "Takes the dark color for old blood",
+        "2": "Knows bacteria are part of acne and blames them for the color"
+      },
+      "defence": "Dirt is the common belief, and the source names it as a mistake. The learner must know that air changes the plug's color.",
+      "revision": "807105e805855b9973e239ebb234e4a8fc93c63b8d69bbf0bfcd033957ff8ac6",
+      "novice": "knowledge",
+      "rule": "Must know the plug darkens on exposure to air (oxidation); 'Dirt in the pore' is the common misconception.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERNJ-FACE-012": {
+      "mistakes": {
+        "0": "Thinks the blade should lie almost flat to avoid cuts",
+        "1": "Confuses the razor angle with the common 45 degree cutting angle",
+        "3": "Thinks a steep blade shaves closer"
+      },
+      "defence": "45 degrees is a familiar angle from haircutting. The learner must know the razor's own figure.",
+      "revision": "99de72371946870c69efa688b17ef7dabedcb08ebabe5ffccf41cb8af38b1cb6",
+      "novice": "knowledge",
+      "rule": "Must know the razor angle of about 30 degrees; middle values 15, 30 and 45 all look possible.",
+      "pick": 2,
+      "why": "K"
+    }
+  }
+}

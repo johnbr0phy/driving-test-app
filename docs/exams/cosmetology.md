@@ -38,3 +38,11 @@ Both states use the PSI national outline: 100 scored plus 10 unscored questions 
 ## New Jersey Cosmetologist-Hair Stylist theory exam
 
 - `cosmetology-nj` (`/cosmetology/nj/dashboard`, landing `/cosmetology-practice-test/new-jersey`): state `COSMO_NJ`, block 14375250, prefix `COSMONJ-`, pass at 75% (N.J.A.C. 13:28-1.2). The exam has 110 scored plus 10 unscored questions in 120 minutes, developed by NIC and given by Prometric. The practice exam follows the [bulletin effective December 1, 2026](../cosmetology-state-sources/nj.md): scientific concepts 35, hair 45, skin 10, nails 10, barbering 5, state law 5. 10 questions map to the national bank and 100 were written for this form. New Jersey's beautician licence has its own exam (105 scored questions, no barbering section), which this version does not cover. Four training sets, three short tests and the full practice exam; the practical test is omitted.
+
+## Minnesota cosmetologist written exams
+
+- `cosmetology-mn` (`/cosmetology/mn/dashboard`, landing `/cosmetology-practice-test/minnesota`): state `COSMO_MN`, block 10072900, prefix `COSMOMN-`, pass at 75% on each paper. PSI gives three written exams: General Theory (100 scored, 2 hours), State Exam (30 scored, 1 hour) and Written Practical (60 scored, 2 hours). The practice forms follow the [bulletin effective December 15, 2026](../cosmetology-state-sources/mn.md) and omit the 20 unscored questions. 20 questions map to the national bank and 170 were written for this form. Five training sets, with Minnesota law first, three short tests, three timed papers and the combined test (twelve steps).
+
+## Kentucky cosmetology theory exam
+
+- `cosmetology-ky` (`/cosmetology/ky/dashboard`, landing `/cosmetology-practice-test/kentucky`): state `COSMO_KY`, block 12574050, prefix `COSMOKY-`, pass at 70%. The PSI master cosmetology theory exam has 100 scored plus 10 unscored questions in 120 minutes. The practice exam follows the topic weights of the [test taker guide effective September 8, 2026](../cosmetology-state-sources/ky.md). The outline has no state law section, so Kentucky's infection control rules sit under safety. The practical test is omitted.

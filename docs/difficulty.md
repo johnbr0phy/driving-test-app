@@ -22,6 +22,10 @@ pad options or make a correct choice less precise to lower the score.
 
 ## Run before a PR
 
+The [private build review](codex-build-tests.md#independent-review) for new standalone
+v1 banks checks beginner shortcuts during the source and blind reads. Its build summary
+replaces the separate difficulty file for that first release. The full process follows.
+
 A fast build does all of this inside its workflow: `tools/fastbuild/review.py` makes the packets,
 joins the reads and writes the record (`tools/fastbuild/WORKFLOW.md`, steps 6 and 6b). The steps
 below are for every other build.

@@ -1,0 +1,1698 @@
+{
+  "author": "builder-realestatebroker-ok",
+  "novice": "novice-realestatebroker-ok",
+  "choices": "choices-realestatebroker-ok",
+  "reviewer": "reader-realestatebroker-ok",
+  "items": {
+    "REBROK-LAW-001": {
+      "mistakes": {
+        "1": "Confuses the five-year look-back period with the number of transactions.",
+        "2": "Assumes a broker needs more than one sale a quarter and overstates the count to 15.",
+        "3": "Believes the count is four a year over the five years, which gives 20."
+      },
+      "defence": "",
+      "revision": "4891e713b2f1c18805cc9484931e50b7f380fca7c31d71dbb4ec4411b616cbab",
+      "novice": "knowledge",
+      "rule": "Must know the number of transactions required for a broker applicant.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-LAW-002": {
+      "mistakes": {
+        "0": "Confuses course validity with the one-year life of an examination application.",
+        "2": "Confuses the course's life with the two years of active licensure a broker applicant needs.",
+        "3": "Applies the five-year look-back for experience and transactions to the education."
+      },
+      "defence": "One, two, three and five years all appear in the licensing rules. The life of the coursework is a separate fact.",
+      "revision": "02dae2ea1e5044fb0b2f7b7ecd04af02084760371f6074d5d0c0fbf82858c25d",
+      "novice": "knowledge",
+      "rule": "Must know how long the broker coursework stays valid for an application.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-LAW-003": {
+      "mistakes": {
+        "0": "Takes the six required contracts and forms hours as the elective hours.",
+        "1": "Subtracts only the 15-hour Broker in Charge course and treats all the rest as elective.",
+        "3": "Applies the 17 elective hours that sales and broker associates have."
+      },
+      "defence": "Six, 15 and 17 are all real hour figures in the same rule. The solver must know the broker's course list and not the associate's.",
+      "revision": "584f669684536933b4c7881f6bb04371b811620a962d3860a0b8c286e1d6eec1",
+      "novice": "knowledge",
+      "rule": "Must know the required hours within the 30 and thus the elective remainder.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-LAW-004": {
+      "mistakes": {
+        "0": "Believes late payment only risks suspension and leaves the fine unchanged.",
+        "1": "Assumes a ten percent late charge is added to the fine.",
+        "2": "Assumes the late fine rises by half and not by its full amount."
+      },
+      "defence": "",
+      "revision": "4f33971f03ad6007e37e5d6abcabd42ec7f5a313ce84df3ecf4aea011e153362",
+      "novice": "knowledge",
+      "rule": "Must know the penalty formula for an unpaid Commission fine.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-LAW-005": {
+      "mistakes": {
+        "1": "Borrows the ten-day filing time for a change of association.",
+        "2": "Borrows the 15-day time a licensee has to answer a complaint.",
+        "3": "Assumes the broker gets a full month to contest the release."
+      },
+      "defence": "",
+      "revision": "58957f81076b4e7abdb63807aef8a0bfcc766cd9902c4b295c4b959fe32c0715",
+      "novice": "knowledge",
+      "rule": "Must know the Commission's release deadline in business days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-LAW-006": {
+      "mistakes": {
+        "0": "Applies the three business day release period to an address change.",
+        "2": "Borrows the 15-day time for answering a complaint.",
+        "3": "Assumes a month is allowed, as for a new branch broker."
+      },
+      "defence": "Three, ten, 15 and 30 days are all used in these rules. The address change period cannot be reasoned out.",
+      "revision": "695fce9fb03e1e10f0d54dad7da7e6c6a45f40492b7afd19554341ff938eabec",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's filing window for a broker's change of address; all four dates are plausible and the stem gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-LAW-007": {
+      "mistakes": {
+        "0": "Believes a long lapse voids the original broker education.",
+        "1": "Confuses reinstatement with the experience proof for a first broker license.",
+        "3": "Assumes a lapsed licensee must plead the case in person as in a disciplinary matter."
+      },
+      "defence": "Repeating the course and proving transactions are real broker requirements. The exam after one year must be told apart from them.",
+      "revision": "634bcc85687a1e69bb1caec0f754ccb55eaf90c53218d50fb6f4c8bc7e43b71d",
+      "novice": "knowledge",
+      "rule": "Must know the lapse length at which Oklahoma reinstatement requires the exam.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-LAW-008": {
+      "mistakes": {
+        "0": "Applies the $25,000 limit for one claimant to the whole transaction.",
+        "1": "Adds the four judgments and overlooks the cap for one transaction.",
+        "2": "Multiplies the $25,000 claimant limit by four claimants."
+      },
+      "defence": "",
+      "revision": "7a8738aaeaf3341480f4e132ed6b9a0492baf161f0bba1971c8e6bf5258e1561",
+      "novice": "knowledge",
+      "rule": "Must know the recovery fund's per-transaction cap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-LAW-009": {
+      "mistakes": {
+        "1": "Believes any blood relative counts as immediate family.",
+        "2": "Assumes a parent's sister is covered because parents are.",
+        "3": "Assumes a sibling's child is covered because siblings are."
+      },
+      "defence": "Blood relatives such as a cousin, aunt or nephew seem closer than an in-law. The list favours the in-law only for someone who knows it.",
+      "revision": "0aabf7a474988fb5639d814821717614d4669d96d2f079bc5acc9ac1a7f67d7e",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma definition of immediate family includes in-laws of this kind and not cousins, aunts or nephews.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-LAW-010": {
+      "mistakes": {
+        "0": "Applies the per violation limit for people who hold a license.",
+        "2": "Knows the $5,000 figure but misses that a larger commission replaces it.",
+        "3": "Applies the doubling of unpaid licensee fines to the commission."
+      },
+      "defence": "",
+      "revision": "254080c0e2b76920c0e1a2e9784f75151f5a4b146b10f1f9eee1c354e8613f6a",
+      "novice": "knowledge",
+      "rule": "Must know the fine ceiling for unlicensed activity relative to the commission earned.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-LAW-011": {
+      "mistakes": {
+        "0": "Applies the federal three-day rescission right for home-secured loans.",
+        "1": "Assumes a working week is given to review the contract.",
+        "3": "Assumes the usual ten-day filing period in the license rules applies."
+      },
+      "defence": "",
+      "revision": "96c20d53c52583a80b9938cf92b3a4fcc3630cd3f5b853a607077dae314e0466",
+      "novice": "knowledge",
+      "rule": "Must know the homeowner's cancellation period under the wholesaler law.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-LAW-012": {
+      "mistakes": {
+        "0": "Misses that the trade name or licensed name is needed in every broker advertisement.",
+        "1": "Assumes a sign must carry the license number as a contract on a licensee's own property does.",
+        "2": "Assumes the public must be told where the office is on each sign."
+      },
+      "defence": "",
+      "revision": "48c2283122591451e0e50ddcc5c0bde5076059ec617d84797979aa3ee51b7735",
+      "novice": "knowledge",
+      "rule": "Must know signs require the office phone number while print ads may omit it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-LAW-013": {
+      "mistakes": {
+        "1": "Confuses the duty to state licensed status in ads with the duty to give the number.",
+        "2": "Confuses the office telephone number on yard signs with the license number.",
+        "3": "Assumes the recorded deed must identify the seller as a licensee by number."
+      },
+      "defence": "",
+      "revision": "bf4010531bf64c586ef924d8779f4ada30b0c64927f6f9b44889e96f70eaf233",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma requires a licensee selling her own property to put the license number in advertising, not on contract, deed or sign.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-LAW-014": {
+      "mistakes": {
+        "0": "Assumes proof that a commission was due is enough to start the complaint.",
+        "2": "Assumes proof that the broker was paid is enough to start the complaint.",
+        "3": "Assumes a prior written demand is the required first step."
+      },
+      "defence": "A written demand looks like the ordinary first step. The need for a finished court case is unusual and must be known.",
+      "revision": "35fe17d3ef36bfb4e6e105c4b5ffeb705a2aacf8c60654575daed6821fede78c",
+      "novice": "knowledge",
+      "rule": "Must know a court judgment must accompany a commission complaint; a written demand also sounds plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-LAW-015": {
+      "mistakes": {
+        "0": "Believes any licensed broker may lawfully pay another licensee's company.",
+        "1": "Believes a cooperating broker may pay the associate directly.",
+        "3": "Assumes settlement companies may pay the entity because it does no licensed work."
+      },
+      "defence": "Pay from any licensed or cooperating broker sounds lawful. The limit on a pay company to the licensee's own broker is a narrow rule.",
+      "revision": "f9d569f8b443bea4f47668f83eecf524824929629881876bb53eccce2124004e",
+      "novice": "knowledge",
+      "rule": "Must know whom an associate's company may take referral fees from.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-REL-001": {
+      "mistakes": {
+        "0": "Takes the 60-day default as the maximum.",
+        "1": "Assumes the common six-month listing term is a legal limit.",
+        "2": "Assumes a statutory cap of two years, twice the real one."
+      },
+      "defence": "Sixty days is a real figure in the same paragraph and six months is a common listing term. One year is known only from the statute.",
+      "revision": "e15d2ddd51b013b28a109ea95bc4cea3e7f62ac8605a6105391ec8ec4b27971e",
+      "novice": "knowledge",
+      "rule": "Must know the maximum time frame the statute allows.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-REL-002": {
+      "mistakes": {
+        "1": "Assumes a client who wants no updates can sign away that duty like the offer duty.",
+        "2": "Assumes a cost estimate is a courtesy the party can decline.",
+        "3": "Believes a consenting party may accept a lower standard of care."
+      },
+      "defence": "All four are core broker duties and look equally fixed. One must know which statutory duty carries the written waiver.",
+      "revision": "0f3f81fe6f46110dfac103ec312ffad643f672e1dadad504a94ecd23724c3de3",
+      "novice": "knowledge",
+      "rule": "Has to know which duties Oklahoma's broker relationship statute lets a party waive; skill and care looks fixed, but informing, cost estimates and presenting offers cannot be sorted by common sense.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROK-REL-003": {
+      "mistakes": {
+        "0": "Assumes a written buyer agreement is required by state law before any showing.",
+        "2": "Confuses it with post-contract periods such as the earnest money deposit.",
+        "3": "Believes the settlement statement is where the fee is first disclosed."
+      },
+      "defence": "Before a showing, after the contract and at closing are all common disclosure points. The effective date test must be known from the statute.",
+      "revision": "647fad8c345e16e2e3b2a63ae7d4060280ad27710d7e485d85d8f075dc58bfa5",
+      "novice": "knowledge",
+      "rule": "Must know the timing of the compensation notice; before first showing is equally plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-REL-004": {
+      "mistakes": {
+        "0": "Assumes an agreement with no stated term lasts one month.",
+        "1": "Assumes the common three-month listing period fills the gap.",
+        "3": "Applies the one-year maximum as if it were the default."
+      },
+      "defence": "",
+      "revision": "c936c9ed700036bbf729a02111391abb924c7d6a8c957bab7d6ac7915a189115",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's default term for a compensation agreement with no time frame; 30, 60, 90 days and 1 year are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-REL-005": {
+      "mistakes": {
+        "0": "Assumes credit data is automatically secret as sensitive financial information.",
+        "1": "Assumes income is automatically secret as financial information.",
+        "2": "Assumes personal contact details are automatically secret."
+      },
+      "defence": "Credit and income look more private than a motive. Only the statutory list makes the reason for buying confidential.",
+      "revision": "e73253eaed98ee7f26eeca6de93b2750390dafb09b9c093e26e9daddb291da29",
+      "novice": "knowledge",
+      "rule": "Must know the statute treats a party's motivation as confidential by default, not address, credit score or income.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-REL-006": {
+      "mistakes": {
+        "1": "Applies the reduced duties of a neutral intermediary known from other systems.",
+        "2": "Believes the firm still works for the seller first because it took the listing.",
+        "3": "Believes informed consent releases the firm from its duties."
+      },
+      "defence": "",
+      "revision": "90748d07d6d73318164d15a1f635ef652df7fab28b133e880f433030098bc8f5",
+      "novice": "knowledge",
+      "rule": "Must know statutory duties still apply to both parties; shrinking or ending on consent are believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-REL-007": {
+      "mistakes": {
+        "0": "Assumes every agreement about real estate must be in writing.",
+        "2": "Confuses the agreement with a deed that needs acknowledgment.",
+        "3": "Confuses it with the disclosure forms that the Commission issues."
+      },
+      "defence": "Common sense says real estate agreements must be written. The rule that an oral agreement counts goes against that guess.",
+      "revision": "b9142962278ea80e4a0cf153dd617a8aa4599f5868d294b2f97942af77acd5bd",
+      "novice": "knowledge",
+      "rule": "Must know the rule's form requirement for a brokerage service agreement; 'oral or written' is not guessable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-REL-008": {
+      "mistakes": {
+        "0": "Assumes confirmation belongs in the agreement that hires the broker, though the other party never signs it.",
+        "1": "Assumes all broker disclosures are signed off at closing.",
+        "3": "Confuses broker duties with the seller's disclosure of property defects."
+      },
+      "defence": "A listing agreement and closing papers are places where broker terms often appear. The contract provision is set by statute.",
+      "revision": "7e0b8d8b8ea6ddd69c66a6ee07fd64619f567f45622db580e2ebb74eb17986e3",
+      "novice": "knowledge",
+      "rule": "Must know the statute puts the confirmation in or attached to the purchase contract.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PM-001": {
+      "mistakes": {
+        "0": "Knows the fee must be nominal and guesses too low a cap.",
+        "1": "Overstates what the law calls nominal.",
+        "2": "Assumes a fee of up to half a month's rent is still nominal."
+      },
+      "defence": "",
+      "revision": "2267bd6b218b53472c0f25c47010f5e472ebc614d48b31aa434d7b6fbb8747e8",
+      "novice": "knowledge",
+      "rule": "Must know the dollar cap on resident referral fees.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-PM-002": {
+      "mistakes": {
+        "1": "Believes only commission pay makes the work licensed activity.",
+        "2": "Believes a license is needed only when client money is handled.",
+        "3": "Borrows a small-building exemption from fair housing law."
+      },
+      "defence": "Flat pay, not touching rent and small size are the usual popular ideas of an exemption. Living on site is the test only for someone who knows the resident manager rule.",
+      "revision": "f2b2b11c6611f340ac796a25cfd3a59988cb962dde681288a968abb8094dc0cb",
+      "novice": "knowledge",
+      "rule": "Must know the resident-manager exemption; unit count, rent handling and flat pay all sound like plausible tests.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-PM-003": {
+      "mistakes": {
+        "0": "Believes the fine only equals the money taken.",
+        "2": "Applies treble damages known from other laws.",
+        "3": "Borrows the flat $5,000 fine for unlicensed activity."
+      },
+      "defence": "",
+      "revision": "a6e701f1705311d6f402f0b955ad5e8e3679a7b508dab2baec21ae8c5fc2ce49",
+      "novice": "knowledge",
+      "rule": "Must know the fine is a multiple of the misappropriated deposit and which multiple.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PM-004": {
+      "mistakes": {
+        "0": "Assumes only a part of one rent payment may be withheld.",
+        "1": "Assumes the statute allows a larger repair of two months' rent.",
+        "3": "Confuses repair and deduct with the use of the deposit."
+      },
+      "defence": "Half a month, two months and the deposit are all believable limits. The one-month ceiling is a statutory figure.",
+      "revision": "457d36ba0cf1aa4397212d3d1434f29aabc0c3f29b987d0496f3c83c5bd4c928",
+      "novice": "knowledge",
+      "rule": "Must know the repair-and-deduct cap of one month's rent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PM-005": {
+      "mistakes": {
+        "0": "Applies the two-day notice that many leases or other landlord laws use.",
+        "1": "Assumes three days as with other short legal notices.",
+        "2": "Applies the five-day notice for unpaid rent to entry."
+      },
+      "defence": "",
+      "revision": "9030d31424b75368f67dfd86d1db09adb25d22a8385dab4b16f54da79903d136",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's notice period for landlord entry.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROK-PM-006": {
+      "mistakes": {
+        "1": "Applies the ten days for curing a lease breach.",
+        "2": "Confuses it with the 15-day termination notice for a breach.",
+        "3": "Doubles the period in the belief that valuable goods get longer protection."
+      },
+      "defence": "Ten, 15, 30 and 60 days all look natural for left goods. The 30-day conclusive rule has to be learned.",
+      "revision": "3faca7f3c92beb5c476e51170a240509d0fdcf18ddb530d47bfbe5e89f190ffb",
+      "novice": "knowledge",
+      "rule": "Must know the days before an evicted tenant's property is conclusively abandoned.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-PM-007": {
+      "mistakes": {
+        "0": "Applies the five-day period for unpaid rent.",
+        "2": "Applies the 14 days a landlord has to make repairs.",
+        "3": "Assumes a month's notice as for ending a monthly tenancy."
+      },
+      "defence": "Five, ten, 14 and 30 days are all periods in landlord law. The cure time for a breach must be told from the rent and repair periods.",
+      "revision": "964a7ef5bb20e04690443bd4a4b678ff928b431a53febaabfb48f7df6d0e9ef3",
+      "novice": "knowledge",
+      "rule": "Must know the cure period for a tenant's lease breach.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-PM-008": {
+      "mistakes": {
+        "0": "Treats a sensible business term on repair spending as a legal requirement.",
+        "1": "Assumes the owner's signature must be notarized as on a deed.",
+        "3": "Confuses the lease proposal rule on rent with the management agreement."
+      },
+      "defence": "",
+      "revision": "68ffbf6b1bc5fdd8394faf7dc1a3b717725c4aef603953368ef687a0c204d77d",
+      "novice": "knowledge",
+      "rule": "Must know a management agreement without a termination date is a listed prohibited dealing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-DSC-001": {
+      "mistakes": {
+        "0": "Assumes only a statement from the past month is current.",
+        "1": "Assumes the statement lasts for a typical three-month listing.",
+        "2": "Assumes a yearly update is enough."
+      },
+      "defence": "",
+      "revision": "5d3d4b3c9f05ea3fa0947c721844ab730ce31d5a6291479956685f4c4b4beb22",
+      "novice": "knowledge",
+      "rule": "Must know the age limit of a disclosure statement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-DSC-002": {
+      "mistakes": {
+        "1": "Believes the law covers only single-family homes.",
+        "2": "Applies the one to four unit definition used in lending law.",
+        "3": "Assumes small apartment buildings are covered too."
+      },
+      "defence": "",
+      "revision": "f9cb4bcba6856167f06382d2ad5f811473e88533b541ba492035609168a54bb3",
+      "novice": "knowledge",
+      "rule": "Must know the unit limit of the disclosure law.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-DSC-003": {
+      "mistakes": {
+        "0": "Applies a one-year limit used for penalties and defamation.",
+        "2": "Applies the three-year period for unwritten contracts.",
+        "3": "Applies the five-year period for written contracts."
+      },
+      "defence": "All four periods are real limitation periods for other claims. Nothing in the wording points to two years for a missing size source.",
+      "revision": "e5a27e91a13d566ccc4218bff136960f097a5fff2c0f9da9b8e5579ed9af1b1c",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's limitation period for a suit over an undisclosed square footage source.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-DSC-004": {
+      "mistakes": {
+        "0": "Believes delivery alone satisfies the duty.",
+        "1": "Imports the three business day wait from loan disclosures.",
+        "3": "Believes a disclosed defect must be cured before a sale can go ahead."
+      },
+      "defence": "Delivery alone and a three-day wait both sound right to an outsider. The double step of acknowledgment and confirmation comes from the disclosure act.",
+      "revision": "db5c655a3feb53d0edacedc2182af36e481e6f43098b64cf6022fb98a4904fe2",
+      "novice": "knowledge",
+      "rule": "Must know the buyer must acknowledge an amended disclosure and confirm the offer before acceptance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-DSC-005": {
+      "mistakes": {
+        "0": "Applies the two-year limit for size disclosure suits.",
+        "1": "Believes an effect on value makes any fact material.",
+        "2": "Imports a three-year disclosure window for deaths from another legal system."
+      },
+      "defence": "",
+      "revision": "adc9b4ad3342624a017ae9f1178b04c1c9d7e7804a86d69a53b730459325e809",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's statute on nondisclosure of a past homicide.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-TRU-001": {
+      "mistakes": {
+        "1": "Believes the deposit is due on the next banking day.",
+        "2": "Counts the day of acceptance as the first banking day.",
+        "3": "Counts one day too many after acceptance."
+      },
+      "defence": "",
+      "revision": "7ba8f25fc63a06e2f21522ee0a1adf132dc6d9701352f7f10d1b61f1ddd891b6",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's default deadline for depositing earnest money after acceptance; June 2 through June 5 are all equally plausible and the stem gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-TRU-002": {
+      "mistakes": {
+        "0": "Applies the ten-day period for filing changes with the Commission.",
+        "2": "Assumes a business week is allowed after closing.",
+        "3": "Assumes accounts may be settled in the next month."
+      },
+      "defence": "Three, five, ten and 30 days are all periods in broker rules. The prima facie three-day rule must be known.",
+      "revision": "17fe9d325242bded46aa9f68b78972f8f5878d9cbe0543b7466082f8b197acae",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma day count for holding sale money after closing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-TRU-003": {
+      "mistakes": {
+        "0": "Believes the record's life starts when the money comes in.",
+        "1": "Applies the start date for ordinary transaction records.",
+        "3": "Believes the period waits until the bank account itself is shut."
+      },
+      "defence": "",
+      "revision": "97e7abd55e92b16677e9b1f127ce3649fce7af64eebb3c8b936093e4e9ba1bb3",
+      "novice": "knowledge",
+      "rule": "Must know which event starts the trust record retention period; disbursement, closing and account closure are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-TRU-004": {
+      "mistakes": {
+        "0": "Confuses it with short notices such as five days for unpaid rent.",
+        "1": "Applies the common ten-day filing period.",
+        "2": "Confuses the notice with the 30 days that must pass after termination."
+      },
+      "defence": "",
+      "revision": "4157adad97bb0e0c3801c71d3555efb96fcd8c758d3e9a37c37d8c07f6503f9a",
+      "novice": "knowledge",
+      "rule": "Must know the notice period before a broker disburses disputed earnest money.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-TRU-005": {
+      "mistakes": {
+        "1": "Assumes one full year covers an audit cycle.",
+        "2": "Assumes a license term of three years sets the period.",
+        "3": "Applies the full five-year retention period to the originals."
+      },
+      "defence": "",
+      "revision": "46a01d624ff3f0f028eb16be9de2614499fec39705e953cf9bac4951f57fd0c8",
+      "novice": "knowledge",
+      "rule": "Must know how long originals are kept before scans suffice.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-TRU-006": {
+      "mistakes": {
+        "0": "Believes all client money must pass through the broker's own trust account.",
+        "2": "Believes a broker may not sign on a client's account at all.",
+        "3": "Believes ownership by the landlord takes the account outside the rules."
+      },
+      "defence": "Doing nothing and moving the money both sound sensible for an account the landlord owns. Registration on signing power alone is a technical rule.",
+      "revision": "4d32efcc79946dac8ec19c06393c1bf4deb0820808a27eb33bc6882a95a81600",
+      "novice": "knowledge",
+      "rule": "Must know signature power over an owner's account requires registering it as a trust account.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROK-BRK-001": {
+      "mistakes": {
+        "0": "Believes common ownership is the test.",
+        "1": "Believes property management firms fall outside the limit.",
+        "3": "Believes separate names keep the firms apart enough for one broker to run both."
+      },
+      "defence": "",
+      "revision": "d8849fca9d313c2b033f618146dbbe0bace59b1f3e08d7a2f395a4e33c02f67d",
+      "novice": "knowledge",
+      "rule": "Must know the condition for one broker serving two firms.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-BRK-002": {
+      "mistakes": {
+        "0": "Believes one broker may directly run every office.",
+        "1": "Confuses the experience needed to apply with holding broker qualifications.",
+        "2": "Believes close supervision can replace broker qualifications."
+      },
+      "defence": "",
+      "revision": "8bb0188ccfcb1a016f4fc04dfc7fd1812bb10256975528511bc245f373e68d3d",
+      "novice": "knowledge",
+      "rule": "Must know who the Code lets serve as branch broker; the broker herself and a second qualified person are both plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-BRK-003": {
+      "mistakes": {
+        "1": "Applies the rule for nicknames and trade names to a domain name.",
+        "2": "Confuses a domain name with a business entity name.",
+        "3": "Assumes the listing service polices member websites."
+      },
+      "defence": "The Commission is the natural guess, since it registers trade names, teams and nicknames. The domain rule is the exception.",
+      "revision": "7b9461b5744ef625ecaca797bcbe2806a743eceebcbc856de042e4d13a565f47",
+      "novice": "knowledge",
+      "rule": "Must know the rule names the broker as where a domain name is registered; other registries are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROK-BRK-004": {
+      "mistakes": {
+        "0": "Applies the ten-day rule for address changes.",
+        "2": "Borrows the 15-day time for answering a complaint.",
+        "3": "Assumes two months to recruit a new branch broker."
+      },
+      "defence": "Ten, 15, 30 and 60 days are all plausible filing periods. The replacement period differs from the ten-day rule for other changes.",
+      "revision": "d4697df8dad82cceba8fe17e0300e7ef17264cb1b03cbf21cbb073812ee3f22a",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma deadline to file a replacement branch broker.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-BRK-005": {
+      "mistakes": {
+        "0": "Believes signs must be gone the day the firm stops.",
+        "1": "Applies the ten-day filing rule to signs.",
+        "3": "Applies a 15-day notice period to signs."
+      },
+      "defence": "Same day, ten, 15 and 30 days are all periods used in these rules. A guesser cannot tell which applies to signs.",
+      "revision": "022c5a434f225530da453cf6a8419c63bc521190ec1d69fcff3b2284222aaa43",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for removing signs after a firm closes.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-BRK-006": {
+      "mistakes": {
+        "0": "Confuses the 30 days for removing signs with a period to keep operating.",
+        "1": "Believes the regulator supplies a caretaker broker.",
+        "2": "Believes pending contracts keep the firm's authority alive."
+      },
+      "defence": "",
+      "revision": "b5ac65a2a88b284615013a54b8c53d6c425fa8355f0cfcdeaf455ff718fe8748",
+      "novice": "knowledge",
+      "rule": "Must know activity must cease when a sole proprietor broker dies; temporary arrangements are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-BRK-007": {
+      "mistakes": {
+        "1": "Believes associates own the listings they brought in.",
+        "2": "Believes a suspension only freezes contracts.",
+        "3": "Believes the Commission reassigns clients."
+      },
+      "defence": "",
+      "revision": "ed0939be47d337bb3cc494d075225c08e7544d06ad88e56287c43a366932c5a5",
+      "novice": "knowledge",
+      "rule": "Must know listings become void on suspension rather than transferring or pausing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-BRK-008": {
+      "mistakes": {
+        "0": "Believes only the actual loss is recovered.",
+        "2": "Believes the statute doubles damages.",
+        "3": "Confuses the damages with the $50,000 recovery fund limit for one transaction."
+      },
+      "defence": "",
+      "revision": "67be7aa591d4027482168f41d68cb5a2b8fcb69a6036098360f475ce5aceacf6",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma antitrust multiplier for damages.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PROP-041": {
+      "mistakes": {
+        "0": "Reverses the test and looks at removal by the buyer.",
+        "1": "Applies the rule for growing crops and timber, where it does not matter who severs.",
+        "3": "Believes the contract is for goods only after physical separation."
+      },
+      "defence": "",
+      "revision": "547c774108eafe311385d66ae1da09dab2e719635635f3e598f369f5e88ad56f",
+      "novice": "knowledge",
+      "rule": "Must know the UCC rule that a structure is goods only if the seller severs it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-PROP-042": {
+      "mistakes": {
+        "0": "Believes only physical fastening makes a thing real property.",
+        "1": "Believes the deed's wording decides what is part of the land.",
+        "2": "Confuses any detachable building with a business tenant's fixture."
+      },
+      "defence": "",
+      "revision": "2c1642179514850f0a8382d8949cd5e69c959b83e9630d44a7029d10bffa0c00",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma treats things permanently resting on land as affixed even without fastening.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROK-PROP-043": {
+      "mistakes": {
+        "1": "Applies the tenant's right to remove fixtures to someone with no lease.",
+        "2": "Believes paying for the use of the land restores ownership.",
+        "3": "Believes the landowner must pay for the benefit received."
+      },
+      "defence": "Removal without damage sounds fair and is the true rule for tenants. One must know that it does not reach a person with no lease.",
+      "revision": "70ecd267bb4b6ad645e534dfcb19f3cf7eb74d037a68806fde720692da6f69cc",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's rule for fixtures attached to another's land without agreement.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-PROP-044": {
+      "mistakes": {
+        "0": "Believes survey error is averaged over the township.",
+        "2": "Reverses the sides of the township.",
+        "3": "Believes error builds up where the survey lines meet at the center."
+      },
+      "defence": "The south and east option mirrors the key exactly. Only knowledge of the survey method separates them.",
+      "revision": "932bab850ca9f0a40f08eef3704416ccddc241b6d061adb74e1257d211442e4e",
+      "novice": "knowledge",
+      "rule": "Must know government survey shortages are placed in the north and west sections of a township.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-PROP-045": {
+      "mistakes": {
+        "0": "Believes any loss of value set by the market is external.",
+        "1": "Confuses overbuilding with a repair that was put off.",
+        "3": "Confuses an extra improvement with the gain from joining lots."
+      },
+      "defence": "",
+      "revision": "a50e50b64e9a687552d3626ba425c5a0923cda9e6253da0c8a242d4dd95ca77c",
+      "novice": "knowledge",
+      "rule": "Must know the term superadequacy.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-PROP-046": {
+      "mistakes": {
+        "0": "Moves one section east and not south.",
+        "1": "Assumes every row is numbered from the same side, so adds six.",
+        "2": "Counts two rows down, or adds twelve."
+      },
+      "defence": "",
+      "revision": "59d7803357a9a3804a74526162218dc662bd08ac3a0915fe8d878b137f3c8ef8",
+      "novice": "knowledge",
+      "rule": "Must know the serpentine section numbering in a township.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-PROP-047": {
+      "mistakes": {
+        "1": "Treats the half as another quarter.",
+        "2": "Stops after the two quarters and leaves out the half.",
+        "3": "Takes half of one quarter section and leaves out a quarter."
+      },
+      "defence": "",
+      "revision": "53b9567bcf765a1d23bb08a2328632700151f2b30a552221b85ff1d2645fe248",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and divide by the fractions.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PROP-048": {
+      "mistakes": {
+        "0": "Applies the three-fifths vote of a council with seven or fewer members.",
+        "2": "Believes a protest does not change the ordinary majority.",
+        "3": "Applies a two-thirds vote known from other lawmaking."
+      },
+      "defence": "",
+      "revision": "2c4da44cf7d08b2642ceb6a4b9c1e758cdea33fcba67021623d5154e76fb1cd8",
+      "novice": "knowledge",
+      "rule": "Must know the supermajority a sufficient protest triggers in Oklahoma and whether it counts all members; three-fourths and three-fifths of all members both look reasonable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PROP-049": {
+      "mistakes": {
+        "0": "Believes non-use for the prescriptive period ends any easement.",
+        "1": "Believes a buyer takes the burdened lot free of a recorded easement.",
+        "3": "Believes an easement is personal to the first owner of the benefited lot."
+      },
+      "defence": "Fifteen years without use is a strong lure because it matches the prescriptive period. One must know merger and that disuse does not end a granted easement.",
+      "revision": "ee06feeaaba980a479293fae95a40027692a87f061857f4d8db0623980e433c0",
+      "novice": "knowledge",
+      "rule": "Has to know that merger (one owner holding both lots) ends a deeded easement and that non-use alone, even for fifteen years, does not; the fifteen-year option is a tempting distractor.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROK-PROP-018": {
+      "mistakes": {
+        "0": "Believes every easement is attached to a neighboring parcel.",
+        "1": "Confuses the holder's right with the land an easement benefits.",
+        "2": "Confuses a lasting property interest with revocable permission."
+      },
+      "defence": "",
+      "revision": "147814d5a581011def0aed5f399ad81d57007f350173baed50faddd734223ccb",
+      "novice": "knowledge",
+      "rule": "Must know an easement with no dominant land is in gross.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-TITLE-041": {
+      "mistakes": {
+        "1": "Believes a recorded transfer-on-death deed overrides survivorship.",
+        "2": "Believes the deed severed the joint tenancy and passed Ann's half.",
+        "3": "Believes a joint tenant's half goes to the estate."
+      },
+      "defence": "",
+      "revision": "bde79e9d8a34938af8910deb823c75bfc80f0b23ca85398513e79798e96ba11f",
+      "novice": "knowledge",
+      "rule": "Must know joint tenancy survivorship defeats one tenant's transfer-on-death deed when she dies first.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-TITLE-042": {
+      "mistakes": {
+        "0": "Believes that sole title in his name, or the desertion itself, ends the need for the wife to sign a homestead conveyance.",
+        "2": "Assumes a longer two-year desertion period.",
+        "3": "Assumes the longest familiar limitation period of five years."
+      },
+      "defence": "",
+      "revision": "6ef8fa782014e8938047b081581f3fda52ee800fcedc33088a13f87e9b0423be",
+      "novice": "knowledge",
+      "rule": "Must know that Oklahoma lets the titled spouse convey the homestead alone only once the other spouse's voluntary abandonment has lasted one year; five years, two years, one year and at once are all plausible to a beginner and the stem gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-TITLE-004": {
+      "mistakes": {
+        "0": "Believes the ownership share fixes how much land may be used.",
+        "1": "Believes possession must wait for a court partition.",
+        "3": "Believes two owners always share possession equally."
+      },
+      "defence": "",
+      "revision": "6a8da11a01f70e48e9f270eceaff3d472fb6cddd3d17d5a5924ca6ea17b2001a",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession lets any cotenant use the whole.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-TITLE-043": {
+      "mistakes": {
+        "0": "Ranks by the filing dates and overlooks relation back to the start of work.",
+        "1": "Believes mortgages always outrank mechanics' liens.",
+        "2": "Believes competing liens on one property share equally."
+      },
+      "defence": "",
+      "revision": "baaef33fd3d0c08afdaec8feb5bd273f4e4dc8df54b147e9db599a6f75733a68",
+      "novice": "knowledge",
+      "rule": "Must know a mechanic's lien relates back to the start of work, against recording order.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-TITLE-044": {
+      "mistakes": {
+        "1": "Believes acknowledgment is part of a valid deed even between the parties.",
+        "2": "Believes recording cures a missing acknowledgment.",
+        "3": "Believes delivery alone binds third persons."
+      },
+      "defence": "Recording today looks like enough to bind everyone. One must know that acknowledgment is needed too, yet not between the parties.",
+      "revision": "fe69c2b2cbb1a14caff06952bf13846469470081259b0a8d652281ffd9bf3292",
+      "novice": "knowledge",
+      "rule": "Must know an unacknowledged deed still binds the parties but not third persons.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROK-TITLE-045": {
+      "mistakes": {
+        "0": "Confuses it with the ten-year cure for a homestead deed.",
+        "2": "Assumes a 20-year period known from old possession rules.",
+        "3": "Applies the 40-year chain used by other marketable title acts."
+      },
+      "defence": "",
+      "revision": "a9361b8f15ca80892b22dd18a0baf2d4edfedabdc6f2b1fae0a4886f8fa30ae6",
+      "novice": "knowledge",
+      "rule": "Must know the 30-year marketable record title period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-TITLE-046": {
+      "mistakes": {
+        "0": "Applies the five-year limit for court and tax sale deeds.",
+        "1": "Assumes the ten-year possession period used elsewhere.",
+        "3": "Applies the older 20-year common law period."
+      },
+      "defence": "",
+      "revision": "a87083e8785f9ce6d688e726259d38a6a2af6bffe434dda4f1e77944e6a74c72",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma's limitation period for recovering land.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-TITLE-047": {
+      "mistakes": {
+        "0": "Believes recording the deed is enough notice of the agent's authority.",
+        "1": "Believes holding the original power cures the missing record.",
+        "2": "Confuses an ineffective recording with a void conveyance."
+      },
+      "defence": "A void deed and full effect from filing are both plausible. One must know that only the recording lacks effect and that filing the power cures it.",
+      "revision": "22d6f912e4b2009b73e949dbade02d33a357a9cc96fbc013b1e41dfd5c641217",
+      "novice": "knowledge",
+      "rule": "Must know an attorney-in-fact's deed has no recording effect until the power is recorded.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-VALUE-041": {
+      "mistakes": {
+        "1": "Confuses a strong influence on price with an essential element of value.",
+        "2": "Believes bare land has no value until built on.",
+        "3": "Confuses a physical trait of land with an element of value."
+      },
+      "defence": "",
+      "revision": "06fccf8b915819dbc61b4ae8f25afbaeceada8b04452b72e98f71e53506d608b",
+      "novice": "knowledge",
+      "rule": "Must know the four elements of value (transferability); location and durability tempt.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-VALUE-006": {
+      "mistakes": {
+        "0": "Assumes redevelopment is always the highest and best use, even at a lower net.",
+        "2": "Ignores the demolition cost needed to reach the new value.",
+        "3": "Adds the demolition cost to the redeveloped value."
+      },
+      "defence": "",
+      "revision": "8a25172590e5cd076bcc45b421dd14131421889021e38177ba75486f79663978",
+      "novice": "knowledge",
+      "rule": "Must know to deduct demolition from the redeveloped value and compare with current-use value.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-VALUE-042": {
+      "mistakes": {
+        "0": "Uses the older definition based on the highest price.",
+        "1": "Confuses the definition with a simple sales comparison.",
+        "3": "Confuses market value with the principle of substitution or replacement cost."
+      },
+      "defence": "Highest price is the older and popular definition. Most probable price is the technical term of the rule.",
+      "revision": "0765895c1d07d8833bfdf0bb2d2c326abd4912d8107f637b4462aab3b1e86f17",
+      "novice": "knowledge",
+      "rule": "Must know the federal definition uses 'most probable' rather than 'highest' price.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROK-VALUE-003": {
+      "mistakes": {
+        "0": "Takes the signing date as the date of value.",
+        "1": "Confuses the date of the appraisal report with the date of value.",
+        "2": "Believes value is always fixed as of closing."
+      },
+      "defence": "The signing and delivery dates look more formal than a visit. One must know that the inspection usually fixes the date of value.",
+      "revision": "201d43f10648b2ebf341ef38db7034aa1ca9d3021edf92756c1f39392ab760db",
+      "novice": "knowledge",
+      "rule": "Must know the effective date of value is usually the inspection date, not signing or delivery.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-VALUE-043": {
+      "mistakes": {
+        "1": "Applies the former $250,000 residential threshold.",
+        "2": "Applies the commercial real estate threshold.",
+        "3": "Applies the $1,000,000 threshold for certified appraisers or business loans."
+      },
+      "defence": "",
+      "revision": "c7233d381162c04b704b142ed5bdaf244b20dce8c8a2c71593c002c45e720c71",
+      "novice": "knowledge",
+      "rule": "Must know the $400,000 residential appraisal threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-VALUE-021": {
+      "mistakes": {
+        "0": "Believes whoever pays the fee is the client.",
+        "2": "Believes the person who referred the appraiser is the client.",
+        "3": "Believes paying adds the buyer as a second client."
+      },
+      "defence": "",
+      "revision": "5937f61fca283dc2d15f21cfe169cc6da9d7d704c0b8eae2586d98b0a08c81b7",
+      "novice": "knowledge",
+      "rule": "Must know the appraiser's client is whoever engages him, not who pays or recommends.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-VALUE-015": {
+      "mistakes": {
+        "0": "Believes any defect that can physically be fixed is curable.",
+        "1": "Confuses an outdated layout with wear and tear.",
+        "3": "Believes a market loss comes from outside the property."
+      },
+      "defence": "",
+      "revision": "ccf0342cf61deab1d53c4e9ecc608024f00120c589a05caa7f8cfac6700bf173",
+      "novice": "knowledge",
+      "rule": "Must know missing items are functional obsolescence and cost above value added means incurable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-VALUE-020": {
+      "mistakes": {
+        "0": "Reverses the error and divides by 12.",
+        "1": "Believes the mismatch adds only one period of rent.",
+        "2": "Believes yearly rent and a monthly multiplier can be mixed freely."
+      },
+      "defence": "The direction of the error must be worked out from how a multiplier is built. Too low by 12 is an equal and opposite trap.",
+      "revision": "37d154ba01b7e2f4505c7182e73d7ef7b6ce568c422e302b93a85b080594ad28",
+      "novice": "knowledge",
+      "rule": "Must know a monthly multiplier applies to monthly rent, so yearly rent inflates twelvefold.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-VALUE-044": {
+      "mistakes": {
+        "1": "Uses the actual age of 30 years over 60.",
+        "2": "Gives the remaining life share of 45 over 60 years.",
+        "3": "Reads the 30-year actual age as a percentage."
+      },
+      "defence": "The actual age gives a neat 50 percent. Only a reader who knows that effective age is used rejects it.",
+      "revision": "d7573c28d214ee028c779144bf6b69dbcd9051561f84fc286589a1c6e54bc156",
+      "novice": "knowledge",
+      "rule": "Must know age-life uses effective age over total life (15/60), not actual age (30/60).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-VALUE-045": {
+      "mistakes": {
+        "0": "Believes taxable value is frozen until a sale.",
+        "2": "Applies the 3 percent cap for homesteads to a rental.",
+        "3": "Believes taxable value follows the market in full."
+      },
+      "defence": "A frozen value, 3 percent, 5 percent and full market growth are all real rules somewhere. The solver must know that the 5 percent cap, not the 3 percent homestead cap, applies to a rental.",
+      "revision": "7dcda3092befa828822f380815200a43f1a4619d654f6c490f3e634bcc4f46b4",
+      "novice": "knowledge",
+      "rule": "Must know the annual cap for non-homestead property is 5%, not the 3% homestead or agricultural cap (which gives $206,000).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-AGENCY-041": {
+      "mistakes": {
+        "0": "Believes the printed date controls.",
+        "1": "Believes one signature starts the contract.",
+        "3": "Confuses contracts with instruments acknowledged for recording."
+      },
+      "defence": "Signing or the written date is the everyday view of when a contract starts. Delivery to the favored party is a statutory rule.",
+      "revision": "c3ec18ef6ea49339567fd976024ce08d92629a6c6bda93c1926d477523fc36ed",
+      "novice": "knowledge",
+      "rule": "Must know a written contract takes effect on delivery, not signature or date.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-AGENCY-042": {
+      "mistakes": {
+        "0": "Confuses signing a contract with performing it.",
+        "1": "Confuses two mutual promises with a one-sided promise.",
+        "2": "Believes a contract may be avoided until closing."
+      },
+      "defence": "Many learners call a signed contract executed. The answer depends on knowing that executed means fully performed.",
+      "revision": "0d01fd8c954d82dbc3f896445f10d0673f4dd3548b199f3195a5014edef8aa95",
+      "novice": "knowledge",
+      "rule": "Must know the term executory for a signed contract not yet performed.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-AGENCY-043": {
+      "mistakes": {
+        "1": "Believes the right ends the moment the minor comes of age.",
+        "2": "Applies a two-year period after majority.",
+        "3": "Uses the older age of majority of 21."
+      },
+      "defence": "",
+      "revision": "c9c243b2b0231e01c6d62d5a1cdaf9ef19cde3164df3bac5f4c704680a3a2112",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma disaffirmance window for this kind of minor's contract.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-AGENCY-005": {
+      "mistakes": {
+        "0": "Confuses an empty promise with a contract where only one side promises.",
+        "2": "Confuses a future performance with a lack of any commitment.",
+        "3": "Confuses a free choice to cancel with a condition tied to an event."
+      },
+      "defence": "",
+      "revision": "c513e084b2fced0d87fb2dd2ffee33adf956b28353f36f3e4703e0bd7039ff24",
+      "novice": "knowledge",
+      "rule": "Must know a promise that can be dropped at will is called illusory, against unilateral, contingent or executory.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-AGENCY-008": {
+      "mistakes": {
+        "0": "Believes a promise to hold an offer open binds the seller by itself.",
+        "1": "Overlooks that an option needs payment.",
+        "3": "Believes an offer with an unpaid time promise is void from the start."
+      },
+      "defence": "",
+      "revision": "b01e720b48322df575b865ab44909afc816d0db5a586cec2a5ec0c6e0cac2f2e",
+      "novice": "knowledge",
+      "rule": "Must know an offer with no consideration can be revoked despite a stated open period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-AGENCY-044": {
+      "mistakes": {
+        "0": "Applies the one-year limit for penalties and defamation.",
+        "1": "Applies the two-year limit for fraud and injury.",
+        "2": "Applies the limit for written contracts."
+      },
+      "defence": "",
+      "revision": "c2c0f23d5408956b45191526e24f7a8c3b8371f7396e701d5056ccd8a864d29b",
+      "novice": "knowledge",
+      "rule": "Must know the limitation period for oral contracts.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-AGENCY-045": {
+      "mistakes": {
+        "1": "Believes any stated date makes time essential.",
+        "2": "Believes land sales are an automatic exception.",
+        "3": "Believes proof of loss is what makes time essential."
+      },
+      "defence": "",
+      "revision": "93c52c7c987b6f46447fad5484f9350addb202c02b3db53b817893409f0a3958",
+      "novice": "knowledge",
+      "rule": "Must know a closing date alone does not make time of the essence in Oklahoma.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-AGENCY-046": {
+      "mistakes": {
+        "0": "Applies a typical one percent earnest deposit.",
+        "2": "Applies the 3 percent cap used in some other laws.",
+        "3": "Applies a customary ten percent deposit."
+      },
+      "defence": "One, three, five and ten percent are all familiar deposit sizes. The 5 percent safe limit is a statutory fact.",
+      "revision": "423ca7b9dd887198a419dc90e99cf2980165fae707377c29be69e193d19efdc5",
+      "novice": "knowledge",
+      "rule": "Must know the statutory percentage for liquidated damages.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-AGENCY-047": {
+      "mistakes": {
+        "0": "Applies the rule for a loss before title or possession passes.",
+        "1": "Believes the deposit is the limit of a buyer's exposure.",
+        "3": "Believes insurance money is credited to the price by this statute."
+      },
+      "defence": "Ordinary fairness says a buyer of a destroyed house owes nothing. The shift of risk with possession must be known.",
+      "revision": "e840a313f0dc51756f86a1b2ae9f6d640b4875caa49b99cbf3cc2d663d075aa3",
+      "novice": "knowledge",
+      "rule": "Must know that risk of loss passes to a buyer in possession, so he owes the full price despite the silent contract.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-AGENCY-020": {
+      "mistakes": {
+        "0": "Treats a manager like a broker hired for one sale.",
+        "1": "Confuses actual authority with authority that only appears to exist.",
+        "2": "Believes an employee is an agent of another agent."
+      },
+      "defence": "",
+      "revision": "3f1b8a5705ccd050abfe5921bc3aa9aa2a1d4221eee34a978134f999ca04000c",
+      "novice": "knowledge",
+      "rule": "Must know the general versus special agent distinction.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-AGENCY-048": {
+      "mistakes": {
+        "1": "Believes whoever pays the broker becomes the client.",
+        "2": "Applies the old subagency view of a cooperating broker.",
+        "3": "Believes payment from the other side makes the broker a dual agent."
+      },
+      "defence": "Payment is commonly taken as proof of a client relationship. The law's rejection of that idea must be known.",
+      "revision": "d5a553bf51b1fbb4b33bf1413154d045b02bdf8a41742a91ed96b47cabdf82d7",
+      "novice": "knowledge",
+      "rule": "Must know payment of a fee does not itself create an agency or brokerage relationship.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROK-AGENCY-049": {
+      "mistakes": {
+        "0": "Applies the rule for wills, where a later one often replaces the first.",
+        "2": "Believes a first appointment blocks a later one.",
+        "3": "Believes conflicting powers suspend each other."
+      },
+      "defence": "Most people expect the later paper to replace the earlier one, as with a will. The act says the opposite.",
+      "revision": "0c456e259cb385c70c68b868f5d36bd40ad32696d493e45193380aea0a481a96",
+      "novice": "knowledge",
+      "rule": "Has to know that a later power of attorney does not revoke an earlier one unless it says so; the beginner's instinct that the newest replaces the old points to the daughter only.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-AGENCY-023": {
+      "mistakes": {
+        "0": "Overlooks the $500 cap on the manager's actual authority.",
+        "1": "Confuses later approval with authority at the time of the order.",
+        "3": "Believes a secret limit binds outsiders."
+      },
+      "defence": "The secret cap makes no authority look right. Knowing that outsiders may rely on the owner's own statement decides it.",
+      "revision": "dbd032c0f7f3142272a51322d0c82f303e039a2c964a41e7d235a4f341d45f3f",
+      "novice": "knowledge",
+      "rule": "Must know apparent authority versus express authority when a secret limit exists.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-AGENCY-021": {
+      "mistakes": {
+        "0": "Confuses mixing funds with using them.",
+        "1": "Believes any misplaced deposit is theft.",
+        "2": "Believes harm arises only when money is spent."
+      },
+      "defence": "Converted and embezzled funds are close legal terms. The choice depends on knowing that conversion needs use of the money.",
+      "revision": "7da011ab43b7f2b4b8bbc91a34b1754737bf138a4347d0a5a056565cde6a669f",
+      "novice": "knowledge",
+      "rule": "Must know commingling versus conversion and embezzlement, and that mixing alone is a violation.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-AGENCY-050": {
+      "mistakes": {
+        "1": "Applies the common law rule that a principal answers for an agent.",
+        "2": "Believes liability is limited by what was paid.",
+        "3": "Believes an exclusive listing makes the seller responsible."
+      },
+      "defence": "",
+      "revision": "a89692baf583a5e2a7a3a49c55574262790a49c9e558d38d58d978b2a9f7624f",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma abolishes a principal's vicarious liability, against common-law intuition.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-PRACT-041": {
+      "mistakes": {
+        "0": "Applies the three-day trust deposit period.",
+        "2": "Applies a ten-day filing period.",
+        "3": "Assumes a full month to report."
+      },
+      "defence": "",
+      "revision": "3a4f99fb9f4cf50b16d1bdf7e4d6b3d6b96c4e97dba9293ae5a24701b5668899",
+      "novice": "knowledge",
+      "rule": "Must know Form 8300 is due within 15 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PRACT-042": {
+      "mistakes": {
+        "0": "Believes only sales of land need a license and not leases.",
+        "1": "Believes a time-share is a holiday product and not real estate.",
+        "3": "Believes a mere right to buy is not an interest in real estate."
+      },
+      "defence": "A lease, an option and a time-share each look less like real estate than drilling rights in land. The mineral exclusion runs against intuition.",
+      "revision": "21318694dca9886079d7279cd0b99f20a10a451f769b66475170754ca035faab",
+      "novice": "knowledge",
+      "rule": "Must know oil and gas leases are outside the license law's definition of real estate.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-PRACT-043": {
+      "mistakes": {
+        "0": "Assumes a one-year record period.",
+        "1": "Applies the former two-year record period.",
+        "2": "Applies the three-year lead disclosure record period."
+      },
+      "defence": "",
+      "revision": "0743274083a13ed91f269842621729bd1170e26f953b8403606afbfe4b54a143",
+      "novice": "knowledge",
+      "rule": "Must know the Telemarketing Sales Rule's record retention period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PRACT-001": {
+      "mistakes": {
+        "1": "Overlooks that this listing pays the broker even on the owner's own sale.",
+        "2": "Overlooks that only one broker is hired.",
+        "3": "Confuses who is owed a commission with how it is calculated."
+      },
+      "defence": "",
+      "revision": "917cecc46afc7c942085879f1526fc4bc231ed337b87926917fd9c696b0daba6",
+      "novice": "knowledge",
+      "rule": "Must know exclusive agency versus open listing and exclusive right to sell.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PRACT-044": {
+      "mistakes": {
+        "0": "Believes a promise not to cancel is by itself unfair under the act.",
+        "2": "Believes the law caps commission rates.",
+        "3": "Believes an exclusive right to sell listing is unlawful."
+      },
+      "defence": "",
+      "revision": "5d800c07183763ed397fb396be7e2c614b2c431a147c77dbadf8bbf552f881be",
+      "novice": "knowledge",
+      "rule": "Must know the statute flags agreements that run with the land or bind later owners; 'bars cancellation for any reason' sounds just as unfair to a beginner, so wording alone does not settle it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROK-PRACT-023": {
+      "mistakes": {
+        "0": "Believes any stated rate triggers the added terms.",
+        "1": "Believes a general mention of the down payment triggers them.",
+        "3": "Believes naming a loan program triggers them."
+      },
+      "defence": "",
+      "revision": "54850421647c6376292be37cea6f7317b4683bf308ccfa1eacb7e6dc832d55b0",
+      "novice": "knowledge",
+      "rule": "Must know the repayment period is a triggering term while stating the APR alone is not.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROK-PRACT-045": {
+      "mistakes": {
+        "0": "Believes a sample of units on each floor is enough.",
+        "1": "Applies the rule for buildings with an elevator.",
+        "2": "Believes a building without an elevator is exempt."
+      },
+      "defence": "",
+      "revision": "3d80a60be8961e52597984a582e0d6952a6e1221271123488bfa4270e6add9ee",
+      "novice": "knowledge",
+      "rule": "Must know that without an elevator only ground-floor units are covered.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-PRACT-046": {
+      "mistakes": {
+        "1": "Overlooks that familial status is federally protected.",
+        "2": "Confuses national origin, which both laws list, with a separate immigrant class.",
+        "3": "Overlooks that handicap is federally protected."
+      },
+      "defence": "",
+      "revision": "35b651b455d2d81e4dbba82f785bf1cba2decf057dce328fa665532217e647c3",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma adds age to the federal protected classes.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-PRACT-047": {
+      "mistakes": {
+        "0": "Assumes a short 90-day complaint window.",
+        "2": "Applies the 180-day limit used for job discrimination charges.",
+        "3": "Applies the two-year limit for a district court suit."
+      },
+      "defence": "",
+      "revision": "cb42567260600c4352a3f17cd76f576b1301e6062200945ae89d5e605c0b460f",
+      "novice": "knowledge",
+      "rule": "Must know the Oklahoma filing deadline; 180 days and 1 year both plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-PRACT-048": {
+      "mistakes": {
+        "0": "Applies the 90-day period for an inquiry.",
+        "1": "Assumes a half-year period after any contact.",
+        "3": "Assumes a customer relationship lasts exactly one year."
+      },
+      "defence": "",
+      "revision": "1cb1ec92279a4805d0960764bf670354fa94a5ed757f5cc00ad1eaf039564017",
+      "novice": "knowledge",
+      "rule": "Must know the 18-month established business relationship after a purchase.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-PRACT-049": {
+      "mistakes": {
+        "0": "Applies the limit for a person who is not a corporation.",
+        "1": "Applies the former $10 million corporate limit.",
+        "2": "Takes the largest reported cartel fine, which rests on a separate gain-or-loss law, as the limit in the Act."
+      },
+      "defence": "Each sum is a large round fine, and $1 million and $10 million are real present or past limits. The corporate figure must be known.",
+      "revision": "b0761b056e009c6ff1374a2d92acedfdef04834c0c22df889ef58dfd57dd7e70",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act corporate fine maximum.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-PRACT-050": {
+      "mistakes": {
+        "1": "Assumes the three-day period of other consumer rules.",
+        "2": "Assumes one working week.",
+        "3": "Applies the 30 days an opt-out link must keep working."
+      },
+      "defence": "All four options are round business day periods and all look reasonable. The ten-day figure is specific to the email law.",
+      "revision": "45a740917a1021004baff1462b275933fb07746b1c49f106118ae1a742879d08",
+      "novice": "knowledge",
+      "rule": "Must know CAN-SPAM's 10 business day opt-out deadline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-ENV-010": {
+      "mistakes": {
+        "0": "Believes mold starts within hours of any leak.",
+        "2": "Believes mold needs three to four days to become a risk.",
+        "3": "Believes a week of drying is soon enough for clean water."
+      },
+      "defence": "",
+      "revision": "6aee11af9dd9dd4173403ea833aac5c89fcaf3985f347a8333b0738d23c2cda8",
+      "novice": "knowledge",
+      "rule": "Must know the EPA 24 to 48 hour drying window.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-ENV-019": {
+      "mistakes": {
+        "0": "Confuses Zone D with the coastal V zones.",
+        "1": "Confuses Zone D with the moderate hazard zone.",
+        "3": "Confuses Zone D with the minimal hazard zones."
+      },
+      "defence": "",
+      "revision": "9f9be7725e42f5cc55718c802c19a08d15812f0819eb7358994db0f6ebb9ada8",
+      "novice": "knowledge",
+      "rule": "Must know flood Zone D means undetermined risk.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-ENV-041": {
+      "mistakes": {
+        "0": "Believes paying the premium starts cover at once, as with a loan closing.",
+        "1": "Assumes a shorter ten-day wait.",
+        "2": "Assumes a 60-day wait like the time limit for proof of loss."
+      },
+      "defence": "",
+      "revision": "5498b2c2e7f1719538bda96592409f0b05e9ecec5262469fd06393be9cff4958",
+      "novice": "knowledge",
+      "rule": "Must know the general 30-day waiting period for new federal flood policies.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-ENV-042": {
+      "mistakes": {
+        "1": "Believes every farm tank is exempt whatever its size.",
+        "2": "Applies the farm and home exemption to a small business tank.",
+        "3": "Believes a tank no longer in use stops being a regulated tank."
+      },
+      "defence": "",
+      "revision": "b4a87d1cd6eeaa8e8d61ec1c6e8548261dcca15d70e42930784160e1ffdb3da7",
+      "novice": "knowledge",
+      "rule": "Must know on-site heating oil tanks are excluded while farm tanks are excluded only up to 1,100 gallons.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROK-ENV-043": {
+      "mistakes": {
+        "0": "Believes the agency that oversees clean water issues every permit.",
+        "2": "Associates wetlands with wildlife and public land management.",
+        "3": "Confuses wetlands with floodplain mapping."
+      },
+      "defence": "",
+      "revision": "e348b989911482b8f3e97cee9fc74bd88fdbd6b39ec84d8a3b9e09fa2655b457",
+      "novice": "knowledge",
+      "rule": "Must know the Army Corps, not EPA, issues wetland fill permits.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-ENV-015": {
+      "mistakes": {
+        "0": "Assumes a stricter 90-day limit.",
+        "1": "Applies the one-year limit for the inquiry as a whole.",
+        "3": "Assumes a two-year limit for a site visit."
+      },
+      "defence": "",
+      "revision": "186c3f2171bfac3e095b382a975d50b7774caa967048b4444e8a42a358453b82",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day viability limit for the site inspection.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-ENV-006": {
+      "mistakes": {
+        "0": "Assumes a one-year record period.",
+        "1": "Applies the five-year period for broker transaction records.",
+        "2": "Applies a seven-year period from tax record habits."
+      },
+      "defence": "One, three, five and seven years are all record periods in use. The reader must know the lead rule's figure.",
+      "revision": "c16724d87c94a81cfc07f73a9709421555ec5243ff23afe545c3c352a7f1a096",
+      "novice": "knowledge",
+      "rule": "Must know the three-year retention for lead disclosures.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-ENV-044": {
+      "mistakes": {
+        "1": "Believes only the actual loss is recovered.",
+        "2": "Believes the law doubles damages.",
+        "3": "Believes a knowing violation multiplies damages by ten."
+      },
+      "defence": "",
+      "revision": "b3bfcd6ebc5da2de230d007166bc166a9af19bf9efef5592ea7ad11acc06dee9",
+      "novice": "knowledge",
+      "rule": "Must know the lead law allows treble damages.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-ENV-045": {
+      "mistakes": {
+        "0": "Believes only the last year's flooding matters.",
+        "2": "Believes the look-back is two years, as for many claims.",
+        "3": "Believes ten years of flood history must be given."
+      },
+      "defence": "One, two, five and ten years are all usual look-back periods. The flood rule's five years has to be learned.",
+      "revision": "c8bd55926c2d2010c48d8a7bb4f87abd63e4dc996332a2fbf03af0bd6811f0d9",
+      "novice": "knowledge",
+      "rule": "Must know the look-back period for flood disclosure in leases.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-FIN-041": {
+      "mistakes": {
+        "0": "Takes the word deed literally as passing ownership to the lender.",
+        "1": "Confuses security for a loan with an installment land contract.",
+        "3": "Takes the word trust literally as placing it under trust law."
+      },
+      "defence": "The words deed and trust pull toward title transfer and trust law. Treatment as a mortgage must be known.",
+      "revision": "118ed05af0d615151088424036166684f73bdfcb6a4d233b107346b474f7612a",
+      "novice": "knowledge",
+      "rule": "Must know Oklahoma applies mortgage law to deeds of trust.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-FIN-042": {
+      "mistakes": {
+        "0": "Assumes the ten-day period of other breach notices.",
+        "1": "Assumes a 20-day answer period as in a lawsuit.",
+        "2": "Assumes two months, doubling a usual notice."
+      },
+      "defence": "",
+      "revision": "a5757dc14f4b3364f828f22d69b19992c1ae7b54e2957da8ea2406f14b9bff03",
+      "novice": "knowledge",
+      "rule": "Must know the cure period after notice under power of sale.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROK-FIN-043": {
+      "mistakes": {
+        "1": "Applies the 78 percent point for automatic termination.",
+        "2": "Applies a 75 percent standard used by some investors.",
+        "3": "Believes ten percent equity is enough."
+      },
+      "defence": "",
+      "revision": "629511bd7c08056cc245193f7dd4a7f38eb4dd6d04b4b798905d51a7e0a46b46",
+      "novice": "knowledge",
+      "rule": "Must know cancellation may be requested at 80 percent of original value.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-FIN-044": {
+      "mistakes": {
+        "0": "Applies the 3 percent minimum of some conventional loans.",
+        "2": "Applies a 5 percent conventional down payment.",
+        "3": "Applies the 10 percent asked of borrowers with low scores."
+      },
+      "defence": "3, 3.5, 5 and 10 percent are all real minimum down payments. The solver must know the FHA rate and calculate it.",
+      "revision": "34a8d09116cdaa7885990c87a17c371479d540f8ed821ceeff35a871346eec5c",
+      "novice": "knowledge",
+      "rule": "Must know FHA's 3.5 percent minimum investment and compute it.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-FIN-014": {
+      "mistakes": {
+        "0": "Believes any lost seller credit restarts the wait.",
+        "1": "Believes a large change in cash to close restarts the wait.",
+        "3": "Believes any fee that doubles restarts the wait."
+      },
+      "defence": "",
+      "revision": "953b02134db3ccc5f9db081f3d79eadae2101d823185d04e704fec8685ac0d22",
+      "novice": "knowledge",
+      "rule": "Must know which changes reset the waiting period (APR, loan product, prepayment penalty); the $9,000 cash change tempts.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-FIN-045": {
+      "mistakes": {
+        "0": "Counts calendar days and includes Sunday.",
+        "1": "Believes Saturday does not count as a business day.",
+        "2": "Leaves out Saturday and also misses the first weekday."
+      },
+      "defence": "June 8, June 9 and June 10 follow from three different day counts. One must know that Saturday counts and Sunday does not.",
+      "revision": "6ccc703bc377328c128fffee092288abd278252c06ab3f7b13690f79cee1d617",
+      "novice": "knowledge",
+      "rule": "Must know the rescission window is three business days, that Saturday counts and Sunday does not (June 6, 8, 9); June 8, 9, 10 and 11 all look plausible to a novice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROK-FIN-046": {
+      "mistakes": {
+        "1": "Applies the ten days that follow a borrower's written request.",
+        "2": "Assumes the lender has 60 days from payment to release the mortgage.",
+        "3": "Assumes the lender has 90 days from payment to release the mortgage."
+      },
+      "defence": "",
+      "revision": "07f6bfcc2f3be2127ca13f36e19398d8a05d20e79c3a8f72a76552da9ec7e9ab",
+      "novice": "knowledge",
+      "rule": "Must know the release deadline in days after payoff.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-FIN-047": {
+      "mistakes": {
+        "0": "Assumes five business days as for many loan letters.",
+        "2": "Assumes ten business days.",
+        "3": "Assumes about a quarter of a year is allowed for the final escrow account."
+      },
+      "defence": "",
+      "revision": "2c005f683b1168aaf9da6bd192105eb088f30dbf179309ab1d86ffd1ef70666e",
+      "novice": "knowledge",
+      "rule": "Must know the 20 business day escrow refund rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-MATH-041": {
+      "mistakes": {
+        "0": "Believes 27 square feet make a square yard, the cubic yard figure, then divides by 4,840.",
+        "1": "Believes an acre is 40,000 square feet.",
+        "3": "Believes 3 square feet make a square yard, instead of 9, then divides by 4,840."
+      },
+      "defence": "The options are bare prices, each from a different unit conversion. Only someone who knows that an acre is 43,560 square feet can tell 4 acres from the others.",
+      "revision": "9a91190f74f7eccd4ba21887191f46889d240a97427e73cbd8ea114d310aa953",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet to get 4 acres at $18,000 each.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-MATH-042": {
+      "mistakes": {
+        "0": "Deducts the loan payments as an operating expense.",
+        "1": "Leaves out the vacancy loss.",
+        "2": "Leaves out the operating expenses."
+      },
+      "defence": "",
+      "revision": "38893b21d6ca50f69bcd6721e042407e1da19ad4151a75082a591eb69f97da02",
+      "novice": "knowledge",
+      "rule": "Must compute NOI without loan payments and divide by the cap rate.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROK-MATH-043": {
+      "mistakes": {
+        "1": "Deducts two exemptions by adding the extra low-income one.",
+        "2": "Believes the exemption is $5,000 of assessed value.",
+        "3": "Leaves out the exemption."
+      },
+      "defence": "",
+      "revision": "8d68904234e7b23626046c704f1cd12bc3fb886f8c8db3d670c600f328402c3c",
+      "novice": "knowledge",
+      "rule": "Must know the basic homestead exemption is $1,000 of assessed value and compute.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROK-MATH-044": {
+      "mistakes": {
+        "0": "Leaves out the franchise fee before the split.",
+        "2": "Forgets that the franchise fee leaves the brokerage and adds it to its share.",
+        "3": "Gives the associate's 70 percent share."
+      },
+      "defence": "",
+      "revision": "734cf8bb383b1179917c599a4a26fad4fe69c0fd837b067999161fe32ecbf526",
+      "novice": "knowledge",
+      "rule": "Must compute commission, franchise fee, then the 30 percent kept.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROK-MATH-045": {
+      "mistakes": {
+        "0": "Believes the first payment is split about equally between interest and principal.",
+        "1": "Gives the interest part of the payment.",
+        "3": "Believes the whole payment reduces the balance."
+      },
+      "defence": "",
+      "revision": "9256ed1cfaae4cd6598a705f1b855727813f7e4f82554f04b91a9032b545ab58",
+      "novice": "knowledge",
+      "rule": "Must compute one month's interest and subtract it from the payment.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-MATH-046": {
+      "mistakes": {
+        "0": "Prorates the last fraction and does not charge a full unit.",
+        "1": "Drops the fraction above $250,000.",
+        "2": "Uses a rate of $0.50 per unit."
+      },
+      "defence": "The options differ by whole-unit rounding and the rate. Only someone who knows that a fraction of $500 is charged in full reaches $375.75 and not the prorated $375.30.",
+      "revision": "568d0b183107c1a36748cab7bfffda54069927d8955dbd0ca0e03ca4000a4808",
+      "novice": "knowledge",
+      "rule": "Must know the $0.75 per $500 or fraction stamp tax and round up.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROK-MATH-047": {
+      "mistakes": {
+        "1": "Believes a couple's gain on a main home is never taxed.",
+        "2": "Applies the $250,000 exclusion for one person.",
+        "3": "Believes the whole gain is taxable."
+      },
+      "defence": "",
+      "revision": "bad0912e54e72fbef8cc967fc5b6f5ecac470a3b0e7d4a7b8f9cd3ec418d844b",
+      "novice": "knowledge",
+      "rule": "Must know the $500,000 joint home-sale exclusion and subtract it from the $580,000 gain.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROK-MATH-048": {
+      "mistakes": {
+        "0": "Takes off the 4 vacant units but still counts the 3 that pay nothing.",
+        "2": "Takes the fee on all 40 units, as if every unit paid.",
+        "3": "Takes off the 3 that pay nothing but still counts the 4 vacant units."
+      },
+      "defence": "Each wrong option is a full fee on a different count of units. The solver must know that collected rent leaves out both vacant units and tenants who do not pay.",
+      "revision": "173136902d2437bb0442315e6e9b503b02c312c84930c90fff387f9417e82970",
+      "novice": "knowledge",
+      "rule": "No shortcut: one has to take both the 4 vacant units and the 3 non-paying tenants out of 40 (33 x $900 x 8% = $2,376). The other figures each match a plausible base (all 40, 36 occupied, 37 units), so wording and value order do not single out the answer; the stem does name collected rent, so the rest is plain arithmetic.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

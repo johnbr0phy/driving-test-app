@@ -1,0 +1,76 @@
+{
+  "code": "OK",
+  "name": "Oklahoma",
+  "examLabel": "Oklahoma Broker",
+  "fullName": "Oklahoma real estate broker exam",
+  "total": 130,
+  "general": 80,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 10,
+    "rebTitle": 8,
+    "rebValue": 10,
+    "rebAgency": 15,
+    "rebPractice": 12,
+    "rebEnvironment": 9,
+    "rebFinance": 8,
+    "rebMath": 8,
+    "rebOKLaw": 15,
+    "rebOKRelations": 8,
+    "rebOKManagement": 8,
+    "rebOKDisclosure": 5,
+    "rebOKTrust": 6,
+    "rebOKBroker": 8
+  },
+  "vendor": "Pearson VUE",
+  "sourceLine": "Source-checked practice on the Pearson VUE Oklahoma broker outlines (national June 2025, state Apr 2024) and Oklahoma law in effect since Nov 2026. Not affiliated with OREC or Pearson VUE; confirm rules in official OREC materials.",
+  "passLine": "The real exam needs a scaled score of 75% on each part, national and Oklahoma, each passed on its own.",
+  "trainingCovers": "Oklahoma law and national broker topics",
+  "setNames": {
+    "1": "Oklahoma License Law, Trust Funds & Broker Duties",
+    "2": "Oklahoma Relationships, Management & Disclosure",
+    "3": "Property, Title, Value & Math",
+    "4": "Agency, Practice, Disclosures & Finance"
+  },
+  "setCategories": {
+    "1": [
+      "rebOKLaw",
+      "rebOKTrust",
+      "rebOKBroker"
+    ],
+    "2": [
+      "rebOKRelations",
+      "rebOKManagement",
+      "rebOKDisclosure"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment",
+      "rebFinance"
+    ]
+  },
+  "note": "80 national and 50 Oklahoma items, the scored counts in the Pearson VUE outlines (#093801, 03/2025; national broker outline effective June 1, 2025, Oklahoma outline effective Apr 2, 2024). 18 adapted national items and 112 new items. Law follows the OREC Code and Rules, 2026 edition, effective Nov 1, 2026. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebOKLaw": "Oklahoma: License Law and Rules",
+    "rebOKRelations": "Oklahoma: Broker Relationships",
+    "rebOKManagement": "Oklahoma: Property Management",
+    "rebOKDisclosure": "Oklahoma: Disclosures and Hazards",
+    "rebOKTrust": "Oklahoma: Trust Accounts",
+    "rebOKBroker": "Oklahoma: Broker Management"
+  }
+}

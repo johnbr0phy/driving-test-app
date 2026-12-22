@@ -552,16 +552,16 @@
     },
     "REBRID-AGENCY-047": {
       "mistakes": {
-        "0": "Thinks a buyer's agent must at least look the home over for defects.",
-        "2": "Thinks representing the buyer includes verifying what the seller says.",
-        "3": "Thinks the brokerage must provide or arrange a professional inspection by law."
+        "0": "Believes that an agent's duty of reasonable skill and care includes a basic visual inspection of the home for the buyer, even when no written agreement calls for one.",
+        "2": "Believes that promoting the buyer's best interests obliges the agent to verify independently what the seller says about the home's condition.",
+        "3": "Confuses the agent's duty to advise a buyer, when appropriate, to obtain professional inspections with a duty to provide that inspection."
       },
-      "defence": "",
-      "revision": "541096e55081f516c57d576ed2a9dccf33db78218271a43eaf431eafaad9164d",
+      "defence": "The options-only reader marked its pick of None as a guess, and the novice reader labelled the item as needing knowledge. The stem's 'unless they agree otherwise in writing' signals only that a default exists, not whether that default is a walk-through, a check of statements, a full inspection or nothing. A client relationship suggests that some inspection is owed, so choosing None requires knowing that Idaho Code 54-2087(7) removes both the inspection and the verification duty even for a represented buyer.",
+      "revision": "c2fc96e1febc4f6e02f3628c413090295c37d7a0c49ae13b79521df2050a080b",
       "novice": "knowledge",
-      "rule": "One must know Idaho imposes no inspection duty on the agent absent written agreement; a walk-through sounds like a minimum duty to a beginner.",
-      "pick": 0,
-      "why": "S"
+      "rule": "One has to know whether Idaho's default buyer-agency duties include any home inspection; 'None', a walk-through and a check of the seller's statements are all plausible to a beginner, and nothing in the stem's wording points to one.",
+      "pick": 1,
+      "why": "G"
     },
     "REBRID-PRACT-041": {
       "mistakes": {

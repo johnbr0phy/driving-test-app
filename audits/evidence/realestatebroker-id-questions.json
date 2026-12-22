@@ -1391,18 +1391,25 @@
       "author": "builder-realestatebroker-id",
       "citations": [
         {
-          "claim": "No duty to inspect or verify.",
+          "claim": "Unless otherwise agreed in writing, a brokerage owes a client no independent inspection and no check of statements about the property.",
           "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title54/T54CH20.pdf",
           "edition": "Idaho Code Title 54, Chapter 20, Idaho Real Estate License Law and Brokerage Representation Act, Idaho Legislature chapter PDF of July 1, 2026",
           "locator": "54-2087(7)",
           "quote": "Unless otherwise agreed to in writing, a brokerage and its licensees owe no duty to a client to conduct an independent inspection of the property and owe no duty to independently verify the accuracy or completeness of any statement"
+        },
+        {
+          "claim": "The client is a buyer or seller who already has a written contract for representation.",
+          "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title54/T54CH20.pdf",
+          "edition": "Idaho Code Title 54, Chapter 20, Idaho Real Estate License Law and Brokerage Representation Act, Idaho Legislature chapter PDF of July 1, 2026",
+          "locator": "54-2087, opening paragraph",
+          "quote": "that buyer or seller becomes a client to whom the brokerage and its licensees owe the following agency duties and obligations"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6694b1cf9db7c5ea741c3e0be1e3e08e5d1855d65b2f983665b2215eacb6a430",
+        "revision": "9216de373b7f3d226ff1a36688c5a235a0b164740dad777774be44e8f4d485a2",
         "reviewer": "reader-realestatebroker-id",
-        "reason": "54-2087(7) says that unless otherwise agreed in writing the brokerage owes a client no duty to inspect independently or to verify statements. The walk-through, professional inspection and statement check are all within what is excluded.",
+        "reason": "Read 54-2087 whole in the Legislature's chapter PDF. Its opening words make a buyer with a written representation contract a client, and subsection (7) says that, unless otherwise agreed to in writing, the brokerage and its licensees owe that client no duty to conduct an independent inspection of the property, so None is the default the stem asks for. A walk-through and a professional home inspection are both forms of the inspection that (7) says is not owed; (4)(d) only has the agent advise a buyer, when appropriate, to obtain professional inspections, which is not a duty to perform or supply one. Checking the seller's statements is excluded by the second half of (7), no duty to independently verify any statement or representation about a property. The duty in (4)(a) to disclose facts the licensee should have known sets no inspection, and (8), which bars waiver, does not undo the writing exception in (7). Both parts of the explanation restate (7).",
         "math": "none",
         "official": true,
         "question": true,

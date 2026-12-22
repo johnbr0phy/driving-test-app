@@ -1,0 +1,79 @@
+{
+ "code": "OR",
+ "name": "Oregon",
+ "examLabel": "Oregon Principal Broker",
+ "fullName": "Oregon principal broker exam",
+ "total": 125,
+ "general": 75,
+ "passPct": 75,
+ "blueprint": {
+  "rebProperty": 10,
+  "rebTitle": 6,
+  "rebValue": 6,
+  "rebAgency": 24,
+  "rebPractice": 13,
+  "rebEnvironment": 5,
+  "rebFinance": 7,
+  "rebMath": 4,
+  "rebORLicense": 7,
+  "rebORFunds": 5,
+  "rebORAgency": 5,
+  "rebORActivity": 8,
+  "rebORRecords": 4,
+  "rebORManagement": 6,
+  "rebORStatutes": 15
+ },
+ "vendor": "PSI",
+ "sourceLine": "Source-checked practice on the PSI Oregon principal broker outlines (bulletin updated Jan 2026) and current Oregon law. Not affiliated with the Oregon Real Estate Agency or PSI; confirm rules in official Agency materials.",
+ "passLine": "The real exam needs 60 of 80 national points and 38 of 50 Oregon answers, each section passed on its own.",
+ "trainingCovers": "Oregon law and national broker topics",
+ "setNames": {
+  "1": "Oregon License Law, Funds & Broker Activities",
+  "2": "Oregon Agency, Management & Statutes",
+  "3": "Property, Title, Value, Finance & Math",
+  "4": "Contracts, Agency, Practice & Disclosures"
+ },
+ "setCategories": {
+  "1": [
+   "rebORLicense",
+   "rebORFunds",
+   "rebORActivity",
+   "rebORRecords"
+  ],
+  "2": [
+   "rebORAgency",
+   "rebORManagement",
+   "rebORStatutes"
+  ],
+  "3": [
+   "rebProperty",
+   "rebTitle",
+   "rebValue",
+   "rebFinance",
+   "rebMath"
+  ],
+  "4": [
+   "rebAgency",
+   "rebPractice",
+   "rebEnvironment"
+  ]
+ },
+ "note": "75 national and 50 Oregon items, the question counts in the PSI bulletin (updated 1/1/2026). Principal broker is the license above the Oregon entry license, which is called broker. The national part is worth 80 points because some questions score up to two; that is not modelled. 16 adapted national items and 109 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+ "categoryLabels": {
+  "rebProperty": "Real Property Characteristics",
+  "rebTitle": "Ownership, Title & Conveyance",
+  "rebValue": "Valuation & Appraisal",
+  "rebAgency": "Contracts & Agency",
+  "rebPractice": "Real Estate Practice",
+  "rebEnvironment": "Disclosures & Environmental Issues",
+  "rebFinance": "Financing & Settlement",
+  "rebMath": "Real Estate Calculations",
+  "rebORLicense": "Oregon: License Law and Discipline",
+  "rebORFunds": "Oregon: Clients' Funds",
+  "rebORAgency": "Oregon: Agency Law",
+  "rebORActivity": "Oregon: Broker Activities",
+  "rebORRecords": "Oregon: Records",
+  "rebORManagement": "Oregon: Property Management",
+  "rebORStatutes": "Oregon: Real Estate Statutes"
+ }
+}

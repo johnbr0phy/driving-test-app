@@ -97,16 +97,16 @@
     },
     "BARBERCO-COSAFE-008": {
       "mistakes": {
-        "1": "Assumes any nurse's note is medical clearance",
-        "2": "Assumes a pharmacist who treats rashes may clear the client",
-        "3": "Assumes a licensed nurse of any level may authorize service"
+        "1": "The candidate believes the rule lists itching because it often comes with a contagious rash, not knowing that Colorado's list names visible signs such as bruising and does not mention itching.",
+        "2": "The candidate believes flaking skin is on Colorado's list because ringworm can cause scaling, when the rule never names it.",
+        "3": "The candidate believes patchy hair loss is on Colorado's list because scalp ringworm can cause it, when the rule never names it."
       },
-      "defence": "All four are licensed health workers. The learner must know which of them the rule lists.",
-      "revision": "3ea532d7b0520661e7ac345a618bdc6b8884dae492974adbfb6a4ee974177720",
+      "defence": "The options-only reader guessed hair loss and the blind reader guessed itching, so both missed. The novice reader rated the item as knowledge because all four signs sound like plausible warnings, and only knowing the rule's list separates bruising from the rest.",
+      "revision": "4f40b98614ab0f088b7f9ba524b1dd85e54c9fb05db78baad930e063e7db0d79",
       "novice": "knowledge",
-      "rule": "Must know which professionals' clearance Colorado accepts; advanced practice nurse versus registered nurse.",
+      "rule": "Bruising, hair loss, flaking and itching could each be taken as a warning sign, so one has to know which of them Colorado's rule actually lists.",
       "pick": 3,
-      "why": "K"
+      "why": "G"
     },
     "BARBERCO-COSAFE-009": {
       "mistakes": {
@@ -1033,14 +1033,14 @@
     },
     "BARBERCO-COSHAVE-014": {
       "mistakes": {
-        "1": "Thinks the razor is scraped quickly over the skin",
-        "2": "Thinks the lathering motion is also the shaving motion",
-        "3": "Thinks rocking the blade helps it cut"
+        "1": "The candidate believes the razor removes hair by being scraped quickly over the skin, not knowing that scraping injures the skin and that the taught stroke glides forward with a sawing motion.",
+        "2": "The candidate believes the rotary motion used to work lather into the beard also guides the razor.",
+        "3": "The candidate believes the blade is tipped from side to side as it cuts, confusing a rocking blade with the forward sawing travel in which the point leads."
       },
-      "defence": "Sawing sounds dangerous with a razor. The learner must know that it is the term for the forward stroke.",
+      "defence": "The options-only reader guessed small circles and missed. The novice reader rated the item as knowledge because sawing sounds as if it would cut the client, so a beginner has no cue to choose it without having learned the stroke.",
       "revision": "f2e9145e1e26e3bee376f6d5b07f1f2c5e675b06b63f32687fb5c727fa115293",
       "novice": "knowledge",
-      "rule": "One has to know the taught razor stroke (a gliding, slightly sawing movement). None of the motions sounds clearly safe or right to a beginner, and sawing sounds like it would cut.",
+      "rule": "One has to know the razor is stroked with a forward, gliding sawing movement; a beginner would expect sawing to cut the skin and has no cue to pick it over scraping, rocking or circles.",
       "pick": 2,
       "why": "G"
     },
@@ -1072,14 +1072,14 @@
     },
     "BARBERCO-SHV-016": {
       "mistakes": {
-        "0": "Knows the pencil stops bleeding but not that touching it to client after client spreads infection",
-        "1": "Thinks any powder dries a cut",
-        "3": "Confuses disinfecting with stopping the bleeding"
+        "0": "The candidate believes the styptic pencil many people use on their own shaving nicks is equally proper in a shop, not knowing that barbers are taught never to use one because a stick shared between clients is a sanitation fault.",
+        "1": "The candidate believes the powder dusted on after a shave will also seal a nick, confusing talc with a styptic powder made to check bleeding.",
+        "3": "The candidate believes that disinfecting a nick also stops its bleeding, confusing the job of an antiseptic with that of a styptic."
       },
-      "defence": "The pencil is the familiar home remedy. The learner must know that barbering guides forbid it and use the powder.",
-      "revision": "c68148beac587cc0a11128131c2b49e553b0fc8db9ab1bd3d5744c6a5d63eb95",
+      "defence": "The options-only reader picked the powder and tagged the pick as knowledge, not a surface cue, and the novice reader rated the item as knowledge. Two options contain the word styptic, so spotting that word still leaves a choice, and home habit favours the pencil. Settling it takes the trade rule that a styptic pencil is never used on clients.",
+      "revision": "e15d04df88f88ceb9a604f599a94022e1ebd63902f93dc48e673177203ec5f89",
       "novice": "knowledge",
-      "rule": "One has to know that barbers use styptic powder, not the familiar styptic pencil, because a pencil touches skin and cannot be disinfected.",
+      "rule": "Alcohol and talc drop out, but one has to know that sanitation rules favor single-use styptic powder over a reusable styptic pencil; the familiar pencil attracts a beginner.",
       "pick": 2,
       "why": "K"
     },

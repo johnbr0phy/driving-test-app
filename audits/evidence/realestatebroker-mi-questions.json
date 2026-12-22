@@ -11,13 +11,20 @@
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 339.504(1)",
           "quote": "The investigative unit of the department, within 30 days after the department receives the complaint, shall report to the director on the status of the investigation."
+        },
+        {
+          "claim": "The director may extend that time for good cause.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-299-of-1980.pdf",
+          "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
+          "locator": "MCL 339.504(1)",
+          "quote": "If, for good cause shown, an investigation cannot be completed within 30 days, the director may extend the time in which a report may be filed."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "ed8ecd15f78239ea3292a660dcabf92e04d3e744a66569549d5cdfe956229694",
+        "revision": "bb45266f18f9e2be9122534fff7dc1cf5f43c06dde7505dd3cf36bf29ef24d0a",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "MCL 339.504(1) requires the investigative unit to report the status to the director within 30 days after the complaint is received. The later sentence only lets the director extend that period, so 15, 60 and 90 days are not the statutory deadline.",
+        "reason": "MCL 339.504(1), read with the rest of section 504 in the December 2026 archive, starts a 30-day clock when the department receives the complaint and makes the investigative unit report to the director on the status of the investigation. The only way past 30 days is an extension by the director for good cause, which the stem removes, so 60 and 90 days are late. The section names no 15-day step. Both explanation sentences restate the two quoted sentences.",
         "math": "none",
         "official": true,
         "question": true,
@@ -158,13 +165,27 @@
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 339.2502b(1)",
           "quote": "For purposes of this subsection, each of the following is considered engaging in the sale of real estate as a principal vocation"
+        },
+        {
+          "claim": "Public claims can trigger the rule sooner.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-299-of-1980.pdf",
+          "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
+          "locator": "MCL 339.2502b(1)(b)",
+          "quote": "(b) Representing to the public that he or she is principally engaged in the sale of real estate."
+        },
+        {
+          "claim": "Working time can trigger the rule sooner.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-299-of-1980.pdf",
+          "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
+          "locator": "MCL 339.2502b(1)(c)",
+          "quote": "(c) Devoting over 50% of his or her working time, or more than 15 hours per week in any 6month period, to the sale of real estate."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7862d767440c763be4fbd83dcd925f0dba345248912ce7cfcad2a12cede7db91",
+        "revision": "f7673aace67b55a2472e24fa5090d932baf46c1a24dd2f939769d38692274d08",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "Read MCL 339.2502b(1) in full. An owner selling without a broker needs a broker license to sell as a principal vocation, and paragraph (a) counts more than 5 sales in any 12-month period as that. She sells the lots herself and nothing in the stem triggers the working-time, advertising or salesperson tests in (b) to (d), so the second and fourth sales are allowed, the sixth is the first over five, and the tenth is too late.",
+        "reason": "MCL 339.2502b(1)(a) treats more than 5 real estate sales in any 12-month period as a principal vocation, and subsection (1) then requires a broker license from an owner who does not use a broker. Five sales are still allowed, so the sixth is the first over the line; the second and fourth fall under it and the tenth comes after it. The stem says she sells herself and counts sales alone, which shuts out the triggers in (b) and (c). Those two, public representation and working time, are what the last explanation sentence describes. No exemption in section 2503 fits an owner's lots sold as a principal vocation.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1013,13 +1034,20 @@
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 554.610",
           "quote": "Failure by the landlord to comply with the notice of damages requirement within the 30 days after the termination of occupancy, constitutes agreement by the landlord that no damages are due and he shall remit to the tenant immediately the full security deposit."
+        },
+        {
+          "claim": "No notice is required if the tenant fails to give a written forwarding address within 4 days of moving out.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-348-of-1972.pdf",
+          "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
+          "locator": "MCL 554.611",
+          "quote": "The tenant shall notify the landlord in writing at the address given under section 4 within 4 days after termination of his occupancy of an address at which communications pursuant to this act may be received. Failure to comply with this requirement relieves the landlord of the requirement of notice of damages"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "faae63798f6531e0bffa928b5e57a078cea655f1cf330b45a345b90295a16359",
+        "revision": "5d71cce1e85a0c742b4d3e3a51e2dc6ee044685ee8a3016764f923ed28ac42aa",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "MCL 554.610 makes a missed 30-day notice of damages an agreement that no damages are due and orders immediate return of the full security deposit, so the stated $1,500 is the answer without any sum. $900 keeps back the $600 damage claim that section 10 bars, and $600 is only that claim. $3,000 would be the section 13 double liability, which reaches a landlord who retains deposit money in breach of that section, not the amount to return on missing the notice.",
+        "reason": "MCL 554.610 says a landlord who misses the 30-day notice of damages agrees that no damages are due and must remit the full security deposit, so all $1,500 goes back and the $600 cannot be taken off. That rules out $900 and $600. The $3,000 figure comes from the separate double liability in MCL 554.613(2) for a deposit wrongly retained, which is a penalty for keeping it and not the part of a $1,500 deposit to be returned. The timely written address removes the section 554.611 exception, which the last explanation sentence states correctly. The 2026 change to section 554.609 on electronic payment leaves this result alone. The answer is the whole deposit, so nothing is calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1921,11 +1949,11 @@
       "author": "builder-realestatebroker-mi",
       "citations": [
         {
-          "claim": "A fee is allowed for a written market analysis by a broker or associate broker, outside federally related transactions.",
+          "claim": "A broker or associate broker may charge for a written market analysis outside federally related transactions, if it states in bold print that it is not an appraisal.",
           "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-299-of-1980.pdf",
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 339.2601(a)(ii)",
-          "quote": "A market analysis of real property for a fee performed by a broker or associate broker who is licensed under article 25 that does not involve a federally related transaction if the market analysis is put in writing"
+          "quote": "A market analysis of real property for a fee performed by a broker or associate broker who is licensed under article 25 that does not involve a federally related transaction if the market analysis is put in writing and it states in boldfaced print \"This is a market analysis, not an appraisal and was prepared by a licensed real estate broker or associate broker, not a licensed appraiser.\""
         },
         {
           "claim": "A salesperson may prepare one only if no fee is charged.",
@@ -1937,9 +1965,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4af87e53811418440984978d83d9ee877124b4e5d4f015ef28df3b5712ba402f",
+        "revision": "f13c944fc32c4610ea758d6c816acce32df840361718a92105840c30ac944123",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "MCL 339.2601(a)(ii) allows a fee for a written market analysis by a broker or associate broker outside a federally related transaction. Paragraph (i) covers other licensees only when no fee is charged, so a salesperson may not charge even with approval.",
+        "reason": "MCL 339.2601(a) keeps two licensee market analyses outside the word appraisal. Paragraph (ii), the only one for a fee, is limited to work performed by a broker or associate broker, in writing, with the boldfaced statement and no federally related transaction. Paragraph (i) covers any article 25 licensee but only if no fee or other consideration is charged. That defeats the any-licensee and no-licensee options, and nothing in the section lets a broker's approval bring a salesperson within (ii). A blind reader who picked the key from memory of this exemption was right about its content. The explanation follows (i) and (ii).",
         "math": "none",
         "official": true,
         "question": true,
@@ -2421,9 +2449,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "77d667da03b056fa03f9e0d870dba849d1ee7e33098936be7bb0721a43734b69",
+        "revision": "61c7d0f3d0f0f105e5d33a9d63fee76ef2962dc5955a4c72561ef7abc5996ba5",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "The opinions quote MCL 566.108 on land sales and 566.132(1)(e) on commission agreements, and the legislature's guide says leases of more than one year must be written. The nine-month lease is the only one outside those rules; the store lease, lot sale and commission promise all need a writing.",
+        "reason": "The Legislature's guide, citing MCL 566.106, 566.108 and 566.132(1)(a), says leases of more than one year must be written and signed and that a lease may otherwise be oral, so a nine-month lease can stand without a writing. The two-year lease is over that line. The vacant lot sale is void without a writing under MCL 566.108 as quoted in Docket 307394, and the commission promise is void without one under MCL 566.132(1)(e) as quoted in Docket 353057. The stem gives no part performance that could rescue an oral land sale. The three categories in the explanation each have a quoted passage.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3782,14 +3810,14 @@
       "author": "builder-realestatebroker-mi",
       "citations": [
         {
-          "claim": "The prior taxable value is multiplied by the lesser of 1.05 or the inflation rate: $100,000 x 1.03 = $103,000.",
+          "claim": "The prior taxable value is multiplied by the lesser of 1.05 or the inflation rate. Inflation of 6% is over that cap, so $100,000 x 1.05 = $105,000.",
           "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-206-of-1893.pdf",
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 211.27a(2)",
           "quote": "The property's taxable value in the immediately preceding year minus any losses, multiplied by the lesser of 1.05 or the inflation rate, plus all additions."
         },
         {
-          "claim": "It is used because it is below the state equalized value.",
+          "claim": "It is used because it is below that year's state equalized value.",
           "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-206-of-1893.pdf",
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 211.27a(2)",
@@ -3801,28 +3829,35 @@
           "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
           "locator": "MCL 211.27a(2)(b)",
           "quote": "(b) The property's current state equalized valuation."
+        },
+        {
+          "claim": "A transfer of ownership would reset the taxable value to the state equalized valuation, so the question rules one out.",
+          "url": "https://www.legislature.mi.gov/documents/mcl/archive/2026/December/mcl-Act-206-of-1893.pdf",
+          "edition": "Michigan Compiled Laws, December 2026 archive, complete through PA 114 of 2026",
+          "locator": "MCL 211.27a(3)",
+          "quote": "Upon a transfer of ownership of property after 1994, the property's taxable value for the calendar year following the year of the transfer is the property's state equalized valuation for the calendar year following the transfer."
         }
       ],
       "calculations": [
         {
-          "expression": "100000*1.03",
-          "result": "103,000",
+          "expression": "100000*1.05",
+          "result": "105,000",
           "unit": "$",
           "target": "answer",
           "format": "grouped-en"
         },
         {
-          "expression": "100000*1.03",
-          "result": "103,000",
+          "expression": "100000*1.05",
+          "result": "105,000",
           "unit": "$",
           "target": "explanation",
           "format": "grouped-en"
         }
       ],
       "review": {
-        "revision": "56a9f05821ca6ca92ede40dafea2d12c8bb0bb1d61704cfc2a9a7f2d5c0fb2a5",
+        "revision": "ef41fbd52547b19ebdf9fc1c26b62c2b2ecefac6aee71eb5435c0bdf7dbdb618",
         "reviewer": "reader-realestatebroker-mi",
-        "reason": "Read MCL 211.27a(2) and (3). Taxable value is the lesser of (a) last year's taxable value times the lesser of 1.05 or inflation, plus additions and minus losses, and (b) the state equalized value. Inflation of 3% is under 5%, so 100,000 x 1.03 = 103,000, which is below 140,000. The stem rules out a transfer, so (3) does not reset the value to 140,000; 105,000 wrongly uses the 5% cap and 100,000 ignores inflation.",
+        "reason": "MCL 211.27a(2) sets taxable value at the lesser of (a) last year's taxable value less losses, times the lesser of 1.05 or the inflation rate, plus additions, and (b) the current state equalized valuation. Section 34d defines the inflation rate as a ratio, so 6% is 1.06 and 1.05 is used: 100,000 x 1.05 = 105,000 dollars, recomputed by hand. This is below 140,000, so (a) governs. $106,000 ignores the cap, $140,000 is the value after a transfer under subsection (3), which the stem excludes, and $100,000 leaves out the yearly increase. The stem also excludes additions and losses. Each explanation sentence matches (2), (2)(a) or (2)(b).",
         "math": "checked",
         "official": true,
         "question": true,

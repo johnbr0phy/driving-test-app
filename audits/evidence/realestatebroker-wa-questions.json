@@ -924,11 +924,18 @@
           "quote": "The reconciled real estate trust bank account balance must be equal at all times to the outstanding trust liability to clients and the funds in the \"open account\" ledger."
         },
         {
-          "claim": "Uncleared checks are still in the bank, so add $2,300 to get $43,600.",
+          "claim": "Checks the firm wrote that have not cleared are still in the bank balance, so add $2,300 to get $43,600.",
           "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
           "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
           "locator": "Reconciling the Bank Account Record With the Bank Statement",
           "quote": "bank statement balance as adjusted for outstanding checks, deposits in transit"
+        },
+        {
+          "claim": "Direction of the adjustment: the worked reconciliation subtracts outstanding checks from the bank statement balance to reach the adjusted balance, so the statement balance is higher than the reconciled balance by the amount of those checks.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Sample Bank Reconciliation, First County Bank, May 31, 2010: statement $2,703.00 less outstanding checks $355.00 gives $2,348.00",
+          "quote": "Less outstanding checks: check #1004"
         }
       ],
       "calculations": [
@@ -955,9 +962,9 @@
         }
       ],
       "review": {
-        "revision": "e267859da971b5563afeb009c04e04c1f2fb422a9217dda3d2859bb8a890a396",
+        "revision": "6b958257d6b913105940c612f3ec80bc23d3052062657629ac38da91b5544929",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "WAC 308-124E-105(10) makes the reconciled balance liabilities plus the open account ledger, $41,300. Uncleared checks are still in the bank: 41,300 + 2,300 = 43,600. The other totals drop the $100, skip the checks or subtract them.",
+        "reason": "WAC 308-124E-105(10) sets the reconciled bank balance and the check register equal to client liability plus the open account ledger: $41,200 + $100 = $41,300. The ledgers are debited when a check is written, so the $2,300 is already out of the $41,200 but still in the bank. The DRE sample takes outstanding checks off the statement balance to reach the adjusted one ($2,703 - $355 = $2,348), so working backwards adds them: $43,600, which I recomputed. That handbook is Californian but is used only for ordinary bank reconciliation arithmetic, not for a Washington rule. $43,500 drops the $100, $41,300 is the reconciled balance and $39,000 subtracts the checks. No deposits in transit are mentioned.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1557,7 +1564,7 @@
           "quote": "A firm may receive compensation without a services agreement for the provision of a broker's price opinion"
         },
         {
-          "claim": "Certain referrals between firms are the other exception.",
+          "claim": "Certain referrals between firms are another exception.",
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.86&full=true&pdf=true",
           "edition": "RCW chapter 18.86, Washington State Legislature, certified on 7/15/2026",
           "locator": "RCW 18.86.080(9)",
@@ -1571,18 +1578,25 @@
           "quote": "To receive compensation for rendering real estate brokerage services from any party or firm, a real estate firm must have a services agreement"
         },
         {
-          "claim": "Lease work for a tenant counts as buyer services.",
+          "claim": "The services agreement rule covers pay from any party, so it is not limited to buyers. A homeowner who is not a buyer is not outside it for that reason.",
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.86&full=true&pdf=true",
           "edition": "RCW chapter 18.86, Washington State Legislature, certified on 7/15/2026",
-          "locator": "RCW 18.86.010(6)",
-          "quote": "an actual or prospective tenant in a real estate rental or lease transaction, as applicable"
+          "locator": "RCW 18.86.080(7)",
+          "quote": "from any party or firm, a real estate firm must have a services agreement containing the following"
+        },
+        {
+          "claim": "The commercial property limit belongs to a different rule, the buyer compensation disclosure used in place of a services agreement, not to the price opinion exception.",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=18.86&full=true&pdf=true",
+          "edition": "RCW chapter 18.86, Washington State Legislature, certified on 7/15/2026",
+          "locator": "RCW 18.86.080(8)",
+          "quote": "a broker rendering real estate brokerage services to a buyer solely for commercial real estate may disclose in writing to the buyer"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "bf1324f0e509ca9deb4d3e56f5c317370be416533bee8bbd3f5f0f7a54831510",
+        "revision": "824452960ac18d2062965b23c2afcee841c9d48d82c6ba46a032047e2717e440",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "RCW 18.86.080(9) lets a firm be paid for a broker's price opinion with no services agreement. Lease work for a tenant, selling and home buying are services under (7), since .010(6) counts tenants as buyers.",
+        "reason": "RCW 18.86.080(9), in the chapter certified July 15, 2026, lets a firm receive compensation without a services agreement for a broker's price opinion, with no limit on who the client is. The general rule in subsection (7) does require an agreement for brokerage pay, but (9) is the express exception to it, so the general-rule choice fails. Subsection (7) reaches pay from any party, so not being a buyer is no reason for an exemption. The commercial provision in (8) concerns a disclosure to buyers and does not make a home need an agreement. The referral sentence in the explanation matches the second half of (9), which is conditional, as the word certain signals.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1632,13 +1646,20 @@
           "edition": "RCW section 60.04.061, Washington State Legislature, certified on 7/12/2024",
           "locator": "RCW 60.04.061",
           "quote": "shall be prior to any lien, mortgage, deed of trust, or other encumbrance which attached to the land after or was unrecorded at the time of commencement of labor"
+        },
+        {
+          "claim": "The contractor's lien is recorded in time: work ended July 20, and an August recording is within ninety days.",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091&pdf=true",
+          "edition": "RCW section 60.04.091, Washington State Legislature, certified on 7/12/2024",
+          "locator": "RCW 60.04.091",
+          "quote": "a notice of claim of lien not later than ninety days after the person has ceased to furnish labor"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d15d7fe14244125e8c1f07ac5c4e67cf75b0dcd0db92e7230e6ee1ec38de3345",
+        "revision": "a97e9c0451e0175b65027d1ceb1c0ebf156237c3aedff47ac8b30ac11f7816bb",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "RCW 60.04.061 ranks the lien ahead of a deed of trust that attached after, or was unrecorded when, work began. Work began May 2 and the deed of trust was recorded May 10, so recording order and loan purpose do not help the lender.",
+        "reason": "RCW 60.04.061 ranks a construction lien ahead of any deed of trust that attached after, or was unrecorded at, commencement of the claimant's labor. Work began May 2 and the deed of trust was recorded May 10, so it was unrecorded at commencement and the lien wins. RCW 60.04.091 gives ninety days after labor stops on July 20, which covers every day in August, so the lien is timely. RCW 60.04.226 ranks recorded deeds of trust by recording except as 60.04.061 provides, so recording first does not help the lender. The statute makes no loan exception and sets a priority, not an equal share. The dates only need to be put in order.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1648,18 +1669,26 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.061&pdf=true": "01457137853606c03b61208bfde309565d398585839898574d785bfabe239ddf"
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.061&pdf=true": "01457137853606c03b61208bfde309565d398585839898574d785bfabe239ddf",
+        "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.091&pdf=true": "72834613d3b6fdce02e8e8f872bab0f24eaa0b743e54c619ba699e5472ed18a6"
       }
     },
     "REBRWA-PROP-042": {
       "author": "builder-realestatebroker-wa",
       "citations": [
         {
-          "claim": "The lien lasts no longer than eight months after recording unless the claimant files suit to enforce it.",
+          "claim": "With no credit terms stated in the claim, the lien lasts no longer than eight months after recording unless the claimant files suit to enforce it.",
           "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.141&pdf=true",
           "edition": "RCW section 60.04.141, Washington State Legislature, certified on 7/12/2024",
           "locator": "RCW 60.04.141",
           "quote": "No lien created by this chapter binds the property subject to the lien for a longer period than eight calendar months after the claim of lien has been recorded unless an action is filed by the lien claimant within that time"
+        },
+        {
+          "claim": "The longer period applies only when the claim of lien states credit terms, which this claim does not.",
+          "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=60.04.141&pdf=true",
+          "edition": "RCW section 60.04.141, Washington State Legislature, certified on 7/12/2024",
+          "locator": "RCW 60.04.141",
+          "quote": "or, if credit is given and the terms thereof are stated in the claim of lien, then eight calendar months after the expiration of such credit"
         },
         {
           "claim": "The 90-day limit is for recording the claim.",
@@ -1671,9 +1700,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "0a265d48e2bc0d9cf7cb9aa90753c33e984d0eb9f5d339cabf32bf9cad864bc6",
+        "revision": "f62970c7084adca6fddb8b456792d6d611bc3fc402b689ea8dbd529ec4a3d902",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "RCW 60.04.141 binds the property for eight months after recording unless suit is filed; the stem gives no suit and no stated credit terms. Ninety days is the recording limit in .091 and two years concerns a suit already filed.",
+        "reason": "RCW 60.04.141 says no lien binds the property longer than eight calendar months after recording unless the claimant files an action in that time. The stem says no suit and no stated credit terms, which removes the statute's extension for stated credit. Two years in the same section is the point at which a court may dismiss an action already filed, and ninety days is the recording limit in 60.04.091 and the time to serve the owner after suing, so neither is the lien's life. No one-year period appears. The duration is read directly from the section.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2655,18 +2684,25 @@
       "author": "builder-realestatebroker-wa",
       "citations": [
         {
-          "claim": "The federal affiliated business disclosure must be given on a separate paper no later than the time of the referral.",
+          "claim": "The federal affiliated business disclosure must explain the ownership and financial interest.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
           "edition": "12 CFR 1024.15, January 1, 2026 edition",
           "locator": "12 CFR 1024.15(b)(1)",
-          "quote": "The disclosures must be provided on a separate piece of paper no later than the time of each referral"
+          "quote": "of the nature of the relationship (explaining the ownership and financial interest) between the provider of settlement services (or business incident thereto) and the person making the referral"
+        },
+        {
+          "claim": "The disclosure must also give an estimated charge or range of charges generally made by the company receiving the referral. The required contents do not include expected profit, sale commission or the names of competitors.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-15.pdf",
+          "edition": "12 CFR 1024.15, January 1, 2026 edition",
+          "locator": "12 CFR 1024.15(b)(1)",
+          "quote": "and of an estimated charge or range of charges generally made by such provider"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "afa719c6b42514ab7c2cd02f1efbd3d2af4778842d5e3830d586dd80a7593d39",
+        "revision": "4612a398e04265aba9573bd92052e6e39060cadb6902e5a4b4dd2ce86235f4fb",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "12 CFR 1024.15(b)(1) sets the disclosure no later than the time of each referral. The later time in (b)(1)(i) is for a lender's referral, and this referrer is a brokerage.",
+        "reason": "12 CFR 1024.15(b)(1) requires a written disclosure of the relationship, explaining the ownership and financial interest, and of an estimated charge or range of charges generally made by the provider. The stem sets the ownership aside, which leaves the title company's estimated charges. The paragraph does not call for naming competitors, the sale commission or a profit forecast; the financial interest to be explained is the interest in the provider, not an expected earnings figure. Both parts of the explanation track the quoted sentence.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4684,8 +4720,8 @@
           "claim": "Taxes run $360 a month. The buyer owes the seller for October, November and December: 3 x $360 = $1,080.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
           "edition": "Code of Federal Regulations, 2026 edition",
-          "locator": "Paragraph (j)(1)",
-          "quote": "The prorated amount of any prepaid assessments due from the consumer to reimburse the seller at the real estate closing"
+          "locator": "12 CFR 1026.38(j)(1)(vii) and (viii)",
+          "quote": "The prorated amount of any prepaid taxes due from the consumer to reimburse the seller at the real estate closing"
         }
       ],
       "calculations": [
@@ -4711,9 +4747,9 @@
         }
       ],
       "review": {
-        "revision": "fb9d236424121bea8bfac01e85f37e47b328e500acf74987c7c91103d6945094",
+        "revision": "9449edd31ab7082363f27575028b5a0ba03941c90a813165227bb090d98c5f91",
         "reviewer": "reader-realestatebroker-wa",
-        "reason": "4,320 / 12 = 360 a month and the buyer owns three months, so 1,080 is owed to the seller who prepaid. $3,240 is the seller's own nine months, and a credit to the buyer reverses the debt.",
+        "reason": "12 CFR 1026.38(j)(1)(vii) and (viii) describe prepaid taxes prorated and due from the consumer to reimburse the seller, which fixes the direction as a seller credit and rules out both buyer credits. I recomputed $4,320 / 12 = $360 a month, and ownership from October 1 covers October, November and December, so 3 x $360 = $1,080. The $3,240 figure is the nine months January to September that the seller used and must bear. Starting on the first of a month leaves no stray day to allocate.",
         "math": "checked",
         "official": true,
         "question": true,

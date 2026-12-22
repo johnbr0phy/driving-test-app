@@ -6,14 +6,14 @@
   "items": {
     "REBRMI-LAW-001": {
       "mistakes": {
-        "0": "The test taker believes the board's 60-day period for setting penalties also governs the investigators' report.",
-        "1": "The test taker believes the respondent's 15-day period for choosing an option after a formal complaint is the investigators' deadline.",
-        "3": "The test taker believes investigators get a full quarter, treating the report as the end of the investigation rather than an early status report."
+        "0": "The reader believes investigators get about two months for a first report, as if one good-cause extension were already built into the deadline.",
+        "1": "The reader believes a first status report is only a quick intake check and so is due about two weeks after the complaint arrives.",
+        "3": "The reader believes the report is due only once a full investigation is finished and gives it a three-month quarter to run."
       },
-      "defence": "All four are ordinary administrative periods and two of them appear elsewhere in the same act. The section 504 deadline has to be known.",
-      "revision": "9e1fdd52d1d7704e8fcb99f02590126253e811507332b1c1589b5b7d8c9423b9",
+      "defence": "The options-only pick was tagged a guess. The four options are the same kind of round day count in the same wording, and all four are used as deadlines in licensing law, so only someone who knows section 504 can tell that this report is due in 30 days.",
+      "revision": "69addf28a6beb33f0a6d31c1cccfb639c3cd0132a8cb7709aada725dcda6311e",
       "novice": "knowledge",
-      "rule": "Must know the statutory investigator reporting deadline.",
+      "rule": "Must know the specific statutory period for the investigators' report on a new complaint; 15, 30, 60 and 90 days are all plausible.",
       "pick": 2,
       "why": "G"
     },
@@ -58,14 +58,14 @@
     },
     "REBRMI-LAW-005": {
       "mistakes": {
-        "1": "The test taker believes the license requirement starts only at a double-digit number of sales.",
-        "2": "The test taker believes only one owner sale a year is free, so any second sale is brokerage.",
-        "3": "The test taker believes the limit is three sales a year, borrowing the number three from other exemptions for private owners."
+        "1": "The reader believes the law tolerates sales up to a round number close to one a month before an owner counts as being in the business.",
+        "2": "The reader believes an owner may sell only one property of her own a year and that any repeat sale makes her a dealer.",
+        "3": "The reader believes the limit is three sales a year, so the fourth sale is the first one over it."
       },
       "defence": "",
-      "revision": "df416ea8c16fc6b4d58fbad0d5c4553faa6897940feb042dc951e9669e2e7a44",
+      "revision": "c4747696895d5f0712e39d27f38dec58599f9a202a18e131693dca28b458b9a0",
       "novice": "knowledge",
-      "rule": "Must know the number of sales in 12 months that triggers licensing.",
+      "rule": "Must know the threshold that more than five sales in 12 months requires a license, making the sixth the first; the four ordinals give no clue.",
       "pick": 3,
       "why": "G"
     },
@@ -396,14 +396,14 @@
     },
     "REBRMI-ACT-004": {
       "mistakes": {
-        "0": "The test taker subtracts the real damage from the deposit, believing a late notice does not lose the claim.",
-        "2": "The test taker believes a missed notice at once triggers double the deposit.",
-        "3": "The test taker believes the landlord returns the damage amount rather than the deposit."
+        "0": "The reader believes the landlord may still deduct real damage of $600 after missing the notice deadline, so only the balance is owed.",
+        "2": "The reader believes that missing the notice deadline by itself triggers the double penalty, which in fact applies to a deposit wrongly retained.",
+        "3": "The reader mixes up the two parts of the deposit and believes the damage figure is the amount that goes back to the tenant."
       },
-      "defence": "Deducting proven damage to reach $900 is the fair-seeming answer, and $3,000 reflects a real penalty rule. The effect of missing the notice has to be known.",
-      "revision": "4f3f610f19a6453d55d3e3cbf5bdd84d41bc3ce25e6eb2113f425fe3dcc72722",
+      "defence": "The options-only pick was tagged a guess. Seen with the question, $900 is what plain subtraction gives and $3,000 is what a half-remembered penalty gives, so the full deposit is reached only by knowing that a missed 30-day notice counts as agreement that no damages are due.",
+      "revision": "26495871853bcafe6ba8c39bfe34998ed069a6337e654eaabc504113425c171d",
       "novice": "knowledge",
-      "rule": "Must know a missed notice deadline forfeits the claim, so the full deposit is returned.",
+      "rule": "Must know that missing the 30-day itemized notice forfeits the damage claim so the full $1,500 is returned, without automatic doubling; $900 and $3,000 are live traps, though a beginner could lean to $1,500 by assuming a missed deadline loses the deduction.",
       "pick": 1,
       "why": "G"
     },
@@ -747,16 +747,16 @@
     },
     "REBRMI-VALUE-042": {
       "mistakes": {
-        "1": "The test taker believes any licensee may charge, overlooking that the general exception requires no fee.",
-        "2": "The test taker believes only a licensed appraiser may ever be paid for an opinion of value.",
-        "3": "The test taker believes the broker's approval lets a salesperson charge."
+        "1": "The reader believes that because every licensee may prepare a market analysis for a client, every licensee may also be paid a fee for one.",
+        "2": "The reader believes that any paid opinion of value is an appraisal, so only a licensed appraiser may ever charge for it.",
+        "3": "The reader believes a broker's approval lets a salesperson do for a fee whatever the broker may do, as with other supervised work."
       },
-      "defence": "Any licensee and salesperson with approval both sound workable. The split between free and paid analyses in the statute has to be known.",
+      "defence": "The options-only reader tagged a surface clue, but the wording does not settle the item. The options are four rival answers about who is allowed, from everyone to no one, and each is a sensible licensing rule. Choosing the broker and associate broker line requires knowing that Michigan's fee exemption leaves salespersons out even though they may prepare a free analysis.",
       "revision": "a835019c93fd256c97dd284fdf27ca9e944dfc1d49787b9c3036b87a3762a058",
       "novice": "knowledge",
-      "rule": "Must know which license level Michigan allows to charge for a market analysis.",
+      "rule": "Must know Michigan limits a fee for a non-appraisal market analysis to brokers and associate brokers; a beginner would likely guess 'Any real estate licensee' or the salesperson-with-approval option.",
       "pick": 0,
-      "why": "G"
+      "why": "S"
     },
     "REBRMI-VALUE-043": {
       "mistakes": {
@@ -903,16 +903,16 @@
     },
     "REBRMI-CON-001": {
       "mistakes": {
-        "0": "The test taker believes only residential leases need a writing, so a store lease can be oral.",
-        "2": "The test taker believes a fee promise is an ordinary service contract that can be oral.",
-        "3": "The test taker believes vacant land without a building is outside the writing rule."
+        "0": "The reader believes the writing rule covers sales of land only, so a lease of any length can be made orally.",
+        "2": "The reader believes a commission is ordinary pay for services, which a handshake can bind, and does not know that Michigan requires a signed writing for it.",
+        "3": "The reader believes the writing rule protects sales of homes and buildings and does not reach bare land."
       },
-      "defence": "The answer depends on knowing the one-year line for leases and that commission promises are covered. A layperson could think any lease must be written.",
-      "revision": "aef3a4b226cde421b8b7673c2e7dd608b68ba9339d1760e438cbc5ac854f8724",
+      "defence": "The options-only reader tagged this as known fact, not a surface clue. All four options are ordinary real estate deals of similar length, and the nine-month term stands out only to someone who already knows that Michigan's writing rule for leases starts above one year and also covers commission promises.",
+      "revision": "0687c9751591a9ceda3b7c438202ca017cb4ebce6c28b8ada69a72f513d64080",
       "novice": "knowledge",
-      "rule": "Must know leases of one year or less need not be written.",
+      "rule": "Must know that leases of one year or less may be oral while commission promises, longer leases and land sales need writing; the nine-month term only stands out to someone who knows the one-year line.",
       "pick": 1,
-      "why": "S"
+      "why": "K"
     },
     "REBRMI-CON-002": {
       "mistakes": {
@@ -1449,16 +1449,16 @@
     },
     "REBRMI-MATH-001": {
       "mistakes": {
-        "0": "The test taker believes the taxable value is frozen until a sale.",
-        "1": "The test taker applies the 5% cap instead of the lower inflation rate.",
-        "2": "The test taker believes the taxable value resets to the state equalized value each year."
+        "0": "The reader believes taxable value stays frozen until the home is sold, so nothing changes in a year without a transfer.",
+        "1": "The reader believes taxable value rises by the full rate of inflation and does not know about the 5% ceiling.",
+        "2": "The reader believes taxable value is reset to the state equalized value every year, when that happens only after a transfer of ownership."
       },
-      "defence": "",
-      "revision": "4cd5465528677749927e01fa59b1d7441f23f9faa3ea9cda05c7753464f7f932",
+      "defence": "The options-only pick was tagged a guess. The stem supplies 6% and $140,000 but never mentions 5%, so a reader working only from the numbers given reaches $106,000 or $140,000, and $105,000 requires knowing Michigan's cap.",
+      "revision": "976c0723f6033b2f5166a6876a0dacbf05a16bd83a8592f6db9464e55f35cbed",
       "novice": "knowledge",
-      "rule": "Must know the cap is the lesser of inflation or 5% applied to taxable value, not the equalized value.",
-      "pick": 2,
-      "why": "K"
+      "rule": "Must know the annual taxable value increase is capped at the lesser of inflation or 5% (and not above SEV); a beginner would apply the 6% and pick $106,000.",
+      "pick": 3,
+      "why": "G"
     },
     "REBRMI-MATH-002": {
       "mistakes": {

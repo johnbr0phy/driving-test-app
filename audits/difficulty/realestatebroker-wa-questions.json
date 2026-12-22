@@ -344,15 +344,15 @@
     },
     "REBRWA-TRUST-001": {
       "mistakes": {
-        "0": "Subtracts outstanding checks when going from books to bank",
-        "2": "Leaves out the firm's money that keeps the account open",
-        "3": "Gives the book balance and ignores the uncleared checks"
+        "0": "The learner subtracts the outstanding checks from the book balance, believing written checks have already left the bank.",
+        "2": "The learner adds back the outstanding checks but forgets that the firm's $100 to keep the account open is also in the bank.",
+        "3": "The learner thinks the bank statement itself must equal the reconciled balance, without adjusting for checks that have not cleared."
       },
-      "defence": "The four totals differ by one step each, so the direction of the check adjustment and the open account item must be understood.",
-      "revision": "16b9a19d39edf605057f3bb62b5d26bb0492b82111ed861e1ef5770ca27d1864",
+      "defence": "",
+      "revision": "00be98845b5a84db825c57e65e5806ec56d59e6029f39335bbacd373c8f409ca",
       "novice": "knowledge",
-      "rule": "Must know to add outstanding checks to client liabilities plus firm funds.",
-      "pick": 1,
+      "rule": "Must know how to reconcile a trust account: client money plus the firm's $100 gives the book balance of $41,300, and uncleared checks are added back to get the bank balance of $43,600. $43,500 and $39,000 catch omitting the $100 or subtracting the checks.",
+      "pick": 2,
       "why": "G"
     },
     "REBRWA-TRUST-002": {
@@ -552,16 +552,16 @@
     },
     "REBRWA-REL-006": {
       "mistakes": {
-        "0": "Thinks rentals fall outside the services agreement rule",
-        "1": "Thinks a listing is not a services agreement",
-        "2": "Thinks first-time buyers are served informally"
+        "0": "The learner knows the general rule that a firm needs a services agreement to be paid but not that a broker's price opinion is excepted from it.",
+        "1": "The learner believes the services agreement requirement protects only buyers, so work for an owner falls outside it.",
+        "2": "The learner stretches the commercial buyer disclosure alternative into a rule that every residential service needs a services agreement."
       },
-      "defence": "The other three are everyday services that might be exempt to a layperson; the narrow price opinion exception must be known.",
-      "revision": "0e5c5a0432efc12dcc65bbf24f17d24d9f5e81eef61784a87d957db536224aa4",
+      "defence": "",
+      "revision": "cd316238ca84275db8fee84acb56bda2c1064eea275fcc1aa98f626331c613bb",
       "novice": "knowledge",
-      "rule": "Must know which services are excepted from the services agreement requirement.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Must know that Washington requires a services agreement before a firm may be paid for brokerage services, including a price opinion for a homeowner. An exemption or the homeowner not being a buyer are equally believable reasons for No.",
+      "pick": 0,
+      "why": "S"
     },
     "REBRWA-REL-007": {
       "mistakes": {
@@ -578,28 +578,28 @@
     },
     "REBRWA-PROP-041": {
       "mistakes": {
-        "0": "Thinks purchase or construction lenders always come first",
-        "1": "Thinks both claims share pro rata",
-        "2": "Applies first-to-record priority to the lien"
+        "0": "The learner believes a lender's deed of trust always outranks a contractor's lien because of the kind of debt it secures.",
+        "1": "The learner confuses this with the rule that liens of the same class are paid pro rata, and thinks a lender and a contractor split the proceeds.",
+        "2": "The learner applies the ordinary first-to-record rule and does not know that a construction lien dates back to when the claimant started work."
       },
       "defence": "",
-      "revision": "c59a5530a96c9f21dc1973989c1a5e04287f2c25a3ed9d6969e62bdd7a822f45",
+      "revision": "fc5f1157df0a1061a9907692552cb64ff5e06e9d28b492801b987d690b19e92f",
       "novice": "knowledge",
-      "rule": "Must know construction liens relate back to the start of work.",
+      "rule": "Must know that a Washington contractor's lien relates back to the date work began, so it beats a later recorded deed of trust. A beginner's first-recorded instinct points to the wrong choice.",
       "pick": 2,
       "why": "K"
     },
     "REBRWA-PROP-042": {
       "mistakes": {
-        "0": "Assumes a one-year limit",
-        "2": "Uses the two-year limit for finishing a filed suit",
-        "3": "Uses the deadline for recording the claim"
+        "0": "The learner assumes a recorded lien lasts for a round year, as some other states' lien and claim periods do.",
+        "2": "The learner takes the two years after which a court may dismiss an unprosecuted lien suit to be the life of the lien itself.",
+        "3": "The learner confuses the deadline for recording the claim after work stops with how long the recorded claim lasts."
       },
-      "defence": "Ninety days and two years are real periods in the same chapter, so the eight-month life of the lien must be known.",
-      "revision": "faaec5a5c177a41f328aae0392afd32ea2358b0e1f087933740dd3d2ea1c4a72",
+      "defence": "",
+      "revision": "acc8b0eb20178278c2b0d6cfe07f057433e633264fb6efd67668258ebef8fc7f",
       "novice": "knowledge",
-      "rule": "Must know a lien expires eight months after recording without suit.",
-      "pick": 1,
+      "rule": "Must know that a Washington construction lien expires eight months after recording if no suit is filed and no credit terms are stated. The four durations give no cue.",
+      "pick": 0,
       "why": "G"
     },
     "REBRWA-PROP-043": {
@@ -968,16 +968,16 @@
     },
     "REBRWA-FIN-045": {
       "mistakes": {
-        "0": "Uses the time allowed when a lender makes the referral",
-        "1": "Thinks it is part of the closing papers",
-        "2": "Uses the Closing Disclosure timing"
+        "0": "The learner thinks that telling clients they may shop around means the disclosure has to list rival title companies.",
+        "1": "The learner confuses the affiliated business disclosure with disclosure of the brokerage's own compensation for the sale.",
+        "2": "The learner reads the duty to explain a financial interest as a duty to forecast the earnings from the referral."
       },
-      "defence": "Loan estimate and three days are real disclosure times under related rules, so the referral trigger must be known.",
-      "revision": "727efe3ed2b706ddb4386657da2c440fc15f4f6b79b1c136b03fa7e22abdc470",
+      "defence": "All four choices are items a consumer might want in a conflict of interest notice, and expected profit or commission fits the conflict theme at least as well as the title company's charges. Settling on the charges takes knowledge of the content the federal affiliated business rule prescribes.",
+      "revision": "16530de5f4b46f25c74784f3cc483b930d9e246c0cd4ce10b95a0296a772a6b5",
       "novice": "knowledge",
-      "rule": "Must know affiliated business disclosure is due at or before the referral; earliest-time option is test-wise attractive but the Loan Estimate timing competes.",
+      "rule": "Must know that an affiliated business disclosure states the provider's estimated charges. Competing company names and the brokerage's profit or commission all sound like plausible disclosure items.",
       "pick": 3,
-      "why": "G"
+      "why": "S"
     },
     "REBRWA-FIN-002": {
       "mistakes": {
@@ -1722,15 +1722,15 @@
     },
     "REBRWA-MATH-004": {
       "mistakes": {
-        "1": "Credits the party who owes the money",
-        "2": "Credits the seller for the nine months the seller owned",
-        "3": "Treats the taxes as unpaid and credits the buyer for nine months"
+        "1": "The learner counts the buyer's three months correctly but treats the prepaid tax as if it were unpaid and the seller owed the buyer.",
+        "2": "The learner thinks the seller is repaid for the nine months the seller owned the property instead of the months the buyer will own it.",
+        "3": "The learner handles the bill as taxes due in arrears, so the seller would owe the buyer for January through September."
       },
-      "defence": "Both amounts appear on both sides, so the months and the direction of a prepaid item must each be worked out.",
+      "defence": "",
       "revision": "89f0308b5b8c1a0dc7fb77a601bbc6f8166020a23b4fb6d500c95f1011892b2e",
       "novice": "knowledge",
-      "rule": "Must compute three months of prepaid tax and know the buyer reimburses the seller.",
-      "pick": 0,
+      "rule": "Must know that the buyer reimburses a seller for prepaid taxes covering the buyer's ownership period, and compute October through December as 3 of 12 months of $4,320 ($1,080). The options pair both amounts with both parties, so form gives no shortcut.",
+      "pick": 1,
       "why": "G"
     },
     "REBRWA-MATH-005": {

@@ -1,0 +1,1113 @@
+{
+  "author": "barber-al-author",
+  "novice": "barber-al-novice-reader",
+  "choices": "barber-al-choices-reader",
+  "reviewer": "barber-al-subject-reviewer",
+  "items": {
+    "BARBERAL-ALSAFE-001": {
+      "mistakes": {
+        "0": "Swaps in hepatitis C because it is also a bloodborne liver virus",
+        "1": "Keeps hepatitis B but adds herpes because cold sores are a known shop infection",
+        "3": "Picks two infections spread by contact and misses that the rule targets HIV"
+      },
+      "defence": "All three wrong pairs use real infections a barber worries about, so only the wording of the label rule separates HIV and hepatitis B from hepatitis C.",
+      "revision": "bc10c8903597ca26018d2a7a0e73413380fe8415cfc4df1364a17e27bcb24fef",
+      "novice": "knowledge",
+      "rule": "Must know the label claim pair is HIV and hepatitis B, not hepatitis C.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-002": {
+      "mistakes": {
+        "1": "Gives alcohol the action of bleach and hydrogen peroxide",
+        "2": "Gives alcohol the action of alkylating agents such as ethylene oxide",
+        "3": "Confuses a surface chemical with an antibiotic such as penicillin"
+      },
+      "defence": "Each wrong choice is the true mechanism of another germ killer, so a candidate has to know which one belongs to alcohol.",
+      "revision": "acd28fce4ddc19ff48ce14b61a7aaa89a26f2aa46832f0237650fdcd0e93d1bb",
+      "novice": "knowledge",
+      "rule": "One has to know that alcohol acts mainly by denaturing proteins; oxidizing enzymes, alkylating DNA and blocking cell wall synthesis are all plausible germ-killing mechanisms (those of other agents) to a beginner, and the stem gives no verbal clue.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALSAFE-003": {
+      "mistakes": {
+        "0": "Thinks of relaxers, the harshest shop chemical, and assumes alkalis are the named group",
+        "1": "Thinks of pressurized cans as the storage hazard",
+        "2": "Assumes cleaning products are what must be kept away from hair chemicals"
+      },
+      "defence": "Alkalis and aerosols are real storage hazards too, so the third name has to be known from the rule.",
+      "revision": "fb7846bc14516432cdf744dc77a72e746823159e8c748cf3e672580980e01954",
+      "novice": "knowledge",
+      "rule": "Must know the third storage group in the rule; alkalis, solvents and aerosols all sound plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-004": {
+      "mistakes": {
+        "0": "Reads any flame as flammable and overlooks the circle",
+        "2": "Reads flame with a round shape as a bomb about to go off",
+        "3": "Thinks the symbol shows a chemical burn to skin"
+      },
+      "defence": "",
+      "revision": "76ca3068e8c390fc882aedb02df1cb65b53caecfb4e6c77da3daef0bcaad256b",
+      "novice": "knowledge",
+      "rule": "Must know the flame over circle pictogram means oxidizer, as distinct from the plain flame for flammables. The flame pulls a beginner toward A flammable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-005": {
+      "mistakes": {
+        "0": "Assumes any trace of blood makes regulated medical waste",
+        "2": "Thinks a sharps box takes everything with blood, not just blades",
+        "3": "Applies the extra bag for waste that can release blood and adds a lock the rule never mentions"
+      },
+      "defence": "",
+      "revision": "b7d7b7c3bb6421e361974117d2572b82055b30f8a747d74d9f98e5b97393f78e",
+      "novice": "knowledge",
+      "rule": "Must know a small dry blood spot goes in ordinary lined covered waste, not sharps or red bag.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERAL-ALSAFE-006": {
+      "mistakes": {
+        "0": "Remembers the general animal ban and misses the fish exception",
+        "1": "Thinks a cage is enough control to satisfy the rule",
+        "3": "Stretches the fish exception to any animal kept in an enclosure"
+      },
+      "defence": "",
+      "revision": "0bbe4c9dd78e9498b9913c92931287d06dbf672f9b23e0960b65e1a32da21772",
+      "novice": "knowledge",
+      "rule": "Must know which animals the Alabama rule excepts; every combination is plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-007": {
+      "mistakes": {
+        "1": "Assumes the chemical hazards in a shop call for the second kit",
+        "2": "Treats the eye flushing materials inside the first aid kit as a kit of their own",
+        "3": "Treats the burn supplies inside the first aid kit as a kit of their own"
+      },
+      "defence": "Eye flushing and burn supplies really are named in the same paragraph, so a candidate must know they sit inside the first aid kit and that blood cleanup is the separate one.",
+      "revision": "ce6f320bf394f54548977bb9a3cbc6ce21971c46c8509ef218fce80d3fc2c195",
+      "novice": "knowledge",
+      "rule": "Must know the second required kit; chemical spill and eye wash kits are also plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALSAFE-008": {
+      "mistakes": {
+        "0": "Confuses EMA, the accepted monomer, with the banned MMA",
+        "1": "Picks a similar \"methyl\" name, a scent and rub ingredient",
+        "2": "Picks a strong-smelling nail and polish solvent"
+      },
+      "defence": "The wrong names share \"methyl\", \"ethyl\" or \"methacrylate\" with the key, so a candidate must know which monomer is banned.",
+      "revision": "188a64edd09b7b5603ceb05d76a214c9e8cbe5c44a30f378a606cf6eeea6d089",
+      "novice": "knowledge",
+      "rule": "Must know methyl methacrylate, not the similar ethyl methacrylate, is the banned monomer.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-009": {
+      "mistakes": {
+        "0": "Thinks stored sealed goods count as merchandise, not shop supplies",
+        "1": "Believes a product counts as used only once it is opened",
+        "2": "Mixes this up with the separate paragraph on labeling products"
+      },
+      "defence": "Common sense points the other way, since a sealed, locked product looks unused. The candidate must know that possession alone counts.",
+      "revision": "6cf7130ffc064dab54e820e0eb46390fbb0a6d0d370f3c5b7da8b1fc2b53945c",
+      "novice": "knowledge",
+      "rule": "Must know the rule treats even sealed, locked product as evidence of use.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERAL-ALSAFE-010": {
+      "mistakes": {
+        "1": "Thinks the aim is to stop theft or access, not doors opening on the road",
+        "2": "Carries over the well-ventilated storage idea for flammables",
+        "3": "Thinks the cabinet must contain leaks, not stay shut in motion"
+      },
+      "defence": "Locks, vents and spill trays are all sensible for chemical storage, so the choice depends on knowing what the mobile salon rule asks for.",
+      "revision": "f28593a25e493a99b372535031533937a0c7337f4fef62da783700a02a92245a",
+      "novice": "knowledge",
+      "rule": "Must know Alabama asks for safety catches on mobile salon cabinets; key locks and spill trays are also plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALSAFE-011": {
+      "mistakes": {
+        "0": "Goes to first aid because a spill feels like an emergency",
+        "2": "Goes to protective equipment because gloves are needed for cleanup",
+        "3": "Looks for the harm data instead of the cleanup steps"
+      },
+      "defence": "The options are bare numbers, so nothing but knowledge of the sheet's order points to 6.",
+      "revision": "f71079fcfb49e127cdd59909cb431c5b125eea3db94069285e6a5291232bc6ac",
+      "novice": "knowledge",
+      "rule": "Must know SDS section 6 is accidental release.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-012": {
+      "mistakes": {
+        "0": "Classes the fire by the burning towels and ignores the live current",
+        "1": "Mixes up the letters for liquids and electricity",
+        "3": "Thinks the metal body of the warmer makes it a metal fire"
+      },
+      "defence": "The options are only letters, and the towels inside tempt a learner to Class A, so the class definitions are needed.",
+      "revision": "ac0806b827b8acbbc9dc1ffef3dba5664d0beeaa2d85f123d24bcbb5e6506e2d",
+      "novice": "knowledge",
+      "rule": "Must know energized electrical fires are Class C.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-013": {
+      "mistakes": {
+        "1": "Assumes the offer must be almost immediate, like care after an exposure",
+        "2": "Assumes a one-month onboarding period",
+        "3": "Confuses the offer deadline with the spacing of the vaccine doses"
+      },
+      "defence": "",
+      "revision": "d43262390bda3077419d050d80048a9a49b0e7623f6a75af7a564ba42bedcd58",
+      "novice": "knowledge",
+      "rule": "Must know the 10 working day deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-TOO-015": {
+      "mistakes": {
+        "0": "Takes \"ground fault\" to mean the ground wire is measured",
+        "1": "Knows neutral is involved but thinks it is compared with ground",
+        "3": "Thinks of a 240-volt circuit with two live wires"
+      },
+      "defence": "",
+      "revision": "671ed1dfb75dde11b887c120e781fc48d9d5f54fe599c8f902a8e778b6a7eaaa",
+      "novice": "knowledge",
+      "rule": "Must know a GFI compares hot and neutral current.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-014": {
+      "mistakes": {
+        "0": "Treats a hot room as the limit",
+        "1": "Picks a round figure near body temperature",
+        "2": "Thinks a can is safe up to the heat of very hot water"
+      },
+      "defence": "",
+      "revision": "b4c122e02808236f7cc0ee113b9a682117d27ec70d2a57239267fc8a5c716f83",
+      "novice": "knowledge",
+      "rule": "Must recall the 120 F figure in the aerosol warning.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-015": {
+      "mistakes": {
+        "0": "Thinks hot-water sanitizing heat is enough",
+        "2": "Thinks steam sterilizing happens at the ordinary boiling point",
+        "3": "Confuses the autoclave with a dry-heat oven"
+      },
+      "defence": "All four are real processing temperatures, two of them for boiling water and dry heat, so the autoclave figure has to be known.",
+      "revision": "66a4a8541f8944b79b763a193605936691ef15df79a52f2fe33d16b7fcfb4f46",
+      "novice": "knowledge",
+      "rule": "Must know autoclaves run at about 121 C.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-016": {
+      "mistakes": {
+        "0": "Thinks a virus with an envelope is better protected, when the envelope makes it easier to kill",
+        "1": "Assumes fungi need a separate fungicide",
+        "2": "Assumes protozoans are too complex for a surface disinfectant"
+      },
+      "defence": "A learner must know the limits of quats. Fungi and viruses are commonly believed to be the hard ones to kill.",
+      "revision": "01ab59eb0f7de48abaddf5eea0b40f52af7f0fa43d773e0733d41edf19fce9dd",
+      "novice": "knowledge",
+      "rule": "Must know quats do not kill bacterial endospores.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-INF-004": {
+      "mistakes": {
+        "0": "Confuses staphylococci with diplococci",
+        "2": "Confuses staphylococci with streptococci",
+        "3": "Confuses round cocci with spirilla"
+      },
+      "defence": "Each arrangement belongs to another group of bacteria, so the meaning of \"staphylo\" must be known.",
+      "revision": "e7fb514553d3d9d5ce204bad3f2e905c3338110ef0c5b601b330fe4fa32da91f",
+      "novice": "knowledge",
+      "rule": "Must know staphylococci form clusters while streptococci form chains.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-017": {
+      "mistakes": {
+        "1": "Thinks anything that moves germs is a vector, though a vector is an animal",
+        "2": "Uses the everyday sense of \"carry\" and misses that a carrier is an infected or contaminated individual",
+        "3": "Confuses a passing contact surface with the place a germ normally lives"
+      },
+      "defence": "All four are terms from the same chapter on spread, so their definitions have to be told apart.",
+      "revision": "8a16cdd86db24696844fa63a6043d81f06171ad1dd5f23330ed9e47b61ad6fd3",
+      "novice": "knowledge",
+      "rule": "Must know the term fomites versus vectors and reservoirs.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERAL-CHM-020": {
+      "mistakes": {
+        "0": "Links any hair chemical fume with the ammonia in color and perms",
+        "1": "Thinks of the sharp gas from bleach products",
+        "3": "Thinks of the gas made by burning fuel"
+      },
+      "defence": "The other gases are all known shop or household hazards, so the ingredient of the treatment must be known.",
+      "revision": "dc0dfbf1ad4a0c0d871b82e49c3aa5b1390d3c2b33d9175b2a06d6714c1cf2bd",
+      "novice": "knowledge",
+      "rule": "Must know keratin smoothing products can release formaldehyde when heated.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-018": {
+      "mistakes": {
+        "0": "Reads \"immediate use\" as the one service it was poured for",
+        "1": "Thinks a short, fixed grace period applies",
+        "3": "Thinks the exemption follows the contents and not the time"
+      },
+      "defence": "All four are plain end points in the same form, and the empty bottle and the client leaving both fit the everyday sense of using it yourself, so the work shift definition is needed.",
+      "revision": "f32019bf9a22ba7df28c736d840ad373489e6ca72bb205d2a5f6bf10b162e8a4",
+      "novice": "knowledge",
+      "rule": "One has to know that the federal hazard communication rule exempts an unlabeled portable container only for immediate use within the work shift of the person who filled it. A beginner can doubt Until the bottle is empty and Until the end of the week as too loose, but Until the client has left and Until his work shift ends both remain reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-CHE-011": {
+      "mistakes": {
+        "1": "Believes acids are always the most destructive to tissue",
+        "2": "Judges by how much alcohol stings",
+        "3": "Judges by how often shampoo gets in the eye"
+      },
+      "defence": "Most beginners think acid is the worse splash, so the pick needs the acid and alkali comparison.",
+      "revision": "a7884e24adc7dc82918e93ee7947f95eb0d795950d0c36577500b6f9f5952dd8",
+      "novice": "knowledge",
+      "rule": "Must know alkalis penetrate the cornea more than acids; a beginner tends to pick Acids.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-019": {
+      "mistakes": {
+        "0": "Remembers \"Caution\" from pesticide or safety signs",
+        "1": "Reverses the order of the two words",
+        "2": "Picks the mildest-sounding word although it is not used"
+      },
+      "defence": "",
+      "revision": "27ff09a8d60450add7ec6994018f633899beb6ed034c3db18b6109e35cea90ef",
+      "novice": "knowledge",
+      "rule": "Must know the two words are Danger and Warning, not Caution.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-INF-023": {
+      "mistakes": {
+        "0": "Counts tuberculosis because its bacterium is hard to kill",
+        "2": "Knows tetanus but adds diphtheria because the two share a vaccine",
+        "3": "Picks two serious bacterial diseases without checking for spores"
+      },
+      "defence": "Diphtheria is linked with tetanus through the shared vaccine and tuberculosis is a tough germ, so the spore formers must be known.",
+      "revision": "2519806165b03dac1c7e86c0c0d3a404d8402a2f42be847c53f22d0db838e72c",
+      "novice": "knowledge",
+      "rule": "Must know anthrax and tetanus are caused by spore formers.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALSAFE-020": {
+      "mistakes": {
+        "0": "Thinks of strong-smelling household disinfectants such as pine or phenol cleaners",
+        "2": "Confuses bleach with formaldehyde-type disinfectants",
+        "3": "Confuses chlorine bleach with oxygen bleach or hair developer"
+      },
+      "defence": "",
+      "revision": "72aeb8073c9e7b3f1ad1f708a49281c47f3d5c30b8be86866a78eac56bed2ba4",
+      "novice": "knowledge",
+      "rule": "Must know sodium hypochlorite is a chlorine compound and chlorine is a halogen.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSAFE-021": {
+      "mistakes": {
+        "0": "Thinks vapor forms only when a liquid boils",
+        "1": "Confuses igniting from a spark with catching fire unaided",
+        "3": "Confuses a change of state with a fire hazard measure"
+      },
+      "defence": "Auto-ignition and boiling point both concern vapor or fire, so the definitions must be told apart.",
+      "revision": "81d05a7bd4a617ed4659a13f41330636523a76a5c0e0c35878a7d666d4c8df7f",
+      "novice": "knowledge",
+      "rule": "Must know the definition of flash point as distinct from auto-ignition point.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-ALCONS-001": {
+      "mistakes": {
+        "1": "Assumes medical clearance is the test",
+        "2": "Assumes a client is safe once medicine is started",
+        "3": "Assumes a fixed quarantine period"
+      },
+      "defence": "A doctor's note, treatment started and a waiting period are all used in schools and workplaces, so the rule's own test must be known.",
+      "revision": "60147f11e281ded83f5ea1a7137cfe89987ce7f5e0924477988d1e51f1527f76",
+      "novice": "knowledge",
+      "rule": "Must know the wording of the rule: until symptoms clear, not until a doctor note.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALCONS-002": {
+      "mistakes": {
+        "0": "Believes a doctor's written approval overrides a board rule",
+        "1": "Thinks the rule is only about the barber catching something",
+        "2": "Thinks medical supervision lifts the ban"
+      },
+      "defence": "Written medical approval looks like a good reason to go ahead, and an accuracy reader chose it. The candidate must know the ban has no medical exception.",
+      "revision": "2a7e4d85a5a39d4c491944ed66cc5c1a8eda1f43863152f651aa4f07a96cb6be",
+      "novice": "knowledge",
+      "rule": "Must know the rule forbids the massage on inflamed skin even with a doctor approval.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERAL-CON-005": {
+      "mistakes": {
+        "0": "Underestimates and thinks healthy hair hardly stretches",
+        "1": "Uses the figure for dry hair",
+        "2": "Thinks wet hair can double in length and recover"
+      },
+      "defence": "",
+      "revision": "7a8466f8f9d59cbeca62fe29d94cbbe14dd8310ee6fd48e43c1df30127675659",
+      "novice": "knowledge",
+      "rule": "Must know wet hair normally stretches up to 50 percent.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALCONS-003": {
+      "mistakes": {
+        "1": "Slides with the cuticle, which feels smooth on any hair",
+        "2": "Thinks the slide can run both ways, so half of it goes with the cuticle",
+        "3": "Confuses the check with feeling a strand for thickness"
+      },
+      "defence": "Root to end is how hair is combed and is the natural guess, so the candidate must know the slide goes against the cuticle.",
+      "revision": "eff2bc894017ab5d74f3f18adc4bd02e914dd3bbc5a477d9130af92620e807cd",
+      "novice": "knowledge",
+      "rule": "Must know porosity is felt sliding from the end toward the scalp, against the cuticle.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ANA-004": {
+      "mistakes": {
+        "0": "Picks the growth phase the follicle is leaving",
+        "2": "Picks the resting phase the follicle has not reached",
+        "3": "Confuses the change to rest with shedding"
+      },
+      "defence": "",
+      "revision": "0ddda39e044c9c67af166513bdb7f777248d53397f3c9d0ce70928955932e1f1",
+      "novice": "knowledge",
+      "rule": "Must know catagen is the transition phase.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERAL-ALCONS-004": {
+      "mistakes": {
+        "0": "Thinks any mole bigger than a pinhead is a warning",
+        "1": "Doubles the threshold",
+        "3": "Thinks only a coin-sized mole matters"
+      },
+      "defence": "The options are four bare sizes, so the 6 mm rule must be known.",
+      "revision": "85c21b511a91f429f4391ad73a51ce8c59ce1b70e9be4303bdd0f1f1770ad4d3",
+      "novice": "knowledge",
+      "rule": "Must know the 6 mm melanoma diameter sign.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALCONS-005": {
+      "mistakes": {
+        "1": "Thinks any break in the outer skin scars",
+        "2": "Picks the surface layer because that is where a scar is seen",
+        "3": "Thinks the deepest epidermal layer is the one that controls scarring"
+      },
+      "defence": "",
+      "revision": "c2301410bb66fb05d2d1adbd011fbec987686786e31c99e0eb893de87d690305",
+      "novice": "knowledge",
+      "rule": "Must know scarring comes from damage to the dermis.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALCONS-006": {
+      "mistakes": {
+        "0": "Thinks dark hair is sparse because each strand is often coarse",
+        "1": "Assumes the most common color is at an extreme",
+        "3": "Reads fine blond hair as thin hair, though it has the most strands"
+      },
+      "defence": "Blond hair looks thin and is a natural wrong pick, so the link between color and density must be known.",
+      "revision": "8a690d40f154a85ae1d255f6f854db3046e5e6f6ec48037f87249e723367de66",
+      "novice": "knowledge",
+      "rule": "Must know red hair has the lowest density.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALCONS-007": {
+      "mistakes": {
+        "0": "Knows the elbow but thinks the nape is used because color touches it",
+        "1": "Knows the ear but moves the other spot to where perfume is tried",
+        "2": "Picks two easy spots on thin skin, neither of them used"
+      },
+      "defence": "Wrist and nape are thin-skinned spots too, and each true spot is also in a wrong pair, so both must be known.",
+      "revision": "e6df6392598a14999bc32c88b9ae23894b6e7927a76efa9025d93a6ecccee798",
+      "novice": "knowledge",
+      "rule": "Must know the patch test sites are behind the ear and inner elbow.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-ANA-020": {
+      "mistakes": {
+        "0": "Thinks any filled spot is a pustule, whatever is in it",
+        "2": "Thinks any small raised spot is a papule",
+        "3": "Mixes up the word for a flat colored mark"
+      },
+      "defence": "",
+      "revision": "24eb038550e8ecbc31c94590cd6ab678dda330adeaf7c334e4502d8b71171c80",
+      "novice": "knowledge",
+      "rule": "Must know vesicle versus pustule, macule and papule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-CON-019": {
+      "mistakes": {
+        "0": "Reverses the condition and picks the one with too much oil",
+        "1": "Confuses oil glands with sweat glands",
+        "2": "Connects dry scales with psoriasis"
+      },
+      "defence": "All four are real skin terms, and seborrhea is the opposite oil gland disorder, so the word must be known.",
+      "revision": "0e5d59718ba6183b539661f8b22883483d2dd6feb6bd90186ce44f6619af2c75",
+      "novice": "knowledge",
+      "rule": "Must know the term asteatosis for too little sebum.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-ANA-013": {
+      "mistakes": {
+        "0": "Confuses the round patches with ringworm",
+        "2": "Confuses it with traction alopecia",
+        "3": "Confuses it with pattern hair loss"
+      },
+      "defence": "",
+      "revision": "499fcba1271b670f82e11945416dd38c873ec1ecc923d8a404ef53106b51f7d6",
+      "novice": "knowledge",
+      "rule": "Must know alopecia areata is autoimmune.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ANA-015": {
+      "mistakes": {
+        "1": "Picks the dry, simple kind of dandruff",
+        "2": "Confuses dandruff with ringworm of the scalp",
+        "3": "Confuses a scalp condition with split ends"
+      },
+      "defence": "",
+      "revision": "46c01f428f6a1ba669907c8990b6e2ddc874cde37f5301a433d8aafe0b2dedbc",
+      "novice": "knowledge",
+      "rule": "Must know pityriasis steatoides is the greasy form of dandruff.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-STY-005": {
+      "mistakes": {
+        "0": "Thinks braids must come out almost at once to protect the hair",
+        "1": "Thinks a season is fine for a protective style",
+        "3": "Thinks braids can stay until they grow out"
+      },
+      "defence": "Many people wear braids for months, and the four ranges give no clue, so the dermatologists' limit must be known.",
+      "revision": "43d4a8c807c485dc2f01b6db710eb42f083bed64cfc4f21831a13b440c30dd83",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologist limit for wearing braids; the middle ranges are both plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALSTYL-001": {
+      "mistakes": {
+        "0": "Treats a wig like clothing that is washed after use",
+        "1": "Keeps the right numbers but thinks in months",
+        "3": "Treats a wig as something for special occasions only"
+      },
+      "defence": "",
+      "revision": "5d49f60b2e054c3c4a974b8093c9a838c9ff0af57a9ed43c777b716516309176",
+      "novice": "knowledge",
+      "rule": "Must know the cleaning interval for human hair wigs.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ANA-011": {
+      "mistakes": {
+        "1": "Thinks wet setting works on the same bonds as a perm",
+        "2": "Confuses the side bonds with the links of the chain",
+        "3": "Knows salt bonds are weak but overlooks that they depend on pH"
+      },
+      "defence": "Salt bonds are also weak and water sensitive in many shop explanations, so the candidate must know that they answer to pH and that hydrogen bonds answer to plain water.",
+      "revision": "cd5be91cde0b188c732f02dc0c6d1c6e09531392c520a4de770b20d82e23659d",
+      "novice": "knowledge",
+      "rule": "Must know water breaks hydrogen bonds, while salt bonds need a pH change.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALSTYL-002": {
+      "mistakes": {
+        "0": "Uses the pins that hold rollers on a client's own hair",
+        "1": "Thinks a finer pin will be gentle on the wig, though the guide calls for T-pins",
+        "2": "Thinks a clip is safe because it does not pierce the wig"
+      },
+      "defence": "",
+      "revision": "1b337050b21d28b70e32ffd592aa281eaea1eddaaf13c8b296ec6bebb57aff4a",
+      "novice": "knowledge",
+      "rule": "Must know wig-setting practice for which fastener secures rollers on a wig without harming the cap. The wording pulls toward Roller clips, and all four are real fasteners, so the stem gives no safe shortcut.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERAL-CUT-027": {
+      "mistakes": {
+        "0": "Uses the No. 1 length",
+        "2": "Uses the No. 3 length",
+        "3": "Uses the No. 4 length"
+      },
+      "defence": "Each wrong length belongs to a neighboring guard, so the number and length must be matched from knowledge.",
+      "revision": "938032e6ab8071ee2b5527918b85f21b9b86958a7bd45351a8249e54baa88851",
+      "novice": "knowledge",
+      "rule": "Must know the No. 2 guard length (1/4 inch); all four are plausible lengths in even order.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-CUT-024": {
+      "mistakes": {
+        "0": "Thinks the ring finger is freed because it is in the other hole",
+        "2": "Thinks the finger on the rest is the one released",
+        "3": "Thinks the index finger sits in a grip"
+      },
+      "defence": "",
+      "revision": "d24be1ea447214f72ac80cdcb786ca7e231d080baedf9aa3671940728e006097",
+      "novice": "knowledge",
+      "rule": "Must know palming means slipping the thumb out while the ring finger stays in.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-CUT-009": {
+      "mistakes": {
+        "0": "Gives the razor the effect of a straight scissors cut",
+        "1": "Thinks a razor leaves weight in the line",
+        "3": "Judges the look by how sharp the tool is"
+      },
+      "defence": "",
+      "revision": "4b61319b20e544e6af8d548a5bb0c8c0ac94dd714c9a42e04dde5690c5f21952",
+      "novice": "knowledge",
+      "rule": "Must know a razor tapers the ends and so looks softer; a beginner may well pick Sharper from the word razor.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALCUT-001": {
+      "mistakes": {
+        "1": "Thinks the clipper is flipped to fit an attachment",
+        "2": "Thinks the flipped blade cuts more hair",
+        "3": "Confuses blade position with guard length"
+      },
+      "defence": "",
+      "revision": "ae206d22f2df803c65fa8f75fb7605f46d26b3bf0ce2b79e97a9153f8150220c",
+      "novice": "knowledge",
+      "rule": "Must know the clipper is inverted for outlining.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALCUT-002": {
+      "mistakes": {
+        "0": "Thinks thinning works best right at the scalp",
+        "1": "Uses the distance for fine hair",
+        "2": "Thinks coarse hair is thinned only near the ends"
+      },
+      "defence": "The fine-hair distance is one of the options and the rest are plain numbers, so the distance for coarse hair must be known.",
+      "revision": "d8bdab00fe9fb17ce78a3603addd9a67b8176dda26daa73df2f38d7da043b803",
+      "novice": "knowledge",
+      "rule": "Must know the thinning distance for coarse hair.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALCUT-003": {
+      "mistakes": {
+        "0": "Thinks no elevation means no change in length",
+        "1": "Thinks a slight lift is enough for even length",
+        "2": "Confuses the graduated angle with the even one"
+      },
+      "defence": "",
+      "revision": "8d7cffb579dc5442526c97072817c933a01770f494e83ea18968632a18481582",
+      "novice": "knowledge",
+      "rule": "Must know projection angles and which gives uniform length in clipper-over-comb.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALCUT-004": {
+      "mistakes": {
+        "1": "Thinks the bone that sticks out at the back marks the widest part",
+        "2": "Confuses the highest point with the widest",
+        "3": "Thinks the broad top of the back of the head is the widest part"
+      },
+      "defence": "The other three are real head landmarks, and \"ridge\" does not say wide, so the reference points must be known.",
+      "revision": "5fa7a52b71da26978e135603356dd0d0a4ce7e26999009186abf990814919adc",
+      "novice": "knowledge",
+      "rule": "Must know the head reference points: the parietal ridge is the widest area.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALCOLR-001": {
+      "mistakes": {
+        "0": "Confuses a self-tanning color with a tint",
+        "2": "Thinks of the metallic salt known for staining skin",
+        "3": "Thinks of the black pigment used in mascara"
+      },
+      "defence": "All four are real coloring agents, so the candidate must know that PPD is the oxidative dye the rule names.",
+      "revision": "fd9d9165ead3525542d9c47068a336f55ddb86e1122f134018e1983db5a6d11b",
+      "novice": "knowledge",
+      "rule": "Must know which dye the rule names; PPD and silver nitrate are both plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALCOLR-002": {
+      "mistakes": {
+        "0": "Starts where a retouch starts",
+        "1": "Thinks the oldest hair needs the longest time",
+        "3": "Starts where the result shows most"
+      },
+      "defence": "",
+      "revision": "a0573dfb85d78e3161aa63f22baa65c97597f81ae130f4ddbe57bef2c32838f4",
+      "novice": "knowledge",
+      "rule": "Must know the mid-lengths are colored first when lightening virgin hair.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALCOLR-003": {
+      "mistakes": {
+        "1": "Uses the color that cancels yellow",
+        "2": "Uses the color that cancels red",
+        "3": "Thinks a stronger warm tone will cover the orange"
+      },
+      "defence": "Violet and green are also neutralizers, for yellow and red, so the pairs on the color wheel must be known.",
+      "revision": "2245f43cce6f1df68a6097a23d60090f406afbe7a5b94ae45d694903b56f8263",
+      "novice": "knowledge",
+      "rule": "Must know the color wheel: blue is opposite orange.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALCOLR-004": {
+      "mistakes": {
+        "0": "Uses the strength of 10 volume",
+        "1": "Takes half the volume number",
+        "3": "Reads the volume number as the percentage"
+      },
+      "defence": "",
+      "revision": "211ed4e4357495a2d78ff2ec54f094cb2431294fab6a10c3794ec5d8c739c878",
+      "novice": "knowledge",
+      "rule": "Must know 10 volume equals 3 percent, so 30 volume is 9 percent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALCOLR-005": {
+      "mistakes": {
+        "0": "Confuses the boiling reaction with a color change",
+        "1": "Thinks silver shows itself, though it gives no change",
+        "2": "Links rust with a quick color change"
+      },
+      "defence": "Copper and silver each have their own reaction in the same test, so the reactions must be matched from knowledge.",
+      "revision": "32a2ceacaf5eaf298812cdd2452d92ab6f041aad9fdce0d7f19799194912af26",
+      "novice": "knowledge",
+      "rule": "Must know which metal reacts immediately in the peroxide and ammonia strand test.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-CHM-005": {
+      "mistakes": {
+        "0": "Knows peroxide is involved and overlooks that permanent color lightens",
+        "2": "Confuses semi with demi, though semi-permanent needs no peroxide",
+        "3": "Knows it does not lighten and overlooks the peroxide"
+      },
+      "defence": "",
+      "revision": "bb022212911006c5cfb5f5da2474b671ca1b5c6313fe01215f5b2e7e2aa5d5d6",
+      "novice": "knowledge",
+      "rule": "Must tell demi-permanent from semi-permanent, which uses no developer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-CHE-003": {
+      "mistakes": {
+        "0": "Subtracts 7 from 9",
+        "1": "Counts only one tenfold step",
+        "2": "Adds ten and ten instead of multiplying"
+      },
+      "defence": "",
+      "revision": "bd1ad8a3754ddf53814051a84767d6788336a1beb1aae5e28c35167e9300d8c6",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic, tenfold per unit.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-CHM-017": {
+      "mistakes": {
+        "0": "Thinks neutralizing means adding an acid",
+        "2": "Names the alkali found in waving lotion",
+        "3": "Names the active chemical of another relaxer"
+      },
+      "defence": "\"Neutralizer\" suggests an acid, so a guess goes to citric acid. The candidate must know that it works by oxidation.",
+      "revision": "d2a7d346a38f4b31edc3c39d2871ba6ef618dbef9ce1b18dde2ea4208bae043d",
+      "novice": "knowledge",
+      "rule": "Must know thio neutralizers are usually hydrogen peroxide.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-CHM-014": {
+      "mistakes": {
+        "1": "Thinks a relaxer may never follow a relaxer, even on new growth",
+        "2": "Confuses extra heat damage with a chemical conflict",
+        "3": "Thinks relaxed hair cannot be wet set"
+      },
+      "defence": "",
+      "revision": "dad12434ef7b91040cf435b8142009d3f0dbf4e0fb6cc20b943cc4f369649fe2",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide-relaxed hair cannot take a thio permanent wave.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERAL-ALTEXT-001": {
+      "mistakes": {
+        "0": "Skips blotting and goes straight to the chemical step",
+        "1": "Thinks the rods come out before the bonds are reset",
+        "3": "Thinks the lotion has to be shampooed out"
+      },
+      "defence": "",
+      "revision": "43ec82545cf498ece3d951f81c72cca33d410537d19ebf144615ec7e79529d45",
+      "novice": "knowledge",
+      "rule": "Must know the rods are blotted before the neutralizer goes on.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALTEXT-002": {
+      "mistakes": {
+        "0": "Knows not to shampoo but thinks damp hair takes the product better",
+        "1": "Thinks hair must be clean before any chemical",
+        "3": "Uses the state for a perm wrap"
+      },
+      "defence": "Shampooed and damp is right for a perm, so the candidate must know a hydroxide relaxer is different on both points.",
+      "revision": "e88182ccf8615128be4b3546ec6260b4da38dffad35396cd7e461fbffbbbd3ec",
+      "novice": "knowledge",
+      "rule": "Must know hydroxide relaxers go on dry, unshampooed hair.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERAL-CHM-015": {
+      "mistakes": {
+        "1": "Reverses the direction and thinks the hair is left too acidic",
+        "2": "Gives it the job of the peroxide neutralizer for thio",
+        "3": "Mixes in the chemistry of thio reducing agents"
+      },
+      "defence": "Rebuilding the bonds is true of a thio neutralizer and is a strong wrong pick, so the two kinds must be told apart.",
+      "revision": "b55e003fc914c87cee37b57db8e1aad03b1e35ca0af653925329bb33636676f1",
+      "novice": "knowledge",
+      "rule": "Must know the relaxer is highly alkaline and the shampoo only lowers pH, without rebuilding bonds.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALSKIN-001": {
+      "mistakes": {
+        "0": "Thinks services reach the grainy layer below the surface",
+        "1": "Confuses the spiny layer with the surface layer",
+        "2": "Reverses the order and thinks the basal layer is on top"
+      },
+      "defence": "",
+      "revision": "1f801c97cebf36ec14ab176b7a1df2ba6fc60ddc009b904c803456cbcb7c28f6",
+      "novice": "knowledge",
+      "rule": "Must know the stratum corneum is the outermost layer that services are limited to.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-FAC-003": {
+      "mistakes": {
+        "0": "Reverses insertion and origin",
+        "2": "Thinks strokes should spread out from the middle",
+        "3": "Confuses deep cross-fiber work with a facial"
+      },
+      "defence": "The reverse direction sounds just as likely, so the rule has to be known.",
+      "revision": "4d473eb649e77564194705f5ba76a634297a1a5958fdf164ae7f70b9c0e9e25c",
+      "novice": "knowledge",
+      "rule": "Must know massage runs from insertion to origin.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALSKIN-002": {
+      "mistakes": {
+        "0": "Confuses the muscle-toning current with direct current",
+        "2": "Thinks a very fast current flows steadily",
+        "3": "Takes the smooth wave to mean one steady direction"
+      },
+      "defence": "",
+      "revision": "e86afd9b1b47c3f00d7d247f7a911c39346a6d85f19c483b3b27d08163c2475f",
+      "novice": "knowledge",
+      "rule": "Must know galvanic is the constant direct current.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-FAC-001": {
+      "mistakes": {
+        "0": "Thinks kneading opens the massage",
+        "1": "Remembers tapping as the finish and thinks it also opens",
+        "3": "Thinks rubbing warms the skin first and closes the routine"
+      },
+      "defence": "All four are massage movements named in French or plain terms with no hint of order, so the use of effleurage must be known.",
+      "revision": "d4e0187589f561beaa38a7ad00285bce51570a02b9fd9c7fb50497dea250a90a",
+      "novice": "knowledge",
+      "rule": "Must know effleurage opens and closes a massage.",
+      "pick": 2,
+      "why": "K"
+    },
+    "BARBERAL-ALSHAV-001": {
+      "mistakes": {
+        "1": "Thinks a shared brush is banned outright",
+        "2": "Confuses the alum block with the pencil, since both stop bleeding",
+        "3": "Thinks only disposable blades are legal"
+      },
+      "defence": "",
+      "revision": "4510e0cfb2e0e3d30e13979ea88c39c26a52486e469ed5c8d82de34fe63ad8c5",
+      "novice": "knowledge",
+      "rule": "Must know the rule names the styptic pencil; alum block and shaving brush are plausible alternatives.",
+      "pick": 2,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-002": {
+      "mistakes": {
+        "0": "Thinks a nearly flat blade is safest",
+        "1": "Thinks halfway to upright gives the closest shave",
+        "2": "Holds the blade as if scraping"
+      },
+      "defence": "The options are four bare angles, so the figure must be known.",
+      "revision": "9bda8d5ed094fd1fcdf33e6019b122c8473f1ca3d86230c139714b6cf0d59d07",
+      "novice": "knowledge",
+      "rule": "Must know the shaving angle is about 30 degrees; all four angles are plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "BARBERAL-ALSHAV-003": {
+      "mistakes": {
+        "0": "Reverses point and heel",
+        "1": "Confuses the part that is held with the part that leads",
+        "2": "Thinks the edge meets the hair square on"
+      },
+      "defence": "",
+      "revision": "8907c96eaffec47592828becb9937933001d04e6331195b0c9af1b1b2e99f06d",
+      "novice": "knowledge",
+      "rule": "Must know which part of the razor leads a shaving stroke.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-004": {
+      "mistakes": {
+        "1": "Mirrors the client's sides or uses the left-handed start",
+        "2": "Thinks the middle comes first for balance",
+        "3": "Thinks the shave works up from the neck like the lathering"
+      },
+      "defence": "The left sideburn and the neck are real parts of the sequence, so the first area must be known.",
+      "revision": "55a0d8d65fa1313c6b776c5d3427843d6f7c4b0b69b029e2a08a46adcee0afbd",
+      "novice": "knowledge",
+      "rule": "Must know the shaving area sequence starts at the client right sideburn.",
+      "pick": 0,
+      "why": "K"
+    },
+    "BARBERAL-ALSHAV-005": {
+      "mistakes": {
+        "0": "Uses the honing direction, which would cut the strop",
+        "2": "Confuses heel to point travel with the leading side",
+        "3": "Confuses stropping with sharpening a knife on a stone"
+      },
+      "defence": "",
+      "revision": "221e1b876cba7f34fc517cba6f36594b1f204e6e00c0a4c8da365945857e76f0",
+      "novice": "knowledge",
+      "rule": "Must know the razor is stropped with the back leading; heel leading is a plausible mix-up.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERAL-TOO-006": {
+      "mistakes": {
+        "0": "Uses the stropping direction for the hone",
+        "1": "Reverses heel and point",
+        "3": "Reverses the travel and uses the stropping direction"
+      },
+      "defence": "",
+      "revision": "2a21556c4f347931ece479df32a9f4ff5f032af3d4263aa94daee2ff04e10b09",
+      "novice": "knowledge",
+      "rule": "Must know honing goes heel to point with the edge first.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-006": {
+      "mistakes": {
+        "1": "Applies the general rule to shave with the grain",
+        "2": "Uses the across stroke meant for the chin",
+        "3": "Thinks the strokes meet in the middle for balance"
+      },
+      "defence": "",
+      "revision": "113e096c7bae0997c36e02be85bd5f6e5e4309419134062683d68d8ff4e6f145",
+      "novice": "knowledge",
+      "rule": "Must know the stroke direction under the lower lip.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-007": {
+      "mistakes": {
+        "0": "Thinks an awkward area needs the awkward stroke",
+        "1": "Confuses it with the stroke used beside the nose",
+        "3": "Confuses it with the plain backhand"
+      },
+      "defence": "",
+      "revision": "1b6e3725f1cb850ddcc119aa818c780e97f0cd9695f791d4bfb9ed68848c6de7",
+      "novice": "knowledge",
+      "rule": "Must know the map of razor strokes to shaving areas.",
+      "pick": 1,
+      "why": "S"
+    },
+    "BARBERAL-ALSHAV-008": {
+      "mistakes": {
+        "0": "Uses the stroke for the right sideburn",
+        "1": "Confuses the change of side with turning the edge up",
+        "2": "Uses the stroke for the left side of the neck"
+      },
+      "defence": "",
+      "revision": "26f86eb843280d91821fe80672f47113deeb41b9a20a7ae7f08fa8715bfb0f35",
+      "novice": "knowledge",
+      "rule": "Must know which stroke belongs to the left sideburn.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-009": {
+      "mistakes": {
+        "0": "Confuses it with the hot towel that softens the beard",
+        "2": "Thinks the cold towel is the last step of all",
+        "3": "Confuses it with the warm towel between passes"
+      },
+      "defence": "A towel is used at three of these points, so the candidate must know which one is cold.",
+      "revision": "fd46e50b2d9947cca165f5404aa4684c5f7293a37a31359558940ae264f1ba9a",
+      "novice": "knowledge",
+      "rule": "Must know where the cold towel falls in the shave sequence.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-010": {
+      "mistakes": {
+        "0": "Thinks a weekly rest lets the bumps heal",
+        "1": "Thinks less shaving always means fewer bumps",
+        "2": "Confuses it with letting the beard grow out during a flare"
+      },
+      "defence": "",
+      "revision": "59e2ed1aaf72c047b75400a0280353217c50593a144a24f4c9dddf42e176b2e2",
+      "novice": "knowledge",
+      "rule": "Must know the dermatologist advice of no more than 2 to 3 days between shaves.",
+      "pick": 0,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-011": {
+      "mistakes": {
+        "0": "Starts where the beard is thickest",
+        "2": "Starts on the largest flat area",
+        "3": "Starts at the top and works down"
+      },
+      "defence": "",
+      "revision": "e77124c1207356d3a4746c8c24db7fecde56e65a7d4130fc629abecd4f7f46b7",
+      "novice": "knowledge",
+      "rule": "Must know lathering starts on the neck.",
+      "pick": 3,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-012": {
+      "mistakes": {
+        "1": "Confuses the pivot with the tang behind it",
+        "2": "Gives the little finger the place of the thumb",
+        "3": "Thinks the finger steadies the blade from above"
+      },
+      "defence": "",
+      "revision": "43d21cbbf528ce566b12850daf9e7ed708b29d1766c3eb8322263bf4f2571e4f",
+      "novice": "knowledge",
+      "rule": "Must know the little finger rests on the tang in the freehand hold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "BARBERAL-ALSHAV-013": {
+      "mistakes": {
+        "0": "Thinks the bump can be flattened under the razor",
+        "1": "Uses the up and down stretch for the rest of the neck",
+        "3": "Thinks stretching here is risky"
+      },
+      "defence": "",
+      "revision": "a35c0f508c7d6463e1d59a4dc632a2448e507229afb529a131568c2d95017ead",
+      "novice": "knowledge",
+      "rule": "Must know the skin is drawn to the side, off the cartilage; pulling down or pressing also seem possible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "BARBERAL-ALSHAV-014": {
+      "mistakes": {
+        "0": "Starts at the most visible corner",
+        "1": "Follows the beard down from the sideburn",
+        "3": "Starts where the hair is cleaned off the neck"
+      },
+      "defence": "",
+      "revision": "9e0cfb0f55e32769a4acc7d24653d76a4674adfb9b2dae7bb96c5d290061a15b",
+      "novice": "knowledge",
+      "rule": "Must know the lower beard outline is started just below one ear.",
+      "pick": 1,
+      "why": "K"
+    },
+    "BARBERAL-ALSHAV-015": {
+      "mistakes": {
+        "1": "Carries over damp cutting from a haircut",
+        "2": "Thinks the wash and the trim follow at once",
+        "3": "Confuses a trim with a shave"
+      },
+      "defence": "Having just washed the beard, a learner expects to cut it damp as with head hair. The candidate must know a beard is trimmed dry.",
+      "revision": "fff2d00665011d9e0f600eefcd5586467c0386ae4cde29938da20947332fb163",
+      "novice": "knowledge",
+      "rule": "Must know beards are trimmed dry; slightly damp is a plausible mistake.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-SHV-007": {
+      "mistakes": {
+        "0": "Thinks shaving against the grain gives fewer bumps",
+        "1": "Thinks electric razors cause the bumps",
+        "2": "Thinks daily shaving irritates and should stop"
+      },
+      "defence": "",
+      "revision": "1a7612d85b202741ca9a47e55efd0b35567f670497abe179c9b03973985b3274",
+      "novice": "knowledge",
+      "rule": "Must know not to stretch the skin with razor bumps; pulling it tight sounds like normal good technique.",
+      "pick": 0,
+      "why": "S"
+    },
+    "BARBERAL-ALSHAV-016": {
+      "mistakes": {
+        "0": "Counts only some of the areas and leaves out the chin and neck",
+        "2": "Leaves out the last two areas",
+        "3": "Adds areas for the second time over"
+      },
+      "defence": "",
+      "revision": "afda396e56e5cdb284ebd725f0304ec3b5662700f0be300b48985fb659446d36",
+      "novice": "knowledge",
+      "rule": "Must know the standard straight razor shave uses 14 shaving areas. 10, 12, 14 and 16 are all equally plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "BARBERAL-ALSHAV-017": {
+      "mistakes": {
+        "0": "Confuses it with caution signs or the radiation sign",
+        "2": "Confuses it with danger signs or red sharps boxes",
+        "3": "Confuses it with green first aid signs"
+      },
+      "defence": "Red and yellow are familiar warning colors and sharps boxes are often red, so the label color must be known.",
+      "revision": "d2a5e40c5a8ab2947e51a973c58dd203fb0f0966cf381fdc07135a3c72732d41",
+      "novice": "knowledge",
+      "rule": "Must know the federal biohazard label is orange or orange-red; a beginner is drawn to the red choice.",
+      "pick": 1,
+      "why": "K"
+    }
+  }
+}

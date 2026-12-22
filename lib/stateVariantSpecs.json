@@ -9129,6 +9129,108 @@
       "heroLead": "105 scored questions cover 100 on barbering and 5 on New Jersey law. The real exam allows 120 minutes and adds 10 unscored questions.",
       "testsHeading": "Full practice exam with 105 questions",
       "note": "New Jersey Barber Theory Examination, NIC bulletin delivered by Prometric, effective December 1, 2026: 105 scored and 10 unscored items in 120 minutes. The 75 percent pass mark comes from N.J.A.C. 13:28-1.2(b). 19 adapted national items and 86 new items. Written practice only. Dashboard: four training sets, three short tests and the full exam (eight steps)."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 12737350,
+      "examLabel": "Alabama Barber Styling Theory",
+      "fullName": "Alabama barber styling theory exam",
+      "total": 85,
+      "general": 25,
+      "passPct": 70,
+      "blueprint": {
+        "psiSafety": 26,
+        "psiConsult": 13,
+        "psiStyle": 4,
+        "psiCut": 7,
+        "psiColor": 6,
+        "psiTexture": 6,
+        "psiSkin": 4,
+        "psiShave": 19
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the May 2026 PSI Barber Styling outline and the rules of the Alabama Board of Cosmetology and Barbering. Independent practice, unaffiliated with PSI or the Board.",
+      "trainingCovers": "safety, client analysis, styling, cutting, haircolor, texture, skin care and shaving",
+      "setNames": {
+        "1": "Safety and infection control",
+        "2": "Client analysis and skin care",
+        "3": "Cutting, styling, color and texture",
+        "4": "Shaving"
+      },
+      "setCategories": {
+        "1": [
+          "psiSafety"
+        ],
+        "2": [
+          "psiConsult",
+          "psiSkin"
+        ],
+        "3": [
+          "psiStyle",
+          "psiCut",
+          "psiColor",
+          "psiTexture"
+        ],
+        "4": [
+          "psiShave"
+        ]
+      },
+      "heroLead": "Study by topic or take an 85-question practice exam. The real exam allows 120 minutes and adds 10 unscored questions.",
+      "testsHeading": "Full practice exam with 85 questions",
+      "note": "Alabama Barber Styling Test Taker Guide, PSI, V1.0 effective 5/1/26, 85 scored plus 10 unscored in 120 minutes. 70% to pass under rule 250-X-6-.01(6). Practice matches the scored topic counts and omits unscored items. 25 adapted national items and 60 new items. The practical exam is separate."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "idBase": 13286200,
+      "examLabel": "Kansas Barber Written Exam",
+      "fullName": "Kansas barber written exam",
+      "total": 125,
+      "general": 7,
+      "passPct": 80,
+      "blueprint": {
+        "ksBarLaw": 25,
+        "ksBarScience": 35,
+        "ksBarTools": 10,
+        "ksBarHair": 40,
+        "ksBarFacial": 15
+      },
+      "categoryLabels": {
+        "ksBarLaw": "Kansas Rules and Regulations",
+        "ksBarScience": "Scientific Concepts",
+        "ksBarTools": "Implements and Equipment",
+        "ksBarHair": "Hair Care Services",
+        "ksBarFacial": "Facial Hair and Skin Care"
+      },
+      "vendor": "Kansas Board of Barbering",
+      "sourceLine": "Based on the Kansas Board of Barbering candidate bulletin and exam information, and the NIC Barber Styling theory outline. Independent practice, unaffiliated with the board or NIC.",
+      "trainingCovers": "Kansas rules, science, tools, hair care, facial hair and skin care",
+      "setNames": {
+        "1": "Kansas Rules & Tools",
+        "2": "Scientific Concepts",
+        "3": "Hair Care Services",
+        "4": "Facial Hair & Skin Care"
+      },
+      "setCategories": {
+        "1": [
+          "ksBarLaw",
+          "ksBarTools"
+        ],
+        "2": [
+          "ksBarScience"
+        ],
+        "3": [
+          "ksBarHair"
+        ],
+        "4": [
+          "ksBarFacial"
+        ]
+      },
+      "heroLead": "125 scored questions cover 25 on Kansas rules and 100 on barbering. The real exam is two tests: 90 minutes for barbering, with 10 more unscored questions, and 30 minutes for the rules.",
+      "testsHeading": "Full practice exam with 125 questions",
+      "note": "Kansas barber, board bulletin v1.10 effective October 31, 2026 and the board's rules test sheet. 7 adapted national items and 118 new items. Written practice only. 10 unscored theory items omitted. Dashboard: 4 training sets, 3 short tests and the full form, 8 steps.",
+      "passLine": "The real exam requires at least 80 percent on each of its two written tests. Practice shows one overall score."
     }
   ],
   "nailtech": [

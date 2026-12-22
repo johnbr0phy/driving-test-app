@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  uscgoiler: { description: "Practice for the Coast Guard QMED Oiler exam: pumps, valves, lubrication, steam and diesel plants, generators, firefighting and pollution rules." },
   uscgab: { description: "Practice for the Coast Guard Able Seaman deck exam: Navigation Rules, helm orders, knots, ground tackle, lifeboats and pollution rules." },
   faacfii: { description: "Practice for the FAA Flight Instructor Instrument knowledge test: instructor rules, IFR regulations, instruments, navigation, holding, approaches and weather." },
   dp700: { description: "Original DP-700 practice questions on Fabric workspaces, deployment pipelines, OneLake security, pipelines, shortcuts, mirroring, eventstreams, KQL, monitoring and performance tuning, weighted like the three skill areas." },

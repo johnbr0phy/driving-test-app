@@ -45,6 +45,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  uscgoiler: {
+    answer:
+      "The QMED Oiler exam is the US Coast Guard exam for the Oiler rating, one of the Qualified Member of the Engine Department ratings on a merchant mariner credential. Table 1 to 46 CFR 12.505(c) lists its subjects in six groups: general engineering, electrical, safety and environmental protection, shipboard equipment and systems, steam propulsion and motor propulsion.",
+    rows: [
+      { label: "Credential", value: "QMED rating endorsement, Oiler" },
+      { label: "Exam subjects", value: "Table 1 to 46 CFR 12.505(c), Oiler column" },
+      { label: "Minimum age", value: "18" },
+      { label: "Service", value: "6 months in a rating at least equal to Wiper or Coal Passer, or approved training" },
+    ],
+    basedOn: "46 CFR 12.501 to 12.505 in the 2025 Code of Federal Regulations (GPO), checked December 2026",
+    source: { name: "46 CFR 12.505: Examination requirements (QMED ratings)", url: "https://www.govinfo.gov/content/pkg/CFR-2025-title46-vol1/pdf/CFR-2025-title46-vol1-sec12-505.pdf" },
+  },
   uscgab: {
     answer:
       "The Able Seaman exam is the US Coast Guard written exam for the Able Seafarer deck rating on a merchant mariner credential. Under 46 CFR 12.405 it covers nautical terms, use of the compass, running lights, passing signals, fog signals and distress signals, helm orders and the engine room telegraph, plus pollution rules, and the duties of a Lifeboat Operator. Knots, bends, splices and hitches are shown by making them.",

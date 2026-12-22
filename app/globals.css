@@ -11527,6 +11527,20 @@
     --brand-gradient-to: 185 40% 96%;
   }
 
+  /* USCG QMED Oiler theme (US): engine room burnt umber */
+  [data-theme="uscgoiler"] {
+    --brand: 24 66% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 24 40% 96%;
+    --brand-hover: 24 66% 5%;
+    --brand-dark: 24 66% 5%;
+    --brand-darker: 24 61% 4%;
+    --brand-muted: 24 30% 68%;
+    --brand-border: 24 30% 80%;
+    --brand-border-light: 24 25% 90%;
+    --brand-gradient-to: 14 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -11573,6 +11587,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="uscgoiler"] {
+    --brand: 24 66% 42.4%;
+    --brand-hover: 24 66% 34.4%;
+    --brand-light: 24 40% 13%;
+    --brand-gradient-to: 14 40% 11%;
+    --brand-border-light: 24 25% 24%;
+    --brand-border: 24 30% 34%;
+    --brand-muted: 24 30% 45%;
+    --brand-dark: 24 66% 65%;
+    --brand-darker: 24 61% 78%;
   }
 
   .dark [data-theme="uscgab"] {

@@ -242,6 +242,12 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    uscgoilerGeneral: "General Engineering",
+    uscgoilerSystems: "Shipboard Systems",
+    uscgoilerSteam: "Steam Propulsion",
+    uscgoilerMotor: "Motor Propulsion",
+    uscgoilerElectrical: "Electrical",
+    uscgoilerSafety: "Safety & Environmental Protection",
     uscgabRules: "Navigation Rules: Lights & Signals",
     uscgabHelm: "Helm, Compass & Telegraph",
     uscgabMarline: "Marlinespike Seamanship",

@@ -173,7 +173,7 @@ Q = [
 ("Under 33 CFR 159.53, which type of marine sanitation device is designed to prevent any overboard discharge of sewage, treated or untreated?",
  "Type III",
  ["Type I", "Type II", "Type IV"],
- "A Type III device is designed to prevent the overboard discharge of treated or untreated sewage. In practice it is a holding tank.",
+ "A Type III device is designed to prevent the overboard discharge of treated or untreated sewage.",
  "F123 33 CFR 159 sanitation devices, 33 CFR 159.53, paragraph (c)"),
 ("A vessel 30 meters long has installed toilets. Under 33 CFR 159.7, which marine sanitation device types may it use?",
  "Type II or Type III",

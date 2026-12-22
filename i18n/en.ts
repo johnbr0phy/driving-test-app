@@ -242,6 +242,12 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    praxis5165Number: "Number and Quantity",
+    praxis5165Algebra: "Algebra",
+    praxis5165Functions: "Functions",
+    praxis5165Calculus: "Calculus",
+    praxis5165Geometry: "Geometry",
+    praxis5165Statistics: "Statistics and Probability",
     phcpaFar: "Financial Accounting and Reporting",
     phcpaAdv: "Advanced Financial Accounting and Reporting",
     phcpaMgt: "Management Services",

@@ -3,7 +3,7 @@
 import { FocusMode } from "./FocusMode";
 import { FocusScroll } from "./FocusScroll";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -76,7 +76,7 @@ export function BasicsRunner({ exam, drillKeyParam, skillIdParam }: { exam: Exam
 
   // A new skill id in the URL starts a fresh run; a skill already learned
   // opens on its "Skill learned" page, with the lesson a tap away.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!hydrated) return;
     const learned = !!useV2Store.getState().basics[basicsKey(exam.id, skillIdParam ?? "")]?.done;
     setScreen(learned ? "done" : "learn");

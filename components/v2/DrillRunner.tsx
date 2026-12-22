@@ -7,7 +7,7 @@ import { trackLayoutCompletion } from "@/lib/funnel";
 
 import { AccessibleOverlay } from "@/components/AccessibleOverlay";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { FocusBar } from "@/components/FocusBar";
@@ -144,7 +144,7 @@ export function DrillRunner({ exam, drillKeyParam }: { exam: ExamV2Config; drill
     scroller.current?.scrollTo({ top: 0 });
   }, [drill, exam.id, allQuestions, questions, setShown]);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (hydrated && drill && gateReady && !locked && !question && !done) load();
   }, [hydrated, drill, gateReady, locked, question, done, load]);
 

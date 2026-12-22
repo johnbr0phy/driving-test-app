@@ -4,7 +4,7 @@ import { FocusMode } from "./FocusMode";
 
 import { AccessibleOverlay } from "@/components/AccessibleOverlay";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Flag, ChevronLeft, ChevronRight, Calculator as CalcIcon, BookOpen, X, Strikethrough } from "lucide-react";
 import { ExamV2Config, StageState, TestSessionV2, AnswerValue } from "@/lib/v2/types";
@@ -51,7 +51,7 @@ export function ExamRunner({ exam, testNumber }: { exam: ExamV2Config; testNumbe
   const finished = useRef(false);
 
   // Create the session on first visit.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!hydrated) return;
     if (!exam.tests.some((t) => t.number === testNumber)) {
       router.replace(routes.dashboard);

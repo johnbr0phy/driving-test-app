@@ -1,0 +1,76 @@
+{
+  "code": "MN",
+  "name": "Minnesota",
+  "examLabel": "Minnesota Broker",
+  "fullName": "Minnesota real estate broker exam",
+  "total": 135,
+  "general": 75,
+  "passPct": 75,
+  "blueprint": {
+    "rebProperty": 8,
+    "rebTitle": 8,
+    "rebValue": 6,
+    "rebAgency": 24,
+    "rebPractice": 13,
+    "rebEnvironment": 5,
+    "rebFinance": 7,
+    "rebMath": 4,
+    "rebMNLicense": 14,
+    "rebMNTrust": 6,
+    "rebMNConduct": 10,
+    "rebMNInterests": 12,
+    "rebMNConvey": 11,
+    "rebMNRemedies": 7
+  },
+  "vendor": "PSI",
+  "sourceLine": "Source-checked practice on the PSI Minnesota broker outlines (bulletin checked Dec 2026) and current Minnesota law. Not affiliated with the Minnesota Department of Commerce or PSI; confirm rules in official Commerce materials.",
+  "passLine": "The real exam needs 60 of 80 general points and 45 of 60 Minnesota answers, each part passed on its own.",
+  "trainingCovers": "Minnesota law and general broker topics",
+  "setNames": {
+    "1": "Minnesota License Law & Trust Accounts",
+    "2": "Minnesota Property, Closing & Foreclosure",
+    "3": "Property, Title, Value, Finance & Math",
+    "4": "Contracts, Agency, Practice & Disclosures"
+  },
+  "setCategories": {
+    "1": [
+      "rebMNLicense",
+      "rebMNTrust",
+      "rebMNConduct"
+    ],
+    "2": [
+      "rebMNInterests",
+      "rebMNConvey",
+      "rebMNRemedies"
+    ],
+    "3": [
+      "rebProperty",
+      "rebTitle",
+      "rebValue",
+      "rebFinance",
+      "rebMath"
+    ],
+    "4": [
+      "rebAgency",
+      "rebPractice",
+      "rebEnvironment"
+    ]
+  },
+  "note": "75 general and 60 Minnesota items, the counts in the PSI bulletin exam table (no revision date; PDF of Nov 17, 2026). The state outline prints 25, 10, 9 and 6 items, which add up to 50; they are scaled to 30, 12, 11 and 7. The general part is worth 80 points because some questions score up to two; that is not modelled. 21 adapted national items and 114 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+  "categoryLabels": {
+    "rebProperty": "Real Property Characteristics",
+    "rebTitle": "Ownership, Title & Conveyance",
+    "rebValue": "Valuation & Appraisal",
+    "rebAgency": "Contracts & Agency",
+    "rebPractice": "Real Estate Practice",
+    "rebEnvironment": "Disclosures & Environmental Issues",
+    "rebFinance": "Financing & Settlement",
+    "rebMath": "Real Estate Calculations",
+    "rebMNLicense": "Minnesota: Licensing and the Commissioner",
+    "rebMNTrust": "Minnesota: Trust Accounts",
+    "rebMNConduct": "Minnesota: Conduct, Disclosure and Compensation",
+    "rebMNInterests": "Minnesota: Interests in Real Property",
+    "rebMNConvey": "Minnesota: Conveyance and Buyer Protection",
+    "rebMNRemedies": "Minnesota: Foreclosure, Contracts for Deed and Liens"
+  }
+}

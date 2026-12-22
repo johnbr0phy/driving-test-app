@@ -1,0 +1,1763 @@
+{
+  "author": "builder-realestatebroker-mn",
+  "novice": "novice-realestatebroker-mn",
+  "choices": "choices-realestatebroker-mn",
+  "reviewer": "reader-realestatebroker-mn",
+  "items": {
+    "REBRMN-PROP-024": {
+      "mistakes": {
+        "0": "The candidate believes an easement that loses its separate parcel becomes a personal right of the owner.",
+        "1": "The candidate believes an appurtenant easement always runs with the land, even when one person owns both parcels.",
+        "2": "The candidate believes an owner's use of his own second parcel is a permission that he can withdraw."
+      },
+      "defence": "Continuing as appurtenant is the ordinary fate of an easement on a sale, so only the merger rule explains why this purchase is different.",
+      "revision": "5a4b23301f43eb0bd7d1654d9a8eb60d4f1fd477c18e29884ad6c71d6411fa7e",
+      "novice": "knowledge",
+      "rule": "Merger of title ends an easement when one person owns both parcels.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-PROP-041": {
+      "mistakes": {
+        "1": "The candidate divides by the two quarters and overlooks the south half.",
+        "2": "The candidate applies one quarter and the half but skips the second quarter.",
+        "3": "The candidate takes an extra half after reaching the right acreage."
+      },
+      "defence": "",
+      "revision": "f6950dfc0d2bd16efc4bc3ae69061d150b4054df5b4e3a2a5aca026f37212d84",
+      "novice": "knowledge",
+      "rule": "A section is 640 acres and how to divide by the legal description.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PROP-042": {
+      "mistakes": {
+        "0": "The candidate multiplies the township number by six and gives the far edge instead of the near one.",
+        "1": "The candidate reads the township number itself as miles.",
+        "3": "The candidate counts only one township between the base line and Township 3."
+      },
+      "defence": "",
+      "revision": "c077b00d41623e96d1b63d3f7e57db6eaa22af0c9cec9e50e46f1701c3739006",
+      "novice": "knowledge",
+      "rule": "Townships are six miles deep, so the third begins 12 miles out.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-PROP-043": {
+      "mistakes": {
+        "1": "The candidate carries the property tax requirement of some adverse possession claims over to a prescriptive easement.",
+        "2": "The candidate reads exclusive use to mean that nobody else may use the path.",
+        "3": "The candidate believes the owner must have discussed or acknowledged the use for it to count."
+      },
+      "defence": "Tax, exclusivity and notice are all real elements argued in these claims; one must know that hostility means lack of permission to pick the fact that defeats it.",
+      "revision": "3450533cbe236cff3e682c517c4f0db21b9962f429197f9df628a92cf0cd364f",
+      "novice": "knowledge",
+      "rule": "Prescription requires hostile use, so permission defeats it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-TITLE-001": {
+      "mistakes": {
+        "1": "The candidate believes only full ownership is a freehold.",
+        "2": "The candidate treats a very long lease as ownership and a life estate as a mere right of use.",
+        "3": "The candidate believes any long or lasting right to occupy land is a freehold."
+      },
+      "defence": "Each grouping is a coherent theory of ownership; the life estate and the 99-year lease can be sorted only by the indefinite-duration test.",
+      "revision": "747299a0820cb53d5f4c68aa7592b449d8a5ea3f3e20fe5130e27cf6cd5a9741",
+      "novice": "knowledge",
+      "rule": "Must know that fee simple and life estates are freeholds while a lease is non-freehold however long it runs.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-TITLE-004": {
+      "mistakes": {
+        "0": "The candidate believes the share of title sets the acreage once the owners agree on a location.",
+        "1": "The candidate believes possession begins only after a partition.",
+        "2": "The candidate believes the majority owner may assign the minority owner a place."
+      },
+      "defence": "A 30% share naturally suggests 30% of the land; only knowing unity of possession leads to the whole farm.",
+      "revision": "07802f8d560aa18fa6619d43407109885adde0fae112e1b04f1636b95525b9e3",
+      "novice": "knowledge",
+      "rule": "Unity of possession: any co-tenant may use the whole.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-TITLE-041": {
+      "mistakes": {
+        "1": "The candidate believes the will passes Ann's third to Dee and leaves Bob where he was.",
+        "2": "The candidate divides the property as though four people now share it.",
+        "3": "The candidate gives Ann's whole share to Bob alone."
+      },
+      "defence": "One-third is exactly right if the will works, so the answer depends on knowing that survivorship defeats a will.",
+      "revision": "dd4b79e4a69c27a9e4fc0575dfcb57273f46ad08a5e5d213834afb5f51a832a3",
+      "novice": "knowledge",
+      "rule": "Survivorship: a joint tenant's will passes nothing, leaving two equal owners.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-TITLE-042": {
+      "mistakes": {
+        "0": "The candidate charges Lou his own 40% share of the rental value.",
+        "1": "The candidate treats Kim's 60% share of the rental value as owed, as if a stranger had paid rent.",
+        "3": "The candidate treats the sole user as a tenant who owes the full rental value."
+      },
+      "defence": "",
+      "revision": "ecd507a7bb6a8768d37f9bdf41755de3049d823361115b06c6ace82a8c8e2a0d",
+      "novice": "knowledge",
+      "rule": "Must know a cotenant in sole possession normally owes no rent without ouster; the beginner's instinct is $6,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-PROP-044": {
+      "mistakes": {
+        "0": "The candidate treats a loss of value from zoning as a taking under eminent domain.",
+        "1": "The candidate believes escheat covers any transfer of private rights to government.",
+        "2": "The candidate believes limits on property that cost the owner money are a form of taxation."
+      },
+      "defence": "",
+      "revision": "cce87dfb6acb0dc307c45207fa511d7d4153e1dec369b866049d895d6ac46f28",
+      "novice": "knowledge",
+      "rule": "Zoning is police power, distinct from compensated eminent domain.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-PROP-020": {
+      "mistakes": {
+        "0": "The candidate assumes a special assessment is spread by value like the ordinary property tax.",
+        "1": "The candidate assumes the last sale price is used because it shows market value.",
+        "2": "The candidate assumes the charge is based on ability to pay."
+      },
+      "defence": "Assessed value is how the ordinary tax bill works, so one must know that an improvement charge follows benefit instead.",
+      "revision": "abdd8eb5d5f165b238f16f8e90353cde02999d3b8adcf359c676b9870f9ecf08",
+      "novice": "knowledge",
+      "rule": "Special assessments are apportioned by benefit received.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-PROP-045": {
+      "mistakes": {
+        "1": "The candidate uses the ordinary cooling-off right that applies even when the report was given.",
+        "2": "The candidate assumes a one-year limit like many consumer claims.",
+        "3": "The candidate mixes this up with the three-year limit in other federal disclosure laws."
+      },
+      "defence": "",
+      "revision": "d97bc9637a19b1144564c007cd10527420b18dd2990b8dd6bb47f0a694c8c972",
+      "novice": "knowledge",
+      "rule": "Federal land sales revocation period when no report was given.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-PROP-046": {
+      "mistakes": {
+        "0": "The candidate believes the permit is personal to the owner who applied for it.",
+        "1": "The candidate believes the city must approve each new owner at a hearing.",
+        "3": "The candidate confuses a permitted conditional use with a use that predates the zoning."
+      },
+      "defence": "Permits and licenses are often personal, so one must know that this one attaches to the land.",
+      "revision": "90835866d557cab0b6b58cd756d02ef19679489fb29996e3e65d0588d66ebbbb",
+      "novice": "knowledge",
+      "rule": "Must know a conditional use permit runs with the land rather than with the owner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMN-VALUE-001": {
+      "mistakes": {
+        "1": "The candidate believes the gap comes from the seller expecting future benefits from the pool.",
+        "2": "The candidate believes the value fell because many rival homes also have pools.",
+        "3": "The candidate believes a costly feature is judged by the quality of the neighboring homes."
+      },
+      "defence": "",
+      "revision": "bcac9de38cc0dbb0435688f0a49f12b0bb10ef7dea9a7309e540de3709bf3e3e",
+      "novice": "knowledge",
+      "rule": "Name of the appraisal principle of contribution.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-VALUE-006": {
+      "mistakes": {
+        "0": "The candidate compares the cleared value with the building and forgets the demolition cost.",
+        "2": "The candidate works out the redevelopment net but does not compare it with the current use.",
+        "3": "The candidate adds the demolition cost to the cleared site value."
+      },
+      "defence": "The larger cleared value looks best at first; one must net the demolition cost and then choose the more productive use.",
+      "revision": "eed0542d19b2318a494693711f2bc0090af46d2dbe27103b2f3b99d5ca87b832",
+      "novice": "knowledge",
+      "rule": "Compare improved value with site value net of demolition.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-VALUE-015": {
+      "mistakes": {
+        "0": "The candidate believes any defect that can physically be fixed is curable.",
+        "1": "The candidate classes a missing room as wear and tear.",
+        "3": "The candidate recognizes that it is incurable but blames a factor outside the property."
+      },
+      "defence": "",
+      "revision": "2702a8fa45ca1ab52f34d038467006af10808682a32afa7f316723dba78559ca",
+      "novice": "knowledge",
+      "rule": "Curable means cost is recovered in value, and a missing bath is functional.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-VALUE-020": {
+      "mistakes": {
+        "0": "The candidate uses the actual age of 24 years over the total life.",
+        "1": "The candidate divides effective age by actual age.",
+        "2": "The candidate divides effective age by the 45 years of remaining life."
+      },
+      "defence": "",
+      "revision": "ba860e79b83619aa42a0c477a0175a7c2bb9b0f102a5638bba17bc1f71b6d84b",
+      "novice": "knowledge",
+      "rule": "Must know straight-line depreciation uses effective age over total life (15/60), not actual age (24/60) or remaining life.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-VALUE-041": {
+      "mistakes": {
+        "0": "The candidate adds the garage value instead of subtracting it.",
+        "2": "The candidate lowers the price for time although the market rose.",
+        "3": "The candidate subtracts the garage but leaves out the time adjustment."
+      },
+      "defence": "All four figures come from the same inputs with a sign or step changed, so the direction of each adjustment has to be known.",
+      "revision": "aff7dc083089475f414834b28f59e425fb3f26c83df1b67ccbdf6ae439b7496b",
+      "novice": "knowledge",
+      "rule": "Adjust for time, then subtract features the subject lacks.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-VALUE-042": {
+      "mistakes": {
+        "0": "The candidate remembers the residential threshold that applied before it was raised.",
+        "1": "The candidate uses the threshold for commercial real estate transactions.",
+        "3": "The candidate uses the one million dollar limit for certain business loans."
+      },
+      "defence": "",
+      "revision": "e5b626543670676219600927b3c65acafe227a5e359c50f2427aef13fe56c9ec",
+      "novice": "knowledge",
+      "rule": "The federal appraisal exemption threshold for residential loans.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-FIN-014": {
+      "mistakes": {
+        "0": "The candidate believes any increase in the money due at closing restarts the wait.",
+        "2": "The candidate believes a change of settlement provider restarts the wait.",
+        "3": "The candidate believes a change that costs the buyer more always restarts the wait."
+      },
+      "defence": "",
+      "revision": "b8fcbd1d74474ea8cc5c7de90e97dbb49a4c57e7355f5ecdd75aeb2c7f529c0a",
+      "novice": "knowledge",
+      "rule": "Which changes trigger a new waiting period: APR, loan product or added prepayment penalty.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-FIN-041": {
+      "mistakes": {
+        "1": "The candidate mixes up the wait before closing with the three days after application or for the Closing Disclosure.",
+        "2": "The candidate assumes a middle period of one business week.",
+        "3": "The candidate assumes a two-week business-day wait before closing."
+      },
+      "defence": "",
+      "revision": "e023b5efd800caeb0dc3b62672560f8fce9f9f2706d46f9b762f828fdc5aa964",
+      "novice": "knowledge",
+      "rule": "Seven business day Loan Estimate wait, not the three day delivery rule.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-FIN-042": {
+      "mistakes": {
+        "0": "The candidate triples the 500 referral fee instead of the title charge.",
+        "1": "The candidate believes the buyer only gets the charge back.",
+        "2": "The candidate believes the statute doubles the charge."
+      },
+      "defence": "",
+      "revision": "12c07545fc625c381ecf892d355ac6243a85bafc1a49c05133dad9516f013de2",
+      "novice": "knowledge",
+      "rule": "RESPA damages are three times the settlement service charge.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-FIN-043": {
+      "mistakes": {
+        "0": "The candidate uses the 3 percent minimum of some conventional loans.",
+        "1": "The candidate uses a 5 percent conventional down payment.",
+        "3": "The candidate uses 10 percent, the FHA figure tied to lower credit scores."
+      },
+      "defence": "",
+      "revision": "3ee569e0e24569fb8853c752060b69bbb63289cfa846f5836d77cae90ee2364a",
+      "novice": "knowledge",
+      "rule": "FHA 3.5 percent minimum investment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-FIN-044": {
+      "mistakes": {
+        "0": "The candidate believes every loan on a main home, purchase loans included, can be rescinded.",
+        "1": "The candidate believes the loan type matters and not who lives in the house.",
+        "2": "The candidate believes a purchase loan on any home carries the three-day right."
+      },
+      "defence": "",
+      "revision": "bd27f4d20bfde498cef2f3035a3e0b2e6721cbed7eca5d70f4160fe51fffcb43",
+      "novice": "knowledge",
+      "rule": "Rescission applies to non-purchase loans on a principal dwelling.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-FIN-045": {
+      "mistakes": {
+        "1": "The candidate believes penalties are barred after the first year.",
+        "2": "The candidate believes the penalty may last five years as in older loan contracts.",
+        "3": "The candidate believes the penalty may run through the usual period before a refinance."
+      },
+      "defence": "One, five and seven years are all common loan periods; only the ability-to-repay rule fixes three.",
+      "revision": "318715ae9fc83c719b96f2ec2e729332b6951464d86716fbcdbe99833d1281aa",
+      "novice": "knowledge",
+      "rule": "The three-year federal cap on prepayment penalties.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-FIN-046": {
+      "mistakes": {
+        "0": "The candidate uses the 78 percent point at which insurance ends automatically.",
+        "2": "The candidate uses 90 percent of original value.",
+        "3": "The candidate uses 75 percent of original value."
+      },
+      "defence": "",
+      "revision": "6b58d36f02843afce8fc0430300940c304891a738ba90e40ab02e78514cfed9a",
+      "novice": "knowledge",
+      "rule": "The 80 percent of original value cancellation point for PMI.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-007": {
+      "mistakes": {
+        "0": "The candidate treats a question about price as a counteroffer.",
+        "1": "The candidate believes the seller's no to the lower price withdraws the original offer.",
+        "3": "The candidate believes a further deposit is needed to revive the offer."
+      },
+      "defence": "A lower figure followed by a refusal looks like a counteroffer; the distinction between an inquiry and a counteroffer must be known.",
+      "revision": "0a2d7b33bad8d1813a1f4038aafa7a309d04929ebbcf0f1ebf3c2f4847b6fe71",
+      "novice": "knowledge",
+      "rule": "An inquiry is not a counteroffer and leaves the offer open.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-010": {
+      "mistakes": {
+        "0": "The candidate believes the assignee's promise to perform frees the original buyer.",
+        "2": "The candidate believes telling the seller about the assignment ends liability.",
+        "3": "The candidate believes recording shifts the obligation as well as the right."
+      },
+      "defence": "",
+      "revision": "ea92e7c984f7ecc4dd0ff8ff21886d678bc1335ecba078526fa91d2639cd6433",
+      "novice": "knowledge",
+      "rule": "Must know only a novation releases the original buyer; notice and written assumption are plausible traps.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-018": {
+      "mistakes": {
+        "0": "The candidate believes an expired claim wipes out the contract.",
+        "2": "The candidate believes either party may now choose to cancel it.",
+        "3": "The candidate confuses the end of the time to sue with full performance."
+      },
+      "defence": "",
+      "revision": "1bc6154989b198f0037e0fbede2188b0268acfaaf1893a868e612b6204439974",
+      "novice": "knowledge",
+      "rule": "A time-barred contract is unenforceable rather than void.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-036": {
+      "mistakes": {
+        "0": "The candidate believes a court fills a missing land price with market value.",
+        "1": "The candidate believes the listing price fills the gap.",
+        "2": "The candidate believes an appraisal would make the open price definite."
+      },
+      "defence": "The other choices are sensible ways to repair a missing price; one must know that a court will not write that term.",
+      "revision": "582beaea39b175a775eb2ed191cefa1647dea798cebe66a885d447f23710f53c",
+      "novice": "knowledge",
+      "rule": "An agreement to agree on price is too indefinite to enforce.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-041": {
+      "mistakes": {
+        "0": "The candidate believes the no-representations clause cures the lie.",
+        "2": "The candidate believes any fraud makes a contract void from the start.",
+        "3": "The candidate confuses a right to cancel with a bar on suing."
+      },
+      "defence": "Void and voidable both sound right for fraud; one must separate fraud in the inducement from fraud about the document and discount the clause.",
+      "revision": "1c90097e42bcffad46212b3ebe5a22ad577a13a7becf87c0ddd0bbc41d4a3436",
+      "novice": "knowledge",
+      "rule": "Must know that fraud inducing a contract makes it voidable at the deceived party's choice, not void or merely unenforceable, and that a no-representations clause does not cure a knowing lie.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-042": {
+      "mistakes": {
+        "0": "The candidate believes failing to buy is a breach that must be paid for.",
+        "1": "The candidate believes a court can order the holder to complete the purchase.",
+        "2": "The candidate treats an option as an ordinary purchase contract with both remedies."
+      },
+      "defence": "",
+      "revision": "6892d331977143851060d185c123ed0f36a964de3e65153e6db941e48136612b",
+      "novice": "knowledge",
+      "rule": "An option holder has no duty to buy, so there is no remedy.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-043": {
+      "mistakes": {
+        "1": "The candidate believes signing alone communicates acceptance.",
+        "2": "The candidate believes acceptance works only when the seller knows of it.",
+        "3": "The candidate believes a lost letter means no acceptance took place."
+      },
+      "defence": "Most people expect a message to count on arrival, so the dispatch rule has to be known.",
+      "revision": "4e692b44a6f421111efb3e5bb60675e289cfe056eeb2c2c125ab11ef0854e4b9",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule: acceptance sent by a usual method takes effect when mailed, even if lost. A beginner is drawn to 'Never' or to the seller learning of it.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-044": {
+      "mistakes": {
+        "0": "The candidate believes a mistake can only undo the contract.",
+        "1": "The candidate confuses a new agreement between the parties with a court correction.",
+        "3": "The candidate believes a lot description problem is solved by dividing the land."
+      },
+      "defence": "All four are real terms, and rescission is the usual remedy linked to mistake; one must know which one corrects the writing.",
+      "revision": "3409d57e08d7ce7843e84763475c9ed586f5a75454395a26c2c45e71e70124dc",
+      "novice": "knowledge",
+      "rule": "Meaning of reformation as against rescission and novation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-045": {
+      "mistakes": {
+        "0": "The candidate believes illegality cancels the deal, so everything paid must come back as in a rescission.",
+        "1": "The candidate believes equal blame means the loss is split equally between the parties.",
+        "2": "The candidate applies the restitution rule for an ordinary rescinded contract, which nets off benefits, to an illegal one."
+      },
+      "defence": "Full, half and net refunds are all familiar fair outcomes when a deal fails, so one must know that courts leave equally guilty parties where they stand.",
+      "revision": "91c0f073b0bee81e820c3bfbf7e1e2569b429a31de5c57536ba88f137654d4f9",
+      "novice": "knowledge",
+      "rule": "Must know that courts leave equally guilty parties to a performed illegal contract where they are, so nothing is recovered; fairness instinct points to a refund or a refund less benefit.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-046": {
+      "mistakes": {
+        "1": "The candidate believes the sale itself ends the offer before the buyer hears of it.",
+        "2": "The candidate believes a free promise to hold an offer open is binding.",
+        "3": "The candidate believes only direct notice from the seller can revoke an offer."
+      },
+      "defence": "Each date marks a real event in the story; one must know that a free promise does not hold an offer open and that revocation works when the buyer reliably learns of the sale, whoever tells her.",
+      "revision": "3d3485c336139327718e156e8032d6bb4234485e26e623a02353538afe4b2e6f",
+      "novice": "knowledge",
+      "rule": "Must know that an offer with an unpaid promise to hold it open can be revoked early, and that revocation takes effect when the offeree learns of the sale, even indirectly: not at the sale, not only when the seller tells her, and not at day five. The other dates are all plausible to a beginner.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-047": {
+      "mistakes": {
+        "0": "The candidate believes giving up the whole space makes it an assignment, whatever the length.",
+        "2": "The candidate believes a new occupant means that a new contract replaces the lease.",
+        "3": "The candidate believes moving out returns the lease to the landlord."
+      },
+      "defence": "",
+      "revision": "8021d76412bba62b7aacf7175c02c3ff9521d55b3481088119470f639eda9ce8",
+      "novice": "knowledge",
+      "rule": "A transfer for less than the whole remaining term is a sublease.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-048": {
+      "mistakes": {
+        "0": "The candidate believes the person in possession becomes the one bound to the landlord.",
+        "1": "The candidate believes the sublease adds the subtenant as a second party to the lease.",
+        "3": "The candidate believes the sublease suspends the landlord's remedies."
+      },
+      "defence": "",
+      "revision": "9d9de9ccf0760f3c276c8373f50a812b168030d5ccd89d22907e3c3d3d0e536c",
+      "novice": "knowledge",
+      "rule": "A sublease creates no privity between landlord and subtenant.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-049": {
+      "mistakes": {
+        "1": "The candidate reaches the right result by believing options never need consideration.",
+        "2": "The candidate believes an option needs its own separate payment.",
+        "3": "The candidate believes any offer can be withdrawn until it is accepted."
+      },
+      "defence": "The no-charge fact points toward revocation, and the two no choices differ only in the legal reason.",
+      "revision": "52117a57e77b0375003909f390d8c4a6dc55277b7fd0b88461936f054c67d93f",
+      "novice": "knowledge",
+      "rule": "Must know that an option inside a lease is supported by the lease's consideration and cannot be revoked; 'nothing extra was paid' tempts the other way.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-050": {
+      "mistakes": {
+        "0": "The candidate applies the rule for lies about the deal's terms, where the signer may choose to cancel, to a lie about what the document is.",
+        "2": "The candidate believes the signature creates a valid contract that a court simply will not enforce.",
+        "3": "The candidate believes the contract is good and is only waiting to be performed at closing."
+      },
+      "defence": "Voidable is the usual result of fraud, so one must know that deception about the nature of the document is treated differently.",
+      "revision": "9a890ebacaa16027bc8b558e960c956b62fecd84551ec1ac0e1c5fef8c3d2ddf",
+      "novice": "knowledge",
+      "rule": "Must know that deception about the very nature of the document, without negligence, makes it void; a beginner would tend to pick Voidable because of the deception.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-023": {
+      "mistakes": {
+        "0": "The candidate believes a private limit binds an outsider who never heard of it.",
+        "1": "The candidate believes an agent personally pays for whatever exceeds her limit.",
+        "3": "The candidate believes outsiders must always ask about an agent's limits."
+      },
+      "defence": "",
+      "revision": "eaef46e86d52f27bb8c9b0b3d68065a69505658b644a89682e0c68f573227a53",
+      "novice": "knowledge",
+      "rule": "Apparent authority: secret limits do not bind third parties.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-025": {
+      "mistakes": {
+        "1": "The candidate believes a share of the rent is an interest in the building.",
+        "2": "The candidate believes a commission right is an interest that keeps the agency alive.",
+        "3": "The candidate believes money spent on the job makes the agency irrevocable."
+      },
+      "defence": "",
+      "revision": "5232ff3e19b8e52d694241e865e8069b6a76440dc16a1e30b80d0bbdda7e607b",
+      "novice": "knowledge",
+      "rule": "Must know agency coupled with an interest: only an agent holding an ownership stake in the property is irrevocable, while a share of rent or price, or advertising outlays, is not such an interest.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-028": {
+      "mistakes": {
+        "0": "The candidate believes a listing binds the estate like an ordinary contract for its full term.",
+        "1": "The candidate believes heirs step into the owner's place as principal.",
+        "2": "The candidate believes probate puts the agency on hold."
+      },
+      "defence": "Contracts often bind an estate, so one must know that agency is personal and ends at the principal's death.",
+      "revision": "4051bafda45610387bf2ce1be74b061c074f47647ed54f610829a925b598d6a8",
+      "novice": "knowledge",
+      "rule": "Must know that an owner's death terminates a listing agency; heirs, probate and estate-binding options all sound plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-030": {
+      "mistakes": {
+        "0": "The candidate believes a commission is earned only at closing.",
+        "2": "The candidate believes a failed sale splits the commission.",
+        "3": "The candidate believes the broker recovers only expenses when no sale occurs."
+      },
+      "defence": "No closing means no commission is the common belief, so the ready, willing and able rule has to be known.",
+      "revision": "83daa21ef08868bd9ceb796f91cae7f18acbe65334b9e2b86125590104b1380e",
+      "novice": "knowledge",
+      "rule": "Must know the commission is earned on producing a ready, willing and able buyer even without a closing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMN-PRACT-001": {
+      "mistakes": {
+        "1": "The candidate overlooks that this listing pays the broker even when the owner finds the buyer.",
+        "2": "The candidate remembers the owner's freedom to sell but overlooks that several brokers may be hired.",
+        "3": "The candidate confuses how the fee is worked out with who is owed it."
+      },
+      "defence": "Four real listing types are offered and two of them let the owner sell without a fee, so the learner must know which one also shuts out other brokers.",
+      "revision": "6012306eedbe5539e9a9042b9ae721c71c89fb9a3c4a8ad97bf57924224ac2a2",
+      "novice": "knowledge",
+      "rule": "Must know that an exclusive agency lets the owner sell without commission while an exclusive right to sell does not; the word 'exclusive' only narrows it to those two.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-AGENCY-051": {
+      "mistakes": {
+        "0": "The candidate believes the earliest listing has priority.",
+        "1": "The candidate believes the most recent showing earns the fee whoever finds the buyer.",
+        "3": "The candidate believes every signed listing must be paid on any sale."
+      },
+      "defence": "Three signed listings suggest that someone must be paid; one must know that the owner's own sale defeats an open listing.",
+      "revision": "1afab6802b0b77edde227e3126e2c0ffc6a961bd49a6ecbd7cf0af64bdadbaf9",
+      "novice": "knowledge",
+      "rule": "Under open listings the owner who sells herself owes no commission.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRMN-AGENCY-052": {
+      "mistakes": {
+        "0": "The candidate believes liability needs the seller to have reviewed the statement.",
+        "1": "The candidate believes a principal who did not know cannot be liable.",
+        "2": "The candidate believes only a deliberate lie creates liability."
+      },
+      "defence": "An innocent seller feels blameless, and two choices say so; vicarious liability for an agent's negligence must be known.",
+      "revision": "aa298157b89431d6e1d1a8c461c962fefb36756839752caf3ab833c49b2e0e23",
+      "novice": "knowledge",
+      "rule": "A principal is liable for the agent's negligent misrepresentation.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-053": {
+      "mistakes": {
+        "0": "The candidate believes a full-price offer lets the broker accept for the seller.",
+        "2": "The candidate believes a deposit makes the broker's signature binding.",
+        "3": "The candidate reads the words right to sell as a power to sign for the seller."
+      },
+      "defence": "The name of the listing and the full price both point to yes; one must know that a listing is not a power to convey.",
+      "revision": "2a0ad67c05d5b8e7a19b400522521bb6b646f660e0aee93c27ca5207431dacff",
+      "novice": "knowledge",
+      "rule": "Must know a listing, even 'exclusive right to sell', gives no authority to sign for the seller; the listing's name tempts a Yes.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-054": {
+      "mistakes": {
+        "0": "The candidate believes the broker who prepares the contract earns the fee.",
+        "1": "The candidate believes brokers who both worked must share equally.",
+        "3": "The candidate believes competition between open listings cancels every claim."
+      },
+      "defence": "Writing the contract is the visible final act and sharing sounds fair; only the procuring cause rule picks the first broker.",
+      "revision": "fddb4d0c6de154f1d33eda586722a9179e572b037711012336398e55f7030c0b",
+      "novice": "knowledge",
+      "rule": "Meaning of procuring cause under open listings.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMN-AGENCY-055": {
+      "mistakes": {
+        "1": "The candidate believes a power to revoke is also a right to revoke free of cost.",
+        "2": "The candidate believes the wrongful firing does not end the agency but still costs money.",
+        "3": "The candidate believes an exclusive listing cannot be ended early."
+      },
+      "defence": "The four choices pair both effects in every way, so the difference between power and right must be known.",
+      "revision": "263778a014419649f4d98e650c2b9543f2c0911a1b1a6c2c3b0e059e3e3370ab",
+      "novice": "knowledge",
+      "rule": "An owner has power to end agency but may be liable for breach.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-ENV-004": {
+      "mistakes": {
+        "0": "The candidate believes only tests of the rented unit matter.",
+        "1": "The candidate believes clean reports need not be given.",
+        "2": "The candidate believes the landlord must test before leasing."
+      },
+      "defence": "Two choices hand over the hallway reports and one hands over nothing; the reader must know that common area records count, whatever they found.",
+      "revision": "d967f958e1ca9da53a1f55d383a097cdf0bf2336a4930e0e7ebcc27a178fe834",
+      "novice": "knowledge",
+      "rule": "Lead records on common areas must be disclosed even if the unit was not tested.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-ENV-006": {
+      "mistakes": {
+        "0": "The candidate assumes a one-year file is enough.",
+        "2": "The candidate mixes this up with longer closing file retention.",
+        "3": "The candidate mixes this up with a seven-year tax style retention."
+      },
+      "defence": "All four are normal record retention periods; the federal lead rule must be known to choose three.",
+      "revision": "99562627fe6fe911f4a4a7baccb6400dab19f822e3d8430cfd401f6f833e8691",
+      "novice": "knowledge",
+      "rule": "Three year retention for lead disclosures.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-ENV-010": {
+      "mistakes": {
+        "0": "The candidate believes mold starts within half a day.",
+        "2": "The candidate believes drying within a working week is soon enough.",
+        "3": "The candidate believes mold needs well over a week to start."
+      },
+      "defence": "Hours and days are both believable for drying a house, so the EPA window must be known.",
+      "revision": "1d6db54fafbcaf21cb225f46f4579c12baec799c2ec89226f376d86120fbc8fa",
+      "novice": "knowledge",
+      "rule": "EPA's 24 to 48 hour drying guidance.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-ENV-014": {
+      "mistakes": {
+        "0": "The candidate assumes a 90-day shelf life like that of other closing reports.",
+        "2": "The candidate applies the one-year limit for the whole inquiry to the records review.",
+        "3": "The candidate assumes that a site report stays good for two years."
+      },
+      "defence": "",
+      "revision": "1f351e77a79329e31e0a470de79b69c4ef41652ef7b12339304731255913dfd3",
+      "novice": "knowledge",
+      "rule": "Must know the 180-day limit for the government records review; four periods are equally plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-ENV-041": {
+      "mistakes": {
+        "0": "The candidate believes as-is terms waive disclosure duties.",
+        "1": "The candidate believes the rule applies only when a broker is involved.",
+        "2": "The candidate believes a seller who never lived there need not disclose."
+      },
+      "defence": "Estate and as-is sales are often exempt from other disclosure laws, so the federal list has to be known.",
+      "revision": "9e2e5927030f7d379883b06b3d4fd07c4f528797524b7757d1c9d61cc71b9f86",
+      "novice": "knowledge",
+      "rule": "Foreclosure sales are exempt from the lead disclosure rule.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-PRACT-010": {
+      "mistakes": {
+        "0": "The candidate enters the correction on the wrong side of the ledger.",
+        "2": "The candidate makes the records agree by erasing a real receipt.",
+        "3": "The candidate moves client money to cover a bookkeeping gap."
+      },
+      "defence": "Each choice changes one record by 500; one must know which record is short and that a receipt raises it.",
+      "revision": "344b15dcb21d9a0d3bb75e2a4d7cdc00d98fb15e261e3f9fa1d7ef912eb3f32c",
+      "novice": "knowledge",
+      "rule": "Three-way reconciliation: the ledger is missing a receipt, not a payment; the debit or credit entry must be understood.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PRACT-011": {
+      "mistakes": {
+        "0": "The candidate nets the negative ledger against the positive one.",
+        "1": "The candidate adds the overdraft to the positive balance.",
+        "3": "The candidate deducts the 300 shortfall twice."
+      },
+      "defence": "",
+      "revision": "843232e5ea1732221d920961b4eb59615cd1c28d582bd7ad731e44bafaa8aa3c",
+      "novice": "knowledge",
+      "rule": "A negative ledger cannot offset another owner's money.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-PRACT-041": {
+      "mistakes": {
+        "0": "The candidate uses 5 percent of the alteration cost.",
+        "1": "The candidate uses 10 percent of the alteration cost.",
+        "2": "The candidate believes up to half of the alteration cost may be required."
+      },
+      "defence": "",
+      "revision": "20b386635860d4b323b8f58860434c92caa31dd4e7508091dcffc77b3bdd140f",
+      "novice": "knowledge",
+      "rule": "The 20 percent disproportionality rule under the ADA.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PRACT-042": {
+      "mistakes": {
+        "0": "The candidate believes any multifamily building, a duplex included, is covered.",
+        "2": "The candidate believes the rules start at a slightly larger building.",
+        "3": "The candidate believes only larger apartment buildings are covered."
+      },
+      "defence": "Every choice is a normal building size, and other laws use other cut-offs, so the threshold has to be known.",
+      "revision": "3a661ff5d79eece23e64e40c7173c2d06d0123a7823e0aa53a0403d7e523350f",
+      "novice": "knowledge",
+      "rule": "Must know the Fair Housing design rules start at four units.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-TITLE-013": {
+      "mistakes": {
+        "1": "The candidate believes the buyer is on notice only of what the seller says.",
+        "2": "The candidate believes recording is the only way a lease can bind a buyer.",
+        "3": "The candidate believes a title policy removes the occupant's rights."
+      },
+      "defence": "Clean records suggest safety; one must know that visible possession gives notice.",
+      "revision": "43f817d2af17352624e7824a265cf3bfeb36b93579530b43c6c87c278ed25143",
+      "novice": "knowledge",
+      "rule": "Possession gives constructive notice of a tenant's rights.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-TITLE-016": {
+      "mistakes": {
+        "0": "The candidate believes forgery is excluded because it cannot be seen in the records.",
+        "1": "The candidate believes the insurer is not responsible for its own missed lien.",
+        "2": "The candidate believes a party's capacity is outside title insurance."
+      },
+      "defence": "Forgery and incapacity seem harder to insure than a boundary error; one must know the standard exclusions.",
+      "revision": "6441fd10403f190c9469a499afef7e0c25244ac4b3008fb5a64fd2ba8d70391f",
+      "novice": "knowledge",
+      "rule": "Must know the standard owner's policy excepts matters only a survey would reveal, while it covers forgery, incapacity and missed recorded liens.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-TITLE-019": {
+      "mistakes": {
+        "0": "The candidate believes a dispute at closing is settled by clearing the title.",
+        "1": "The candidate believes the disputed money is divided by partition.",
+        "3": "The candidate believes the escrow holder may sue to force the sale."
+      },
+      "defence": "All four are court actions in real estate; one must know which is open to a neutral holder of the money.",
+      "revision": "073e7aa679821067ce114c5c52a1134412b8eaf6f9eada3f138557bf9a2e2261",
+      "novice": "knowledge",
+      "rule": "Meaning of interpleader.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMN-TITLE-043": {
+      "mistakes": {
+        "1": "The candidate applies the full 15 percent rate and misses the residence exemption.",
+        "2": "The candidate applies the 10 percent rate for residences priced above 300,000.",
+        "3": "The candidate applies an invented 5 percent rate for lower priced homes."
+      },
+      "defence": "",
+      "revision": "bfc0d6bc2ef9a0da5483fe85fb66942311b28caca1294b2b42273e6876ba4e10",
+      "novice": "knowledge",
+      "rule": "FIRPTA exemption for a residence at $300,000 or less.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-PRACT-043": {
+      "mistakes": {
+        "0": "The candidate uses the 90-day period that applies to an inquiry.",
+        "1": "The candidate assumes a six-month window.",
+        "3": "The candidate assumes a one-year window."
+      },
+      "defence": "",
+      "revision": "38bf5e1a4bc1e1c5be3a40fd3435169b64fbe7b64816224c4ca9d52aab474311",
+      "novice": "knowledge",
+      "rule": "The 18 month established business relationship period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PRACT-044": {
+      "mistakes": {
+        "0": "The candidate uses the much lower fine from an older version of the Act.",
+        "1": "The candidate uses an earlier corporate maximum.",
+        "2": "The candidate uses the current corporate maximum for an individual."
+      },
+      "defence": "The figures are all real antitrust amounts, past or corporate, so the individual maximum must be known.",
+      "revision": "f50ae56c6775820bad3663b398c12d116eabbef00927f68736bb774d4a229193",
+      "novice": "knowledge",
+      "rule": "The Sherman Act maximum fine for individuals versus corporations.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-PRACT-045": {
+      "mistakes": {
+        "1": "The candidate remembers one sale but shortens the period to a year.",
+        "2": "The candidate believes each house she owns is exempt in the same year.",
+        "3": "The candidate remembers the 24 months but allows both houses."
+      },
+      "defence": "",
+      "revision": "3f86f3c95581bfd70a4284f91e08ad720a0fe94a492cfb0d46ae0c4a8b523719",
+      "novice": "knowledge",
+      "rule": "Owner-sale exemption limit for a non-occupant owner.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PRACT-046": {
+      "mistakes": {
+        "0": "The candidate uses the filing period of other discrimination laws.",
+        "1": "The candidate uses the one-year limit for a complaint to HUD.",
+        "3": "The candidate assumes the longer limit of a general injury claim."
+      },
+      "defence": "",
+      "revision": "46ab1fa2a64a1bd3b41d4ab6e653b07e688699776f74bf10a5aff061c55aeea1",
+      "novice": "knowledge",
+      "rule": "Two year limit for private Fair Housing suits.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-PRACT-047": {
+      "mistakes": {
+        "0": "The candidate believes safety bars must always stay in place.",
+        "2": "The candidate believes kitchen changes are permanent and cannot be reversed.",
+        "3": "The candidate believes a small change is never worth restoring."
+      },
+      "defence": "All four are common access changes; one must know the later-tenant test and that a wider door passes it.",
+      "revision": "d91834d5242e9f77b802cab0d6eb3b9e17f636db9ca97f0c8a6d09f593652c21",
+      "novice": "knowledge",
+      "rule": "Which disability modifications need not be restored (interior doorway widening).",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMN-PRACT-048": {
+      "mistakes": {
+        "0": "The candidate believes opt-outs follow a three-business-day rule.",
+        "1": "The candidate believes half a month of business days is allowed.",
+        "3": "The candidate confuses the period an opt-out link must work with the time to stop."
+      },
+      "defence": "All four are plausible processing times, so the CAN-SPAM limit has to be known.",
+      "revision": "6886ee951298d7d3edcbb456ee1fa7d3010b67fb2e425337ff6d8e935ebd2561",
+      "novice": "knowledge",
+      "rule": "CAN-SPAM's 10 business day opt-out deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-PRACT-049": {
+      "mistakes": {
+        "0": "The candidate believes managers are exempt by title alone.",
+        "1": "The candidate believes a compliance role is exempt by its duties alone.",
+        "2": "The candidate believes a professional job is exempt whatever the pay."
+      },
+      "defence": "Each role can be exempt; one must know that only the outside sales exemption has no salary test.",
+      "revision": "0f1716bec94637f563c8ddc9f154e25fdda986e9cf87b564046966aa6d3e3e99",
+      "novice": "knowledge",
+      "rule": "Outside sales employees have no salary requirement.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-PRACT-050": {
+      "mistakes": {
+        "1": "The candidate believes evening calls must stop at 8 p.m., as some stricter calling laws require.",
+        "2": "The candidate believes the rule tracks the hours in which calls are polite, so both ends are shortened.",
+        "3": "The candidate believes calls may not begin until 9 a.m., when the business day starts."
+      },
+      "defence": "",
+      "revision": "4b7fc6e3a9877f14dc8ae9f5f4c107f8110ffc3dc656037cfdd345edf7fe86f8",
+      "novice": "knowledge",
+      "rule": "The federal 8 a.m. to 9 p.m. calling window.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-PRACT-051": {
+      "mistakes": {
+        "0": "The candidate confuses this with the separate test for agents in two transactions.",
+        "2": "The candidate confuses this with the test based on owning a building for five families.",
+        "3": "The candidate believes only high-volume sellers are in the business."
+      },
+      "defence": "Two and five are real figures in the same subsection, so one must match three with transactions as principal.",
+      "revision": "dcdfcfd049eda94c8dc63916782229a850142ac274b3d86b575c84d85a09a7b2",
+      "novice": "knowledge",
+      "rule": "The Fair Housing Act threshold for being in the business of selling.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-MATH-015": {
+      "mistakes": {
+        "0": "The candidate gets the amount right but reverses who owes whom.",
+        "1": "The candidate charges the seller for the buyer's 225 days.",
+        "3": "The candidate uses the buyer's days and also reverses the entries."
+      },
+      "defence": "Amount and direction each appear twice, so the learner must work out both the prorating and the debit side.",
+      "revision": "fa58d7f3e9b5fe852f72d0e9c2336a54f67d9a213c65cfd2140fc31da3bbfcbb",
+      "novice": "knowledge",
+      "rule": "Unpaid taxes in arrears are a seller debit and buyer credit for the seller's days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-MATH-041": {
+      "mistakes": {
+        "0": "The candidate deducts mortgage payments and tax depreciation as well.",
+        "2": "The candidate deducts mortgage payments as an operating expense.",
+        "3": "The candidate deducts tax depreciation as an operating expense."
+      },
+      "defence": "",
+      "revision": "f50d670c3289ef7446e2a76d98eabaf06e9e92bdb909c0e46b1b01e78c8aa50f",
+      "novice": "knowledge",
+      "rule": "Must know NOI subtracts operating expenses only, not mortgage payments or tax depreciation.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-MATH-042": {
+      "mistakes": {
+        "1": "The candidate uses a full acre instead of a quarter acre.",
+        "2": "The candidate rounds an acre to 40,000 square feet.",
+        "3": "The candidate uses 5,280, the feet in a mile, as the area."
+      },
+      "defence": "The depth can be found only by recalling the size of an acre; every choice is a possible lot depth.",
+      "revision": "232d9b56b591d06a8c2c255ff48d16db7ee5b0f75fb22ec10f13597e2d1852d8",
+      "novice": "knowledge",
+      "rule": "Must know an acre is 43,560 square feet, then divide a quarter of it by 110.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-MATH-043": {
+      "mistakes": {
+        "0": "The candidate takes 8 percent of the asking price as the price cut.",
+        "1": "The candidate finds the yearly income shortfall at the asking price, $80,000 less $72,000, and takes it as the price cut.",
+        "2": "The candidate divides the asking price by 8."
+      },
+      "defence": "Each figure comes from the same three numbers, and $8,000 and $80,000 are real steps in a yield check; the learner must capitalize the income and then compare it with the price.",
+      "revision": "164112f33ee0a07b158e7c15ad79c43aea2e8a7198d74c5edd04e9f8205d432b",
+      "novice": "knowledge",
+      "rule": "Must know capitalization rate is net income divided by price, so 72,000 / 0.08 = 900,000 and the drop is 100,000; 80,000 (8% of price) tempts a guesser.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-LIC-001": {
+      "mistakes": {
+        "0": "The candidate uses the three-transaction test of federal fair housing law.",
+        "1": "The candidate believes the presumption starts at ten sales.",
+        "3": "The candidate believes only a large-scale seller is presumed to be in the business."
+      },
+      "defence": "Three, five and ten are all sensible cut-offs, and three is a real federal one, so the Minnesota number must be known.",
+      "revision": "2e73b9d71af3ff00ca4d00a856539e297b90b584cdb5cd428d664188a3fa7cc9",
+      "novice": "knowledge",
+      "rule": "The Minnesota presumption number for owners selling their own property.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-LIC-002": {
+      "mistakes": {
+        "1": "The candidate believes the notice is due at once.",
+        "2": "The candidate believes the notice is due within a working week.",
+        "3": "The candidate believes a month is allowed."
+      },
+      "defence": "",
+      "revision": "c772acdeb24095c970e8918e5af5508cc6b36d80f97ead0ccd3d38225e064a50",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota's ten-day notice deadline; the other periods are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-LIC-003": {
+      "mistakes": {
+        "0": "The candidate believes a pass is good for three months.",
+        "1": "The candidate believes a pass is good for six months.",
+        "2": "The candidate believes a pass is good for two years."
+      },
+      "defence": "Each choice is a normal life for an exam score, so the one-year limit must be known.",
+      "revision": "382aea2c768d3c698ffb27c92b8a4422400c3c6f8e15ecdbf5efecbf142daec8",
+      "novice": "knowledge",
+      "rule": "Time a passing exam score stays usable for application.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-LIC-004": {
+      "mistakes": {
+        "0": "The candidate believes the three years must be the most recent and unbroken.",
+        "2": "The candidate believes only one extra year is allowed.",
+        "3": "The candidate believes experience counts for a decade."
+      },
+      "defence": "The stem gives the three years but not the look-back, and all four are workable, so the five-year window must be known.",
+      "revision": "61f57b38fb78a71b6e0fee227a23f2942d4f3a319a4026ad12df536b9f861739",
+      "novice": "knowledge",
+      "rule": "The look-back window for broker applicant experience.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-LIC-005": {
+      "mistakes": {
+        "0": "The candidate believes a token interest is enough.",
+        "1": "The candidate believes a quarter interest is needed.",
+        "3": "The candidate believes control of the firm is needed."
+      },
+      "defence": "",
+      "revision": "7b8989308b1112b947a9a435b0cf636093178e39a8a4462b9a8ad39ffa34d9b5",
+      "novice": "knowledge",
+      "rule": "Minnesota ownership share for an additional broker license without an office.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-LIC-006": {
+      "mistakes": {
+        "1": "The candidate overlooks that the permit can be renewed.",
+        "2": "The candidate believes two renewals are allowed.",
+        "3": "The candidate believes the permit can keep being renewed until about six months have passed."
+      },
+      "defence": "Each choice is a multiple of 45, so one must know both the length and that only one renewal is allowed.",
+      "revision": "6b9fe21b4125501e377b1b5a774ccf68a4e317317081ac11ecd0ee6cedb2e00a",
+      "novice": "knowledge",
+      "rule": "Maximum total duration of a temporary broker permit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-LIC-007": {
+      "mistakes": {
+        "0": "The candidate has the right date but uses a ten-day notice.",
+        "1": "The candidate has the right notice length but counts from the license expiry date.",
+        "3": "The candidate uses both the wrong length and the expiry date."
+      },
+      "defence": "",
+      "revision": "cc7a015504c71b194152532daa3e575180eba94e00dc3390b955b79a143394d4",
+      "novice": "knowledge",
+      "rule": "Minnesota notice deadline for not renewing a salesperson.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-LIC-008": {
+      "mistakes": {
+        "0": "The candidate believes the firm's license falls with any officer's license.",
+        "1": "The candidate mixes this up with the 45-day temporary broker's permit.",
+        "2": "The candidate believes the firm is moved down to a limited license."
+      },
+      "defence": "A firm losing its license with its officer is a natural assumption, and the reverse rule does cancel salespersons' licenses, so the statute has to be known.",
+      "revision": "888ab66b738add3914e1af0eb9b59755b0bdac85cb2a7f661da721721501009c",
+      "novice": "knowledge",
+      "rule": "Whether revoking one of two officers affects the corporate license.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-LIC-009": {
+      "mistakes": {
+        "0": "The candidate believes a limited broker may have a single helper.",
+        "2": "The candidate believes the limit is a small fixed team.",
+        "3": "The candidate believes a limited license restricts only the type of deal."
+      },
+      "defence": "",
+      "revision": "593e5ba7023df631ae8062d12dcb5602f14b88cfcb3b9c94eff9b2735597ab52",
+      "novice": "knowledge",
+      "rule": "A limited broker may not have salespersons licensed to him.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-LIC-010": {
+      "mistakes": {
+        "1": "The candidate believes a short lapse already requires the exam.",
+        "2": "The candidate uses the one-year limit for applying after passing the exam.",
+        "3": "The candidate believes a former broker has five years to return."
+      },
+      "defence": "All four are ordinary lapse periods, and one year is a real limit elsewhere in the chapter, so two years must be known.",
+      "revision": "785199a604c66a57fc08be715262bf1d973a36014f2d2a0e06ec035855580c81",
+      "novice": "knowledge",
+      "rule": "Minnesota's lapse period before re-examination.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-LIC-011": {
+      "mistakes": {
+        "0": "The candidate believes the cap is a small administrative fine.",
+        "1": "The candidate believes the commissioner has a mid-range cap like that of many occupational boards.",
+        "2": "The candidate believes the cap matches larger federal style fines."
+      },
+      "defence": "All four are ordinary penalty caps, so the figure in the enforcement statute must be known.",
+      "revision": "adefa777d5076d68a99169d00bc458ac1379191773a9e5c91efc3cd572962433",
+      "novice": "knowledge",
+      "rule": "The Minnesota civil penalty limit per violation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-LIC-012": {
+      "mistakes": {
+        "0": "The candidate applies the ten-day notice period used elsewhere in the license law.",
+        "2": "The candidate believes about two weeks are allowed.",
+        "3": "The candidate believes two months are allowed."
+      },
+      "defence": "Each period is a common reply deadline, so the default in the statute must be known.",
+      "revision": "e878612982b9ac61f51198a11019da68ee8981e57c43f44e98872659bf994965",
+      "novice": "knowledge",
+      "rule": "The default response period for a Commerce records request and when it starts.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-LIC-013": {
+      "mistakes": {
+        "0": "The candidate applies the cap for one claimant to the whole case.",
+        "1": "The candidate believes the fund pays up to two full claimant caps per licensee.",
+        "3": "The candidate adds the three losses and misses the cap per licensee."
+      },
+      "defence": "",
+      "revision": "47c241b88c22e2d9d3bc4dce0e4e1c0ba80ed7f1d7cb3342b68860b6afc47ac8",
+      "novice": "knowledge",
+      "rule": "Recovery fund cap per licensee.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-LIC-014": {
+      "mistakes": {
+        "1": "The candidate believes repaying the fund's actual payment is enough.",
+        "2": "The candidate believes a half is added as a penalty.",
+        "3": "The candidate believes the repayment is tripled."
+      },
+      "defence": "Repaying what was paid is the natural answer, and penalties of a half or triple are familiar, so doubling must be known.",
+      "revision": "c2fe6fea3bd3d8e32b96408f70f880119bf6c8a7df21f46ce245d7237edf5689",
+      "novice": "knowledge",
+      "rule": "The repayment multiple required of a licensee before reinstatement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-TRUST-001": {
+      "mistakes": {
+        "0": "The candidate believes the interest supports the fund that pays fraud victims.",
+        "2": "The candidate believes the broker may keep interest as payment for the work.",
+        "3": "The candidate believes interest follows the money to the person who deposited it."
+      },
+      "defence": "",
+      "revision": "79565ce36bba9c28ccff5707946c93d7957889d0dfbbf4bacd5270fcc15bf123",
+      "novice": "knowledge",
+      "rule": "Where Minnesota sends pooled trust account interest by default.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-TRUST-002": {
+      "mistakes": {
+        "0": "The candidate uses the deadline for returning a deposit after a rejected offer.",
+        "1": "The candidate uses the three-business-day deadline for depositing earnest money.",
+        "2": "The candidate believes a month or more of business days is allowed."
+      },
+      "defence": "",
+      "revision": "f01c4a3f2940c32491d95f293fd984077c4297db0cebbba903c3d3e740322c73",
+      "novice": "knowledge",
+      "rule": "Minnesota default deadline to disburse trust funds after closing.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-TRUST-003": {
+      "mistakes": {
+        "0": "The candidate mixes this up with the three-day deposit period.",
+        "1": "The candidate believes a full month's notice is needed.",
+        "3": "The candidate mixes this up with the 45-day temporary permit."
+      },
+      "defence": "",
+      "revision": "964de1f1d9e0b406c59ffb9d2cedcd570faa6d66d76be2e67de39b1881d72cdf",
+      "novice": "knowledge",
+      "rule": "Minnesota notice required to close a trust account.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-TRUST-004": {
+      "mistakes": {
+        "0": "The candidate believes the broker may use personal money there as a cushion for disputes.",
+        "1": "The candidate believes commissions may be paid from the trust account with the broker's own money.",
+        "2": "The candidate believes the broker may lend a buyer closing money through the account."
+      },
+      "defence": "All four are payments a broker may have to make, so the narrow exception to commingling must be known.",
+      "revision": "a594ff0a7f7d37684d1eb1bb349de3d50ec5776d6f37cda7082ef6e7c41b12a9",
+      "novice": "knowledge",
+      "rule": "The exception allowing broker funds in trust for service charges.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-TRUST-005": {
+      "mistakes": {
+        "0": "The candidate applies the deadline for depositing ordinary earnest money.",
+        "2": "The candidate applies the deadline for disbursing trust funds.",
+        "3": "The candidate believes the item may be held until the offer is accepted."
+      },
+      "defence": "",
+      "revision": "401695e339ae8df7de9347b2ab14bba7ffc1e5383e980c49e73dc55bd24e563e",
+      "novice": "knowledge",
+      "rule": "Minnesota handling rule for non-cash earnest money such as treasury bills.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-TRUST-006": {
+      "mistakes": {
+        "0": "The candidate believes no broker money may be held, not even for bank charges, and overlooks the commission.",
+        "1": "The candidate believes all of the broker's money, the bank fee sum included, must leave.",
+        "3": "The candidate believes an earned commission may stay while the deposits remain."
+      },
+      "defence": "",
+      "revision": "571e1752e52a47092a25baf66791341c164b39fa53e3e9abfe01e477ecbf251a",
+      "novice": "knowledge",
+      "rule": "Earned commission must leave trust while a limited sum for bank fees may stay.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-COND-001": {
+      "mistakes": {
+        "1": "The candidate believes complaints are kept only until they are a year old.",
+        "2": "The candidate applies the six-year retention period for listings and contracts.",
+        "3": "The candidate believes complaint files are kept for a decade."
+      },
+      "defence": "",
+      "revision": "52b7ecb5b7df31b5d1b8cfb065dbe9ba833d96e96f92ac2f742d034808b14014",
+      "novice": "knowledge",
+      "rule": "Minnesota retention period for complaint files.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-COND-002": {
+      "mistakes": {
+        "0": "The candidate believes the period starts when the listing ends.",
+        "1": "The candidate believes retention runs from the end of the calendar year.",
+        "2": "The candidate believes the period starts when the office closes the file."
+      },
+      "defence": "",
+      "revision": "d8beec799095ef8f0fdc209e791b5dccfa414c1e50eaccafb4c16489c1024c65",
+      "novice": "knowledge",
+      "rule": "Which event starts the Minnesota retention clock for an unsold listing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-COND-003": {
+      "mistakes": {
+        "0": "The candidate applies the general duty to supervise everything a salesperson does.",
+        "1": "The candidate believes handling other people's money always needs the broker's supervision.",
+        "3": "The candidate believes signing leases is the part that needs a license."
+      },
+      "defence": "",
+      "revision": "32ac4ba3b0e8aeefa626ae94c9c3f10acc0ef5ea1900af298fd9dd5739c2ab79",
+      "novice": "knowledge",
+      "rule": "Broker supervision over management of property owned by a salesperson's entity.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMN-COND-004": {
+      "mistakes": {
+        "1": "The candidate believes a spoken briefing by the broker is enough.",
+        "2": "The candidate believes the seller is the best source and so may be quoted.",
+        "3": "The candidate believes first-hand knowledge is safe to share."
+      },
+      "defence": "",
+      "revision": "938970affffe87b16213b6ab1be7e3f80d70aff03f54c8ed0532e54f3487cc82",
+      "novice": "knowledge",
+      "rule": "Limits on what an unlicensed assistant may relay.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-COND-005": {
+      "mistakes": {
+        "0": "The candidate believes assigning a salesperson to each side avoids dual agency.",
+        "2": "The candidate believes a broker with both sides becomes a neutral facilitator.",
+        "3": "The candidate treats each branch as a separate broker."
+      },
+      "defence": "",
+      "revision": "f76ea6f5e843195aa2b26318532484e28848beceab2db445aae90b0478fd9b2c",
+      "novice": "knowledge",
+      "rule": "Same brokerage on both sides is dual agency even across branches.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-COND-006": {
+      "mistakes": {
+        "0": "The candidate believes the broker represents the person he is showing around.",
+        "1": "The candidate believes having both people makes him a dual agent.",
+        "3": "The candidate believes a facilitator stays neutral on every property."
+      },
+      "defence": "",
+      "revision": "a2a7a6c571eba24e20aef3c562dd46fabd52f6eccc4655d2e6c377029cfe8867",
+      "novice": "knowledge",
+      "rule": "Minnesota rule on whom a facilitator represents when showing his own listing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-COND-007": {
+      "mistakes": {
+        "1": "The candidate believes the duty of confidentiality covers the seller's plan to default.",
+        "2": "The candidate believes the seller's consent is needed first.",
+        "3": "The candidate believes the duty can wait until performance is due."
+      },
+      "defence": "An agent normally keeps a client's confidences and asks consent; one must know that this statute overrides that.",
+      "revision": "ca921337ffb7dd211752b5cf74db58a5c125a3ed733e63de92d770d46e39666d",
+      "novice": "knowledge",
+      "rule": "Minnesota agent's duty on learning the seller will not perform, against confidentiality.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRMN-COND-008": {
+      "mistakes": {
+        "0": "The candidate mixes this up with the timing of the agency disclosure form.",
+        "1": "The candidate believes the terms matter only once an offer arrives.",
+        "2": "The candidate believes the terms are due when the guarantee takes effect."
+      },
+      "defence": "",
+      "revision": "a4aa421b465d41cae7620db2facf52e442b13044b0e1c42cc44852a6418bba4d",
+      "novice": "knowledge",
+      "rule": "Minnesota timing rule for giving guaranteed sale terms.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-COND-009": {
+      "mistakes": {
+        "0": "The candidate believes the cap is half of a month's rent.",
+        "2": "The candidate believes the cap is two months' rent.",
+        "3": "The candidate applies the $150 limit for timeshare and recreational land referrals."
+      },
+      "defence": "Rent multiples are all believable, and $150 is a real limit in the same subdivision, so the resident rule must be known.",
+      "revision": "cdfa13127bf79b3ec66e25c564ac525aeec84137629021e4ab73f6d0666ff3a0",
+      "novice": "knowledge",
+      "rule": "Minnesota cap on resident referral compensation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-COND-010": {
+      "mistakes": {
+        "1": "The candidate believes the supervising broker may share ownership because the broker pays the commission.",
+        "2": "The candidate believes any fellow licensee may share ownership.",
+        "3": "The candidate knows the sole owner rule but misses that it includes a spouse."
+      },
+      "defence": "",
+      "revision": "1fc9b38cecae188f337f6e1947fb1c569649bbf13650d892639ac5f00d1e5379",
+      "novice": "knowledge",
+      "rule": "Minnesota ownership limits on a salesperson's entity for commissions.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-INT-001": {
+      "mistakes": {
+        "0": "The candidate believes co-owners named together have survivorship by default.",
+        "1": "The candidate assumes the two are spouses and that marriage creates a special tenancy.",
+        "3": "The candidate believes joint buyers are partners."
+      },
+      "defence": "Joint tenancy is what many people assume for two named owners, so the statutory default must be known.",
+      "revision": "69d84a2eab79a42b4b07419dc9ab9da948c890cd7501619944c02ea4ac0263c5",
+      "novice": "knowledge",
+      "rule": "Default co-ownership form for a Minnesota deed to two people.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRMN-INT-002": {
+      "mistakes": {
+        "0": "The candidate believes notarizing the paper completes the severance.",
+        "2": "The candidate believes notice to the other owner completes the severance.",
+        "3": "The candidate believes a severance needs consideration like a contract."
+      },
+      "defence": "Notarizing and notice are both natural formal steps; one must know that the statute turns on recording.",
+      "revision": "86773b02addb70756bd89c821dccbdd79020cdf1bb1eab5e58808d626d790dab",
+      "novice": "knowledge",
+      "rule": "Minnesota requires recording for unilateral severance.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRMN-INT-003": {
+      "mistakes": {
+        "0": "The candidate uses the three-day federal rescission period.",
+        "1": "The candidate uses the seven-day period of the federal land sales law.",
+        "2": "The candidate uses the ten-day period for condominium resales."
+      },
+      "defence": "Three, seven and ten days are all real rescission periods in related laws, so the period in chapter 83 must be known.",
+      "revision": "8e881e92a89325d5a1e9ea623f9cfdfab831e3d9f7296122b1f2d6d780f40b4c",
+      "novice": "knowledge",
+      "rule": "The Minnesota subdivided land rescission period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-INT-004": {
+      "mistakes": {
+        "1": "The candidate uses the short rescission period for a registered subdivision.",
+        "2": "The candidate assumes a one-year limit.",
+        "3": "The candidate uses the general six-year limit for contract claims."
+      },
+      "defence": "",
+      "revision": "f53d5c50c9476d64eb2f11e58ae0658247d25e8de9395eab09d79914212fc0ba",
+      "novice": "knowledge",
+      "rule": "The Minnesota voiding period for unregistered subdivision sales.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-INT-005": {
+      "mistakes": {
+        "0": "The candidate uses the three-day federal rescission period.",
+        "1": "The candidate uses the five-day period for subdivided land.",
+        "2": "The candidate believes a longer condominium cancellation period applies."
+      },
+      "defence": "",
+      "revision": "c73cce098f20b3fd3381f63f93cbdb3dda6c4e8318deda127997fc92c032dd61",
+      "novice": "knowledge",
+      "rule": "Minnesota condo resale cancellation period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-INT-006": {
+      "mistakes": {
+        "0": "The candidate believes unpaid assessments stay entirely with the seller.",
+        "2": "The candidate believes the buyer owes the part that was left out.",
+        "3": "The candidate believes the association's lien makes the buyer owe it all."
+      },
+      "defence": "",
+      "revision": "cfa78eb36b187b283aa00279c3c92521caede41768b35633dfc34dbc242693bb",
+      "novice": "knowledge",
+      "rule": "A resale certificate limits the buyer's liability to the stated amount.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-INT-007": {
+      "mistakes": {
+        "0": "The candidate mixes this up with the three months of delinquency needed before a lien foreclosure.",
+        "1": "The candidate believes a longer nine-month priority applies.",
+        "3": "The candidate believes a full year of common expenses survives."
+      },
+      "defence": "All four are believable lien look-back periods, and three months is a real figure in the section, so six must be known.",
+      "revision": "a69b1659e0818372aacca4fa5fc85e6e7f0243811cd3b56fb31dda3241230b9c",
+      "novice": "knowledge",
+      "rule": "The number of months of common expense with priority for that mortgage date.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-INT-008": {
+      "mistakes": {
+        "1": "The candidate believes the first penalty is one percent, the rate of the later monthly additions.",
+        "2": "The candidate uses the four percent rate for nonhomestead property.",
+        "3": "The candidate believes a flat ten percent late charge applies."
+      },
+      "defence": "Each choice is a tidy percentage of the tax, so the homestead rate and the first step must be known.",
+      "revision": "9b858cf8e50503113050691eb5b6a6cfd958a4c2ac61d0ed68a74f2701fe88cc",
+      "novice": "knowledge",
+      "rule": "Minnesota homestead late payment penalty rate for that period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-INT-009": {
+      "mistakes": {
+        "0": "The candidate believes the landlord only returns what was kept.",
+        "1": "The candidate believes the penalty is half of the amount kept.",
+        "3": "The candidate believes the tenant recovers triple the amount."
+      },
+      "defence": "Return only, a half more, double and triple are all common deposit remedies, so the Minnesota penalty must be known.",
+      "revision": "a17849463e4989d1b1805cb667d92c31fb6141a4017655d7a5a5ba4d5b458c90",
+      "novice": "knowledge",
+      "rule": "Penalty equal to the amount withheld, added to the deposit itself.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-INT-010": {
+      "mistakes": {
+        "0": "The candidate uses a five percent cap.",
+        "1": "The candidate uses a ten percent cap.",
+        "2": "The candidate uses a twelve percent cap."
+      },
+      "defence": "",
+      "revision": "0f64d31d5d73c4fc9c2a08d3e7df758c5d5521504be980f244b214700df2f16d",
+      "novice": "knowledge",
+      "rule": "Minnesota 8 percent late fee cap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-INT-011": {
+      "mistakes": {
+        "0": "The candidate assumes the usual one-month notice of a monthly tenancy.",
+        "2": "The candidate assumes that two months is a standard notice.",
+        "3": "The candidate uses the full rent interval and misses the three-month ceiling."
+      },
+      "defence": "",
+      "revision": "ae19cb5d1a6df0226c9b7c1ce3c9e2e74e6907409f90cafcdffded2e897f22c0",
+      "novice": "knowledge",
+      "rule": "Tenancy at will notice is the rent interval or three months, whichever is less.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-INT-012": {
+      "mistakes": {
+        "0": "The candidate believes entry is limited to business hours that start at 8 in the morning and end at 5.",
+        "1": "The candidate believes entry is limited to ordinary office hours.",
+        "2": "The candidate has the evening limit right but starts an hour late."
+      },
+      "defence": "Office hours are the natural guess for a landlord's visit, so the statutory window must be known.",
+      "revision": "f07605247b7d601b34b864963a8d56186677b2512a5d6d10e3d6d7813470764d",
+      "novice": "knowledge",
+      "rule": "The Minnesota default hours for landlord entry.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-CONV-001": {
+      "mistakes": {
+        "0": "The candidate taxes the full price without excluding the remaining mortgage.",
+        "1": "The candidate taxes the assumed mortgage instead of the rest of the price.",
+        "3": "The candidate adds the mortgage to the price before applying the rate."
+      },
+      "defence": "The rate is given, so everything turns on knowing that the remaining lien is left out of the taxable amount.",
+      "revision": "1c88b4a8c8ae03dd50dbddcc01677e1beb099d5599b732940d46cd05c78d39ff",
+      "novice": "knowledge",
+      "rule": "Whether an assumed mortgage counts in deed tax consideration.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-CONV-002": {
+      "mistakes": {
+        "1": "The candidate applies the .0033 deed tax rate to the mortgage.",
+        "2": "The candidate rounds the rate down to .002.",
+        "3": "The candidate rounds the rate up to .003."
+      },
+      "defence": "Each choice applies a believable rate, one of them the real deed tax rate, so the registry tax rate must be known.",
+      "revision": "c2fb792a216fa002c70f7f7b51894ecc484f0e0c6f565dbe0b884901088166b6",
+      "novice": "knowledge",
+      "rule": "The Minnesota mortgage registry tax rate applied to the debt.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-CONV-003": {
+      "mistakes": {
+        "0": "The candidate believes a longer lease is a stronger interest that must bind.",
+        "2": "The candidate believes occupation alone gives notice of any lease, as with unregistered land.",
+        "3": "The candidate believes a Torrens certificate cuts off every unlisted right."
+      },
+      "defence": "",
+      "revision": "16f42741ca32345d4aeef2d32f604c8ebf3d3382b618665de4a57a29f1426991",
+      "novice": "knowledge",
+      "rule": "Torrens exception covers unregistered leases only up to three years.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRMN-CONV-004": {
+      "mistakes": {
+        "0": "The candidate believes good faith alone is enough and ignores who recorded first.",
+        "1": "The candidate believes the newest deed controls.",
+        "2": "The candidate believes two buyers of one parcel become co-owners."
+      },
+      "defence": "The stem stresses Cy's good faith; one must know that Minnesota also requires that buyer to record first.",
+      "revision": "42eb93c633e9fd1ba66fdc3c91e4bfa09fc2ca90217f9baa5a85898495e4608d",
+      "novice": "knowledge",
+      "rule": "Minnesota race-notice recording: good faith purchaser must also record first.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRMN-CONV-005": {
+      "mistakes": {
+        "1": "The candidate believes warranties start with title.",
+        "2": "The candidate believes warranties start on the day after the closing.",
+        "3": "The candidate uses the completion date rule that applies to home improvement work."
+      },
+      "defence": "Closing day is the natural start for a buyer's warranty, so the earlier-of-occupancy rule must be known.",
+      "revision": "3c9198e813fd72c26b27be428068a327da0fe2a4abea331c5a3b7ab62a4c1899",
+      "novice": "knowledge",
+      "rule": "Warranty date is the earlier of occupancy or title transfer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-CONV-006": {
+      "mistakes": {
+        "0": "The candidate believes sex is always protected and is not in the room rental exemption.",
+        "2": "The candidate believes marital status stays protected in a room rental.",
+        "3": "The candidate believes public assistance status stays protected in a room rental."
+      },
+      "defence": "",
+      "revision": "acf5f89ad7471d9b0a313cba1a997c852415a3670b7d1d56e9a486a159bf9420",
+      "novice": "knowledge",
+      "rule": "Which protected classes the owner-occupied room exemption leaves in force.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-CONV-007": {
+      "mistakes": {
+        "0": "The candidate believes the person who will pay must sign.",
+        "1": "The candidate believes the statute needs both parties to sign.",
+        "3": "The candidate believes a listing gives the broker authority to sign for the seller."
+      },
+      "defence": "",
+      "revision": "75d74b652ae40a656ce7736aedc9a2e004b3e5c9d8adbfb0ef43224f8d543303",
+      "novice": "knowledge",
+      "rule": "Which party must sign under Minnesota's statute of frauds.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRMN-CONV-008": {
+      "mistakes": {
+        "0": "The candidate believes as-is terms or an investor buyer remove the duty to disclose.",
+        "1": "The candidate believes the duty comes from using a broker.",
+        "2": "The candidate believes the family exemption reaches any relative."
+      },
+      "defence": "A relative is the more familiar exemption, so one must know the short family list and the tenant clause.",
+      "revision": "c2b0caa97c4498aa0eaf857341811e92829e9334f92942b171c2452bc6297bf2",
+      "novice": "knowledge",
+      "rule": "The statutory list of exempt transfers under Minnesota seller disclosure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRMN-CONV-009": {
+      "mistakes": {
+        "0": "The candidate assumes a one-year limit from the closing.",
+        "2": "The candidate uses the four-year limit familiar from sales of goods.",
+        "3": "The candidate uses the general six-year limit for contract or fraud claims."
+      },
+      "defence": "All four are real limitation periods in other settings, so the period in the septic law must be known.",
+      "revision": "ae06b997545e39fb85afa13c1ff7f3b9cadb7925fb14c2becad1a83abfc4a3b6",
+      "novice": "knowledge",
+      "rule": "Limitation period under the septic disclosure statute.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-CONV-010": {
+      "mistakes": {
+        "1": "The candidate applies the rule for an ordinary sale, where the seller signs.",
+        "2": "The candidate believes the office that records the deed completes the certificate.",
+        "3": "The candidate believes a well expert must certify the well."
+      },
+      "defence": "",
+      "revision": "928be45c0705ab1265a90ffa21295d76d9bbd5fa0aa36c7a0144d6a18fb8f071",
+      "novice": "knowledge",
+      "rule": "Must know the Minnesota rule on who signs the well certificate when a contract for deed ends in a final deed; seller and buyer are both plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-CONV-011": {
+      "mistakes": {
+        "0": "The candidate believes any tank that was ever on the land must be listed.",
+        "1": "The candidate believes a past leak must be listed even after it was cleaned.",
+        "3": "The candidate believes a nearby leak must be listed for the land being sold."
+      },
+      "defence": "",
+      "revision": "f1116795bb5b99e297ff375fb5241568e93da51e498c9d29aacc1f1276a7da26",
+      "novice": "knowledge",
+      "rule": "Must know Minnesota's storage tank affidavit covers a tank still on the property even if it never leaked, but a removed tank only if its release was not corrected. A beginner would lean to a leak option.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRMN-OBL-001": {
+      "mistakes": {
+        "0": "The candidate uses the shortened period for abandoned property.",
+        "2": "The candidate uses the ordinary six-month period and misses the acreage rule.",
+        "3": "The candidate believes farm-sized land carries a multi-year right."
+      },
+      "defence": "Six months is the usual Minnesota answer, so one must know that acreage above 40 changes the period.",
+      "revision": "c2db4adc833e81088cdff91dc41a1dc8e632798659903cf4cb6e85402028f76a",
+      "novice": "knowledge",
+      "rule": "Redemption period exceptions by parcel size and date.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-OBL-002": {
+      "mistakes": {
+        "1": "The candidate believes the test is one-half of the original principal.",
+        "2": "The candidate believes the test is three-quarters of the original principal.",
+        "3": "The candidate believes the test is 80 percent, as with mortgage insurance."
+      },
+      "defence": "",
+      "revision": "ab438635f23aa89766e7b41526d621c45741575952485dfa0df124b59201284a",
+      "novice": "knowledge",
+      "rule": "The fraction of original principal that triggers 12 month redemption.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-OBL-003": {
+      "mistakes": {
+        "0": "The candidate believes two weeks of personal notice are enough.",
+        "1": "The candidate mixes up the six weeks of publication with the service deadline.",
+        "3": "The candidate believes the occupant gets two months."
+      },
+      "defence": "Six weeks is the figure in the same sentence that people remember, so one must separate service from publication.",
+      "revision": "dd0aad2fcdb6592e60ea6b352716d78f0e7935cb472cdb6f45e36d528d3d73cf",
+      "novice": "knowledge",
+      "rule": "Occupant notice period before foreclosure by advertisement.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRMN-OBL-004": {
+      "mistakes": {
+        "0": "The candidate uses the 30-day period for purchase agreements.",
+        "1": "The candidate uses the 60-day period for other sellers.",
+        "2": "The candidate believes investor sellers must give four months."
+      },
+      "defence": "Thirty and sixty days are real periods in the same section, so the investor seller rule must be known.",
+      "revision": "dde84d880f4d82e0f93316981204e3d0cd4c2211a9f5fe40ceff5f4c3a7bcdbc",
+      "novice": "knowledge",
+      "rule": "Cancellation notice period for investor-seller contracts for deed.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRMN-OBL-005": {
+      "mistakes": {
+        "0": "The candidate believes recording is due within a month.",
+        "1": "The candidate believes half a year is allowed.",
+        "3": "The candidate believes a year is allowed."
+      },
+      "defence": "",
+      "revision": "1be8ec504633e53e8381e22f0a374f6f1cda3a4cddf72a60e12a930149bf396d",
+      "novice": "knowledge",
+      "rule": "Deadline to record a residential contract for deed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-OBL-006": {
+      "mistakes": {
+        "0": "The candidate uses the 40-acre size of a quarter-quarter section.",
+        "2": "The candidate believes the limit is a half quarter section, a common farm parcel size.",
+        "3": "The candidate uses the size of a full section."
+      },
+      "defence": "Each figure is a standard survey acreage, so nothing but the statute singles out 160.",
+      "revision": "2f619b0dcd685e86652b351e7a6a5dc33dc3f18ee6962a967f4390328c23e063",
+      "novice": "knowledge",
+      "rule": "Must know the 160-acre maximum for a Minnesota homestead; the other acreages are equally plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRMN-OBL-007": {
+      "mistakes": {
+        "1": "The candidate dates each lien from the claimant's own work and so puts the mortgage first.",
+        "2": "The candidate dates the lien from the carpenter's first day.",
+        "3": "The candidate believes liens and mortgages on one house rank equally."
+      },
+      "defence": "The carpenter joined after the mortgage was recorded, so the natural answer is the mortgage; one must know that every lien on the job dates back to its first visible work.",
+      "revision": "b27065ef2356af3b3d7a4b304b79bfec83c218a50a701a3e0cfe20530040c9c1",
+      "novice": "knowledge",
+      "rule": "Must know that a Minnesota mechanic's lien relates back to the first visible improvement, even for a worker who arrives after the mortgage is recorded.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

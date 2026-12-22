@@ -148,9 +148,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "ab241e8e51b85bcf74720c1e6edc3b8e7fcb64d5949f385be39d754e60d0e8fa",
+        "revision": "a4bec41c4a216728190d836c5950049f4f908c626a3869e90fdd08ad481e5db2",
         "reviewer": "reader-nailtech-nj",
-        "reason": "13:28-2.13(a)5 covers the manicuring shop and asks for three years as a cosmetologist-hairstylist, beautician or manicurist. The hair braider exception does not touch this shop type, so one, two and five years fail.",
+        "reason": "Opened N.J.A.C. 13:28-2.13 on Cornell LII and read the whole section with its history (last amended October 18, 2021; a search found no later change). Paragraph (a) requires every shop to have an experienced practicing licensee present, and (a)5 sets the manicuring shop's requirement: the right license and three years of experience as a cosmetologist-hairstylist, beautician or manicurist. That is the keyed answer and also every clause of the explanation. One and two years fall short of it, and five years is more than the rule asks. The exception in (c) covers only cosmetology and hairstyling shops licensed before 1985, and (g) asks three years of the stand-in too, so no part of the section supports another figure. The stem leaves out the kind of experience, but every kind listed in (a)5 carries the same three years, so the answer does not change.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1528,18 +1528,25 @@
           "quote": "9. Physical and chemical properties"
         },
         {
-          "claim": "Section 5 is fire-fighting measures and Section 7 is handling and storage.",
+          "claim": "Section 5 is fire-fighting measures.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
           "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
-          "locator": "29 CFR 1910.1200, Appendix D, Table D.1",
-          "quote": "5. Fire-fighting measures ............................ 6. Accidental release measures .................. 7. Handling and storage"
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(v) Section 5, Fire-fighting measures;"
+        },
+        {
+          "claim": "Section 7 is handling and storage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, GPO July 1, 2024 edition, provisions checked against eCFR December 15, 2026",
+          "locator": "29 CFR 1910.1200(g)(2)",
+          "quote": "(vii) Section 7, Handling and storage;"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "273c6d5cbac82b5395febe75d9f17b19f56c6da5f8ebfff8d83cacb9097e073c",
-        "reviewer": "reader-nailtech-nj",
-        "reason": "Appendix D of 1910.1200 lists flash point among the physical and chemical properties, which is heading 9. Headings 2, 5 and 7 are hazards, fire-fighting and handling and storage, and flash point is not a listed item there.",
+        "revision": "b35f93b1894f9e6d6063872b3dfbf3e4e3ef5b1a26886a96f41e3e45b97161e7",
+        "reviewer": "reader2-nailtech-nj",
+        "reason": "Read on the rendered page, not just the extracted text: Appendix D, Table D.1 (page 663) puts '(g) Flash point' in the row headed '9. Physical and chemical properties', which gives B. The rows for Section 2 (classification, label elements, other hazards), Section 5 (extinguishing media, combustion hazards, fire-fighter protection) and Section 7 (safe handling, storage conditions) do not list flash point, so A, C and D fail. Paragraph (g)(2)(v) and (vii) give the Section 5 and Section 7 headings used in the explanation. All four quotes and locators match. The table was later amended: the eCFR version of December 15, 2026 letters flash point (h) and rewords its neighbours, but it is still in Section 9 and the Section 5 and 7 headings are unchanged, so the cited 2024 edition still supports every claim. Nothing to compute.",
         "math": "none",
         "official": true,
         "question": true,

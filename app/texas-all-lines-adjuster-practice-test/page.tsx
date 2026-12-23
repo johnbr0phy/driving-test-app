@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "texas adjuster practice test, texas all lines adjuster exam, texas adjuster license exam questions, pearson vue texas adjuster, all lines adjuster practice test, texas claims adjuster test, designated home state adjuster, texas adjuster practice test 2026",
   alternates: {
     canonical: `${siteUrl}/texas-all-lines-adjuster-practice-test`,
+    languages: examLandingAlternates("txadjuster"),
   },
   openGraph: {
     title,

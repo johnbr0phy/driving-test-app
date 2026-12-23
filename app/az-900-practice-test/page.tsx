@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/az900";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "AZ-900 practice test, Azure Fundamentals practice exam, AZ-900 questions, Microsoft Azure Fundamentals exam prep 2026, free AZ-900 practice test, Azure certification practice questions, AZ-900 sample questions",
   alternates: {
+    languages: v2LandingAlternates("az900"),
     canonical: `${siteUrl}/az-900-practice-test`,
   },
   openGraph: {
@@ -115,12 +118,14 @@ export default function Az900LandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="az900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free AZ-900 Azure Fundamentals Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/azure-fundamentals/dashboard"
+            lang="en"
+            dashboardHref="/azure-fundamentals/dashboard?lang=en"
             shortName="AZ-900"
             subtitle="150 questions weighted to the AZ-900 study guide. Free to start, no account needed."
             shots={{ mobile: "/landing/az900-mobile.png", desktop: "/landing/az900-desktop.png" }}
@@ -273,7 +278,7 @@ export default function Az900LandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass AZ-900?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 150 questions across all three skill areas.</p>
-          <ExamLandingCTA dashboardHref="/azure-fundamentals/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/azure-fundamentals/dashboard?lang=en" />
         </div>
       </div>
     </div>

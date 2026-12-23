@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "smart serve, smart serve test, smart serve practice test, smart serve ontario, smart serve questions, smart serve answers, smart serve exam, ontario bartender certification, ontario alcohol server training, agco server training",
   alternates: {
     canonical: `${siteUrl}/smart-serve-practice-test`,
+    languages: examLandingAlternates("smartserve"),
   },
   openGraph: {
     title,

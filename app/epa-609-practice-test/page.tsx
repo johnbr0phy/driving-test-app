@@ -11,7 +11,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   keywords: "EPA 609 practice test, Section 609, MVAC certification practice, automotive refrigerant recovery, R-1234yf, MACS study, EPA 609 prep 2026",
   alternates: {
     canonical: `${siteUrl}/epa-609-practice-test`,
+    languages: examLandingAlternates("epa609"),
   },
   openGraph: {
     title,

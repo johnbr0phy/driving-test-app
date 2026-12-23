@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/az104";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -53,6 +55,7 @@ export const metadata: Metadata = {
   keywords:
     "AZ-104 practice test, Microsoft AZ-104 practice exam, free AZ-104 questions, Azure Administrator practice test, AZ-104 exam prep 2026, Azure Administrator Associate practice questions, Azure admin exam questions",
   alternates: {
+    languages: v2LandingAlternates("az104"),
     canonical: `${siteUrl}/az-104-practice-test`,
   },
   openGraph: {
@@ -125,12 +128,14 @@ export default function Az104LandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="az104" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free Microsoft AZ-104 Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/az-104/dashboard"
+            lang="en"
+            dashboardHref="/az-104/dashboard?lang=en"
             shortName="AZ-104"
             subtitle="210 questions weighted to the AZ-104 skills measured, from Entra ID to Azure Backup. Free to start, no account needed."
             shots={{ mobile: "/landing/az104-mobile.png", desktop: "/landing/az104-desktop.png" }}
@@ -283,7 +288,7 @@ export default function Az104LandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass AZ-104?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 210 questions across all five skill areas.</p>
-          <ExamLandingCTA dashboardHref="/az-104/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/az-104/dashboard?lang=en" />
         </div>
       </div>
     </div>

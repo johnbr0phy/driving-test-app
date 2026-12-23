@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "mblex practice test, mblex practice exam, massage and bodywork licensing examination, massage therapy license exam practice, fsmtb mblex, mblex questions, massage therapist exam practice, lmt exam practice test",
   alternates: {
     canonical: `${siteUrl}/mblex-practice-test`,
+    languages: examLandingAlternates("mblex"),
   },
   openGraph: {
     title,

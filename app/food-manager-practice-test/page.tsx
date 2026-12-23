@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "food manager practice test, ServSafe manager practice test, certified food protection manager exam, CFPM practice questions, food safety manager test 2026, NRFSP practice test, food handler manager certification, free ServSafe practice test",
   alternates: {
     canonical: `${siteUrl}/food-manager-practice-test`,
+    languages: examLandingAlternates("foodmgr"),
   },
   openGraph: {
     title,

@@ -27,7 +27,9 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { ExamConfig, examBaseLanguage, examFamilyId, examPracticeLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
-import { mayForwardToVariant } from "@/lib/stateForward";
+import { mayForwardToVariant, stateDashboardHref } from "@/lib/stateForward";
+import { stateNameEs } from "@/lib/stateSpanish";
+import type { TestLanguage } from "@/i18n";
 import { states } from "@/data/states";
 
 /** Stored for anyone outside the listed states (and by pickers before Dec 2026); it stays on the national bank. */
@@ -48,12 +50,19 @@ const OTHER_NOTE: Record<string, string> = {
 type StateOption = { code: string; name: string };
 
 /** The dropdown: the states with their own version, A to Z, then "Other states". */
-export function stateOptions(familyId: string): StateOption[] {
-  const covered = states.filter((s) => getExamVariant(familyId, s.code)).map((s) => ({ code: s.code, name: s.name }));
-  return [...covered, { code: OTHER_STATE, name: OTHER_LABEL }];
+export function stateOptions(familyId: string, lang: TestLanguage = "en"): StateOption[] {
+  const spanish = lang === "es";
+  const covered = states.flatMap(s => {
+    const variant = getExamVariant(familyId, s.code);
+    if (!variant) return [];
+    const name = spanish ? stateNameEs(s) + (variant.translations?.es ? "" : " (en inglés)") : s.name;
+    return [{ code: s.code, name }];
+  });
+  if (spanish) covered.sort((a, b) => a.name.localeCompare(b.name, "es"));
+  return [...covered, { code: OTHER_STATE, name: spanish ? "Otros estados" : OTHER_LABEL }];
 }
 
-function useExamStateChoice(exam: ExamConfig) {
+function useExamStateChoice(exam: ExamConfig, lang: TestLanguage) {
   const router = useRouter();
   const familyId = examFamilyId(exam);
   const family = getExamById(familyId);
@@ -69,13 +78,14 @@ function useExamStateChoice(exam: ExamConfig) {
     }
     setExamState(familyId, next);
     const target = getExamVariant(familyId, next) ?? family;
-    if (target && target.id !== exam.id) router.push(`${target.slug}/dashboard`);
+    if (target && target.id !== exam.id) router.push(stateDashboardHref(target, lang));
   };
   return { familyId, family, chosen, code, choose };
 }
 
-function StateSelect({ familyId, value, onChange, className, placeholder, label }: {
+function StateSelect({ familyId, lang, value, onChange, className, placeholder, label }: {
   familyId: string;
+  lang: TestLanguage;
   value: string | undefined;
   onChange: (code: string) => void;
   className: string;
@@ -83,10 +93,11 @@ function StateSelect({ familyId, value, onChange, className, placeholder, label 
   /** Fixed trigger text (e.g. "Change") instead of the selected state's name. */
   label?: string;
 }) {
-  const options = stateOptions(familyId);
+  const options = stateOptions(familyId, lang);
+  const name = lang === "es" ? (label ? "Cambiar estado del examen" : "Estado del examen") : (label ? `${label} exam state` : "Exam state");
   return (
     <Select onValueChange={onChange} value={value}>
-      <SelectTrigger aria-label={label ? `${label} exam state` : "Exam state"} className={className}>
+      <SelectTrigger aria-label={name} className={className}>
         {label ?? <SelectValue placeholder={placeholder} />}
       </SelectTrigger>
       <SelectContent>
@@ -101,11 +112,11 @@ function StateSelect({ familyId, value, onChange, className, placeholder, label 
 }
 
 /** First-visit card on a family dashboard; renders nothing once a state is chosen. */
-export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
+export function ExamStatePrompt({ exam, lang }: { exam: ExamConfig; lang: TestLanguage }) {
   const hydrated = useHydration();
   const { user } = useAuth();
   const firestoreLoaded = useStore((state) => state.firestoreLoaded);
-  const { familyId, chosen, choose } = useExamStateChoice(exam);
+  const { familyId, chosen, choose } = useExamStateChoice(exam, lang);
   const variants = getExamVariants(familyId);
   // A signed-in account on a new device has its choice in flight from
   // Firestore, so wait for it before guessing.
@@ -136,17 +147,20 @@ export function ExamStatePrompt({ exam }: { exam: ExamConfig }) {
   return (
     <div className="rounded-xl bg-white dark:bg-gray-900 border border-brand-border-light p-4 mb-4">
       <div className="flex flex-wrap items-center gap-x-1.5 text-lg font-medium text-gray-800 dark:text-gray-100">
-        <span>I&apos;m taking the exam in</span>
+        <span>{lang === "es" ? "Voy a presentar el examen en" : "I'm taking the exam in"}</span>
         <StateSelect
           familyId={familyId}
+          lang={lang}
           value={undefined}
           onChange={(next) => choose(next)}
-          placeholder="choose a state"
+          placeholder={lang === "es" ? "elige un estado" : "choose a state"}
           className="w-auto inline-flex text-lg font-semibold text-brand-dark border-none shadow-none focus:ring-0 focus:ring-offset-0 px-1 underline decoration-brand-border decoration-2 underline-offset-4 hover:decoration-brand h-auto"
         />
       </div>
       <p className="text-xs text-gray-500 dark:text-gray-400 mt-1">
-        {names} {variants.length === 1 ? "has" : "have"} state-specific practice so far. Other states get the national topics.
+        {lang === "es"
+          ? "Elige la versión de tu estado. Si no aparece, selecciona «Otros estados» para practicar el temario nacional."
+          : `${names} ${variants.length === 1 ? "has" : "have"} state-specific practice so far. Other states get the national topics.`}
       </p>
     </div>
   );
@@ -163,11 +177,11 @@ function useMayForward(exam: ExamConfig) {
 }
 
 /** One line in the dashboard hero: the chosen state, its coverage and a Change control. */
-export function ExamStateLine({ exam }: { exam: ExamConfig }) {
+export function ExamStateLine({ exam, lang }: { exam: ExamConfig; lang: TestLanguage }) {
   const hydrated = useHydration();
-  const { familyId, code, choose } = useExamStateChoice(exam);
+  const { familyId, code, choose } = useExamStateChoice(exam, lang);
   if (!hydrated || getExamVariants(familyId).length === 0 || !code) return null;
-  const name = stateOptions(familyId).find((s) => s.code === code)?.name;
+  const name = stateOptions(familyId, lang).find((s) => s.code === code)?.name;
   if (!name) return null;
   // On the national dashboard with a state that has its own version (kept
   // here because of national progress): link to it instead of "not covered".
@@ -177,7 +191,13 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
     <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs">
       <span className="text-gray-500 dark:text-gray-400 min-w-0">
         <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
-        {exam.jurisdiction
+        {lang === "es"
+          ? exam.jurisdiction
+            ? ` · ${exam.testCount * exam.questionsPerTest} preguntas del temario estatal`
+            : ownVersion
+              ? <>{" · versión nacional · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Ver práctica estatal</Link></>
+              : " · temario nacional"
+          : exam.jurisdiction
           ? exam.theoryProvider
             ? ` · ${exam.questionsPerTest} questions on the ${exam.theoryProvider} theory outline`
             : exam.statePracticeCount
@@ -191,10 +211,11 @@ export function ExamStateLine({ exam }: { exam: ExamConfig }) {
       </span>
       <StateSelect
         familyId={familyId}
+        lang={lang}
         value={code}
         onChange={(next) => choose(next)}
-        placeholder="Change"
-        label="Change"
+        placeholder={lang === "es" ? "Cambiar" : "Change"}
+        label={lang === "es" ? "Cambiar" : "Change"}
         className="w-auto h-auto px-0 py-1 -my-1 border-none shadow-none focus:ring-0 focus:ring-offset-0 text-brand-dark font-medium text-xs gap-1 flex-shrink-0"
       />
     </div>

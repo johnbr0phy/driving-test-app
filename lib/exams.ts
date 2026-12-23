@@ -19,8 +19,62 @@
 import { PSI_LABELS } from "./psiTheory";
 import TRAINING_PARTS from "./trainingParts.json";
 import STATE_VARIANT_SPECS from "./stateVariantSpecs.json";
+import stateSpanishIds from "./stateSpanishIds.json";
+import { stateLabelEs, stateSpanishTranslation } from "./stateSpanish";
 import type { Language, TestLanguage } from "@/i18n";
 import cdlEs from "./examTranslations/cdl.es.json";
+import dp700Es from "./examTranslations/dp700.es.json";
+import sc300Es from "./examTranslations/sc300.es.json";
+import md102Es from "./examTranslations/md102.es.json";
+import txmassageEs from "./examTranslations/txmassage.es.json";
+import txlimitedEs from "./examTranslations/txlimited.es.json";
+import aumotonswEs from "./examTranslations/aumotonsw.es.json";
+import mnschoolmgrEs from "./examTranslations/mnschoolmgr.es.json";
+import mnsalonmgrEs from "./examTranslations/mnsalonmgr.es.json";
+import flcamEs from "./examTranslations/flcam.es.json";
+import gcpaceEs from "./examTranslations/gcpace.es.json";
+import cam1Es from "./examTranslations/cam1.es.json";
+import auhrEs from "./examTranslations/auhr.es.json";
+import az305Es from "./examTranslations/az305.es.json";
+import calrbsEs from "./examTranslations/calrbs.es.json";
+import pl300Es from "./examTranslations/pl300.es.json";
+import nosamfunnEs from "./examTranslations/nosamfunn.es.json";
+import ncleEs from "./examTranslations/ncle.es.json";
+import aboEs from "./examTranslations/abo.es.json";
+import ai200Es from "./examTranslations/ai200.es.json";
+import wset3Es from "./examTranslations/wset3.es.json";
+import nscacscsEs from "./examTranslations/nscacscs.es.json";
+import cia1Es from "./examTranslations/cia1.es.json";
+import genaileaderEs from "./examTranslations/genaileader.es.json";
+import nyctlcEs from "./examTranslations/nyctlc.es.json";
+import fllifeonlyEs from "./examTranslations/fllifeonly.es.json";
+import cslblawEs from "./examTranslations/cslblaw.es.json";
+import flhealthEs from "./examTranslations/flhealth.es.json";
+import txlifeonlyEs from "./examTranslations/txlifeonly.es.json";
+import txpersonalEs from "./examTranslations/txpersonal.es.json";
+import nscacptEs from "./examTranslations/nscacpt.es.json";
+import epa609Es from "./examTranslations/epa609.es.json";
+import aseEs from "./examTranslations/ase.es.json";
+import aseg1Es from "./examTranslations/aseg1.es.json";
+import danbrhsEs from "./examTranslations/danbrhs.es.json";
+import danbiceEs from "./examTranslations/danbice.es.json";
+import foodmgrEs from "./examTranslations/foodmgr.es.json";
+import txadjusterEs from "./examTranslations/txadjuster.es.json";
+import cisaEs from "./examTranslations/cisa.es.json";
+import caonEs from "./examTranslations/caon.es.json";
+import caqcEs from "./examTranslations/caqc.es.json";
+import cabcEs from "./examTranslations/cabc.es.json";
+import caabEs from "./examTranslations/caab.es.json";
+import cambEs from "./examTranslations/camb.es.json";
+import aunswEs from "./examTranslations/aunsw.es.json";
+import auvicEs from "./examTranslations/auvic.es.json";
+import setrafikEs from "./examTranslations/setrafik.es.json";
+import detheorieEs from "./examTranslations/detheorie.es.json";
+import demotorradEs from "./examTranslations/demotorrad.es.json";
+import nlvcaEs from "./examTranslations/nlvca.es.json";
+import mblexEs from "./examTranslations/mblex.es.json";
+import smartserveEs from "./examTranslations/smartserve.es.json";
+import cafscEs from "./examTranslations/cafsc.es.json";
 import nycfoodEs from "./examTranslations/nycfood.es.json";
 import nycfoodZh from "./examTranslations/nycfood.zh.json";
 import nycfoodRu from "./examTranslations/nycfood.ru.json";
@@ -1392,6 +1446,10 @@ const danb: ExamConfig = {
 
 const danbrhs: ExamConfig = {
   id: "danbrhs",
+  translations: {
+    es: examTranslation(danbrhsEs),
+  },
+  review: { es: "machine" },
   stateCode: "DANBRHS",
   idBase: 50000,
   slug: "/dental-radiation-health-safety",
@@ -1458,6 +1516,10 @@ const danbrhs: ExamConfig = {
 
 const danbice: ExamConfig = {
   id: "danbice",
+  translations: {
+    es: examTranslation(danbiceEs),
+  },
+  review: { es: "machine" },
   stateCode: "DANBICE",
   idBase: 50400,
   slug: "/dental-infection-control",
@@ -1528,6 +1590,10 @@ const danbice: ExamConfig = {
 
 const foodmgr: ExamConfig = {
   id: "foodmgr",
+  translations: {
+    es: examTranslation(foodmgrEs),
+  },
+  review: { es: "machine" },
   stateCode: "FOODMGR",
   idBase: 1800,
   slug: "/food-manager",
@@ -2641,6 +2707,10 @@ const auwa: ExamConfig = {
 
 const camb: ExamConfig = {
   id: "camb",
+  translations: {
+    es: examTranslation(cambEs),
+  },
+  review: { es: "machine" },
   stateCode: "CAMB",
   idBase: 6600,
   slug: "/manitoba-class-5",
@@ -2706,6 +2776,10 @@ const camb: ExamConfig = {
 
 const caon: ExamConfig = {
   id: "caon",
+  translations: {
+    es: examTranslation(caonEs),
+  },
+  review: { es: "machine" },
   stateCode: "CAON",
   idBase: 6200,
   slug: "/ontario-g1",
@@ -2769,6 +2843,10 @@ const caon: ExamConfig = {
 
 const caab: ExamConfig = {
   id: "caab",
+  translations: {
+    es: examTranslation(caabEs),
+  },
+  review: { es: "machine" },
   stateCode: "CAAB",
   idBase: 6400,
   slug: "/alberta-class-7",
@@ -2904,6 +2982,10 @@ const ukmoto: ExamConfig = {
 
 const aunsw: ExamConfig = {
   id: "aunsw",
+  translations: {
+    es: examTranslation(aunswEs),
+  },
+  review: { es: "machine" },
   stateCode: "AUNSW",
   idBase: 7200,
   slug: "/nsw-dkt",
@@ -2969,6 +3051,10 @@ const aunsw: ExamConfig = {
 
 const cabc: ExamConfig = {
   id: "cabc",
+  translations: {
+    es: examTranslation(cabcEs),
+  },
+  review: { es: "machine" },
   stateCode: "CABC",
   idBase: 6300,
   slug: "/icbc",
@@ -3230,6 +3316,10 @@ const ukadi: ExamConfig = {
 
 const auvic: ExamConfig = {
   id: "auvic",
+  translations: {
+    es: examTranslation(auvicEs),
+  },
+  review: { es: "machine" },
   stateCode: "AUVIC",
   idBase: 7300,
   slug: "/vic-learner-permit",
@@ -3491,6 +3581,10 @@ const uklgv: ExamConfig = {
 
 const caqc: ExamConfig = {
   id: "caqc",
+  translations: {
+    es: examTranslation(caqcEs),
+  },
+  review: { es: "machine" },
   stateCode: "CAQC",
   idBase: 6500,
   slug: "/saaq",
@@ -7071,6 +7165,10 @@ const nlmoto: ExamConfig = {
 
 const nlvca: ExamConfig = {
   id: "nlvca",
+  translations: {
+    es: examTranslation(nlvcaEs),
+  },
+  review: { es: "machine" },
   stateCode: "NLVCA",
   idBase: 45100,
   slug: "/vca-basic-safety",
@@ -7287,6 +7385,10 @@ const aafcs: ExamConfig = {
 
 const mblex: ExamConfig = {
   id: "mblex",
+  translations: {
+    es: examTranslation(mblexEs),
+  },
+  review: { es: "machine" },
   stateCode: "MBLEX",
   idBase: 28300,
   slug: "/mblex",
@@ -7351,6 +7453,10 @@ const mblex: ExamConfig = {
 
 const aseg1: ExamConfig = {
   id: "aseg1",
+  translations: {
+    es: examTranslation(aseg1Es),
+  },
+  review: { es: "machine" },
   stateCode: "ASEG1",
   idBase: 51600,
   slug: "/ase-g1",
@@ -7416,6 +7522,10 @@ const aseg1: ExamConfig = {
 
 const ase: ExamConfig = {
   id: "ase",
+  translations: {
+    es: examTranslation(aseEs),
+  },
+  review: { es: "machine" },
   stateCode: "ASE",
   idBase: 28100,
   slug: "/ase",
@@ -11091,7 +11201,11 @@ const zafirearm: ExamConfig = {
 };
 
 const epa609: ExamConfig = {
-  id: "epa609", stateCode: "EPA609", idBase: 34300,
+  id: "epa609",
+  translations: {
+    es: examTranslation(epa609Es),
+  },
+  review: { es: "machine" }, stateCode: "EPA609", idBase: 34300,
   slug: "/epa609", landingPath: "/epa-609-practice-test",
   name: "EPA 609 Practice Test", shortName: "EPA 609", examLabel: "EPA 609 practice test",
   fullName: "EPA Section 609 MVAC Technician Certification",
@@ -11743,6 +11857,10 @@ const pals: ExamConfig = {
 
 const cafsc: ExamConfig = {
   id: "cafsc",
+  translations: {
+    es: examTranslation(cafscEs),
+  },
+  review: { es: "machine" },
   stateCode: "CAFSC",
   idBase: 47300,
   slug: "/california-fsc",
@@ -12147,6 +12265,10 @@ const ukwolvph: ExamConfig = {
 
 const nyctlc: ExamConfig = {
   id: "nyctlc",
+  translations: {
+    es: examTranslation(nyctlcEs),
+  },
+  review: { es: "machine" },
   stateCode: "NYCTLC",
   idBase: 55700,
   slug: "/nyc-tlc",
@@ -12255,6 +12377,10 @@ const fdnyf03: ExamConfig = {
 
 const genaileader: ExamConfig = {
   id: "genaileader",
+  translations: {
+    es: examTranslation(genaileaderEs),
+  },
+  review: { es: "machine" },
   stateCode: "GENAILEADER",
   idBase: 57800,
   slug: "/google-generative-ai-leader",
@@ -12776,6 +12902,10 @@ const caribo: ExamConfig = {
 
 const cia1: ExamConfig = {
   id: "cia1",
+  translations: {
+    es: examTranslation(cia1Es),
+  },
+  review: { es: "machine" },
   stateCode: "CIA1",
   idBase: 58800,
   slug: "/cia-part-1",
@@ -13855,6 +13985,10 @@ const rncob: ExamConfig = {
 
 const nscacscs: ExamConfig = {
   id: "nscacscs",
+  translations: {
+    es: examTranslation(nscacscsEs),
+  },
+  review: { es: "machine" },
   stateCode: "NSCACS",
   idBase: 60300,
   slug: "/nsca-cscs",
@@ -15217,6 +15351,10 @@ const uscgoupv: ExamConfig = {
 
 const wset3: ExamConfig = {
   id: "wset3",
+  translations: {
+    es: examTranslation(wset3Es),
+  },
+  review: { es: "machine" },
   stateCode: "WSET3",
   idBase: 62300,
   slug: "/wset-level-3",
@@ -15970,6 +16108,10 @@ const ffii: ExamConfig = {
 
 const ai200: ExamConfig = {
   id: "ai200",
+  translations: {
+    es: examTranslation(ai200Es),
+  },
+  review: { es: "machine" },
   stateCode: "AI200",
   idBase: 64000,
   slug: "/ai-200",
@@ -16484,6 +16626,10 @@ const carssteam: ExamConfig = {
 
 const abo: ExamConfig = {
   id: "abo",
+  translations: {
+    es: examTranslation(aboEs),
+  },
+  review: { es: "machine" },
   stateCode: "ABO",
   idBase: 64700,
   slug: "/abo-optician",
@@ -16548,6 +16694,10 @@ const abo: ExamConfig = {
 
 const ncle: ExamConfig = {
   id: "ncle",
+  translations: {
+    es: examTranslation(ncleEs),
+  },
+  review: { es: "machine" },
   stateCode: "NCLE",
   idBase: 64800,
   slug: "/ncle",
@@ -17562,6 +17712,9 @@ const nomc: ExamConfig = {
 
 const nosamfunn: ExamConfig = {
   id: "nosamfunn",
+  translations: {
+    es: examTranslation(nosamfunnEs),
+  },
   stateCode: "NOSAMF",
   idBase: 66300,
   slug: "/statsborgerproven",
@@ -17582,7 +17735,7 @@ const nosamfunn: ExamConfig = {
     shortName: "Norway citizenship test",
     fullName: "Norwegian citizenship test and social studies test (statsborgerprøven and samfunnskunnskapsprøven), in Norwegian",
   },
-  review: { nb: "model" },
+  review: { es: "machine", nb: "model" },
   // HK-dir pages checked 2026-12-08: statsborgerprøven has 36 three-option tasks, 32 scored, 24 to
   // pass (75%), 60 minutes, Norwegian at A2; samfunnskunnskapsprøven has 38 tasks, 34 scored, 26 to
   // pass, 60 minutes, 23 languages. Both use the same pensum, samfunnskunnskap.no: three modules, no
@@ -18233,6 +18386,10 @@ const ncccooverhead: ExamConfig = {
 
 const pl300: ExamConfig = {
   id: "pl300",
+  translations: {
+    es: examTranslation(pl300Es),
+  },
+  review: { es: "machine" },
   stateCode: "PL300",
   idBase: 67300,
   slug: "/pl-300",
@@ -18517,6 +18674,10 @@ const ftcegk: ExamConfig = {
 
 const calrbs: ExamConfig = {
   id: "calrbs",
+  translations: {
+    es: examTranslation(calrbsEs),
+  },
+  review: { es: "machine" },
   stateCode: "CALRBS",
   idBase: 67700,
   slug: "/california-rbs",
@@ -19039,6 +19200,10 @@ const clepalg: ExamConfig = {
 
 const az305: ExamConfig = {
   id: "az305",
+  translations: {
+    es: examTranslation(az305Es),
+  },
+  review: { es: "machine" },
   stateCode: "AZ305",
   idBase: 68100,
   slug: "/az-305",
@@ -19313,6 +19478,10 @@ const ukcpc2: ExamConfig = {
 
 const cam1: ExamConfig = {
   id: "cam1",
+  translations: {
+    es: examTranslation(cam1Es),
+  },
+  review: { es: "machine" },
   stateCode: "CAM1",
   idBase: 69400,
   slug: "/ontario-m1",
@@ -19662,6 +19831,10 @@ const caific: ExamConfig = {
 
 const auhr: ExamConfig = {
   id: "auhr",
+  translations: {
+    es: examTranslation(auhrEs),
+  },
+  review: { es: "machine" },
   stateCode: "AUHR",
   idBase: 68500,
   slug: "/nsw-heavy-vehicle-licence",
@@ -19924,6 +20097,10 @@ const parapro: ExamConfig = {
 
 const gcpace: ExamConfig = {
   id: "gcpace",
+  translations: {
+    es: examTranslation(gcpaceEs),
+  },
+  review: { es: "machine" },
   stateCode: "GCPACE",
   idBase: 69800,
   slug: "/google-cloud-associate-cloud-engineer",
@@ -21069,6 +21246,10 @@ const cacire: ExamConfig = {
 
 const flcam: ExamConfig = {
   id: "flcam",
+  translations: {
+    es: examTranslation(flcamEs),
+  },
+  review: { es: "machine" },
   stateCode: "FLCAM",
   idBase: 72200,
   slug: "/florida-cam",
@@ -23135,6 +23316,10 @@ const fdnyf40: ExamConfig = {
 
 const mnsalonmgr: ExamConfig = {
   id: "mnsalonmgr",
+  translations: {
+    es: examTranslation(mnsalonmgrEs),
+  },
+  review: { es: "machine" },
   stateCode: "MNSALONMGR",
   idBase: 4437900,
   slug: "/minnesota-salon-manager",
@@ -23246,6 +23431,10 @@ const aumotoqld: ExamConfig = {
 
 const mnschoolmgr: ExamConfig = {
   id: "mnschoolmgr",
+  translations: {
+    es: examTranslation(mnschoolmgrEs),
+  },
+  review: { es: "machine" },
   stateCode: "MNSCHOOLMGR",
   idBase: 1089600,
   slug: "/minnesota-school-manager",
@@ -23302,6 +23491,10 @@ const mnschoolmgr: ExamConfig = {
 
 const aumotonsw: ExamConfig = {
   id: "aumotonsw",
+  translations: {
+    es: examTranslation(aumotonswEs),
+  },
+  review: { es: "machine" },
   stateCode: "AUMOTONSW",
   idBase: 6355800,
   slug: "/nsw-rider-knowledge",
@@ -24022,6 +24215,10 @@ const praxis5331: ExamConfig = {
 
 const txlimited: ExamConfig = {
   id: "txlimited",
+  translations: {
+    es: examTranslation(txlimitedEs),
+  },
+  review: { es: "machine" },
   stateCode: "TXLIMITED",
   idBase: 5875300,
   slug: "/texas-limited-lines-agent",
@@ -25726,6 +25923,10 @@ const pcap: ExamConfig = {
 
 const txmassage: ExamConfig = {
   id: "txmassage",
+  translations: {
+    es: examTranslation(txmassageEs),
+  },
+  review: { es: "machine" },
   stateCode: "TXMASSAGE",
   idBase: 1191600,
   slug: "/texas-massage-therapist",
@@ -26650,6 +26851,10 @@ const pcep: ExamConfig = {
 
 const md102: ExamConfig = {
   id: "md102",
+  translations: {
+    es: examTranslation(md102Es),
+  },
+  review: { es: "machine" },
   stateCode: "MD102",
   idBase: 8788500,
   slug: "/md-102",
@@ -26708,6 +26913,10 @@ const md102: ExamConfig = {
 
 const sc300: ExamConfig = {
   id: "sc300",
+  translations: {
+    es: examTranslation(sc300Es),
+  },
+  review: { es: "machine" },
   stateCode: "SC300",
   idBase: 2601600,
   slug: "/microsoft-sc-300",
@@ -27069,6 +27278,10 @@ const faaatp: ExamConfig = {
 
 const dp700: ExamConfig = {
   id: "dp700",
+  translations: {
+    es: examTranslation(dp700Es),
+  },
+  review: { es: "machine" },
   stateCode: "DP700",
   idBase: 8689000,
   slug: "/dp-700",
@@ -28289,6 +28502,10 @@ const nasm: ExamConfig = {
 
 const nscacpt: ExamConfig = {
   id: "nscacpt",
+  translations: {
+    es: examTranslation(nscacptEs),
+  },
+  review: { es: "machine" },
   stateCode: "NSCACPT",
   idBase: 51500,
   slug: "/nsca-cpt",
@@ -31615,9 +31832,10 @@ const setrafik: ExamConfig = {
     sourceLine: "Based on Swedish traffic rules and Trafikverket's theory test areas. Original questions; 50 per test, 80% to pass like the real 52 of 65.",
     analyticsKey: "setrafik",
   },
-  review: { sv: "machine" },
+  review: { es: "machine", sv: "machine" },
   translations: {
     sv: examTranslation(setrafikSv),
+    es: examTranslation(setrafikEs),
   },
 };
 
@@ -33729,8 +33947,9 @@ const detheorie: ExamConfig = {
   },
   translations: {
     en: examTranslation(detheorieEn),
+    es: examTranslation(detheorieEs),
   },
-  review: { de: "model", en: "machine" },
+  review: { es: "machine", de: "model", en: "machine" },
   // Real test (FeV Anlage 7 Nr. 1.2, TÜV NORD, TÜV | DEKRA arge tp 21; checked 2026-11-01): class
   // B first licence, 30 questions (20 Grundstoff, 10 Zusatzstoff), 2 to 5 error points each (110),
   // pass with at most 10, two wrong 5-point questions fail; no fixed time, guide time 45 minutes;
@@ -33787,6 +34006,9 @@ const detheorie: ExamConfig = {
 
 const demotorrad: ExamConfig = {
   id: "demotorrad",
+  translations: {
+    es: examTranslation(demotorradEs),
+  },
   stateCode: "DEMOTORRAD",
   idBase: 22200,
   slug: "/motorrad-theorie",
@@ -33807,7 +34029,7 @@ const demotorrad: ExamConfig = {
     shortName: "German motorcycle theory test",
     fullName: "German motorcycle licence theory test, classes A, A1 and A2 (Motorradführerschein), in German",
   },
-  review: { de: "model" },
+  review: { es: "machine", de: "model" },
   // Real test (FeV Anlage 7 Nr. 1.2, TÜV NORD; checked 2026-11-06): first licence A, A1, A2:
   // 30 questions (20 Grundstoff, 10 Zusatzstoff), 2 to 5 error points each (110), pass with at
   // most 10, two wrong 5-point questions fail; extension 20 questions, 72 points, 6 error points;
@@ -36981,6 +37203,10 @@ const nhie: ExamConfig = {
 
 const txadjuster: ExamConfig = {
   id: "txadjuster",
+  translations: {
+    es: examTranslation(txadjusterEs),
+  },
+  review: { es: "machine" },
   stateCode: "TXADJ",
   idBase: 16100,
   slug: "/texas-adjuster",
@@ -38124,6 +38350,10 @@ const aphr: ExamConfig = {
 
 const cisa: ExamConfig = {
   id: "cisa",
+  translations: {
+    es: examTranslation(cisaEs),
+  },
+  review: { es: "machine" },
   stateCode: "CISA",
   idBase: 17100,
   slug: "/cisa",
@@ -39136,6 +39366,10 @@ const hklesfi8: ExamConfig = {
 
 const txpersonal: ExamConfig = {
   id: "txpersonal",
+  translations: {
+    es: examTranslation(txpersonalEs),
+  },
+  review: { es: "machine" },
   stateCode: "TXPERSONAL",
   idBase: 54600,
   slug: "/txpersonal",
@@ -39304,6 +39538,10 @@ const schoolbus: ExamConfig = {
 
 const fllifeonly: ExamConfig = {
   id: "fllifeonly",
+  translations: {
+    es: examTranslation(fllifeonlyEs),
+  },
+  review: { es: "machine" },
   stateCode: "FLLIFEONLY",
   idBase: 55800,
   slug: "/florida-life-agent",
@@ -39373,6 +39611,10 @@ const cslblaw: ExamConfig = {
   questionsPerTest: 50,
   passPct: 70,
   id: "cslblaw",
+  translations: {
+    es: examTranslation(cslblawEs),
+  },
+  review: { es: "machine" },
   name: "California Contractor Law Practice Test",
   shortName: "California Contractor Law",
   fullName: "California CSLB Law and Business",
@@ -39460,6 +39702,10 @@ const cslblaw: ExamConfig = {
 
 const flhealth: ExamConfig = {
   id: "flhealth",
+  translations: {
+    es: examTranslation(flhealthEs),
+  },
+  review: { es: "machine" },
   stateCode: "FLHEALTH",
   idBase: 55200,
   slug: "/florida-health-agent",
@@ -39633,6 +39879,10 @@ const sgpgi: ExamConfig = {
 
 const txlifeonly: ExamConfig = {
   id: "txlifeonly",
+  translations: {
+    es: examTranslation(txlifeonlyEs),
+  },
+  review: { es: "machine" },
   stateCode: "TXLIFEONLY",
   idBase: 54800,
   slug: "/txlifeonly",
@@ -42652,6 +42902,10 @@ const nzsecurity: ExamConfig = {
 
 const smartserve: ExamConfig = {
   id: "smartserve",
+  translations: {
+    es: examTranslation(smartserveEs),
+  },
+  review: { es: "machine" },
   stateCode: "SMARTSERVE",
   idBase: 33300,
   slug: "/smart-serve",
@@ -45574,10 +45828,19 @@ export function stateTemplateOf(familyId: string): { stateOnly: boolean; slugBas
   return t ? { stateOnly: false, slugBase: t.slugBase } : undefined;
 }
 
+// scripts/build-state-bank-modules.ts emits these IDs only for complete banks.
+const spanishStates = new Set<string>(stateSpanishIds);
+
 /** The ExamConfig of one state version, from its spec row. */
 export function stateVariantFromSpec(familyId: string, spec: StateVariantSpec | StateOnlyVariantSpec): ExamConfig {
-  if (STATE_ONLY_TEMPLATES[familyId]) return stateOnlyVariantFromSpec(familyId, spec as StateOnlyVariantSpec);
-  return nationalPlusStateVariantFromSpec(familyId, spec as StateVariantSpec);
+  const exam = STATE_ONLY_TEMPLATES[familyId]
+    ? stateOnlyVariantFromSpec(familyId, spec as StateOnlyVariantSpec)
+    : nationalPlusStateVariantFromSpec(familyId, spec as StateVariantSpec);
+  if (spanishStates.has(exam.id)) {
+    exam.translations = { es: stateSpanishTranslation(exam) };
+    exam.review = { es: "machine" };
+  }
+  return exam;
 }
 
 function stateOnlyVariantFromSpec(familyId: string, spec: StateOnlyVariantSpec): ExamConfig {
@@ -45799,7 +46062,10 @@ export const examSetBase = (exam: ExamConfig) => exam.setIdBase ?? exam.idBase;
 /** Store ID of training set N of an exam. */
 export const examSetId = (exam: ExamConfig, setNumber: number) => examSetBase(exam) + setNumber;
 /** Landing page URL (the SEO page the switcher, hub and footer link to). */
-export const examLandingPath = (exam: ExamConfig) => exam.landingPath ?? exam.slug;
+export const examLandingPath = (exam: ExamConfig) =>
+  exam.variantOf && exam.jurisdiction && exam.landingPath
+    ? `${exam.landingPath}/${exam.jurisdiction.name.toLowerCase().replace(/[^a-z]+/g, "-")}`
+    : exam.landingPath ?? exam.slug;
 
 /** Practice tests plus any full-length mocks. */
 export const examTestTotal = (exam: ExamConfig) =>
@@ -45861,10 +46127,19 @@ export function getExamForSetId(setId: number): ExamConfig | undefined {
   );
 }
 
+// Both sides of a translated state landing need the state's language switcher.
+const stateTranslationPaths = new Map(EXAM_VARIANTS.flatMap(exam => {
+  const copies = translatedLandings(exam);
+  if (!copies.length) return [];
+  return [examLandingPath(exam), ...copies.map(([, tr]) => tr.landingPath)].map(path => [path, exam] as const);
+}));
+
 /** Exam whose pages a pathname belongs to (landing included), if any. */
 export function getExamByPath(pathname: string | null | undefined): ExamConfig | undefined {
   if (!pathname) return undefined;
-  // Families only: a variant's pages live under its family slug
+  const stateLanding = stateTranslationPaths.get(pathname);
+  if (stateLanding) return stateLanding;
+  // All other routes: a variant's app pages live under its family slug
   // (/real-estate/ca/...), so theme, header and footer follow the family.
   return EXAMS.find(
     (e) =>
@@ -45996,6 +46271,9 @@ export function localizeExam(exam: ExamConfig, lang: TestLanguage): ExamConfig {
     shortName: tr.shortName ?? exam.shortName,
     examLabel: tr.examLabel,
     fullName: tr.fullName,
+    ...(exam.statePapers && lang === "es" ? {
+      statePapers: exam.statePapers.map(paper => ({ ...paper, label: stateLabelEs(paper.label) })),
+    } : {}),
     // English part names never show in another language: a translation
     // brings its own or the part falls back to "<set>, parte 2 de 3".
     trainingSets: exam.trainingSets.map((s) =>

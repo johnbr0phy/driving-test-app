@@ -21,6 +21,8 @@
  *   - Google AI Overviews and AI Mode: clicks and impressions with
  *     `scope: "generativeAi"`, in total and by page (lib/gscGenerativeAi.ts). An
  *     API error there is reported in the section and never fails the report.
+ *   - Spanish batches: exact URLs in the production exam sitemap, with
+ *     current and previous period totals and URL Inspection results.
  *   - Falling pages: clicks down 30% or more on the previous 28 days.
  *   - Indexing: landings Google has not indexed, with its reason (URL
  *     Inspection API, 2,000 a day per property, so landings only). A sample:
@@ -37,7 +39,7 @@
  * and the report itself (`md`), the only copy kept, because the repo is public
  * and the report holds traffic data. scripts/gsc-latest.ts prints it. Run weekly by .github/workflows/gsc-report.yml.
  */
-import { inspectionSample, translationReport, translationSection, translationTargets, type Inspection } from "@/lib/gscTranslations";
+import { inspectionSample, liveTranslationTargets, translationReport, translationSection, type Inspection } from "@/lib/gscTranslations";
 import { isHeld } from "@/lib/indexHold";
 import { createSign } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -55,6 +57,25 @@ const INSPECT = Number(arg("inspect") ?? 600);
 const INSPECT_STATES = Number(arg("inspect-states") ?? 300);
 const API = "https://searchconsole.googleapis.com";
 const SITE = "https://www.tigertest.io";
+
+// Dates are optional labels. The production sitemap decides which pages
+// count even when the release file is stale or cannot be read.
+async function spanishReleaseDates(): Promise<string[]> {
+  try {
+    const response = await fetch(`${SITE}/spanish-release.json`, { signal: AbortSignal.timeout(10_000) });
+    if (response.ok) {
+      const { releasedOn } = await response.json();
+      if (Array.isArray(releasedOn)) return releasedOn.map(d =>
+        typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) && Number.isFinite(Date.parse(d))
+          && new Date(d).toISOString().slice(0, 10) === d ? d : ""
+      );
+    }
+  } catch {
+    // Keep reporting live pages and their performance.
+  }
+  console.error("[gsc-report] Spanish release dates unavailable.");
+  return [];
+}
 
 type Key = { client_email: string; private_key: string };
 type Row = { keys: string[]; clicks: number; impressions: number; ctr: number; position: number };
@@ -389,7 +410,16 @@ async function main() {
   )).sitemap ?? []).map((s) => ({ path: s.path, errors: Number(s.errors ?? 0), warnings: Number(s.warnings ?? 0), lastDownloaded: s.lastDownloaded ?? null }));
 
   // Indexing of the landings (the pages meant to rank), from the live sitemap.
-  const targets = translationTargets();
+  // Also needed with --inspect 0 so the performance comparison follows
+  // the deployed batches even when URL Inspection is disabled.
+  const examSitemap = `${SITE}/sitemaps/exams.xml`;
+  const response = await fetch(examSitemap, { signal: AbortSignal.timeout(30_000) });
+  if (!response.ok) throw new Error(`Could not read the live exam sitemap (${response.status}).`);
+  const examXml = await response.text();
+  const live = new Set([...examXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]));
+  if (!live.size) throw new Error("The live exam sitemap is empty.");
+  const targets = liveTranslationTargets(SITE, live);
+  const releasedOn = targets.some(t => t.kind === "spanish") ? await spanishReleaseDates() : [];
   const targetUrls = targets.map(t => SITE + t.path);
   const inspections = new Map<string, Inspection>();
   const notIndexed: { page: string; verdict: string; coverage: string; googleCanonical?: string; lastCrawl?: string }[] = [];
@@ -397,7 +427,6 @@ async function main() {
   let quotaReached = false;
   let inspected = 0;
   if (INSPECT > 0) {
-    const live = new Set<string>();
     const urls: string[] = [];
     const states: string[] = [];
     // Only real state landings (lib/stateLandings), not topic pages of the same shape.
@@ -405,7 +434,7 @@ async function main() {
     const statePaths = new Set(allStateLandings().map((l) => `${SITE}${l.path}`));
     const index = await (await fetch(`${SITE}/sitemap.xml`)).text();
     for (const seg of [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])) {
-      const xml = await (await fetch(seg)).text();
+      const xml = seg === examSitemap ? examXml : await (await fetch(seg)).text();
       for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
         if (isHeld(m[1])) continue;
         live.add(m[1]);
@@ -458,7 +487,7 @@ async function main() {
   const now = sum(totals), before = sum(prevTotals);
   const change = (a: number, b: number) => (b ? `${a >= b ? "+" : ""}${Math.round(((a - b) / b) * 100)}%` : "new");
   const date = new Date().toISOString().slice(0, 10);
-  const translations = translationReport({ start, end, prevStart, prevEnd }, SITE, targets, pages, prevPages, inspections);
+  const translations = translationReport({ start, end, prevStart, prevEnd }, SITE, targets, pages, prevPages, inspections, releasedOn);
   const report = {
     date,
     translations,

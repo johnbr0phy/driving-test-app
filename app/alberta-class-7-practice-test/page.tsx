@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/caab";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Alberta Class 7 practice test, Alberta learners test, Alberta learner's licence practice test, Alberta knowledge test 2026, Class 7 knowledge test practice questions, Alberta driver's guide test, free Alberta learners practice test",
   alternates: {
     canonical: `${siteUrl}/alberta-class-7-practice-test`,
+    languages: examLandingAlternates("caab"),
   },
   openGraph: {
     title,

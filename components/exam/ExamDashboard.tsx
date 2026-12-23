@@ -48,7 +48,7 @@ import { useExamLocks } from "@/hooks/useExamLocks";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useExamPaywall } from "@/components/exam/ExamLockScreen";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
-import { mayForwardToVariant } from "@/lib/stateForward";
+import { mayForwardToVariant, stateDashboardHref } from "@/lib/stateForward";
 
 function getTigerFace(complete: number, total: number, examId: string): string {
   const pct = Math.round((complete / total) * 100);
@@ -144,8 +144,8 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   useEffect(() => {
     if (!hydrated) return;
     if (exam.variantOf && exam.jurisdiction) setExamState(familyId, exam.jurisdiction.code);
-    else if (forwardTo) router.replace(`${forwardTo.slug}/dashboard`);
-  }, [hydrated, exam, familyId, forwardTo, setExamState, router]);
+    else if (forwardTo) router.replace(stateDashboardHref(forwardTo, lang));
+  }, [hydrated, exam, familyId, forwardTo, lang, setExamState, router]);
 
   // Auto-complete any test where all questions are answered (handles stuck state)
   useEffect(() => {
@@ -459,7 +459,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
         <ClassBanner examId={exam.id} className="mb-4" />
         <ClassMissRecovery examId={exam.id} />
 
-        <ExamStatePrompt exam={exam} />
+        <ExamStatePrompt exam={exam} lang={lang} />
 
         {/* Hero card with progress */}
         <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
@@ -485,7 +485,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <div className="text-xs text-gray-500 dark:text-gray-400">{t("dashboard.stampComplete").toLowerCase().replace(/\s*[!！]/g, "")}</div>
             </div>
           </div>
-          <ExamStateLine exam={exam} />
+          <ExamStateLine exam={exam} lang={lang} />
           {testLanguages.length > 1 &&
             (testLanguagePicked || completedPractice > 0 ? (
               <TestSettingsLine

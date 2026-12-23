@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/pl900";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "PL-900 practice test, PL-900 practice exam, PL-900 questions, Power Platform Fundamentals practice test, Microsoft Power Platform Fundamentals exam prep 2026, free PL-900 practice test, Power Apps practice questions, Copilot Studio practice questions",
   alternates: {
+    languages: v2LandingAlternates("pl900"),
     canonical: `${siteUrl}/pl-900-practice-test`,
   },
   openGraph: {
@@ -118,12 +121,14 @@ export default function Pl900LandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="pl900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free PL-900 Power Platform Fundamentals Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/pl-900/dashboard"
+            lang="en"
+            dashboardHref="/pl-900/dashboard?lang=en"
             shortName="PL-900"
             subtitle="198 questions weighted to the PL-900 study guide. Free to start, no account needed."
             shots={{ mobile: "/landing/pl900-mobile.png", desktop: "/landing/pl900-desktop.png" }}
@@ -276,7 +281,7 @@ export default function Pl900LandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass PL-900?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 198 questions across all five skill areas.</p>
-          <ExamLandingCTA dashboardHref="/pl-900/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/pl-900/dashboard?lang=en" />
         </div>
       </div>
     </div>

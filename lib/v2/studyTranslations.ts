@@ -2,9 +2,9 @@
  * Study translations for v2 drills (Dec 2026, for ESL classes): a second
  * language shown under the English, line by line, while someone trains. The
  * English stays the question; the translation only helps the reader learn how
- * the exam phrases things. Practice tests stay English only, like the real exam.
+ * the exam phrases things. This setting never changes the practice test.
  *
- * This is not a translated exam (no test language, no landing, no picker):
+ * Full translated exams use languages.ts and the separate data/v2-es banks.
  * each file in data/v2-study/<examId>.<lang>.json maps a question id to its
  * stem, options, matrix rows and columns and explanation in that language, with
  * the same array lengths and order as the bank. The server includes only translations for

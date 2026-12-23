@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/mapgrowth";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -27,6 +29,7 @@ export const metadata: Metadata = {
   keywords:
     "MAP Growth practice test, MAP test practice, NWEA MAP practice test, MAP test 3rd grade, MAP test 4th grade, MAP test 5th grade, MAP test 2nd grade, MAP reading practice, MAP math practice, MAP language usage practice, RIT score, free MAP test practice",
   alternates: {
+    languages: v2LandingAlternates("mapgrowth"),
     canonical: `${siteUrl}/map-growth-practice-test`,
   },
   openGraph: {
@@ -130,12 +133,14 @@ export default function MapGrowthLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="mapgrowth" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free MAP Growth Practice Test
           </h1>
           <ExamLandingHero
-            dashboardHref="/map-growth/dashboard"
+            lang="en"
+            dashboardHref="/map-growth/dashboard?lang=en"
             shortName="MAP Growth"
             subtitle="Math, Reading and Language Usage for grades 2 to 5, plus ten drills. Everything is free, no account needed."
             shots={{ mobile: "/landing/mapgrowth-mobile.png", desktop: "/landing/mapgrowth-desktop.png" }}
@@ -275,7 +280,7 @@ export default function MapGrowthLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready for Test Day?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Free. No account required. Two full practice tests, ten drills and the basics, from fractions to commas.</p>
-          <ExamLandingCTA dashboardHref="/map-growth/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/map-growth/dashboard?lang=en" />
         </div>
       </div>
     </div>

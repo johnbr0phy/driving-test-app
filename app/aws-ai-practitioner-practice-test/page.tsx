@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/awsaif";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "AWS AI Practitioner practice test, AIF-C01 practice exam, AIF-C01 questions, AWS Certified AI Practitioner practice questions, AWS AI Practitioner exam prep 2026, free AIF-C01 practice test, Amazon Bedrock practice questions",
   alternates: {
+    languages: v2LandingAlternates("awsaif"),
     canonical: `${siteUrl}/aws-ai-practitioner-practice-test`,
   },
   openGraph: {
@@ -117,12 +120,14 @@ export default function AwsAifLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="awsaif" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free AWS AI Practitioner Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/aws-ai-practitioner/dashboard"
+            lang="en"
+            dashboardHref="/aws-ai-practitioner/dashboard?lang=en"
             shortName="AWS AI Practitioner"
             subtitle="201 questions weighted to the AIF-C01 exam guide. Free to start, no account needed."
             shots={{ mobile: "/landing/awsaif-mobile.png", desktop: "/landing/awsaif-desktop.png" }}
@@ -275,7 +280,7 @@ export default function AwsAifLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the AWS AI Practitioner Exam?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 201 questions across all five domains.</p>
-          <ExamLandingCTA dashboardHref="/aws-ai-practitioner/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/aws-ai-practitioner/dashboard?lang=en" />
         </div>
       </div>
     </div>

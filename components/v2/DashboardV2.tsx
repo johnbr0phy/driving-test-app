@@ -22,6 +22,8 @@ import { basicsDone, basicsFor } from "@/lib/v2/basics";
 import { useV2Store, resultsForExam } from "@/store/useV2Store";
 import { useHydration } from "@/hooks/useHydration";
 import { useStore } from "@/store/useStore";
+import { TestLanguageChoice } from "@/components/TestLanguageChoice";
+import { v2Languages } from "@/lib/v2/languages";
 import { useAuth } from "@/contexts/AuthContext";
 import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
@@ -66,6 +68,7 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const hydrated = useHydration();
   // Opening this dashboard makes it the current test (the logo's home).
   const setPrimaryExam = useStore((s) => s.setPrimaryExam);
+  const setTestLanguage = useStore((s) => s.setTestLanguage);
   useEffect(() => {
     if (hydrated) setPrimaryExam(exam.id);
   }, [hydrated, exam.id, setPrimaryExam]);
@@ -216,6 +219,18 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
               )}
             </CheckoutRetry>
           </Suspense>
+          <TestLanguageChoice offered={v2Languages(exam)} value={language}
+            onChange={lang => setTestLanguage(exam.id, lang)} className="mb-4" />
+          {language === "es" && exam.id === "mapgrowth" && (
+            <p className="mb-4 text-center text-sm text-gray-700 dark:text-gray-200">
+              Lectura y Matemáticas están en español. La sección de uso del idioma evalúa el inglés y se presenta en inglés.
+            </p>
+          )}
+          {language === "es" && exam.id === "lsat" && (
+            <p className="mb-4 text-center text-sm text-gray-700 dark:text-gray-200">
+              Esta práctica en español corresponde al LSAT de Puerto Rico.
+            </p>
+          )}
           {!hydrated ? (
             <div className="h-40" />
           ) : !fixedGoal && editingGoal ? (

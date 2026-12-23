@@ -84,6 +84,8 @@ export interface Stimulus {
 export interface QuestionBank {
   questions: QuestionV2[];
   stimuli: Record<string, Stimulus>;
+  /** Only for a full Spanish version, separate from bilingual drill hints. */
+  spanishCopy?: SpanishV2Copy;
   translations?: Partial<Record<StudyLanguage, TranslationMap>>;
   /** Set by the browser loader from the server's decision for this request. */
   fullAccess?: boolean;
@@ -259,10 +261,23 @@ export interface ExamV2Config {
   };
 }
 
+/** Text fields only. Sections, tests and drills follow registry order. */
+export type SpanishV2Copy = Pick<ExamV2Config,
+  "name" | "shortName" | "fullName" | "tagline" | "domainLabels" | "goalNotes" | "testLength" | "copy" | "breakNote"
+> & {
+  compositeName: string;
+  sections: Pick<SectionDef, "name" | "shortName" | "directions" | "reference">[];
+  drills: Pick<DrillDef, "name" | "blurb">[];
+  tests: { name: string }[];
+  benefits?: string[];
+};
+
 export type SessionLength = "full" | "half" | "blocks";
 
 /** One in-progress or finished practice test. */
 export interface TestSessionV2 {
+  /** Missing on older sessions, which used the exam's original language. */
+  language?: Language;
   /** Untimed practice is chosen before the first module starts. */
   timing?: "standard" | "untimed";
   /** A saved session without a length uses the original full-length format. */
@@ -309,6 +324,7 @@ export interface SectionResult {
 }
 
 export interface TestResultV2 {
+  language?: Language;
   timing?: "standard" | "untimed";
   /** Only half-length sittings estimate section scores from a subset of the form. */
   length?: SessionLength;

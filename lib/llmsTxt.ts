@@ -1,7 +1,10 @@
 import { states } from "@/data/states";
 import { getStateLandingInfo } from "@/data/stateLandingData";
 import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "./examFacts";
-import { translatedLandings, EXAMS } from "./exams";
+import { ALL_EXAMS, translatedLandings } from "./exams";
+import { EXAMS_V2 } from "./v2/registry";
+import { spanishV2Path } from "./v2/spanishLandings";
+import spanishNames from "./v2/spanishNames.json";
 import { TEST_CATALOG, TEST_GROUPS, getCatalogEntry, type TestCatalogEntry } from "./testCatalog";
 import { NON_DRIVING_TESTS, REGIONS, regionHomePath, regionOfTest } from "./region";
 import { SITE_URL } from "@/lib/siteUrl";
@@ -115,14 +118,21 @@ const nonDmvGroups = () =>
   TEST_GROUPS.map((g) => ({ ...g, tests: g.tests.filter((t) => t.id !== "dmv" && !isHeld(t.href)) })).filter((g) => g.tests.length > 0);
 
 
-// Translated exam landings (/es/examen-cna), from each ExamConfig's translations.
+// One link per line so withoutHeldLines can remove individual unreleased pages.
 function translatedSection(): string | null {
-  const lines = EXAMS.flatMap((exam) =>
+  const lines = ALL_EXAMS.flatMap((exam) =>
     translatedLandings(exam).map(([lang, tr]) => {
-      const name = getCatalogEntry(exam.id)?.name ?? exam.id;
+      const name = getCatalogEntry(exam.id)?.name ?? exam.name;
       return `- ${name} in ${LANGUAGE_NAMES[lang] ?? lang}: [${tr.name}](${siteUrl}${tr.landingPath})`;
     })
   );
+  const v2Es: Record<string, { name: string }> = spanishNames;
+  for (const exam of EXAMS_V2) {
+    const path = spanishV2Path(exam);
+    if (!path) continue;
+    const name = getCatalogEntry(exam.id)?.name ?? exam.name;
+    lines.push(`- ${name} in Spanish: [${v2Es[exam.id].name}](${siteUrl}${path})`);
+  }
   return lines.length ? `## Practice tests in other languages\n\n${lines.join("\n")}` : null;
 }
 

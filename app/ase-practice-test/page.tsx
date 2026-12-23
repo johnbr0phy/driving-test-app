@@ -10,7 +10,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "ase practice test, ase certification practice test, ase a1 practice test, ase a5 brakes practice test, ase a6 electrical practice test, ase a8 engine performance practice test, ase master technician test, automotive service excellence practice questions, auto mechanic certification test",
   alternates: {
     canonical: `${siteUrl}/ase-practice-test`,
+    languages: examLandingAlternates("ase"),
   },
   openGraph: {
     title,

@@ -61,7 +61,7 @@ export function TopicTryQuestion({ dashboardHref, topic }: { dashboardHref: stri
   return q ? <TopicTryCard key={q.questionId} q={q} rich={tryRichNodes(q)} /> : null;
 }
 
-function tryRichNodes(q: LandingTryQuestion | null): TryRichNodes | undefined {
+export function tryRichNodes(q: LandingTryQuestion | null): TryRichNodes | undefined {
   return q?.rich
     ? {
         stem: <RichTextStatic text={q.stem} />,

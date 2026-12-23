@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "vca exam, b-vca, vca basic safety, vca basis, basisveiligheid vca, vca practice test, vca exam english, vca questions and answers, vca mock exam, vca diploma, vca proefexamen, vca oefenexamen",
   alternates: {
     canonical: `${siteUrl}/vca-basic-safety-practice-test`,
+    languages: examLandingAlternates("nlvca"),
   },
   openGraph: {
     title,

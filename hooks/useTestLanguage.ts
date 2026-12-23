@@ -6,6 +6,7 @@ import { useStore } from "@/store/useStore";
 import { examBaseLanguage, examPracticeLanguages, getExamById } from "@/lib/exams";
 import type { TestLanguage } from "@/i18n";
 import { dmvLanguagesFor, testLanguageFor } from "@/lib/testLanguage";
+import { hasSpanishV2 } from "@/lib/v2/languages";
 
 export { dmvLanguagesFor, testLanguageFor };
 
@@ -32,6 +33,10 @@ export function useDmvTestLanguage() {
 
 /** Follow the language of a landing without rewriting the site preference. */
 export function selectLandingLanguage(examId: string, lang?: TestLanguage) {
+  if (hasSpanishV2(examId)) {
+    if (!lang || lang === "en" || lang === "es") useStore.getState().setTestLanguage(examId, lang ?? "en");
+    return;
+  }
   const exam = getExamById(examId);
   if (!exam?.translations) return;
   // Base landings omit lang. Following a link back to English must also

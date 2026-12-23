@@ -1,0 +1,1602 @@
+{
+ "PL300-GET-001": {
+  "question": "La guía de Microsoft hace Importar el modo de almacenamiento predeterminado en Power BI. ¿Cuándo apunta a DirectQuery en su lugar?",
+  "optionA": "Los datos cambian más rápido que el refresco puede mantenerse al día",
+  "optionB": "Los visuales deben responder lo más rápido posible",
+  "optionC": "Fuente es una carpeta de archivos CSV en una unidad compartida",
+  "optionD": "Cuadros calculados para las fechas",
+  "explanation": "La guía DirectQuery de Microsoft comienza desde Importar y se mueve a DirectQuery cuando los datos cambian demasiado a menudo para Importar, incluso a la velocidad de actualización máxima programada. Importar generalmente da imágenes más rápidas, no más lentas."
+ },
+ "PL300-GET-002": {
+  "question": "En Power BI Desktop, se cambió una tabla de DirectQuery a Importar. ¿Qué pasa si intentas cambiarla de nuevo?",
+  "optionA": "Revierte después de la próxima actualización",
+  "optionB": "No puede volver a DirectQuery",
+  "optionC": "Regresa a DirectQuery sin pérdida de datos",
+  "optionD": "Se convierte en Dual hasta que republiques",
+  "explanation": "Una vez que una tabla se cambia de DirectQuery a Importar o Dual en Power BI Desktop, no puede ser devuelta a DirectQuery."
+ },
+ "PL300-GET-003": {
+  "question": "¿Cómo responde un Power BI tabla en el modo de almacenamiento Dual a consulta?",
+  "optionA": "Siempre una consulta DirectQuery a la fuente",
+  "optionB": "Sólo datos de caché de la última actualización",
+  "optionC": "Datos en caché cuando puede, de lo contrario una consulta de fuente",
+  "optionD": "La consulta de origen primero, luego una copia caché",
+  "explanation": "Una tabla en modo Dual devuelve datos almacenados en caché si es posible. En caso contrario, envía una consulta DirectQuery al origen. Así puede funcionar en modo Import o DirectQuery según la consulta."
+ },
+ "PL300-GET-004": {
+  "question": "Un modelo mezcla tablas de datos Importación y DirectQuery. ¿Qué modo de almacenamiento corta relaciones limitadas para dimensiones compartidas como Date?",
+  "optionA": "Import",
+  "optionB": "DirectQuery",
+  "optionC": "Conexión en vivo",
+  "optionD": "Dual",
+  "explanation": "La configuración de tablas de dimensión compartidas como Fecha y Cliente a Dual reduce las relaciones limitadas entre las tablas Importar y DirectQuery. Una tabla dual puede unirse a cualquier tipo de tabla de hechos."
+ },
+ "PL300-GET-005": {
+  "question": "Un modelo DirectQuery se ejecuta en capacidad compartida con el límite de fila predeterminado. Un visual envía una consulta que devuelve 1.200,000 filas de la fuente. ¿Qué sucede?",
+  "optionA": "La consulta falla con un error",
+  "optionB": "Visual muestra las primeras 1.000.000 filas",
+  "optionC": "Las filas se importan en el caché",
+  "optionD": "Interruptores visuales que tabla a Import",
+  "explanation": "En DirectQuery, cualquier consulta o resultado intermedio que devuelve más de 1.000.000 filas falla. Power BI no reduce el resultado ni lo importa."
+ },
+ "PL300-GET-006": {
+  "question": "En una tabla DirectQuery, uno de los pasos de Power Query no se puede plegar en la consulta nativa. ¿Qué sucede?",
+  "optionA": "El paso se ejecuta localmente tras la consulta al origen",
+  "optionB": "Power Query devuelve un error",
+  "optionC": "La tabla cambia al modo Import",
+  "optionD": "El paso se omite en cada actualización",
+  "explanation": "En DirectQuery, los pasos de Power Query deben plegarse en una sola consulta nativa. Si un paso no admite el plegado, se genera un error. La ejecución local de pasos corresponde al modo Import."
+ },
+ "PL300-GET-007": {
+  "question": "Cada tabla en un modelo Power BI utiliza DirectQuery. ¿Qué necesita el modelo para el análisis por año, cuarto y mes?",
+  "optionA": "Fecha/hora automática activada en Opciones",
+  "optionB": "Las columnas de la fecha cambian a Texto",
+  "optionC": "Tabla de fecha de exclícito añadido al modelo",
+  "optionD": "Jerarquía construida en Power Query",
+  "explanation": "Un modelo DirectQuery no obtiene jerarquía de fecha automática, por lo que necesita una tabla de fecha explícita. La fecha/hora automática no cubre las tablas DirectQuery."
+ },
+ "PL300-GET-008": {
+  "question": "En un modelo compuesto, agrega una columna calculada a una tabla DirectQuery. ¿A qué columnas se puede referir?",
+  "optionA": "Columnas en cualquier tabla del modelo",
+  "optionB": "Sólo columnas en tablas de importación relacionadas",
+  "optionC": "Columnas alcanzadas a través de RELATED",
+  "optionD": "Columnas en la misma tabla solamente",
+  "explanation": "Una columna calculada sobre una tabla DirectQuery puede referirse sólo a columnas en la misma tabla. No puede llegar a tablas relacionadas."
+ },
+ "PL300-GET-009": {
+  "question": "¿Qué modo de almacenamiento utiliza una tabla calculada siempre en Power BI?",
+  "optionA": "Import",
+  "optionB": "DirectQuery",
+  "optionC": "Dual",
+  "optionD": "Mismo modo que su tabla de fuentes",
+  "explanation": "Una tabla calculada siempre se importa, cualquiera que sea el modo de almacenamiento de las tablas que se construye."
+ },
+ "PL300-GET-010": {
+  "question": "Una tabla calculada se construye a partir de una tabla de ventas DirectQuery. ¿Qué valores de ventas muestra?",
+  "optionA": "Valores en vivo en cada consulta",
+  "optionB": "Valores como del último refrescante",
+  "optionC": "Valores caché cuando el informe se abre",
+  "optionD": "Valores del último cambio de fuente",
+  "explanation": "Una tabla calculada siempre es importada, por lo que uno construido en una tabla DirectQuery muestra valores como del último refrescante, no valores vivos."
+ },
+ "PL300-GET-011": {
+  "question": "Un modelo compuesto envía consultas a dos fuentes diferentes. ¿Por qué los administradores de una fuente pueden ver los datos que normalmente no pueden leer?",
+  "optionA": "Los registros de las entradas comparten los resultados de cada usuario",
+  "optionB": "Los modelos compuestos ignoran los permisos de cada fuente",
+  "optionC": "Las consultas pueden llevar valores de la otra fuente",
+  "optionD": "Las tablas de importación se copian a cada fuente",
+  "explanation": "En un modelo compuesto, una consulta enviada a una fuente puede incluir valores recuperados de otra fuente. De modo que los administradores de la fuente pueden ver datos que no tienen permiso para leer."
+ },
+ "PL300-GET-012": {
+  "question": "Por defecto, ¿cuántas filas lee el perfil de columna Power Query?",
+  "optionA": "Primeras 200 filas",
+  "optionB": "Primera 10.000 filas",
+  "optionC": "Conjunto de datos",
+  "optionD": "Primeras 1.000 filas",
+  "explanation": "La profilación de columnas utiliza las primeras 1.000 filas por defecto. Puede cambiarlo a todo el conjunto de datos en el mensaje de estado en la izquierda inferior."
+ },
+ "PL300-GET-013": {
+  "question": "En Power Query, la calidad de columna no muestra errores, pero los errores existen muy abajo una tabla grande. ¿Qué debe cambiar?",
+  "optionA": "Perfil sobre el conjunto de datos completo",
+  "optionB": "Enciende el perfil de columna en la vista",
+  "optionC": "Refrescar la vista previa de la casa",
+  "optionD": "Eliminar el paso tipo Cambiar",
+  "explanation": "El Profiling mira las primeras 1.000 filas por defecto, por lo que se pierden errores más abajo. Cambia a todo el conjunto de datos en el mensaje de estado inferior izquierda."
+ },
+ "PL300-GET-014": {
+  "question": "Una columna tiene los valores A, A, B y C. ¿Qué muestra la distribución de columnas de Power Query?",
+  "optionA": "4 distintos, 2 únicos",
+  "optionB": "3 distintos, 2 únicos",
+  "optionC": "2 distintos, 3 únicos",
+  "optionD": "3 distintos, 1 único",
+  "explanation": "Distintos cuenta los diferentes valores (A, B, C hace 3). Único cuenta valores que aparecen sólo una vez (B y C hace 2)."
+ },
+ "PL300-GET-015": {
+  "question": "En Power Query, ¿qué hace un error de nivel medio?",
+  "optionA": "Muestra Error en cada celda afectada",
+  "optionB": "Carga filas sin errores",
+  "optionC": "Para la consulta de cargar",
+  "optionD": "Reemplaza valores malos con null",
+  "explanation": "Un error de nivel de paso impide que la consulta se cargue. Un error de nivel celular es el tipo que permite la carga de la consulta y muestra Error en la celda."
+ },
+ "PL300-GET-016": {
+  "question": "Después de un cambio de tipo, algunas células de Power Query muestran Error pero el paso en sí funciona. ¿Qué sucede con la consulta?",
+  "optionA": "Se detiene a cargar",
+  "optionB": "Se salta cada fila después del primer error",
+  "optionC": "Se vuelve al paso anterior",
+  "optionD": "Todavía carga",
+  "explanation": "Esto es un error de nivel celular. Permite la carga de la consulta y muestra Error en la celda, mientras que un error de nivel medio detiene la carga."
+ },
+ "PL300-GET-017": {
+  "question": "¿Qué error de Power Query aparece cuando una consulta combina fuentes cuyos niveles de privacidad no pueden ser utilizados juntos?",
+  "optionA": "Formula.Firewall",
+  "optionB": "DataSource.Error",
+  "optionC": "Expression.Error",
+  "optionD": "DataFormat.Error",
+  "explanation": "Un error Formula.Firewall aparece cuando una consulta combina fuentes de datos cuyos niveles de privacidad no pueden utilizarse juntos."
+ },
+ "PL300-GET-018": {
+  "question": "Bajo los niveles de privacidad Power Query, ¿qué par de fuentes pueden compartir una partición de firewall?",
+  "optionA": "Dos fuentes privadas",
+  "optionB": "Dos fuentes de organización",
+  "optionC": "Fuentes públicas y de organización",
+  "optionD": "Fuentes de organización y privadas",
+  "explanation": "Sólo el público con fuentes públicas y organizativas con fuentes organizativas puede compartir una partición de cortafuegos. Dos fuentes privadas no pueden."
+ },
+ "PL300-GET-019": {
+  "question": "Una tabla CSV y SQL tienen niveles de privacidad privada. ¿Qué configuración permite que Power Query envíe filas CSV a SQL cuando optimice una fusión?",
+  "optionA": "Plegado desactivado y niveles de privacidad omitidos",
+  "optionB": "Plegado activado y niveles de privacidad aplicados",
+  "optionC": "Plegado activado y niveles de privacidad omitidos",
+  "optionD": "Plegado desactivado y niveles de privacidad aplicados",
+  "explanation": "Si se omiten los niveles de privacidad, se desactiva el firewall de privacidad de datos (Data Privacy Firewall). El plegado permite incorporar valores del CSV a la instrucción SQL de combinación."
+ },
+ "PL300-GET-020": {
+  "question": "Una consulta de Power Query combina dos fuentes y niveles de privacidad se van a ignorar. ¿Qué puede ocurrir entonces?",
+  "optionA": "Ningún paso se pliega en el origen",
+  "optionB": "Se han despejado las credenciales para ambas fuentes",
+  "optionC": "El remanente en el servicio está bloqueado para el modelo",
+  "optionD": "El plegado puede enviar datos de un origen a otro",
+  "explanation": "Al desactivar Data Privacy Firewall, el plegado de consultas puede trasladar datos de un origen a otro sin comprobar los niveles de privacidad."
+ },
+ "PL300-GET-021": {
+  "question": "¿Cuál NO es una opción para los valores sugeridos por un parámetro Power Query?",
+  "optionA": "Rango de valores",
+  "optionB": "Cualquier valor",
+  "optionC": "Lista de valores",
+  "optionD": "Consulta",
+  "explanation": "Los valores sugeridos pueden ser Cualquier valor, una lista de valores o una consulta que produzca una lista. No hay configuración de rango."
+ },
+ "PL300-GET-022": {
+  "question": "Un parámetro Power Query utiliza la consulta para nombres de productos sugeridos. ¿Qué debe esa consulta de regreso?",
+  "optionA": "Una columna tabla",
+  "optionB": "Una lista de nombres",
+  "optionC": "Un registro de campos de nombres",
+  "optionD": "Valor de texto separado por coma",
+  "explanation": "El ajuste de la consulta espera una lista. Una tabla con una sola columna sigue siendo una tabla."
+ },
+ "PL300-GET-023": {
+  "question": "Usted selecciona Create Function en un Power Query consulta que utiliza dos parámetros. ¿Qué se convierten los parámetros?",
+  "optionA": "Variables dentro del cuerpo de función",
+  "optionB": "Valores fijos dentro de la función",
+  "optionC": "Argumentos de la función creada",
+  "optionD": "Filtros en la salida de la función",
+  "explanation": "Create Function en una consulta que utiliza parámetros convierte esos parámetros en los argumentos de la función."
+ },
+ "PL300-GET-024": {
+  "question": "En Power Query, ¿qué configuración le permite elegir un parámetro como el valor en un filtro de fila?",
+  "optionA": "Se requiere en Manage Parameters",
+  "optionB": "Carga en el parámetro",
+  "optionC": "Tipo fijado a Cualquier en Manage Parameters",
+  "optionD": "Siempre permitir en la pestaña Vista",
+  "explanation": "Un parámetro se puede elegir como un valor de filtro una vez Siempre se permite seleccionar en el grupo Parameters de la pestaña Vista."
+ },
+ "PL300-TRN-001": {
+  "question": "En Power Query, ¿cuántos dígitos después del punto decimal hace la tienda de tipo número decimal fijo?",
+  "optionA": "Cuatro",
+  "optionB": "Dos",
+  "optionC": "Seis",
+  "optionD": "Quince",
+  "explanation": "El número decimal fijo almacena cuatro dígitos después del punto decimal y siempre es preciso. Quince dígitos es la precisión del punto flotante Tipo de número decimal."
+ },
+ "PL300-TRN-002": {
+  "question": "¿Por qué una columna Power Query del tipo Número Decimal muestra diferencias de precisión menores?",
+  "optionA": "Se han fijado cuatro dígitos después del punto",
+  "optionB": "Punto de flotación con 15 dígitos de precisión",
+  "optionC": "Los valores se mantienen como cadenas de texto",
+  "optionD": "Redondeo al número entero más cercano",
+  "explanation": "El número decimal es un tipo de punto flotante con 15 dígitos de precisión, por lo que algunos decimales muestran diferencias de precisión menores. El número decimal fijo es el tipo preciso."
+ },
+ "PL300-TRN-003": {
+  "question": "Para los archivos de CSV, Excel y texto, ¿cuántas filas lee Power Query para detectar tipos de columnas y encabezados?",
+  "optionA": "Primeras 1.000 filas",
+  "optionB": "Primeras 100 filas",
+  "optionC": "Primeras 200 filas",
+  "optionD": "Cada fila en el archivo",
+  "explanation": "Para los archivos de CSV, Excel y texto, Power Query detecta tipos de columnas y encabezados de las primeras 200 filas. La figura de 1.000 hectáreas pertenece a la profilación de columnas."
+ },
+ "PL300-TRN-004": {
+  "question": "La detección automática de tipo se ejecuta cuando se conecta a un archivo CSV. ¿Qué pasos añade, en orden?",
+  "optionA": "Tipo cambiado, luego cabezales promocionados",
+  "optionB": "Fuente, luego tipo de detección",
+  "optionC": "Cabezas promocionadas, luego columnas eliminadas",
+  "optionD": "Cabezas promocionadas, luego tipo cambiado",
+  "explanation": "La detección automática de tipo añade un paso de encabezados promocionados seguido de un paso tipo cambiado."
+ },
+ "PL300-TRN-005": {
+  "question": "Una columna de Power Query tipo Date/Time/Timezone se carga en el modelo Power BI. ¿Qué tipo se convierte?",
+  "optionA": "Date/Time",
+  "optionB": "Date",
+  "optionC": "Texto",
+  "optionD": "Date/Time/Timezone",
+  "explanation": "Una columna Date/Time/Timezone se convierte a Date/Time cuando se carga en el modelo."
+ },
+ "PL300-TRN-006": {
+  "question": "Una columna de Power Query tipo Duración carga en el modelo Power BI. ¿Qué tipo se convierte?",
+  "optionA": "Texto",
+  "optionB": "Número decimal",
+  "optionC": "Número total",
+  "optionD": "Hora",
+  "explanation": "Una columna de Duración se convierte en número Decimal cuando se carga en el modelo."
+ },
+ "PL300-TRN-007": {
+  "question": "Las fechas de texto están escritas día/mes/año, pero su región de Windows lee primero el mes. ¿Qué opción Power Query los convierte correctamente?",
+  "optionA": "Tipo de cambio a Date/Time",
+  "optionB": "Detectar el tipo de datos",
+  "optionC": "Tipo de cambio Usar locale",
+  "optionD": "Reemplazar valores",
+  "explanation": "Tipo de cambio Usando locale le permite elegir el lugar en el que se escribió el texto, por lo que las fechas de día/mes/año se leen correctamente cuando su propio local lee el mes primero."
+ },
+ "PL300-TRN-008": {
+  "question": "Una columna de Power Query no tiene ningún tipo de datos explícito. ¿Qué tipo tiene?",
+  "optionA": "Texto",
+  "optionB": "Binario",
+  "optionC": "Registro",
+  "optionD": "Cualquier",
+  "explanation": "Una columna sin tipo de datos explícito tiene el tipo Cualquier. Microsoft dice para evitar Cualquier en la salida de consulta."
+ },
+ "PL300-TRN-009": {
+  "question": "Usted selecciona Referencia sobre una consulta de Power Query. ¿Cómo se relaciona la nueva consulta con el original?",
+  "optionA": "Empieza por el resultado del original",
+  "optionB": "Copia todos los pasos del original",
+  "optionC": "Se escapa del original",
+  "optionD": "Sustituye el original en el modelo",
+  "explanation": "La referencia crea una consulta que comienza desde el resultado de la consulta original, así que más tarde cambia el flujo original en él. Copiar todos los pasos es lo que Duplicate hace."
+ },
+ "PL300-TRN-010": {
+  "question": "¿Por qué una consulta de Power Query sobre un libro de Excel no admite el plegado?",
+  "optionA": "Las hojas de Excel carecen de claves principales",
+  "optionB": "Excel no tiene motor de consultas",
+  "optionC": "Excel requiere una puerta de enlace para el plegado",
+  "optionD": "El libro tiene más de 200 filas",
+  "explanation": "Los archivos CSV y de Excel carecen de motor de consultas, de modo que sus consultas no admiten el plegado."
+ },
+ "PL300-TRN-011": {
+  "question": "Al consultar un origen de SQL Server, ¿qué paso de Power Query no admite el plegado?",
+  "optionA": "Conservar las primeras filas",
+  "optionB": "Ordenar de forma descendente",
+  "optionC": "Conservar las últimas filas",
+  "optionD": "Filtrar filas",
+  "explanation": "La operación de conservar las últimas filas no se puede plegar en SQL. Ordenar de forma descendente y conservar las primeras filas sí admiten el plegado."
+ },
+ "PL300-TRN-012": {
+  "question": "Necesitas los 10 pedidos con el valor de OrderDate más reciente de la tabla Orders en SQL Server. Todos los pasos de Power Query deben admitir el plegado. ¿Qué debes hacer?",
+  "optionA": "Conservar las 10 últimas filas",
+  "optionB": "Ordenar OrderDate de forma ascendente y conservar las últimas filas",
+  "optionC": "Agregar una columna de índice y filtrarla",
+  "optionD": "Ordenar OrderDate de forma descendente y conservar las primeras filas",
+  "explanation": "Conservar las últimas filas no admite el plegado en SQL. Ordenar de forma descendente y conservar las primeras filas sí lo admite."
+ },
+ "PL300-TRN-013": {
+  "question": "Una consulta de Power Query combina pasos que admiten el plegado y pasos que no lo admiten. ¿Dónde conviene colocar los pasos que no admiten el plegado?",
+  "optionA": "Después de los pasos que admiten el plegado",
+  "optionB": "Antes de los pasos que admiten el plegado",
+  "optionC": "En una consulta de referencia independiente",
+  "optionD": "Al principio de la consulta",
+  "explanation": "Coloca al final los pasos que no admiten el plegado. Así el origen de datos ejecutará primero todas las operaciones que pueda procesar."
+ },
+ "PL300-TRN-014": {
+  "question": "En una consulta de SQL Server, la opción Ver consulta nativa está atenuada en uno de los pasos. ¿Qué indica?",
+  "optionA": "SQL Server no admite el plegado de ningún paso",
+  "optionB": "Ese paso ha interrumpido el plegado",
+  "optionC": "Ese paso devolvió un error",
+  "optionD": "La consulta nativa sigue en ejecución",
+  "explanation": "SQL Server admite el plegado. Si Ver consulta nativa aparece deshabilitado en un paso, ese paso ha interrumpido el plegado."
+ },
+ "PL300-TRN-015": {
+  "question": "Seguir Power Query mejor práctica, ¿cuándo debe filtrar filas y cuándo debe ordenar?",
+  "optionA": "Algo temprano, filtro último",
+  "optionB": "Filtro y ordenar al inicio",
+  "optionC": "Filtro temprano, tipo último",
+  "optionD": "Filtro y ordenar al final",
+  "explanation": "Power Query mejor práctica filtros filas temprano y deja operaciones costosas como tipos hasta el último."
+ },
+ "PL300-TRN-016": {
+  "question": "¿Qué hace Extract Previous cuando se usa en un paso Power Query?",
+  "optionA": "Elimina los pasos que tiene ante sí",
+  "optionB": "Convierte el paso en una función",
+  "optionC": "Mueva el paso hacia la cima",
+  "optionD": "Dividirá la consulta en dos",
+  "explanation": "Extract Previous divide una consulta en dos, y la consulta original luego hace referencia al nuevo."
+ },
+ "PL300-TRN-017": {
+  "question": "Customers es la tabla izquierdo y Orders la derecha. ¿Qué Power Query se une a los clientes devuelve sin pedidos?",
+  "optionA": "Antiizquierda",
+  "optionB": "Izquierda exterior",
+  "optionC": "Derecho antirretroviral",
+  "optionD": "Interna",
+  "explanation": "Un anti-sueldo izquierdo mantiene sólo el filas de la izquierda tabla que no tiene partido en la tabla derecho."
+ },
+ "PL300-TRN-018": {
+  "question": "Usted combinación 2 tablas en Power Query y debe mantener cada fila de cada uno. ¿Qué se une a la clase?",
+  "optionA": "Izquierda exterior",
+  "optionB": "Total exterior",
+  "optionC": "Interna",
+  "optionD": "Extremo exterior",
+  "explanation": "Una unión externa completa mantiene todas las filas de ambas tablas. Una unión interna mantiene sólo las filas coincidentes."
+ },
+ "PL300-TRN-019": {
+  "question": "Un Power Query combinación de Orders y Products debe devolver sólo filas que coinciden en tablas. ¿Qué se ajusta a tipo?",
+  "optionA": "Izquierda exterior",
+  "optionB": "Derecho antirretroviral",
+  "optionC": "Interna",
+  "optionD": "Total exterior",
+  "explanation": "Una unión interna mantiene sólo filas iguales. Una unión externa completa mantiene todas las filas de ambas tablas."
+ },
+ "PL300-TRN-020": {
+  "question": "¿Qué se une a la clase hace el diálogo de fusión en Power BI Desktop uso por defecto?",
+  "optionA": "Interna",
+  "optionB": "Total exterior",
+  "optionC": "Antiizquierda",
+  "optionD": "Izquierda exterior",
+  "explanation": "El diálogo de fusión en Power BI Desktop utiliza Left Outer como su tipo de unión predeterminada."
+ },
+ "PL300-TRN-021": {
+  "question": "Después de una fusión de Power Query, la nueva columna muestra Tabla en cada fila. ¿Qué haces a continuación para obtener los campos de la tabla correcta?",
+  "optionA": "Ampliar para elegir las columnas",
+  "optionB": "Cambiar su tipo a Texto",
+  "optionC": "Retirelo y fusione de nuevo",
+  "optionD": "Pídelo en la columna clave",
+  "explanation": "Una fusión añade una columna de valores de tablas que se llama después de la tabla derecha. La expandes para obtener las columnas de la tabla derecha."
+ },
+ "PL300-TRN-022": {
+  "question": "Dos columnas emparejadas en una fusión de Power Query tienen nombres diferentes. ¿Qué deben compartir para obtener resultados correctos?",
+  "optionA": "El mismo nombre de columna",
+  "optionB": "Tipo de datos de coincidencia",
+  "optionC": "La misma posición de la columna",
+  "optionD": "Mismo orden",
+  "explanation": "Las columnas emparejadas en una fusión necesitan el mismo tipo de datos, o los resultados pueden estar equivocados. Sus nombres no necesitan coincidir."
+ },
+ "PL300-TRN-023": {
+  "question": "¿Cómo se alinea Power Query Append las columnas de las tablas que combina?",
+  "optionA": "Por posición de columna",
+  "optionB": "Por tipo de datos",
+  "optionC": "Por nombre de cabecera",
+  "optionD": "Por la primera columna",
+  "explanation": "Apéndice las columnas por nombre de cabecera, no por posición."
+ },
+ "PL300-TRN-024": {
+  "question": "La tabla A tiene una columna Región y la tabla B no. Después de anexar B a A, ¿qué tienen las filas de B en Región?",
+  "optionA": "Error",
+  "optionB": "Texto vacío",
+  "optionC": "Valor de la última región de A",
+  "optionD": "null",
+  "explanation": "Cuando las tablas adjuntas no comparten una columna, las filas de la tabla sin que se null en esa columna."
+ },
+ "PL300-TRN-025": {
+  "question": "En Power Query, ¿qué columnas Unpivot convierten las columnas seleccionadas en?",
+  "optionA": "Atributos y columnas Valor",
+  "optionB": "Columnas de nombre y valor",
+  "optionC": "Columnas clave y datos",
+  "optionD": "Column1 y Column2",
+  "explanation": "Las columnas unpivot convierten las columnas seleccionadas en dos columnas llamadas Attribute y Value."
+ },
+ "PL300-TRN-026": {
+  "question": "Una fuente añade una nueva columna mes cada mes. ¿Qué comando Power Query mantiene univocando nuevas columnas en cada refresco?",
+  "optionA": "Unpivot sólo columnas seleccionadas",
+  "optionB": "Unpivot otras columnas",
+  "optionC": "Columna de pivote",
+  "optionD": "Transponer",
+  "explanation": "Unpivot otras columnas también unpivots nuevas columnas que aparecen en la fuente más adelante. Unpivot sólo columnas seleccionadas no."
+ },
+ "PL300-TRN-027": {
+  "question": "En modo básico, ¿qué es el comando de columna Pivot de Power Query que trata de hacer con la columna de valor?",
+  "optionA": "Cuenta sus filas",
+  "optionB": "Mantener el primer valor",
+  "optionC": "Sumá de verdad",
+  "optionD": "Déjalo sin compromiso",
+  "explanation": "La columna Pivot convierte cada valor único de la columna seleccionada en un nuevo encabezado y, en modo básico, intenta Sum la columna de valor."
+ },
+ "PL300-TRN-028": {
+  "question": "Si giras una columna con No agregas, y algunos pares de filas y columnas tienen dos valores. ¿Qué muestran esas células?",
+  "optionA": "Valor inicial",
+  "optionB": "Suma de los valores",
+  "optionC": "null",
+  "optionD": "Error",
+  "explanation": "Pivotar con No agregar devuelve un error en cada celda donde un par de filas y columnas tiene más de un valor."
+ },
+ "PL300-TRN-029": {
+  "question": "¿Qué pasa con los encabezados de columna original cuando utiliza Transpose en una tabla en Power Query?",
+  "optionA": "Son reemplazados por Column1, Column2",
+  "optionB": "Se convierten en la primera fila de datos",
+  "optionC": "Se convierten en la primera columna",
+  "optionD": "Se quedan como los encabezados de la columna",
+  "explanation": "Transpose descarta los encabezados columna originales y llama a los nuevos columnas Column1, Column2 y así sucesivamente con el tipo Cualquier tipo."
+ },
+ "PL300-TRN-030": {
+  "question": "Agrega una columna índice a una consulta de Producto en Power Query como una llave sustituta. ¿Cómo llega esa clave a la tabla de hechos?",
+  "optionA": "Apéndicelo a la consulta de hecho",
+  "optionB": "Mezclalo en la consulta de hecho",
+  "optionC": "Unpivot en la consulta de hecho",
+  "optionD": "Marcarlo como la clave de fecha del modelo",
+  "explanation": "Para dar una dimensión una clave surrogada, agregue una columna índice en Power Query y luego fusione la consulta de hecho para que la clave llegue a la tabla de hechos."
+ },
+ "PL300-TRN-031": {
+  "question": "Una tabla de hechos tiene el estado de orden, estado de pago y estado de entrega, cada uno con pocos valores. ¿Qué sugiere la guía de esquema estrella?",
+  "optionA": "Tabla de dimensión separada para cada",
+  "optionB": "Unpivot ellos en una columna",
+  "optionC": "Una dimensión basura para los tres",
+  "optionD": "Retire de ellos del modelo",
+  "explanation": "Una dimensión de basura combina muchos atributos de baja caricatura, como el estado de pedido y el estado de entrega, en una tabla de dimensión."
+ },
+ "PL300-TRN-032": {
+  "question": "En un esquema estrella, ¿dónde debe ir un número de orden sin otros atributos?",
+  "optionA": "Tabla de dimensión de la Orden propia",
+  "optionB": "Dimensión de jungo con los estatus",
+  "optionC": "Puente tabla a Customer",
+  "optionD": "Permanece en la tabla de hechos",
+  "explanation": "Un número de orden es una dimensión degenerada: permanece en la tabla de hecho sin tabla de dimensión propia."
+ },
+ "PL300-MOD-001": {
+  "question": "Un refrescado Power BI carga valores duplicados en la columna de un lado de una relación. ¿Qué sucede?",
+  "optionA": "No se puede actualizar datos completos",
+  "optionB": "Los duplicados se dejan en silencio",
+  "optionC": "La relación se vuelve mucho a la vida",
+  "optionD": "Sólo que tabla no se puede refrescar",
+  "explanation": "Si un refresco carga valores duplicados en la columna de un lado de una relación, todo el refresco de datos falla, no sólo esa tabla."
+ },
+ "PL300-MOD-002": {
+  "question": "¿Qué dirección de filtro cruzado puede usar una relación de uno a uno en Power BI?",
+  "optionA": "Single",
+  "optionB": "Los dos",
+  "optionC": "Single o Ambos",
+  "optionD": "Ambos o ninguno",
+  "explanation": "Una relación de uno a uno solo puede usar la dirección de ambos filtros de la cruz."
+ },
+ "PL300-MOD-003": {
+  "question": "Sales tiene 2 relaciones con Date, uno en OrderDate y otro en ShipDate. ¿Cuántos pueden ser activos de inmediato?",
+  "optionA": "Dos",
+  "optionB": "Cualquier número",
+  "optionC": "Uno",
+  "optionD": "Ninguno hasta que esté marcado",
+  "explanation": "Sólo un camino de filtro activo puede existir entre dos tablas. La otra relación permanece inactiva."
+ },
+ "PL300-MOD-004": {
+  "question": "Date filtra Sales a OrderDate (activo) y también se relaciona con ShipDate (inactivo). Si un segmentación de datos en Date selecciona Abril, ¿qué cuenta filas COUNTROWS(Sales)?",
+  "optionA": "Pedidos enviados en abril",
+  "optionB": "Pedidos realizados y enviados en abril",
+  "optionC": "Orders colocado o enviado en abril",
+  "optionD": "Orders colocado en abril",
+  "explanation": "El segmentación de datos filtra OrderDate a través del relación activo. Esta medida deja ShipDate sin filtrar, por lo que incluye pedidos de abril enviados más tarde."
+ },
+ "PL300-MOD-005": {
+  "question": "One Date tabla se refiere a Sales en OrderDate (activo) y ShipDate (inactivo). ¿Qué necesita para vender en total por fecha de navegación?",
+  "optionA": "Medida separada para el papel de ShipDate",
+  "optionB": "Segundo relación activo a Date",
+  "optionC": "Columna calculado en el Date tabla",
+  "optionD": "Filtro bidireccional en OrderDate",
+  "explanation": "Con relaciones inactivas, cada papel inactivo necesita su propia medida. Sólo una relación entre dos tablas puede ser activa."
+ },
+ "PL300-MOD-006": {
+  "question": "Los usuarios de informes deben filtrar una visual por fecha de pedido y por fecha de envío juntos. ¿Qué modelo lo permite?",
+  "optionA": "Date tabla con dos relaciones activas",
+  "optionB": "Cuadro de fecha separada para cada función",
+  "optionC": "Una relación inactiva con ShipDate y una medida",
+  "optionD": "Filtro de dos direcciones en el Date relación",
+  "explanation": "Cargar una tabla separada para cada rol de una dimensión de juego de roles permite que los visuales se filtren por varios roles de una vez. Las relaciones inactivas no pueden hacer eso en una sola imagen."
+ },
+ "PL300-MOD-007": {
+  "question": "Necesitas un ShipDate tabla que repite la dimensión Date para un segundo papel. ¿Qué paso Power Query lo crea?",
+  "optionA": "Apéndice Date a sí mismo",
+  "optionB": "Merge Date en Sales",
+  "optionC": "Referencia Date consulta",
+  "optionD": "Unpivot the Date consulta",
+  "explanation": "Una tabla separada para cada papel puede provenir de una consulta de referencia (o una tabla calculada), por lo que cada papel carga como su propia tabla."
+ },
+ "PL300-MOD-008": {
+  "question": "¿Cuándo se limita una relación Power BI?",
+  "optionA": "Utiliza una dirección de filtro de la cruz Single solo",
+  "optionB": "Es inactivo en el modelo",
+  "optionC": "Se une a dos Import tablas",
+  "optionD": "Es muchos a muchos grupos de fuentes o cruza grupos de fuentes",
+  "explanation": "Una relación es limitada cuando es muchos a muchos grupos fuente o cruza grupos de origen en un modelo compuesto."
+ },
+ "PL300-MOD-009": {
+  "question": "¿Qué comportamiento se aplica a una relación limitada en Power BI?",
+  "optionA": "Sin fila en blanco para llaves sin igual",
+  "optionB": "Blank fila agregada para llaves sin igual",
+  "optionC": "RELATED lee valores de un lado",
+  "optionD": "Sólo se permite la dirección de ambos filtros",
+  "explanation": "Una relación limitada no añade fila en blanco para claves sin igual, y RELATED no puede recuperar valores de un lado a través de ella."
+ },
+ "PL300-MOD-010": {
+  "question": "¿Qué relación puede usar la integridad referencial de Assume en Power BI?",
+  "optionA": "Importación a Importar, misma fuente",
+  "optionB": "Dos tablas DirectQuery, un grupo fuente",
+  "optionC": "Importar a DirectQuery en cualquier grupo fuente",
+  "optionD": "Dual to Import, misma base de datos",
+  "explanation": "La integridad de referencia de Assume sólo está disponible entre las tablas DirectQuery en el mismo grupo fuente, y la columna de muchos lados no debe tener nulos."
+ },
+ "PL300-MOD-011": {
+  "question": "Supongamos que la integridad referencial está encendida, pero algunas filas de hecho tienen claves que faltan de la dimensión. ¿Qué pasa con los totales?",
+  "optionA": "Las filas sin igual pasan bajo un miembro en blanco",
+  "optionB": "Refresh falla en las teclas perdidas",
+  "optionC": "Las filas sin igual bajan y los totales están subestimados",
+  "optionD": "Los totales siguen siendo correctos, pero los objetos visuales tardan más en cargarse",
+  "explanation": "Con Assume integridad referential, consultas nativo usa INNER JOIN, por lo que filas inigualable se eliminan y los resultados se subestiman."
+ },
+ "PL300-MOD-012": {
+  "question": "¿Con Assume integridad referential, que se unen a las consultas nativas de Power BI al uso de la fuente?",
+  "optionA": "LEFT OUTER JOIN",
+  "optionB": "FULL OUTER JOIN",
+  "optionC": "CROSS JOIN",
+  "optionD": "INNER JOIN",
+  "explanation": "Assume referential integrity makes native queries use INNER JOIN en lugar de una unión externa."
+ },
+ "PL300-MOD-013": {
+  "question": "En un modelo compuesto, creas una relación entre tablas de dos fuentes diferentes. La clave es única en un lado. ¿Qué cardenalidad establece Power BI?",
+  "optionA": "Varios a varios",
+  "optionB": "Uno a varios",
+  "optionC": "Uno a uno",
+  "optionD": "Varios a uno",
+  "explanation": "Una relación de fuente cruzada en un modelo compuesto se crea tanto como muchos a muchos, sea cual sea la verdadera cardenalidad."
+ },
+ "PL300-MOD-014": {
+  "question": "Los vendedores cubren varias regiones, y cada región tiene varios vendedores. ¿Qué recomienda la guía estrella del esquema como puente?",
+  "optionA": "Columna calculada que une ambos nombres",
+  "optionB": "Tabla de hechos de las dos teclas",
+  "optionC": "Directo de muchos a muchos sin puente",
+  "optionD": "Dimensión de jungo de los vendedores y la región",
+  "explanation": "Una tabla de hechos sin hechos que sostiene sólo claves, como el vendedor y la región, es el puente recomendado para una relación de muchas a muchas."
+ },
+ "PL300-MOD-015": {
+  "question": "¿Por qué un tipo 2 cambiando lentamente la dimensión Customer necesita una llave surrogada?",
+  "optionA": "Los nombres Customer no son únicos",
+  "optionB": "Power BI se une sólo en claves de entero",
+  "optionC": "Las teclas de negocio se repiten en versiones",
+  "optionD": "Las viejas filas pierden su llave de negocios",
+  "explanation": "Un tipo 2 de dimensión que cambia lentamente mantiene una fila para cada versión, por lo que la clave del negocio repite y una llave surrogada es necesaria para distinguir versiones."
+ },
+ "PL300-MOD-016": {
+  "question": "Marcas una tabla como una tabla de fecha en Power BI. ¿Qué columna califica?",
+  "optionA": "Fechas de texto en el formulario YYYY-MM-DD",
+  "optionB": "Fechas que saltan los fines de semana",
+  "optionC": "Claves de fecha de número entero como 20241231",
+  "optionD": "Fechas únicas, contiguas, no negras",
+  "explanation": "Marcar una fecha tabla necesita un Date o Date/Time columna con valores únicos, no bloqueados, contiguos."
+ },
+ "PL300-MOD-017": {
+  "question": "Un Date/Time columna en una fecha tabla tiene la medianoche en la mayoría de filas y 6:00 AM en unos pocos. ¿Puede marcar la tabla con él?",
+  "optionA": "No, cada fila necesita el mismo tiempo",
+  "optionB": "Sí, si las fechas son contiguas",
+  "optionC": "Sí, la parte del tiempo es ignorada",
+  "optionD": "No, Date/Time nunca se permite",
+  "explanation": "Una columna Date/Time puede marcar una tabla de fechas, pero sólo cuando cada fila tiene el mismo tiempo, junto con fechas únicas, no negras y contiguas."
+ },
+ "PL300-MOD-018": {
+  "question": "Marcas una tabla como tabla de fecha. ¿Qué pasa con las imágenes construidas en la jerarquía de fecha/hora de la columna de fecha de esa tabla?",
+  "optionA": "Se cambian a la tabla marcada",
+  "optionB": "Ya no funcionan correctamente",
+  "optionC": "Ellos siguen trabajando sin cambios",
+  "optionD": "Se eliminan del informe",
+  "explanation": "Marcar una tabla como tabla de fecha elimina su tabla de fecha incorporada (fecha/hora automática), por lo que los visuales construidos sobre ella ya no funcionan correctamente."
+ },
+ "PL300-MOD-019": {
+  "question": "Sales se refiere a un calendario tabla a través de claves enteros como 20241231, y las medidas utilizan funciones clásicas de inteligencia temporal como TOTALYTD. ¿Qué debes hacer con el calendario?",
+  "optionA": "Establecer su modo de almacenamiento a Dual",
+  "optionB": "Convertir sus llaves en Texto",
+  "optionC": "Marcarlo como una tabla de fecha",
+  "optionD": "Apaga la fecha/hora de la auto para ella",
+  "explanation": "Una tabla de fecha debe ser marcada cuando las medidas utilizan funciones de inteligencia de tiempo clásico o cuando las relaciones usan claves de fecha entero como 20241231."
+ },
+ "PL300-MOD-020": {
+  "question": "Su Calendario tabla se une a Sales en un Date columna. ¿En qué caso debe marcar Calendario como fecha tabla?",
+  "optionA": "Muestras una jerarquía de fechas en visuales",
+  "optionB": "Usted construye Calendario como una tabla calculada",
+  "optionC": "Añades una rebanadora de fecha relativa",
+  "optionD": "Usa funciones de inteligencia de tiempo clásico",
+  "explanation": "Una tabla de fecha debe ser marcada cuando se utilizan funciones de inteligencia de tiempo clásico, o cuando las relaciones usan claves de fecha entero."
+ },
+ "PL300-MOD-021": {
+  "question": "¿Qué vuelve la función DAX CALENDARAUTO?",
+  "optionA": "Años completos que cubren cada fecha en el modelo",
+  "optionB": "Sólo las fechas encontradas en tablas de hecho",
+  "optionC": "Fechas de hoy en día un año",
+  "optionD": "Cada fecha entre una fecha de inicio y final que das",
+  "explanation": "CALENDARAUTO vuelve años completos que cubren cada fecha del modelo y toma un mes de fin de año fiscal opcional. Fechas entre dos fechas dadas es lo que hace CALENDAR."
+ },
+ "PL300-MOD-022": {
+  "question": "¿Cuándo se calculan las columnas DAX, y dónde se mantienen sus valores?",
+  "optionA": "En el momento de la consulta, nunca se almacena",
+  "optionB": "En refrescante, almacenado en el modelo",
+  "optionC": "En el refresco, almacenado en la fuente",
+  "optionD": "En el momento de la consulta, encaje en visuales",
+  "explanation": "Las columnas calculadas se calculan en el refresco de datos y se almacenan en el modelo, por lo que se añaden a su tamaño. Las medidas se calculan en el momento de la consulta."
+ },
+ "PL300-MOD-023": {
+  "question": "Una banda de precios será escogida en un rebanador. ¿Qué debe ser la banda en el modelo?",
+  "optionA": "Medida",
+  "optionB": "Cálculo visual",
+  "optionC": "Columna",
+  "optionD": "O una columna o una medida",
+  "explanation": "Un valor utilizado en una rodaja, como filtro, o en filas o columnas debe ser una columna. Las medidas sólo pueden ser valores visuales o filtros de nivel visual."
+ },
+ "PL300-MOD-024": {
+  "question": "Los usuarios de informes consultarán un modelo a través de Analyze en Excel PivotTables. ¿Qué debe proporcionar el modelo para los valores?",
+  "optionA": "Columnas calculadas",
+  "optionB": "Medidas implícitas",
+  "optionC": "Cálculos visuales",
+  "optionD": "Medidas de expropiación",
+  "explanation": "Se requieren medidas de exclícita cuando los usuarios informan consultan el modelo a través de MDX, como Analyze en Excel PivotTables lo hacen."
+ },
+ "PL300-MOD-025": {
+  "question": "En Performance Analyzer, una imagen muestra una gran Otras duración. ¿Qué cubre ese tiempo?",
+  "optionA": "Prepa de consulta o espera en otros visuales",
+  "optionB": "Dirigiendo su consulta DAX en el motor",
+  "optionC": "Dibujo de la imagen en la pantalla",
+  "optionD": "Esperando a SQL desde una fuente DirectQuery",
+  "explanation": "La otra duración es tiempo que un visual gasta preparando consultas o esperando que otros visuales terminen."
+ },
+ "PL300-MOD-026": {
+  "question": "Varios visuales se cargan a la vez, y uno espera que los otros terminen. ¿Qué duración Performance Analyzer crece?",
+  "optionA": "Consulta de DAX",
+  "optionB": "Otros",
+  "optionC": "Presentación visual",
+  "optionD": "Consulta directa",
+  "explanation": "Tiempo pasado esperando a que otros visuales terminen los espectáculos como la otra duración."
+ },
+ "PL300-MOD-027": {
+  "question": "Para una imagen en un DirectQuery tabla, ¿qué copia consulta en Performance Analyzer?",
+  "optionA": "Definición de Visual JSON",
+  "optionB": "Power Query M código detrás de esa tabla",
+  "optionC": "DAX y el SQL traducido o KQL",
+  "optionD": "Mostrar los tiempos de la visual",
+  "explanation": "Copiar consulta copia el DAX de la imagen y, para las tablas DirectQuery, el SQL traducido o KQL."
+ },
+ "PL300-MOD-028": {
+  "question": "Performance Analyzer está grabando. ¿Qué hace Refresh visuals?",
+  "optionA": "Recarga datos de cada fuente",
+  "optionB": "Tiempos sólo el visual seleccionado",
+  "optionC": "Limpia el caché para todas las páginas",
+  "optionD": "Horarios de cada visual en la página actual",
+  "explanation": "Refresca visuales en una grabación Performance Analyzer panes cada visual en la página actual."
+ },
+ "PL300-DAX-001": {
+  "question": "Sales tiene numérico Cost y Price columnas. [Margin] es una medida. ¿Qué filtro booleano puede usar CALCULATE?",
+  "optionA": "Sales[Price] > Sales[Cost]",
+  "optionB": "[Margin] > Sales[Cost]",
+  "optionC": "Sales[Price] > [Margin]",
+  "optionD": "[Margin] > 100",
+  "explanation": "La comparación entre Price y Cost utiliza columnas de una tabla. Un argumento de filtro booleano no puede hacer referencia a la medida Margin."
+ },
+ "PL300-DAX-002": {
+  "question": "Una fila visual se filtra a Color = Red. La medida es CALCULATE([Sales], Product[Color] = \"Blue\"). ¿Qué muestra ese fila?",
+  "optionA": "Blank",
+  "optionB": "Ventas Blue",
+  "optionC": "Ventas Red",
+  "optionD": "Red más ventas Blue",
+  "explanation": "Un filtro CALCULATE en una columna que ya está filtrado reemplaza el filtro existente, por lo que la fila muestra las ventas Blue. El filtro en KEEPFILTERS también mantendrá el filtro Red."
+ },
+ "PL300-DAX-003": {
+  "question": "¿Qué función puede modificar el contexto de filtro en CALCULATE pero no puede devolver una tabla por sí sola?",
+  "optionA": "ALL",
+  "optionB": "ALLEXCEPT",
+  "optionC": "REMOVEFILTERS",
+  "optionD": "ALLNOBLANKROW",
+  "explanation": "REMOVEFILTERS limpia los filtros sin devolver una tabla. ALL y sus variantes también devuelven los objetos tabla."
+ },
+ "PL300-DAX-004": {
+  "question": "¿Qué medida DAX devuelve la parte de cada categoría de producto de ventas totales?",
+  "optionA": "DIVIDE([Sales], CALCULATE([Sales], KEEPFILTERS(Product[Category])))",
+  "optionB": "DIVIDE(CALCULATE([Sales], REMOVEFILTERS(Product[Category])), [Sales])",
+  "optionC": "DIVIDE([Sales], CALCULATE([Sales], VALUES(Product[Category])))",
+  "optionD": "DIVIDE([Sales], CALCULATE([Sales], REMOVEFILTERS(Product[Category])))",
+  "explanation": "Una parte del total divide la medida por CALCULATE de la misma medida con REMOVEFILTERS en la columna de agrupación. Revertir los argumentos da total sobre la categoría."
+ },
+ "PL300-DAX-005": {
+  "question": "Filtro de Slicers Customer por Country y City. ¿Qué filtros quedan en CALCULATE([Sales], ALLEXCEPT(Customer, Customer[Country]))?",
+  "optionA": "Solo Country",
+  "optionB": "Solo City",
+  "optionC": "Country y City",
+  "optionD": "Ni Country ni City",
+  "explanation": "ALLEXCEPT mantiene el filtro en el Country columna llamado y despeja otros filtros en Customer, incluyendo City."
+ },
+ "PL300-DAX-006": {
+  "question": "Una matriz tiene meses en filas, y un rebanador de Año se establece a 2026. ¿Qué filtro elimina ALLSELECTED en una medida de matriz?",
+  "optionA": "Filtro de año del rebanador",
+  "optionB": "Filtro del mes de las filas",
+  "optionC": "Filtros de mes y año juntos",
+  "optionD": "No hay filtro en absoluto",
+  "explanation": "ALLSELECTED elimina los filtros de las filas y columnas de la consulta actual pero mantiene los otros filtros, como las rodajas."
+ },
+ "PL300-DAX-007": {
+  "question": "Una medida utiliza USERELATIONSHIP en el ShipDate relación inactivo dentro de CALCULATE. ¿Qué pasa con el OrderDate relación activo?",
+  "optionA": "Todavía activo para ese cálculo también",
+  "optionB": "Suprimido del modelo",
+  "optionC": "Inactivo para ese cálculo",
+  "optionD": "Establecer a ambas direcciones para él",
+  "explanation": "USERELATIONSHIP utilizado como un modificador CALCULATE activa el relación inactivo para ese cálculo, y el activo se vuelve inactivo."
+ },
+ "PL300-DAX-008": {
+  "question": "Una columna calculada envuelve su expresión en CALCULATE. ¿Qué hace CALCULATE con el contexto de fila?",
+  "optionA": "Ignora y usa todo la tabla",
+  "optionB": "Lo mantiene como un contexto de fila sólo",
+  "optionC": "Lo deja después de la primera fila",
+  "optionD": "Lo convierte en un contexto de filtro",
+  "explanation": "CALCULATE en un contexto de fila, como en una columna calculada, convierte el contexto de fila en un contexto de filtro. Una referencia de medida lo hace automáticamente."
+ },
+ "PL300-DAX-009": {
+  "question": "El contexto del filtro mantiene tanto Red como Blue. ¿Qué regresa SELECTEDVALUE(Product[Color], \"Many\")?",
+  "optionA": "Many",
+  "optionB": "Red",
+  "optionC": "BLANK",
+  "optionD": "Red, Blue",
+  "explanation": "SELECTEDVALUE devuelve el valor de la columna sólo cuando se filtra a un valor distinto. Con dos valores, devuelve el resultado alternativo."
+ },
+ "PL300-DAX-010": {
+  "question": "En DAX, ¿qué regresa DIVIDE(100, 0) cuando no se da ningún resultado alternativo?",
+  "optionA": "0",
+  "optionB": "BLANK",
+  "optionC": "Infinito",
+  "optionD": "Error",
+  "explanation": "DIVIDE vuelve BLANK cuando el denominador es cero a menos que dé un resultado alternativo."
+ },
+ "PL300-DAX-011": {
+  "question": "En Aritmética DAX, ¿qué vuelve BLANK() + 20?",
+  "optionA": "BLANK",
+  "optionB": "Error",
+  "optionC": "20",
+  "optionD": "0",
+  "explanation": "En DAX aritmética BLANK actúa como cero, por lo que BLANK más 20 devuelve 20."
+ },
+ "PL300-DAX-012": {
+  "question": "En DAX, ¿qué regresa la expresión 1 & 2?",
+  "optionA": "Número 3",
+  "optionB": "Número 12",
+  "optionC": "Texto 3",
+  "optionD": "Texto 12",
+  "explanation": "El operador se une a valores como texto, por lo que 1 & 2 devuelve el texto 12. Por contraste, \"1\" + \"2\" devuelve el número 3."
+ },
+ "PL300-DAX-013": {
+  "question": "Un registro de encuestas marca para 500 clientes elegidos aleatoriamente de 8.000. ¿Cuál función DAX estima la desviación estándar de la columna de puntuación?",
+  "optionA": "STDEV.S",
+  "optionB": "STDEV.P",
+  "optionC": "VAR.S",
+  "optionD": "VAR.P",
+  "explanation": "Las respuestas cubren una muestra de clientes, por lo que el STDEV.S. STDEV.P asume a toda la población, y las funciones VAR devuelven la varianza."
+ },
+ "PL300-DAX-014": {
+  "question": "En la función DAX PERCENTILE.INC, ¿qué rango puede tomar k?",
+  "optionA": "1 a 100 inclusive",
+  "optionB": "0 a 1 inclusive",
+  "optionC": "0 a 100 exclusivas",
+  "optionD": "Números completos 1 a 99",
+  "explanation": "PERCENTILE.INC toma k como una fracción de 0 a 1 inclusive, no un porcentaje de 1 a 100."
+ },
+ "PL300-DAX-015": {
+  "question": "TOTALYTD se llama sin una fecha de fin de año. ¿Cuál fecha se trata como el final del año?",
+  "optionA": "30 de junio",
+  "optionB": "Última fecha en el Date tabla",
+  "optionC": "31 de diciembre",
+  "optionD": "Date se establece en las opciones de informe",
+  "explanation": "La fecha de final de año de TOTALYTD se destina al 31 de diciembre."
+ },
+ "PL300-DAX-016": {
+  "question": "En un modelo en-US, TOTALYTD utiliza una columna de fecha. El año fiscal comienza el 1 de julio. ¿Qué argumento year_end_date encaja?",
+  "optionA": "\"7/1\"",
+  "optionB": "\"6/1\"",
+  "optionC": "\"12/31\"",
+  "optionD": "\"6/30\"",
+  "explanation": "El ejercicio económico termina el 30 de junio. TOTALYTD acepta una cadena de fecha en el cliente locale, por lo que \"6/30\" trabaja para US Inglés."
+ },
+ "PL300-DAX-017": {
+  "question": "¿Qué expresión DAX cambia las fechas en contexto a más tardar un año?",
+  "optionA": "DATEADD('Date'[Date], -1, YEAR)",
+  "optionB": "DATEADD('Date'[Date], 1, YEAR)",
+  "optionC": "DATEADD('Date'[Date], -1, \"YEAR\")",
+  "optionD": "DATEADD('Date'[Date], YEAR, -1)",
+  "explanation": "DATEADD con un número negativo de intervalos cambia de fechas atrás, y su intervalo como YEAR no está en citas."
+ },
+ "PL300-DAX-018": {
+  "question": "¿Cuándo DATEADD en una columna de fecha devuelve un error?",
+  "optionA": "Date tabla está marcado como una fecha tabla",
+  "optionB": "Las fechas en contexto no son un rango contiguo",
+  "optionC": "El argumento intervalente se establece en MONTH",
+  "optionD": "Visual también filtros por producto",
+  "explanation": "DATEADD en una columna de fecha devuelve un error cuando las fechas en el contexto actual no son un rango contiguo."
+ },
+ "PL300-DAX-019": {
+  "question": "¿Qué grupo de medidas rápidas no se puede crear en un modelo DirectQuery?",
+  "optionA": "Aggregate por categoría",
+  "optionB": "Filtros",
+  "optionC": "Inteligencia del tiempo",
+  "optionD": "Totales",
+  "explanation": "Las medidas rápidas de inteligencia temporal no pueden crearse en un modelo DirectQuery."
+ },
+ "PL300-DAX-020": {
+  "question": "Cree una medida rápida en Power BI Desktop. ¿Dónde puede ver y editar el DAX que generó?",
+  "optionA": "Diálogo de medida rápida solamente",
+  "optionB": "Performance Analyzer",
+  "optionC": "Editor de Power Query",
+  "optionD": "Fórmula bar",
+  "explanation": "Una medida rápida generada DAX aparece en la barra de fórmulas, donde se puede editar."
+ },
+ "PL300-DAX-021": {
+  "question": "Un modelo tiene un grupo de cálculo. ¿En qué configuración de modelo debe estar?",
+  "optionA": "Medidas implícitas de divulgación",
+  "optionB": "Fecha/hora de la auto",
+  "optionC": "Asumir integridad referencial",
+  "optionD": "Marcar como tabla de fecha",
+  "explanation": "Crear un grupo de cálculo necesita el ajuste de medidas implícitas de Divulgación, porque los elementos de cálculo se aplican sólo a medidas explícitas."
+ },
+ "PL300-DAX-022": {
+  "question": "Dentro de un artículo de cálculo, ¿a qué función DAX se refiere para qué medida se aplica?",
+  "optionA": "SELECTEDVALUE",
+  "optionB": "SELECTEDMEASURE",
+  "optionC": "ISSELECTEDMEASURE",
+  "optionD": "CURRENTGROUP",
+  "explanation": "Un artículo de cálculo utiliza SELECTEDMEASURE como el marcador de posición para cualquier medida que se aplica."
+ },
+ "PL300-DAX-023": {
+  "question": "Un modelo tiene 2 grupos de cálculo. ¿Qué establece el orden en el que se aplican?",
+  "optionA": "Ordinario de cada elemento",
+  "optionB": "Order en el panel de datos",
+  "optionC": "Propiedad de la precedencia",
+  "optionD": "Orden alfabético de nombres",
+  "explanation": "Cuando un modelo tiene más de un grupo de cálculo, la propiedad precedencia establece el orden en el que se aplican. Ordinal clasifica los elementos dentro de un grupo."
+ },
+ "PL300-DAX-024": {
+  "question": "En Power BI, ¿a qué se refiere un cálculo visual?",
+  "optionA": "Cualquier columna en el modelo",
+  "optionB": "Medidas en cualquier cuadro",
+  "optionC": "Columnas en tablas relacionadas con la imagen",
+  "optionD": "Campos y cálculos sobre esa imagen",
+  "explanation": "Un cálculo visual se almacena en la imagen y sólo puede referirse a campos y cálculos en esa imagen."
+ },
+ "PL300-DAX-025": {
+  "question": "Un visual tiene Año, Trimestre y Mes en sus filas. ¿Qué cálculo visual reinició una suma de funcionamiento cada año?",
+  "optionA": "RUNNINGSUM con HIGHESTPARENT",
+  "optionB": "RUNNINGSUM con NONE",
+  "optionC": "RUNNINGSUM con LOWESTPARENT",
+  "optionD": "RUNNINGSUM con ROWS",
+  "explanation": "El RUNNINGSUM con HIGHESTPARENT reinicie la suma de ejecución en cada valor de primer nivel, como cada año en Año, Trimestre, Mes."
+ },
+ "PL300-DAX-026": {
+  "question": "En un cálculo visual para el porcentaje de padres, ¿qué función evalúa el valor a nivel de los padres?",
+  "optionA": "COLLAPSEALL",
+  "optionB": "COLLAPSE",
+  "optionC": "EXPAND",
+  "optionD": "EXPANDALL",
+  "explanation": "COLLAPSE evalúa a nivel de padres, que se adapta al porcentaje de padres. COLLAPSEALL evalúa en el gran total."
+ },
+ "PL300-DAX-027": {
+  "question": "¿Qué función DAX NO está disponible en cálculos visuales?",
+  "optionA": "RUNNINGSUM",
+  "optionB": "COLLAPSE",
+  "optionC": "RELATED",
+  "optionD": "MOVINGAVERAGE",
+  "explanation": "RELATED, RELATEDTABLE y USERELATIONSHIP no están disponibles en cálculos visuales."
+ },
+ "PL300-DAX-028": {
+  "question": "Un campo está escondido en una imagen. ¿Puede un cálculo visual sobre esa imagen todavía utilizarla?",
+  "optionA": "No, los campos ocultos dejan la vista",
+  "optionB": "Sólo después de que se muestre de nuevo",
+  "optionC": "Sólo cuando el campo es una medida",
+  "optionD": "Sí, se queda en la matriz visual",
+  "explanation": "Un campo oculto en una estancia visual en la matriz visual, por lo que los cálculos visuales todavía pueden referenciarlo."
+ },
+ "PL300-RPT-001": {
+  "question": "Aplicas un nuevo tema de reportaje después de formatear algunas visuales a mano. ¿Qué pasa con esas visuales?",
+  "optionA": "Ellos mantienen su formato",
+  "optionB": "Toman el formato del nuevo tema",
+  "optionC": "Revierten al tema antiguo",
+  "optionD": "Pierden todo el formato",
+  "explanation": "Un tema de reporte se aplica a todo el informe, pero los visuales formateados individualmente mantienen ese formato hasta que se reinicia a default."
+ },
+ "PL300-RPT-002": {
+  "question": "Usted selecciona Reset para predeterminar en un visual. Aparte de su formato personalizado, ¿qué más elimina?",
+  "optionA": "Sus campos y filtros de nivel visual",
+  "optionB": "Formato condicional y acciones de botones",
+  "optionC": "Marcas que capturan el estado de esta imagen",
+  "optionD": "Tema aplicado a la página",
+  "explanation": "Reiniciar por defecto en una imagen también elimina sus reglas de formato condicional y las acciones de botones."
+ },
+ "PL300-RPT-003": {
+  "question": "Un colega envía un tema de informe JSON. ¿Qué comando Power BI Desktop ribbon lo aplica directamente?",
+  "optionA": "Inicio √≥n Importar tema",
+  "optionB": "Diseño √≥ Descargar tema",
+  "optionC": "Diseño √≥ Importar tema",
+  "optionD": "Inicio √≥ Obtener datos",
+  "explanation": "Elija Importar tema en la cinta de diseño para aplicar el archivo JSON. Descargar tema exporta el tema del informe actual."
+ },
+ "PL300-RPT-004": {
+  "question": "¿Qué estilo de formato condicional necesita valores numéricos para trabajar?",
+  "optionA": "Reglas",
+  "optionB": "Valor de las actividades",
+  "optionC": "URL",
+  "optionD": "Gradiente",
+  "explanation": "El formato condicional por Gradient necesita valores numéricos, mientras que las Reglas también aceptan valores de texto."
+ },
+ "PL300-RPT-005": {
+  "question": "Una regla de formato condicional debe colorar un campo porcentual rojo por debajo del 25%. ¿Cómo entras en el umbral?",
+  "optionA": "0,25 con número seleccionado",
+  "optionB": "25 con porcentaje seleccionado",
+  "optionC": "25% clasificado como texto",
+  "optionD": "0.25 con porcentaje seleccionado",
+  "explanation": "Las reglas sobre un campo porcentual se introducen como decimales como 0.25 con Número seleccionado, no Percent."
+ },
+ "PL300-RPT-006": {
+  "question": "¿El formato condicional de valor de campo en Power BI es impulsado por qué tipo de medida?",
+  "optionA": "Medida numérica de 0 a 1",
+  "optionB": "Medición de texto que devuelve un color",
+  "optionC": "Medida verdadera o falsa por fila",
+  "optionD": "Medida que devuelve un número de icono",
+  "explanation": "El formato de valor de campo utiliza una medida de texto que devuelve un nombre de color o código de hex, como SWITCH en una columna de estado."
+ },
+ "PL300-RPT-007": {
+  "question": "¿Qué visuales Power BI ofrecen barras de datos e iconos como opciones de formato condicional?",
+  "optionA": "Gráficos de línea y área",
+  "optionB": "Tarjetas y calibres",
+  "optionC": "Cuadros y matrices",
+  "optionD": "Mapas y tablas de distribución",
+  "explanation": "Los barras de datos y los iconos son opciones de formato condicional para tablas y matrices."
+ },
+ "PL300-RPT-008": {
+  "question": "Una medida SWITCH sobre Status devuelve \"#FF0000\" o \"Green\". ¿Qué estilo de formato condicional utiliza esa medida?",
+  "optionA": "Reglas",
+  "optionB": "Gradiente",
+  "optionC": "Barras de datos",
+  "optionD": "Valor de las actividades",
+  "explanation": "El formato de valor de campo utiliza una medida de texto que devuelve un nombre de color o código de hex, como SWITCH en una columna de estado."
+ },
+ "PL300-RPT-009": {
+  "question": "En Editar interacciones, ¿qué ajustes puede dar un efecto visual en otro?",
+  "optionA": "Filtro, Destacado o Ninguno",
+  "optionB": "Filtro, perforación o ninguno",
+  "optionC": "Destacado, Clasificado o Ninguno",
+  "optionD": "Filtro, Destacado o Pin",
+  "explanation": "Editar interacciones ofrece Filtro, Destacado o Ninguno por cómo un visual afecta a otro."
+ },
+ "PL300-RPT-010": {
+  "question": "¿Qué visual de Power BI puede ser llenado de cruz pero no con iluminación cruzada?",
+  "optionA": "Gráfico de columnas apilada",
+  "optionB": "Gráfico de línea",
+  "optionC": "Gráfico de barras agrupadas",
+  "optionD": "Gráfico de donuts",
+  "explanation": "Los gráficos de línea, los gráficos de dispersión y los mapas pueden ser llenados de cruz pero no desbordados."
+ },
+ "PL300-RPT-011": {
+  "question": "Usted quiere un gráfico de dispersión para dim, no eliminar, los puntos que una selección de tabla de columna deja fuera. ¿Qué aplica?",
+  "optionA": "Establecer la máxima prioridad en Editar interacciones",
+  "optionB": "Enciende el foco para el gráfico de dispersión",
+  "optionC": "Nada; sólo filtran los gráficos de dispersión",
+  "optionD": "Nada; los gráficos de dispersión ignoran otros visuales",
+  "explanation": "Los gráficos de estampación, como los gráficos de línea y los mapas, pueden ser multifiltrados pero no desbordados, por lo que no se ofrece la regulación de los otros puntos."
+ },
+ "PL300-RPT-012": {
+  "question": "Un diseñador establece Aplicar filtros de perforación a página de Entire para un gráfico en Power BI Desktop. ¿Qué acciones actualizan las otras imágenes como el usuario explora su jerarquía?",
+  "optionA": "Solo profundizar al nivel inferior",
+  "optionB": "Solo subir al nivel superior",
+  "optionC": "Ni taladrar ni perforar",
+  "optionD": "Perforación y perforación",
+  "explanation": "Con la página Entire seleccionada, otras imágenes reflejan el nivel actual y la selección como taladros de usuario en cualquier dirección."
+ },
+ "PL300-RPT-013": {
+  "question": "En una rebanada, eliges seleccionar todo y luego aclarar dos elementos. ¿Qué pasa con nuevos valores que un refrescante añade?",
+  "optionA": "Incluido automáticamente",
+  "optionB": "Se quedan fuera hasta que se selecciona",
+  "optionC": "Slicer se reinicia para seleccionar todos",
+  "optionD": "Resistente fallas para el rebanado",
+  "explanation": "Después de seleccionar todo, los elementos de limpieza se aplican un no es filtro, por lo que los nuevos valores de un refresco se incluyen automáticamente."
+ },
+ "PL300-RPT-014": {
+  "question": "¿Cuándo se establece una fecha relativa de rebanado a los últimos 7 días recalcula su rango?",
+  "optionA": "En cada actualización programada",
+  "optionB": "Cada vez que el informe carga",
+  "optionC": "Una vez al día a medianoche UTC",
+  "optionD": "Cuando el autor repubreye",
+  "explanation": "Un rebanador de fecha relativa recalcula su rango cada vez que el informe carga."
+ },
+ "PL300-RPT-015": {
+  "question": "Un gerente de finanzas quiere mostrar cómo los ingresos, costos e impuestos se suman a los ingresos netos. ¿Qué visual encaja mejor?",
+  "optionA": "Gráfico de embudos",
+  "optionB": "Gráfico de cintas",
+  "optionC": "Gráfico de cascada",
+  "optionD": "Árbol de descomposición",
+  "explanation": "Un diagrama de cascada muestra un total de funcionamiento, ya que los valores se agregan o suben, como contribuciones a los ingresos netos."
+ },
+ "PL300-RPT-016": {
+  "question": "Las facturas deben imprimir píxel-perfect, con tablas detalladas que se ejecutan sobre muchas páginas. ¿Qué debe construir?",
+  "optionA": "Panel",
+  "optionB": "Página de diseño móvil",
+  "optionC": "Matriz en una página de informe",
+  "optionD": "Informe sobre la vagina",
+  "explanation": "Informes de paginado se adaptan a diseños de píxeles, de impresión y tablas detalladas que se ejecutan en muchas páginas."
+ },
+ "PL300-RPT-017": {
+  "question": "En el panel de análisis, ¿qué visual ofrece un pronóstico?",
+  "optionA": "Gráfico de línea con datos de tiempo",
+  "optionB": "Gráfico de columna con datos de tiempo",
+  "optionC": "Gráfico de línea con categorías",
+  "optionD": "Gráfico de estampillas con fechas",
+  "explanation": "En el panel de análisis, pronóstico y detección de anomalías están disponibles sólo en los gráficos de línea con datos de tiempo."
+ },
+ "PL300-RPT-018": {
+  "question": "¿La simetría de la afeitada en el panel de análisis está disponible en qué visual?",
+  "optionA": "Gráfico de línea",
+  "optionB": "Gráfico de estampación",
+  "optionC": "Gráfico de columnas agrupadas",
+  "optionD": "Gráfico de área apilada",
+  "explanation": "La simetría de la afeitación en el panel de análisis está disponible sólo en los gráficos de dispersión."
+ },
+ "PL300-RPT-019": {
+  "question": "Los barras de error se establecen por campo. ¿Cómo se pueden leer los campos de límite superior e inferior?",
+  "optionA": "As percentiles o desviaciones estándar",
+  "optionB": "Como promedios o medianas solamente",
+  "optionC": "Como límites absolutos o distancias relativas",
+  "optionD": "Como mínimos o máximos solamente",
+  "explanation": "Las barras de error establecidas por campo utilizan campos de límite superior e inferior como límites absolutos o distancias relativas de la medida."
+ },
+ "PL300-RPT-020": {
+  "question": "¿Qué método utiliza la influenciadora clave para un análisis categórico, como churn sí o no?",
+  "optionA": "Regreso lineal",
+  "optionB": "K-medios agrupación de filas",
+  "optionC": "Pronóstico de series temporales",
+  "optionD": "Regreso logístico",
+  "explanation": "Los influencers visuales clave utilizan regresión logística para el análisis categórico y regresión lineal para el análisis numérico."
+ },
+ "PL300-RPT-021": {
+  "question": "Los influencers clave analizan un resultado numérico como el precio de la casa. ¿Qué método utiliza?",
+  "optionA": "Regreso lineal",
+  "optionB": "Regreso logístico",
+  "optionC": "Suavizado exponencial",
+  "optionD": "Componentes principales",
+  "explanation": "Para el análisis numérico los influencers clave visuales utilizan regresión lineal. regresión logística es para el análisis categórico."
+ },
+ "PL300-RPT-022": {
+  "question": "Pusiste una medida en el campo Analyze de los influencers clave. ¿Qué tipo de análisis se aplica?",
+  "optionA": "Siempre categórica",
+  "optionB": "Siempre continua",
+  "optionC": "Su elección de cualquier tipo",
+  "optionD": "Categoricales por debajo de 10 valores",
+  "explanation": "Cuando se analiza un campo de medida o resumido en los influencers clave, el análisis siempre es continuo y no se puede cambiar."
+ },
+ "PL300-RPT-023": {
+  "question": "Un modelo de ventas utiliza DirectQuery to SQL Server. ¿Puede agregar un influencers clave visual a su informe?",
+  "optionA": "Sí, funciona con cualquier modo de almacenamiento",
+  "optionB": "Sí, una vez que se asume la integridad referential",
+  "optionC": "No, no admite DirectQuery",
+  "optionD": "No, solo las conexiones en vivo pueden usarla",
+  "explanation": "Los influencers visuales clave no son compatibles con DirectQuery o una conexión en vivo con Analysis Services."
+ },
+ "PL300-RPT-024": {
+  "question": "¿Qué hace la pestaña Top segmentos de los principales influencers visual show?",
+  "optionA": "Factores Single clasificados por impacto",
+  "optionB": "Aparatos en la medida analizada",
+  "optionC": "Pronóstico del resultado en los próximos períodos",
+  "optionD": "Combinaciones de factores clasificadas por la parte de resultados",
+  "explanation": "La pestaña Top segmentos muestra combinaciones de valores de factor clasificadas por la parte del resultado elegido. Los factores Single aparecen en la pestaña influencers clave."
+ },
+ "PL300-RPT-025": {
+  "question": "Los influencers clave analizan el churn del cliente. Un Explicado por campo enumera varios dispositivos por cliente. ¿Qué sucede?",
+  "optionA": "Visual muestra un error",
+  "optionB": "Los dispositivos se promedian por cliente",
+  "optionC": "Primer dispositivo se utiliza por cliente",
+  "optionD": "El campo se deja sin un mensaje",
+  "explanation": "Un Explicar por campo en un grano más fino que la tabla analizada, como varios dispositivos por cliente, hace que los influencers clave muestran un error."
+ },
+ "PL300-RPT-026": {
+  "question": "En un árbol de descomposición, ¿qué debe ser el campo Analyze?",
+  "optionA": "Fecha de la columna",
+  "optionB": "Medida o agregado",
+  "optionC": "Categoría de texto",
+  "optionD": "Jerarquía de columnas",
+  "explanation": "En un árbol de descomposición, el campo Analyze debe ser una medida o un agregado."
+ },
+ "PL300-RPT-027": {
+  "question": "Un árbol de descomposición descompondrá las ventas por Región y luego por Producto. ¿Qué campo va en Analyze?",
+  "optionA": "Region",
+  "optionB": "Product",
+  "optionC": "Sales",
+  "optionD": "Region y Product",
+  "explanation": "El campo Analyze debe ser una medida o un agregado, por lo que Sales va allí. Región y Producto son los campos por los que se descompone."
+ },
+ "PL300-RPT-028": {
+  "question": "¿Qué se divide un árbol de descomposición AI, marcado con una bombilla, verdad?",
+  "optionA": "Escoge el campo que tiene las categorías más distintas",
+  "optionB": "Se divide por el siguiente campo en la lista",
+  "optionC": "Se divide por el campo con los más mínimos espacios en blanco",
+  "optionD": "Escoge el campo dando el valor más alto o más bajo",
+  "explanation": "Una división de IA elige el siguiente campo dando el valor más alto o más bajo de la medida."
+ },
+ "PL300-RPT-029": {
+  "question": "En un árbol de descomposición, ¿qué busca el modo de análisis relativo?",
+  "optionA": "Valores altos comparados con los otros valores en su columna",
+  "optionB": "Valores altos comparados con el valor de su nodo padre",
+  "optionC": "Valores elevados comparados con el gran total de la medida",
+  "optionD": "Valores altos comparados con un objetivo que estableces",
+  "explanation": "El modo relativo busca valores altos que se destacan de los otros valores de la misma columna."
+ },
+ "PL300-RPT-030": {
+  "question": "La detección de anomalías no se ofrece en un gráfico de línea con un eje de fecha. ¿Qué configuración lo causa?",
+  "optionA": "Jerarquía de fechas en el eje",
+  "optionB": "Campo en el pozo de la leyenda",
+  "optionC": "Modelo en modo de almacenamiento de importación",
+  "optionD": "Título apagado",
+  "explanation": "La detección de anomalías no se soporta en un gráfico de línea que tiene una leyenda, varios valores o valores secundarios."
+ },
+ "PL300-RPT-031": {
+  "question": "¿Qué gráfico de línea soporta la detección de anomalías?",
+  "optionA": "Dos medidas en un eje de fecha",
+  "optionB": "Una medida dividida por una leyenda",
+  "optionC": "Una medida sobre un eje de fecha",
+  "optionD": "Medida más valores secundarios",
+  "explanation": "La detección de anomalías no se soporta en un gráfico de línea con una leyenda, varios valores o valores secundarios, por lo que una medida con el tiempo funciona."
+ },
+ "PL300-RPT-032": {
+  "question": "Un gráfico de línea muestra sólo tres puntos de datos. ¿Puede encender la detección de anomalías para él?",
+  "optionA": "Sí, tres puntos son suficientes",
+  "optionB": "No, necesita al menos diez puntos",
+  "optionC": "Sí, funciona con cualquier número",
+  "optionD": "No, necesita al menos cuatro puntos",
+  "explanation": "La detección de anomalías necesita al menos cuatro puntos de datos."
+ },
+ "PL300-USE-001": {
+  "question": "¿Qué artículo almacena un marcador Power BI NO?",
+  "optionA": "Posiciones visuales",
+  "optionB": "Filtros y rodajas",
+  "optionC": "Orden ordenada",
+  "optionD": "Ubicación del perforación",
+  "explanation": "Un marcador almacena la página, filtros, rebanadas, orden de búsqueda, ubicación de taladro, visibilidad de panel de selección y foco, pero no posiciones visuales."
+ },
+ "PL300-USE-002": {
+  "question": "Un marcador debe cambiar un gráfico para una tabla sin cambiar ningún rebanado. ¿Qué opción de marcar apaga?",
+  "optionA": "Visualización",
+  "optionB": "Datos",
+  "optionC": "Página actual",
+  "optionD": "Todas las visuales",
+  "explanation": "Apague la opción Datos de un marcador lo mantiene desde el cambio de filtros y rebanados, que se adapta a los marcadores que solo cambian de opinión."
+ },
+ "PL300-USE-003": {
+  "question": "Se ha apagado la opción de una página actual de marcador. ¿Dónde se aplican sus ajustes cuando un espectador la selecciona?",
+  "optionA": "Página donde se creó",
+  "optionB": "Primera página del informe",
+  "optionC": "Cualquier página en la que el espectador está",
+  "optionD": "Cada página de una vez",
+  "explanation": "Con la opción de página actual de un marcador, sus ajustes se aplican a cualquier página en la que esté el espectador."
+ },
+ "PL300-USE-004": {
+  "question": "Agrega un rebanador a una página que ya tiene marcadores. ¿Qué le pasa al rebanado cuando se selecciona uno de esos marcadores?",
+  "optionA": "Conserva su selección",
+  "optionB": "Está oculta desde la vista",
+  "optionC": "Se elimina de la página",
+  "optionD": "Su selección está despejada",
+  "explanation": "Agregar un rebanador a una página que ya tiene marcadores aclara que rebanar cuando se seleccionan esos marcadores."
+ },
+ "PL300-USE-005": {
+  "question": "Mientras edita un informe en Power BI Desktop, ¿cómo sigue la acción de un botón?",
+  "optionA": "Pulsa Ctrl y seleccione",
+  "optionB": "Haga doble clic en el botón",
+  "optionC": "Presionar el cambio y seleccionarlo",
+  "optionD": "Haga clic derecho y seleccione Run",
+  "explanation": "Para seguir un botón mientras se edita en Power BI Desktop, presione Ctrl y seleccionelo."
+ },
+ "PL300-USE-006": {
+  "question": "Un objeto visual de resumen utiliza Product[Name]. ¿Dónde debe colocarse ese campo para que los usuarios puedan acceder a una página de detalles mediante la obtención de detalles?",
+  "optionA": "Filtros de perforación página Resumen",
+  "optionB": "Filtros de perforación de página de detalle",
+  "optionC": "Filtros de página de detalle",
+  "optionD": "Filtros visuales de página de resumen",
+  "explanation": "La página de detalles necesita el campo desde la fuente visual en sus filtros Drillthrough bien. Power BI añade el botón Atrás cuando agrega el campo."
+ },
+ "PL300-USE-007": {
+  "question": "Una página de perforación utiliza al Cliente como su campo de perforación. ¿Cuándo se ofrece Drill en otra visual?",
+  "optionA": "Cuando esa imagen es una tabla",
+  "optionB": "Cuando se activa el informe cruzado",
+  "optionC": "Cuando ese visual incluye al Cliente",
+  "optionD": "Cuando un cortador filtra al cliente",
+  "explanation": "El perforador se ofrece sólo cuando el campo de perforación está en la fuente visual."
+ },
+ "PL300-USE-008": {
+  "question": "¿Qué condición debe cumplirse para el taladro de retransportación en Power BI?",
+  "optionA": "Ambos informes se abren en Power BI Desktop",
+  "optionB": "Ambos informes usando un tema",
+  "optionC": "Informe de la fuente compartido por enlace",
+  "optionD": "Ambos informes en un espacio de trabajo",
+  "explanation": "El simulacro de informes cruzados necesita tanto informes en el mismo espacio de trabajo como la opción activada en el informe de destino, y funciona sólo en el servicio."
+ },
+ "PL300-USE-009": {
+  "question": "Un diseñador está preparando una página de reporte de herramientas. ¿Cuál de la barra deslizante Tooltip y la plantilla de lona Tooltip son necesarios?",
+  "optionA": "Deslizador Page Information solo",
+  "optionB": "Plantilla de lienzos solamente",
+  "optionC": "Tanto el deslizador como la plantilla",
+  "optionD": "Ni el deslizador ni la plantilla",
+  "explanation": "Enciende el elemento Tooltip en Page Information. La plantilla de lona Tooltip ajusta las dimensiones, pero cualquier tamaño de página puede funcionar."
+ },
+ "PL300-USE-010": {
+  "question": "Los usuarios quieren hacer clic con el botón derecho en un producto en un gráfico y abrir detalles filtrados a ese producto, con rodajas que pueden ajustar. ¿Qué debe crear el autor del informe?",
+  "optionA": "Reportar página herramientatip",
+  "optionB": "Página de perforación",
+  "optionC": "Reportar marca",
+  "optionD": "Pagina navegante",
+  "explanation": "Una página de perforación recibe el producto seleccionado como filtro y soporta rebanadas interactivas. Un punta de la página de informe no puede aceptar selecciones de rebanado."
+ },
+ "PL300-USE-011": {
+  "question": "En el panel de rodajas Sync, ¿qué controla la columna Visible?",
+  "optionA": "Páginas en las que se aplica su selección",
+  "optionB": "Usuarios que pueden ver el rebanador",
+  "optionC": "Páginas donde aparece el rebanador",
+  "optionD": "Si el cortador muestra un encabezado",
+  "explanation": "La columna Sync establece donde se aplican las selecciones y los conjuntos de columna Visible donde aparece el rebanador."
+ },
+ "PL300-USE-012": {
+  "question": "Para la página 3, un cortador de Región ha comprobado Sync y Visible descompuesto. ¿Qué sucede cuando un usuario selecciona Oeste en la página 1?",
+  "optionA": "Página 3 se mantiene sin cambios y oculta el cortador",
+  "optionB": "Página 3 filtros a West y muestra el cortador",
+  "optionC": "Página 3 muestra el Oeste pero deja sus gráficos sin cambios",
+  "optionD": "Página 3 filtros a West sin mostrar el cortador",
+  "explanation": "Controles sincronizados que las páginas reciben la selección. Un rebanador sincronizado oculto todavía filtra página 3."
+ },
+ "PL300-USE-013": {
+  "question": "Dos rebanadores separados en diferentes páginas deben permanecer en sincronización. ¿Qué necesitan bajo opciones avanzadas?",
+  "optionA": "Mismo nombre de grupo",
+  "optionB": "Mismo texto del título",
+  "optionC": "El mismo campo bien orden",
+  "optionD": "Mismo estilo de la rodaja",
+  "explanation": "Las rodajas separadas permanecen en sincronía cuando comparten el mismo nombre de grupo bajo opciones avanzadas."
+ },
+ "PL300-USE-014": {
+  "question": "¿Cuál es la longitud máxima del texto alt en una pantalla de Power BI?",
+  "optionA": "100 caracteres",
+  "optionB": "250 caracteres",
+  "optionC": "500 caracteres",
+  "optionD": "1.000 caracteres",
+  "explanation": "Texto de Alt sobre un Power BI visual se limita a 250 caracteres."
+ },
+ "PL300-USE-015": {
+  "question": "¿Dónde se fija la ficha orden de los visuales y se esconden formas decorativas de ella?",
+  "optionA": "Formato de panel",
+  "optionB": "Marcas pane",
+  "optionC": "Panel de selección",
+  "optionD": "Filtros pane",
+  "explanation": "El pedido de la pestaña se establece en el panel de selección, donde los elementos decorativos pueden ser ocultos del orden de la pestaña."
+ },
+ "PL300-USE-016": {
+  "question": "¿Qué relación de contraste mínimo entre texto y fondo pide la guía de accesibilidad Power BI de Microsoft?",
+  "optionA": "2.5:1",
+  "optionB": "1.5:1",
+  "optionC": "6:1",
+  "optionD": "4.5:1",
+  "explanation": "La guía de accesibilidad de Microsoft pide al menos una relación de contraste de 4.5:1 entre texto y fondo."
+ },
+ "PL300-USE-017": {
+  "question": "¿Qué teclado abre una tabla de lectura de pantallas de los datos de un visual?",
+  "optionA": "Alt+Shift+F11",
+  "optionB": "Ctrl+Shift+F11",
+  "optionC": "Alt+F11",
+  "optionD": "Ctrl+Alt+T",
+  "explanation": "Alt+Shift+F11 abre una tabla de datos de una imagen que se ajusta a la orden visual."
+ },
+ "PL300-USE-018": {
+  "question": "Las figuras clave aparecen sólo en un artículo de la página de informe. ¿Por qué es que un problema para los usuarios de lectores de pantalla?",
+  "optionA": "Las herramientas descomponen el orden de la pestaña",
+  "optionB": "Los lectores de pantalla no pueden leer esas herramientas",
+  "optionC": "El texto de la herramienta oculta el texto de la alt",
+  "optionD": "Las puntas de la herramienta apagan el modo de contraste alto",
+  "explanation": "Los lectores de pantalla no pueden leer el artículo de la página de reporte, por lo que la información que necesitan no debe estar solamente en un campo de herramientas."
+ },
+ "PL300-USE-019": {
+  "question": "Sin permiso de edición, ¿qué puede hacer un lector con Personalizar visuales?",
+  "optionA": "Agregar nuevas medidas al modelo",
+  "optionB": "Cambiar el tema del informe",
+  "optionC": "Cambiar el tipo visual y los campos de intercambio",
+  "optionD": "Publicar cambios para todos los lectores",
+  "explanation": "Personalizar visuales permite a los lectores cambiar el tipo visual, cambiar los campos y cambiar la agregación sin permiso de edición, ahorrando cambios como marcadores personales."
+ },
+ "PL300-USE-020": {
+  "question": "¿En qué dispositivo un lector puede NO utilizar Personalizar visuales?",
+  "optionA": "Cuadro",
+  "optionB": "Navegador de escritorio",
+  "optionC": "Mac navegador",
+  "optionD": "Teléfono",
+  "explanation": "Personalizar visuales es compatible con tabletas pero no con teléfonos."
+ },
+ "PL300-USE-021": {
+  "question": "Cada tabla en el modelo de informe utiliza Importación. ¿Puede encender la página automática refrescación?",
+  "optionA": "No, necesita DirectQuery o una fuente en vivo",
+  "optionB": "Sí, a cualquier intervalo fijo",
+  "optionC": "Sí, pero sólo cada 30 minutos",
+  "optionD": "No, necesita la capacidad Premium primero",
+  "explanation": "No se puede utilizar una actualización automática de páginas para tablas de importación. Necesita DirectQuery u otra fuente en vivo."
+ },
+ "PL300-USE-022": {
+  "question": "En un espacio de trabajo de capacidad compartida, ¿cuál es el intervalo más corto para un refrigerio automático de página de intervalor fijo?",
+  "optionA": "Cada 1 minuto",
+  "optionB": "Cada 30 minutos",
+  "optionC": "Cada 5 minutos",
+  "optionD": "Cada 60 minutos",
+  "explanation": "En un espacio de trabajo de capacidad compartida, un refrigerio automático de página de intervalo fijo no puede funcionar más a menudo que cada 30 minutos."
+ },
+ "PL300-USE-023": {
+  "question": "Un modelo de capacidad Premium utiliza la actualización de página de detección de cambios. ¿Cuántas medidas de detección de cambios pueden tener el modelo?",
+  "optionA": "Dos",
+  "optionB": "Una por página",
+  "optionC": "Uno",
+  "optionD": "Uno por informe",
+  "explanation": "Cambiar página de detección de necesidades de actualización Premium, Fabric o PPU y permite una medida de detección de cambio por modelo."
+ },
+ "PL300-USE-024": {
+  "question": "Un informe tiene un diseño móvil. ¿Qué muestra la aplicación móvil Power BI cuando el teléfono se convierte en paisaje?",
+  "optionA": "Diseño móvil, escalado más ancho",
+  "optionB": "Diseño móvil sólo",
+  "optionC": "Vista de panel",
+  "optionD": "Diseño estándar",
+  "explanation": "Las aplicaciones móviles muestran el diseño móvil de un informe con el teléfono en retrato y el diseño estándar en paisaje."
+ },
+ "PL300-MNG-001": {
+  "question": "Un administrador debe eliminar a 2 usuarios de un espacio de trabajo y cambiar el papel de otro usuario. ¿Qué papel del espacio de trabajo puede hacer esto?",
+  "optionA": "Admin",
+  "optionB": "Member",
+  "optionC": "Contributor",
+  "optionD": "Viewer",
+  "explanation": "Sólo un administrador del espacio de trabajo puede actualizar o eliminar el espacio de trabajo y eliminar a los usuarios o cambiar sus roles."
+ },
+ "PL300-MNG-002": {
+  "question": "Un miembro del espacio de trabajo quiere añadir un colega al espacio de trabajo. ¿Qué roles puede dar el Miembro?",
+  "optionA": "Admin o inferior",
+  "optionB": "Miembro o menor",
+  "optionC": "Contributor o inferior",
+  "optionD": "Sólo mirador",
+  "explanation": "Un miembro del espacio de trabajo puede agregar usuarios con permiso de Miembro o menor, pero no puede eliminar usuarios."
+ },
+ "PL300-MNG-003": {
+  "question": "¿Qué roles del espacio de trabajo pueden publicar la aplicación del espacio de trabajo y cambiar sus permisos?",
+  "optionA": "Solo administrador",
+  "optionB": "Administrador, miembro y colaborador",
+  "optionC": "Admin y Member",
+  "optionD": "Member y Contributor",
+  "explanation": "Admins y Miembros pueden publicar, despublicar y cambiar los permisos para la aplicación del espacio de trabajo. Los contribuyentes no pueden."
+ },
+ "PL300-MNG-004": {
+  "question": "¿Cuál es el papel más bajo en el espacio de trabajo que puede impune una aplicación del espacio de trabajo?",
+  "optionA": "Contributor",
+  "optionB": "Viewer",
+  "optionC": "Admin",
+  "optionD": "Member",
+  "explanation": "Los administradores y Miembros pueden publicar e impune la aplicación del espacio de trabajo, por lo que el Miembro es el papel más bajo que puede. Los colaboradores no pueden."
+ },
+ "PL300-MNG-005": {
+  "question": "¿Cuándo puede un distribuidor de espacio de trabajo actualizar la aplicación del espacio de trabajo?",
+  "optionA": "Cuando un administrador permite a los colaboradores",
+  "optionB": "Cuando un Miembro aprueba cada cambio",
+  "optionC": "Nunca, ya que sólo los administradores pueden",
+  "optionD": "Siempre que publican un informe",
+  "explanation": "Un Distribuidor puede actualizar la aplicación del espacio de trabajo sólo cuando un Administrador permite a los Distribuidores hacerlo."
+ },
+ "PL300-MNG-006": {
+  "question": "Un espectador de espacio de trabajo necesita Analyze en Excel. ¿Qué permiso adicional sobre el modelo semántico es requerido?",
+  "optionA": "Reshare",
+  "optionB": "Build",
+  "optionC": "Write",
+  "optionD": "Read",
+  "explanation": "Grant Construye el modelo semántico a un espectador que necesita analizarlo en Excel."
+ },
+ "PL300-MNG-007": {
+  "question": "¿Qué papel de licencia y espacio de trabajo necesita un usuario para suscribir a otras personas a un informe?",
+  "optionA": "Licencia gratuita, función de espectador",
+  "optionB": "Pro o PPU, función de espectador",
+  "optionC": "Pro o PPU, Contributor o superior",
+  "optionD": "Licencia gratuita, función de administrador",
+  "explanation": "Subscribir a otras personas a un informe necesita una licencia Pro o PPU y el papel de Contributor o superior."
+ },
+ "PL300-MNG-008": {
+  "question": "¿Cuántas aplicaciones de espacio de trabajo pueden tener un espacio de trabajo Power BI, y cuántos públicos pueden tener esa aplicación del espacio de trabajo?",
+  "optionA": "Una aplicación, hasta 10 audiencias",
+  "optionB": "Cinco aplicaciones, hasta 25 audiencias",
+  "optionC": "Cualquier número de aplicaciones, 1 audiencia cada una",
+  "optionD": "Una aplicación, hasta 25 audiencias",
+  "explanation": "Un espacio de trabajo puede tener una aplicación de espacio de trabajo, y esa aplicación puede tener hasta 25 audiencias."
+ },
+ "PL300-MNG-009": {
+  "question": "Cambias un informe en un espacio de trabajo que tiene una aplicación publicada del espacio de trabajo. ¿Cuándo los usuarios de la aplicación del espacio de trabajo ven el cambio?",
+  "optionA": "Después de que alguien seleccione la aplicación Actualizar",
+  "optionB": "Tan pronto como se guarde el informe",
+  "optionC": "Después de la próxima actualización programada",
+  "optionD": "Dentro de 24 horas automáticamente",
+  "explanation": "Los cambios en el espacio de trabajo alcanzan a los usuarios de aplicaciones del espacio de trabajo sólo después de que alguien seleccione Actualizar la aplicación."
+ },
+ "PL300-MNG-010": {
+  "question": "Publica una aplicación de espacio de trabajo. Más tarde añade un nuevo informe al espacio de trabajo y actualiza la aplicación. ¿Qué ve la audiencia de la aplicación del nuevo informe?",
+  "optionA": "Se muestra por cada audiencia",
+  "optionB": "Se mantiene escondido hasta que lo desvíes",
+  "optionC": "Muestra sólo para el primer público",
+  "optionD": "Sustituye la página de inicio de la aplicación",
+  "explanation": "El contenido añadido a un espacio de trabajo después de que se publique su aplicación del espacio de trabajo se oculta de cada audiencia hasta que no esté oculta."
+ },
+ "PL300-MNG-011": {
+  "question": "Los usuarios con licencia gratuita deben ver una aplicación del espacio de trabajo. ¿En qué capacidad debe estar el espacio de trabajo?",
+  "optionA": "Fabric F2 o más grande",
+  "optionB": "Capacidad compartida con autores Pro",
+  "optionC": "Premium o Fabric F64 o más grande",
+  "optionD": "Premium por usuario",
+  "explanation": "Los usuarios con licencia gratuita pueden ver una aplicación sólo cuando su espacio de trabajo está en Premium o Fabric F64 o mayor capacidad."
+ },
+ "PL300-MNG-012": {
+  "question": "Comparte un informe por enlace y mantiene la configuración de enlaces predeterminada. ¿Qué pueden hacer los receptores?",
+  "optionA": "Construir, pero no reshare",
+  "optionB": "Reshare y construya",
+  "optionC": "Ni reshare ni construya",
+  "optionD": "Reshare, pero no construya",
+  "explanation": "Cuando un informe se comparte por enlace, el repartimiento se permite el intercambio por defecto y el permiso de Build no lo es. Los beneficiarios pueden compartir el informe, pero no pueden construir su propio contenido en sus datos a menos que incluya Build en la configuración del enlace."
+ },
+ "PL300-MNG-013": {
+  "question": "Un usuario invitado abre un enlace compartido de personas en su organización con un informe. ¿Qué pasa?",
+  "optionA": "El enlace no funciona para ellos",
+  "optionB": "Tienen acceso solo lectura",
+  "optionC": "Tienen acceso después de registrarse",
+  "optionD": "Pueden ver pero no exportar",
+  "explanation": "Una gente en su enlace compartir organización no funciona para los usuarios invitados."
+ },
+ "PL300-MNG-014": {
+  "question": "Escondas una tabla sensible y una página antes de compartir un informe. ¿Esos datos están protegidos de los destinatarios?",
+  "optionA": "Sí, tablas escondido no puede ser preguntado",
+  "optionB": "No, pueden leer el modelo semántico",
+  "optionC": "Sí, una vez que la página también está oculta",
+  "optionD": "No, a menos que compartas con personas específicas",
+  "explanation": "Compartir un informe también da acceso a su modelo semántico, y ocultar tablas o páginas no protege esos datos."
+ },
+ "PL300-MNG-015": {
+  "question": "¿Qué tipo de modelo semántico necesita un refrescar datos programados en Power BI?",
+  "optionA": "DirectQuery",
+  "optionB": "Conexión en vivo",
+  "optionC": "Import",
+  "optionD": "Cada modelo en el espacio de trabajo",
+  "explanation": "Sólo los modelos de importación semántica necesitan un refresco de datos programado. DirectQuery y modelos de conexión en vivo consultan la fuente en cada interacción."
+ },
+ "PL300-MNG-016": {
+  "question": "Un modelo importa datos sólo de Azure SQL Database. ¿Necesita una puerta de entrada para refrescar en el servicio?",
+  "optionA": "Sí, una puerta de entrada de movimiento personal",
+  "optionB": "Sí, una puerta de entrada estándar en el local",
+  "optionC": "No, a menos que el refresco funcione por hora",
+  "optionD": "No, una fuente de nube no necesita nada",
+  "explanation": "Una fuente de nube como Azure SQL Database no necesita puerta de entrada, a menos que se combine en una consulta con una fuente que necesita una."
+ },
+ "PL300-MNG-017": {
+  "question": "Un modelo semántico utiliza dos fuentes SQL Server en el local. ¿Qué debe ser verdad para refrescar?",
+  "optionA": "Ambas fuentes en la misma puerta de entrada",
+  "optionB": "Una puerta de entrada para cada fuente",
+  "optionC": "Puerta personal para una fuente",
+  "optionD": "Puerta para la fuente más grande solamente",
+  "explanation": "Un modelo semántico puede usar sólo una conexión de puerta de entrada, por lo que todas sus fuentes en locales deben estar en la misma puerta de entrada."
+ },
+ "PL300-MNG-018": {
+  "question": "¿Para quién es una puerta de entrada de movimiento personal?",
+  "optionA": "Equipo que comparte fuentes de datos",
+  "optionB": "Un usuario que no comparte fuentes de datos",
+  "optionC": "Administradores que gestionan muchos modelos",
+  "optionD": "Usuarios de informes de DirectQuery",
+  "explanation": "Una puerta de entrada de movimiento personal sirve a un usuario que no necesita compartir fuentes de datos."
+ },
+ "PL300-MNG-019": {
+  "question": "¿Cuántas actualizaciones programadas al día pueden tener un modelo semántico en la capacidad Premium, PPU o Fabric?",
+  "optionA": "8",
+  "optionB": "24",
+  "optionC": "48",
+  "optionD": "96",
+  "explanation": "El refresco programado funciona hasta 8 veces al día en capacidad compartida y 48 veces al día en Premium, PPU o Fabric."
+ },
+ "PL300-MNG-020": {
+  "question": "Un modelo de capacidad compartida ha programado 8 refrescos. ¿Puede un usuario todavía utilizar Refresh ahora en el servicio?",
+  "optionA": "No, se alcanza el límite diario",
+  "optionB": "Sí, pero sólo una vez más hoy",
+  "optionC": "No, no hasta la medianoche UTC",
+  "optionD": "Sí, está fuera del límite diario",
+  "explanation": "El refresco ahora en el servicio no cuenta con los 8 refrescos programados al día con capacidad compartida."
+ },
+ "PL300-MNG-021": {
+  "question": "¿Cuándo Power BI apaga el programa de refresco de un modelo semántico debido a fallas?",
+  "optionA": "Después de cuatro fallas seguidas",
+  "optionB": "Después de dos fallas seguidas",
+  "optionC": "Después de diez fracasos en una semana",
+  "optionD": "Después de ocho fracasos seguidos",
+  "explanation": "Power BI apaga un programa de actualización después de cuatro fallos consecutivos, o después de un error como credenciales caducadas."
+ },
+ "PL300-MNG-022": {
+  "question": "En la capacidad compartida, ¿cuánto tiempo debe un modelo semántico de refresco terminar?",
+  "optionA": "5 horas",
+  "optionB": "2 horas",
+  "optionC": "30 minutos",
+  "optionD": "24 horas",
+  "explanation": "Un refresco sobre la capacidad compartida debe terminar dentro de 2 horas, y en Premium dentro de 5 horas."
+ },
+ "PL300-MNG-023": {
+  "question": "¿Qué usuarios del espacio de trabajo restringen la seguridad de nivel de fila?",
+  "optionA": "Contribuyentes",
+  "optionB": "Miembros",
+  "optionC": "Visores",
+  "optionD": "Personal",
+  "explanation": "La seguridad de nivel de fila solo se aplica al rol Viewer del área de trabajo. Los usuarios con los roles Admin, Member y Contributor ven todas las filas."
+ },
+ "PL300-MNG-024": {
+  "question": "Los roles RLS y sus filtros DAX se definen en Power BI Desktop. ¿Dónde se añaden miembros a los roles?",
+  "optionA": "Power BI Desktop",
+  "optionB": "Editor de Power Query",
+  "optionC": "Centro de administración de Microsoft Entra",
+  "optionD": "Servicio de Power BI",
+  "explanation": "Los roles RLS y sus filtros DAX se definen en Power BI Desktop, y los miembros se añaden a los roles en el servicio Power BI."
+ },
+ "PL300-MNG-025": {
+  "question": "En Power BI Desktop, ¿qué vuelve USERPRINCIPALNAME para el usuario registrado?",
+  "optionA": "user@domain",
+  "optionB": "DOMAIN\\user",
+  "optionC": "Nombre de la pantalla",
+  "optionD": "Objeto ID",
+  "explanation": "En Power BI Desktop, USERPRINCIPALNAME devuelve user@domain mientras USERNAME regresa DOMAIN\\user."
+ },
+ "PL300-MNG-026": {
+  "question": "¿Qué tipo de grupo no puede ser añadido como miembro de un rol de RLS?",
+  "optionA": "Grupo de seguridad",
+  "optionB": "Grupo Microsoft 365",
+  "optionC": "Grupo de distribución",
+  "optionD": "Grupo de seguridad habilitado para el correo",
+  "explanation": "Los grupos de Microsoft 365 no pueden ser agregados como miembros de un rol de RLS, mientras que los grupos de seguridad y los grupos de distribución pueden."
+ },
+ "PL300-MNG-027": {
+  "question": "Un usuario pertenece tanto a los roles de Europa como a los de Asia RLS. ¿Qué filas ve ese usuario?",
+  "optionA": "Sólo filas permitidas por ambos roles",
+  "optionB": "Filas del primer papel añadido",
+  "optionC": "Filas permitidas por cualquiera de las funciones",
+  "optionD": "No hay filas hasta que se elimina un papel",
+  "explanation": "Los roles son aditivos, por lo que un usuario en dos roles RLS ve las filas permitidas por cualquiera de los roles."
+ },
+ "PL300-MNG-028": {
+  "question": "Una relación Power BI en ambas direcciones. Sin ajustes de seguridad adicionales, ¿cómo se propaga RLS?",
+  "optionA": "En ambas direcciones",
+  "optionB": "Sólo dentro de la tabla filtrada",
+  "optionC": "En la dirección elegida por cada visual",
+  "optionD": "En una dirección",
+  "explanation": "Los filtros RLS viajan en una dirección por defecto. Bidirectional RLS requiere el filtro de seguridad de Apply separado en ambos lados de la configuración."
+ },
+ "PL300-MNG-029": {
+  "question": "Un informe con RLS es enviado por suscripción. ¿Quién RLS decide los datos en la imagen del correo electrónico?",
+  "optionA": "Propietario de suscripción",
+  "optionB": "Cada receptor",
+  "optionC": "La del administrador del área de trabajo",
+  "optionD": "Propietario del modelo semántico",
+  "explanation": "La imagen en un email de suscripción muestra datos como el RLS del propietario de la suscripción permite, no el del destinatario."
+ },
+ "PL300-MNG-030": {
+  "question": "Una suscripción debe adjuntar el informe completo como un PDF. ¿Qué es lo que necesita?",
+  "optionA": "Licencia Pro para cada destinatario",
+  "optionB": "Espacio de trabajo Premium o PPU",
+  "optionC": "Dashboard en lugar de un informe",
+  "optionD": "Informe compartido por un enlace",
+  "explanation": "Un archivo adjunto completo de PDF o PowerPoint en una suscripción necesita un espacio de trabajo Premium o PPU y es para informes, no dashboards."
+ },
+ "PL300-MNG-031": {
+  "question": "¿Cuántas suscripciones puede tener un informe Power BI?",
+  "optionA": "Hasta 10",
+  "optionB": "Hasta 50",
+  "optionC": "Hasta 24",
+  "optionD": "Hasta 100",
+  "explanation": "Un informe o un panel de control puede tener hasta 24 suscripciones."
+ },
+ "PL300-MNG-032": {
+  "question": "Una baldosa de panel viene de un modelo DirectQuery. ¿Con qué frecuencia se refresca por defecto?",
+  "optionA": "Cada 15 minutos",
+  "optionB": "Una vez al día",
+  "optionC": "Una vez por semana",
+  "optionD": "Cada hora",
+  "explanation": "Un panel de mando DirectQuery se actualiza por defecto y se puede configurar de cada 15 minutos a semana."
+ }
+}

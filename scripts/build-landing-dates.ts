@@ -93,7 +93,11 @@ for (const exam of ALL_EXAMS) {
 }
 
 for (const exam of EXAMS_V2) {
-  sources[exam.id] = [...landingFile(exam.landingPath), ...dataImports(`lib/v2/banks/${exam.id}.ts`).values()];
+  const spanish = `data/v2-es/${exam.id}.json`;
+  sources[exam.id] = [
+    ...landingFile(exam.landingPath), ...dataImports(`lib/v2/banks/${exam.id}.ts`).values(),
+    ...(existsSync(join(ROOT, spanish)) ? [spanish] : []),
+  ];
 }
 
 // A shallow clone (cloud sessions, CI checkouts) only holds recent history, so

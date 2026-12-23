@@ -1,0 +1,2011 @@
+{
+ "questions": {
+  "ISTQB-T1-001": {
+   "stem": "¿Cuáles dos factores juntos expresan un nivel de riesgo?",
+   "options": [
+    "Severidad y prioridad",
+    "Prelidad e impacto",
+    "Densidad de impacto y defecto",
+    "Prerrogativas y esfuerzos de prueba"
+   ],
+   "explanation": "Un riesgo se caracteriza por su probabilidad (probabilidad de ocurrir) y su impacto (el daño si lo hace). Juntos expresan el nivel de riesgo."
+  },
+  "ISTQB-T1-002": {
+   "stem": "En el desarrollo impulsado por pruebas, ¿qué sucede justo después de que se escriba una nueva prueba?",
+   "options": [
+    "La prueba se refactoriza",
+    "Se han convenido criterios de aceptación",
+    "El código está escrito para aprobarlo",
+    "La prueba se une al proceso CI"
+   ],
+   "explanation": "En TDD la prueba se escribe primero, luego el código se escribe para satisfacerla, y luego ambos se refactorizan."
+  },
+  "ISTQB-T1-003": {
+   "stem": "¿Qué prueba logra la cobertura de declaración del 100% de este código?\n\n$$\\begin{array}{l}\\texttt{READ a}\\\\\\texttt{READ b}\\\\\\texttt{IF a > b THEN}\\\\\\texttt{\\ \\ PRINT a}\\\\\\texttt{ENDIF}\\\\\\texttt{PRINT b}\\end{array}$$",
+   "options": [
+    "a = 0, b = 1",
+    "a = 4, b = 4",
+    "a = 2, b = 5",
+    "a = 5, b = 2"
+   ],
+   "explanation": "Sólo una prueba donde el a es mayor que b ejecuta PRINT a dentro de la IF. Con un = 5 y b = 2 cada declaración se ejecuta; las otras pruebas saltan esa declaración."
+  },
+  "ISTQB-T1-004": {
+   "stem": "Un equipo ha gestionado la misma suite de regresión sin cambios durante dos años, y ya no encuentra nuevos defectos. ¿Qué principio explica esto?",
+   "options": [
+    "Pruebas desgastadas",
+    "El examen depende del contexto",
+    "Es imposible realizar pruebas exhaustivas",
+    "Los defectos se agrupan juntos"
+   ],
+   "explanation": "Los exámenes que se repiten muchas veces se vuelven menos eficaces para encontrar nuevos defectos, por lo que los datos de pruebas y pruebas necesitan actualizar. La prueba exhaustiva es imposible es sobre alcance, no repetición."
+  },
+  "ISTQB-T1-005": {
+   "stem": "¿Por qué los casos de prueba de caja negra siguen siendo útiles cuando la implementación cambia pero el comportamiento requerido no lo hace?",
+   "options": [
+    "Ellos prueban sólo la interfaz de usuario",
+    "Vienen de la experiencia de los probadores",
+    "No dependen del código",
+    "Siempre están automatizados"
+   ],
+   "explanation": "Las técnicas de caja negra se basan en el comportamiento especificado sin referencia a la estructura interna, por lo que los casos de prueba son independientes de cómo se implementa el software."
+  },
+  "ISTQB-T1-006": {
+   "stem": "¿Qué papel de revisión media, gestiona el tiempo y mantiene la reunión segura para que todos hablen?",
+   "options": [
+    "Moderador",
+    "Líder de la revisión",
+    "Gerente",
+    "Escriba"
+   ],
+   "explanation": "El moderador (facilitador) garantiza que las reuniones de examen se celebren de manera eficaz, incluida la mediación, la gestión del tiempo y un entorno seguro."
+  },
+  "ISTQB-T1-007": {
+   "stem": "Para una tarea de prueba, los expertos dan más optimista 4, más probable 10 y la mayoría pesimista 22 días-persona. Usando E = (a + 4m + b) / 6, ¿cuál es la estimación en días-persona?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "explanation": "E = (4 + 4 x 10 + 22) / 6 = 66 / 6 = 11 días-persona. 12 es el promedio de las tres cifras y 10 es sólo el valor más probable."
+  },
+  "ISTQB-T1-008": {
+   "stem": "¿Qué actividad de prueba responde a la pregunta \"¿cómo probar?\"",
+   "options": [
+    "Análisis de pruebas",
+    "Supervisión de pruebas",
+    "Planificación de ensayos",
+    "Diseño de prueba"
+   ],
+   "explanation": "El diseño de prueba elabora las condiciones de prueba en casos de prueba y otros testware, respondiendo a cómo probar. El análisis de pruebas responde a qué probar."
+  },
+  "ISTQB-T1-009": {
+   "stem": "¿Cuál es el riesgo de proyecto?",
+   "options": [
+    "La página de inicio de sesión es lenta",
+    "El proveedor de herramientas se va a bancar",
+    "Un formulario permite la inyección SQL",
+    "Los totales fiscales se calculan erróneamente"
+   ],
+   "explanation": "Los riesgos del proyecto son la gestión y el control del proyecto, incluyendo problemas de proveedores como un fallo o una quiebra de terceros. Cálculos errados, respuestas lentas y agujeros de seguridad son riesgos de producto."
+  },
+  "ISTQB-T1-010": {
+   "stem": "¿Qué práctica es un ejemplo de cambio a la izquierda?",
+   "options": [
+    "Análisis estadístico antes de la ejecución",
+    "Pruebas de regresión agregadas después de go-live",
+    "Pruebas de rendimiento izquierda a prueba de sistema",
+    "Aceptación del usuario después de la liberación"
+   ],
+   "explanation": "El cambio izquierda significa la prueba anterior en el SDLC, por ejemplo, revisar las especificaciones, escribir pruebas antes del código y ejecutar análisis estático antes de la prueba dinámica."
+  },
+  "ISTQB-T1-011": {
+   "stem": "¿Cuál es el número mínimo de casos de prueba para la cobertura de rama del 100% de este código?\n\n$$\\begin{array}{l}\\texttt{IF x > 0 THEN}\\\\\\texttt{\\ \\ y = 1}\\\\\\texttt{ELSE}\\\\\\texttt{\\ \\ y = 2}\\\\\\texttt{ENDIF}\\\\\\texttt{IF z > 0 THEN}\\\\\\texttt{\\ \\ w = 1}\\\\\\texttt{ENDIF}\\end{array}$$",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "Cada decisión tiene un resultado verdadero y falso. Una prueba con x √≥ 0 y z √≥ 0 y otra con x י= 0 y z י 0 cubriendo los cuatro, por lo que 2 pruebas son suficientes."
+  },
+  "ISTQB-T1-012": {
+   "stem": "Un desarrollador malinterpreta un requisito y códigos un 15% de descuento en lugar del 5%. Al realizar el registro, los clientes son sobrecargados. ¿Cuál es el sobrecargo?",
+   "options": [
+    "Un error",
+    "Un defecto",
+    "Un fracaso",
+    "Una causa raíz"
+   ],
+   "explanation": "El error de lectura es el error (un error humano), el descuento incorrecto en el código es el defecto, y el cargo equivocado visto cuando el código se ejecuta es el fracaso."
+  },
+  "ISTQB-T1-013": {
+   "stem": "Un campo de cantidad de pedido rechaza 0 y valores negativos. Pedidos de 1 a 49 no obtienen descuento, 50 a 199 obtener 5% de descuento, y 200 o más obtener el precio de vracs. ¿Cuántas particiones de equivalencia hay?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "explanation": "Hay una partición inválida (0 y abajo) y tres válidas (1 a 49, 50 a 199, 200 y superior), por lo que 4 particiones. Una prueba para cada una da cobertura de EP 100%."
+  },
+  "ISTQB-T1-014": {
+   "stem": "¿Qué respuesta a un riesgo de producto es la mitigación mediante pruebas?",
+   "options": [
+    "Aceptar el riesgo como es",
+    "Preparación de un plan de contingencia",
+    "Tomando en cuenta una póliza de seguro",
+    "Pruebas más independientes"
+   ],
+   "explanation": "La mitigación mediante pruebas incluye la elección de probadores calificados, un nivel apropiado de independencia, revisiones y análisis estático, técnicas y cobertura adecuadas, y pruebas dinámicas. El seguro es transferencia de riesgo."
+  },
+  "ISTQB-T1-015": {
+   "stem": "¿Qué tipo de revisión está dirigido por el autor?",
+   "options": [
+    "Inspección",
+    "Camina por el camino",
+    "Examen técnico",
+    "Auditoría"
+   ],
+   "explanation": "El autor dirige un camino y puede educar a los revisores, crear consenso y encontrar anomalías. Un examen técnico está dirigido por un moderador, y en una inspección el autor no puede liderar."
+  },
+  "ISTQB-T1-016": {
+   "stem": "¿Cuál es un criterio de entrada típico?",
+   "options": [
+    "Se alcanza el objetivo de cobertura",
+    "Las pruebas de regresión son automatizadas",
+    "Todas las pruebas de humo han pasado",
+    "Todos los defectos encontrados se reportan"
+   ],
+   "explanation": "Los criterios de entrada son condiciones previas para el inicio, como los recursos disponibles y el testware y un nivel de calidad inicial como las pruebas de humo pasadas. Los otros tres son criterios de salida típicos."
+  },
+  "ISTQB-T1-017": {
+   "stem": "Prueba de la interfaz entre una tienda web y un proveedor de pago externo ¿Cuál es el nivel de prueba?",
+   "options": [
+    "Pruebas de integración de sistemas",
+    "Pruebas de sistema",
+    "Pruebas de integración de componentes",
+    "Pruebas de aceptación"
+   ],
+   "explanation": "Las pruebas de integración de sistemas se centran en las interfaces del sistema en prueba con otros sistemas y servicios externos. Las pruebas de integración de componentes cubren las interfaces entre componentes dentro del sistema."
+  },
+  "ISTQB-T1-018": {
+   "stem": "¿Qué declaración sobre la cobertura de declaración y rama es verdad?",
+   "options": [
+    "La cobertura total de los estados da cobertura completa de las ramas",
+    "La cobertura de la rama cuenta sólo con ramas incondicionales",
+    "Siempre necesitan el mismo número de pruebas",
+    "La cobertura completa de las ramas proporciona cobertura total de declaración"
+   ],
+   "explanation": "La cobertura de la rama subsume la cobertura de declaración: la cobertura de la rama del 100% también da cobertura de declaración del 100%, pero no de otra manera, porque una IF sin ELSE puede estar completamente cubierta por declaraciones sin su rama falsa."
+  },
+  "ISTQB-T1-019": {
+   "stem": "La prueba dinámica desencadena un fracaso. ¿Qué actividad lo reproduce, diagnostica el defecto y lo elimina?",
+   "options": [
+    "Pruebas de confirmación",
+    "Depurando",
+    "Pruebas de regresión",
+    "Análisis de pruebas"
+   ],
+   "explanation": "Debugging encuentra, analiza y elimina la causa de un fallo. Las pruebas de confirmación se hacen después y comprueba que la solución funcionó."
+  },
+  "ISTQB-T1-020": {
+   "stem": "¿En qué actividad se organizan procedimientos de prueba en un calendario de ejecución de pruebas?",
+   "options": [
+    "Control y vigilancia de los ensayos",
+    "Diseño de prueba",
+    "Ejecución de pruebas",
+    "Ejecución de los ensayos"
+   ],
+   "explanation": "La implementación de pruebas crea el testware necesario para la ejecución, organiza procedimientos de prueba en suites y los organiza en un calendario de ejecución de pruebas. También construye y verifica el entorno de prueba."
+  },
+  "ISTQB-T1-021": {
+   "stem": "Un ajuste de temperatura acepta números enteros de 10 a 30. ¿Qué valores dan cobertura BVA de 100% de 2 valor de los límites de la partición válida?",
+   "options": [
+    "10, 20, 30",
+    "10, 11, 29, 30",
+    "9, 10, 30, 31",
+    "9, 10, 11, 29, 30, 31"
+   ],
+   "explanation": "En 2-valor BVA cada límite tiene dos elementos de cobertura: el valor de límite y su vecino más cercano en la partición adyacente. Eso da 9 y 10 en el límite inferior, 30 y 31 en la parte superior. El conjunto de seis-valor es de 3-valor BVA."
+  },
+  "ISTQB-T1-022": {
+   "stem": "La densidad de defectos es ¿qué tipo de métrica de prueba?",
+   "options": [
+    "Una métrica de cobertura",
+    "Un defecto métrico",
+    "Una métrica de progreso de prueba",
+    "Una métrica de calidad de producto"
+   ],
+   "explanation": "Las métricas de defectos incluyen el número y las prioridades de los defectos encontrados y fijos, densidad de defectos y porcentaje de detección de defectos."
+  },
+  "ISTQB-T1-023": {
+   "stem": "Después de una solución, un probador reelabora la prueba que exponía el defecto. ¿Qué es esto?",
+   "options": [
+    "Pruebas de confirmación",
+    "Pruebas de humo",
+    "Pruebas de regresión",
+    "Pruebas de integración de componentes"
+   ],
+   "explanation": "Las pruebas de confirmación verifican que el defecto original ha sido fijado. Las pruebas de regresión verifican que el cambio no ha roto nada más."
+  },
+  "ISTQB-T1-024": {
+   "stem": "En pruebas exploratorias basadas en sesión, ¿qué guía el probador durante el cuadro de tiempo?",
+   "options": [
+    "Un guión de prueba detallado",
+    "Un programa de ejecución de pruebas",
+    "Una mesa de decisión",
+    "Una carta de prueba"
+   ],
+   "explanation": "En las pruebas realizadas en sesión el equipo trabaja dentro de un cuadro de tiempo guiado por una carta de prueba de objetivos de prueba, y la sesión suele ser seguida por una reunión de información."
+  },
+  "ISTQB-T1-025": {
+   "stem": "¿Qué defecto es normalmente más fácil de encontrar mediante pruebas estáticas que mediante pruebas dinámicas?",
+   "options": [
+    "Código no accesible",
+    "Resultados errados en tiempo de ejecución",
+    "Un accidente bajo carga pesada",
+    "Carga de página lenta"
+   ],
+   "explanation": "Las pruebas estáticas encuentran defectos de codificación como código no alcanzable o duplicado y variables no definidas. El comportamiento del rendimiento y el tiempo de ejecución necesitan el código para ejecutar."
+  },
+  "ISTQB-T1-026": {
+   "stem": "En la pirámide de prueba, ¿cuáles son las pruebas en la capa superior como?",
+   "options": [
+    "Rápido, aislado y muchos",
+    "Rápido, de alto nivel y pocos",
+    "Despacio, alto nivel y pocos",
+    "Despacio, aislado y muchos"
+   ],
+   "explanation": "Las capas superiores tienen menor granularidad y aislamiento y tiempo de ejecución más largo. La parte superior contiene algunas pruebas lentas de extremo a extremo; la parte inferior contiene muchos pequeños, rápidos, aislados."
+  },
+  "ISTQB-T1-027": {
+   "stem": "¿Qué artículo pertenece a un informe de progreso de prueba?",
+   "options": [
+    "Experiencia adquirida para el próximo proyecto",
+    "Pruebas previstas para el próximo período",
+    "Riesgos no comprometidos en el cierre",
+    "El resumen final de la prueba"
+   ],
+   "explanation": "Los informes sobre la marcha de los trabajos se elaboran periódicamente durante los ensayos e incluyen el período de prueba, los progresos, los obstáculos, las métricas, los nuevos riesgos y las pruebas previstas."
+  },
+  "ISTQB-T1-028": {
+   "stem": "¿Qué descripción encaja en la garantía de calidad en lugar de probar?",
+   "options": [
+    "Medición de un producto contra requisitos",
+    "Orientación y corrección de productos",
+    "Una forma importante de control de calidad",
+    "Procesos orientados y preventivos"
+   ],
+   "explanation": "QA es orientado al proceso y preventivo: mejora los procesos para que un buen producto siga. El análisis es orientado al producto, correctivo y una forma de control de calidad."
+  },
+  "ISTQB-T1-029": {
+   "stem": "Las reglas de envío de una tienda son las siguientes. Un cliente que no es socio hace un pedido por un importe de 60. ¿Qué regla se pone a prueba?\n\n| Condición o acción | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| Socio | T | T | F | F |\n| Pedido superior a 100 | T | F | T | F |\n| Envío gratuito | X | X | X | |",
+   "options": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ],
+   "explanation": "Un no miembro es Miembro = F, y un total de 60 es Orden más de 100 = F. Sólo R4 tiene F para ambos, y su acción esperada no es envío gratuito."
+  },
+  "ISTQB-T1-030": {
+   "stem": "¿Qué evento activa pruebas de mantenimiento?",
+   "options": [
+    "Una retrospectiva de la huella",
+    "Migrando a una nueva plataforma",
+    "Aprobación del plan de prueba",
+    "Añadiendo un nuevo equipo al equipo"
+   ],
+   "explanation": "Las pruebas de mantenimiento se activan mediante modificaciones, mejoras o migraciones del entorno operacional y la jubilación."
+  },
+  "ISTQB-T1-031": {
+   "stem": "¿Qué artículo debe dejarse fuera de una lista de verificación para las pruebas basadas en listas de verificación?",
+   "options": [
+    "Una heurística usabilidad",
+    "Una pregunta sobre los mensajes de error",
+    "Algo que una herramienta verifica automáticamente",
+    "Un cheque que requiere etiqueta de campo mostrar"
+   ],
+   "explanation": "Las listas de verificación no deben contener elementos que pueden ser revisados automáticamente, artículos mejor adaptados como criterios de entrada o salida, o artículos demasiado generales. Cada artículo debe ser verificable por sí mismo."
+  },
+  "ISTQB-T1-032": {
+   "stem": "Un informe de defecto da un identificador, un título, los pasos de prueba, la gravedad y la prioridad. ¿Qué información clave falta?",
+   "options": [
+    "Resultados previstos y efectivos",
+    "Estimaciones de la solución del desarrollador",
+    "La causa raíz del defecto",
+    "La aprobación del director de pruebas"
+   ],
+   "explanation": "Un informe de defectos iniciado en pruebas dinámicas debe incluir los resultados esperados y reales, junto con el objeto de prueba y el medio ambiente, contexto, fecha y autor, estado y referencias."
+  },
+  "ISTQB-T1-033": {
+   "stem": "¿Qué producto de trabajo viene típicamente del análisis de pruebas?",
+   "options": [
+    "Condiciones de prueba prioritarias",
+    "Registros de prueba",
+    "Procedimientos de prueba y scripts",
+    "Pruebas de elementos ambientales"
+   ],
+   "explanation": "El análisis de pruebas produce condiciones de prueba prioritarias e informes de defectos sobre la base de pruebas. Los procedimientos de prueba y los elementos ambientales provienen de la implementación y los registros de prueba de ejecución."
+  },
+  "ISTQB-T1-034": {
+   "stem": "¿En qué actividad de revisión se da cada anomalía a un estado, un propietario y acciones?",
+   "options": [
+    "Revisión de la iniciación",
+    "Comunicación y análisis",
+    "Examen individual",
+    "Fijación y presentación de informes"
+   ],
+   "explanation": "Las anomalías no son necesariamente defectos, por lo que en la comunicación y el análisis se examinan y se les da un estado, propiedad y acciones requeridas, generalmente en una reunión de revisión."
+  },
+  "ISTQB-T1-035": {
+   "stem": "La prioridad 1 es la más alta. ¿En qué orden deben ejecutarse estos casos de prueba?\n\n| Prueba | Prioridad | Depende de |\n|---|---|---|\n| A | 3 | Ninguna |\n| B | 1 | D |\n| C | 2 | Ninguna |\n| D | 4 | Ninguna |",
+   "options": [
+    "D, C, B, A",
+    "B, C, A, D",
+    "D, B, C, A",
+    "B, D, C, A"
+   ],
+   "explanation": "B tiene la máxima prioridad pero depende de D, por lo que D debe funcionar primero, luego B. El resto sigue por prioridad: C (2), luego A (3)."
+  },
+  "ISTQB-T1-036": {
+   "stem": "¿Quién trae el nivel más alto de independencia para probar un componente?",
+   "options": [
+    "Un semestre de otro equipo",
+    "El desarrollador que lo escribió",
+    "Un par en el equipo del autor",
+    "Una empresa de pruebas externas"
+   ],
+   "explanation": "Los expertos de fuera de la organización dan una alta independencia. Un equipo de otro equipo de la misma organización da alta independencia, un par da algunos, y el autor no da ninguno."
+  },
+  "ISTQB-T1-037": {
+   "stem": "Un documento puede pasar por las siguientes transiciones válidas. Si cada secuencia empieza en Borrador, ¿cuántas secuencias de eventos se necesitan como mínimo para cubrir el 100 % de las transiciones válidas?\n\n| Origen | Evento | Destino |\n|---|---|---|\n| Borrador | enviar | En revisión |\n| En revisión | rechazar | Borrador |\n| En revisión | aprobar | Aprobado |\n| Aprobado | publicar | Publicado |",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "Una secuencia (un caso de prueba) abarca las cuatro transiciones: someter, rechazar, someter de nuevo, aprobar, publicar. Un caso de prueba único puede, y por lo general, cubrir varias transiciones."
+  },
+  "ISTQB-T1-038": {
+   "stem": "Comprobando que una búsqueda devuelve resultados en dos segundos ¿Qué tipo de prueba?",
+   "options": [
+    "Pruebas funcionales",
+    "Pruebas no funcionales",
+    "Pruebas de caja blanca",
+    "Pruebas de integración de componentes"
+   ],
+   "explanation": "El tiempo de respuesta es la eficiencia del rendimiento, una característica de calidad no funcional: se trata de lo bien que el sistema se comporta, no lo que hace."
+  },
+  "ISTQB-T1-039": {
+   "stem": "En ATDD, ¿qué casos de prueba el equipo suele escribir primero?",
+   "options": [
+    "Casos positivos para el comportamiento esperado",
+    "Casos de desempeño no funcionales",
+    "Casos que van más allá de la historia",
+    "Casos negativos para cada condición de error"
+   ],
+   "explanation": "Los primeros casos de prueba de ATDD son generalmente positivos, confirmando el comportamiento correcto sin errores. Las pruebas negativas se realizan después, luego características no funcionales. Los exámenes no deben ir más allá de la historia."
+  },
+  "ISTQB-T1-040": {
+   "stem": "¿Cuál es el riesgo de automatización de pruebas?",
+   "options": [
+    "Menos errores humanos simples",
+    "Reacción más rápida de los cambios",
+    "Dependiendo del vendedor de la herramienta",
+    "Cifras de cobertura más objetivas"
+   ],
+   "explanation": "Los riesgos incluyen expectativas poco realistas, estimaciones inexactas, sobre dependencia de la herramienta y dependencia de un proveedor que puede retirar la herramienta o dar un apoyo deficiente. Los otros son beneficios."
+  },
+  "ISTQB-T2-001": {
+   "stem": "En una evaluación cuantitativa de riesgo, la probabilidad de riesgo es de 0,25 y el impacto es de 40. ¿Cuál es el nivel de riesgo?",
+   "options": [
+    "0.25",
+    "10",
+    "40",
+    "160"
+   ],
+   "explanation": "En el enfoque cuantitativo el nivel de riesgo se multiplica por impacto: 0,25 x 40 = 10. La división da 160."
+  },
+  "ISTQB-T2-002": {
+   "stem": "¿Qué enfoque expresa el comportamiento deseado como casos de lengua natural, generalmente en formato Given/When/Then?",
+   "options": [
+    "FDD",
+    "DDD",
+    "TDD",
+    "BDD"
+   ],
+   "explanation": "BDD expresa el comportamiento deseado en un lenguaje natural simple que los interesados pueden leer, generalmente Given/When/Then, y los casos se convierten en pruebas ejecutables."
+  },
+  "ISTQB-T2-003": {
+   "stem": "Un componente tiene 40 declaraciones ejecutables. Prueba A ejercicios 28 de ellos y prueba B ejercicios 30, con 22 corren por ambos. ¿Qué cobertura de declaración dan A y B juntos?",
+   "options": [
+    "55%",
+    "70%",
+    "75%",
+    "90%"
+   ],
+   "explanation": "Juntos las pruebas funcionan 28 + 30 - 22 = 36 declaraciones distintas, y 36 / 40 = 90%. Prueba A sola da 70% y prueba B solo 75%."
+  },
+  "ISTQB-T2-004": {
+   "stem": "En funcionamiento, la mayoría de los fallos reportados provienen de 3 de los 40 módulos de una aplicación. ¿Qué principio ilustra esto?",
+   "options": [
+    "Pruebas desgastadas",
+    "El examen depende del contexto",
+    "Los defectos se agrupan juntos",
+    "Pruebas tempranas ahorra tiempo y dinero"
+   ],
+   "explanation": "Un pequeño número de componentes suele tener la mayoría de los defectos, un ejemplo del principio Pareto. Los grupos predecidos y observados alimentan pruebas basadas en el riesgo."
+  },
+  "ISTQB-T2-005": {
+   "stem": "¿Cuál categoría de técnica de prueba depende más de las habilidades del probador y complementa a los demás?",
+   "options": [
+    "Experiencia basada en",
+    "Base de la especificación",
+    "Estructura basada",
+    "Colaboración"
+   ],
+   "explanation": "Las técnicas basadas en la experiencia utilizan el conocimiento y la experiencia del probador, por lo que su eficacia depende en gran medida de la habilidad. Pueden encontrar defectos que las técnicas de caja negra y caja blanca pierden."
+  },
+  "ISTQB-T2-006": {
+   "stem": "¿Qué declaración es verdadera de una inspección?",
+   "options": [
+    "El autor dirige la reunión",
+    "El autor no puede ser el escriba",
+    "No necesita salida documentada",
+    "Preparación individual es opcional"
+   ],
+   "explanation": "Una inspección es el tipo de revisión más formal y sigue el proceso completo. El autor no puede actuar como líder de revisión o escriba, y se recogen métricas."
+  },
+  "ISTQB-T2-007": {
+   "stem": "En proyectos anteriores, la relación de esfuerzo de desarrollo a prueba de 5:2 se mantiene estable. El desarrollo se estima ahora en 750 días-persona. ¿Cuál es el esfuerzo estimado de prueba en días-persona?",
+   "options": [
+    "150",
+    "214",
+    "300",
+    "1875"
+   ],
+   "explanation": "El esfuerzo de prueba es 2/5 de esfuerzo de desarrollo: 750 x 2 / 5 = 300 días-persona. 1875 viene de invertir la relación y 214 de dividir por el total de 7 partes."
+  },
+  "ISTQB-T2-008": {
+   "stem": "¿Se llama qué chequeo continuo de todas las actividades de prueba contra el plan?",
+   "options": [
+    "Control de pruebas",
+    "Análisis de pruebas",
+    "Finalización de los exámenes",
+    "Supervisión de pruebas"
+   ],
+   "explanation": "El control de pruebas verifica todas las actividades de prueba y compara el progreso real con el plan. El control de pruebas toma las acciones necesarias para cumplir los objetivos de prueba."
+  },
+  "ISTQB-T2-009": {
+   "stem": "¿Cuál es el riesgo de producto?",
+   "options": [
+    "Falta de testadores",
+    "Tiempo de respuesta insuficiente",
+    "Estimaciones de esfuerzo inexactas",
+    "Un ambiente de prueba tardía"
+   ],
+   "explanation": "Los riesgos de producto se relacionan con las características de calidad del producto, como el tiempo de respuesta deficiente o la funcionalidad incorrecta. La escasez de personal, malas estimaciones y entornos tardíos son riesgos de proyecto."
+  },
+  "ISTQB-T2-010": {
+   "stem": "¿Qué es un beneficio de prueba de DevOps?",
+   "options": [
+    "En general, se necesitan pruebas de componentes menores",
+    "No hay canalización para mantener",
+    "Reacción rápida sobre la calidad del código",
+    "No hay pruebas manuales en absoluto"
+   ],
+   "explanation": "DevOps da una rápida retroalimentación sobre la calidad del código y sobre si los cambios rompen el código existente. Se necesita una prueba manual desde el punto de vista del usuario, y el proceso debe ser construido y mantenido."
+  },
+  "ISTQB-T2-011": {
+   "stem": "¿Qué es una debilidad de las pruebas de la caja blanca?",
+   "options": [
+    "Necesita una especificación completa",
+    "No da ninguna medida de cobertura",
+    "No se puede utilizar en absoluto en pruebas estáticas",
+    "Puede perderse requisitos no aplicados"
+   ],
+   "explanation": "Si el software no implementa un requisito, las pruebas de la caja blanca pueden no detectar el defecto de la omisión. Su fuerza es que funciona incluso cuando la especificación es vaga o anticuada."
+  },
+  "ISTQB-T2-012": {
+   "stem": "¿Cuál es un objetivo típico de prueba?",
+   "options": [
+    "Fomento de la confianza en la calidad",
+    "Escribir los requisitos",
+    "Eliminación de defectos del código",
+    "Probar que no se produzcan defectos"
+   ],
+   "explanation": "Crear confianza en la calidad del objeto de prueba es un objetivo típico de prueba. Eliminar defectos es depurar, y las pruebas nunca pueden probar que no quedan defectos."
+  },
+  "ISTQB-T2-013": {
+   "stem": "El tipo de pago tiene tres particiones (tarjeta, vale, efectivo) y la entrega tiene dos (estándar, expreso). ¿Cuál es el número mínimo de casos de prueba para cada cobertura de Elección?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "explanation": "Cada cobertura de la elección necesita cada partición de cada conjunto ejercido al menos una vez, no cada combinación. Tres pruebas pueden cada uno utilizar un tipo de pago diferente mientras que juntos utilizan ambos tipos de entrega, por lo que 3 es el mínimo."
+  },
+  "ISTQB-T2-014": {
+   "stem": "¿Qué es un ejemplo de una directiva de control de pruebas?",
+   "options": [
+    "Resultados reales de la obtención de datos",
+    "Calculando densidad de defectos",
+    "Reprioritando las pruebas",
+    "Archivar testware reutilizable"
+   ],
+   "explanation": "Control de pruebas utiliza información de monitoreo para dar directivas como reprioritizar pruebas cuando un riesgo se convierte en un problema, ajustando el horario o agregando recursos."
+  },
+  "ISTQB-T2-015": {
+   "stem": "¿Qué producto de trabajo no es adecuado para pruebas estáticas?",
+   "options": [
+    "Un producto atrasado",
+    "Código ejecutable de terceros",
+    "Una carta de prueba para un período de sesiones",
+    "Un contrato de proveedor"
+   ],
+   "explanation": "Casi cualquier producto de trabajo puede ser probado estaticamente, pero no aquellos difíciles de interpretar y que no deben ser analizados por herramientas, como los ejecutables de terceros por razones legales."
+  },
+  "ISTQB-T2-016": {
+   "stem": "¿Pruebas exploratorias, pruebas de usabilidad y pruebas de aceptación de usuarios pertenecen a qué prueba cuadrante?",
+   "options": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "explanation": "Q3 es un negocio que enfrenta y critica el producto: pruebas de exploración, usabilidad y aceptación de usuarios, orientadas al usuario y a menudo manuales. Q4 tiene pruebas no funcionales que no sean usabilidad."
+  },
+  "ISTQB-T2-017": {
+   "stem": "¿Quién normalmente realiza pruebas de componentes?",
+   "options": [
+    "Personal de operaciones",
+    "Usuarios de negocios",
+    "Un equipo de prueba independiente",
+    "Desarrolladores"
+   ],
+   "explanation": "Los desarrolladores suelen realizar pruebas de componentes en sus entornos de desarrollo, a menudo con arnés de prueba o marcos de prueba unitarios."
+  },
+  "ISTQB-T2-018": {
+   "stem": "¿Los ataques por defecto son una forma de implementar qué técnica de prueba?",
+   "options": [
+    "Adiciones de error",
+    "Pruebas basadas en listas de verificación",
+    "Partición de la equidad",
+    "Pruebas exploratorias"
+   ],
+   "explanation": "En un ataque de falla el probador crea o adquiere una lista de posibles errores, defectos y fallos y pruebas de diseño para exponerlos. Es una forma de implementar la adivinación de errores."
+  },
+  "ISTQB-T2-019": {
+   "stem": "Una retrospectiva encuentra que los plazos ajustados hicieron que los desarrolladores salten los controles de entrada, lo que llevó a varios defectos. ¿Cuáles son los plazos ajustados?",
+   "options": [
+    "Una causa raíz",
+    "Un defecto",
+    "Un riesgo de proyecto",
+    "Un fracaso"
+   ],
+   "explanation": "Una causa raíz es la razón fundamental que un problema ocurre, como la situación que conduce a un error. La eliminación puede prevenir defectos similares. Los cheques saltados son errores y los fallos resultantes son defectos."
+  },
+  "ISTQB-T2-020": {
+   "stem": "¿Qué puede evaluar el equipo al relacionar los resultados de las pruebas con los riesgos correspondientes?",
+   "options": [
+    "Siguiente esfuerzo de prueba de liberación",
+    "El costo de cada defecto",
+    "Nivel de riesgo residual",
+    "Productividad de los desarrolladores"
+   ],
+   "explanation": "La trazabilidad de los resultados de prueba a los riesgos puede utilizarse para evaluar el nivel de riesgo residual en un objeto de prueba. La trazabilidad de casos de prueba a los requisitos muestra cobertura de los requisitos."
+  },
+  "ISTQB-T2-021": {
+   "stem": "Una contraseña debe ser de 8 a 20 caracteres de largo. Usando BVA de 3 valor en los dos límites de la partición válida, ¿qué longitudes dan cobertura del 100%?",
+   "options": [
+    "7, 8, 20, 21",
+    "7, 8, 9, 19, 20, 21",
+    "6, 7, 8, 20, 21, 22",
+    "8, 9, 19, 20"
+   ],
+   "explanation": "En el valor de 3 valores BVA cada valor límite tiene tres elementos de cobertura: el valor y ambos vecinos. Para 8 es 7, 8 y 9; para 20 es 19, 20 y 21. El conjunto de cuatro valores es de 2-valor BVA."
+  },
+  "ISTQB-T2-022": {
+   "stem": "Una vez que se aprueba un elemento de configuración para la prueba, ¿qué se convierte?",
+   "options": [
+    "Una base de prueba",
+    "Una condición de prueba",
+    "Una nota de liberación",
+    "Una línea de base"
+   ],
+   "explanation": "Un elemento de configuración aprobado se convierte en una base de referencia y puede cambiarse sólo mediante un proceso formal de control de cambios. Es posible volver a una base de referencia anterior."
+  },
+  "ISTQB-T2-023": {
+   "stem": "¿Qué es recomendable antes de las pruebas de regresión, para decidir hasta dónde debe llegar?",
+   "options": [
+    "Una retrospectiva",
+    "Análisis de causa raíz",
+    "Análisis de impacto",
+    "Una aceptación de riesgos"
+   ],
+   "explanation": "Un análisis de impacto muestra qué partes del software podrían verse afectadas por un cambio, que establece la extensión de las pruebas de regresión."
+  },
+  "ISTQB-T2-024": {
+   "stem": "En INVEST, los criterios para buenas historias de usuarios, ¿qué significa el E?",
+   "options": [
+    "Estimación",
+    "Eficiente",
+    "Esencial",
+    "Expulsado"
+   ],
+   "explanation": "Buenas historias de usuarios son Independientes, Negotiable, Valuable, Estimable, Pequeña y Testable."
+  },
+  "ISTQB-T2-025": {
+   "stem": "¿Cuál es el factor de éxito para las críticas?",
+   "options": [
+    "Examen de todo el documento de inmediato",
+    "Revisión en pequeños trozos",
+    "Tiempo de preparación de corte",
+    "Evaluación de los participantes"
+   ],
+   "explanation": "Revisar pequeños trozos mantiene concentrados a los revisores. Evaluar a los participantes nunca debe ser un objetivo, y los revisores necesitan tiempo suficiente para prepararse."
+  },
+  "ISTQB-T2-026": {
+   "stem": "¿Qué elemento es el contenido típico de un plan de prueba?",
+   "options": [
+    "Informes de defectos",
+    "Las hojas de la sesión de prueba",
+    "Los registros de prueba",
+    "El registro de riesgos"
+   ],
+   "explanation": "Un plan de prueba abarca típicamente contexto, hipótesis y limitaciones, partes interesadas, comunicación, registro de riesgos, enfoque de prueba y presupuesto y calendario. Los registros y los informes de defecto provienen de la ejecución."
+  },
+  "ISTQB-T2-027": {
+   "stem": "¿Cuál es el objetivo de un informe de defectos?",
+   "options": [
+    "Reemplazando el registro de prueba",
+    "Seguimiento de la calidad del producto de trabajo",
+    "Grabación de la persona que causó el defecto",
+    "Estimación del esfuerzo de prueba"
+   ],
+   "explanation": "Los informes de defectos proporcionan a los que resuelven defectos suficiente información, proporcionan un medio de seguimiento de la calidad del producto del trabajo y dan ideas para mejorar el proceso de desarrollo y prueba."
+  },
+  "ISTQB-T2-028": {
+   "stem": "¿Por qué las habilidades de comunicación son especialmente importantes para los testers?",
+   "options": [
+    "Los testers escriben la mayoría del código",
+    "Los comentarios deben tener un moderador",
+    "Los resultados pueden sentir crítica",
+    "Los informes de defecto deben ser presentados verbalmente"
+   ],
+   "explanation": "Los testers suelen traer malas noticias, y los resultados de las pruebas pueden ser tomados como críticas del producto y su autor. La comunicación de defectos de manera constructiva ayuda al equipo a aceptarlos."
+  },
+  "ISTQB-T2-029": {
+   "stem": "Una regla de negocio depende de tres condiciones booleanas, y una combinación es infeasible. ¿Cuántas columnas deben ser ejercidas para la cobertura de mesa de decisión del 100%?",
+   "options": [
+    "3",
+    "6",
+    "7",
+    "8"
+   ],
+   "explanation": "Tres condiciones booleanas dan 2 x 2 x 2 = 8 combinaciones. Los elementos de cobertura son las columnas con combinaciones factibles, por lo que 8 - 1 = 7 columnas."
+  },
+  "ISTQB-T2-030": {
+   "stem": "¿Dónde se registran normalmente los resultados de una retrospectiva?",
+   "options": [
+    "En el informe de conclusión de los ensayos",
+    "En el próximo plan de prueba de la iteración",
+    "En el tronco de defectos",
+    "En el plan de prueba"
+   ],
+   "explanation": "Los resultados retrospectivos deben ser registrados y normalmente forman parte del informe de finalización de los ensayos."
+  },
+  "ISTQB-T2-031": {
+   "stem": "En las 3 C de una historia de usuario, ¿cuál es la confirmación?",
+   "options": [
+    "La charla sobre cómo se usa",
+    "El producto propietario de la señalización",
+    "La tarjeta o la entrada de la tabla",
+    "Los criterios de aceptación"
+   ],
+   "explanation": "Las 3 C son Tarjeta (medio), Conversación (cómo se utilizará el software) y Confirmación (los criterios de aceptación)."
+  },
+  "ISTQB-T2-032": {
+   "stem": "Un equipo utiliza contenedores para que cada semestre obtenga un ambiente idéntico. ¿Qué tipo de soporte de herramientas es este?",
+   "options": [
+    "Colaboración",
+    "Diseño y aplicación de los ensayos",
+    "Normalización del despliegue",
+    "Gestión de ensayos"
+   ],
+   "explanation": "Las máquinas virtuales y las herramientas de contenedorización soportan la escalabilidad y la estandarización del despliegue."
+  },
+  "ISTQB-T2-033": {
+   "stem": "¿En qué actividades se centra principalmente el papel de prueba?",
+   "options": [
+    "Análisis de pruebas a través de la ejecución de pruebas",
+    "Planificación de la publicación y presupuestación",
+    "Planificación, vigilancia, control, terminación",
+    "Depuración y fijación de defectos"
+   ],
+   "explanation": "El papel de prueba abarca el lado de ingeniería: análisis, diseño, ejecución y ejecución de los ensayos. El papel de gestión de los ensayos se centra en la planificación, vigilancia, control y finalización."
+  },
+  "ISTQB-T2-034": {
+   "stem": "¿Qué ayuda a prevenir la retroalimentación temprana y frecuente de los interesados?",
+   "options": [
+    "Defectos agrupados",
+    "Cada clase de regresión",
+    "La necesidad de criterios de salida",
+    "Necesidades de error"
+   ],
+   "explanation": "La reacción frecuente de los interesados impide que se comprendan y apliquen los malentendidos sobre los requisitos y ayuda a que se efectúen cambios antes, evitando costosos trabajos de recaimiento."
+  },
+  "ISTQB-T2-035": {
+   "stem": "Durante la planificación de la iteración, ¿qué hace un probador normalmente?",
+   "options": [
+    "Establecer la fecha de lanzamiento",
+    "Rompe historias en tareas de pruebas",
+    "Define el atraso del producto de la liberación",
+    "Escriba el código para cada historia"
+   ],
+   "explanation": "En la planificación de la iteración, los testadores se unen al análisis detallado de los riesgos de historias, testabilidad de los jueces, romper historias en tareas (especialmente tareas de prueba) y estimar el esfuerzo de prueba para ellos."
+  },
+  "ISTQB-T2-036": {
+   "stem": "En todo el enfoque del equipo, ¿quién es responsable de la calidad?",
+   "options": [
+    "El propietario del producto",
+    "Los testers solos",
+    "El plomo de la garantía de calidad",
+    "Todos en el equipo"
+   ],
+   "explanation": "En todo el equipo acercarse cualquier miembro con las habilidades adecuadas puede hacer cualquier tarea, y todo el mundo es responsable de la calidad."
+  },
+  "ISTQB-T2-037": {
+   "stem": "La tabla muestra tres estados y tres eventos de una bomba. Una celda vacía representa una transición no válida. ¿Cuántos elementos de cobertura hay si se evalúan todas las transiciones?\n\n| Estado | arrancar | detener | fallo |\n|---|---|---|---|\n| Apagada | En marcha | | |\n| En marcha | | Apagada | Error |\n| Error | | Apagada | |",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "9"
+   ],
+   "explanation": "Todas las transiciones de cobertura cuentan cada celda de la tabla estatal: las 4 transiciones válidas más las 5 inválidas, 3 x 3 = 9. La cobertura de transiciones válidas por sí solas sólo necesitaría la 4."
+  },
+  "ISTQB-T2-038": {
+   "stem": "Una aplicación se está retirando pero sus datos deben mantenerse durante años. ¿Qué pruebas pueden ser necesarias?",
+   "options": [
+    "Archivo y recuperación de datos",
+    "Integración de componentes",
+    "Usabilidad de las nuevas pantallas",
+    "Pruebas de carga del sistema antiguo"
+   ],
+   "explanation": "La jubilación puede requerir pruebas de archivo de datos cuando se necesita una retención prolongada, y de procedimientos de restauración y recuperación en caso de que los datos sean necesarios más adelante."
+  },
+  "ISTQB-T2-039": {
+   "stem": "¿Criterios de aceptación escritos en Given/Cuándo/Entonces se forman en qué formato?",
+   "options": [
+    "Cuadro de entrada",
+    "Notas de texto gratuitas",
+    "Escenario orientado",
+    "Orientación sobre las normas"
+   ],
+   "explanation": "Los dos formatos comunes están orientados a escenarios, como el formato Given/When/Then utilizado en BDD, y orientados a reglas, como una lista de verificación de puntos de bala o una tabla de salida de entrada."
+  },
+  "ISTQB-T2-040": {
+   "stem": "Un equipo distribuido abarca varias zonas horarias. ¿Qué manera de comunicar el estado de prueba puede adaptarse mejor?",
+   "options": [
+    "Sin presentación de informes sobre el estatuto",
+    "Más comunicación formal",
+    "Sólo mensajes de chat",
+    "Sólo actualizaciones verbales diarias"
+   ],
+   "explanation": "La comunicación más formal puede ser más adecuada para los equipos distribuidos, cuando el contacto cara a cara se limita por diferencias de distancia o tiempo."
+  },
+  "ISTQB-D-001": {
+   "stem": "Un sistema pasa cada prueba de sus requisitos especificados, pero los usuarios lo rechazan como inadecuado para su trabajo. ¿Qué principio se aplica?",
+   "options": [
+    "Falta de defectos falacia",
+    "Es imposible realizar pruebas exhaustivas",
+    "Los defectos se agrupan juntos",
+    "Pruebas tempranas ahorra tiempo y dinero"
+   ],
+   "explanation": "Pruebas de todos los requisitos especificados y fijación de todos los defectos pueden todavía dar un sistema que no satisface las necesidades de los usuarios. La validación es necesaria así como la verificación."
+  },
+  "ISTQB-D-002": {
+   "stem": "¿Qué tarea pertenece a la terminación de pruebas?",
+   "options": [
+    "Construcción del entorno de prueba",
+    "Resultados reales de la obtención de datos",
+    "Archivar testware reutilizable",
+    "Condiciones de realización de los ensayos"
+   ],
+   "explanation": "Al finalizar el examen, el testware que puede ser útil más adelante se archiva o se entrega, el medio ambiente se cierra a un estado acordado y se escribe un informe de terminación."
+  },
+  "ISTQB-D-003": {
+   "stem": "En un modelo secuencial como el modelo V, ¿cuándo pueden empezar las pruebas dinámicas?",
+   "options": [
+    "Sólo después de la liberación",
+    "En las fases posteriores",
+    "Antes de que existan requisitos",
+    "En la primera fase"
+   ],
+   "explanation": "En modelos secuenciales el código ejecutable se crea generalmente más tarde, por lo que las pruebas dinámicas normalmente no pueden comenzar temprano. Los testers se unen a los requisitos revisiones, análisis y diseño primero."
+  },
+  "ISTQB-D-004": {
+   "stem": "¿En qué actividad de examen se definen los alcances, los criterios de salida y los plazos?",
+   "options": [
+    "Revisión de la iniciación",
+    "Examen individual",
+    "Fijación y presentación de informes",
+    "Planificación"
+   ],
+   "explanation": "Durante la planificación, se define el alcance de la revisión: propósito, producto de trabajo, características de calidad, áreas de enfoque, criterios de salida, información de apoyo, esfuerzo y plazos."
+  },
+  "ISTQB-D-005": {
+   "stem": "En la partición de equivalencia, ¿cuáles son los elementos de cobertura?",
+   "options": [
+    "Reglas de decisión",
+    "Las transiciones",
+    "Las particiones",
+    "Los valores de límites"
+   ],
+   "explanation": "En EP los elementos de cobertura son las particiones de equivalencia, incluyendo los inválidos. Los valores de los límites son los artículos de cobertura de BVA."
+  },
+  "ISTQB-D-006": {
+   "stem": "¿Por qué la cobertura de declaración del 100% todavía puede perder una división por cero?",
+   "options": [
+    "El código no se compiló",
+    "No se midió la cobertura de las oficinas",
+    "La División no es una declaración",
+    "El defecto depende de los datos"
+   ],
+   "explanation": "Ejecutar una declaración no detecta cada defecto. Una división por cero falla sólo cuando el denominador es cero, por lo que es dependiente de datos."
+  },
+  "ISTQB-D-007": {
+   "stem": "Las estimaciones de tres puntos son optimistas 5, más probable 11 y pesimista 29 horas-persona. Usando SD = (b - a) / 6, ¿Cuál es la desviación estándar en horas-persona?",
+   "options": [
+    "4",
+    "6",
+    "13",
+    "24"
+   ],
+   "explanation": "SD = (29 - 5) / 6 = 24 / 6 = 4 horas. La estimación en sí misma es (5 + 44 + 29) / 6 = 13, por lo que el resultado es 13 más o menos 4."
+  },
+  "ISTQB-D-008": {
+   "stem": "¿El análisis de riesgos consiste en dos actividades?",
+   "options": [
+    "Control de riesgos y presentación de informes",
+    "Determinación y evaluación del riesgo",
+    "Mitigación de riesgos y vigilancia de riesgos",
+    "Transferencia y aceptación de riesgos"
+   ],
+   "explanation": "El análisis de riesgos es la identificación de riesgos más la evaluación de riesgos. El control de riesgos es la mitigación de riesgos más la vigilancia del riesgo."
+  },
+  "ISTQB-D-009": {
+   "stem": "Después de que pasen 500 pruebas, un gerente anuncia que el software no tiene defectos. ¿Qué principio ignora esto?",
+   "options": [
+    "Pruebas muestra defectos están presentes",
+    "Pruebas tempranas ahorra tiempo y dinero",
+    "El examen depende del contexto",
+    "Los defectos se agrupan juntos"
+   ],
+   "explanation": "Los exámenes pueden demostrar que los defectos están presentes pero no pueden probar que no hay ninguno. Sólo reduce la probabilidad de que los defectos permanezcan sin descubrir."
+  },
+  "ISTQB-D-010": {
+   "stem": "Además de encontrar características testables, ¿qué más evalúa el análisis de pruebas en la base de pruebas?",
+   "options": [
+    "Tiempo de ejecución de pruebas",
+    "Defectos y testabilidad",
+    "Costos de la licencia de instrumentos",
+    "Nivel de habilidad de cada semestre"
+   ],
+   "explanation": "Durante el análisis de pruebas, se evalúan también la base de pruebas y el objeto de prueba para identificar los defectos que pueden contener y evaluar su testabilidad."
+  },
+  "ISTQB-D-011": {
+   "stem": "¿Qué opciones prefieren los proyectos Agile para probar?",
+   "options": [
+    "Documentos ligeros, automatización pesada",
+    "scripts detallados, pequeña automatización",
+    "Inspección formal de cada historia",
+    "Probando sólo al final de una liberación"
+   ],
+   "explanation": "Agile supone que cambia en todo el proyecto, por lo que se favorece la documentación ligera y la automatización extensa para las pruebas de regresión, con pruebas manuales basadas en la mayor parte de la experiencia."
+  },
+  "ISTQB-D-012": {
+   "stem": "¿Cuál es el objetivo de la iniciación de revisión?",
+   "options": [
+    "Los informes de defectos se escriben",
+    "Cada anomalía tiene un dueño",
+    "Todo el mundo tiene lo que necesitan para empezar",
+    "El producto de trabajo es aceptado formalmente"
+   ],
+   "explanation": "La iniciación de la revisión asegura que todos estén preparados: cada participante tiene acceso al producto de trabajo, entiende su papel y recibe lo que necesita."
+  },
+  "ISTQB-D-013": {
+   "stem": "Un equipo identifica cinco particiones de equivalencia y los exámenes de cuatro de ellos. ¿Cuál es la cobertura EP?",
+   "options": [
+    "20%",
+    "75%",
+    "80%",
+    "100%"
+   ],
+   "explanation": "La cobertura es particiones ejercidas divididas por particiones identificadas: 4 / 5 = 80%."
+  },
+  "ISTQB-D-014": {
+   "stem": "¿Cuál es el número mínimo de casos de prueba para la cobertura de rama del 100% de este código?\n\n$$\\begin{array}{l}\\texttt{IF a > 0 THEN}\\\\\\texttt{\\ \\ IF b > 0 THEN}\\\\\\texttt{\\ \\ \\ \\ x = 1}\\\\\\texttt{\\ \\ ENDIF}\\\\\\texttt{ENDIF}\\end{array}$$",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "explanation": "La decisión externa necesita un resultado verdadero y falso, y el interior sólo se alcanza cuando el exterior es verdadero. Los exámenes (a не 0, b не 0), (a нен 0, b нат= 0) y (a не= 0) cubren los cuatro resultados, por lo que 3 son necesarios."
+  },
+  "ISTQB-D-015": {
+   "stem": "Los exámenes en las tres últimas iteraciones se llevaron 18, 22 y 26 días-persona. Extrapolando con su promedio, ¿cuál es la estimación para la próxima iteración?",
+   "options": [
+    "18",
+    "22",
+    "26",
+    "66"
+   ],
+   "explanation": "El promedio de las tres últimas iteraciones es (18 + 22 + 26) / 3 = 22 días-persona. La extrapolación utiliza mediciones tempranas del proyecto actual y se adapta a los SDLCs iterativos."
+  },
+  "ISTQB-D-016": {
+   "stem": "¿Cuál es el objetivo de la vigilancia del riesgo?",
+   "options": [
+    "Configuración de la probabilidad de riesgo",
+    "Mediante el riesgo para un proveedor o asegurador",
+    "Lista de todos los riesgos posibles",
+    "Verificación de las obras de mitigación"
+   ],
+   "explanation": "La vigilancia del riesgo asegura que las medidas de mitigación sean eficaces, reúne información para mejorar la evaluación del riesgo y determina los riesgos emergentes."
+  },
+  "ISTQB-D-017": {
+   "stem": "Una forma tiene 12 campos, cada uno con cientos de posibles valores. ¿Qué recomienda el programa en lugar de probar cada combinación?",
+   "options": [
+    "Pruebas hasta que no se mantengan defectos",
+    "Pruebas de cada campo una vez solamente",
+    "Automatizar cada combinación posible",
+    "Técnicas, priorización y riesgo"
+   ],
+   "explanation": "Las pruebas exhaustivas no son factibles excepto en casos triviales, por lo que se utilizan técnicas de prueba, priorización de casos de prueba y pruebas basadas en riesgos para centrar el esfuerzo."
+  },
+  "ISTQB-D-018": {
+   "stem": "¿Cómo se llama tomar las acciones necesarias para cumplir los objetivos de prueba?",
+   "options": [
+    "Diseño de prueba",
+    "Planificación de ensayos",
+    "Control de pruebas",
+    "Supervisión de pruebas"
+   ],
+   "explanation": "El control de pruebas implica las acciones necesarias para cumplir los objetivos de prueba, utilizando información de monitoreo de pruebas."
+  },
+  "ISTQB-D-019": {
+   "stem": "¿Cuál es una buena práctica de pruebas en cada SDLC?",
+   "options": [
+    "Reseñas sólo después de la liberación",
+    "Trabajos de prueba para cada actividad de desarrollo",
+    "El examen comienza una vez que todo el código ha terminado",
+    "Un nivel de prueba para todo el sistema"
+   ],
+   "explanation": "Para cada actividad de desarrollo debe haber una actividad de prueba correspondiente, por lo que todo trabajo de desarrollo está sujeto a control de calidad."
+  },
+  "ISTQB-D-020": {
+   "stem": "Durante la revisión individual, ¿qué registran los revisores?",
+   "options": [
+    "anomalías, recomendaciones, preguntas",
+    "Resultados de ejecución de pruebas",
+    "Sólo los defectos confirmados por el autor",
+    "El tiempo que cada revisor pasó"
+   ],
+   "explanation": "En el examen individual, cada examinador aplica técnicas de revisión y registra todas las anomalías, recomendaciones y preguntas que identifican."
+  },
+  "ISTQB-D-021": {
+   "stem": "¿Qué declaración sobre las particiones de equivalencia es verdad?",
+   "options": [
+    "No deben desplomar",
+    "Solo tienen valores válidos",
+    "Cada uno necesita dos casos de prueba",
+    "Se aplican sólo a los insumos"
+   ],
+   "explanation": "Las particiones no deben superponerse y deben ser no vacías. Pueden ser válidas o inválidas y pueden ser encontradas para entradas, salidas, valores internos y más, y una prueba por partición es suficiente."
+  },
+  "ISTQB-D-022": {
+   "stem": "¿Cuál de estas es una rama condicional?",
+   "options": [
+    "Dos declaraciones en código de línea recta",
+    "Eligiendo salir o continuar un bucle",
+    "Una llamada a una función de registro",
+    "Una asignación a una variable"
+   ],
+   "explanation": "Las ramas condicionales corresponden a los resultados de la decisión: el resultado verdadero o falso de un IF, un resultado de un interruptor/caso, o una decisión de salir o continuar un bucle."
+  },
+  "ISTQB-D-023": {
+   "stem": "Los expertos estiman solos, discutan cualquier estimación fuera del rango acordado, luego calculan solos de nuevo hasta que estén de acuerdo. ¿Qué técnica es esta?",
+   "options": [
+    "Estimación de tres puntos",
+    "Extrapolación",
+    "Ancha Delphi",
+    "Estimación basada en ratios"
+   ],
+   "explanation": "Wideband Delphi es una técnica iterativa y basada en expertos: las estimaciones se hacen en aislamiento, se discuten los puntos de vista y el proceso se repite hasta que se llegue a un consenso."
+  },
+  "ISTQB-D-024": {
+   "stem": "En el enfoque cualitativo de la evaluación de riesgos, ¿cómo se encuentra el nivel de riesgo?",
+   "options": [
+    "De la densidad de defectos",
+    "Desde el tiempo de ejecución de pruebas",
+    "Multiplicando los valores monetarios",
+    "Con una matriz de riesgo"
+   ],
+   "explanation": "En el enfoque cualitativo el nivel de riesgo se puede determinar con una matriz de riesgo. En el enfoque cuantitativo se multiplica la probabilidad por impacto."
+  },
+  "ISTQB-D-025": {
+   "stem": "Un equipo prueba un juego móvil y un controlador de dispositivos médicos de maneras muy diferentes. ¿Qué principio refleja esto?",
+   "options": [
+    "Falta de defectos falacia",
+    "Es imposible realizar pruebas exhaustivas",
+    "Pruebas desgastadas",
+    "El examen depende del contexto"
+   ],
+   "explanation": "No hay un solo enfoque para las pruebas que se aplica en todas partes. Las pruebas se realizan de manera diferente en diferentes contextos, como un juego y un dispositivo crítico de seguridad."
+  },
+  "ISTQB-D-026": {
+   "stem": "¿En qué actividad se comparan los resultados esperados?",
+   "options": [
+    "Análisis de pruebas",
+    "Ejecución de pruebas",
+    "Diseño de prueba",
+    "Ejecución de los ensayos"
+   ],
+   "explanation": "Durante la ejecución de pruebas, se realizan pruebas, se comparan los resultados reales con los resultados esperados, se registran resultados y se analizan anomalías."
+  },
+  "ISTQB-D-027": {
+   "stem": "¿Cuándo debe comenzar el análisis y el diseño de prueba para un nivel de prueba?",
+   "options": [
+    "Durante la finalización de la prueba",
+    "Después de que el código de ese nivel está completamente completo",
+    "Durante la fase de desarrollo de coincidencia",
+    "Una vez que todos los defectos están fijos"
+   ],
+   "explanation": "Análisis y diseño de pruebas para un nivel de prueba determinado comienzan durante la fase de desarrollo correspondiente, por lo que las pruebas se ajustan al principio de las pruebas tempranas."
+  },
+  "ISTQB-D-028": {
+   "stem": "¿Cuándo se puede aceptar el producto de trabajo revisado?",
+   "options": [
+    "Una vez alcanzados los criterios de salida",
+    "Cuando el autor esté de acuerdo",
+    "Tan pronto como termine la reunión de examen",
+    "Después de un examen individual"
+   ],
+   "explanation": "Al fijar y reportar, se crea un informe de defecto para cada defecto para que se puedan realizar acciones correctivas. Una vez alcanzados los criterios de salida, se puede aceptar el producto de trabajo."
+  },
+  "ISTQB-D-029": {
+   "stem": "¿No se puede aplicar análisis de valor monetario a qué entrada?",
+   "options": [
+    "Una fecha de nacimiento",
+    "Un precio en centavos",
+    "Una selección de color de pintura",
+    "Una fecha de entrega en un calendario"
+   ],
+   "explanation": "BVA necesita particiones ordenadas para que existan límites. Un conjunto de colores no tiene orden, por lo que no tiene mínimo ni máximo."
+  },
+  "ISTQB-D-030": {
+   "stem": "¿Cómo se pueden utilizar técnicas de caja blanca sin ejecutar el código?",
+   "options": [
+    "En las carreras secas durante las pruebas estáticas",
+    "Comparando pantallas con maquetas",
+    "Al revisar la especificación de los requisitos",
+    "Al comprobar la redacción de la guía del usuario"
+   ],
+   "explanation": "Las técnicas de caja blanca se pueden utilizar en pruebas estáticas, por ejemplo en las secuencias secas de código. Se adaptan al código que aún no está listo para funcionar, pseudocódigo y otra lógica que se puede mostrar como un gráfico de flujo de control."
+  },
+  "ISTQB-D-031": {
+   "stem": "¿Planeamiento Poker es una variante de qué técnica de estimación?",
+   "options": [
+    "Estimación basada en la proporción",
+    "Estimación de tres puntos",
+    "Extrapolación",
+    "Ancha Delphi"
+   ],
+   "explanation": "Planeando Poker, común en equipos Agile, es una variante de Wideband Delphi en la que se hacen estimaciones con tarjetas numeradas."
+  },
+  "ISTQB-D-032": {
+   "stem": "Una empresa compra seguro contra pérdidas si su sistema de reservas falla. ¿Qué respuesta de riesgo es esta?",
+   "options": [
+    "Supervisión de riesgos",
+    "Transferencia de riesgos",
+    "Aceptación de riesgos",
+    "Reducción del riesgo"
+   ],
+   "explanation": "Después del análisis, un riesgo puede ser mitigado mediante pruebas, aceptadas, transferidas o cubiertas por un plan de contingencia. La compra de seguros mueve el riesgo a otra parte, que es transferencia."
+  },
+  "ISTQB-D-033": {
+   "stem": "Una revisión encuentra un defecto en un documento de diseño. ¿Qué implica el depuración aquí?",
+   "options": [
+    "Reproducción del fallo primero",
+    "Diagnosticar el fallo primero",
+    "Sólo la eliminación del defecto",
+    "Primeros exámenes de confirmación de ejecución"
+   ],
+   "explanation": "Las pruebas estaticas encuentran defectos directamente y no pueden causar fallos, por lo que no hay nada que reproducir o diagnosticar. La depuración simplemente elimina el defecto."
+  },
+  "ISTQB-D-034": {
+   "stem": "¿En qué actividad se identifican los artículos de cobertura?",
+   "options": [
+    "Ejecución de pruebas",
+    "Diseño de prueba",
+    "Finalización de los exámenes",
+    "Planificación de ensayos"
+   ],
+   "explanation": "El diseño de pruebas suele implicar la identificación de los elementos de cobertura, que guían los insumos de casos de prueba. El diseño de pruebas también define los datos de prueba y los requisitos de entorno de prueba."
+  },
+  "ISTQB-D-035": {
+   "stem": "¿Qué enfoque deriva de pruebas de criterios de aceptación como parte del diseño del sistema?",
+   "options": [
+    "BDD",
+    "TDD",
+    "XP",
+    "ATDD"
+   ],
+   "explanation": "ATDD deriva pruebas de criterios de aceptación durante el diseño del sistema, y las pruebas se escriben antes de que se construya la parte de la aplicación."
+  },
+  "ISTQB-D-036": {
+   "stem": "¿Qué función de examen decide qué se revisa y proporciona personal y tiempo?",
+   "options": [
+    "Gerente",
+    "Autor",
+    "Líder de la revisión",
+    "Moderador"
+   ],
+   "explanation": "El director decide qué se va a revisar y proporciona recursos como personal y tiempo. El líder del examen organiza quién está involucrado y cuándo."
+  },
+  "ISTQB-D-037": {
+   "stem": "Un peso de paquete es válido de 1 a 30 kg en kilogramos enteros. ¿Qué valor no es un artículo de cobertura BVA de 2 valor para la partición válida?",
+   "options": [
+    "0",
+    "1",
+    "29",
+    "31"
+   ],
+   "explanation": "2-valor BVA toma cada límite y su vecino más cercano en la partición adyacente: 0 y 1 en el límite inferior, 30 y 31 en la parte superior. 29 es sólo un vecino BVA de 3 valor."
+  },
+  "ISTQB-D-038": {
+   "stem": "¿Qué hace que sólo las pruebas de la caja negra no proporcionan?",
+   "options": [
+    "Un vínculo con la especificación",
+    "Pruebas de la interfaz de usuario",
+    "Pruebas derivadas de las reglas de negocio",
+    "Una medida de cobertura de código real"
+   ],
+   "explanation": "Las pruebas de caja negra no dan ninguna medida de cobertura de código. Las medidas de cobertura de caja blanca son objetivas y muestran dónde las pruebas adicionales aumentarían la cobertura."
+  },
+  "ISTQB-D-039": {
+   "stem": "¿Cómo puede un equipo estimar una tarea de pruebas muy grande con más precisión?",
+   "options": [
+    "Estimarlo después de que terminen las pruebas",
+    "Dividirlo en tareas más pequeñas",
+    "Usa la figura más optimista",
+    "Agregue un margen de seguridad fijo"
+   ],
+   "explanation": "Las estimaciones para tareas pequeñas son generalmente más precisas que para las grandes, por lo que una gran tarea puede ser descompuesta en tareas más pequeñas que se calculan a su vez."
+  },
+  "ISTQB-D-040": {
+   "stem": "¿Cómo pueden los resultados de análisis de riesgo de producto dar forma a pruebas?",
+   "options": [
+    "Ellos establecen técnicas y cobertura",
+    "Arreglan los defectos de alto riesgo",
+    "Reemplazan el plan de prueba",
+    "Eliminan la necesidad de exámenes"
+   ],
+   "explanation": "Los resultados del análisis del riesgo de producto determinan el alcance, los niveles y tipos de pruebas, las técnicas y la cobertura, el esfuerzo, la priorización y si las actividades no punibles pueden reducir el riesgo."
+  },
+  "ISTQB-D-041": {
+   "stem": "¿Quién debería realizar preferiblemente pruebas de confirmación después de que se fije un defecto?",
+   "options": [
+    "Un representante del usuario",
+    "El administrador de pruebas",
+    "Quienquiera que haya realizado la prueba original",
+    "El desarrollador que arregló el defecto"
+   ],
+   "explanation": "Las pruebas de confirmación son preferiblemente realizadas por la misma persona que realizó la prueba inicial, ya que saben exactamente cómo apareció el fracaso."
+  },
+  "ISTQB-D-042": {
+   "stem": "¿Cómo se llevan a cabo normalmente los grupos principales de actividades de prueba?",
+   "options": [
+    "En cualquier orden le gusta al probador",
+    "Sólo una vez por proyecto",
+    "A menudo iterativamente o en paralelo",
+    "Siempre en una secuencia estricta y fija"
+   ],
+   "explanation": "Aunque las actividades pueden parecer una secuencia lógica, a menudo se implementan iterativamente o en paralelo y se adaptan al sistema y proyecto."
+  },
+  "ISTQB-D-043": {
+   "stem": "¿Cuál es un riesgo o desafío de DevOps para probar?",
+   "options": [
+    "El riesgo de regresión sube",
+    "La retroalimentación en la calidad del código es más lenta",
+    "Los entornos de prueba se vuelven mucho menos estables",
+    "El proceso debe definirse y construirse"
+   ],
+   "explanation": "DevOps plantea retos: el proceso de entrega debe definirse y establecerse, deben introducirse y mantenerse las herramientas de CI/CD y domótica necesita recursos."
+  },
+  "ISTQB-D-044": {
+   "stem": "¿Qué papel de revisión colla las anomalías y las decisiones de registro adoptadas en la reunión de examen?",
+   "options": [
+    "Escriba",
+    "Moderador",
+    "Revisador",
+    "Líder de la revisión"
+   ],
+   "explanation": "El escriba (grabador) colla anomalías de los revisores y registros revisan información como decisiones y nuevas anomalías encontradas en la reunión."
+  },
+  "ISTQB-D-045": {
+   "stem": "La regla \"si n √≥ 50\" fue codificada por error como \"if n = 50\". ¿Qué valor de 3 valor BVA expondría el defecto?",
+   "options": [
+    "48",
+    "49",
+    "50",
+    "51"
+   ],
+   "explanation": "En 51 el código correcto es cierto, pero el código defectuoso es falso, por lo que el test falla. En 49 y 50 ambas versiones coinciden, por lo que 2-valor BVA (49 y 50) lo extraña."
+  },
+  "ISTQB-D-046": {
+   "stem": "¿Qué conocimiento se basa en la adivinación de error?",
+   "options": [
+    "Presupuesto y calendario del proyecto",
+    "Los desarrolladores de errores a menudo hacen",
+    "La declaración cuenta con el código",
+    "La especificación formal sólo"
+   ],
+   "explanation": "La adivinación de errores anticipa errores, defectos y fallos de cómo funcionaba la aplicación antes, los desarrolladores de errores tienden a hacer y fallas en aplicaciones similares."
+  },
+  "ISTQB-D-047": {
+   "stem": "Al priorizar las pruebas por la cobertura adicional que aportan, se ejecuta primero la prueba A. ¿Cuál se ejecuta en segundo lugar?\n\n| Prueba | Sentencias cubiertas |\n|---|---|\n| A | 1, 2, 3, 4, 5, 6 |\n| B | 5, 6, 7, 8, 9 |\n| C | 1, 2, 3, 10 |\n| D | 7, 8, 9, 10 |",
+   "options": [
+    "Prueba B",
+    "Prueba D",
+    "B y D tie",
+    "Prueba C"
+   ],
+   "explanation": "Después de A, la prueba B añade las declaraciones 7, 8 y 9 (tres nuevas), C añade sólo 10 (uno), y D añade 7, 8, 9 y 10 (cuatro). D da la mayor cobertura adicional, por lo que funciona segundo."
+  },
+  "ISTQB-D-048": {
+   "stem": "¿Qué valores pueden arriesgar la probabilidad de tomar?",
+   "options": [
+    "Más grande que 0 y menos de 1",
+    "Cualquier valor de 1 a 10",
+    "Todo el número de casos",
+    "O exactamente 0 o exactamente 1"
+   ],
+   "explanation": "La probabilidad de riesgo es la probabilidad de que ocurra el riesgo, que es mayor que cero y menos de uno."
+  },
+  "ISTQB-D-049": {
+   "stem": "¿Cómo las pruebas dan a los usuarios representación indirecta en un proyecto?",
+   "options": [
+    "Los usuarios aprueban cada caso de prueba",
+    "Los probadores reemplazan todas las pruebas de aceptación del usuario",
+    "Los expertos mantienen las necesidades de los usuarios",
+    "Los usuarios escriben el plan de prueba"
+   ],
+   "explanation": "Los evaluadores aseguran que su comprensión de las necesidades de los usuarios se considere a lo largo del desarrollo. La participación de un conjunto representativo de usuarios reales es generalmente demasiado costoso o poco práctico."
+  },
+  "ISTQB-D-050": {
+   "stem": "¿Cuál es un factor contextual que forma cómo se realiza la prueba?",
+   "options": [
+    "La marca de herramientas preferida del probador",
+    "Número de documentos de casos de prueba",
+    "La fuente utilizada en los informes de prueba",
+    "Criticalidad del dominio de negocio"
+   ],
+   "explanation": "Los factores contextuales incluyen a los interesados, miembros del equipo, dominio empresarial (como la crítica y las reglamentaciones), factores técnicos, limitaciones de proyectos, factores organizativos, el SDLC y herramientas."
+  },
+  "ISTQB-D-051": {
+   "stem": "¿Qué hace el turno a la izquierda para costar y esforzarse?",
+   "options": [
+    "Elimina los costos de las pruebas",
+    "Menos temprano, más tarde",
+    "Más temprano, menos tarde",
+    "Mueva los costos a las operaciones"
+   ],
+   "explanation": "El cambio de izquierda puede necesitar entrenamiento adicional, esfuerzo y coste temprano en el proceso, pero se espera que ahorrar esfuerzo y costo más tarde. Los interesados deben comprar en él."
+  },
+  "ISTQB-D-052": {
+   "stem": "¿Qué papel de revisión decide quién participa y cuándo y dónde sucede la revisión?",
+   "options": [
+    "Revisador",
+    "Líder de la revisión",
+    "Escribo (reordenado)",
+    "Gerente"
+   ],
+   "explanation": "El líder de examen asume la responsabilidad general de la revisión, incluyendo quién está involucrado y cuándo y dónde se lleva a cabo."
+  },
+  "ISTQB-D-053": {
+   "stem": "Utilizando BVA de 2 valores, un equipo identifica cuatro valores de límites y el ejercicio de pruebas tres. ¿Cuál es la cobertura?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "explanation": "La cobertura BVA es valores de límites que se ejercen divididos por valores de límites identificados: 3 / 4 = 75%."
+  },
+  "ISTQB-D-054": {
+   "stem": "¿Cuándo es especialmente útil la prueba exploratoria?",
+   "options": [
+    "Cuando las suites de regresión son automatizadas",
+    "Cuando la cobertura debe medirse con precisión",
+    "Cuando una prueba debe ser repetible exactamente",
+    "Cuando las especificaciones son débiles o el tiempo es corto"
+   ],
+   "explanation": "Las pruebas exploratorias son útiles cuando hay pocas especificaciones o una presión temporal significativa, y complementa técnicas más formales."
+  },
+  "ISTQB-D-055": {
+   "stem": "En la priorización basada en requisitos, ¿quién establece las prioridades que ordenan los casos de prueba?",
+   "options": [
+    "Los interesados",
+    "La herramienta de gestión de pruebas",
+    "Los testers",
+    "Los desarrolladores"
+   ],
+   "explanation": "Las órdenes de priorización basadas en requisitos examinan las prioridades de los requisitos que se han fijado y las prioridades de los requisitos son definidas por los interesados."
+  },
+  "ISTQB-D-056": {
+   "stem": "¿Qué consecuencia de un riesgo de producto se denomina el programa sólo para casos extremos?",
+   "options": [
+    "Un escritorio de ayuda sobrecargado",
+    "Insatisfacción del usuario",
+    "Lesiones o muerte",
+    "Pérdida de reputación"
+   ],
+   "explanation": "Los riesgos de producto pueden provocar insatisfacción de los usuarios, pérdida de ingresos y reputación, daños a terceros, altos costos de mantenimiento, sanciones penales y, en casos extremos, daños físicos, lesiones o muerte."
+  },
+  "ISTQB-D-057": {
+   "stem": "¿Qué declaración sobre defectos y fracasos es verdad?",
+   "options": [
+    "Cada defecto falla cuando se ejecuta",
+    "Algunos defectos nunca causan un fracaso",
+    "Los defectos existen sólo en código",
+    "Los defectos siempre vienen de defectos"
+   ],
+   "explanation": "Algunos defectos fallan cada vez que se ejecutan, otros sólo en circunstancias específicas, y algunos nunca. Los defectos también pueden provenir de condiciones ambientales, y los defectos pueden sentarse en documentos."
+  },
+  "ISTQB-D-058": {
+   "stem": "¿Un registro de riesgo es un producto de trabajo de qué actividad?",
+   "options": [
+    "Ejecución de pruebas",
+    "Análisis de pruebas",
+    "Finalización de los exámenes",
+    "Planificación de ensayos"
+   ],
+   "explanation": "Los productos de trabajo de planificación de pruebas incluyen el plan de prueba, el calendario de pruebas, el registro de riesgos y los criterios de entrada y salida."
+  },
+  "ISTQB-D-059": {
+   "stem": "Funcionarios de operaciones prueban refuerzos, restauración y recuperación de desastres antes de ir a vivir. ¿Qué forma de pruebas de aceptación es esta?",
+   "options": [
+    "Pruebas de aceptación operacional",
+    "Pruebas de aceptación del usuario",
+    "Pruebas de aceptación contractual",
+    "Pruebas de aceptación reglamentaria"
+   ],
+   "explanation": "Las pruebas de aceptación operacional verifican la disponibilidad para operaciones, como respaldo y recuperación. Las pruebas de aceptación del usuario verifican la aptitud para las necesidades de los usuarios."
+  },
+  "ISTQB-D-060": {
+   "stem": "¿Qué tipo de revisión está dirigido por un moderador y tiene como objetivo llegar a un consenso sobre un problema técnico?",
+   "options": [
+    "Camina por el camino",
+    "Examen técnico",
+    "Examen de la gestión",
+    "Examen oficioso"
+   ],
+   "explanation": "Los revisores técnicamente calificados realizan un examen técnico y dirigido por un moderador, con objetivos como el logro de consensos y la adopción de decisiones sobre un problema técnico."
+  },
+  "ISTQB-D-061": {
+   "stem": "En una tabla de decisiones, ¿qué significa una célula de condición marcada con una dash (-)?",
+   "options": [
+    "El valor es irrelevante",
+    "La combinación es infeasible",
+    "La condición es falsa",
+    "La acción no debe ocurrir"
+   ],
+   "explanation": "Un dash significa que el valor de la afección es irrelevante para el resultado de la acción. N/A marca una combinación infeasible, F marca una condición falsa y una célula de acción en blanco significa que no debe ocurrir."
+  },
+  "ISTQB-D-062": {
+   "stem": "¿Qué suele seguir una sesión de pruebas exploratorias basadas en la sesión?",
+   "options": [
+    "Una inspección oficial de la carta",
+    "Congelación de código",
+    "Un informe con los interesados",
+    "Un nuevo plan de prueba"
+   ],
+   "explanation": "La sesión de prueba suele ser seguida por una información descriptiva entre el equipo y los interesados en sus resultados."
+  },
+  "ISTQB-D-063": {
+   "stem": "Una herramienta de prueba de carga está disponible sólo el jueves. ¿Cómo afectará el calendario de ejecución de pruebas?",
+   "options": [
+    "Primero, haga sus pruebas, sea cual sea su prioridad",
+    "Ordene por orden prioritario",
+    "Ejecute sus pruebas por último, después de todos los demás",
+    "Fitar sus pruebas al día libre de la herramienta"
+   ],
+   "explanation": "El orden de ejecución de los ensayos debe tener en cuenta la disponibilidad de recursos, como herramientas, entornos o personas disponibles sólo en una ventana de tiempo específica."
+  },
+  "ISTQB-D-064": {
+   "stem": "¿Qué clase de métrica de prueba es un tiempo para fracasar?",
+   "options": [
+    "Un proyecto de progreso métrica",
+    "Una métrica de costos",
+    "Una métrica de calidad de producto",
+    "Un defecto métrico"
+   ],
+   "explanation": "Las métricas de calidad de producto incluyen disponibilidad, tiempo de respuesta y tiempo medio para fracasar."
+  },
+  "ISTQB-D-065": {
+   "stem": "La radiación corrompe el firmware de un satélite, y deja de responder. ¿Qué es lo que muestra?",
+   "options": [
+    "Las pruebas estaticas lo habrían encontrado",
+    "Fue un error humano en las pruebas",
+    "Firmware no puede contener defectos",
+    "El medio ambiente puede causar fallos"
+   ],
+   "explanation": "Los errores y defectos no son las únicas causas de los fracasos. Condiciones ambientales como la radiación o los campos electromagnéticos pueden causar defectos en el firmware."
+  },
+  "ISTQB-D-066": {
+   "stem": "¿Qué productos de trabajo suelen provenir de la ejecución de pruebas?",
+   "options": [
+    "Registros de pruebas e informes de defectos",
+    "Condiciones de prueba",
+    "Casos de prueba y cartas de prueba",
+    "Planes y calendarios de prueba"
+   ],
+   "explanation": "La ejecución de pruebas produce registros de pruebas e informes de defectos. Casos de prueba y cartas provienen del diseño, condiciones de prueba del análisis y planes de planificación."
+  },
+  "ISTQB-D-067": {
+   "stem": "¿Las pruebas de integración de componentes dependen en gran medida de qué?",
+   "options": [
+    "Los criterios de aceptación",
+    "Estrategia de integración",
+    "El diseño de interfaz de usuario",
+    "La herramienta de gestión de defectos"
+   ],
+   "explanation": "Las pruebas de integración de componentes abarcan interfaces e interacciones entre componentes y dependen en gran medida de la estrategia de integración, como la parte inferior, la parte superior o la gran pantalla."
+  },
+  "ISTQB-D-068": {
+   "stem": "¿Qué tipo de revisión no sigue ningún proceso definido y no necesita salida formal?",
+   "options": [
+    "Examen técnico",
+    "Examen oficioso",
+    "Inspección",
+    "Camina por el camino"
+   ],
+   "explanation": "Los exámenes no son un proceso definido o requieren una salida documentada. Su objetivo principal es detectar anomalías."
+  },
+  "ISTQB-D-069": {
+   "stem": "¿Cuántas columnas tiene una tabla de decisión de entrada limitada completa para cuatro condiciones booleanas independientes?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "explanation": "Cada condición booleana duplica las combinaciones: 2 x 2 x 2 x 2 = 16 columnas. El número de reglas crece exponencialmente con el número de condiciones."
+  },
+  "ISTQB-D-070": {
+   "stem": "¿Por qué deben actualizarse las listas de verificación con el tiempo?",
+   "options": [
+    "Actualización es requerido por ISO 29119",
+    "Una lista de verificación puede contener sólo diez elementos",
+    "Los desarrolladores dejan de cometer esos errores",
+    "Los artículos antiguos siempre se vuelven automatizados"
+   ],
+   "explanation": "Algunas entradas pierden eficacia a medida que los desarrolladores dejan de cometer esos errores, y nuevos defectos de alta intensidad pueden necesitar entradas, por lo que las listas de verificación se actualizan basándose en el análisis de defectos."
+  },
+  "ISTQB-D-071": {
+   "stem": "¿Cuándo puede salir del tiempo contar como un criterio de salida aceptable?",
+   "options": [
+    "Cuando los interesados acepten el riesgo",
+    "Cuando el propietario del producto establece una fecha",
+    "Cuando el administrador de pruebas decide parar",
+    "Cuando las pruebas planeadas han terminado"
+   ],
+   "explanation": "Ejecutar fuera del tiempo o el presupuesto puede ser un criterio de salida válido si los interesados han revisado y aceptado el riesgo de ir en vivo sin más pruebas."
+  },
+  "ISTQB-D-072": {
+   "stem": "¿Qué artículo pertenece a un informe de finalización de pruebas?",
+   "options": [
+    "Pruebas programadas para la próxima semana",
+    "Los impedimentos de hoy sólo",
+    "El número de construcción diaria",
+    "Defectos que no fueron fijos"
+   ],
+   "explanation": "Un informe de conclusión de los ensayos incluye un resumen, una evaluación contra el plan, las desviaciones, los obstáculos, las métricas, los riesgos no caducados y los defectos no relacionados, y las lecciones aprendidas."
+  },
+  "ISTQB-D-073": {
+   "stem": "¿Cómo se llama qué sistema satisface las necesidades de los usuarios en su entorno operativo?",
+   "options": [
+    "Validación",
+    "Depurando",
+    "Verificación",
+    "Análisis estadístico"
+   ],
+   "explanation": "La validación verifica que el sistema satisface las necesidades de los usuarios y otros interesados en su entorno operativo. Verificación verifica que cumple con los requisitos especificados."
+  },
+  "ISTQB-D-074": {
+   "stem": "¿Los atascos, los conductores y los simuladores se crean como parte de qué actividad?",
+   "options": [
+    "Control y vigilancia de los ensayos",
+    "Análisis de pruebas",
+    "Diseño de prueba",
+    "Ejecución de los ensayos"
+   ],
+   "explanation": "Los elementos de entorno de prueba, como los obstáculos, los simuladores y las virtualizaciones de servicios, son productos de trabajo de aplicación de pruebas."
+  },
+  "ISTQB-D-075": {
+   "stem": "¿Qué tipo de prueba deriva pruebas de código, arquitectura o flujos de datos?",
+   "options": [
+    "Pruebas de aceptación",
+    "Pruebas de caja blanca",
+    "Pruebas de caja negra",
+    "Pruebas funcionales"
+   ],
+   "explanation": "Las pruebas de caja blanca se basan en la estructura: se derivan de pruebas de la estructura o la implementación interna. Las pruebas de caja negra las derivan de las especificaciones."
+  },
+  "ISTQB-D-076": {
+   "stem": "¿Qué factor eleva el nivel de formalidad que necesita una revisión?",
+   "options": [
+    "Un autor de alta experiencia",
+    "Un documento corto",
+    "La necesidad de una pista de auditoría",
+    "Un pequeño equipo"
+   ],
+   "explanation": "La formalidad necesaria depende de la SDLC, la madurez del proceso, la crítica y la complejidad del producto de trabajo, los requisitos legales o reglamentarios y la necesidad de una pista de auditoría."
+  },
+  "ISTQB-D-077": {
+   "stem": "Las reglas para la compra de entradas son las siguientes. Una persona que no es estudiante compra una entrada entre semana. ¿Qué resultado debe esperar la prueba?\n\n| Condición o acción | R1 | R2 | R3 | R4 |\n|---|---|---|---|---|\n| Estudiante | T | T | F | F |\n| Día laborable | T | F | T | F |\n| 50 % de descuento | X | | | |\n| 20 % de descuento | | X | X | |",
+   "options": [
+    "20% de descuento",
+    "50% y 20% de descuento",
+    "50% de descuento",
+    "No hay descuento"
+   ],
+   "explanation": "Estudiante = F y Semana = T es la regla R3, cuya única acción marcada X es un 20% de descuento."
+  },
+  "ISTQB-D-078": {
+   "stem": "¿Cuál es el efecto de usar listas de verificación de alto nivel?",
+   "options": [
+    "No hay variación entre testadores",
+    "Repetibilidad exacta cada carrera",
+    "Menos cobertura, más repetibilidad",
+    "Más cobertura, menos repetibilidad"
+   ],
+   "explanation": "Con listas de verificación de alto nivel es probable que haya alguna variabilidad en las pruebas reales, lo que puede dar mayor cobertura pero menos repetibilidad."
+  },
+  "ISTQB-D-079": {
+   "stem": "En el desarrollo ágil, ¿cuáles son los criterios de salida para un artículo liberador a menudo llamado?",
+   "options": [
+    "Definición de Lista",
+    "Definición de hecho",
+    "Meta de la iteración",
+    "Criterios de aceptación"
+   ],
+   "explanation": "Los criterios de salida que establecen las métricas objetivas del equipo para un elemento liberador se denominan a menudo la definición de hecho. Los criterios de entrada para comenzar el trabajo en una historia son la definición de List."
+  },
+  "ISTQB-D-080": {
+   "stem": "¿Qué hito suele desencadenar actividades de terminación de pruebas?",
+   "options": [
+    "Cada nuevo caso de prueba",
+    "El primer defecto encontrado en una sprint",
+    "El fin de una iteración ágil",
+    "Cada stand-up diario"
+   ],
+   "explanation": "Las actividades de terminación de pruebas se realizan en hitos como el final de un nivel de prueba o una iteración ágil, la terminación o cancelación de un proyecto de prueba, o la liberación de un sistema."
+  },
+  "ISTQB-D-081": {
+   "stem": "¿Cómo se utilizan los resultados de la prueba de garantía de calidad?",
+   "options": [
+    "Como retroalimentación sobre cómo funcionan los procesos",
+    "Para medir la productividad del equipo",
+    "Para escribir nuevos casos de prueba",
+    "Para decidir cuál de los defectos para arreglar primero"
+   ],
+   "explanation": "En las pruebas, los resultados se utilizan para corregir defectos. En QA, dan información sobre lo bien que están realizando los procesos de desarrollo y prueba."
+  },
+  "ISTQB-D-082": {
+   "stem": "Al finalizar el examen, ¿qué se crea para los defectos que aún no se han resuelto?",
+   "options": [
+    "Un informe de causa raíz para cada uno",
+    "Un nuevo plan de prueba",
+    "Modificar las solicitudes o los elementos atrasados",
+    "Nuevas condiciones de prueba"
+   ],
+   "explanation": "Para cualquier defecto no resuelto, se crean solicitudes de cambio o artículos de acumulación de productos durante la finalización de la prueba."
+  },
+  "ISTQB-D-083": {
+   "stem": "¿Qué declaración sobre los tipos de prueba y los niveles de prueba es verdad?",
+   "options": [
+    "Cada nivel utiliza sólo un tipo",
+    "Cada tipo puede ser utilizado en cualquier nivel",
+    "Las pruebas de caja blanca funcionan sólo en la prueba de componente",
+    "Pruebas no funcionales solo se ejecutan en el sistema de prueba"
+   ],
+   "explanation": "Los cuatro tipos de prueba se pueden aplicar en todos los niveles de prueba, aunque el enfoque difiere según el nivel. Las pruebas no funcionales pueden incluso comenzar en exámenes o pruebas de componentes."
+  },
+  "ISTQB-D-084": {
+   "stem": "¿Qué debe tener un producto de trabajo antes de que el análisis estático pueda comprobarlo?",
+   "options": [
+    "Al menos un caso de prueba",
+    "Examen terminado",
+    "Una construcción ejecutable del código",
+    "Una estructura formal o sintaxis"
+   ],
+   "explanation": "Cualquier producto de trabajo que la gente pueda leer puede ser revisado, pero el análisis estático necesita una estructura para comprobar, como modelos, código o texto con sintaxis formal."
+  },
+  "ISTQB-D-085": {
+   "stem": "¿Qué fuerza clave de las pruebas de mesa de decisión?",
+   "options": [
+    "Examina lagunas en los requisitos",
+    "Mide la cobertura de código",
+    "Sustituye el análisis de valor de límites",
+    "Necesita pocas columnas sin embargo muchas condiciones"
+   ],
+   "explanation": "Los cuadros de decisiones identifican sistemáticamente todas las combinaciones de condiciones y ayudan a encontrar lagunas o contradicciones en los requisitos.El número de reglas crece exponencialmente con las condiciones."
+  },
+  "ISTQB-D-086": {
+   "stem": "¿Cuál es el primer paso en ATDD?",
+   "options": [
+    "Escribir el código",
+    "Pruebas de regresión",
+    "Automatización de las pruebas",
+    "Un taller de especificación"
+   ],
+   "explanation": "ATDD comienza con un taller de especificación donde se analizan, discuten y escriben la historia del usuario y sus criterios de aceptación, resolviendo ambigüedades."
+  },
+  "ISTQB-D-087": {
+   "stem": "¿Qué hace un plan de prueba con respecto a la política de pruebas y la estrategia de prueba?",
+   "options": [
+    "Los reemplaza para el proyecto",
+    "Muestra adherencia o explica desviaciones",
+    "Ignoralos en proyectos ágiles",
+    "Los define para toda la organización"
+   ],
+   "explanation": "Un plan de prueba demuestra que las pruebas se ajustarán a la política de pruebas y la estrategia de prueba existente, o explica por qué se desviará de ellos."
+  },
+  "ISTQB-D-088": {
+   "stem": "¿Cómo ayuda la gestión de configuración a reproducir resultados de prueba anteriores?",
+   "options": [
+    "Bloquea todos los cambios adicionales",
+    "Reacciona las pruebas fallidas automáticamente",
+    "Puede volver a una línea de referencia anterior",
+    "Almacena las notas de los testers sólo"
+   ],
+   "explanation": "Los registros de gestión de configuración cambiaron los elementos de configuración cuando se crea una nueva base de referencia, de modo que el equipo puede volver a una base de referencia anterior para reproducir resultados anteriores."
+  },
+  "ISTQB-D-089": {
+   "stem": "¿Cuándo podría el enfoque de todo el equipo no ser apropiado?",
+   "options": [
+    "Cuando los desarrolladores hacen pruebas de componentes",
+    "Cuando se necesita una alta independencia",
+    "Cuando los testadores escriben pruebas de aceptación",
+    "Cuando el equipo comparte un espacio de trabajo"
+   ],
+   "explanation": "En algunas situaciones, como el trabajo crítico de seguridad, se puede necesitar un alto nivel de independencia de los ensayos, por lo que el enfoque de todo el equipo puede no encajar."
+  },
+  "ISTQB-D-090": {
+   "stem": "Además de evaluar la cobertura, ¿qué hace posible la buena trazabilidad?",
+   "options": [
+    "A juzgar por el impacto de los cambios",
+    "Encontrar defectos automáticamente",
+    "Pruebas de regresión",
+    "Eliminación de la necesidad de exámenes"
+   ],
+   "explanation": "La buena trazabilidad ayuda a determinar el impacto de los cambios, facilita las auditorías y ayuda a cumplir los criterios de gobernanza de TI, así como a apoyar la evaluación de cobertura."
+  },
+  "ISTQB-D-091": {
+   "stem": "¿Qué es una característica de calidad no funcional en ISO/IEC 25010?",
+   "options": [
+    "Probabilidad",
+    "Corrección funcional",
+    "Trazabilidad",
+    "Portabilidad"
+   ],
+   "explanation": "Las características no funcionales de ISO/IEC 25010 son eficiencia de rendimiento, compatibilidad, usabilidad, fiabilidad, seguridad, portabilidad y seguridad. La corrección funcional es un aspecto funcional."
+  },
+  "ISTQB-D-092": {
+   "stem": "¿Qué característica de calidad puede medir la prueba estática sin ejecutar código?",
+   "options": [
+    "Tiempo de respuesta",
+    "Fiabilidad bajo carga",
+    "Mantener la capacidad",
+    "Eficiencia del rendimiento"
+   ],
+   "explanation": "Las pruebas estaticas pueden medir características que no dependen de la ejecución, como la manutención. Las pruebas dinámicas miden a las que lo hacen, como la eficiencia del rendimiento."
+  },
+  "ISTQB-D-093": {
+   "stem": "En una mesa estatal, ¿qué representa una célula vacía?",
+   "options": [
+    "Una transición a un estado final",
+    "Una condición de guardia",
+    "Una transición inválida",
+    "Un evento irrelevante"
+   ],
+   "explanation": "Las filas son estados y columnas son eventos. A diferencia de un diagrama de estado, una tabla de estado muestra transiciones inválidas explícitamente, como células vacías."
+  },
+  "ISTQB-D-094": {
+   "stem": "Un criterio de aceptación dice: \"Las ordenes de 50 artículos o más obtienen entrega gratuita\". ¿Qué caso de prueba ATDD cubre un escenario negativo?",
+   "options": [
+    "Un pedido de 50 artículos se entrega gratis",
+    "Un pedido de 120 artículos se entrega gratis",
+    "La página de pedido se carga en 2 segundos",
+    "Se cobra un pedido de 49 artículos"
+   ],
+   "explanation": "Un escenario negativo verifica el comportamiento fuera de la regla: 49 artículos no deben obtener entrega gratuita. Los casos de 50 y 120 artículo son positivos, y la velocidad de página es un cheque no funcional que el criterio no menciona."
+  },
+  "ISTQB-D-095": {
+   "stem": "¿Cuáles son las pruebas en la capa inferior de la pirámide de prueba como?",
+   "options": [
+    "Final a extremo a través de la interfaz de usuario",
+    "Pequeño, aislado, rápido y muchos",
+    "Grande, lento y pocos",
+    "Manual y exploratorio"
+   ],
+   "explanation": "Las pruebas de capas de fondo son pequeñas, aisladas y rápidas, cada una comprobando una pequeña pieza de funcionalidad, por lo que muchos de ellos son necesarios para una cobertura razonable."
+  },
+  "ISTQB-D-096": {
+   "stem": "Una anomalía reportada resulta no ser un defecto real. ¿Qué podría ser en lugar de eso?",
+   "options": [
+    "Un resultado falso positivo",
+    "Una condición de prueba perdida",
+    "Una causa raíz",
+    "Una línea de base"
+   ],
+   "explanation": "Las anomalías reportadas pueden ser defectos reales o algo más, como un resultado falso positivo o una solicitud de cambio. Esto se resuelve mientras se manejan los informes."
+  },
+  "ISTQB-D-097": {
+   "stem": "¿Cuál es un inconveniente de pruebas independientes?",
+   "options": [
+    "Los testadores comparten los sesgos del autor",
+    "Los azotes no se ven afectados",
+    "Los desarrolladores pueden sentirse menos responsables",
+    "En general hay más tipos de defectos"
+   ],
+   "explanation": "Los probadores independientes pueden ser aislados de los desarrolladores, y los desarrolladores pueden perder un sentido de responsabilidad por la calidad. La independencia generalmente encuentra diferentes tipos de defectos y supuestos de desafíos."
+  },
+  "ISTQB-D-098": {
+   "stem": "¿En qué actividades se centra principalmente el papel de gestión de pruebas?",
+   "options": [
+    "Requisitos por escrito",
+    "Planificación, vigilancia, control, terminación",
+    "Diseño, ejecución y ejecución de pruebas",
+    "Pruebas de codificación y unidad"
+   ],
+   "explanation": "La función de gestión de los ensayos tiene la responsabilidad general del proceso de prueba y se centra en la planificación, vigilancia, control y finalización de los ensayos."
+  },
+  "ISTQB-D-099": {
+   "stem": "El tiempo es corto después de una solución. ¿Cuál es la prueba de confirmación mínima?",
+   "options": [
+    "Ejecute la suite de regresión completa",
+    "Escribe nuevas pruebas que cubren todo el módulo",
+    "Omitirlo y confiar en las pruebas de regresión",
+    "Reaccionar los pasos que mostraron el fracaso"
+   ],
+   "explanation": "Cuando el tiempo o el dinero es corto, las pruebas de confirmación pueden limitarse a hacer los pasos que deben reproducir el fallo y comprobar que ya no ocurre."
+  },
+  "ISTQB-D-100": {
+   "stem": "Una especificación de interfaz lista parámetros en un orden diferente del código que lo llama. ¿Qué pruebas encuentra esto más barato?",
+   "options": [
+    "Pruebas estaticas",
+    "Pruebas exploratorias",
+    "Pruebas de carga",
+    "Pruebas de aceptación"
+   ],
+   "explanation": "Las especificaciones incorrectas de interfaz, como un número desigualable, tipo o orden de parámetros, se encuentran entre los defectos más fáciles y más baratos para encontrar a través de pruebas estáticas."
+  },
+  "ISTQB-D-101": {
+   "stem": "¿Qué criterio de cobertura garantiza cobertura de transiciones plenas válidas?",
+   "options": [
+    "Cada Elección de cobertura",
+    "Cobertura de todas las transiciones",
+    "Cobertura de estados y subdivisión",
+    "Todos los estados cobertura"
+   ],
+   "explanation": "Todas las transiciones de cobertura ejercen cada transición válida e intenta cada uno inválido, por lo que garantiza tanto transiciones válidas como cobertura de todos los estados. Todos los estados son los más débiles."
+  },
+  "ISTQB-D-102": {
+   "stem": "Un participante no puede decir cómo se probaría una historia de usuario. ¿Qué podría ser este show?",
+   "options": [
+    "La historia es demasiado pequeña",
+    "La historia no necesita criterios",
+    "La historia no es lo suficientemente clara",
+    "El probador debe escribir el código"
+   ],
+   "explanation": "Si un interesado no sabe probar una historia, puede que no sea lo suficientemente claro, no puede reflejar algo valioso para ellos, o puede que simplemente necesiten pruebas de ayuda."
+  },
+  "ISTQB-D-103": {
+   "stem": "Pruebas de componentes y pruebas de integración de componentes, automatizadas en CI, ¿de qué forma son las pruebas de cuadrante?",
+   "options": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "explanation": "Q1 es tecnología que enfrenta y apoya al equipo: pruebas de integración de componentes y componentes que deben ser automatizadas y ejecutadas en CI."
+  },
+  "ISTQB-D-104": {
+   "stem": "En un informe de defecto, ¿qué describe la gravedad?",
+   "options": [
+    "El grado de impacto",
+    "Quien encontró el defecto",
+    "¿Qué herramienta lo ha registrado?",
+    "¿Qué tan pronto lo arreglará?"
+   ],
+   "explanation": "La gravedad es el grado de impacto en los intereses o requisitos de los interesados. La prioridad para fijar se registra por separado."
+  },
+  "ISTQB-D-105": {
+   "stem": "¿Qué habilidad genérica de ester aumenta principalmente la eficiencia de las pruebas, por ejemplo mediante el uso de herramientas?",
+   "options": [
+    "Conocimiento de dominio",
+    "Escuchar activo",
+    "Atención al detalle",
+    "Conocimiento técnico"
+   ],
+   "explanation": "El conocimiento técnico aumenta la eficiencia, por ejemplo mediante el uso de herramientas de prueba apropiadas. El conocimiento de dominio ayuda a los testadores a entender y comunicarse con los usuarios finales."
+  },
+  "ISTQB-D-106": {
+   "stem": "¿Qué declaración sobre los dos roles en la prueba es verdad?",
+   "options": [
+    "Los equipos ágiles dejan caer el papel de prueba",
+    "Los roles nunca cambian de manos",
+    "Sólo los testadores pueden manejar las pruebas",
+    "Una persona puede desempeñar ambos roles"
+   ],
+   "explanation": "Diferentes personas pueden asumir los roles en diferentes momentos, y una persona puede asumir tanto los roles de prueba como de gestión de pruebas al mismo tiempo."
+  },
+  "ISTQB-D-107": {
+   "stem": "¿Por qué está probando la regresión un candidato fuerte para la automatización?",
+   "options": [
+    "No necesita resultados esperados",
+    "Las suites funcionan muchas veces y crecen",
+    "Sustituye las pruebas de confirmación",
+    "Siempre encuentra el defecto original de nuevo"
+   ],
+   "explanation": "Las suites de regresión se ejecutan muchas veces y generalmente crecen con cada iteración o liberación, por lo que automatizarlas paga. La automatización debe comenzar temprano."
+  },
+  "ISTQB-D-108": {
+   "stem": "Las reseñas hacen esfuerzos. ¿Por qué suelen reducir el costo general del proyecto?",
+   "options": [
+    "Menos esfuerzo arreglar defectos más tarde",
+    "Eliminan la necesidad de los testadores",
+    "Acortan cada ciclo de prueba posterior",
+    "Sustituyen las pruebas dinámicas"
+   ],
+   "explanation": "Aunque las revisiones pueden ser costosas, los costos generales del proyecto suelen ser mucho más bajos que sin ellas, porque menos tiempo y esfuerzo se introducen en la fijación de defectos más adelante."
+  },
+  "ISTQB-D-109": {
+   "stem": "Una transición se etiqueta \"pay [balance √≥ 0] / recibo de impresión\". ¿Qué es \"balance √≥n 0\"?",
+   "options": [
+    "Una acción",
+    "Un evento de activación",
+    "Una condición de guardia",
+    "Un estado objetivo"
+   ],
+   "explanation": "La sintaxis de etiquetado es evento [condición de la salvaguardia] / acción. Aquí pagar es el evento, balance √≥ 0 el guardián e imprimir recibo de la acción."
+  },
+  "ISTQB-D-110": {
+   "stem": "¿Cuál es el uso de criterios de aceptación?",
+   "options": [
+    "Registro de registros de pruebas",
+    "Medición de la cobertura de declaración del código",
+    "Apoyo a la planificación y estimación",
+    "Asignación de la prioridad de los defectos"
+   ],
+   "explanation": "Los criterios de aceptación definen el alcance de la historia, construyen consenso, describen escenarios positivos y negativos, sirven de base para las pruebas de aceptación y permiten una planificación y estimación precisas."
+  },
+  "ISTQB-D-111": {
+   "stem": "¿Pruebas de humo y pruebas no funcionales aparte de la usabilidad pertenecen a qué prueba cuadrante?",
+   "options": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "explanation": "Q4 es la tecnología que enfrenta y critica el producto: pruebas de humo y pruebas no funcionales (excepto usabilidad), que a menudo son automatizadas. La usabilidad está en Q3."
+  },
+  "ISTQB-D-112": {
+   "stem": "¿Cuál es el beneficio de la automatización de pruebas?",
+   "options": [
+    "No es necesario mantener los instrumentos",
+    "Más tiempo para diseñar pruebas más profundas",
+    "No es necesario juicio humano",
+    "Necesidades de capacitación inferiores"
+   ],
+   "explanation": "Los beneficios incluyen tiempo ahorrado en el trabajo repetitivo, menos errores simples, medidas más objetivas, acceso más fácil a la información de prueba, retroalimentación más rápida y más tiempo para diseñar pruebas más profundas."
+  },
+  "ISTQB-D-113": {
+   "stem": "¿Qué dos actividades son parte de pruebas de software, así como pruebas de ejecución? (Elija dos.)",
+   "options": [
+    "Requisitos de examen",
+    "Planificación y supervisión",
+    "Fijación de los defectos reportados",
+    "Elegir la fecha de liberación",
+    "Codificación de nuevas características"
+   ],
+   "explanation": "El análisis incluye pruebas estáticas como exámenes, y debe ser planificado, gestionado, monitoreado y controlado. La fijación de defectos es depuración, una actividad no de prueba."
+  },
+  "ISTQB-D-114": {
+   "stem": "¿Qué dos tareas pertenecen a la implementación de pruebas? (Elija dos.)",
+   "options": [
+    "Crear datos de prueba",
+    "Escribir el plan de prueba",
+    "Definir las condiciones de prueba",
+    "Desfectos de registro encontrados",
+    "Construcción del entorno de prueba"
+   ],
+   "explanation": "La implementación de pruebas crea o adquiere testware como datos de prueba, reúne procedimientos de prueba y suites, y construye y verifica el entorno de prueba. Las condiciones de prueba se definen en análisis."
+  },
+  "ISTQB-D-115": {
+   "stem": "¿Cuáles dos factores establecen normalmente el alcance de las pruebas de mantenimiento? (Elija dos.)",
+   "options": [
+    "Presupuesto del proyecto original",
+    "La edad de las herramientas de prueba",
+    "El número de testers libres",
+    "El tamaño del cambio",
+    "El grado de riesgo del cambio"
+   ],
+   "explanation": "El alcance de las pruebas de mantenimiento depende del grado de riesgo del cambio, del tamaño del sistema existente y del tamaño del cambio."
+  },
+  "ISTQB-D-116": {
+   "stem": "¿Cuáles son dos ejemplos de herramientas de análisis estáticos? (Elija dos.)",
+   "options": [
+    "Robots de ejecución de pruebas",
+    "Herramientas de medición de cobertura",
+    "Generadores de carga",
+    "Herramientas de lectura",
+    "Controles de rociado"
+   ],
+   "explanation": "El análisis estadístico no ejecuta el software. Los chequeadores de la rociación y herramientas de legibilidad se denominan en el programa como herramientas de análisis estáticos; las herramientas de carga y cobertura necesitan ejecución."
+  },
+  "ISTQB-D-117": {
+   "stem": "Un pedido puede ir Nuevo Pagado, Pagado a Cogido, Abogado a Entrega, Nuevo a Cancelado y Pagado a Cancelado. Cada secuencia de eventos comienza en Nuevo y termina en Entregado o Cancelado. ¿Cuáles son las secuencias más pocas que dan cobertura de transiciones 100% válidas?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "explanation": "Cada secuencia termina en un estado final, y Cancelada se alcanza por dos transiciones diferentes, por lo que se necesitan tres caminos: Nuevo Pagado-Delivered, Nuevo-Canceled y Nuevo-Pagado-Canceled. Dos secuencias darían cobertura a todos los estados solamente."
+  },
+  "ISTQB-D-118": {
+   "stem": "¿Cuáles son dos ejemplos de criterios de aceptación orientados a las normas? (Elija dos.)",
+   "options": [
+    "Una lista de verificación de puntos de bala",
+    "Un diagrama de transición estatal",
+    "Una tabla de asignación de insumos",
+    "Una carta de prueba exploratoria",
+    "Un escenario dado/cuando/entonces"
+   ],
+   "explanation": "Los criterios orientados a la regla incluyen una lista de verificación de puntos de cunero o una cartografía de entrada-salida tabulada. Dado/Cuándo/Entonces es el formato orientado al escenario."
+  },
+  "ISTQB-D-119": {
+   "stem": "Durante la planificación de la liberación, ¿qué ayuda un equipo de control?",
+   "options": [
+    "Escribir el código para una historia",
+    "Aprobando el presupuesto para cada iteración",
+    "Ajuste de la longitud de la huella",
+    "Escribir historias y criterios probables"
+   ],
+   "explanation": "En la planificación de la liberación, los testadores ayudan a escribir historias de usuarios y criterios de aceptación, unirse a los análisis de riesgo de proyecto y calidad, estimar el esfuerzo de prueba y las pruebas de plan para la liberación."
+  },
+  "ISTQB-D-120": {
+   "stem": "¿Cuáles dos son los riesgos de la automatización de pruebas? (Elija dos.)",
+   "options": [
+    "Acceso más fácil a las estadísticas de prueba",
+    "expectativas irrealistas de la herramienta",
+    "Una herramienta de código abierto que se abandona",
+    "Tiempo de ejecución de pruebas reducido",
+    "Ejecución de pruebas consistente y repetible"
+   ],
+   "explanation": "Los riesgos incluyen herramientas abandonadas de código abierto, expectativas poco realistas, estimaciones deficientes, sobre dependencia e instrumentos incompatibles. La repetibilidad, la velocidad y el acceso más fácil a las estadísticas son beneficios."
+  }
+ },
+ "stimuli": {}
+}

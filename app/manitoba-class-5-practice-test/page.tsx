@@ -9,7 +9,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/camb";
 import { SITE_URL } from "@/lib/siteUrl";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "Manitoba Class 5 practice test, MPI practice test, Manitoba knowledge test, Manitoba learner test, Class 5L practice test, MPI driver's handbook quiz, Manitoba driving test 2026, free Manitoba permit practice test",
   alternates: {
     canonical: `${siteUrl}/manitoba-class-5-practice-test`,
+    languages: examLandingAlternates("camb"),
   },
   openGraph: {
     title,

@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/prince2";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "PRINCE2 Foundation practice test, PRINCE2 7 Foundation practice exam, PRINCE2 mock exam, free PRINCE2 questions, PRINCE2 exam prep, PRINCE2 Foundation 2026, PRINCE2 principles questions, PRINCE2 practices, PeopleCert PRINCE2 exam",
   alternates: {
+    languages: v2LandingAlternates("prince2"),
     canonical: `${siteUrl}/prince2-foundation-practice-test`,
   },
   openGraph: {
@@ -120,12 +123,14 @@ export default function Prince2LandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="prince2" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free PRINCE2 7 Foundation Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/prince2-foundation/dashboard"
+            lang="en"
+            dashboardHref="/prince2-foundation/dashboard?lang=en"
             shortName="PRINCE2"
             subtitle="200 PRINCE2 Foundation questions and two full 60-question mock exams. Free to start, no account needed."
             shots={{ mobile: "/landing/prince2-mobile.png", desktop: "/landing/prince2-desktop.png" }}
@@ -278,7 +283,7 @@ export default function Prince2LandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass PRINCE2 7 Foundation?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across the whole syllabus.</p>
-          <ExamLandingCTA dashboardHref="/prince2-foundation/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/prince2-foundation/dashboard?lang=en" />
         </div>
       </div>
     </div>

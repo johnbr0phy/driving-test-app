@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Check, ChevronDown, ChevronRight, MousePointerClick, X, Zap } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { getExamById } from "@/lib/exams";
-import { fetchQuestionBank, type BankRequest } from "@/lib/fetchQuestionBank";
+import { fetchQuestionBank, v2BankRequest, type BankRequest } from "@/lib/fetchQuestionBank";
 import { useIsPremium } from "@/hooks/useIsPremium";
 import { selectLandingLanguage, useDmvTestLanguage } from "@/hooks/useTestLanguage";
 import { useStore } from "@/store/useStore";
@@ -110,12 +110,12 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
       if (!state) return;
       request = { kind: "dmv", id, state, language: dmvLanguage };
     } else if (q.v2) {
-      request = { kind: "v2", id };
+      request = v2BankRequest(id, lang);
     } else {
       request = { kind: "v1", id, family: getExamById(id)?.variantOf };
     }
     void fetchQuestionBank(request, isPremium).catch(() => { /* The destination retries. */ });
-  }, [answered, recorded, loading, q.examId, q.v2, state, dmvLanguage, isPremium]);
+  }, [answered, recorded, loading, q.examId, q.v2, state, dmvLanguage, isPremium, lang]);
 
   const feedbackRef = useRef<HTMLDivElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);

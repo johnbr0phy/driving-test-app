@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/cissp";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "CISSP practice test, CISSP practice exam, CISSP practice questions, free CISSP test 2026, ISC2 CISSP exam prep, CISSP CAT practice, CISSP domains quiz",
   alternates: {
+    languages: v2LandingAlternates("cissp"),
     canonical: `${siteUrl}/cissp-practice-test`,
   },
   openGraph: {
@@ -124,12 +127,14 @@ export default function CisspLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="cissp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free CISSP Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/cissp/dashboard"
+            lang="en"
+            dashboardHref="/cissp/dashboard?lang=en"
             shortName="CISSP"
             subtitle="224 manager-level CISSP questions weighted to the eight ISC2 domains. Free to start, no account needed."
             shots={{ mobile: "/landing/cissp-mobile.png", desktop: "/landing/cissp-desktop.png" }}
@@ -282,7 +287,7 @@ export default function CisspLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the CISSP?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 224 questions across all eight domains.</p>
-          <ExamLandingCTA dashboardHref="/cissp/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/cissp/dashboard?lang=en" />
         </div>
       </div>
     </div>

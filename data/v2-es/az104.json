@@ -1,0 +1,2039 @@
+{
+ "questions": {
+  "AZ104-T1-001": {
+   "stem": "Contoso quiere un grupo cuyos miembros se añaden automáticamente del atributo de departamento de cada usuario. ¿Qué licencia necesita?",
+   "options": [
+    "Microsoft Entra ID P1",
+    "Microsoft Entra ID Free",
+    "Suscripción de Azure",
+    "Microsoft Entra External ID"
+   ],
+   "explanation": "Los grupos de miembros dinámicos necesitan Microsoft Entra ID P1 (o superior) para cada usuario que sea miembro. El nivel libre solo admite la membresía asignada."
+  },
+  "AZ104-T1-002": {
+   "stem": "¿Cuántos días mantiene las métricas de la plataforma Azure Monitor? Introduzca el número solamente.",
+   "explanation": "Las métricas de la plataforma se mantienen durante 93 días. Para mantenerlas o consultarlas más tiempo, envíelas a un espacio de trabajo Log Analytics con un entorno de diagnóstico."
+  },
+  "AZ104-T1-003": {
+   "stem": "Un despliegue completo del modo a la cuenta de almacenamiento existente de RG1 omite RG1. ¿Qué le pasa a esa cuenta?",
+   "options": [
+    "Se deja sin cambios",
+    "El despliegue no funciona",
+    "Se elimina",
+    "Se añade a la plantilla"
+   ],
+   "explanation": "El modo completo elimina los recursos en el grupo de recursos que no están en la plantilla. El modo intestinal, el predeterminado, los deja solos."
+  },
+  "AZ104-T1-004": {
+   "stem": "¿Cuál es el mayor número de dominios de fallas que un conjunto de disponibilidad puede tener? Introduzca el número sólo.",
+   "explanation": "Un conjunto de disponibilidad tiene hasta tres dominios de falla, dependiendo de la región, y hasta 20 dominios de actualización."
+  },
+  "AZ104-T1-005": {
+   "stem": "Un NSG obtiene una regla personalizada en prioridad 4000 negando todo el tráfico de VirtualNetwork. ¿Pueden las VM en la misma VNet todavía alcanzarse?",
+   "options": [
+    "Sí, el tráfico VNet salta NSGs",
+    "Sí, AllowVnetInBound siempre tiene prioridad",
+    "No, 4000 se procesan antes de 65000",
+    "Sólo en puertos inferiores a 1024"
+   ],
+   "explanation": "Los números de prioridad inferiores se procesan primero, por lo que la negación personalizada en 4000 partidos antes de la regla AllowVnetInBound predeterminada en 65000."
+  },
+  "AZ104-T1-006": {
+   "stem": "Las solicitudes de crear recursos fuera de EE.UU. Oriental y Europa Occidental deben fracasar. ¿Qué efecto de política hace esto?",
+   "options": [
+    "Append",
+    "Modify",
+    "Audit",
+    "Deny"
+   ],
+   "explanation": "La denegación detiene una solicitud de creación o actualización que rompe la regla. La auditoría sólo registra el incumplimiento, y Apéndice y Modifica las propiedades de cambio en lugar de bloquear la solicitud."
+  },
+  "AZ104-T1-007": {
+   "stem": "Una cuenta de almacenamiento utiliza ZRS, y un intento de mover bloques al nivel del Archivo falla. ¿Cuál es la causa?",
+   "options": [
+    "Archivo necesita LRS, GRS o RA-GRS",
+    "Versión de las necesidades de archivo",
+    "Archivo necesita un espacio jerárquico de nombres",
+    "Archivo necesita una cuenta de bloque de bloques premium"
+   ],
+   "explanation": "El nivel de archivo se soporta sólo en las cuentas LRS, GRS y RA-GRS, no en ZRS, GZRS o RA-GZRS. Moving a un ajuste de redundancia compatible lo fija."
+  },
+  "AZ104-T1-008": {
+   "stem": "¿Qué tipo de firma de acceso compartido se firma con las credenciales de Microsoft Entra en lugar de una clave de cuenta de almacenamiento?",
+   "options": [
+    "Account SAS",
+    "delegación de usuarios SAS",
+    "Servicio SAS con una política almacenada",
+    "Service SAS"
+   ],
+   "explanation": "Una delegación de usuarios SAS se firma con una clave de delegación de usuarios obtenida con credenciales de Entra. Servicio y cuenta Las tokens SAS se firman con la clave de la cuenta."
+  },
+  "AZ104-T1-009": {
+   "stem": "¿Cuántas direcciones IP pueden usar VMs en una subred /28 en Azure? Introduzca el número sólo.",
+   "explanation": "A /28 tiene 16 direcciones, y Azure se reserva cinco en cada subred (los primeros cuatro y el último), dejando 11."
+  },
+  "AZ104-T1-010": {
+   "stem": "Una asignación de licencia directa a un nuevo usuario de la nube falla. ¿Qué propiedad debe ser llenado primero?",
+   "options": [
+    "Departamento",
+    "Localización de uso",
+    "Gerente",
+    "Título de trabajo"
+   ],
+   "explanation": "Una licencia no puede ser asignada a un usuario que no tiene ubicación de uso, porque algunos servicios no se ofrecen en cada país. Título de trabajo y departamento son campos de perfil opcional."
+  },
+  "AZ104-T1-011": {
+   "stem": "Los eventos de auditoría de una bóveda clave deben ser buscados con KQL junto con otros registros. ¿Qué debe configurarse?",
+   "options": [
+    "Un entorno de diagnóstico a un espacio de trabajo",
+    "Una prueba de monitor de conexión en la bóveda",
+    "Una regla de alerta métrica",
+    "Un grupo de acción"
+   ],
+   "explanation": "Los registros de recursos no se recogen hasta que un entorno de diagnóstico los recorre en algún lugar. Un espacio de trabajo Log Analytics los hace cuestionables con KQL."
+  },
+  "AZ104-T1-012": {
+   "stem": "Un administrador tiene una plantilla ARM JSON existente y quiere que un archivo Bicep comience. ¿Qué comando hace eso?",
+   "options": [
+    "$\\texttt{az bicep build}$",
+    "$\\texttt{az group export}$",
+    "$\\texttt{az bicep build-params}$",
+    "$\\texttt{az bicep decompile}$"
+   ],
+   "explanation": "az bicep decompile convierte ARM JSON en Bicep. az bicep build va de otra manera, compilando Bicep en JSON."
+  },
+  "AZ104-T1-013": {
+   "stem": "Una VM existente debe ser colocado en un conjunto de disponibilidad. ¿Qué hay que hacer?",
+   "options": [
+    "Muévete al grupo de recursos del set",
+    "Recrear el VM en el set",
+    "Redimensionar el VM",
+    "Redistribuir el VM en el conjunto"
+   ],
+   "explanation": "Una VM sólo puede unirse a un conjunto de disponibilidad cuando se crea. Para añadir uno existente, eliminar el VM, guardar sus discos, y crearlo de nuevo en el conjunto."
+  },
+  "AZ104-T1-014": {
+   "stem": "Un subnet NSG permite el TCP 80 en la entrada, y el NSG de NIC tiene reglas por defecto. ¿Está permitido TCP 80 de Internet?",
+   "options": [
+    "No, el NSG de la NIC lo bloquea",
+    "Sí, el subnet NSG lo permite",
+    "Sólo después de que el VM se reinicia",
+    "Sí, las reglas de la NIC se saltan"
+   ],
+   "explanation": "El tráfico de entrada es controlado por el NSG subnet y luego el NSG NIC, y ambos deben permitirlo. El DenyAllInBound predeterminado del NIC bloquea el tráfico desde el Internet."
+  },
+  "AZ104-T1-015": {
+   "stem": "Los administradores deben seguir cambiando la configuración de una base de datos de producción, pero nadie puede eliminarla. ¿Qué bloqueo encaja?",
+   "options": [
+    "CanNotDelete",
+    "Política de auditoría",
+    "Una negación de la asignación",
+    "ReadOnly"
+   ],
+   "explanation": "CanNotDelete permite lecturas y actualizaciones pero bloquea la eliminación. ReadOnly también bloquearía los cambios de configuración."
+  },
+  "AZ104-T1-016": {
+   "stem": "Una regla de ciclo de vida debe actuar en bloques que nadie ha leído durante 60 días. ¿Qué debe ser habilitado primero?",
+   "options": [
+    "Reparación puntual para los bloques",
+    "Última hora de acceso",
+    "Cambio de alimento",
+    "Versión de bloques"
+   ],
+   "explanation": "Reglas basadas en días desde el último acceso necesitan tiempo de seguimiento encendido, o la condición no tiene datos. Reglas en el último tiempo modificado o de creación no necesitan nada extra."
+  },
+  "AZ104-T1-017": {
+   "stem": "40 ordenadores portátiles Windows deben ir en un grupo Microsoft Entra para una política. ¿Qué tipo de grupo puede contener dispositivos?",
+   "options": [
+    "Seguridad",
+    "Correo-permitido Microsoft 365",
+    "Distribución",
+    "Microsoft 365"
+   ],
+   "explanation": "Los grupos de seguridad pueden contener usuarios, dispositivos y directores de servicio. Los grupos Microsoft 365 sólo tienen usuarios, por lo que no pueden apuntar a los portátiles."
+  },
+  "AZ104-T1-018": {
+   "stem": "Las notificaciones de alerta deben ser silenciadas durante una ventana de mantenimiento del sábado, mientras que las alertas todavía se disparan. ¿Qué debe ser utilizado?",
+   "options": [
+    "Un grupo de acción",
+    "Desactivar cada regla de alerta para la ventana",
+    "Una regla de procesamiento de alerta",
+    "Una cerradura de recursos"
+   ],
+   "explanation": "Las reglas de procesamiento de alerta pueden suprimir grupos de acción en un horario sin cambiar las reglas de alerta. Desactivar las reglas también detendrá las alertas."
+  },
+  "AZ104-T1-019": {
+   "stem": "Servicio de contratistas Las tokens SAS deben ser revocadas sin las claves de la cuenta regeneradora. ¿Qué deben haber hecho referencia las tokens?",
+   "options": [
+    "Una regla de gestión del ciclo de vida",
+    "Una cuenta SAS",
+    "Una política de acceso almacenado",
+    "Política de caducidad de las SAS"
+   ],
+   "explanation": "Un servicio SAS vinculado a una política de acceso almacenado puede ser revocado cambiando o eliminando esa política. Un SAS ad hoc sólo puede ser revocado girando la clave que la firmó."
+  },
+  "AZ104-T1-020": {
+   "stem": "VNet Un pares con B, y B pares con C. A no puede llegar a C. ¿Cuál es la solución más simple?",
+   "options": [
+    "Agregue una regla NSG en B",
+    "Permitir el tráfico en el B",
+    "Peer A con C",
+    "Use un espacio de dirección"
+   ],
+   "explanation": "Peering no es transitivo, por lo que A y C necesitan su propia búsqueda. Permitir el tráfico reenviado sólo ayuda si una red de aprovisionamiento en B recorre el tráfico."
+  },
+  "AZ104-T1-021": {
+   "stem": "Una aplicación web necesita una ranura de estadificación para cambiar en producción. ¿Cuál es el nivel de plan más bajo con ranuras?",
+   "options": [
+    "Basic",
+    "Standard",
+    "Free",
+    "Shared"
+   ],
+   "explanation": "Las ranuras de despliegue comienzan en el nivel estándar, que permite cinco. Los planes básicos, libres y compartidos no tienen ranuras."
+  },
+  "AZ104-T1-022": {
+   "stem": "Un tamaño falla porque el nuevo tamaño no está disponible en el grupo de hardware actual de VM. ¿Qué se debe hacer?",
+   "options": [
+    "Cambiar su zona de disponibilidad primero",
+    "Desprenda sus discos de datos primero",
+    "Redistribuir el VM, luego cambiar el tamaño",
+    "Traicionar el VM, luego cambiar el tamaño"
+   ],
+   "explanation": "Cuando el tamaño de destino no se ofrece en el grupo actual, detener y trazar el VM permite que Azure lo coloque en hardware que tiene el tamaño."
+  },
+  "AZ104-T1-023": {
+   "stem": "¿Cómo debe ser el subred para un host Azure Bastion (Basic SKU o superior)?",
+   "options": [
+    "BastionSubnet, /26 o mayor",
+    "Cualquier nombre, /24 o mayor",
+    "AzureBastionSubnet, /29 o más grande",
+    "AzureBastionSubnet, /26 o más grande"
+   ],
+   "explanation": "Bastion necesita un subnet dedicado llamado AzureBastionSubnet con un prefijo /26 o mayor. El desarrollador SKU funciona sin uno."
+  },
+  "AZ104-T1-024": {
+   "stem": "Fabrikam quiere que los usuarios demuestren su identidad dos veces antes de que reasienten su propia contraseña. ¿Qué configuración SSPR controla esto?",
+   "options": [
+    "Requiere a los usuarios que se registren al firmar",
+    "Notificar a los usuarios en reiniciamientos de contraseña",
+    "Días antes de que los usuarios deben volver a confirmar",
+    "Número de métodos necesarios para restablecer"
+   ],
+   "explanation": "La página de métodos de autenticación de SSPR establece cuántos métodos debe pasar un usuario, uno o dos. Los ajustes de registro y notificación no cambian cuántos cheques requiere un reset."
+  },
+  "AZ104-T1-025": {
+   "stem": "El grupo de recursos RG1 tiene la etiqueta CostCenter=42, pero una VM creado en RG1 no muestra etiquetas. ¿Por qué?",
+   "options": [
+    "Los VM no pueden tener etiquetas",
+    "Etiquetas alcanzar nuevos VMs sólo después de un día",
+    "RG1 alcanzó su límite de etiqueta",
+    "Las etiquetas no son heredadas"
+   ],
+   "explanation": "Los recursos no heredan etiquetas de su grupo de recursos o su suscripción. Una política como la que hereda una etiqueta del grupo de recursos puede agregarlos."
+  },
+  "AZ104-T1-026": {
+   "stem": "Un administrador establece la replicación de objetos entre dos cuentas de almacenamiento. ¿Qué característica debe estar en ambas cuentas?",
+   "options": [
+    "Cambio de alimento",
+    "Borrón suave",
+    "Versión de bloques",
+    "Espacio de nombre jerárquico"
+   ],
+   "explanation": "La replicación de objetos necesita una versión blob en la fuente y el destino, y cambiar el alimento en la fuente solamente. Las cuentas con un espacio jerárquico de nombres no son compatibles."
+  },
+  "AZ104-T1-027": {
+   "stem": "Varias reglas de alerta deben enviar por correo electrónico al equipo de llamadas y llamar a un webhook. ¿Qué comparten?",
+   "options": [
+    "Un grupo de acción",
+    "Una regla de procesamiento de alerta",
+    "Un entorno de diagnóstico",
+    "Una norma de recopilación de datos"
+   ],
+   "explanation": "Un grupo de acción es una lista reutilizable de notificaciones y acciones, como correo electrónico, SMS, webhooks y runbooks, que llaman reglas de alerta."
+  },
+  "AZ104-T1-028": {
+   "stem": "Un registro de contenedores debe reproducirse a dos regiones y ser accesible a través de un punto final privado. ¿Qué nivel de ACR es necesario?",
+   "options": [
+    "Premium",
+    "Cualquier nivel con un add-on",
+    "Standard",
+    "Basic"
+   ],
+   "explanation": "Geo-replicación y puntos finales privados son características exclusivas de Azure Container Registry."
+  },
+  "AZ104-T1-029": {
+   "stem": "¿Qué tipo de disco gestionado no puede ser utilizado como un disco OS de VM?",
+   "options": [
+    "Premium SSD",
+    "SSD Premium v2",
+    "Standard HDD",
+    "Standard SSD"
+   ],
+   "explanation": "Los SSD v2 y Ultra Disk son para discos de datos solamente. Premium SSD, Standard SSD y Standard HDD pueden mantener el OS."
+  },
+  "AZ104-T1-030": {
+   "stem": "Se creó un endpoint privado para el servicio de bloques de una cuenta de almacenamiento, pero las VM todavía resuelven su IP pública. ¿Qué falta?",
+   "options": [
+    "Un punto final de servicio en la subred",
+    "Una IP pública en el punto final privado",
+    "Zona DNS vinculada a un enlace privado vinculado",
+    "Una ruta a internet"
+   ],
+   "explanation": "VMs encuentran la IP privada a través de la zona privada DNS privatelink.blob.core.windows.net vinculada a su red virtual. Sin ella, DNS devuelve la dirección pública."
+  },
+  "AZ104-T1-031": {
+   "stem": "Un firewall de almacenamiento debe admitir VMs en subnet S1. ¿Qué necesita S1 para una regla de red virtual?",
+   "options": [
+    "Una puerta de entrada NAT",
+    "Un punto final de servicio para el almacenamiento",
+    "Una dirección IP pública en cada VM NIC",
+    "Una ruta al público de almacenamiento IPs"
+   ],
+   "explanation": "Las reglas de red virtuales en una cuenta de almacenamiento funcionan con subredes que tienen habilitado el endpoint de servicio Microsoft.Storage.Las IPs públicas y las rutas no hacen que una subred sea elegible."
+  },
+  "AZ104-T1-032": {
+   "stem": "Una tabla de ruta debe enviar el tráfico de Internet de una subred a través de un firewall VM. ¿Cuál siguiente tipo de hop es utilizado?",
+   "options": [
+    "Internet",
+    "Interruptor de red virtual",
+    "Intereses de red virtual",
+    "Aplicado virtual"
+   ],
+   "explanation": "El dispositivo virtual envía tráfico a la IP de un dispositivo virtual de red como un firewall VM."
+  },
+  "AZ104-T1-033": {
+   "stem": "Un técnico debe comenzar, detener y cambiar el tamaño de las máquinas virtuales pero no gestionar su red o almacenamiento. ¿Cuál papel se ajusta al menos privilegio?",
+   "options": [
+    "Contributor",
+    "Virtual Machine Administrator Login",
+    "Virtual Machine Data Access Administrator",
+    "Virtual Machine Contributor"
+   ],
+   "explanation": "El distribuidor automático virtual administra máquinas virtuales pero no la cuenta de red o almacenamiento a la que se conectan. El distribuidor cubre todos los recursos del grupo, y el Administrador Iniciar sesión sólo se registra en el huésped OS."
+  },
+  "AZ104-T1-034": {
+   "stem": "Los VM Azure en el oeste de EE.UU. deben estar respaldados hasta una bóveda de Servicios de Recuperación. ¿Dónde debe crearse la bóveda?",
+   "options": [
+    "En la región de los VM",
+    "En el mismo grupo de recursos",
+    "En la región emparejada",
+    "En cualquier región"
+   ],
+   "explanation": "Una bóveda de Servicios de Recuperación protege las VM en su propia región. La bóveda puede estar en un grupo de recursos diferente."
+  },
+  "AZ104-T1-035": {
+   "stem": "Se crea una nueva suscripción y no se ha establecido ningún grupo de gestión predeterminado. ¿Dónde aparece en la jerarquía?",
+   "options": [
+    "Bajo el grupo de gestión de raíces",
+    "En un grupo llamado Default",
+    "Fuera de la jerarquía",
+    "Bajo el grupo de gestión más reciente"
+   ],
+   "explanation": "Las nuevas suscripciones se colocan bajo el grupo de gestión de raíz a menos que un grupo de gestión por defecto se configura en los ajustes de jerarquía."
+  },
+  "AZ104-T1-036": {
+   "stem": "Una cuota de archivo se suprimió hace tres días en una cuenta con ajustes predeterminados. ¿Cómo se puede recuperar?",
+   "options": [
+    "Recompilar la parte de las instantáneas",
+    "Restoree de la alimentación de cambio de bloque",
+    "No puede ser, la eliminación es definitiva",
+    "Undelete la parte de la"
+   ],
+   "explanation": "Suave borrado para acciones de archivos está por defecto para nuevas cuentas con 7 días de retención, por lo que la parte puede ser sin borrar con sus instantáneas. El pienso de cambio cubre bloques solamente."
+  },
+  "AZ104-T1-037": {
+   "stem": "Una API containerizzada debe escalar a cero cuando se encaje y añadir réplicas cuando las solicitudes HTTP aumentan. ¿Qué servicio se ajusta?",
+   "options": [
+    "Azure Container Apps",
+    "Azure Container Instances",
+    "Azure Container Registry",
+    "App Service sobre un plan básico"
+   ],
+   "explanation": "Escala de aplicaciones de contenedores en HTTP, TCP o reglas de eventos y puede escalar a cero. Container Instances ejecuta grupos de contenedores a un tamaño de conjunto, y un registro sólo almacena imágenes."
+  },
+  "AZ104-T1-038": {
+   "stem": "Una VM y sus recursos dependientes deben ser trasladados a otra región de Azure. ¿Qué servicio se construye para esto?",
+   "options": [
+    "Azure Resource Mover",
+    "Movimiento de un grupo de recursos",
+    "Azure Storage Explorer",
+    "Azure Advisor"
+   ],
+   "explanation": "Azure Resource Mover mueve recursos como VMs en regiones, con sus dependencias. Un grupo de recursos o movimiento de suscripción mantiene la región."
+  },
+  "AZ104-T1-039": {
+   "stem": "Los nuevos VM en VNet1 deben obtener registros en una zona DNS privada automáticamente. ¿Qué debe configurarse en el enlace de la zona?",
+   "options": [
+    "Un reenvío condicional",
+    "Registro automático",
+    "Un registro de CNAME",
+    "Delegación de zonas"
+   ],
+   "explanation": "Encendiendo el registro de autos en un enlace de red virtual hace que Azure cree y quite los registros para VMs en esa VNet."
+  },
+  "AZ104-T1-040": {
+   "stem": "Ana tiene Reader en una suscripción y Distribuidor en grupo de recursos RG1 en él. ¿Qué puede hacer a máquinas virtuales en RG1?",
+   "options": [
+    "Sólo leídlos",
+    "Cámbialos pero no leas",
+    "Tampoco los papeles del conflicto",
+    "Léalos y cámbialos"
+   ],
+   "explanation": "Las asignaciones de rol de Azure agregan: los permisos efectivos son la unión de cada asignación que se aplica. Contribuidor en RG1 plus Reader heredados de la suscripción le permite gestionar las VM en RG1."
+  },
+  "AZ104-T1-041": {
+   "stem": "¿Qué tipo de bóveda se utiliza para respaldar a Azure Blobs y Azure Disks?",
+   "options": [
+    "Cuenta de almacenamiento",
+    "Recuperación de servicios bóveda",
+    "Bóveda de respaldo",
+    "Bóveda clave"
+   ],
+   "explanation": "Las bóvedas de copia de seguridad cubren nuevas cargas de trabajo como Azure Blobs, Azure Disks, Azure Database for PostgreSQL y AKS. Las bóvedas de los servicios de recuperación cubren Azure VMs, SQL en VMs y Azure Files."
+  },
+  "AZ104-T1-042": {
+   "stem": "Los usuarios de AD DS deben leer y escribir archivos en una cuota de archivo Azure. ¿Qué papel de nivel de acciones se ajusta al menor privilegio?",
+   "options": [
+    "Storage File Data Privileged Contributor",
+    "Storage File Data SMB Share Contributor",
+    "Storage Blob Data Contributor",
+    "Datos de almacenamiento SMB Compartir Distribuidor elevado"
+   ],
+   "explanation": "SMB Share Contributor permite leer, escribir y eliminar sobre SMB. Elevated Contributor también permite a los usuarios cambiar Windows ACLs, que no necesitan, y Reader no puede escribir."
+  },
+  "AZ104-T1-043": {
+   "stem": "Falla el Peering VNet1 (10.1.0.0/16) con VNet2 (10.1.0.0/24)?",
+   "options": [
+    "Están en una región",
+    "/24 es demasiado pequeño",
+    "Los espacios de dirección se superponen",
+    "Necesitan una puerta de entrada VPN entre ellos"
+   ],
+   "explanation": "Las redes virtuales encaminadas deben tener espacios de dirección no superpuestos. El manejo funciona dentro o por todas las regiones sin pasarela."
+  },
+  "AZ104-T1-044": {
+   "stem": "Cuando el gasto previsto alcanza el 100% de un presupuesto, un libro de cálculo debe detener las VM de dev. ¿Cómo se inicia el libro de cálculo?",
+   "options": [
+    "El presupuesto detiene a los propios VM",
+    "Recomendación dAzure Advisor",
+    "Un grupo de acción sobre la alerta presupuestaria",
+    "Un límite de gasto en la suscripción"
+   ],
+   "explanation": "Las alertas presupuestarias pueden llamar a un grupo de acción, que puede ejecutar un corredor de automatización o una función. Un presupuesto por sí solo notifica; nunca detiene los recursos."
+  },
+  "AZ104-T1-045": {
+   "stem": "Una regla de cumplimiento necesita una infraestructura (doble) encriptación en una cuenta de almacenamiento. ¿Cuándo se puede activar?",
+   "options": [
+    "En cualquier momento en la página de Encriptación",
+    "Después de que las teclas de acceso se rotan",
+    "Sólo cuando se crea la cuenta",
+    "Una vez que se establezcan las llaves gestionadas por el cliente"
+   ],
+   "explanation": "El cifrado de infraestructura añade una segunda capa de cifrado y debe ser elegido cuando se crea la cuenta. No puede ser habilitado en una cuenta existente."
+  },
+  "AZ104-T1-046": {
+   "stem": "www.contoso.com está siendo mapeado a una aplicación web con un CNAME. ¿Qué otro registro DNS prueba la propiedad de dominio?",
+   "options": [
+    "Un registro TXT llamado asuid.www",
+    "Un registro MX para www",
+    "Un registro de PTR para la aplicación",
+    "Un registro SRV apuntando a la aplicación"
+   ],
+   "explanation": "App Service verifica un dominio personalizado con un registro TXT llamado asuid. Seleccionsubdomain confidencial que contiene el ID de verificación de la aplicación."
+  },
+  "AZ104-T1-047": {
+   "stem": "Encriptación en el host se activa para una VM que ya está funcionando. ¿Qué debe pasar antes de que sus datos estén cifrados en el host?",
+   "options": [
+    "Traicionar el VM, y luego empezar de nuevo",
+    "Mueva el VM a un nuevo grupo de recursos",
+    "Instalar una extensión de cifrado de invitados",
+    "Reinicie Windows desde dentro del invitado"
+   ],
+   "explanation": "Una VM existente debe ser desalentado y reasignado para ser cifrado en host. El host hace la cifración, por lo que no hay extensión de invitados y la CPU de VM no se utiliza."
+  },
+  "AZ104-T1-048": {
+   "stem": "Un backend VM detrás de un Azure Load Balancer comienza a fallar su sonda de salud. ¿Qué hace el balanceador de carga?",
+   "options": [
+    "Lo envía todo nuevo flujo",
+    "Lo quita del grupo de servidores de destino",
+    "Restaura el VM",
+    "Deja de enviar nuevos flujos"
+   ],
+   "explanation": "Un backend que falla su sonda deja de recibir nuevas conexiones hasta que pasa de nuevo. El balanceador de carga no cambia el VM o el grupo."
+  },
+  "AZ104-T1-049": {
+   "stem": "¿Es verdad cada declaración sobre los roles incorporados de Azure?",
+   "rows": [
+    "Un Distribuidor puede asignar roles a otros usuarios.",
+    "Un Administrador de Acceso a Usuarios puede conceder acceso sin gestionar los recursos.",
+    "El lector asignado en un grupo de gestión se aplica a sus suscripciones."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "El administrador de acceso a usuarios gestiona el acceso sólo. Las asignaciones en un grupo de gestión son heredadas por las suscripciones, grupos de recursos y recursos que se le asignan."
+  },
+  "AZ104-T1-050": {
+   "stem": "Un administrador quiere probar que la recuperación del sitio funciona sin afectar la producción o la replicación. ¿Qué debe ser ejecutada?",
+   "options": [
+    "Un compromiso en el último punto",
+    "Una prueba de fallo",
+    "Una falla no planificada",
+    "Una falla prevista"
+   ],
+   "explanation": "Una falla de prueba trae a las VM en la región de destino en una red que usted elige, mientras que la replicación sigue funcionando."
+  },
+  "AZ104-T2-001": {
+   "stem": "Contoso invita a un socio por correo electrónico para que el socio pueda abrir un recurso Azure. ¿Cuál es el userType de la nueva cuenta?",
+   "options": [
+    "Pareja",
+    "Miembro",
+    "Externo",
+    "Invitado"
+   ],
+   "explanation": "La colaboración B2B invita a crear cuentas con el userType Guest por defecto. El miembro es el tipo habitual para las personas en la organización."
+  },
+  "AZ104-T2-002": {
+   "stem": "Un administrador debe averiguar quién borró una red virtual ayer. ¿Dónde está registrado?",
+   "options": [
+    "Metrices de la plataforma",
+    "El registro de actividad",
+    "Información de máquinas virtuales",
+    "Diagnósticos de arranque"
+   ],
+   "explanation": "Las operaciones de control de planos de registro de actividad, como crear y eliminar, con el callador y el tiempo."
+  },
+  "AZ104-T2-003": {
+   "stem": "El SKU de una plantilla debe ser elegido por quien ejecute el despliegue, de manera diferente para la prueba y producción. ¿Qué sección lo sostiene?",
+   "options": [
+    "productos",
+    "parámetros",
+    "recursos",
+    "variables"
+   ],
+   "explanation": "Los parámetros toman valores en el tiempo de implementación. Las variables se calculan dentro de la plantilla, y los resultados devuelven valores después de que se ejecuta."
+  },
+  "AZ104-T2-004": {
+   "stem": "Los VM de una aplicación deben mantenerse al día si un centro de datos completo en la región falla. ¿Qué debe ser utilizado?",
+   "options": [
+    "VMs en un grupo de colocación de proximidad",
+    "VMs en zonas de disponibilidad",
+    "Un conjunto de disponibilidad con 3 dominios de falla",
+    "Un anfitrión dedicado"
+   ],
+   "explanation": "Las zonas de disponibilidad son centros de datos separados en una región, por lo que la difusión de VMs a través de ellos sobrevive a una pérdida de centro de datos."
+  },
+  "AZ104-T2-005": {
+   "stem": "SQL VMs debe aceptar TCP 1433 sólo desde VMs de nivel web, sin incluir direcciones IP en las reglas de NSG. ¿Qué debe ser usado?",
+   "options": [
+    "Grupos de seguridad de las aplicaciones",
+    "Etiquetas de servicio",
+    "Network Watcher",
+    "Rutas definidas por el usuario en la subnet"
+   ],
+   "explanation": "Los grupos de seguridad de aplicaciones permiten que las reglas NSG se refieran a grupos de NIC, como los tigres web y SQL, en lugar de direcciones IP."
+  },
+  "AZ104-T2-006": {
+   "stem": "Una etiqueta requerida del propietario debe ser agregada a los recursos existentes que la falta, no sólo a los nuevos. ¿Qué lo logra?",
+   "options": [
+    "Negar efecto con una tarea de rehabilitación",
+    "Efecto del apéndice con una tarea de rehabilitación",
+    "Efecto de auditoría con exención",
+    "Modificar el efecto con una tarea de rehabilitación"
+   ],
+   "explanation": "Modificar puede agregar o cambiar etiquetas, y una tarea de remediación se aplica a los recursos que ya existen. Negar y Auditoría nunca cambian un recurso."
+  },
+  "AZ104-T2-007": {
+   "stem": "Se debe replicar una carpeta local en un contenedor de blobs y copiar solo los cambios desde la última ejecución. ¿Qué comando de AzCopy es adecuado?",
+   "options": [
+    "azcopy quitar",
+    "copia azcopy",
+    "sincronía de azcopy",
+    "hacer azcopy"
+   ],
+   "explanation": "azcopy sync compara fuente y destino y copias sólo archivos nuevos o cambiados. azcopy copy transfiere todo lo que se da."
+  },
+  "AZ104-T2-008": {
+   "stem": "¿Por qué cada cuenta de almacenamiento tiene dos claves de acceso?",
+   "options": [
+    "Una clave por región de una cuenta GRS",
+    "Una llave para lecturas, una para escribir",
+    "Uno para los bloques, uno para las acciones de archivos",
+    "Para rotación sin tiempo de inactividad"
+   ],
+   "explanation": "Dos teclas te permiten mover aplicaciones a la segunda clave, regenerar la primera y evitar el tiempo de inactividad. Ambas teclas dan acceso completo a toda la cuenta."
+  },
+  "AZ104-T2-009": {
+   "stem": "¿Cómo se asigna la dirección de una IP pública estándar SKU?",
+   "options": [
+    "Dinámica solamente",
+    "Sólo estática",
+    "Por el DHCP de la VM",
+    "Estatica o dinámica"
+   ],
+   "explanation": "El IPs público estándar siempre utiliza la asignación estática. El IPs público básico, que permitió la asignación dinámica, se retiró el 30 de septiembre de 2025."
+  },
+  "AZ104-T2-010": {
+   "stem": "HR envía una hoja de cálculo de 300 nuevos empleados solo en la nube. ¿Cuál función de Microsoft Entra establece sus cuentas más rápido?",
+   "options": [
+    "Licencias basadas en grupos",
+    "Bulk crear desde una plantilla CSV",
+    "Nuevo usuario, uno a la vez",
+    "Invitación a granel de una plantilla CSV"
+   ],
+   "explanation": "Bulk crea cargas un CSV de nuevos usuarios internos en una operación. Bulk invite es para invitados externos, y licencias basadas en grupos asigna licencias a cuentas que ya existen."
+  },
+  "AZ104-T2-011": {
+   "stem": "¿Qué grupo de operadores de KQL rema por una columna y los cuenta?",
+   "options": [
+    "Donde",
+    "proyecto",
+    "Ampliación",
+    "sin resumir"
+   ],
+   "explanation": "El operador summarize agrupa filas, como en summarize count() by Computer. El operador project selecciona columnas, extend las añade y where filtra las filas."
+  },
+  "AZ104-T2-012": {
+   "stem": "Un administrador quiere una plantilla que describe los recursos ya desplegados en un grupo de recursos. ¿Cuál es la manera más rápida?",
+   "options": [
+    "Abrir el registro de actividad",
+    "Escribe una plantilla a mano",
+    "Ejecutar la sincronización de azcopia en el grupo",
+    "Plantilla de exportación del grupo"
+   ],
+   "explanation": "La plantilla de exportación genera una plantilla de los recursos actuales de un grupo de recursos, que puede ser editada o convertida a Bicep."
+  },
+  "AZ104-T2-013": {
+   "stem": "Cuando una escala se establece escalas, la VM más creada recientemente debe ser eliminada primero. ¿Qué política de escala en encaja?",
+   "options": [
+    "Saldo",
+    "Fallo",
+    "NewestVM",
+    "OldestVM"
+   ],
+   "explanation": "NewestVM elimina primero el nuevo caso. Equilibros predeterminados en zonas y dominios de falla, luego elimina el ID de instancia más alta."
+  },
+  "AZ104-T2-014": {
+   "stem": "Una VM tiene NSGs en su subnet y en su NIC. ¿Dónde puede un administrador ver las reglas combinadas que se aplican a él?",
+   "options": [
+    "Ajustes de pares de VNet",
+    "El registro de actividad",
+    "Normas de seguridad eficaces",
+    "La tabla de ruta de la subred"
+   ],
+   "explanation": "Las reglas de seguridad efectivas muestran las reglas fusionadas de cada NSG que se aplica a una interfaz de red."
+  },
+  "AZ104-T2-015": {
+   "stem": "La tarea de rehabilitación de una política deployIfNotExists falla con un error de autorización. ¿Qué necesita la asignación de la política?",
+   "options": [
+    "Una identidad gestionada",
+    "Una cerradura de recursos en el alcance",
+    "Modo de ejecución establecido para discapacitados",
+    "Una exclusión del alcance"
+   ],
+   "explanation": "La rehabilitación para deployIfNotExists y Modificar funciona como identidad gestionada de la asignación, que necesita un papel que permita el despliegue. Sin ella la tarea no puede actuar."
+  },
+  "AZ104-T2-016": {
+   "stem": "Con prioridad estándar, ¿hasta cuántas horas puede rehidratar un bloque de la toma del nivel del Archivo? Introduzca el número sólo.",
+   "explanation": "La rehidratación del archivo puede tardar hasta 15 horas en la prioridad estándar. La alta prioridad puede terminar más rápido para los bloques más pequeños a un costo más alto."
+  },
+  "AZ104-T2-017": {
+   "stem": "Bajo la política predeterminada de SSPR para funciones de administrador, ¿qué método puede un Global Administrator no utilizar para restablecer una contraseña?",
+   "options": [
+    "Teléfono móvil",
+    "Cuestiones de seguridad",
+    "Código de aplicación de autenticador",
+    "Dirección de correo electrónico supletoria"
+   ],
+   "explanation": "La política de reajuste del administrador requiere dos métodos y nunca permite preguntas de seguridad. Se puede permitir a los usuarios ordinarios utilizarlos."
+  },
+  "AZ104-T2-018": {
+   "stem": "Se está encendiendo la información de VM para 50 VMs. ¿Qué recopila sus datos de rendimiento?",
+   "options": [
+    "Azure Monitor Agent y DCR",
+    "El agente Log Analytics",
+    "Diagnósticos de arranque",
+    "Network Watcher"
+   ],
+   "explanation": "VM insights utiliza Azure Monitor Agent con una regla de recopilación de datos, además del agente de dependencia si se desea la característica de mapa. El agente Log Analytics más antiguo está retirado."
+  },
+  "AZ104-T2-019": {
+   "stem": "Una regla IP de firewall de almacenamiento permite la IP pública de una VM, pero la misma región VM está bloqueada. ¿Por qué?",
+   "options": [
+    "Las reglas IP necesitan un rango de al menos /16",
+    "Las reglas IP funcionan sólo para las acciones de archivos",
+    "Tráfico de la misma región salta las reglas IP",
+    "Las reglas IP tardan un día en aplicar"
+   ],
+   "explanation": "Las solicitudes de servicios de Azure en la misma región utilizan direcciones de Azure privadas, por lo que las reglas de red IP no tienen ningún efecto en ellos."
+  },
+  "AZ104-T2-020": {
+   "stem": "VNets de esponja debe utilizar la puerta de entrada VPN en un centro de VNet de pares. ¿Qué ajuste de pareado se activa en cada uno de los discursos?",
+   "options": [
+    "Use gateways remotos",
+    "Permitir el tráfico de pasajeros",
+    "Utilice servidores DNS remotos",
+    "Permitir el tránsito por las puertas"
+   ],
+   "explanation": "El avistamiento del centro permite el tránsito por la puerta de entrada, y cada uno de los audidos utiliza la puerta de entrada remota."
+  },
+  "AZ104-T2-021": {
+   "stem": "Un trabajo de una sola vez funciona en Azure Container Instances y no debe reiniciarse, incluso si falla. ¿Qué política de reiniciar encaja?",
+   "options": [
+    "OnFailure",
+    "UnlessStopped",
+    "Siempre",
+    "Nunca"
+   ],
+   "explanation": "Nunca corre los contenedores una vez. OnFailure los reinicia después de una salida no cero, y siempre, el predeterminado, los reinicia cuando se detienen."
+  },
+  "AZ104-T2-022": {
+   "stem": "¿Es verdad cada declaración sobre discos VM?",
+   "rows": [
+    "Se puede adjuntar un disco de datos mientras se ejecuta el VM.",
+    "Un disco gestionado puede ser arrugado a un tamaño más pequeño.",
+    "Ultra Disk se puede utilizar como un disco OS."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los discos de datos pueden ser conectados y desprendidos mientras se ejecuta un VM. Los discos gestionados pueden crecer pero no reducirse, y Ultra Disk es sólo para discos de datos."
+  },
+  "AZ104-T2-023": {
+   "stem": "Una cuenta de almacenamiento debe ser alcanzada en una dirección IP privada desde dentro de una red virtual. ¿Qué debe crearse?",
+   "options": [
+    "Un punto de final privado",
+    "Una red virtual de búsqueda",
+    "Un punto final de servicio",
+    "Una puerta de entrada NAT"
+   ],
+   "explanation": "Un endpoint privado pone un NIC con IP privada de la VNet delante del servicio. Un endpoint de servicio mantiene la dirección pública del servicio."
+  },
+  "AZ104-T2-024": {
+   "stem": "Un nuevo Global Administrator no puede ver ninguna de las suscripciones de la empresa en el portal. ¿Qué les da acceso a todos ellos?",
+   "options": [
+    "Asignar el papel del lector global a ellos",
+    "Añádalos como Propietarios en cada grupo de recursos",
+    "Crear un nuevo grupo de gestión",
+    "Acceso elevado en propiedades de Entra"
+   ],
+   "explanation": "Un Global Administrator no tiene acceso por defecto a los recursos Azure. El interruptor de gestión de acceso en las propiedades de Microsoft Entra los eleva al Administrador de Accesos al Usuario en el ámbito de la raíz, desde el cual pueden otorgarse funciones."
+  },
+  "AZ104-T2-025": {
+   "stem": "Después de que un bloqueo de ReadOnly se pone en una cuenta de almacenamiento, una aplicación ya no puede recuperar sus claves de acceso. ¿Por qué?",
+   "options": [
+    "Las claves de lista es una operación POST",
+    "El firewall de almacenamiento encendido",
+    "La cerradura bloquea cada lectura",
+    "La cerradura gira ambas teclas"
+   ],
+   "explanation": "A ReadOnly bloquea las operaciones que no sean lecturas, y las claves de la cuenta de almacenamiento de la lista es una solicitud POST, por lo que está bloqueado."
+  },
+  "AZ104-T2-026": {
+   "stem": "¿Dónde deben guardarse las claves gestionadas por el cliente para el encriptado de Azure Storage?",
+   "options": [
+    "Key Vault o HSM administrado",
+    "En la configuración Azure App Configuration",
+    "En la propia cuenta de almacenamiento",
+    "En una cuota de archivo Azure"
+   ],
+   "explanation": "Las claves gestionadas por el cliente para Azure Storage deben almacenarse en Azure Key Vault o Azure Key Vault Managed HSM. Sin ellas, los datos se cifran con las claves administradas por Microsoft."
+  },
+  "AZ104-T2-027": {
+   "stem": "Los administradores deben seguir la latencia y la pérdida de paquetes entre una VM y un servidor en el local, verificado continuamente con el tiempo. ¿Qué herramienta encaja?",
+   "options": [
+    "Control de flujo IP",
+    "Siguiente hop",
+    "Monitor de conexión",
+    "Captura de paquete en el VM"
+   ],
+   "explanation": "El monitor de conexión realiza pruebas continuas entre los puntos finales e informa de latencia, pérdida y topología. Control de flujo IP y el siguiente tubo son cheques de una sola vez."
+  },
+  "AZ104-T2-028": {
+   "stem": "¿A qué se puede escalar un App Service plan Básico? Introduzca el número solamente.",
+   "explanation": "Los planes básicos se escalan manualmente a la mayoría de tres casos. Standard permite hasta diez y añade autoescala."
+  },
+  "AZ104-T2-029": {
+   "stem": "Un conjunto de escala debe agregar instancias cuando la CPU promedio permanece por encima del 70% durante 10 minutos. ¿Qué debe configurarse?",
+   "options": [
+    "Una política de escala",
+    "Perfil de escala programada recurrente",
+    "Una regla de autoescala basada en métricas",
+    "Un tamaño VM más grande"
+   ],
+   "explanation": "Las reglas de autoescala actúan sobre métricas como la CPU porcentual en una ventana temporal. Las políticas de escala sólo deciden qué instancia se elimina."
+  },
+  "AZ104-T2-030": {
+   "stem": "Las solicitudes de un dispositivo del usuario deben seguir yendo al mismo backend VM. ¿Qué configuración de persistencia de la sesión del balanceador se ajusta?",
+   "options": [
+    "Cliente IP",
+    "Probeta de salud",
+    "Ninguno",
+    "IP flotante"
+   ],
+   "explanation": "La persistencia de IP de cliente envía el tráfico de un cliente al mismo backend. Ninguno, el predeterminado, se extiende por un hash de cinco puntos."
+  },
+  "AZ104-T2-031": {
+   "stem": "Azure Backup debe llegar a una cuenta de almacenamiento cuyo firewall permite las redes seleccionadas solamente. ¿Qué excepción ayuda?",
+   "options": [
+    "Permitir servicios de Azure en la lista de confianza",
+    "Permitir la replicación de los componentes cruzados",
+    "Permitir acceso clave compartido",
+    "Permitir acceso a los bloques públicos"
+   ],
+   "explanation": "La excepción de servicios de confianza permite que los servicios de Azure listados, incluyendo Azure Backup, lleguen a la cuenta a través del firewall."
+  },
+  "AZ104-T2-032": {
+   "stem": "El tráfico de una subred a 10.9.0.0/16 debe ser bajado. ¿Qué tipo de hop siguiente hace eso?",
+   "options": [
+    "Red virtual",
+    "Ninguno",
+    "Internet",
+    "Aplicado virtual"
+   ],
+   "explanation": "Una ruta con el siguiente tubo Ninguno descarta tráfico que coincida."
+  },
+  "AZ104-T2-033": {
+   "stem": "Un equipo de proyecto debe crear y cambiar recursos en RG2 pero no debe dar acceso a nadie más. ¿Qué papel incorporado encaja?",
+   "options": [
+    "User Access Administrator",
+    "Owner",
+    "Contributor",
+    "Reader"
+   ],
+   "explanation": "El contribuyente otorga la plena gestión de los recursos pero no tiene derecho a asignar funciones. El propietario añade asignación de funciones, que el equipo no debe tener."
+  },
+  "AZ104-T2-034": {
+   "stem": "Los VM Azure deben estar respaldados cada cuatro horas. ¿Qué tipo de política lo soporta?",
+   "options": [
+    "Política de nivel de archivo",
+    "Mejora de la política",
+    "Política de restauración instantánea",
+    "Política estándar"
+   ],
+   "explanation": "La política mejorada puede respaldar cada 4, 6, 8, 12 o 24 horas. La política estándar funciona una vez al día."
+  },
+  "AZ104-T2-035": {
+   "stem": "Una VM se traslada del grupo de recursos RG1 a RG2 en la misma suscripción. ¿Qué le pasa al VM durante el movimiento?",
+   "options": [
+    "Se obtiene una nueva IP privada",
+    "Se detuvo",
+    "Se mueve a la región de RG2",
+    "Sigue en ejecución"
+   ],
+   "explanation": "Avanzar recursos entre grupos de recursos no los detiene ni cambia su región. Ambos grupos están bloqueados para escribir y elimina mientras el movimiento se ejecuta."
+  },
+  "AZ104-T2-036": {
+   "stem": "La versión de Blob está encendida, y un usuario sobrescribió un bloque importante hace una hora. ¿Cómo es que el contenido anterior trajo de vuelta?",
+   "options": [
+    "Restaurar de una copia de instantánea de bloque",
+    "Promover la versión anterior",
+    "Undelete el contenedor",
+    "Rehidratar una copia anterior del archivo"
+   ],
+   "explanation": "Cada escritura crea una nueva versión y mantiene el antiguo solo de lectura, así que promocionar la versión anterior lo hace actual de nuevo."
+  },
+  "AZ104-T2-037": {
+   "stem": "Una aplicación web en un plan básico debe añadir instancias por sí solas cuando la CPU es alta. ¿Qué debe hacerse primero?",
+   "options": [
+    "Añadir una ranura de despliegue",
+    "Escala hasta Estándar o Superior",
+    "Enciende siempre",
+    "Permitir la integración de VNet en la aplicación"
+   ],
+   "explanation": "Las reglas de autoescala están disponibles en los planes estándar y arriba."
+  },
+  "AZ104-T2-038": {
+   "stem": "Azure Disk Encryption está programado para la jubilación. ¿Qué recomienda Microsoft para nuevos VMs en su lugar?",
+   "options": [
+    "Encriptación en el host",
+    "Un bloqueo de recurso ReadOnly",
+    "Encriptación de infraestructura",
+    "BitLocker sin una llave de la cámara"
+   ],
+   "explanation": "Azure Disk Encryption se jubiló el 15 de septiembre de 2028, y Microsoft recomienda encriptación en host, que también cubre discos temporales y caches."
+  },
+  "AZ104-T2-039": {
+   "stem": "Un nivel de aplicación debe ser cargado equilibrado pero accesible sólo desde el interior de la red virtual. ¿Qué balanceador de carga encaja?",
+   "options": [
+    "Perfil de gerente de tráfico",
+    "Perfil de puerta delantera",
+    "Un balanceador de carga interno",
+    "Balanceador de carga pública"
+   ],
+   "explanation": "Un balanceador de carga interno utiliza una IP de frontend privada en la VNet. Un balanceador de carga público tiene una IP de frontend público."
+  },
+  "AZ104-T2-040": {
+   "stem": "Un administrador debe ver cada papel que un usuario tiene en una cuenta de almacenamiento, los heredados incluidos. ¿Dónde se muestra?",
+   "options": [
+    "Recomendaciones de Azure Advisor",
+    "Cuenta de almacenamiento",
+    "pestaña de acceso IAM Check",
+    "Registros de auditoría de Microsoft Entra"
+   ],
+   "explanation": "La pestaña de acceso de acceso de control de acceso (IAM) enumera las asignaciones de un director en ese ámbito, incluyendo las heredadas de arriba. Las operaciones de registro de actividad, no el acceso actual."
+  },
+  "AZ104-T2-041": {
+   "stem": "Se eliminaron los datos de copia de seguridad de una VM protegido, con ajustes de eliminación suaves predeterminados. ¿Cuánto tiempo se mantiene antes de la eliminación?",
+   "options": [
+    "30 días extra",
+    "En absoluto",
+    "7 días extra",
+    "14 días extra"
+   ],
+   "explanation": "La eliminación temporal conserva las copias de seguridad eliminadas durante 14 días adicionales de forma predeterminada. La eliminación temporal mejorada permite ampliar el período a 180 días."
+  },
+  "AZ104-T2-042": {
+   "stem": "Un equipo de seguridad quiere solicitudes de bloques autorizados sólo con Microsoft Entra ID, nunca con la clave de la cuenta. ¿Qué debe establecerse?",
+   "options": [
+    "Desactivar el acceso compartido clave",
+    "Enciende el cifrado de infraestructura",
+    "Utilice una política de acceso almacenado",
+    "Regenerar ambas teclas de acceso"
+   ],
+   "explanation": "Apagar la autorización clave compartida rechaza las solicitudes firmadas con la clave de la cuenta, incluyendo el servicio y la cuenta SAS. Las claves regeneradas todavía funcionan como claves."
+  },
+  "AZ104-T2-043": {
+   "stem": "Un administrador debe ver cada ruta aplicada a la NIC de un VM, sistema y definido por el usuario. ¿Qué muestra esto?",
+   "options": [
+    "Rutas efectivas en el NIC",
+    "Resultados de prueba de monitor de conexión",
+    "Control de flujo IP",
+    "Captura de paquete"
+   ],
+   "explanation": "Las rutas efectivas enumeran las rutas del sistema, las rutas definidas por el usuario y las rutas BGP en vigor en un NIC. El flujo IP verifica las reglas NSG, no las rutas."
+  },
+  "AZ104-T2-044": {
+   "stem": "¿Qué categoría Azure Advisor recomienda cerrar o redimensionar VMs que rara vez se utilizan?",
+   "options": [
+    "Excelencia operacional",
+    "Ejecución",
+    "Costo",
+    "Fiabilidad"
+   ],
+   "explanation": "Las recomendaciones de costos indican recursos infrautilizados, como los ecosistemas de inversión inactivos. La fiabilidad y el rendimiento se centran en la disponibilidad y la velocidad."
+  },
+  "AZ104-T2-045": {
+   "stem": "Una aplicación necesita redundancia en zona en la región primaria y lecturas secundarias durante un outage. ¿Qué opción encaja?",
+   "options": [
+    "ZRS",
+    "GZRS",
+    "RA-GZRS",
+    "RA-GRS"
+   ],
+   "explanation": "RA-GZRS replica en zonas de la región primaria y da acceso a la enseñanza secundaria. GZRS no tiene acceso a lectura secundaria sin fallo, y RA-GRS no tiene zona de redundancia en la primaria."
+  },
+  "AZ104-T2-046": {
+   "stem": "Una aplicación web debe llamar a un SQL Server VM en su IP privada en Azure. ¿Qué característica hace que ese camino fuera de juego?",
+   "options": [
+    "Un punto final privado en la aplicación",
+    "Integración virtual de la red en la aplicación",
+    "Una unión de dominio personalizada",
+    "Restricciones de acceso"
+   ],
+   "explanation": "La integración de VNet da acceso a la aplicación de salida a la red virtual. Un punto final privado es para el tráfico de entrada a la aplicación."
+  },
+  "AZ104-T2-047": {
+   "stem": "Una VM se traslada a otra suscripción. ¿Qué dos recursos deben moverse con él? (Elija dos.)",
+   "options": [
+    "Sus discos gestionados",
+    "Su puerta de red virtual",
+    "Su espacio de trabajo Log Analytics",
+    "Su interfaz de red"
+   ],
+   "explanation": "Los discos de VM y la interfaz de red deben ser conmovidos junto con él. Servicios compartidos como una puerta de entrada o espacio de trabajo pueden permanecer donde están."
+  },
+  "AZ104-T2-048": {
+   "stem": "Los administradores quieren RDP a VMs a través de Azure Bastion con el cliente nativo de Windows. ¿Cuál Bastion SKU es el más bajo que lo permite?",
+   "options": [
+    "Developer",
+    "Free",
+    "Basic",
+    "Standard"
+   ],
+   "explanation": "El soporte para clientes nativos necesita el estándar o Premium SKU. Trabajo básico y desarrollador a través del navegador solamente."
+  },
+  "AZ104-T2-049": {
+   "stem": "¿A qué dos elementos se puede llegar a una asignación de rol Azure? (Elija dos.)",
+   "options": [
+    "Grupo Microsoft Entra",
+    "Grupo de recursos",
+    "Etiquetas de los recursos",
+    "Grupo de gestión"
+   ],
+   "explanation": "Los alcances de Azure RBAC son grupos de gestión, suscripciones, grupos de recursos y recursos. Un grupo de Microsoft Entra es un director de seguridad que recibe un papel, no un alcance, y las etiquetas no pueden abarcar una asignación."
+  },
+  "AZ104-T2-050": {
+   "stem": "Ponga los pasos de recuperación del sitio para mover una VM a la región secundaria y protegerlo de nuevo con el fin de:",
+   "options": [
+    "Fail hacia la región secundaria",
+    "Compromiso de la falla",
+    "Reproteger el VM",
+    "Retorno cuando la primaria se recupera"
+   ],
+   "explanation": "Después de la falla se compromete a terminar el interruptor, luego re-proteger para que el VM vuelva a la región primaria, y falla cuando se recupera."
+  },
+  "AZ104-D-001": {
+   "stem": "¿Cuántos días tiene el registro de actividad guardado en Azure Monitor antes de que se exporte? Introduzca el número solamente.",
+   "explanation": "Los eventos de registro de actividad se mantienen durante 90 días. Un entorno de diagnóstico puede enviarlos a un espacio de trabajo o almacenamiento para mantenerlos más largos."
+  },
+  "AZ104-D-002": {
+   "stem": "Se asigna una licencia a un grupo y un miembro no tiene un conjunto de ubicación de uso. ¿Qué pasa para ese miembro?",
+   "options": [
+    "El miembro es eliminado del grupo",
+    "La asignación falla para todos",
+    "La ubicación se desfavorece a los EE.UU",
+    "Se usa la ubicación del inquilino"
+   ],
+   "explanation": "Con licencia de base en grupo, un miembro que no tiene ubicación de uso hereda la ubicación del directorio. La asignación directa, por contraste, falla sin uno."
+  },
+  "AZ104-D-003": {
+   "stem": "Una cuenta de almacenamiento tiene una cerradura CanNotDelete. ¿Puede un usuario con un papel de datos bloque todavía eliminar bloques en ella?",
+   "options": [
+    "Sólo con la clave de la cuenta",
+    "Sólo si la versión está apagada",
+    "No, la cerradura cubre cada bloque",
+    "Sí, las cerraduras no cubren los datos del bloque"
+   ],
+   "explanation": "Las cerraduras se aplican a las operaciones de gestión a través de Azure Resource Manager, no a las operaciones de datos. Eliminar los bloques es una operación de datos, por lo que el bloqueo no lo detiene."
+  },
+  "AZ104-D-004": {
+   "stem": "Un bloque GPv2 se mueve a Cool y se elimina después de 21 días. ¿Cuántos días extras de almacenamiento fresco se cargan? Introduzca el número sólo.",
+   "explanation": "Cool tiene un mínimo de 30 días, y la eliminación temprana está prorrateada: 30 menos 21 es 9 días más de almacenamiento fresco."
+  },
+  "AZ104-D-005": {
+   "stem": "¿Qué sección de una plantilla ARM devuelve valores, como una dirección IP pública, después de que termine el despliegue?",
+   "options": [
+    "variables",
+    "parámetros",
+    "funciones",
+    "productos"
+   ],
+   "explanation": "los resultados devuelven valores del despliegue. los parámetros toman entrada y las variables y funciones se utilizan dentro de la plantilla."
+  },
+  "AZ104-D-006": {
+   "stem": "Si no se cambia, ¿cuántos dominios de actualización utiliza un nuevo sistema de disponibilidad? Introduzca el número sólo.",
+   "explanation": "Un conjunto de disponibilidad tiene cinco dominios de actualización por defecto, y hasta 20 pueden configurarse."
+  },
+  "AZ104-D-007": {
+   "stem": "¿Cuál es el número de prioridad más bajo que una regla personalizada NSG puede tener? Introduzca el número sólo.",
+   "explanation": "Las reglas de aduanas toman prioridades de 100 a 4096, y primero se procesan números más bajos. Las reglas por defecto se sitúan en 65000 y más."
+  },
+  "AZ104-D-008": {
+   "stem": "¿Cuántas políticas de acceso almacenado puede tener un contenedor de bloque al mismo tiempo? Introduzca el número sólo.",
+   "explanation": "Un contenedor, tabla, cola o cuota de archivo pueden tener hasta cinco políticas de acceso almacenados."
+  },
+  "AZ104-D-009": {
+   "stem": "¿Cuál es la longitud de prefijo IPv4 más larga, dando el subnet más pequeño, que una red virtual de Azure permite? Introduzca el número sólo.",
+   "explanation": "El subnet IPv4 más pequeño es un /29, que deja tres direcciones utilizables después de los cinco reservados de Azure."
+  },
+  "AZ104-D-010": {
+   "stem": "Una alerta debe disparar cuando un error específico aparece en los registros de una VM en un espacio de trabajo. ¿Qué tipo de alerta se ajusta?",
+   "options": [
+    "Alerta de salud de servicio",
+    "Alerta métrica",
+    "Alerta de registro de actividad",
+    "Alerta de búsqueda de datos"
+   ],
+   "explanation": "Alertas de búsqueda de registros ejecutan una consulta KQL en un horario y fuego en los resultados. Alertas métricas ver métricas numéricas."
+  },
+  "AZ104-D-011": {
+   "stem": "La regla de un grupo dinámico es (user.department -eq \"Sales\"). HR cambia el departamento de un usuario a Sales. ¿Qué sucede?",
+   "options": [
+    "Un propietario debe aprobar el usuario",
+    "El administrador añade el usuario a mano",
+    "Se unen automáticamente",
+    "La regla debe ser salvada de nuevo"
+   ],
+   "explanation": "La composición dinámica se reevalua cuando cambian los atributos del usuario, por lo que el usuario se añade sin que nadie actúe."
+  },
+  "AZ104-D-012": {
+   "stem": "Un Contributor no puede agregar una cerradura a un grupo de recursos. ¿Qué papel incorporado puede manejar las cerraduras?",
+   "options": [
+    "Virtual Machine Contributor",
+    "Reader",
+    "User Access Administrator",
+    "Network Contributor"
+   ],
+   "explanation": "Crear y eliminar bloqueos exige permisos de Microsoft.Authorization/locks. Los roles integrados Owner y User Access Administrator los incluyen. Contributor carece de esos permisos."
+  },
+  "AZ104-D-013": {
+   "stem": "Un usuario necesita leer un bloque almacenado en el nivel del Archivo. ¿Qué debe suceder primero?",
+   "options": [
+    "Debe ser versionado",
+    "Debe ser rehidratado primero",
+    "Debe ser instantánea",
+    "Debe ser alquilado"
+   ],
+   "explanation": "Los bloques archivados están fuera de línea y no se pueden leer hasta que se rehidratan a Hot, Cool o Cold. Sus metadatos todavía pueden ser listados."
+  },
+  "AZ104-D-014": {
+   "stem": "Los recursos de una plantilla deben ir a la misma región a la que se está desplegando el grupo de recursos. ¿Qué expresión la da?",
+   "options": [
+    "$\\texttt{uniqueString()}$",
+    "$\\texttt{resourceGroup().location}$",
+    "$\\texttt{subscription().id}$",
+    "$\\texttt{deployment().name}$"
+   ],
+   "explanation": "resourceGroup().location devuelve la región del grupo objetivo y es un defecto común para un parámetro de ubicación."
+  },
+  "AZ104-D-015": {
+   "stem": "¿Es verdad cada declaración sobre disponibilidad?",
+   "rows": [
+    "Durante el mantenimiento planificado, los dominios de actualización reinician uno a la vez.",
+    "Un conjunto de disponibilidad abarca varias zonas de disponibilidad.",
+    "Resistir a una VM en marcha lo reinicia."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los dominios de actualización se reinician uno a la vez durante el mantenimiento planificado. Un conjunto de disponibilidad se encuentra en un centro de datos, no en las zonas. Un tamaño reinicia el VM."
+  },
+  "AZ104-D-016": {
+   "stem": "¿Qué regla de NSG inbound predeterminada permite que las sondas de salud de Azure Load Balancer lleguen a VMs?",
+   "options": [
+    "DenyAllInBound",
+    "AllowVnetInBound",
+    "AllowAzureLoadBalancerInBound",
+    "AllowInternetOutBound"
+   ],
+   "explanation": "AllowAzureLoadBalancerInBound, con prioridad 65001, permite el tráfico de la etiqueta de servicio AzureLoadBalancer."
+  },
+  "AZ104-D-017": {
+   "stem": "Una herramienta debe llamar operaciones de nivel de servicio como Obtener propiedades de servicio con un SAS. ¿Qué tipo funciona?",
+   "options": [
+    "delegación de usuarios SAS",
+    "Account SAS",
+    "Servicio especial SAS",
+    "Service SAS"
+   ],
+   "explanation": "Sólo una cuenta SAS puede delegar operaciones de nivel de servicio. Servicio y delegación de usuarios SAS tokens trabajan en recursos dentro de un servicio."
+  },
+  "AZ104-D-018": {
+   "stem": "Un UDR envía 10.0.0.0/16 a un cortafuegos; una ruta del sistema envía 10.0.1.0/24 a la VNet. ¿Dónde va 10.0.1.5?",
+   "options": [
+    "A Internet",
+    "Dentro de la VNet",
+    "Al cortafuegos",
+    "Se cayó"
+   ],
+   "explanation": "Azure elige la ruta con el prefijo más largo que coincide. El /24 es más específico que el /16, por lo que gana."
+  },
+  "AZ104-D-019": {
+   "stem": "Un ingeniero de guardias solo recibió un SMS en cinco minutos, aunque varias alertas dispararon. ¿Por qué?",
+   "options": [
+    "El grupo de acción está roto",
+    "Sólo los primeros incendios de alerta",
+    "SMS es tarifa limitada",
+    "SMS necesita un plan Premium"
+   ],
+   "explanation": "Azure Monitor envía no más de un SMS cada cinco minutos a un número de teléfono, y las llamadas de voz son limitadas de la misma manera."
+  },
+  "AZ104-D-020": {
+   "stem": "Un administrador intenta añadir Ben a grupo G1 a mano, pero la opción no está disponible. ¿Cuál es la razón probable?",
+   "options": [
+    "G1 utiliza la membresía dinámica",
+    "G1 es un grupo Microsoft 365",
+    "Ben es un invitado de otro inquilino",
+    "Ben no tiene licencia"
+   ],
+   "explanation": "Los miembros de un grupo dinámico vienen sólo de su regla, por lo que se apaga manualmente. Los huéspedes y los usuarios sin licencia pueden ser añadidos a grupos asignados."
+  },
+  "AZ104-D-021": {
+   "stem": "¿Cuántos nombres de etiquetas y pares de valor pueden tener un recurso Azure? Introduzca el número sólo.",
+   "explanation": "Cada recurso, grupo de recursos y suscripción pueden tener hasta 50 nombres de etiquetas y pares de valor."
+  },
+  "AZ104-D-022": {
+   "stem": "¿Qué nivel de acceso no se puede establecer como una cuenta de almacenamiento por defecto?",
+   "options": [
+    "Cool",
+    "Cold",
+    "Archive",
+    "Hot"
+   ],
+   "explanation": "El valor predeterminado de la cuenta puede ser caliente, fresco o frío. El archivo sólo puede ser establecido en bloques individuales."
+  },
+  "AZ104-D-023": {
+   "stem": "Un parámetro Bicep debe aceptar sólo los valores Standard_LRS y Standard_GRS. ¿Qué decorador hace eso?",
+   "options": [
+    "@description",
+    "@minLength",
+    "@allowed",
+    "@secure"
+   ],
+   "explanation": "@allowed enumera los valores permitidos, y el despliegue falla en cualquier otro. @secure oculta un valor de los registros."
+  },
+  "AZ104-D-024": {
+   "stem": "Un juego de escala debe mezclar varios tamaños de VM y permitir que se añadan VMs individuales. ¿Qué modo de orquestación encaja?",
+   "options": [
+    "Manual",
+    "Uniforme",
+    "Flexible",
+    "Spot"
+   ],
+   "explanation": "La orquestación flexible admite tamaños mixtos y operaciones estándar de VM, y es el predeterminado en nuevas implementaciones. Uniform utiliza un modelo idéntico para cada instancia."
+  },
+  "AZ104-D-025": {
+   "stem": "¿Un administrador añade un NIC de VNet2 a un grupo de seguridad de aplicaciones que ya tiene un NIC de VNet1?",
+   "options": [
+    "Un ASG puede contener sólo un NIC",
+    "ASG de un NICs debe compartir un VNet",
+    "ASGs trabajo en subnets solamente",
+    "ASGs necesita una IP pública estándar en cada NIC"
+   ],
+   "explanation": "Todo NICs en un grupo de seguridad de aplicaciones debe estar en la misma red virtual que el primer NIC añadido."
+  },
+  "AZ104-D-026": {
+   "stem": "Un servicio ad hoc SAS sin una política de acceso almacenado ha filtrado. ¿Cómo puede ser revocado antes de que expire?",
+   "options": [
+    "Acortar su tiempo de expiración",
+    "Rotar la clave de la cuenta que la firmó",
+    "Apaga la versión de bloques",
+    "Suprímase su política de acceso almacenado"
+   ],
+   "explanation": "Un SAS ad hoc lleva sus propias limitaciones en la URI, por lo que permanece válido hasta que la clave de firma cambie. Su expiración no puede ser editada después de que se publique."
+  },
+  "AZ104-D-027": {
+   "stem": "Una ruta definida por el usuario y una ruta del sistema tienen la misma dirección prefijo. ¿Cuál es usado?",
+   "options": [
+    "La ruta definida por el usuario",
+    "Tampoco, se cancelan entre sí",
+    "Cualquiera fue creado primero",
+    "La ruta del sistema"
+   ],
+   "explanation": "Cuando los prefijos son iguales, una ruta definida por el usuario supera una ruta BGP, que supera una ruta del sistema."
+  },
+  "AZ104-D-028": {
+   "stem": "¿Qué característica de Azure Monitor ofrece vistas preconstruidas de capacidad, transacciones y latencia en las cuentas de almacenamiento?",
+   "options": [
+    "Perspectivas de almacenamiento",
+    "Información de máquinas virtuales",
+    "Monitor de conexión",
+    "Actividad de registro"
+   ],
+   "explanation": "Las entradas para las cuentas de almacenamiento proporcionan libros de trabajo listos para la disponibilidad, capacidad, transacciones y latencia."
+  },
+  "AZ104-D-029": {
+   "stem": "Sólo los administradores y los titulares del papel Invitador Invitado de Invitados deben poder invitar a los invitados. ¿Dónde está este set?",
+   "options": [
+    "Ajustes de colaboración externa",
+    "Política de vencimiento del grupo",
+    "Propiedades de reajuste de contraseñas autoservicio",
+    "Conditional Access políticas de registro"
+   ],
+   "explanation": "Control de configuración de colaboración externa que puede invitar a los huéspedes y lo que pueden ver los huéspedes. Conditional Access rige las condiciones de entrada, no las invitaciones."
+  },
+  "AZ104-D-030": {
+   "stem": "Se deben asignar y seguir diez políticas conexas como una unidad. ¿Qué se debe crear?",
+   "options": [
+    "Una iniciativa de política",
+    "Una exención de políticas para cada política",
+    "Una jerarquía de grupo de gestión",
+    "Un grupo de recursos"
+   ],
+   "explanation": "Una iniciativa, o conjunto de políticas, agrupa las definiciones de política para que sean asignadas y reportadas juntos. Una exención elimina un alcance de la evaluación."
+  },
+  "AZ104-D-031": {
+   "stem": "Un usuario borró una carpeta de una cuota de archivo Azure montada sobre SMB en Windows. Existe una instantánea de compartir de anoche. ¿Cómo puede el usuario recuperar la carpeta sin un administrador?",
+   "options": [
+    "Undelete la parte del portal",
+    "Rehidratar la carpeta desde el tier del Archivo",
+    "Promover la versión anterior de la carpeta",
+    "Restaurar de versiones anteriores en File Explorer"
+   ],
+   "explanation": "Compartir instantáneas aparecen en la pestaña versiones anteriores de la parte montada en Windows, por lo que un usuario puede copiar o restaurar la carpeta desde allí. Compartir undelete trae de nuevo una parte eliminada entera, y las versiones Archivo y Blob se aplican a los bloques, no las acciones de archivos."
+  },
+  "AZ104-D-032": {
+   "stem": "¿Qué modo de implementación se utiliza cuando no se da ninguno?",
+   "options": [
+    "Validación",
+    "Incrementable",
+    "Análisis de hipótesis (what-if)",
+    "Completa"
+   ],
+   "explanation": "Incremental es el predeterminado y deja los recursos no listados en su lugar. Lo que-si es una vista previa de los cambios, no un modo."
+  },
+  "AZ104-D-033": {
+   "stem": "Una base de datos VM necesita el IOPS más alto y debe cambiar el rendimiento del disco sin desprender el disco. ¿Qué tipo cabe?",
+   "options": [
+    "Standard HDD",
+    "Premium SSD",
+    "Discote Ultra",
+    "Standard SSD"
+   ],
+   "explanation": "Ultra Disk ofrece el IOPS más alto y la potencia, y su rendimiento se puede ajustar en la mosca."
+  },
+  "AZ104-D-034": {
+   "stem": "Una nueva zona pública de Azure DNS para contoso.com no resuelve en internet. ¿Qué debe cambiar en el registrador?",
+   "options": [
+    "Bajar la zona TTL",
+    "Agregar un registro MX",
+    "Indique los registros de NS a Azure DNS",
+    "Enlace de la zona a una red virtual"
+   ],
+   "explanation": "Delegación significa cambiar los registros de servidores de nombres de dominio en el registrador a los servidores de nombres de Azure DNS asignados a la zona."
+  },
+  "AZ104-D-035": {
+   "stem": "Una aplicación debe crear tokens de la delegación de usuarios SAS para bloques y no necesita nada más. ¿Qué papel cabe?",
+   "options": [
+    "Reader",
+    "Storage Queue Data Reader",
+    "Storage Blob Delegator",
+    "Función del servicio de operador clave de la cuenta de almacenamiento"
+   ],
+   "explanation": "Crear una delegación de usuarios necesita la acción generateUserDelegationKey, que otorga el Delegador de Storage Blob. El papel clave del operador funciona con claves de cuenta en su lugar."
+  },
+  "AZ104-D-036": {
+   "stem": "¿Es verdad cada declaración sobre la red virtual pareando?",
+   "rows": [
+    "Las redes de redes de redes de diferentes regiones pueden ser analizadas.",
+    "VNets en diferentes suscripciones pueden ser analizados.",
+    "Peering rutas de tráfico a través de una puerta de entrada VPN por defecto."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "El emparejamiento global conecta redes virtuales (VNets) de distintas regiones y permite vincular redes de distintas suscripciones e inquilinos. El tráfico circula directamente por la red troncal de Microsoft sin pasar por una puerta de enlace."
+  },
+  "AZ104-D-037": {
+   "stem": "Un administrador debe comprobar si un NSG permite TCP 443 de una VM a una dirección IP. ¿Qué herramienta responde rápidamente?",
+   "options": [
+    "Control de flujo IP",
+    "Problemas de VPN",
+    "Rutas efectivas",
+    "Monitor de conexión"
+   ],
+   "explanation": "El flujo IP verifica las pruebas de cinco puntos de un paquete contra las reglas del NSG y nombra la regla que lo permite o niega."
+  },
+  "AZ104-D-038": {
+   "stem": "Una cuenta de usuario fue eliminada por error hace 10 días. ¿Qué puede hacer el administrador?",
+   "options": [
+    "que no hay nada, la eliminación es definitiva",
+    "Restaurarlo de usuarios eliminados",
+    "Deshacerlo del registro de actividad",
+    "Recrear con el mismo objeto ID"
+   ],
+   "explanation": "Los usuarios eliminados permanecen en un estado de borrado suave durante 30 días y pueden ser restaurados con sus miembros. Una nueva cuenta conseguiría un nuevo ID de objeto."
+  },
+  "AZ104-D-039": {
+   "stem": "Un grupo de recursos cumple con el objetivo de una política a través de otro control. ¿Cómo se mantiene fuera de los resultados de cumplimiento con esa razón registrada?",
+   "options": [
+    "Establecer el efecto político de los discapacitados",
+    "Exención, categoría de exención",
+    "Exclusión de la asignación de políticas",
+    "Exención, categoría Mitigated"
+   ],
+   "explanation": "Una exención con los registros Mitigated de categoría que la intención de la política se cumple de otra manera. Waiver significa que el incumplimiento es aceptado, y una exclusión no tiene ninguna razón."
+  },
+  "AZ104-D-040": {
+   "stem": "Para la replicación de objetos, ¿qué característica debe ser habilitada en la cuenta de origen solamente?",
+   "options": [
+    "Cambio de alimento",
+    "Versión de bloques",
+    "Sitio web de la estadística",
+    "Último seguimiento de acceso"
+   ],
+   "explanation": "El cambio se alimenta de los registros de fuentes de los cambios a replicar. Se necesita la versión en ambas cuentas."
+  },
+  "AZ104-D-041": {
+   "stem": "La página de claves de acceso de un nuevo registro no muestra ningún nombre de usuario o contraseña para iniciar sesión. ¿Por qué?",
+   "options": [
+    "Los accesos necesitan un punto final privado primero",
+    "El nivel básico no tiene claves de acceso",
+    "El usuario de administrador está apagado por defecto",
+    "El registro no tiene imágenes todavía"
+   ],
+   "explanation": "La cuenta de usuario administrador está deshabilitada en nuevos registros. Microsoft recomienda Entrar identidades o tokens, pero el usuario administrador puede ser habilitado cuando sea necesario."
+  },
+  "AZ104-D-042": {
+   "stem": "No se puede llegar a una VM y el apoyo sugiere trasladarlo a un nuevo anfitrión en la misma región. ¿Qué acción hace eso?",
+   "options": [
+    "Redistribución",
+    "Reemplazamiento",
+    "Capturar una imagen",
+    "Reaplicación"
+   ],
+   "explanation": "La redistribución cierra el VM, lo mueve a un nuevo nodo y lo potencia de nuevo, manteniendo su configuración. Los datos del disco de temperatura se pierden."
+  },
+  "AZ104-D-043": {
+   "stem": "VNet1 ya tiene registro de autos en la zona privada zoneA. ¿Puede también registrarlo en zoneB?",
+   "options": [
+    "Sí, hasta diez zonas por red",
+    "Sólo con un solucionador",
+    "Sí, si zoneB es pública",
+    "No, sólo una zona por VNet"
+   ],
+   "explanation": "Una red virtual puede ser una red de registro para una zona privada de DNS, aunque puede estar vinculada a otros para su resolución."
+  },
+  "AZ104-D-044": {
+   "stem": "Las copias de seguridad VM deben ser restaurables en la región pareada si la región primaria falla. ¿Qué debe usar la bóveda?",
+   "options": [
+    "Una bóveda de respaldo en cada región",
+    "ZRS con inmutabilidad",
+    "LRS con eliminación temporal",
+    "GRS con la restauración de la región cruzada"
+   ],
+   "explanation": "Cross Region Restore necesita una bóveda geo-redundante. Puede ser encendido para una bóveda GRS existente pero no se puede apagar."
+  },
+  "AZ104-D-045": {
+   "stem": "Sin premisos AD, Contoso se une a Azure VMs a un dominio gestionado. ¿Qué fuente de identidad se ajusta a su cuota de archivo?",
+   "options": [
+    "Microsoft Entra Kerberos",
+    "AD DS en las instalaciones",
+    "La clave de la cuenta de almacenamiento en un script de montaje",
+    "Microsoft Entra Domain Services"
+   ],
+   "explanation": "Azure Files soporta AD DS, Microsoft Entra Domain Services o Microsoft Entra Kerberos, y una cuenta utiliza uno. Con VMs unidos a un dominio gestionado, Entra Domain Services se ajusta."
+  },
+  "AZ104-D-046": {
+   "stem": "Un IP público estándar está conectado a una VM sin NSG en cualquier lugar. RDP de Internet falla. ¿Por qué?",
+   "options": [
+    "IPs estándar pasan sólo HTTP y HTTPS",
+    "RDP necesita un IP dinámico",
+    "IPs estándar bloquean el límite por defecto",
+    "El VM necesita un segundo NIC"
+   ],
+   "explanation": "Los IPs públicos estándar están seguros por defecto: el tráfico de entrada está cerrado hasta que un NSG lo permita."
+  },
+  "AZ104-D-047": {
+   "stem": "Un empleado se va esta noche. HR quiere que la cuenta se mantenga durante un mes pero inutilizable a la vez. ¿Cuál es la acción más simple?",
+   "options": [
+    "Quitar todas las licencias",
+    "Inscripción del bloque",
+    "Eliminar el usuario",
+    "Reiniciar la contraseña"
+   ],
+   "explanation": "El bloqueo de entrada mantiene la cuenta y sus datos al tiempo que evita el uso. Eliminar comienza la eliminación de 30 días, y un reset de contraseña no detiene a alguien que aprende la nueva contraseña."
+  },
+  "AZ104-D-048": {
+   "stem": "Una política debe aplicarse a toda una suscripción excepto el grupo de recursos RG-Lab. ¿Qué se debe hacer?",
+   "options": [
+    "Asignársela a otro grupo",
+    "Añadir RG-Lab como exclusión",
+    "Mueva RG-Lab a una nueva región",
+    "Ponga una cerradura en el laboratorio RG"
+   ],
+   "explanation": "Una asignación puede enumerar los alcances excluidos, por lo que una asignación en la suscripción salta RG-Lab. Trabajos de asignaciones separadas pero son más difíciles de mantener."
+  },
+  "AZ104-D-049": {
+   "stem": "Una cuota de archivo Azure en una cuenta estándar necesita copias en una región secundaria. ¿Qué opción es compatible?",
+   "options": [
+    "SSD compartir con GZRS",
+    "RA-GZRS",
+    "GRS",
+    "RA-GRS"
+   ],
+   "explanation": "Las acciones de archivo estándar admiten GRS y GZRS, pero Azure Files no admite las opciones de acceso de lectura. El archivo SSD comparte soporte sólo LRS y ZRS."
+  },
+  "AZ104-D-050": {
+   "stem": "Dos contenedores deben comenzar juntos, compartir un espacio de nombres de red y montar el mismo volumen. ¿Cómo deben ser desplegados en ACI?",
+   "options": [
+    "En un grupo de contenedores",
+    "En dos grupos de contenedores",
+    "En una tarea de registro",
+    "En dos planes App Service"
+   ],
+   "explanation": "Un grupo de contenedores programa sus contenedores en un host, donde comparten un ciclo de vida, red y almacenamiento."
+  },
+  "AZ104-D-051": {
+   "stem": "Una base de datos VM necesita una alta relación de memoria a la CPU. ¿Qué serie encaja?",
+   "options": [
+    "B-series, irrumpible",
+    "Serie E, optimizada para memoria",
+    "Serie N, GPU",
+    "F-series, compute optimizado"
+   ],
+   "explanation": "Los tamaños de las series de E dan más memoria por vCPU para bases de datos y análisis en memoria. Las series F favorecen a la CPU."
+  },
+  "AZ104-D-052": {
+   "stem": "VMs fueron agregados al grupo de backend del balanceador de carga estándar y su NICs no tiene NSGs. El tráfico de entrada no llega. ¿Por qué?",
+   "options": [
+    "Saldos estándar TCP 80 sólo",
+    "Estándar necesita una IP pública básica para trabajar",
+    "Los grupos Standard necesitan un conjunto de escalado",
+    "Los bloques estándar entran por defecto"
+   ],
+   "explanation": "El Balancer de carga estándar está seguro por defecto: los flujos de entrada están bloqueados a menos que un NSG los permita. El SKU básico fue retirado el 30 de septiembre de 2025."
+  },
+  "AZ104-D-053": {
+   "stem": "La redundancia de almacenamiento de una bóveda debe cambiar de GRS a LRS. ¿Cuándo se puede hacer?",
+   "options": [
+    "Antes de que cualquier artículo esté protegido",
+    "Después de detener los respaldos para cada elemento",
+    "Sólo mediante apoyo",
+    "En cualquier momento"
+   ],
+   "explanation": "La redundancia de almacenamiento de la bóveda puede cambiarse sólo antes de que el primer artículo esté protegido. Después de eso, crear una nueva bóveda."
+  },
+  "AZ104-D-054": {
+   "stem": "SSPR está activada, pero pocos usuarios han registrado cualquier método. ¿Qué configuración les pide la próxima vez que entren?",
+   "options": [
+    "Notificar a los usuarios en reiniciamientos de contraseña",
+    "Registro en el registro",
+    "Permitir el paso a pérdidas y ganancias",
+    "Notificar todos los administradores cuando otros reasientan"
+   ],
+   "explanation": "Con el registro en encendido, se pide a los usuarios que registren sus métodos la próxima vez que se inscriban. Notificaciones sólo reportan reajustes."
+  },
+  "AZ104-D-055": {
+   "stem": "¿Es verdad cada declaración sobre grupos de gestión?",
+   "rows": [
+    "Una suscripción puede sentarse en dos grupos de gestión a la vez.",
+    "Las políticas asignadas a un grupo de gestión se aplican a sus suscripciones.",
+    "El grupo de gestión de raíz puede ser eliminado por un administrador."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Cada grupo de gestión o suscripción tiene exactamente un padre. Las asignaciones de políticas y roles fluyen por la jerarquía. El grupo de gestión raíz se construye y no se puede eliminar."
+  },
+  "AZ104-D-056": {
+   "stem": "El acceso a nivel compartido se establece para una cuota de archivo Azure. ¿Cómo debe limitarse una carpeta al equipo de RRHH?",
+   "options": [
+    "Una política de acceso almacenado",
+    "Una segunda función de nivel de participación",
+    "Windows ACLs en la carpeta",
+    "Nivel de acceso a contenedores"
+   ],
+   "explanation": "Después de que el RBAC de nivel de acciones, los permisos de directorio y archivos se establecen con Windows ACLs, como en un servidor de archivos de Windows. Los roles RBAC se aplican a toda la parte."
+  },
+  "AZ104-D-057": {
+   "stem": "Se agregó un rango de dirección a una red VNet entre pares, y el otro VNet no puede alcanzar el nuevo rango. ¿Qué se debe hacer?",
+   "options": [
+    "Añadir una tabla de ruta",
+    "Recrear la VNet",
+    "Sincronizar el pareado",
+    "Reinicie el VM"
+   ],
+   "explanation": "Después de que un VNet de contactos cambia el espacio de dirección, el aparejo debe ser sincronizado para que el remoto VNet aprenda los nuevos rangos."
+  },
+  "AZ104-D-058": {
+   "stem": "Los informes de respaldo en Azure no muestran datos. ¿Qué debe configurarse en las bóvedas?",
+   "options": [
+    "Una regla de alerta de respaldo",
+    "Restore de la Región Cruz en la bóveda",
+    "Una política mejorada",
+    "Diagnósticos enviados a un espacio de trabajo"
+   ],
+   "explanation": "Informes de respaldo leen datos de bóveda que los ajustes de diagnóstico envían a un espacio de trabajo Log Analytics."
+  },
+  "AZ104-D-059": {
+   "stem": "Una regla de ciclo de vida no mueve ningún bloque en una cuenta de bloques premium. ¿Por qué?",
+   "options": [
+    "La regla se ejecuta una vez al año",
+    "Los bloques Premium no pueden estar empatados",
+    "La regla necesita versión de bloques encendido",
+    "Necesidades Premium Archivo primero"
+   ],
+   "explanation": "Los datos en una cuenta de bloques premium no pueden estar empatados con Set Blob Tier o gestión del ciclo de vida. Debe ser copiado a una cuenta estándar para utilizar Hot, Cool, Cold o Archive."
+  },
+  "AZ104-D-060": {
+   "stem": "El tráfico HTTP de una aplicación contenedor sigue aumentando, pero nunca funciona más de 10 réplicas y solicitudes cola arriba. Su configuración de escala son los predeterminados. ¿Qué debe hacerse?",
+   "options": [
+    "Muévete a Azure Container Instances",
+    "Establecer la réplica mínima cuenta a 0",
+    "Añadir un segundo contenedor a la revisión",
+    "Aumentar la cuenta de réplica máxima"
+   ],
+   "explanation": "Si no se establecen límites, una aplicación de contenedor escala entre 0 y 10 réplicas. El aumento del máximo (hasta 1.000) permite que la regla de escala HTTP agregue más réplicas. El mínimo ya predeterminado a 0."
+  },
+  "AZ104-D-061": {
+   "stem": "Antes de una actualización arriesgada, un administrador quiere una copia puntual de un disco gestionado. ¿Qué debe tomarse?",
+   "options": [
+    "Una instantánea de disco",
+    "Una captura de diagnóstico de bota",
+    "Una versión de imagen",
+    "Un modelo de escala"
+   ],
+   "explanation": "Una instantánea es una copia completa y leída de un disco gestionado en un momento en el tiempo, desde el que se puede hacer un nuevo disco."
+  },
+  "AZ104-D-062": {
+   "stem": "Las solicitudes de /images deben ir a un grupo y /api a otra. ¿Qué servicio hace esto?",
+   "options": [
+    "NSG",
+    "Application Gateway",
+    "Azure DNS",
+    "Azure Load Balancer"
+   ],
+   "explanation": "Azure Load Balancer trabaja en la capa 4 y no puede ver las rutas URL. Application Gateway es un balanceador de capa 7 con la ruta por ruta."
+  },
+  "AZ104-D-063": {
+   "stem": "Contoso quiere pilotar la SSPR con el grupo financiero solamente. ¿Cómo se debe habilitar la SSPR?",
+   "options": [
+    "Todos, excluyendo a otros grupos",
+    "Ninguno, con Finanzas como propietario",
+    "Por usuario, en la página de perfil de cada usuario",
+    "Seleccionado, con el grupo de Finanzas"
+   ],
+   "explanation": "SSPR se puede configurar en Ninguno, seleccionado o todo, y Selected lo alcance a un grupo para un piloto. No hay ningún interruptor de usuario en los perfiles."
+  },
+  "AZ104-D-064": {
+   "stem": "El grupo de recursos RG4 está en el este de Estados Unidos. ¿Puede contener una VM ubicado en Europa Occidental?",
+   "options": [
+    "Sí, las regiones pueden diferir",
+    "Sólo para los recursos mundiales",
+    "No, las regiones deben coincidir",
+    "Sólo después de que RG4 se mueva"
+   ],
+   "explanation": "La ubicación de un grupo de recursos sólo almacena sus metadatos. Los recursos en él pueden ser en otras regiones."
+  },
+  "AZ104-D-065": {
+   "stem": "Los administradores deben ser advertidos cuando alguien crea un servicio o cuenta SAS válido durante más de 7 días. ¿Qué debe configurarse?",
+   "options": [
+    "Una política de acceso almacenado",
+    "Una política de caducidad de SAS en la cuenta",
+    "Una regla de gestión del ciclo de vida",
+    "Una política clave de caducidad"
+   ],
+   "explanation": "Una política de caducidad SAS establece un límite superior recomendado para la validez de un SAS, y los más largos producen una advertencia y una entrada de registro. Las políticas de acceso almacenado sólo rigen las tokens SAS que las hacen referencia."
+  },
+  "AZ104-D-066": {
+   "stem": "En la subred 10.0.1.0/24, ¿qué dirección se reserva Azure para la puerta de entrada predeterminada?",
+   "options": [
+    "10.0.1.0",
+    "10.0.1.4",
+    "10.0.1.255",
+    "10.0.1.1"
+   ],
+   "explanation": "Azure se reserva .0 para la red, .1 para la puerta de entrada predeterminada, .2 y .3 para Azure DNS, y .255 para la transmisión."
+  },
+  "AZ104-D-067": {
+   "stem": "Un archivo borrado es necesario desde la copia de seguridad de un Azure VM. ¿Cuál es la restauración más rápida?",
+   "options": [
+    "Fallo con la recuperación del sitio",
+    "Restaurar los discos sólo",
+    "Restaurar todo el VM",
+    "Recuperación de archivos"
+   ],
+   "explanation": "Recuperación de archivos monta un punto de recuperación como una unidad para que los archivos individuales puedan ser copiados, sin restaurar el VM o sus discos."
+  },
+  "AZ104-D-068": {
+   "stem": "Los usuarios anónimos deben leer bloques individuales por URL pero no deben enumerar el contenedor. ¿Qué nivel de acceso encaja?",
+   "options": [
+    "Blob",
+    "Contenedor",
+    "Cuenta",
+    "Privado"
+   ],
+   "explanation": "El nivel Blob permite lecturas anónimas de bloques pero no listado. Container también permite la inclusión, y Privado no permite acceso anónimo. El acceso anónimo también debe ser permitido en la cuenta."
+  },
+  "AZ104-D-069": {
+   "stem": "Una aplicación web necesita un certificado TLS gratuito para su dominio personalizado www.contoso.com. ¿Qué opción se ajusta?",
+   "options": [
+    "Un certificado de comodín de Key Vault",
+    "Un certificado en el App Service plan",
+    "Certificado gestionado App Service",
+    "Un certificado autosignificado"
+   ],
+   "explanation": "El certificado gestionado gratuitamente App Service cubre dominios personalizados como www.contoso.com, pero no admite dominios de comodín."
+  },
+  "AZ104-D-070": {
+   "stem": "Una VM se atasca durante la puesta en marcha. ¿Qué característica muestra una captura de pantalla de su consola?",
+   "options": [
+    "Mapa de rendimiento de las perspectivas de VM",
+    "Diagnósticos de arranque",
+    "Corre el comando",
+    "Redistribución"
+   ],
+   "explanation": "El diagnóstico de arranque captura la salida del registro en serie y una captura de pantalla de la consola de VM. El comando Run necesita un agente de invitados de trabajo."
+  },
+  "AZ104-D-071": {
+   "stem": "Una subred tiene un punto final de servicio para Azure Storage. ¿Qué dirección de origen ve la cuenta de almacenamiento desde sus VMs?",
+   "options": [
+    "IP pública de la VM",
+    "Una puerta de entrada NAT IP",
+    "El balanceador de carga IP",
+    "Dirección IP privada de la VM"
+   ],
+   "explanation": "Con un punto final de servicio, el tráfico alcanza el servicio sobre la columna vertebral de Azure con la dirección de origen privada de VM, mientras que el servicio mantiene su punto final público."
+  },
+  "AZ104-D-072": {
+   "stem": "¿Qué parte de una definición de rol personalizado Azure limita donde se puede asignar el papel?",
+   "options": [
+    "AssignableScopes",
+    "Acciones",
+    "NotActions",
+    "DataActions"
+   ],
+   "explanation": "AssignableScopes enumera los grupos de gestión, suscripciones o grupos de recursos donde está disponible el papel. Acciones, NotActions y DataActions describen lo que el papel permite."
+  },
+  "AZ104-D-073": {
+   "stem": "Los administradores quieren que los costos mensuales se descompongan por proyecto, y cada proyecto abarca varios grupos de recursos. ¿Qué se debe utilizar?",
+   "options": [
+    "Un grupo de gestión separado",
+    "Un presupuesto para cada grupo de recursos",
+    "Una etiqueta de proyecto y un filtro de costes",
+    "Una recomendación de coste de Azure Advisor"
+   ],
+   "explanation": "Los recursos etiquetados con el proyecto permiten a grupo de Cost Management y filtrar los cargos por etiqueta entre grupos de recursos y suscripciones."
+  },
+  "AZ104-D-074": {
+   "stem": "¿Por qué recuperar una VM a un punto desde los últimos días más rápido?",
+   "options": [
+    "Puntos de recuperación de más archivo",
+    "réplicas de recuperación del sitio",
+    "Instant restauradas instantáneas",
+    "Controles de integridad de la bóveda saltada"
+   ],
+   "explanation": "Restauración instantánea mantiene instantáneas recientes con los discos de VM, así que restaura de ellos evitar copiar datos de la cámara."
+  },
+  "AZ104-D-075": {
+   "stem": "¿Qué ajuste SAS impide que se utilice una señal de identificación en HTTP simple?",
+   "options": [
+    "Direcciones IP permitidas",
+    "Versión firmada",
+    "Clave de firma",
+    "Protocolos permitidos: HTTPS solamente"
+   ],
+   "explanation": "Configuración de protocolos permitidos a HTTPS sólo rechaza las solicitudes enviadas a través de HTTP. Microsoft recomienda siempre utilizar HTTPS con un SAS."
+  },
+  "AZ104-D-076": {
+   "stem": "Un administrador debe comprobar TCP de VM1 a VM2 en el puerto 1433 y ver dónde se rompe el camino. ¿Qué herramienta encaja?",
+   "options": [
+    "Rutas efectivas de la NIC de VM1",
+    "Solución de problemas de conexión",
+    "Captura de paquete",
+    "Siguiente hop"
+   ],
+   "explanation": "La solución de problemas de conexión verifica el final de conexión e informa el aro o regla que lo bloquea. Siguiente aro muestra sólo la ruta para un destino."
+  },
+  "AZ104-D-077": {
+   "stem": "¿Qué tipo de cuenta de almacenamiento se utiliza para las acciones de archivo SSD (premium) Azure?",
+   "options": [
+    "BlobStorage",
+    "FileStorage",
+    "BlockBlobStorage",
+    "Propósito general estándar v2"
+   ],
+   "explanation": "Las acciones de archivo SSD en vivo en cuentas de FileStorage. BlockBlobStorage es el tipo de cuenta premium para bloques, y GPv2 estándar tiene acciones HDD."
+  },
+  "AZ104-D-078": {
+   "stem": "Una cadena de conexión debe permanecer con la ranura de montaje cuando las ranuras son intercambiadas. ¿Qué debe hacerse?",
+   "options": [
+    "Añádalo a ambas ranuras antes del swap",
+    "Utilice un dominio personalizado",
+    "Marcarlo como un ajuste de ranura",
+    "Almacénalo en el código"
+   ],
+   "explanation": "Ajustes marcados como ajustes de la ranura de despliegue se pegan a su ranura y no se mueven durante un intercambio."
+  },
+  "AZ104-D-079": {
+   "stem": "Cada nuevo Windows VM debe instalar un servidor web, sin necesidad de supervisión, justo después del despliegue. ¿Qué característica hace esto?",
+   "options": [
+    "Consola de serie",
+    "Diagnósticos de arranque",
+    "Azure Policy con efecto de auditoría",
+    "Extensión de scripts personalizados"
+   ],
+   "explanation": "La extensión de script personalizada descarga y ejecuta scripts en una VM después de que se proporciona, a menudo de una cuenta de almacenamiento."
+  },
+  "AZ104-D-080": {
+   "stem": "¿Qué Azure Bastion SKU, significa para el dev y el test, funciona sin un AzureBastionSubnet dedicado?",
+   "options": [
+    "Standard",
+    "Premium",
+    "Developer",
+    "Basic"
+   ],
+   "explanation": "El desarrollador SKU es una opción compartida ligera que no necesita su propia subred. Necesidad básica, estándar y Premium AzureBastionSubnet."
+  },
+  "AZ104-D-081": {
+   "stem": "Una lista de roles personalizados VM eliminar en NotActions, y el mismo usuario tiene Distribuidor en el grupo. ¿Pueden eliminar VMs?",
+   "options": [
+    "Sólo con la aprobación del propietario",
+    "No, NotActions lo bloquea",
+    "Sólo después de un nuevo registro-in",
+    "Sí, el Contributor todavía lo permite"
+   ],
+   "explanation": "NotActions sólo resta de las Acciones de un rol; no es una negación. Contributor otorga borrado, y los permisos de todas las asignaciones se suman."
+  },
+  "AZ104-D-082": {
+   "stem": "Un equipo de prueba necesita su propia cuenta y sus propios límites de cuota, aparte de la producción. ¿Qué debe ser creado?",
+   "options": [
+    "Un grupo de gestión",
+    "Un grupo de recursos separado",
+    "Una suscripción separada de Azure",
+    "Un nuevo valor de etiqueta"
+   ],
+   "explanation": "Las suscripciones son la unidad de facturación y de muchas cuotas. Los grupos de recursos y las etiquetas organizan recursos pero comparten la factura y los límites de la suscripción."
+  },
+  "AZ104-D-083": {
+   "stem": "¿Con qué frecuencia, en minutos, la recuperación del sitio crea puntos de recuperación de serie para las VM Azure? Introduzca el número sólo.",
+   "explanation": "La recuperación del sitio toma puntos de recuperación de forma consistente con fallo cada cinco minutos, y eso no puede ser cambiado. Los puntos de contacto de la aplicación son opcionales."
+  },
+  "AZ104-D-084": {
+   "stem": "Una cuenta de almacenamiento debe aceptar el tráfico sólo a través de sus puntos finales privados. ¿Qué debe establecerse?",
+   "options": [
+    "Permitir servicios de confianza Azure",
+    "Acceso a la red pública discapacitados",
+    "Activado por redes seleccionadas",
+    "Transferencia segura necesaria"
+   ],
+   "explanation": "Desactivar el acceso a la red pública bloquea todo el tráfico al punto final público, dejando puntos finales privados. Las redes seleccionadas todavía permiten la lista de IPs y subredes públicos."
+  },
+  "AZ104-D-085": {
+   "stem": "¿Qué herramienta de Network Watcher muestra el siguiente tipo de hop y IP para el tráfico de una VM a una dirección de destino?",
+   "options": [
+    "Siguiente hop",
+    "Diagnóstico NSG",
+    "Problemas de VPN",
+    "Control de flujo IP"
+   ],
+   "explanation": "Next hop devuelve el tipo de ruta y siguiente IP de hop para una fuente y destino dados. Flujo IP verifica comprobar si las reglas NSG permiten un paquete."
+  },
+  "AZ104-D-086": {
+   "stem": "Un contenedor de bloque entero fue borrado por error. ¿Qué característica lo trae de vuelta?",
+   "options": [
+    "Versión de bloques",
+    "Container suave borrado",
+    "Replicación de objetos a una cuenta de respaldo",
+    "Borrón suave"
+   ],
+   "explanation": "Container eliminación temporal mantiene los contenedores borrados durante el período de retención. Blob suave borrar y versionar las manjas de protección dentro de un contenedor que todavía existe."
+  },
+  "AZ104-D-087": {
+   "stem": "¿Cuál es el nivel más bajo de App Service plan que soporta los respaldos de aplicaciones?",
+   "options": [
+    "Premium",
+    "Shared",
+    "Basic",
+    "Free"
+   ],
+   "explanation": "Respaldo y restauración de trabajo en Básico y Superior. En Básico sólo la ranura de producción puede ser respaldado."
+  },
+  "AZ104-D-088": {
+   "stem": "También deben encriptarse los caches de disco temp de un VM. ¿Qué opción los cubre?",
+   "options": [
+    "Encriptación de la cuenta de almacenamiento",
+    "Política de la TLS",
+    "Encriptación lado servidor sólo",
+    "Encriptación en el host"
+   ],
+   "explanation": "Encriptación en host cifra datos en el host VM, incluyendo discos temporales y caches, antes de que llegue al almacenamiento. Encriptación lado servidor cubre los propios discos gestionados."
+  },
+  "AZ104-D-089": {
+   "stem": "RDP desde internet debe llegar a una VM específico detrás de un balanceador de carga pública en el puerto 50001. ¿Qué debe ser creado?",
+   "options": [
+    "Una regla NAT de entrada para el VM",
+    "Una regla de equilibrio de carga",
+    "Una sonda de salud",
+    "Una regla de salida"
+   ],
+   "explanation": "Una regla NAT entra en un puerto de frontend a un puerto en una instancia de backend. Reglas de carga de balance de tráfico se extendieron por el grupo."
+  },
+  "AZ104-D-090": {
+   "stem": "Un usuario con Reader en una cuenta de almacenamiento obtiene acceso negado bloques de lista con su registro de Microsoft Entra. ¿Qué papel es necesario?",
+   "options": [
+    "Storage Queue Data Reader",
+    "Contributor",
+    "Storage Blob Data Reader",
+    "Storage Account Contributor"
+   ],
+   "explanation": "El lector solo cubre el plano de gestión. La lectura de datos bloque con autorización de Entra necesita un papel de datos como Storage Blob Data Reader."
+  },
+  "AZ104-D-091": {
+   "stem": "¿Qué alerta presupuestaria advierte que el gasto probablemente pasará el presupuesto antes de que termine el mes?",
+   "options": [
+    "Alerta de costos prefabricada",
+    "Alerta de gastos efectiva",
+    "Alerta de recomendación sobre costos",
+    "Alerta de salud de servicio"
+   ],
+   "explanation": "Los presupuestos pueden alertar sobre el costo real o sobre el costo previsto. Un umbral previsto dispara sobre el total proyectado, antes de que el dinero se gaste."
+  },
+  "AZ104-D-092": {
+   "stem": "Los archivos en un servidor Windows en el local deben ser respaldados directamente a Azure sin un servidor de respaldo. ¿Qué debe instalarse?",
+   "options": [
+    "Azure Monitor Agent",
+    "El agente de dependencia",
+    "El agente del MARS",
+    "Azure File Sync"
+   ],
+   "explanation": "El agente de Microsoft Azure Recovery Services (MARS) respalda archivos, carpetas y estado del sistema a una bóveda de Servicios de Recuperación."
+  },
+  "AZ104-D-093": {
+   "stem": "Los usuarios de casa no pueden montar una cuota de archivo Azure sobre SMB, aunque la parte funciona dentro de la oficina. ¿Cuál es la causa probable?",
+   "options": [
+    "Su ISP bloquea el puerto 443",
+    "Su ISP bloquea el puerto 3389",
+    "Su ISP bloquea el puerto 445",
+    "Su ISP bloquea el puerto 2049"
+   ],
+   "explanation": "SMB utiliza el puerto TCP 445, que muchos proveedores de Internet bloquean. Puerto 443 es HTTPS, 3389 es RDP y 2049 es NFS."
+  },
+  "AZ104-D-094": {
+   "stem": "La IP pública de un balanceador de carga debe seguir trabajando si una zona falla. ¿Cómo se crea la IP estándar?",
+   "options": [
+    "Zonal, en la zona 1",
+    "No zonas",
+    "Zona de inundación",
+    "Con asignación dinámica"
+   ],
+   "explanation": "Una zona-redundante IP pública estándar se sirve desde cada zona y sobrevive a una sola falla de zona. Una IP zonal depende su zona."
+  },
+  "AZ104-D-095": {
+   "stem": "Una nueva política de ciclo de vida fue salvada hace una hora y ningún tipo se ha movido todavía. ¿Es eso esperado?",
+   "options": [
+    "No, corre cada cinco minutos",
+    "Sí, puede tardar hasta 24 horas",
+    "Sí, espera un reinicio",
+    "No, debe aplicarse tan pronto como se guarde"
+   ],
+   "explanation": "Las políticas de ciclo de vida se ejecutan una vez al día, y una nueva política o modificada puede tardar hasta 24 horas antes de su primera ejecución."
+  },
+  "AZ104-D-096": {
+   "stem": "Una aplicación web sólo debe aceptar solicitudes de la gama IP de la oficina. ¿Qué función cabe?",
+   "options": [
+    "Integración de VNet",
+    "Restricciones de acceso",
+    "Tragamonedas de despliegue",
+    "Conexión híbrida a la oficina"
+   ],
+   "explanation": "Las restricciones de acceso están enlimitadas permiten y niegan reglas por rango IP o subnet. La integración VNet y las conexiones híbridas manejan el tráfico fuera de límites."
+  },
+  "AZ104-D-097": {
+   "stem": "Tres VMs deben ser difundidos así que cada uno se sienta en un centro de datos diferente de la región. ¿Cómo se despliegan?",
+   "options": [
+    "Un grupo de colocación de proximidad",
+    "Un conjunto de disponibilidad",
+    "Tres grupos de recursos",
+    "Zonas 1, 2 y 3"
+   ],
+   "explanation": "Cada zona de disponibilidad es un grupo físicamente separado de centros de datos. Colocar una VM por zona los distribuye a través de centros de datos."
+  },
+  "AZ104-D-098": {
+   "stem": "Las sondas de salud fallan en cada VM backend después de que una nueva regla NSG niega todo el tráfico en la entrada. ¿Qué debe permitir el NSG?",
+   "options": [
+    "TCP 443 desde cualquier lugar",
+    "La etiqueta de servicio AzureLoadBalancer",
+    "La etiqueta de servicio de Internet, sólo entran",
+    "La etiqueta de servicio VirtualNetwork"
+   ],
+   "explanation": "Las sondas provienen de la etiqueta de servicio AzureLoadBalancer (168.63.129.16). Una regla de denegación personalizada por encima de la regla permite bloquearlas."
+  },
+  "AZ104-D-099": {
+   "stem": "¿Qué función incorporada permite a un usuario gestionar tanto los recursos como conceder acceso a ellos en un grupo de recursos?",
+   "options": [
+    "User Access Administrator",
+    "Contributor",
+    "Función Access Control Administrator",
+    "Owner"
+   ],
+   "explanation": "El propietario otorga acceso completo, incluyendo asignar roles. El contributor no puede asignar roles, y los dos roles de acceso no pueden gestionar los recursos mismos."
+  },
+  "AZ104-D-100": {
+   "stem": "Los nuevos VM solo pueden utilizar tres tamaños aprobados. ¿Qué política incorporada encaja?",
+   "options": [
+    "Auditoría VMs que no utilizan discos gestionados",
+    "Tamaño de máquina virtual SKUs",
+    "Requiere una etiqueta y su valor en los recursos",
+    "Localidades permitidas"
+   ],
+   "explanation": "La definición de tamaño VM SKUs permite una lista de tamaños y niega a otros. Lugares permitidos restringen regiones en su lugar."
+  },
+  "AZ104-D-101": {
+   "stem": "Los administradores quieren que los trabajos de copia de seguridad fallidos se reporten a través de sus grupos de acción existentes. ¿Qué se debe utilizar?",
+   "options": [
+    "Divulgaciones de correo electrónico de Azure Advisor",
+    "Alertas Azure Monitor para Backup",
+    "Registro de actividad sólo",
+    "Una regla de almacenamiento de ciclo de vida"
+   ],
+   "explanation": "Azure Backup eleva alertas integradas de Azure Monitor que pueden ser enrutadas a grupos de acción con reglas de procesamiento de alerta."
+  },
+  "AZ104-D-102": {
+   "stem": "Una llave de almacenamiento fue publicada públicamente. ¿Qué paso lo mata sin romper aplicaciones en la otra clave?",
+   "options": [
+    "Regenerar ambas teclas",
+    "Suprimir la cuenta de almacenamiento",
+    "Regenerar la clave expuesta",
+    "Habilitar la eliminación temporal"
+   ],
+   "explanation": "Regenerar la clave filtrada hace que sea inútil a la vez mientras que las aplicaciones en la segunda clave siguen funcionando. Rotating ambos rompería cada aplicación."
+  },
+  "AZ104-D-103": {
+   "stem": "Una VNet utiliza 10.20.0.0/16 y necesita más espacio para una nueva subred. ¿Qué se puede hacer sin recrearla?",
+   "options": [
+    "Añadir otro rango de dirección",
+    "Bajar el DNS TTL",
+    "Eliminar y recrear la puerta de entrada",
+    "Cambiar la región"
+   ],
+   "explanation": "Los rangos de direcciones se pueden agregar a una red virtual existente, y subredes creados en ellos. Peerings entonces necesita un sincronizado."
+  },
+  "AZ104-D-104": {
+   "stem": "¿Es verdad cada declaración sobre la protección de datos de bloque?",
+   "rows": [
+    "La versión Blob funciona en cuentas con un espacio jerárquico de nombres.",
+    "La replicación de objetos copia a los bloques de forma asincrónica.",
+    "Una regla de ciclo de vida puede rehidratar los bloques archivados a Hot."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "La versión no es compatible con las cuentas con un espacio jerárquico. La replicación de objetos copia a bloques de forma asincrónica. Las políticas de ciclo de vida no pueden rehidratar los bloques archivados; use Blob o Set Blob Tier."
+  },
+  "AZ104-D-105": {
+   "stem": "¿Cuántas ranuras de despliegue permite una App Service plan Premium por aplicación? Introduzca el número sólo.",
+   "explanation": "Los planes Premium permiten 20 ranuras de despliegue por aplicación. Standard permite cinco."
+  },
+  "AZ104-D-106": {
+   "stem": "Las instancias de un juego de escala deben ser eliminadas en un horario a las 8 PM cada día de semana. ¿Qué debe añadirse?",
+   "options": [
+    "Un perfil de autoescala recurrente",
+    "Un tamaño de instancia más grande",
+    "Un marco de protección de instancias",
+    "Una política de escala"
+   ],
+   "explanation": "Los perfiles de autoescala pueden ejecutarse en un horario recurrente con sus propios recuentos de instancia. La protección de la instancia impide que se eliminen los casos seleccionados."
+  },
+  "AZ104-D-107": {
+   "stem": "El ápice de contoso.com debe apuntar a una IP pública de Azure y seguirla si la IP cambia. ¿Qué registro cabe?",
+   "options": [
+    "Un conjunto de registros de alias",
+    "Un registro de CNAME en el ápice",
+    "Un registro de PTR",
+    "Un registro de NS para el ápice"
+   ],
+   "explanation": "Un conjunto de registros de alias se refiere a un recurso Azure como una IP pública y actualizaciones con él. Un CNAME no puede ser colocado en el ápice de zona."
+  },
+  "AZ104-D-108": {
+   "stem": "Un propietario no puede eliminar un recurso que una aplicación gestionada creó, incluso sin ningún regalo de bloqueo. ¿Qué explica esto?",
+   "options": [
+    "Se aplica una asignación de denegación",
+    "Etiquetas protegen el recurso",
+    "Los propietarios no pueden eliminar recursos",
+    "El usuario también necesita Contributor"
+   ],
+   "explanation": "Negar asignaciones bloquean acciones incluidas incluso cuando una asignación de roles les otorga. Azure los crea para proteger recursos como los de aplicaciones administradas."
+  },
+  "AZ104-D-109": {
+   "stem": "Se asigna una política de negar, y 20 recursos que ya existen rompen su regla. ¿Qué les pasa?",
+   "options": [
+    "Se eliminan automáticamente",
+    "Se informa que no cumplen",
+    "Se detienen",
+    "Están movidos"
+   ],
+   "explanation": "Negar los actos sobre nuevas solicitudes de creación y actualización. Los recursos existentes que rompen la regla se reportan como no compatibles pero dejados como son."
+  },
+  "AZ104-D-110": {
+   "stem": "No se pueden crear nuevos registros de flujo NSG. ¿Qué se debe utilizar para registrar los flujos de tráfico en su lugar?",
+   "options": [
+    "Captura de paquete continuo",
+    "Registros de flujo de red virtual",
+    "Solución de problemas de conexión",
+    "Actividad de registro"
+   ],
+   "explanation": "Los registros de flujo NSG no pueden crearse desde el 30 de junio de 2025 y retirarse el 30 de septiembre de 2027. Los registros de flujo de red virtuales los reemplazan."
+  }
+ },
+ "stimuli": {}
+}

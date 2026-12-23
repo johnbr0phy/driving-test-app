@@ -47,9 +47,10 @@ test('someone with national progress and none in the state stays on the national
   assert.equal(mayForwardToVariant(cna, fl, 'en', both), true);
 });
 
-test('someone studying in a language the state version lacks stays on the national exam', () => {
+test('a Spanish-speaking visitor only moves to a state with a complete Spanish bank', () => {
   assert.ok(Object.keys(cna.translations ?? {}).includes('es'));
-  assert.equal(mayForwardToVariant(cna, fl, 'es', none), false);
+  assert.equal(mayForwardToVariant(cna, fl, 'es', none), !!fl.translations?.es);
+  assert.equal(mayForwardToVariant(cna, { ...fl, translations: undefined }, 'es', none), false);
 });
 
 test('no forwarding to another family or to nothing', () => {

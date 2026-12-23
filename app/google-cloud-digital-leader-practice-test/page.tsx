@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/gcdl";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -26,6 +28,7 @@ export const metadata: Metadata = {
   keywords:
     "Google Cloud Digital Leader practice test, Cloud Digital Leader practice exam, GCP Cloud Digital Leader questions, Cloud Digital Leader exam prep 2026, free Google Cloud certification practice test, Google Cloud foundational certification",
   alternates: {
+    languages: v2LandingAlternates("gcdl"),
     canonical: `${siteUrl}/google-cloud-digital-leader-practice-test`,
   },
   openGraph: {
@@ -122,12 +125,14 @@ export default function GcdlLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="gcdl" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free Google Cloud Digital Leader Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/google-cloud-digital-leader/dashboard"
+            lang="en"
+            dashboardHref="/google-cloud-digital-leader/dashboard?lang=en"
             shortName="Google CDL"
             subtitle="200 questions weighted to the 2026 Cloud Digital Leader exam guide. Free to start, no account needed."
             shots={{ mobile: "/landing/gcdl-mobile.png", desktop: "/landing/gcdl-desktop.png" }}
@@ -280,7 +285,7 @@ export default function GcdlLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass the Cloud Digital Leader?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all six sections.</p>
-          <ExamLandingCTA dashboardHref="/google-cloud-digital-leader/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/google-cloud-digital-leader/dashboard?lang=en" />
         </div>
       </div>
     </div>

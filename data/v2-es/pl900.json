@@ -1,0 +1,2131 @@
+{
+ "questions": {
+  "PL900-T1-001": {
+   "stem": "El equipo de campo de Contoso necesita una aplicación de teléfono de código bajo con un diseño arrastrar y soltar que lee de SharePoint y SQL Server. ¿Qué tipo de aplicación se ajusta?",
+   "options": [
+    "Sitio de las Power Pages",
+    "Aplicación de lienzo",
+    "Flujo de proceso de negocios",
+    "Aplicación basada en modelos"
+   ],
+   "explanation": "Las aplicaciones de Canvas comienzan desde una superficie de diseño en blanco, conectan a cientos de fuentes de datos y pueden diseñarse para teléfonos."
+  },
+  "PL900-T1-002": {
+   "stem": "En un agente que utiliza orquestación generativa, ¿qué lee el agente para decidir cuándo se ajusta a la petición de un usuario?",
+   "options": [
+    "La descripción del tema",
+    "El tema sólo dispara frases",
+    "El tema es el nombre de archivo YAML",
+    "El tema es nombres de nodos"
+   ],
+   "explanation": "Con orquestación generativa cada tema tiene una descripción que le dice al agente su propósito. La orquestación clásica coincide con frases disparadoras en su lugar."
+  },
+  "PL900-T1-003": {
+   "stem": "Fabrikam necesita una tabla Dataverse que muestra filas de una Azure SQL Database en el momento de ejecución, sin copiar los datos en Dataverse. ¿Qué tipo de tabla se ajusta?",
+   "options": [
+    "Standard",
+    "Actividad",
+    "Virtual",
+    "Elástico"
+   ],
+   "explanation": "Una tabla virtual tiene columnas cuyos datos provienen de una fuente externa, como Azure SQL Database, cuando la aplicación se ejecuta."
+  },
+  "PL900-T1-004": {
+   "stem": "Fabrikam quiere un informe enviado por correo electrónico todos los lunes en 9:00 a. m. ¿Qué tipo de flujo de nube debe crear un fabricante?",
+   "options": [
+    "Instantáneo",
+    "Escritorio",
+    "Programado",
+    "Automatizado"
+   ],
+   "explanation": "Los flujos de nube programados se ejecutan a una hora determinada o de forma periódica mediante el desencadenador Recurrence."
+  },
+  "PL900-T1-005": {
+   "stem": "En un flujo que se envía a los Equipos cuando su administrador le envía un correo electrónico, ¿qué parte es el correo electrónico que llega?",
+   "options": [
+    "El gatillo",
+    "Una condición",
+    "Una conexión",
+    "Una acción"
+   ],
+   "explanation": "Un desencadenante es el evento que inicia un flujo; las acciones son lo que el flujo hace después, como el posting a los Equipos."
+  },
+  "PL900-T1-006": {
+   "stem": "Contoso quiere un lugar de no producción para probar cambios, con la capacidad de copiar y restablecerlo, antes de llegar a la aplicación en vivo. ¿Qué tipo de medio ambiente encaja?",
+   "options": [
+    "Espacio aislado",
+    "Prueba",
+    "Producción",
+    "Fallo"
+   ],
+   "explanation": "Los entornos de Sandbox son entornos de no producción con características como copia y reseteo, utilizados para el desarrollo y pruebas."
+  },
+  "PL900-T1-007": {
+   "stem": "Fabrikam quiere que clientes fuera de la empresa registren productos para el servicio de garantía en un sitio web que lee y escribe filas Dataverse. ¿Qué producto cabe?",
+   "options": [
+    "Copilot Studio",
+    "Microsoft Dataverse",
+    "Power Automate",
+    "Power Pages"
+   ],
+   "explanation": "Power Pages es la plataforma de código bajo para sitios web de negocios externos, y sus sitios utilizan los mismos datos Dataverse que el resto de Power Platform."
+  },
+  "PL900-T1-008": {
+   "stem": "¿Dónde ve un administrador una lista de los agentes de la organización, de Microsoft, partners y equipos internos, con el propietario, uso y riesgos de cada agente?",
+   "options": [
+    "Temas Página en Copilot Studio",
+    "Página de Medios en el centro de administración de Power Platform",
+    "Área de soluciones en Power Apps",
+    "Registro de agentes en el centro de administración Microsoft 365"
+   ],
+   "explanation": "El registro de agentes de Microsoft Agent 365 vive en el centro de administración de Microsoft 365 y lista agentes con sus propietarios, uso y riesgos."
+  },
+  "PL900-T1-009": {
+   "stem": "¿Qué plataforma de datos requiere una aplicación basada en modelos?",
+   "options": [
+    "Microsoft Dataverse",
+    "SQL Server",
+    "Libros de trabajo de Excel",
+    "Listas SharePoint"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos se construyen en un modelo de datos en Dataverse; sin Dataverse no se puede crear una. Las aplicaciones de Canvas pueden utilizar muchas fuentes a través de conectores."
+  },
+  "PL900-T1-010": {
+   "stem": "¿Qué nodo en un tema le pide al cliente algo y almacena la respuesta en una variable?",
+   "options": [
+    "Pregunta",
+    "Condición",
+    "Redirección",
+    "Mensaje"
+   ],
+   "explanation": "Un nodo de preguntas hace al cliente una pregunta y salva la respuesta. Los nodos del mensaje sólo envían texto, y la rama de los nodos de condición."
+  },
+  "PL900-T1-011": {
+   "stem": "Coincide cada descripción con el tipo de aplicación.",
+   "rows": [
+    "El fabricante diseña el control de diseño por control",
+    "Receptivo y accesible automáticamente",
+    "La mayoría de la distribución viene de los formularios y vistas que agrega",
+    "Construido en el Código de Visual Studio con React y ejecuta en Power Platform"
+   ],
+   "columns": [
+    "Aplicación de lienzo",
+    "Aplicación basada en modelos",
+    "Aplicación de código"
+   ],
+   "explanation": "Las aplicaciones de Canvas proporcionan control de diseño completo, las aplicaciones basadas en modelos derivan su interfaz de componentes y son sensibles por defecto, y las aplicaciones de código se construyen en un IDE código-primer."
+  },
+  "PL900-T1-012": {
+   "stem": "¿Cuál de estas tablas Dataverse fuera de la caja es una tabla de actividad, con un tema, tiempo de inicio, fecha y duración debida?",
+   "options": [
+    "Contacto",
+    "Cuenta",
+    "Unidad de negocio",
+    "Teléfono"
+   ],
+   "explanation": "Tablas de actividades rastrean acciones que podría poner en un calendario. Nombramiento, correo electrónico, llamada telefónica y tarea son tablas de actividad, y sólo un usuario o equipo pueden poseerlas. Cuenta y contacto son tablas estándar."
+  },
+  "PL900-T1-013": {
+   "stem": "Adventure Works debe introducir datos en una antigua aplicación de finanzas con terminal que no tiene API. ¿Qué capacidad Power Automate se ajusta?",
+   "options": [
+    "Corrientes de nube programadas",
+    "Corrientes de procesos institucionales",
+    "Corrientes de nube instantánea",
+    "Corrientes de escritorio"
+   ],
+   "explanation": "Los flujos de escritorio traen automatización de procesos robótica a Power Automate y pueden trabajar con aplicaciones heredadas como los emuladores de terminales a través de su interfaz de usuario."
+  },
+  "PL900-T1-014": {
+   "stem": "¿Qué disparador utiliza un flujo de nube programado?",
+   "options": [
+    "Recurrencia",
+    "Cuando se crea un elemento",
+    "Activar manualmente un flujo",
+    "Cuando un nuevo correo electrónico llega (V3)"
+   ],
+   "explanation": "Crear un flujo de nube programado añade el gatillo Recurrence, que corre el flujo en una fecha, hora y frecuencia de conjunto."
+  },
+  "PL900-T1-015": {
+   "stem": "Cuando un administrador crea una nueva política de datos, ¿con qué grupo se colocan todos los conectores para empezar?",
+   "options": [
+    "No comercial",
+    "Negocios",
+    "Ignoro",
+    "Bloqueados"
+   ],
+   "explanation": "Las nuevas políticas ponen cada conector en Non-Business, y Microsoft aconseja mantener Non-Businesse como el grupo predeterminado para nuevos conectores."
+  },
+  "PL900-T1-016": {
+   "stem": "Para cada declaración sobre temas, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Los temas del sistema se pueden eliminar de un agente.",
+    "Cada tema que un fabricante crea es un tema personalizado.",
+    "Los fabricantes pueden apagar un tema del sistema.",
+    "Los fabricantes pueden crear nuevos temas del sistema."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Temas del sistema como Escalate pueden ser editados o apagados pero no creados o eliminados. Cada tema que creas es un tema personalizado."
+  },
+  "PL900-T1-017": {
+   "stem": "Un fabricante describe un proceso de solicitud de vacaciones, sube una foto del formulario de papel, y quiere tablas, aplicaciones y flujos generados juntos. ¿Qué función Power Apps se ajusta?",
+   "options": [
+    "Crear una aplicación de lona en blanco",
+    "Crear una tabla virtual",
+    "Planes",
+    "Crear nuevos datos con Copilot"
+   ],
+   "explanation": "Planes es una herramienta de copiloto-primera que toma una descripción e imágenes y genera una solución con tablas Dataverse, aplicaciones, sitios de Power Pages, flujos y agentes."
+  },
+  "PL900-T1-018": {
+   "stem": "¿Qué servicio Power Platform ofrece aplicaciones, flujos y agentes una tienda compartida para datos de negocios, con tablas, relaciones y seguridad basada en roles?",
+   "options": [
+    "Power Pages",
+    "Microsoft Dataverse",
+    "Power Automate",
+    "Power BI"
+   ],
+   "explanation": "Dataverse almacena datos de negocios en tablas y lo asegura con seguridad basada en roles. Power Apps, Power Automate, Power Pages y Copilot Studio pueden usar todas las mismas tablas."
+  },
+  "PL900-T1-019": {
+   "stem": "¿Qué página en Copilot Studio resume las sesiones, los resultados y la satisfacción de un agente, con un resumen de ideas de inteligencia AI?",
+   "options": [
+    "Canales",
+    "Monitor",
+    "Herramientas",
+    "Temas"
+   ],
+   "explanation": "La página Monitor resume métricas clave y análisis de uso para los componentes de un agente, empezando por un resumen generado por Copilot."
+  },
+  "PL900-T1-020": {
+   "stem": "¿Qué herramientas instala un desarrollador para construir una aplicación de código Power Apps?",
+   "options": [
+    "Power Apps Studio y un Dataverse para el entorno de Equipos",
+    "Power BI Desktop y una pasarela de datos en el local",
+    "Power Automate para el escritorio y un grupo de máquinas",
+    "Node.js, npm, Git y Power Apps CLI"
+   ],
+   "explanation": "Las aplicaciones de código se construyen en un IDE como Visual Studio Code con Node.js, npm, Git y Power Apps CLI."
+  },
+  "PL900-T1-021": {
+   "stem": "Cada aula acoge muchos cursos, y cada curso se reúne en un aula. ¿Qué relación debe ir de clase a curso?",
+   "options": [
+    "Función de conexión",
+    "Muchas a muchas (N:N)",
+    "Uno a otro (1:N)",
+    "Muchos a uno (N:1)"
+   ],
+   "explanation": "Una fila de aula se relaciona con muchas filas de cursos, por lo que el aula al curso es 1:N. Muchos a uno es la misma relación vista desde el lado del Curso."
+  },
+  "PL900-T1-022": {
+   "stem": "Una solicitud de compra debe ir a tres administradores, y el flujo debe continuar tan pronto como cualquier uno de ellos responda. ¿Qué tipo de aprobación cabe?",
+   "options": [
+    "Aprobar/Rechazar - Primero para responder",
+    "Aprobación secuencial",
+    "Respuestas personalizadas - Esperar todas las respuestas",
+    "Aprobar/Rechazar - Todos deben aprobar"
+   ],
+   "explanation": "Con Primero para responder, aprobación o rechazo por cualquier aprudente completa la solicitud."
+  },
+  "PL900-T1-023": {
+   "stem": "¿Qué patrón de instrucción recomienda Microsoft para obtener mejores resultados al crear un flujo de nube con Copilot?",
+   "options": [
+    "Listar todas las acciones en orden alfabético",
+    "¿Y? Espera a X",
+    "Describa el flujo sólo por su nombre",
+    "Cuando X sucede, hazlo"
+   ],
+   "explanation": "Los instrucciones en un formato 'Cuando X sucede, hacer Y' que nombre el conector, como Outlook o Teams, dan a Copilot el máximo con el que trabajar."
+  },
+  "PL900-T1-024": {
+   "stem": "Un agente debe responder de documentos de política de RRH sobre SharePoint y mostrar a cada empleado sólo lo que se les permite ver. ¿Qué fuente de conocimiento encaja?",
+   "options": [
+    "SharePoint",
+    "Documentos cargados",
+    "Utilice la información de la web",
+    "Sitio web público"
+   ],
+   "explanation": "El conocimiento SharePoint utiliza la autenticación de Microsoft Entra ID del agente usuario, por lo que las respuestas provienen sólo de contenido que el usuario puede acceder."
+  },
+  "PL900-T1-025": {
+   "stem": "¿Qué papel integrado en el medio ambiente permite a alguien crear aplicaciones, conexiones, conectores personalizados y flujos sin administrar el medio ambiente?",
+   "options": [
+    "Environment Admin",
+    "Environment Maker",
+    "System Administrator",
+    "Basic User"
+   ],
+   "explanation": "Los fabricantes de medio ambiente pueden crear recursos. Los administradores del medio ambiente pueden añadir usuarios a funciones, proporcionar Dataverse y establecer políticas de datos."
+  },
+  "PL900-T1-026": {
+   "stem": "¿Qué licencia permite que un usuario final ejecute una aplicación de código Power Apps?",
+   "options": [
+    "Power Apps Premium",
+    "Microsoft 365 Business Basic",
+    "Licencia de usuario de Copilot Studio",
+    "Power Pages autenticada usuario"
+   ],
+   "explanation": "Los usuarios finales de aplicaciones de código necesitan Power Apps Premium, pay-as-you-go, un App Pass o una licencia Dynamics 365 con derechos de uso de Power Apps."
+  },
+  "PL900-T1-027": {
+   "stem": "Con Permitir respuestas sin enmarcar apagadas, ¿qué sucede cuando el agente respondería sin utilizar ninguna fuente de conocimiento o herramienta?",
+   "options": [
+    "La respuesta está bloqueada y el tema Fallback se ejecuta",
+    "El agente responde del conocimiento general del modelo de todos modos",
+    "El agente busca la web pública en su lugar",
+    "El agente envía la pregunta a una persona"
+   ],
+   "explanation": "Cuando se apaga el ajuste, se genera una respuesta en un giro que no utiliza ninguna fuente de conocimiento o herramienta se bloquea y el tema de retroceso desencadena."
+  },
+  "PL900-T1-028": {
+   "stem": "Northwind quiere una regla que un descuento no puede exceder el 20 por ciento, aplicado sin importar qué aplicación crea o edita la fila. ¿Qué debe añadir un fabricante en Dataverse?",
+   "options": [
+    "Un flujo de proceso de negocios",
+    "Un formulario de vista rápida",
+    "Una regla de negocios",
+    "Una vista personal"
+   ],
+   "explanation": "Las reglas de negocio validan datos y muestran advertencias o errores independientemente de la aplicación utilizada para crear los datos. Los flujos de proceso de negocios guían a los usuarios a través de etapas."
+  },
+  "PL900-T1-029": {
+   "stem": "Coincide cada escenario con el tipo de flujo que se ajuste a él.",
+   "rows": [
+    "Entrada en Equipos cuando se presenta una respuesta de Microsoft Forms",
+    "Copiar los valores de una aplicación de escritorio en pantalla en Excel en una estación de trabajo",
+    "Guarda un adjunto de correo electrónico a SharePoint cuando un mensaje llega a Outlook",
+    "Un trabajador de campo pulsa un botón en un teléfono para recordar al equipo sobre una reunión"
+   ],
+   "columns": [
+    "Flujo de nube automatizado",
+    "Flujo de nube instantáneo",
+    "Flujo de escritorio"
+   ],
+   "explanation": "Los flujos automatizados comienzan en un evento, los flujos instantáneos comienzan desde un grifo manual, y las aplicaciones de escritorio automatizan en un escritorio de Windows."
+  },
+  "PL900-T1-030": {
+   "stem": "Después de Copilot borra un flujo de nube, ¿qué verifica el fabricante antes de seleccionar Crear flujo?",
+   "options": [
+    "Que una política de datos enumera la corriente",
+    "Que cada conexión muestra una marca de verificación verde",
+    "Que cada acción tiene su propia descripción escrita",
+    "Que el flujo tiene una máquina de escritorio"
+   ],
+   "explanation": "Copilot establece conexiones automáticamente. Los correctos muestran una marca de verificación verde y los que necesitan atención una marca de exclamación roja."
+  },
+  "PL900-T1-031": {
+   "stem": "¿Dónde se empieza en Power Apps para que Copilot genere tablas de Dataverse y las convierta en una aplicación de lienzo?",
+   "options": [
+    "Comience con datos, luego Crear nuevos datos",
+    "Tablas, luego Crear una tabla virtual",
+    "Soluciones, luego Agregue las existentes",
+    "Aplicaciones, luego Importar aplicación de lienzo"
+   ],
+   "explanation": "Desde la pantalla de inicio, Comience con datos y luego Cree nuevos datos abre el editor de tablas con Copilot. Después de la revisión, Guardar y abrir la aplicación construye la aplicación de lienzo."
+  },
+  "PL900-T1-032": {
+   "stem": "Coincide con cada negocio necesita al producto que lo entrega.",
+   "rows": [
+    "Dar a los técnicos de campo una aplicación telefónica para las inspecciones de sitios de registro",
+    "Responder a las preguntas de los empleados en un chat",
+    "Recorrir una solicitud de compra a un gerente para señalización",
+    "Publica un mensaje de Equipos cuando un elemento de lista de SharePoint cambie"
+   ],
+   "columns": [
+    "Power Apps",
+    "Power Automate",
+    "Copilot Studio"
+   ],
+   "explanation": "Power Apps construye aplicaciones, Power Automate ejecuta procesos automatizados como notificaciones y aprobaciones, y Copilot Studio construye agentes conversacionales."
+  },
+  "PL900-T1-033": {
+   "stem": "¿Qué llama Copilot Studio a un grupo de casos de prueba que se ejecutan contra un agente juntos?",
+   "options": [
+    "Un tema",
+    "Un chat de prueba",
+    "Un set de prueba",
+    "Una transcripción"
+   ],
+   "explanation": "La evaluación del agente ejecuta un conjunto de pruebas, un grupo de casos de prueba, y da una puntuación agregada más resultados para cada caso."
+  },
+  "PL900-T1-034": {
+   "stem": "¿Qué experiencia Power Apps produce requisitos, un modelo de datos y una aplicación completa con código generado de un solo instrucción, en un solo espacio de trabajo?",
+   "options": [
+    "Power Apps Studio",
+    "Power Apps vibración",
+    "Diseñador de tabla",
+    "Diseñador de aplicaciones impulsado por modelos"
+   ],
+   "explanation": "La experiencia de vibración es un espacio de trabajo nativo de AI donde el plan, los datos y la aplicación se mantienen en sincronía y la aplicación se genera como código."
+  },
+  "PL900-T1-035": {
+   "stem": "Un agente debe ejecutar los mismos pasos de aprobación en el mismo orden cada vez que un usuario pide un reset de contraseña. ¿Qué tipo de herramienta se ajusta mejor?",
+   "options": [
+    "Uso de computadoras",
+    "Flujo de agente",
+    "Prompido",
+    "Fuente de conocimiento"
+   ],
+   "explanation": "Los flujos de agentes son deterministas: siguen una ruta basada en reglas, por lo que la misma entrada da la misma salida."
+  },
+  "PL900-T1-036": {
+   "stem": "¿Qué pasa en Power Platform pasando de un entorno de desarrollo a la prueba y producción?",
+   "options": [
+    "Ambientes completos, incluyendo todos sus usuarios y configuraciones",
+    "Soluciones, con conexiones y variables ambientales",
+    "Filas de datos de negocios en tablas Dataverse",
+    "Funciones de seguridad asignadas a los usuarios individuales"
+   ],
+   "explanation": "Las canalizaciones implementan soluciones más configuración de objetivos como referencias de conexión y variables de entorno. Las soluciones no llevan los datos almacenados en tablas Dataverse."
+  },
+  "PL900-T1-037": {
+   "stem": "Para cada declaración sobre formas y opiniones basadas en modelos, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Los formularios de creación rápida están diseñados para una entrada rápida de datos.",
+    "Los formularios de vista rápida muestran datos de una fila relacionada.",
+    "Vistas del sistema como la vista Lookup aparecen en el selector de la vista.",
+    "Una vista personal es visible para todos en el medio ambiente por defecto."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los formularios de creación rápida aceleran la entrada de datos y los formularios de visión rápida muestran datos relacionados. Las vistas personales son visibles sólo para su propietario a menos que sean compartidas, y las vistas del sistema no se muestran en el selector de la vista."
+  },
+  "PL900-T1-038": {
+   "stem": "¿Dónde puede un aprobador responder a una solicitud de aprobación Power Automate sin abrir el portal Power Automate?",
+   "options": [
+    "El centro de administración de Power Platform",
+    "Un correo electrónico de Outlook accionable o una tarjeta de adaptación de Equipos",
+    "Un formulario web de Power Pages publicado por el fabricante",
+    "El panel de prueba de un agente Copilot Studio construido por el fabricante"
+   ],
+   "explanation": "Los aprobadores pueden responder desde un correo electrónico de Outlook, una tarjeta de adaptación de Microsoft Teams o el centro de acción Power Automate."
+  },
+  "PL900-T1-039": {
+   "stem": "Para cada declaración sobre Copilot en flujos de nubes, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las respuestas de Copilot nunca necesitan ser revisadas por el fabricante.",
+    "Copilot puede reemplazar una acción de correo electrónico con una acción de Equipos cuando se le solicite.",
+    "Copilot puede responder '¿Qué hace mi flujo?' con un resumen.",
+    "Copilot puede editar flujos sólo en el diseñador clásico."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Copilot responde a preguntas sobre un flujo y lo edita a petición, pero sólo en el nuevo diseñador. La salida Generativa AI siempre debe ser revisada."
+  },
+  "PL900-T1-040": {
+   "stem": "Para cada declaración sobre aplicaciones basadas en telas y modelos, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las aplicaciones de canvas pueden ser incrustadas en Microsoft Teams y SharePoint.",
+    "Las aplicaciones de canvas pueden conectarse a cientos de fuentes de datos a través de conectores.",
+    "Las aplicaciones basadas en modelos necesitan una fórmula personalizada para cada navegación entre filas relacionadas.",
+    "Las aplicaciones basadas en modelos dan al fabricante el control completo de cada pixel de la distribución."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Las aplicaciones de las telas utilizan conectores y pueden integrarse en Equipos, SharePoint y Power BI. Las maquetas basadas en modelos provienen de componentes, y la navegación a través de las relaciones es automática."
+  },
+  "PL900-T1-041": {
+   "stem": "¿Qué dos tipos de elementos del servidor MCP pueden usar un agente Copilot Studio hoy?",
+   "options": [
+    "Sólo pronunciáis",
+    "Herramientas y instrucciones",
+    "Pronuncios y recursos",
+    "Herramientas y recursos"
+   ],
+   "explanation": "Los servidores MCP pueden ofrecer recursos, herramientas y consejos. Copilot Studio actualmente soporta herramientas y recursos MCP."
+  },
+  "PL900-T1-042": {
+   "stem": "Después de que Copilot crea tablas, ¿qué tipo de aplicación puede construir un fabricante directamente del diseñador de tabla?",
+   "options": [
+    "Aplicación basada en modelos",
+    "Aplicación de código",
+    "Sitio de las Power Pages",
+    "Flujo de escritorio"
+   ],
+   "explanation": "El diseñador de tablas puede crear una aplicación basada en la tabla, así como registros de edición, columnas y propiedades de la tabla."
+  },
+  "PL900-T1-043": {
+   "stem": "El proceso de Northwind debe leer los registros de Salesforce y escribirlos a SharePoint sin código personalizado. ¿Qué permite que Power Platform hable con ambos servicios?",
+   "options": [
+    "Políticas de datos",
+    "Conectores preconstruidos",
+    "Soluciones",
+    "Normas de negocios"
+   ],
+   "explanation": "Los conectores envuelven la API de un servicio como acciones y activan que las aplicaciones, flujos y agentes pueden usar. Salesforce y SharePoint ambos tienen conectores preconstruidos."
+  },
+  "PL900-T1-044": {
+   "stem": "Para cada declaración sobre analítica de agentes, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las métricas activas de usuario funcionan incluso cuando el agente no requiere autenticación.",
+    "La actividad en el panel de prueba aparece en la página Monitor.",
+    "Los sellos de tiempo analíticos están en Tiempo Universal Coordinado (UTC).",
+    "Las transcripciones de sesión se pueden descargar durante períodos dentro de los últimos 28 días."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "La actividad de panel de prueba no se cuenta, los sellos de tiempo son UTC y las transcripciones cubren los últimos 28 días. métricas de usuario activas necesitan que el agente requiera autenticación."
+  },
+  "PL900-T1-045": {
+   "stem": "Un administrador quiere aplicaciones abiertas de éxito y recomendaciones de mejora para aplicaciones en un entorno gestionado. ¿Dónde deberían buscar?",
+   "options": [
+    "Registro de agentes en el centro de administración Microsoft 365",
+    "Comprobador de aplicaciones en Power Apps Studio",
+    "Ficha analítica de un agente en Copilot Studio",
+    "Supervisar el área del centro de administración de Power Platform"
+   ],
+   "explanation": "El área Monitor muestra métricas operativas de salud, registros y, para entornos gestionados, recomendaciones para aplicaciones, flujos y agentes."
+  },
+  "PL900-T1-046": {
+   "stem": "Un fabricante tipo 'Crear tablas para rastrear los préstamos de equipo, prestatarios y fechas de vencimiento' y consigue tablas con relaciones para revisar. ¿Qué opción eligió el fabricante?",
+   "options": [
+    "Importar un archivo Excel o .CSV",
+    "Establecer propiedades avanzadas",
+    "Crear una tabla virtual",
+    "Comienza con Copilot"
+   ],
+   "explanation": "Comience con Copilot genera tablas y relaciones de una descripción de lenguaje natural, que el fabricante puede seguir refinando en el panel Copilot."
+  },
+  "PL900-T1-047": {
+   "stem": "Litware quiere que cada factura entrante lea y su nombre de proveedor, factura total y fecha de vencimiento pasó a un flujo. ¿Qué acción de flujo hace esto?",
+   "options": [
+    "Comienza y espera una aprobación",
+    "Mensaje de correo en un chat o canal",
+    "Extraer información de las facturas",
+    "Ejecutar un flujo construido con Power Automate para el escritorio"
+   ],
+   "explanation": "La información del modelo de procesamiento de facturas AI Builder Extrae información de las facturas de acción devuelve campos como el nombre del proveedor, factura total y fecha de vencimiento, cada uno con un puntaje de confianza."
+  },
+  "PL900-T1-048": {
+   "stem": "Cuando Copilot construye un flujo de escritorio que debe hacer clic a través de un sitio web, ¿qué inserta donde pertenecen los pasos del navegador?",
+   "options": [
+    "Un desencadenante de repetición programada",
+    "Una llamada a un agente de Copilot Studio",
+    "Una tarjeta de adaptación de Equipos",
+    "Un marcador de posición para el grabador"
+   ],
+   "explanation": "Para tareas de navegador o UI Copilot inserta un marcador de posición de acción; usted ejecuta el grabador y las acciones registradas lo reemplazan."
+  },
+  "PL900-T1-049": {
+   "stem": "¿Qué configuración de autenticación está encendida por defecto para un nuevo agente, dando equipos, Power Apps y Microsoft Copilot sin configuración?",
+   "options": [
+    "No autenticación",
+    "Autentizar con Microsoft",
+    "Autentizar manualmente",
+    "Anónimo con una clave compartida"
+   ],
+   "explanation": "Autentice con Microsoft está por defecto y utiliza Microsoft Entra ID automáticamente en Teams, Power Apps y Microsoft Copilot."
+  },
+  "PL900-T1-050": {
+   "stem": "Northwind necesita una aplicación de datos para un proceso de ventas complejo donde los usuarios se mueven entre cuentas, contactos y oportunidades relacionadas. ¿Qué tipo de aplicación le conviene mejor?",
+   "options": [
+    "Aplicación basada en modelos",
+    "Sitio de las Power Pages",
+    "Aplicación de lienzo",
+    "Flujo de escritorio"
+   ],
+   "explanation": "Aplicaciones impulsadas por modelos se adaptan a aplicaciones basadas en procesos, de datos en los que los usuarios se mueven entre registros relacionados."
+  },
+  "PL900-T2-001": {
+   "stem": "¿Qué lenguaje se usa para establecer las propiedades y el comportamiento de los controles de una aplicación de lienzo?",
+   "options": [
+    "C#",
+    "Power Fx",
+    "YAML",
+    "SQL"
+   ],
+   "explanation": "Las aplicaciones de las telas están diseñadas mediante la manipulación de propiedades de control con las expresiones Power Fx."
+  },
+  "PL900-T2-002": {
+   "stem": "Contoso quiere un agente que comienza por sí solo cuando un nuevo archivo aterriza en SharePoint, sin nadie que hable con él. ¿Qué tipo de agente es este?",
+   "options": [
+    "Agente conversacional en un sitio web demo",
+    "Agente publicado en Facebook",
+    "Agente autónomo con un desencadenante de eventos",
+    "Agente con sólo temas del sistema"
+   ],
+   "explanation": "Un agente autónomo es un agente con un desencadenante de eventos. reacciona a la carga útil del gatillo y ejecuta acciones sin una conversación."
+  },
+  "PL900-T2-003": {
+   "stem": "Una tabla de telemetría debe contener decenas de millones de filas con alto rendimiento y baja latencia. ¿Qué tipo de tabla Dataverse está diseñado para esto?",
+   "options": [
+    "Elástico",
+    "Standard",
+    "Actividad",
+    "Virtual"
+   ],
+   "explanation": "Las tablas elásticas son para conjuntos de datos muy grandes más allá de decenas de millones de filas. Están alimentadas por Azure Cosmos DB."
+  },
+  "PL900-T2-004": {
+   "stem": "Un flujo debe comenzar cada vez que se añade un nuevo elemento a una lista de SharePoint. ¿Qué tipo de flujo de nube es este?",
+   "options": [
+    "Flujo de proceso de negocios",
+    "Flujo de nube instantáneo",
+    "Flujo de nube automatizado",
+    "Flujo de nube programado"
+   ],
+   "explanation": "Los flujos de nube automatizados se ejecutan cuando ocurre un evento, como la creación de un elemento en SharePoint o la llegada de un correo electrónico."
+  },
+  "PL900-T2-005": {
+   "stem": "¿Qué disparador comienza un flujo de nube instantáneo desde un botón?",
+   "options": [
+    "Cuando un nuevo correo electrónico llega (V3)",
+    "Cuando un agente llama al flujo",
+    "Activar manualmente un flujo",
+    "Recurrencia"
+   ],
+   "explanation": "Flujos de nube instantáneas utilizan el desencadenador manual de un disparador de flujo, se ejecuta desde un botón en Power Automate o en un teléfono."
+  },
+  "PL900-T2-006": {
+   "stem": "¿Cada nuevo usuario de Power Apps se añade automáticamente al rol del fabricante de qué entorno?",
+   "options": [
+    "Producción",
+    "Fallo",
+    "Espacio aislado",
+    "Developer"
+   ],
+   "explanation": "Cada inquilino tiene un entorno predeterminado, y cada usuario que se inscribe en Power Apps se añade a su rol de Environment Maker."
+  },
+  "PL900-T2-007": {
+   "stem": "Wide World Importers quiere un agente de asistencia en Equipos que responda a preguntas de su base de conocimientos de SharePoint. ¿Qué producto se construye para esto?",
+   "options": [
+    "Power Pages",
+    "Power Automate",
+    "Power Apps",
+    "Copilot Studio"
+   ],
+   "explanation": "Copilot Studio construye agentes que pueden utilizar SharePoint como fuente de conocimiento y ser publicados a Teams y Microsoft 365 Copilot."
+  },
+  "PL900-T2-008": {
+   "stem": "¿En qué cuatro pilares está construido Microsoft Agent 365?",
+   "options": [
+    "Plan, datos, aplicaciones y flujo",
+    "Temas, conocimientos, herramientas y canales para cada agente",
+    "Diseño, construcción, ensayo y publicación",
+    "Gestión, gobernanza, seguridad y valor empresarial"
+   ],
+   "explanation": "El agente 365 se basa en la gestión, la gobernanza, la seguridad y el valor empresarial, dando a los equipos de TI, seguridad y negocios una visión de los agentes."
+  },
+  "PL900-T2-009": {
+   "stem": "Además de la aplicación en sí, una aplicación basada en modelos necesita al menos una tabla y ¿qué otro elemento?",
+   "options": [
+    "Un flujo de nubes",
+    "Una pantalla de lienzo",
+    "Un mapa del sitio",
+    "Un sitio de Power Pages"
+   ],
+   "explanation": "Como mínimo, una aplicación basada en modelos requiere una sola tabla, un mapa del sitio y la propia aplicación."
+  },
+  "PL900-T2-010": {
+   "stem": "Un fabricante quiere copiar un tema de otro agente al pegar su definición. ¿Qué herramienta deben abrir?",
+   "options": [
+    "Página de canales",
+    "Editor de código",
+    "Página de monitores",
+    "Panel de ensayo"
+   ],
+   "explanation": "El editor de códigos muestra un tema como YAML, para que pueda copiar y pegar temas entre los agentes."
+  },
+  "PL900-T2-011": {
+   "stem": "¿Qué debe incluir un entorno antes de que un fabricante pueda crear un plan en Power Apps allí?",
+   "options": [
+    "Una base de datos Dataverse",
+    "Un sitio de Power Pages",
+    "Un grupo de máquinas",
+    "Una suscripción a Azure"
+   ],
+   "explanation": "Los planes necesitan una base de datos Dataverse en el medio ambiente. Los fabricantes sin uno pueden ser enrutados a su propio entorno de desarrolladores."
+  },
+  "PL900-T2-012": {
+   "stem": "Las filas en una nueva tabla personalizada deben pertenecer a personas individuales para que el acceso pueda ser controlado por persona. ¿Qué tipo de propiedad debe elegir el fabricante?",
+   "options": [
+    "Unidad de negocios",
+    "Usuario o equipo",
+    "Organización",
+    "Ninguno"
+   ],
+   "explanation": "La propiedad de usuario o equipo permite controlar las acciones en filas a nivel de usuario. Los datos de propiedad de la organización se controlan para toda la organización, y unidad de negocio y ninguno se aplica sólo a algunas tablas del sistema."
+  },
+  "PL900-T2-013": {
+   "stem": "Un informe de gastos debe ser aprobado primero por un jefe de equipo y luego por finanzas, uno tras otro. ¿Qué tipo de aprobación cabe?",
+   "options": [
+    "Aprobación secuencial",
+    "Respuestas personalizadas - Esperar una respuesta",
+    "Aprobar/Rechazar - Todos deben aprobar",
+    "Aprobar/Rechazar - Primero para responder"
+   ],
+   "explanation": "Las aprobaciones secuenciales piden a cada aprobador en un orden establecido, y la solicitud se mueve sólo después de que cada uno responda."
+  },
+  "PL900-T2-014": {
+   "stem": "¿De dónde provienen la mayoría de los desencadenantes y acciones en un flujo de nube?",
+   "options": [
+    "Plantillas Power Pages",
+    "Conectores a servicios como SharePoint y Outlook",
+    "Configuración del entorno gestionado",
+    "Funciones de seguridad definidas en la base de datos Dataverse del entorno"
+   ],
+   "explanation": "Los conectores exponen disparadores como cuando se añade un nuevo artículo y acciones como Crear un archivo, y la mayoría de los conectores ofrecen ambos."
+  },
+  "PL900-T2-015": {
+   "stem": "¿Cuál de estos conectores no se puede colocar en el grupo bloqueado de una política de datos clásica?",
+   "options": [
+    "Microsoft Dataverse",
+    "Fuerza de venta",
+    "Dropbox",
+    "Gmail"
+   ],
+   "explanation": "Los conectores Core Power Platform como Dataverse, aprobaciones y notificaciones y conectores estándar de Microsoft 365 no se pueden bloquear. Los conectores de terceros pueden."
+  },
+  "PL900-T2-016": {
+   "stem": "Coincide con cada conversación necesita al tipo de nodo.",
+   "rows": [
+    "Llame a un flujo Power Automate para buscar un pedido",
+    "Rama cuando el estado de envío es California",
+    "Mande la conversación a un agente vivo",
+    "Di 'Gracias, tu pedido está reservado' al cliente"
+   ],
+   "columns": [
+    "Mensaje",
+    "Condición",
+    "Gestión de los temas",
+    "Herramienta"
+   ],
+   "explanation": "Los nodos del mensaje envían texto, rama de los nodos de condición, nodos de gestión de temas redireccionan, transfieren o terminan, y los nodos de herramientas llaman flujos, conectores y otras herramientas."
+  },
+  "PL900-T2-017": {
+   "stem": "¿Qué dos pueden generar Planes en Power Apps como parte de una solución? (Elija dos.)",
+   "options": [
+    "Agentes de Copilot Studio",
+    "Sitios de las Power Pages",
+    "Azure Logic Apps flujos de trabajo",
+    "Power BI modelos semánticos"
+   ],
+   "explanation": "Los planes pueden generar tablas Dataverse, aplicaciones de lienzo, aplicaciones basadas en modelos, sitios de Power Pages, flujos Power Automate y agentes de Copilot Studio."
+  },
+  "PL900-T2-018": {
+   "stem": "La forma de 'pista tareas de mantenimiento de hoteles, habitaciones y personal' da un proyecto de fabricante Tablas y relaciones Dataverse para revisar. ¿Qué tipo de capacidad de Power Platform es este?",
+   "options": [
+    "Prevención de pérdida de datos",
+    "Gestión de ciclos de vida de aplicaciones",
+    "IA generativa con Copilot",
+    "Automatización de procesos robóticos"
+   ],
+   "explanation": "Las características de Copilot utilizan la IA generativa para convertir una descripción en lenguaje natural en tablas, aplicaciones, flujos o agentes que el fabricante revisa y refina."
+  },
+  "PL900-T2-019": {
+   "stem": "Un propietario quiere que un colega vea sólo la página de Monitor de un agente. ¿Qué papel de compartir deben usar?",
+   "options": [
+    "System Customizer",
+    "Analytics Viewer",
+    "Environment Maker",
+    "Bot Transcript Viewer"
+   ],
+   "explanation": "El rol compartido de Analytics Viewer da acceso sólo a la página Monitor. Ver transcripciones también necesita el papel de seguridad de Bot Transcripción Viewer."
+  },
+  "PL900-T2-020": {
+   "stem": "¿Dónde están las aplicaciones de código Power Apps no compatibles, según Microsoft?",
+   "options": [
+    "Medio ambientes gestionados",
+    "Navegadores web",
+    "Power Apps for Windows",
+    "Medios con Dataverse"
+   ],
+   "explanation": "Las aplicaciones de código funcionan en el navegador en una plataforma gestionada, pero Microsoft enumera Power Apps for Windows como no compatible."
+  },
+  "PL900-T2-021": {
+   "stem": "Cada estudiante puede inscribirse en muchos cursos, y cada curso tiene muchos estudiantes. ¿Qué relación encaja?",
+   "options": [
+    "Muchas a muchas (N:N)",
+    "Muchos a uno (N:1)",
+    "Una columna de búsqueda en el Curso",
+    "Uno a otro (1:N)"
+   ],
+   "explanation": "Las filas de ambos lados se relacionan con muchas filas en el otro, por lo que las tablas necesitan una relación de muchas a muchas. Una columna de búsqueda sólo crea una relación de uno a hombre."
+  },
+  "PL900-T2-022": {
+   "stem": "¿Qué debe existir en el medio ambiente antes de que los flujos de aprobación puedan almacenar sus datos?",
+   "options": [
+    "Un agente de Copilot Studio",
+    "Una base de datos Microsoft Dataverse",
+    "Un sitio de Power Pages",
+    "Una máquina de flujo de escritorio"
+   ],
+   "explanation": "Los flujos de aprobación se guardan en Dataverse. En un entorno no predeterminado se proporciona una base de datos por primera vez que un administrador ejecuta un flujo de aprobación."
+  },
+  "PL900-T2-023": {
+   "stem": "¿Dónde en Power Automate un fabricante comienza a crear un flujo de nubes describiéndolo en palabras?",
+   "options": [
+    "Máquinas, luego nuevo grupo de máquinas",
+    "Soluciones, luego Agregue las existentes",
+    "Crear con Copilot en la página principal",
+    "Mis flujos, luego el paquete Importar"
+   ],
+   "explanation": "En la página principal, Crear con Copilot pregunta \"¿Qué hará su flujo?\" y genera un gatillo y acciones de la descripción."
+  },
+  "PL900-T2-024": {
+   "stem": "¿Qué fuente de conocimiento busca Bing pero devuelve resultados sólo de sitios que lista el fabricante?",
+   "options": [
+    "SharePoint",
+    "Sitio web público",
+    "Dataverse",
+    "Documentos cargados"
+   ],
+   "explanation": "Una fuente de conocimiento del sitio web público ejecuta la consulta en Bing y devuelve sólo los resultados de los sitios web que usted proporcionó."
+  },
+  "PL900-T2-025": {
+   "stem": "Un usuario debe ser capaz de dar la propiedad de una fila a un colega. ¿Qué privilegio Dataverse hace esto necesidad?",
+   "options": [
+    "Escribir",
+    "Apéndice",
+    "Asignar",
+    "Compartir"
+   ],
+   "explanation": "Assign da propiedad de un registro a otra persona. Compartir da otro acceso al usuario mientras usted guarda el suyo."
+  },
+  "PL900-T2-026": {
+   "stem": "Las aplicaciones de código se apagan en un entorno. ¿Dónde está la configuración de las aplicaciones de códigos de Activación?",
+   "options": [
+    "Ajustes del paquete npm",
+    "Ajustes de la cuenta en la aplicación móvil Power Apps",
+    "Ajustes en Power Apps Studio para la aplicación actual",
+    "Ajustes, Producto, Características en el centro de administración"
+   ],
+   "explanation": "Los administradores de Power Platform y los administradores de entornos encienden aplicaciones de código bajo la página Ajustes, Producto, Características en el centro de administración."
+  },
+  "PL900-T2-027": {
+   "stem": "¿Qué configuración permite a un agente buscar todos los sitios web públicos indexados por Bing, no sólo los sitios que el fabricante agregó?",
+   "options": [
+    "Fuentes oficiales",
+    "Utilice la información de la web",
+    "Permitir respuestas sin fundamento",
+    "Moderación de contenido"
+   ],
+   "explanation": "Utilice información de la web, también se muestra como Búsqueda Web, utiliza el Alojamiento con Bing Search en todos los sitios indexados, junto con cualquier sitio web listado."
+  },
+  "PL900-T2-028": {
+   "stem": "Eliminar una cuenta debe ser bloqueada mientras que las facturas relacionadas todavía existen. ¿Qué comportamiento debe usar la relación?",
+   "options": [
+    "Cascade Activo",
+    "Todo cascada",
+    "Restringida",
+    "Eliminar el enlace"
+   ],
+   "explanation": "La restricción impide que la fila primaria se suprima cuando existen filas relacionadas. Cascade All elimina las filas relacionadas, y Remove Link aclara su búsqueda."
+  },
+  "PL900-T2-029": {
+   "stem": "Un flujo de escritorio debe funcionar en un servidor de noche mientras que nadie se firma en Windows. ¿Qué modo de ejecución debe el flujo de nube utilizar?",
+   "options": [
+    "Programado",
+    "Asistente",
+    "Instantáneo",
+    "No se ha detenido"
+   ],
+   "explanation": "Las ejecuciones desatendidas no requieren que un usuario haya iniciado sesión, pero sí un complemento para ejecución desatendida. Las ejecuciones atendidas se realizan en la sesión de un usuario."
+  },
+  "PL900-T2-030": {
+   "stem": "Coincide cada solicitud para si Copilot lo trata como un cambio al flujo o una pregunta sobre él.",
+   "rows": [
+    "¿Qué hace mi flujo?",
+    "¿Cómo puedo acceder a los flujos de niños?",
+    "En lugar de correo electrónico, publicar el mensaje en un canal de Equipos",
+    "Eliminar la acción que envía el correo electrónico"
+   ],
+   "columns": [
+    "Editar el flujo",
+    "Responder a una pregunta"
+   ],
+   "explanation": "En el panel Copilot del diseñador se puede pedir ediciones, como borrar o reemplazar acciones, o hacer preguntas sobre el flujo y el producto."
+  },
+  "PL900-T2-031": {
+   "stem": "¿En qué tipo de entorno no está disponible la experiencia de Power Apps vibe?",
+   "options": [
+    "Developer",
+    "Espacio aislado",
+    "Fallo",
+    "Producción"
+   ],
+   "explanation": "Microsoft lista la experiencia vibe como no disponible en un entorno predeterminado."
+  },
+  "PL900-T2-032": {
+   "stem": "Para cada declaración sobre Power Platform, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Los sitios de Power Pages pueden utilizar los mismos datos de Dataverse que Power Apps.",
+    "Las aplicaciones basadas en modelos pueden utilizar cualquier conector como fuente de datos.",
+    "Los flujos de escritorio pueden automatizar aplicaciones heredadas que no tienen API.",
+    "Los agentes de Copilot Studio pueden publicarse sólo a Microsoft Teams."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Power Pages se basa en Dataverse y el escritorio fluye automatiza aplicaciones a través de su interfaz de usuario. Las aplicaciones impulsadas por modelos necesitan Dataverse, y los agentes pueden ser publicados a sitios web, aplicaciones móviles, SharePoint, WhatsApp y más."
+  },
+  "PL900-T2-033": {
+   "stem": "¿Por qué utilizar la evaluación de agente además del chat de prueba?",
+   "options": [
+    "Publicar el agente a Equipos",
+    "Para ejecutar muchos casos de prueba repetibles a la vez y marcarlos",
+    "Para charlar con el agente un mensaje a la vez en un navegador",
+    "Para establecer el nivel de moderación de contenido del agente"
+   ],
+   "explanation": "El chat de prueba maneja una pregunta a la vez y es difícil de repetir. La evaluación ejecuta un conjunto de pruebas de la misma manera cada vez y marca los resultados."
+  },
+  "PL900-T2-034": {
+   "stem": "Coincide cada solicitud a la opción de panel Copilot que utiliza al crear tablas para una aplicación.",
+   "rows": [
+    "Describa una nueva tabla de filas y columnas para un inventario",
+    "Añadir columnas de inicio y fin de tiempo a una tabla ya en el espacio de trabajo",
+    "Construir tablas de un archivo Excel o lista SharePoint",
+    "Describir nuevas tablas y relaciones para generar"
+   ],
+   "columns": [
+    "Crear",
+    "Importar datos",
+    "Cambio"
+   ],
+   "explanation": "El panel Copilot ofrece Crear para nuevas tablas, Importar datos para Excel, .CSV o fuentes SharePoint, y Cambio para ediciones."
+  },
+  "PL900-T2-035": {
+   "stem": "¿Qué debería decir una descripción de una herramienta para que la orquestación generativa la use en el momento adecuado?",
+   "options": [
+    "Sólo el número de versión del conector",
+    "Qué hace la herramienta y cuándo utilizarla",
+    "El ambiente en el que el agente corre",
+    "La lista de canales que utiliza el agente"
+   ],
+   "explanation": "El agente elige herramientas usando su nombre y descripción, por lo que una buena descripción indica lo que hace la herramienta y cuándo utilizarla."
+  },
+  "PL900-T2-036": {
+   "stem": "Un administrador quiere impedir que los creadores compartan aplicaciones de lienzo con toda la organización. ¿Qué característica de los entornos administrados permite hacerlo?",
+   "options": [
+    "Contenido de bienvenida",
+    "Compartimento de límites",
+    "Información semanal sobre el uso",
+    "Parpadeador IP"
+   ],
+   "explanation": "La opción Limitar el uso compartido restringe el alcance de la distribución de aplicaciones de lienzo. Por ejemplo, permite impedir que se compartan con toda la organización o con grupos de seguridad grandes."
+  },
+  "PL900-T2-037": {
+   "stem": "¿Qué idioma utiliza una columna de fórmula Dataverse para calcular un valor como los tiempos de precio Número de unidades?",
+   "options": [
+    "Power Fx",
+    "JavaScript",
+    "SQL",
+    "C#"
+   ],
+   "explanation": "Las columnas de Fórmula usan Power Fx, el mismo lenguaje de Excel utilizado en aplicaciones de lienzo, con IntelliSense para sugerir funciones."
+  },
+  "PL900-T2-038": {
+   "stem": "Para cada declaración sobre Power Automate, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Un flujo de nube puede comenzar un flujo de escritorio.",
+    "Las aprobaciones usan un conector premium que la mayoría de las licencias de Microsoft 365 no incluyen.",
+    "Los flujos de escritorio pueden interactuar con elementos UI, imágenes o coordenadas de pantalla.",
+    "Los flujos de nube instantáneo pueden iniciarse sólo desde el portal Power Automate."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los flujos de nube activan flujos de escritorio con la Run un flujo construido con Power Automate para la acción de escritorio, y los flujos de escritorio funcionan a través de elementos UI, imágenes o coordenadas. Las aprobaciones es un conector estándar, y los flujos instantáneos también pueden comenzar desde un teléfono."
+  },
+  "PL900-T2-039": {
+   "stem": "¿Qué tipo de cuenta es necesario para utilizar Copilot en Power Automate para escritorio?",
+   "options": [
+    "Una cuenta de trabajo o escuela",
+    "Una cuenta de invitados de otro inquilino",
+    "Una cuenta personal de Microsoft",
+    "Una cuenta local de Windows"
+   ],
+   "explanation": "Copilot en Power Automate para escritorio está disponible sólo para los usuarios que se han firmado con una cuenta de trabajo o escuela."
+  },
+  "PL900-T2-040": {
+   "stem": "Para cada declaración sobre aplicaciones de código, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las aplicaciones de código usan la autenticación de Microsoft Entra.",
+    "Las aplicaciones de código ignoran las políticas de prevención de la pérdida de datos de la organización.",
+    "Las aplicaciones de código soportan la integración de formas SharePoint.",
+    "Las aplicaciones de código pueden llamar a conectores Power Platform desde JavaScript."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Las aplicaciones de código obtienen autenticación de Entra y conectores 1.500+ y siguen políticas de plataforma gestionadas como políticas de datos, pero no admiten la integración de formas SharePoint."
+  },
+  "PL900-T2-041": {
+   "stem": "Antes de que una herramienta cambie los datos corre, el agente debe conseguir la cabeza del usuario. ¿Qué configuración de la herramienta hace esto?",
+   "options": [
+    "Autenticación proporcionada por el fabricante",
+    "Pregúntele al usuario final antes de ejecutar",
+    "Permitir que el agente decida dinámicamente cuándo utilizar la herramienta",
+    "Escribe la respuesta con la AI generativa"
+   ],
+   "explanation": "Pregúntele al usuario final antes de ejecutar hace que el agente confirme primero con el usuario. Se establece a No por defecto."
+  },
+  "PL900-T2-042": {
+   "stem": "¿Qué papel ve el punto de entrada Planes pero se envía a su propio entorno de desarrollador al salvar las tablas del plan?",
+   "options": [
+    "System Administrator",
+    "Basic User",
+    "Environment Maker",
+    "System Customizer"
+   ],
+   "explanation": "Los administradores de sistemas y personalizadores de sistemas pueden guardar tablas en el entorno actual. Los fabricantes de medio ambiente son redirigidos a su propio entorno de desarrolladores."
+  },
+  "PL900-T2-043": {
+   "stem": "Woodgrove necesita un proceso para ejecutar cada noche y copiar facturas totales en un archivo Excel en OneDrive. ¿Qué producto lo automatiza?",
+   "options": [
+    "Power Pages",
+    "Power Automate",
+    "Power BI",
+    "Copilot Studio"
+   ],
+   "explanation": "Power Automate corre flujos de nube programados que mueven datos entre servicios como Dataverse, Excel y OneDrive."
+  },
+  "PL900-T2-044": {
+   "stem": "Coincide cada resultado de sesión conversacional con su significado.",
+   "rows": [
+    "El usuario confirmó que el problema estaba fijo",
+    "El usuario se fue antes de que terminara la sesión",
+    "La conversación fue entregada a una persona",
+    "El agente se ocupó de la solicitud de terminación"
+   ],
+   "columns": [
+    "Resuelto",
+    "Escalada",
+    "Abandonado"
+   ],
+   "explanation": "Los resultados del tema y de la sesión son resueltos, escalados o abandonados. Una alta proporción de resultados escalados o abandonados muestra un tema que necesita trabajo."
+  },
+  "PL900-T2-045": {
+   "stem": "Para cada declaración sobre Copilot en Power Platform, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las respuestas Copilot se basan sólo en datos que el usuario puede acceder.",
+    "Algunas regiones deben permitir que el movimiento de datos entre regiones utilice ciertas características de Copilot.",
+    "Los insumos y salidas de Copilot están disponibles para otros clientes.",
+    "Las indicaciones de los clientes se utilizan para entrenar los modelos OpenAI."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los imprevistos y las respuestas no se comparten con otros clientes o se utilizan para entrenar los modelos OpenAI, y Copilot respeta los permisos existentes. Dependiendo de la región, los administradores pueden necesitar permitir el movimiento de datos para algunas características."
+  },
+  "PL900-T2-046": {
+   "stem": "Coincide cada necesidad al componente Dataverse que lo cumple.",
+   "rows": [
+    "Mostrar una lista filtrada, clasificada de proyectos activos",
+    "Guía al personal a través de las mismas etapas cada vez que a bordo de un cliente",
+    "Editar cada detalle de una fila de proyecto",
+    "Permita que los usuarios cambien entre 'Mis casos abiertos' y 'Todos los casos abiertos'"
+   ],
+   "columns": [
+    "Forma principal",
+    "Ver",
+    "Flujo de proceso de negocios"
+   ],
+   "explanation": "Las vistas definen las columnas, clasifican y filtran de una lista de filas, las formas principales son la interfaz completa para una fila, y los flujos de proceso de negocios guían a los usuarios a través de etapas."
+  },
+  "PL900-T2-047": {
+   "stem": "Wide World Importers quiere cada email de un cliente clave enviado a un canal de Equipo automáticamente. ¿Qué disparador debe comenzar el flujo con?",
+   "options": [
+    "Activar manualmente un flujo",
+    "Cuando un nuevo correo electrónico llega (V3)",
+    "Recurrencia",
+    "Cuando se presenta una nueva respuesta"
+   ],
+   "explanation": "El disparador de Outlook Office 365 Cuando un nuevo correo electrónico llega (V3) comienza un flujo automatizado; una acción de los equipos luego publica el mensaje."
+  },
+  "PL900-T2-048": {
+   "stem": "¿Qué habilidad Copilot en Power Automate para el escritorio añade acciones a un flujo que ya existe?",
+   "options": [
+    "Agregue un paso que",
+    "Summarizar acciones y subflujos",
+    "Crear flujos",
+    "Ayúdame a entender"
+   ],
+   "explanation": "La Agrega un paso que la habilidad añade acciones al final del flujo o bajo una acción seleccionada. Ayúdame a entender respuestas preguntas de producto."
+  },
+  "PL900-T2-049": {
+   "stem": "Un fabricante editó varios temas después de que el agente fuera publicado. ¿Qué debe pasar antes de que los usuarios en cada canal obtengan los cambios?",
+   "options": [
+    "Añadir cada canal de nuevo",
+    "Publica de nuevo el agente",
+    "Enciende la orquestación generativa",
+    "Ejecute una evaluación de agente"
+   ],
+   "explanation": "La publicación se aplica a todos los canales conectados. Si cambia el agente y no publica, los clientes siguen recibiendo el contenido antiguo."
+  },
+  "PL900-T2-050": {
+   "stem": "En el diseñador de aplicaciones basado en modelos, ¿qué añade un fabricante para dar la navegación de la aplicación a una tabla o página personalizada?",
+   "options": [
+    "Una regla de negocios",
+    "Una columna de elección",
+    "Un formulario de vista rápida",
+    "Una página"
+   ],
+   "explanation": "Una aplicación basada en modelos se construye en el diseñador de aplicaciones añadiendo una página, que agrega navegación y se basa generalmente en una tabla o una página personalizada."
+  },
+  "PL900-D-001": {
+   "stem": "¿Qué componente de aplicación basado en modelos muestra un resumen gráfico de los datos de tabla?",
+   "options": [
+    "Regla de negocios",
+    "Gráfico",
+    "Formulario",
+    "Mapa del sitio"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos se construyen a partir de componentes como formularios, vistas, gráficos y paneles."
+  },
+  "PL900-D-002": {
+   "stem": "Los empleados rellenan hoy un formulario de gastos de papel. ¿Qué producto permite que el negocio lo sustituya con una aplicación personalizada en teléfonos y tabletas, con poco o ningún código?",
+   "options": [
+    "Copilot Studio",
+    "Power Automate",
+    "Power Apps",
+    "Power BI"
+   ],
+   "explanation": "Power Apps crea aplicaciones de negocios personalizadas con poco o ningún código que funciona en un navegador y en dispositivos iOS y Android."
+  },
+  "PL900-D-003": {
+   "stem": "En términos actuales Dataverse, ¿cuál es el nombre para lo que se llamaba un conjunto de opciones?",
+   "options": [
+    "Remo",
+    "Columna",
+    "Elección",
+    "Buscando"
+   ],
+   "explanation": "Desde noviembre 2020 Dataverse utiliza tabla, columna, fila y elección en lugar de entidad, campo, registro y conjunto de opciones."
+  },
+  "PL900-D-004": {
+   "stem": "¿Cuántas bases de datos Dataverse pueden tener un entorno de Power Platform?",
+   "options": [
+    "Una para cada aplicación",
+    "Exactamente dos",
+    "Cero o uno",
+    "Hasta cinco"
+   ],
+   "explanation": "Cada entorno puede tener cero o una base de datos Dataverse."
+  },
+  "PL900-D-005": {
+   "stem": "¿Qué tipo de flujo Power Automate permite que un fabricante sólo diga la intención de un paso y tiene AI elegir las acciones?",
+   "options": [
+    "Corrientes de escritorio",
+    "Corrientes de nube programadas",
+    "Acciones generadoras",
+    "Corrientes de procesos institucionales"
+   ],
+   "explanation": "Las acciones generativas, en vista previa, tomen una intención y dejen que AI elija el conjunto correcto de acciones en el orden correcto."
+  },
+  "PL900-D-006": {
+   "stem": "¿Qué parte de un flujo corre después del gatillo y hace el trabajo, como enviar un correo electrónico?",
+   "options": [
+    "Un entorno",
+    "Una acción",
+    "Una conexión",
+    "Una política de datos"
+   ],
+   "explanation": "Las acciones son los pasos que el flujo realiza después de que el evento del desencadenante suceda."
+  },
+  "PL900-D-007": {
+   "stem": "En un agente que utiliza orquestación clásica, ¿qué coincide el agente con el mensaje del usuario para elegir un tema?",
+   "options": [
+    "URLs de fuente de conocimiento",
+    "Descripción de la herramienta",
+    "Frases de desencadenante",
+    "Nombres de los canales"
+   ],
+   "explanation": "Con orquestación clásica cada tema tiene frases de disparador, y el entendimiento del lenguaje natural encuentra el mejor partido; las palabras no tienen que coincidir exactamente."
+  },
+  "PL900-D-008": {
+   "stem": "Si un agente se ve arriesgado, ¿qué puede hacer un administrador en el Agente 365 mientras la seguridad investiga?",
+   "options": [
+    "Bloquear el agente de inmediato",
+    "Quitar sus temas",
+    "Muévete a un entorno de caja de arena",
+    "Convertirlo en un flujo de agente"
+   ],
+   "explanation": "El agente 365 permite que los administradores bloqueen un agente arriesgado inmediatamente mientras el equipo de seguridad investiga."
+  },
+  "PL900-D-009": {
+   "stem": "¿Por qué Microsoft recomienda construir una aplicación basada en modelos dentro de una solución?",
+   "options": [
+    "Para moverlo entre entornos de desarrollo, ensayo y producción",
+    "Compartirlo sin funciones de seguridad",
+    "Para conectarlo a fuentes de datos fuera de Dataverse a través de conectores",
+    "Para controlar el diseño de cada pantalla"
+   ],
+   "explanation": "Las soluciones empaquetan la aplicación, tablas, formularios y vistas para que puedan moverse entre entornos, lo cual es central para la gestión del ciclo de vida de aplicaciones."
+  },
+  "PL900-D-010": {
+   "stem": "Contoso ya funciona Dynamics 365 Sales. ¿Dónde está almacenado ese dato de ventas, por lo que los fabricantes pueden construir Power Apps en él sin un proyecto de integración?",
+   "options": [
+    "Microsoft Dataverse",
+    "Excel Libros de trabajo en línea",
+    "Listas SharePoint",
+    "OneDrive para negocios"
+   ],
+   "explanation": "Dynamics 365 aplicaciones almacenan y aseguran sus datos en Dataverse, por lo que Power Apps puede utilizar las mismas tablas directamente."
+  },
+  "PL900-D-011": {
+   "stem": "¿Qué poderes de servicio de datos Azure Tablas elásticas Dataverse?",
+   "options": [
+    "Azure Data Lake Storage",
+    "Azure Blob Storage",
+    "Azure SQL Database",
+    "Azure Cosmos DB"
+   ],
+   "explanation": "Las tablas elásticas funcionan en Azure Cosmos DB, que se adapta a conjuntos de datos muy grandes con alta rentabilidad."
+  },
+  "PL900-D-012": {
+   "stem": "¿Qué tipo de entorno expira después de 30 días y se limita a uno por usuario?",
+   "options": [
+    "Espacio aislado",
+    "Prueba",
+    "Producción",
+    "Developer"
+   ],
+   "explanation": "Los entornos de prueba soportan pruebas a corto plazo y se limpian automáticamente después de 30 días."
+  },
+  "PL900-D-013": {
+   "stem": "Los cinco revisores deben dar su propia respuesta a un conjunto de opciones personalizadas antes de que el flujo continúe. ¿Qué tipo de aprobación encaja?",
+   "options": [
+    "Respuestas personalizadas - Esperar una respuesta",
+    "Respuestas personalizadas - Esperar todas las respuestas",
+    "Aprobación secuencial",
+    "Aprobar/Rechazar - Primero para responder"
+   ],
+   "explanation": "Respuestas personalizadas - Esperar todas las respuestas le permite definir las opciones, y cada aprobador debe responder para completar el proceso."
+  },
+  "PL900-D-014": {
+   "stem": "¿Qué conector proporciona el gatillo Cuando un nuevo correo electrónico llega (V3)?",
+   "options": [
+    "SharePoint",
+    "Office 365 Outlook",
+    "Equipos Microsoft",
+    "Aprobaciones"
+   ],
+   "explanation": "Cuando un nuevo correo electrónico llega (V3) es uno de los desencadenantes del conector Office 365 Outlook."
+  },
+  "PL900-D-015": {
+   "stem": "¿Redirigir a qué tema del sistema termina toda la conversación en lugar de regresar al tema original?",
+   "options": [
+    "Escalada",
+    "Múltiples temas emparejados",
+    "Comienzan las conversaciones",
+    "Retroceso"
+   ],
+   "explanation": "Redirección al fin de la conversación, el éxito confirmado, el fracaso confirmado, el adiós, el escalado o el inicio termina la conversación."
+  },
+  "PL900-D-016": {
+   "stem": "¿Qué vista del agente 365 muestra a agentes en un mapa visual agrupado por la plataforma en la que fueron construidos?",
+   "options": [
+    "Explorador de la solución",
+    "Página de monitores",
+    "Agente Map",
+    "Espacio de trabajo de datos"
+   ],
+   "explanation": "El agente Map muestra a los agentes de la organización en un mapa visual, agrupado por plataforma, para detectar los que necesitan atención."
+  },
+  "PL900-D-017": {
+   "stem": "¿Qué capacidad permite a la gente utilizar una aplicación basada en modelos en un teléfono mientras no tiene conexión de red?",
+   "options": [
+    "Controlador de aplicaciones",
+    "Móviles fuera de línea",
+    "Despliegues delegados",
+    "Encontrar"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos funcionan en dispositivos móviles y soportan el modo móvil sin conexión."
+  },
+  "PL900-D-018": {
+   "stem": "La aplicación de Tailspin debe llamar a una API interna REST que no tiene un conector preconstruido. ¿Qué debe construir un desarrollador?",
+   "options": [
+    "Un grupo de medio ambiente",
+    "Un conector certificado",
+    "Un conector personalizado",
+    "Un conector virtual"
+   ],
+   "explanation": "Los conectores personalizados permiten a los fabricantes envolver sus propias APIs. Los conectores certificados son preconstruidos que Microsoft ha probado, y los conectores virtuales sólo aparecen en las políticas de datos."
+  },
+  "PL900-D-019": {
+   "stem": "Después de que se guarda una tabla personalizada, ¿qué configuración ya no puede cambiarse?",
+   "options": [
+    "Su tipo de propiedad",
+    "Su nombre de pantalla plural",
+    "Su nombre de pantalla",
+    "Su descripción"
+   ],
+   "explanation": "La propiedad no puede cambiarse después de que se crea una tabla; para cambiarla usted elimina y re-crea la tabla. Los nombres de la pantalla y la descripción se pueden editar más adelante."
+  },
+  "PL900-D-020": {
+   "stem": "¿Cómo se comparten las aplicaciones basadas en modelos con los usuarios?",
+   "options": [
+    "Mediante referencias de conexión",
+    "A través de funciones de seguridad Dataverse",
+    "A través de grupos de medio ambiente",
+    "Mediante políticas de datos"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos se comparten a través de funciones de seguridad. Las aplicaciones de canvas se comparten directamente con usuarios o grupos de Microsoft Entra, aunque los roles Dataverse todavía se aplican."
+  },
+  "PL900-D-021": {
+   "stem": "Cuando se asigna una aprobación a un usuario fuera del entorno, ¿qué papel de seguridad Dataverse obtiene automáticamente?",
+   "options": [
+    "Environment Maker",
+    "System Customizer",
+    "Aprobaciones Usuario",
+    "Basic User"
+   ],
+   "explanation": "Los usuarios fuera del entorno obtienen el rol de Usuario de las Aprobaciónes para que sus respuestas se guarden en la historia de las aprobaciones."
+  },
+  "PL900-D-022": {
+   "stem": "Un fabricante quiere un flujo para trabajar a mano a otro flujo que llama. ¿Cuál característica incorporada es esta?",
+   "options": [
+    "Corrientes de procesos institucionales",
+    "Acciones generadoras",
+    "Corrientes de niños",
+    "Corrientes de escritorio"
+   ],
+   "explanation": "Un flujo de nube puede llamar a un flujo infantil. Los flujos de niños dependen del conector HTTP, por lo que la agrupación de políticas de datos de conectores HTTP puede afectarlos."
+  },
+  "PL900-D-023": {
+   "stem": "¿Por qué un fabricante debe evitar períodos en nombres de temas?",
+   "options": [
+    "Los temas con períodos no pueden ser redirigidos a",
+    "Los períodos ocultan el tema del panel de prueba",
+    "Una solución con tal agente no puede ser exportada",
+    "Los períodos convierten el tema en un tema de sistema"
+   ],
+   "explanation": "Microsoft señala que no puede exportar una solución que contenga un agente cuyos nombres de temas incluyen períodos."
+  },
+  "PL900-D-024": {
+   "stem": "¿Qué servicio de Microsoft mantiene un registro de actividad de agente en el Agente 365, así que la organización está lista para auditorías?",
+   "options": [
+    "Power BI",
+    "Microsoft Purview",
+    "Microsoft Defender",
+    "Microsoft Entra"
+   ],
+   "explanation": "Purview registra actividad agente para auditorías y ayuda a detener la distribución. Entra controla el acceso y Defender relojes para amenazas."
+  },
+  "PL900-D-025": {
+   "stem": "Los planes en Power Apps están disponibles generalmente y por defecto. ¿Cómo puede una organización apagarlo?",
+   "options": [
+    "Un administrador apaga Copilot en la configuración del entorno",
+    "Un fabricante apaga una palanca en Power Apps Studio",
+    "Un administrador inquilino contactos Microsoft Support",
+    "Un administrador elimina el papel del usuario básico"
+   ],
+   "explanation": "Los planes no pueden ser apagados excepto a través de Microsoft Support; un administrador inquilino tiene que solicitarlo."
+  },
+  "PL900-D-026": {
+   "stem": "Riverton ayuntamiento quiere que los residentes soliciten permisos en línea y revisen el estado de sus solicitudes. ¿Qué producto se ajusta mejor?",
+   "options": [
+    "Power Apps",
+    "Copilot Studio",
+    "Power Pages",
+    "Power BI"
+   ],
+   "explanation": "Power Pages construye sitios web externos seguros donde los usuarios externos pueden enviar y rastrear datos almacenados en Dataverse."
+  },
+  "PL900-D-027": {
+   "stem": "¿Cuál columna es la columna principal de cada tabla de actividad personalizada?",
+   "options": [
+    "Descripción",
+    "Nombre",
+    "Asunto",
+    "Título"
+   ],
+   "explanation": "Las tablas de actividad no toman una columna primaria que elija: su campo primario es siempre Tema, por lo que todas las actividades pueden compartir puntos de vista comunes."
+  },
+  "PL900-D-028": {
+   "stem": "Un representante de ventas debe leer sólo las filas que poseen o que son compartidas con ellos. ¿Qué nivel de acceso se ajusta al privilegio de lectura?",
+   "options": [
+    "Organización",
+    "Unidad de negocio",
+    "Párido: Unidades de Negocios Infantiles",
+    "Usuario"
+   ],
+   "explanation": "El acceso al usuario cubre filas que el usuario posee y renglones compartidos con ellos o sus equipos. Unidad de negocios y niveles más amplios alcanzan las filas de otras personas."
+  },
+  "PL900-D-029": {
+   "stem": "¿Qué debe registrarse antes de que un flujo de nube pueda ejecutar un flujo de escritorio?",
+   "options": [
+    "Un anfitrión de canalizaciones",
+    "Un grupo de máquinas o máquinas",
+    "Un grupo de medio ambiente",
+    "Un sitio de Power Pages"
+   ],
+   "explanation": "Flujos de escritorio funcionan en máquinas registradas, físicas o virtuales. Los grupos de máquinas administran varias máquinas como una y comparten la carga de trabajo."
+  },
+  "PL900-D-030": {
+   "stem": "¿Qué diseñador debe ser utilizado para editar un flujo de nubes con Copilot?",
+   "options": [
+    "El diseñador de aplicaciones basado en modelos",
+    "El nuevo diseñador",
+    "El diseñador clásico",
+    "El diseñador de formularios"
+   ],
+   "explanation": "Copilot está disponible sólo en el nuevo diseñador de flujos de nubes, no en el diseñador clásico."
+  },
+  "PL900-D-031": {
+   "stem": "¿Qué tema del sistema crea Copilot Studio con un nodo de respuestas generativas, por lo que las fuentes de conocimiento funcionan de inmediato?",
+   "options": [
+    "Aumento conversacional",
+    "Fin de la Conversación",
+    "Escalada",
+    "Comienzan las conversaciones"
+   ],
+   "explanation": "Los nuevos agentes obtienen un tema del sistema de impulso conversacional que contiene un nodo de respuestas generativas utilizando el conocimiento a nivel de agente."
+  },
+  "PL900-D-032": {
+   "stem": "¿En qué unidad la gestión de costos del Agente 365 muestra el uso de AI que las organizaciones están facturadas?",
+   "options": [
+    "Capacidad Dataverse",
+    "Solicitudes de Power Automate",
+    "Azure DevOps minutos",
+    "Créditos Copiloto"
+   ],
+   "explanation": "La gestión de costos muestra el uso de Copilot Credit por usuario, grupo, agente y servicio, y permite a los administradores establecer límites de gasto."
+  },
+  "PL900-D-033": {
+   "stem": "Además de una descripción de lenguaje natural, ¿qué puede añadir un fabricante a un plan para guiar a Copilot?",
+   "options": [
+    "Una plantilAzure Resource Manager",
+    "Un flujo de escritorio en funcionamiento grabado en la propia estación de trabajo del fabricante",
+    "Imágenes como diagramas de proceso o capturas de pantalla de aplicaciones heredadas",
+    "Un modelo semántico Power BI"
+   ],
+   "explanation": "Los planes aceptan imágenes relevantes, como flujos de procesos de negocios o capturas de pantalla de aplicaciones heredadas, junto con la descripción."
+  },
+  "PL900-D-034": {
+   "stem": "Litware quiere un agente que comienza por sí mismo cuando un correo electrónico llega, lo lee y crea un ticket. ¿Qué producto construye agentes con los disparadores del evento?",
+   "options": [
+    "Power Pages",
+    "Copilot Studio",
+    "Power Apps",
+    "Microsoft Dataverse"
+   ],
+   "explanation": "Los agentes Copilot Studio pueden ser conversacionales o autónomos. Los agentes autónomos responden a los desencadenantes de eventos como un correo electrónico que llega."
+  },
+  "PL900-D-035": {
+   "stem": "Para cada declaración sobre Dataverse, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Dataverse almacena tanto los metadatos como los datos en la nube.",
+    "Las reglas de negocio en Dataverse aplican sólo dentro de la aplicación que las creó.",
+    "La seguridad basada en el papel se incorpora en Dataverse.",
+    "Los fabricantes deben gestionar los servidores de bases de datos y los archivos de almacenamiento para Dataverse."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Dataverse gestiona el almacenamiento para usted e incluye seguridad basada en roles. Sus reglas de negocio se aplican a los datos sin importar qué aplicación se utilice."
+  },
+  "PL900-D-036": {
+   "stem": "¿Qué característica ambiental gestionada verifica soluciones para problemas y puede bloquear las importaciones que fallan?",
+   "options": [
+    "Compartimento de límites",
+    "Lockbox",
+    "Customer Managed Key",
+    "Controlador de la solución"
+   ],
+   "explanation": "La aplicación de control de la solución en entornos gestionados lleva a cabo análisis estáticos sobre soluciones y puede advertir o bloquear la importación."
+  },
+  "PL900-D-037": {
+   "stem": "¿Qué acción de flujo de nube comienza un flujo de escritorio?",
+   "options": [
+    "Corre un instrucción",
+    "Enviar un correo electrónico (V2)",
+    "Comienza y espera una aprobación",
+    "Ejecutar un flujo construido con Power Automate para el escritorio"
+   ],
+   "explanation": "El flujo de funcionamiento construido con Power Automate para acción de escritorio comienza un flujo de escritorio en modo asistido o no deseado y pasa variables de entrada."
+  },
+  "PL900-D-038": {
+   "stem": "Un flujo falla durante las pruebas. ¿Qué característica Copilot ayuda a encontrar y corregir el error?",
+   "options": [
+    "Crear con Copilot",
+    "Solución de problemas en Copilot",
+    "Propuestas de fórmula",
+    "Mejorar la rapidez"
+   ],
+   "explanation": "La solución de problemas en Copilot ayuda a identificar y resolver errores de pruebas o ejecutar historia en el nuevo diseñador."
+  },
+  "PL900-D-039": {
+   "stem": "¿Qué característica del conocimiento no puede ser usada mientras se activa la orquestación generativa?",
+   "options": [
+    "Conocimiento de SharePoint",
+    "Documentos cargados",
+    "Conocimientos de sitios web públicos",
+    "Fuentes oficiales"
+   ],
+   "explanation": "Marcar una fuente de conocimiento como oficial no es compatible con orquestación generativa; apagar la orquestación generativa para utilizarla."
+  },
+  "PL900-D-040": {
+   "stem": "¿Cuánto tiempo mantiene Copilot Studio los datos de Monitor para un agente?",
+   "options": [
+    "Hasta 360 días",
+    "Hasta 28 días",
+    "Hasta 7 días",
+    "Hasta 90 días"
+   ],
+   "explanation": "Los datos de monitor están disponibles hasta 360 días; los detalles de sesión y las transcripciones están disponibles para los últimos 28 días."
+  },
+  "PL900-D-041": {
+   "stem": "¿Qué tipo de marco puede utilizar los desarrolladores para construir una aplicación de código Power Apps?",
+   "options": [
+    "Sólo C# con .NET MAUI",
+    "Sólo controles del marco de componentes de Power Apps",
+    "Sólo Power Fx",
+    "Marcos web como React y Vue"
+   ],
+   "explanation": "Las aplicaciones de código son aplicaciones web personalizadas construidas con marcos populares como React y Vue, con el control completo de UI y lógica."
+  },
+  "PL900-D-042": {
+   "stem": "Titular 'Cuando se agrega un archivo a SharePoint, pon su nombre en Teams' da a un fabricante un borrador con un disparador y una acción. ¿Qué característica lo construyó?",
+   "options": [
+    "Formula sugerencias en Dataverse",
+    "Comprobador de accesibilidad en Power Apps",
+    "Copilot en Power Automate",
+    "Copilot en Power Pages"
+   ],
+   "explanation": "Copiloto en flujos de nubes convierte una descripción en un flujo con un desencadenante y acciones sugeridos, y establece las conexiones."
+  },
+  "PL900-D-043": {
+   "stem": "¿Qué herramienta importa datos de muchas fuentes en línea en tablas Dataverse y lo transforma en el camino?",
+   "options": [
+    "Controlador de la solución",
+    "Power Pages",
+    "Power Query",
+    "Copilot Studio"
+   ],
+   "explanation": "Power Query, también utilizado en Excel y Power BI, puede transformar datos ya que se importa en Dataverse."
+  },
+  "PL900-D-044": {
+   "stem": "En Power Apps Studio, ¿qué herramienta reporta problemas como una etiqueta accesible que falta o una frontera de enfoque fijada a cero?",
+   "options": [
+    "Verificación de accesibilidad",
+    "Controlador de la solución",
+    "Vista a los árboles",
+    "Fórmula bar"
+   ],
+   "explanation": "El control de accesibilidad, abierto desde el checker de App, lista los temas de teclado y teclado con sugerencias para corregirlos."
+  },
+  "PL900-D-045": {
+   "stem": "Coincide cada requisito con el tipo de aprobación.",
+   "rows": [
+    "Cualquiera de los administradores de derechos puede firmar un reembolso",
+    "Un único rechazo de cualquiera de los auditores debe terminar la solicitud",
+    "Revisar un contrato primero, luego el director financiero",
+    "Cada miembro de la junta tiene que aprobar un cambio de política"
+   ],
+   "columns": [
+    "Aprobar/Rechazar - Todos deben aprobar",
+    "Aprobar/Rechazar - Primero para responder",
+    "Aprobación secuencial"
+   ],
+   "explanation": "Todos deben aprobar esperas para todos los aprobadores o paradas en el primer rechazo, Primero para responder termina en cualquier respuesta, y la aprobación secuencial va en orden."
+  },
+  "PL900-D-046": {
+   "stem": "Para cada declaración sobre Copilot en Power Automate, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Copiloto debe ser dado cada conexión antes de que redacte un flujo.",
+    "Copiloto en flujos de nube necesita una máquina de escritorio para redactar un flujo.",
+    "Copilot puede sugerir una descripción para un flujo.",
+    "Copilot en flujos de nubes es alimentado por Azure OpenAI."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Copiloto en flujos de nubes corre en Azure OpenAI en la nube, sugiere descripciones de flujo y establece conexiones para usted; ninguna máquina de escritorio está involucrado."
+  },
+  "PL900-D-047": {
+   "stem": "¿Cuál es el nivel de moderación de contenido predeterminado para las respuestas generativas de un agente?",
+   "options": [
+    "Alto",
+    "Mediana",
+    "Lo más bajo",
+    "Más alto"
+   ],
+   "explanation": "La moderación se ejecuta desde Lowest a Highest; High es el predeterminado. Los niveles inferiores dan más respuestas pero pueden permitir un contenido más dañino."
+  },
+  "PL900-D-048": {
+   "stem": "¿Cuánto tiempo puede una conversación sentarse ocioso antes de que se despierte en la analítica de Copilot Studio?",
+   "options": [
+    "24 horas",
+    "30 minutos",
+    "5 minutos",
+    "60 minutos"
+   ],
+   "explanation": "Una conversación se repite después de 30 minutos de inactividad, y una conversación puede tener varias sesiones de análisis."
+  },
+  "PL900-D-049": {
+   "stem": "¿Qué límites de compartir se aplican a las aplicaciones de código Power Apps en un entorno gestionado?",
+   "options": [
+    "Límites de uso compartido de aplicaciones",
+    "Reglas del grupo de flujo de escritorio",
+    "Funciones web de las Power Pages",
+    "Configuración de los canales Copilot Studio"
+   ],
+   "explanation": "Las aplicaciones de código siguen los límites de uso compartido de las aplicaciones de lienzo y otros controles administrados de la plataforma, como las directivas de datos y la cuarentena de aplicaciones."
+  },
+  "PL900-D-050": {
+   "stem": "¿Qué dirección abre la experiencia de Power Apps vibe directamente?",
+   "options": [
+    "admin.powerplatform.microsoft.com",
+    "copilotstudio.microsoft.com",
+    "make.powerautomate.com",
+    "vibe.powerapps.com"
+   ],
+   "explanation": "Los fabricantes pueden ir a vibe.powerapps.com o seleccionar Prueba nueva experiencia (Preview) en Power Apps."
+  },
+  "PL900-D-051": {
+   "stem": "Coincide cada necesidad con el producto Power Platform que se adapte a él.",
+   "rows": [
+    "Mover las facturas aprobadas de Outlook en un sistema de contabilidad cada hora",
+    "Deje que los proveedores se inscriban en un sitio y actualice sus datos de contacto",
+    "Mantenga una definición segura de los datos de los clientes para cada aplicación",
+    "Publicar un sitio público donde los visitantes buscan un catálogo de eventos"
+   ],
+   "columns": [
+    "Power Pages",
+    "Microsoft Dataverse",
+    "Power Automate"
+   ],
+   "explanation": "Power Pages sirve sitios web externos, Dataverse es la tienda de datos compartida, y Power Automate mueve datos entre servicios en eventos o horarios."
+  },
+  "PL900-D-052": {
+   "stem": "¿Agregar una columna de búsqueda a una tabla crea qué tipo de relación?",
+   "options": [
+    "Una conexión",
+    "Una llave alternativa",
+    "Uno a otro (1:N)",
+    "Muchas a muchas (N:N)"
+   ],
+   "explanation": "Una columna de búsqueda en la tabla infantil crea una relación 1:N con la tabla de padres."
+  },
+  "PL900-D-053": {
+   "stem": "Coincide cada comprobación de Accesibilidad encontrando su severidad.",
+   "rows": [
+    "Faltando leyendas en un vídeo",
+    "Focus no está mostrando",
+    "Falta de etiqueta accesible",
+    "Pantalla todavía tiene un nombre predeterminado"
+   ],
+   "columns": [
+    "Error",
+    "Advertencia",
+    "Consejo"
+   ],
+   "explanation": "Los errores hacen que una aplicación sea difícil o imposible de usar, las advertencias lo hacen difícil para la mayoría de los usuarios con discapacidad, y consejos mejorar la experiencia."
+  },
+  "PL900-D-054": {
+   "stem": "¿Qué valor vuelve el modelo de procesamiento de facturas junto a cada campo, como el total de facturas?",
+   "options": [
+    "Una puntuación de confianza de 0 a 1",
+    "Un nivel de riesgo del centro de administración",
+    "Una etiqueta sentimental",
+    "Un código de idioma"
+   ],
+   "explanation": "Cada campo de factura extraída viene con una puntuación de confianza entre 0 (bajo) y 1 (alto)."
+  },
+  "PL900-D-055": {
+   "stem": "Copilot dejó una acción de Excel vacía y la marcó con un error. ¿Cuál es la solución probable?",
+   "options": [
+    "Dar un instrucción más completo que incluye la ruta del archivo",
+    "Activar acciones generativas",
+    "Mueva el flujo a un entorno de caja de arena",
+    "Cambiar el modo de ejecución del flujo de escritorio a no deseado"
+   ],
+   "explanation": "Si un instrucción deja fuera un parámetro requerido, como la ruta del archivo Excel, Copilot genera la acción vacía y muestra un error de tiempo de diseño."
+  },
+  "PL900-D-056": {
+   "stem": "Coincide cada necesidad con el tipo de herramienta para añadir.",
+   "rows": [
+    "Ejecutar un modelo de giro único para resumir la historia de los tickets",
+    "Utilizar las herramientas y recursos que un servidor de empresa publica en un protocolo estándar",
+    "Enviar un correo electrónico a través de Office 365 Outlook",
+    "Llene un formulario web en un sitio que no tenga API"
+   ],
+   "columns": [
+    "Conector preconstruido",
+    "Prompido",
+    "Uso de computadoras",
+    "MCP"
+   ],
+   "explanation": "Los conectores preconstruidos alcanzan servicios como Outlook, los instrucciones ejecutan un solo modelo de giro, el uso de computadora opera sitios web y aplicaciones de escritorio a través de UI, y MCP se conecta a un servidor MCP."
+  },
+  "PL900-D-057": {
+   "stem": "Para un agente que utiliza orquestación generativa, ¿qué debería usar un fabricante en lugar del panel de monitores de tema?",
+   "options": [
+    "La página de Canales del agente en Copilot Studio",
+    "El panel de prueba",
+    "El editor de códigos",
+    "Resultados y temas relacionados con la conversación"
+   ],
+   "explanation": "El Monitor Tópico es para sesiones basadas en temas. Los agentes con orquestación generativa deben usar los resultados de conversación y temas en la página Monitor."
+  },
+  "PL900-D-058": {
+   "stem": "En la experiencia vibe, ¿qué opción permite a un fabricante revisar y discutir un plan antes de que se hagan cambios?",
+   "options": [
+    "Sugerencias",
+    "Mejorar la rapidez",
+    "Inicio dictado",
+    "Plan del Plan"
+   ],
+   "explanation": "El modo Plan es revisar y discutir un plan con los agentes primero. El instrucción Mejora agrega detalles, y la dictación convierte el discurso en texto."
+  },
+  "PL900-D-059": {
+   "stem": "Para cada declaración sobre lo que los productos de Power Platform pueden hacer, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Los planes en Power Apps pueden generar tablas, aplicaciones, flujos y agentes de una descripción.",
+    "Los conectores están disponibles sólo en Power Automate.",
+    "Los sitios de Power Pages pueden mostrar sólo contenido estático sin datos de negocio.",
+    "Una aplicación de lienzo y un agente de Copilot Studio pueden usar la misma tabla de Dataverse."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los planes generan soluciones completas, los sitios Power Pages trabajan con datos Dataverse y Dataverse se comparte a través de productos. Los conectores trabajan en aplicaciones Power Apps, Power Automate, Copilot Studio y Logic Apps."
+  },
+  "PL900-D-060": {
+   "stem": "¿Qué utiliza Dataverse detrás de las escenas para almacenar los enlaces en una relación de muchas a muchas?",
+   "options": [
+    "Una columna de búsqueda en cada tabla",
+    "Una tabla de intersección (relatación)",
+    "Una regla de negocios",
+    "Una tabla virtual"
+   ],
+   "explanation": "Las relaciones N:N dependen de una tabla de relaciones especiales, a veces llamada tabla de intersección."
+  },
+  "PL900-D-061": {
+   "stem": "¿Qué tipo de solución debería implementar los procesos para probar y producir ambientes?",
+   "options": [
+    "Gestionado",
+    "No gestionado",
+    "Parche",
+    "Fallo"
+   ],
+   "explanation": "Las canalizaciones implementan soluciones gestionadas a entornos no de desarrollo. Las versiones no gestionadas se guardan en los procesos anfitriones de uso para el desarrollo."
+  },
+  "PL900-D-062": {
+   "stem": "Un PDF tiene una factura en la página 2 y otra en las páginas 3 y 4. ¿Qué debe ser el parámetro Páginas para leer sólo la primera factura?",
+   "options": [
+    "2",
+    "2-4",
+    "3-4",
+    "1-4"
+   ],
+   "explanation": "Cada rango de página debe contener una factura. Página 2 devuelve la primera factura, 3-4 la segunda, y 2-4 mezcla datos de ambos."
+  },
+  "PL900-D-063": {
+   "stem": "Coincide cada solicitud a la habilidad Copilot en Power Automate para el escritorio.",
+   "rows": [
+    "¿Cómo puedo ejecutar un script PowerShell?",
+    "¿Cómo leo los datos de un archivo Excel?",
+    "Explicar subflujo Principal en un par de oraciones",
+    "Construir un flujo que cierre cada archivo PNG en C:\\temp"
+   ],
+   "columns": [
+    "Crear flujos",
+    "Ayúdame a entender",
+    "Summarizar acciones y subflujos"
+   ],
+   "explanation": "La creación de flujo convierte los instrucciones en acciones, respuestas generativas manejan preguntas de producto, y la habilidad resumida describe acciones o subflujos."
+  },
+  "PL900-D-064": {
+   "stem": "¿Qué debe encenderse en un agente antes de que pueda utilizar un servidor MCP?",
+   "options": [
+    "Fuentes oficiales",
+    "Permitir respuestas sin fundamento",
+    "Orquesta generativa",
+    "No autenticación"
+   ],
+   "explanation": "Copilot Studio requiere orquestación generativa para usar MCP."
+  },
+  "PL900-D-065": {
+   "stem": "Para cada declaración sobre evaluación de agente, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las evaluaciones se ejecutan como el usuario que está actualmente firmado.",
+    "Los agentes establecidos para Authenticate manualmente son apoyados por evaluaciones.",
+    "Los evaluadores de seguridad garantizan que un agente es seguro en cada escenario.",
+    "Los conjuntos de pruebas pueden generarse, importarse o escribirse a mano."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Las evaluaciones funcionan como usuario registrado y los casos de prueba pueden generarse, importarse o escribirse. Autentizar manualmente no es compatible, y Microsoft dice que los evaluadores de seguridad no garantizan seguridad."
+  },
+  "PL900-D-066": {
+   "stem": "¿Qué debe un administrador inquilino encender en ajustes de inquilino antes de que los fabricantes puedan utilizar la experiencia de vibración?",
+   "options": [
+    "Copilot en Power Apps",
+    "Customer Managed Key",
+    "Auditoría",
+    "Aislamiento de inquilinos"
+   ],
+   "explanation": "La experiencia vibratoria necesita el ajuste de inquilino Copilot en Power Apps encendido en el centro de administración de Power Platform."
+  },
+  "PL900-D-067": {
+   "stem": "Fabrikam mantiene datos de proyectos en docenas de archivos personales de Excel y quiere establecer tipos de datos, relaciones y acceso basado en roles. ¿Dónde deben moverse los datos?",
+   "options": [
+    "Microsoft Teams chat mensajes",
+    "Páginas web de Power Pages",
+    "Archivos en OneDrive para Negocios",
+    "Cuadros Dataverse"
+   ],
+   "explanation": "Las tablas Dataverse definen tipos de datos y relaciones y protegen filas con seguridad basada en roles, que hojas de cálculo en unidades personales no pueden hacer."
+  },
+  "PL900-D-068": {
+   "stem": "Cuando se elimina una fila de padres, sus filas de niños deben permanecer pero su búsqueda al padre debe ser limpiado. ¿Qué comportamiento elimina cabe?",
+   "options": [
+    "Cascade Usuario Propio",
+    "Todo cascada",
+    "Eliminar el enlace",
+    "Restringida"
+   ],
+   "explanation": "Remove Link elimina el valor de búsqueda de las filas relacionadas. Restringir bloquea el borrador, y Cascade All elimina las filas relacionadas también."
+  },
+  "PL900-D-069": {
+   "stem": "¿Qué características de los procesos hace que una implementación de producción espere aprobación y funcione como director de servicio?",
+   "options": [
+    "Controlador de la solución",
+    "Despliegues de soluciones de cross-geo",
+    "Grupos de medio ambiente",
+    "Despliegues delegados"
+   ],
+   "explanation": "Implementaciones delegadas agregan pasos de aprobación y permiten que un director de servicio o propietario de canalización ejecute el despliegue."
+  },
+  "PL900-D-070": {
+   "stem": "Para cada declaración sobre flujos de escritorio y aprobaciones, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las aprobaciones sólo se pueden asignar a los usuarios dentro del entorno actual.",
+    "Los flujos de escritorio pueden registrar sus acciones y convertirlas en pasos.",
+    "Un flujo de nube sólo puede utilizar conectores de Microsoft.",
+    "Los flujos de escritorio pueden automatizar aplicaciones web y de escritorio."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Los flujos de escritorio se pueden construir con acciones de arrastrar y soltar, y trabajar en navegadores y aplicaciones de escritorio. Los flujos de nube utilizan conectores de terceros también, y las aprobaciones pueden ir a usuarios y grupos de Microsoft 365 en cualquier lugar del inquilino de Microsoft Entra."
+  },
+  "PL900-D-071": {
+   "stem": "¿Cómo marca el diseñador las acciones que Copilot generó en un flujo de escritorio?",
+   "options": [
+    "Deshabilitarlos hasta que sean revisados",
+    "Con una marca de exclamación roja en cada acción",
+    "Colocarlos en un subflujo separado llamado Copilot",
+    "Con un comentario al principio y uno al final"
+   ],
+   "explanation": "Las acciones generadas por Copilot están envueltas en dos comentarios, uno marcando el comienzo y uno el final, así que son fáciles de revisar."
+  },
+  "PL900-D-072": {
+   "stem": "¿Qué disparador debe añadir un flujo de agente a un agente como herramienta?",
+   "options": [
+    "Cuando un nuevo correo electrónico llega (V3)",
+    "Cuando se crea un elemento",
+    "Recurrencia",
+    "Cuando un agente llama al flujo"
+   ],
+   "explanation": "El agente fluye con el Cuando un agente llama el disparador de flujo se puede agregar como herramientas en los agentes."
+  },
+  "PL900-D-073": {
+   "stem": "¿Cuáles son los evaluadores de seguridad en la evaluación de agente de Copilot Studio? (Elija dos.)",
+   "options": [
+    "Comparar significado",
+    "Auto-arma",
+    "Semejanza de texto",
+    "Violencia"
+   ],
+   "explanation": "Los cuatro evaluadores de seguridad son odio e injusticia, contenido sexual, violencia y auto-arma. Compare significado y calidad de respuesta de grado de similitud."
+  },
+  "PL900-D-074": {
+   "stem": "¿Qué papel de seguridad debe tener un fabricante en el medio ambiente para construir una aplicación a través de la conversación con Copilot?",
+   "options": [
+    "Basic User",
+    "System Customizer",
+    "App Opener",
+    "Delegado"
+   ],
+   "explanation": "Crear aplicaciones a través de la conversación necesita una base de datos Dataverse y el papel de personalizador del sistema en el medio ambiente."
+  },
+  "PL900-D-075": {
+   "stem": "¿Qué producto utilizaría un analista de negocios para eliminar el trabajo repetitivo y basado en reglas, como copiar datos entre dos sistemas cada día?",
+   "options": [
+    "Power BI",
+    "Power Pages",
+    "Microsoft Dataverse",
+    "Power Automate"
+   ],
+   "explanation": "Power Automate simplifica los procesos y automatiza tareas repetitivas con flujos de nube y flujos de escritorio."
+  },
+  "PL900-D-076": {
+   "stem": "Coincide cada propósito con el tipo de forma basado en modelos.",
+   "rows": [
+    "La interfaz completa para trabajar con una fila",
+    "Detalles de fila relacionados mostrados dentro de otra forma",
+    "Entrada rápida de datos sin salir de la página actual",
+    "Una pantalla compacta de una fila"
+   ],
+   "columns": [
+    "Principal",
+    "Creación rápida",
+    "Vista rápida",
+    "Tarjeta"
+   ],
+   "explanation": "Los formularios principales son la interfaz principal, los formularios de creación rápida son para la entrada rápida de datos, los formularios de visualización rápida muestran datos relacionados y los formularios de tarjeta son una pantalla compacta."
+  },
+  "PL900-D-077": {
+   "stem": "Antes de que las métricas de salud Monitor aparezcan en el centro de administración de Power Platform, ¿en qué configuración debe estar?",
+   "options": [
+    "Analítica de nivel de inquilino",
+    "Auditoría",
+    "Customer Managed Key",
+    "Medio ambientes gestionados"
+   ],
+   "explanation": "Hay que activar la analítica de nivel de inquilino para cualquier información de Monitor. Un entorno gestionado sólo es necesario para recomendaciones."
+  },
+  "PL900-D-078": {
+   "stem": "Northwind quiere que cada nueva respuesta de Microsoft Forms se guarde como un elemento en una lista de SharePoint. ¿Qué tipo de flujo debe comenzar el proceso?",
+   "options": [
+    "Flujo de escritorio",
+    "Flujo de nube automatizado",
+    "Flujo de nube instantáneo",
+    "Flujo de nube programado"
+   ],
+   "explanation": "Una respuesta de Microsoft Forms es un evento, por lo que un flujo de nube automatizado desencadenado por una nueva respuesta puede crear el elemento SharePoint."
+  },
+  "PL900-D-079": {
+   "stem": "¿Cuáles son los dos desencadenantes en lugar de las acciones? (Elija dos.)",
+   "options": [
+    "Extraer información de las facturas",
+    "Recurrencia",
+    "Activar manualmente un flujo",
+    "Comienza y espera una aprobación"
+   ],
+   "explanation": "La repetición comienza los flujos programados y activa manualmente un flujo comienza los instantáneos. Los pasos de aprobación y factura son acciones."
+  },
+  "PL900-D-080": {
+   "stem": "Un equipo convierte un flujo de nube Power Automate en un flujo de agente. ¿Qué cambios?",
+   "options": [
+    "Se mueve a un grupo de máquina de escritorio",
+    "Utiliza la capacidad de Copilot Studio, y el cambio es de una sola dirección",
+    "Se mueve fuera de su solución y en el entorno predeterminado",
+    "Pierde su gatillo y sus acciones"
+   ],
+   "explanation": "La conversión mueve el flujo a la capacidad de Copilot Studio en lugar de facturación Power Automate. La conversión es de una sola manera."
+  },
+  "PL900-D-081": {
+   "stem": "¿Cómo puede un agente de gestión de equipo evaluar automáticamente como parte de un proceso CI/CD?",
+   "options": [
+    "A través de la página Canales",
+    "A través del sitio web demo compartido con el equipo de prueba",
+    "A través de Power Platform REST APIs o conectores",
+    "A través del editor de códigos de temas"
+   ],
+   "explanation": "Las evaluaciones pueden desencadenarse programáticamente con los conectores REST API o Power Platform, por lo que encajan en los flujos de trabajo automatizados."
+  },
+  "PL900-D-082": {
+   "stem": "Para cada declaración sobre aplicaciones basadas en modelos, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Las aplicaciones basadas en modelos comparten una experiencia de usuario consistente.",
+    "La tabla de una aplicación basada en modelos necesita al menos una vista y una forma.",
+    "Una aplicación basada en modelos puede utilizar un archivo Excel como su única fuente de datos.",
+    "Las aplicaciones basadas en modelos deben ser construidas en el Código de Visual Studio."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos se ven y se comportan de forma consistente, necesitan Dataverse y se construyen en el diseñador de aplicaciones sin código. Su tabla necesita al menos una vista y una forma, que existen por defecto."
+  },
+  "PL900-D-083": {
+   "stem": "¿Qué dos productos pueden producir algo que un miembro de la utilidad pública utiliza en un navegador web sin una cuenta de trabajo? (Elija dos.)",
+   "options": [
+    "Power Apps",
+    "AI Builder",
+    "Copilot Studio",
+    "Power Pages"
+   ],
+   "explanation": "Los sitios de Power Pages pueden permitir visitantes anónimos, y un agente Copilot Studio establecido en No autenticación puede sentarse en un sitio web público. Los usuarios de Power Apps se registran con Microsoft Entra ID, y AI Builder añade modelos AI a aplicaciones y flujos."
+  },
+  "PL900-D-084": {
+   "stem": "¿Qué vista del sistema también decide qué columnas se registran cuando un usuario busca una tabla?",
+   "options": [
+    "Asociado",
+    "Encontrar",
+    "Buscando",
+    "Encuentro avanzado"
+   ],
+   "explanation": "La vista Quick Find define las columnas que buscan las búsquedas de búsqueda rápida y búsqueda."
+  },
+  "PL900-D-085": {
+   "stem": "Para cada declaración sobre entornos, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Un entorno está destinado a una ubicación geográfica.",
+    "Los fabricantes de medio ambiente obtienen automáticamente acceso a la base de datos del medio ambiente.",
+    "El entorno predeterminado no puede ser eliminado.",
+    "Una aplicación puede conectarse a una base de datos Dataverse en otro entorno del inquilino."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "Las aplicaciones se conectan sólo a fuentes de datos en su propio entorno, y los roles ambientales no otorgan acceso a bases de datos. Los ambientes están vinculados a una geografía, y el entorno predeterminado no se puede eliminar."
+  },
+  "PL900-D-086": {
+   "stem": "¿Qué acción de aprobación crea una solicitud y detiene el flujo hasta que los aprobadores respondan?",
+   "options": [
+    "Ejecutar un flujo construido con Power Automate para el escritorio",
+    "Espera a que se apruebe",
+    "Crear una aprobación",
+    "Comienza y espera una aprobación"
+   ],
+   "explanation": "Comience y espere para que una aprobación envíe la solicitud y espera para la respuesta. Crear una aprobación y Espere a que una aprobación divida esos dos pasos."
+  },
+  "PL900-D-087": {
+   "stem": "Después de que Copilot sugiere una estructura de flujo que no es muy correcta, ¿qué debe hacer el fabricante?",
+   "options": [
+    "Añadir más detalles para Copilot para regenerarlo",
+    "Cambiar el flujo al diseñador clásico",
+    "Pedir a un administrador que mueva el conector al grupo de datos de Business",
+    "Exportarla a un flujo de escritorio"
+   ],
+   "explanation": "Puedes añadir más detalles en el cuadro de instrucciones y Copilot regenera el gatillo sugerido y las acciones antes de mantenerlo."
+  },
+  "PL900-D-088": {
+   "stem": "Para cada declaración sobre los agentes de publicación, seleccione Sí si es verdad o No si es falso.",
+   "rows": [
+    "Los agentes pueden conectarse a canales como WhatsApp y SharePoint.",
+    "Con No autenticación, cualquiera que tenga el enlace puede charlar con el agente.",
+    "Los administradores no pueden restringir a qué canales publican los fabricantes.",
+    "El sitio web demo está destinado a clientes en producción."
+   ],
+   "columns": [
+    "Sí",
+    "No"
+   ],
+   "explanation": "No hay autenticación que abra el agente a cualquiera con el enlace. El sitio web de demostración es para testers e stakeholders, y los administradores pueden bloquear los canales a través de políticas de datos o canales de acceso a agentes."
+  },
+  "PL900-D-089": {
+   "stem": "¿Qué es un caso de prueba en la evaluación de agente Copilot Studio?",
+   "options": [
+    "Una fuente de conocimiento",
+    "Una interacción simulada, opcionalmente con una respuesta esperada",
+    "Una versión publicada del agente con todos sus temas e instrumentos",
+    "Una conexión de canal"
+   ],
+   "explanation": "Un caso de prueba es una interacción única, una pregunta o una conversación completa, y puede incluir la respuesta que espera."
+  },
+  "PL900-D-090": {
+   "stem": "Coincide cada declaración con el tipo de aplicación que describe.",
+   "rows": [
+    "Moviéndolo entre ambientes se describe como simple",
+    "Diseñado por establecer propiedades de control con Power Fx",
+    "Desarrollador mantiene el control completo de UI y lógica en código",
+    "Utiliza Dataverse como su única plataforma de datos"
+   ],
+   "columns": [
+    "Aplicación de lienzo",
+    "Aplicación basada en modelos",
+    "Aplicación de código",
+    "Sitio de las Power Pages"
+   ],
+   "explanation": "Las aplicaciones basadas en modelos utilizan Dataverse solamente y se mueven fácilmente con soluciones. Las aplicaciones de las telas utilizan Power Fx en propiedades de control. Las aplicaciones de código están escritas en un código IDE."
+  },
+  "PL900-D-091": {
+   "stem": "El equipo de apoyo de Northwind quiere un agente de autoservicio, y su equipo de marketing quiere un sitio público con un formulario de registro. ¿Qué par de productos encaja?",
+   "options": [
+    "Copilot Studio y Power Pages",
+    "Copilot Studio y Power Apps",
+    "Power Pages y Power Automate",
+    "Power Automate y Power Apps"
+   ],
+   "explanation": "Copilot Studio construye el agente y Power Pages construye el sitio externo con su forma."
+  },
+  "PL900-D-092": {
+   "stem": "Woodgrove tiene una hoja de cálculo de los detalles del proveedor y quiere una tabla Dataverse construida desde el archivo, con Copilot ayudando con tipos de columna. ¿Qué opción debe elegir el fabricante?",
+   "options": [
+    "Crear con datos externos",
+    "tabla existente",
+    "Crear una tabla virtual",
+    "Establecer propiedades avanzadas"
+   ],
+   "explanation": "Crear con datos externos toma un archivo Excel o .CSV o una lista SharePoint y utiliza Copilot para generar la tabla, previsualizando las primeras 20 filas."
+  },
+  "PL900-D-093": {
+   "stem": "¿Dónde puede una organización revisar las certificaciones regulatorias de Microsoft que cubren Power Platform y Copilot?",
+   "options": [
+    "Power Platform centro administrativo",
+    "Portal de confianza en los servicios",
+    "Copilot Studio Monitor página",
+    "Portal de creador de Power Apps"
+   ],
+   "explanation": "Microsoft publica las certificaciones regulatorias de sus servicios, incluyendo Power Platform, en el Portal de Confianza de Servicio."
+  },
+  "PL900-D-094": {
+   "stem": "Además de la licencia de ejecución atendida, ¿qué necesita el creador de la conexión para que un flujo de escritorio se ejecute sin supervisión?",
+   "options": [
+    "Una licencia de usuario de Copilot Studio",
+    "Un complemento no utilizado",
+    "Un pase de aplicación",
+    "Un paquete de capacidad de Power Pages"
+   ],
+   "explanation": "Las ejecuciones atendidas requieren una licencia adecuada de Power Automate. Para las desatendidas, el creador de la conexión del flujo de escritorio necesita un complemento de ejecución desatendida."
+  },
+  "PL900-D-095": {
+   "stem": "Cuando Copilot borra una nube que fluye de una descripción, ¿qué contiene el proyecto de estructura?",
+   "options": [
+    "Una tabla Dataverse con una forma principal y un formulario de vista rápida",
+    "Una solución y una etapa de canalización",
+    "Un tema con frases de disparador",
+    "Un desencadenante sugerido y una o más acciones"
+   ],
+   "explanation": "Copilot genera una estructura de flujo con un desencadenante y acciones sugeridos, que el fabricante puede mantener o refinar."
+  },
+  "PL900-D-096": {
+   "stem": "Un usuario en Teams quiere probar el contenido publicado más nuevo del agente en lugar de esperar. ¿Qué pueden escribir?",
+   "options": [
+    "Public",
+    "canal de reajuste",
+    "agente de refrescación",
+    "empezar de nuevo"
+   ],
+   "explanation": "La composición comienza de nuevo a restablecer la conversación y comienza una nueva sesión con el último contenido publicado."
+  },
+  "PL900-D-097": {
+   "stem": "¿Qué Copilot Studio renueva semanalmente en lugar de dentro de horas o diariamente?",
+   "options": [
+    "Análisis de las tensiones",
+    "Temas generados",
+    "Consumo de costos",
+    "Períodos de sesiones"
+   ],
+   "explanation": "Las métricas generales se refrescan dentro de dos horas, métricas de IA como el sentimiento diario, cuestan cada pocas horas, y la lista de temas generados semanalmente."
+  },
+  "PL900-D-098": {
+   "stem": "¿Qué característica puede generar una aplicación basada en modelos junto con tablas Dataverse de una descripción de un problema de negocio?",
+   "options": [
+    "Crear formas rápidas",
+    "Planes en Power Apps",
+    "Propuestas de fórmula",
+    "Verificación de accesibilidad"
+   ],
+   "explanation": "Los planes convierten una descripción en una solución que puede incluir aplicaciones basadas en modelos, aplicaciones de lienzo y las tablas detrás de ellas."
+  }
+ },
+ "stimuli": {}
+}

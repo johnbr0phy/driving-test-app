@@ -1,6 +1,8 @@
 import { TEST_CATALOG } from "./testCatalog";
 import { REGIONS } from "./region";
 import { EXAMS_V2 } from "./v2/registry";
+import { hasSpanishV2 } from "./v2/languages";
+import { SPANISH_LANDING_CONTENT } from "./v2/spanishLandingContent";
 import { states } from "@/data/states";
 import { examBaseLanguage, examLanguage, getExamById, localizeExam } from "./exams";
 import { isLanguage } from "@/i18n";
@@ -122,11 +124,13 @@ export function getShareCard(id: string, language = "en"): ShareCard | undefined
   // A registry exam's card is in the asked language when the exam is offered
   // in it, else in its base language (a German exam's card is German), never
   // in a language the card font cannot draw.
+  const spanishV2 = language === "es" && hasSpanishV2(id) ? SPANISH_LANDING_CONTENT[id] : undefined;
   const registered = getExamById(id);
   const wanted = registered && isLanguage(language) ? examLanguage(registered, language) : registered ? examBaseLanguage(registered) : "en";
-  const cardLang = CARD_FOOTERS[wanted] ? wanted : "en";
+  const cardLang = spanishV2 ? "es" : CARD_FOOTERS[wanted] ? wanted : "en";
   const localized = registered && cardLang !== "en" ? localizeExam(registered, cardLang) : null;
-  const copy = localized ? { title: localized.name, description: localized.fullName } : EXAM_SHARE_COPY[id];
+  const copy = spanishV2 ? { title: spanishV2.name, description: spanishV2.intro }
+    : localized ? { title: localized.name, description: localized.fullName } : EXAM_SHARE_COPY[id];
   const theme = EXAMS_V2.find(e => e.id === id)?.theme;
   const color = theme ? `hsl(${theme.brand.replace(/ /g, ", ")})` : SHARE_COLORS[id]?.color ?? SHARE_COLORS[id.split("-")[0]]?.color ?? general.color;
   const tint = theme ? `hsl(${theme.brandLight.replace(/ /g, ", ")})` : SHARE_COLORS[id]?.tint ?? SHARE_COLORS[id.split("-")[0]]?.tint ?? general.tint;

@@ -6,7 +6,7 @@ import { useSearchNavigation } from "@/hooks/useDashboardNavigation";
 import { ArrowUpRight, ChevronRight, History, Search, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { FLAGS, readRegionCookie } from "@/components/CountryPills";
-import { catalogName, catalogOrg } from "@/components/home/catalogLabels";
+import { catalogHitName, catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { navigationCopy } from "@/i18n/navigation";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { useAuth } from "@/contexts/AuthContext";
@@ -32,7 +32,7 @@ function progressLine(copy: ReturnType<typeof navigationCopy>, mastered: number,
 export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenChange: (open: boolean) => void }) {
   const { language } = useTranslation();
   const copy = navigationCopy(language);
-  const lang = language === "hu" ? "hu" : "en";
+  const lang = language === "hu" || language === "es" ? language : "en";
   const { user } = useAuth();
   const storeRegion = useStore((s) => s.region);
   const [region, setRegion] = useState<Region>("US");
@@ -136,7 +136,7 @@ export function TestSearchSheet({ open, onOpenChange }: { open: boolean; onOpenC
                     >
                       <span className="text-2xl leading-none shrink-0">{flagOf(hit.region)}</span>
                       <span className="min-w-0 flex-1">
-                        <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{hit.key === hit.test.id ? catalogName(hit.test, lang) : hit.title}</span>
+                        <span className="block font-semibold text-gray-900 dark:text-gray-50 truncate">{catalogHitName(hit, lang)}</span>
                         <span className="block text-sm text-gray-500 dark:text-gray-400 truncate">{hit.key === hit.test.id ? catalogOrg(hit.test, lang) : hit.subtitle}</span>
                       </span>
                       <ArrowUpRight className="h-5 w-5 shrink-0 text-gray-400" />

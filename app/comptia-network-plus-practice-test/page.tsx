@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/netplus";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "Network+ practice test, CompTIA Network+ N10-009 practice exam, free Network+ questions, Network+ exam prep 2026, Network+ subnetting practice, Network+ sample questions, Network+ mock exam",
   alternates: {
+    languages: v2LandingAlternates("netplus"),
     canonical: `${siteUrl}/comptia-network-plus-practice-test`,
   },
   openGraph: {
@@ -121,12 +124,14 @@ export default function NetworkPlusLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="netplus" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free CompTIA Network+ Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/comptia-network-plus/dashboard"
+            lang="en"
+            dashboardHref="/comptia-network-plus/dashboard?lang=en"
             shortName="Network+"
             subtitle="204 Network+ questions weighted to the N10-009 exam objectives. Free to start, no account needed."
             shots={{ mobile: "/landing/netplus-mobile.png", desktop: "/landing/netplus-desktop.png" }}
@@ -279,7 +284,7 @@ export default function NetworkPlusLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass Network+?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 204 questions across all five domains.</p>
-          <ExamLandingCTA dashboardHref="/comptia-network-plus/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/comptia-network-plus/dashboard?lang=en" />
         </div>
       </div>
     </div>

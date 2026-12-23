@@ -11,7 +11,7 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -55,6 +55,7 @@ export const metadata: Metadata = {
     "danb rhs practice test, rhs practice test, radiation health and safety practice test, danb rhs exam questions, dental radiography practice test, dental assistant x-ray exam, danb rhs 2026",
   alternates: {
     canonical: `${siteUrl}/danb-rhs-practice-test`,
+    languages: examLandingAlternates("danbrhs"),
   },
   openGraph: {
     title,

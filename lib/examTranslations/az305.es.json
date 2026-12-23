@@ -1,0 +1,57 @@
+{
+  "landingPath": "/es/examen-az-305",
+  "name": "Examen de práctica de Microsoft AZ-305",
+  "shortName": "Microsoft AZ-305",
+  "examLabel": "Examen de Microsoft AZ-305",
+  "fullName": "Examen de diseño de soluciones de infraestructura de Azure",
+  "trainingSets": {
+    "1": {
+      "name": "Identidad, gobernanza y supervisión",
+      "weightLabel": "14 de 50 preguntas"
+    },
+    "2": {
+      "name": "Almacenamiento e integración de datos",
+      "weightLabel": "11 de 50 preguntas"
+    },
+    "3": {
+      "name": "Continuidad empresarial",
+      "weightLabel": "9 de 50 preguntas"
+    },
+    "4": {
+      "name": "Proceso y arquitectura de aplicaciones",
+      "weightLabel": "9 de 50 preguntas"
+    },
+    "5": {
+      "name": "Redes y migraciones",
+      "weightLabel": "7 de 50 preguntas"
+    }
+  },
+  "categoryLabels": {
+    "az305Identity": "Autenticación y autorización",
+    "az305Governance": "Gobernanza",
+    "az305Monitor": "Registro y supervisión",
+    "az305Relational": "Datos relacionales",
+    "az305NonRelational": "Datos semiestructurados y no estructurados",
+    "az305Integration": "Integración y análisis de datos",
+    "az305Backup": "Copias de seguridad y recuperación ante desastres",
+    "az305HighAvail": "Alta disponibilidad",
+    "az305Compute": "Soluciones de proceso",
+    "az305AppArch": "Arquitectura de aplicaciones",
+    "az305Migration": "Migraciones",
+    "az305Network": "Soluciones de red"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso y repasar tus errores",
+    "trainingHeading": "Práctica por temas",
+    "trainingSub": "Elige uno de los 5 grupos y repasa las respuestas con sus explicaciones.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas por examen",
+    "heroSubs": [
+      "Empieza con «Identidad, gobernanza y supervisión».",
+      "Sigue practicando por temas o haz un examen.",
+      "Pon a prueba lo que sabes con 50 preguntas.",
+      "Revisa los errores y vuelve a intentarlo.",
+      "Has completado la práctica de Microsoft AZ-305. Repasa tus respuestas."
+    ],
+    "sourceLine": "Preguntas originales de Tigertest sobre diseño de soluciones de infraestructura de Azure. El resultado del simulacro es orientativo."
+  }
+}

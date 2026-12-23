@@ -77,6 +77,27 @@ test('validates registry ids and uses the same authorization across engines', as
   assert.ok((await read({ kind: 'v2', id: 'sat' })).fullAccess);
 });
 
+test('v2 Spanish requests require a supported exam, preserve access and use a separate revision', async () => {
+  const request = { kind: 'v2', id: 'awssaa' };
+  const spanish = { ...request, language: 'es' };
+  await read({ ...spanish, id: 'sat' }, {}, 400);
+  await read({ ...request, language: 'unknown' }, {}, 400);
+  const paid = { authorization: 'Bearer valid' };
+  const en = await read(request, paid);
+  const es = await read({ ...spanish, revision: en.revision }, paid);
+  assert.notEqual(es.revision, en.revision);
+  assert.ok(es.bank.spanishCopy);
+  assert.equal(en.bank.spanishCopy, undefined);
+  assert.notEqual(es.bank.questions[0].stem, en.bank.questions[0].stem);
+  const repeat = { ...spanish, revision: es.revision };
+  assert.deepEqual(await read(repeat, paid), { unchanged: true });
+  const restricted = await read(repeat);
+  assert.equal(restricted.fullAccess, false);
+  assert.ok(restricted.bank.questions.some(q => q.redacted));
+  assert.deepEqual(restricted.bank.questions.filter(q => q.redacted),
+    (await read(request)).bank.questions.filter(q => q.redacted));
+});
+
 test('a recent bank revision never substitutes for current access', async () => {
   const paid = { authorization: 'Bearer valid' };
   const free = { authorization: 'Bearer free' };

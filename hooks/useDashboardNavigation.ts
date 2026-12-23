@@ -3,17 +3,20 @@
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { useIsPremium } from "@/hooks/useIsPremium";
-import { fetchQuestionBank } from "@/lib/fetchQuestionBank";
+import { fetchQuestionBank, v2BankRequest } from "@/lib/fetchQuestionBank";
 import { getExamV2ByPath } from "@/lib/v2/registry";
+import { useStore } from "@/store/useStore";
 
 // V2 dashboards need the questions to render. Start the request alongside
 // navigation, only after someone has actually chosen a test.
 export function useStartDashboard() {
   const { isPremium, ready } = useIsPremium();
   return (href: string) => {
-    const exam = ready && getExamV2ByPath(href);
+    const [path, query] = href.split("?");
+    const exam = ready && getExamV2ByPath(path);
     if (!exam) return;
-    void fetchQuestionBank({ kind: "v2", id: exam.id }, isPremium).catch(() => {
+    const lang = new URLSearchParams(query).get("lang") ?? useStore.getState().testLanguages?.[exam.id];
+    void fetchQuestionBank(v2BankRequest(exam.id, lang), isPremium).catch(() => {
       // The dashboard will retry.
     });
   };

@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/ccst";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -53,6 +55,7 @@ export const metadata: Metadata = {
   keywords:
     "CCST Networking practice test, Cisco CCST practice exam, 100-150 practice test, Cisco Certified Support Technician practice test, free CCST questions, CCST Networking exam prep 2026",
   alternates: {
+    languages: v2LandingAlternates("ccst"),
     canonical: `${siteUrl}/ccst-networking-practice-test`,
   },
   openGraph: {
@@ -125,12 +128,14 @@ export default function CcstLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="ccst" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free Cisco CCST Networking Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/ccst-networking/dashboard"
+            lang="en"
+            dashboardHref="/ccst-networking/dashboard?lang=en"
             shortName="CCST Networking"
             subtitle="208 questions on the six CCST Networking 100-150 domains, from subnets to show commands. Free to start, no account needed."
             shots={{ mobile: "/landing/ccst-mobile.png", desktop: "/landing/ccst-desktop.png" }}
@@ -283,7 +288,7 @@ export default function CcstLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass CCST Networking?</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 208 questions across all six domains.</p>
-          <ExamLandingCTA dashboardHref="/ccst-networking/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/ccst-networking/dashboard?lang=en" />
         </div>
       </div>
     </div>

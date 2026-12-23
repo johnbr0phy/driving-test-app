@@ -7,11 +7,14 @@ import { ExternalLink, Monitor, Smartphone } from "lucide-react";
 import { isLanguage, type TestLanguage } from "@/i18n";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import { EXAM_FACTS } from "@/lib/examFacts";
-import { landingUpdatedAt } from "@/lib/landingDates";
+import { landingUpdatedAt, stateLandingUpdatedAt } from "@/lib/landingDates";
+import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
+import { stateNameEs } from "@/lib/stateSpanish";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { examBaseLanguage, getExamById, localizeExam, type ExamId } from "@/lib/exams";
 import { examLandingAlternates, examLandingLocale, examOffers, landingExam } from "@/lib/examSeo";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
+import { premiumPriceFor } from "@/lib/pricing";
 import { regionOfTest, type TestRegion } from "@/lib/region";
 import type { TranslatedLandingContent } from "@/lib/landingContent";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
@@ -35,14 +38,9 @@ export type { TranslatedLandingContent };
 
 const siteUrl = SITE_URL;
 
-// Structured offers use the currency of the exam's country.
-const CURRENCY: Record<string, string> = {
-  ES: "EUR", PT: "EUR", DE: "EUR", GR: "EUR", BE: "EUR", FI: "EUR", MT: "EUR", IE: "EUR", IT: "EUR", FR: "EUR", NL: "EUR", AT: "EUR", PL: "PLN",
-  BR: "BRL", SE: "SEK", JP: "JPY", NO: "NOK", DK: "DKK", HU: "HUF", RO: "RON",
-};
-
+// Match the currency of the original exam, including CAD and AUD for Spanish learners.
 export function translatedLandingCurrency(region: TestRegion) {
-  return CURRENCY[region] ?? "USD";
+  return premiumPriceFor(region === "UK" ? "GB" : region).currency.toUpperCase();
 }
 
 function urls(examId: string, lang: TestLanguage) {
@@ -66,6 +64,7 @@ export function translatedLandingMetadata(examId: string, lang: TestLanguage, c:
   const found = landingUrls(examId, lang);
   if (!found) return { title: c.metaTitle, robots: { index: false, follow: false } };
   const { url } = found;
+  const image = shareImageUrl(found.exam.variantOf ?? examId, lang);
   return {
     title: c.metaTitle,
     description: c.metaDescription,
@@ -77,12 +76,12 @@ export function translatedLandingMetadata(examId: string, lang: TestLanguage, c:
       title: c.metaTitle,
       description: c.metaDescription,
       url,
-      images: [{ url: shareImageUrl(examId, lang), width: 1200, height: 630, alt: c.h1 }],
+      images: [{ url: image, width: 1200, height: 630, alt: c.h1 }],
       siteName: "Tigertest",
       type: "website",
       locale: examLandingLocale(examId, lang).replace("-", "_"),
     },
-    twitter: { card: "summary_large_image", images: [shareImageUrl(examId, lang)], title: c.metaTitle, description: c.metaDescription },
+    twitter: { card: "summary_large_image", images: [image], title: c.metaTitle, description: c.metaDescription },
   };
 }
 
@@ -117,7 +116,7 @@ export function TranslatedExamLanding({
         name: c.metaTitle,
         description: c.metaDescription,
         inLanguage,
-        dateModified: landingUpdatedAt(examId),
+        dateModified: exam.variantOf ? stateLandingUpdatedAt(examId) : landingUpdatedAt(examId),
         isPartOf: { "@id": `${siteUrl}/#website` },
         publisher: { "@id": ORGANIZATION_ID },
         ...(source ? { citation: source.url } : {}),
@@ -142,10 +141,23 @@ export function TranslatedExamLanding({
   };
 
   const dashboardHref = `${exam.slug}/dashboard`;
+  // A state dashboard otherwise resolves to the family. Use the state's
+  // own bank and exclude the playable question from its printed examples.
+  const tryFrom = exam.jurisdiction ? {
+    examId, mention: lang === "es" ? stateNameEs(exam.jurisdiction) : exam.jurisdiction.name,
+  } : undefined;
+  const statePage = tryFrom ? {
+    shortName: localized.shortName,
+    name: localized.name,
+    questions: exam.questionsPerTest * exam.testCount,
+    path: exam.translations![lang]!.landingPath,
+    tryId: pickLandingTryQuestion(dashboardHref, lang, tryFrom)?.questionId,
+  } : undefined;
+  const factsId = tryFrom ? "state-facts" : "exam-facts";
   const shots = { mobile: `/landing/${examId}-mobile-${lang}.png`, desktop: `/landing/${examId}-desktop-${lang}.png` };
 
   return (
-    <div data-theme={examId} className="flex-1 bg-white dark:bg-gray-900">
+    <div data-theme={exam.variantOf ?? examId} className="flex-1 bg-white dark:bg-gray-900">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
 
@@ -154,14 +166,14 @@ export function TranslatedExamLanding({
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">{c.h1}</h1>
-          <ExamLandingHero dashboardHref={dashboardHref} shortName={localized.shortName} lang={lang} subtitle={c.subtitle} shots={shots} tryQuestion={v1} />
+          <ExamLandingHero dashboardHref={dashboardHref} shortName={localized.shortName} lang={lang} subtitle={c.subtitle} shots={shots} tryQuestion={v1} tryFrom={tryFrom} />
         </div>
       </div>
 
       {/* At a glance (the translated ExamFacts) */}
-      <section aria-labelledby="exam-facts" className="max-w-4xl mx-auto px-6 pt-8 md:pt-12">
+      <section aria-labelledby={factsId} className="max-w-4xl mx-auto px-6 pt-8 md:pt-12">
         <div className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 md:p-8">
-          <h2 id="exam-facts" className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-4">{c.facts.h2}</h2>
+          <h2 id={factsId} className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-gray-50 mb-4">{c.facts.h2}</h2>
           <p className="text-lg text-gray-700 dark:text-gray-200 mb-3">{c.facts.answer}</p>
           <p className="text-gray-600 dark:text-gray-300 mb-6">{c.facts.tigertest}</p>
           <dl className="grid sm:grid-cols-2 gap-x-8 border-t border-gray-200 dark:border-gray-800">
@@ -251,7 +263,7 @@ export function TranslatedExamLanding({
         </div>
       </div>
 
-      {samples && (v1 ? <ExamSampleQuestions examId={examId as ExamId} lang={lang} /> : <SampleQuestionsV2 examId={examId} />)}
+      {samples && (v1 ? <ExamSampleQuestions examId={examId as ExamId} lang={lang} page={statePage} /> : <SampleQuestionsV2 examId={examId} />)}
 
       {/* FAQ */}
       <div className="bg-gray-50 dark:bg-gray-950">

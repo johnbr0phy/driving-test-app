@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   keywords: "Google Generative AI Leader practice test, Google Cloud gen AI certification, Gemini exam prep, Generative AI Leader questions 2026",
   alternates: {
     canonical: `${siteUrl}/google-generative-ai-leader-practice-test`,
+    languages: examLandingAlternates("genaileader"),
   },
   openGraph: {
     title,

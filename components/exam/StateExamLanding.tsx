@@ -5,7 +5,8 @@ import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHe
 import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { ExamConfig, examTestLength, getExamById } from "@/lib/exams";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { ExamLanguageLinks } from "@/components/exam/ExamRelatedTests";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { stateLandingUpdatedAt } from "@/lib/landingDates";
 import { shareImageUrl } from "@/lib/shareImageUrl";
@@ -194,7 +195,10 @@ export function stateLandingMetadata(variant: ExamConfig): Metadata {
   return {
     title: `${title} - Free`,
     description,
-    alternates: { canonical: `${SITE_URL}${path}` },
+    alternates: {
+      canonical: `${SITE_URL}${path}`,
+      ...(variant.translations ? { languages: examLandingAlternates(variant.id) } : {}),
+    },
     robots: { index: true, follow: true },
     openGraph: { title: `Free ${title}`, description, url: `${SITE_URL}${path}`, type: "website", images: [image] },
     twitter: { card: "summary_large_image", title: `Free ${title}`, description, images: [image] },
@@ -369,6 +373,8 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
           ))}
         </div>
       </div>
+
+      <ExamLanguageLinks examId={variant.id} lang="en" />
 
       {/* Other states and the national practice */}
       <div className="bg-gray-50 dark:bg-gray-950 py-16">

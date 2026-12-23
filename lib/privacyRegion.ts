@@ -49,6 +49,7 @@ export const CHILD_PATH_PREFIXES = [
   "/jnvst",
   "/aissee",
   "/map-growth",
+  "/es/practica/map-growth",
   "/isee",
   "/ssat",
   "/cogat",

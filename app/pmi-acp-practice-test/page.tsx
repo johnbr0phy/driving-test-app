@@ -1,4 +1,6 @@
 import "@/lib/v2/banks/pmiacp";
+import { LandingLanguageLink } from "@/components/v2/LandingLanguageLink";
+import { v2LandingAlternates } from "@/lib/v2/spanishLandings";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { Metadata } from "next";
 import Image from "next/image";
@@ -49,6 +51,7 @@ export const metadata: Metadata = {
   keywords:
     "PMI-ACP practice test, PMI-ACP practice exam, PMI ACP questions, agile certified practitioner practice test, PMI-ACP mock exam, PMI-ACP 2026, agile certification practice questions",
   alternates: {
+    languages: v2LandingAlternates("pmiacp"),
     canonical: `${siteUrl}/pmi-acp-practice-test`,
   },
   openGraph: {
@@ -119,12 +122,14 @@ export default function PmiAcpLandingPage() {
       {/* Hero */}
       <div className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
+        <LandingLanguageLink examId="pmiacp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
             Free PMI-ACP Practice Test 2026
           </h1>
           <ExamLandingHero
-            dashboardHref="/pmi-acp/dashboard"
+            lang="en"
+            dashboardHref="/pmi-acp/dashboard?lang=en"
             shortName="PMI-ACP"
             subtitle="204 PMI-ACP questions and two 60-question mock exams. Free to start, no account needed."
             shots={{ mobile: "/landing/pmiacp-mobile.png", desktop: "/landing/pmiacp-desktop.png" }}
@@ -277,7 +282,7 @@ export default function PmiAcpLandingPage() {
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Start Practicing for the PMI-ACP</h2>
           <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 204 questions across all four domains.</p>
-          <ExamLandingCTA dashboardHref="/pmi-acp/dashboard" />
+          <ExamLandingCTA lang="en" dashboardHref="/pmi-acp/dashboard?lang=en" />
         </div>
       </div>
     </div>

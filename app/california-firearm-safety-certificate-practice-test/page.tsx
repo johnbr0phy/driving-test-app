@@ -9,7 +9,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { examOffers } from "@/lib/examSeo";
+import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 
 const siteUrl = SITE_URL;
 
@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     "california fsc practice test, firearm safety certificate test, fsc test california, california firearm safety certificate, ca fsc practice questions, california gun test, fsc study guide, california fsc 2026",
   alternates: {
     canonical: `${siteUrl}/california-firearm-safety-certificate-practice-test`,
+    languages: examLandingAlternates("cafsc"),
   },
   openGraph: {
     title,

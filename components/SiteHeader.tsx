@@ -78,7 +78,7 @@ export function SiteHeader() {
   if (isRunnerPath(realPath)) return null;
 
   const bar = <HeaderBar path={realPath ?? "/"} themePath={themePath ?? "/"} examId={exam?.id} v2Id={examV2?.id} />;
-  if (exam) return <TestThemeProvider theme={exam.id}>{bar}</TestThemeProvider>;
+  if (exam) return <TestThemeProvider theme={exam.variantOf ?? exam.id}>{bar}</TestThemeProvider>;
   if (examV2) {
     // The same tokens as V2Shell (components/v2/v2.css), so the header's
     // brand-colored controls (the Tiger Time chip) swap to the dark tints too.
@@ -134,7 +134,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   // The pill: the test this page belongs to; none on the search pages or
   // pages that belong to no test, which show the tabs instead.
   const pageTest: TestCatalogEntry | undefined = exam
-    ? getCatalogEntry(exam.id)
+    ? getCatalogEntry(exam.variantOf ?? exam.id)
     : examV2
       ? getCatalogEntry(examV2.id)
       : dmv
@@ -150,7 +150,9 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
   const stateName = states.find((s) => s.code === selectedState)?.name;
   // A native exam (German, Swedish...) is named in its own language while its pages run in it.
   const chipLang = testLanguage ?? landingLang ?? pageLanguage;
-  const chipShort = chipTest ? exam?.translations?.[chipLang]?.shortName ?? catalogShortName(chipTest, chipLang) : "";
+  const chipShort = chipTest
+    ? exam?.translations?.[chipLang]?.shortName ?? (exam?.variantOf ? exam.shortName : catalogShortName(chipTest, chipLang))
+    : "";
   const chipLabel = chipTest ? (chipTest.id === "dmv" && stateName ? `DMV · ${stateName}` : chipShort) : "";
 
   // Your Stats for the test on screen.
@@ -178,7 +180,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
       else if (guest && onboarding) show = false;
       else if (guest && dmvStarted) [href, label] = ["/signup", t("common.signUpToSave")];
     } else if (exam) {
-      const theme = themes[exam.id];
+      const theme = themes[exam.variantOf ?? exam.id];
       const bases = [exam.slug, ...getExamVariants(exam.id).map((v) => v.slug)];
       if (guest && bases.some((b) => path === `${b}/dashboard`)) show = false;
       else if (guest && examStarted) [href, label] = [theme?.signupPath ?? "/signup", t("common.signUpToSave")];

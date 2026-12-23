@@ -1,0 +1,50 @@
+{
+  "landingPath": "/es/examen-ai-200",
+  "name": "Examen de práctica de Microsoft AI-200",
+  "shortName": "Microsoft AI-200",
+  "examLabel": "Examen de Microsoft AI-200",
+  "fullName": "Examen de desarrollo de soluciones de inteligencia artificial en Azure",
+  "trainingSets": {
+    "1": {
+      "name": "Contenedores con ACR, Container Apps y AKS",
+      "weightLabel": "12 de 50 preguntas"
+    },
+    "2": {
+      "name": "Cosmos DB, PostgreSQL y Redis",
+      "weightLabel": "14 de 50 preguntas"
+    },
+    "3": {
+      "name": "Mensajería y Azure Functions",
+      "weightLabel": "12 de 50 preguntas"
+    },
+    "4": {
+      "name": "Seguridad, configuración y supervisión",
+      "weightLabel": "12 de 50 preguntas"
+    }
+  },
+  "categoryLabels": {
+    "ai200Registry": "Container Registry y App Service",
+    "ai200Orchestration": "Container Apps y AKS",
+    "ai200Cosmos": "Cosmos DB para NoSQL",
+    "ai200Postgres": "PostgreSQL y pgvector",
+    "ai200Redis": "Azure Managed Redis",
+    "ai200Messaging": "Service Bus y Event Grid",
+    "ai200Functions": "Azure Functions",
+    "ai200Secure": "Key Vault y App Configuration",
+    "ai200Monitor": "OpenTelemetry y KQL"
+  },
+  "copy": {
+    "guestPrompt": "para guardar tu progreso y repasar tus errores",
+    "trainingHeading": "Práctica por temas",
+    "trainingSub": "Elige uno de los 4 grupos y repasa las respuestas con sus explicaciones.",
+    "testsHeading": "Exámenes de práctica · 50 preguntas por examen",
+    "heroSubs": [
+      "Empieza con «Contenedores con ACR, Container Apps y AKS».",
+      "Sigue practicando por temas o haz un examen.",
+      "Pon a prueba lo que sabes con 50 preguntas.",
+      "Revisa los errores y vuelve a intentarlo.",
+      "Has completado la práctica de Microsoft AI-200. Repasa tus respuestas."
+    ],
+    "sourceLine": "Preguntas originales de Tigertest sobre desarrollo de soluciones de inteligencia artificial en Azure. El resultado del simulacro es orientativo."
+  }
+}

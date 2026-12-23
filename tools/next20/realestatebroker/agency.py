@@ -276,8 +276,7 @@ ROWS = [('Which classification concerns whether parties communicate their agreem
   'Agent of the buyer only',
   'Dual agent of both parties',
   'Nonagent transaction facilitator',
-  'DRE Agency explains that traditional MLS rules appointed cooperating brokers as subagents of the seller. More recent MLS rules instead make a '
-  'unilateral offer of compensation, not of subagency.',
+  'DRE Agency explains that traditional MLS rules appointed cooperating brokers as subagents of the seller.',
   'DRE10:Subagency',
   'knowledge'),
  ("Which action is revocation of an agency rather than the agent's renunciation or the agreement's expiration?",

@@ -101,14 +101,14 @@
       "questionId": "COSMOMN-INF-033",
       "category": "mnSafety",
       "sourceQuestionId": "COSMO-INF-033",
-      "question": "You fill a bottle from a labeled solvent jug and only you use it. How long may it stay unlabeled?",
+      "question": "You fill a bottle from a labeled solvent jug for your use alone. Under federal OSHA, how long may it stay unlabeled?",
       "optionA": "Only during that work shift",
       "optionB": "Only during that one service",
       "optionC": "Up to 24 hours after filling",
       "optionD": "Until the bottle is empty",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "OSHA's exception covers only the person who filled the bottle, and only within that work shift."
+      "explanation": "OSHA's exception covers only the person who filled the bottle, and only within that work shift. Minnesota is stricter: salon products not in the original container must be legibly labeled."
     }
   },
   {
@@ -236,14 +236,14 @@
       "state": "MN",
       "questionId": "COSMOMN-SAF-008",
       "category": "mnSafety",
-      "question": "On a cosmetic label, ingredients at or below what level may be listed in any order?",
+      "question": "Apart from color additives, ingredients at or below what level may be listed in any order on a cosmetic label?",
       "optionA": "1 percent",
       "optionB": "2 percent",
       "optionC": "5 percent",
       "optionD": "10 percent",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Ingredients above 1 percent go in descending order. Those at 1 percent or less may follow without regard to order.",
+      "explanation": "Apart from color additives, ingredients above 1 percent go in descending order. Those at 1 percent or less may follow in any order.",
       "sourceQuestionId": "COSMOMN-SAF-008"
     }
   },
@@ -1749,14 +1749,14 @@
       "state": "MN",
       "questionId": "COSMOMN-GEN-004",
       "category": "mnGeneral",
-      "question": "Which service falls outside a Minnesota nail technician's scope?",
-      "optionA": "Waxing the lower legs",
-      "optionB": "Massaging the lower legs",
-      "optionC": "Filing down foot calluses",
-      "optionD": "Dipping the feet in paraffin",
+      "question": "Under Minnesota's scope rule, when may a nail technician massage a client's lower legs?",
+      "optionA": "Along with another nail service",
+      "optionB": "After extra massage training",
+      "optionC": "With the client's written consent",
+      "optionD": "With an esthetician supervising",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Nail technician services do not include waxing. They do include foot paraffin, filing calluses and massaging the lower legs.",
+      "explanation": "The scope rule allows massage of the hands, feet, and lower arms and legs in conjunction with another nail practice, such as trimming the toenails. It does not make extra training, written consent or an esthetician's supervision a condition.",
       "sourceQuestionId": "COSMOMN-GEN-004"
     }
   },
@@ -1800,14 +1800,14 @@
       "state": "MN",
       "questionId": "COSMOMN-LIC-003",
       "category": "mnLicensing",
-      "question": "How long after it expires can a Minnesota cosmetologist's license still be renewed?",
-      "optionA": "Up to 30 days",
-      "optionB": "Up to six months",
-      "optionC": "Up to one year",
-      "optionD": "Up to three years",
+      "question": "How long can a Minnesota cosmetologist's license be expired and still be renewed without retaking any exams?",
+      "optionA": "Less than 30 days",
+      "optionB": "Less than six months",
+      "optionC": "Less than one year",
+      "optionD": "Less than three years",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Once more than three years have passed since expiration, the license is not eligible for renewal.",
+      "explanation": "Once it has been expired three years or more, the licensee must pass the laws and rules test and a written practical exam again and pay the initial license fees.",
       "sourceQuestionId": "COSMOMN-LIC-003"
     }
   },
@@ -1841,7 +1841,7 @@
       "optionD": "Within thirty business days",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "The owner gives written notice within ten business days, then has 60 days to register a new manager.",
+      "explanation": "The owner gives written notice within ten business days. The salon has 60 days from the date of the change to register a new manager.",
       "sourceQuestionId": "COSMOMN-LIC-005"
     }
   },
@@ -2997,7 +2997,7 @@
       "optionD": "Bright green",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "Cutibacterium acnes glows orange-red under a Wood's lamp. A green glow points to Pseudomonas.",
+      "explanation": "Cutibacterium acnes glows orange-red under a Wood's lamp. Pseudomonas glows green, and some fungal infections glow light green.",
       "sourceQuestionId": "COSMOMN-PSK-001"
     }
   },

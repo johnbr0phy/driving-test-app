@@ -1,0 +1,1308 @@
+{
+  "author": "builder-nailtech-ks",
+  "novice": "ks-novice-reader",
+  "choices": "ks-choices-reader",
+  "reviewer": "ks-subject-reviewer",
+  "items": {
+    "NAILKS-LAW-001": {
+      "mistakes": {
+        "1": "Applies the 500 clock hours the same section sets for electrologists.",
+        "2": "Remembers the 650 hours that estheticians needed before the 2009 increase and gives it to manicurists.",
+        "3": "Gives the manicurist the 1,000 hours that Kansas requires of an esthetician."
+      },
+      "defence": "",
+      "revision": "a3cadf4db1b2f42aa20279976f3af0d3d66a157cd80df2bea524946efbcba732",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas manicurist school hour requirement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-LAW-002": {
+      "mistakes": {
+        "0": "Uses the 100 hour threshold that the rule sets for electrology students.",
+        "2": "Uses the 130 hour threshold that the rule sets for esthetics students.",
+        "3": "Uses the 320 hour threshold that the rule sets for cosmetology students."
+      },
+      "defence": "",
+      "revision": "f917b046d0db8160822290461c060af7a6606551e4b5594039a2f7affe577aae",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas training hours before working on the public.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-LAW-003": {
+      "mistakes": {
+        "0": "Counts two years from the issue date itself and overlooks the end-of-month rule.",
+        "1": "Knows the term runs from the month end but thinks a manicurist license lasts one year, as a salon license does.",
+        "3": "Thinks the license is annual and runs to its anniversary date."
+      },
+      "defence": "Two rules are combined here, a two year term and an end-of-month start, and each wrong date gets one of them wrong, so both have to be known.",
+      "revision": "584375c0c2c4e5ee50228e8e5cac3cd6b9679d26a0420810f99bf291f3561105",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas manicurist license term and month end expiry rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-004": {
+      "mistakes": {
+        "0": "Counts one year from the exact issue date instead of from the end of that month.",
+        "1": "Applies the two year term of a manicurist license to the salon license.",
+        "2": "Assumes a two year license that ends on the anniversary of its issue date."
+      },
+      "defence": "",
+      "revision": "c63191b7dfee29f1d619ddff9ef4320942fcfc66ad849445b77e3ec7fcb9b82a",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas salon license term and whether it ends on the issue date or month end.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-LAW-005": {
+      "mistakes": {
+        "1": "Thinks the penalty starts after one month, the late period the act gives to a school license.",
+        "2": "Mixes up the practitioner rule with the 60 day late period for a salon license.",
+        "3": "Assumes a full year must pass before a lapse is treated as a reinstatement."
+      },
+      "defence": "",
+      "revision": "e6c32cd2d3175e55349749060cfc4f4a25911951b07ee91fa5c1b397f904a2a0",
+      "novice": "knowledge",
+      "rule": "Must know after what lapse Kansas adds the $100 penalty.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKS-LAW-006": {
+      "mistakes": {
+        "0": "Assumes the usual one month grace period applies to a salon license.",
+        "2": "Assumes a three month grace period, longer than the statute gives a salon.",
+        "3": "Applies the six month late renewal period that belongs to a manicurist's personal license."
+      },
+      "defence": "",
+      "revision": "606e87657e8fcac92399e82cbebbf527a5830fc8762d1cf2eceea1b171f60361",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas late renewal window for a salon license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-007": {
+      "mistakes": {
+        "0": "Thinks the 20 hours of continuing education required of instructors apply to every manicurist.",
+        "1": "Assumes the board checks liability insurance before it renews a personal license.",
+        "3": "Assumes an employer has to certify that the manicurist is still working."
+      },
+      "defence": "Continuing education is the renewal condition most people expect, so the written renewal exam in the Kansas statute has to be known.",
+      "revision": "755d313198d5af5e11e5b7113ca1d171fcf1528d3826680762ec8b017f1a52db",
+      "novice": "knowledge",
+      "rule": "Must know what Kansas requires with a manicurist renewal.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-008": {
+      "mistakes": {
+        "0": "Thinks only about a quarter of the week may be worked away from the salon.",
+        "1": "Reverses the test and thinks a majority of hours may be off-site as long as some salon work continues.",
+        "2": "Thinks a manicurist needs to keep only a few salon hours to qualify for off-site work."
+      },
+      "defence": "",
+      "revision": "7abc1c2bd6a957d78a2e0c5d3ab076c41ac4ec10d322411a82e2746973c4a8ac",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas cap on off-site service hours for healthy clients; the four hour figures give no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-LAW-009": {
+      "mistakes": {
+        "1": "Remembers that house calls are allowed but overlooks that the statute also names the client's office.",
+        "2": "Assumes that once off-site work is allowed the client may choose any location.",
+        "3": "Assumes a hotel room counts as the client's temporary residence and that offices do not qualify."
+      },
+      "defence": "All four describe normal house-call arrangements, so the choice depends on knowing that the Kansas affidavit names residence or office and nothing else.",
+      "revision": "8a06fa5ac7d690de6de8f6b1f7c6f787b35ad6c62582178cdd707e402f4e9b92",
+      "novice": "knowledge",
+      "rule": "Must know which off-site places Kansas allows for healthy clients.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-LAW-010": {
+      "mistakes": {
+        "0": "Confuses the board's fine with the $100 penalty for reinstating a lapsed license.",
+        "2": "Assumes a personal license carries a lower limit, about half of the real one, because no salon owner is involved.",
+        "3": "Uses the $1,500 limit that applies to an unlicensed person."
+      },
+      "defence": "",
+      "revision": "00e57a1b55bca588c2bf1030bd316d91146735d7ad4107b9a73b196fc6cdb242",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas maximum fine per ground.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-011": {
+      "mistakes": {
+        "0": "Assumes the salon must post a written record that its disinfectant is changed daily.",
+        "1": "Assumes proof of insurance must hang beside the license.",
+        "3": "Assumes a consumer law makes the salon post its prices."
+      },
+      "defence": "Logs, insurance papers and price lists are often posted in salons, so the learner has to know which document the Kansas display statute adds.",
+      "revision": "925729e3f988feaae573a8e77c8fe6177ed912597cada934a4287d1d8af1ed3b",
+      "novice": "knowledge",
+      "rule": "Must know what else Kansas requires a salon to post.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKS-LAW-012": {
+      "mistakes": {
+        "0": "Assumes unlicensed practice gets the most serious misdemeanor class.",
+        "1": "Assumes unlicensed practice falls in the middle misdemeanor class.",
+        "2": "Thinks licensing breaches are only civil matters because the board can also assess a fine."
+      },
+      "defence": "",
+      "revision": "904d6dc86f75f5a767aa48c689243a4c43758447528f2c8a687bafacd80489a0",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas offense classification.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-013": {
+      "mistakes": {
+        "1": "Uses the $30 delinquent fee that belongs to a salon license.",
+        "2": "Takes the $50 renewal fee as the late fee.",
+        "3": "Adds the $100 penalty even though six months have not passed."
+      },
+      "defence": "",
+      "revision": "e2c0e60efeb70d818af7974f32c36fc6f3ab146a0dcb9a5d5d5dafec83f8ac36",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas delinquent fee amount; the dollar values give no cue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-014": {
+      "mistakes": {
+        "0": "Uses the 15 day limit for reporting the sale of a salon.",
+        "2": "Assumes the usual one month allowed for closing paperwork.",
+        "3": "Uses the 60 day period in which an expired salon license can still be renewed."
+      },
+      "defence": "",
+      "revision": "b86b8defca537da19dbe18e0224350f59de5d026285aed60e34bd7b9ccfb68af",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas license surrender deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-015": {
+      "mistakes": {
+        "0": "Uses the 10 day limit for surrendering the license of a closed salon.",
+        "1": "Assumes the board gives a month and a half to report a sale.",
+        "3": "Thinks the new owner can simply be named on the next renewal form."
+      },
+      "defence": "",
+      "revision": "ff6e788a763371a9450e9ff3df0024c41f3c72502a51e507b5265cd669fe0a39",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas notice period after a salon sale.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-LAW-016": {
+      "mistakes": {
+        "0": "Assumes health-type inspections must happen twice a year.",
+        "1": "Thinks an inspection has to come with every yearly renewal of the salon license.",
+        "2": "Assumes a longer cycle because a complaint can bring an inspector at any time."
+      },
+      "defence": "Six months to three years are all common inspection cycles, so the two year limit in the Kansas rule has to be known.",
+      "revision": "70c1c37e9d70a88fe5a7953d443c57b8aebf9c3be133570e24daf267b1ae4d21",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas routine inspection interval.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKS-LAW-017": {
+      "mistakes": {
+        "1": "Assumes inspectors keep office hours that end at 5 p.m.",
+        "2": "Assumes a standard nine to five workday for state inspectors.",
+        "3": "Remembers the 6 p.m. end but thinks the window opens at the usual salon opening time of 9 a.m."
+      },
+      "defence": "",
+      "revision": "25a445b04daadba03370f7a4aa149b6da724d09b1a25d33c79f38f047b52b043",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas inspection hours for an unattended salon; the four time ranges are equally plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-018": {
+      "mistakes": {
+        "0": "Assumes the application is due within the first week of class.",
+        "2": "Assumes a student has a full month to file.",
+        "3": "Assumes the application can wait until the student is close to working on the public."
+      },
+      "defence": "",
+      "revision": "225c24f1f23d89a64139eb26006345168da99f2d2cb369b88edccac5a33b2b18",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas apprentice application deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-019": {
+      "mistakes": {
+        "0": "Thinks the person who does the work earns the fee and the school only supervises.",
+        "1": "Thinks the apprentice may collect a fee as long as the school does too.",
+        "3": "Thinks student services must be free because no licensed person performs them."
+      },
+      "defence": "",
+      "revision": "d474004cda5e8459f6a58f2c98b6f981b2fb91b43f42c1fba7ac1f00833246dc",
+      "novice": "knowledge",
+      "rule": "Must know Kansas lets the school but not the apprentice charge; 'neither' stays plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-LAW-020": {
+      "mistakes": {
+        "0": "Confuses the full requirement with the 100 clock hour instructor-in-training course.",
+        "1": "Uses the 350 hours of the basic manicurist course.",
+        "2": "Uses the 450 hour route meant for a person without the year of practice."
+      },
+      "defence": "",
+      "revision": "db86fceeeaee28f46a65efe49d9f97b116d231ad7f5b9f60354ddb4115729691",
+      "novice": "knowledge",
+      "rule": "Must know Kansas instructor training hours for a manicurist with one year of practice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-LAW-021": {
+      "mistakes": {
+        "1": "Thinks foot work ends at the sole and does not reach the ankle joint.",
+        "2": "Assumes the lower-leg massage often given in a pedicure is part of the legal definition.",
+        "3": "Assumes a pedicure legally covers the whole lower leg up to the knee."
+      },
+      "defence": "",
+      "revision": "b61a9aa952f18cfda8a2a235cad90389135e0618e8383f2ca61ccb50f3c4510a",
+      "novice": "knowledge",
+      "rule": "Must know how far up the leg Kansas's manicurist definition goes.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-022": {
+      "mistakes": {
+        "0": "Thinks skin care is a health service licensed by another agency.",
+        "2": "Thinks electric needle hair removal is medical work outside the cosmetology act.",
+        "3": "Thinks tattooing is regulated only by local health departments."
+      },
+      "defence": "",
+      "revision": "9142ef9288ea1e97723a46c7f2c719f2f00b5b421c6655a2bc751ab5d62f1bc3",
+      "novice": "knowledge",
+      "rule": "Must know which occupations the Kansas cosmetology act covers; electrologist, barber and tattoo artist could each be outside.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-LAW-023": {
+      "mistakes": {
+        "0": "Has the age right but thinks senior status needs a 20 year career.",
+        "1": "Assumes senior status starts at the common retirement age of 65.",
+        "3": "Assumes both the retirement age of 65 and a 20 year career are needed."
+      },
+      "defence": "",
+      "revision": "1f1926785618995227905c3dde65355ee502a9378a5843fb84715cb15dd31619",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas age and licensed years for senior status.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKS-LAW-024": {
+      "mistakes": {
+        "0": "Assumes the usual minimum working and driving age of 16 is enough.",
+        "1": "Assumes a professional license requires legal adulthood at 18.",
+        "2": "Assumes a license to work on the public requires age 21."
+      },
+      "defence": "",
+      "revision": "c1bdcc2e0112adcb83111921b59b42415d08958917fb9a5bc9439382e3745c37",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas minimum licensing age.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-LAW-025": {
+      "mistakes": {
+        "1": "Applies the one month limit commonly linked to the lowest class of misdemeanor.",
+        "2": "Assumes a middle misdemeanor term of six months applies.",
+        "3": "Assumes every misdemeanor can bring up to a year in jail."
+      },
+      "defence": "Each option is a real misdemeanor limit somewhere, so the specific 10 to 90 day range in the Kansas cosmetology act has to be known.",
+      "revision": "a47ad82ee45e3dd070b1db2d4fbd473a28bf1086483091fe68017134eda45e14",
+      "novice": "knowledge",
+      "rule": "Must know the statutory maximum jail term.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-001": {
+      "mistakes": {
+        "0": "The learner believes the contaminated waste is bagged as soon as the wound is covered, when the Kansas rule puts double-bagging last, after equipment and surfaces are cleaned and disinfected.",
+        "2": "The learner believes gloves go on or are changed after the wound is covered, when the Kansas rule lists gloves as the second step, before the cut is cleaned, and lists no later change of gloves.",
+        "3": "The learner believes a salon blood exposure must be recorded for the state board as part of the procedure, when the Kansas blood exposure steps include no log or report."
+      },
+      "defence": "The options-only reader picked the key from knowledge (tag K), not from a wording cue. All four options are plausible follow-up actions of similar length, and gloves, disinfecting and double-bagging are all real steps in K.A.R. 28-24-3(d), so choosing needs their order. The novice reader also tagged the item as knowledge, and the blind reader chose double-bagging for lack of that order.",
+      "revision": "ec59c398805b2abb201c7567fa4614a7bf9d2972cb94281ffe4f28d1868d064f",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas rule's order of blood exposure steps, that is, which action follows cleaning and covering the cut. Disinfecting what the blood touched, putting on fresh gloves, bagging the used cotton and logging the exposure all sound like reasonable next steps, so neither wording nor common sense singles one out.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-SAFE-002": {
+      "mistakes": {
+        "0": "Thinks one bag is enough as long as the bin has a lid.",
+        "1": "Thinks anything with blood on it has to go in the sharps container.",
+        "3": "Thinks the sharps container replaces the need for a second bag."
+      },
+      "defence": "The options pair two bagging choices with two containers, so the learner must know both the double-bag step and that sharps containers are only for sharp items.",
+      "revision": "9c2ec7619cf5d17000ccd2eb50153ea239fab0ee2645e1c629e0e6cbfc2e30e2",
+      "novice": "knowledge",
+      "rule": "Must know Kansas wants double bagging; the single and double pairs with closed receptacle stay open to a beginner.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKS-SAFE-003": {
+      "mistakes": {
+        "0": "Pictures a small portable water jug as enough for hand washing.",
+        "1": "Assumes half of the required volume is enough because nail services use little water.",
+        "2": "Adds the water tank and the equal holding tank together and takes the total as the water minimum."
+      },
+      "defence": "",
+      "revision": "798b2dfa9572ff22f8eefd8363cdc619ccaf861c495d746fc0e78ab80f3523b4",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas minimum potable tank size for mobile salons; the gallon values give no cue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-004": {
+      "mistakes": {
+        "1": "Confuses changing the solution with the need to disinfect tools after every client.",
+        "2": "Thinks a clear solution can safely be used for a second day.",
+        "3": "Thinks a solution keeps its strength for a week unless it looks dirty."
+      },
+      "defence": "",
+      "revision": "65798eb7c4466aac25477ce861bbf66dc1b488c0ca845998e060a8ca833e6689",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires the solution changed daily; after every client is a strong lure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-SAFE-005": {
+      "mistakes": {
+        "0": "Thinks bleach acts almost at once, so a short dip is enough.",
+        "2": "Thinks half of the required contact time is enough for a metal tool.",
+        "3": "Assumes a longer soak is required because nippers can touch blood."
+      },
+      "defence": "Contact times of 2, 5, 10 and 30 minutes all appear on real product labels, so the time fixed by the Kansas bleach rule has to be known.",
+      "revision": "f5cd36e773f764fdbdf130a0d60f44c3d22f9bfdf687fc902d919634cb4f596b",
+      "novice": "knowledge",
+      "rule": "Must know the bleach immersion time.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-SAFE-006": {
+      "mistakes": {
+        "0": "Thinks tools go straight from the soak to a towel so the disinfectant keeps working.",
+        "1": "Thinks alcohol is needed to finish the disinfection after the soak.",
+        "3": "Reverses the order and puts detergent cleaning after disinfection."
+      },
+      "defence": "",
+      "revision": "38aecc85d1e5be671cb46f92193d463c73d160b36cf9d567d42fbef4189ed7ea",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas step after soaking; rinsing and air drying both plausible as next.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-007": {
+      "mistakes": {
+        "0": "Thinks a towel-lined tray keeps used tools separate enough during a busy day.",
+        "1": "Thinks dropping dirty tools straight into disinfectant is a safe place to store them.",
+        "2": "Thinks a sealed pouch is for holding dirty tools as well as clean ones."
+      },
+      "defence": "Dropping used nippers straight into the disinfectant is a common salon habit, so the learner has to know that cleaning comes first and that the rule names a labeled, covered container.",
+      "revision": "77ca2e8715d39a14f17ab64d10707a311a9bbb841fcae6da85e7942cea201446",
+      "novice": "knowledge",
+      "rule": "Must know where Kansas holds used implements before cleaning; solution and covered container both sound right.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-SAFE-008": {
+      "mistakes": {
+        "1": "Relies on the maker's label, which the definition says does not matter.",
+        "2": "Thinks roughness is what prevents cleaning, although metal files are rough and can be disinfected.",
+        "3": "Thinks contact with blood or broken skin is what makes a tool single-use."
+      },
+      "defence": "The word disposable on a package looks like the obvious test, so the learner has to know that Kansas looks at porosity and ignores the maker's label.",
+      "revision": "6949eec2fd37e669aa40f3c887e51d8468f7c2fcc6847919c8f72e408d6aaa2f",
+      "novice": "knowledge",
+      "rule": "Must know Kansas defines single use by porosity rather than labeling or contact with broken skin.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SAFE-009": {
+      "mistakes": {
+        "0": "Thinks cutting tools near the cuticle are banned along with razor-type callus tools.",
+        "2": "Thinks electric files are banned because they can injure the nail.",
+        "3": "Thinks roll-on wax is banned because the roller touches the skin."
+      },
+      "defence": "",
+      "revision": "c4fcd8841f092e9908533ef441354c882b284f4b975ab35362b56d976ac63c1d",
+      "novice": "knowledge",
+      "rule": "Must know which tool Kansas bans in nail salons.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-010": {
+      "mistakes": {
+        "0": "Thinks the board can approve a salon to keep the chemical.",
+        "1": "Thinks only applying it to nails is banned, so a stored bottle is legal.",
+        "3": "Thinks the danger is only the vapor and that ventilation makes it legal."
+      },
+      "defence": "Most people know MMA is restricted in use, so the learner has to know that the Kansas rule goes further and bans simply having it.",
+      "revision": "2cd4979e3b1c7ebe8010ed51207ebb95f78eeb98a99ef4844ccf3b9576869187",
+      "novice": "knowledge",
+      "rule": "Must know whether Kansas bans possession, use only, or permits with conditions.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-011": {
+      "mistakes": {
+        "0": "Thinks fungus needs a separate product, so the definition would not cover it.",
+        "1": "Thinks viruses are too hard to kill for an ordinary salon disinfectant.",
+        "2": "Misreads the technical word bactericidal and does not see that bacteria are covered."
+      },
+      "defence": "The learner has to know the three -cidal claims in the Kansas definition and that spores are killed by sterilization, not disinfection.",
+      "revision": "090315c75a47bd0ce669f9cb20a48d1de213fecefae6ed8237f8fdf3e012eb08",
+      "novice": "knowledge",
+      "rule": "Must know disinfectant definitions leave out spores.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-SAFE-012": {
+      "mistakes": {
+        "1": "Applies the total immersion rule for nonelectrical tools to an electrical device.",
+        "2": "Thinks an alcohol wipe of the outside counts as disinfection.",
+        "3": "Thinks ultraviolet light disinfects an electrical tool without any liquid."
+      },
+      "defence": "",
+      "revision": "d59a2e96d456a11ddeee2822c65151d28f1f2d2a276b410d28b62a0a424497e5",
+      "novice": "knowledge",
+      "rule": "Must know Kansas asks for saturating the client-contact part; wiping with alcohol remains plausible after ruling out immersion.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-SAFE-013": {
+      "mistakes": {
+        "0": "Trusts the name of the cabinet, although the rule rejects ultraviolet light.",
+        "2": "Thinks the small bead heaters once common in salons are an accepted form of dry heat.",
+        "3": "Knows chemical vapor units from dental offices and assumes the salon rule accepts them."
+      },
+      "defence": "",
+      "revision": "95929e3b4d83582a1d3b6064580b1f096b03952435d4deeacd5d8123e226ba7c",
+      "novice": "knowledge",
+      "rule": "Must know which sterilizer Kansas accepts.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKS-SAFE-014": {
+      "mistakes": {
+        "0": "Thinks of the restroom as the shared area most likely to spread infection.",
+        "1": "Thinks the towel warmer must be treated because the client may have used a towel.",
+        "3": "Thinks the dispensary must be treated because products came from there."
+      },
+      "defence": "",
+      "revision": "48383d8da05409444a7b4ee7c52a742a2ca03b765539c900f4198923b5e1096f",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas fungus rule names the restroom (or which other area it names); all four areas are plausible.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SAFE-015": {
+      "mistakes": {
+        "0": "Assumes the concentration must be proved with strips, as in food service.",
+        "1": "Assumes the daily change has to be recorded in a log.",
+        "2": "Thinks proof of purchase shows that an approved product is in use."
+      },
+      "defence": "Test strips and change logs are real requirements in other trades, so the learner has to know that Kansas asks for the original labeled container.",
+      "revision": "0b52cf56c08b6c71f2e51c9f0fc1dd9cb4947deeead309d3d4837ef3e5064faf",
+      "novice": "knowledge",
+      "rule": "Must know Kansas requires the manufacturer labeled container rather than a log or test strips.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SAFE-016": {
+      "mistakes": {
+        "1": "Uses the upper steam autoclave time for dry heat.",
+        "2": "Thinks the higher temperature cuts the dry-heat time to half an hour.",
+        "3": "Pairs 340 degrees with the time meant for 320 degrees."
+      },
+      "defence": "The 20 and 120 minute options are both real times in the same rule, so the learner has to match the time to dry heat and to 340 degrees.",
+      "revision": "84454a65fc3524006af350fe38ae99286bb8a6092097bc297a4c5f8771a1855e",
+      "novice": "knowledge",
+      "rule": "One has to know the time Kansas pairs with 340 F dry heat; 20, 30, 60 and 120 minutes all look like sterilization times.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-SAFE-017": {
+      "mistakes": {
+        "0": "Applies the after-every-client rule for instruments to the towel warmer.",
+        "2": "Thinks the heat keeps the cabinet clean enough for a weekly wipe.",
+        "3": "Treats the warmer as an appliance that only needs monthly maintenance."
+      },
+      "defence": "Tools are done after every client and many appliances weekly, so the daily figure given for towel warmers has to be known.",
+      "revision": "4f46d57ef79651ac7910729f5cb9358c1415db260d659e642cad1040b0afa75d",
+      "novice": "knowledge",
+      "rule": "Must know the Kansas towel warmer disinfection frequency.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-SAFE-018": {
+      "mistakes": {
+        "0": "Thinks the granular layer, where cells begin to die, is the working limit.",
+        "1": "Thinks the clear layer of the palms and soles is the surface layer being treated.",
+        "3": "Confuses the lowest layer, where cells divide, with the outermost one."
+      },
+      "defence": "All four are Latin names of epidermal layers, so the learner has to know which one is the dead outer layer.",
+      "revision": "5220e230fb00f581cf2d8b7ef69f155857f94fdb5356dac8bb0dd6de4042c5a8",
+      "novice": "knowledge",
+      "rule": "Must know the stratum corneum is the outermost layer named by the Kansas rule.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKS-INF-002": {
+      "mistakes": {
+        "0": "Mixes up the two prefixes and thinks staphylo means a chain when it means a cluster.",
+        "1": "Thinks a pair is the start of a chain and picks diplococci.",
+        "2": "Thinks four cells in a row make a chain, although a tetrad is a square group of four."
+      },
+      "defence": "",
+      "revision": "68a1bb3061b8e8301a17d4abdc41ededea2a7789257fcfbd4774fd72dfd0bd93",
+      "novice": "knowledge",
+      "rule": "Diplo- (two) and tetrad (four) can be ruled out from the prefixes, but one still has to know that strepto- means chains and staphylo- means clusters.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-019": {
+      "mistakes": {
+        "1": "Confuses bacilli with cocci, the round bacteria.",
+        "2": "Confuses bacilli with spirilla, the corkscrew bacteria.",
+        "3": "Confuses bacilli with vibrios, the comma-shaped bacteria."
+      },
+      "defence": "All four are real bacterial shapes, so the learner has to know that the word bacilli names the rods.",
+      "revision": "07d77d61e8d61955831f19a2756f3508bada41ed1c0846486dfd949a3916b651",
+      "novice": "knowledge",
+      "rule": "Must know bacilli are rod-shaped.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-020": {
+      "mistakes": {
+        "0": "Reverses the two feeding terms and gives the one for living tissue.",
+        "2": "Assumes every microbe that feeds on tissue causes disease.",
+        "3": "Confuses how an organism feeds with how a germ is carried between hosts."
+      },
+      "defence": "",
+      "revision": "17cfbaa4f7864f1affb8bd83e600a5ff2d471300f1d5220313346325086e008b",
+      "novice": "knowledge",
+      "rule": "Must know the term saprophyte versus parasite, pathogen and vector.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-021": {
+      "mistakes": {
+        "0": "Thinks fungi such as yeast are the hardest microbes to kill on a tool.",
+        "1": "Confuses vegetative cells, the active growing form, with the resting spore form.",
+        "3": "Thinks the outer envelope protects a virus from disinfectant, although it makes the virus easier to kill."
+      },
+      "defence": "Envelope sounds protective and vegetative sounds dormant, so the learner has to know that the endospore is the resistant form.",
+      "revision": "eee60ed56b4b65eee151b866998e285506d1849b6d8b1ef01d7cbd349d45eeb0",
+      "novice": "knowledge",
+      "rule": "Must know bacterial endospores resist ordinary disinfection.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKS-SAFE-022": {
+      "mistakes": {
+        "0": "Thinks making one's own antibodies must count as natural immunity.",
+        "1": "Thinks a shot delivers ready-made antibodies.",
+        "2": "Confuses vaccination with the antibodies a baby gets from its mother."
+      },
+      "defence": "",
+      "revision": "68d1b75d08bee8f4e5c0288e2a80fcca3c34add1912eb4eeed158c58ae2a69d9",
+      "novice": "knowledge",
+      "rule": "Must know a vaccine gives artificial active immunity.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SAFE-023": {
+      "mistakes": {
+        "1": "Takes the common name literally and thinks a worm lives under the skin.",
+        "2": "Confuses ringworm with scabies, which a mite causes.",
+        "3": "Assumes a contagious skin rash is bacterial, like impetigo."
+      },
+      "defence": "The common name points straight at a worm, so the learner has to know that ringworm is a fungal infection.",
+      "revision": "2d963e8a252eadfeac57dfa95e165831d23afb9bffa164cb1e9140fcdd61e002",
+      "novice": "knowledge",
+      "rule": "Must know ringworm is a fungus despite its name.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-024": {
+      "mistakes": {
+        "0": "Thinks the virus dies once the blood dries.",
+        "2": "Thinks an overnight wait makes a surface safe.",
+        "3": "Overestimates survival and thinks a table stays infectious for a month."
+      },
+      "defence": "",
+      "revision": "032a390a592d02d6a64c6b282e9370fa90c0787549e69eaa6407624ce4989502",
+      "novice": "knowledge",
+      "rule": "Must know hepatitis B survives at least 7 days on surfaces.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-025": {
+      "mistakes": {
+        "0": "Confuses routine vaccination with urgent care after an exposure.",
+        "1": "Assumes the employer has about a month to arrange the vaccine.",
+        "3": "Assumes the vaccine can wait until a three month trial period ends."
+      },
+      "defence": "Each period is one that employers really use for new staff, so the 10 working day limit in the federal rule has to be known.",
+      "revision": "272644b106014fa50b8072fd533e179520faf0c9165948bf94ff52ec21ff412f",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 10 working day hepatitis B vaccine offer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-DIS-011": {
+      "mistakes": {
+        "0": "Thinks athlete's foot is viral because it spreads easily on wet floors.",
+        "1": "Does not recognize that mycosis in the name means a fungal disease.",
+        "2": "Thinks the blisters and crusts of impetigo are viral, like cold sores."
+      },
+      "defence": "All four are contagious skin or nail conditions seen in salons, so the learner has to know the cause of each one.",
+      "revision": "5d7c0273aed44b3687557cd5a5c64e9550cf1c56bcec515c77ef2e4d2f08d4f5",
+      "novice": "knowledge",
+      "rule": "Must know plantar warts are viral while the others are fungal or bacterial.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-SAFE-026": {
+      "mistakes": {
+        "1": "Confuses scabies with pediculosis, which is caused by lice.",
+        "2": "Thinks a burrowing skin parasite must be a tick.",
+        "3": "Thinks itchy red bumps come from flea bites."
+      },
+      "defence": "Lice, ticks and fleas also cause itching or live on people, so the learner has to know which parasite burrows and causes scabies.",
+      "revision": "216a8d5ff310348260ba223b108c254af32cb0cd6f69bf420879483f1889469b",
+      "novice": "knowledge",
+      "rule": "Must know scabies is caused by a mite.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SAFE-027": {
+      "mistakes": {
+        "0": "Uses vector for anything that moves germs, although it means a living transmitter.",
+        "2": "Thinks any dirty item that holds germs is a reservoir.",
+        "3": "Applies the word carrier to a tool, although it means an infected person without symptoms."
+      },
+      "defence": "Vector, reservoir and carrier are all infection terms that sound right for a dirty tool, so the learner has to know that the lifeless object is the fomite.",
+      "revision": "a16da26dbaf2ea416d819e86ca4fe95281e8debc68e7504f417cb32668e7eac8",
+      "novice": "knowledge",
+      "rule": "Must know the term fomite for a contaminated object.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-SAFE-028": {
+      "mistakes": {
+        "0": "Thinks the discoloration is a viral nail infection.",
+        "1": "Thinks anything green growing under a nail must be mold.",
+        "3": "Thinks the damp space under a lifted nail grows yeast that turns green."
+      },
+      "defence": "The everyday link between green and mold misleads people, so the learner has to know that a bacterium makes the pigment.",
+      "revision": "9a27a3aafd2e6735c35a2cc0e12ffd2b7425c48558245bae7a4d8f6326e0cdde",
+      "novice": "knowledge",
+      "rule": "Must know green nail syndrome is caused by Pseudomonas, a bacterium; the green colour tempts a beginner toward mold.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-029": {
+      "mistakes": {
+        "0": "Thinks any salt-like chemical name on a label is a quat, although this one is bleach.",
+        "1": "Thinks alcohol is the active ingredient that makes a spray a quat.",
+        "2": "Thinks a peroxide product is one of the quats."
+      },
+      "defence": "",
+      "revision": "c92203152904a27b47a139c2bdf2a37d962622039d8091640bd938583837eced",
+      "novice": "knowledge",
+      "rule": "Has to know that benzalkonium chloride is a quaternary ammonium compound; neither 'quat' nor the stem points to that name over the other disinfectant chemicals.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SAFE-030": {
+      "mistakes": {
+        "1": "Thinks a mild dilution is chosen so that skin and tools are not damaged.",
+        "2": "Thinks equal parts of alcohol and water are the standard mix.",
+        "3": "Thinks pure alcohol kills the most germs, although it works less well without water."
+      },
+      "defence": "Most beginners expect the strongest alcohol to work best, so the learner has to know that water improves its action and that about 70% is used.",
+      "revision": "a2c772dbea00340e6a6c06631b5c7d712237398d9c0fb6a67f96f3e1a3cf3dee",
+      "novice": "knowledge",
+      "rule": "Must know about 70 percent alcohol is the usual disinfecting strength.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SAFE-031": {
+      "mistakes": {
+        "0": "Turns to first aid because a spill feels like an emergency.",
+        "2": "Turns to exposure controls because gloves are needed for the cleanup.",
+        "3": "Thinks the reactivity section covers what to do when liquid monomer gets loose."
+      },
+      "defence": "",
+      "revision": "a5bb823a5d398293ae295fbd069fd95d673b71b3eeaad7becc620599cd555ba4",
+      "novice": "knowledge",
+      "rule": "Must know SDS section numbering, with accidental release in Section 6.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKS-SAFE-032": {
+      "mistakes": {
+        "0": "Thinks any figure about ignition belongs under fire fighting.",
+        "1": "Thinks flash point is listed with the flammability warning.",
+        "3": "Thinks flash point appears with the safe storage temperature."
+      },
+      "defence": "",
+      "revision": "173e825694d154f96fa3eaf02360637b89188e49576fc2d71e907b5f1f7e2c20",
+      "novice": "knowledge",
+      "rule": "Must know flash point sits under physical and chemical properties; fire-fighting measures is a strong lure.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-SAFE-033": {
+      "mistakes": {
+        "0": "Reverses the two OSHA words and takes danger as the milder one.",
+        "1": "Remembers caution from pesticide labels, where it marks lower toxicity.",
+        "2": "Thinks notice, used on workplace signs, is also a chemical label word."
+      },
+      "defence": "",
+      "revision": "422c0637675b6b2489e513cfc734160e05cad9c63a4b5b99c3b4a24abf11bae6",
+      "novice": "knowledge",
+      "rule": "Must know OSHA uses only Danger and Warning, with Warning the lesser; Caution is a lure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SAFE-034": {
+      "mistakes": {
+        "1": "Thinks no label is needed as long as the same person finishes the bottle.",
+        "2": "Thinks the exemption lasts a full day instead of the shift.",
+        "3": "Thinks immediate use means only the service being given at that moment."
+      },
+      "defence": "",
+      "revision": "58fb89ef21d8397f57a168a383d5201cf244bae2083e8f8ba1e407074441ef8b",
+      "novice": "knowledge",
+      "rule": "Must know the OSHA immediate use exemption ends with the work shift.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SAFE-035": {
+      "mistakes": {
+        "0": "Thinks a disinfectant is registered as a cleaner because it is sold beside soaps.",
+        "2": "Thinks EPA registers disinfectants as general industrial chemicals.",
+        "3": "Thinks the hazard warnings on the label mean it is registered as a hazardous substance."
+      },
+      "defence": "",
+      "revision": "5818ef0a5151f96f85e0f23518eecb7528e17d17ff21add12e75a77c9d97e4d6",
+      "novice": "knowledge",
+      "rule": "Must know EPA registers disinfectants as pesticides, which is counterintuitive.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-SAFE-036": {
+      "mistakes": {
+        "0": "Thinks of the table and towels nearby and picks ordinary combustibles.",
+        "1": "Thinks C stands for chemicals.",
+        "3": "Thinks the last letter marks the most dangerous fires, such as solvents."
+      },
+      "defence": "The letters give no hint of their meaning, so the learner has to know that liquids are Class B and electrical fires Class C.",
+      "revision": "23741a3184d4bd97568713d460a3abc3a11d9f1db1f9fed104fc5702ac8c3196",
+      "novice": "knowledge",
+      "rule": "Must know flammable liquid fires are Class B.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SAFE-037": {
+      "mistakes": {
+        "0": "Thinks a quick rinse is enough once the sting fades.",
+        "1": "Thinks five minutes of rinsing removes a corrosive primer.",
+        "2": "Overestimates and thinks medical help should wait for a very long rinse."
+      },
+      "defence": "",
+      "revision": "ea5cc08885d1f5f07001540defc1212b21f269ac9afb593799301f3c5ceccfda",
+      "novice": "knowledge",
+      "rule": "Must know the MedlinePlus eye flushing time of 15 minutes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-SAFE-038": {
+      "mistakes": {
+        "1": "Thinks any long-term health effect such as an allergy takes the health hazard symbol.",
+        "2": "Thinks a skin reaction is the same as skin corrosion.",
+        "3": "Thinks an allergy is a poisoning and picks the toxicity symbol."
+      },
+      "defence": "",
+      "revision": "ab77088d5de1742a4d8d720f93db74a8d1a9d55d9f47e1772bd9b983eb6e40a8",
+      "novice": "knowledge",
+      "rule": "Must know OSHA puts skin sensitizers under the exclamation mark while the health hazard pictogram covers respiratory sensitizers; the name 'Health hazard' is a tempting wrong pick.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-TOOL-001": {
+      "mistakes": {
+        "0": "Swaps the two sides and gives the fine grit the job of taking down length.",
+        "2": "Thinks fine grit is smooth enough to polish the nail to a shine.",
+        "3": "Thinks the fine side is meant to file off old polish."
+      },
+      "defence": "Shortening is the first job people link with an emery board, so the learner has to know that it belongs to the coarse side and shaping and beveling to the fine side.",
+      "revision": "3cad0d7b9985eeaddab11f201c24ce7c356fded24133cb8ba9e9ccf2598cd8e7",
+      "novice": "knowledge",
+      "rule": "Must know the fine side is used to shape and bevel; buffing to a shine is a strong lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-TOO-004": {
+      "mistakes": {
+        "0": "Thinks the knife trims loose skin, although it lifts cuticle from the nail plate.",
+        "1": "Thinks the hoof stick removes skin, although it only pushes the cuticle back.",
+        "3": "Thinks scissors made for cutting nails are also the tool for hangnails."
+      },
+      "defence": "Knife, nipper and scissors all sound able to cut skin, so the learner has to know which one is made for hangnails.",
+      "revision": "e3b9d05b06a75169731ed499bcb91bb3eeb7c083645b6b52ffc2e90b0d270fe9",
+      "novice": "knowledge",
+      "rule": "Must know hangnails are trimmed with a cuticle nipper rather than scissors or knife.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-TOOL-002": {
+      "mistakes": {
+        "0": "Thinks a few minutes of circulation is enough because the jets move the liquid fast.",
+        "1": "Thinks the piping of a jetted spa needs double the time used for tools.",
+        "2": "Thinks the after-client cycle takes as long as a deep clean."
+      },
+      "defence": "Different foot spa instructions give different run times, so the learner has to know the 10 minutes fixed by the Kansas rule for a spa used without a liner.",
+      "revision": "e71de90d224cc2eba9cd013a05adc4581073f36f6edb1c68c317b8fe41d4d139",
+      "novice": "knowledge",
+      "rule": "Must know the circulation time for a foot spa without a liner.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-TOOL-003": {
+      "mistakes": {
+        "1": "Thinks nippers may be sprayed because their spring and joint could rust.",
+        "2": "Thinks a smooth metal pusher is easy enough to spray clean.",
+        "3": "Thinks tweezers are small and low risk, so a spray is enough."
+      },
+      "defence": "",
+      "revision": "83b21d2cf92da8a7289d4b07fbc530c9d1d38e42ce4d5083e0bb146a332b0802",
+      "novice": "knowledge",
+      "rule": "One has to know the Kansas spray exception for shears; a beginner cannot tell from the names which metal tool is exempt from immersion.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-TOOL-004": {
+      "mistakes": {
+        "0": "Thinks the band that causes sunburn is the one used in the lamp.",
+        "2": "Confuses nail lamps with germicidal lamps, which use UV-C.",
+        "3": "Thinks the lamp hardens gel with heat instead of ultraviolet light."
+      },
+      "defence": "Three of the four options are ultraviolet or lamp-related bands, so the learner has to know which one cures gel.",
+      "revision": "bbd1b13650056060e1ee7cbe91113c57a1685f00d9e3c3a18d7b54672af47e25",
+      "novice": "knowledge",
+      "rule": "Must know nail lamps emit UV-A.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-TOOL-005": {
+      "mistakes": {
+        "0": "Knows the orange stick eases back cuticles but forgets that its tip is cotton-wrapped wood.",
+        "1": "Thinks the cuticle knife has a soft end for pushing.",
+        "3": "Thinks a metal pusher is covered with rubber to protect the nail."
+      },
+      "defence": "",
+      "revision": "eae322b249603bb4d27e3f8a1b93e52d46f7211be695534f3a35295aea04cc85",
+      "novice": "knowledge",
+      "rule": "Must know a hoof stick is the rubber tipped tool.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-CHEM-001": {
+      "mistakes": {
+        "0": "Thinks each step down the scale doubles the acidity.",
+        "1": "Reads the number 5 in the question as the multiplier.",
+        "2": "Counts two tenfold steps instead of one."
+      },
+      "defence": "Reading the scale as evenly spaced numbers leads to wrong options, so the learner has to know that one pH step is a tenfold change.",
+      "revision": "9ee7a5926a2eb086ef0f54e0bfb569694d56c197ec1b000fc8243294e4620cc7",
+      "novice": "knowledge",
+      "rule": "Must know the pH scale is logarithmic with tenfold steps.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-CHM-019": {
+      "mistakes": {
+        "1": "Thinks glue sets because air reacts with it.",
+        "2": "Confuses nail glue with gel that cures under a lamp.",
+        "3": "Thinks the glue dries like polish as its solvent evaporates."
+      },
+      "defence": "",
+      "revision": "9f1c8e8f32bd4f56cd585a2ccbd572a3144f05833b14c328fd7c711270f9c480",
+      "novice": "knowledge",
+      "rule": "Must know cyanoacrylate cures on contact with moisture.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-CHEM-002": {
+      "mistakes": {
+        "0": "Confuses the film former with the solvent, such as ethyl acetate.",
+        "2": "Confuses the film former with the plasticizer that keeps polish flexible.",
+        "3": "Confuses the film former with the suspending agent that stops pigment settling."
+      },
+      "defence": "Each wrong option is a real job of another polish ingredient, so the learner has to know which job belongs to nitrocellulose.",
+      "revision": "ac4f89c9b00d95c81edef722bc0ce2f66fd9d077a6bdb2c8b9d4446d3c9ce3de",
+      "novice": "knowledge",
+      "rule": "Must know nitrocellulose is the film former.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-CHEM-003": {
+      "mistakes": {
+        "0": "Mixes up methacrylic acid with the methacrylate polymer in acrylic powder.",
+        "1": "Thinks tip glue contains the acid because it bonds quickly to skin.",
+        "3": "Thinks a remover must be acidic to break the bond."
+      },
+      "defence": "Several of these products irritate skin and the names acid and methacrylate sound alike, so the learner has to know that the acid is in primer.",
+      "revision": "7763de84332539dc3c3c2f65cb007fb7d7753c3190ac86a084dbd5d690b0db19",
+      "novice": "knowledge",
+      "rule": "Must know primer may contain methacrylic acid.",
+      "pick": 2,
+      "why": "K"
+    },
+    "NAILKS-CHEM-004": {
+      "mistakes": {
+        "0": "Thinks peroxide works as a solvent in polish remover.",
+        "1": "Thinks peroxide is what makes fingernail glue set.",
+        "2": "Confuses it with formalin, which the table lists for nail hardener."
+      },
+      "defence": "",
+      "revision": "6fcb573d94aad8dc25c5a32c87e84a98aa606a5254931cdbb71427aed638132e",
+      "novice": "knowledge",
+      "rule": "Must know benzoyl peroxide is listed for artificial nail powder.",
+      "pick": 1,
+      "why": "G"
+    },
+    "NAILKS-CHEM-005": {
+      "mistakes": {
+        "1": "Thinks an additive is needed to keep the monomer from evaporating in the dish.",
+        "2": "Confuses the accelerator with a plasticizer.",
+        "3": "Confuses the accelerator with an ultraviolet absorber that limits yellowing."
+      },
+      "defence": "",
+      "revision": "f25832d1eec0598fd6663014f9d54152aaa501f2caec66c26ac27ec97323ffd0",
+      "novice": "knowledge",
+      "rule": "Must know DMPT is the accelerator in monomer.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKS-STR-002": {
+      "mistakes": {
+        "0": "Thinks the white half moon is the start of the nail bed.",
+        "2": "Confuses the lunula with the cuticle fold that lies next to it.",
+        "3": "Confuses the base of the nail with the skin under the free edge."
+      },
+      "defence": "",
+      "revision": "c3361065dd87cb7ea1b15777a0a31e870d4728bd134b66af1e69fd485b06e4c5",
+      "novice": "knowledge",
+      "rule": "Must know the lunula is the visible part of the matrix.",
+      "pick": 3,
+      "why": "K"
+    },
+    "NAILKS-ANAT-001": {
+      "mistakes": {
+        "0": "Mixes up the similar names and gives the term for nail biting.",
+        "1": "Mixes up the similar names and gives the term for split or brittle nails.",
+        "3": "Confuses overgrowth with the term for white spots."
+      },
+      "defence": "",
+      "revision": "ceef5354fe93340b8149a28e2a2d0562101b82f6b29acf600664ce8f50e43817",
+      "novice": "knowledge",
+      "rule": "Must know the term onychauxis among similar nail terms.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SVC-001": {
+      "mistakes": {
+        "0": "Reverses the direction and files outward toward the corners.",
+        "1": "Thinks a sawing stroke is acceptable because it is faster.",
+        "2": "Thinks filing toward the cuticle follows the growth of the nail."
+      },
+      "defence": "Outward, inward and sawing strokes all look workable on a nail, so the learner has to know the corner-to-center direction.",
+      "revision": "d5bfe87f50fe7a4556cc848683c9f053168d2bd4f1fa38fd8be7d12928b0a136",
+      "novice": "knowledge",
+      "rule": "One has to know to file from each corner toward the center; the reversed direction and the other strokes look equally likely.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SVC-002": {
+      "mistakes": {
+        "1": "Thinks the massage relaxes the client before the soak.",
+        "2": "Forgets that massage cream would spoil the bond of the color and puts it after base coat.",
+        "3": "Thinks the massage should come as soon as the soak has softened the skin."
+      },
+      "defence": "",
+      "revision": "03a9b730a1f256f2c249512777238ad36c3df035788904f23d901e7febb318a6",
+      "novice": "knowledge",
+      "rule": "Must know where hand massage falls in the basic manicure sequence.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SVC-003": {
+      "mistakes": {
+        "0": "Thinks corners are rounded by filing down on them from above.",
+        "2": "Thinks the shape is made by narrowing the side walls, which would weaken the nail.",
+        "3": "Thinks the flat tip has to be rounded in the middle."
+      },
+      "defence": "",
+      "revision": "c2c92d5d7deb383e066c237e19e9d03862af800dafd5f521773e35724b0495b5",
+      "novice": "knowledge",
+      "rule": "Must know the filing sequence for a squoval.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SVC-004": {
+      "mistakes": {
+        "0": "Thinks buffing the surface closes the layers at the edge.",
+        "1": "Thinks the base coat is what seals the filed edge.",
+        "3": "Thinks cream seals the edge by adding moisture."
+      },
+      "defence": "Buffing and base coat both sound like ways to seal a nail, so the learner has to know what beveling does to the free edge.",
+      "revision": "b335763dfe487c7fc1c7c9641c32b065c5a018af58a9f12d2ea817324efd0ba2",
+      "novice": "knowledge",
+      "rule": "Must know beveling is the step said to seal the free edge layers.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SVC-005": {
+      "mistakes": {
+        "0": "Thinks a dry plate gives better control of the blade.",
+        "1": "Thinks oil is what protects the plate from the blade.",
+        "2": "Thinks the plate should be smoothed before the cuticle is lifted."
+      },
+      "defence": "",
+      "revision": "27e6bf992e31af2b5d12b6d6ee718920f2210308751b30994db6d731dded7b34",
+      "novice": "knowledge",
+      "rule": "Must know the plate is kept damp under a cuticle knife.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-SVC-006": {
+      "mistakes": {
+        "1": "Thinks a nick closes well enough in a couple of hours.",
+        "2": "Thinks several days are needed for shaved skin to recover.",
+        "3": "Thinks the skin needs a full week without shaving."
+      },
+      "defence": "Every waiting time offered is reasonable for shaved skin, so the learner has to know the 24 hours the dermatology academy gives.",
+      "revision": "ef6856f6d95c6e7832de8db36da0c9fac3224b2f8b69a2b008152b2182d7e20a",
+      "novice": "knowledge",
+      "rule": "Must know the AAD interval for shaving before a pedicure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-SVC-007": {
+      "mistakes": {
+        "0": "Thinks lotion on the soles is banned because it makes them slippery.",
+        "2": "Thinks cracked heels should be kept dry in a client with diabetes.",
+        "3": "Thinks lotion around the ankles harms circulation."
+      },
+      "defence": "The learner has to know that trapped moisture between the toes is the risk, since dry soles and heels are where lotion helps.",
+      "revision": "81b2df63467b7cf6b95105fc22b186ef782550d3665aba10196698e42cbe8055",
+      "novice": "knowledge",
+      "rule": "Must know the diabetic foot care advice to keep lotion from between the toes.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-SVC-008": {
+      "mistakes": {
+        "0": "Thinks hair removal should come first so the soak can soothe the skin.",
+        "1": "Thinks both services can be given at once to save time.",
+        "3": "Thinks one night is enough for waxed skin to close."
+      },
+      "defence": "",
+      "revision": "86a7220494b3bb30ea2af61d1e2c8281ea40742e7cb2c0e224435837fa9b020b",
+      "novice": "knowledge",
+      "rule": "Must know EPA guidance puts waxing after the soak rather than before or on an earlier day.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-SVC-009": {
+      "mistakes": {
+        "0": "Judges the wax like hot water, by whether steam is visible.",
+        "1": "Thinks the mineral oil separates when the wax has cooled.",
+        "2": "Reverses the change, since wax is clear when it is melted and hot."
+      },
+      "defence": "Steam and clear wax both sound like temperature signs, so the learner has to know that wax starts to set as a film on the surface.",
+      "revision": "9d57e6960b3d55ce2b18c221cf7bc271f4760f5190505dfc7ca77b0c5ac05bf5",
+      "novice": "knowledge",
+      "rule": "One has to know the sign paraffin has cooled enough to dip; a surface film is guessable from candle wax, but steam stopping or oil floating still compete.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKS-SVC-010": {
+      "mistakes": {
+        "1": "Thinks each layer should overlap the last one to seal it.",
+        "2": "Thinks the layers should end at the same line to look even.",
+        "3": "Thinks more skin should be covered with every dip."
+      },
+      "defence": "Overlapping the last layer seems the natural way to seal it, so the learner has to know that this traps warm wax underneath.",
+      "revision": "bc043c272a2dcd34fbe3b418b5d620ed284353dbf50001482cb1c8debbdaa5f8",
+      "novice": "knowledge",
+      "rule": "Must know each dip stops just below the previous line.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SVC-011": {
+      "mistakes": {
+        "0": "Confuses kneading with the gliding strokes that open a massage.",
+        "2": "Confuses kneading with rhythmic tapping.",
+        "3": "Confuses kneading with deep circular rubbing."
+      },
+      "defence": "",
+      "revision": "b4dd00c0ecbb5d1c8c44792cd8f4c446c5c525bf923e35b74980774350a39ad1",
+      "novice": "knowledge",
+      "rule": "Must know petrissage is the term for kneading.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-MAN-012": {
+      "mistakes": {
+        "0": "Thinks small repeated thumb movements are a vibration.",
+        "1": "Thinks any deep pressure with the thumbs is kneading.",
+        "3": "Thinks any movement across the back of the hand is a gliding stroke."
+      },
+      "defence": "",
+      "revision": "3f43c6a2a05a46dec4ba6177b001d7072536015253c2816e252b10c2975147e8",
+      "novice": "knowledge",
+      "rule": "One has to know the massage terms and that deep circular thumb rubbing is friction, not petrissage or effleurage.",
+      "pick": 3,
+      "why": "S"
+    },
+    "NAILKS-SVC-012": {
+      "mistakes": {
+        "0": "Thinks a hand massage ends where the hand does.",
+        "1": "Thinks the strokes stop halfway up the forearm at a rolled-up sleeve.",
+        "2": "Thinks the whole arm is massaged in a manicure."
+      },
+      "defence": "The wrist, forearm and elbow are all natural stopping points, so the learner has to know how far the manicure massage goes.",
+      "revision": "7678a77f67a498110eb19c610ce029a5d2e06f531692ffd9eb62e2f8f91174ed",
+      "novice": "knowledge",
+      "rule": "Must know manicure effleurage extends to the elbow; several stopping points are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "NAILKS-SVC-013": {
+      "mistakes": {
+        "1": "Confuses them with the lengthwise ridges common in older nails.",
+        "2": "Confuses the grooves with white bands, which are a color change.",
+        "3": "Confuses them with pigmented streaks that run along the nail."
+      },
+      "defence": "The name lines says nothing about direction, color or depth, so the learner has to know that they are ridges across the nail.",
+      "revision": "a3f8c09188853d2252041622eea908172c9c291ef4075a354157314bec10b278",
+      "novice": "knowledge",
+      "rule": "Must know Beau's lines are grooves or ridges running across the nail; the term 'lines' does not show direction or colour among the four looks.",
+      "pick": 0,
+      "why": "S"
+    },
+    "NAILKS-SVC-014": {
+      "mistakes": {
+        "0": "Confuses folding the ends with the next step, where the rubber pusher smooths wrinkles.",
+        "2": "Thinks a firm metal edge is needed to crease the tissue.",
+        "3": "Thinks tweezers are used to tuck in the thin tissue."
+      },
+      "defence": "The rubber pusher is used in the very next step and tweezers handle tissue well, so the learner has to know which tool makes the fold.",
+      "revision": "584d65ad8de580631ecd6856a98e82a05ab47194675665e7c0166fc3c331f006",
+      "novice": "knowledge",
+      "rule": "One has to know which implement tucks mending tissue under the free edge; both pushers, the orangewood stick and tweezers are all believable.",
+      "pick": 1,
+      "why": "S"
+    },
+    "NAILKS-SVC-015": {
+      "mistakes": {
+        "0": "Thinks gel comes off almost as fast as regular polish.",
+        "1": "Thinks gel must soak for most of an hour because a lamp hardened it.",
+        "3": "Confuses gel polish with thicker enhancements that take much longer to soak."
+      },
+      "defence": "Soak times differ by product, so the learner has to know the roughly 15 minutes given for gel polish in acetone and foil.",
+      "revision": "9df4d436080c1ae391c02a8382894abbb8faf6d33a5308bc1bb338626a4d9d18",
+      "novice": "knowledge",
+      "rule": "Must know the AAD soak time for gel polish removal.",
+      "pick": 2,
+      "why": "G"
+    },
+    "NAILKS-SVC-016": {
+      "mistakes": {
+        "0": "Thinks lower UV output must mean a slower cure.",
+        "1": "Thinks an LED lamp cures faster because it gives off more UV.",
+        "2": "Thinks LED lamps are both weaker at curing and higher in UV."
+      },
+      "defence": "",
+      "revision": "518e441de7889ece77136539944bf34f5c425ca417c4e0494845d93b6204139d",
+      "novice": "knowledge",
+      "rule": "Must know LED lamps emit a narrower UV output and cure faster.",
+      "pick": 0,
+      "why": "K"
+    },
+    "NAILKS-SVC-017": {
+      "mistakes": {
+        "1": "Thinks acrylic dries like polish as a solvent evaporates.",
+        "2": "Confuses liquid-and-powder acrylic with gel, which needs a lamp.",
+        "3": "Confuses acrylic with cyanoacrylate glue, which moisture sets off."
+      },
+      "defence": "",
+      "revision": "2d2bd21a09ad2522bb6aaba816d15720cb66dae2f890874d1894bf5138f566d1",
+      "novice": "knowledge",
+      "rule": "Must know liquid and powder cures by polymerization on its own, unlike gel, polish or glue.",
+      "pick": 1,
+      "why": "K"
+    },
+    "NAILKS-SVC-018": {
+      "mistakes": {
+        "0": "Confuses the separation with a fungal nail infection.",
+        "2": "Mixes up the similar name for nail biting.",
+        "3": "Confuses lifting of the plate with inflammation of the skin around the nail."
+      },
+      "defence": "",
+      "revision": "63825e5862ede6289bd9ed5569dff290586734d6660e1587d99f7929e9478a4a",
+      "novice": "knowledge",
+      "rule": "One has to know that nail-plate separation is onycholysis; the four 'onych' or nail-disease terms cannot be told apart without the vocabulary.",
+      "pick": 0,
+      "why": "G"
+    },
+    "NAILKS-SVC-019": {
+      "mistakes": {
+        "0": "Thinks acidic primer soaks through the plate and eats away the nail bed.",
+        "1": "Thinks a covered nail stops growing and then loosens.",
+        "3": "Thinks curing shrinkage pulls the nail off its bed."
+      },
+      "defence": "Primer damage and curing shrinkage are both believable causes, so the learner has to know that the strength of the bond is the reason.",
+      "revision": "d0859421c2ddc547f509dca159d1f87d0b948743fb63c185224e88172852c56d",
+      "novice": "knowledge",
+      "rule": "Must know the reason given for lifting is that the adhesive bond is stronger than the nail to bed attachment.",
+      "pick": 2,
+      "why": "S"
+    },
+    "NAILKS-CON-011": {
+      "mistakes": {
+        "0": "Thinks the gap shows within days and has to be filled each week.",
+        "1": "Thinks a fill can wait until the gap is wide, about a month and a half.",
+        "2": "Thinks artificial nails last a whole season between visits."
+      },
+      "defence": "Nail growth is slow and salons advertise different intervals, so the learner has to know the 2 to 3 week fill cycle.",
+      "revision": "9c6b819fff61caf8b7b1497961afa5a4153e0125c0104ca6c34062551f8a0edb",
+      "novice": "knowledge",
+      "rule": "Must know the usual fill interval of two to three weeks.",
+      "pick": 3,
+      "why": "K"
+    }
+  }
+}

@@ -17,3 +17,4 @@ import "./states/esthetician-al";
 import "./states/esthetician-ar";
 import "./states/esthetician-nv";
 import "./states/esthetician-ks";
+import "./states/esthetician-in";

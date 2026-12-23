@@ -1,0 +1,2524 @@
+{
+  "bank": "data/contractor-business-law-ut-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-ut/sources.md",
+  "items": {
+    "CBLUT-UTORG-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A DBA registration lasts three years.",
+          "url": "https://le.utah.gov/xcode/Title42/Chapter2/C42-2_2026050620261001.pdf",
+          "edition": "Utah Code Title 42, Chapter 2, version effective October 1, 2026",
+          "locator": "42-2-204(1)(a)",
+          "quote": "registration is effective for three years after the day on which a person registers as a D.B.A."
+        },
+        {
+          "claim": "Renewal opens 60 days before expiration.",
+          "url": "https://le.utah.gov/xcode/Title42/Chapter2/C42-2_2026050620261001.pdf",
+          "edition": "Utah Code Title 42, Chapter 2, version effective October 1, 2026",
+          "locator": "42-2-204(1)(b)",
+          "quote": "A D.B.A. may renew a D.B.A. registration beginning 60 days before the day on which the period described in Subsection (1)(a) expires."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db323a2c2c553fc0288e3c2f701d33a4bed09f011d2830bfe46123799e7c9a9c",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "42-2-204(1)(a), in force since October 1, 2026, makes a DBA registration effective for three years, so 1, 2 and 5 years are wrong. Subsection (1)(b) gives the 60-day renewal window in the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title42/Chapter2/C42-2_2026050620261001.pdf": "729af2f1d9f330b9025cab8b294b06669d58a28549164457ad2395d2fd263f6f"
+      }
+    },
+    "CBLUT-UTORG-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Distributions before dissolution are in equal shares among members.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 20, version effective October 1, 2026",
+          "locator": "16-20-404(1)",
+          "quote": "Any distributions made by a limited liability company before the limited liability company's dissolution and winding up must be in equal shares among members"
+        },
+        {
+          "claim": "The chapter governs where the operating agreement does not provide for a matter.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 20, version effective October 1, 2026",
+          "locator": "16-20-107",
+          "quote": "To the extent the operating agreement does not"
+        },
+        {
+          "claim": "The gap rule: the chapter governs a matter the operating agreement does not cover.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 20, version effective October 1, 2026",
+          "locator": "16-20-107(2)",
+          "quote": "does not provide for a matter described in Subsection (1), this chapter governs the matter"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10000/2",
+          "result": "5,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "10000/2",
+          "result": "5,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "73471777cd3db740cf1d021699d8d91ac9200be5ea79a967f89ab85802890577",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "16-20-404(1) requires pre-dissolution distributions in equal shares among members and 16-20-107(2) applies it when the agreement is silent. Capital plays no part, so the 80/20, blended and all-to-one splits fail. Half of $10,000 is $5,000.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title16/Chapter20/C16-20_2026050620261001.pdf": "85358d56894990a6d51cd4d83b484d016412840598d396c5010e668544bd1e95"
+      }
+    },
+    "CBLUT-UTORG-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A report more than 60 days late is a ground for administrative dissolution.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter1A/C16-1a_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 1a, version effective October 1, 2026",
+          "locator": "16-1a-602(2)",
+          "quote": "deliver to the division for filing an annual report not later than 60 days after the day on which the"
+        },
+        {
+          "claim": "The six-month period is for unpaid fees, taxes, interest or penalties.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter1A/C16-1a_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 1a, version effective October 1, 2026",
+          "locator": "16-1a-602(1)",
+          "quote": "pay a fee, tax, interest, or penalty that the division requires, within six months"
+        },
+        {
+          "claim": "These are grounds on which the state may dissolve the entity administratively.",
+          "url": "https://le.utah.gov/xcode/Title16/Chapter1A/C16-1a_2026050620261001.pdf",
+          "edition": "Utah Code Title 16, Chapter 1a, version effective October 1, 2026",
+          "locator": "16-1a-602",
+          "quote": "The division may bring an action to dissolve a domestic filing entity administratively if the domestic filing entity fails to"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ee7d92160d107ebf8d7607614b3c5ef82b3ea9e6de677f220965f7052b0f47c9",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "16-1a-602(2) makes an annual report not delivered within 60 days after it is due a ground for dissolution, which excludes 30 and 90 days. Six months belongs to unpaid fees, taxes, interest or penalties in (1), as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title16/Chapter1A/C16-1a_2026050620261001.pdf": "d6d367a818fc2a308140c7897c250acc751e56dcea6c49a28235b41d0010bd1e"
+      }
+    },
+    "CBLUT-ORG-006": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "An LLC elects C corporation status on Form 8832 and S status on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "File Form 8832 to elect classification as a C corporation. File Form 2553 to elect classification as an S corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e4eaec3ae23fb3bb0c156452adec7661e92f32fdc7b3cf31035431ff5416663",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Publication 3402 says to file Form 8832 for C corporation classification and Form 2553 for S classification. Forms 1065 and 1120 are returns, not elections, so only Form 8832 fits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLUT-UTLIC-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Contractor applicants need two years of full-time paid experience.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-302, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-302(1)(e)(ii)(A)",
+          "quote": "two years full-time paid employment experience in the construction industry"
+        },
+        {
+          "claim": "The 2027 text keeps two years.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S203_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-203, version effective January 1, 2027",
+          "locator": "58-55-203(1)(f)(i)",
+          "quote": "two-years' full-time, paid employment experience in the construction industry"
+        },
+        {
+          "claim": "An elevator contractor applicant needs three years as an elevator mechanic.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-302, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-302(1)(e)(v)(E)",
+          "quote": "satisfactory evidence of three years experience as an elevator mechanic"
+        },
+        {
+          "claim": "The 2027 text keeps three years for elevator contractors.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S203_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-203, version effective January 1, 2027",
+          "locator": "58-55-203(8)(e)",
+          "quote": "provide satisfactory evidence of three-years' experience as an elevator mechanic"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f4ca1831a46d604cd0f88e1b8687d0d7c846b8f0729d3eb506494865d90be40d",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-302(1)(e)(ii)(A) and the 2027 58-55-203(1)(f)(i) both require two years of full-time paid construction experience. Three years applies to elevator mechanic experience in (v)(E), and no text supports one or four. Normally covers the building inspector alternative in (2)(a).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302_2025050720250507.pdf": "1e136c816e9b2d34affd897aae327e8babb7682665fa1561999a61ca5e046a25",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S203_2026050620270101.pdf": "2596a183ee9633ea7df6c8caf3c88d5d893b61bf74ce6ba3e5e1b96f4f96d391"
+      }
+    },
+    "CBLUT-UTLIC-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Contractors complete six hours in each two-year cycle.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302.5_2026050620260506.pdf",
+          "edition": "Utah Code 58-55-302.5, version effective May 6, 2026 (repealed January 1, 2027)",
+          "locator": "58-55-302.5(1)(a)",
+          "quote": "complete six hours of approved continuing education during each two-year renewal cycle"
+        },
+        {
+          "claim": "The 2027 text keeps six hours.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S204_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-204, version effective January 1, 2027",
+          "locator": "58-55-204(1)",
+          "quote": "a contractor shall complete six hours of continuing education"
+        },
+        {
+          "claim": "At least three hours are live, in class.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-303b(1)",
+          "quote": "A minimum of three hours shall consist of live in-class attendance"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8c03de3c349229b404edf0bec54c146665eaddafdb0f054251935a39aca766d4",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-302.5(1)(a) sets six hours for each two-year cycle and 58-55-204(1) keeps it in 2027. R156-55a-303b(1) makes at least three hours live, which explains the 3-hour option; 12 and 16 have no support.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302.5_2026050620260506.pdf": "6d590d5a178cfcf41eefbd630de772b752b43b63ab259e9b5a8204657b7efefd",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S204_2026050620270101.pdf": "2b33cf8004b19402672747688fe564ccd8bc75b24961a63cfce2290c1ef558b2",
+        "https://adminrules.utah.gov/Rule/284": "0989f5f08441031e10d12dca6a9fed58eba1aeef15ca575fb1f52e3c5710cb9c"
+      }
+    },
+    "CBLUT-UTLIC-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Written notice is due within 10 days.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-304, version as amended in 2004 (superseded January 1, 2027)",
+          "locator": "58-55-304(6)",
+          "quote": "the licensee shall notify the division in writing within 10 days after cessation of association or employment"
+        },
+        {
+          "claim": "The 2027 text keeps 10 days.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-107, version effective January 1, 2027",
+          "locator": "58-55-107(8)(a)",
+          "quote": "the contractor shall notify the division in writing within 10 days after the day on which the association ceases"
+        },
+        {
+          "claim": "A replacement qualifier is due within 60 days.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-304, version as amended in 2004 (superseded January 1, 2027)",
+          "locator": "58-55-304(6)",
+          "quote": "The licensee shall replace the original qualifier with another individual qualifier within the 60-day period"
+        },
+        {
+          "claim": "The 2027 text keeps the 60-day replacement period.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-107, version effective January 1, 2027",
+          "locator": "58-55-107(8)(c)",
+          "quote": "does not replace the qualifier who ceases association with another qualifier within the 60-day period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ef267cb9117467ed12182d92df0e8d81c8755e75a7313e8f938a1854ccb28a1a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-304(6) and the 2027 58-55-107(8)(a) both require written notice within 10 days after the qualifier leaves. The 60 days are for the replacement, and 30 and 45 days do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf": "adbbf352f57cf06c9d49aef7c6612ebabdaf8502a1455814bc4db564af9aea34",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf": "b1af0d3a56bd6f84b7c831757ac6a73e913d960bf0892191a682ea35937247a5"
+      }
+    },
+    "CBLUT-UTLIC-004": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "With notice, the license remains in force for 60 days.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-304, version as amended in 2004 (superseded January 1, 2027)",
+          "locator": "58-55-304(6)",
+          "quote": "If notice is given, the license shall remain in force for 60 days after the date of cessation"
+        },
+        {
+          "claim": "The 2027 text keeps 60 days.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-107, version effective January 1, 2027",
+          "locator": "58-55-107(8)(b)",
+          "quote": "If notice is given, the contractor's license shall remain in force for 60 days after the day on which the association ceases."
+        },
+        {
+          "claim": "Without a replacement the license is suspended.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-304, version as amended in 2004 (superseded January 1, 2027)",
+          "locator": "58-55-304(6)",
+          "quote": "within the 60-day period or the license shall be automatically suspended"
+        },
+        {
+          "claim": "The 2027 text also suspends the license.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-107, version effective January 1, 2027",
+          "locator": "58-55-107(8)(c)",
+          "quote": "The division shall suspend the contractor's license if the contractor does not replace the qualifier"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cb0ac39e38a775f167f43b889bf51e7ed3b94b085a03e9086f6d0fb644fa1085",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "With notice given, 58-55-304(6) and 58-55-107(8)(b) keep the license in force for 60 days after the association ends, followed by suspension. Ten days is only the notice deadline, and 30 and 45 have no support.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf": "adbbf352f57cf06c9d49aef7c6612ebabdaf8502a1455814bc4db564af9aea34",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf": "b1af0d3a56bd6f84b7c831757ac6a73e913d960bf0892191a682ea35937247a5"
+      }
+    },
+    "CBLUT-UTLIC-005": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The exemption covers jobs under $7,000 including labor and materials.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(h)(i)",
+          "quote": "with a contracted or agreed value of less than $7,000, including both labor and materials"
+        },
+        {
+          "claim": "The 2027 text keeps $7,000.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-110, version effective January 1, 2027",
+          "locator": "58-55-110(2)(n)",
+          "quote": "a total cost of less than $7,000 including labor, material, and changes to the agreed upon work"
+        },
+        {
+          "claim": "Above $3,000 the person files about insurance.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(h)(ii)(H)",
+          "quote": "if the total value of the project is greater than $3,000, the person shall file with the division"
+        },
+        {
+          "claim": "The insurance is public liability insurance.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(h)(ii)(H)(I)",
+          "quote": "public liability insurance in coverage amounts and form established by division rule"
+        },
+        {
+          "claim": "The 2027 text keeps the $3,000 insurance step.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-110, version effective January 1, 2027",
+          "locator": "58-55-110(3)(a)",
+          "quote": "If the total value of the project under Subsection (2)(n) is greater than $3,000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31ce27346bef84d7c9cd578ab2f60d897915abd242d3591df476254bb7d3707b",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-305(1)(h)(i) exempts improvement of a building below $7,000 with labor and materials, and 58-55-110(2)(n) keeps that figure. $3,000 only triggers the insurance affirmation in (H); a deck is outside the excluded trades. $1,000 and $5,000 have no support.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf": "1b864a844987d356c84713b68504c06584b0b2e1b3fbc5ad5052113787d6f9e2",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf": "779f20ad8550036cf27c9e8321293db29386d0ee4805e6cf400822a5437e199f"
+      }
+    },
+    "CBLUT-UTLIC-006": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A sole owner may build one residence a year and three in five years.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(d)(i)",
+          "quote": "no more than one residential structure per year on the sole owner's property and no more than three residential structures per five years on the sole owner's property"
+        },
+        {
+          "claim": "The 2027 text keeps both limits.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-110, version effective January 1, 2027",
+          "locator": "58-55-110(2)(p)(i)(A)",
+          "quote": "more than one residential structure per year on the sole owner's property and no more than three residential structures per five years on the sole owner's property"
+        },
+        {
+          "claim": "The use must be noncommercial and nonpublic.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(d)(i)",
+          "quote": "for the sole owner's noncommercial, nonpublic use"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb1db45c6c4e47fac1dbe37c992c8bdb815f052fbd6fc8b0bfd142c911386302",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-305(1)(d)(i) caps a sole owner at one residence a year and three in five years, repeated in 58-55-110(2)(p). The stem asks for the five-year maximum, so 1, 2 and 5 fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf": "1b864a844987d356c84713b68504c06584b0b2e1b3fbc5ad5052113787d6f9e2",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf": "779f20ad8550036cf27c9e8321293db29386d0ee4805e6cf400822a5437e199f"
+      }
+    },
+    "CBLUT-UTLIC-007": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The limits are three stories above ground and 20,000 square feet.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S102_2026050620261001.pdf",
+          "edition": "Utah Code 58-55-102, version effective October 1, 2026 (repealed January 1, 2027)",
+          "locator": "58-55-102(42)",
+          "quote": "commercial construction of not more than three stories above ground and not more than 20,000 square feet"
+        },
+        {
+          "claim": "The 2027 text keeps both limits.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S202_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-202, version effective January 1, 2027",
+          "locator": "58-55-202(11)(a)(iii)",
+          "quote": "three stories or less above ground and does not exceed 20,000 square feet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6eea2ad11a6dc94a144c348d53fb323a67e4a89fdecefd33c0fb6ef8bc0373ab",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-102(42) and 58-55-202(11)(a)(iii) allow commercial work up to three stories and 20,000 square feet, both inclusive. Four stories breaks the height limit; 24,000 and 30,000 square feet break the area limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S102_2026050620261001.pdf": "5aa86677840fb0d5c0efbc19c5cfd0ed2c15427b81ad26e7042790ff45fc0168",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S202_2026050620270101.pdf": "bd7be51146ea5fd1db28a1feb4f3789915bda23b8093e87682cb4dbe3038acaa"
+      }
+    },
+    "CBLUT-UTLIC-008": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The contractor must prove licensure when the contract was made and when the claim arose.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S604_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-604, version as amended in 2008 (superseded January 1, 2027)",
+          "locator": "58-55-604",
+          "quote": "was appropriately licensed when the contract sued upon was entered into, and when the alleged cause of action arose"
+        },
+        {
+          "claim": "The 2027 text keeps both times.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S210_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-210, version effective January 1, 2027",
+          "locator": "58-55-210",
+          "quote": "the contractor held the required license: (1) when entering into the contract; and (2) when the cause of action arose"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ffb6931db3d015ea749a7ac895afcc0c9d2788cdfc8b9440c9611c5e6743d30",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-604 requires proof of licensure when the contract was entered into and when the cause of action arose; 58-55-210 keeps both. Finishing work, filing suit and bidding are not among the statutory dates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S604_1800010118000101.pdf": "9ad0f5ae4a958e535b72d52d1afb8684990b90b77d53a5e2b93a1935d4cf52d6",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S210_2026050620270101.pdf": "843098ff9270d0f9a94b35164137616230f4a5351090319954a9631cbf79e354"
+      }
+    },
+    "CBLUT-UTLIC-009": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Licensees need $1,000,000 per incident and $2,000,000 in total.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-302d(1)(a)(i)",
+          "quote": "coverage amounts of at least $1,000,000 for each incident and $2,000,000 in total"
+        },
+        {
+          "claim": "The coverage lasts for the whole license.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-302d(1)(a)(iv)",
+          "quote": "that is in force for the entire duration of licensure"
+        },
+        {
+          "claim": "The exempt person needs $3,000,000 in total.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-305a(1)(c)(i)(B)",
+          "quote": "coverage amounts of at least $1,000,000 for each incident and $3,000,000 in total"
+        },
+        {
+          "claim": "That filing is for projects between $3,000 and $7,000.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-305a(1)",
+          "quote": "with a value greater than $3,000 but less than $7,000"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3a6c718f5a5e35d1adea5d2c99c3af33b6cbfee147a968127580962f2ebd69ef",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "R156-55a-302d(1)(a)(i) sets $1,000,000 per incident and $2,000,000 in total for a license. $3,000,000 is the total in R156-55a-305a for exempt persons on $3,000 to $7,000 projects; $1 million is below the minimum and $5 million is above it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://adminrules.utah.gov/Rule/284": "0989f5f08441031e10d12dca6a9fed58eba1aeef15ca575fb1f52e3c5710cb9c"
+      }
+    },
+    "CBLUT-UTLIC-010": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The check covers the qualifier and holders of at least 10%.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-302, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-302(1)(e)(vii)",
+          "quote": "individual qualifier and each individual with at least a 10% voting interest in the business entity shall: (A) consent to, and complete, a criminal background check"
+        },
+        {
+          "claim": "The 2027 text keeps 10%.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S203_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-203, version effective January 1, 2027",
+          "locator": "58-55-203(9)(a)",
+          "quote": "The qualifier and each individual holding at least a 10% voting interest shall: (i) consent to and complete a criminal background check"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "558e6213898b70f068d6b6d247086153e10f126f271901651a6ec660df5ba5c8",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-302(1)(e)(vii) and 58-55-203(9)(a) require the check from the qualifier and each individual with at least a 10% voting interest. A higher threshold of 20, 25 or 50% would leave out covered owners.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S302_2025050720250507.pdf": "1e136c816e9b2d34affd897aae327e8babb7682665fa1561999a61ca5e046a25",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S203_2026050620270101.pdf": "2596a183ee9633ea7df6c8caf3c88d5d893b61bf74ce6ba3e5e1b96f4f96d391"
+      }
+    },
+    "CBLUT-UTEST-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Bid security is at least 5% of the bid.",
+          "url": "https://le.utah.gov/xcode/Title63G/Chapter6A/C63G-6a_1800010118000101.pdf",
+          "edition": "Utah Code Title 63G, Chapter 6a, as amended through the 2026 General Session",
+          "locator": "63G-6a-1102(1)",
+          "quote": "Bid security in an amount equal to at least 5% of the amount of the bid shall be required for all competitive bidding for construction contracts."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000*0.05",
+          "result": "20,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*0.05",
+          "result": "20,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "5fe96baa2178c545bd961251f2f4a2b8448280d274a68d872f7c08ddb368eca4",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "63G-6a-1102(1) sets bid security for construction at no less than 5% of the bid. I recomputed 5% of $400,000 as $20,000; the others are 2%, 10% and 20%.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title63G/Chapter6A/C63G-6a_1800010118000101.pdf": "bc022f735346558e41687bac574c368d08fe761d690f50ea2aae9efe1efebd65"
+      }
+    },
+    "CBLUT-EST-011": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The contractor has 72 hours after notice to agree in writing.",
+          "url": "https://le.utah.gov/xcode/Title63G/Chapter6A/C63G-6a_1800010118000101.pdf",
+          "edition": "Utah Code Title 63G, Chapter 6a, as amended through the 2026 General Session",
+          "locator": "63G-6a-1003(4)(a)(ii)",
+          "quote": "agrees, in writing, to meet the low bid within 72 hours after notification that the resident contractor is a preferred resident contractor"
+        },
+        {
+          "claim": "No contract with another bidder until 72 hours pass.",
+          "url": "https://le.utah.gov/xcode/Title63G/Chapter6A/C63G-6a_1800010118000101.pdf",
+          "edition": "Utah Code Title 63G, Chapter 6a, as amended through the 2026 General Session",
+          "locator": "63G-6a-1003(4)(c)",
+          "quote": "may not enter into a contract with any other bidder for the construction until 72 hours have elapsed after notification to the preferred resident contractor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eaf14fc3e63edb449bb6215af8062b2a52d32230d264fc15348b0c46c52481c4",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "63G-6a-1003(4)(a)(ii) requires written agreement to meet the low bid within 72 hours after notification, and (4)(c) stops another award until then. The 24-hour, 5-day and 10-day choices are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title63G/Chapter6A/C63G-6a_1800010118000101.pdf": "bc022f735346558e41687bac574c368d08fe761d690f50ea2aae9efe1efebd65"
+      }
+    },
+    "CBLUT-UTEST-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Gross profit margin is revenue above cost of sales, divided by revenue.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "Taking our example from CBS, net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        },
+        {
+          "claim": "A percentage markup is applied to cost and added to it.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "with the percent markup expressed as a decimal. The price of the item after the markup is retail price=cost+ markup"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "90000/0.75",
+          "result": "120,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000/0.75",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000*1.25",
+          "result": "112,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c53811febfa132a8247bfbef0ab0fafe18b915d254ce4acd58cfa30634b3c032",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "OpenStax computes gross margin as sales less cost, divided by sales, so cost is 75% of price. I recomputed 90,000 / 0.75 = 120,000, a $30,000 margin on it being 25%. $112,500 is a 25% markup; the other prices give 36% and 75% margins.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca",
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5"
+      }
+    },
+    "CBLUT-UTEST-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A variation over 15 percent allows an equitable adjustment on demand.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-211-18.pdf",
+          "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
+          "locator": "48 CFR 52.211-18",
+          "quote": "varies more than 15 percent above or below the estimated quantity, an equitable adjustment in the contract price shall be made upon demand of either party"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed2725944977a9312e308bea6fdbf9362f955aa3324eccb7becbf7a9fecf4a68",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "FAR 52.211-18 allows an equitable adjustment on demand when quantity varies more than 15 percent above or below the estimate. A variation of 3, 5 or 10 percent does not reach the trigger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-211-18.pdf": "8d63304232e71e7f8385a27ed13f1d2fb11dd160ef67f50e0b7a7b37c3c332cf"
+      }
+    },
+    "CBLUT-UTEST-004": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The employer pays 6.2% Social Security and 1.45% Medicare tax for 2026.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 9, Tax rates and the social security wage base limit",
+          "quote": "tax rate is 6.2% (amount withheld) each for the employer and employee (12.4% total). The social security wage base limit is $184,500. The tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40*1.0765",
+          "result": "43.06",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "6.2+1.45",
+          "result": "7.65",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "40*1.0765",
+          "result": "43.06",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "212445dbc40b8c90b7d3de4bdedb32968ee288adffa8ebc899917d5e0f7a3f8c",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Publication 15 for 2026 gives employer rates of 6.2% and 1.45%, and the stem keeps wages under the base. I recomputed 40 x 1.0765 = 43.06. The other amounts omit one tax or charge both halves.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLUT-UTEST-005": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The exemption is for federal-aid highway bids.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-305, version effective May 7, 2025 (renumbered January 1, 2027)",
+          "locator": "58-55-305(1)(g)",
+          "quote": "a contractor submitting a bid on a federal aid highway project, if, before undertaking construction under that bid, the contractor is licensed under this chapter"
+        },
+        {
+          "claim": "The 2027 text keeps the exemption.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-110, version effective January 1, 2027",
+          "locator": "58-55-110(2)(h)",
+          "quote": "the contractor obtains proper licensure before starting the construction"
+        },
+        {
+          "claim": "Bidding without a license or exemption is unlawful.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S501_2020051220200512.pdf",
+          "edition": "Utah Code 58-55-501, version effective May 12, 2020 (superseded January 1, 2027)",
+          "locator": "58-55-501(8)",
+          "quote": "submitting a bid for any work for which a license is required under this chapter by a person not licensed or exempted"
+        },
+        {
+          "claim": "The 2027 text keeps the bar.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S601_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-601, version effective January 1, 2027",
+          "locator": "58-55-601(8)",
+          "quote": "submits a bid for work requiring a license without holding a license or qualifying for an exemption"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b25138643e477cc05576d83ea792a304f1d8e160ac067879fbdaa671133eb65f",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-305(1)(g) exempts a bidder on a federal-aid highway project that is licensed before undertaking construction, and 58-55-110(2)(h) says before starting construction. Bid opening, award and signing are earlier than the law requires. 58-55-501(8) supports the general bidding bar.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S305_2025050720250507.pdf": "1b864a844987d356c84713b68504c06584b0b2e1b3fbc5ad5052113787d6f9e2",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S110_2026050620270101.pdf": "779f20ad8550036cf27c9e8321293db29386d0ee4805e6cf400822a5437e199f",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S501_2020051220200512.pdf": "9b3cd14f20437a2115449d11839b86a7a73a6a56f14db1a79ea8106ca58defb3",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S601_2026050620270101.pdf": "54b05d6a3daa096818014cdd7b7d4db85a9fd074ed0a8c0ae0795dd8b6559a94"
+      }
+    },
+    "CBLUT-UTCON-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Retention is capped at 5% of each payment.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(3)(a)",
+          "quote": "from any payment due under the terms of the construction contract may not exceed 5% of the payment"
+        },
+        {
+          "claim": "The 2027 text keeps 5%.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf",
+          "edition": "Utah Code 13-8-5, version effective January 1, 2027",
+          "locator": "13-8-5(3)(a)",
+          "quote": "from any payment due under the terms of the construction contract may not exceed 5% of the payment"
+        },
+        {
+          "claim": "Total retention is capped at 5% of the price.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(3)(b)",
+          "quote": "The total retention proceeds withheld may not exceed 5% of the total construction price."
+        },
+        {
+          "claim": "The section covers nonresidential projects.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(1)(a)(i)",
+          "quote": "nonresidential commercial or industrial construction projects"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c6259763fbfcc09af19164a6e640ac28bf327a73ae4c022d5c95704fb9a0af9f",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "13-8-5(3)(a) caps retention from any payment at 5% on nonresidential commercial work, with the same 5% cap on the total price in (3)(b). The 2027 text is the same, so 10, 15 and 20% are unlawful.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf": "1fd54ec440cec56e5c067f9aac822b4249b475099805d0ceac90a0f34b0f2052",
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf": "4803444a854053504694f35670f1d2971c3514559344f5cc2ec8de34a8b46e04"
+      }
+    },
+    "CBLUT-UTCON-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Shares are paid within 10 days of receipt.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(9)(a)",
+          "quote": "each subcontractor's share of the retention received within 10 days from the day that all or any portion of the retention proceeds is received"
+        },
+        {
+          "claim": "The 2027 text keeps 10 days.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf",
+          "edition": "Utah Code 13-8-5, version effective January 1, 2027",
+          "locator": "13-8-5(9)(a)",
+          "quote": "each subcontractor's share of the retention received within 10 days from the day that all or any portion of the retention proceeds is received"
+        },
+        {
+          "claim": "Retention is released within 45 days of the later trigger.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(5)",
+          "quote": "shall be released pursuant to a billing statement from the contractor within 45 days from the later of"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c225b192b8ffc4ed3d90ae0e0949a3d31c342201e73699f84cccc6db63773436",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "13-8-5(9)(a) gives 10 days from receipt of any retention proceeds to pay each subcontractor's share. Forty-five days in (5) is the release period, and 15 and 30 days are not in the retention rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf": "1fd54ec440cec56e5c067f9aac822b4249b475099805d0ceac90a0f34b0f2052",
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf": "4803444a854053504694f35670f1d2971c3514559344f5cc2ec8de34a8b46e04"
+      }
+    },
+    "CBLUT-UTCON-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Contract and warranty actions start within six years of completion.",
+          "url": "https://le.utah.gov/xcode/Title78B/Chapter2/C78B-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 78B, Chapter 2",
+          "locator": "78B-2-225(3)(a)",
+          "quote": "in contract or warranty shall be commenced within six years after the date of completion or abandonment of an improvement"
+        },
+        {
+          "claim": "Other actions are cut off nine years after completion.",
+          "url": "https://le.utah.gov/xcode/Title78B/Chapter2/C78B-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 78B, Chapter 2",
+          "locator": "78B-2-225(4)(c)",
+          "quote": "may not be commenced against a provider more than nine years after completion or abandonment of an improvement"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60966cabda2b78c5109287c966a2667f440e3c9389ff87edc5cc70e4715bfb29",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "78B-2-225(3)(a) gives six years after completion for contract or warranty actions against a provider. The stem removes the different contract period in (3)(c). Two years and nine years belong to other actions in (4), and four is not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title78B/Chapter2/C78B-2_1800010118000101.pdf": "386abf01fc3cfe397aa7c35dcff13228aa9f4662b6ba01e13f34d31299a22c3a"
+      }
+    },
+    "CBLUT-UTCON-004": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Late payment without cause carries 1% a month.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-603, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-603(2)",
+          "quote": "interest in the amount of 1% per month of the amount due"
+        },
+        {
+          "claim": "The 2027 text keeps 1% a month.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S209_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-209, version effective January 1, 2027",
+          "locator": "58-55-209(2)(b)",
+          "quote": "interest in the amount of 1% per month of the amount due"
+        },
+        {
+          "claim": "The contractor owes collection costs and attorney fees.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-603, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-603(2)",
+          "quote": "reasonable costs of any collection and attorney fees"
+        },
+        {
+          "claim": "The 2027 text keeps those costs.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S209_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-209, version effective January 1, 2027",
+          "locator": "58-55-209(2)(b)(ii)",
+          "quote": "reasonable costs of collection and attorney fees"
+        },
+        {
+          "claim": "The duty applies once the contractor has received funds for the work.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-603, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-603(2)",
+          "quote": "after receiving construction funds from the owner or another contractor for work performed"
+        },
+        {
+          "claim": "The rule applies unless the subcontract says otherwise.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf",
+          "edition": "Utah Code 58-55-603, version effective May 7, 2025 (superseded January 1, 2027)",
+          "locator": "58-55-603(2)",
+          "quote": "or unless otherwise agreed by contract"
+        },
+        {
+          "claim": "The 2027 text also allows a different contract term or reasonable cause.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S209_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-209, version effective January 1, 2027",
+          "locator": "58-55-209(2)(b)",
+          "quote": "Unless otherwise agreed by contract or for reasonable cause, a contractor that receives funds and does not comply"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f005b257e6531b4b69e8cbfd43fea85a125977e340a57c4833ded68d857d069a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The stem now says the job is private, which removes the public prompt payment rate. It also states receipt of payment, no good cause and a silent subcontract, the conditions of 58-55-603(2), which sets 1% a month plus collection costs and attorney fees. 58-55-209(2)(b) agrees; 1.5, 2 and 3% do not match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S603_2025050720250507.pdf": "609590b3c225aa1f2cbec8813676d3b4313006738f027eaa9b44615c4636dc37",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S209_2026050620270101.pdf": "738e854ab8355eb127c7134154fa3d7b645483fd5e6c3ac4ae226290a043966c"
+      }
+    },
+    "CBLUT-CON-022": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f45217678648768df7becbeb4d160a22478d41857144cec7c3fcee117f9b1580",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The Saylor text calls a contract among all three that accepts the new party and discharges the original a novation. Assignment or delegation alone leaves the delegator liable, rescission ends the contract with no replacement, and ratification approves an earlier act.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLUT-CON-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Quantum meruit awards the reasonable value of services to prevent unjust enrichment.",
+          "url": "https://www.law.cornell.edu/wex/quantum_meruit",
+          "edition": "Wex, Legal Information Institute",
+          "locator": "Quantum meruit",
+          "quote": "Quantum meruit is Latin for \"as much as one has deserved.\" Quantum meruit is an equitable remedy that provides restitution for unjust enrichment, often employed in contract law. Quantum meruit damages are awarded in an amount considered reasonable to compensate a person who has provided services in a quasi-contractual relationship. This amount may also be described as the reasonable value of services rendered by one party to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c09ec97355641fea3bdf142a5374a60b697fe91f79e5f01d0e5a578f86ddf035",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Wex defines quantum meruit as the reasonable value of services, given to prevent unjust enrichment. Promissory estoppel rests on a relied-on promise, specific performance orders performance and nominal damages are a token sum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/quantum_meruit": "267ff5eb5a5fd6256b7d20e3dc800aefa98b1b9971c6e6bbf50150bc636487a4"
+      }
+    },
+    "CBLUT-UTPRJ-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A notice is valid for 21 days.",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf",
+          "edition": "Utah Code Title 54, Chapter 8a",
+          "locator": "54-8a-4(6)(a)",
+          "quote": "Notice given under this section is valid for 21 days from the day on which the notice is given."
+        },
+        {
+          "claim": "Notice is given no more than 14 days ahead.",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf",
+          "edition": "Utah Code Title 54, Chapter 8a",
+          "locator": "54-8a-4(2)(b)(ii)",
+          "quote": "more than 14 days before excavation begins"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd4043afe883d864de081783487efa49e846db968e13f7586374c1bb1905f97c",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "54-8a-4(6)(a) makes the notice valid for 21 days from the day it is given. Fourteen days is the earliest it may be given under (2)(b)(ii), and seven days concerns extensions; 10 has no support.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf": "dfe0bd65592ab5ace95431b9e15c546c8807c3cfa95dce39367b37be7060e48b"
+      }
+    },
+    "CBLUT-UTPRJ-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The notice is due within 15 days of physical work starting.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1B/C38-1b_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1b",
+          "locator": "38-1b-201(1)",
+          "quote": "No later than 15 days after commencement of physical construction work at a government project site, the original contractor, owner, or owner-builder shall file a notice of commencement"
+        },
+        {
+          "claim": "A subcontractor's preliminary notice runs on 20 days.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1B/C38-1b_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1b",
+          "locator": "38-1b-202(1)(a)(i)",
+          "quote": "20 days after the subcontractor commences providing construction work"
+        },
+        {
+          "claim": "A city project is a government project.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1B/C38-1b_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1b",
+          "locator": "38-1b-102(6)(b)",
+          "quote": "a county, city, town, school district"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7fae38eefe3374af67075ef097ca27514e7b3eb828b7600414707774f9cb6e6",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "38-1b-201(1) requires filing no later than 15 days after physical work starts at a government project, and 38-1b-102(6)(b) includes a city. Twenty days is the subcontractor's preliminary notice in 38-1b-202; 30 and 45 are too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title38/Chapter1B/C38-1b_1800010118000101.pdf": "af7f7c4abd967af65359c3bcdb45cc2f44c1e65967974f2fe8e5104d124149f3"
+      }
+    },
+    "CBLUT-UTPRJ-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Written notice is due within 10 days from the start of the delay.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-249-10.pdf",
+          "edition": "48 CFR (Federal Acquisition Regulation), revised as of October 1, 2025",
+          "locator": "48 CFR 52.249-10(b)(2)",
+          "quote": "within 10 days from the beginning of any delay (unless extended by the Contracting Officer), notifies the Contracting Officer in writing of the causes of delay"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e2e4e9d1957cabdd98e7437b49d308c5f76ef2072cc3338a15157b1502f2c39a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "FAR 52.249-10(b)(2) requires written notice within 10 days from the beginning of the delay unless extended, and (b)(1) lists unusually severe weather. Notice at 20, 30 or 45 days would miss that period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title48-vol2/pdf/CFR-2025-title48-vol2-sec52-249-10.pdf": "987caba67c4a0a042f7f6d184427503ffc65d0054c447316724c696316012140"
+      }
+    },
+    "CBLUT-PRJ-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "3+5+2",
+          "result": "10",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "686d96fb8bcf5f2a8e67d304084afd7df9d5cbfe548a992d4d769037d5009306",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The handbook says the longest path sets the duration. I traced A-B-E at 10 and A-C-D-E at 3+2+4+2 = 11, and E needs both B and D. Nine drops E and 16 adds all tasks in series.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLUT-PRJ-004": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4f59e31784621dd593d70f8298f561bdd435c8e90af79805cd19c7fea4c416c4",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "W and Y both start after X and both feed Z, so Z waits for the 7-day task. W can slip 7 - 3 = 4 days, matching the handbook's meaning of float. Zero belongs to Y, and 3 and 7 are just the task lengths.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLUT-UTLAB-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The report is due within 20 days of the date of hire.",
+          "url": "https://le.utah.gov/xcode/Title35A/Chapter7/C35A-7_1800010118000101.pdf",
+          "edition": "Utah Code Title 35A, Chapter 7",
+          "locator": "35A-7-104(2)(a)",
+          "quote": "not later than 20 days after the date of hire or date of rehire"
+        },
+        {
+          "claim": "The date of hire is when paid work is first performed.",
+          "url": "https://le.utah.gov/xcode/Title35A/Chapter7/C35A-7_1800010118000101.pdf",
+          "edition": "Utah Code Title 35A, Chapter 7",
+          "locator": "35A-7-102(3)",
+          "quote": "\"Date of hire\" means the date labor or services for compensation are first performed by the employee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d930532f94f2c5c09c3164cdece19f28bd39913caafa0694cf792316bd4b87c",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "35A-7-104(2)(a) sets 20 days after the date of hire, and 35A-7-102(3) defines that date as the first paid work. Normally covers the approved semimonthly option; 3, 10 and 15 days are not the statutory limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title35A/Chapter7/C35A-7_1800010118000101.pdf": "f80a30723dc5e67660b5473bb4900266f1711719d057d9a48dad760851dbe30d"
+      }
+    },
+    "CBLUT-UTLAB-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "A separated worker is paid within 24 hours.",
+          "url": "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf",
+          "edition": "Utah Code Title 34, Chapter 28",
+          "locator": "34-28-5(1)(a)",
+          "quote": "the employer shall pay the wages to the employee within 24 hours of the time of separation"
+        },
+        {
+          "claim": "A worker without a fixed-term written contract who resigns is paid on the next regular payday.",
+          "url": "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf",
+          "edition": "Utah Code Title 34, Chapter 28",
+          "locator": "34-28-5(2)",
+          "quote": "become due and payable on the next regular payday"
+        },
+        {
+          "claim": "The next-payday rule covers an employee with no fixed-term written contract who resigns.",
+          "url": "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf",
+          "edition": "Utah Code Title 34, Chapter 28",
+          "locator": "34-28-5(2)",
+          "quote": "If an employee does not have a written contract for a definite period and resigns the employee's employment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60a14d2926b18ccdb1b41d3a6304a2d9f2e751195ee9933352f3c77c38d7b514",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "34-28-5(1)(a) requires payment within 24 hours when the employer separates the worker. The next regular payday in (2) is for a resignation without a fixed-term written contract, and 72 hours and 10 days exceed the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf": "c9647cf125e0a9688fd905b645102aa9c4136c46654e166259fd4cc789ee6e3b"
+      }
+    },
+    "CBLUT-UTLAB-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Pay statement copies are kept at least three years.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S605_2014040320140513.pdf",
+          "edition": "Utah Code 58-55-605, version effective May 13, 2014 (superseded January 1, 2027)",
+          "locator": "58-55-605(2)(b)",
+          "quote": "retain a copy of each pay statement described in Subsection (1) for at least three years"
+        },
+        {
+          "claim": "The 2027 text keeps three years.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S211_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-211, version effective January 1, 2027",
+          "locator": "58-55-211(2)(b)",
+          "quote": "retain a copy of each pay statement described in Subsection (1) for at least three years"
+        },
+        {
+          "claim": "General time and wage records are kept at least one year.",
+          "url": "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf",
+          "edition": "Utah Code Title 34, Chapter 28",
+          "locator": "34-28-10(1)",
+          "quote": "The employer shall keep the records on file for at least one year after the entry of the record."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4e13353d18431cac164391ee087fc721cc93a52e6e120a0f634f61685da1dd56",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "58-55-605(2)(b) makes a contractor keep pay statement copies at least three years, repeated in the 2027 58-55-211 and in 34-28-10(2). One year is the general time and wage record rule in 34-28-10(1)(b); four and six overstate the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S605_2014040320140513.pdf": "3278dd219cf394dea15139138bd9d42cb2572f64bc8197f37cd9ec4ef5a90d67",
+        "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S211_2026050620270101.pdf": "99c9303b0fdb9eec7cde616be104ec326009ff3f81bea33de779a3fc206bed06",
+        "https://le.utah.gov/xcode/Title34/Chapter28/C34-28_1800010118000101.pdf": "c9647cf125e0a9688fd905b645102aa9c4136c46654e166259fd4cc789ee6e3b"
+      }
+    },
+    "CBLUT-LAB-014": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The worksite needs 50 employees within 75 miles.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 825.110(a)(3)",
+          "quote": "Is employed at a worksite where 50 or more employees are employed by the employer within 75 miles of that worksite."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07158de501231263169efaae3bbf79b2387300f9f247859b1fb45171226eeee2",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "29 CFR 825.110(a)(3) requires 50 or more employees within 75 miles of the worksite. A radius of 25, 50 or 100 miles does not match the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec825-110.pdf": "eb184959113864dec0c6d0f870c34d600bed7b8be42bbdc58d5139a9d0b2b6a0"
+      }
+    },
+    "CBLUT-LAB-007": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The order covers 16- and 17-year-olds.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a), Order 17",
+          "quote": "The following occupations in excavation operations are particularly hazardous for the employment of persons between 16 and 18 years of age"
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb9fd1a077a586e1617fc71abba8180c9ead7ec74693ab5d5194545a18fd6223",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "29 CFR 570.68(a)(1) lets 16- and 17-year-olds work only in trenches that do not exceed four feet, and (b) exempts qualifying apprentices and student-learners, whom the stem excludes. Five, six and eight feet are over the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    },
+    "CBLUT-LAB-009": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The form is kept until the later of three years after hire or one year after employment ends.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec274a-2.pdf",
+          "edition": "8 CFR, revised as of January 1, 2025",
+          "locator": "8 CFR 274a.2(b)(2)(i)(A)",
+          "quote": "three years after the date of the hire or one year after the date the individual’s employment is terminated, whichever is later"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "41d60f8f8bdc1c33290727a82e6ddcd0cf352577ce9aa3b046e4e4ccd2880deb",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "8 CFR 274a.2(b)(2)(i)(A) keeps the form until the later of three years after hire or one year after employment ends. I counted by hand: March 1, 2028 against June 1, 2027, so March 1, 2028 governs. The 2029 dates add periods or start from the wrong event.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/pdf/CFR-2025-title8-vol1-sec274a-2.pdf": "26ea641275bc3a5e9bfc447cbc964604eeb5aaff12c959e36925b66c5e10b1e1"
+      }
+    },
+    "CBLUT-UTLIEN-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The preliminary notice is due within 20 days of starting work.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-501(1)(a)",
+          "quote": "no later than 20 days after the day on which the person commences providing construction work on the real property"
+        },
+        {
+          "claim": "The registry is the State Construction Registry.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-102(32)",
+          "quote": "\"Registry\" means the State Construction Registry"
+        },
+        {
+          "claim": "A late notice does not cover earlier work.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-501(1)(c)(ii)",
+          "quote": "the date that is five days after the preliminary notice is filed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a198c08813abaaa81abaa59668bef4cc9164f7dfd5b384d06295ed798c4835c8",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "38-1a-501(1)(a) requires the preliminary notice within 20 days of starting work. A late notice is allowed but loses work before the fifth day after filing under (1)(c)(ii), so with all work protected as the stem says, 30, 45 and 60 days fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf": "1dd535925621914b4e002e851c12709b4d4df3cab162af930de8c2d9158452a3"
+      }
+    },
+    "CBLUT-UTLIEN-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The period is 90 days after a notice of completion is filed.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-502(1)(a)(ii)",
+          "quote": "90 days after the date on which a notice of completion is filed"
+        },
+        {
+          "claim": "Without that notice it is 180 days after final completion.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-502(1)(a)(i)",
+          "quote": "180 days after the date on which final completion of the original contract occurs, if no notice of completion is filed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5e5a0a6a43225d671543de7afdd21e3674bca76e30820a4c3c4053507e239ea9",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "38-1a-502(1)(a)(ii) gives 90 days after the notice of completion is filed, no later than 180 days after completion. Both dates coincide in the stem, so 90 governs; 180 is for no notice and 30 and 60 are shorter than allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf": "1dd535925621914b4e002e851c12709b4d4df3cab162af930de8c2d9158452a3"
+      }
+    },
+    "CBLUT-UTLIEN-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The action is filed within 180 days of filing the lien notice.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-701(2)(a)",
+          "quote": "within 180 days after the day on which the claimant files"
+        },
+        {
+          "claim": "The period runs from filing the notice of construction lien.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-701(2)(a)(ii)",
+          "quote": "a notice of construction lien under Section 38-1a-502, for a construction lien"
+        },
+        {
+          "claim": "A bankruptcy filing by the owner changes the period, so the question excludes it.",
+          "url": "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf",
+          "edition": "Utah Code Title 38, Chapter 1a, as amended through the 2026 General Session",
+          "locator": "38-1a-701(2)(b)",
+          "quote": "if an owner files for protection under the bankruptcy laws of the United States before the expiration of the 180-day period"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "664c98f24ef645907ad356e04d784db96118fed5df99d202fc69b5f52254128e",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "38-1a-701(2)(a)(ii) gives 180 days after the notice of construction lien is filed. The stem removes the owner bankruptcy rule in (2)(b), whose 90 days run from the end of the stay. Sixty and 120 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title38/Chapter1A/C38-1a_1800010118000101.pdf": "1dd535925621914b4e002e851c12709b4d4df3cab162af930de8c2d9158452a3"
+      }
+    },
+    "CBLUT-FIN-009": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "f4fc1cff2641c11d6af6b3530cdf663620aa911bfe8c360b187edac67fa79866",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "OpenStax supports cost less salvage over life and book value as cost less accumulated depreciation. I recomputed 80,000 / 8 = 10,000 a year and 90,000 - 30,000 = 60,000. $56,250 ignores salvage, $30,000 is the accumulated amount and $80,000 is the depreciable base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLUT-FIN-013": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "73d1984d30afe282c9fed63a79df032e52db53a04f0300b22a0359d91cde547b",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The OpenStax example divides fixed costs by the contribution margin ratio. I recomputed 180,000 / 0.30 = 600,000. $257,143 divides by 0.70, $234,000 adds 30% and $540,000 triples the costs; none covers fixed costs exactly at a 30% margin.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLUT-FIN-015": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/400000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "c5c6f1d1277a0c8fbd77932cf613d17cfbd28ace0a3d022ed80a1c03b85333c4",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "26 CFR 1.460-4(b)(2) multiplies the cost-incurred ratio by the total contract price. I recomputed 100,000 / 400,000 = 25% and 25% of 500,000 = 125,000. $100,000 is cost, $25,000 is profit and $80,000 uses the wrong base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789"
+      }
+    },
+    "CBLUT-FIN-014": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The debt-to-equity ratio is total liabilities over total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        },
+        {
+          "claim": "Assets equal liabilities plus owner's equity, so equity is assets minus liabilities.",
+          "url": "https://openstax.org/books/principles-finance/pages/5-2-the-balance-sheet",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 5.2, The Balance Sheet",
+          "quote": "every asset has a claim against it—by creditors and/or owners. Assets=Liabilities+Owner’sEquity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "450000-200000",
+          "result": "250,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "356c2c396f59d32eeaee727a8b1316086f017dca6ce9751047d4c180b2e84074",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "OpenStax puts total liabilities over total equity, and equity is assets less liabilities. I recomputed 450,000 - 200,000 = 250,000 and 200,000 / 250,000 = 0.8. The others are the inverse, debt to assets and assets to equity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75",
+        "https://openstax.org/books/principles-finance/pages/5-2-the-balance-sheet": "6995c3d000f71501e2fc633452dc10798bb10986e239900e35b911af93e768f9"
+      }
+    },
+    "CBLUT-UTFIN-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Turnover is net credit sales divided by average receivables.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, Accounts Receivable Turnover",
+          "quote": "The formula for accounts receivable turnover is Accounts Receivable Turnover = Net Credit Sales"
+        },
+        {
+          "claim": "The average uses the beginning and ending balances.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, worked example",
+          "quote": "Average Accounts Receivable = $20,000 + $30,0002=$25,000"
+        },
+        {
+          "claim": "Sales are divided by that average.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.2, worked example",
+          "quote": "Accounts Receivable Turnover=$100,000$25,000=4 times"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1200000/((120000+180000)/2)",
+          "result": "8",
+          "unit": "times",
+          "target": "answer"
+        },
+        {
+          "expression": "(120000+180000)/2",
+          "result": "150,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1200000/150000",
+          "result": "8",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "ec4b94259885abffc555a8428bd1d59c7fcb2d18d23736eeca26433871818d8b",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "OpenStax divides net credit sales by the average of opening and closing receivables. I recomputed the average as 150,000 and the turnover as 8. Ten uses only the opening balance, 6.7 only the closing one and 4 the unhalved sum.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-2-operating-efficiency-ratios": "b2b7002fa9acf7f51212727cf5c79354bd9da801cbdb276b6fbb374e2f412476"
+      }
+    },
+    "CBLUT-UTFIN-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Knowing, wrongful withholding costs 2% a month.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf",
+          "edition": "Utah Code 13-8-5, version effective February 27, 2023 (superseded January 1, 2027)",
+          "locator": "13-8-5(10)(b)(i)",
+          "quote": "shall be subject to a charge of 2% per month on the improperly withheld amount, in addition to any interest otherwise due"
+        },
+        {
+          "claim": "The 2027 text keeps 2%.",
+          "url": "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf",
+          "edition": "Utah Code 13-8-5, version effective January 1, 2027",
+          "locator": "13-8-5(10)(b)(i)",
+          "quote": "2% per month on the improperly withheld amount"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ddc09a48224fdef1ac20eeba6e174b6775c83171cb53fac5490acdc8b1e331d1",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "13-8-5(10)(b)(i) charges 2% a month on retention knowingly and wrongfully withheld, on top of interest otherwise due, and names owners. The 2027 text agrees, so 0.5, 1 and 1.5% fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2023022720230227.pdf": "1fd54ec440cec56e5c067f9aac822b4249b475099805d0ceac90a0f34b0f2052",
+        "https://le.utah.gov/xcode/Title13/Chapter8/C13-8-S5_2026050620270101.pdf": "4803444a854053504694f35670f1d2971c3514559344f5cc2ec8de34a8b46e04"
+      }
+    },
+    "CBLUT-UTRSK-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The bond is required above $50,000.",
+          "url": "https://le.utah.gov/xcode/Title14/Chapter2/C14-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 14, Chapter 2",
+          "locator": "14-2-1(2)",
+          "quote": "Before any original commercial contract exceeding $50,000 in amount for the construction, alteration, or repair of any building, structure, or improvement upon land is awarded"
+        },
+        {
+          "claim": "The owner obtains it from the contractor.",
+          "url": "https://le.utah.gov/xcode/Title14/Chapter2/C14-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 14, Chapter 2",
+          "locator": "14-2-1(2)",
+          "quote": "the owner shall obtain from the contractor a payment bond"
+        },
+        {
+          "claim": "It equals the contract price.",
+          "url": "https://le.utah.gov/xcode/Title14/Chapter2/C14-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 14, Chapter 2",
+          "locator": "14-2-1(3)(b)",
+          "quote": "in a sum equal to the original commercial contract price"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a11b9089bec58d85b8f12c71c62d93fbae39f999205fe229e392734118ab5c7",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "14-2-1(2) requires a payment bond before an original commercial contract exceeding $50,000 is awarded, and (3)(b) sets it at the contract price. The higher amounts of $100,000, $150,000 and $250,000 would leave covered contracts unbonded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title14/Chapter2/C14-2_1800010118000101.pdf": "976a7934b3e3e2de60dddf50609e52f3c77268f8db829cd5b9060a4077472824"
+      }
+    },
+    "CBLUT-UTRSK-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Without timely notice the claim is barred.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-407(3)(a)",
+          "quote": "An employee is barred for any claim of benefits arising from an injury if the employee fails to notify within the time period described in Subsection (3)(b)"
+        },
+        {
+          "claim": "The period is 180 days.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-407(3)(b)(i)",
+          "quote": "180 days after the day on which the injury occurs"
+        },
+        {
+          "claim": "Hearing loss has a separate period.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-407(3)(b)(ii)",
+          "quote": "in the case of an occupational hearing loss, the time period specified in Section 34A-2-506"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1110a13cce86b57ba57764361af1df7b842b84f4fb0a84f1f40b52b9569fe61b",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "34A-2-407(3)(a) bars an employee who fails to notify the employer or the division within the period, which (3)(b)(i) sets at 180 days after the injury. The stem follows that wording. Notice after 30, 60 or 90 days is still in time; hearing loss is separate in (ii).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf": "4aeba11cb49adda4bb94df67046ddd2f1a0e6b61157e73c1558b5af0fb869db3"
+      }
+    },
+    "CBLUT-UTRSK-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Compensation is not allowed for the first three days after the injury.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-408(1)(a)",
+          "quote": "compensation may not be allowed for the first three days after the injury is received"
+        },
+        {
+          "claim": "Over 14 days of total disability, those days are paid.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-408(2)",
+          "quote": "If the period of total temporary disability lasts more than 14 days, compensation shall also be payable for the first three days"
+        },
+        {
+          "claim": "Medical costs are payable for the first three days.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 2",
+          "locator": "34A-2-408(1)(b)",
+          "quote": "for medical, nurse and hospital services, and for medicines and funeral expenses are payable for the first three days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87b481a87bf87858f6c0bda8ab0656621f6406602d4298f8aaa1cd53a0aa871b",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The stem now tracks 34A-2-408(1)(a), which disallows compensation for the first three days after the injury. Subsection (2) restores them once temporary total disability lasts more than 14 days, so 21, 28 and 42 are too long. Medical costs are payable under (1)(b).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34A/Chapter2/C34A-2_1800010118000101.pdf": "4aeba11cb49adda4bb94df67046ddd2f1a0e6b61157e73c1558b5af0fb869db3"
+      }
+    },
+    "CBLUT-RSK-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The obligee is the party the guarantee is made to, the project owner on a prime contractor's performance bond.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The guarantee promised by the bond is made to an entity called the obligee. In the case of bid bonds and performance bonds furnished by the prime construction contractor, the owner of the project being constructed is the obligee."
+        },
+        {
+          "claim": "The contractor furnishing the bond is the principal and the guarantor is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The entity that actually furnishes the bond is called the principal. The surety is the entity that furnishes the guarantee that the bond promises."
+        },
+        {
+          "claim": "The bonding company is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Surety",
+          "quote": "The surety (sometimes called the obligor or the bonding company) is a financial institution possessing great wealth and stability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b737700359eb9bace1358e42bd23d361d874cdd68a71f0b2894aea7ff6c6443f",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The Virginia Tech text names the project owner as obligee on a prime contractor's performance bond. It calls the contractor furnishing the bond the principal and the bonding company the surety; insured is an insurance term, not a bond party.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLUT-RSK-011": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Property that moves between locations is insured under inland marine.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, v. 1.0 (open textbook)",
+          "locator": "Inland Marine",
+          "quote": "Many businesses, however, move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        },
+        {
+          "claim": "An equipment floater covers tools and construction equipment, which builder's risk policies exclude.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 8, Equipment Floater Policies",
+          "quote": "The fact that builder’s risk policies exclude construction equipment leads to the fourth major kind of construction insurance called equipment floater insurance. This type of policy protects the contractor against physical damage or loss to tools and construction equipment (including theft)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0aa30124b32ef3ad7d3ed8484f49c66ceafdbb1ad813b98d5e82ed7466f7fd96",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "The Saylor text places property that moves between locations under inland marine, and the Virginia Tech text says builder's risk excludes construction equipment, which a floater covers. General liability covers claims by others, and commercial property covers the described premises.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLUT-UTTAX-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Payment is due by the last day of the month after the quarter.",
+          "url": "https://le.utah.gov/xcode/Title59/Chapter10/C59-10_1800010118000101.pdf",
+          "edition": "Utah Code Title 59, Chapter 10, as amended through the 2026 General Session",
+          "locator": "59-10-406(1)(a)",
+          "quote": "on or before the last day of April, July, October, and January, pay to the commission the amount required to be deducted and withheld from wages paid to any employee during the preceding calendar quarter"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "49cc9d197a4a0ead339897621fdbd1ec188b775d87da8377709e627c8048b8b6",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "59-10-406(1)(a) makes quarterly withholding due by the last day of April for the preceding calendar quarter, which is January through March. March 31, April 15 and May 15 are not listed due dates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title59/Chapter10/C59-10_1800010118000101.pdf": "85a8313104663fe284822ccbbd44211390051e6f99b73adf57ed739108791e67"
+      }
+    },
+    "CBLUT-UTTAX-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The contractor is the consumer under any contract type.",
+          "url": "https://adminrules.utah.gov/Rule/2074",
+          "edition": "Utah Admin. Code R865-19S, effective August 13, 2026",
+          "locator": "R865-19S-58(2)(a)",
+          "quote": "The contractor or repairman who converts the personal property to real property is the consumer of tangible personal property regardless of the type of contract entered into"
+        },
+        {
+          "claim": "That holds for government jobs.",
+          "url": "https://adminrules.utah.gov/Rule/2074",
+          "edition": "Utah Admin. Code R865-19S, effective August 13, 2026",
+          "locator": "R865-19S-58(2)(b)",
+          "quote": "is the consumer of the personal property whether the contract is performed for an individual, a religious or charitable institution, or a government entity"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61ad2b89accf8693f2bdf48f77440fbe99fe0ab9f5ab52d685f9679ea93521b8",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "R865-19S-58(2)(a) makes the contractor who converts materials to real property the consumer under any contract, naming cost-plus, and (2)(b) includes government entities. The (2)(d) exception is for religious or charitable institutions, so the city, the seller and the exemption all fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://adminrules.utah.gov/Rule/2074": "cba807994e08358f982d163bdb0a07a9071e7af4053b08fecc3c53c17f89ca72"
+      }
+    },
+    "CBLUT-TAX-018": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4d0a36caede125d06b182f276b6724d54e35612d32d3396c23ef9b85809376a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Publication 15 requires a deposit by the next business day once $100,000 accumulates on any day, for monthly and semiweekly depositors. The 15th and the following Wednesday are the ordinary schedules, and three business days would be late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLUT-TAX-006": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "FUTA applies to the first $7,000 of wages per employee.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 14",
+          "quote": "The tax applies to the first $7,000 you pay to each employee as wages during the year"
+        },
+        {
+          "claim": "The maximum credit leaves a 0.6% rate.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 14",
+          "quote": "If you’re entitled to the maximum 5.4% credit, the FUTA tax rate after credit is 0.6%."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7000*0.006",
+          "result": "42",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "7000*0.006",
+          "result": "42",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "30000*0.006",
+          "result": "180",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f57935c2e096175b48320a986fee661137062f66ae8c5fa11e27073b51be11c2",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Publication 15 taxes the first $7,000 and gives a 0.6% rate after the maximum credit stated in the stem. I recomputed 7,000 x 0.006 = 42. $180 ignores the wage base, $378 uses 5.4% and $420 uses 6.0%.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLUT-TAX-014": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Backup withholding is 24% when the payee gives no correct TIN.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Backup withholding",
+          "quote": "You must generally withhold 24% of certain taxable payments if the payee fails to furnish you with their correct TIN."
+        },
+        {
+          "claim": "Backup withholding is reported on Form 945.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Nonpayroll Federal Income Tax Withholding",
+          "quote": "Nonpayroll federal income tax withholding (reported on Forms 1099 and Form W-2G, Certain Gambling Winnings) must be reported on Form 945, Annual Return of Withheld Federal Income Tax."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d65366079e4a4c96cd8a847b2c6ea5c18d8f111096894197485285427e7db2d",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "Publication 15 for 2026 sets 24% when the payee fails to give a correct TIN, and sends nonpayroll withholding to Form 945. The 22, 28 and 30% rates are not the current backup rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLUT-UTSAF-001": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Deaths and serious injuries are reported within eight hours.",
+          "url": "https://le.utah.gov/xcode/Title34A/Chapter6/C34A-6_1800010118000101.pdf",
+          "edition": "Utah Code Title 34A, Chapter 6",
+          "locator": "34A-6-301(3)(b)(ii)",
+          "quote": "Each employer shall, within eight hours of occurrence, notify the division of any: (A) work-related fatality; (B) disabling, serious, or significant injury"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1a89aa91ab96e07e8dde2a03fcbd666d8a5d454722d3063c0e329a8020e5eb7a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "34A-6-301(3)(b)(ii) requires notice to the division within eight hours of a death or any disabling, serious or significant injury. The worker in the stem is seriously injured, so 24 hours, 3 days and 7 days are too late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title34A/Chapter6/C34A-6_1800010118000101.pdf": "11d00a34717e769756fbe663222cb28fb7a3cb5efe652fdf2dd5439a8d66c3eb"
+      }
+    },
+    "CBLUT-UTSAF-002": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "With no diameter marked, the zone is 24 inches on either side.",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf",
+          "edition": "Utah Code Title 54, Chapter 8a",
+          "locator": "54-8a-2(21)(b)",
+          "quote": "that does not have the diameter of the facility marked, is 24 inches on either side of the outside edge of the mark"
+        },
+        {
+          "claim": "With the diameter marked, half of it is added.",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf",
+          "edition": "Utah Code Title 54, Chapter 8a",
+          "locator": "54-8a-2(21)(a)",
+          "quote": "is the distance of one half of the marked diameter plus 24 inches"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd82a14dbfc95441a440c50e75754ed9f64f366fb68006b83bc76d2d9bbb6a4a",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "54-8a-2(21)(b) sets 24 inches on either side of the outside edge of a mark that lacks the diameter, the case in the stem. Subsection (21)(a) adds half the marked diameter, as explained; 6, 12 and 18 inches are too narrow.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://le.utah.gov/xcode/Title54/Chapter8A/C54-8a_1800010118000101.pdf": "dfe0bd65592ab5ace95431b9e15c546c8807c3cfa95dce39367b37be7060e48b"
+      }
+    },
+    "CBLUT-SAF-003": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "Entries are due within seven calendar days of learning of the case.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "within seven (7) calendar days of receiving information that a recordable injury or illness has occurred."
+        },
+        {
+          "claim": "Each recordable case goes on the 300 Log and the 301 report.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "ou must enter each recordable injury or illness on the OSHA 300 Log and 301 Incident Report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6c67ec06f057db630e3c95d905e6f871e84c47794917b740c88f8bfe96596774",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "29 CFR 1904.29(b)(3) requires entry on the 300 Log and 301 report within seven calendar days of receiving the information. The 14- and 30-day choices are late, and 24 hours is not the logging limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf": "980cdc4ffb78e2715816b4aa2e05523ebd7747801c8d3f123629e0be9d46c5b7"
+      }
+    },
+    "CBLUT-SAF-005": {
+      "author": "builder-contractorlaw-ut",
+      "citations": [
+        {
+          "claim": "The ladder base is set out about one-quarter of the working length.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.1053(b)(5)(i)",
+          "quote": "Non-self-supporting ladders shall be used at an angle such that the horizontal distance from the top support to the foot of the ladder is approximately one-quarter of the working length of the ladder (the distance along the ladder between the foot and the top support)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "565e0d13310466137bfdb7703a63cc58c4c24a9efa8f612eda23c98b575cfa97",
+        "reviewer": "reader-contractorlaw-ut",
+        "reason": "29 CFR 1926.1053(b)(5)(i) sets the base about one-quarter of the working length from the top support. I recomputed 20 / 4 = 5 feet. The other distances are one-fifth, one-half and one-tenth of the length.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf": "acbbae97a0a2314806d3f8b4d89289d5d00db67113872d0a71ac57354fc61ff2"
+      }
+    }
+  }
+}

@@ -69,11 +69,11 @@
       "author": "builder-esthetician-mn",
       "citations": [
         {
-          "claim": "The vaccine is made available within 10 working days of initial assignment to exposed employees.",
+          "claim": "The vaccine is made available within 10 working days of initial assignment to exposed employees, unless they are already vaccinated or immune, or the vaccine is medically contraindicated.",
           "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
           "edition": "29 CFR 1910.1030, July 1, 2024 edition (GPO)",
           "locator": "29 CFR 1910.1030(f)(2)(i)",
-          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure"
+          "quote": "within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received the complete hepatitis B vaccination series, antibody testing has revealed that the employee is immune, or the vaccine is contraindicated for medical reasons."
         },
         {
           "claim": "The vaccine is offered after the required training.",
@@ -85,9 +85,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "df1d5f5b154117cce5e8441b0b88bea0ff15e86be1038b4c56dd97bcd0cfbb0e",
+        "revision": "2369f63832468865678a284a225b227d9040d9fb1b8f25b3a1a5d344c1d7715d",
         "reviewer": "reader-esthetician-mn",
-        "reason": "(f)(2)(i) says within 10 working days of initial assignment, after training. The 24 hour, 30 day and 90 day options do not appear for the pre-exposure offer.",
+        "reason": "29 CFR 1910.1030(f)(2)(i) requires the hepatitis B vaccination to be made available after the required training and within 10 working days of initial assignment to all employees with occupational exposure. The stem's new employee will be exposed to blood and is unvaccinated, so the general duty applies and the prior-vaccination exception does not. The 24 hour, 30 calendar day and 90 calendar day options are not the limit in that paragraph; the only 90 day period in the section concerns keeping a blood sample after an exposure incident. The explanation's training condition and its three exceptions (vaccinated, immune, contraindicated) all appear in the two quoted passages. No figure is computed.",
         "math": "none",
         "official": true,
         "question": true,
@@ -585,20 +585,13 @@
           "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
           "locator": "Section 16.3, Vector Transmission",
           "quote": "an animal (typically an arthropod) that carries the disease from one host to another"
-        },
-        {
-          "claim": "Vehicles are water, food and air, not a doorknob.",
-          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
-          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
-          "locator": "Section 16.3, Vehicle Transmission",
-          "quote": "the transmission of pathogens through vehicles such as water, food, and air"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "dbb4b33a5f3481f679256003d2aad1ee7a8424f9cd5808925bd02a465a28ca41",
+        "revision": "785ac296c23822847eb43c43a9087614ce095591969568213262aa17c6bb8432",
         "reviewer": "reader-esthetician-mn",
-        "reason": "The Figure 16.10 text names contaminated doorknobs as fomites. The same section limits vectors to animals and vehicles to water, food and air, and the germs only passed via the knob, so reservoir does not fit.",
+        "reason": "OpenStax 16.3, Contact Transmission, calls inanimate objects contaminated by an infected person fomites, and its own example is a person with a cold passing mucus to a doorknob that the next host touches. The quoted passage names contaminated doorknobs too. A vector is an animal, and a doorknob is not one. The same section says a reservoir is where a pathogen normally resides, such as soil or water, and that cold-causing rhinoviruses typically survive less than a day outside body fluids, so a doorknob a client has just touched is not a reservoir. The pathogen is the germ, not the object holding it. Both explanation sentences, on fomites and on vectors, are in the two quoted passages. Nothing needs calculating.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4929,18 +4922,25 @@
       "author": "builder-esthetician-mn",
       "citations": [
         {
-          "claim": "Press the strip down firmly and leave it on for two to three seconds, then pull it off quickly.",
+          "claim": "Press the strip down firmly and leave it on for two to three seconds.",
           "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
           "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
           "locator": "Apply the cloth strip",
           "quote": "press down firmly. Leave the cloth on for two to three seconds"
+        },
+        {
+          "claim": "The strip is then pulled off quickly.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "Remove the cloth strip",
+          "quote": "quickly pull off the cloth in the opposite direction of hair growth"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "6fbf8a44794100f4b6d2f35e14c6383fea07413c573ef744daaf3a302963c999",
+        "revision": "1806d3450bd8471f1644668771026ea3f193063c3829289c0d595c8f6c01bdbc",
         "reviewer": "reader-esthetician-mn",
-        "reason": "The AAD says press firmly and leave the cloth two to three seconds. The longer times, including the same digits in minutes, are not its advice.",
+        "reason": "The question asks for the American Academy of Dermatology's own figure, and its How to wax page, under Apply the cloth strip, says to press down firmly and leave the cloth on for two to three seconds. The next step is to pull the cloth off quickly. The page gives no other time for the strip, so 15 to 20 seconds, 45 to 60 seconds and 2 to 3 minutes all contradict it; its only minutes figure is for cold packs about 30 minutes before waxing. The explanation's firm press, two to three seconds and quick pull are all in the two quotations. The answer is read directly, with no arithmetic.",
         "math": "none",
         "official": true,
         "question": true,

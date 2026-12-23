@@ -1,0 +1,1503 @@
+{
+  "author": "builder-realestatebroker-oh",
+  "novice": "novice-realestatebroker-oh",
+  "choices": "choices-realestatebroker-oh",
+  "reviewer": "reader-realestatebroker-oh",
+  "items": {
+    "REBROH-PROP-001": {
+      "mistakes": {
+        "0": "Adds six to the section number, as if every row were numbered in the same direction.",
+        "2": "Reads the township plat sideways and takes the next number in the row as the one below.",
+        "3": "Adds twelve, the shift between rows that run the same way, and so lands two rows south."
+      },
+      "defence": "",
+      "revision": "95155899612fcdee19fb9ccd456ec6ed091e72730a1f84216dbe470cc5d1b474",
+      "novice": "knowledge",
+      "rule": "Must know the serpentine section numbering of a township.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-PROP-002": {
+      "mistakes": {
+        "0": "Believes the lien follows a July fiscal year or the midyear tax installment.",
+        "1": "Believes no lien can exist until the owner has been billed for the tax.",
+        "2": "Confuses the attachment of the lien with the later date on which unpaid tax becomes delinquent."
+      },
+      "defence": "The lien attaches before the tax is even billed, which runs against intuition. Without that rule a learner expects a lien only once a bill is sent or payment is missed, as with most debts. Of the two calendar dates, July 1 is credible because tax years and half-year installments often turn at midyear.",
+      "revision": "9e6b82d8aff82fd30e631e51a1925e686ec6469d9dcd7baaa6a4926e55a0404c",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio tax lien attaches January 1.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-PROP-003": {
+      "mistakes": {
+        "1": "Ohio uses the short seven-year possession period found in some other states.",
+        "2": "The time to recover land runs for eighteen years, like the years of a child's minority.",
+        "3": "Ohio gives landowners a long thirty-year period before a possessor can win."
+      },
+      "defence": "",
+      "revision": "925014b9a8486f7f11d70e8c068ad7bc6079b8e42a6000bfb511def7384c18a3",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's adverse possession limitation period is 21 years.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PROP-004": {
+      "mistakes": {
+        "0": "The candidate believes a dormant mineral interest lapses after the ten-year kind of period used for some other property and lien deadlines.",
+        "2": "The candidate believes a few years without drilling or production is enough for the surface owner to claim the minerals.",
+        "3": "The candidate confuses the mineral abandonment look-back with the 40-year root of title period in Ohio's Marketable Title Act."
+      },
+      "defence": "",
+      "revision": "edcf0d2f1f5bbf1abc712a7a9ae3f6df5f5032ba63892a2ba2f0f194888bc660",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's Dormant Mineral Act look-back period is 20 years; 5, 10 and especially 40 (marketable title period) are all believable to a beginner and nothing in the stem points to one.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-PROP-024": {
+      "mistakes": {
+        "0": "Common ownership only suspends an easement, which revives when the parcels are separated again.",
+        "1": "An easement runs with the land, so it survives any change of ownership, even to the same owner.",
+        "2": "An easement of record can end only through a recorded release."
+      },
+      "defence": "All four options are possible outcomes, and the options-only reader marked the pick as a guess. That easements run with the land and that recorded interests need a recorded release are true ideas that lead to the wrong options, so the reader must know merger.",
+      "revision": "3a86ce2ad494a60e707720e104a0ca01edd27fb02e5b343969803dca5969fd7b",
+      "novice": "knowledge",
+      "rule": "Must know merger: an easement is extinguished when one person comes to own both the benefited and burdened parcels, with no release needed.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-PROP-005": {
+      "mistakes": {
+        "0": "Takes the shortest period a city may adopt as the default that applies without an ordinance.",
+        "1": "Assumes a local period in the middle of the allowed range is the state default.",
+        "3": "Believes the use is kept until a much longer abandonment period has run."
+      },
+      "defence": "",
+      "revision": "ea2313a0240fc39f68ec0e3e371e4092153047bbdc4b79cf75b06c64bf35b84a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's default two-year discontinuance period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PROP-006": {
+      "mistakes": {
+        "1": "Assumes the elected governing body that adopts the zoning resolution also grants exceptions to it.",
+        "2": "Confuses recommending the zoning plan and amendments with deciding hardship cases.",
+        "3": "Thinks the officer who issues zoning certificates may also waive the rules."
+      },
+      "defence": "Three choices are zoning bodies or officers and the fourth is the elected board that adopts the township zoning resolution. One must know how the work is divided: the commission recommends, the trustees legislate, the inspector enforces, and hardship relief goes to the appeals board. The word appeals helps only a person who knows a variance is that kind of relief.",
+      "revision": "97a92415af3233051a76aa9d0d1e72fbd26daf72aaea5afdaa08c3627df90601",
+      "novice": "knowledge",
+      "rule": "Must know variances come from the board of zoning appeals; the name hints at appeals but trustees and zoning commission are plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-PROP-007": {
+      "mistakes": {
+        "0": "Counts the fifteen days from the signing of the contract and ignores the later receipt.",
+        "2": "Applies a three-day cooling-off period to the receipt of the disclosures.",
+        "3": "Uses a ten-day period counted from the signing."
+      },
+      "defence": "",
+      "revision": "c5f02e21b4369afa1708c5d288468b0cad7b75e4a6bc66f766465134fb0c2b9f",
+      "novice": "knowledge",
+      "rule": "One has to know the length of Ohio's condominium voiding period and that it runs from when the signed disclosures are received, not from the June 1 signing; all four dates look plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-PROP-008": {
+      "mistakes": {
+        "0": "Confuses the life of the lien with a short one-year deadline for enforcing some claims.",
+        "1": "Gives the lien a ten-year life like that of a long judgment or contract period.",
+        "2": "Thinks an assessment lien is personal to the owner and ends when the lot changes hands."
+      },
+      "defence": "One, five and ten years are written alike and each is a familiar legal period, so the Ohio term for an association lien has to be recalled. Lasting until the lot is sold is believable to anyone who has seen assessment liens paid off at closing and takes that practice for the legal limit.",
+      "revision": "056f324c5cd6dd6e7f094b6bd7287e281163dc2249f0c05e5ab13faa02f609e0",
+      "novice": "knowledge",
+      "rule": "Must know the duration of an Ohio planned community assessment lien.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-TITLE-001": {
+      "mistakes": {
+        "1": "Thinks a life estate always ends with the death of the person who holds or sells it.",
+        "2": "Thinks the estate is re-measured by the life of the new owner after a sale.",
+        "3": "Thinks the person who created the estate is the measuring life."
+      },
+      "defence": "Every person in the chain is offered, and the seller or the buyer is the natural beginner pick. The concept of a measuring life is needed to pick Lee.",
+      "revision": "bdfa1953e4b1db5ae8a5632190d187b1eaaf48907fa025d407c4b4ab3735e015",
+      "novice": "knowledge",
+      "rule": "Must understand an estate pur autre vie ends at the measuring life's death even after a sale; the stem defines Lee as the measuring life, so it is basic but still the concept tested.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-TITLE-002": {
+      "mistakes": {
+        "1": "Believes a deed form lasts until a new deed is recorded, even after a divorce.",
+        "2": "Confuses the survivorship form with the older estate reserved to married couples.",
+        "3": "Thinks dower rights carry on between former spouses after the divorce."
+      },
+      "defence": "One must know that Ohio divorce itself changes the title when the decree says nothing. The silent decree points many learners the other way, to survivorship continuing until a new deed is made. Entireties and dower are both real Ohio marital property terms, so a learner who has only met the names cannot rule them out.",
+      "revision": "0b3f8da5426125d3580199176ff25836292431e1c9afb40e88bedfa4262e8bde",
+      "novice": "knowledge",
+      "rule": "Must know a divorce converts Ohio survivorship title to tenancy in common.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-TITLE-003": {
+      "mistakes": {
+        "0": "Remembers that dower is a life interest but gives it the one-half share used elsewhere.",
+        "1": "Remembers the one-third share but takes it for outright ownership.",
+        "3": "Confuses dower with an equal split of marital property."
+      },
+      "defence": "The options cross two shares with two kinds of interest, so no pattern shows the key. Both the one-third share and the life estate must be known.",
+      "revision": "513371d459332bf41a12a5f8d66ad51602b9f0b273dceece5dc5adba9fd9bf4c",
+      "novice": "knowledge",
+      "rule": "Must know Ohio dower is a one-third life estate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks a recorded transfer on death designation overrides the survivorship title.",
+        "1": "Thinks the conflict between two nonprobate forms sends the interest to probate.",
+        "2": "Thinks the designation and the survivorship right share the interest between them."
+      },
+      "defence": "",
+      "revision": "da8507eb0946aa7f715fb5a37a9925b9466216a1acdf9a1fe4aff4a4972ab5cf",
+      "novice": "knowledge",
+      "rule": "Must know a survivorship co-tenant prevails over a transfer on death designation when the designating tenant dies first.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-TITLE-005": {
+      "mistakes": {
+        "0": "Applies the after-acquired title rule of warranty deeds to a quitclaim deed.",
+        "1": "Believes recording a deed creates title that the grantor lacked.",
+        "2": "Thinks the earlier deed and the later purchase leave the two men sharing the lot."
+      },
+      "defence": "The first choice is a real rule for warranty deeds and is what a partly prepared learner picks. One must know that a quitclaim passes only present title.",
+      "revision": "94df49438b15b4727c48d953c153a9bb661ff41bcb4e0c00d02e6370817faf4e",
+      "novice": "knowledge",
+      "rule": "Must know a quitclaim passes no after-acquired title, so Ben gets nothing.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-TITLE-006": {
+      "mistakes": {
+        "0": "The right to redeem is lost as soon as the foreclosure sale begins.",
+        "1": "Ohio gives a homeowner a fixed six-month redemption period after the sale, as some states do.",
+        "3": "The owner can redeem until the buyer's deed goes on record, because title passes only then."
+      },
+      "defence": "Each option is a cutoff that a legal system could use, and the options-only reader marked the pick as a guess. Choosing confirmation needs the Ohio redemption statute, since the sale, a period after it and the deed are the more familiar milestones.",
+      "revision": "822e32b70546e7f432594e7878637796be2f5a8cf106e073798f5ff190ba019a",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's equity of redemption lasts until the court confirms the sale, not when the sale begins or the deed is recorded.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-TITLE-007": {
+      "mistakes": {
+        "1": "A survivor needs a fresh deed before the records can show full title.",
+        "2": "The deceased owner's heirs take his share and must deed it to the survivor.",
+        "3": "A survivorship share passes under the will, so the probated will must be recorded."
+      },
+      "defence": "The options-only reader claimed knowledge, not a cue. Deeds, heirs' releases and probated wills are the usual papers after an owner dies. Setting them aside needs the rule that the share vests in the survivor by itself and that Ohio records this with an affidavit and the death certificate.",
+      "revision": "73843c883776de8c4ccc5ff00e0d147fba284722b98b6788d7842bc37d06ddaf",
+      "novice": "knowledge",
+      "rule": "Must know Ohio records survivorship succession by an affidavit with the death certificate and property description, not a new deed or will.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-VALUE-001": {
+      "mistakes": {
+        "0": "Subtracts the mortgage payments as if they were an operating expense.",
+        "1": "Subtracts the mortgage payments but leaves out the operating expenses.",
+        "2": "Capitalizes gross income without subtracting expenses."
+      },
+      "defence": "Each amount is a real misstep with the given figures: taking out debt service, taking out only debt service, or using gross income. The guesser said it was a guess. One must know that expenses come out before capitalizing and mortgage payments do not.",
+      "revision": "70cac7a47c32402b77e9a13774f2191f471207270d2a97e6c06c500bf69980ed",
+      "novice": "knowledge",
+      "rule": "Must know that value is net operating income divided by the cap rate and that mortgage payments are not an operating expense: (60,000 - 20,000) / 0.08 = 500,000; the other figures match plausible miscalculations.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-VALUE-002": {
+      "mistakes": {
+        "0": "Capitalizes all the income at the building rate and then subtracts the land value.",
+        "1": "Capitalizes the whole income at the building rate without charging income to the land.",
+        "3": "Capitalizes the whole income at the land rate."
+      },
+      "defence": "",
+      "revision": "6df4a121cdb20f91f1f84fefef821607b0bd372136d22d2fb990b8ad06a611cd",
+      "novice": "knowledge",
+      "rule": "Must apply the building residual method: subtract land return from NOI and capitalize at the building rate.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-VALUE-003": {
+      "mistakes": {
+        "0": "Uses the return on the investment alone and leaves out recapture.",
+        "2": "Reads the 40 years as a 4% recapture rate and adds it.",
+        "3": "Subtracts the recapture rate from the return when it should be added."
+      },
+      "defence": "All four rates can be built from the given numbers by a plausible slip. The candidate must know that recapture is 100% over the life and that it is added.",
+      "revision": "2ae3bbf68ee9186c7000a75b049c8e7fa32834e517829b126d76eef8c818fb88",
+      "novice": "knowledge",
+      "rule": "Must add straight-line recapture (100/40 = 2.5%) to the 7% return.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-VALUE-004": {
+      "mistakes": {
+        "0": "Divides by monthly rent after expenses in place of gross rent.",
+        "1": "Divides by yearly rent after expenses.",
+        "2": "Uses yearly gross rent and so gives the annual multiplier."
+      },
+      "defence": "The set holds the annual and net versions of the same ratio, so size gives no hint. The candidate needs both the gross and the monthly part of the definition.",
+      "revision": "8a5c9b19a79df236f10f6eecb7a91ca3a54a91ce63fae1c9e84b828e1a89e8c5",
+      "novice": "knowledge",
+      "rule": "Must know the multiplier is price divided by gross (not net) rent, and that the monthly version uses one month of rent: 360,000 / 2,000 = 180. The options 15, 20 and 240 are the annual and net-income variants, so order or elimination does not pick 180.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-VALUE-005": {
+      "mistakes": {
+        "0": "Believes any opinion of price for a lender counts as an appraisal.",
+        "1": "Believes a comparative market analysis may be given only to a seller or buyer.",
+        "3": "Believes a computer valuation needs an appraiser license to be passed on."
+      },
+      "defence": "Each choice is a value product that a beginner could think needs a license. The statute separates review work from the other three, and that split must be known.",
+      "revision": "db738a6abe9d08ef7ceef68a7cd91ec5d95c88fec35ea48ee3cd8d7218964d5b",
+      "novice": "knowledge",
+      "rule": "Must know which valuation services Ohio reserves to licensed appraisers (appraisal review).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-VALUE-006": {
+      "mistakes": {
+        "0": "Compares gross values and ignores the demolition cost.",
+        "2": "Works out the net figure correctly but assumes redevelopment is always the best use.",
+        "3": "Adds the demolition cost to the value when it should be deducted."
+      },
+      "defence": "",
+      "revision": "18ce25bae69a46bde1d22bb3ae21a9e141f3c1339a4df971dc3c819f4852eb45",
+      "novice": "knowledge",
+      "rule": "Must subtract demolition from redevelopment value and compare with present use (390 versus 420).",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-FIN-001": {
+      "mistakes": {
+        "1": "The candidate confuses the Loan Estimate deadline before closing with the Closing Disclosure's three-business-day rule or the three business days allowed after application.",
+        "2": "The candidate confuses the pre-closing waiting period with the ten business days a consumer has to show intent to proceed on a Loan Estimate.",
+        "3": "The candidate believes the Loan Estimate waiting period is one ordinary working week before closing."
+      },
+      "defence": "",
+      "revision": "088cebc473ea8e4e659544f406b966f52e5fa281c82786c23dd5283c6ec53b33",
+      "novice": "knowledge",
+      "rule": "Must know the Loan Estimate has to be delivered or mailed no later than seven business days before closing; a beginner would likely pick three business days, the familiar Closing Disclosure and after-application figure.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-FIN-002": {
+      "mistakes": {
+        "0": "Applies the zero tolerance for lender charges to recording fees and listed services.",
+        "1": "Applies a 5% limit in place of the 10% limit.",
+        "3": "Thinks the tolerance is as wide as a quarter of the estimated total."
+      },
+      "defence": "",
+      "revision": "c69d24ec6f2f17c051c00c408af6b75777fa220e2b64c0f834fc9ca0476d53e2",
+      "novice": "knowledge",
+      "rule": "One has to know that recording fees and listed unaffiliated services share a 10 percent cumulative tolerance ($2,200).",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-FIN-003": {
+      "mistakes": {
+        "0": "Uses the 28% front ratio of conventional lending.",
+        "2": "Uses the 31% housing ratio of FHA lending.",
+        "3": "Applies the 41% total debt limit to the housing payment."
+      },
+      "defence": "Every amount is a real lending ratio applied to the same income. Only knowing the 29 percent USDA housing ratio selects $1,740.",
+      "revision": "53c7d6d37a88a7580bd7cf8641d35b9ac4d11b5c3cd575960b01b1a18ee916ea",
+      "novice": "knowledge",
+      "rule": "Must know the USDA 29% housing ratio and compute.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-FIN-004": {
+      "mistakes": {
+        "0": "The candidate believes a small shortage can be demanded almost at once, like an overdue bill with a short grace period.",
+        "1": "The candidate believes federal escrow rules give the borrower two monthly payment cycles before a small shortage can be collected.",
+        "2": "The candidate applies the 12-month installment rule for a shortage of one month's payment or more to a smaller shortage."
+      },
+      "defence": "The options-only reader marked its pick as a guess, and nothing in the wording singles out 30 days from 10 or 60. The candidate must know that a shortage under one month's payment allows a 30-day demand, while a larger one allows only installments over at least 12 months.",
+      "revision": "5e42419ee400c114a91d4b5d6a38083933d5d11347e361ab1248c1bccf2e9817",
+      "novice": "knowledge",
+      "rule": "Must know that a shortage under one month's escrow payment may be collected within 30 days (or spread over 12 months); 10, 30 and 60 days and the 12-month choice are all plausible without the RESPA rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-FIN-005": {
+      "mistakes": {
+        "1": "Forfeiture on a 10-day notice is open to a land contract seller however much the buyer has already paid.",
+        "2": "A land contract buyer without a deed is in the position of a tenant, so eviction is enough to take the home back.",
+        "3": "The seller still holds legal title, so putting a deed on record after default undoes the contract without a court."
+      },
+      "defence": "The options-only reader named the rule from prior knowledge. Forfeiture after notice is a real Ohio remedy for land contracts, so the learner must know the 20 percent threshold and that 22 percent rules forfeiture out.",
+      "revision": "bc1392ecc7e0a8bb4ae263d5588c755c2c775f4be22e64697731f7e85884a0d3",
+      "novice": "knowledge",
+      "rule": "Must know that once a land contract buyer has paid 20% or more (or for five years), Ohio requires foreclosure and judicial sale instead of forfeiture.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-FIN-006": {
+      "mistakes": {
+        "0": "Uses the general record period of the lending disclosure rules.",
+        "1": "Uses the three-year period brokers know from license law records.",
+        "2": "Uses the common habit of keeping tax papers seven years."
+      },
+      "defence": "",
+      "revision": "cb160cf4e69fe0d1b4de2085cdd5aa9a6bc8db800f67ad34e2bd08fc7400a35c",
+      "novice": "knowledge",
+      "rule": "Must know RESPA requires the affiliated business arrangement disclosure to be retained 5 years; 2, 3, 5 and 7 are all ordinary retention periods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-FIN-007": {
+      "mistakes": {
+        "1": "Uses the tolerance for irregular transactions.",
+        "2": "Confuses the tolerance with the margin that marks a higher-priced first mortgage.",
+        "3": "Believes any difference at all makes the disclosed rate inaccurate."
+      },
+      "defence": "The guesser said it was a guess. The 1/4 point choice is a real tolerance in the same section, so one must know which one is the general rule.",
+      "revision": "cfe56c39b11ba71b761301741dcbcdcf39586a3acbec4b72a9f51239eb66f7ea",
+      "novice": "knowledge",
+      "rule": "One has to know the regular-transaction APR tolerance is 1/8 point, as opposed to 1/4 point for irregular ones.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGENCY-001": {
+      "mistakes": {
+        "0": "Applies the four-year period for contracts that are not in writing.",
+        "2": "Remembers the eight-year period that applied before the law was shortened.",
+        "3": "Remembers the much older fifteen-year period for written contracts."
+      },
+      "defence": "",
+      "revision": "e6b1d602c62cb60877d4ce08a8e5ced28f826d7dcc82272742dacfb348ec670d",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's limitation period for written contracts after the recent amendment.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGENCY-010": {
+      "mistakes": {
+        "0": "Thinks any transfer of a contract to a new buyer is an assignment, even with a release.",
+        "2": "Thinks handing over the duty to perform also releases the first party.",
+        "3": "Confuses replacing a contract party with stepping into the rights of someone whose debt was paid."
+      },
+      "defence": "",
+      "revision": "d5fb818e229823cf9d3d396ca503bff1a0b70e2289968e72be7c1022cd3292af",
+      "novice": "knowledge",
+      "rule": "One has to know that substituting a new party with everyone's consent and releasing the original party is novation, not assignment (where the assignor normally stays liable), delegation or subrogation; the stem's wording does not point to any of the four terms.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGENCY-007": {
+      "mistakes": {
+        "0": "Declining the counteroffer puts the buyer's first offer back on the table, so the seller's signature completes a contract.",
+        "1": "An offer stays open until its stated deadline even after the other side has made a counteroffer.",
+        "3": "Only the buyer's own withdrawal can end her offer, so a counteroffer leaves it standing."
+      },
+      "defence": "The options-only reader recognised the contract rule from prior knowledge. Someone without it sees a signed offer at the buyer's own price and has good reason to think her bound, so the learner must know that a counteroffer ends the original offer for good.",
+      "revision": "a1d3ad68b76600df84e1fce8de429c9508d21f9f0b1395f254774fb74a06101b",
+      "novice": "knowledge",
+      "rule": "Must know a counteroffer or rejection ends the original offer, so the seller's later signature cannot bind the buyer.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-AGENCY-002": {
+      "mistakes": {
+        "1": "Thinks the acceptance needs a replacement copy to arrive before it counts.",
+        "2": "Applies the receipt rule for revocations to an acceptance.",
+        "3": "Thinks only certified mail gives a mailed acceptance legal effect."
+      },
+      "defence": "",
+      "revision": "07c394c9885e62ee4cc5c23ef6100763e46a848b4621835dc8894f42f40567cb",
+      "novice": "knowledge",
+      "rule": "Must know the mailbox rule.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-AGENCY-003": {
+      "mistakes": {
+        "0": "The candidate thinks the rule requiring real estate contracts to be in writing is also what excludes earlier oral promises from a contract that is already written.",
+        "2": "The candidate thinks the earlier promise is excluded because it was made too long before the dispute, confusing a deadline to sue with a limit on evidence.",
+        "3": "The candidate thinks signing the written contract is a novation that replaces the oral promise, although novation substitutes a new contract or party for an existing obligation."
+      },
+      "defence": "",
+      "revision": "9f481e68a5ee0d0face9f908662001c5f4d211c86585ff3722ea615bfb1ee75b",
+      "novice": "knowledge",
+      "rule": "Must know that the parol evidence rule bars earlier oral terms against a complete written contract; statute of frauds (writing versus oral) strongly tempts a beginner, so wording alone does not settle it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROH-AGENCY-004": {
+      "mistakes": {
+        "1": "Thinks the offer lasts until the other side hears of the death.",
+        "2": "Confuses death before acceptance with death after a contract is formed.",
+        "3": "Thinks the executor may revive the offer by approving it."
+      },
+      "defence": "The options split evenly between contract and no contract, so the reader must know that an offeror's death ends the offer at once, even if the seller has not heard. The seller's ignorance is tempting because notice is required when a living offeror revokes, and binding the estate is what happens when death comes after acceptance.",
+      "revision": "5a157119fc6f5c80ecc0ba5384fbd7e61ae788aa8cb767a487a01c9ab77d59a4",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death ends the offer regardless of the offeree's knowledge.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-AGENCY-005": {
+      "mistakes": {
+        "0": "Thinks the owner may cancel an option by refunding the fee.",
+        "1": "Thinks the fee is the price of the owner being free to withdraw.",
+        "2": "Thinks a paid option is only a first claim that yields to a signed sale."
+      },
+      "defence": "",
+      "revision": "412a32685a5559d821fd2e643f2a225414779b7a81f9ce036f2da6362fb7cf17",
+      "novice": "knowledge",
+      "rule": "Must know a paid option cannot be revoked during its term.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-AGENCY-006": {
+      "mistakes": {
+        "0": "Confuses the recording deadline with a ten-day default notice for land contracts.",
+        "1": "Assumes the usual one-month period for filing a document.",
+        "3": "Assumes a quarter of a year is allowed, as for some lien filings."
+      },
+      "defence": "",
+      "revision": "69a0ed12d6cf8707d4013af267bdf2d6de86eb009a11870c6300c1dbcb720bad",
+      "novice": "knowledge",
+      "rule": "Must know the 20-day recording deadline for land installment contracts.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-AGENCY-008": {
+      "mistakes": {
+        "0": "Applies a three-day cooling-off right from other consumer sales.",
+        "2": "Thinks the owner has one month from signing.",
+        "3": "Thinks the right ends when the wholesaler passes the contract to an investor."
+      },
+      "defence": "",
+      "revision": "01f9c2129549fa46de79af772dfdb610903c3ed5268f2ccbe9ee531fe2f4f603",
+      "novice": "knowledge",
+      "rule": "Must know the cancellation window under Ohio's wholesaling disclosure law.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-AGENCY-009": {
+      "mistakes": {
+        "0": "Thinks notice in one month always ends the tenancy on the next rent date.",
+        "1": "Counts thirty days from the notice and ignores the rental date.",
+        "2": "Thinks a full calendar month must pass after the next rent date."
+      },
+      "defence": "",
+      "revision": "0ab2de99e51f43c8baff316cc4f4c53e3f323b72ebb66a650b0fa6a1aaeefd24",
+      "novice": "knowledge",
+      "rule": "Must count a full 30-day notice before a periodic rental date (June 10 gives August 1 versus July 10/1).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-AGENCY-011": {
+      "mistakes": {
+        "0": "A signed promise to use electronic signatures for later deals binds her like any other contract term.",
+        "1": "The right to go back to paper exists only for a party who warns the other side ahead of time.",
+        "3": "Once both sides agree to deal electronically, only the other party can release her from it."
+      },
+      "defence": "The options split two Yes and two No, so nothing in them settles the matter. Ordinary contract sense says a written promise binds, and advance notice is a sensible middle course. Only the Ohio electronic transactions rule that this right cannot be waived by agreement picks the key.",
+      "revision": "12e68841879a22ba12ee5d71a9c3e77f210bb034d8924eed7aca7292642eec12",
+      "novice": "knowledge",
+      "rule": "Must know that under Ohio's electronic transactions law the right to refuse later e-transactions cannot be waived by agreement.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROH-AGENCY-012": {
+      "mistakes": {
+        "0": "Thinks the person who signed gains the right to enforce the contract.",
+        "1": "Thinks one signature on a written contract is enough for both sides.",
+        "2": "Thinks a land contract is unenforceable by everyone unless both have signed."
+      },
+      "defence": "",
+      "revision": "197e389b1f62d3cd79d2009e2da2ce36e3da8e3f4da2ca909e9af4c76952d17a",
+      "novice": "knowledge",
+      "rule": "Must know the statute of frauds enforces only against the party who signed: the seller may sue the signing buyer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-AGENCY-013": {
+      "mistakes": {
+        "0": "Treats a void contract as voidable and thinks it stands until notice is given.",
+        "2": "Thinks only a court order can end an illegal contract.",
+        "3": "Thinks an illegal contract binds until both sides restore what they received."
+      },
+      "defence": "The other three are the normal steps for ending a voidable contract. The candidate must see that an illegal contract is void and needs no step at all.",
+      "revision": "ae9fb8592375acf19f47217c5a452528f3d372ac0fa805cf2410e6a154cf80e6",
+      "novice": "knowledge",
+      "rule": "Must know an illegal contract is void, so no rescission step is needed.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-AGENCY-014": {
+      "mistakes": {
+        "0": "Taking a second buyer's offer cancels the counteroffer by itself, even if Ann has not heard of it.",
+        "1": "A stated deadline is a binding promise to hold the offer open even when nothing was paid for it.",
+        "2": "Once an offer has been made, the other party has a right in it and must consent to its withdrawal."
+      },
+      "defence": "The options-only reader relied on prior knowledge of contract law. The learner must know both that an unpaid deadline does not bind the seller and that withdrawal has to reach the other party; the Friday and second-buyer options each catch someone who knows only one of these.",
+      "revision": "b23a56fe3d690a5d05adc1e0b847e45bc81006bf4d104c5d8d446269c816b2da",
+      "novice": "knowledge",
+      "rule": "Must know that an unpaid offer can be revoked any time before acceptance despite a stated deadline; waiting until Friday is a tempting alternative.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-AGENCY-015": {
+      "mistakes": {
+        "0": "Thinks a commission is never earned until the sale closes.",
+        "1": "Thinks the parties share the loss when the owner backs out.",
+        "2": "Thinks a broker without a closing can recover only what was spent."
+      },
+      "defence": "The no-closing choice is the most common belief about commissions. The key needs the ready, willing and able rule, and the word full only completes the scale of amounts on offer.",
+      "revision": "f4560fc9172ab9389bf652be4ef6419dcf0919e77ad92d8a2a6643e9aaac61c0",
+      "novice": "knowledge",
+      "rule": "Must know commission is earned on producing a ready, willing and able buyer even if the owner refuses.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-AGENCY-016": {
+      "mistakes": {
+        "1": "Applies the seller exception of an exclusive agency listing.",
+        "2": "Thinks the broker and the owner split the pay when the owner finds the buyer.",
+        "3": "Thinks a broker who did not find the buyer recovers only expenses."
+      },
+      "defence": "No commission is right for the sister listing type, so a half-prepared learner picks it. The difference between the two exclusive listings must be known.",
+      "revision": "7d3a2e8e5458b44c2ffeafc585c55c49ab774c9c61ebe6a59ebd46f7a6c33a76",
+      "novice": "knowledge",
+      "rule": "Must know an exclusive right to sell earns full commission even if the owner finds the buyer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGENCY-017": {
+      "mistakes": {
+        "0": "Thinks the fee is safe because the seller lost nothing.",
+        "2": "Thinks the double role only means the fee is split.",
+        "3": "Thinks costs can still be recovered after a breach of loyalty."
+      },
+      "defence": "A broker who caused no loss seems to deserve some pay. The strict rule on secret double agency must be known.",
+      "revision": "44aef27c225f09c7547da1f90a612cbb605e251dbcbf8adacc6c3bc8a354b1bc",
+      "novice": "knowledge",
+      "rule": "One has to know that an undisclosed dual agent forfeits all commission even without any loss; 'Neither lost money' makes recovering something look plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-AGENCY-018": {
+      "mistakes": {
+        "0": "Thinks the broker must hand over what he paid for the lot.",
+        "1": "Thinks the client gets the whole price back and keeps the lot.",
+        "2": "Thinks a fair price cures the secret profit."
+      },
+      "defence": "The choice that nothing is owed at fair value is a strong and common belief. The candidate must know that the remedy is the profit itself, with no need for loss.",
+      "revision": "624fe51b9140eb043c132b2709ed75b33810f64e926b026f61682000fcfe1430",
+      "novice": "knowledge",
+      "rule": "Must know the disloyal agent gives up the secret profit ($10,000) even if the price was fair.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-AGENCY-019": {
+      "mistakes": {
+        "0": "Thinks an offer that meets the listing price lets the broker close the deal.",
+        "2": "Thinks a deposit is what makes a contract bind the seller.",
+        "3": "Thinks being an agent includes power to sign for the principal."
+      },
+      "defence": "Two answers say yes and two say no, each with a reason. One has to know that a listing is a special agency to find a buyer and carries no power to sign for the owner. Meeting the listing price does matter to whether a commission is earned, and the broker really is an agent, so both yes answers rest on true facts misapplied.",
+      "revision": "075bd065fdae7692871f1a335bf01d1c33dc997b9f1fc76d8c9e50d67e7d8770",
+      "novice": "knowledge",
+      "rule": "Must know that a listing broker hired to find a buyer is a special agent with no authority to sign a contract that binds the seller. 'Hired to find a buyer' hints at this, but meeting the price and being an agent remain plausible reasons for 'Yes'.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-AGENCY-020": {
+      "mistakes": {
+        "0": "Thinks the new client is the one who has to agree in writing.",
+        "1": "Confuses a change of sides with dual agency, which needs both consents.",
+        "3": "Thinks a change of client is an internal matter for the brokerage."
+      },
+      "defence": "Both parties is the correct answer for dual agency and so draws many learners. One must know that a switch needs only the first client.",
+      "revision": "94c649c1c0e874b2878f50561596a651d4910cca6937dc6f04b3df8ea0144e93",
+      "novice": "knowledge",
+      "rule": "Must know whose written consent Ohio requires to switch from the seller to the buyer; seller only, both parties and the principal broker are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-AGENCY-021": {
+      "mistakes": {
+        "0": "Confuses the need to sign the power first with the time for recording it.",
+        "1": "Thinks a grace period runs after the deed is recorded.",
+        "3": "Thinks recording the power is optional unless someone asks."
+      },
+      "defence": "Two choices put recording ahead of an event, and only the recording rule separates them: the power must be on record before the deed is, not before it is signed. Someone who knows the power must exist before signing will move that deadline to recording, and a 30-day window after the deed looks like an ordinary filing grace period.",
+      "revision": "8c643a90924ea07eff6f2542513286ae6ea00054dd1d9ca2967187db3dbedaa3",
+      "novice": "knowledge",
+      "rule": "Must know a power of attorney must be recorded before the deed it supports.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-AGENCY-022": {
+      "mistakes": {
+        "1": "The commission goes to whichever broker writes the offer the owner accepts.",
+        "2": "Every broker holding an open listing shares the commission when the property sells.",
+        "3": "Among several open listings, the earliest signed one has priority to the commission."
+      },
+      "defence": "Paying the broker who closed the deal, splitting the fee and honoring the first listing are all everyday ideas of fairness. The reader must know the procuring cause test and see that the unbroken talks meet it.",
+      "revision": "51e2f4ba6eaacbba5424a60babb6a7e668d249912b379cd476be451dee9196b9",
+      "novice": "knowledge",
+      "rule": "Must know procuring cause: under open listings the broker whose unbroken efforts produced the buyer earns the fee, not the one who wrote the offer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROH-AGENCY-028": {
+      "mistakes": {
+        "0": "Thinks a second client on the same house needs the permission of the first.",
+        "1": "Thinks an agent may never write two offers on one house.",
+        "2": "Thinks two buyers with one agent make a dual agency."
+      },
+      "defence": "Consent and a dual agency form sound stricter and safer, so they attract cautious learners. The candidate must know that disclosure to both is all the statute requires.",
+      "revision": "3ca1603ef49bb0120cee74624936ab4852406ee0c1bbd394ff0d8e225f6b4541",
+      "novice": "knowledge",
+      "rule": "One has to know Ohio's duty when a licensee prepares competing offers for two buyer clients on the same house. Disclosure, written consent, referral and a dual agency form are all plausible safeguards, so no option can be ruled out from the stem.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-AGENCY-023": {
+      "mistakes": {
+        "1": "Thinks an agent can pass title only without promises.",
+        "2": "Thinks putting the land at risk for a debt needs its own express grant.",
+        "3": "Treats an unpaid dedication as a gift that needs an express grant."
+      },
+      "defence": "",
+      "revision": "2fccf9fca2fd13c2711ef2859d2544467dc6d05a242dc2411cbdf8e3b421b319",
+      "novice": "knowledge",
+      "rule": "Must know that creating or changing survivorship rights is one of the acts needing an express grant in an Ohio power of attorney, while mortgaging, no-cost public easement dedication and warranty deeds could each plausibly be the excepted act to a beginner.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-ENV-001": {
+      "mistakes": {
+        "0": "The day the form arrives counts as the first of the three business days.",
+        "1": "An Ohio buyer has ten days after getting the form, as with a typical inspection period.",
+        "3": "The buyer has 30 days from receiving the form, because the 30-day limit runs from receipt and not from acceptance."
+      },
+      "defence": "The options-only pick was tagged a guess, and without the stem the dates carry no rule. The learner must know the length of the period, that it is counted in business days, and that it starts the day after receipt.",
+      "revision": "13d6de2ce6b9dc97ceb71b7deb8c25659a740fd3871e08aa64ca2f81a37ca325",
+      "novice": "knowledge",
+      "rule": "Must know the buyer has three business days after receiving a late disclosure form (capped at 30 days after acceptance), giving May 7.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-ENV-002": {
+      "mistakes": {
+        "0": "Thinks lack of occupancy alone removes the duty to disclose.",
+        "1": "Thinks the words as is replace the statutory form.",
+        "2": "Thinks the form is a duty of brokers and not of owners."
+      },
+      "defence": "The landlord and the heir are described in the same words, so never having lived there cannot decide it. One must know that Ohio exempts the inheriting owner and gives no such pass to a landlord. Selling as is and selling without a broker are common reasons owners give for skipping the form.",
+      "revision": "67c3bcb2c71e87ada5ee8dc1e5cb24eb59e7921d19218aa43fec7241577dc74d",
+      "novice": "knowledge",
+      "rule": "Must know which transfers are exempt from the Ohio disclosure form (heir who never lived there versus landlord who never did).",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-ENV-003": {
+      "mistakes": {
+        "0": "Thinks an executor who never lived there is excused.",
+        "1": "Thinks the rule protects only buyers who will live in the house.",
+        "3": "Thinks as-is wording waives the federal disclosure."
+      },
+      "defence": "All four are short names of real kinds of sale, and the reader must know the federal exception list. An estate sale is a strong rival because an executor often knows nothing of the house and is excused under some state forms, while an investor buyer or as-is terms seem to remove the need to warn.",
+      "revision": "bf2886deb63227568762d35c21c4b24a83d4ef9e6a72bdcce5afafddfd6b2346",
+      "novice": "knowledge",
+      "rule": "Must know foreclosure sales are exempt from lead disclosure while estate and as-is sales are not.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-ENV-012": {
+      "mistakes": {
+        "0": "Asbestos is so dangerous that it must always be taken out before a home is sold.",
+        "1": "Asbestos insulation has to be sealed or wrapped even when it is undamaged.",
+        "2": "Asbestos left in a home calls for a yearly air test to show that it is safe."
+      },
+      "defence": "For a known hazard, removing, sealing and testing all sound more responsible than leaving it. The reader must know EPA's advice that sound material is left in place, and that repair or removal is for material that is damaged or will be disturbed.",
+      "revision": "45b9c32e8296a150c6b09207991079ae021b76eb1423e0a88bbfe7f645e00d55",
+      "novice": "knowledge",
+      "rule": "Must know EPA advises leaving undamaged asbestos in place and monitoring it, rather than removing, sealing or testing.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-ENV-009": {
+      "mistakes": {
+        "1": "Assumes a full day of closed windows is needed before the test.",
+        "2": "Confuses the minimum length of the test with the time before it.",
+        "3": "Thinks closing the house overnight for a few hours is enough."
+      },
+      "defence": "",
+      "revision": "e1c5c94217e54fccb5e5f522812ffe82dc2944c5b69187162e3bc7b18bfc909d",
+      "novice": "knowledge",
+      "rule": "Must know EPA's closed-house period before a short radon test is 12 hours; 6, 12, 24 and 48 are all plausible and order gives no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PRACT-001": {
+      "mistakes": {
+        "0": "Thinks the tenant recovers only the money that was withheld.",
+        "1": "Thinks the penalty is half of the withheld amount.",
+        "3": "Thinks the damages are double the withheld amount on top of the refund."
+      },
+      "defence": "The amounts are the refund with no penalty and with three sizes of penalty. The equal-amount rule has to be known to stop at $1,200.",
+      "revision": "2c2b12cd2b9f8bb1977789f22540d10ee6a73bb2d14109c837552d2ee58836d8",
+      "novice": "knowledge",
+      "rule": "Must know Ohio gives the wrongfully withheld amount plus equal damages ($1,200).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-PRACT-002": {
+      "mistakes": {
+        "0": "Thinks the lease term alone settles who holds the deposit.",
+        "2": "Mixes up the brokerage account for sale deposits with the one for managed property.",
+        "3": "Thinks each deposit needs its own bank account, when it only has to be identified and credited to the tenant."
+      },
+      "defence": "The lease term points to the owner, and an earnest money or separate tenant account sounds just as proper. The word management in the stem names the job and not the rule. One must know that the default yields only if both documents say so.",
+      "revision": "cf861d5daf2aa3f48b7f37d3581dbfe5e68746b39fb1d52b803f77688a3fd766",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio rule that a brokerage-received lease security deposit goes to the property management trust account when the owner agreement is silent; the lease letting the owner hold it makes the owner's account tempting, and the earnest money and per-tenant accounts are other guesses.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-PRACT-003": {
+      "mistakes": {
+        "0": "Thinks a tenant without a written address forfeits the deposit.",
+        "1": "Thinks only the equal damages are lost and fees stay.",
+        "3": "Thinks the missing address affects fees but not the double recovery."
+      },
+      "defence": "",
+      "revision": "ad1193d5f351857fdbe0ed9afb2f324db1acb00ded96016988aefdbadbc1290f",
+      "novice": "knowledge",
+      "rule": "One has to know that without a written forwarding address an Ohio tenant loses the double damages and attorney's fees but can still recover the withheld $600. The stem hints that something is lost, but not whether it is the fees, the doubling or the whole claim.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-PRACT-004": {
+      "mistakes": {
+        "0": "Assumes interest follows the name on the account.",
+        "2": "Thinks interest pays the manager for running the account.",
+        "3": "Confuses the account with trust accounts whose interest goes to a public fund."
+      },
+      "defence": "The account stands in the name of the landlord, so the landlord is the natural pick. The special rule on interest must be known.",
+      "revision": "f649f5e85bf59ed74701c91471bfa2b4734269bc39ba05087d45aeb166ea7289",
+      "novice": "knowledge",
+      "rule": "Must know interest on a restoration escrow accrues to the tenant; landlord is an equally natural guess.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PRACT-005": {
+      "mistakes": {
+        "1": "Halves the period and allows a sale each year.",
+        "2": "Confuses the three-house ownership cap with the number of exempt sales.",
+        "3": "Thinks the exemption is used up for good after one sale."
+      },
+      "defence": "The number three is part of the same exemption as an ownership cap, which makes that choice credible. The one sale in 24 months rule must be known.",
+      "revision": "144084a857261d1fde17ecdfd6a2cf099a8de68b0483351ca1ea599a01ae2f24",
+      "novice": "knowledge",
+      "rule": "Must know the once-in-24-months limit for a non-resident seller under the exemption.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-PRACT-006": {
+      "mistakes": {
+        "0": "Borrows the 180-day charge period from employment law.",
+        "2": "Confuses the lawsuit with the one-year HUD complaint.",
+        "3": "Thinks a general three-year injury period applies."
+      },
+      "defence": "",
+      "revision": "bc6b7a72e376a944e88a2e92a50f700399d70b3ff73d8bd4f94c736bd91901e3",
+      "novice": "knowledge",
+      "rule": "Must know the two-year private suit limit versus the one-year HUD complaint and 180-day figures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-PRACT-007": {
+      "mistakes": {
+        "0": "Applies the age of the one-person-per-unit exemption to a rule for all residents.",
+        "1": "Assumes the common senior discount age is the legal line.",
+        "3": "Assumes the traditional retirement age is the legal line."
+      },
+      "defence": "The stem says there are two senior exemptions but does not say which age goes with which. A learner who remembers only the familiar 55 picks it, since that is the age for one person per unit. Sixty and 65 fit common senior and retirement ages, so 62 has to be known for sole occupancy.",
+      "revision": "cd7ef75bd1cb4e631427d0c09a7c4c0cfa4739fedab50767f4a7d9b0275fd97b",
+      "novice": "knowledge",
+      "rule": "One has to know that the all-residents exemption requires age 62, while 55 belongs to the one-person-per-unit exemption; a beginner is likely drawn to 55.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-PRACT-008": {
+      "mistakes": {
+        "0": "The 8 a.m. opening hour is measured on the caller's own clock.",
+        "1": "The federal rule lets calls start at 7 a.m. where the home is, which is 9 a.m. at the office.",
+        "3": "The federal rule bars calls before 9 a.m. where the home is, which is 11 a.m. at the office."
+      },
+      "defence": "",
+      "revision": "207f11ced9da943114a321f39f1dd002cb268027cb9249d8f1680443e33e4f65",
+      "novice": "knowledge",
+      "rule": "Must know calls may start at 8 a.m. in the called party's local time and convert two zones to 10 a.m.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PRACT-009": {
+      "mistakes": {
+        "0": "Uses the limit for an individual offender.",
+        "2": "Remembers the lower corporate limit from before the increase.",
+        "3": "Thinks the corporate cap has since been raised well above $100 million."
+      },
+      "defence": "",
+      "revision": "376840d9aa7fa8e69dcf41a932021ebfac0fd74bb03e988125c6660a50df5ff3",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act corporate maximum of $100 million.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-PRACT-010": {
+      "mistakes": {
+        "0": "Thinks independent status is granted by filing with the tax agency.",
+        "1": "Applies the common-law control test in place of the statute.",
+        "3": "Thinks paying expenses is what makes an agent independent."
+      },
+      "defence": "One must know the statutory test for real estate agents, which looks to a written contract as well as to sales-based pay. Freedom over hours and paying one's own expenses are genuine factors in the ordinary common-law test, so a learner who knows general contractor law but not this statute has good reason to choose them.",
+      "revision": "4b3a4c8ac365c658e664ae23112805b7c0176b203443ac331b3eaef40398cc95",
+      "novice": "knowledge",
+      "rule": "Must know the statutory nonemployee test requires a written contract stating it, along with pay tied to sales.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-PRACT-011": {
+      "mistakes": {
+        "0": "Confuses it with the three-day notice to a licensee whose license is returned.",
+        "1": "Assumes the usual one-month reporting period.",
+        "2": "Thinks the brokerage has two months to settle the change."
+      },
+      "defence": "",
+      "revision": "7fdc3ee56514d140346743aa073efad740ef1d6d951344b1179cec20e185082a",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio deadline to report a principal broker change.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-PRACT-012": {
+      "mistakes": {
+        "1": "Exposure of Social Security numbers is urgent enough that Ohio sets a ten-day limit for notice.",
+        "2": "Ohio gives a business a full quarter to investigate a breach before it must tell the people affected.",
+        "3": "The notice is a formality that may wait until the investigation is finished, up to half a year."
+      },
+      "defence": "",
+      "revision": "5d6f49d1dc8c8b55a90b5360ae3b93b63bc34b3aea167681ea2bb7f269472586",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's breach notification outer limit of 45 days after discovery; the day counts are all believable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-PRACT-013": {
+      "mistakes": {
+        "0": "Ohio allows only a token $1,000 to be paid out against checks not yet deposited, the figure the blind reader recalled.",
+        "2": "The limit on paying out against undeposited checks is $5,000, half of the true statutory cap.",
+        "3": "The agent may cover checks in hand up to $25,000 because they will be deposited the next banking day."
+      },
+      "defence": "The options-only pick was tagged a guess among four bare round amounts. The blind reader, with the full question, chose $1,000, so the figure cannot be reasoned out and must be known from the Ohio escrow statute.",
+      "revision": "d01d67704663041c47b613db5b93b033bc2f4f601fbc697222b3c904c274c71c",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's same-day cap on disbursing against undeposited personal checks ($10,000); four bare amounts give no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-MATH-001": {
+      "mistakes": {
+        "1": "Counts only the statewide fee.",
+        "2": "Counts only the county tax.",
+        "3": "Takes the county limit as 40 cents and adds the statewide fee to it."
+      },
+      "defence": "The state-only and county-only totals are both on the list. The candidate must know both rates and that they are added.",
+      "revision": "be29bc038d2b15bd69de18283e7f1023ed1b0c21b7b13aed20d7f5622de696b6",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's statewide conveyance fee and the maximum permissive rate, then compute.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-MATH-002": {
+      "mistakes": {
+        "1": "Leaves out the franchise fee.",
+        "2": "Takes the whole franchise fee out of the firm share after the split.",
+        "3": "Gives the share of the salesperson in place of the share of the firm."
+      },
+      "defence": "Each wrong amount is an intermediate or misordered step. The steps have to be done in order to reach $2,820.",
+      "revision": "db5e4d364184b5d1858a209cf9db071d1e19dff76d7ebb70a30e2cdfe3d42839",
+      "novice": "knowledge",
+      "rule": "Must compute: half the commission, less franchise fee, firm keeps 30%.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-MATH-003": {
+      "mistakes": {
+        "0": "Treats unpaid tax as prepaid and credits the seller.",
+        "2": "Uses the days the buyer owns in place of the days of the seller.",
+        "3": "Makes both slips, the days of the buyer and the direction for prepaid tax."
+      },
+      "defence": "The options cross two amounts with two directions. Both the day count and the direction for unpaid tax are needed.",
+      "revision": "7dda5a522edc2da74bfb06aa9137ca851f00d6f3e4a52c2f1a59c7f869d8d864",
+      "novice": "knowledge",
+      "rule": "Must prorate in arrears: seller owes 146 days, debit seller and credit buyer $2,190.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-MATH-004": {
+      "mistakes": {
+        "0": "Leaves the points out.",
+        "1": "Charges the points on the price and not on the loan.",
+        "3": "Charges the points on the down payment."
+      },
+      "defence": "Each wrong total applies the points to a different base. The candidate must know that points are a percentage of the loan.",
+      "revision": "693543256c8b22aa9955a85f3ceb8b64f042166b6c8337fc1b614ce62fd61c15",
+      "novice": "knowledge",
+      "rule": "Must compute 20% down plus 1.5% of the loan amount, not of the price.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-GOV-001": {
+      "mistakes": {
+        "0": "Confuses the request period with the time the division has to acknowledge the complaint.",
+        "2": "Confuses the request period with the extension a party may ask for.",
+        "3": "Confuses the request period with the time for holding the meeting."
+      },
+      "defence": "All four numbers are real time limits in the same section. Knowing which step carries ten business days is required.",
+      "revision": "9c6e4d02b3d0b94664e6ae060da95654d23c4c9a4cd7be75c95cd6609f47f151",
+      "novice": "knowledge",
+      "rule": "Must know the window for requesting informal mediation.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-GOV-002": {
+      "mistakes": {
+        "0": "Thinks the fund pays every valid claim in full.",
+        "1": "Remembers the cap as $50,000 and takes a quarter of it.",
+        "2": "Splits the $40,000 cap evenly between two sides."
+      },
+      "defence": "The cap is not given in the stem, so the arithmetic cannot be done without knowing it. The full claim is the natural guess.",
+      "revision": "e7b4999ccc0bfc54b4d70641b1c19791e78c4acc87e5cff737048c635ca7734e",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio per-licensee recovery fund cap to compute the pro rata share.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-GOV-003": {
+      "mistakes": {
+        "0": "Thinks careless supervision is enough under this division.",
+        "1": "Thinks sharing in the commission makes the broker answerable.",
+        "3": "Thinks the broker is automatically disciplined with the salesperson."
+      },
+      "defence": "",
+      "revision": "f9d66cd8c1fd26c6e0eb7f0b36c94b49e233a0f8e0c82cc00f78f2f129aa1a0c",
+      "novice": "knowledge",
+      "rule": "Must know the standard for disciplining a broker for a salesperson's misconduct (actual knowledge); 'should have known' is a strong trap.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROH-GOV-004": {
+      "mistakes": {
+        "1": "Thinks the $200 fine is for the whole citation.",
+        "2": "Multiplies correctly but forgets the cap.",
+        "3": "Uses $100 for each violation."
+      },
+      "defence": "The uncapped product is on the list and is what a half-prepared learner picks. Both the rate and the cap must be known.",
+      "revision": "6293a9630972cc1d9869a202f2badc747cf9a41705615dc7bc2e702440e1c5d7",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio citation fine per violation and the per-citation cap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-LIC-001": {
+      "mistakes": {
+        "0": "Handling a tenant's deposit money always requires a real estate license.",
+        "2": "Showing property to prospects is licensed activity even for rental units.",
+        "3": "Accepting a signed lease counts as approving or negotiating it."
+      },
+      "defence": "Explaining a clause is a fair hunch because it is the one advisory task, and that weakness is real. But showing property and taking deposits are core licensed acts elsewhere in real estate, so ruling them out needs Ohio's rental assistant exemption, which allows both and bars interpreting a lease.",
+      "revision": "b75ce97a9ce9bd9565601574992c903f25e9d57937a4b1b8a5c54c6e822c12e6",
+      "novice": "knowledge",
+      "rule": "Must know which rental tasks Ohio lets an unlicensed hourly employee do; explaining a clause is a fair hunch, but showing units and taking deposits also look like licensed work.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-LIC-002": {
+      "mistakes": {
+        "0": "The candidate assumes the penalty is a small late charge like those on ordinary bills.",
+        "2": "The candidate knows a percentage penalty applies but believes Ohio sets it at a quarter of the renewal fee.",
+        "3": "The candidate believes a suspended licensee must pay double, with a penalty equal to the whole renewal fee."
+      },
+      "defence": "The options-only reader marked its pick as a guess, and all four options are ordinary penalty rates in the same form. The candidate must know the fixed 50 percent rate in Ohio Revised Code 4735.14(C).",
+      "revision": "ea11fa70629febe0e7865c96323caf36d124a9195563ea46309257a04521d4f8",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio late-renewal reactivation penalty is 50% of the renewal fee; 10%, 25% and 100% are all ordinary-looking penalty rates.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-LIC-003": {
+      "mistakes": {
+        "0": "Assumes the usual one-month notice period.",
+        "1": "Confuses it with the twelve months allowed for a missed renewal or for later education.",
+        "3": "Thinks the license is held for a full three-year renewal period."
+      },
+      "defence": "",
+      "revision": "5d42f0c437d46339382250b608b856403fcd7d207873b8252eefb3eecd3a893e",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio deadline for proof after military discharge.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-LIC-004": {
+      "mistakes": {
+        "1": "Counts every closed sale as a full transaction.",
+        "2": "Believes a side counts as half and that sharing the deal with a selling agent halves it again.",
+        "3": "Thinks the listing, procuring and selling roles each earn one third of a transaction."
+      },
+      "defence": "Counting all 24 is the obvious reading of closed sales. The one-half rule must be known.",
+      "revision": "442d1e5c85611fb7dbfbd2130cccfca81cbc022c756b0ecf8ba592d4ba3fcd94",
+      "novice": "knowledge",
+      "rule": "Must know how Ohio counts one-sided transactions toward broker experience credit (listing versus selling side weighting).",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-LIC-005": {
+      "mistakes": {
+        "0": "Thinks the salespersons get a month to find a new broker.",
+        "2": "Confuses suspension with inactive status after leaving a broker.",
+        "3": "Thinks another office of the brokerage takes over the licenses."
+      },
+      "defence": "",
+      "revision": "ea136f02ab33e2808dd075385a1de9df8b3ab76880ee2d784811f89823688d30",
+      "novice": "knowledge",
+      "rule": "Must know the effect on affiliated salespersons when a broker is suspended for missed post-license education.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROH-LIC-006": {
+      "mistakes": {
+        "1": "Thinks all the hours above thirty carry over.",
+        "2": "Thinks only half of the extra hours carry over.",
+        "3": "Thinks each period starts again from zero."
+      },
+      "defence": "",
+      "revision": "2de380f60fa284d0e9735765bd750af321889eaf16f0a14abe3e3a2822cc2f7e",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio carryover limit on continuing education hours.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-RULE-001": {
+      "mistakes": {
+        "1": "Applies the rule for property the licensee does not own.",
+        "2": "Applies the rule for agent-owned property that is listed.",
+        "3": "Thinks license law does not reach an own sale."
+      },
+      "defence": "",
+      "revision": "e01f3a0cf08f7754cef65d78da490162acd1b25b170070a564ee13dd2d8d3b3f",
+      "novice": "knowledge",
+      "rule": "Must know what Ohio requires in a licensee's ad for her own property (agent owned and brokerage name or not).",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROH-RULE-002": {
+      "mistakes": {
+        "0": "The broker has two working weeks to write to the salesperson after sending her license back.",
+        "1": "Notice to the salesperson is routine paperwork with about half a month allowed.",
+        "3": "The general one-month period for reporting licensing changes also covers notice to a released salesperson."
+      },
+      "defence": "",
+      "revision": "3e8f1a21d8f2e976168eaf5981e88618027ee764a69a173b9def28e84c51472f",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio deadline for written notice to a terminated licensee (3 business days); the periods are all plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-RULE-003": {
+      "mistakes": {
+        "0": "Thinks every member needs a license, when one is enough.",
+        "2": "Thinks any company that receives commission must be a licensed office.",
+        "3": "Thinks a company that receives commission must keep a trust account."
+      },
+      "defence": "The question turns on how much licensing the company needs. The strongest rival, that every member be licensed, is a near miss: Ohio asks for at least one active licensee plus the one who earned the pay. A learner who half remembers that rule picks it, and one who treats the LLC as a brokerage expects branch registration or its own trust account.",
+      "revision": "8f5da4c777110f2084f6803f4463e85090d23c6d75e5478f65ff2356410e0252",
+      "novice": "knowledge",
+      "rule": "Must know the condition for paying commission to an unlicensed LLC; 'does no brokerage work' versus all members licensed.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-RULE-004": {
+      "mistakes": {
+        "0": "Thinks the approval of the principal broker is enough.",
+        "1": "Thinks the lender decides what counts as earnest money.",
+        "3": "Thinks the regulator has to approve unusual deposits."
+      },
+      "defence": "",
+      "revision": "8b66ac0fee7a8f8b9c0b252265cc965cbdbd64e9d80e442f4555cf781b2f45fd",
+      "novice": "knowledge",
+      "rule": "Must know whose consent Ohio requires for a promissory note as earnest money.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-RULE-005": {
+      "mistakes": {
+        "0": "Thinks a broker may use own money to fix a client shortage.",
+        "1": "Thinks earned commissions may rest in the trust account.",
+        "2": "Thinks lending money to a client through the account is a service."
+      },
+      "defence": "The learner has to know the narrow exceptions to the ban on commingling. Topping up a client's overdrawn balance looks like responsible protection of trust money, and leaving earned commissions in place until payday is a common real violation that feels harmless because the money came through that account.",
+      "revision": "9341321f8fd9188e00c5af4c983f092f2e4684a57b050a5f2022f467af4b8b7d",
+      "novice": "knowledge",
+      "rule": "Must know personal funds are allowed in trust only to cover bank service charges.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-RULE-006": {
+      "mistakes": {
+        "0": "Swaps the two rules.",
+        "1": "Thinks interest is allowed if it is passed to the clients.",
+        "2": "Thinks no trust account may ever earn interest."
+      },
+      "defence": "",
+      "revision": "f44d140a0da0fbf194eb5745b56ef9e3634fb6a976c9d7bc522eabb69b48f9b0",
+      "novice": "knowledge",
+      "rule": "Must know Ohio's rule on interest for earnest money versus property management trust accounts.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-RULE-007": {
+      "mistakes": {
+        "0": "Stops at the two-year anniversary.",
+        "1": "Moves to the end of the calendar year in place of September 1.",
+        "3": "Adds a third year to the period."
+      },
+      "defence": "",
+      "revision": "a857f9c404c901a2b5876c90fd652953159fd21ef9e08986b603ea3a8c8b103f",
+      "novice": "knowledge",
+      "rule": "Must know the two-year trigger and the following return deadline in the Ohio earnest money clause.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROH-RULE-008": {
+      "mistakes": {
+        "0": "Thinks the form may follow the listing by a few days.",
+        "1": "Thinks the form is needed only when a buyer appears.",
+        "2": "Confuses signing the form with the closing date from which it is kept."
+      },
+      "defence": "The four stages follow a sale in order and all are used for other disclosures. The key comes from the 2025 rule and not from the length of the choice.",
+      "revision": "b06c879c8fa7603a96df02cee77500e9024c407b21fd988cebfec504cc85e1db",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio timing for the seller-signed anti-discrimination form.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-RULE-009": {
+      "mistakes": {
+        "0": "Thinks offers stop mattering once a contract is signed.",
+        "1": "Thinks questions on the contract belong to a lawyer or closing agent only.",
+        "2": "Thinks a backup offer needs no report while the first contract stands."
+      },
+      "defence": "All four are tasks of a seller agent, and presenting later offers is the one most people think stops. The statute keeps that duty and ends only the search.",
+      "revision": "f351d312ffd239d4a126e1eabffc7959c14cccb876770c71c9fac164fae0e046",
+      "novice": "knowledge",
+      "rule": "Must know Ohio relieves the seller's agent of seeking further offers once under contract unless agreed, while still presenting those that arrive.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-RULE-010": {
+      "mistakes": {
+        "1": "Applies the deadline for a purchase fee to a sale fee.",
+        "2": "Thinks a short grace period follows the closing.",
+        "3": "Confuses the recording deadline with the longer time to enforce a lien."
+      },
+      "defence": "The 90-day choice is a true deadline for the other side of the deal. The candidate must know which side has which deadline.",
+      "revision": "454054e794d8081536f9f41658f37e62747b293f7b33ba6a358f4d73d9c7ec58",
+      "novice": "knowledge",
+      "rule": "Must know the recording deadline for the Ohio commercial broker lien affidavit on a sale.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-RULE-011": {
+      "mistakes": {
+        "1": "Any rented apartment building is commercial property, so four units are enough for the lien.",
+        "2": "The size of the whole building decides the matter, so one condo in a large building counts as commercial.",
+        "3": "Office use alone makes a property commercial, whoever owns it."
+      },
+      "defence": "",
+      "revision": "0d0ae5207750bd54d887cfe7cfe34f75bd76fa0eb1c1b75dc7d7e61e1d6e86dc",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio broker's lien covers commercial real estate, which includes residential of five or more units but not four or fewer, single condos or public property.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-RULE-012": {
+      "mistakes": {
+        "0": "Pays interest on the whole deposit.",
+        "1": "Pays interest on the month of rent and not on the excess.",
+        "3": "Thinks landlords owe no interest on deposits."
+      },
+      "defence": "Each amount comes from 5% on a different base. The rule on the excess over one month of rent must be known.",
+      "revision": "3478c37056f069af1d7ded765b99c2a238ccf96c6d6f9cabc413dc0b41be03de",
+      "novice": "knowledge",
+      "rule": "Must know 5% interest applies only to the excess over the greater of $50 or one month's rent, after six months (800 x 5% = 40).",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-RULE-013": {
+      "mistakes": {
+        "0": "Thinks the trustee may raise income with new business.",
+        "1": "Thinks the trustee fully replaces the broker.",
+        "3": "Thinks the trustee controls the future of the firm."
+      },
+      "defence": "Keeping the business going is what most people expect after a death. One must know that the role is only to wind up what exists.",
+      "revision": "5301e525ba40a4909d3d80087372ad40baefeb898094459df1bc5f0175735d0d",
+      "novice": "knowledge",
+      "rule": "Must know the ancillary trustee's limited powers; 'complete existing contracts' is the cautious guess but running until license expiry or hiring a broker are believable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROH-RULE-014": {
+      "mistakes": {
+        "0": "Takes the common monthly statement for the legal minimum.",
+        "2": "Thinks two reports a year are enough.",
+        "3": "Thinks one report for the tax year is enough."
+      },
+      "defence": "Monthly reports are the normal practice and draw many learners. The legal minimum has to be known.",
+      "revision": "2022c9ef0bb107e624e25c151d9fe892eca19ea87c333cfcf559fd87ad74bdcd",
+      "novice": "knowledge",
+      "rule": "Must know the minimum accounting frequency Ohio sets for property managers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROH-RULE-015": {
+      "mistakes": {
+        "0": "Thinks the principal broker must personally run every office.",
+        "1": "Thinks a salesperson may never run an office.",
+        "2": "Thinks an office manager needs no license."
+      },
+      "defence": "",
+      "revision": "2f45131942faeb2ed35f27319245235c9eb0df92d8994fee20313cce0e777cf1",
+      "novice": "knowledge",
+      "rule": "Must know who Ohio permits to manage a branch office.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROH-RULE-016": {
+      "mistakes": {
+        "0": "Thinks a warning is still open for a second offense.",
+        "1": "Thinks the commission may settle for a fine.",
+        "2": "Thinks the minimum suspension is a full year."
+      },
+      "defence": "",
+      "revision": "20acc7486ec05c7b11934e557d689748cb7400990fc16a054c577f4b4a2e81e2",
+      "novice": "knowledge",
+      "rule": "Must know the mandatory minimum discipline for a second discrimination violation.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGY-001": {
+      "mistakes": {
+        "1": "Thinks one agency agreement binds every licensee in the office.",
+        "2": "Thinks the listing side also works for the buyer.",
+        "3": "Thinks the duty is personal to the salesperson who signed."
+      },
+      "defence": "",
+      "revision": "62744a0b758ddd441285b2ccc0d5ac68af0b069044e404abc07dbc47279a2503",
+      "novice": "knowledge",
+      "rule": "Must know Ohio agency is with the brokerage as well as the individual licensee, not every licensee in the office.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-AGY-002": {
+      "mistakes": {
+        "0": "Thinks any lease beyond half a year needs the agreement.",
+        "2": "Confuses it with the one-year line of the statute of frauds.",
+        "3": "Applies the rule for home purchases to every rental."
+      },
+      "defence": "Nothing in the bare periods marks 18 months. The learner must recall the Ohio line for tenant representation. Twelve months attracts anyone thinking of the one-year writing rule for contracts, and any term attracts anyone who carries over the home purchase rule, where a written agreement is always needed.",
+      "revision": "a745c7290dcb58d2f86e0b1ed40e84e7cd1998c31e33e570641a9ad9428d8580",
+      "novice": "knowledge",
+      "rule": "Must know the Ohio lease term (over 18 months) that triggers a written agency agreement.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-AGY-003": {
+      "mistakes": {
+        "1": "Applies the exception that needs a second management level licensee.",
+        "2": "Thinks the in-house listing makes her work for the seller.",
+        "3": "Thinks Ohio lets a manager act as a neutral helper to the parties."
+      },
+      "defence": "",
+      "revision": "dbee22c6ef29ee7fa6b3ef288b7f39f27636ab8860c428fb8306fcc47277017d",
+      "novice": "knowledge",
+      "rule": "Must know a management level licensee personally representing a side in an in-house sale is that side's agent only, not a dual agent.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROH-AGY-004": {
+      "mistakes": {
+        "1": "A leak between dual agency clients spoils the bargain itself, so the law makes the brokerage open an exit from the purchase contract.",
+        "2": "A fee reduction is the legal remedy for a broken confidence, after which the brokerage may carry on for both sides.",
+        "3": "Because the leak reached one agent, swapping the agents cures it and the brokerage itself may stay in the deal."
+      },
+      "defence": "The options-only pick was tagged a guess. The novice reader took new agents to be the statutory cure, which shows that the mistake is live. Only the Ohio dual agency statute says the whole brokerage must offer to step down.",
+      "revision": "2b0c67e454b67466e6a9183f87b442636e84e347b624f2043dcf731816422ac4",
+      "novice": "knowledge",
+      "rule": "Must know the statutory remedy after an in-house dual agency confidentiality breach (offer new agents to both clients); resigning, commission cuts and cancellation are also believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGY-005": {
+      "mistakes": {
+        "0": "Thinks a client may excuse the broker from accounting.",
+        "1": "Thinks confidentiality belongs to the client and can be signed away here.",
+        "3": "Thinks a limited service agreement can drop obedience."
+      },
+      "defence": "",
+      "revision": "52d3e68d13a2a8b6b863ede3e9daa421d3090a0c3eddfa8d3565c48894e1499a",
+      "novice": "knowledge",
+      "rule": "Must know which duties Ohio lets a client waive on the waiver form.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROH-AGY-006": {
+      "mistakes": {
+        "0": "All duties to a client end the moment the agency contract expires.",
+        "1": "Secrecy is the only duty that outlives a listing.",
+        "2": "A licensee must stay loyal to a former client as well as keep the client's secrets."
+      },
+      "defence": "Three options contain confidentiality, so spotting it does not finish the question. Choosing accounting over loyalty, or over confidentiality alone, needs the two surviving duties listed in the Ohio license law.",
+      "revision": "793b64dfd0a0dec59d17d66e9dfa0dc94faf97995cfcbcb9cdfb40521e82c099",
+      "novice": "knowledge",
+      "rule": "Must know which Ohio agency duties survive expiration; confidentiality alone versus with accounting or loyalty cannot be reasoned out.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROH-AGY-007": {
+      "mistakes": {
+        "0": "Brokers may freely share closed sale details with one another for pricing listings, as they do with comparable sales.",
+        "1": "A lender's need to check its collateral overrides a former client's confidentiality.",
+        "3": "Once a deal has closed, its sales information is open to any interested buyer or investor."
+      },
+      "defence": "",
+      "revision": "fcfa7b577d5803cd6664fa506a61cb8393360f76de2ab8ba25f93fcd8ee27d88",
+      "novice": "knowledge",
+      "rule": "Must know which recipient Ohio law excepts from the consent requirement for closed-sale information (an appraiser), since each option has a plausible business reason.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-AGY-008": {
+      "mistakes": {
+        "0": "Thinks the duty starts when the home is shown.",
+        "2": "Thinks the written offer is the time to disclose.",
+        "3": "Confuses the disclosure with the agency form signed by the seller."
+      },
+      "defence": "The four events are all points where agency is discussed in a sale. The statute picks the earliest, and that has to be known and not inferred from wording.",
+      "revision": "8b9f9c2a4c205fc84eeed00b9ca531c8e5846ae0a1bfb7137976abb2235b9bbf",
+      "novice": "knowledge",
+      "rule": "Must know Ohio requires the buyer's agent to disclose at first contact with the listing brokerage; earliest-option guessing competes with 'before first showing'.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBROH-AGY-009": {
+      "mistakes": {
+        "1": "Thinks a phone contact starts a three-day mailing period.",
+        "2": "Confuses the disclosure made on the call with delivery of the policy.",
+        "3": "Confuses the policy with the agency disclosure statement for offers."
+      },
+      "defence": "The key and the email choice both touch the phone call, and the statute splits disclosure from the policy. That split must be known.",
+      "revision": "0a44e39deb4fc1debc8fe07aaa4ba219f49ea91a801c316a43ea92c763294d1b",
+      "novice": "knowledge",
+      "rule": "Must know when the written agency policy is due after a phone contact.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROH-AGY-010": {
+      "mistakes": {
+        "0": "Confuses the verbal notice to the audience with the written statement.",
+        "1": "Thinks the deposit is the moment that starts the duty.",
+        "3": "Thinks agency forms may wait for the closing papers."
+      },
+      "defence": "",
+      "revision": "30a535ddcebf17fc2dbfdbebfb92478fcdd11f73fc94c29c0c575e1018403561",
+      "novice": "knowledge",
+      "rule": "Must know the auction timing for the agency disclosure statement (before signing the purchase contract).",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBROH-AGY-011": {
+      "mistakes": {
+        "0": "Thinks everyone at the listing brokerage represents the seller.",
+        "1": "Thinks being paid creates the agency.",
+        "2": "Thinks handing out a seller form is acting for the seller."
+      },
+      "defence": "Working at the listing brokerage is the most natural reason and is wrong. The candidate must know that receiving confidences is a listed trigger, which the length of the choice does not show.",
+      "revision": "db01cd08a9c908f0c9c30516d6462464f6d6e59a9d9113535736512bbb056df3",
+      "novice": "knowledge",
+      "rule": "Must know receipt of confidential information from the listing agent creates the agency link.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-AGY-012": {
+      "mistakes": {
+        "0": "Thinks a broker is charged with everything in the files.",
+        "2": "Thinks the listing agent must search all old files.",
+        "3": "Thinks what the brokerage knew binds everyone in it."
+      },
+      "defence": "",
+      "revision": "a4d34941b52fcaf1c32be104ab0dde125cce07fe47920b20c947e2aa2896a7ba",
+      "novice": "knowledge",
+      "rule": "Must know whether Ohio imputes knowledge sitting in a brokerage file to the broker or agent who never saw it; a beginner could as easily expect the broker, or both, to answer for office records.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROH-AGY-013": {
+      "mistakes": {
+        "0": "Thinks the earlier broker must always clear the buyer.",
+        "2": "Thinks the statement counts only in writing.",
+        "3": "Thinks a search of the listing service would show buyer agreements."
+      },
+      "defence": "",
+      "revision": "25dacf52918d5174557c90216cd66cbc7beb1c28b0ff9e07422cc14945db1708",
+      "novice": "knowledge",
+      "rule": "Must know a licensee may rely on the buyer's statement with no further duty to check.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROH-AGY-014": {
+      "mistakes": {
+        "1": "Thinks the dual agency must be split between two agents.",
+        "2": "Confuses revoking consent to the agency with cancelling the sale.",
+        "3": "Thinks changed facts call for lower pay."
+      },
+      "defence": "",
+      "revision": "1de2bcf6c70e1737f8425712ad2f46cab704eee06d20f885fd4e4547c816296e",
+      "novice": "knowledge",
+      "rule": "Must know material changes require offering a chance to revoke consent; dual agency consent concept, but separate agents or cancellation days are plausible.",
+      "pick": 1,
+      "why": "S"
+    }
+  }
+}

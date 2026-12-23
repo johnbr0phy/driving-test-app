@@ -1,0 +1,1308 @@
+{
+  "author": "builder-pesticide-va",
+  "novice": "novice-reader-pesticide-va",
+  "choices": "options-reader-pesticide-va",
+  "reviewer": "reader-pesticide-va",
+  "items": {
+    "PESTVA-LIC-001": {
+      "mistakes": {
+        "1": "A technician needs only one spraying season on the job before moving up.",
+        "2": "The two-year life of a certificate is also the work period needed to move up.",
+        "3": "A commercial certificate calls for a multi-year apprenticeship like a trade license."
+      },
+      "defence": "",
+      "revision": "499f69609cc7aa568bec932d9c5545d6185ea710029a17781056e1c2273bf84c",
+      "novice": "knowledge",
+      "rule": "Must know the one year registered technician experience route.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LIC-002": {
+      "mistakes": {
+        "0": "The filing is good for just one month, like many short permit windows.",
+        "2": "Applicants get half a year because exams are offered only now and then.",
+        "3": "The application stays open for a full year like an annual fee."
+      },
+      "defence": "All four windows are ordinary filing periods; the 90 days comes only from 2VAC5-685-30 C.",
+      "revision": "300de7fe5063d37d8222b9c2c5bdd1225f18a9bf5e2c2947ad2783cbb630f1ea",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia deadline for taking exams after applying.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LIC-003": {
+      "mistakes": {
+        "0": "The 90-day window for taking the exam also governs how long a pass stays good.",
+        "1": "A passing score lapses after one year, like the annual business license.",
+        "3": "Exam scores last five years, as they do for some professional licenses."
+      },
+      "defence": "",
+      "revision": "a43bf4919fe2851d0eb4a973ece4566fafe3a0e7fbbac46e2df4a5c2fccca1ba",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's time limit before exams must be retaken.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTVA-LIC-004": {
+      "mistakes": {
+        "0": "One full working day beside a certified applicator is enough training.",
+        "1": "The 20 hours of coursework and 20 hours on the job are both field hours, giving 40.",
+        "2": "Two full working weeks of supervised work are required."
+      },
+      "defence": "",
+      "revision": "6cc3a1b5b52fb4f23043c2ba04d037a7667d419b3312e2b7fe9c659a5fa3f4c3",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's 20 hour on-the-job training requirement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LIC-005": {
+      "mistakes": {
+        "1": "The March 31 business license date also applies to the applicator's own certificate.",
+        "2": "Certificates run on the calendar year and end on its last day.",
+        "3": "Certificates follow the federal fiscal year that starts in October."
+      },
+      "defence": "",
+      "revision": "f99a2951733e9aa224a8c02049d0ac9be460c62475be676ee0bb9824f5fc35bb",
+      "novice": "knowledge",
+      "rule": "Must know Virginia commercial certificates expire June 30.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-LIC-006": {
+      "mistakes": {
+        "0": "The business license follows the same two-year cycle as an applicator's certification.",
+        "2": "Licenses run three years, like many state recertification cycles.",
+        "3": "The state only revisits a business every five years because it is not an individual."
+      },
+      "defence": "",
+      "revision": "942e170b3525e5b34ef0549d07350ca873643fab67afb2f372c4dd2dfe8ba411",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia business license renewal cycle; annual and two-year are both plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LIC-007": {
+      "mistakes": {
+        "0": "The grace period is a single month, as for an ordinary bill.",
+        "1": "The 90 days allowed for taking the exam is also the late renewal window.",
+        "3": "A lapsed certificate can be revived for half a year."
+      },
+      "defence": "",
+      "revision": "5524f1eb16419a5f0a65b0fb71800abdcca8f09c3d4fe658c1e3e76b1c1c2830",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's renewal grace period.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-LIC-008": {
+      "mistakes": {
+        "0": "A certified technician has the same product authority as a commercial applicator.",
+        "1": "Technician certification exists specifically to authorize restricted use products.",
+        "2": "Technicians may not mix concentrates, so they are limited to premixed products."
+      },
+      "defence": "",
+      "revision": "fbfd0b853f1228624a884b68f370862e1b972114ca5886b651e32ac7c6c216a0",
+      "novice": "knowledge",
+      "rule": "Must know registered technicians may use only general use pesticides unsupervised; GUP versus ready-to-use or both takes knowledge.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-LIC-009": {
+      "mistakes": {
+        "1": "The certification carries the same subcategory as the training received.",
+        "2": "Technicians are certified in the broad parent category but not the subcategory.",
+        "3": "Technicians fall in a separate low numbered category for general work."
+      },
+      "defence": "",
+      "revision": "349efc20f219153960b51e593cf51e23fa2f0b7d6ff305e874553f1937a96b66",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's category numbering: technicians are certified in Category 60 regardless of training subcategory.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LIC-010": {
+      "mistakes": {
+        "0": "The voice and 200-foot rule for exempt forestry crews is the general on-site rule.",
+        "2": "Being reachable by phone counts as being on site.",
+        "3": "Periodic checks through the day are enough supervision."
+      },
+      "defence": "Voice contact within 200 feet is a real Virginia rule for another group, so constant visual contact has to be known from the definition.",
+      "revision": "3c60b6999eba1efe7e565fc073850f43d9e7f72720bcd234c66f1a8dee24f5e4",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's definition of direct on-site supervision; visual, voice and radio contact are all plausible, though 'direct' slightly leans to visual.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-LIC-011": {
+      "mistakes": {
+        "0": "Any recreational site bigger than a yard-sized acre triggers certification.",
+        "1": "The state sets the cutoff at a round ten acres.",
+        "3": "Only large parks of twenty acres or more are covered."
+      },
+      "defence": "All four acreages are believable cutoffs and nothing in the stem points to one; the five acres comes only from 2VAC5-685-20 B 3.",
+      "revision": "379c2466aad874e4b66f9e8b6d56ef3ca27c8cbac1e6e2728e52a01d7276632f",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia acreage threshold for general use pesticide application on recreational land; one, five, ten and twenty acres are all plausible cutoffs and nothing in the stem points to one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LIC-012": {
+      "mistakes": {
+        "0": "Credit can cover only the current two-year renewal cycle.",
+        "1": "Three renewal cycles can be banked ahead.",
+        "2": "Extra courses keep adding credit for up to a decade."
+      },
+      "defence": "",
+      "revision": "e1bd794117b3ffbd064e243dec8d792d3385e6f188d152fe848a911caab8fa95",
+      "novice": "knowledge",
+      "rule": "Must know the Virginia cap on accumulated recertification credit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LIC-013": {
+      "mistakes": {
+        "1": "The employee is not working for hire, so the private applicator class must be the one that fits, when it is only for restricted use products used to produce agricultural commodities.",
+        "2": "Certification is needed only for restricted use pesticides, so anyone spraying general use products is exempt wherever the work is done.",
+        "3": "Government employees are excused from certification itself, when Virginia excuses them only from the certification fee."
+      },
+      "defence": "The options-only reader marked its right pick as a guess. The answer turns on Virginia's own rule that government employees need certification for any pesticide on any area, and on knowing that the general use exemption stops at property the employer owns or leases; the stem states neither, and the two 'None' options are what a beginner would expect for general use products.",
+      "revision": "e62ff19db7089a1f928e789f637b3b56e000f5551925ee5427eaa8904393ed3f",
+      "novice": "knowledge",
+      "rule": "Has to know that Virginia requires government employees applying even general use pesticides to be certified and that registered technician is sufficient; a beginner could easily pick 'None' because the products are general use, or private applicator.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-LIC-014": {
+      "mistakes": {
+        "0": "The one-person injury minimum is also the per occurrence minimum.",
+        "2": "The law asks for half a million dollars per event, a common policy size.",
+        "3": "The usual one million dollar commercial policy is the legal minimum."
+      },
+      "defence": "The $100,000 figure is a real minimum in the same rule, so the per occurrence line has to be known.",
+      "revision": "4412233ebc86e6151d8c632462dc4776a5645fa3b99eccdd56ddd3f76773beff",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's required liability coverage amount.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-REC-001": {
+      "mistakes": {
+        "0": "Records need to last only until the annual business license is renewed.",
+        "1": "Virginia uses the three-year period common for business records.",
+        "3": "Pesticide records must be held as long as many tax and safety papers."
+      },
+      "defence": "",
+      "revision": "4e556d04aa37311612a8ecf99d195154d23ed85549940e98e4a801374ac2818d",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's record retention period.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-REC-002": {
+      "mistakes": {
+        "0": "A regulator's written request must always be met by the next day.",
+        "1": "The 10 days allowed for a written accident report also covers record requests.",
+        "2": "Businesses get a month to locate papers they do not have on hand."
+      },
+      "defence": "A day, ten days and a month are all common reply periods; the 72 hours has to be known from 2VAC5-680-50 A.",
+      "revision": "ce9e9b1f5fe693fa14a803fb883713bc510125018e41373c4f3d362b78f5f584",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's deadline for supplying requested records.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-REC-003": {
+      "mistakes": {
+        "1": "The hazard level has to be recorded with each application.",
+        "2": "The establishment number and registration number are the same identifier.",
+        "3": "The entry waiting time has to be kept in every record for later proof."
+      },
+      "defence": "The establishment number and signal word are also on the label; only knowledge of the nine-item list separates them.",
+      "revision": "a27b9ca85b25cf20b4f88ef8cc5efda1d394812bad70d9db54fb689672537be1",
+      "novice": "knowledge",
+      "rule": "Must know Virginia records require the EPA registration number; a beginner might guess it as the usual product identifier, but establishment number is a real lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-REC-004": {
+      "mistakes": {
+        "0": "The record must let an inspector recreate the spray pattern from nozzle and pressure.",
+        "2": "The date of the last calibration is a required record entry.",
+        "3": "The settings that fix the application rate must be written down."
+      },
+      "defence": "",
+      "revision": "67281796a326c599852e54bdd7799b982325b8ea93b3dc985499131d5df7bd56",
+      "novice": "knowledge",
+      "rule": "Must know Virginia records require the type of equipment used; calibration date and nozzle details are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-REC-005": {
+      "mistakes": {
+        "0": "The dealer needs a phone number so the buyer can be reached about a recall.",
+        "1": "The dealer must record where the product will be sprayed.",
+        "3": "The dealer verifies competence by the date of the exam rather than the certificate."
+      },
+      "defence": "A phone number or intended site is just as natural on a sales record; the rule's list has to be known.",
+      "revision": "b2fecc777d9bd2d8886a72bb58b750bb2040afb53c9589f9be3e502262ce5336",
+      "novice": "knowledge",
+      "rule": "Must know which items Virginia requires on a restricted use sales record; phone number and intended site look as recordable as certificate expiration, though expiration is a fair guess for someone who links restricted use to certification.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTVA-REC-006": {
+      "mistakes": {
+        "0": "Any accident must be phoned in within one day, whatever the obstacle.",
+        "1": "The 72-hour limit for producing records also covers accident calls.",
+        "2": "The 10-day limit for the written report also covers the phone call."
+      },
+      "defence": "",
+      "revision": "f81f536851f84ab1a4b4355f671f0913adbc74b31156b5e0fbab47682e5ee74f",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's 48 hour outer limit; 24 hours is a strong lure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-REC-007": {
+      "mistakes": {
+        "1": "The 48 hours for the phone call is also the limit for the written report.",
+        "2": "A written report is due within one working week.",
+        "3": "The applicator has about a month to write up the accident."
+      },
+      "defence": "48 hours is the real limit for the other half of the same duty, so the two deadlines must be told apart.",
+      "revision": "4e68d06e959a4500a687f3436ad490ccfa69e77a48acdc4bd871e1bf7a5d0c43",
+      "novice": "knowledge",
+      "rule": "Must know the written report deadline of 10 working days.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-REC-008": {
+      "mistakes": {
+        "0": "A threat to a creek goes first to the water quality agency under every rule.",
+        "2": "Pesticide accidents are a poisoning matter, so the health agency gets the call.",
+        "3": "Every chemical spill call goes first to the emergency agency."
+      },
+      "defence": "A threatened creek points a guesser toward the environmental agency; the agriculture department must be known from the certification rules.",
+      "revision": "e544bcb886076580cb7208540d8d7a32fe7640a563881dc9f9bbab9fb6acfaf9",
+      "novice": "knowledge",
+      "rule": "Must know which agency Virginia's rule names first; a creek suggests Environmental Quality and a spill suggests Emergency Management.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-USE-001": {
+      "mistakes": {
+        "0": "The signal word is what must come before the product name.",
+        "1": "The container only has to be marked generally as a pesticide.",
+        "3": "The word for a short-term storage container has to describe its temporary use."
+      },
+      "defence": "",
+      "revision": "5b4a8cecc2376a376e8f67c56e132867db6eb119f4f78873b665af69346eded9",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's required word on service container labels; 'Diluted' and 'Caution' both sound right.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-USE-002": {
+      "mistakes": {
+        "0": "The exemption stops at the usual two-gallon garden sprayer.",
+        "1": "Any container one person can carry, up to five gallons, is exempt.",
+        "2": "Backpack and larger portable sprayers are exempt as well."
+      },
+      "defence": "Two and five gallons are common sprayer sizes too, so the three-gallon ceiling has to be known.",
+      "revision": "84f7244d4066ff61ab6d8d674fba48ca8a584094a8593e48bef3f319faa72de8",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's hand-held sprayer size exemption.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-USE-003": {
+      "mistakes": {
+        "1": "Emergency instructions must follow the concentrate to every container.",
+        "2": "A container without the use directions cannot be legal.",
+        "3": "Volume has to be shown as it is on a retail package."
+      },
+      "defence": "",
+      "revision": "e0eefe615de7fd609f89db54d81ee00cbf01d5ec99ff8c4153e2879d2bc45265",
+      "novice": "knowledge",
+      "rule": "Must know which items Virginia service container labels require; signal word is a fair guess but directions and first aid are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-USE-004": {
+      "mistakes": {
+        "0": "The smallest tier for a less than serious violation covers every first offense.",
+        "2": "The serious violation tier is the top of the scale.",
+        "3": "Knowing violations carry a much larger round-figure cap than the law sets."
+      },
+      "defence": "$1,000 and $5,000 are real tiers in the same section; the tier for knowing violations has to be known.",
+      "revision": "867da354d036bcb4c974f50c6ccadac99c96a4cf278436b7399f60b0301d8290",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's maximum civil penalty for knowing violations.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-USE-005": {
+      "mistakes": {
+        "0": "Pesticide offenses rank as minor, fine-only crimes.",
+        "1": "A regulatory breach gets the lowest class of misdemeanor.",
+        "3": "Doing it knowingly turns the offense into a felony."
+      },
+      "defence": "Misdemeanor and felony grades look alike to a beginner; the grade is set only by 3.2-3947 A.",
+      "revision": "fb495ed18140ee27809c45bdef494c4c6bbceb157229b45df3e01e0d0b1f241c",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's offense class is Class 1 misdemeanor.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTVA-USE-006": {
+      "mistakes": {
+        "0": "A federal exemption also removes the product from state registration.",
+        "1": "Once a low-risk product is listed with the state it stays listed.",
+        "2": "Only large commercial quantities bring the state rule into play."
+      },
+      "defence": "The federal exemption in the stem points toward no registration; the yearly state rule has to be known.",
+      "revision": "e5315765d0055a92cae7a4a71b2e160c0800a9dd583cf25c17f058c8919915f6",
+      "novice": "knowledge",
+      "rule": "Must know Virginia requires yearly registration of minimum risk pesticides.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-USE-007": {
+      "mistakes": {
+        "1": "The 10 working days for an accident report also bind the damaged owner.",
+        "2": "Damage claims must be in within one month.",
+        "3": "The owner has the long filing time usual for a lawsuit."
+      },
+      "defence": "",
+      "revision": "591c772be5abb7bdd7233a2019a8ae6a0cced088457d0514b0ebee1c3c898766",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's deadline for filing a drift damage claim.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LAW-001": {
+      "mistakes": {
+        "0": "Handlers need a refresher before each half-year season.",
+        "2": "Handler training lasts two years, like many certifications.",
+        "3": "The old five-year training interval still applies."
+      },
+      "defence": "Six months, two years and five years are all normal training cycles; the 12 months comes from 170.501(a).",
+      "revision": "93607962d9b8a6410db67c162a7a1e03bb6c153d8688aec4bf0229369de4ff55",
+      "novice": "knowledge",
+      "rule": "Must know WPS handler training is valid 12 months; a beginner could guess annual but 24 months and 5 years are credible certification cycles.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LAW-002": {
+      "mistakes": {
+        "0": "Any new use, even an emergency one, goes through ordinary registration.",
+        "1": "A state special local need label is the same thing as an emergency exemption.",
+        "3": "An urgent use counts as an exemption under the minimum risk section."
+      },
+      "defence": "",
+      "revision": "3a8aba383dc5cfdd46a6e18847b67582708e63592db889d4076f1915c5e4f561",
+      "novice": "knowledge",
+      "rule": "Must know emergency exemptions fall under FIFRA Section 18.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-LAW-003": {
+      "mistakes": {
+        "0": "The main pesticide law also sets food residue limits.",
+        "1": "Residue limits exist to protect wildlife that eats treated crops.",
+        "2": "Leftover residue is handled by the waste law."
+      },
+      "defence": "",
+      "revision": "318498cf9a0289a2899eb8a9b0576251dfc6ddcfdc90c33709f2176b6035ac62",
+      "novice": "knowledge",
+      "rule": "Must know FFDCA provides tolerances; FIFRA is a strong lure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTVA-LAW-004": {
+      "mistakes": {
+        "1": "The 25-foot zone covers every type of spraying.",
+        "2": "The 50-foot distance used for mixing near wells is also the exclusion zone.",
+        "3": "Aircraft need a much wider zone than any ground sprayer."
+      },
+      "defence": "25 feet is a real zone in the same rule, so the aerial distance has to be known.",
+      "revision": "927f88e0815d0c74ae2f3854ca60d7e506fe581414a4c96ba185807dd8af2e2c",
+      "novice": "knowledge",
+      "rule": "Must know the aerial application exclusion zone is 100 feet; other distances are equally plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-LAW-005": {
+      "mistakes": {
+        "0": "The 30-day limit for private applicators covers commercial applicators too.",
+        "2": "Federal crimes start at five years in prison.",
+        "3": "Misusing a restricted product is punished like a major environmental felony."
+      },
+      "defence": "",
+      "revision": "4907f795bedb239708b2cc3a38e24538580e3e8197e7497c434d430e680e4745",
+      "novice": "knowledge",
+      "rule": "Must know the FIFRA maximum prison term for a commercial applicator is one year; a beginner would likely guess longer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LAW-006": {
+      "mistakes": {
+        "0": "Handlers get the same one gallon as field workers.",
+        "1": "The rule calls for one full five-gallon jug per person.",
+        "3": "Emergency washing needs a shower-sized ten gallons each."
+      },
+      "defence": "",
+      "revision": "3d52cac079c885808e3360210a7b15ae6b8f9df71fe7bc9248184bcb490f770f",
+      "novice": "knowledge",
+      "rule": "Must know WPS requires 3 gallons per handler.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LBL-001": {
+      "mistakes": {
+        "0": "Values below 500 are all Category II.",
+        "1": "A small LD50 number means a fairly mild product.",
+        "2": "The lowest LD50 numbers go with the highest category number."
+      },
+      "defence": "A beginner reads a small LD50 as low hazard; the inverse scale and the 50 mg/kg line have to be known.",
+      "revision": "cce782b4506712c4fe2cb77857a2b7bb31b1029a0dd626ededea8b2513e31ca4",
+      "novice": "knowledge",
+      "rule": "Must know 30 mg/kg falls in Category I (0 to 50 oral); Category II is a strong lure.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-LBL-002": {
+      "mistakes": {
+        "1": "The learner thinks the 4-hour wait that applies before early-entry workers may go into a treated area is the restricted-entry interval itself.",
+        "2": "The learner thinks 12 hours is the standard interval for every product below Category I, when it covers only products whose active ingredients are all Category III or IV.",
+        "3": "The learner thinks Categories I and II share the longest interval because both are treated as highly hazardous, when the 48-hour base interval is for Category I only."
+      },
+      "defence": "The options-only reader marked its correct pick as a guess, and the novice reader rated the item as needing knowledge. All four options are bare durations in the same form, so nothing in the wording points to 24 hours. A learner has to know that Category I is the most toxic and that the rule steps from 48 to 24 to 12 hours, with Categories III and IV sharing the last step.",
+      "revision": "bafc25b175b3606f41ed56e721b75e835d061ae7b2857aa12b0a063792bc4513",
+      "novice": "knowledge",
+      "rule": "Has to know EPA's REI tiers for non-fumigant agricultural products: a Category II sole active ingredient gets 24 hours (Category I is 48, III and IV are 12). All four durations are plausible; lining them up by category rank needs to know that I is the most toxic, and 4 and 12 hours still have to be ruled out.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-LBL-003": {
+      "mistakes": {
+        "0": "The extra time is only for true desert climates.",
+        "2": "Most areas with moderate rain also need the longer wait.",
+        "3": "The extra time is for wet climates, where residue is thought to stay on leaves."
+      },
+      "defence": "",
+      "revision": "fd897947b72c1b90dabf3e652db48f68d942440a42c27e0c1a373ac56e254748",
+      "novice": "knowledge",
+      "rule": "Must know the 25 inch rainfall cutoff; a beginner may think of arid areas but 10 inches is equally dry.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-LBL-004": {
+      "mistakes": {
+        "0": "The company number comes last in the sequence.",
+        "1": "The last number is always the product's own code.",
+        "3": "The registration number includes the factory where it was made."
+      },
+      "defence": "",
+      "revision": "1ce01fc3ceb31dc803d61c3d15c2bba952beac4e55f3e8ebda31464ee49d0985",
+      "novice": "knowledge",
+      "rule": "Must know the third set of an EPA registration number is the distributor.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-LBL-005": {
+      "mistakes": {
+        "0": "The letters show the applicator's or seller's state license.",
+        "1": "The letters mark ordinary standard labeling.",
+        "2": "The letters show that a safety laboratory listed the product."
+      },
+      "defence": "State license number fits the initials and the setting; the 24(c) term has to be known.",
+      "revision": "05e72c3106e5ca199e45483be226fea19cb0202765a9f723d847d69d86507136",
+      "novice": "knowledge",
+      "rule": "Must know SLN means Special Local Need (FIFRA 24(c)); State license number and Safety listing number fit the initials and context just as well.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-LBL-006": {
+      "mistakes": {
+        "1": "Both higher hazard categories need front panel first aid.",
+        "2": "Only the middle categories need it, because Category I has the skull symbol instead.",
+        "3": "First aid is so important it is always on the front."
+      },
+      "defence": "",
+      "revision": "4802b9ff6ef2a195da2e4c7741c26d8d89a71b14c97bb11ddc4b241cb1cfee73",
+      "novice": "knowledge",
+      "rule": "Must know which categories require front panel first aid (Category I); Categories I and II is a strong lure.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-LBL-007": {
+      "mistakes": {
+        "0": "State letters show which state registered the product.",
+        "2": "The letters give the company's business address.",
+        "3": "State letters limit use to that state, as on a special local need number."
+      },
+      "defence": "",
+      "revision": "5f400dab155d39065a097c2311bc3ee418625113ed349f0aa376041d09be87e9",
+      "novice": "knowledge",
+      "rule": "Must know that the EPA Est. number identifies the establishment that produced the product, so VA is the production state and not the company's head office; reading VA as Virginia and ruling out use-only or state registration still leaves made-in versus head office.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-LBL-008": {
+      "mistakes": {
+        "0": "Any Spanish signal word stands for the highest danger.",
+        "1": "AVISO is read as a mild notice, so it matches the mildest word.",
+        "3": "The Spanish word is only added to the most poisonous products."
+      },
+      "defence": "Aviso reads as a mild notice, which points a guesser to CAUTION; the pairing with WARNING has to be learned.",
+      "revision": "dc95890a11fc7193aef5a5ee69dffc718db7fb03fab8d723f3fc6f0c9c3238b4",
+      "novice": "knowledge",
+      "rule": "Must know AVISO equals WARNING; the look of 'aviso' (advice) could suggest CAUTION.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-LBL-009": {
+      "mistakes": {
+        "0": "Any LD50 in the hundreds or low thousands is still moderately toxic.",
+        "1": "A large LD50 number means a very dangerous product.",
+        "2": "Being harmful when swallowed always calls for the poison wording."
+      },
+      "defence": "",
+      "revision": "df3d3c667d3bd32e529ab94143872f79a4b9753778e572a694c0389eaed789d3",
+      "novice": "knowledge",
+      "rule": "Must know the LD50 bands that map 1,200 mg/kg to CAUTION.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-LBL-010": {
+      "mistakes": {
+        "1": "DANGER always means a tiny swallowed dose can kill.",
+        "2": "DANGER alone means the vapor is lethal to breathe.",
+        "3": "The word warns of long-term illness such as cancer."
+      },
+      "defence": "Poison by mouth is the usual reading of DANGER; that the missing skull points to contact injury has to be learned.",
+      "revision": "ca9d021812e8a9f018d3087f76e744c30674ea00633f7ae623dc5d3af0680256",
+      "novice": "knowledge",
+      "rule": "Must know DANGER without skull signals corrosive eye or skin effects; a beginner can drop the inhaled/swallowed deadly options only if aware they carry POISON.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-LBL-011": {
+      "mistakes": {
+        "0": "Every ingredient has to be named, as on a food label.",
+        "2": "Inerts are listed one by one with amounts like active ingredients.",
+        "3": "Inerts must be rated for toxicity on the label."
+      },
+      "defence": "",
+      "revision": "479158b13671a953ad0aea954bf55c86b1c7e0a583605fe99e0926215c20b623",
+      "novice": "knowledge",
+      "rule": "Must know labels give only the total percentage of inert ingredients, not names or individual amounts.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-MGT-001": {
+      "mistakes": {
+        "0": "The economic threshold is the break-even point itself.",
+        "1": "The point where action is taken is the same as the break-even point.",
+        "3": "Tolerance means how much pest damage can be tolerated."
+      },
+      "defence": "",
+      "revision": "9bceccd78daa39992e8dd4ebbe2a1678f62e371d711420163d01dffb5fc6f2e4",
+      "novice": "knowledge",
+      "rule": "Must know economic injury level versus economic threshold.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-MGT-002": {
+      "mistakes": {
+        "0": "The two levels are the same number.",
+        "1": "Waiting until losses exceed the cost avoids wasted treatments.",
+        "2": "Any pest in the field justifies treatment."
+      },
+      "defence": "",
+      "revision": "3a666c7ff13aa23deb7f52e18c8437e219227ddcd6ac27af053391e2f7022116",
+      "novice": "knowledge",
+      "rule": "Must know the threshold is set below the injury level; a beginner could reason it must trigger action early but needs the concept.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-MGT-003": {
+      "mistakes": {
+        "1": "The hornworm is too large to be a caterpillar that Bt can kill.",
+        "2": "Loopers move differently, so they are not true caterpillars.",
+        "3": "An armyworm is a worm and not a caterpillar."
+      },
+      "defence": "",
+      "revision": "5f60987cd7648ba41549010941a5aa77192b5e34bb9abeb98bc809a0265f19a1",
+      "novice": "knowledge",
+      "rule": "Must know Bt kurstaki works only on lepidopteran larvae and sawflies are not caterpillars; names ending in looper, armyworm, hornworm versus sawfly give a little hint but need that fact.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-MGT-004": {
+      "mistakes": {
+        "0": "Pests are counted first and identified afterwards.",
+        "2": "Treatment starts as soon as monitoring finds the pest.",
+        "3": "Writing up the monitoring results is the next step."
+      },
+      "defence": "",
+      "revision": "210c9c9a145bbf24379d786a815e6675b7983fbbaf91e5dc3459873f7f55473c",
+      "novice": "knowledge",
+      "rule": "Must know the manual's IPM step order (identify, monitor, set goal); identify is already before monitoring only if one knows the list.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-MGT-005": {
+      "mistakes": {
+        "0": "A treatment succeeds only if it wipes out the pest.",
+        "1": "Most sprays go on before the pest arrives.",
+        "3": "Pesticides mainly work by keeping pests out of an area."
+      },
+      "defence": "",
+      "revision": "91ebe4896082d6d74287204a356e8cde3774af894a123c242bc4452d846ef01c",
+      "novice": "knowledge",
+      "rule": "Must know the manual says the usual goal is suppression; Prevention and Eradication are tempting to a novice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-MGT-006": {
+      "mistakes": {
+        "0": "Group numbers rank how poisonous the product is.",
+        "1": "The number and letter are a formulation code like WP or EC.",
+        "2": "The letter matches the glove resistance categories A through H."
+      },
+      "defence": "The number and letter look like a glove category or toxicity class; the resistance grouping has to be known.",
+      "revision": "b390bd423f7a91236b554831ff394f9a4e08c64a334d304ba3466c4daa96bced",
+      "novice": "knowledge",
+      "rule": "Must know group numbers denote mode of action; a beginner may guess among formulation, toxicity and action.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-MGT-007": {
+      "mistakes": {
+        "1": "Nematodes are worms without backbones, so they go with the invertebrates.",
+        "2": "Roundworms that live in animals are grouped with animal pests.",
+        "3": "Soil pests that weaken crop plants are grouped with weeds."
+      },
+      "defence": "",
+      "revision": "81bf2eb0f95b76c8a5e74d86222404519dc9f7170424ca9383e6778c8061951e",
+      "novice": "knowledge",
+      "rule": "Must know the Core Manual groups nematodes with invertebrates; disease agents is a strong lure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-MGT-008": {
+      "mistakes": {
+        "0": "Any small crawling garden pest counts as an insect in the law.",
+        "2": "A slug is a soft-bodied larva and so an insect.",
+        "3": "A segmented body alone makes an animal an insect in the law."
+      },
+      "defence": "",
+      "revision": "612374fa6a6ca5ac45a6f3962147e397eca573eb6a88fcfe759efaecb5de7d42",
+      "novice": "knowledge",
+      "rule": "Must know Virginia's statutory definition of insect includes ticks; a beginner might lean to tick as most insect-like, but slug, snail and worm are all non-insects too, and tick is also known not to be an insect.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-MGT-009": {
+      "mistakes": {
+        "0": "Changing storage conditions is a growing practice, so it is cultural.",
+        "1": "Cold storage is a control because food rules require it.",
+        "3": "Keeping food cold is a form of cleanliness."
+      },
+      "defence": "",
+      "revision": "adee7b119478f4903230751336f0334de4a0ab62f8c5d3e4b1f9138b64f7beeb",
+      "novice": "knowledge",
+      "rule": "Must know the manual classes cold storage as physical or mechanical control; sanitation and cultural are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-MGT-010": {
+      "mistakes": {
+        "0": "The trait comes from a living bacterium, so it is biological control.",
+        "1": "A toxic protein in the plant is the same as a chemical treatment.",
+        "2": "Choosing a crop variety is a growing practice, so it is cultural."
+      },
+      "defence": "",
+      "revision": "62e02b493b1374f49c0a58afb20e0f541adf903e8bebda0a93ba26150c365b1b",
+      "novice": "knowledge",
+      "rule": "Must know the manual classes Bt corn as genetic control; biological is a strong lure.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-FRM-001": {
+      "mistakes": {
+        "1": "A milky emulsion separates as fast as a suspension does.",
+        "2": "Any powder mixed in water settles to the bottom.",
+        "3": "A concentrated product is heavy and sinks in the tank."
+      },
+      "defence": "",
+      "revision": "0ab0b7a09d2fa77ab3c05e04fe6e17a276c0788f948b0e35754f033a9f8a8c20",
+      "novice": "knowledge",
+      "rule": "Must know wettable powders are suspensions that settle and need agitation; soluble powder, EC and solution are all plausible to a beginner.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-FRM-002": {
+      "mistakes": {
+        "0": "The 80 percent is the inert part, leaving 5 pounds of active ingredient.",
+        "2": "The number 80 always means 8 pounds of active ingredient per bag.",
+        "3": "A dry product is mostly carrier, so less than half of the bag is active ingredient."
+      },
+      "defence": "",
+      "revision": "b22b113554a20373fb6d20526d5c9e989fa02172792d372a1fb83a10196f072c",
+      "novice": "knowledge",
+      "rule": "Must know 80 WDG means 80% active ingredient and compute 20 pounds.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-FRM-003": {
+      "mistakes": {
+        "0": "Water is the carrier in every emulsion.",
+        "1": "A solvent such as alcohol is needed to keep the mix together.",
+        "3": "Fertilizer solution is the usual carrier for such thick mixes."
+      },
+      "defence": "",
+      "revision": "7e8a8ab162cd52576a03efba8d53a40187db4a5b78dc7cf48620ade931d0f53b",
+      "novice": "knowledge",
+      "rule": "Must know which phase is the carrier in an invert emulsion (oil); 'invert' alone is not obvious to a beginner.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-FRM-004": {
+      "mistakes": {
+        "0": "The powder gives off a poisonous gas in enclosed nests.",
+        "1": "The poison enters through the skin of the feet that touch it.",
+        "2": "Tracking powder is a kind of bait additive."
+      },
+      "defence": "",
+      "revision": "e0f3c1e980047261f733ad16cf2f5642e29bd36e14d0bbb926b4878952af04c5",
+      "novice": "knowledge",
+      "rule": "Must know tracking powders are ingested during grooming; 'soaks through feet' and bait are plausible to a beginner.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-FRM-005": {
+      "mistakes": {
+        "1": "A concentrate is about half active ingredient and half solvent.",
+        "2": "Low volume means a weak product.",
+        "3": "Ultra-low refers to the amount of active ingredient."
+      },
+      "defence": "Ultra-low suggests a weak product; that it refers to spray volume has to be learned.",
+      "revision": "eb3489b7462313d5df7dd3cf8049a9ca0ad72872d4c39004ab818524880a00fe",
+      "novice": "knowledge",
+      "rule": "Must know ULV concentrates approach 100% active ingredient; 'concentrate' hints high but 50% remains plausible and the name 'ultra-low' misleads.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-HAZ-001": {
+      "mistakes": {
+        "0": "All insecticides poison the nerves with the same signs.",
+        "2": "Rat poison causes sudden drooling and sweating.",
+        "3": "The most toxic herbicide causes every severe poisoning sign."
+      },
+      "defence": "Other insecticides also affect nerves; pairing these signs with cholinesterase inhibitors takes study.",
+      "revision": "e640fe70ae7a560801feb9ab9f645a441111e428f30e8e68795124f60cf6914c",
+      "novice": "knowledge",
+      "rule": "Must know drooling, sweating and pinpoint pupils are cholinesterase inhibition signs typical of organophosphates.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-HAZ-002": {
+      "mistakes": {
+        "0": "A quick splash of water is enough.",
+        "1": "Five minutes, when contact lenses come out, is the full rinse time.",
+        "3": "Longer is required, so rinsing must last half an hour before getting help."
+      },
+      "defence": "Five and 30 minutes are both believable rinse times; the 15 minutes has to be known.",
+      "revision": "3e4c999b82a1df01de531903868ca84c2a1bd9e7507d694f86fe44a23fc31ca1",
+      "novice": "knowledge",
+      "rule": "Must know the manual's 15 minute eye rinse; commonly heard, but 30 minutes is plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-HAZ-003": {
+      "mistakes": {
+        "0": "The large soft area of the abdomen takes in the most.",
+        "1": "The palm touches the most pesticide, so it also absorbs fastest.",
+        "2": "The thin skin of the forearm lets the most through."
+      },
+      "defence": "",
+      "revision": "602079e949f6c175fa902c9bc5a6d23d583d176787ef3c7f99e44d4acfdc528f",
+      "novice": "knowledge",
+      "rule": "Must know relative dermal absorption; forehead beats abdomen, forearm and palm, though groin is not offered.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTVA-HAZ-004": {
+      "mistakes": {
+        "1": "The enzyme is back to normal a day after spraying stops.",
+        "2": "The 72-hour gap between two baseline tests is the wait after exposure.",
+        "3": "The 14-day outer gap between two baseline tests is the wait after exposure."
+      },
+      "defence": "",
+      "revision": "84d37c50397fddfaea935abd395cf6a64fd281abe4517f85cf02b340ea69a579",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day exposure-free interval for a baseline test.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-HAZ-005": {
+      "mistakes": {
+        "0": "The abrasive powder would injure the throat on the way up.",
+        "2": "Hard granules could choke the victim.",
+        "3": "A powder that has dissolved can no longer be brought back up safely."
+      },
+      "defence": "",
+      "revision": "de64ee2bf18b900b42fe551fe07fa644aaa766eefbf52d73e317f0c06e75c511",
+      "novice": "knowledge",
+      "rule": "Must know emulsifiable concentrates contain petroleum solvent that rules out vomiting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTVA-HAZ-006": {
+      "mistakes": {
+        "0": "Every nerve-acting insecticide has the same antidote.",
+        "1": "Common weed killers must have a known antidote.",
+        "3": "A mineral poison can be neutralized with an antidote."
+      },
+      "defence": "A beginner expects antidotes for common insecticides; the short list of classes has to be known.",
+      "revision": "6af7f1b3249fd4a45ed8e4440d68d11fa84beb6026b91563dbe4e5bf7ca67265",
+      "novice": "knowledge",
+      "rule": "Must know anticoagulant rodenticides have the vitamin K antidote.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTVA-HAZ-007": {
+      "mistakes": {
+        "0": "LC50 measures the lethal level mixed into the animal's feed.",
+        "1": "LC50 is the level measured inside the body.",
+        "2": "LC50 measures contamination of the ground."
+      },
+      "defence": "",
+      "revision": "6260bd98b7abf0e40d8d005f46a5bda44b7111175b7b7d0531d7ff84501717a4",
+      "novice": "knowledge",
+      "rule": "Must know LC50 refers to concentration in air or water.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-HAZ-008": {
+      "mistakes": {
+        "1": "Anything not felt at once counts as delayed.",
+        "2": "The four-hour entry interval marks where delayed effects start.",
+        "3": "Effects that show up the next morning, about 12 hours on, are delayed."
+      },
+      "defence": "",
+      "revision": "e8a01c0c8a1556440e14554c39a94e39804a12cd72fc0cd5f47802a7d85bc2af",
+      "novice": "knowledge",
+      "rule": "Must know delayed effects are defined as appearing more than 24 hours after exposure; 24 hours is a tempting guess but other cutoffs are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-HAZ-009": {
+      "mistakes": {
+        "0": "Any liquid passes through skin faster than a dry product, water-based most of all.",
+        "2": "Fine powder works its way into pores.",
+        "3": "Granules stay on the skin longest and so soak in most."
+      },
+      "defence": "",
+      "revision": "723260d1b4ddfb38d765e61691f389290597500b928b5adee2fea54df0926b51",
+      "novice": "knowledge",
+      "rule": "Must know that emulsifiable concentrates (petroleum solvent) pass through skin fastest; the word 'soaks' pulls a novice toward either liquid, including water-soluble liquid.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-PPE-001": {
+      "mistakes": {
+        "0": "The apron only has to protect the trunk, where splashes land.",
+        "1": "Covering the lap and upper leg is enough.",
+        "3": "Full protection means covering down to the boots."
+      },
+      "defence": "",
+      "revision": "926a59932e4cd099240760888490ea4091a3f7270e67e2c9715a86238fa8b28f",
+      "novice": "knowledge",
+      "rule": "Must know the manual says aprons reach the knees; a beginner could guess ankles.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-PPE-002": {
+      "mistakes": {
+        "0": "The folded cuff is right but the glove still goes under the sleeve.",
+        "1": "Putting the glove outside the sleeve is enough without a fold.",
+        "2": "The rule for lowered hands applies to every job."
+      },
+      "defence": "",
+      "revision": "45dd073bcfb0159ee0109030a37496f45ac319096dbe938000461f8fe5460f0a",
+      "novice": "knowledge",
+      "rule": "Must know overhead work calls for sleeves inside gloves with cuffs folded up; a beginner can reason partly about drips but must choose between inside/outside and fold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-PPE-003": {
+      "mistakes": {
+        "1": "Thin disposable gloves are what labels have in mind.",
+        "2": "A medium glove of about 8 mils is the label standard.",
+        "3": "Only heavy industrial gloves meet the label."
+      },
+      "defence": "",
+      "revision": "71ffec5884f5f1fcacaaa77c0c00de8304991563af88fc51d980b87e14b152b9",
+      "novice": "knowledge",
+      "rule": "Must know the 14 mil assumption for nitrile and butyl gloves.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-PPE-004": {
+      "mistakes": {
+        "0": "R stands for a rating that rules out oil.",
+        "2": "P marks a filter for particles only, not oil mist.",
+        "3": "The highest efficiency number clogs with oil."
+      },
+      "defence": "",
+      "revision": "e1eba674f9808b1017b12055c879f6dec783ba22d27120a9d28287d2b4feb24f",
+      "novice": "knowledge",
+      "rule": "Must know N means not resistant to oil; the lone N option among R and P could hint, but only if one knows the code letters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-PPE-005": {
+      "mistakes": {
+        "0": "Fit testing is as frequent as routine cartridge care.",
+        "1": "Fit testing follows the two-year certification cycle.",
+        "3": "One test lasts for years unless the mask is replaced."
+      },
+      "defence": "Two years matches the certification cycle; the yearly fit test has to be known.",
+      "revision": "4c3dfd23ea49059381867ffd8632366bf349abd10a0dcb0562b3681625aa96b7",
+      "novice": "knowledge",
+      "rule": "Must know fit testing is at least annual; a beginner may guess yearly but other intervals are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTVA-PPE-006": {
+      "mistakes": {
+        "0": "A cartridge has a fixed working life of one full work week.",
+        "1": "Weekly replacement is enough if the mask still seals.",
+        "2": "A cartridge lasts until the season ends if it is stored well."
+      },
+      "defence": "Forty hours and a week are plausible lives for a cartridge; overnight release of trapped vapor has to be understood.",
+      "revision": "7c1c3b9c7e314a8187eba3d02da414d34c05d297330caf8d7eea1b81bc311681",
+      "novice": "knowledge",
+      "rule": "Must know the default end-of-workday cartridge change rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-PPE-007": {
+      "mistakes": {
+        "1": "Dry granules cannot soak into cloth.",
+        "2": "Dust brushes off cloth, so cloth is safe.",
+        "3": "Baits are handled so little that cloth is enough."
+      },
+      "defence": "Dry granules and dusts seem safer for cloth than a gas does; the fumigant exception has to be known.",
+      "revision": "5d61328219daf47de95b67d064bc3a5a8f4d03a675f5f23c401727494ac06c2c",
+      "novice": "knowledge",
+      "rule": "Must know fumigant labels may require cotton gloves; dusts and granules are tempting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-ENV-001": {
+      "mistakes": {
+        "0": "The calmer the air, the less drift there is.",
+        "2": "A steady stronger breeze carries spray down onto the target.",
+        "3": "Only winds above about 20 mph cause drift."
+      },
+      "defence": "",
+      "revision": "bc1d0829886b843b6e278d4121630a3e1b0d722e7fba0ffdec04fe2f8048905e",
+      "novice": "knowledge",
+      "rule": "Must know the recommended 3 to 10 mph range; a beginner can drop high ranges but 0 to 3 mph tempts, so calm-air inversion knowledge is needed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-ENV-002": {
+      "mistakes": {
+        "0": "Inversions form as the sun first warms the air.",
+        "1": "The hottest part of the day traps air near the ground.",
+        "3": "Inversions only start once the night is at its coldest."
+      },
+      "defence": "Midnight and midafternoon both sound reasonable; that cooling ground starts the inversion has to be understood.",
+      "revision": "079c6b0e59c0871ec23f4f1e756486ebeaa2008697d69285db978c821a182c1b",
+      "novice": "knowledge",
+      "rule": "Must know inversions form as the ground cools toward sunset; midnight and midmorning remain plausible guesses.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTVA-ENV-003": {
+      "mistakes": {
+        "0": "Lower is always better, so the boom should nearly touch the crop.",
+        "1": "About waist height gives the most even pattern.",
+        "2": "A high boom lets the droplets slow down before landing."
+      },
+      "defence": "All ranges are possible boom heights; the 20 to 24 inches comes from the manual.",
+      "revision": "4cc8e90e9ebbca315f170cb03d0a1128ae1207b29893d7e200adf69a79521ee8",
+      "novice": "knowledge",
+      "rule": "Must know the manual's boom height above the crop.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-ENV-004": {
+      "mistakes": {
+        "1": "Only strong wind can carry spray that far.",
+        "2": "Bad nozzles make spray that drifts for miles.",
+        "3": "Heat lifts the spray and carries it long distances."
+      },
+      "defence": "",
+      "revision": "fd91c30a0e08cf4abfbab9bb2613cfa887db9f1e205f49c2981afb1ee13dbc8a",
+      "novice": "knowledge",
+      "rule": "Must know inversions carry droplets very long distances; strong wind is the intuitive wrong answer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-ENV-005": {
+      "mistakes": {
+        "0": "Red signals the biggest or heaviest output.",
+        "2": "Orange is next to red at the heavy end of the scale.",
+        "3": "Yellow is the usual coarse nozzle color."
+      },
+      "defence": "Red is naturally read as the heavy end; the color order has to be learned.",
+      "revision": "21d3bc4fadd90d29ecd7a7da0d1ed0f945831e36c4ab1f222712931c9d343d61",
+      "novice": "knowledge",
+      "rule": "Must know the standard nozzle color code order.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-ENV-006": {
+      "mistakes": {
+        "0": "Bees stay in the field next to the hive.",
+        "1": "Bees only work the nearest farm or two.",
+        "3": "Bees range across a whole county like migrating insects."
+      },
+      "defence": "",
+      "revision": "2aabf519752f6544312bd1223261af9aada08ada5f0d4c7aeb943364f4a23a22",
+      "novice": "knowledge",
+      "rule": "Must know bee foraging range of about 3 miles; half a mile and 3 miles are both plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-ENV-007": {
+      "mistakes": {
+        "0": "Any small visible gap above the mix is enough to stop back-siphoning, so half the pipe diameter will do.",
+        "1": "The gap only has to match the width of the pipe, so one diameter is the minimum.",
+        "2": "Back-siphoning can pull mix up across a wide space, so the minimum gap has to be many times the pipe width."
+      },
+      "defence": "The options-only reader marked its right pick as a guess. The stem gives no hint of the size, and all four options are multiples of the same diameter, so picking twice over one or ten requires knowing the stated minimum.",
+      "revision": "530acf6fd53062b5cd63b01a5a29bd912fbf1421d5d2971a8bfd49075c8f5f5f",
+      "novice": "knowledge",
+      "rule": "Has to know the air gap standard is twice the diameter of the fill pipe; equal to the diameter is just as believable, and the stem gives no hint among half, one, two and ten diameters.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-ENV-008": {
+      "mistakes": {
+        "1": "Adsorption is the same as absorption into a plant.",
+        "2": "Adsorbed means taken up by water.",
+        "3": "A chemical that holds on to soil must be one that lasts long."
+      },
+      "defence": "",
+      "revision": "19687014c7a04cbb9ffc5ae363d847d3a4ea284725a0862f615e32809e626f72",
+      "novice": "knowledge",
+      "rule": "Must know adsorption is binding to soil particles; a novice can confuse it with absorption (plant uptake) or with solubility and persistence.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-ENV-009": {
+      "mistakes": {
+        "0": "Mild spring temperatures already make volatile products unsafe.",
+        "2": "The limit is ordinary warm room temperature.",
+        "3": "Only extreme heat causes vapor drift."
+      },
+      "defence": "75 degrees is also warm enough to sound right; the 85 degree advice has to be known.",
+      "revision": "c028372f7af577e5d7125363252d79a7260868e298b85d679fcb3e78ea595625",
+      "novice": "knowledge",
+      "rule": "Must know the 85°F volatility threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-ENV-010": {
+      "mistakes": {
+        "0": "Sunlight drives all chemical breakdown.",
+        "1": "Pesticides break down mainly by oxidizing, like rusting metal.",
+        "3": "Soil life causes the chemical changes."
+      },
+      "defence": "",
+      "revision": "af45ce9fd64f8322896d43b31ae37ba8defe5b7c8f5db1fa20242ef6006a5e36",
+      "novice": "knowledge",
+      "rule": "Microbes and sunlight can be set aside as biological and light breakdown, but choosing water over oxygen requires knowing that chemical degradation is usually hydrolysis.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-ENV-011": {
+      "mistakes": {
+        "0": "Bulletins change so often that they open only a week ahead.",
+        "1": "Bulletins are issued month by month.",
+        "2": "A bulletin is good for the whole year ahead."
+      },
+      "defence": "",
+      "revision": "59d511eff1d1a705d1beac975c2fc2ee9fecb8bdf510933621cb3d96fa08fadf",
+      "novice": "knowledge",
+      "rule": "Must know endangered species bulletins can be accessed up to six months before application.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-STO-001": {
+      "mistakes": {
+        "1": "A small margin of 5 percent covers splashing.",
+        "2": "The extra must be a full quarter to allow for rain.",
+        "3": "The dike must hold half as much again as the tank."
+      },
+      "defence": "5 and 25 percent are believable margins; the 10 percent has to be known.",
+      "revision": "9f97946f5339c596b9697ff45843cacccdbfd5f34b78367a12b473641cd09067",
+      "novice": "knowledge",
+      "rule": "Must recall the Core Manual's extra margin for a bulk tank dike; 5, 10, 25 and 50 percent are all reasonable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-STO-002": {
+      "mistakes": {
+        "0": "Blue marks the hottest flame and so the fire rating.",
+        "2": "Blue is the panel for chemicals that react or explode.",
+        "3": "Blue stands for water, so it rates harm to water."
+      },
+      "defence": "Blue suggests water; the color code has to be learned.",
+      "revision": "6cb797265c780199342781b06e65ac60c36fa0c9ec044b2447a585833f40cb02",
+      "novice": "knowledge",
+      "rule": "Must know the NFPA diamond color code (blue is health); 'water pollution' is a colour lure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTVA-STO-003": {
+      "mistakes": {
+        "0": "CHEMTREC is the national poison control line.",
+        "1": "CHEMTREC is a hotline for reporting violations.",
+        "3": "CHEMTREC arranges collection of old chemicals."
+      },
+      "defence": "",
+      "revision": "a7400d99c6ded88ca8282e328374db140b98b352139950dd2714c1116840431a",
+      "novice": "knowledge",
+      "rule": "Must know CHEMTREC handles spill and fire emergencies rather than poisoning treatment advice; a 24-hour line fits both.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-STO-004": {
+      "mistakes": {
+        "0": "Any drum bigger than a small keg needs a placard.",
+        "1": "A standard 55-gallon drum is the cutoff.",
+        "2": "The 500-gallon storage containment size is also the placard size."
+      },
+      "defence": "",
+      "revision": "fd905969fccdfcce24b85645857c3b2a731c5eca86b89ca0b076d12f816b9476",
+      "novice": "knowledge",
+      "rule": "Must know the manual's container size for placards; 55 and 119 gallons are plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTVA-STO-005": {
+      "mistakes": {
+        "1": "The pesticide law covers every duty that involves pesticides, emergency planning included.",
+        "2": "The hazardous waste law handles planning for stored hazardous products.",
+        "3": "The toxic substances law covers sites that store toxic products."
+      },
+      "defence": "FIFRA is the pesticide law most learners know and RCRA also handles hazardous materials; the planning duty has to be known.",
+      "revision": "aeced6e02b5abd0298e57b713b624774ec06da86c40dc5e567d706086196091d",
+      "novice": "knowledge",
+      "rule": "Must know EPCRA is the emergency planning law; the four bare acronyms are not expanded, so the stem cannot be matched without knowing them.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTVA-APP-001": {
+      "mistakes": {
+        "0": "The learner recalls the first two digits of the acre figure in reverse order.",
+        "2": "The learner swaps the middle digits of the acre figure.",
+        "3": "The learner remembers the digits of the acre figure but not their order."
+      },
+      "defence": "The wrong options are the same digits in other orders, so the figure has to be remembered exactly.",
+      "revision": "de10962f665baca137ceb350e2df4f809e52fae663287e6088a4535162c305ec",
+      "novice": "knowledge",
+      "rule": "Must memorize 43,560; the other values are digit scrambles.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTVA-APP-002": {
+      "mistakes": {
+        "0": "A small splash is enough because it is done three times.",
+        "1": "Half full gives the best mix of water and shaking room.",
+        "3": "More water always rinses better."
+      },
+      "defence": "",
+      "revision": "56f640fe95db51aa3be757e8d0049dfa584e225a900146551c03d36bdeec7d57",
+      "novice": "knowledge",
+      "rule": "Must know triple rinse fills one-quarter full; other fractions are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTVA-APP-003": {
+      "mistakes": {
+        "0": "The 10-second drain time is also the rinse time.",
+        "1": "Pressure rinsing takes a couple of minutes to replace three rinses.",
+        "2": "Only a long rinse gets a container clean enough to recycle."
+      },
+      "defence": "",
+      "revision": "fafa1838f58e11a26803b277c674ab39a6329b14e69d7d795b9643093dae41ea",
+      "novice": "knowledge",
+      "rule": "Must know pressure rinsing takes at least 30 seconds.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-APP-004": {
+      "mistakes": {
+        "1": "Powder should be added once all the liquids are in.",
+        "2": "A flowable is a thick liquid, so it finishes the mix.",
+        "3": "Granules go in last because they break up quickly in a full tank."
+      },
+      "defence": "A powder or flowable is just as natural a last step; the mixing order has to be known.",
+      "revision": "30218f0816b7502686eed3996326cedb8d471303c41d7aaef49fc642a46e5a96",
+      "novice": "knowledge",
+      "rule": "Must know the tank mixing order, with emulsifiable concentrate after dry formulations and flowables.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTVA-APP-005": {
+      "mistakes": {
+        "0": "Flow rises in step with pressure.",
+        "2": "A bit more than double is needed to overcome friction.",
+        "3": "Pressure rises with the cube of flow."
+      },
+      "defence": "",
+      "revision": "1d92eaa7fc90fa086f275824b8d2bda2bbc627f142ad2f3b5014b50ec1dff994",
+      "novice": "knowledge",
+      "rule": "Must know flow varies with the square root of pressure, so fourfold; a naive guess is two.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-APP-006": {
+      "mistakes": {
+        "0": "Ceramic is brittle, so grit wears it away.",
+        "1": "Steel is scratched by powder more than other materials.",
+        "3": "Plastic is softer than metal, so it must wear fastest."
+      },
+      "defence": "",
+      "revision": "4dee84035bd3f76d252bbe8d9381740a865d9abe8dbdcabd4d93e3d003affa59",
+      "novice": "knowledge",
+      "rule": "Must know brass wears fastest with abrasive wettable powders; plastic is a plausible lure.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTVA-APP-007": {
+      "mistakes": {
+        "0": "Being a few steps from the well is enough if nothing spills.",
+        "1": "One hose length of about 10 feet is a safe gap.",
+        "2": "The 25-foot exclusion zone is also the distance from a well."
+      },
+      "defence": "10 and 25 feet sound like fair gaps and 25 is a real exclusion distance; the 50 feet has to be known.",
+      "revision": "8c706ba6343f1663f373e9f55e6f79e8c90da74368a2527bcfaea7fde4d8945d",
+      "novice": "knowledge",
+      "rule": "Must know the manual's 50 foot minimum; a beginner may guess the largest, but 25 feet is credible and the value is a recalled fact.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

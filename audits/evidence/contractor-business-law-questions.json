@@ -1,0 +1,169 @@
+{
+  "bank": "data/contractor-business-law-questions.json",
+  "sources": "tools/contractorlaw/sources.md",
+  "items": {
+    "CBL-RSK-002": {
+      "author": "builder-contractorlaw-national",
+      "citations": [
+        {
+          "claim": "The obligee is the party the guarantee is made to, the project owner on a prime contractor's performance bond.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The guarantee promised by the bond is made to an entity called the obligee. In the case of bid bonds and performance bonds furnished by the prime construction contractor, the owner of the project being constructed is the obligee."
+        },
+        {
+          "claim": "The contractor furnishing the bond is the principal and the guarantor is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Relevant parties",
+          "quote": "The entity that actually furnishes the bond is called the principal. The surety is the entity that furnishes the guarantee that the bond promises."
+        },
+        {
+          "claim": "The bonding company is the surety.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Surety",
+          "quote": "The surety (sometimes called the obligor or the bonding company) is a financial institution possessing great wealth and stability."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bbb69168c2fc5edd6618faa86f7ca152b1f53b5981401e8aa7d8f1580f3679cf",
+        "reviewer": "reader-contractorlaw-national",
+        "reason": "Bartholomew ch. 9 says the guarantee is made to the obligee and that on a performance bond furnished by the prime contractor the project owner is the obligee, which fixes D for the bond named in the stem. The same page makes the furnishing party (the contractor) the principal and the bonding company the surety, so A and B are other parties, and it separates a surety guarantee from an insurance policy, so the owner is not an insured. Each explanation clause is in the three quotes. The subcontract bond case, where the prime is obligee, is excluded by the stem.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBL-RSK-011": {
+      "author": "builder-contractorlaw-national",
+      "citations": [
+        {
+          "claim": "Property that moves between locations is insured under inland marine.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, v. 1.0 (open textbook)",
+          "locator": "Inland Marine",
+          "quote": "Many businesses, however, move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        },
+        {
+          "claim": "An equipment floater covers tools and construction equipment, which builder's risk policies exclude.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 8, Equipment Floater Policies",
+          "quote": "The fact that builder’s risk policies exclude construction equipment leads to the fourth major kind of construction insurance called equipment floater insurance. This type of policy protects the contractor against physical damage or loss to tools and construction equipment (including theft)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "76fadddb442a13b21c273d6e37ee3893117f409cc6e31576704456934d12d0d6",
+        "reviewer": "reader-contractorlaw-national",
+        "reason": "The Saylor text says businesses that move property from one location to another often meet that need with inland marine insurance, which is the stem's case and supports 'usually'. Bartholomew ch. 8 says builder's risk does not cover the contractor's equipment or tools, ruling out B. Workers' compensation covers employee injury and employment practices covers claims by employees, neither of them property cover. The floater sentence matches the quote on physical damage or loss including theft, and the explanation does not claim more than the two passages say.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77",
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBL-CON-022": {
+      "author": "builder-contractorlaw-national",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c863004a74535094557005311de36b39594697290f948ad93ad5162016e66dfd",
+        "reviewer": "reader-contractorlaw-national",
+        "reason": "Saylor 17.2 calls a contract among three persons, in which the obligee accepts the new party and discharges the obligor, a novation, and 18.1 describes a new person substituted for the original obligor, who is discharged. That is every element of the stem. Assignment passes contract rights without a new three-party contract, rescission ends the duties with nobody substituted, and ratification approves an earlier act. The delegation sentence restates the quoted line that the delegator remains liable absent a novation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBL-LAB-007": {
+      "author": "builder-contractorlaw-national",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The order covers 16- and 17-year-olds.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a), Order 17",
+          "quote": "The following occupations in excavation operations are particularly hazardous for the employment of persons between 16 and 18 years of age"
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3125e4691ba890bf3522af960f5d5bc29ec81714429a9a6171a75bf12f11e6cf",
+        "reviewer": "reader-contractorlaw-national",
+        "reason": "29 CFR 570.68(a)(1)(ii) excepts working in trenches that do not exceed four feet at any point, so 4 feet is the limit for persons between 16 and 18, and 5, 6 and 8 feet all exceed it. The stem removes the paragraph (b) exemption for apprentices and student-learners. The explanation is accurate: digging, working in or backfilling a trench over 4 feet is barred, and it says only qualifying apprentices and student-learners are exempt. The order is stricter for machine digging at any depth, which the explanation does not deny.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    }
+  }
+}

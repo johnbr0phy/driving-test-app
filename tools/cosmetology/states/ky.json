@@ -39,8 +39,12 @@
       "state": "KY",
       "questionId": "COSMOKY-INF-005",
       "category": "psiSafety",
-      "question": "Kentucky rules define an approved EPA registered salon disinfectant by three label claims. Which three?",
-      "explanation": "Kentucky's rules define a disinfectant as an EPA registered bactericidal, virucidal and fungicidal product approved for the salon or spa. A sporicidal or tuberculocidal claim is not part of that definition.",
+      "question": "Kentucky rules approve one type of EPA registered disinfectant by its germ-killing claims. Which list matches the rule?",
+      "optionA": "Bactericidal, virucidal and fungicidal",
+      "optionB": "Bactericidal, virucidal and tuberculocidal",
+      "optionC": "Virucidal, fungicidal and tuberculocidal",
+      "optionD": "Bactericidal, fungicidal and tuberculocidal",
+      "explanation": "The rule names an EPA registered disinfectant that is bactericidal, virucidal and fungicidal and approved for the salon or spa. It does not name a tuberculocidal claim. EPA registered bleach is approved separately.",
       "sourceQuestionId": "COSMO-INF-005"
     }
   },
@@ -569,7 +573,12 @@
       "state": "KY",
       "questionId": "COSMOKY-ANA-012",
       "category": "psiConsult",
-      "explanation": "The arrector pili is a smooth muscle connected to each hair root. The orbicularis oculi closes the eye, the frontalis moves the eyebrows and the platysma lies in front of the throat.",
+      "question": "The arrector pili muscle raises goosebumps. What else does it do when it contracts?",
+      "optionA": "Pushes sweat up to the skin surface",
+      "optionB": "Holds sebum back in its gland",
+      "optionC": "Cuts blood flow to the papilla",
+      "optionD": "Squeezes sebum into the follicle",
+      "explanation": "The arrector pili is attached to the hair follicle at one end and the skin at the other. When it contracts, the hair stands up and a tiny drop of sebum is squeezed into the follicle. Sweat comes from the sudoriferous glands.",
       "sourceQuestionId": "COSMO-ANA-012"
     }
   },
@@ -623,7 +632,11 @@
       "state": "KY",
       "questionId": "COSMOKY-CON-013",
       "category": "psiConsult",
-      "explanation": "Hair is analyzed by judging its texture, elasticity, porosity and density.",
+      "question": "A standard hair analysis judges four properties of the hair. Which four?",
+      "optionB": "Texture, curl pattern, porosity, elasticity",
+      "optionC": "Texture, density, pigment, elasticity",
+      "optionD": "Texture, curl pattern, pigment, elasticity",
+      "explanation": "Hair is analyzed by judging its texture, elasticity, porosity and density. Curl pattern and pigment are not among these four.",
       "sourceQuestionId": "COSMO-CON-013"
     }
   },
@@ -1568,7 +1581,7 @@
       "optionD": "Dehydrator",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Curing of methacrylate monomers is often incomplete, and the residual monomer can cause allergic contact dermatitis. Powder polymers are considered safer because they do not penetrate the skin.",
+      "explanation": "Curing of methacrylate monomers is often incomplete, and the residual monomer can cause allergic contact dermatitis. The EPA guide says powder MMA polymers are considered safer than liquid MMA monomer because they do not penetrate the skin.",
       "sourceQuestionId": "COSMOKY-KYNAIL-006"
     }
   },

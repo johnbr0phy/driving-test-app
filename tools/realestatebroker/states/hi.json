@@ -1,0 +1,2055 @@
+[
+  {
+    "nationalId": "REBR-PROP-018",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-PROP-018",
+      "category": "rebProperty",
+      "sourceQuestionId": "REBR-PROP-018",
+      "explanation": "A utility's easement in gross belongs to the holder and is not attached to any other parcel."
+    }
+  },
+  {
+    "nationalId": "REBR-PROP-024",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-PROP-024",
+      "category": "rebProperty",
+      "sourceQuestionId": "REBR-PROP-024",
+      "explanation": "An easement ends when the burdened land and the easement come into the same ownership. This is called merger.",
+      "question": "Parcel A has an easement across Parcel B. A's owner then buys Parcel B. What happens to the easement?"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-001",
+      "category": "rebTitle",
+      "question": "Dana and Lee are joint tenants. Dana dies owing an unsecured debt, and her will names Sam. Who owns the land?",
+      "optionA": "Lee alone",
+      "optionB": "Lee and Sam, as joint tenants",
+      "optionC": "Lee and Sam, as tenants in common",
+      "optionD": "Lee, subject to Dana's debt",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The survivor takes the whole. A will cannot pass a joint tenancy share, and the survivor is not liable to the deceased's unsecured creditors.",
+      "sourceQuestionId": "REBRHI-TITLE-001"
+    }
+  },
+  {
+    "nationalId": "REBR-TITLE-004",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-004",
+      "category": "rebTitle",
+      "sourceQuestionId": "REBR-TITLE-004",
+      "question": "A 40% tenant in common fences off 40% of the land. How much may the others still use?",
+      "optionA": "60%",
+      "optionB": "40%",
+      "optionC": "0%, until partition",
+      "optionD": "100%",
+      "explanation": "Every tenant in common has a right to possession. None can exclude the others or claim a specific portion alone."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-041",
+      "category": "rebProperty",
+      "question": "How many feet of fence enclose a quarter of a quarter section?",
+      "optionA": "5,280 feet",
+      "optionB": "1,320 feet",
+      "optionC": "2,640 feet",
+      "optionD": "10,560 feet",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Each side is a quarter of a mile, or 5,280 / 4 = 1,320 feet. Four sides total 5,280 feet.",
+      "sourceQuestionId": "REBRHI-PROP-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-042",
+      "category": "rebProperty",
+      "question": "A rectangular 1.5-acre lot is 180 feet wide. How deep is it?",
+      "optionA": "484 feet",
+      "optionB": "363 feet",
+      "optionC": "242 feet",
+      "optionD": "726 feet",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An acre is 43,560 square feet, so the lot has 1.5 x 43,560 = 65,340 square feet. 65,340 / 180 = 363 feet.",
+      "sourceQuestionId": "REBRHI-PROP-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-041",
+      "category": "rebTitle",
+      "question": "Ann and Bo are joint tenants. A court sale transfers Ann's share to Cy. How do Bo and Cy hold?",
+      "optionA": "As tenants in common",
+      "optionB": "As joint tenants",
+      "optionC": "As tenants by the entirety",
+      "optionD": "Bo alone, by survivorship",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The execution sale severs the joint tenancy. The buyer and the other joint tenant become tenants in common.",
+      "sourceQuestionId": "REBRHI-TITLE-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-043",
+      "category": "rebProperty",
+      "question": "A deeded driveway easement goes unused for 12 years, and no one gives it up. What is its status?",
+      "optionA": "It ended after 10 years without use",
+      "optionB": "It ended after 5 years without use",
+      "optionC": "It is now a license the landowner may revoke",
+      "optionD": "It is still valid",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An easement obtained by grant cannot be lost by nonuse.",
+      "sourceQuestionId": "REBRHI-PROP-043"
+    }
+  },
+  {
+    "nationalId": "REBR-PROP-020",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-PROP-020",
+      "category": "rebProperty",
+      "sourceQuestionId": "REBR-PROP-020",
+      "question": "A Hawaii county improvement district assesses land for new sewers. What sets each lot's share?",
+      "optionA": "Assessed value of the lot",
+      "optionB": "Purchase price of the lot",
+      "optionC": "Income of the owner",
+      "optionD": "Special benefit to the lot",
+      "explanation": "A county assesses the land in an improvement district according to the special benefit the improvement gives it, such as by frontage or area."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-044",
+      "category": "rebProperty",
+      "question": "An owner breaks a deed promise that is a covenant, not a condition. What remedy is available?",
+      "optionA": "Damages or an injunction",
+      "optionB": "Return of title to the grantor",
+      "optionC": "Automatic end of the owner's estate",
+      "optionD": "Forfeiture after a court order",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The only remedy for breach of a covenant is damages or an injunction. Breach of a condition lets the grantor end the estate.",
+      "sourceQuestionId": "REBRHI-PROP-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-045",
+      "category": "rebProperty",
+      "question": "Under the Interstate Land Sales Act, a lot buyer never got the required property report. How long may the buyer revoke?",
+      "optionA": "2 years",
+      "optionB": "6 months",
+      "optionC": "3 years",
+      "optionD": "7 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "If the required report was not given before signing, the buyer may revoke within two years from signing.",
+      "sourceQuestionId": "REBRHI-PROP-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PROP-046",
+      "category": "rebProperty",
+      "question": "A zoning ordinance lists day care as possible only with approval. What does an owner planning one need?",
+      "optionA": "Zoning map amendment",
+      "optionB": "Area variance",
+      "optionC": "Nonconforming use status",
+      "optionD": "Conditional use permit",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An ordinance may list special land uses that are authorized in a zone if a conditional use permit is granted.",
+      "sourceQuestionId": "REBRHI-PROP-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-006",
+      "category": "rebValue",
+      "question": "A 40-year-old house has an effective age of 15 years and a 60-year life. Cost new is $360,000. What is its age-life depreciation?",
+      "optionA": "$240,000",
+      "optionB": "$90,000",
+      "optionC": "$120,000",
+      "optionD": "$270,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Effective age is used, not actual age. 15 / 60 = 25%, and 25% of $360,000 is $90,000.",
+      "sourceQuestionId": "REBRHI-VALUE-006"
+    }
+  },
+  {
+    "nationalId": "REBR-VALUE-009",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-009",
+      "category": "rebValue",
+      "sourceQuestionId": "REBR-VALUE-009",
+      "explanation": "The comparison uses the condition of the improvements at the time of sale, not at the inspection date."
+    }
+  },
+  {
+    "nationalId": "REBR-VALUE-015",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-015",
+      "category": "rebValue",
+      "sourceQuestionId": "REBR-VALUE-015",
+      "explanation": "A functional defect is incurable when correcting it costs more than the market will pay."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-041",
+      "category": "rebValue",
+      "question": "Net income is $92,000. The land, worth $400,000, must earn 8%; the building rate is 12%. What is the building worth?",
+      "optionA": "$500,000",
+      "optionB": "$1,150,000",
+      "optionC": "$766,667",
+      "optionD": "$366,667",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Land income is $400,000 x 8% = $32,000. The building earns $92,000 - $32,000 = $60,000. $60,000 / 12% = $500,000.",
+      "sourceQuestionId": "REBRHI-VALUE-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-042",
+      "category": "rebValue",
+      "question": "Investors want 7% on a building with 20 years left. With straight-line recapture, what is its cap rate?",
+      "optionA": "27%",
+      "optionB": "12%",
+      "optionC": "5%",
+      "optionD": "7%",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The recapture rate is 100% / 20 = 5%. 7% + 5% = 12%.",
+      "sourceQuestionId": "REBRHI-VALUE-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-VALUE-043",
+      "category": "rebValue",
+      "question": "With no other exception, up to what value can a national bank's home loan skip a licensed or certified appraisal?",
+      "optionA": "$500,000",
+      "optionB": "$400,000",
+      "optionC": "$250,000",
+      "optionD": "$1,000,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A residential transaction valued at $400,000 or less is excepted. For commercial real estate the figure is $500,000.",
+      "sourceQuestionId": "REBRHI-VALUE-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-014",
+      "category": "rebFinance",
+      "question": "What is the latest a borrower may receive a revised Loan Estimate, absent a waiver?",
+      "optionA": "3 business days before closing",
+      "optionB": "4 business days before closing",
+      "optionC": "7 business days before closing",
+      "optionD": "1 business day before closing",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The revised Loan Estimate must arrive at least four business days before closing. The Closing Disclosure has a separate three-day rule.",
+      "sourceQuestionId": "REBRHI-FIN-014"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-041",
+      "category": "rebFinance",
+      "question": "How many business days before closing is the last day to mail a Loan Estimate, absent a waiver?",
+      "optionA": "1 business day",
+      "optionB": "10 business days",
+      "optionC": "7 business days",
+      "optionD": "3 business days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The Loan Estimate must be delivered or mailed no later than the seventh business day before consummation.",
+      "sourceQuestionId": "REBRHI-FIN-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-042",
+      "category": "rebFinance",
+      "question": "Which loan carries the federal right to rescind?",
+      "optionA": "Loan to build the borrower's principal residence",
+      "optionB": "Home equity loan on the borrower's principal residence",
+      "optionC": "Loan to buy the borrower's principal residence",
+      "optionD": "Home equity loan on the borrower's rental house",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The right covers credit secured by the consumer's principal dwelling. A loan to buy or first build that dwelling is exempt.",
+      "sourceQuestionId": "REBRHI-FIN-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-043",
+      "category": "rebFinance",
+      "question": "What is a lender's last day to give a first-lien home loan applicant the finished appraisal, absent a waiver?",
+      "optionA": "The day of closing",
+      "optionB": "1 business day before closing",
+      "optionC": "3 business days before closing",
+      "optionD": "7 business days before closing",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The copy is due promptly on completion or three business days before consummation, whichever is earlier.",
+      "sourceQuestionId": "REBRHI-FIN-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-044",
+      "category": "rebFinance",
+      "question": "Regulation Z lets a home mortgage carry a prepayment penalty. What is the third-year limit?",
+      "optionA": "5% of the balance prepaid",
+      "optionB": "3% of the balance prepaid",
+      "optionC": "2% of the balance prepaid",
+      "optionD": "1% of the balance prepaid",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The limit is 2 percent in the first two years and 1 percent in the third year.",
+      "sourceQuestionId": "REBRHI-FIN-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-045",
+      "category": "rebFinance",
+      "question": "A home loan has a due-on-sale clause. After which transfer may the lender not call the loan?",
+      "optionA": "Deed to the borrower's brother, who moves in",
+      "optionB": "Lease for five years",
+      "optionC": "Two-year lease with an option to buy",
+      "optionD": "Deed to the borrower's daughter, who moves in",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Federal law protects a transfer that makes the borrower's child an owner. A lease is protected only up to three years with no purchase option.",
+      "sourceQuestionId": "REBRHI-FIN-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FIN-046",
+      "category": "rebFinance",
+      "question": "A current borrower's mortgage escrow account has a surplus. At what amount must the servicer refund it?",
+      "optionA": "$50 or more",
+      "optionB": "$25 or more",
+      "optionC": "$100 or more",
+      "optionD": "One month's payment or more",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A surplus of $50 or more must be refunded within 30 days. A smaller one may be refunded or credited.",
+      "sourceQuestionId": "REBRHI-FIN-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-007",
+      "category": "rebAgency",
+      "question": "A buyer accepts a seller's offer in writing but moves the closing by three days. What results?",
+      "optionA": "Contract on the buyer's closing date",
+      "optionB": "Contract on the seller's closing date",
+      "optionC": "No contract, and the offer has ended",
+      "optionD": "No contract, but the offer stays open",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An acceptance that changes a term is a counteroffer. It cancels the original offer.",
+      "sourceQuestionId": "REBRHI-AGENCY-007"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-008",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-008",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-008",
+      "question": "An offeror promises, for no payment, to hold an offer open five days, but cancels on day two. What results?",
+      "explanation": "An offer may be revoked before acceptance even inside the stated period. Only a payment to keep it open creates an option."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-041",
+      "category": "rebAgency",
+      "question": "A buyer makes an offer and dies. The seller, unaware, accepts the next day. What results?",
+      "optionA": "Option in the seller's favor",
+      "optionB": "Contract the buyer's heirs may cancel",
+      "optionC": "No contract",
+      "optionD": "Contract binding the buyer's estate",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Death of the offeror revokes the offer, so nothing was left to accept.",
+      "sourceQuestionId": "REBRHI-AGENCY-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-042",
+      "category": "rebAgency",
+      "question": "A buyer assigns a purchase contract to Kai, who assumes it and then defaults. Is the first buyer normally liable to the seller?",
+      "optionA": "Yes, as a guarantor",
+      "optionB": "No, once the seller had notice",
+      "optionC": "No, only Kai is liable",
+      "optionD": "Yes, but only for the deposit",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "An assignor stays secondarily liable, as a surety or guarantor, unless the other party releases the assignor.",
+      "sourceQuestionId": "REBRHI-AGENCY-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-043",
+      "category": "rebAgency",
+      "question": "A seller mails an acceptance Monday, as the offer allows. The buyer's withdrawal arrives Tuesday. What results?",
+      "optionA": "Counteroffer by the buyer",
+      "optionB": "Contract made Monday",
+      "optionC": "Contract once the letter arrives",
+      "optionD": "No contract, as the buyer withdrew in time",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A contract is made when the acceptance is mailed. The later withdrawal came too late.",
+      "sourceQuestionId": "REBRHI-AGENCY-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-044",
+      "category": "rebAgency",
+      "question": "A seller's fraud leads a buyer to sign a contract. What is the contract's status?",
+      "optionA": "Void from the start",
+      "optionB": "Voidable by either party",
+      "optionC": "Valid, with a claim for damages only",
+      "optionD": "Voidable by the buyer",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A contract induced by fraud is valid on its face, but the victim may reject it.",
+      "sourceQuestionId": "REBRHI-AGENCY-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-045",
+      "category": "rebAgency",
+      "question": "Which notice falls outside the federal E-SIGN Act?",
+      "optionA": "Eviction notice to a residential tenant",
+      "optionB": "Buyer's notice ending a contingency",
+      "optionC": "Broker's notice ending a listing",
+      "optionD": "Counteroffer from a home seller to a buyer",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The Act does not reach default, foreclosure or eviction notices under a rental agreement for a primary residence.",
+      "sourceQuestionId": "REBRHI-AGENCY-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-046",
+      "category": "rebAgency",
+      "question": "A contract is void. What must a party do to rescind it?",
+      "optionA": "Nothing formal",
+      "optionB": "Give written notice",
+      "optionC": "Obtain the other party's release",
+      "optionD": "Obtain a court order",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A void contract needs no formal act for rescission. A voidable contract is binding until rescinded.",
+      "sourceQuestionId": "REBRHI-AGENCY-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-047",
+      "category": "rebAgency",
+      "question": "What makes an exclusive right-to-sell listing a bilateral contract?",
+      "optionA": "The owner and the buyer both sign it",
+      "optionB": "The owner may also find a buyer",
+      "optionC": "The broker may collect from both sides",
+      "optionD": "The broker promises to work for a sale",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "It is an exchange of promises, since the broker must use diligence to find a buyer.",
+      "sourceQuestionId": "REBRHI-AGENCY-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-048",
+      "category": "rebAgency",
+      "question": "A tenant with four years left on a store lease transfers the whole store for three. What is this?",
+      "optionA": "Novation",
+      "optionB": "Sublease",
+      "optionC": "Assignment",
+      "optionD": "Surrender",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A sublease transfers the premises for less than the entire remaining term. An assignment transfers the entire remaining interest.",
+      "sourceQuestionId": "REBRHI-AGENCY-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-049",
+      "category": "rebAgency",
+      "question": "A lease allows subletting without consent. The subtenant never pays. Whom may the landlord generally sue for the rent?",
+      "optionA": "Either one",
+      "optionB": "Subtenant only",
+      "optionC": "First tenant only",
+      "optionD": "First tenant, but only after eviction",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A subtenant generally has no direct obligation to the landlord. The first tenant stays liable for everything under the lease.",
+      "sourceQuestionId": "REBRHI-AGENCY-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-050",
+      "category": "rebAgency",
+      "question": "When does a paid option to buy land become a contract of sale?",
+      "optionA": "When the option period ends",
+      "optionB": "When the option fee is paid",
+      "optionC": "When the buyer exercises it in writing",
+      "optionD": "When the option is recorded",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Written exercise of the option by the buyer creates the contract of sale.",
+      "sourceQuestionId": "REBRHI-AGENCY-050"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-051",
+      "category": "rebAgency",
+      "question": "A buyer pays $1 for a 90-day option on valuable land. Is the option enforceable?",
+      "optionA": "No, until the fee is paid into escrow",
+      "optionB": "Yes, a nominal sum is enough",
+      "optionC": "Yes, but for only 30 days",
+      "optionD": "No, the fee must reflect the land's value",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Consideration need not be adequate. An option on valuable property may be given for one dollar.",
+      "sourceQuestionId": "REBRHI-AGENCY-051"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-060",
+      "category": "rebAgency",
+      "question": "A buyer has paid in full, but the seller has not delivered the deed. How is the contract classed?",
+      "optionA": "Unilateral",
+      "optionB": "Executory",
+      "optionC": "Executed",
+      "optionD": "Voidable",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A contract is executory while either party still has something to do. It is executed when both have fully performed.",
+      "sourceQuestionId": "REBRHI-AGENCY-060"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-016",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-016",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-016",
+      "explanation": "A broker's right to earn a commission does not stop the agency from ending at the principal's death, even during a stated term."
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-031",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-031",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-031",
+      "explanation": "A principal may revoke an agency at any time unless it is coupled with an interest. Co-owning the managed property is such an interest.",
+      "question": "A broker co-owns a building with a client, who hires the broker to manage it. Why may revocation be restricted?"
+    }
+  },
+  {
+    "nationalId": "REBR-AGENCY-023",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-023",
+      "category": "rebAgency",
+      "sourceQuestionId": "REBR-AGENCY-023",
+      "question": "An owner tells a contractor the manager may order any work, but privately caps orders. What authority covers a larger order?",
+      "optionA": "Express authority",
+      "optionB": "Ratified authority",
+      "optionC": "Apparent authority",
+      "optionD": "Implied authority",
+      "explanation": "Apparent authority rests on what third parties were led to believe, not on the private agreement between principal and agent."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-052",
+      "category": "rebAgency",
+      "question": "A broker secretly acted for both sides of a sale. Neither side lost money. Who may rescind?",
+      "optionA": "Either side",
+      "optionB": "No one, without proof of harm",
+      "optionC": "The buyer only",
+      "optionD": "The seller only",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "An undisclosed dual agency lets any principal rescind without showing injury.",
+      "sourceQuestionId": "REBRHI-AGENCY-052"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-053",
+      "category": "rebAgency",
+      "question": "A broker finds a ready, willing and able buyer on a current listing's exact terms. The owner changes her mind. What does she owe?",
+      "optionA": "Nothing, as no sale closed",
+      "optionB": "Deed to that buyer",
+      "optionC": "Broker's costs only",
+      "optionD": "Full commission",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The broker has found a buyer who is ready, willing and able on the listed terms. A capricious refusal does not relieve the owner.",
+      "sourceQuestionId": "REBRHI-AGENCY-053"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-054",
+      "category": "rebAgency",
+      "question": "An owner finds her own buyer during an exclusive agency listing. What commission does she owe the broker?",
+      "optionA": "Broker's advertising costs only",
+      "optionB": "Full commission",
+      "optionC": "Half the commission",
+      "optionD": "No commission",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "An exclusive agency listing bars other brokers, but the owner may still sell the property herself without paying.",
+      "sourceQuestionId": "REBRHI-AGENCY-054"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-055",
+      "category": "rebAgency",
+      "question": "An agent without authority signed a sale of the owner's land. How must the owner generally ratify it?",
+      "optionA": "By any sign of approval",
+      "optionB": "By keeping silent",
+      "optionC": "In writing",
+      "optionD": "By telling the agent orally",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Ratification takes the form needed for the original authority. For real property that generally means a writing.",
+      "sourceQuestionId": "REBRHI-AGENCY-055"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-056",
+      "category": "rebAgency",
+      "question": "A listing broker appoints a second broker without the owner's consent. Whom does the second broker represent?",
+      "optionA": "Both the owner and the listing broker",
+      "optionB": "The buyer",
+      "optionC": "The owner",
+      "optionD": "The listing broker",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Without the principal's consent, the second broker is the agent of the listing broker, not a subagent of the owner.",
+      "sourceQuestionId": "REBRHI-AGENCY-056"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-057",
+      "category": "rebAgency",
+      "question": "A broker with no authority to take deposits takes a buyer's deposit and spends it. Whose loss is it?",
+      "optionA": "The seller's and buyer's equally",
+      "optionB": "The buyer's",
+      "optionC": "The buyer's, once escrow opens",
+      "optionD": "The seller's",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "In taking the deposit the broker acted for the buyer, so the loss falls on the buyer.",
+      "sourceQuestionId": "REBRHI-AGENCY-057"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-AGENCY-058",
+      "category": "rebAgency",
+      "question": "Three brokers hold open listings on a house. One negotiates its sale. What happens to the other two listings?",
+      "optionA": "They run until their stated end dates",
+      "optionB": "They end, with no notice required",
+      "optionC": "They end once the owner gives notice",
+      "optionD": "They continue until the deed is recorded",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A sale negotiated by the owner or any broker terminates an open listing. The other brokers need not be given notice.",
+      "sourceQuestionId": "REBRHI-AGENCY-058"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-006",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-ENV-006",
+      "category": "rebEnvironment",
+      "sourceQuestionId": "REBR-ENV-006",
+      "explanation": "The seller or lessor, and any agent, keep the signed records at least three years from the completed sale or the start of the lease.",
+      "question": "How long must federal lead disclosure records be kept after a completed sale?"
+    }
+  },
+  {
+    "nationalId": "REBR-ENV-019",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-ENV-019",
+      "category": "rebEnvironment",
+      "sourceQuestionId": "REBR-ENV-019",
+      "explanation": "Zone D marks an area of undetermined but possible flood hazards."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ENV-041",
+      "category": "rebEnvironment",
+      "question": "Which sale of a 1950 house is exempt from the federal lead disclosure rule?",
+      "optionA": "Sale at foreclosure",
+      "optionB": "Sale of the house \"as is\"",
+      "optionC": "Sale to a buyer who will rent it out",
+      "optionD": "Sale by the owner with no broker",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The rule covers sales of target housing but excepts sales at foreclosure.",
+      "sourceQuestionId": "REBRHI-ENV-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ENV-042",
+      "category": "rebEnvironment",
+      "question": "What is the smallest share of a fuel tank system's volume below ground that makes it a federal underground storage tank?",
+      "optionA": "50%",
+      "optionB": "25%",
+      "optionC": "90%",
+      "optionD": "10%",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Federal rules count a tank as underground once 10% or more of its volume, with its underground pipes, is below ground.",
+      "sourceQuestionId": "REBRHI-ENV-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ENV-043",
+      "category": "rebEnvironment",
+      "question": "A flood-zone house alone is worth $300,000. What is the lowest remodeling cost that is a federal \"substantial improvement\"?",
+      "optionA": "$150,000",
+      "optionB": "$100,000",
+      "optionC": "$240,000",
+      "optionD": "$75,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The test is a cost of 50 percent or more of the structure's market value. $300,000 x 50% = $150,000.",
+      "sourceQuestionId": "REBRHI-ENV-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-023",
+      "category": "rebPractice",
+      "question": "An appraiser finds effective gross income of $80,000. Taxes and upkeep are $22,000, the roof reserve $3,000 and mortgage interest $15,000. What is net operating income?",
+      "optionA": "$58,000",
+      "optionB": "$43,000",
+      "optionC": "$55,000",
+      "optionD": "$40,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An appraiser deducts replacement reserves as an expense but disregards mortgage payments. $80,000 - $22,000 - $3,000 = $55,000.",
+      "sourceQuestionId": "REBRHI-PRACT-023"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-041",
+      "category": "rebPractice",
+      "question": "A trust statement shows $24,300. A $2,100 deposit and $3,650 in checks are outstanding. What should the books show?",
+      "optionA": "$18,550",
+      "optionB": "$22,750",
+      "optionC": "$25,850",
+      "optionD": "$20,650",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Add deposits in transit and subtract outstanding checks. $24,300 + $2,100 - $3,650 = $22,750.",
+      "sourceQuestionId": "REBRHI-PRACT-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-042",
+      "category": "rebPractice",
+      "question": "A store spends $200,000 altering its sales floor. Under ADA rules, what is the most it must add for an accessible path there?",
+      "optionA": "$20,000",
+      "optionB": "$100,000",
+      "optionC": "$40,000",
+      "optionD": "$10,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Path-of-travel work is disproportionate once it costs more than 20% of the alteration. 20% of $200,000 is $40,000.",
+      "sourceQuestionId": "REBRHI-PRACT-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-043",
+      "category": "rebPractice",
+      "question": "A tenant with a disability asks to add grab bars and widen a doorway. Under federal rules, which may the landlord usually require undone at move-out?",
+      "optionA": "Grab bars only",
+      "optionB": "Widened doorway only",
+      "optionC": "Both changes",
+      "optionD": "Neither change",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The landlord may condition permission on removing the grab bars at the end of the tenancy, but usually not on narrowing the doorway. A wider doorway does not interfere with the landlord's or the next tenant's use.",
+      "sourceQuestionId": "REBRHI-PRACT-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-042",
+      "category": "rebTitle",
+      "question": "An owner quitclaims to Lee a lot he does not own, then buys the lot. What does Lee get?",
+      "optionA": "Title without warranties, once he buys",
+      "optionB": "Nothing",
+      "optionC": "Full title, once he buys",
+      "optionD": "A lien on the lot for the price paid",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A quitclaim deed passes only the interest the grantor has when it is signed. It does not convey title acquired later.",
+      "sourceQuestionId": "REBRHI-TITLE-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-043",
+      "category": "rebTitle",
+      "question": "A foreign seller gets $800,000 for a home the buyer will live in. How much federal tax must the buyer withhold?",
+      "optionA": "$80,000",
+      "optionB": "$120,000",
+      "optionC": "$58,000",
+      "optionD": "$240,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The rate is 10 percent when the buyer will live in the home and the price is over $300,000 but not over $1,000,000. $800,000 x 10% = $80,000.",
+      "sourceQuestionId": "REBRHI-TITLE-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-044",
+      "category": "rebTitle",
+      "question": "A neighbor proves an unrecorded easement over land insured by a standard owner's policy. Who bears the loss?",
+      "optionA": "The title insurer",
+      "optionB": "The insurer, after a court ruling",
+      "optionC": "The insurer, if the owner did not know",
+      "optionD": "The owner",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The standard policy does not protect against easements that the public records do not show.",
+      "sourceQuestionId": "REBRHI-TITLE-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TITLE-045",
+      "category": "rebTitle",
+      "question": "Ada hands Ben a deed. Both agree it has no effect until her death, when he will record. What results?",
+      "optionA": "Ben owns the land from that day",
+      "optionB": "Ben takes title when he records",
+      "optionC": "The deed fails for lack of delivery",
+      "optionD": "Ben holds an estate for Ada's life",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Delivery needs an intention to pass title immediately, and that is missing here.",
+      "sourceQuestionId": "REBRHI-TITLE-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-044",
+      "category": "rebPractice",
+      "question": "An agent meets the pay and license tests for tax nonemployee status. What else does the tax code require?",
+      "optionA": "Payment of the agent's own license fees",
+      "optionB": "Written contract for the services",
+      "optionC": "Work for more than one brokerage",
+      "optionD": "Agent's own office space",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The services must be done under a written contract saying the agent will not be treated as an employee for federal tax purposes.",
+      "sourceQuestionId": "REBRHI-PRACT-044"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-045",
+      "category": "rebPractice",
+      "question": "Brokers fix commission rates. What is the largest fine the Sherman Act names for an individual?",
+      "optionA": "$100,000,000",
+      "optionB": "$350,000",
+      "optionC": "$100,000",
+      "optionD": "$1,000,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The section sets fines up to $1,000,000 for an individual and $100,000,000 for a corporation.",
+      "sourceQuestionId": "REBRHI-PRACT-045"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-046",
+      "category": "rebPractice",
+      "question": "A past client on the Do Not Call Registry never objected to calls. How long after their last transaction may a firm call?",
+      "optionA": "540 days",
+      "optionB": "180 days",
+      "optionC": "90 days",
+      "optionD": "365 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The federal Telemarketing Sales Rule excepts an established business relationship. A transaction within the 540 days before the call creates one.",
+      "sourceQuestionId": "REBRHI-PRACT-046"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-047",
+      "category": "rebPractice",
+      "question": "How long does a person have to sue in court under the federal Fair Housing Act?",
+      "optionA": "1 year",
+      "optionB": "3 years",
+      "optionC": "2 years",
+      "optionD": "180 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A civil action must start within two years after the discriminatory practice occurred or ended.",
+      "sourceQuestionId": "REBRHI-PRACT-047"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-048",
+      "category": "rebPractice",
+      "question": "A community claims the federal fair housing exemption for people 62 and over. Who must be 62 or older?",
+      "optionA": "Every owner, but not every resident",
+      "optionB": "One resident in each unit",
+      "optionC": "At least 80% of the residents",
+      "optionD": "Every resident",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "This exemption is for housing intended for, and solely occupied by, persons 62 or older.",
+      "sourceQuestionId": "REBRHI-PRACT-048"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-049",
+      "category": "rebPractice",
+      "question": "A person warns owners about new neighbors' religion. What else must be true for this to be federal blockbusting?",
+      "optionA": "Local property values fall",
+      "optionB": "The person acts for profit",
+      "optionC": "The person holds a license",
+      "optionD": "Some owner actually sells",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The Act bars inducing or trying to induce sales or rentals for profit by such warnings. No actual sale is needed.",
+      "sourceQuestionId": "REBRHI-PRACT-049"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-050",
+      "category": "rebPractice",
+      "question": "Which referral payment by a brokerage is allowed under RESPA?",
+      "optionA": "Commission share to a referring brokerage",
+      "optionB": "Rebate to a referring home inspector",
+      "optionC": "Gift card to a referring title agent",
+      "optionD": "Flat fee to a referring mortgage broker",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "RESPA allows cooperative referral arrangements among real estate brokerages. It does not extend them to mortgage brokers.",
+      "sourceQuestionId": "REBRHI-PRACT-050"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-051",
+      "category": "rebPractice",
+      "question": "An individual sells the only house she owns. What removes her federal Fair Housing Act exemption?",
+      "optionA": "Never having lived in it",
+      "optionB": "Selling it to a relative",
+      "optionC": "Using a broker to sell it",
+      "optionD": "Asking more than its market value",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The single-family exemption requires a sale without the services of a real estate broker, agent or salesperson.",
+      "sourceQuestionId": "REBRHI-PRACT-051"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PRACT-052",
+      "category": "rebPractice",
+      "question": "How many homes may a non-builder seller-finance in 12 months, on allowed terms, without becoming a loan originator?",
+      "optionA": "Up to 1",
+      "optionB": "Up to 10",
+      "optionC": "Up to 3",
+      "optionD": "Up to 5",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The seller-financer exception covers three or fewer properties in any 12-month period.",
+      "sourceQuestionId": "REBRHI-PRACT-052"
+    }
+  },
+  {
+    "nationalId": "REBR-MATH-015",
+    "overrides": {
+      "state": "HI",
+      "questionId": "REBRHI-MATH-015",
+      "category": "rebMath",
+      "sourceQuestionId": "REBR-MATH-015",
+      "explanation": "The seller's share is $3,600 x 135 / 360 = $1,350. The seller owes it, so it is a debit to the seller and a credit to the buyer."
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-MATH-041",
+      "category": "rebMath",
+      "question": "A $640,000 sale pays 5%, split evenly between two firms. The listing agent gets 70% of her firm's half. What does her firm keep?",
+      "optionA": "$9,600",
+      "optionB": "$4,800",
+      "optionC": "$11,200",
+      "optionD": "$16,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The firm's half is $640,000 x 5% / 2 = $16,000. It keeps 30%, or $16,000 x 30% = $4,800.",
+      "sourceQuestionId": "REBRHI-MATH-041"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-MATH-042",
+      "category": "rebMath",
+      "question": "A buyer pays $500,000 with an 80% loan and 1.5 points. A $10,000 deposit is paid. What more is due, other costs aside?",
+      "optionA": "$96,000",
+      "optionB": "$97,500",
+      "optionC": "$90,000",
+      "optionD": "$106,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The down payment is $100,000 and the points are $400,000 x 1.5% = $6,000. $100,000 + $6,000 - $10,000 = $96,000.",
+      "sourceQuestionId": "REBRHI-MATH-042"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-MATH-043",
+      "category": "rebMath",
+      "question": "A building nets $96,000 a year. The cap rate rises from 6% to 8%. How much value is lost?",
+      "optionA": "$533,333",
+      "optionB": "$1,200,000",
+      "optionC": "$4,800,000",
+      "optionD": "$400,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "$96,000 / 6% = $1,600,000 and $96,000 / 8% = $1,200,000. The loss is $400,000.",
+      "sourceQuestionId": "REBRHI-MATH-043"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-001",
+      "category": "rebHIFacts",
+      "question": "A Hawaii home sells for $900,000 to a buyer eligible for the homeowner's exemption. What is the conveyance tax?",
+      "optionA": "$2,250",
+      "optionB": "$2,700",
+      "optionC": "$1,800",
+      "optionD": "$900",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "From $600,000 up to $1,000,000, the rate is 20 cents per $100 for this buyer. $900,000 / 100 x $0.20 = $1,800.",
+      "sourceQuestionId": "REBRHI-FACT-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-002",
+      "category": "rebHIFacts",
+      "question": "Who owes Hawaii conveyance tax on a private sale, and by when?",
+      "optionA": "Seller, within 90 days of the sale",
+      "optionB": "Buyer, within 20 days of the sale",
+      "optionC": "Buyer, within 90 days of the sale",
+      "optionD": "Seller, within 20 days of the sale",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The person conveying the realty pays the tax. It is due no later than 90 days after the taxable transaction.",
+      "sourceQuestionId": "REBRHI-FACT-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-003",
+      "category": "rebHIFacts",
+      "question": "A nonresident sells last year's main residence in Hawaii. Up to what amount realized can an affidavit avoid HARPTA withholding?",
+      "optionA": "$1,000,000",
+      "optionB": "$250,000",
+      "optionC": "$500,000",
+      "optionD": "$300,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "No withholding is needed if the home was the seller's principal residence in the prior year and the amount realized does not exceed $300,000.",
+      "sourceQuestionId": "REBRHI-FACT-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-004",
+      "category": "rebHIFacts",
+      "question": "A Hawaii leasehold house lot buyer acknowledges receiving the lease documents. Unless changed by agreement, how long may the buyer cancel?",
+      "optionA": "10 calendar days",
+      "optionB": "15 calendar days",
+      "optionC": "30 calendar days",
+      "optionD": "7 calendar days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The buyer of a leasehold residential lot may cancel within ten calendar days of the acknowledged receipt. The seller and buyer may agree on a standardized form to reduce or extend the review period.",
+      "sourceQuestionId": "REBRHI-FACT-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-005",
+      "category": "rebHIFacts",
+      "question": "Two days before recording, a Hawaii seller learns the foundation is failing. When is the amended disclosure due?",
+      "optionA": "Midnight on the day after the discovery",
+      "optionB": "The moment the deed is recorded",
+      "optionC": "Noon on the last business day before recording",
+      "optionD": "Ten days after recording",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The amended statement is due within ten calendar days of discovery, and no later than noon of the last business day before the recorded sale.",
+      "sourceQuestionId": "REBRHI-FACT-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-006",
+      "category": "rebHIFacts",
+      "question": "After a good faith check, a Hawaii flood map is still too coarse to place a home. How is the doubt resolved?",
+      "optionA": "By a survey at the seller's cost",
+      "optionB": "In the seller's favor",
+      "optionC": "In the buyer's favor",
+      "optionD": "As if the home were in the zone",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Doubt caused by boundary lines on large-scale maps is construed in favor of the seller, if a good faith effort was made.",
+      "sourceQuestionId": "REBRHI-FACT-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-FACT-007",
+      "category": "rebHIFacts",
+      "question": "A Hawaii home becomes \"distressed property\" once its mortgage payment is late by more than how long?",
+      "optionA": "120 days",
+      "optionB": "30 days",
+      "optionC": "90 days",
+      "optionD": "60 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A home at risk of foreclosure is distressed when a loan payment is over 60 days delinquent. For taxes or association fees the figure is 90 days.",
+      "sourceQuestionId": "REBRHI-FACT-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-OWN-001",
+      "category": "rebHIOwnership",
+      "question": "A Hawaii land trust's recorded document does not label the beneficiaries' interest. What is that interest?",
+      "optionA": "Real property",
+      "optionB": "A leasehold interest",
+      "optionC": "A security interest",
+      "optionD": "Personal property",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The interest is personal property only if the recorded instrument says so. Otherwise it is real property.",
+      "sourceQuestionId": "REBRHI-OWN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-OWN-002",
+      "category": "rebHIOwnership",
+      "question": "A Hawaii condo developer has no effective public report. What may it get from a prospective buyer?",
+      "optionA": "Refundable deposit held in escrow",
+      "optionB": "Signed sales contract, if cancelable",
+      "optionC": "Nonbinding preregistration agreement",
+      "optionD": "Small reservation fee",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Before the report takes effect, the developer may not collect any money, even refundable money in escrow. It may use only a nonbinding agreement.",
+      "sourceQuestionId": "REBRHI-OWN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-OWN-003",
+      "category": "rebHIOwnership",
+      "question": "A Hawaii time share buyer signs the contract and gets the disclosure statement the same day. How long may the buyer cancel?",
+      "optionA": "10 calendar days",
+      "optionB": "7 calendar days",
+      "optionC": "30 calendar days",
+      "optionD": "3 calendar days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Either party may cancel within seven calendar days after signing, or after the buyer gets the disclosure statement if that is later.",
+      "sourceQuestionId": "REBRHI-OWN-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PM-001",
+      "category": "rebHIManage",
+      "question": "A Hawaii home rents for $2,400 a month to a tenant with a pet cat. What is the largest total deposit?",
+      "optionA": "$7,200",
+      "optionB": "$3,600",
+      "optionC": "$2,400",
+      "optionD": "$4,800",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The landlord may take one month's rent plus up to one more month's rent for a pet. $2,400 x 2 = $4,800.",
+      "sourceQuestionId": "REBRHI-PM-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PM-002",
+      "category": "rebHIManage",
+      "question": "What is the shortest notice to pay rent before a Hawaii landlord may terminate a residential lease?",
+      "optionA": "15 calendar days",
+      "optionB": "45 calendar days",
+      "optionC": "10 calendar days",
+      "optionD": "5 business days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The notice must allow at least ten calendar days after the tenant receives it.",
+      "sourceQuestionId": "REBRHI-PM-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PM-003",
+      "category": "rebHIManage",
+      "question": "A Hawaii managing agent runs condominium associations with 90 units in all. How large a fidelity bond is required?",
+      "optionA": "$45,000",
+      "optionB": "$20,000",
+      "optionC": "$500,000",
+      "optionD": "$90,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The bond is $500 times the number of units, with a minimum of $20,000 and a maximum of $500,000. $500 x 90 = $45,000.",
+      "sourceQuestionId": "REBRHI-PM-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PM-004",
+      "category": "rebHIManage",
+      "question": "How soon must a Hawaii rent collector file the agreement's first page with the tax department, if not using Form 1099?",
+      "optionA": "Within 20 days",
+      "optionB": "Within 90 days",
+      "optionC": "Within 10 days",
+      "optionD": "Within 30 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The collector files the first page within 30 days of the agreement, or files a copy of federal Form 1099 when that form is due.",
+      "sourceQuestionId": "REBRHI-PM-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-PM-005",
+      "category": "rebHIManage",
+      "question": "A Hawaii tenant pays $10,000 rent on a store and sublets it for $12,000, both under written leases. How much is subject to general excise tax?",
+      "optionA": "$10,500",
+      "optionB": "$2,000",
+      "optionC": "$3,250",
+      "optionD": "$12,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "When the lease and sublease are both in writing, the sublessor may deduct 0.875 of the rent it pays. $12,000 - $10,000 x 0.875 = $3,250.",
+      "sourceQuestionId": "REBRHI-PM-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-LAND-001",
+      "category": "rebHILand",
+      "question": "Who decides a request to move 12 acres of ordinary Hawaii farmland from the agricultural to the urban district?",
+      "optionA": "Governor",
+      "optionB": "County land use authority",
+      "optionC": "State land department",
+      "optionD": "State Land Use Commission",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The county decides boundary changes under 15 acres in the urban, rural and agricultural districts, unless the land is designated important agricultural land. Larger areas go to the Land Use Commission.",
+      "sourceQuestionId": "REBRHI-LAND-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-LAND-002",
+      "category": "rebHILand",
+      "question": "What is the smallest shoreline setback that Hawaii state law allows?",
+      "optionA": "40 feet",
+      "optionB": "100 feet",
+      "optionC": "20 feet",
+      "optionD": "60 feet",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Setbacks along shorelines are at least 40 feet inland from the shoreline.",
+      "sourceQuestionId": "REBRHI-LAND-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-LAND-003",
+      "category": "rebHILand",
+      "question": "Up to what valuation may a development on a Hawaii shoreline parcel use a special management area minor permit?",
+      "optionA": "$250,000",
+      "optionB": "$750,000",
+      "optionC": "$1,000,000",
+      "optionD": "$500,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The limit is $500,000 on a shoreline parcel. The $750,000 figure is for parcels that are not on or affected by the shoreline.",
+      "sourceQuestionId": "REBRHI-LAND-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-001",
+      "category": "rebHITitle",
+      "question": "What is the largest Hawaii parcel a person can claim by adverse possession that began in 1995?",
+      "optionA": "10 acres",
+      "optionB": "1 acre",
+      "optionC": "5 acres",
+      "optionD": "15 acres",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Possession begun after 1978 supports a claim only to a parcel of five acres or less.",
+      "sourceQuestionId": "REBRHI-TTL-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-002",
+      "category": "rebHITitle",
+      "question": "Which lease binds a good-faith buyer of Hawaii Land Court land though it is not noted on the certificate?",
+      "optionA": "Two-year lease, tenant in occupancy",
+      "optionB": "Nine-month lease, tenant in occupancy",
+      "optionC": "Two-year lease, tenant not yet in",
+      "optionD": "Nine-month lease, tenant not yet in",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A lease needs no notation if its term is one year or less and it is coupled with occupancy.",
+      "sourceQuestionId": "REBRHI-TTL-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-003",
+      "category": "rebHITitle",
+      "question": "In a Hawaii power of sale foreclosure, at least how long after the default notice is the cure date?",
+      "optionA": "60 days",
+      "optionB": "14 days",
+      "optionC": "90 days",
+      "optionD": "30 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The cure date must be at least 60 days after the date of the notice of default and intention to foreclose.",
+      "sourceQuestionId": "REBRHI-TTL-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-004",
+      "category": "rebHITitle",
+      "question": "A court orders a mechanic's lien on Hawaii Land Court land. How soon must a certified copy be filed there?",
+      "optionA": "Within 14 days",
+      "optionB": "Within 3 months",
+      "optionC": "Within 45 days",
+      "optionD": "Within 7 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The order must be filed with the assistant registrar of the Land Court within seven days after its entry.",
+      "sourceQuestionId": "REBRHI-TTL-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-005",
+      "category": "rebHITitle",
+      "question": "A Hawaii residential lot lease allows rent renegotiation. How often may it be scheduled at most?",
+      "optionA": "Every 5 years",
+      "optionB": "Every 30 years",
+      "optionC": "Every 15 years",
+      "optionD": "Every 10 years",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Renegotiation may not be scheduled more often than once every fifteen years, and not before the fifteenth year.",
+      "sourceQuestionId": "REBRHI-TTL-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-TTL-006",
+      "category": "rebHITitle",
+      "question": "A good-faith Hawaii buyer without actual notice records first. Which lease is void against the buyer?",
+      "optionA": "Unrecorded month-to-month lease",
+      "optionB": "Unrecorded two-year lease",
+      "optionC": "Unrecorded one-year lease",
+      "optionD": "Two-year lease recorded before the sale",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Leases for more than one year must be recorded. An unrecorded one is void against such a buyer.",
+      "sourceQuestionId": "REBRHI-TTL-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-001",
+      "category": "rebHIContracts",
+      "question": "A Hawaii owner orally hires a broker, who finds a buyer. What can the broker recover on the oral agreement?",
+      "optionA": "Half the commission",
+      "optionB": "The full commission",
+      "optionC": "Nothing",
+      "optionD": "The broker's advertising costs",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An agreement hiring a broker to sell real estate for a commission cannot be sued on unless it is in writing and signed.",
+      "sourceQuestionId": "REBRHI-CON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-002",
+      "category": "rebHIContracts",
+      "question": "A Hawaii seller rejects an offer but will not write that on it. Who must note the rejection?",
+      "optionA": "The broker for the buyer",
+      "optionB": "The broker for the seller",
+      "optionC": "The escrow officer",
+      "optionD": "The buyer who made the offer",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "If a party neglects or refuses to note the rejection, the broker for the rejecting party notes it and returns a copy.",
+      "sourceQuestionId": "REBRHI-CON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-003",
+      "category": "rebHIContracts",
+      "question": "A Hawaii seller's disclosure omitted a serious defect. What event ends the buyer's right to rescind under the disclosure law?",
+      "optionA": "Recording of the sale",
+      "optionB": "Removal of the financing contingency",
+      "optionC": "Transfer of the keys",
+      "optionD": "Signing of the deed",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The right to rescind under the disclosure law ends once the sale is recorded. Other remedies may remain.",
+      "sourceQuestionId": "REBRHI-CON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-004",
+      "category": "rebHIContracts",
+      "question": "A Hawaii buyer signs a receipt for the seller's disclosure statement. How long must the seller or agent keep it?",
+      "optionA": "6 years",
+      "optionB": "2 years",
+      "optionC": "3 years",
+      "optionD": "1 year",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The receipt is kept on file for three years from the date it was taken.",
+      "sourceQuestionId": "REBRHI-CON-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-005",
+      "category": "rebHIContracts",
+      "question": "How old may a Hawaii seller's signed disclosure statement be when the purchase contract is accepted?",
+      "optionA": "Up to 3 months",
+      "optionB": "Up to 6 months",
+      "optionC": "Up to 1 year",
+      "optionD": "Up to 30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The seller must sign and date the statement within six months before, or ten calendar days after, acceptance of the contract.",
+      "sourceQuestionId": "REBRHI-CON-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-006",
+      "category": "rebHIContracts",
+      "question": "A Hawaii seller must declare a home's electricity cost. What length of latest occupied period is used?",
+      "optionA": "12 months",
+      "optionB": "6 months",
+      "optionC": "1 month",
+      "optionD": "3 months",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The owner declares the cost based on the most recent three-month period in which the property was occupied.",
+      "sourceQuestionId": "REBRHI-CON-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-CON-007",
+      "category": "rebHIContracts",
+      "question": "A Hawaii buyer gets a proper disclosure statement and rescinds on time. What is the buyer due?",
+      "optionA": "Half the deposits, with no damages",
+      "optionB": "All deposits and actual damages",
+      "optionC": "All deposits, less the seller's costs",
+      "optionD": "All deposits, with no damages",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "After a proper disclosure, a rescinding buyer gets the immediate return of all deposits but no damages.",
+      "sourceQuestionId": "REBRHI-CON-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-LOAN-001",
+      "category": "rebHIFinance",
+      "question": "After a Hawaii power of sale foreclosure on a home, when may the lender pursue an owner-occupant for the shortfall?",
+      "optionA": "When the borrower signed the note personally",
+      "optionB": "When other collateral also secures the debt",
+      "optionC": "When the sale price is below market value",
+      "optionD": "When the lender sues within a year",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The lender may not get a deficiency judgment against an owner-occupant unless other collateral secures the debt.",
+      "sourceQuestionId": "REBRHI-LOAN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-LOAN-002",
+      "category": "rebHIFinance",
+      "question": "A Hawaii homeowner mortgages the home to a lender. What does the lender receive?",
+      "optionA": "Legal title until the loan is paid",
+      "optionB": "A lien, with title left in the owner",
+      "optionC": "A leasehold for the loan term",
+      "optionD": "Title held jointly with the owner",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "In Hawaii a mortgage creates only a lien as security. It does not pass title.",
+      "sourceQuestionId": "REBRHI-LOAN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ESC-001",
+      "category": "rebHIEscrow",
+      "question": "A buyer's deposit earns interest in a Hawaii escrow, with no instructions. Who gets the interest?",
+      "optionA": "The buyer",
+      "optionB": "Buyer and seller equally",
+      "optionC": "The escrow company",
+      "optionD": "The seller",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Earnings on escrowed purchase funds go to the purchaser unless the purchasers and sellers instruct otherwise in writing.",
+      "sourceQuestionId": "REBRHI-ESC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ESC-002",
+      "category": "rebHIEscrow",
+      "question": "A Hawaii brokerage sells mainland land through a neutral escrow. Where must that escrow be located?",
+      "optionA": "In Hawaii",
+      "optionB": "In the state where the land is",
+      "optionC": "In the state where the buyer lives",
+      "optionD": "In any state, if federally insured",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The neutral escrow depository must be in the same state as the property.",
+      "sourceQuestionId": "REBRHI-ESC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ESC-003",
+      "category": "rebHIEscrow",
+      "question": "A Hawaii broker holds a buyer's check uncashed after acceptance. Whose direction makes this proper?",
+      "optionA": "The seller's",
+      "optionB": "The escrow officer's",
+      "optionC": "The broker's bank's",
+      "optionD": "The buyer's",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "After acceptance the seller must direct it, and the uncashed check must be disclosed to the seller in writing before acceptance.",
+      "sourceQuestionId": "REBRHI-ESC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-ESC-004",
+      "category": "rebHIEscrow",
+      "question": "A nonresident sells a Hawaii rental house and realizes $620,000. How much is withheld for Hawaii tax, absent an exemption?",
+      "optionA": "$93,000",
+      "optionB": "$27,900",
+      "optionC": "$44,950",
+      "optionD": "$62,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The buyer withholds 7.25 percent of the amount realized. $620,000 x 7.25% = $44,950.",
+      "sourceQuestionId": "REBRHI-ESC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-001",
+      "category": "rebHIConduct",
+      "question": "A Hawaii firm's only broker plans a trip. What length of absence requires naming a temporary principal broker beforehand?",
+      "optionA": "More than 90 calendar days",
+      "optionB": "More than 60 calendar days",
+      "optionC": "More than 10 calendar days",
+      "optionD": "More than 30 calendar days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The commission must have signed notice before the absence exceeds 30 calendar days, if no other broker-in-charge is registered there.",
+      "sourceQuestionId": "REBRHI-COND-001"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-002",
+      "category": "rebHIConduct",
+      "question": "How long may a temporary principal broker serve in Hawaii before the commission must approve more time?",
+      "optionA": "12 months",
+      "optionB": "6 months",
+      "optionC": "3 months",
+      "optionD": "30 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The arrangement may not exceed six months. For good cause the commission may extend it for up to six more.",
+      "sourceQuestionId": "REBRHI-COND-002"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-003",
+      "category": "rebHIConduct",
+      "question": "A broker applicant asks her Hawaii firm's principal broker in writing for an experience statement. How soon is it due?",
+      "optionA": "Within 30 days",
+      "optionB": "Within 5 days",
+      "optionC": "Within 10 days",
+      "optionD": "Within 14 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The principal broker or broker-in-charge must give a present or former associate applying for a broker license an accurate experience statement within ten days of the written request.",
+      "sourceQuestionId": "REBRHI-COND-003"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-004",
+      "category": "rebHIConduct",
+      "question": "A Hawaii principal broker lets a broker-in-charge handle trust funds, and some are lost. Who is responsible?",
+      "optionA": "The broker-in-charge only",
+      "optionB": "The brokerage's bank",
+      "optionC": "Both brokers, jointly",
+      "optionD": "The principal broker only",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The two are jointly responsible for trust property the principal broker authorizes the broker-in-charge to handle.",
+      "sourceQuestionId": "REBRHI-COND-004"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-005",
+      "category": "rebHIConduct",
+      "question": "A brokerage's principal office is on Oahu. Which added general office must be registered?",
+      "optionA": "One elsewhere on Oahu",
+      "optionB": "One next door, under the same name",
+      "optionC": "None, if a broker-in-charge runs it",
+      "optionD": "One on Maui",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A branch office on a different island from the principal office must be registered. One on the same island need not be.",
+      "sourceQuestionId": "REBRHI-COND-005"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-006",
+      "category": "rebHIConduct",
+      "question": "A Hawaii salesperson earned a commission, then changed firms. How may the old firm pay it?",
+      "optionA": "Only through the commission",
+      "optionB": "Only into escrow",
+      "optionC": "Only through the new firm",
+      "optionD": "Directly to the salesperson",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Pay normally goes through the other licensee's firm. An exception covers a commission earned while with the former firm.",
+      "sourceQuestionId": "REBRHI-COND-006"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-007",
+      "category": "rebHIConduct",
+      "question": "Which act by a Hawaii broker is commingling?",
+      "optionA": "Leaving earned fees in the client trust account for months",
+      "optionB": "Holding a check until acceptance, as the buyer directed",
+      "optionC": "Keeping a minimum sum in the account so it stays open",
+      "optionD": "Placing client funds in an interest-bearing trust account",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Undisputed fees kept in the trust account beyond a reasonable time after they are earned are commingled funds.",
+      "sourceQuestionId": "REBRHI-COND-007"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-008",
+      "category": "rebHIConduct",
+      "question": "On what condition may a Hawaii broker pay a referral commission to a broker licensed only in another state?",
+      "optionA": "The other broker also gets a Hawaii license",
+      "optionB": "The Real Estate Commission approves the split first",
+      "optionC": "The other broker negotiates nothing in Hawaii",
+      "optionD": "The other broker's state has a reciprocity agreement",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A Hawaii broker may pay a broker licensed in another state if that broker conducts none of the negotiations for the commission in Hawaii.",
+      "sourceQuestionId": "REBRHI-COND-008"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-009",
+      "category": "rebHIConduct",
+      "question": "A Hawaii agent's ad gives the address of an unregistered home office. What must the ad also give?",
+      "optionA": "License number of the principal broker",
+      "optionB": "Street address of the principal or branch office",
+      "optionC": "Post office box of the brokerage firm",
+      "optionD": "Home telephone number of the agent",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The ad must include and identify the street address of the principal place of business or the branch office.",
+      "sourceQuestionId": "REBRHI-COND-009"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-010",
+      "category": "rebHIConduct",
+      "question": "One Hawaii licensee defrauds three buyers in separate sales, $30,000 each. What is the most the recovery fund pays?",
+      "optionA": "$50,000",
+      "optionB": "$25,000",
+      "optionC": "$90,000",
+      "optionD": "$75,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The fund pays at most $25,000 per transaction and $50,000 for any one licensee.",
+      "sourceQuestionId": "REBRHI-COND-010"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-011",
+      "category": "rebHIConduct",
+      "question": "A Hawaii licensee renews on time but has not finished continuing education when the license expires. What happens?",
+      "optionA": "The license is suspended",
+      "optionB": "The license renews as inactive",
+      "optionC": "The license renews as active for 90 days",
+      "optionD": "The license is forfeited",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Failure to meet the education requirement by expiration puts the renewed license on inactive status. Not paying causes forfeiture.",
+      "sourceQuestionId": "REBRHI-COND-011"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-012",
+      "category": "rebHIConduct",
+      "question": "Which owner-occupied rental building is exempt from Hawaii's real property discrimination law?",
+      "optionA": "Two-unit building",
+      "optionB": "Four-unit building",
+      "optionC": "Six-unit building",
+      "optionD": "Three-unit building",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The Hawaii exemption stops at buildings for two families with the owner living in one unit.",
+      "sourceQuestionId": "REBRHI-COND-012"
+    }
+  },
+  {
+    "item": {
+      "type": "REBROKER",
+      "state": "HI",
+      "questionId": "REBRHI-COND-013",
+      "category": "rebHIConduct",
+      "question": "By when must a Hawaii buyer's agent tell the listing firm whom the agent represents?",
+      "optionA": "Before the buyer signs an offer",
+      "optionB": "Before the first showing",
+      "optionC": "Before the contract is presented to the seller",
+      "optionD": "Before negotiations begin",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The buyer's agent must disclose that agency, orally or in writing, before negotiations are initiated.",
+      "sourceQuestionId": "REBRHI-COND-013"
+    }
+  }
+]

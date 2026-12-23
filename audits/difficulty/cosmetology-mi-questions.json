@@ -162,15 +162,15 @@
     },
     "COSMOMI-MISAFE-002": {
       "mistakes": {
-        "0": "Uses the usual home water heater setting",
-        "2": "Uses a common hot wash setting",
-        "3": "Uses the hot water sanitizing figure from food service"
+        "0": "The learner assumes ordinary household hot water is hot enough for salon towels.",
+        "2": "The learner takes a common hot wash setting as the Michigan minimum.",
+        "3": "The learner thinks towels must be washed at a near sterilizing temperature and takes that as the minimum."
       },
-      "defence": "All four are real hot water figures; only the rule picks one.",
+      "defence": "All four options are evenly spaced, realistic hot water temperatures, so only the figure in the Michigan rule settles it. The options-only reader marked the pick a guess.",
       "revision": "fff9752b28468e2025e968b21a3b59ec193bf3c642aa38a9becc1db4542c71ec",
       "novice": "knowledge",
-      "rule": "Must know the Michigan laundry temperature among four reasonable values.",
-      "pick": 3,
+      "rule": "Must know the Michigan minimum wash temperature; all four values are plausible and nothing in the stem points to one.",
+      "pick": 1,
       "why": "G"
     },
     "COSMOMI-MISAFE-003": {
@@ -292,14 +292,14 @@
     },
     "COSMOMI-MISAFE-012": {
       "mistakes": {
-        "0": "Thinks an EPA detergent replaces heat and time",
-        "2": "Assumes the hottest home setting reaches the legal temperature",
-        "3": "Moves the 25 minutes from washing to drying"
+        "0": "The learner believes a disinfectant detergent earns automatic compliance, when the rule only says it is not required.",
+        "2": "The learner assumes the hottest home cycle always reaches 160 degrees and so is accepted without question.",
+        "3": "The learner attaches the 25 minute requirement to drying instead of the wash and rinse cycle."
       },
-      "defence": "The presumption is a specific exception that common sense does not single out.",
+      "defence": "",
       "revision": "4bc8f6098e2ef61f35fef4b84d0c5d97859b01ca1bc8557b2df66b883b6486ba",
       "novice": "knowledge",
-      "rule": "Must know Michigan presumes commercially laundered towels comply; high-heat drying, hot home washing and disinfectant detergent all sound like plausible criteria.",
+      "rule": "Must know Michigan presumes commercially laundered towels compliant; the disinfectant detergent option is an equally tempting guess for a beginner.",
       "pick": 0,
       "why": "S"
     },
@@ -318,16 +318,16 @@
     },
     "COSMOMI-MISAFE-014": {
       "mistakes": {
-        "0": "Treats the bowl like a pedicure basin",
-        "2": "Uses the laundry temperature for the bowl",
-        "3": "Thinks washing away residue disinfects"
+        "0": "The learner applies the 10 minute period for immersed tools and pedicure basins to the shampoo bowl.",
+        "2": "The learner transfers the towel washing temperature to the bowl and believes hot water alone disinfects it.",
+        "3": "The learner believes cleaning with detergent is the same as disinfecting."
       },
-      "defence": "Three nearby Michigan procedures must be kept apart.",
+      "defence": "Both the key and the 10 minute soak use disinfectant, and the soak is the real Michigan method for a pedicure basin, so the learner must know which method the rules give for a shampoo bowl. The options-only reader called it knowledge.",
       "revision": "f57c3cdbb8dae6dc5e219d7c9951413a89eadcd6160e77f338668c8fdf76a379",
       "novice": "knowledge",
-      "rule": "Must know the Michigan bowl disinfection method; scrubbing versus soaking 10 minutes are both plausible.",
-      "pick": 1,
-      "why": "S"
+      "rule": "Must know the Michigan bowl procedure is scrubbing all surfaces with disinfectant; the 10-minute soak is a strong competing answer.",
+      "pick": 0,
+      "why": "K"
     },
     "COSMOMI-MISAFE-015": {
       "mistakes": {
@@ -487,16 +487,16 @@
     },
     "COSMOMI-CON-003": {
       "mistakes": {
-        "0": "Underrates hair as barely elastic",
-        "1": "Uses the dry hair figure",
-        "3": "Thinks wet hair can nearly double"
+        "0": "The learner believes hair is a rigid fiber that barely stretches even when wet.",
+        "1": "The learner gives the figure for dry hair and overlooks that water increases stretch.",
+        "3": "The learner overestimates how far water loosens hair and ignores that it would be damaged or break."
       },
-      "defence": "The dry hair figure is among the options, so the wet figure must be known apart from it.",
+      "defence": "The learner must separate the wet figure from the dry figure of 20 percent, which is offered as an option. The options-only reader marked it as a known fact.",
       "revision": "cef58cccc21dfd2e9570543b7834cea63b80b5a6fb9bc9ae1bc3ea51c0c6cab7",
       "novice": "knowledge",
-      "rule": "Must know the 50 percent wet-stretch figure; 20 percent is equally believable.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Must know wet hair with normal elasticity stretches up to 50 percent; 10, 20 and 80 percent are believable.",
+      "pick": 2,
+      "why": "K"
     },
     "COSMOMI-CON-010": {
       "mistakes": {
@@ -513,16 +513,16 @@
     },
     "COSMOMI-CON-013": {
       "mistakes": {
-        "1": "Lists what the eye sees on the finished hair",
-        "2": "Mixes scalp type and curl type with hair properties",
-        "3": "Lists design choices from a style consultation"
+        "1": "The learner believes the stylist judges the pH of the hair itself, confusing a property of products with a quality of hair.",
+        "2": "The learner thinks the hair growth cycle is assessed in a hair analysis because it is taught alongside hair structure.",
+        "3": "The learner thinks the stylist measures the protein in the hair, because keratin is what hair is made of."
       },
-      "defence": "All lists sound like consultation topics; the technical four must be known.",
-      "revision": "3f8cafb460c5d97be0e735d858b9ff5e194e9c1c8d72b20f8018cacedf2b43f0",
+      "defence": "Every option is a technical hair term, and Acidity matches the form of density and elasticity as well as Porosity does, so the learner must know that how hair absorbs and holds liquid is the fourth quality judged.",
+      "revision": "d8d753578ec289f90baf010458550454fc569a050286f106c3b22bd04b6725a4",
       "novice": "knowledge",
-      "rule": "Must know the four analyzed qualities are texture, density, porosity and elasticity; other sets sound plausible.",
+      "rule": "Must know porosity is the fourth hair analysis quality alongside texture, density and elasticity.",
       "pick": 0,
-      "why": "K"
+      "why": "S"
     },
     "COSMOMI-INF-019": {
       "mistakes": {
@@ -539,16 +539,16 @@
     },
     "COSMOMI-SKN-020": {
       "mistakes": {
-        "0": "Believes any mole bigger than a pinpoint is already a warning sign",
-        "1": "Remembers a small figure but not the right one",
-        "3": "Thinks only a centimeter-wide mole matters"
+        "0": "The learner believes almost any visible mole is wide enough to be a warning sign.",
+        "1": "The learner remembers that the limit is a few millimeters but recalls it lower than the ABCDE sign sets it.",
+        "3": "The learner believes a mole must reach a full centimeter before its size is a warning sign."
       },
-      "defence": "The figure must be memorized.",
+      "defence": "The options are four bare measurements that all suit a mole, so the learner must recall the 6 mm threshold. The options-only reader marked it as a known fact.",
       "revision": "8e491730e45f1a31641d2336028f71a79032f1c3f817cceb2a75867309d66469",
       "novice": "knowledge",
-      "rule": "Must know the 6 mm ABCDE threshold.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Must know the ABCDE diameter cutoff of 6 mm; the other sizes are believable.",
+      "pick": 2,
+      "why": "K"
     },
     "COSMOMI-NAL-002": {
       "mistakes": {
@@ -1020,14 +1020,14 @@
     },
     "COSMOMI-MISKIN-001": {
       "mistakes": {
-        "0": "Thinks sensitivity ends the next day",
-        "2": "Thinks a few days are enough",
-        "3": "Assumes a full skin renewal cycle"
+        "0": "The learner thinks sun sensitivity ends once the acid has been off the skin for a day.",
+        "2": "The learner assumes sensitivity fades along with any visible redness after a few days.",
+        "3": "The learner assumes sensitivity lasts for a full skin renewal cycle of about a month."
       },
-      "defence": "The period is a label fact.",
+      "defence": "",
       "revision": "ca36317d09d086d729222228b53f0a3f3eb718b6d2edcd2d2b30c3a3161bba1a",
       "novice": "knowledge",
-      "rule": "Must know the FDA's one week after figure.",
+      "rule": "Must know the FDA says one week after stopping AHA use; the other durations are reasonable.",
       "pick": 0,
       "why": "G"
     },
@@ -1124,42 +1124,42 @@
     },
     "COSMOMI-MIREMO-001": {
       "mistakes": {
-        "0": "Thinks overnight rest is enough",
-        "1": "Doubles the period to be safe",
-        "2": "Thinks of regrowth time"
+        "0": "The learner thinks skin recovers overnight and can be waxed again the next morning.",
+        "1": "The learner confuses the limit with the two day wait often advised for sun or exfoliation around a waxing service.",
+        "2": "The learner thinks waxed skin needs a full week to recover before wax can touch it again."
       },
-      "defence": "The interval must be known.",
-      "revision": "72f4ef9d106919485020f121ca2b580bafd7ef0c61519d8143548680789cf91d",
+      "defence": "All four intervals are believable recovery times and the stem does not hint at one, so the learner must know the leaflet's figure. The options-only reader marked the pick a guess.",
+      "revision": "a8a41b958c50ca3413a303e02eb15f7a88b642d1f381411ad35dcc1cef296c92",
       "novice": "knowledge",
-      "rule": "One has to know the guide's re-waxing interval; 12 hours, 24 hours, 48 hours and 7 days are all believable and the stem gives no clue.",
+      "rule": "Must know the leaflet's re-waxing interval; 12, 24, 48 hours and 7 days are all reasonable.",
       "pick": 3,
       "why": "G"
     },
     "COSMOMI-MIREMO-002": {
       "mistakes": {
-        "1": "Thinks an acid product only calls for testing",
-        "2": "Thinks chemotherapy is just added sensitivity",
-        "3": "Thinks a day is enough after sunburn"
+        "1": "The learner thinks a patch test can show whether skin on an acne prescription will tolerate wax, when the leaflet rules waxing out.",
+        "2": "The learner treats lupus as ordinary sensitive skin that a small test can clear, when it is on the do not wax list.",
+        "3": "The learner thinks skin that is not visibly burned only needs a test, when any tanning bed use in the last 24 hours rules waxing out."
       },
-      "defence": "Pregnancy is often assumed to be a refusal.",
-      "revision": "29b578c510f41a3237002d5075d9c6bb11b1b8030cfb2d4ec3d8a39c13ca549b",
+      "defence": "",
+      "revision": "0c84758e434542e44809f0ea7f459e3edbb32aa4a1f936d24a96bca3c27799f2",
       "novice": "knowledge",
-      "rule": "One has to know which condition the guide treats as patch-test-first rather than no waxing; chemotherapy and recent sunburn look like refusals, but pregnancy and glycolic acid use both stay plausible.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Must know the leaflet treats pregnancy as a patch-test case while acne prescriptions, lupus and recent tanning rule waxing out; a beginner could not reliably separate pregnancy from the others.",
+      "pick": 1,
+      "why": "K"
     },
     "COSMOMI-MIREMO-003": {
       "mistakes": {
-        "0": "Thinks a skin disease needs medical clearance",
-        "2": "Thinks pregnancy always needs a doctor's approval",
-        "3": "Confuses two vein conditions"
+        "0": "The learner believes every skin caution needs medical clearance, when rosacea is only a warning that dilated capillaries may be sensitive.",
+        "2": "The learner thinks an active sore requires a doctor's clearance for all waxing, when only the sore area is left unwaxed.",
+        "3": "The learner treats all vein conditions alike and applies the phlebitis advice to varicose veins, which only rule out waxing the legs."
       },
-      "defence": "Two vein conditions get different advice.",
-      "revision": "88e36a4bd5fae3b79941e27301624b003629e8d991863bae6b6e690482739c79",
+      "defence": "Two vein conditions compete, so the learner must know that phlebitis carries doctor advice for any waxing while varicose veins only exclude the legs. The options-only reader marked the pick a guess.",
+      "revision": "b0cfb851e37d947d842e3ef5eefa51d6cb423808d24a918311a2ea224aeb8679",
       "novice": "knowledge",
-      "rule": "One has to know the guide sends phlebitis to a doctor; varicose veins, rosacea and pregnancy are all equally or more tempting to a beginner.",
+      "rule": "Must know that phlebitis, a vein inflammation, needs medical advice before waxing anywhere; varicose veins is a close distractor that sounds just as likely.",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "COSMOMI-MIREMO-004": {
       "mistakes": {

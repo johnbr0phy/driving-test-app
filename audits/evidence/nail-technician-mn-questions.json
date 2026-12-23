@@ -2039,7 +2039,7 @@
       "author": "builder-nailtech-mn",
       "citations": [
         {
-          "claim": "An ad that mentions staff must list at least the first name shown on the individual's license.",
+          "claim": "A salon ad that references staff names must list at least the first name shown on the individual's license.",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
           "locator": "Minn. R. 2105.0110, item B",
@@ -2048,9 +2048,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "4d1906a4f2dc6fa1b8005d410bbb47f0179f1b1d1c5b71a28f356a527db50c24",
+        "revision": "75759375063075661b76fcef56cea7073b36942ea8008e37f68b528de27e6094",
         "reviewer": "reader-nailtech-mn",
-        "reason": "Item B sets at least the first name shown on the license for staff named in a salon ad. The full name in item C is for a practitioner's own ad, and no license number or surname is required.",
+        "reason": "Read all of 2105.0110. Item B governs salon advertisements and requires at least the first name of the licensee as shown on the license when staff are named. The stem says a salon ad and asks for the minimum, so item B applies. The full name goes beyond that minimum; it is one of two choices in item C for a practitioner's own ad, and item D covers a practitioner leasing space who uses a business name. A last name with an initial does not give the first name, and no item asks for a license number. The explanation restates item B only. The blind miss was a low-confidence guess about the minimum, which the text settles.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2244,9 +2244,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "c44aa9b119ac42f47a288717e78563428e383136c9b0f952edd6959d8634ceac",
+        "revision": "131857d7e350590db46540df46c13c136f81058e2a8df80d20490c67b5f0b191",
         "reviewer": "reader-nailtech-mn",
-        "reason": "Item C allows more than one salon only when they are not open concurrently and hours are attested in writing. Shared building, common owner or a single practitioner is not an exception in the item.",
+        "reason": "Read all of 2105.0305 on the Revisor page. Item C bars a DLSM from more than one salon unless the salons are not open concurrently and the hours are attested in writing to the board. Non-overlapping hours are therefore a necessary condition, which is what 'must be true' asks. Nothing in items A to F, or in the 155A.23 definition, requires a shared building, a common owner or a single practitioner. The one-person salon in item F concerns also serving as a designated school manager, so it does not make the one-practitioner option right. Both conditions in the explanation are in item C.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2355,18 +2355,32 @@
       "author": "builder-nailtech-mn",
       "citations": [
         {
-          "claim": "Brushes used in solvent-based nail products that do not support microbial life are exempt from disinfection.",
+          "claim": "Brushes used in solvent-based nail products qualify only if the product does not support microbial life.",
           "url": "https://www.revisor.mn.gov/rules/2105/full",
           "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
           "locator": "Minn. R. 2105.0375, subp. 10",
           "quote": "Brushes used in solvent-based nail products that do not support microbial life are exempt from the disinfection requirement."
+        },
+        {
+          "claim": "Other brushes used in nail services must be cleaned and disinfected.",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0375, subp. 10",
+          "quote": "Licensees must follow the procedures in subparts 3 and 4 for all hair or color brushes, brushes used in nail or skin services, makeup brushes, and neck brushes."
+        },
+        {
+          "claim": "Alcohol is not an acceptable disinfecting agent.",
+          "url": "https://www.revisor.mn.gov/rules/2105/full",
+          "edition": "Minnesota Rules, chapter 2105, Office of the Revisor of Statutes, read 2026-12-22",
+          "locator": "Minn. R. 2105.0375, subp. 4, item A",
+          "quote": "Alcohol is not an acceptable disinfecting agent."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "57160254552066f24009c775947b897acdcaf5a3a7ee46be72bb51a1b9b064b7",
+        "revision": "f0abbe0feecdff3854457ee6a6fbc63fe98f026fc8e409ff664b74d6eef85764",
         "reviewer": "reader-nailtech-mn",
-        "reason": "Subpart 10 exempts only brushes used in solvent-based nail products that do not support microbial life. Brushes in lotions, creams or scrubs stay under the ordinary cleaning and disinfection steps.",
+        "reason": "Read subparts 3, 4 and 10 of 2105.0375. The only brush exemption in subpart 10 is for brushes used in solvent-based nail products that do not support microbial life, and the stem's 'can qualify' leaves room for that product condition. A dust brush is a brush used in nail services, so it follows subparts 3 and 4. Soap washing is only the cleaning step of subpart 3. Subpart 4 item A says alcohol is not an acceptable disinfecting agent. Each explanation sentence matches one of the three quoted passages.",
         "math": "none",
         "official": true,
         "question": true,

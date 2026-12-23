@@ -189,7 +189,6 @@ export const FR: V2UiTranslation = {
 
     // ---- Goal picker ----
     goalChangeTitle: "Changer votre objectif",
-    goalAskTitle: "Quel score visez-vous ?",
     goalPickHint: "Choisissez un objectif. Votre plan est terminé quand un test d'entraînement complet l'atteint.",
     keepGoal: (goal: number) => `Garder ${goal}`,
 

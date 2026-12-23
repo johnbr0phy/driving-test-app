@@ -6,7 +6,14 @@
       "author": "builder-nailtech-mi",
       "citations": [
         {
-          "claim": "Quats are an important class of disinfectants.",
+          "claim": "Benzalkonium chloride is a quat used as the active ingredient of disinfectants.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Surfactants, uses of quats",
+          "quote": "Mixtures of quats are also commonly found in household cleaners and disinfectants, including many current formulations of Lysol brand products, which contain benzalkonium chlorides as the active ingredients."
+        },
+        {
+          "claim": "Quats, the quaternary ammonium compounds, are an important class of disinfectants.",
           "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
           "edition": "OpenStax, Microbiology (2016)",
           "locator": "Section 13.3, Surfactants",
@@ -20,18 +27,39 @@
           "quote": "Most state boards of cosmetology recommend the following types of disinfectants: 1. Formaldehyde gas in water 2. Quaternary ammonium compounds"
         },
         {
-          "claim": "Quats disinfect surfaces but do not kill endospores, so they do not sterilize.",
+          "claim": "Chlorine bleach is sodium hypochlorite, not benzalkonium chloride.",
           "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
           "edition": "OpenStax, Microbiology (2016)",
-          "locator": "Section 13.3, Surfactants, properties of quats",
-          "quote": "They are also active against fungi, protozoans, and enveloped viruses, but endospores are unaffected. In clinical settings, they may be used as antiseptics or to disinfect surfaces."
+          "locator": "Section 13.3, Halogens",
+          "quote": "Sodium hypochlorite is the chemical component of common household bleach"
+        },
+        {
+          "claim": "The alcohols used to disinfect are mostly ethyl and isopropyl alcohol.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Alcohols",
+          "quote": "The most commonly used alcohols for disinfection are ethyl alcohol (ethanol) and isopropyl alcohol (isopropanol, rubbing alcohol)"
+        },
+        {
+          "claim": "Phenolics are a separate group whose structure includes a benzene ring with an OH group.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Phenolics",
+          "quote": "phenolics are compounds that have this group as part of their chemical structure"
+        },
+        {
+          "claim": "Cresols are an example of phenolics.",
+          "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 13.3, Phenolics",
+          "quote": "Phenolics like cresols (methylated phenols) and o-phenylphenol were active ingredients in various formulations of Lysol"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "fa541d6e6dacae8c7d8668c477b654f4194508c193cd31573e86c5b6d04a3605",
+        "revision": "9c973474d03d7f118c28899c419af15638ececc8a759ccd704d95095b92e06f5",
         "reviewer": "reader-nailtech-mi",
-        "reason": "The 1972 state cosmetology text lists quats among the disinfectants most state boards recommend for the wet sterilizer, which is the salon use asked about. The microbiology text ties antiseptic use to clinical settings, says endospores are unaffected (so not a sterilant), and nothing makes a quat a nail dehydrator.",
+        "reason": "OpenStax 13.3 defines quats as quaternary ammonium salts, names benzalkonium chloride in Figure 13.26 as a common quat, and says disinfectants contain it as the active ingredient. The same section makes bleach sodium hypochlorite, a halogen agent, builds phenolics on a benzene ring bearing an OH group with cresols as an example, and lists ethyl and isopropyl as the usual disinfecting alcohols, so none of those classes fits. The 1972 New Jersey text supports the past-tense remark on state boards.",
         "math": "none",
         "official": true,
         "question": true,
@@ -212,32 +240,25 @@
       "author": "builder-nailtech-mi",
       "citations": [
         {
-          "claim": "Tools that go beneath the top layer of the skin are sterilized in a liquid sterilant or an autoclave.",
+          "claim": "Tools that go beneath the top layer of the skin are sterilized in an autoclave or by full immersion in a liquid sterilant for at least 10 minutes or the period the sterilant maker recommends.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(3)",
           "quote": "Tools and supplies that go beneath the top layer of the skin must be sterilized after each use in the following sequential manner: (a) Remove all visible debris. (b) Sterilize using either of the following methods: (i) Full immersion in a liquid sterilant for not less than 10 minutes or the period recommended by the manufacturer of the sterilant. (ii) Sterilization in an autoclave"
         },
         {
-          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "claim": "Soaking non-electrical tools in a wet sanitizer to disinfect them has the same 10 minute minimum.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(1)",
-          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
-        },
-        {
-          "claim": "Removable parts of electrical tools are disinfected.",
-          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
-          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
-          "locator": "R 338.2171a(2)",
-          "quote": "all removeable parts of an electrical tool must be disinfected after each use on a patron"
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods: (i) Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (ii) Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel. (c) Fully dry by air or with a clean towel."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "60f376216364ea93de76aaaa5ecf156c33ea72698fbfcc36b98bf2812520e393",
+        "revision": "6e6e6c9f50d73d3ab803ec68ce726ee10b6befe1007f75e62367d938280b6eca",
         "reviewer": "reader-nailtech-mi",
-        "reason": "Rule 71a(3) turns sterilizing on tools going beneath the top layer of skin. Reuse between patrons, a cutting edge or pedicure use alone leaves a tool under the disinfecting steps of 71a(1) and (2). Blood contact is a separate trigger not offered.",
+        "reason": "R 338.2171a(3)(b)(i) sets full immersion in a liquid sterilant at not less than 10 minutes or the maker's period. With no period on the label only the 10 minute floor is left, so 5 minutes is too short and 20 or 30 minutes is longer than the shortest soak allowed. Subrule (3) also supports the autoclave alternative and the below-top-layer trigger, and (1)(b)(i) has the same 10 minutes for wet sanitizer.",
         "math": "none",
         "official": true,
         "question": true,
@@ -429,18 +450,25 @@
       "author": "builder-nailtech-mi",
       "citations": [
         {
-          "claim": "A lined basin need not be disinfected, but screens and removable parts that contact water or skin must be.",
+          "claim": "A pedicure basin's screen is cleared of visible debris, soaked in a wet sanitizer or scrubbed with a disinfectant wipe, then rinsed with water and fully dried.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
-          "locator": "R 338.2171a(8)",
-          "quote": "A basin that uses a liner that is disposed of after each use by a patron and that prevents water and skin from contacting the basin is not required to be disinfected pursuant to subrule (7) of this rule. However, a screen and any other removable parts that contact the water or skin must be disinfected pursuant to subrule (7) of this rule."
+          "locator": "R 338.2171a(7)(e)",
+          "quote": "If the basin contains a screen or other removable parts, the screen and removeable parts must be disinfected in the following sequential manner: (i) Remove all visible debris. (ii) Disinfect using either of the following methods: (A) Full immersion in a wet sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (B) Scrub all surfaces with a disinfectant wipe or a disinfectant spray and clean towel. (iii) Rinse with water and fully dry by air or with a clean towel."
+        },
+        {
+          "claim": "A non-electrical tool such as a metal pusher is cleared of debris, soaked or scrubbed with a wipe, then fully dried, with no rinse step.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(1)",
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods: (i) Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (ii) Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel. (c) Fully dry by air or with a clean towel."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "cb7fd017fd714e694254416fd0b5bd4de88b2161b30d8da584078c7cd0af6f82",
+        "revision": "cf486c3f01906c88cd8ef7b4d73380d62e31475ab9b6a0167baee9ed8c648896",
         "reviewer": "reader-nailtech-mi",
-        "reason": "Rule 71a(8) lifts basin disinfection when a disposable liner keeps water and skin off, then says a screen and other removable parts that contact water or skin must still be disinfected. That excludes the whole basin, the rim and drain, and nothing further.",
+        "reason": "R 338.2171a(7)(e)(iii) orders a water rinse and then drying for the screen, while (1)(c) for non-electrical tools has drying alone, and no other rule adds a rinse for a pusher. Debris removal is step one in both lists and full drying ends both. Soaking is not required for either, since (7)(e)(ii)(B) and (1)(b)(ii) both let a wipe or spray replace it, which answers the blind reader's doubt about the soaking option.",
         "math": "none",
         "official": true,
         "question": true,
@@ -457,32 +485,39 @@
       "author": "builder-nailtech-mi",
       "citations": [
         {
-          "claim": "Nail dusters are cleared of debris and immersed in a wet sanitizer for 10 minutes or the label period.",
+          "claim": "Nail dusters are cleared of debris and immersed in a wet sanitizer for at least 10 minutes or the period the disinfectant maker recommends. No other method is given.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(10)",
           "quote": "Neck and nail dusters and other brushes not included under subrule (11) of this rule must be disinfected after each use in the following sequential manner: (a) Remove all visible debris. (b) Immerse in a wet sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant."
         },
         {
-          "claim": "Non-electrical tools are cleared of visible debris and then disinfected, in that order.",
+          "claim": "A non-electrical tool such as a metal pusher may be soaked in a wet sanitizer or scrubbed with a disinfectant wipe or spray.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
           "locator": "R 338.2171a(1)",
-          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods:"
+          "quote": "all non-electrical tools that are not disposed must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods: (i) Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (ii) Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
         },
         {
-          "claim": "The other allowed method is scrubbing all surfaces with a disinfectant wipe, or a disinfectant spray and clean towel.",
+          "claim": "An electric file bit is a removable part of an electrical tool, which may be soaked in a wet sanitizer or scrubbed with a disinfectant wipe or spray.",
           "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
           "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
-          "locator": "R 338.2171a(1)(b)(ii)",
-          "quote": "Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
+          "locator": "R 338.2171a(2)",
+          "quote": "all removeable parts of an electrical tool must be disinfected after each use on a patron in the following sequential manner: (a) Remove all visible debris. (b) Disinfect using either of the following methods: (i) Full immersion in a wet-sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (ii) Scrubbing all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
+        },
+        {
+          "claim": "A pedicure basin's screen may be soaked in a wet sanitizer or scrubbed with a disinfectant wipe or spray.",
+          "url": "https://ars.apps.lara.state.mi.us/AdminCode/DownloadAdminCodeFile?FileName=R%20338.2101%20to%20R%20338.2195.pdf",
+          "edition": "Michigan Administrative Code, Cosmetology General Rules, R 338.2101 to R 338.2195, text on file with the Michigan Office of Administrative Hearings and Rules on 2026-12-22",
+          "locator": "R 338.2171a(7)(e)",
+          "quote": "the screen and removeable parts must be disinfected in the following sequential manner: (i) Remove all visible debris. (ii) Disinfect using either of the following methods: (A) Full immersion in a wet sanitizer for not less than 10 minutes or the period recommended by the manufacturer of the disinfectant. (B) Scrub all surfaces with a disinfectant wipe or a disinfectant spray and clean towel."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "4149f76688025195c0a648243faf960d566c92d2070e696c70aee7d0967ca3dc",
+        "revision": "7d9f29bf3db6dcbff77cc3146225f89aae253b2cfa48ba980dfcaca77513e4c1",
         "reviewer": "reader-nailtech-mi",
-        "reason": "Rule 71a(10) covers nail dusters by name and allows only immersion in a wet sanitizer after debris removal. The wipe and spray choices belong to the general rule in 71a(1), which yields where the rule provides otherwise, and soapy washing is not a method.",
+        "reason": "R 338.2171a(10) gives nail dusters debris removal and then immersion in a wet sanitizer, with no wipe or spray alternative. A metal pusher under (1)(b)(ii), a file bit as a removable part of an electrical tool under (2)(b)(ii) and a basin screen under (7)(e)(ii)(B) may each be scrubbed with a wipe or spray instead. The blind reader's file bit and basin screen are therefore both ruled out by the text; the duster is the only soak-only item offered.",
         "math": "none",
         "official": true,
         "question": true,

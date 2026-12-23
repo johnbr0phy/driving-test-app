@@ -163,7 +163,6 @@ export const PL: V2UiTranslation = {
     tigerAlt: "Maskotka tygrys",
     complete: "ukończone",
     goalChangeTitle: "Zmień swój cel",
-    goalAskTitle: "Jaki wynik chcesz osiągnąć?",
     goalPickHint: "Wybierz cel. Twój plan jest ukończony, gdy osiągniesz go w pełnym teście próbnym.",
     keepGoal: (goal: number) => `Zostaw ${goal}`,
     goalLabel: "Cel",

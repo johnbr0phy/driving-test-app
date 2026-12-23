@@ -1,0 +1,1994 @@
+{
+  "bank": "data/nail-technician-in-questions.json",
+  "sources": "tools/nailtech/states/nailtech-in/sources.md",
+  "items": {
+    "NAILIN-INLAW-001": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The agency sets the first expiration date; the license then expires four years after it.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-17(a), Expiration of license",
+          "quote": "a license issued under this article expires on a date specified by the licensing agency under IC 25-1-5-4 and expires four (4) years after the initial expiration date"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a917ffc0f2ee9c6d58698c852f870ca66140176980479f98d7597b931abfd139",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-4-17(a) in the 2026 Code gives an agency set first date and then a four year cycle. The two year figure in (c) belongs to provisional licenses only, and one and six years appear nowhere in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A manicurist applicant must have completed the eighth grade or an equivalent.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-11-4(2), Contents of application",
+          "quote": "has successfully completed the eighth grade or received the equivalent of an eighth grade education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a29f390632b8b15272a32ae21b3af9bd272377dbf511725987c12b92ad3ce27",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-11-4(2) asks a manicurist applicant for the eighth grade or its equivalent, next to the age of 18 in (1). No higher grade is required in the chapter, so B, C and D fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-003": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A US Department of Labor registered apprenticeship or a beauty culture school program meets the training requirement.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-11-4(3), Contents of application",
+          "quote": "has graduated from a manicurist program in a beauty culture school or completed a United States Department of Labor registered apprenticeship program to practice manicuring"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fb5c473c9003a3c4d2162d2ef665c3f8b8a2c25011cc26f4612a5f181068347",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-11-4(3) names a United States Department of Labor registered apprenticeship as the alternative to a beauty culture school program. The board, the state labor department and the education department are not named as registrars.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The board sets the length, capped at two years.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-17(c), Expiration of license",
+          "quote": "initial provisional licenses are valid for a length of time determined by the board, but not to exceed two (2) years"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "619506c9ceb4e1284ba2fb29f503f32e4c2f38ceaedf2589bb75574eb8d27636",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-4-17(c) lets the board set the length but caps it at two years, and IC 25-8-11-8 confirms that provisional manicurist licenses exist. Six months and one year are under the cap and four years is over it, so only two years is the longest.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-005": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A change of address is reported in writing within 30 days.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-10, Change of licensee's address; notice",
+          "quote": "shall inform the board of a change of address by submitting a written statement that sets forth the current address of the person to the board no later than thirty (30) days following the change"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb6014186ca9ac6981afcdcc0fd5958f1ef50b1ef3003714f5fd34ed024c4265",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-4-10 requires a written statement of the current address no later than thirty days after the change, for any license under the article. The other periods do not match that limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-006": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Unlicensed practice is a Class C infraction.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-14-5, Violations; unlicensed acts; offense",
+          "quote": "performs any act authorized by a license issued under this article without possessing a valid license to do so; commits a Class C infraction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4486a1d8aa232772cd107660d9e4b02b3da768f25d29d39b131a767a41f98a9f",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-14-5(2) makes acts that need a license, done without a valid one, a Class C infraction. The section names no misdemeanor and no Class A offense. Manicuring for pay is a licensed act under chapter 11.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-007": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The minimum grade is 75 percent on both exams.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-9, Issuance of license",
+          "quote": "receives a minimum grade of seventy-five percent (75%) on both the written and practical examinations"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8ad68e52fc221d39bb7b240759b64c245ea67ca7037583d07ca7a53bbec5dbd",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-4-9(1) sets seventy-five percent on both the written and the practical exam. The other three figures are above or below the statutory minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-008": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The offense covers diseases demonstrated to be transmitted through casual contact.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-14-6(a), Practice or attending school while diseased",
+          "quote": "the person has an infectious, a contagious, or a communicable disease that has been epidemiologically demonstrated to be transmitted through casual contact; commits a Class C infraction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6e3e0baa8ae328599bdadba43aa6987f6aeb14e7f4507a7dc8ccf1f0bda32263",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-14-6(a) covers a manicurist who knowingly works while having a disease shown to be transmitted through casual contact. Blood, sexual and food routes are not the statutory test.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-009": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A professional who leases or subleases part of a licensed salon cannot be made to get a salon license.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-7-7, Salon license requirement of lessee of licensed salon",
+          "quote": "The board may not require a beauty culture professional to obtain a license under this chapter if the beauty culture professional has leased or subleased a portion of a beauty culture salon from a person licensed under this chapter"
+        },
+        {
+          "claim": "Doing manicures without a valid license is still an infraction.",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-14-5, Violations; unlicensed acts; offense",
+          "quote": "performs any act authorized by a license issued under this article without possessing a valid license to do so; commits a Class C infraction"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f3a373176bfa7b5bdb2df83980568f28b0dec7b1ae88a2cc47fb21634ebea0bb",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-7-7 bars the board from requiring a salon license when a professional leases or subleases part of a licensed salon, and IC 25-8-2-2.6 counts a manicurist as one. It has no condition on employees or lease length. IC 25-8-14-5 supports the sentence on the manicurist license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INLAW-010": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A license expired for not more than three years is reinstated under IC 25-1-8-6(c).",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-21(a), Reinstatement procedure following expiration",
+          "quote": "reinstate a license under this article that has been expired for not more than three (3) years if the person holding the license meets the requirements of IC 25-1-8-6(c)"
+        },
+        {
+          "claim": "Later applications fall under IC 25-1-8-6(d).",
+          "url": "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf",
+          "edition": "Indiana Code 2026, Title 25, Article 8",
+          "locator": "IC 25-8-4-21(b), Reinstatement procedure following expiration",
+          "quote": "does not apply for reinstatement not more than three (3) years after the expiration date of the license, unless the person holding the license meets the requirements for reinstatement under IC 25-1-8-6(d)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4be4d91521dc8547b2a31647d5c23fa7c6b4eb99d29568187db7cd4355d42577",
+        "reviewer": "reader-nailtech-in",
+        "reason": "IC 25-8-4-21 splits reinstatement at three years after expiration: (a) points to IC 25-1-8-6(c) and (b) to IC 25-1-8-6(d). No line is drawn at one, five or seven years.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://iga.in.gov/ic/2026/Title_25/Article_8.pdf": "0967f94c07a57126e1b4947e6733c11bfe6d4593d501e86edfa98b8097680741"
+      }
+    },
+    "NAILIN-INSAFE-001": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Hands are washed with soap and fresh water or a sanitizer of at least 70 percent alcohol before each customer.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(c)(1)",
+          "quote": "Wash hands with soap and fresh water or waterless hand sanitizer that contains at least seventy percent (70%) alcohol immediately before serving each customer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3fe8f36a58747aae54ec3f0032b06a5ff0e667504e2ae2f2a6a69925c0faff6c",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(c)(1), effective July 22, 2026, sets at least seventy percent alcohol immediately before each customer, and 3-1-8(a) repeats it. Sixty and fifty percent fall short and ninety is above the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Porous nail files are cleaned and sprayed with alcohol or bleach.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(4)",
+          "quote": "Porous nail file implements must be cleaned and sprayed with alcohol or bleach"
+        },
+        {
+          "claim": "A porous file that met blood, fluids or unhealthy skin or nails is thrown away.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(5)",
+          "quote": "Any porous nail file that has come in contact with blood, bodily fluids, or unhealthy skin or nails must be thrown away"
+        },
+        {
+          "claim": "Emery boards are thrown away after one use.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(7)",
+          "quote": "emery boards, and foam buffers must be thrown away after one (1) time usage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18f8019de8089973befcc699b4663ee812381db134e348977ddd677b56b9068d",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(b)(4) gives clean and spray with alcohol or bleach for porous nail files. The stem rules out emery boards, which (b)(7) discards, and unhealthy nails, which (b)(5) discards, so 'no reuse' fails. Soap alone or a wipe with hand sanitizer is not the listed procedure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-003": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Nonporous implements are immersed for 10 minutes or as the manufacturer instructs.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(3)",
+          "quote": "Nonporous implements must be fully immersed in an Environmental Protection Agency (EPA) registered bactericide, viricide, and fungicide disinfectant for ten (10) minutes or according to the manufacturer's instructions"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "65942f74a5d27bb2c07f546d1fc6f7615e5e55281a61ed8f5462385e9554dfde",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(b)(3) says ten minutes or the manufacturer's instructions, and the stem removes the second branch. Five, fifteen and thirty minutes are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The tub is cleaned, then filled with water and an EPA registered disinfectant or 10 percent bleach, circulated at least ten minutes.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(c)(5)",
+          "quote": "Remove all debris and wash the basin, tub, or footbath. (B) Fill with water and: (i) an EPA registered tuberculocidal, bactericide, viricide, and fungicide disinfectant; or (ii) ten percent (10%) bleach solution. (C) Circulate at least ten (10) minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "359300abe67a2b4145db51574d3f20c3b47d9b258ab781cbf2c61a9e3fc1f781",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(c)(5)(B) allows a ten percent bleach solution as the alternative to the EPA registered product, after washing, with circulation for at least ten minutes. No other strength is allowed by that text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-005": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Screens are removed and cleaned daily.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(c)(7)",
+          "quote": "Screens to filter debris on basins, tubs, or footbaths that circulate water (whirlpool tubs) must be removed and cleaned daily"
+        },
+        {
+          "claim": "The circulating tub is disinfected after each customer.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(c)(5)",
+          "quote": "Basins, tubs, or footbaths that circulate water (whirlpool tubs) must be disinfected after serving each customer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9611eea23488210fbaa24987bd802f709e081421d86dafcc0b3339e446176616",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(c)(7) says the debris screens are removed and cleaned daily. The after each customer duty in (c)(5) is for disinfecting the tub, so option A mixes two duties. Twice a week and weekly are too seldom.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-006": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Implements that met blood are completely immersed in an EPA registered bactericide, viricide, fungicide and tuberculocidal disinfectant.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-6(b)",
+          "quote": "Implements that have come in contact with blood or bodily fluids must be disinfected by complete immersion in an Environmental Protection Agency (EPA) registered bactericide, viricide, fungicide, and tuberculocidal disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9acde1a740fe2f92ee1f5b6a7a5e75e9269b8e720e099a928e9ca0a53d3538b7",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-6(b) adds tuberculocidal to the three standard claims once implements have met blood, by complete immersion. Sporicidal, algicidal and pediculicidal are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-007": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Implements are precleaned with a brush, soap and water before disinfectant.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(1)",
+          "quote": "implements must be precleaned using a clean scrub brush with soap and fresh water to remove visible debris"
+        },
+        {
+          "claim": "After cleaning they are rinsed and dried, then fully immersed.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-15(b)(2) and (3)",
+          "quote": "After cleaning, implements must be rinsed thoroughly and dried. (3) Nonporous implements must be fully immersed in an Environmental Protection Agency (EPA) registered bactericide, viricide, and fungicide disinfectant"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2d9757fb63550c2a65eef7f56ade8e976fe8ec9f1a4172912760f19827ccf9f0",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-15(b)(1) to (3) runs scrub, rinse thoroughly and dry, then immerse. With scrubbing and rinsing done, drying is next. Immersion follows it, the alcohol spray is the step for porous files, and an implement is not ready to store until it is disinfected.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-008": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Each workstation needs one wet or one dry receptacle.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-3(b)",
+          "quote": "Each workstation must have at least: (1) one (1) wet disinfectant receptacle; or (2) one (1) dry sanitized receptacle"
+        },
+        {
+          "claim": "The premises need at least one wet disinfectant receptacle.",
+          "url": "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf",
+          "edition": "Indiana State Board of Cosmetology and Barber Examiners, Manicurist Sanitation Rules, 820 IAC 3-1, effective July 22, 2026",
+          "locator": "820 IAC 3-1-3(a)",
+          "quote": "There must be at least: (1) one (1) wet disinfectant receptacle that contains Environmental Protection Agency registered bactericide, viricide, fungicide, and tuberculocidal disinfectant; and (2) one (1) dry sanitized receptacle; on the premises"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7122178275a35883bb8c0b76769e37b639b0632584ab39ab4462161a7d9eab53",
+        "reviewer": "reader-nailtech-in",
+        "reason": "820 IAC 3-1-3(b) lets a dry receptacle satisfy each station, while (a) still requires at least one wet receptacle on the premises. That excludes none, and nothing in the section scales the wet count to three or six.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.in.gov/pla/files/Manicurist%20Sanitation%20Rules%207.22.26.pdf": "077b51ad971c5989587d74586beadfe2e8f71a84816b227a67c47e75614e646c"
+      }
+    },
+    "NAILIN-INSAFE-009": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Sections 4, 6 and 8 are first aid, accidental release, and exposure controls and personal protection.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(g)(2)",
+          "quote": "Section 4, First-aid measures; (v) Section 5, Fire-fighting measures; (vi) Section 6, Accidental release measures; (vii) Section 7, Handling and storage; (viii) Section 8, Exposure controls/ personal protection"
+        },
+        {
+          "claim": "Personal protective equipment is an item of section 8.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "Appendix D, Table D.1, item 8",
+          "quote": "Individual protection measures, such as personal protective equipment"
+        },
+        {
+          "claim": "Gloves are personal protective equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(d)(3)(i)",
+          "quote": "appropriate personal protective equipment such as, but not limited to, gloves"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5169c449c342fef9b6401400d605b16b070367918aec13a5d480663f0cbc573c",
+        "reviewer": "reader-nailtech-in",
+        "reason": "1910.1200(g)(2) lists Section 8 as exposure controls and personal protection, and Appendix D puts personal protective equipment there. Sections 4, 6 and 11 are first aid, accidental release and toxicology. 1910.1030(d)(3)(i) supports gloves as protective equipment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILIN-INSAFE-010": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The two signal words are danger, for more severe hazards, and warning, for less severe.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200(c), Signal word",
+          "quote": "The signal words used in this section are ‘‘danger’’ and ‘‘warning.’’ ‘‘Danger’’ is used for the more severe hazards, while ‘‘warning’’ is used for the less severe."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c1b8edf899335b8ef11dc2271440d35355c12f2d947dd5e1c8eb05e4a3d3ce8b",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The definition of signal word in 1910.1200(c) names only danger and warning and ranks danger as the more severe. Caution, hazard and poison are not signal words in that standard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILIN-INSAFE-011": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Acetone is a highly flammable liquid used to remove polish.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt",
+          "edition": "The Safety of Nail Products: Health Threats in the Nail Industry, Int J Dermatol 2025;64(8):1382-1387, PMC12256712 version 1",
+          "locator": "Section 2, acetone",
+          "quote": "It is a highly flammable liquid that is used to remove nail polish"
+        },
+        {
+          "claim": "Class B is flammable liquids.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection definitions, July 1, 2024 edition (GPO)",
+          "locator": "1910.155(c)(9)",
+          "quote": "Class B fire means a fire involving flammable or combustible liquids"
+        },
+        {
+          "claim": "Class A is ordinary combustible material such as paper.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection definitions, July 1, 2024 edition (GPO)",
+          "locator": "1910.155(c)(8)",
+          "quote": "Class A fire means a fire involving ordinary combustible materials such as paper"
+        },
+        {
+          "claim": "Class C is energized electrical equipment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf",
+          "edition": "29 CFR 1910.155, Fire protection definitions, July 1, 2024 edition (GPO)",
+          "locator": "1910.155(c)(10)",
+          "quote": "Class C fire means a fire involving energized electrical equipment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00c4a0ae06dc7c3f8c176656b90e4091059b62326fb0a2d58fed56afdd1df5c1",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The journal review calls acetone a highly flammable liquid and 1910.155(c)(9) puts flammable liquids in Class B. Paragraphs (8), (10) and (11) give Class A to paper and wood, C to energized equipment and D to metals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12256712.1/PMC12256712.1.txt": "51861dea4e0f4744250b1469588d3b0a09149fe388adb48c387aaf6ea6d57c23",
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol5/pdf/CFR-2024-title29-vol5-sec1910-155.pdf": "cc4d5eadc2d745bfecfc3e6500b68a808a63a67d15fdd94d094cbe8f8c17c80c"
+      }
+    },
+    "NAILIN-INSAFE-012": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The exclamation mark pictogram is used for skin sensitization, and the health hazard pictogram for respiratory sensitization.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200, Appendix C, C.2.1.4",
+          "quote": "If the health hazard pictogram is included for respiratory sensitization, the exclamation mark pictogram shall not appear where it is used for skin sensitization"
+        },
+        {
+          "claim": "A skin sensitizer causes an allergic response after skin contact.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf",
+          "edition": "29 CFR 1910.1200, Hazard communication, July 1, 2024 edition (GPO)",
+          "locator": "1910.1200, Appendix A, A.4.1.1",
+          "quote": "Skin sensitizer means a chemical that will lead to an allergic response following skin contact"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ffb5bf1f8fffadccd4186ec2e3559ad0ef46152026367a6b8b3fd7c24bfa09ab",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Appendix C, C.2.1.4 ties the exclamation mark to skin sensitization and the health hazard symbol to respiratory sensitization. Appendix A, A.4.1.1 defines a skin sensitizer as stated. Corrosion and skull symbols are not used for this hazard.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1200.pdf": "ceb584a717b71d67ac9a5c74e5162397472c4430f4838fe95e2022c4edf74fed"
+      }
+    },
+    "NAILIN-INSAFE-013": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Labels are fluorescent orange or orange-red with contrasting lettering and symbols.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(g)(1)(i)(C)",
+          "quote": "These labels shall be fluorescent orange or orange-red or predominantly so, with lettering and symbols in a contrasting color"
+        },
+        {
+          "claim": "Red bags or containers may be substituted.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(g)(1)(i)(E)",
+          "quote": "Red bags or red containers may be substituted for labels"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "00c6674ee082a1d8c79d396b0733df9ff70f47fd2092745521ea5da4f3a86418",
+        "reviewer": "reader-nailtech-in",
+        "reason": "1910.1030(g)(1)(i)(C) requires fluorescent orange or orange-red, with contrasting lettering and symbols. Red is only the bag or container that (E) lets replace the label, and yellow and white are not allowed as the main color.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILIN-INSAFE-014": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Fomites are inanimate objects contaminated by pathogens.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Contact Transmission",
+          "quote": "Indirect contact transmission involves inanimate objects called fomites that become contaminated by pathogens from an infected individual or reservoir"
+        },
+        {
+          "claim": "A new host who touches the fomite picks up the contaminated material.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Contact Transmission",
+          "quote": "Transmission occurs indirectly when a new susceptible host later touches the fomite"
+        },
+        {
+          "claim": "A towel is a common example of a fomite.",
+          "url": "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission",
+          "edition": "OpenStax, Microbiology (2016)",
+          "locator": "Section 16.3, Figure 16.10 caption",
+          "quote": "Contaminated doorknobs, towels, and syringes are all common examples of fomites"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e66f8516ccb656876e1ebdf4bd25f0d55e1b68edd7c554517f8b9a061e1b136f",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 16.3 defines fomites as inanimate objects contaminated by pathogens, and the Figure 16.10 caption names towels. A vector is a living carrier, a host is the one infected, and the passage separates the reservoir from the object it contaminates.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/microbiology/pages/16-3-modes-of-disease-transmission": "ce769f34b304978f9cc70f7661127d2103cad3da2cb2cd7835025ca1e76ae5bf"
+      }
+    },
+    "NAILIN-INF-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Cocci are round; in chains they are streptococci, in clusters staphylococci, in pairs diplococci.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Bacteriology unit, three general forms of bacteria",
+          "quote": "Cocci are always round-shaped, bacilli are rod- or stick-shaped, and spirilla are corkscrew -shaped. When cocci are in a chain-like arrangement they are called streptococci, when in a group or cluster they are called staphylococci and when in pairs they are called diplococci."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7dd398afeff0d1ca5467e70e5200f694b90d4650efe8fa3a741b6d3721818102",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The New Jersey text says cocci are round and gives streptococci for chains, staphylococci for clusters and diplococci for pairs. Spirilla are corkscrew shaped. This naming is standard and the age of the text does not affect it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILIN-INSAFE-015": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "HBV stays infectious on environmental surfaces for at least 7 days and can be transmitted without visible blood.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt",
+          "edition": "CDC, Prevention of Hepatitis B Virus Infection in the United States, MMWR Recommendations and Reports 2018;67(1), PMC5837403 version 1",
+          "locator": "Background, passage on transmission of HBV",
+          "quote": "HBV is highly infectious, can be transmitted in the absence of visible blood (22), and remains infectious on environmental surfaces for at least 7 days"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9e89579c4c18ac9ccf21b08c1f06ce9b8de9d4e919e234abd763b37aed8e483d",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The MMWR report, in its background on the virus, says HBV remains infectious on environmental surfaces for at least 7 days and can pass without visible blood. That published figure is what the stem asks for, so shorter times understate it and 30 days is unsupported.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC5837403.1/PMC5837403.1.txt": "9fcf15f24fee59639d8d905f8e18c9ec30d759954fe83003fa859e55fc9dcce4"
+      }
+    },
+    "NAILIN-INSAFE-016": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The vaccine is made available after training and within 10 working days of initial assignment.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf",
+          "edition": "29 CFR 1910.1030, Bloodborne pathogens, July 1, 2024 edition (GPO)",
+          "locator": "1910.1030(f)(2)(i)",
+          "quote": "Hepatitis B vaccination shall be made available after the employee has received the training required in paragraph (g)(2)(vii)(I) and within 10 working days of initial assignment to all employees who have occupational exposure unless the employee has previously received"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dafd65d8ada537d91e75dbf05e6f71aacd04090179e99fe3fef8afb35c9cfc73",
+        "reviewer": "reader-nailtech-in",
+        "reason": "1910.1030(f)(2)(i) sets 10 working days from initial assignment, after training, for staff with occupational exposure. A job that exposes a new hire to blood meets that condition. The vaccinated exception is in the same sentence, and 2, 30 and 60 days are not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2024-title29-vol6/pdf/CFR-2024-title29-vol6-sec1910-1030.pdf": "ad481be5547ea5a716fd616272d3be2991358dcd2ee57970863e0c52081926f8"
+      }
+    },
+    "NAILIN-INSAFE-017": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "No shaving for at least 24 hours before; a nick could lead to infection.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety",
+          "edition": "American Academy of Dermatology, Manicure and pedicure safety",
+          "locator": "Tip on shaving the lower legs",
+          "quote": "That means not shaving your lower legs for at least 24 hours before you get a pedicure. If you nick yourself while shaving, a pedicure could put you at risk for an infection."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "af45eb062746fe6a6189d60ddc0d715b2183d3a6c1fe5ad2479f705aae79d1fb",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The academy's manicure and pedicure page says no shaving of the lower legs for at least 24 hours before and gives the infection risk from a nick. The stem names the academy, so other waits do not match its advice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/manicure-pedicure-safety": "56a76e269fd5a74fd767089f73eb04f4c396c7efadb4f306f81385ed9eea9dd2"
+      }
+    },
+    "NAILIN-INANA-001": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The matrix has proliferating cells from the stratum basale.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The nail body forms at the nail root, which has a matrix of proliferating cells from the stratum basale that enables the nail to grow continuously"
+        },
+        {
+          "claim": "The hyponychium is thickened stratum corneum.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "is called the hyponychium. It consists of a thickened layer of stratum corneum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9f6be78bb07949d115ba5c6febd3def12e9760a6ad22c5ec6bb8936ce717b7f3",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 5.2 says the matrix is made of proliferating cells from the stratum basale and that the hyponychium is thickened stratum corneum. The granulosum and spinosum are not given as the source of matrix cells.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILIN-INANA-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The bed looks pink except at the base, where thick epithelium over the matrix forms the lunula.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.2, Nails",
+          "quote": "The nail bed is rich in blood vessels, making it appear pink, except at the base, where a thick layer of epithelium over the nail matrix forms a crescent-shaped region called the lunula"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ea69d10183b7103e5e32cc608b6364dc3afacb41f7b6f43a1c158c61438f0451",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 5.2 says the bed looks pink from its blood vessels except at the base, where thick epithelium over the matrix forms the lunula. It gives no role to trapped air, cuticle or a thinner plate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin": "24c5e4aa04cbaed10f9ba44f63ffe5281f903695f5e3f9904cf387a85c93bc44"
+      }
+    },
+    "NAILIN-STR-016": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The stratum lucidum is found only in the thick skin of the palms and soles.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 5.1, The Epidermis",
+          "quote": "“Thick skin” is found only on the palms of the hands and the soles of the feet. It has a fifth layer, called the stratum lucidum, located between the stratum corneum and the stratum granulosum"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e7fb1b9cdb3f1c02178e508d26740d656ff8a2ca80707f2970ab5a34aea2e594",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 5.1 says thin skin has four layers and that thick skin of palms and soles adds the stratum lucidum between the corneum and the granulosum. The other three options are among the four layers found in all skin.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin": "8e3f21bc4b2feae916cc639f7be007545aec774de0b6cb9bfc80cb71378c88ca"
+      }
+    },
+    "NAILIN-DIS-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Onychorrhexis is split or brittle nails.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit on the nail, nail irregularities",
+          "quote": "Onychorrhexis (on-i-kuh-REX-is) refers to split or brittle nails."
+        },
+        {
+          "claim": "Onychauxis is overgrowth of the nail.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VI, Disorders of the Nail",
+          "quote": "(on-i-KAWK-sis) is an overgrowth of the nail"
+        },
+        {
+          "claim": "Onychophagy is nail biting.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VI, Disorders of the Nail",
+          "quote": "Onychophagy (on-i-KOF-uh-ji) is the technical name for nail biting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "09484c4bcb8691f15338fb5cef55203d3c7ce1d0421f14e47ee3cbcad62c9add",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Page 97 of the New Jersey text defines onychorrhexis as split or brittle nails. Page 96 gives onychauxis as overgrowth and onychophagy as nail biting. Onychomycosis is a fungal infection, so it is not the name for brittleness.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILIN-INANA-003": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Onycholysis is separation of the plate from the bed, from trauma, irritants, infections and other causes.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Onycholysis",
+          "quote": "Onycholysis is separation of the nail plate from the nail bed. Causes of onycholysis include trauma, irritants, subungual tumors, primary nail disorders such as psoriasis, and infections including onychomycosis."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "29a1b57d50d331685fc3f5a4f26ed2542b2fcf104e5beab34a9aceda0fc7eaaf",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The Onycholysis section of the review defines it as separation of the plate from the bed and lists trauma, irritants and infections among causes. Thickening, splitting and ingrowing are different disorders.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILIN-INANA-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Koilonychia is thin, inward curved nails, associated with iron deficiency anemia.",
+          "url": "https://medlineplus.gov/ency/article/003247.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Nail abnormalities",
+          "locator": "Considerations",
+          "quote": "The nail has raised ridges and is thin and curved inward. This disorder is associated with iron deficiency anemia."
+        },
+        {
+          "claim": "Koilonychia is the spoon shape.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine",
+          "edition": "American Academy of Dermatology, 12 nail changes a dermatologist should examine",
+          "locator": "Spoon-shaped nails",
+          "quote": "If you have thin fingernails that dip down in the middle and look like spoons, you may not be getting enough iron"
+        },
+        {
+          "claim": "Spoon-shaped nails are a physical sign of a lack of iron.",
+          "url": "https://medlineplus.gov/ency/article/002422.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Iron in diet",
+          "locator": "Side Effects, Low Iron Level",
+          "quote": "Physical signs of lack of iron are a pale tongue and spoon-shaped nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "254af741c43e88e7e0ed687a6aa161a6da6570bb4698d5bc03f8aac5162c07c1",
+        "reviewer": "reader-nailtech-in",
+        "reason": "MedlinePlus describes koilonychia as thin and curved inward and linked to iron deficiency anemia, and its iron page lists spoon-shaped nails as a physical sign of low iron. None of the three pages ties the shape to calcium, vitamin D or potassium.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/003247.htm": "8dbb0c8397d8b5296b191aa1b1eaf21c7d37041835f2d55a7fe1426168820e74",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/nail-changes-dermatologist-should-examine": "5a62c8763c75565e8d95a3e8293a5f9b0b30a00a9a82e1cc7e7b439ce01ded94",
+        "https://medlineplus.gov/ency/article/002422.htm": "ab00fb1db58154f9f011e86b3c021dc7dccf247f628089aedada73de1ded15a7"
+      }
+    },
+    "NAILIN-INANA-005": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The list that includes tinea unguium is headed as preventing the treatment.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that prevent the treatment, page 100",
+          "quote": "Contra-indications that prevent the treatment (Can-not treat)"
+        },
+        {
+          "claim": "Tinea unguium, a fungal infection, is on that list.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that prevent the treatment, page 100",
+          "quote": "Tinea Unguium - Ring worm (fungal infection) that causes yellow or white patches leading to peeling of the nail plate"
+        },
+        {
+          "claim": "The next list covers conditions that may require a change but do not always stop treatment.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that may restrict the service, page 101",
+          "quote": "that may require a change or modification in the service, due to risks, but are not necessarily a reason for stopping treatment"
+        },
+        {
+          "claim": "Leukonychia is on the restrict list.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that may restrict the service, page 101",
+          "quote": "Leukonychia - Injury to the nail that causes white spots within the nail plate"
+        },
+        {
+          "claim": "Beau's lines are on the restrict list.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that may restrict the service, page 101",
+          "quote": "Beaus Lines - Ridges across the nail caused by Ill health or poor manicure"
+        },
+        {
+          "claim": "Onychophagy is on the restrict list.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Unit 3, Session 2, Contra-indications that may restrict the service, page 101",
+          "quote": "Onychophagy - Very little free edge and sore skin around the nail caused by biting"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b1f9e03a0e7e2d4a5def3fd7d449d3fce6bd56f8bcc3d12d443ef469838949ca",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Page 100 of the handbook lists tinea unguium under conditions that prevent the treatment. Page 101 puts leukonychia, Beau's lines and onychophagy under those that may need a change but do not always stop it. The three wrong options are all on the second list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILIN-INANA-006": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Pseudomonas aeruginosa causes green nail syndrome by producing a blue-green pigment.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Green nail",
+          "quote": "is the most common cause of bacterial infections of the nail and is known to cause GNS by the production of the blue-green pigment pyocyanin"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7150fa3e58dbcd7b831fc604da249b1cf13307087263c24592c526d4f1951577",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The Green nail section names Pseudomonas aeruginosa and its blue-green pigment pyocyanin as the cause. It is a bacterium, so the fungus, yeast and mold options fail.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILIN-STR-009": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The wrist has eight carpal bones and the hand has 14 phalanges.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 8.2, introduction",
+          "quote": "The base of the hand contains eight bones, each called a carpal bone, and the palm of the hand is formed by five bones, each called a metacarpal bone. The fingers and thumb contain a total of 14 bones, each of which is a phalanx bone of the hand."
+        },
+        {
+          "claim": "Carpus is the wrist; it has eight bones.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit on bones, bones of the wrist",
+          "quote": "Any bone of the wrist is called a carpal bone. There are eight bones in the wrist."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8a74be8b7c3501838fb13b06a9f35152d1a365fbcb468a8de1f23ab12c27810d",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 8.2 counts eight carpals, five metacarpals and 14 phalanges, and the second source also gives eight wrist bones. Five and 14 are the other hand counts and seven is the count of tarsals.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb": "a12b3607d1fa0f70d74bc3904b5ac1b7353ec52dba3f39892abeb954fbab07d7",
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+      }
+    },
+    "NAILIN-STR-012": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The calcaneus is the heel bone, the largest bone of the foot, below the talus.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 8.4, Tarsal Bones",
+          "quote": "Inferiorly, the talus articulates with the calcaneus (heel bone), the largest bone of the foot, which forms the heel."
+        },
+        {
+          "claim": "The talus is the most superior tarsal bone.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 8.4, Tarsal Bones",
+          "quote": "The most superior bone is the talus"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "20c60227eb3303e592502776af55a91e714850a244d93c26f2bb0bbca2730c59",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 8.4 says the calcaneus is the heel bone, the largest foot bone, with the talus on top of it. The cuboid and navicular are other tarsals that do not form the heel.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb": "4a5ef0c44d4e9718271e515205f4a24d3518ff2fcad67ad27d4887310d2c9995"
+      }
+    },
+    "NAILIN-INSERV-001": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The gastrocnemius is the most superficial calf muscle and the soleus is deep to it.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 11.6, Muscles That Move the Feet and Toes",
+          "quote": "The most superficial and visible muscle of the calf is the gastrocnemius. Deep to the gastrocnemius is the wide, flat soleus."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a8eb7b21da223fba7071c001c04afc2dc04dbaea2ab0ff3944e06b5baeebd9a3",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 11.6 calls the gastrocnemius the most superficial calf muscle, with the soleus deep to it and the plantaris between the two. The popliteus is one of the deep muscles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs": "f8acee0c96c968744473bedcea7e9b62e126f755b31488a3eb139e0f11a97129"
+      }
+    },
+    "NAILIN-INSERV-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Tendons can pinch the median nerve in the carpal tunnel.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 11.5, Muscles That Move the Wrist, Hand, and Fingers",
+          "quote": "slide back and forth with the carpal tunnel of the anterior wrist and pinch the median nerve, which also travels through the tunnel, causing Carpal Tunnel Syndrome"
+        },
+        {
+          "claim": "The radial and ulnar nerves also run through the arm.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 13.4, Spinal Nerves",
+          "quote": "The radial nerve continues through the arm and is paralleled by the ulnar nerve and the median nerve"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5674d5cecef9d7342b6409b61055f7e0a869db5d7b062e6fbaf01874e95e3d7f",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 11.5 says irritated tendons pinch the median nerve in the carpal tunnel. Section 13.4 has the radial and ulnar nerves running beside it in the arm and the axillary nerve going to the armpit, so none of those is the one trapped.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs": "310eef36e0e414cf5beb69454060da97545bf0909a3df0c741cf374c2e9e57c2",
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system": "ed9fe42538d9facfac8989b09c385aafb43ef8e4374b9dfa1bdb1f7a41d030a5"
+      }
+    },
+    "NAILIN-STR-014": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The hypothenar muscles all act on the little finger.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 11.5, Intrinsic Muscles of the Hand",
+          "quote": "These muscles form the hypothenar eminence, the rounded contour of the little finger, and as such, they all act on the little finger"
+        },
+        {
+          "claim": "The thenar muscles are on the radial aspect of the palm.",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+          "edition": "OpenStax, Anatomy and Physiology 2e (2022)",
+          "locator": "Section 11.5, Intrinsic Muscles of the Hand",
+          "quote": "The thenar muscles are on the radial aspect of the palm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e82ca569ebe19abd228f46a8e4df252b1ac98f924158271c7a2bce07e8b1bfee",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 11.5 says the hypothenar muscles form the contour at the little finger and all act on it. The thenar group acts on the thumb and is on the radial side. No hypothenar muscle is listed for the index or ring finger.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs": "310eef36e0e414cf5beb69454060da97545bf0909a3df0c741cf374c2e9e57c2"
+      }
+    },
+    "NAILIN-INSERV-003": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Petrissage kneads and squeezes; effleurage glides; tapotement taps.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt",
+          "edition": "Ntoumas I and others, The Impact of Relaxation Massage Prior to Bedtime on Sleep Quality and Quantity in People with Symptoms of Chronic Insomnia, Healthcare (Basel) 2025;13(2):180, PMC11765054 version 1",
+          "locator": "Section 2.6.1, Relaxation Massage",
+          "quote": "effleurage (long, gliding strokes), petrissage (kneading and squeezing), tapotement (rhythmic tapping), friction (deep, circular rubbing)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed6f15618d1439a9d9d9c2852810f5231ea2cae825afa41615c24db7222c34c4",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 2.6.1 of the massage study glosses petrissage as kneading and squeezing, effleurage as long gliding strokes, tapotement as rhythmic tapping and friction as deep circular rubbing. Each wrong option therefore has its own meaning.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt": "42165fc6535771d29128576dd8b44cfd9585de05a1600ebc99622e79354d100a"
+      }
+    },
+    "NAILIN-INSERV-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The hand massage starts with light effleurage.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 14, page 106",
+          "quote": "Massage the hand with light effleurage movements to begin with"
+        },
+        {
+          "claim": "Circular thumb frictions come next.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 15, page 106",
+          "quote": "One must apply circular thumb frictions as the application helps to get rid of tension in the flexors and extensors of the forearm"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ac91a69b0ca730332759a0d93a0ce3ba4fa176031c07069c7028ce21b24c3d27",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Step 14 of the handbook manicure says to begin the hand massage with light effleurage and work up to the elbow. Thumb frictions come in step 15. Petrissage and vibration are not the opening stroke.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILIN-INSERV-005": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The steps run: remove polish, file, prepare bowl, soak.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task V-TECS 92, Performance Guide, steps 4 to 7",
+          "quote": "Remove any polish. File nails to desired length. Prepare finger bowl with liquid soak or hot oil. Place right hand in finger bowl and let soak for a few minutes."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d20059dcbec811b582ff11e68d556cb377bcbf18133729ac84dd2bf5b90df750",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The performance guide for a manicure runs remove polish, file to length, prepare the finger bowl, then soak. The massage and base coat come later, so B, C and D put filing in the wrong place.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILIN-INSERV-006": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Beveling seals the free edge layers.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 6, page 104",
+          "quote": "Bevelling must be done after that. This seals the free edge layers. This helps in preventing water loss and damage"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e37b01e1f73351186200fe7c789b6121563b678f30358bb5c8e8436aad21e5e8",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Step 6 on page 104 says beveling after filing seals the free edge layers and helps prevent water loss and damage. Length is set earlier by cutting and filing, and the passage gives no thinning or ridge smoothing purpose.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILIN-INSERV-007": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The plate is damp to avoid scratches and the knife flat to avoid cutting the cuticle.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Step-by-step manicure, step 12, page 106",
+          "quote": "be damp so that the nail plate is not scratched. The knife should also be kept flat to avoid cutting the cuticle."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "890cf54ca5c0214ec44e4f4a65823c6c794a8aa6d76e43fd99ceefdf2b82ba42",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Step 12 says the plate must be damp so it is not scratched and the knife flat so the cuticle is not cut. Every other option breaks at least one of the two conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILIN-INSERV-008": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Filing is done from the corners to the center.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task V-TECS 92, Evaluation, question 3",
+          "quote": "Why should filing be done from corners to the center of the nail"
+        },
+        {
+          "claim": "Filing this way avoids splitting.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task V-TECS 92, Evaluation, answer 3",
+          "quote": "Filing with the growth of the nails avoids splitting"
+        },
+        {
+          "claim": "Filing back and forth can weaken nails.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails",
+          "edition": "American Academy of Dermatology, How to trim your nails",
+          "locator": "Smooth uneven or rough edges",
+          "quote": "filing back and forth can weaken your nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f34e28169377a98c1d8bfb1546400d6dd547e0c6255edb1808dd2c6bb7afc8a2",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The guide's own question and answer 3 give corners to center and say it avoids splitting. The academy page says filing back and forth can weaken nails, which rules out B. Filing outward or toward the cuticle is not the taught direction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937",
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/how-to-trim-nails": "067d3d834395ba9e8e3b2ac41697ed3fbb966e0ea7fd0ae7e0b0f1a445b3249d"
+      }
+    },
+    "NAILIN-INSERV-009": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "A round nail starts as a square, then the edges are rounded.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Round, How to File, page 110",
+          "quote": "To get the round shape, file the side walls straight out to make a square"
+        },
+        {
+          "claim": "The edges are then rounded into a curved shape.",
+          "url": "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf",
+          "edition": "PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE",
+          "locator": "Nail Shapes, The Round, How to File, page 110",
+          "quote": "round out the edges with moderate angles into a nice curved shape"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6d944a73e2c7d1f1a5a874cddd699a1fd09b033b24cb6487d2ca946bd2923e00",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The Round, page 110, says to file the side walls straight out to make a square and then round the edges. Oval, pointed and squoval are not the starting form in that method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://cbseacademic.nic.in/web_material/Curriculum21/publication/srsec/807-beauty-wellness_ClassXI.pdf": "d2d6bf02b30d7f204c4866a0bbac3dd43dc19e125afdfa7e2a5df0b9c829fa1d"
+      }
+    },
+    "NAILIN-INSERV-010": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "The active ingredient of nail hardeners is up to 5 percent formaldehyde, and hardeners can cause allergic contact dermatitis (ACD).",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Nail hardeners",
+          "quote": "Nail hardeners are another potential cause of ACD and distant dermatitis (Mestach and Goossens, 2016). The active ingredient in nail hardeners is up to 5% formaldehyde."
+        },
+        {
+          "claim": "ACD means allergic contact dermatitis.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Paronychia",
+          "quote": "is an irritant or, less often, allergic contact dermatitis (ACD"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8ae2e133d5ccc1bfececbf0e92ee27b4c90410d7c7eab7f0e2f40bcf2093dd36",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The Nail hardeners section says the active ingredient is up to 5 percent formaldehyde and names hardeners as a cause of allergic contact dermatitis, an abbreviation expanded under Paronychia. Nitrocellulose is a film former, and calcium and keratin are not named as the active agent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILIN-INSERV-011": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Nitrocellulose is the most used primary film-forming polymer.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "de Paula AC and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025, PMC11991789 version 1",
+          "locator": "Section 1, Introduction",
+          "quote": "it is still the most used primary film-forming polymer in nail polish formulations"
+        },
+        {
+          "claim": "Dibutyl phthalate is used as a plasticizer.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "de Paula AC and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025, PMC11991789 version 1",
+          "locator": "Section 1, Introduction",
+          "quote": "dibutyl phthalate (DBP) used as a plasticizer"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff6ba8ffdb207c4b8eb49d0dad7f0c3d91075bd1fe1d564b1818a1d7a128a3f0",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The introduction to the polish review calls nitrocellulose the most used primary film-forming polymer and dibutyl phthalate a plasticizer. Toluene and isopropyl alcohol are volatile liquids that evaporate, so they cannot be the film.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt": "ebe698807d2ced631935c26e7d41a4304683ced20207a53f34472df71b73f6b0"
+      }
+    },
+    "NAILIN-INSERV-012": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Solvents are about 70 percent of nail polish.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt",
+          "edition": "de Paula AC and others, Nail Polishes: A Review on Composition, Presence of Toxic Components, and Inadequate Labeling, Dermatol Res Pract 2025, PMC11991789 version 1",
+          "locator": "Section 3.1, Nail Polish Composition",
+          "quote": "Nail polishes are basically made up of film-forming polymers (∼15%), thermoplastic resins (∼7%), plasticizers (∼7%), solvents (∼70%), pigments (< 1), and suspending agents (∼1%)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e0dc705a3e7cf7068a12e24730b2245713836ee301f77b895404ba0d09cad7f4",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 3.1 gives solvents about 70 percent, film formers about 15, plasticizers about 7 and pigments under 1. The explanation repeats those figures correctly, and no other option comes near the solvent share.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11991789.1/PMC11991789.1.txt": "ebe698807d2ced631935c26e7d41a4304683ced20207a53f34472df71b73f6b0"
+      }
+    },
+    "NAILIN-INSERV-013": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Cuticle removers contain potassium hydroxide or sodium hydroxide.",
+          "url": "https://medlineplus.gov/ency/article/002695.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Cuticle remover poisoning",
+          "locator": "Poisonous Ingredient; Where Found",
+          "quote": "The ingredients in cuticle remover that can be harmful are: Potassium hydroxide Sodium hydroxide Where Found Various cuticle removers contain these ingredients"
+        },
+        {
+          "claim": "Eyes are flushed with water for at least 15 minutes.",
+          "url": "https://medlineplus.gov/ency/article/002695.htm",
+          "edition": "NIH National Library of Medicine, MedlinePlus Medical Encyclopedia, Cuticle remover poisoning",
+          "locator": "Home Care",
+          "quote": "If the chemical is on the skin or in the eyes, flush with lots of water for at least 15 minutes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e41eada636c65e1a4136a4cce94c14a749c115e8ec2068176b0f4298116b76c3",
+        "reviewer": "reader-nailtech-in",
+        "reason": "MedlinePlus lists potassium hydroxide and sodium hydroxide as cuticle remover ingredients and says various removers contain them. It gives the 15 minute flush for eyes. Peroxide, acetone and formaldehyde are not on that list.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://medlineplus.gov/ency/article/002695.htm": "19de3f46ce4dba2de03ff6ef85be77cff2c02ff060d67f21230c37c97d128d0f"
+      }
+    },
+    "NAILIN-INSERV-014": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Waste that absorbed product is sealed in a container before the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), updated March 2007",
+          "locator": "Best Shop Practices, To Minimize Inhalation, page 2",
+          "quote": "Place all waste that has absorbed product, such as paper towels, gauze, cotton, or other absorbent material, in a sealed container"
+        },
+        {
+          "claim": "This is done before disposal in the trash.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), updated March 2007",
+          "locator": "Best Shop Practices Checklist for Workers",
+          "quote": "Place waste soaked with product in a sealed container before disposing of it in the trash container"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c779a6c615f601d59dc90ae633c18bbbba49a65c4fcfd2caa81d9b3e332b49c9",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Page 2 of the EPA guide puts cotton and similar waste that absorbed product in a sealed container before the trash, and the worker checklist repeats it. Drying on a tray would release vapor, and rinsing or disinfectant is not the instruction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILIN-INENH-001": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "LED lamps cure faster because their spectrum is narrower.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Gel polish (ultraviolet light-curable nail lacquer)",
+          "quote": "LED lamps accomplish photocuring more quickly because they emit a narrower spectrum of light"
+        },
+        {
+          "claim": "Gel polish has photoinitiators cured with a UV or LED lamp.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Gel polish (ultraviolet light-curable nail lacquer)",
+          "quote": "Gel polish contains photoinitiators that are photocured with either a UV"
+        },
+        {
+          "claim": "Some gel polishes work with either lamp.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt",
+          "edition": "Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1",
+          "locator": "Gel polish (ultraviolet light-curable nail lacquer)",
+          "quote": "some are formulated to be used with either type of lamp"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2c18295410b9f1fde65bad657a625647d7ae7232792eaedf916c2eec087cdae4",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The gel polish section says LED lamps photocure more quickly because they emit a narrower spectrum, which rules out A. It says gel has photoinitiators under either lamp, which rules out C, and that curing is by light, not by drying a solvent. The explanation keeps the limit that only some gels suit both lamps.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt": "bc1bf720b307dc81d46902360882379a31caece2e8aec837d5673a43914105a9"
+      }
+    },
+    "NAILIN-CHM-019": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Traces of water on a surface start cyanoacrylate polymerization.",
+          "url": "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers",
+          "edition": "OpenStax, Organic Chemistry (2023)",
+          "locator": "Section 31.1, anionic polymerization and super glue",
+          "quote": "Trace amounts of water or bases on the surface of an object are sufficient to initiate polymerization of the cyanoacrylate and bind articles together."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "975948786d49f0b7675d5f1374d5264a7a8d914dee40ca00967e86b716376d7c",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Section 31.1 says trace water or bases on a surface are enough to start cyanoacrylate polymerizing. The mechanism is anionic, so oxygen, lamp light and finger heat are not what sets it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/organic-chemistry/pages/31-1-chain-growth-polymers": "68457af8a3fdf774db72d30a438c4a9409d434f9183c9e0e97044846d011620e"
+      }
+    },
+    "NAILIN-INENH-002": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Liquid MMA does not bond well without heavy filing, which may damage plate and bed.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), updated March 2007",
+          "locator": "Factsheet on Liquid Methyl Methacrylate (MMA) Monomer, page v",
+          "quote": "Liquid MMA monomer does not bond well to the natural nail without heavy filing with coarse abrasives, which may cause damage to the nail plate and bed"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b3ffb0a99cce33ee030bc66fe5564812b70028a66b240c649427a46e5c87597b",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The EPA factsheet on page v says liquid MMA does not bond well without heavy filing with coarse abrasives, which may damage the plate and bed. The passage gives no reason based on setting speed, shrinkage or a lamp.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    },
+    "NAILIN-INENH-003": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "One nail is tried first and the wait is 7 days.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "apply the powders to just one nail at first"
+        },
+        {
+          "claim": "The wait is 7 days.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "Then wait 7 days. What you do next depends on what happens."
+        },
+        {
+          "claim": "With no reaction, the rest of the nails can be done.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure",
+          "edition": "American Academy of Dermatology, Dip powder manicure: 5 tips to keep your nails healthy",
+          "locator": "Get one dip nail your first time",
+          "quote": "No skin reaction after 7 days: Go ahead, get a dip powder manicure on the rest of your nails"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6812e32bc933a240269ffdf3fcb34812d0d788c6a13bdcd44cb56d90fee626cc",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The academy page tells clients to try the powders on one nail, wait 7 days, and go ahead with the rest if there is no skin reaction. One or two days is too short under that advice and 30 days is not in it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/dip-powder-manicure": "2cdbb3eaad4878860866445792dac1c61ec67124e12b2eb40712bc10d36e91d1"
+      }
+    },
+    "NAILIN-CON-011": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Artificial nails need touch-ups every 2 to 3 weeks as the nail grows.",
+          "url": "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage",
+          "edition": "American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage",
+          "locator": "Introduction",
+          "quote": "you’ll need touch-ups every 2 to 3 weeks to fill in the gaps that appear as your nails grow"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "385664eb710aad9e195f5aa72f51eca8e20335c903453c042c42d1a00e63bb3f",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The academy's introduction says touch-ups are needed every 2 to 3 weeks to fill the gaps as nails grow. The other intervals do not overlap with that range.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage": "d153dc7509cf89f10108ee7beded6829f7e63945a96aef82d9de4069c7e79d80"
+      }
+    },
+    "NAILIN-INENH-004": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Wrinkles are smoothed with a rubber pusher moistened with polish remover.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task V-TECS 91, Performance Guide, step 8",
+          "quote": "Smooth wrinkles or bubbles from nail edge with rubber cuticle pusher moistened with nail polish remover"
+        },
+        {
+          "claim": "The patch dries completely afterwards.",
+          "url": "https://files.eric.ed.gov/fulltext/ED264398.pdf",
+          "edition": "South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398",
+          "locator": "Task V-TECS 91, Performance Guide, step 10",
+          "quote": "Let patch or patches dry completely"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c8ebd977e552bd72da3602c642b55c92f8273e2e2606505d07923ca023053ef3",
+        "reviewer": "reader-nailtech-in",
+        "reason": "Step 8 of the nail repair task smooths wrinkles or bubbles with a rubber cuticle pusher moistened with polish remover, and step 10 lets the patch dry completely. Bleach, water and oil are not used in that step.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://files.eric.ed.gov/fulltext/ED264398.pdf": "1803ed92bc421efdff074282220e765d5aefa218b535e507450d8e0acb326937"
+      }
+    },
+    "NAILIN-INENH-005": {
+      "author": "builder-nailtech-in",
+      "citations": [
+        {
+          "claim": "Benzoyl peroxide is a powder additive for artificial nails and an irritant in overexposure.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf",
+          "edition": "US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001), updated March 2007",
+          "locator": "Appendix, ingredients table, page ii, Benzoyl Peroxide",
+          "quote": "Benzoyl Peroxide Powder additive for Overexposure may cause irritation to eyes, skin, nose, mouth, artificial nailsA,B,E throat, and lungs, and skin rash2"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f9b673c948d5f6319acf0b17e1c7e8612e48e237e73f7b9dc8aa7d9ec5548f46",
+        "reviewer": "reader-nailtech-in",
+        "reason": "The ingredients table on page ii lists benzoyl peroxide as a powder additive for artificial nails, with irritation of eyes, skin and lungs on overexposure. The table does not give it for a liquid monomer, glue or remover.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.epa.gov/sites/default/files/2015-05/documents/nailsalonguide.pdf": "66c0850e18af067071e71f1ce99b8b41bfa6a86b023b253f6cefb5742497e739"
+      }
+    }
+  }
+}

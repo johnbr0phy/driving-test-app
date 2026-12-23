@@ -1,0 +1,915 @@
+[
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTORG-001",
+      "category": "utCblOrg",
+      "question": "How long does a Utah DBA registration last before it must be renewed?",
+      "optionA": "3 years",
+      "optionB": "1 year",
+      "optionC": "2 years",
+      "optionD": "5 years",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A DBA registration is effective for three years. It may be renewed starting 60 days before it expires.",
+      "sourceQuestionId": "CBLUT-UTORG-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTORG-002",
+      "category": "utCblOrg",
+      "question": "Two members put $80,000 and $20,000 into a Utah LLC. Its operating agreement is silent. How is a $10,000 distribution split?",
+      "optionA": "$8,000 and $2,000",
+      "optionB": "$5,000 and $5,000",
+      "optionC": "$6,500 and $3,500",
+      "optionD": "$10,000 and $0",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "With no other agreement, distributions before dissolution are shared equally among the members. Half of $10,000 is $5,000.",
+      "sourceQuestionId": "CBLUT-UTORG-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTORG-003",
+      "category": "utCblOrg",
+      "question": "A Utah corporation's annual report is late. When does that become grounds for administrative dissolution?",
+      "optionA": "After 30 days",
+      "optionB": "After 90 days",
+      "optionC": "After 60 days",
+      "optionD": "After 6 months",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The ground arises when the report is not delivered within 60 days after it is due. The six-month period applies to unpaid fees, taxes, interest or penalties.",
+      "sourceQuestionId": "CBLUT-UTORG-003"
+    }
+  },
+  {
+    "nationalId": "CBL-ORG-006",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-ORG-006",
+      "category": "utCblOrg",
+      "sourceQuestionId": "CBL-ORG-006",
+      "optionD": "Form 1120",
+      "explanation": "Form 8832 elects C corporation classification. Form 2553 elects S corporation classification."
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-001",
+      "category": "utCblLicense",
+      "question": "How much full-time paid construction experience must a Utah general building contractor applicant normally show?",
+      "optionA": "1 year",
+      "optionB": "3 years",
+      "optionC": "4 years",
+      "optionD": "2 years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The applicant needs two years of full-time paid experience in the construction industry. The three-year figure is elevator mechanic experience for an elevator contractor license.",
+      "sourceQuestionId": "CBLUT-UTLIC-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-002",
+      "category": "utCblLicense",
+      "question": "How many hours of continuing education must a Utah contractor complete in each two-year license term?",
+      "optionA": "6 hours",
+      "optionB": "3 hours",
+      "optionC": "12 hours",
+      "optionD": "16 hours",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A contractor completes six hours in each two-year term. The current rule asks for at least three of them in live classes.",
+      "sourceQuestionId": "CBLUT-UTLIC-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-003",
+      "category": "utCblLicense",
+      "question": "A Utah contractor's license qualifier quits. How soon must the company give the licensing division written notice?",
+      "optionA": "Within 30 days",
+      "optionB": "Within 10 days",
+      "optionC": "Within 45 days",
+      "optionD": "Within 60 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Written notice is due within 10 days after the qualifier leaves. The 60-day period is for naming a replacement.",
+      "sourceQuestionId": "CBLUT-UTLIC-003"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-004",
+      "category": "utCblLicense",
+      "question": "A Utah contractor reports its qualifier's departure on time. How long does the license last without a replacement?",
+      "optionA": "10 days",
+      "optionB": "30 days",
+      "optionC": "60 days",
+      "optionD": "45 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Once notice is given, the license stays in force for 60 days after the qualifier leaves. With no replacement by then, it is suspended.",
+      "sourceQuestionId": "CBLUT-UTLIC-004"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-005",
+      "category": "utCblLicense",
+      "question": "An unlicensed handyman adds a deck to a Utah home. To stay exempt, the total cost must be under:",
+      "optionA": "$1,000",
+      "optionB": "$3,000",
+      "optionC": "$5,000",
+      "optionD": "$7,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The small-job exemption covers work under $7,000, counting labor and materials. Above $3,000, the person must also have public liability insurance.",
+      "sourceQuestionId": "CBLUT-UTLIC-005"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-006",
+      "category": "utCblLicense",
+      "question": "At most, how many private homes may an unlicensed sole owner build on his Utah land in five years?",
+      "optionA": "3",
+      "optionB": "1",
+      "optionC": "2",
+      "optionD": "5",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The exemption allows no more than one residential structure a year and three in five years, for noncommercial, nonpublic use.",
+      "sourceQuestionId": "CBLUT-UTLIC-006"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-007",
+      "category": "utCblLicense",
+      "question": "Which commercial building may a Utah residential and small commercial contractor build?",
+      "optionA": "4 stories, 12,000 square feet",
+      "optionB": "3 stories, 20,000 square feet",
+      "optionC": "2 stories, 24,000 square feet",
+      "optionD": "1 story, 30,000 square feet",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "This license covers commercial buildings of up to three stories above ground and up to 20,000 square feet. A building must meet both limits.",
+      "sourceQuestionId": "CBLUT-UTLIC-007"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-008",
+      "category": "utCblLicense",
+      "question": "A Utah contractor sues for payment. It must prove it was licensed when the claim arose and when it:",
+      "optionA": "Finished the work",
+      "optionB": "Filed the lawsuit",
+      "optionC": "Entered the contract",
+      "optionD": "Submitted its bid",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "To collect in court for work that needs a license, the contractor must prove it was licensed at two times: when the contract was made and when the claim arose.",
+      "sourceQuestionId": "CBLUT-UTLIC-008"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-009",
+      "category": "utCblLicense",
+      "question": "A Utah contractor licensee's liability policy covers $1 million per incident. What is the lowest total coverage allowed?",
+      "optionA": "$1 million",
+      "optionB": "$3 million",
+      "optionC": "$5 million",
+      "optionD": "$2 million",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The rule requires at least $1,000,000 for each incident and $2,000,000 in total. The $3,000,000 total is for unlicensed people claiming the exemption for projects between $3,000 and $7,000.",
+      "sourceQuestionId": "CBLUT-UTLIC-009"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIC-010",
+      "category": "utCblLicense",
+      "question": "Which owners of a Utah contractor applicant must complete a criminal background check? Those holding at least:",
+      "optionA": "10% voting interest",
+      "optionB": "20% voting interest",
+      "optionC": "25% voting interest",
+      "optionD": "50% voting interest",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The qualifier and each individual with at least a 10% voting interest must complete the criminal background check.",
+      "sourceQuestionId": "CBLUT-UTLIC-010"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTEST-001",
+      "category": "utCblEstimate",
+      "question": "What bid security is normally the minimum on a $400,000 bid for Utah public construction?",
+      "optionA": "$8,000",
+      "optionB": "$20,000",
+      "optionC": "$40,000",
+      "optionD": "$80,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Bid security must be at least 5% of the bid, and 5% of $400,000 is $20,000.",
+      "sourceQuestionId": "CBLUT-UTEST-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-EST-011",
+      "category": "utCblEstimate",
+      "question": "A Utah contractor is told it is the preferred resident contractor on a state bid. How soon must it agree to match the low bid?",
+      "optionA": "Within 24 hours",
+      "optionB": "Within 72 hours",
+      "optionC": "Within 5 days",
+      "optionD": "Within 10 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "To win the contract, the preferred resident contractor must agree in writing to meet the low bid within 72 hours after it is notified. The state cannot sign with another bidder for that work until the 72 hours pass.",
+      "sourceQuestionId": "CBLUT-EST-011"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTEST-002",
+      "category": "utCblEstimate",
+      "question": "A job will cost $90,000. What bid price gives a 25% gross profit margin?",
+      "optionA": "$112,500",
+      "optionB": "$140,625",
+      "optionC": "$120,000",
+      "optionD": "$360,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Margin is a share of the price, so cost is 75% of it: $90,000 / 0.75 = $120,000. Adding 25% to cost gives $112,500, which is a markup.",
+      "sourceQuestionId": "CBLUT-UTEST-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTEST-003",
+      "category": "utCblEstimate",
+      "question": "A federal unit-price contract has the FAR estimated-quantity clause. The price can be adjusted once actual quantity varies by more than:",
+      "optionA": "3%",
+      "optionB": "5%",
+      "optionC": "10%",
+      "optionD": "15%",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "If the actual quantity is more than 15 percent above or below the estimate, either party may demand an equitable adjustment.",
+      "sourceQuestionId": "CBLUT-UTEST-003"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTEST-004",
+      "category": "utCblEstimate",
+      "question": "A carpenter earns $40 an hour, under the Social Security wage base. What is the hourly cost with employer FICA?",
+      "optionA": "$43.06",
+      "optionB": "$40.58",
+      "optionC": "$42.48",
+      "optionD": "$46.12",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "For 2026 the employer pays 6.2% Social Security tax and 1.45% Medicare tax, or 7.65%. $40 x 1.0765 = $43.06.",
+      "sourceQuestionId": "CBLUT-UTEST-004"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTEST-005",
+      "category": "utCblEstimate",
+      "question": "An unlicensed firm bids on a Utah federal-aid highway job. By when must it be licensed?",
+      "optionA": "Before bid opening",
+      "optionB": "Before starting construction",
+      "optionC": "Before contract award",
+      "optionD": "Before signing the contract",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Utah lets a contractor bid on a federal-aid highway project before it is licensed, as long as it is licensed before it starts construction. On other work that needs a license, bidding without a license or an exemption is unlawful.",
+      "sourceQuestionId": "CBLUT-UTEST-005"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTCON-001",
+      "category": "utCblContract",
+      "question": "On a Utah commercial contract, how much of each payment may an owner generally hold as retention, at most?",
+      "optionA": "10%",
+      "optionB": "15%",
+      "optionC": "5%",
+      "optionD": "20%",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Retention may not exceed 5% of the payment, and total retention may not exceed 5% of the construction price.",
+      "sourceQuestionId": "CBLUT-UTCON-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTCON-002",
+      "category": "utCblContract",
+      "question": "A Utah general contractor receives retention money on a commercial job. How soon must it pay each subcontractor's share?",
+      "optionA": "Within 15 days",
+      "optionB": "Within 30 days",
+      "optionC": "Within 45 days",
+      "optionD": "Within 10 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Subcontractors get their share within 10 days after the contractor receives any retention. The 45-day period is for the owner's release of retention.",
+      "sourceQuestionId": "CBLUT-UTCON-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTCON-003",
+      "category": "utCblContract",
+      "question": "How long after completion may a Utah owner sue the builder for breach if the contract sets no deadline?",
+      "optionA": "6 years",
+      "optionB": "2 years",
+      "optionC": "4 years",
+      "optionD": "9 years",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A contract or warranty action must start within six years after completion. The nine-year limit is for other kinds of claims against the builder.",
+      "sourceQuestionId": "CBLUT-UTCON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTCON-004",
+      "category": "utCblContract",
+      "question": "On a private Utah job, a contractor gets paid but pays its sub late without good cause. The subcontract is silent. What interest applies?",
+      "optionA": "1.5% a month",
+      "optionB": "1% a month",
+      "optionC": "2% a month",
+      "optionD": "3% a month",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "On a private job, a contractor that has been paid but pays its sub late without good cause owes interest of 1% a month on the amount due, unless the subcontract says otherwise. It also owes reasonable collection costs and attorney fees.",
+      "sourceQuestionId": "CBLUT-UTCON-004"
+    }
+  },
+  {
+    "nationalId": "CBL-CON-022",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-CON-022",
+      "category": "utCblContract",
+      "sourceQuestionId": "CBL-CON-022",
+      "question": "All parties agree that a new contractor replaces the original one, who is released. What is this?"
+    }
+  },
+  {
+    "nationalId": "CBL-CON-003",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-CON-003",
+      "category": "utCblContract",
+      "sourceQuestionId": "CBL-CON-003",
+      "explanation": "Quantum meruit is Latin for \"as much as one has deserved.\" It awards the reasonable value of services to prevent unjust enrichment."
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTPRJ-001",
+      "category": "utCblProject",
+      "question": "A Utah contractor gives notice before excavating. For how long is that notice valid?",
+      "optionA": "7 days",
+      "optionB": "10 days",
+      "optionC": "21 days",
+      "optionD": "14 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An excavation notice is valid for 21 days. It may be given no more than 14 days before digging begins.",
+      "sourceQuestionId": "CBLUT-UTPRJ-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTPRJ-002",
+      "category": "utCblProject",
+      "question": "Work starts on a Utah city project. How soon must a notice of commencement reach the state registry?",
+      "optionA": "Within 20 days",
+      "optionB": "Within 30 days",
+      "optionC": "Within 45 days",
+      "optionD": "Within 15 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "On a government project the notice of commencement is due no later than 15 days after physical work starts. The 20-day period is for a subcontractor's preliminary notice.",
+      "sourceQuestionId": "CBLUT-UTPRJ-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTPRJ-003",
+      "category": "utCblProject",
+      "question": "Under the standard FAR default clause, how soon must a construction contractor give written notice of a storm delay?",
+      "optionA": "Within 10 days",
+      "optionB": "Within 20 days",
+      "optionC": "Within 30 days",
+      "optionD": "Within 45 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The contractor must notify the contracting officer in writing within 10 days from the start of the delay, unless that period is extended.",
+      "sourceQuestionId": "CBLUT-UTPRJ-003"
+    }
+  },
+  {
+    "nationalId": "CBL-PRJ-003",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-PRJ-003",
+      "category": "utCblProject",
+      "sourceQuestionId": "CBL-PRJ-003",
+      "question": "Task A (3 days) comes before B (5) and C (2). D (4) follows C only. E (2) follows B and D. How long is the project?"
+    }
+  },
+  {
+    "nationalId": "CBL-PRJ-004",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-PRJ-004",
+      "category": "utCblProject",
+      "sourceQuestionId": "CBL-PRJ-004",
+      "question": "X (2 days) leads to Y (7 days) and W (3 days). Y and W both lead to Z. How much float does W have?"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLAB-001",
+      "category": "utCblLabor",
+      "question": "How soon after a new hire starts paid work must a Utah employer normally report the hire to the state?",
+      "optionA": "Within 3 days",
+      "optionB": "Within 20 days",
+      "optionC": "Within 10 days",
+      "optionD": "Within 15 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The report is due no later than 20 days after the date of hire. That date is when paid work is first performed.",
+      "sourceQuestionId": "CBLUT-UTLAB-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLAB-002",
+      "category": "utCblLabor",
+      "question": "A Utah contractor fires a laborer. When must it pay the final wages?",
+      "optionA": "Within 72 hours",
+      "optionB": "Within 10 days",
+      "optionC": "Within 24 hours",
+      "optionD": "On the next regular payday",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An employer that separates a worker must pay unpaid wages within 24 hours. The next regular payday applies to a worker with no fixed-term written contract who resigns.",
+      "sourceQuestionId": "CBLUT-UTLAB-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLAB-003",
+      "category": "utCblLabor",
+      "question": "For at least how long must a licensed Utah contractor keep copies of its workers' pay statements?",
+      "optionA": "1 year",
+      "optionB": "4 years",
+      "optionC": "6 years",
+      "optionD": "3 years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Contractor pay statements are kept for at least three years. The one-year period is for Utah's general records of hours worked and wages paid.",
+      "sourceQuestionId": "CBLUT-UTLAB-003"
+    }
+  },
+  {
+    "nationalId": "CBL-LAB-014",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-LAB-014",
+      "category": "utCblLabor",
+      "sourceQuestionId": "CBL-LAB-014",
+      "question": "For FMLA leave, 50 employees must work within what distance of the worker's site?",
+      "optionA": "50 miles",
+      "optionB": "75 miles",
+      "optionC": "100 miles",
+      "optionD": "25 miles",
+      "explanation": "An eligible employee works where the employer has 50 or more employees within 75 miles of the worksite."
+    }
+  },
+  {
+    "nationalId": "CBL-LAB-007",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-LAB-007",
+      "category": "utCblLabor",
+      "sourceQuestionId": "CBL-LAB-007"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-LAB-009",
+      "category": "utCblLabor",
+      "question": "A laborer is hired March 1, 2025, and leaves June 1, 2026. Until when must the employer keep Form I-9?",
+      "optionA": "June 1, 2027",
+      "optionB": "March 1, 2028",
+      "optionC": "March 1, 2029",
+      "optionD": "June 1, 2029",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Form I-9 must be kept for three years after hire or one year after employment ends, whichever is later. Three years after hire is March 1, 2028. One year after leaving is June 1, 2027, which is earlier.",
+      "sourceQuestionId": "CBLUT-LAB-009"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIEN-001",
+      "category": "utCblLien",
+      "question": "A subcontractor starts a private Utah job. To protect lien rights for all its work, it must file a preliminary notice within:",
+      "optionA": "20 days",
+      "optionB": "30 days",
+      "optionC": "45 days",
+      "optionD": "60 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The preliminary notice is due in the State Construction Registry within 20 days after the subcontractor starts work. A later notice does not cover work done before the fifth day after it is filed.",
+      "sourceQuestionId": "CBLUT-UTLIEN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIEN-002",
+      "category": "utCblLien",
+      "question": "A Utah owner files a notice of completion the day the job is finally complete. How long may the contractor wait to record a lien?",
+      "optionA": "30 days",
+      "optionB": "90 days",
+      "optionC": "60 days",
+      "optionD": "180 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "After a notice of completion is filed, the lien notice must be recorded within 90 days. With no notice of completion, the limit is 180 days after final completion.",
+      "sourceQuestionId": "CBLUT-UTLIEN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTLIEN-003",
+      "category": "utCblLien",
+      "question": "A Utah contractor files a construction lien. With no bankruptcy, how soon must it sue to enforce the lien?",
+      "optionA": "Within 60 days",
+      "optionB": "Within 90 days",
+      "optionC": "Within 180 days",
+      "optionD": "Within 120 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The enforcement action must be filed within 180 days after the notice of construction lien is filed.",
+      "sourceQuestionId": "CBLUT-UTLIEN-003"
+    }
+  },
+  {
+    "nationalId": "CBL-FIN-009",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-FIN-009",
+      "category": "utCblFinance",
+      "sourceQuestionId": "CBL-FIN-009"
+    }
+  },
+  {
+    "nationalId": "CBL-FIN-013",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-FIN-013",
+      "category": "utCblFinance",
+      "sourceQuestionId": "CBL-FIN-013"
+    }
+  },
+  {
+    "nationalId": "CBL-FIN-015",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-FIN-015",
+      "category": "utCblFinance",
+      "sourceQuestionId": "CBL-FIN-015",
+      "optionC": "$80,000"
+    }
+  },
+  {
+    "nationalId": "CBL-FIN-014",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-FIN-014",
+      "category": "utCblFinance",
+      "sourceQuestionId": "CBL-FIN-014",
+      "question": "Total assets are $450,000 and total liabilities are $200,000. What is the debt-to-equity ratio?",
+      "optionD": "1.8",
+      "explanation": "Equity is 450,000 - 200,000 = 250,000, and debt-to-equity is 200,000 / 250,000 = 0.8."
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTFIN-001",
+      "category": "utCblFinance",
+      "question": "Net credit sales are $1,200,000. Receivables were $120,000 at the start of the year and $180,000 at the end. What is receivables turnover?",
+      "optionA": "4 times",
+      "optionB": "6.7 times",
+      "optionC": "10 times",
+      "optionD": "8 times",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Average receivables are ($120,000 + $180,000) / 2 = $150,000, and $1,200,000 / $150,000 = 8.",
+      "sourceQuestionId": "CBLUT-UTFIN-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTFIN-002",
+      "category": "utCblFinance",
+      "question": "A Utah owner knowingly and wrongfully withholds retention on a commercial job. What extra monthly charge does it owe?",
+      "optionA": "2%",
+      "optionB": "0.5%",
+      "optionC": "1%",
+      "optionD": "1.5%",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The charge is 2% a month on the amount improperly withheld, on top of any interest otherwise due.",
+      "sourceQuestionId": "CBLUT-UTFIN-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTRSK-001",
+      "category": "utCblRisk",
+      "question": "Utah requires a payment bond on a private commercial building contract once the price exceeds:",
+      "optionA": "$100,000",
+      "optionB": "$50,000",
+      "optionC": "$150,000",
+      "optionD": "$250,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The owner must get a payment bond before awarding an original commercial contract over $50,000. The bond equals the contract price.",
+      "sourceQuestionId": "CBLUT-UTRSK-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTRSK-002",
+      "category": "utCblRisk",
+      "question": "An injured Utah worker loses workers' compensation claims if the employer or the state is not told of the injury within:",
+      "optionA": "30 days",
+      "optionB": "60 days",
+      "optionC": "180 days",
+      "optionD": "90 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "An employee who gives no notice within 180 days after the injury is barred from claiming benefits. Occupational hearing loss has its own time limit.",
+      "sourceQuestionId": "CBLUT-UTRSK-002"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTRSK-003",
+      "category": "utCblRisk",
+      "question": "Utah workers' compensation pays no wage benefits for the first three days after an injury unless total disability lasts more than:",
+      "optionA": "21 days",
+      "optionB": "28 days",
+      "optionC": "42 days",
+      "optionD": "14 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "If temporary total disability lasts more than 14 days, the first three days are paid as well. Medical costs are payable from the start.",
+      "sourceQuestionId": "CBLUT-UTRSK-003"
+    }
+  },
+  {
+    "nationalId": "CBL-RSK-002",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-RSK-002",
+      "category": "utCblRisk",
+      "sourceQuestionId": "CBL-RSK-002"
+    }
+  },
+  {
+    "nationalId": "CBL-RSK-011",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-RSK-011",
+      "category": "utCblRisk",
+      "sourceQuestionId": "CBL-RSK-011",
+      "optionA": "Inland marine",
+      "optionC": "General liability",
+      "optionD": "Commercial property"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTTAX-001",
+      "category": "utCblTax",
+      "question": "A Utah employer pays state withholding quarterly. When is tax withheld from January through March wages due?",
+      "optionA": "April 30",
+      "optionB": "March 31",
+      "optionC": "April 15",
+      "optionD": "May 15",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Quarterly payments are due by the last day of April, July, October and January for the preceding calendar quarter.",
+      "sourceQuestionId": "CBLUT-UTTAX-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTTAX-002",
+      "category": "utCblTax",
+      "question": "A Utah contractor buys lumber and builds a city library at cost-plus. For sales tax, who is the consumer of the lumber?",
+      "optionA": "The city",
+      "optionB": "The contractor",
+      "optionC": "The lumber yard",
+      "optionD": "No one, public work is exempt",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The contractor who turns materials into real property is their consumer under any contract type, even when the job is for a government.",
+      "sourceQuestionId": "CBLUT-UTTAX-002"
+    }
+  },
+  {
+    "nationalId": "CBL-TAX-018",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-TAX-018",
+      "category": "utCblTax",
+      "sourceQuestionId": "CBL-TAX-018",
+      "question": "An employer builds up $100,000 of employment taxes in one day. When is the deposit due?",
+      "optionB": "By the 15th of the next month",
+      "optionC": "Within three business days",
+      "optionD": "By the following Wednesday",
+      "explanation": "At $100,000 or more in one day, the deposit is due by the next business day for monthly and semiweekly depositors alike."
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-TAX-006",
+      "category": "utCblTax",
+      "question": "A firm gets the maximum state unemployment credit. What 2026 FUTA tax does it owe on a worker paid $30,000?",
+      "optionA": "$180",
+      "optionB": "$42",
+      "optionC": "$378",
+      "optionD": "$420",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "FUTA applies to only the first $7,000 paid to each employee. With the maximum credit the rate is 0.6%, so the tax is $7,000 x 0.006 = $42. Applying 0.6% to all $30,000 gives $180.",
+      "sourceQuestionId": "CBLUT-TAX-006"
+    }
+  },
+  {
+    "nationalId": "CBL-TAX-014",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-TAX-014",
+      "category": "utCblTax",
+      "sourceQuestionId": "CBL-TAX-014",
+      "question": "A subcontractor will not give its taxpayer ID number for a reportable payment. What backup withholding rate applies?"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTSAF-001",
+      "category": "utCblSafety",
+      "question": "A Utah worker is seriously injured on site but survives. How soon must the employer notify the state safety division?",
+      "optionA": "Within 24 hours",
+      "optionB": "Within 3 days",
+      "optionC": "Within 8 hours",
+      "optionD": "Within 7 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Utah law requires notice within eight hours of a work-related death and of any disabling, serious or significant injury.",
+      "sourceQuestionId": "CBLUT-UTSAF-001"
+    }
+  },
+  {
+    "item": {
+      "type": "CONTRLAW",
+      "state": "UT",
+      "questionId": "CBLUT-UTSAF-002",
+      "category": "utCblSafety",
+      "question": "Paint marks show a buried Utah line but not its diameter. How far from each side of the mark does the tolerance zone reach?",
+      "optionA": "6 inches",
+      "optionB": "12 inches",
+      "optionC": "18 inches",
+      "optionD": "24 inches",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The tolerance zone reaches 24 inches from the outside edge of the mark on each side. When the diameter is marked, half of it is added to the 24 inches.",
+      "sourceQuestionId": "CBLUT-UTSAF-002"
+    }
+  },
+  {
+    "nationalId": "CBL-SAF-003",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-SAF-003",
+      "category": "utCblSafety",
+      "sourceQuestionId": "CBL-SAF-003",
+      "question": "How soon after learning of a recordable injury must an employer enter it on the OSHA 300 Log?",
+      "optionD": "14 calendar days",
+      "explanation": "Each recordable injury or illness goes on the 300 Log and the 301 Incident Report within seven calendar days of learning of it."
+    }
+  },
+  {
+    "nationalId": "CBL-SAF-005",
+    "overrides": {
+      "state": "UT",
+      "questionId": "CBLUT-SAF-005",
+      "category": "utCblSafety",
+      "sourceQuestionId": "CBL-SAF-005",
+      "question": "An extension ladder has a working length of 20 feet. How far out should its base be?"
+    }
+  }
+]

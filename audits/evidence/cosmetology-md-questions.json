@@ -146,13 +146,20 @@
           "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
           "locator": "How to read a registration number",
           "quote": "you have a supplemental distributor product. These products have the same chemical composition and efficacy as primary products."
+        },
+        {
+          "claim": "Distributor products are sold under other names and are matched to a list by the first two parts of the number.",
+          "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+          "edition": "US EPA, Selected EPA-Registered Disinfectants, page read 2026-12-22",
+          "locator": "How to read a registration number",
+          "quote": "These are sold under different names by different companies and with different logos. Supplemental distributer products are not included in the lists. For example, if EPA Reg. No. 12345-12 is identified on the lists, you can buy EPA Reg. No. 12345-12-2567 and know you’re getting an equivalent product."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "3b51bcdfd80c4e1bd4a1e90e0a314969e1701f09999bfdc96720770d287707b3",
+        "revision": "b17c9fc46e7f41ed215506834c79ae9036f9301de5c5e54f909324ef510bf17c",
         "reviewer": "reader-cosmetology-md",
-        "reason": "EPA states the third part of the registration number is the supplemental distributor's company number and the first two are the primary registration. Nothing in the number codes a batch, a list or a year. The page's 12345-12-2567 example supports matching by the first two parts.",
+        "reason": "EPA's section How to Read Registration Numbers uses the stem's own example, 1234-12-123, and says the third part identifies the supplemental distributor's EPA company number. The page ties no part of the number to a batch, a renewal year or a pathogen list; lists are checked with the first two parts, as its 12345-12-2567 example shows. Same composition, sale under different names, and matching by the first two parts are all stated in the quoted passages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1540,22 +1547,29 @@
           "claim": "Elasticity is stretching and regaining shape without breaking.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, Steps in a Hair Analysis",
+          "locator": "Unit V, The Hair and Scalp, Steps in a Hair Analysis",
           "quote": "Will the hair stretch and regain its shape without breaking?"
         },
         {
-          "claim": "Wet hair should stretch as much as 50% of its natural length.",
+          "claim": "The text's figure: wet hair should stretch as much as 50% of its natural length, varying from head to head.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, Steps in a Hair Analysis",
-          "quote": "hair should stretch as much as 50% of its natural length when it is wet."
+          "locator": "Unit V, The Hair and Scalp, Steps in a Hair Analysis",
+          "quote": "This will vary from head to head, but hair should stretch as much as 50% of its natural length when it is wet."
+        },
+        {
+          "claim": "A 2015 review gives a different figure, 30% without damage for wet virgin hair.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt",
+          "edition": "Gavazzoni Dias MFR, Hair Cosmetics: An Overview, Int J Trichology 2015;7(1):2-15, PMC4387693 version 1",
+          "locator": "Hair damage, first paragraph",
+          "quote": "When wet, virgin hair can be stretched by 30% of their original length without damage"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "349b383f60e9f2d0b36ff947f09668366487992fdfbd6785ec636a1cb85f3dfd",
+        "revision": "117f3d0de7fca21987825faf186bf5bb369f1e278405b6b290c7d53b208965e6",
         "reviewer": "reader-cosmetology-md",
-        "reason": "The New Jersey hair analysis steps say wet hair should stretch as much as 50% of its natural length. 20, 80 and 100 percent are not that figure. The stretch and return definition is in the same step.",
+        "reason": "Step 2 of Steps in a Hair Analysis in Wasserman's The Related Science of Cosmetology (August 1972) reads that stretch varies from head to head but wet hair should stretch as much as 50% of its natural length. The stem asks for that book's figure by title, so 20%, 80% and 100% are excluded by its text. The explanation is open that figures differ, and the 2015 review does say wet virgin hair can be stretched by 30% without damage. The percentage is quoted, not calculated.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1565,7 +1579,8 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930"
+        "https://files.eric.ed.gov/fulltext/ED072245.pdf": "815df52fec5e6e8e4d763d7de0ffab5996886c9bdf69f5e49964b162a141f930",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC4387693.1/PMC4387693.1.txt": "adcb22049b92f8e29e59f1da4d6517bc7e2608f6ef1d98417d633215691d8eca"
       }
     },
     "COSMOMD-CON-013": {
@@ -1575,36 +1590,36 @@
           "claim": "Texture is judged as coarse, fine or medium.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, Steps in a Hair Analysis",
+          "locator": "Unit V, The Hair and Scalp, Steps in a Hair Analysis",
           "quote": "Is hair, coarse, fine, or medium?"
         },
         {
           "claim": "Density is the number of hairs per square inch of scalp.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, Steps in a Hair Analysis",
+          "locator": "Unit V, The Hair and Scalp, Steps in a Hair Analysis",
           "quote": "Density refers to the number of hairs which exist per square inch of scalp."
         },
         {
           "claim": "Porosity is how the hair absorbs liquid.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, Steps in a Hair Analysis",
+          "locator": "Unit V, The Hair and Scalp, Steps in a Hair Analysis",
           "quote": "Does the hair absorb a normal amount of liquid"
         },
         {
           "claim": "Hair is analyzed by texture, elasticity, porosity and density.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VI, Hair, summary",
+          "locator": "Unit V, The Hair and Scalp, summary",
           "quote": "Hair is analyzed by judging its texture, elasticity, porosity, and density."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1eeafd603dc7098137a4dfae5c197e05b2b9c4640d450b96b26a324982714514",
+        "revision": "3800c24c1ca79924caf42a4439a9044d7a5c15cca5ac0a7d5cb66dffb3fc03ab",
         "reviewer": "reader-cosmetology-md",
-        "reason": "The hair analysis steps judge texture as coarse, fine or medium. Hairs per square inch is density and liquid uptake is porosity in the same list. Curl is not among the four judgments, texture, elasticity, porosity and density.",
+        "reason": "Step 1 of the book's hair analysis is texture, asked as coarse, fine or medium. Step 4 defines density as hairs per square inch of scalp and step 3 judges porosity by the liquid absorbed, so those two options name other steps. Straight, wavy or curly is everyday use of the word texture, but the stem limits it to a hair analysis, and the chapter summary lists only texture, elasticity, porosity and density, which also supports the closing sentence about the four judgments.",
         "math": "none",
         "official": true,
         "question": true,
@@ -2202,6 +2217,34 @@
       "author": "builder-cosmetology-md",
       "citations": [
         {
+          "claim": "Oxygen breaking the bonds of melanin is oxidation.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Chemistry of Tints and Bleaches, introduction",
+          "quote": "Our old friend oxidation takes over. Oxygen is used to break the bonds of the color pigment (melanin)"
+        },
+        {
+          "claim": "Hydrogen peroxide is the oxidizing agent in lighteners.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Chemistry of Tints and Bleaches, Bleaches",
+          "quote": "the most commonly used oxidizing agent in professional beauty work is hydrogen peroxide. Peroxide is a major ingredient in all professional commercial bleaches."
+        },
+        {
+          "claim": "A developer oxidizes the hair.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VIII, Chemistry of Tints and Bleaches, Glossary",
+          "quote": "a product which helps to oxidize hair"
+        },
+        {
+          "claim": "The developer is hydrogen peroxide.",
+          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
+          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
+          "locator": "Unit VII, The Chemistry of Hair Products, volume of peroxide",
+          "quote": "solution of hydrogen peroxide as a developer for hair"
+        },
+        {
           "claim": "Adding oxygen is oxidation. Adding hydrogen is reduction.",
           "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
@@ -2214,20 +2257,13 @@
           "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
           "locator": "Unit VII, The Chemistry of Hair Products, How Cold Wave Solutions Work",
           "quote": "free hydrogen atoms will break up the sulfur bonds. (This process, you will remember, is called reduction.)"
-        },
-        {
-          "claim": "The neutralizer releases oxygen and the bonds re-form.",
-          "url": "https://files.eric.ed.gov/fulltext/ED072245.pdf",
-          "edition": "New Jersey Department of Education, Division of Vocational Education, Related Science: Cosmetology (1972), ERIC ED072245",
-          "locator": "Unit VII, The Chemistry of Hair Products, How Cold Wave Solutions Work, summary",
-          "quote": "The neutralizer, which releases free oxygen, removes the hydrogen from the hair; new sulfur bonds form"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "85994aa12a64e88190c3faf5e51279691f25902ccafcd8f05e11f7f5bd62d7fa",
+        "revision": "97f1d20b2f413f0353b270f70179e15aaadba5c9832dd2db620392c565219910",
         "reviewer": "reader-cosmetology-md",
-        "reason": "The New Jersey text calls adding oxygen oxidation, describes peroxide as the oxidizing developer for tints, and has the neutralizer pull hydrogen out to rebuild sulfur bonds. Reduction is the waving lotion step; neutralization is a step name and emulsification a physical mix.",
+        "reason": "Unit VIII of the 1972 text says oxidation takes over and oxygen breaks the bonds of melanin, and names hydrogen peroxide as the usual oxidizing agent in bleaches; its glossary defines developer as a product that helps to oxidize hair. Reduction is the opposite case, hydrogen breaking bonds, which the text gives for cold wave solution. Neutralization is an acid with a base, or the perm neutralizer step, which the text itself describes as oxidation, and emulsification mixes oil and water without changing pigment. Each explanation sentence matches a quoted passage.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3442,18 +3478,18 @@
           "quote": "plan to avoid hair removal by waxing, laser skin treatments, and dermabrasion (surgical smoothing of the skin) while you are taking isotretinoin and for 6 months after your treatment."
         },
         {
-          "claim": "Skin can thin and lift when waxed if the client uses certain medications or products.",
-          "url": "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf",
-          "edition": "California Board of Barbering and Cosmetology, Waxing Safety Tips, revised 04/25",
-          "locator": "Waxing Safety Tips, After the service",
-          "quote": "Some skin layers can thin and possibly lift off when waxed, especially if you recently received another service or use skin care products or medications described in this brochure."
+          "claim": "The reason is a higher risk of scars from waxing and the other listed treatments.",
+          "url": "https://medlineplus.gov/druginfo/meds/a681043.html",
+          "edition": "NIH National Library of Medicine, MedlinePlus Drug Information, Isotretinoin, page read 2026-12-22",
+          "locator": "Isotretinoin, special precautions",
+          "quote": "Isotretinoin increases the risk that you will develop scars from these treatments."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "d703ec443fd92b72257be72ae7924f16b1a89fb4894c6b1f88fa285b62a337f7",
+        "revision": "4150f02ffc3898ef2077e49085f96e8f70de83bd404f05d07fd147e1c3f96545",
         "reviewer": "reader-cosmetology-md",
-        "reason": "MedlinePlus says to avoid waxing while taking isotretinoin and for 6 months after, and the dermatology academy also uses six months. The shorter options end too early and 12 months is not advised. Thinning and lifting of skin is in the California brochure.",
+        "reason": "Read the MedlinePlus isotretinoin page around the passage: under special precautions it tells patients to plan to avoid waxing while taking the drug and for 6 months after treatment, then gives the scarring risk as the reason, which is both clauses of the explanation. The two AAD waxing pages in the source list give the same six months, so the unsourced stem still has one standard figure. At 1 or 3 months the client is inside the advised period, and no source read asks for 12 months. The passage also says to ask a doctor when waxing is safe, which does not supply a shorter figure.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3463,8 +3499,7 @@
       },
       "verified_on": "2026-12-22",
       "documents": {
-        "https://medlineplus.gov/druginfo/meds/a681043.html": "0bd19afe969170e22814266b0167ee3bf0bf419d60b8ccd22f5ea687c9ef8e13",
-        "https://www.barbercosmo.ca.gov/forms_pubs/publications/waxing_safety.pdf": "64834b4b5baa5fea2f4521a7f75deac57896a4634f0855b01f56b42f17a16263"
+        "https://medlineplus.gov/druginfo/meds/a681043.html": "0bd19afe969170e22814266b0167ee3bf0bf419d60b8ccd22f5ea687c9ef8e13"
       }
     },
     "COSMOMD-SKN-009": {
@@ -3506,18 +3541,25 @@
       "author": "builder-cosmetology-md",
       "citations": [
         {
-          "claim": "Retinol products and prescription retinoids are avoided two to five days before a facial wax.",
+          "claim": "Retinol products and prescription retinoid creams are avoided two to five days before a facial wax, to avoid removing skin with the hair.",
           "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
           "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
           "locator": "Avoid retinoid creams before waxing",
           "quote": "Avoid using over-the-counter skin care products containing retinol and prescription retinoids two to five days prior to waxing your face to avoid removing skin along with your hair."
+        },
+        {
+          "claim": "Isotretinoin is different: no waxing if it was taken in the last six months.",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-wax",
+          "edition": "American Academy of Dermatology, Hair removal: How to wax, page read 2026-12-22",
+          "locator": "How to wax, opening paragraph",
+          "quote": "don’t wax if you have taken isotretinoin in the last six months."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "00b8f67af802831e9c3deb72c80dacdb72396ef54557bebc498a88259cd6a329",
+        "revision": "84de4330e5c07b72ced6e3bc21f890abd929825a65832dfe039d79bfa7c0dc3e",
         "reviewer": "reader-cosmetology-md",
-        "reason": "The Academy's waxing page gives two to five days before waxing the face for retinol products and prescription retinoids, to avoid taking skin with the hair. The other three ranges do not match it.",
+        "reason": "The AAD How to wax page, under the tip Avoid retinoid creams before waxing, says to avoid retinol products and prescription retinoids two to five days before waxing the face so skin is not removed with the hair. The stem names the Academy, so longer waits from other bodies do not make 7 to 10 days or 2 to 4 weeks right, and 12 to 24 hours falls short of the range. The Academy's other hair removal page only says not to wax while applying tretinoin and gives no rival figure. The six months for isotretinoin is in the page's opening paragraph.",
         "math": "none",
         "official": true,
         "question": true,

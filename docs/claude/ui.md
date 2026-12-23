@@ -18,9 +18,9 @@ State exam dashboards and results inherit their registered family tiger unless t
 
 On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title.
 
-C grades the opening question normally. Its single "Keep going" button opens the full dashboard. A saved attempt, right or wrong, earns the green free `FirstQuestionStep` at the head of the list. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
+D (and C before it) grades the opening question normally. Its single "Keep going" button opens the full dashboard. A saved attempt, right or wrong, earns the green free `FirstQuestionStep` at the head of the list. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
 
-While that opening answer is the learner's only progress, both exam dashboards omit the Google and email card. The same `justStarted` flag sets `data-first-answer-only` so `SiteHeader` shows a small Sign in link back to this exam. Refreshing keeps this view. Further practice brings back the usual save card on return. A, legacy B, checkout retries and the in-practice prompt keep their existing behavior.
+Guests always get the Google and email save card at the top of both exam dashboards, also when the opening answer is their only progress. C hid it behind a small header link; D brought it back (Dec 22 2026, John).
 
 ### Stageshow demos
 

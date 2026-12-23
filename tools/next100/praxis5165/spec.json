@@ -1,0 +1,260 @@
+{
+  "id": "praxis5165",
+  "stateCode": "PRAXIS5165",
+  "idBase": "auto",
+  "slug": "/praxis-mathematics-5165",
+  "landingPath": "/praxis-mathematics-5165-practice-test",
+  "bankFile": "data/praxis-mathematics-5165-questions.json",
+  "sourcesDir": "tools/next100/praxis5165",
+  "name": "Praxis Mathematics 5165 Practice Test",
+  "shortName": "Praxis Math 5165",
+  "examLabel": "Praxis Mathematics (5165)",
+  "fullName": "ETS Praxis Mathematics (5165)",
+  "questionIdPrefix": "PRAXIS5165-",
+  "icon": "book",
+  "passPct": null,
+  "blueprintComment": "ETS Praxis Mathematics (5165) Study Companion, pp. 3 and 4. Number and Quantity 10%, Algebra 20%, Functions 20%, Calculus 10%, Geometry 20%, Statistics and Probability 20%. Each 50-question test assigns 5, 10, 10, 5, 10 and 10 questions respectively. ETS sets aside approximately one quarter of its exam for teaching tasks. Practice includes student work in all six areas.",
+  "categories": [
+    {
+      "key": "praxis5165Number",
+      "label": "Number and Quantity",
+      "perTest": 5,
+      "segment": "NUM"
+    },
+    {
+      "key": "praxis5165Algebra",
+      "label": "Algebra",
+      "perTest": 10,
+      "segment": "ALG"
+    },
+    {
+      "key": "praxis5165Functions",
+      "label": "Functions",
+      "perTest": 10,
+      "segment": "FUN"
+    },
+    {
+      "key": "praxis5165Calculus",
+      "label": "Calculus",
+      "perTest": 5,
+      "segment": "CAL"
+    },
+    {
+      "key": "praxis5165Geometry",
+      "label": "Geometry",
+      "perTest": 10,
+      "segment": "GEO"
+    },
+    {
+      "key": "praxis5165Statistics",
+      "label": "Statistics and Probability",
+      "perTest": 10,
+      "segment": "STA"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Number, Quantity and Algebra",
+      "categories": [
+        "praxis5165Number",
+        "praxis5165Algebra"
+      ]
+    },
+    {
+      "name": "Functions and Calculus",
+      "categories": [
+        "praxis5165Functions",
+        "praxis5165Calculus"
+      ]
+    },
+    {
+      "name": "Geometry",
+      "categories": [
+        "praxis5165Geometry"
+      ]
+    },
+    {
+      "name": "Statistics and Probability",
+      "categories": [
+        "praxis5165Statistics"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Praxis 5165 results and review missed questions",
+    "trainingSub": "Solve a problem, then see why a tempting alternative goes wrong.",
+    "testsHeading": "Practice tests · 50 questions each",
+    "heroSubs": [
+      "Start with Number, Quantity and Algebra, the first of four sets.",
+      "Try a student's method and find the first step that changes the result.",
+      "Use a mixed test to check what you remember across six math topics.",
+      "Revisit missed questions and work through the calculation again.",
+      "You've finished all four sets and tests. Rework a missed problem without looking at the answer."
+    ],
+    "sourceLine": "Original single-answer questions based on the six content areas in the ETS Praxis Mathematics (5165) Study Companion."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 289,
+    "saturation": 15,
+    "lightness": 15,
+    "comment": "Praxis Mathematics 5165, deep plum"
+  },
+  "mascot": "praxis",
+  "catalog": {
+    "blurb": "Practice Praxis 5165 by solving math problems and spotting errors in student work.",
+    "org": "Educational Testing Service (ETS)",
+    "group": "US teacher certification exams",
+    "aliases": "praxis 5165 ets 5165 praxis5165 praxis mathematics 5165 praxis math 5165",
+    "searchCases": [
+      [
+        "praxis 5165",
+        "US"
+      ],
+      [
+        "ets 5165",
+        "US"
+      ],
+      [
+        "praxis mathematics 5165",
+        "US"
+      ],
+      [
+        "praxis math 5165",
+        "US"
+      ]
+    ],
+    "related": [
+      "praxis",
+      "praxis5001",
+      "praxisplt"
+    ]
+  },
+  "shareCard": {
+    "description": "Practice all six Praxis Mathematics 5165 content areas with worked examples and classroom questions."
+  },
+  "facts": {
+    "answer": "Praxis Mathematics (5165) tests the mathematics needed to teach at the secondary level. ETS allows 180 minutes for 66 questions. About a quarter apply mathematics to teaching tasks. Tigertest offers four shorter practice tests with single-answer questions.",
+    "rows": [
+      {
+        "label": "Format",
+        "value": "Computer delivered"
+      },
+      {
+        "label": "Questions",
+        "value": "66"
+      },
+      {
+        "label": "Time",
+        "value": "180 minutes"
+      },
+      {
+        "label": "Calculator",
+        "value": "On-screen graphing calculator"
+      },
+      {
+        "label": "Passing score",
+        "value": "Set by the licensing agency"
+      }
+    ],
+    "basedOn": "ETS Praxis Mathematics (5165) Study Companion, test overview and content topics.",
+    "source": {
+      "name": "ETS Praxis Mathematics (5165) Study Companion",
+      "url": "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5165.pdf"
+    }
+  },
+  "landing": {
+    "title": "Free Praxis Mathematics 5165 Practice Test 2026",
+    "metaDescription": "Practice for Praxis Mathematics 5165 with 200 original questions, worked answers and four shorter tests across the six secondary math topics.",
+    "description": "Prepare for the secondary mathematics teaching exam with worked problems, classroom scenarios and four 50-question practice tests.",
+    "keywords": "Praxis Mathematics 5165, Praxis math practice test, ETS 5165, secondary math teacher certification",
+    "currency": "USD",
+    "subtitle": "Solve secondary mathematics problems and evaluate student work across all six exam areas. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions with worked solutions",
+      "Four focused training sets",
+      "Four 50-question practice tests",
+      "Teaching tasks and student misconceptions",
+      "Review of missed questions"
+    ],
+    "howTrain": "Focus on one area, such as functions or geometry. Try the problem and compare your method with the worked explanation.",
+    "howTest": "Take a 50-question mix in the proportions below. The ETS test has 66 questions and includes formats such as numeric entry. These shorter tests use one correct choice per question.",
+    "blueprintHeading": "What does Praxis Mathematics 5165 cover?",
+    "blueprintIntro": "ETS groups the content into six areas. These are approximate shares of the exam. Each practice test follows these proportions.",
+    "contentAreas": [
+      {
+        "name": "Number and Quantity",
+        "weight": "10%"
+      },
+      {
+        "name": "Algebra",
+        "weight": "20%"
+      },
+      {
+        "name": "Functions",
+        "weight": "20%"
+      },
+      {
+        "name": "Calculus",
+        "weight": "10%"
+      },
+      {
+        "name": "Geometry",
+        "weight": "20%"
+      },
+      {
+        "name": "Statistics and Probability",
+        "weight": "20%"
+      }
+    ],
+    "studyHeading": "How to study for Praxis Mathematics",
+    "studyTips": [
+      {
+        "title": "Check a solution in the original equation",
+        "body": "Substitute a candidate value before accepting it. A denominator of zero or a sign change can rule out a result that looked valid halfway through."
+      },
+      {
+        "title": "Connect a graph to its rule",
+        "body": "Mark intercepts and turning points before comparing formulas. For a rate problem, label the units on both axes."
+      },
+      {
+        "title": "Read a student's method",
+        "body": "Separate a calculation slip from a mistaken rule. Try a small example that shows exactly where the reasoning breaks down."
+      },
+      {
+        "title": "Name the population",
+        "body": "Before computing a probability, write down which outcomes count in the denominator. In a study, decide who the sample represents."
+      }
+    ],
+    "faqHeading": "Praxis Mathematics 5165 questions",
+    "faqs": [
+      {
+        "q": "Who takes Praxis 5165?",
+        "a": "ETS designed this exam for people preparing to teach mathematics at the secondary level. Confirm the test code your licensing agency requires."
+      },
+      {
+        "q": "How long is the exam?",
+        "a": "ETS lists 180 minutes for 66 questions. Each Tigertest mixed test is a shorter set of 50 questions."
+      },
+      {
+        "q": "Can I use a calculator?",
+        "a": "ETS provides an on-screen graphing calculator for the computer-delivered exam. You can use your own graphing calculator as you practice here."
+      },
+      {
+        "q": "How much of the exam focuses on teaching?",
+        "a": "About 25% applies math to teaching scenarios or instructional tasks. You may need to evaluate a student's method or choose an example that illustrates a concept."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "The qualifying score depends on the licensing agency. A raw score here cannot predict the scaled score ETS will report."
+      },
+      {
+        "q": "Do the practice tests use every official question format?",
+        "a": "Each practice question has four choices and one correct answer. Use the ETS study materials to practice numeric entry and questions that require more than one answer."
+      }
+    ],
+    "ctaHeading": "Try a Praxis Mathematics question",
+    "ctaText": "Choose a topic and check your reasoning against the worked answer."
+  }
+}

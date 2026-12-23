@@ -74,7 +74,7 @@ function resultAt(raw, number = 1) {
 test('all NCLEX goal choices describe practice targets and disclose the limitation', () => {
   state = emptyState();
   const html = render(DashboardV2, { exam: NCLEX });
-  for (const goal of NCLEX.goalChoices) assert.match(html, new RegExp(`${goal}% practice score target`));
+  for (const goal of NCLEX.goalChoices) assert.match(NCLEX.goalNotes[goal], new RegExp(`${goal}% practice score target`));
   assert.match(html, limitation);
   assert.doesNotMatch(html, unsupported);
   assert.equal(NCLEX.defaultGoal, 70);

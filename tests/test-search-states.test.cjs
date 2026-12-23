@@ -2,7 +2,7 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { searchAllTests } = require("../lib/testSearch.ts");
-const { EXAM_VARIANTS } = require("../lib/exams.ts");
+const { EXAM_VARIANTS, getExamById } = require("../lib/exams.ts");
 
 const hrefs = (q) => searchAllTests(q, "US").hits.map((h) => h.href);
 
@@ -47,6 +47,30 @@ test("Texas personal lines searches open the dedicated license exam", () => {
     assert.equal(hrefs(query)[0], "/txpersonal/dashboard");
   }
   assert.deepEqual(hrefs("Texas property and casualty"), ["/property-casualty-insurance/tx/dashboard"]);
+});
+
+test("adjuster searches keep the Texas and Florida tests and never open an agent exam", () => {
+  for (const q of ["texas adjuster", "tx adjuster", "texas insurance adjuster", "texas all lines adjuster", "texas claims adjuster exam", "property and casualty adjuster texas"]) {
+    assert.equal(hrefs(q)[0], "/texas-adjuster/dashboard", q);
+  }
+  for (const q of ["florida adjuster", "fl adjuster", "florida insurance adjuster license", "florida 6-20 adjuster", "florida all lines adjuster exam", "florida claims adjuster"]) {
+    assert.equal(hrefs(q)[0], getExamById("fladjuster").slug + "/dashboard", q);
+  }
+  for (const q of ["claims adjuster", "wyoming insurance adjuster", "wy claims adjuster", "wyoming property and casualty adjuster"]) {
+    assert.equal(hrefs(q)[0], "/adjuster/dashboard", q);
+  }
+  for (const q of ["public adjuster", "california public insurance adjuster"]) assert.equal(hrefs(q)[0], "/public-adjuster/dashboard", q);
+  assert.ok(!EXAM_VARIANTS.some((v) => v.variantOf === "adjuster" && ["TX", "FL"].includes(v.jurisdiction.code)));
+});
+
+test("title insurance searches open the title agent exam, never the other insurance exams", () => {
+  for (const q of ["title insurance", "ohio title insurance", "florida title insurance agent exam", "nj title producer", "wyoming title agent license"]) {
+    const found = hrefs(q);
+    assert.match(found[0], /^\/title-insurance-agent\/(?:[a-z]{2}\/)?dashboard$/, q);
+    assert.ok(!found.some((h) => /^\/(?:life-health|property-casualty)-insurance\//.test(h)), `${q}: ${found.join(", ")}`);
+  }
+  // The agent exams keep their own searches.
+  assert.deepEqual(hrefs("Ohio property and casualty insurance"), ["/property-casualty-insurance/oh/dashboard"]);
 });
 
 test("texas life finds both life exams while the name is being typed", () => {
@@ -122,4 +146,24 @@ test("a whole state name or its code beside a word still finds the state version
 test("vendor IT certifications are worldwide, not US-only", () => {
   const { regionOfTest } = require("../lib/region.ts");
   for (const id of ["genaileader", "kcna", "ccna", "az900"]) assert.equal(regionOfTest(id), "GLOBAL", id);
+});
+
+test("a contractor search opens the family, except in California, which has its own CSLB test", () => {
+  for (const q of ["california contractor law and business", "ca contractor business and law", "california contractor license", "california business and law", "cslb law"]) {
+    assert.equal(hrefs(q)[0], "/california-contractor-law/dashboard", q);
+  }
+  for (const q of ["california general contractor exam", "california contractor"]) {
+    const keys = searchAllTests(q, "US").hits.map((h) => h.key);
+    assert.ok(keys.some((k) => k === "cslblaw" || k === "cslbb"), `${q}: ${keys.join(", ")}`);
+    assert.ok(!keys.includes("contractorlaw-ca"), q);
+  }
+  assert.equal(hrefs("contractor business and law")[0], "/contractor-business-law/dashboard");
+  // A state with no version yet, or its version once it has one: never another state's test.
+  for (const q of ["florida contractor business and finance", "georgia contractor license", "nevada contractor business and law"]) {
+    const found = hrefs(q);
+    assert.equal(found.length, 1, q);
+    assert.match(found[0], /^\/contractor-business-law\/(?:[a-z]{2}\/)?dashboard$/, q);
+  }
+  // Trade contractor exams keep their own searches.
+  assert.ok(searchAllTests("electrical contractor license florida", "US").hits.every((h) => h.key !== "contractorlaw"));
 });

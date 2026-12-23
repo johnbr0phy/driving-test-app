@@ -84,15 +84,15 @@
     },
     "COSMOMN-INF-033": {
       "mistakes": {
-        "1": "Thinks the exception ends with each client.",
-        "2": "Applies the one-day life of mixed disinfectant to the bottle.",
-        "3": "Thinks being the only user removes the label duty for good."
+        "1": "The exception is thought to end with each client, as a single-use item does.",
+        "2": "The limit is thought to be a full day, like a daily disinfectant change, and not the work shift.",
+        "3": "Being the only user is thought to remove the label duty for as long as any product is left."
       },
       "defence": "",
-      "revision": "14e754f07563f52a16f07e048d45c11faf3a31fe573116ee4b3335fae7d858e8",
+      "revision": "0b2559e553b9242487b2bbbd9d9e40b7fed14a591b214ef078b08f0b29740bbd",
       "novice": "knowledge",
-      "rule": "Must know the OSHA portable container exemption limit is the work shift.",
-      "pick": 1,
+      "rule": "Must know OSHA's portable-container exemption is limited to the work shift; one service, 24 hours and until empty all sound like reasonable limits, and the strictest choice is not the answer.",
+      "pick": 2,
       "why": "S"
     },
     "COSMOMN-SAF-001": {
@@ -188,16 +188,16 @@
     },
     "COSMOMN-SAF-008": {
       "mistakes": {
-        "1": "Guesses a round small cutoff for trace ingredients.",
-        "2": "Uses the 5 percent cutoff known from other product rules.",
-        "3": "Thinks anything under a tenth of the product is minor."
+        "1": "The low-level cutoff is remembered as a small number but placed one step too high.",
+        "2": "Any ingredient making up a twentieth of the product or less is assumed to be minor enough to list freely.",
+        "3": "Only the main ingredients are thought to need ordering, so everything up to a tenth counts as minor."
       },
-      "defence": "All four numbers are reasonable cutoffs and nothing in the stem favors 1. It is a recalled federal threshold.",
-      "revision": "489f55e2ec0e33f4fd61481cdf912dd04843799116ea77111a00702bc46f0e9e",
+      "defence": "",
+      "revision": "7423a39ca91dc8fdce4e048e6e5e7577e1529116ab09186a84f9c368d19d6e7f",
       "novice": "knowledge",
-      "rule": "Must know the 1 percent labeling threshold.",
-      "pick": 0,
-      "why": "K"
+      "rule": "Must know the cosmetic labeling threshold of 1 percent for any-order listing; 2, 5 and 10 percent are all plausible cutoffs.",
+      "pick": 1,
+      "why": "G"
     },
     "COSMOMN-SAF-009": {
       "mistakes": {
@@ -1345,16 +1345,16 @@
     },
     "COSMOMN-GEN-004": {
       "mistakes": {
-        "1": "Thinks nail work stops at the feet.",
-        "2": "Thinks calluses need a medical license.",
-        "3": "Thinks paraffin counts as waxing."
+        "1": "Leg massage is thought to lie outside basic nail practice until the technician takes a separate massage course.",
+        "2": "A signed consent form is thought to be what permits touching beyond the feet.",
+        "3": "Work on the skin of the legs is thought to belong only to estheticians, so one must oversee it."
       },
-      "defence": "",
-      "revision": "a07480fd438d0cfe824c8411c0006234e41150ade0fc5505677ada67a042814e",
+      "defence": "The options-only reader picked this from the shape of the choices, but each option is a believable legal condition and the stem's own words point to massage training as much as to nail service. Choosing safely takes knowing that Minnesota's scope rule ties lower-leg massage to another nail practice and sets no training, consent or supervision condition.",
+      "revision": "6e03fcf92baf3059307e5c1f770d650a1d06e5b2fd3e39a67665ec10b7f7570f",
       "novice": "knowledge",
-      "rule": "Must know Minnesota nail scope excludes leg waxing, which needs hair or skin licensing; a beginner could guess from 'nail technician' that hair removal is outside, since massage, paraffin and calluses are all pedicure care.",
-      "pick": 2,
-      "why": "G"
+      "rule": "Must know that Minnesota's nail scope allows lower-leg massage only as part of a nail service; written consent, extra training and supervision are equally believable conditions to a novice.",
+      "pick": 0,
+      "why": "S"
     },
     "COSMOMN-LIC-001": {
       "mistakes": {
@@ -1384,15 +1384,15 @@
     },
     "COSMOMN-LIC-003": {
       "mistakes": {
-        "0": "Confuses a short grace period with the renewal limit.",
-        "1": "Assumes half a year.",
-        "2": "Assumes a one-year limit as in many states."
+        "0": "Renewal without exams is thought to be only a short one-month grace period.",
+        "1": "The six-month renewal cutoff for a salon license is applied to an individual's license.",
+        "2": "The one-year age limit on exam results is mistaken for the time an expired license can still be renewed."
       },
       "defence": "",
-      "revision": "a4e1334752d6c2b497722b09dfbe34f35ae51d0fcd8282b94c3cf942a6fe182a",
+      "revision": "8627eb3551e20cd3596e1f874e2afb69956d60c3de9052f148aabdc0ab690ec8",
       "novice": "knowledge",
-      "rule": "Must know Minnesota's late renewal window.",
-      "pick": 0,
+      "rule": "Must know Minnesota's lapse cutoff before retesting is required; 30 days, six months, one year and three years are all plausible grace periods and the stem points to none.",
+      "pick": 1,
       "why": "G"
     },
     "COSMOMN-LIC-004": {
@@ -1410,14 +1410,14 @@
     },
     "COSMOMN-LIC-005": {
       "mistakes": {
-        "0": "Assumes an urgent notice of a few days.",
-        "2": "Mixes up the notice with other business-day limits.",
-        "3": "Mixes up the notice with the time to replace the manager."
+        "0": "A manager vacancy is treated as an emergency that must be reported almost at once.",
+        "2": "The owner is thought to have about a calendar month to report the resignation.",
+        "3": "The notice deadline is confused with the longer period allowed for registering a replacement manager."
       },
-      "defence": "A new manager has 60 days, so a longer notice also seems likely. The notice limit is a recalled Minnesota figure.",
+      "defence": "The options-only reader tagged this pick as a guess. All four choices are ordinary reporting periods in the same wording, so picking ten business days reliably takes knowledge of the Minnesota rule on a change of designated manager.",
       "revision": "1b58f042e34904b393f5030280923e9a5dccb3a2b2fd6f010126b2ed5b35aeda",
       "novice": "knowledge",
-      "rule": "Must know the Minnesota deadline for reporting a designated manager change.",
+      "rule": "Must know the board's notice deadline for a designated manager change; three, ten, twenty and thirty business days are all ordinary reporting windows.",
       "pick": 1,
       "why": "G"
     },
@@ -1826,15 +1826,15 @@
     },
     "COSMOMN-CON-003": {
       "mistakes": {
-        "0": "Uses the 20 percent stretch of dry hair.",
-        "2": "Uses a third instead of half.",
-        "3": "Thinks wet hair can double its length."
+        "0": "The 20 percent stretch of dry hair is applied to a wet strand, giving about 7 inches.",
+        "2": "Wet hair is thought to stretch by only about a third of its length.",
+        "3": "Healthy wet hair is thought to stretch to double its length and still return."
       },
-      "defence": "A guesser must still know that wet hair stretches by half, and 8 inches looks just as likely. The limit is not in the stem.",
+      "defence": "",
       "revision": "c8253a12eeba03fc39ca6366601b9c8fefeebcf2f29ae2bd8097e66d83d52451",
       "novice": "knowledge",
-      "rule": "One has to know that normal wet hair stretches up to 50 percent of its length (6 to 9 inches); 7, 8 and 9 inches all look plausible without that figure.",
-      "pick": 1,
+      "rule": "Must know wet hair with normal elasticity stretches up to about 50 percent and then do the arithmetic (6 to 9 inches); 7, 8 and 12 inches give no clue.",
+      "pick": 3,
       "why": "G"
     },
     "COSMOMN-PSH-002": {
@@ -2294,15 +2294,15 @@
     },
     "COSMOMN-PSK-001": {
       "mistakes": {
-        "0": "Recalls the color seen with loss of pigment.",
-        "2": "Recalls the yellow seen with a yeast rash.",
-        "3": "Confuses it with Pseudomonas or ringworm."
+        "0": "The bluish light of the lamp itself, or the blue-white glow of depigmented skin, is taken for the glow of acne bacteria.",
+        "2": "The bacteria are expected to glow the color of pus or sebum.",
+        "3": "The green glow of Pseudomonas or some scalp ringworm is assumed to be the glow of any skin germ."
       },
       "defence": "",
       "revision": "71630b563e94224412b7bcb627a5a9c869f7aa0e541b3ab0aea6ec624cafcdcb",
       "novice": "knowledge",
-      "rule": "Must know acne bacteria fluoresce orange-red under a Wood's lamp.",
-      "pick": 0,
+      "rule": "Must know that follicular acne bacteria fluoresce orange-red under a Wood's lamp; the other colors are just as believable glows.",
+      "pick": 3,
       "why": "G"
     },
     "COSMOMN-PSK-002": {

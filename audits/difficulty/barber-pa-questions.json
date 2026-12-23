@@ -279,15 +279,15 @@
     },
     "BARBERPA-SAFE-012": {
       "mistakes": {
-        "1": "Thinks a mild dilution is enough for skin-contact tools",
-        "2": "Thinks half strength is the usual dilution",
-        "3": "Thinks pure alcohol must be the strongest germ killer"
+        "1": "The candidate thinks a weak alcohol mix is enough because even a little alcohol kills germs, when the usual disinfecting strength is much higher.",
+        "2": "The candidate thinks alcohol is cut half and half with water for disinfecting, knowing it is diluted but not the usual proportion.",
+        "3": "The candidate thinks undiluted alcohol is the strongest germ killer, when it coagulates surface proteins too fast to penetrate and works less well than a water mix."
       },
-      "defence": "",
-      "revision": "3e736df69ec3a353314ce4b2f6c5c37a9a89a8cd7cd0869362c2dfbf82bc4d9e",
+      "defence": "The options are four bare figures and nothing in the stem points to one. Dropping the extremes still leaves 50 against 70, so the choice needs the learned working strength; the options-only reader marked the pick as a guess and the novice reader marked it as knowledge.",
+      "revision": "229dfe91afcd46bd66bfd7815bc221f8af60273364f6879e12fc78336338adb1",
       "novice": "knowledge",
-      "rule": "One must know the alcohol strength specified for electrodes; 70 percent is a popular guess but the wording does not give it.",
-      "pick": 1,
+      "rule": "One has to know the usual disinfecting strength is about 70 percent; test-wise elimination of 30 and 100 still leaves 50 against 70. The figure is familiar from drugstore rubbing alcohol labels, but the stem and option order do not reveal it.",
+      "pick": 0,
       "why": "G"
     },
     "BARBERPA-SAFE-013": {
@@ -1098,16 +1098,16 @@
     },
     "BARBERPA-CHEM-003": {
       "mistakes": {
-        "0": "Mixes hydrogen bonds, which re-form each time hair dries, with disulfide bonds",
-        "2": "Thinks the relaxer seals the hair against lotion",
-        "3": "Thinks the hair stays alkaline for good"
+        "0": "The candidate thinks the weak side bonds that water and heat break are the ones a relaxer destroys, when hydrogen bonds re-form each time the hair dries.",
+        "2": "The candidate thinks the relaxer seals the cuticle against waving lotion, when a strong alkali swells and lifts it.",
+        "3": "The candidate thinks the very high pH of the relaxer stays in the hair for good, when an acid-balanced shampoo brings it back down."
       },
-      "defence": "All four name a real property of hair that a relaxer affects for a time. One must know which change is permanent.",
+      "defence": "All four options have the same 'Its X cannot Y' form, and two of them name bonds that cannot re-form, so wording alone leaves at least disulfide against hydrogen. Choosing needs the knowledge that a wave depends on re-forming disulfide bonds and that hydroxide removes them permanently, which is also the rule the novice reader named.",
       "revision": "92c0deab9a5bfa497640fc7ee824ad6b0d5a3a56f39b05ec7d619c93e8da56d5",
       "novice": "knowledge",
-      "rule": "One has to know that hydroxide relaxers permanently convert disulfide bonds (lanthionization), so a perm has no disulfide bonds to break and re-form; pH, hydrogen bonds and cuticle absorption all sound plausible to a beginner.",
+      "rule": "One has to know that hydroxide relaxers permanently convert disulfide bonds (lanthionization), so there are none left to re-form in a perm; hydrogen bonds still re-form with drying, and the pH and cuticle choices cannot be ruled out from the wording.",
       "pick": 1,
-      "why": "K"
+      "why": "S"
     },
     "BARBERPA-CHEM-004": {
       "mistakes": {

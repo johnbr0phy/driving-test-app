@@ -4,8 +4,9 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { isInternalEmail } from '@/lib/internal';
 import { regionFromCountry } from '@/lib/region';
 import { isBotRequest } from '@/lib/botUserAgent';
+import { createOnce } from '@/lib/server/createOnce';
 import { landingKey, normalizeLanding } from '@/lib/funnelLanding';
-import { DASHBOARD_LAYOUT_DOC, isDashboardGroup, isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
+import { dashboardLayoutDoc, isDashboardGroup, isLayoutCohort, isLayoutGroup, LANDING_ACTIVITY_DOC, LANDING_LAYOUT_DOC, LANDING_RETURNS_DOC, LAYOUT_RETURNS } from '@/lib/landingLayoutTest';
 import { CONSENT_COOKIE } from '@/lib/privacyRegion';
 
 // Visitor funnel aggregate (see lib/funnel.ts). One counter per step, total
@@ -26,7 +27,7 @@ export async function POST(request: NextRequest) {
     if (step === 'layout_completed') {
       if (!isDashboardGroup(body.layout)) return NextResponse.json({ ok: false }, { status: 400 });
       if (request.cookies.get(CONSENT_COOKIE)?.value !== 'denied') {
-        await getAdminDb().doc(DASHBOARD_LAYOUT_DOC).set({
+        await getAdminDb().doc(dashboardLayoutDoc(body.layout)).set({
           groups: { [body.layout]: { completed: FieldValue.increment(1) } },
         }, { merge: true });
       }
@@ -74,7 +75,7 @@ export async function POST(request: NextRequest) {
           // For A/C the exposure, volume and return cohorts all start together.
           const days = layoutOnly && body.returns === true && isLayoutCohort(body.cohort, Date.now(), 1)
             ? { days: { [body.cohort]: { [body.layout]: { shown: inc } } } } : {};
-          await db.doc(DASHBOARD_LAYOUT_DOC).set({ ...original, ...days }, { merge: true });
+          await db.doc(dashboardLayoutDoc(body.layout)).set({ ...original, ...days }, { merge: true });
         } else if (layoutOnly && body.activity === true) {
           // Both denominators advance together. Old clients still contribute to the original one.
           const batch = db.batch();
@@ -144,15 +145,16 @@ export async function POST(request: NextRequest) {
         // whose first visit predates it (or was made signed in).
         const source = typeof body.source === 'string' && VISIT_SOURCES.has(body.source) ? body.source : null;
         const landing = typeof body.landing === 'string' && /^\/[\w\-/.]{0,119}$/.test(body.landing) ? body.landing : null;
-        await db.doc(`signupOrigins/${signupUid}`).create({
+        // False when already recorded: the aggregate still counted.
+        await createOnce(db, db.doc(`signupOrigins/${signupUid}`), {
           origin: triedFirst ? 'tried' : 'cold',
           at: new Date().toISOString(),
           ...(source && { source }),
           ...(landing && { landing }),
           ...(/^[A-Z]{2}$/.test(ipCountry) && { country: ipCountry }),
         });
-      } catch {
-        // Already recorded: the aggregate still counted.
+      } catch (error) {
+        console.error('Error recording signup origin:', error);
       }
     }
 
@@ -175,7 +177,7 @@ async function trackReturn(request: NextRequest, body: Record<string, unknown>) 
   try {
     const counts: Record<string, FieldValue> = {};
     for (const w of back) counts[w.key] = FieldValue.increment(1);
-    const target = isDashboardGroup(body.layout) ? DASHBOARD_LAYOUT_DOC : LANDING_RETURNS_DOC;
+    const target = isDashboardGroup(body.layout) ? dashboardLayoutDoc(body.layout) : LANDING_RETURNS_DOC;
     await getAdminDb().doc(target).set({ days: { [body.cohort]: { [body.layout]: counts } } }, { merge: true });
   } catch (error) {
     console.error('Error tracking landing return:', error);

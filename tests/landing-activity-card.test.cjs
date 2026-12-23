@@ -42,16 +42,18 @@ test("the same screen filter applies to early results and later activity", t => 
   assert.match(text, /Premium buyers 1 \(1\.00%\) 2 \(0\.50%\) -0\.50 pp/);
 });
 
-test("A/C shows finished sets per enrolled browser without pooling old A/B traffic", () => {
+test("A/D shows finished sets per enrolled browser without pooling old A/B or A/C traffic", () => {
   const report = { groups: {
     a_mobile: { shown: 999, completed: 998 },
-    start_mobile: { shown: 40, completed: 6 },
-    c_mobile: { shown: 10, completed: 3 },
-    c_desktop: { shown: 30, completed: 7 },
+    start_mobile: { shown: 999, completed: 998 },
+    c_mobile: { shown: 999, completed: 998 },
+    start2_mobile: { shown: 40, completed: 6 },
+    d_mobile: { shown: 10, completed: 3 },
+    d_desktop: { shown: 30, completed: 7 },
   } };
   const text = renderToStaticMarkup(React.createElement(LandingLayoutCard, {report, hybrid: true}))
     .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-  assert.match(text, /C minus A/);
+  assert.match(text, /D minus A/);
   assert.match(text, /Finished a practice set 6 \(15\.0%\) 10 \(25\.0%\) \+10\.0 pp/);
   assert.doesNotMatch(text, /999|NaN|Infinity/);
 });

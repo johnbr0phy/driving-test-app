@@ -1,0 +1,788 @@
+{
+  "author": "builder-titleagent-pa",
+  "novice": "novice-reader-titleagent-pa",
+  "choices": "options-reader-titleagent-pa",
+  "reviewer": "subject-reviewer-titleagent-pa",
+  "items": {
+    "TIAPA-LAW-001": {
+      "mistakes": {
+        "1": "The candidate mixes up the insurance floor with the $100,000 minimum surety bond.",
+        "2": "The candidate takes the $150,000 minimum fidelity bond for the errors and omissions figure.",
+        "3": "The candidate gives the $500,000 aggregate limit instead of the per-claim limit."
+      },
+      "defence": "All four figures come from the same section, so only knowing which requirement each belongs to picks out $250,000.",
+      "revision": "f8c24f112fecc3c6939276982ed61ef134de2c2e995f7a97ae1f23aee5325a96",
+      "novice": "knowledge",
+      "rule": "Must know the minimum per-claim E&O limit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAPA-LAW-002": {
+      "mistakes": {
+        "0": "The candidate applies the 24-hour rule for title agents who are not attorneys.",
+        "2": "The candidate thinks attorneys get a half reduction from the ordinary 24 hours.",
+        "3": "The candidate thinks legal education credit fully replaces the insurance requirement."
+      },
+      "defence": "The stem hints at a reduction, but full relief and a half reduction both fit that hint; the three-hour figure has to be known.",
+      "revision": "9b000084d57327c5c6ca01b6eb5803f51044e7e7b53fc074b45b9341a138fbca",
+      "novice": "knowledge",
+      "rule": "Must know the reduced title credit requirement for attorneys current on CLE; \"None\" is a tempting guess.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAPA-LAW-003": {
+      "mistakes": {
+        "0": "The candidate thinks reporting starts only once guilt is established.",
+        "1": "The candidate has the right trigger but assumes a shorter ten-day deadline.",
+        "3": "The candidate thinks criminal history is only asked about on the renewal application."
+      },
+      "defence": "Waiting for a conviction or renewal seems reasonable, so the candidate must know both the trigger and the period.",
+      "revision": "c69f742f208d4b8ffbb09b318d85204dda2e4dfa9d1a66d2555bd15318871a66",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania trigger (charge or conviction) and the 30-day deadline; the dates and triggers are all plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAPA-LAW-004": {
+      "mistakes": {
+        "0": "The candidate treats a rate filing like a short notice filing with a ten-day wait.",
+        "1": "The candidate adds the possible 30-day extension to the basic waiting period.",
+        "2": "The candidate confuses the wait with the ninety days given to the industry when the rate law first took effect."
+      },
+      "defence": "Each figure is an ordinary regulatory waiting period; 60 days is even the period after an extension, so the base rule must be known.",
+      "revision": "12277857e95b243273d9c91b63d9f845392841b9d934945f78e563de17fd3805",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day waiting period for title rate filings.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-LAW-005": {
+      "mistakes": {
+        "1": "The candidate remembers that the charge must relate to production cost and misses the separate floor.",
+        "2": "The candidate thinks a report, being less than a policy, may be charged at half the minimum rate.",
+        "3": "The candidate confuses crediting the report charge to the premium with issuing the report free."
+      },
+      "defence": "Production cost is part of the same rule and the most natural guess; the filed minimum policy floor has to be known.",
+      "revision": "8f79cc259765aed18c8f660d8e47c120d01a413796d8927a17f63832891c321a",
+      "novice": "knowledge",
+      "rule": "Must know the minimum title report charge is tied to the filed minimum policy rate.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-LAW-006": {
+      "mistakes": {
+        "0": "The candidate applies a common five-year period for insurance business records.",
+        "2": "The candidate applies the familiar seven-year habit for financial files.",
+        "3": "The candidate assumes ten years is long enough for an old policy claim."
+      },
+      "defence": "The shorter periods are normal for business records, and nothing in the stem points to the unusually long title rule.",
+      "revision": "fb73686c94ed62dff236139287c2d98c3bb228e23fd520997d91f20b296949b6",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania 7-year retention period; no value stands out.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-FED-041": {
+      "mistakes": {
+        "0": "The candidate assumes a short fifteen-day window like other quick consumer notices.",
+        "1": "The candidate mixes this up with the 30 days a reporting agency usually has to look into a dispute.",
+        "3": "The candidate thinks the applicant gets a full quarter to ask."
+      },
+      "defence": "All four are ordinary consumer deadlines and 30 days is a real one for disputes, so the 60-day rule must be known.",
+      "revision": "b8270ff93ee1c1f76e69052344df3d7907f499bf64da6915fd109554395abc46",
+      "novice": "knowledge",
+      "rule": "Must know the FCRA 60-day window for a free report after adverse action.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-PRI-008": {
+      "mistakes": {
+        "0": "The candidate confuses aleatory with adhesion, the take-it-or-leave-it feature.",
+        "1": "The candidate confuses aleatory with unilateral.",
+        "2": "The candidate confuses aleatory with the indemnity principle."
+      },
+      "defence": "Every option is a true feature of insurance contracts, so the candidate must know what the word aleatory means.",
+      "revision": "ceec6a2c41819e8ceeab241936b63c3086b23e4ea2f2571b14ed0074b6cf65af",
+      "novice": "knowledge",
+      "rule": "Must know aleatory means performance depends on chance; the distractors are other contract traits (adhesion, indemnity, unilateral).",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAPA-PRI-041": {
+      "mistakes": {
+        "1": "The candidate thinks any two insurers sharing one risk are coinsurers.",
+        "2": "The candidate gives the name of the second insurer, which accepts the risk, to the first.",
+        "3": "The candidate thinks the arrangement is a layer of cover above a limit, not a transfer of part of the risk."
+      },
+      "defence": "The stem uses the word reinsures, which draws a guesser to Reinsurer; the names of the two sides must be known.",
+      "revision": "4b9dea53d001bbc176294550e65b1762f0edcceee070a7e94fe53bc413b7e0da",
+      "novice": "knowledge",
+      "rule": "One has to know the reinsurance term 'ceding company'; coinsurer and excess insurer are believable and reinsurer names the other party.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAPA-TTL-001": {
+      "mistakes": {
+        "0": "The candidate uses a short period that other property laws give to a possessor with color of title.",
+        "2": "The candidate applies the 10-year rule without noticing that it covers only small house lots.",
+        "3": "The candidate recalls a middle-length period used in general teaching materials."
+      },
+      "defence": "The 10-year rule is real Pennsylvania law, so the candidate must see that the 5-acre field falls outside it.",
+      "revision": "4832a887c18f5a7063c83496b007e2c71b8609c40c94f2c8458b06d9efaf30b4",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania periods, including the shorter 10-year rule limited to small single-family lots versus 21 years.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAPA-TTL-002": {
+      "mistakes": {
+        "0": "The candidate thinks shares follow what each spouse paid, as in some co-ownership disputes.",
+        "1": "The candidate thinks survivorship outlives the marriage in the form of a joint tenancy.",
+        "3": "The candidate thinks the entireties estate continues until the land is actually sold."
+      },
+      "defence": "Two options name tenancy in common and differ on the shares, so knowing the tenancy alone is not enough.",
+      "revision": "47a23c8fdb729af8d76a64d20f3da2f8a3e0506c843d9f2199a9738157be6edd",
+      "novice": "knowledge",
+      "rule": "Must know divorce converts entireties to tenancy in common in equal shares.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-TTL-003": {
+      "mistakes": {
+        "0": "The candidate thinks the two highest officers are always enough.",
+        "1": "The candidate thinks the two officers who keep records and money can bind the corporation together.",
+        "2": "The candidate thinks directors, who control the corporation, sign for it by office."
+      },
+      "defence": "President with vice president looks strongest to a guesser; the statute needs one officer from each of two groups.",
+      "revision": "88acac047ff471dc09b2ad6e286e30b3cd6c77adebeb27a763cfeb2b7814b2eb",
+      "novice": "knowledge",
+      "rule": "Must know the statutory officer pairing (president or vice president with secretary or treasurer); several pairs are plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-TTL-004": {
+      "mistakes": {
+        "1": "The candidate thinks a will transfers nothing until the register admits it to probate.",
+        "2": "The candidate thinks the estate holds title until the executor conveys it.",
+        "3": "The candidate thinks creditors must be paid before any title can vest."
+      },
+      "defence": "Probate, a deed and debt payment are all real steps in an estate, so the candidate must know that title does not wait for them.",
+      "revision": "6c18426299c4276ae6c97c45b9dbe2db2e383bb126ceb880b737b018230ed8ed",
+      "novice": "knowledge",
+      "rule": "One has to know that title to devised land vests at death; probate and executor's deed are strong lures.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAPA-DES-006": {
+      "mistakes": {
+        "0": "The candidate swaps tier and range, the two words for lines of townships.",
+        "2": "The candidate confuses a group of townships with the one-mile unit inside a township.",
+        "3": "The candidate confuses the townships with the east-west line they are measured from."
+      },
+      "defence": "All four words belong to the rectangular survey system, and tier against range is a direct vocabulary test.",
+      "revision": "cf52edb1c150ad2f9baee04b07e35ca6527b6399ea87cdbe2e10252175c33b90",
+      "novice": "knowledge",
+      "rule": "Must know the survey terms range versus tier.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAPA-PRO-031": {
+      "mistakes": {
+        "0": "The candidate thinks the boundary always follows the stream named as the marker.",
+        "1": "The candidate thinks a new channel becomes the boundary once it is stable.",
+        "3": "The candidate thinks water never moves a boundary and overlooks accretion and erosion."
+      },
+      "defence": "Two options reach the right place, so the candidate must also know that suddenness is the reason.",
+      "revision": "70e397a48d9107cc807af71092ec79c3f6215acf5c98308c59de5d69d7cffbdd",
+      "novice": "knowledge",
+      "rule": "One has to know avulsion (sudden change leaves the boundary in the old channel) as opposed to accretion.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAPA-POL-002": {
+      "mistakes": {
+        "0": "The candidate looks in the exceptions, since an existing mortgage is an encumbrance.",
+        "1": "The candidate thinks the page describing the land and estate also lists what must be paid.",
+        "2": "The candidate thinks conditions in the everyday sense, things to do before closing, sit in the Commitment Conditions."
+      },
+      "defence": "Both parts of Schedule B deal with title matters, and Commitment Conditions sounds like a to-do list; the layout must be known.",
+      "revision": "1d53e1b34fe114382ae55f2bcc4aeedbb5b123bb2a95245c69115b592039df86",
+      "novice": "knowledge",
+      "rule": "Must know requirements sit in Schedule B, Part I.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAPA-POL-007": {
+      "mistakes": {
+        "1": "The candidate adds the $400 spent after the amendment as well.",
+        "2": "The candidate thinks the insurer owes the missed lien, as under an issued policy.",
+        "3": "The candidate adds the lien amount to the reliance expense."
+      },
+      "defence": "The stem gives three amounts and each option uses them; the reliance rule and its time interval decide which count.",
+      "revision": "68ca094158733158891ef5fb794558e12817f2b8d3b901f36f464e9dcf9a925c",
+      "novice": "knowledge",
+      "rule": "Need to know that under the 2021 ALTA commitment the insurer owes only good-faith reliance expense incurred before the amendment ($900), not the missed $15,000 lien; the stem timing rules out $1,300 but not whether the lien amount is recoverable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-POL-018": {
+      "mistakes": {
+        "0": "The candidate remembers the 10% figure of the 2006 policy.",
+        "2": "The candidate thinks the 2021 revision doubled the old 10% increase.",
+        "3": "The candidate overestimates the improvement in the new form as a quarter."
+      },
+      "defence": "The best known figure, 10%, is wrong for the 2021 form, so the change has to be known.",
+      "revision": "c3efe95dd0d1101f69dbbcec44597beb8945b5aa48362591c3fa6b10d74d5834",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA 15% increase; all percentages are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAPA-POL-020": {
+      "mistakes": {
+        "0": "The candidate thinks a title policy can be assigned with the land like some other contracts.",
+        "1": "The candidate thinks the policy has a fixed term that carries on after a sale.",
+        "3": "The candidate thinks the old policy lasts until a new policy replaces it."
+      },
+      "defence": "Assignment and a missing replacement policy both sound like continuing cover; the continuation clause must be known.",
+      "revision": "6300b3cf523849cdfe296fcf953ade4224b917808855f587dfe8aa453840ce20",
+      "novice": "knowledge",
+      "rule": "Must know continuation of coverage applies where the insured holds an obligation secured by a purchase money mortgage; assignment and time options are believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAPA-POL-027": {
+      "mistakes": {
+        "0": "The candidate believes every forced removal of a structure carries the deductible, mixing up Covered Risk 23 on easements with Covered Risks 18, 19 and 21.",
+        "1": "The candidate assumes that physical damage to a building is handled like a property insurance claim, where a deductible normally applies, although Covered Risk 24 has none.",
+        "2": "The candidate believes that damage from drilling after the policy date is an extended homeowner's coverage and so must carry a deductible, although Covered Risk 25 has none."
+      },
+      "defence": "All four losses are covered by the same policy and sound equally like property losses, and two of them are removals. Choosing the permit case needs the list of deductible risks (16, 18, 19 and 21) and that the missing permit is Covered Risk 18; the options-only reader guessed and missed it, and the novice reader rated it knowledge.",
+      "revision": "664500b260c6a769cb7d1784c261f56c5f4eca23a7f1f29ae329441bdc88e608",
+      "novice": "knowledge",
+      "rule": "Must know which 2021 ALTA Homeowner's Policy covered risks carry a deductible (such as forced removal or remedy for lack of a building permit) as opposed to easement and mineral or gas damage coverages. All four are similar property losses with no wording cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-POL-034": {
+      "mistakes": {
+        "1": "The candidate thinks homeowner means a single-family house only.",
+        "2": "The candidate thinks the limit is a duplex with the owner in one half.",
+        "3": "The candidate thinks small apartment buildings also qualify."
+      },
+      "defence": "The name of the policy suggests a single-family home, so a guess leads away from the four-family limit.",
+      "revision": "6ca6484a7ed798f79f9477d7622ee1f00e21fa7caff459a0c72627b7761e8e31",
+      "novice": "knowledge",
+      "rule": "Must know the Homeowner's Policy covers one-to-four family residences.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-POL-040": {
+      "mistakes": {
+        "0": "The candidate thinks payment must follow almost at once, as with an undisputed bill.",
+        "2": "The candidate carries over the 60 days a property policy often gives an owner to send proof of loss and treats it as the time to pay.",
+        "3": "The candidate thinks the insurer gets a full quarter to settle even after liability and the amount of loss are fixed."
+      },
+      "defence": "All four are believable claim periods and the stem gives no hint, so the payment condition of the policy must be known.",
+      "revision": "9f98a71b178c41d6c6325968fdcb7fe72db726f7cdb520604bbbbd51b9712522",
+      "novice": "knowledge",
+      "rule": "Must know the 2021 ALTA owner's policy sets a specific payment deadline once liability and loss are fixed (30 days); 10, 30, 60 and 90 days are all plausible contract periods, and the stem gives no clue beyond a generic hunch toward 30.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-POL-041": {
+      "mistakes": {
+        "0": "The candidate thinks the policy amount is fixed at issue, as in the standard owner policy.",
+        "1": "The candidate compounds 10% three times.",
+        "3": "The candidate jumps to the 150% cap, which is reached only after five years."
+      },
+      "defence": "The compounded figure sits next to the right one, so the candidate must know that the base stays the Schedule A amount.",
+      "revision": "548ef32c0d446a11c542264a1fe6ba955d72cf1beb874464a0b4303ced6d8e8c",
+      "novice": "knowledge",
+      "rule": "Must know the Homeowner's Policy inflation increase (10% a year to 150%) stops at $300,000 after the period; unchanged, compounded and simple values are all tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-DES-011": {
+      "mistakes": {
+        "0": "The candidate thinks any error in the described land is a defect in title.",
+        "1": "The candidate thinks less land than described makes the title unmarketable.",
+        "2": "The candidate applies the knowledge test from the exclusion for matters the insured knew of."
+      },
+      "defence": "Covered answers appeal because the legal description is in the policy; the area exclusion has to be known.",
+      "revision": "6529ce352cfd5b69fce58ed7e994455351f709def9c89776dd386bb78dbeef59",
+      "novice": "knowledge",
+      "rule": "Must know area discrepancies found by survey are excluded or excepted and not insured; covered versus excluded options are all plausible.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAPA-PRI-014": {
+      "mistakes": {
+        "1": "The candidate reaches no but thinks the agency ended when the commitment was issued, though it also covers policies.",
+        "2": "The candidate thinks an agent of the insurer acts for it in everything it does in the transaction.",
+        "3": "The candidate thinks the agency runs through recording since the policy depends on it."
+      },
+      "defence": "Two options say no and two say yes, so the candidate needs the limited purpose of the agency, not just the direction.",
+      "revision": "9e5fdebeca3114793d9f4d45c91c70e3aa348ce20c83460a6875f2d16867edaa",
+      "novice": "knowledge",
+      "rule": "Must know the commitment limits agency to issuing title insurance forms; a novice might lean to a \"No\" but must still choose between the reasons.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-POL-042": {
+      "mistakes": {
+        "0": "The candidate applies the general rule that matters arising after the policy date are excluded.",
+        "2": "The candidate thinks coverage turns on what the insurer knew.",
+        "3": "The candidate thinks gap protection has to be bought by endorsement."
+      },
+      "defence": "The well-known exclusion for later matters points to the wrong answer; the gap coverage exception must be known.",
+      "revision": "145096438a32690f6432737d27ceb9ccd93dae321179fdb64e92704d4f1ce3bc",
+      "novice": "knowledge",
+      "rule": "One has to know the 2021 owner's policy covers gap matters without an endorsement; excluded-as-later is a natural guess.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-POL-043": {
+      "mistakes": {
+        "0": "The candidate values the landlord fee estate instead of the tenant estate.",
+        "1": "The candidate thinks the tenant recovers the rent already paid.",
+        "3": "The candidate thinks loss is measured by what the lease first cost."
+      },
+      "defence": "Rent paid and purchase price are natural measures of a tenant loss, so the endorsement rule must be known.",
+      "revision": "6810a4a2ca5e9f4f53e90374d71f7662fb634c42fdb89c41b8f5dc8fe6d966cb",
+      "novice": "knowledge",
+      "rule": "Must know the ALTA 13 valuation is remaining lease term plus tenant improvements; a beginner could be drawn to it but the price paid and rent options are also plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-TTL-005": {
+      "mistakes": {
+        "0": "The candidate thinks the spouses receive new shares and so belong in the grantee index.",
+        "1": "The candidate has the right index but thinks only the spouse giving something up is listed.",
+        "2": "The candidate thinks the decree works like a deed to the one spouse who keeps the land."
+      },
+      "defence": "Two choices, the index and the names, must both be right, and the options cover all four combinations.",
+      "revision": "2e0af30dec0ffece8b666b7780b22a6a022fe5b0a2bfc22f96d8579b06145fba",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania indexing rule for divorce decrees affecting entireties land.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAPA-TTL-006": {
+      "mistakes": {
+        "1": "The candidate thinks judgments attach through the county where the debtor lives.",
+        "2": "The candidate thinks every lien on land is recorded with the recorder of deeds.",
+        "3": "The candidate thinks a search of the person goes through the register of wills, who handles estates."
+      },
+      "defence": "The recorder of deeds is the natural guess for land records; the candidate must know the office and the county.",
+      "revision": "b78edf8dc5c001b512f1dd87a108f19b89c3a2f7c8c7112407b478c4d517da8c",
+      "novice": "knowledge",
+      "rule": "Must know the prothonotary of the county where the land lies keeps judgment liens; recorder of deeds is a strong trap.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-TTL-007": {
+      "mistakes": {
+        "0": "The candidate confuses the filing deadline with the one month for serving notice after filing.",
+        "2": "The candidate uses a four-month period instead of the current six months.",
+        "3": "The candidate thinks a claimant has a full year from completion."
+      },
+      "defence": "Each period is realistic for a construction lien, and one month appears in the same section.",
+      "revision": "6b6c7a76a50884390f2084841d4ea16abad6c2b4bf1f74c2ec3e2d5bdb0c8296",
+      "novice": "knowledge",
+      "rule": "Must know the 6-month Pennsylvania lien filing deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-TTL-008": {
+      "mistakes": {
+        "0": "The candidate uses the rule for alteration and repair work.",
+        "1": "The candidate thinks the lien reaches back to the contract that created the debt.",
+        "3": "The candidate confuses the start of the filing period with the priority date."
+      },
+      "defence": "Filing is the usual priority date and is right for repairs, so the new construction rule must be known.",
+      "revision": "a8e971ceac0f2af10e31279ea5a2dd705cb964ce69b5a1dba12663f5b0e17351",
+      "novice": "knowledge",
+      "rule": "Must know new construction lien priority dates from visible commencement of work.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAPA-TTL-009": {
+      "mistakes": {
+        "0": "The candidate confuses the lien with the seven years a debt may show on a credit report.",
+        "1": "The candidate uses a ten-year judgment lien period from general study materials.",
+        "2": "The candidate uses the twenty-year life of a federal judgment lien."
+      },
+      "defence": "All four are real periods linked to debts or judgments, so the Pennsylvania figure has to be known.",
+      "revision": "55524c330ef3ee2f9cf66c790cf6990afe6009f7deae32bde1c2b9c144011457",
+      "novice": "knowledge",
+      "rule": "Must know the 5-year revival period; other periods are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "TIAPA-TTL-010": {
+      "mistakes": {
+        "1": "The candidate confuses the lien life with the six months of assessments protected at a judicial sale.",
+        "2": "The candidate thinks the lien ends with the yearly budget period.",
+        "3": "The candidate thinks a short two-year limit applies."
+      },
+      "defence": "Six months is a well-known figure for condominium liens and pulls the candidate away from the four-year rule.",
+      "revision": "4a4e3371bd613abccaaaafb0aa81e18c92b938282328d04b87023591e8b26a61",
+      "novice": "knowledge",
+      "rule": "Must know the condominium lien expiry period under Pennsylvania law.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAPA-TTL-011": {
+      "mistakes": {
+        "0": "The candidate thinks the lender must act almost at once after payoff.",
+        "2": "The candidate assumes an ordinary one-month wait.",
+        "3": "The candidate confuses the wait before the notice with the 60 days that follow the notice."
+      },
+      "defence": "The act has both a 90-day and a 60-day period, so the candidate must know which comes first.",
+      "revision": "e64ee93c16004a5ee641566c978b3bc713fa437db912b1407f15312b55dbee25",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania waiting period before the settlement officer may send notice of intent to satisfy.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-TTL-012": {
+      "mistakes": {
+        "0": "The candidate thinks a sheriff sale pays all liens in order from the proceeds.",
+        "1": "The candidate thinks any judicial sale wipes the title clean.",
+        "3": "The candidate thinks the creditor who forces the sale moves ahead of the mortgage."
+      },
+      "defence": "Payment in order of priority sounds logical, so the candidate must know that a first mortgage survives a junior sale.",
+      "revision": "2c7106d6eac5497073674a153169bf42cdf2303991fb77d12e578f318812d37b",
+      "novice": "knowledge",
+      "rule": "Must know the first mortgage survives a junior judgment sheriff's sale in Pennsylvania.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAPA-TTL-013": {
+      "mistakes": {
+        "0": "The candidate thinks the sale removes everything except future taxes.",
+        "1": "The candidate thinks the owner keeps a period to redeem after the sale.",
+        "2": "The candidate confuses the upset sale with a judicial tax sale made free of liens."
+      },
+      "defence": "A tax sale is widely thought to clear all liens, so the limited effect of an upset sale must be known.",
+      "revision": "0157da926187e9bbc5fe514f202ef577efbc3357047088d7660b7dd8b7ca63a4",
+      "novice": "knowledge",
+      "rule": "Must know upset sales leave recorded mortgages not included in the upset price; the other options are believable.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAPA-TTL-014": {
+      "mistakes": {
+        "1": "The candidate thinks a prohibited act has no effect at all.",
+        "2": "The candidate thinks only the personal interest of the notary matters.",
+        "3": "The candidate thinks recording cures the defective acknowledgment."
+      },
+      "defence": "Knowing that the act is forbidden leads to Void as easily as to Voidable; the stated effect must be known.",
+      "revision": "93118242e0d346d17cf5b3513b279a88cd5132a333a678938ac6706473b0e6f7",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania notary rule that an act with a spouse's interest is voidable; void is an equal rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAPA-SRC-041": {
+      "mistakes": {
+        "0": "The candidate confuses redemption with a short notice period.",
+        "2": "The candidate overestimates the period as half a year.",
+        "3": "The candidate uses the one-year period for redeeming on other federal liens."
+      },
+      "defence": "All four are plausible redemption periods and one year does apply to other federal liens.",
+      "revision": "a2df22629a04149688a7bfe79a43e83e4d34cca9fac3b5251a9613a3b0e7f059",
+      "novice": "knowledge",
+      "rule": "Must know the IRS redemption period is 120 days or longer local period.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-SRC-042": {
+      "mistakes": {
+        "0": "The candidate has the right starting point but halves the length.",
+        "1": "The candidate uses the ten years from assessment that govern collection of ordinary federal tax.",
+        "3": "The candidate gets both the length and the starting point wrong, treating it as a short assessment lien."
+      },
+      "defence": "Ten years from assessment is a real federal tax rule, so the candidate must know that this lien runs from death.",
+      "revision": "c7dec32e75a72e10df5357b27c3685eaffa80fc7e262ec80531938460f6fb089",
+      "novice": "knowledge",
+      "rule": "Must know the estate tax special lien lasts 10 years from date of death.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAPA-SRC-043": {
+      "mistakes": {
+        "0": "The candidate thinks the signing date of the deed counts, not its recording.",
+        "1": "The candidate borrows the 90-day period of the preference rule.",
+        "2": "The candidate thinks lack of knowledge at payment is enough without recording first."
+      },
+      "defence": "Good faith is already in the stem, so the candidate must know that the order of recording is the extra condition.",
+      "revision": "40eadf631f3a3a57ffb63be02c4ade379fa2cc33657c712983a8ac035aa6fd33",
+      "novice": "knowledge",
+      "rule": "Must know the bankruptcy good-faith purchaser is protected if the transfer is perfected before notice of the petition is recorded; a novice can guess recording-first is favoured, but option A about learning after payment also sounds plausible.",
+      "pick": 3,
+      "why": "K"
+    },
+    "TIAPA-SRC-020": {
+      "mistakes": {
+        "1": "The candidate uses release for any freeing of property, though it ends the whole lien.",
+        "2": "The candidate thinks nonattachment means that the lien no longer attaches to that parcel.",
+        "3": "The candidate thinks lowering the rank of the lien removes it from the parcel."
+      },
+      "defence": "All four are real certificates, and release is the everyday word for the result described.",
+      "revision": "f1985555206945a914b61112054d67475086556b6c3d9a758bc0805b64c8b2df",
+      "novice": "knowledge",
+      "rule": "One must know that an IRS discharge removes a specific property from the federal tax lien, unlike release (ends the whole lien), subordination or nonattachment; 'release' is the natural lay guess, so wording does not give it away.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAPA-SRC-014": {
+      "mistakes": {
+        "0": "The candidate thinks every easement belongs to a neighboring parcel.",
+        "2": "The candidate thinks a needed public service creates an easement by necessity.",
+        "3": "The candidate thinks the right arises from use of the land without a grant."
+      },
+      "defence": "The stem gives the key fact, but the candidate must know that a missing benefited parcel is what makes an easement in gross.",
+      "revision": "bbd54f9b2d551d225d6a2e715c3f9642a3e3fb60b80a6f37ed5bde52c4baaaa6",
+      "novice": "knowledge",
+      "rule": "Must know the term easement in gross versus appurtenant, necessity and implication.",
+      "pick": 1,
+      "why": "K"
+    },
+    "TIAPA-ESC-001": {
+      "mistakes": {
+        "0": "The candidate links fidelity with fiduciary, though that bond covers the employees of the agency.",
+        "1": "The candidate thinks professional liability insurance guarantees fiduciary performance.",
+        "3": "The candidate thinks the insurer letter to a lender or buyer is the agent's own security."
+      },
+      "defence": "Fidelity bond sounds closest to fiduciary duties, so a guess from the words goes wrong.",
+      "revision": "203f92b184043a761d1c5650303ccb8697fb4741abacd05cf6796d8706f73103",
+      "novice": "knowledge",
+      "rule": "One has to know which instrument Pennsylvania requires; fidelity bond sounds like 'fiduciary' and the other choices also read as title-agent protections.",
+      "pick": 3,
+      "why": "G"
+    },
+    "TIAPA-ESC-002": {
+      "mistakes": {
+        "0": "The candidate misreads the bookkeeping sentence, which only excuses separate deposits for each insurer.",
+        "1": "The candidate thinks prompt payment makes mixing harmless.",
+        "2": "The candidate thinks the regulator, not the owner of the funds, gives permission."
+      },
+      "defence": "Clear books appear in the same section, and two options name a consent, so the rule must be known exactly.",
+      "revision": "5d360968121b3860481f729967589029fae80c049e6579ce4c09cb8306c56ef0",
+      "novice": "knowledge",
+      "rule": "Must know commingling is allowed only with the insurer's express consent.",
+      "pick": 3,
+      "why": "S"
+    },
+    "TIAPA-REC-001": {
+      "mistakes": {
+        "1": "The candidate applies a pure race rule in which the first to record always wins.",
+        "2": "The candidate mixes in the 10-day recording period for purchase money mortgages.",
+        "3": "The candidate thinks recording is needed for a deed to be valid at all."
+      },
+      "defence": "Two options favor each person with different reasons, so the candidate must know the role of notice.",
+      "revision": "dbcd436002cd787d5e91e133ca7ef830c9ab4727232376c23a14837d30be47ca",
+      "novice": "knowledge",
+      "rule": "One has to know Pennsylvania's rule that a later buyer with notice loses despite recording first; 'Ben recorded first' is a strong lure.",
+      "pick": 0,
+      "why": "K"
+    },
+    "TIAPA-REC-002": {
+      "mistakes": {
+        "0": "The candidate uses the 20-day period for purchase money interests in goods.",
+        "2": "The candidate assumes an ordinary one-month recording period.",
+        "3": "The candidate thinks a long grace period applies to seller financing."
+      },
+      "defence": "All four look like recording grace periods, and nothing in the stem favors the shortest.",
+      "revision": "a4791ba735dcb691b423618d42248de8345bbb8b4701e5132bf01f3d13c626fa",
+      "novice": "knowledge",
+      "rule": "Must know the Pennsylvania 30-day purchase money recording period.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-DOC-001": {
+      "mistakes": {
+        "0": "The candidate gives the meaning of a general warranty.",
+        "1": "The candidate thinks specially means only the matters specified in the deed.",
+        "3": "The candidate confuses a special warranty with a quitclaim."
+      },
+      "defence": "Specially reads naturally as listed matters, so the legal meaning has to be known.",
+      "revision": "92141b352781789341ade32e17febc965c91d653c7b783a2a1ffe70f6aa0a36d",
+      "novice": "knowledge",
+      "rule": "Must know that special warranty covers claims by, through or under the grantor; \"specially\" alone does not rule out the listed-liens option.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-CLO-006": {
+      "mistakes": {
+        "0": "The candidate assumes a full business week to prepare the form.",
+        "1": "The candidate confuses the deadline with the seven business days needed before closing.",
+        "2": "The candidate assumes a two-week period, confusing it with how long an estimate stays open."
+      },
+      "defence": "Seven business days is a real rule for the same form, so the candidate must keep the two periods apart.",
+      "revision": "e586228e9c64e821e00bbcc00d87ca3e28f72106d7a3bcb4d08fd6ab51f498a2",
+      "novice": "knowledge",
+      "rule": "Must know the TRID 3 business day delivery rule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-CLO-012": {
+      "mistakes": {
+        "1": "The candidate deducts the full lender premium but forgets to add the simultaneous premium.",
+        "2": "The candidate deducts the simultaneous premium from the owner premium and ignores the full lender premium.",
+        "3": "The candidate discloses the full owner premium with no adjustment."
+      },
+      "defence": "Each wrong figure results from a different handling of the three given amounts, so the formula must be known.",
+      "revision": "e9499b079a9e7991d14631b86a913a1528f723e18df7637042f0bd19f54384d1",
+      "novice": "knowledge",
+      "rule": "Must know the TRID formula: full owner plus simultaneous lender premium minus full lender premium ($600).",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAPA-CLO-041": {
+      "mistakes": {
+        "0": "The candidate thinks the borrower keeps paying both loans, as with an ordinary second mortgage.",
+        "2": "The candidate thinks the closing agent services the old loan as it pays off loans at closing.",
+        "3": "The candidate thinks a trustee under the new security instrument collects and forwards payments."
+      },
+      "defence": "The borrower still owes the first loan in many cases, so direct payment sounds right unless the structure is known.",
+      "revision": "01f9c93b2771d33c39b5fbecaeaf2974b0d25313f4adf23f3dae5c5b3e316501",
+      "novice": "knowledge",
+      "rule": "Must know in a wraparound the new (wrap) lender keeps paying the underlying loan.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-CLO-016": {
+      "mistakes": {
+        "0": "The candidate uses the rate that applied before 2016.",
+        "1": "The candidate uses a 20 percent capital gains rate.",
+        "3": "The candidate uses the 30 percent rate withheld on other payments to foreign persons."
+      },
+      "defence": "Every other option is a real tax rate, and 10 percent was the rule for many years.",
+      "revision": "53cc9f1aebcb28f58762c98f3ad4635dd04e9e393c062722eec78b54b81a5bfa",
+      "novice": "knowledge",
+      "rule": "Must know the 15% FIRPTA rate; 10% and 30% are real distractors.",
+      "pick": 2,
+      "why": "G"
+    },
+    "TIAPA-CLO-017": {
+      "mistakes": {
+        "0": "The candidate confuses the period with the 60 days of a retirement account rollover.",
+        "1": "The candidate thinks identification takes half of the 180-day exchange period.",
+        "2": "The candidate gives the limit for receiving the replacement property."
+      },
+      "defence": "Both 45 and 180 days belong to the same exchange, so the candidate must know which step each covers.",
+      "revision": "54c778fb8c70ab6942a7b83618e036cff546aadd60fa8faed94193b63401def7",
+      "novice": "knowledge",
+      "rule": "Must know the 45-day identification period; 180 days is a live trap.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-CLO-042": {
+      "mistakes": {
+        "1": "The candidate gives the end of the identification period.",
+        "2": "The candidate forgets that the tax return due date can cut off the 180 days.",
+        "3": "The candidate thinks the investor has a full year to close."
+      },
+      "defence": "The familiar 180 days is offered as an option, so the candidate must know the earlier-of rule and compare the dates.",
+      "revision": "46c321b9f2688f44fb66b5afd41eef722166ba46d2b89a97fbeac83f72f3e7e2",
+      "novice": "knowledge",
+      "rule": "Must know the exchange period ends at the earlier of 180 days or the return due date.",
+      "pick": 2,
+      "why": "S"
+    },
+    "TIAPA-FED-007": {
+      "mistakes": {
+        "0": "The candidate assumes the double damages common in other consumer laws.",
+        "2": "The candidate thinks the seller only refunds the premium.",
+        "3": "The candidate thinks ordinary contract damages apply."
+      },
+      "defence": "All four are usual remedies in law, so the treble measure must be known.",
+      "revision": "b22090b3800d34a282eda3465148ab4c9a1eb7e70737bc0697b396eaed9f6129",
+      "novice": "knowledge",
+      "rule": "Must know RESPA section 9 liability is three times title insurance charges; a treble-damages guess is possible but not certain without it.",
+      "pick": 0,
+      "why": "S"
+    },
+    "TIAPA-FED-010": {
+      "mistakes": {
+        "0": "The candidate believes that because the lender needs a title policy to protect its mortgage, it may also dictate which affiliated title agency the borrower pays.",
+        "1": "The candidate confuses the lender's right to require that the home be insured with a right to require one particular insurer.",
+        "3": "The candidate believes that a lender controlling the closing instructions and loan funds may also make the borrower use and pay its own escrow company."
+      },
+      "defence": "All four are ordinary closing providers described in the same words, and lenders commonly require title, insurance and escrow services too. Picking the appraiser needs the RESPA exception for a lender-chosen attorney, credit reporting agency or appraiser; the options-only reader tagged its correct pick as knowledge, and the novice reader found no giveaway.",
+      "revision": "7a5455c42705494cd8778690de67ca4646d9a84106a0910de340c4f2a16814c7",
+      "novice": "knowledge",
+      "rule": "Must know RESPA's affiliated business exception: a lender may require use of its chosen attorney, credit reporting agency or appraiser, not its chosen title, escrow or insurance provider. All four are plausible closing costs and nothing in the stem points to the appraiser.",
+      "pick": 2,
+      "why": "K"
+    },
+    "TIAPA-CLO-028": {
+      "mistakes": {
+        "0": "The candidate thinks the short period of a proof of loss form applies.",
+        "1": "The candidate confuses the limit with a 90-day claim period from another policy.",
+        "2": "The candidate thinks the lender has a longer contract-style period of two years."
+      },
+      "defence": "All four look like contract notice periods, and nothing in the stem suggests the length.",
+      "revision": "28310a5301632f68338252081f17512c63ac52a0336dda26f592e164030fb38d",
+      "novice": "knowledge",
+      "rule": "One has to know the claim notice period in the 2021 ALTA closing protection letter; 60 days, 90 days, 1 year and 2 years are all believable deadlines.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-CLO-043": {
+      "mistakes": {
+        "1": "The candidate remembers a small tolerance but doubles it.",
+        "2": "The candidate uses a typical side yard setback as the tolerance.",
+        "3": "The candidate confuses the tolerance with the 10 feet allowed for utility easements along a property line."
+      },
+      "defence": "Ten feet appears in the same rule for easements, and a guesser cannot tell how strict FHA is.",
+      "revision": "6601c751e472dd9dcfbe9d354e6efea3d799a78e7d625d72507760f406fc9fdc",
+      "novice": "knowledge",
+      "rule": "Must know the FHA 1-foot encroachment tolerance.",
+      "pick": 0,
+      "why": "G"
+    },
+    "TIAPA-CLO-044": {
+      "mistakes": {
+        "0": "The candidate thinks the lease need only outlast the loan slightly.",
+        "2": "The candidate thinks a five-year margin after maturity is enough.",
+        "3": "The candidate confuses the margin with the usual 30-year loan term."
+      },
+      "defence": "The figure is unusual and the round numbers look more natural, so the rule must be known.",
+      "revision": "b8ac6ae2252a012258f54d28b8deb8b8586e145a80db7413d0ae8e27e194be87",
+      "novice": "knowledge",
+      "rule": "Must know the VA 14-year leasehold margin.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-CLO-045": {
+      "mistakes": {
+        "0": "The candidate counts the closing day as day one.",
+        "1": "The candidate counts Sunday as a business day.",
+        "3": "The candidate leaves out Saturday as well as Sunday."
+      },
+      "defence": "Each option follows from a different way of counting, so the special business day definition must be known.",
+      "revision": "b3824465fdf386d078700c21239aa31d97bc563141c9dfff555b9bb6da9eb5b3",
+      "novice": "knowledge",
+      "rule": "Must know three business days for rescission including Saturday and excluding Sunday.",
+      "pick": 1,
+      "why": "G"
+    },
+    "TIAPA-CLO-046": {
+      "mistakes": {
+        "0": "The candidate allows one month of payments instead of two.",
+        "1": "The candidate allows three months of payments.",
+        "2": "The candidate allows six months of payments, reading one-sixth as six months."
+      },
+      "defence": "Each figure is a whole number of monthly payments, so the one-sixth limit must be known.",
+      "revision": "060a44f31ae9c258c8269dfdd822ca99fe38a5b229ca010f2c9e9a3f80655505",
+      "novice": "knowledge",
+      "rule": "Must know the cushion is one sixth of annual disbursements ($800).",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

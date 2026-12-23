@@ -1,0 +1,2073 @@
+{
+  "bank": "data/contractor-business-law-sc-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-sc/sources.md",
+  "items": {
+    "CBLSC-SCBUS-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "With timely notice the license stays in good standing for 90 days from receipt, and notice is due within 15 days.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-230(B)",
+          "quote": "the licensee or the primary qualifying party shall notify the department in writing within fifteen days of the disassociation. If the licensee or primary qualifying party notifies the department within the prescribed time, the license remains in good standing for ninety days from the date the department receives notice of the disassociation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "484255c934988e6d736afa6ccffe384d0afabcfd22ce8094fedf0f66a8bf8f8d",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Read 40-11-230(B) to the end: notice within fifteen days of the disassociation keeps the license in good standing for ninety days from receipt, and only after that ninety days without a replacement does the department suspend. \"Promptly\" is the timely notice. The subsection has no 30 or 60 day period, and 15 days is the time to send the notice.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-ORG-006": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "An LLC elects C corporation status on Form 8832 and S status on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "File Form 8832 to elect classification as a C corporation. File Form 2553 to elect classification as an S corporation."
+        },
+        {
+          "claim": "Form 8832 is the Entity Classification Election.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "Useful Items, forms list",
+          "quote": "8832 Entity Classification Election"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f4401b15fa46ad5bb91722c8b76388f58b1f655215f85b82d2ca3c406130aaa",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Publication 3402, LLCs Classified as Corporations, sends the C election to Form 8832 and the S election to Form 2553, and its form list names 8832 the Entity Classification Election. The stem says C corporation, so 2553 fails. 1065 is a partnership return and W-4 a withholding certificate, neither an election. March 2020 is still the revision the IRS posts as current.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLSC-SCEST-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "General Group Four is limited to $3,000,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(4)(a)",
+          "quote": "bids and jobs not to exceed three million dollars per job"
+        },
+        {
+          "claim": "General Group Three is limited to $1,000,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(3)(a)",
+          "quote": "bids and jobs not to exceed one million dollars per job"
+        },
+        {
+          "claim": "Group Five is unlimited.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(5)",
+          "quote": "(5) Group Five (a) bids and jobs unlimited"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b46bd63e5c6d5788ee03a47f9053d495a314bd5fc6f4cd41ae3894a84030e96b",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Under 40-11-260(A) the general limits per job are $400,000 (Two), $1,000,000 (Three), $3,000,000 (Four) and none (Five). A $2,500,000 bid passes Three and fits Four. Five could also bid it, but the stem asks for the lowest group.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCEST-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Mechanical Group Three is limited to $200,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(B)(3)",
+          "quote": "(3) Group Three (a) bids and jobs not to exceed two hundred thousand dollars per job"
+        },
+        {
+          "claim": "General Group Three is limited to $1,000,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(3)",
+          "quote": "(3) Group Three (a) bids and jobs not to exceed one million dollars per job"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6cd66710c33f20eb452a6c7fd75b1a095a3b1e9aeee2507093bd4d3ab5bd861",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "The mechanical list is subsection (B), and its Group Three line is two hundred thousand dollars per job. $400,000 is the next mechanical group; $1,000,000 and $3,000,000 come from the general contractor list in (A), which a mechanical license does not use.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCEST-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A joint venture is limited to the highest license group limit of its members.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-330",
+          "quote": "may combine bids and submit a \"Joint Venture Bid\" if the contract does not exceed the highest license group limitations of the members in the joint venture."
+        },
+        {
+          "claim": "General Group Two is limited to $400,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(2)(a)",
+          "quote": "(2) Group Two (a) bids and jobs not to exceed four hundred thousand dollars per job"
+        },
+        {
+          "claim": "General Group Three is limited to $1,000,000 per job.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(3)(a)",
+          "quote": "(3) Group Three (a) bids and jobs not to exceed one million dollars per job"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f0e291913f5104e3c1e1ff2771985b4f2ddece037510c3f9c919c3b530a4779a",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-330 allows a joint bid if the contract does not exceed the highest group limit of the members. Group Two is $400,000 and Group Three $1,000,000 for general contractors, so the ceiling is $1,000,000. Both are licensed, as the section requires, and nothing in it supports the lower limit, an average or the $1,400,000 sum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCEST-004": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Bid security is at least 5 percent of the bid.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(1)(b)",
+          "quote": "Bid security must be in an amount equal to at least five percent of the amount of the bid at a minimum."
+        },
+        {
+          "claim": "Bid security is required on sealed bids over $100,000.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(1)(a)",
+          "quote": "Bid security is required for all competitive sealed bidding for construction contracts in a design-bid-build procurement in excess of one hundred thousand dollars"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "800000*0.05",
+          "result": "40,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "800000*0.05",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "93d57de782fb2034a8a726c85bf987e4b10325a9ba3f2253de19dfacdcd02cd6",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "11-35-3030(1)(b) sets bid security at five percent of the bid as a minimum, and an $800,000 bid is over the $100,000 trigger in (1)(a). 800,000 x 0.05 = 40,000. $16,000 would be too little, and $80,000 and $160,000 exceed the minimum asked for.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCEST-005": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A deficient bid security may be cured within one working day of bid opening, or the bid is rejected.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(1)(c)",
+          "quote": "a bidder who fails to provide bid security in the proper amount or a bid bond with the proper rating must be given one working day from bid opening to cure the deficiencies. If the bidder is unable to cure these deficiencies within one working day of bid opening, his bid must be rejected."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f6e1d14d10073a5e5b526526130a9df3c3117e16d92c25b721a3c4f931b57a4",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "A bond that is too small is bid security not \"in the proper amount\", which 11-35-3030(1)(c) lets the bidder cure within one working day from bid opening before rejection becomes mandatory. The three, five and ten day options would all run past that cut-off.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCEST-006": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Listing is required for subcontracts expected to exceed 3 percent of the base bid.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3020(b)(i)",
+          "quote": "all subcontractors who are expected to perform work for the prime contractor to or about the construction when those subcontractors' contracts are each expected to exceed three percent of the prime contractor's total base bid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a4b57714664810153d9aa8fa804bf841b6401453aaefdcdd12a8662608e13b31",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "11-35-3020(b)(i) has the invitation identify subcontractors whose contracts are each expected to exceed three percent of the total base bid, and the bidder must name those. The extra power to list work vital to the project has no percentage, so 5, 10 and 15 percent have no basis there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCEST-007": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Written notice of intent to protest an award is due within seven business days of posting.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-4210(1)(b)",
+          "quote": "shall notify the appropriate chief procurement officer in writing of its intent to protest within seven business days of the date that award or notification of intent to award, whichever is earlier, is posted and sent in accordance with this code."
+        },
+        {
+          "claim": "The protest is due within fifteen days.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-4210(1)(b)",
+          "quote": "may protest to the appropriate chief procurement officer in the manner stated in subsection (2) within fifteen days of the date award or notification of intent to award, whichever is earlier, is posted and sent in accordance with this code"
+        },
+        {
+          "claim": "Protest rights are excluded only for contracts of up to $50,000, so a $600,000 award is covered.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-4210(1)(d)",
+          "quote": "The rights and remedies granted by subsection (1) and Section 11-35-4410(1)(b) are not available for contracts with an actual or potential value of up to fifty thousand dollars."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d6d6a4de99a38d321cc24af94b1d66a9e6ed412fc5a132a82cb3fb04aa8c1a0b",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "For an award, 11-35-4210(1)(b) requires written notice of intent within seven business days of posting and the protest within fifteen days. Five business days in (1)(c) covers only awards under 11-35-1560 and 1570, not a sealed bid. $600,000 is above the $50,000 bar in (1)(d). Three days appears nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCEST-008": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Classifications (1) to (3) need 40 percent.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-340",
+          "quote": "An entity licensed under the classifications or subclassifications in Sections 40-11-410(1), (2), or (3) may act as a sole prime contractor on a project if forty percent or more of the work as measured by the total cost of construction falls under one or more of the licensee's license classifications or subclassifications."
+        },
+        {
+          "claim": "Classifications (4) and (5) need 51 percent.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-340",
+          "quote": "An entity licensed under the classifications or subclassifications in Section 40-11-410(4) and (5) may act as sole prime contractor if fifty-one percent or more of the work falls under one or more of the licensee's license classifications or subclassifications."
+        },
+        {
+          "claim": "Classification (1) is building.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-410(1)",
+          "quote": "(1) \"General Contractors-Building\" which includes commercial, industrial, institutional, modular, and all other types of building construction"
+        },
+        {
+          "claim": "Classification (2) is highway.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-410(2)",
+          "quote": "(2) \"General Contractors-Highway\" which includes work under these subclassifications"
+        },
+        {
+          "claim": "Classification (3) is public utility.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-410(3)",
+          "quote": "(3) \"General Contractors-Public Utility\" which includes work under these subclassifications"
+        },
+        {
+          "claim": "Classification (4) is specialty.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-410(4)",
+          "quote": "(4) \"General Contractors-Specialty\" which includes work under these subclassifications"
+        },
+        {
+          "claim": "Classification (5) is mechanical.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-410(5)",
+          "quote": "(5) \"Mechanical Contractors\" which includes work under these subclassifications"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "23c8badeb5c0f3eb089ca888454b90e42d1580c2290350023ea3efe845dd6b9c",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-410(1) is General Contractors-Building, and 40-11-340 gives classifications (1) to (3) sole prime status at forty percent or more of total construction cost. Fifty-one percent is reserved for (4) and (5), and 60 and 75 percent would be more than the minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCEST-009": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Gross profit margin is revenue above cost of sales, divided by revenue.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "Taking our example from CBS, net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        },
+        {
+          "claim": "A percentage markup is applied to cost and added to it.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "The formula for a markup based on a percentage is markup=percent markup×costmarkup=percent markup×cost, with the percent markup expressed as a decimal. The price of the item after the markup is retail price=cost+ markup"
+        },
+        {
+          "claim": "The margin is gross profit divided by net sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "Gross profit margin ratio=($293,500–$180,000)$293,500=0.39,or39%"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "273000/0.70",
+          "result": "390,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "273000/0.70",
+          "result": "390,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "273000*1.30",
+          "result": "354,900",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "db504c5c36a9ab903b3261c72954acf510a5b999d7354a2216fbf4a06145b227",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "OpenStax takes gross margin as profit over sales, so cost is 70 percent of price: 273,000 / 0.70 = 390,000, profit 117,000, which is 30 percent. $354,900 is cost plus 30 percent (margin 23.1 percent), $336,000 gives 18.75 percent and $910,000 gives 70 percent. The $336,000 option now follows from a real error: converting the margin to a markup as 0.30 / 1.30. The old objection is settled.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca",
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5"
+      }
+    },
+    "CBLSC-EST-011": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Bid security is required on sealed design-bid-build construction bids over $100,000.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(1)(a)",
+          "quote": "Bid security is required for all competitive sealed bidding for construction contracts in a design-bid-build procurement in excess of one hundred thousand dollars"
+        },
+        {
+          "claim": "Performance and payment bonds may be waived on construction contracts of $50,000 or less.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(2)(a)(iii)",
+          "quote": "in the case of a construction contract valued at fifty thousand dollars or less, the governmental body may waive the requirements of subitems (i) and (ii) above"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3bf9823b66ec92a6fb147c0bcfb2b8fd3a53de3b19f4b18d27e038913ee4fa33",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "11-35-3030(1)(a) requires bid security on sealed design-bid-build construction contracts in excess of one hundred thousand dollars, which matches each condition in the stem. The fifty thousand in (2)(a)(iii) only lets performance and payment bonds be waived. $250,000 and $500,000 are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCCON-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The owner pays undisputed amounts within 21 days of receiving the pay request.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-30",
+          "quote": "the owner shall pay the contractor by mailing via first class mail or delivering the undisputed amount of any pay request within twenty-one days of receipt by the owner of any pay request based upon work completed or service provided under the contract"
+        },
+        {
+          "claim": "Contractors pay their subcontractors within seven days of receiving payment.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-30",
+          "quote": "the contractor shall pay to his subcontractor and each subcontractor shall pay to his subcontractor, within seven days of receipt by the contractor or subcontractor of each periodic or final payment"
+        },
+        {
+          "claim": "The payment chapter excludes private owners whose improvements are not financed by someone else, so a bank-financed office job is covered.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-60",
+          "quote": "The provisions of this chapter do not apply to: (1) residential homebuilders; (2) improvements to real property intended for residential purposes which consist of sixteen or fewer residential units; or (3) private persons or entities owning improvements to real property when the specific improvements are not financed by a nonowner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3dbe2e3d13a4836f79f690f1cecc9b807f2843ddd1674136067113ce766784c4",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-6-30 gives the owner twenty-one days from receipt to pay the undisputed amount. Bank money means the job is financed by a nonowner, so 29-6-60(3) does not take it out, and \"sets no payment terms\" rules out a 29-6-50 waiver. Seven days is the contractor to subcontractor limit; 14 and 30 are not in the chapter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c006": "d78a960205db13575963fd6dd0ae23ffc6dd4ccfc7ff5e472d11c2f7592d1b84"
+      }
+    },
+    "CBLSC-SCCON-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Contractors pay their subcontractors within seven days of receiving each periodic or final payment.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-30",
+          "quote": "the contractor shall pay to his subcontractor and each subcontractor shall pay to his subcontractor, within seven days of receipt by the contractor or subcontractor of each periodic or final payment"
+        },
+        {
+          "claim": "The owner's limit is 21 days.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-30",
+          "quote": "within twenty-one days of receipt by the owner of any pay request based upon work completed or service provided under the contract"
+        },
+        {
+          "claim": "The payment chapter excludes private owners whose improvements are not financed by someone else, so a bank-financed office job is covered.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-60",
+          "quote": "The provisions of this chapter do not apply to: (1) residential homebuilders; (2) improvements to real property intended for residential purposes which consist of sixteen or fewer residential units; or (3) private persons or entities owning improvements to real property when the specific improvements are not financed by a nonowner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c22390981e2459d5116052f40854778f5a0f9b5eaef429f5657389a0a3da9d7f",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "The second half of 29-6-30 has the contractor pay its subcontractor within seven days of receiving each periodic or final payment. Lender financing keeps the chapter in force and \"absent other terms\" excludes an agreed period. 21 days belongs to the owner; 10 and 14 days would already be late.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c006": "d78a960205db13575963fd6dd0ae23ffc6dd4ccfc7ff5e472d11c2f7592d1b84"
+      }
+    },
+    "CBLSC-SCCON-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Late payments carry interest at 1 percent a month on the unpaid balance.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-50",
+          "quote": "at the rate of one percent a month or a pro rata fraction thereof on the unpaid balance as may be due."
+        },
+        {
+          "claim": "Interest needs notice at the time payment is requested.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-50",
+          "quote": "no interest is due unless the person being charged interest has been notified of the provisions of this section at the time request for payment is made."
+        },
+        {
+          "claim": "The payment chapter excludes private owners whose improvements are not financed by someone else, so a bank-financed office job is covered.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-60",
+          "quote": "The provisions of this chapter do not apply to: (1) residential homebuilders; (2) improvements to real property intended for residential purposes which consist of sixteen or fewer residential units; or (3) private persons or entities owning improvements to real property when the specific improvements are not financed by a nonowner."
+        },
+        {
+          "claim": "On private projects the parties may agree on another rate.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-50",
+          "quote": "Nothing in this chapter shall prohibit owners, contractors, and subcontractors, on private construction projects only, from agreeing by contract to rates of interest"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc003e2ea27a336196578e2235b35da76d73395a56882933cac8d998b2c267f9",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-6-50 states one percent a month on the unpaid balance and says no interest is due unless the payer was notified of the section with the payment request, as the explanation says. A different private rate is allowed by contract, which the stem excludes. 1.5, 2 and 3 percent do not appear.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c006": "d78a960205db13575963fd6dd0ae23ffc6dd4ccfc7ff5e472d11c2f7592d1b84"
+      }
+    },
+    "CBLSC-SCCON-004": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A sub that performs its contract is entitled to payment from the party it contracted with.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-230",
+          "quote": "Notwithstanding any other provision of law, performance by a construction subcontractor in accordance with the provisions of its contract entitles the subcontractor to payment from the party with whom it contracts."
+        },
+        {
+          "claim": "Owner payment is not a condition precedent to paying a construction subcontractor, and a contrary agreement is unenforceable.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-230",
+          "quote": "The payment by the owner to the contractor or the payment by the contractor to another subcontractor or supplier is not, in either case, a condition precedent for payment to the construction subcontractor. Any agreement to the contrary is not enforceable."
+        },
+        {
+          "claim": "The payment chapter excludes private owners whose improvements are not financed by someone else, so a bank-financed office job is covered.",
+          "url": "https://www.scstatehouse.gov/code/t29c006",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 6, Payments to Contractors, Subcontractors, and Suppliers",
+          "locator": "Section 29-6-60",
+          "quote": "The provisions of this chapter do not apply to: (1) residential homebuilders; (2) improvements to real property intended for residential purposes which consist of sixteen or fewer residential units; or (3) private persons or entities owning improvements to real property when the specific improvements are not financed by a nonowner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "28e324f4e1d2502eed24298885272e74569479b1d05004828119948c15ca0ae8",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-6-230 entitles a performing subcontractor to payment from the party it contracts with, says owner payment is not a condition precedent and voids any contrary agreement. The stem now names a bank-financed office, which is outside all three 29-6-60 exclusions, so the earlier scope gap is closed. Nothing until the owner pays is the void term, costs only is not the entitlement, and the sub contracted with the prime, not the owner.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c006": "d78a960205db13575963fd6dd0ae23ffc6dd4ccfc7ff5e472d11c2f7592d1b84"
+      }
+    },
+    "CBLSC-SCCON-005": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Contract actions must be brought within three years.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-530(1)",
+          "quote": "Within three years: (1) an action upon a contract, obligation, or liability, express or implied, excepting those provided for in Section 15-3-520"
+        },
+        {
+          "claim": "The period runs from when the cause of action accrues.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-20(A)",
+          "quote": "Civil actions may only be commenced within the periods prescribed in this title after the cause of action has accrued"
+        },
+        {
+          "claim": "Actions on sealed instruments have twenty years.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-520",
+          "quote": "Within twenty years: (a) an action upon a bond or other contract in writing secured by a mortgage of real property; (b) an action upon a sealed instrument"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4adada8dbcfdf5e75f061cb0b573fd371a978c120f2ee667c9e107d13741a187",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "15-3-530(1) lists contract actions under three years, except those in 15-3-520, where sealed instruments get twenty. The stem now asks for the length of the period and no longer fixes its start at the breach; the explanation starts it at accrual, as 15-3-20(A) does. Eight years is the repose limit in 15-3-640, and 4 and 6 years are not the rule for this contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c003": "dadf252b009cc87c969d129fb509ed0c53880c92b31f750d58c5b89a7026c41c"
+      }
+    },
+    "CBLSC-SCCON-006": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Defect actions are barred more than eight years after substantial completion.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-640",
+          "quote": "No actions to recover damages based upon or arising out of the defective or unsafe condition of an improvement to real property may be brought more than eight years after substantial completion of the improvement."
+        },
+        {
+          "claim": "Normal limitations periods run within the eight years.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-640",
+          "quote": "This section describes an outside limitation of eight years after the substantial completion of the improvement, within which normal statutes of limitations continue to run."
+        },
+        {
+          "claim": "The limit is no defense for fraud or gross negligence.",
+          "url": "https://www.scstatehouse.gov/code/t15c003",
+          "edition": "South Carolina Code of Laws, Title 15, Chapter 3, Limitation of Civil Actions",
+          "locator": "Section 15-3-670(A)",
+          "quote": "are not available as a defense to a person guilty of fraud, gross negligence, or recklessness"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d1271ed5e3a254c5eff390ece9ae7683df476cc7e3bba3ed97b868d2efde78f",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "15-3-640 bars actions brought more than eight years after substantial completion and calls that an outside limitation inside which normal limitations run. 15-3-670(A) removes the defense for fraud and gross negligence, so the stem's \"absent\" and \"generally\" are needed and present. Three years is an inner limitation period; 5 and 6 are not in either section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t15c003": "dadf252b009cc87c969d129fb509ed0c53880c92b31f750d58c5b89a7026c41c"
+      }
+    },
+    "CBLSC-SCCON-007": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The claimant first serves a written notice of claim on the contractor.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-530(A)",
+          "quote": "The claimant must serve a written notice of claim on the contractor, subcontractor, supplier, or design professional."
+        },
+        {
+          "claim": "The notice comes before suit: a suit filed first is stayed until the claimant complies.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-520",
+          "quote": "the court or arbitrator shall stay the action until the claimant has complied with the requirements of this article."
+        },
+        {
+          "claim": "The contractor has sixty days to inspect, offer or deny.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-540(A)",
+          "quote": "has sixty days from service of the initial notice of claim to inspect, offer to remedy, offer to settle with the claimant, or deny, in whole or in part, the claim regarding the defects."
+        },
+        {
+          "claim": "The written answer is due within sixty days.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-540(A)",
+          "quote": "Within sixty days from the service of the initial notice of claim, the contractor, subcontractor, supplier, or design professional shall serve written notice on the claimant"
+        },
+        {
+          "claim": "A request to clarify the claim is due within fifteen days.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-530(B)",
+          "quote": "must advise the claimant, within fifteen days of receipt of the claim, if the description of the claim or claims is not sufficiently stated and shall request clarification."
+        },
+        {
+          "claim": "The article covers nonresidential construction, such as an office building.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-500",
+          "quote": "South Carolina Notice and Opportunity to Cure Nonresidential Construction Defects Act"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4ce9551909a06272e5c8f657ab8742ef842a556b1be1553dfbb16b57d4e8b7f8",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Read Article 3 (40-11-500 to 40-11-570) in full on the live code page. 40-11-510 defines nonresidential property as anything that is not a dwelling, so an office building falls under this act and not the residential one. 40-11-540(A) gives the contractor sixty days from service of the initial notice to inspect, offer to remedy or settle, or deny, requires written notice of that election within the same sixty days, and treats failure to respond within sixty days as a denial. The blind reader's 30 days has no basis in this article. 15 days in 40-11-530(B) is only for asking for a clearer description, and 90 days in 40-11-540(C) is when an unsettled claim is deemed denied, so neither is the response period. Both explanation sentences match the quoted 540(A) and 530(B) text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCCON-008": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Retainage is capped at 3.5 percent of each progress payment.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(4)(a)",
+          "quote": "the retained amount of each progress payment or installment must be no more than three and one-half percent."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b25c25375008c60f5974ab607358a9b7d59f5ebf16282ac314f19fbc92d55a6",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "11-35-3030(4)(a) covers construction contracts with progress payments where the State retains a percentage and caps each retained amount at three and one-half percent. 5, 7.5 and 10 percent all break that cap.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCCON-009": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The retention rule covers state construction projects, treating each subcontractor's work as its own division.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(4)(b)",
+          "quote": "When the work to be performed on a state construction project or pursuant to a state construction contract is to be performed by multiple prime contractors or by a prime contractor and multiple subcontractors, the work contracted to be done by each individual contractor or subcontractor is considered a separate division of the contract for the purpose of retention."
+        },
+        {
+          "claim": "Released retention goes to the subcontractor within ten days.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3030(4)(b)",
+          "quote": "within ten days of its receipt, shall release to the subcontractor responsible for the completed work the full amount of retention previously withheld from him by the prime contractor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4df14c4c8818f4321dfa2955de443d525207abe2fccfc1206985541d02c3025",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Read Section 11-35-3030(4)(b) in full on the live code page. Once a division of a state project is certified complete, its retained funds go forthwith to the prime contractor, who 'within ten days of its receipt' must release to the subcontractor responsible for the completed work the full retention withheld from him. The stem fixes the Procurement Code, a state project, a finished sub and the prime's receipt, so ten days is the only outer limit; 3, 5 and 21 days appear nowhere in that rule, and the first two would be stricter than the law while 21 would breach it. The explanation's three parts (full retention, responsible subcontractor, ten days from receipt) are all in the quoted passage. The section was last amended in 2019 and that part was untouched.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-SCCON-010": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "General contracting over $10,000 needs a license.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-30",
+          "quote": "No entity or individual may practice as a contractor by performing or offering to perform contracting work for which the total cost of construction is greater than ten thousand dollars for general contracting or greater than ten thousand dollars for mechanical contracting without a license issued in accordance with this chapter."
+        },
+        {
+          "claim": "An unlicensed entity may not sue on its contract.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-370(C)",
+          "quote": "An entity which does not have a valid license as required by this chapter may not bring an action either at law or in equity to enforce the provisions of a contract."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3b1d0b9e6d1262861e09bb3010cf05957ff61005a0d827ae5eb81d69901e47d4",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-30 requires a license once total cost of construction is greater than ten thousand dollars for general contracting, and 40-11-370(C) denies suit to an entity without a license the chapter requires. \"Nonexempt\" sets aside 40-11-360. At $2,500 no license is yet needed, and at $25,000 or $50,000 the bar has long applied.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-CON-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Quantum meruit awards the reasonable value of services to prevent unjust enrichment.",
+          "url": "https://www.law.cornell.edu/wex/quantum_meruit",
+          "edition": "Wex, Legal Information Institute",
+          "locator": "Quantum meruit",
+          "quote": "Quantum meruit is Latin for \"as much as one has deserved.\" Quantum meruit is an equitable remedy that provides restitution for unjust enrichment, often employed in contract law. Quantum meruit damages are awarded in an amount considered reasonable to compensate a person who has provided services in a quasi-contractual relationship. This amount may also be described as the reasonable value of services rendered by one party to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "890ed271490bb3581964f471b7794e730d1c48519a58262285c36b26ee72e29f",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "The Wex entry gives the Latin meaning, calls it restitution for unjust enrichment and measures it by the reasonable value of services in a quasi-contract, which is what the stem describes. Promissory estoppel enforces a relied-on promise, specific performance orders an existing contract performed, and nominal damages are a token award.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.law.cornell.edu/wex/quantum_meruit": "267ff5eb5a5fd6256b7d20e3dc800aefa98b1b9971c6e6bbf50150bc636487a4"
+      }
+    },
+    "CBLSC-CON-022": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2dde9587e6655d50ab91b7a3f42475dddda5317cf0bcdffcc0833d8910507242",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Saylor defines novation as substituting a new person for the original obligor, who is discharged, by a contract among all three. The stem has both the consent and the release. Assignment with delegation leaves the delegator liable, rescission undoes the contract, and ratification adopts an earlier unauthorized act.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLSC-SCPRJ-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Notice is given three to twelve full working days ahead when no subaqueous facility is involved.",
+          "url": "https://www.scstatehouse.gov/code/t58c036",
+          "edition": "South Carolina Code of Laws, Title 58, Chapter 36, Underground Facility Damage Prevention Act",
+          "locator": "Section 58-36-60(A)(1)",
+          "quote": "Notice for any excavation or demolition that does not involve a subaqueous facility must be given within three to twelve full working days, not including the day upon which notice is given, before the proposed commencement date of the excavation or demolition."
+        },
+        {
+          "claim": "Near a subaqueous facility the window is ten to twenty full working days.",
+          "url": "https://www.scstatehouse.gov/code/t58c036",
+          "edition": "South Carolina Code of Laws, Title 58, Chapter 36, Underground Facility Damage Prevention Act",
+          "locator": "Section 58-36-60(A)(1)",
+          "quote": "Notice for any excavation or demolition in the vicinity of a subaqueous facility must be made within ten to twenty full working days"
+        },
+        {
+          "claim": "Subaqueous means under a body of water.",
+          "url": "https://www.scstatehouse.gov/code/t58c036",
+          "edition": "South Carolina Code of Laws, Title 58, Chapter 36, Underground Facility Damage Prevention Act",
+          "locator": "Section 58-36-20(28)",
+          "quote": "\"Subaqueous\" means a facility that is under a body of water"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ca367ea39f383671c77ff5e70942922da4af13a4a5aead64eff4f9b342b9da2",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "58-36-60(A)(1), rewritten by 2025 Act 65 and in force since May 22, 2026, requires three to twelve full working days for digging that involves no subaqueous facility. \"Routine\" and \"away from water\" exclude the emergency and the ten to twenty day cases. The 1 to 5 and 5 to 15 ranges are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t58c036": "a14ad32c34249ea0372332a53bd9c71098581129552a94d2847874e3322ec65a"
+      }
+    },
+    "CBLSC-SCPRJ-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The zone is half the known diameter plus 24 inches either side of the center line.",
+          "url": "https://www.scstatehouse.gov/code/t58c036",
+          "edition": "South Carolina Code of Laws, Title 58, Chapter 36, Underground Facility Damage Prevention Act",
+          "locator": "Section 58-36-20(29)(a)",
+          "quote": "if the diameter of the facility is known, the distance of one-half of the known diameter plus twenty-four inches on either side of the designated center line"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "12/2+24",
+          "result": "30",
+          "unit": "inches",
+          "target": "answer"
+        },
+        {
+          "expression": "12/2+24",
+          "result": "30",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "6c7764924a9958e8806db2e9d4618d2ad999ac7b46791211b648009f9e93f30b",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "58-36-20(29)(a) applies because the diameter is known: half of 12 is 6, plus 24 gives 30 inches either side of the center line. The 24 inches in (b) runs from the outside edge of a mark without a diameter, and the 15 feet in (c) is for subaqueous lines, which dry land excludes. 18 and 36 come from neither formula.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t58c036": "a14ad32c34249ea0372332a53bd9c71098581129552a94d2847874e3322ec65a"
+      }
+    },
+    "CBLSC-SCPRJ-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "With several primes and no construction manager the owner obtains the permit.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-420(C)",
+          "quote": "If there is more than one prime contractor and no construction manager or if the owner is performing work pursuant to Section 40-11-360(A)(5),(6), or (7), the owner must obtain the building permit"
+        },
+        {
+          "claim": "A sole prime contractor obtains the permit.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-420(A)",
+          "quote": "Building permits, when required by law, must be obtained by the sole prime contractor in the name appearing on that entity's contractor's license."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "476a48593368ff4e0d36625f675b6c52e54587cf43668b5a1926046b14b74d8d",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-420(C) says that with more than one prime contractor and no construction manager the owner must obtain the building permit. (A) concerns a sole prime and (B) a construction manager, neither of which exists here. The section never gives the permit to each prime, the largest prime or the architect.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCPRJ-004": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A clerical error substitution must be requested within four working days of opening.",
+          "url": "https://www.scstatehouse.gov/code/t11c035",
+          "edition": "South Carolina Code of Laws, Title 11, Chapter 35, South Carolina Consolidated Procurement Code",
+          "locator": "Section 11-35-3021(1)(a)(iii)",
+          "quote": "the listed subcontractor was listed as a result of an inadvertent clerical error, but only if that request is made within four working days of opening"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0daec2408f9eb0517b40e0092a7a8cca8cc90de23112eb528a9999dfdda20923",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "11-35-3021(1)(a)(iii) permits a substitution for an inadvertent clerical error only if the request is made within four working days of opening. One working day is the bid security cure in 3030, and two or three days would understate the time allowed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t11c035": "d271878b3123cc57685ab2ea3c7a7633782656e912f24c75c18872ca7092cb60"
+      }
+    },
+    "CBLSC-PRJ-004": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        },
+        {
+          "claim": "The longest path sets the project duration and is the critical path.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The sums of the durations along all other paths through the network are shorter than the critical path"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "7-3",
+          "result": "4",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4acb9824d7068ec0e3f61498c35d5c169bf890da4a3e4f5e7ffbb83794d20ecd",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "The FTA handbook makes the longest path critical and float the days an activity can slip before it becomes critical. X then Y takes 9 days, X then W takes 5, and both feed Z, so W has 9 - 5 = 7 - 3 = 4 days. 3 and 7 are the durations of W and Y, and 0 is the float of Y.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLSC-SCINS-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The title does not apply below four regular employees or $3,000 of yearly payroll.",
+          "url": "https://www.scstatehouse.gov/code/t42c001",
+          "edition": "South Carolina Code of Laws, Title 42, Chapter 1, Workers' Compensation, General Provisions",
+          "locator": "Section 42-1-360(2)",
+          "quote": "This title does not apply to: (1) a casual employee, as defined in Section 42-1-130; (2) any person who has regularly employed in service less than four employees in the same business within the State or who had a total annual payroll during the previous calendar year of less than three thousand dollars"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c4fbac4c3bd2226a44cdff6db59c37c6d31a62ee1e31cc01c009b49d175e1ae9",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "42-1-360(2) exempts a person regularly employing less than four in the same business in the State, or with yearly payroll under $3,000, and 42-1-150 confirms four or more. $90,000 clears the payroll test. The stem now asks for the minimum number, so 5 and 10, though covered, are no longer defensible, and 3 is exempt.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t42c001": "9fecd69e09c8853ac9f4e96328658525119bfae92aa0163e473ca375804f2a3c"
+      }
+    },
+    "CBLSC-SCINS-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The bond is in the same amount as the group's net worth.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-262(A)",
+          "quote": "an applicant may provide a surety bond from a surety authorized to transact surety business in this State in the same amount as the net worth for the applicant's license group with his initial or renewal application."
+        },
+        {
+          "claim": "General Group Four needs $250,000 net worth or $175,000 working capital.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(4)(b)",
+          "quote": "required net worth of two hundred fifty thousand dollars or working capital of one hundred seventy-five thousand dollars"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5d30506c74b3829cff6150ee0aee497962da579d755452f6a7595e64d4c83615",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-262(A) sets the bond at the same amount as the net worth for the license group, and general Group Four net worth is $250,000 in 40-11-260(A)(4)(b). $175,000 is that group's working capital, $150,000 and $100,000 are the Group Three pair. The former double-bond rule is gone from the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SAF-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Entries are due within seven calendar days of learning of the case.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "within seven (7) calendar days of receiving information that a recordable injury or illness has occurred."
+        },
+        {
+          "claim": "Each recordable case goes on the 300 Log and the 301 report.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.29(b)(3)",
+          "quote": "ou must enter each recordable injury or illness on the OSHA 300 Log and 301 Incident Report"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d2a4e1ca6f408afea324cb25eb18a874e23aded6530583fff090e4a381f60c4",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29 CFR 1904.29(b)(3) in the July 2025 edition requires entry on the 300 Log and 301 report within seven calendar days of receiving information of the case. The stem's \"learning about it\" is that trigger. The other three periods are not the entry deadline in this section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-29.pdf": "980cdc4ffb78e2715816b4aa2e05523ebd7747801c8d3f123629e0be9d46c5b7"
+      }
+    },
+    "CBLSC-SCLAB-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Changed wage terms need seven calendar days' written notice, wage increases excepted.",
+          "url": "https://www.scstatehouse.gov/code/t41c010",
+          "edition": "South Carolina Code of Laws, Title 41, Chapter 10, Payment of Wages",
+          "locator": "Section 41-10-30(A)",
+          "quote": "Any changes in these terms must be made in writing at least seven calendar days before they become effective. This section does not apply to wage increases."
+        },
+        {
+          "claim": "Employers of fewer than five employees are outside the notice section.",
+          "url": "https://www.scstatehouse.gov/code/t41c010",
+          "edition": "South Carolina Code of Laws, Title 41, Chapter 10, Payment of Wages",
+          "locator": "Section 41-10-20(2)",
+          "quote": "employers employing fewer than five employees at all times during the preceding twelve months."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "327b0549f05d8f8a185e5127d9ca3a6604afec3345ba1940359c33975dbfbec5",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "41-10-30(A) requires written changes to agreed wage terms at least seven calendar days before they take effect and exempts only increases. With 12 employees the fewer-than-five exception in 41-10-20(2) does not apply. 10, 14 and 30 days are longer than the statutory minimum.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t41c010": "c9651a36830d81da1a1141857941242a955303f008f1005027dd58a8a4fd4a50"
+      }
+    },
+    "CBLSC-SCLAB-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Final wages are due within 48 hours or the next regular payday, not more than thirty days.",
+          "url": "https://www.scstatehouse.gov/code/t41c010",
+          "edition": "South Carolina Code of Laws, Title 41, Chapter 10, Payment of Wages",
+          "locator": "Section 41-10-50",
+          "quote": "the employer shall pay all wages due to the employee within forty-eight hours of the time of separation or the next regular payday which may not exceed thirty days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bca89234950f5e5073ac7bea586cb904d737cbfc216480455625c46f145bef5c",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "41-10-50 gives forty-eight hours from separation or the next regular payday, which may not exceed thirty days, for separation for any reason. As the 48 hours has passed, the payday limb is what remains. The section has no 14-day cap, no second payday and no month-end rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t41c010": "c9651a36830d81da1a1141857941242a955303f008f1005027dd58a8a4fd4a50"
+      }
+    },
+    "CBLSC-SCLAB-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "An employee may recover three times the unpaid wages plus costs and fees.",
+          "url": "https://www.scstatehouse.gov/code/t41c010",
+          "edition": "South Carolina Code of Laws, Title 41, Chapter 10, Payment of Wages",
+          "locator": "Section 41-10-80(C)",
+          "quote": "the employee may recover in a civil action an amount equal to three times the full amount of the unpaid wages, plus costs and reasonable attorney's fees as the court may allow."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*2000",
+          "result": "6,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*2000",
+          "result": "6,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "a6f49d0d5c3e205a7dc02dc2e5171ca1ebe8cf9cdd5c2ef3177f57390a75484e",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "41-10-80(C) lets the employee recover three times the full unpaid wages, plus costs and fees, when wages due are not paid. 3 x 2,000 = 6,000. The stem asks what is recoverable before costs and fees, which is the statutory amount; one, one and a half and two times are not in the section.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t41c010": "c9651a36830d81da1a1141857941242a955303f008f1005027dd58a8a4fd4a50"
+      }
+    },
+    "CBLSC-SCFIN-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Mechanical Group Five needs $300,000 net worth or $200,000 working capital.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(B)(5)(b)",
+          "quote": "(b) required net worth of three hundred thousand dollars or working capital of two hundred thousand dollars"
+        },
+        {
+          "claim": "General Group Five needs $350,000 net worth.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(5)(b)",
+          "quote": "(b) required net worth of three hundred fifty thousand dollars or working capital of two hundred fifty thousand dollars"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f33e6e3b3b07077a8fdc0f123b908a45d31026b5b5802e8aecd0678d4553d7d4",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "The mechanical list, 40-11-260(B)(5)(b), requires net worth of three hundred thousand dollars or working capital of two hundred thousand. The stem asks for net worth, so $200,000 is the other test. $350,000 is the general contractor figure in (A)(5)(b), and $500,000 is absent.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCFIN-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Group Five renewal needs a reviewed statement.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(5)(d)",
+          "quote": "on renewal, a financial statement reviewed by a licensed certified public accountant or a licensed public accountant in accordance with GAAP, including all disclosures required by GAAP."
+        },
+        {
+          "claim": "Group Five initial application needs an audited balance sheet.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(5)(c)",
+          "quote": "on initial application, an audited balance sheet prepared by a licensed certified public accountant or a licensed public accountant in accordance with GAAP"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0d3746a522e8bf4060156bb631296881054d1b17d95c4554547646b9451b93fc",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "For general Group Five, 40-11-260(A)(5)(d) asks on renewal for a statement reviewed by a CPA or licensed public accountant, while (5)(c) asks for the audited balance sheet on initial application. Compiled and owner-prepared statements appear only under Groups One to Four, never at a Group Five renewal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-SCFIN-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Working capital is current assets minus current liabilities.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-20(28)",
+          "quote": "\"Working capital\" means the capital of a business calculated as the current assets minus the current liabilities."
+        },
+        {
+          "claim": "General Group Three needs $150,000 net worth or $100,000 working capital.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(3)(b)",
+          "quote": "(b) required net worth of one hundred fifty thousand dollars or working capital of one hundred thousand dollars"
+        },
+        {
+          "claim": "General Group Four needs $250,000 net worth or $175,000 working capital.",
+          "url": "https://www.scstatehouse.gov/code/t40c011",
+          "edition": "South Carolina Code of Laws, Title 40, Chapter 11, Contractors",
+          "locator": "Section 40-11-260(A)(4)(b)",
+          "quote": "(b) required net worth of two hundred fifty thousand dollars or working capital of one hundred seventy-five thousand dollars"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "310000-190000",
+          "result": "120,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "00ea7baccbaef20ac60817fea3fb3997b74d259f959e00ab44d5dfc3ee11d93f",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40-11-20(28) makes working capital 310,000 - 190,000 = 120,000. Group Three needs $150,000 net worth or $100,000 working capital, so the second test is met. Group Four needs $250,000 or $175,000 and Group Five $350,000 or $250,000, and both fail on each test. Group Two is met but is not the highest.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t40c011": "4faf08cd2490d8c3311712d5c872253f1bcfb793af6f4328b937c3ab4d055e10"
+      }
+    },
+    "CBLSC-FIN-009": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        },
+        {
+          "claim": "Straight-line depreciation divides cost less salvage evenly over the useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line depreciation is a method of depreciation that evenly splits the depreciable amount across the useful life of the asset."
+        },
+        {
+          "claim": "The depreciable amount is cost less salvage value.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Depreciable base",
+          "quote": "if we paid $50,000 for an asset and anticipate a salvage value of $10,000, the depreciable base is $40,000."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "33c04d71718754458cdf14104885ff4f896318c5d5ae31858bfa91d6e2eacaad",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "OpenStax spreads cost less salvage evenly over the life and gets book value by taking accumulated depreciation from cost. 80,000 / 8 = 10,000 a year, 30,000 after three years, and 90,000 - 30,000 = 60,000. $56,250 leaves out salvage, $30,000 is the accumulated amount and $80,000 is the depreciable base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLSC-FIN-013": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        },
+        {
+          "claim": "Break-even dollars are fixed costs over the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "Break-Even Point in Dollars=Fixed costsContribution margin ratio"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "a1be8130a5f92c3eb6712c6b10c464e60388c6431e897c2c6d7d4a1671792200",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "OpenStax gives break-even dollars as fixed costs over the contribution margin ratio. 180,000 / 0.30 = 600,000, and 30 percent of 600,000 returns the 180,000. The other sales figures contribute only about 77,143, 70,200 and 162,000. The explanation's 180,000 / 0.70 is 257,142.86, rounded correctly.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLSC-FIN-014": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The debt-to-equity ratio is total liabilities over total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        },
+        {
+          "claim": "Total assets equal total liabilities plus total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "The denominator for the debt-to-assets ratio is total assets, or total liabilities plus total equity."
+        },
+        {
+          "claim": "The ratio is total liabilities over equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Debt-to-Equity Ratio=Total LiabilitiesTotal Stockholder Equity"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450000/(1+0.8)",
+          "result": "250,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "450000/(1+0.8)",
+          "result": "250,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "450000-450000/(1+0.8)",
+          "result": "200,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1+0.8",
+          "result": "1.8",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f60278a97fdb6375f48a4bad928415c0b8c3cdcc7257cfda7341d1678ba495cf",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "OpenStax sets the ratio as total liabilities over equity and assets as their sum. Equity plus 0.8 equity is 450,000, so equity is 250,000 and liabilities 200,000, and 200,000 / 250,000 = 0.8 checks. Equity of $90,000, $200,000 or $360,000 would give ratios of 4, 1.25 and 0.25.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75"
+      }
+    },
+    "CBLSC-FIN-015": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        },
+        {
+          "claim": "Billings above costs and estimated earnings are a credit balance; earnings above billings are an asset.",
+          "url": "https://www.irs.gov/pub/irs-pdf/p5522.pdf",
+          "edition": "IRS Publication 5522 (Rev. 4-2021), Construction Industry Audit Technique Guide",
+          "locator": "Page 99, B.4 Balance Sheet Reporting",
+          "quote": "The net balance, for each contract, will be a debit if the total costs and estimated earnings exceed the billings and a credit if the billings exceed the costs and estimated earnings."
+        },
+        {
+          "claim": "Contracts billed beyond costs and estimated earnings are shown as a liability.",
+          "url": "https://www.irs.gov/pub/irs-pdf/p5522.pdf",
+          "edition": "IRS Publication 5522 (Rev. 4-2021), Construction Industry Audit Technique Guide",
+          "locator": "Page 99, B.4 Balance Sheet Reporting",
+          "quote": "All contracts that have a credit balance are added together with the total shown as a liability on the balance sheet."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/400000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000-500000*100000/400000",
+          "result": "25,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000-500000*100000/400000",
+          "result": "25,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000-100000",
+          "result": "50,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "41eed6415280101b41219cb654ab2731bbe980c4e6f8167bea92427c3758ac36",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Regulation 1.460-4(b)(2) takes cost to date over estimated total cost: 100,000 / 400,000 = 25 percent, so 125,000 of the 500,000 is earned. Billings of 150,000 exceed that by 25,000, and Publication 5522 reports such a credit balance as a liability. An asset needs earnings above billings, and 50,000 compares billings with cost alone.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789",
+        "https://www.irs.gov/pub/irs-pdf/p5522.pdf": "84c6cdbc9765b4e9d821e99c6737eb96c5c00925789b611dc3a5a51e36f0c0b5"
+      }
+    },
+    "CBLSC-SCTAX-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Two percent is withheld on nonresident contracts over $10,000.",
+          "url": "https://www.scstatehouse.gov/code/t12c008",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 8, Income Tax Withholding",
+          "locator": "Section 12-8-550(A)",
+          "quote": "shall withhold two percent of each payment in which the South Carolina portion of the contract exceeds or could reasonably be expected to exceed ten thousand dollars."
+        },
+        {
+          "claim": "A registration affidavit relieves the hiring party.",
+          "url": "https://www.scstatehouse.gov/code/t12c008",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 8, Income Tax Withholding",
+          "locator": "Section 12-8-550(A)",
+          "quote": "obtains an affidavit from the nonresident stating that the nonresident is registered with the department or with the Secretary of State, the person is not responsible for the withholding."
+        },
+        {
+          "claim": "Registration is what exempts a nonresident, so an unregistered one is subject to withholding.",
+          "url": "https://www.scstatehouse.gov/code/t12c008",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 8, Income Tax Withholding",
+          "locator": "Section 12-8-550(A)",
+          "quote": "This section does not apply to a nonresident which registered with the Secretary of State or the Department of Revenue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c97c2ea1cc0dc8c402b4b19e30d7d79a48caca2f32f5fd193a62afa6ab123213",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "12-8-550(A) requires two percent of each payment to be withheld from a nonresident when the South Carolina part exceeds ten thousand dollars. $40,000 does, and registration or an affidavit of it is the only relief stated, which \"unregistered\" removes. The five percent in the chapter covers corporate rents, prizes and property sales, and 4 and 7 percent are not current rates there.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t12c008": "d7b21020114783216373fd716f5b3014515e3c95274f9fc9d04f3e905598623d"
+      }
+    },
+    "CBLSC-SCTAX-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The tax is due by the twentieth of the following month.",
+          "url": "https://www.scstatehouse.gov/code/t12c036",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 36, South Carolina Sales and Use Tax Act",
+          "locator": "Section 12-36-2570(A)",
+          "quote": "are due and payable in monthly installments on or before the twentieth day of the month following the month in which the tax accrues."
+        },
+        {
+          "claim": "The return is due by the twentieth of each month.",
+          "url": "https://www.scstatehouse.gov/code/t12c036",
+          "edition": "South Carolina Code of Laws, Title 12, Chapter 36, South Carolina Sales and Use Tax Act",
+          "locator": "Section 12-36-2570(B)",
+          "quote": "On or before the twentieth day of each month, every person on whom the taxes under this chapter are imposed shall render to the department"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e99a87fc3896a17b1172480791961e35a47ca836e8f21fdcd825aa87c4b48686",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "12-36-2570(A) makes the tax due by the twentieth of the month after it accrues and (B) puts the return on the same date, so March is due April 20. The April 10 and 15 options are earlier than required, and April 30 is late. The 28-day filing in (D) is excluded by \"monthly\".",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t12c036": "e44c2bf45e46b552e068057ed63163fad6bead974d6a51f11a28c524125998af"
+      }
+    },
+    "CBLSC-TAX-018": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cdee76d5237082245b7a2c7bc9ba088d3c80a5fb958eda6bab700e0b9f7fb857",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "Section 11 of Publication 15 (2026) requires deposit by the next business day once $100,000 or more accumulates on any day of a deposit period, for monthly and semiweekly depositors alike. That displaces the monthly date and the semiweekly timing, and payment with the return is for small liabilities.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2026.pdf": "b46c3622439d8521e3a0faca4cd5b5ece3451b526f65f06a5e38d5c9f804c88b"
+      }
+    },
+    "CBLSC-SCLIE-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The statement must be served and filed within ninety days after work ends.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, Mechanics' Liens",
+          "locator": "Section 29-5-90",
+          "quote": "Such a lien shall be dissolved unless the person desiring to avail himself thereof, within ninety days after he ceases to labor on or furnish labor or materials for such building or structure, serves upon the owner or, in the event the owner cannot be found, upon the person in possession and files in the office of the register of deeds or clerk of court of the county in which the building or structure is situated a statement of a just and true account of the amount due him"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "22a14042fbc7920797db510615ac3caff7ce1b60e7fb26bd0e79c9598fac519f",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-5-90 dissolves the lien unless the claimant serves and files the statement within ninety days after ceasing to furnish labor or materials, which is the last work in the stem. At 120, 180 or 365 days the lien would already be gone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "CBLSC-SCLIE-002": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The suit and notice of pendency are due within six months after work ends.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, Mechanics' Liens",
+          "locator": "Section 29-5-120(A)",
+          "quote": "Unless a suit for enforcing the lien is commenced and notice of pendency of the action is filed within six months after the person desiring to avail himself of it ceases to labor on or furnish labor or material for the building or structure, the lien must be dissolved."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5015a348461b2f62a0bcb6b3e44e56e6134b1052248acb6359865d7b4b54af8e",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-5-120(A) needs both the suit and the notice of pendency within six months after the claimant ceases to furnish labor or material. The clock is the last work, so both options counted from filing are wrong even where the length matches, and one year is too long.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "CBLSC-SCLIE-003": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "A lien is discharged by security equal to one and one-third times the claim, including a surety bond.",
+          "url": "https://www.scstatehouse.gov/code/t29c005",
+          "edition": "South Carolina Code of Laws, Title 29, Chapter 5, Mechanics' Liens",
+          "locator": "Section 29-5-110",
+          "quote": "his written undertaking, in an amount equal to one and one-third times the amount claimed in such statement, secured by the pledge of United States or State of South Carolina securities, by cash or by a surety bond"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30000*4/3",
+          "result": "40,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "30000*4/3",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "8a592e94a324431ec8416f75c7cb3d64998f6492b37fe929de7d417cff41d66c",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "29-5-110 discharges the lien on an undertaking of one and one-third times the amount claimed, which may be secured by a surety bond. 30,000 x 4 / 3 = 40,000. The claim alone falls short, and $45,000 and $60,000 are factors of 1.5 and 2 that the section does not use.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/code/t29c005": "677df342efeb3e33e5babdb621bbbfe5b15456375aec7b55f274fa81c2245594"
+      }
+    },
+    "CBLSC-SCENV-001": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "Controls are inspected every seven calendar days and after storms over 0.5 inches in 24 hours.",
+          "url": "https://www.scstatehouse.gov/coderegs/Chapter%2072.pdf",
+          "edition": "South Carolina Code of Regulations, Chapter 72, Land Resources and Conservation Districts Division, file dated July 23, 2025",
+          "locator": "R. 72-307(B)(1)",
+          "quote": "sediment and erosion controls are inspected at least once every seven calendar days and after any storm event of greater than 0.5 inches of precipitation during any 24-hour period."
+        },
+        {
+          "claim": "Sites over five acres follow R. 72-307.",
+          "url": "https://www.scstatehouse.gov/coderegs/Chapter%2072.pdf",
+          "edition": "South Carolina Code of Regulations, Chapter 72, Land Resources and Conservation Districts Division, file dated July 23, 2025",
+          "locator": "R. 72-305(B)(3)",
+          "quote": "For land disturbing activities disturbing more than five (5) acres, the requirements of R.72-305 and R.72-307 will apply."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b877138bb47e79de8f22583014e180361ef1a5aacb412c3a90704f0cad9cd9d8",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "R. 72-307(B)(1) requires inspection every seven calendar days and after any storm over 0.5 inches in a 24-hour period. The stem now says the project disturbs 10 acres, and R. 72-305(B)(3) applies 72-307 above five disturbed acres, so the missing condition is supplied. 0.25, 1 and 2 inches are not triggers in the regulation. The live PDF is dated July 23, 2025.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.scstatehouse.gov/coderegs/Chapter%2072.pdf": "b96dcd6382b89f2c5868c9d7d34d74dd4b250e7b8d3cc21bfaff3e34753d5447"
+      }
+    },
+    "CBLSC-SAF-004": {
+      "author": "builder-contractorlaw-sc",
+      "citations": [
+        {
+          "claim": "The aboveground part of the exemption is 1,320 gallons or less, counting containers of 55 gallons or more.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec112-1.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 112.1(d)(2)(ii)",
+          "quote": "The aggregate aboveground storage capacity of the facility is 1,320 U.S. gallons or less of oil. For the purposes of this exemption, only containers with a capacity of 55 U.S. gallons or greater are counted."
+        },
+        {
+          "claim": "The exemption needs both requirements, and the buried one is 42,000 gallons or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec112-1.pdf",
+          "edition": "40 CFR, revised as of July 1, 2025",
+          "locator": "40 CFR 112.1(d)(2)(i)",
+          "quote": "meets both of the following requirements: (i) The completely buried storage capacity of the facility is 42,000 U.S. gallons or less of oil."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "330b12fdd7a340366fa96295050f363a54019988e809319ded948b8c1d417b9e",
+        "reviewer": "reader-contractorlaw-sc",
+        "reason": "40 CFR 112.1(d)(2) exempts a facility that meets both limits: 42,000 gallons or less completely buried and 1,320 or less aboveground, counting containers of 55 gallons or more. The stem is about aboveground tanks, so over 1,320 is the point. The explanation now states both limits, which settles the earlier objection. 42,000 is the buried figure, and 660 and 5,000 are not in the exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-22",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol24/pdf/CFR-2025-title40-vol24-sec112-1.pdf": "3b951d9b216cb7ff3c68eb0088f2c8522f00d0cf9dcacc6ff898beb82d9d8cdd"
+      }
+    }
+  }
+}

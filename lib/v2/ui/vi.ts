@@ -152,7 +152,6 @@ export const VI: V2UiTranslation = {
     tigerAlt: "Linh vật hổ",
     complete: "hoàn thành",
     goalChangeTitle: "Đổi mục tiêu",
-    goalAskTitle: "Bạn muốn đạt bao nhiêu điểm?",
     goalPickHint: "Chọn một mục tiêu. Kế hoạch của bạn hoàn tất khi một bài thi thử đầy đủ đạt mức này.",
     keepGoal: (goal: number) => `Giữ ${goal}`,
     goalLabel: "Mục tiêu",

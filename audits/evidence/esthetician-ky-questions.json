@@ -142,11 +142,18 @@
       "author": "builder-esthetician-ky",
       "citations": [
         {
-          "claim": "The standard autoclave operating temperature is 121 °C.",
+          "claim": "Autoclaves usually operate at 121 °C and in some cases at 132 °C, under pressure.",
           "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
           "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
           "locator": "Section 13.2, Autoclaves",
           "quote": "Standard operating temperatures for autoclaves are 121 °C or, in some cases, 132 °C, typically at a pressure of 15 to 20 pounds per square inch (psi)."
+        },
+        {
+          "claim": "Autoclaves work with steam under pressure.",
+          "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+          "edition": "OpenStax, Microbiology (2016), web edition read 2026-12-22",
+          "locator": "Section 13.2, Autoclaves",
+          "quote": "In general, the air in the chamber of an autoclave is removed and replaced with increasing amounts of steam trapped within the enclosed chamber, resulting in increased interior pressure and temperatures above the boiling point of water."
         },
         {
           "claim": "Exposure is typically 20 minutes or more.",
@@ -165,9 +172,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "b2a6810e666931f41ffeaa62a4d996e3386f707739013738c5dd11614a455787",
+        "revision": "373ec1d61ee4bd0211e8b647c2f9b0c8a9385b1c1cbf31b0025ea1b5fbf010fb",
         "reviewer": "reader-esthetician-ky",
-        "reason": "OpenStax 13.2 gives 121 °C as the standard autoclave temperature, or 132 °C in some cases, and 132 is not offered. 100 °C is boiling, which the same section says some endospores survive; 110 and 170 °C are not autoclave settings there. The 20 minute figure also matches.",
+        "reason": "OpenStax Microbiology 13.2 states that standard autoclave operating temperatures are 121 °C or, in some cases, 132 °C, and only 121 °C is offered. The text puts 100 °C boiling among methods not considered useful for sterilization, gives 170 °C as the upper figure for dry-heat ovens, and never lists 110 °C for autoclaves. The 132 °C cycle the blind reader noted is disclosed in the explanation and creates no second answer. Steam under pressure, 20 minutes or more and endospores surviving boiling are each in the quoted passages.",
         "math": "none",
         "official": true,
         "question": true,
@@ -636,7 +643,7 @@
       "author": "builder-esthetician-ky",
       "citations": [
         {
-          "claim": "A disinfectant is an EPA registered bactericidal, virucidal and fungicidal product.",
+          "claim": "The main definition of a disinfectant is an EPA registered bactericidal, virucidal and fungicidal product.",
           "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
           "edition": "201 KAR 12:100, Infection control, health, and safety, effective December 2, 2025, PDF read 2026-12-22",
           "locator": "201 KAR 12:100, Section 1(4)(a)",
@@ -648,13 +655,27 @@
           "edition": "201 KAR 12:100, Infection control, health, and safety, effective December 2, 2025, PDF read 2026-12-22",
           "locator": "201 KAR 12:100, Section 1(3)(b)",
           "quote": "The use of a chemical intended to kill or denature a bacteria, virus, or fungus."
+        },
+        {
+          "claim": "Qualifying bleach products are listed separately.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "201 KAR 12:100, Infection control, health, and safety, effective December 2, 2025, PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(4)(b)",
+          "quote": "An EPA-registered Sodium Hypochlorite 5.25 percent or higher (household chlorine bleach) product used in accordance with the instructions for disinfection and dilution on the label"
+        },
+        {
+          "claim": "EPA-registered ultraviolet devices are listed separately.",
+          "url": "https://apps.legislature.ky.gov/law/kar/downloads/docs/16397/document.engrossed.pdf",
+          "edition": "201 KAR 12:100, Infection control, health, and safety, effective December 2, 2025, PDF read 2026-12-22",
+          "locator": "201 KAR 12:100, Section 1(4)(c)",
+          "quote": "Devices or systems that employ the use of germicidal ultraviolet energy (GUV) that have been registered with the Environmental Protection Agency (EPA)."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "46ea398090b018215e12946643ba922e3526db57cdac587efd9233198e9741b5",
+        "revision": "39100bc724973a90cc4f9bb3751b8e19e7cceef032834e113395c0828b2bfb47",
         "reviewer": "reader-esthetician-ky",
-        "reason": "Section 1(4)(a) requires a bactericidal, virucidal and fungicidal registered product. Spores are not mentioned there, so each of the three options that lists spores fails.",
+        "reason": "201 KAR 12:100 Section 1(4), as effective 12-2-2025, gives three alternatives joined by 'or': (a) an EPA registered bactericidal, virucidal and fungicidal product, (b) household bleach and (c) registered germicidal ultraviolet devices. The stem removes (b) and (c), leaving (a), which means bacteria, viruses and fungi. The definition never asks for sporicidal action; spores appear only in the Section 22 autoclave test, so each option naming spores is wrong and also drops a required group. The explanation restates (a), (b) and (c) and adds nothing else.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1537,18 +1558,25 @@
           "quote": "allowed ultraviolet light (UVA) to pass through, with a peak emission at a wavelength of 365 nm"
         },
         {
-          "claim": "A green glow points to Pseudomonas.",
+          "claim": "Pseudomonas bacteria glow green under the lamp.",
           "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
           "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
           "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
           "quote": "Pseudomonas secretes fluorescein, a phosphor that glows green under a Wood’s lamp."
+        },
+        {
+          "claim": "Some fungal infections also look greenish under the lamp.",
+          "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12158097.1/PMC12158097.1.txt",
+          "edition": "Kwaśny M and others, Application of Wood's Lamp in Dermatological and Dental Photodiagnostics, Sensors (Basel) 2025;25(11):3253, PMC12158097 version 1",
+          "locator": "Section 2.2, Wood's Lamp in the Diagnosis of Skin Infections",
+          "quote": "Tinea capitis of gray patches is visible on Wood’s lamp examination as yellow-green fluorescence due to pteridines present in hairs infected with dermatophytes of the Microsporum genus"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "a0aa8760e496f6e919f30485489c89ae2985a2b7df2e5282d6f1384c564435b1",
+        "revision": "47860c3ea7a4e78f1751c5ae508ce7c24aa74e7a062a908e8c58335f4a043085",
         "reviewer": "reader-esthetician-ky",
-        "reason": "The PMC12158097 review says Cutibacterium acnes in the follicles emits orange-red fluorescence and that Pseudomonas glows green. Blue-white and pale yellow are not given for this organism.",
+        "reason": "Section 2.2 of the 2025 Sensors review says that under a Wood's lamp Cutibacterium acnes in the hair-sebaceous follicles emits orange-red fluorescence, which is the key. The same section ties bright or light green to Pseudomonas and Microsporum, blue-white to vesicular pityriasis versicolor (and bluish white to vitiligo), and pale yellow to trichomycosis axillaris, so no other color offered fits this bacterium. The explanation's green Pseudomonas glow and greenish fungal glow are both in the quoted lines, and the lamp's UVA output is in the introduction.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1988,25 +2016,32 @@
       "author": "builder-esthetician-ky",
       "citations": [
         {
-          "claim": "The panel found glycolic and lactic acid safe in cosmetic products at up to 10 percent, at a final pH of 3.5 or greater.",
+          "claim": "The panel found glycolic and lactic acid safe in cosmetic products at up to 10 percent, at a final pH of 3.5 or greater, when made to avoid increasing sun sensitivity or sold with directions for daily sun protection.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5"
+          "quote": "the CIR Expert Panel concludes that Glycolic and Lactic Acid, their common salts and their simple esters, are safe for use in cosmetic products at concentrations ≤10 percent, at final formulation pH ≥3.5, when formulated to avoid increasing sun sensitivity or when directions for use include the daily use of sun protection."
         },
         {
-          "claim": "The 3.0 limit is for salon products.",
+          "claim": "The 3.0 limit is for salon products of up to 30 percent, used briefly, rinsed off and applied by trained professionals.",
           "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
           "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
           "locator": "Section II, CIR Expert Panel conclusion",
-          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0"
+          "quote": "These ingredients are safe for use in salon products at concentrations ≤30 percent, at final formulation pH ≥3.0, in products designed for brief, discontinuous use followed by thorough rinsing from the skin, when applied by trained professionals"
+        },
+        {
+          "claim": "The salon finding also requires directions for daily sun protection.",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2005-01-10/pdf/05-381.pdf",
+          "edition": "FDA, notice of guidance on labeling for cosmetics containing alpha hydroxy acids, Federal Register, January 10, 2005 (70 FR 1721)",
+          "locator": "Section II, CIR Expert Panel conclusion",
+          "quote": "and when application is accompanied by directions for the daily use of sun protection."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "58565ebfdb2fff2445ad664b0c7d6f6817d89c78add094f92ad7e177e3c3ece6",
+        "revision": "a2ee9ab8f1e0fc8d0d43735e5ef20e5b0c4cc9d6e39be847012cb5f4d15f9673",
         "reviewer": "reader-esthetician-ky",
-        "reason": "The CIR conclusion quoted in the 2005 FDA notice is concentration up to 10 percent at final pH of 3.5 or more for cosmetic products, and 3.0 or more for salon products. 2.0 is below the limit; 4.5 and 5.5 are allowed but not the lowest.",
+        "reason": "The 2005 FDA notice reproduces the CIR panel's 1998 conclusion: glycolic and lactic acid are safe in cosmetic products at 10 percent or less at final pH 3.5 or higher. That makes 3.5 the floor; 2.0 lies below it, and 4.5 and 5.5 are allowed values but not the lowest. The separate salon floor of 3.0 is not offered and the stem limits itself to cosmetic products up to 10 percent. Both sun protection conditions and the 30 percent, brief use, rinse and trained professional conditions in the explanation are in the quoted conclusion.",
         "math": "none",
         "official": true,
         "question": true,

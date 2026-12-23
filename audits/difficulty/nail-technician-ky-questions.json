@@ -396,16 +396,16 @@
     },
     "NAILKY-KYCONS-001": {
       "mistakes": {
-        "1": "Thinks lighter redness is enough even though the patch remains.",
-        "2": "Thinks a client waiver can replace medical proof.",
-        "3": "Knows psoriasis does not spread and concludes that no proof is needed."
+        "1": "The learner believes that covering an affected area with a dressing makes it safe to work on, carrying the first-aid step for a cut over to a skin condition that was there before the service.",
+        "2": "The learner believes the client can vouch for their own condition by signing a waiver or consent form, as on an ordinary intake form, when Kentucky wants the word of a physician.",
+        "3": "The learner knows psoriasis cannot be passed on and believes that fact alone clears the service, not realizing Kentucky bars work on any visible redness until a physician's note documents that it is noncontagious."
       },
-      "defence": "The fact that psoriasis is not contagious is true, which makes the no-proof answer attractive.",
-      "revision": "3877fe205fc71a976b9f4d58c1d33ca478940023ec5ad6b497bcd679f976ad72",
+      "defence": "",
+      "revision": "61253e1ec8f25e79ce58bb64f689ff2754a8c7931e28664a19ccc4deecd40361",
       "novice": "knowledge",
-      "rule": "Must know Kentucky asks for a physician's note; a test-wise reader may lean to it, but 'not contagious so nothing' is a strong competing guess.",
+      "rule": "One has to know Kentucky's rule for serving a client with a visible skin condition such as psoriasis: whether it demands a physician's note or nothing for a non-contagious condition. Outside knowledge that psoriasis is not contagious makes 'Nothing' tempting and the physician's note also looks reasonable, so wording alone does not settle it.",
       "pick": 3,
-      "why": "S"
+      "why": "K"
     },
     "NAILKY-KYCONS-002": {
       "mistakes": {

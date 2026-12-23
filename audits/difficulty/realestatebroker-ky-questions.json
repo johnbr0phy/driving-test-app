@@ -1,0 +1,1633 @@
+{
+  "author": "builder-realestatebroker-ky",
+  "novice": "novice-realestatebroker-ky",
+  "choices": "choices-realestatebroker-ky",
+  "reviewer": "reader-realestatebroker-ky",
+  "items": {
+    "REBRKY-PROP-017": {
+      "mistakes": {
+        "1": "Mixes up the two tenements and thinks the lot named in the grant is the one that serves.",
+        "2": "Thinks a right to use a neighbour's driveway is a kind of lease that leaves the owner a reversion.",
+        "3": "Thinks a recorded right in someone else's land must be security for a debt."
+      },
+      "defence": "",
+      "revision": "07cd5557797bcfc0065b24c96cc1b6559a55091d7a739b9fcab51c1d437d32e0",
+      "novice": "knowledge",
+      "rule": "Must know dominant as distinct from servient tenement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-PROP-024": {
+      "mistakes": {
+        "0": "Believes a written release is the only way an easement can end, whatever happens to ownership.",
+        "1": "Believes an appurtenant easement always runs with the benefited parcel, even once both parcels have one owner.",
+        "2": "Thinks losing the separate neighbour turns the right into a personal easement in gross."
+      },
+      "defence": "",
+      "revision": "59996b1b6515022dcf7cff86caaa6afeeaf8378dc5629a8ba168853f1d01e871",
+      "novice": "knowledge",
+      "rule": "Must know the doctrine of merger when one owner holds both parcels.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-PROP-041": {
+      "mistakes": {
+        "0": "Takes a half of a quarter for a quarter of a quarter and prices 40 acres.",
+        "1": "Prices the whole 160-acre quarter section and ignores the words west half.",
+        "3": "Halves too many times and prices only 20 acres."
+      },
+      "defence": "Every option is a round price for a plausible acreage (20, 40, 80 or 160), so only knowing that a quarter section is 160 acres and halving it once separates them.",
+      "revision": "88b75d01fdb936db7d4c613cfcdd012951808640e1baf83e8509c214d4c15a4a",
+      "novice": "knowledge",
+      "rule": "Must know a section is 640 acres and compute an eighth of it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PROP-042": {
+      "mistakes": {
+        "0": "Applies the common-law rule for so long as language and misses that Kentucky abolished that interest.",
+        "1": "Thinks any future interest after a conditional grant is called a remainder, although a remainder goes to a third person.",
+        "2": "Thinks a grantor who may get land back always holds a reversion, as after a life estate."
+      },
+      "defence": "",
+      "revision": "51ffaa83facf376fe8b8927d96a613d0a5345db8ac9f47e69c7d3ac57f116824",
+      "novice": "knowledge",
+      "rule": "Must know 'so long as' creates a determinable fee with a possibility of reverter.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-PROP-043": {
+      "mistakes": {
+        "1": "Uses the seven-year period that applies to occupants who hold under a recorded title.",
+        "2": "Uses the ten-year limit for suing on a written contract instead of the one for land.",
+        "3": "Assumes the older common-law period of twenty years still applies."
+      },
+      "defence": "All four are periods that some real limitation statute uses, so the pick depends on knowing the 15 years in KRS 413.010.",
+      "revision": "cde97e07ace97a96e3a3e738d17a762b7810339855b033eea4c791d8c93278e6",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's limitation period to recover land.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-TITLE-045": {
+      "mistakes": {
+        "0": "Applies the common-law rule that the words joint tenants alone carry survivorship.",
+        "2": "Thinks silence in the deed is settled by splitting the share between the survivor and the family.",
+        "3": "Confuses the survivor's position with a surviving spouse's life interest."
+      },
+      "defence": "",
+      "revision": "90494c82b26b8b129251f1e0a6de1daab9b32734aa80dbc727e51a205eb7bcc5",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky requires express survivorship wording, against the intuitive answer.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-TITLE-004": {
+      "mistakes": {
+        "0": "Thinks the other owners are limited to the share of land left outside the fence.",
+        "1": "Matches the fenced share to the others' rights instead of seeing that possession is undivided.",
+        "2": "Believes a cotenant can lock the others out until a court partitions the land."
+      },
+      "defence": "The percentages in the stem point a beginner to 60% or 40%; choosing 100% takes the unity of possession rule.",
+      "revision": "de2995610d7ccd4c6ae33da00d8e12ac7cf179d40f7f241fce7fc4cd439498a5",
+      "novice": "knowledge",
+      "rule": "Must know unity of possession lets each cotenant use the whole.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-TITLE-041": {
+      "mistakes": {
+        "0": "Thinks marriage alone creates a tenancy by the entirety, as in the older common law.",
+        "1": "Assumes a couple's deed always carries a right of survivorship.",
+        "2": "Thinks Kentucky treats property bought in marriage as community property."
+      },
+      "defence": "Common belief favours a survivorship form for married buyers, so the right pick needs the Kentucky statute that makes them tenants in common.",
+      "revision": "883bc113dbd33d8bb5818144975b97bded74e3bd4ec4bcd3dcc8049bcade50f3",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's default for spouses when survivorship is not mentioned.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-PROP-044": {
+      "mistakes": {
+        "1": "Thinks a variance is a personal permission that ends when the applicant sells.",
+        "2": "Thinks the owner holds the variance and can carry it to another lot.",
+        "3": "Thinks each new owner must apply again before relying on the variance."
+      },
+      "defence": "Many people see a variance as a personal permit; picking the transfer needs the rule that it attaches to the land and not the applicant.",
+      "revision": "d6587649baadd2f41cbe7085def7a97969121ee604e2334b4e66a71fe87f6fb4",
+      "novice": "knowledge",
+      "rule": "Must know a variance runs with the land.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-PROP-045": {
+      "mistakes": {
+        "0": "Uses the five-year limit for statutory claims as if it cured zoning violations.",
+        "2": "Borrows the fifteen-year period for recovering land from a trespasser.",
+        "3": "Assumes only a very long period, such as twenty years, could legalise a violation."
+      },
+      "defence": "",
+      "revision": "54b8af95d3307aea9d325c6a7847e16749cc0b26e58329bced494e538cdd3b26",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's period for an unchallenged violation to become nonconforming in such counties; all values are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-PROP-046": {
+      "mistakes": {
+        "0": "Thinks the commission that prepares the zoning plan also hears individual hardship requests.",
+        "1": "Thinks the county's governing body decides every land use request.",
+        "3": "Thinks the clerk who records plats also rules on zoning relief."
+      },
+      "defence": "The planning commission does decide variances in one combined case, so naming the board of adjustment takes knowledge of who holds the ordinary power.",
+      "revision": "a365cae4dd8e2f3a3b9bb4856311baa8b14986a734cf330a123146899b2116ec",
+      "novice": "knowledge",
+      "rule": "Must know that the board of adjustment hears variances when no map amendment is requested. The stem's rezoning clause hints against relying on the planning commission, but fiscal court and board of adjustment still need the Kentucky rule to separate.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PROP-047": {
+      "mistakes": {
+        "0": "Applies the rule voiding a transfer by an unapproved plat to a contract to sell.",
+        "1": "Thinks approval after signing only counts if the parties sign again.",
+        "2": "Thinks the missing approval gives the buyer a lasting option to cancel."
+      },
+      "defence": "The natural guess is that selling from an unapproved plat is void or voidable; the statute's exception for executory contracts must be known.",
+      "revision": "7d02b4796c909a35b0d56e854d1c1f8f2724fdbb20a24491dee367f09fa1114e",
+      "novice": "knowledge",
+      "rule": "Must know the effect of later plat approval on a sale by unapproved plat.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-VALUE-003": {
+      "mistakes": {
+        "0": "Thinks value is fixed on the day the buyer and seller agree on a price.",
+        "1": "Confuses the date of the report with the date the value opinion applies to.",
+        "3": "Thinks an appraisal for a sale is stated as of the closing date."
+      },
+      "defence": "",
+      "revision": "403ef8ec5c3c5071e3a12d72f183bae904d17432c14518a4119c71a7bba7f782",
+      "novice": "knowledge",
+      "rule": "Must know the effective date of value is usually the inspection date.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-VALUE-006": {
+      "mistakes": {
+        "0": "Compares the uses by gross value and forgets the cost of clearing the site.",
+        "2": "Assumes redevelopment is always the highest and best use once costs are deducted.",
+        "3": "Adds the demolition cost to the site value instead of subtracting it."
+      },
+      "defence": "The two larger numbers and the computed net figure all look like results; keeping the existing-use value takes the comparison that highest and best use requires.",
+      "revision": "fdb9bfdd81add991d1ec6f9206e2132b66da840a4b198d5ca1b6e59aa88f6374",
+      "novice": "knowledge",
+      "rule": "Must net demolition from the redeveloped value and compare with existing use.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-VALUE-007": {
+      "mistakes": {
+        "0": "Recalls a much older threshold for bank appraisals.",
+        "1": "Recalls the $250,000 residential threshold that applied before it was raised.",
+        "3": "Uses the commercial real estate limit for a home loan."
+      },
+      "defence": "",
+      "revision": "d93102075464125429203f96590028a9a85d1a85009296204b2af01376f4f049",
+      "novice": "knowledge",
+      "rule": "Must know the federal residential appraisal threshold of $400,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-VALUE-015": {
+      "mistakes": {
+        "0": "Knows a floor plan is functional but thinks anything that can be rebuilt counts as curable.",
+        "1": "Treats a design fault as physical wear.",
+        "3": "Sees that the defect is not worth fixing but places it outside the property."
+      },
+      "defence": "",
+      "revision": "095660023ce95f2f9cc3f3db40ea84512b33848ade1a98067c032e1ff5518f25",
+      "novice": "knowledge",
+      "rule": "Must know cost above value added makes it incurable, and a floor plan is functional.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-VALUE-017": {
+      "mistakes": {
+        "1": "Leaves out replacement reserves because no cash has been paid to a contractor.",
+        "2": "Subtracts the mortgage payments along with the real expenses and reserves.",
+        "3": "Subtracts the mortgage payments and also leaves out the reserves."
+      },
+      "defence": "",
+      "revision": "f62cd6273784d5bfa3b45dd769edd5a168d3642808a91d3e765b13bdf5ddb566",
+      "novice": "knowledge",
+      "rule": "Must know NOI deducts reserves but not mortgage payments.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-VALUE-041": {
+      "mistakes": {
+        "0": "Uses the actual age of 25 years, which gives 50% depreciation.",
+        "2": "Adds the land value to the depreciation amount instead of the depreciated cost.",
+        "3": "Stops at the depreciated building and forgets to add the land."
+      },
+      "defence": "",
+      "revision": "cf4a1cbf9e8730650fab8f7cd7796b20c73cd831e4ef4b4ad5127e6585feedaa",
+      "novice": "knowledge",
+      "rule": "Must know the age-life method uses effective age and adds land back.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-FIN-014": {
+      "mistakes": {
+        "0": "Thinks a government recording charge is outside all tolerance limits, though it shares the 10 percent limit.",
+        "1": "Thinks a lender may freely change its own fee before closing.",
+        "3": "Thinks a tax set by government can exceed the estimate without limit."
+      },
+      "defence": "",
+      "revision": "58081537695f7547baffeaa8792dae770425e184b062bffb2b7c168205d69fa8",
+      "novice": "knowledge",
+      "rule": "Must know which charges have no tolerance limit under TRID: homeowner's insurance premium is unlimited, lender fees and transfer tax are zero tolerance and recording fees fall in the 10% group.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-FIN-019": {
+      "mistakes": {
+        "0": "Thinks the index is fixed when the lender chooses it, confusing the choice of index with its value.",
+        "1": "Thinks the rate stays put once the first adjustment has been made.",
+        "3": "Thinks an adjustable loan changes the rate but keeps a level payment."
+      },
+      "defence": "Index and margin are both unfamiliar terms to a beginner; the pick depends on knowing which one the contract fixes.",
+      "revision": "59231007b8bc23fd80d7927bcd36c2da7a3c6ccf5c67ad1b79e08735a3551e8a",
+      "novice": "knowledge",
+      "rule": "Must know the margin is fixed while the index moves.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-FIN-041": {
+      "mistakes": {
+        "1": "Confuses the grace period with the 15-day timing of transfer notices.",
+        "2": "Assumes one monthly payment cycle is the whole protection.",
+        "3": "Assumes a full quarter is allowed for a servicing change."
+      },
+      "defence": "",
+      "revision": "8d3687b53cb6806909ebf23364a657b703496c78920e6a7cb239c4c2d0c4a129",
+      "novice": "knowledge",
+      "rule": "Must know the grace period after a servicing transfer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-FIN-042": {
+      "mistakes": {
+        "0": "The candidate thinks the right to cancel comes with any home equity loan, whether or not the borrower lives in the property.",
+        "2": "The candidate knows the main home must secure the loan but does not know that a loan to buy that home is exempt.",
+        "3": "The candidate thinks the three-day right is a general cooling-off period for every real estate loan."
+      },
+      "defence": "The options-only reader marked this as known, and the novice reader reached it by citing the principal dwelling rule and the purchase loan exemption. Each feature of the key also appears in a wrong option, so the pairs give no cue: the candidate must know both that a rental house does not qualify and that a loan to buy the main home is exempt.",
+      "revision": "ab7e2e4886d885d1991582a8969ac4d1c3c2d5389a6d9d940334cb4f1397813f",
+      "novice": "knowledge",
+      "rule": "Must know the three-day rescission right covers credit secured by the principal dwelling but exempts purchase loans. The two-by-two options leave a beginner to choose between the main-home loans and between the equity loans without a cue.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-FIN-043": {
+      "mistakes": {
+        "0": "Uses the three-business-day rule for the Closing Disclosure or for the time after application.",
+        "1": "Assumes a round ten-day waiting period before closing.",
+        "3": "Thinks an estimate need only arrive the day before closing."
+      },
+      "defence": "",
+      "revision": "d58197b38c4d1627e19521f7582b5d2ab2d114a9ea54f086337ff045de51da8a",
+      "novice": "knowledge",
+      "rule": "Must know the seven business day Loan Estimate rule, not the three day Closing Disclosure one.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-FIN-044": {
+      "mistakes": {
+        "0": "Uses the 78 percent level at which the insurance ends automatically.",
+        "1": "Thinks a 10 percent equity stake is enough to ask for cancellation.",
+        "2": "Thinks 25 percent equity is needed before asking."
+      },
+      "defence": "Each balance matches a percentage a borrower might recall (75, 78, 80 or 90), so the pick requires the 80 percent rule for a borrower's request.",
+      "revision": "f61e56d96bbdb1933713c2c63d8dcab456961228de2a36fc3a2fbaa65af8c3b5",
+      "novice": "knowledge",
+      "rule": "Must know borrower-requested PMI removal is at 80 percent of original value.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-FIN-045": {
+      "mistakes": {
+        "1": "Uses the statute of frauds line, where a lease over one year must be in writing.",
+        "2": "Takes a common two-year lease term for the federal limit.",
+        "3": "Confuses the limit with the five-year term in the state recording rule."
+      },
+      "defence": "One, two, three and five years are all ordinary lease terms and the stem gives no hint of length, so the three-year limit in the due-on-sale statute must be known.",
+      "revision": "4aac14eae500fa1907d09073ed28099f6bd24dc40c79771aa68c548032e6e280",
+      "novice": "knowledge",
+      "rule": "Must know the Garn-St Germain exemption covers a lease of 3 years or less with no purchase option; 1, 2, 3 and 5 years are all plausible limits and neither the stem nor the order of the values points to 3.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-005": {
+      "mistakes": {
+        "1": "Treats a free choice to cancel as if it were a condition such as financing.",
+        "2": "Thinks a promise only one side can escape is what unilateral means.",
+        "3": "Thinks the flaw is that the contract has not yet been performed."
+      },
+      "defence": "",
+      "revision": "00387d92dfb839e0617f526dbbbe73307abeb8a1cf72309a681212ec70d8d69c",
+      "novice": "knowledge",
+      "rule": "Must know the term illusory promise.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-006": {
+      "mistakes": {
+        "0": "Thinks the first offer stays open to accept after a counteroffer.",
+        "2": "Thinks a seller's counteroffer binds the buyer once it is signed.",
+        "3": "Thinks a rejected first price remains available as an option."
+      },
+      "defence": "A beginner sees a signature at the buyer's own price and assumes a deal; the rule that a counteroffer cancels the offer is what leads away from that.",
+      "revision": "17a0f28f8d25c021b09389af46f62c89c9b69d886505288c06bb1e9846c6b75a",
+      "novice": "knowledge",
+      "rule": "Must know that the seller's sent price change is a counteroffer that terminates the original offer, so later signing at the first price does not accept it. 'No contract yet' and 'Contract at the first price' both look reasonable without that rule.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRKY-AGENCY-008": {
+      "mistakes": {
+        "0": "Thinks a promise to hold an offer open binds the offeror without payment.",
+        "1": "Thinks stating a time period is itself enough to create an option.",
+        "2": "Confuses an offeror's withdrawal with a reply made by the other side."
+      },
+      "defence": "The stem's promise to hold the offer for five days suggests it stayed open; one must know that a promise without payment does not bind the offeror.",
+      "revision": "f21f30bd685abf80d81bc7a7d1cf3a9e7b080becaf23056e4161bc4100c49614",
+      "novice": "knowledge",
+      "rule": "Must know an unpaid promise to hold an offer open is revocable, effective on notice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRKY-AGENCY-010": {
+      "mistakes": {
+        "1": "Thinks the land can always be shown by witnesses, while the price must be in writing.",
+        "2": "Thinks the names can be supplied later because the parties know each other.",
+        "3": "Thinks a written document is enough even if the person sued never signed it."
+      },
+      "defence": "",
+      "revision": "5e45d2156bc59c4fe7b0973f027a391e73c6c2c85d15e907f88700ee17869617",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's statute of frauds lets the consideration be proved outside the writing; a beginner would assume price is essential.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-018": {
+      "mistakes": {
+        "0": "Thinks losing the right to sue wipes the contract out from the start.",
+        "2": "Thinks either party may now choose to cancel because time has run out.",
+        "3": "Thinks an old contract counts as completed."
+      },
+      "defence": "",
+      "revision": "f54853b4328f613a85eb879ce2588c037c9e4077368976bf1a2e029c3670af03",
+      "novice": "knowledge",
+      "rule": "Must know unenforceable as distinct from void and voidable after limitations run.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-041": {
+      "mistakes": {
+        "0": "Uses the five-year limit for contracts that are not in writing.",
+        "1": "Uses the 15-year period that applied to written contracts before the 2014 change.",
+        "3": "Assumes a short general limit such as the one for injury to property."
+      },
+      "defence": "",
+      "revision": "babfdf2d76ab35c63f486446ebba5495b31b10657cf1d75e4fd939a76316d6db",
+      "novice": "knowledge",
+      "rule": "Must know the limitation period for written contracts of that date.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-042": {
+      "mistakes": {
+        "0": "Thinks commercial leases of any length may be oral.",
+        "1": "Thinks a commission promise is a service contract that needs no writing.",
+        "2": "Thinks a guarantee of a debt is a simple promise that can be proved by witnesses."
+      },
+      "defence": "All four are ordinary promises made orally; only knowing the one-year lease line and the commission and debt entries in the statute sorts them.",
+      "revision": "e8078c78861d9ed06cda5ff1e510c555b16a7e33a9a4c294598ecd583c1c4026",
+      "novice": "knowledge",
+      "rule": "Must know leases under one year are outside the statute of frauds.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-043": {
+      "mistakes": {
+        "1": "Thinks an email counts only once the person has read it.",
+        "2": "Thinks receipt needs an acknowledgement from the recipient.",
+        "3": "Applies the mailbox idea that dispatch and receipt are the same moment."
+      },
+      "defence": "Reading, confirming and sending are all natural candidates for receipt; the statute's rule about entry to the system has to be known.",
+      "revision": "0b66521cd6697c3e4cd2ccf9d6b217e88bc8e5096d793f6637310fb120b3232c",
+      "novice": "knowledge",
+      "rule": "Must know the UETA receipt rule that an email is received when it enters the recipient's system, not when read or confirmed.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-044": {
+      "mistakes": {
+        "0": "Thinks the contract waits until the seller can know of the acceptance.",
+        "2": "Thinks a revocation takes effect when it is mailed, as an acceptance does.",
+        "3": "Misreads the order and thinks the revocation arrived before the acceptance was sent."
+      },
+      "defence": "The first letter was the revocation, which draws beginners to no contract; the different timing rules for acceptance and revocation decide it.",
+      "revision": "c6d68d987c22a7850b6d605f4d1753f14e9fc3de33ba0a193b7a35cc8aa96482",
+      "novice": "knowledge",
+      "rule": "Must know acceptance is effective on mailing while revocation is effective only on receipt.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-045": {
+      "mistakes": {
+        "0": "Thinks oral agreements must be sued on almost at once.",
+        "1": "Borrows a short injury or damage limit for a contract claim.",
+        "3": "Uses the ten-year period for written contracts."
+      },
+      "defence": "The range from one to ten years gives no hint, and the longest option is the real period for written contracts, so the oral contract rule must be known.",
+      "revision": "5a4958649b05dbfafd36266f1a23016518fe4f87d8a9261c5468fec5f84ba260",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's limitation period for oral contracts; all four year values are plausible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-046": {
+      "mistakes": {
+        "0": "Thinks only a brief two-day right to reconsider exists.",
+        "1": "Borrows the three-day period used for home equity loans.",
+        "2": "Borrows a five-day condominium cancellation period."
+      },
+      "defence": "",
+      "revision": "9b89c839a07fad89852300aa37fbf98592dda5bff1ef9cd812968c5187afb1a8",
+      "novice": "knowledge",
+      "rule": "Must know the Interstate Land Sales Act revocation period of seven days; other short periods are equally plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-047": {
+      "mistakes": {
+        "1": "Thinks the remedy is only to give back what the buyer paid.",
+        "2": "Confuses this with penalties that double a deposit or charge.",
+        "3": "Thinks a seller may choose the insurer as long as the price is reasonable."
+      },
+      "defence": "A refund, double damages and no liability are all common legal outcomes, so the treble figure in the federal settlement law must be known.",
+      "revision": "5ffe3229e82e4d18d1b3c8e5aac31895ee5a73100e1e864fdb5042543a852bba",
+      "novice": "knowledge",
+      "rule": "Must know the RESPA Section 9 penalty of three times the title insurance charges.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRKY-AGENCY-048": {
+      "mistakes": {
+        "0": "Thinks such agreements are limited to a year, like an oral contract.",
+        "2": "Confuses the limit with the five years for keeping records.",
+        "3": "Confuses the limit with the ten years allowed to sue on a written contract."
+      },
+      "defence": "",
+      "revision": "7c26c91d9572aeec5efc1d3ef62f4f388461ce8728d2fa2e09994c2ba587db15",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's maximum term for an agreement to use one firm for a future sale; all four durations are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-049": {
+      "mistakes": {
+        "0": "Thinks the offer passes to the heirs, who can approve or refuse it.",
+        "1": "Thinks a revocation by death needs notice to the other side.",
+        "3": "Thinks an estate is bound by offers as it is by contracts already made."
+      },
+      "defence": "The seller's lack of knowledge makes a contract look fair; the rule that death alone ends an offer must be known.",
+      "revision": "ff94ecc82b2d77d1459015e039df2d05c2793a617ccf3cc964779303bd2d94a1",
+      "novice": "knowledge",
+      "rule": "Must know an offeror's death ends the offer even without notice to the offeree.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-016": {
+      "mistakes": {
+        "0": "Thinks a fixed listing term keeps the agency alive after the owner's death.",
+        "1": "Thinks an executor steps into every agency the owner had created.",
+        "2": "Thinks the expected commission counts as an interest in the property."
+      },
+      "defence": "The words midway through an exclusive term suggest that the listing continues; the effect of a principal's death on agency has to be known.",
+      "revision": "86add3e2c4749d35e36ed61544da6477b8d160683720ebe2c20a6dd7d02c5768",
+      "novice": "knowledge",
+      "rule": "Must know a principal's death ends the listing agency.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-020": {
+      "mistakes": {
+        "0": "Thinks a limited list of duties makes someone a special agent, whatever the continuity.",
+        "1": "Thinks authority shown to tenants makes the agency ostensible instead of actual.",
+        "2": "Thinks a manager who hires repair workers is an agent of another agent."
+      },
+      "defence": "",
+      "revision": "027e59716bd3dd041d9e7a1b3092378566233d86140ad6ad483b2f954137e751",
+      "novice": "knowledge",
+      "rule": "Must know general agent as distinct from special agent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-021": {
+      "mistakes": {
+        "1": "Thinks putting client money in the wrong account already counts as using it.",
+        "2": "Thinks a wrong deposit is a false statement to the buyer.",
+        "3": "Thinks holding client money in the firm's account means the broker is dealing for himself."
+      },
+      "defence": "The facts turn on the difference between mixing and spending client money, and conversion is the natural mistaken pick.",
+      "revision": "3373d0224e32b43edf8cf6d1667dfcdaf10806d804391f2bf9575968c61734ad",
+      "novice": "knowledge",
+      "rule": "Must know commingling as distinct from conversion.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-023": {
+      "mistakes": {
+        "0": "Thinks the owner's words to the contractor gave the manager express authority above the cap.",
+        "1": "Thinks the owner's earlier statement approves the order after the fact.",
+        "3": "Thinks the power to order work was passed on to the manager without limit."
+      },
+      "defence": "The private cap has to be separated from what the contractor was told, which is the exact idea of apparent authority.",
+      "revision": "27e2428c6a82da3059e8a84436b05a8a6b2e3edac0f35b93c9649e6a316cbe23",
+      "novice": "knowledge",
+      "rule": "Must know the term apparent authority as against express authority.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-031": {
+      "mistakes": {
+        "0": "Thinks an unexpired term takes away the owner's power to revoke.",
+        "1": "Thinks an expected commission is an interest in the property.",
+        "3": "Thinks money spent on marketing makes the agency irrevocable."
+      },
+      "defence": "The other three facts all sound like reasons an owner might be held to the listing; only the concept of an agency coupled with an interest picks co-ownership.",
+      "revision": "781420330366b0d14e973e67f0da79b6c7b00d070752918aacf094f047681ce9",
+      "novice": "knowledge",
+      "rule": "Must know agency coupled with an interest; co-ownership against a mere commission interest.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-050": {
+      "mistakes": {
+        "1": "Thinks the person who makes the designation must also get the consent.",
+        "2": "Thinks consent paperwork is an office duty of the designated manager.",
+        "3": "Thinks a designation is an internal matter that needs no client consent."
+      },
+      "defence": "",
+      "revision": "92d3d7f52c496b42d6850a130b476124602e104398d271789cb75c52584f3463",
+      "novice": "knowledge",
+      "rule": "Must know who Kentucky makes responsible for getting consent to designated agency; broker, manager and associate are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRKY-AGENCY-051": {
+      "mistakes": {
+        "0": "Thinks sharing private information creates full client status without an agreement.",
+        "2": "Thinks anyone without a signed agreement stays a consumer.",
+        "3": "Thinks having no agent always makes a buyer an unrepresented party."
+      },
+      "defence": "Consumer and unrepresented party both seem right for a buyer with no agreement; the Kentucky definition that turns on confidential information decides it.",
+      "revision": "d5112dabeac7a35e60bc4035551f56d8c643e1351424cdb6f4cb854781d8f512",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's definitions separating consumer, prospective client, unrepresented party and client once confidential information is shared without an agreement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-052": {
+      "mistakes": {
+        "0": "Confuses exclusive agency with exclusive right to sell and misses the owner's right to sell alone.",
+        "1": "Thinks any listed broker is paid if the house sells.",
+        "3": "Thinks a fixed term, not the type of listing, protects the commission."
+      },
+      "defence": "",
+      "revision": "39bfccc384230129e3d02248012f8a3a5a8f3f4feb520359d63f57d6d8fd8c93",
+      "novice": "knowledge",
+      "rule": "Must know exclusive right to sell pays even on the owner's own sale.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-AGENCY-053": {
+      "mistakes": {
+        "0": "Thinks telling the agent in writing is enough even though the power is on record.",
+        "1": "Thinks tearing up the original cancels the recorded power.",
+        "2": "Thinks the agent must confirm on record that the power has ended."
+      },
+      "defence": "Private notice and destroying the document are how most people would revoke a power; the recording rule is specific knowledge.",
+      "revision": "c224b9dd3a21f2422bf79fe57e71e10c7ac2c6104ca775fcea20824eac72bc87",
+      "novice": "knowledge",
+      "rule": "Must know how to revoke a recorded power of attorney; signed notice is a plausible rival.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-AGENCY-054": {
+      "mistakes": {
+        "1": "Thinks every broker in a deal owes loyalty and full disclosure.",
+        "2": "Thinks following directions and handling money make the full client duties apply.",
+        "3": "Thinks a neutral broker still owes both sides loyalty and secrecy."
+      },
+      "defence": "",
+      "revision": "fe4d48c9293b67adaec14774463dca914fa48d5bee7880def7989a9653d4c46c",
+      "novice": "knowledge",
+      "rule": "Must know a transactional broker owes no loyalty and which duties remain.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-ENV-006": {
+      "mistakes": {
+        "0": "Thinks a federal form need only be kept for a year.",
+        "2": "Uses the five-year period for Kentucky brokerage files.",
+        "3": "Uses a tax-style seven-year retention habit."
+      },
+      "defence": "",
+      "revision": "89aed01ac381480a1a7383f059dcb7d20c0b9ac025b69afd762e126df00b76d8",
+      "novice": "knowledge",
+      "rule": "Must know the lead disclosure record retention period.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRKY-ENV-008": {
+      "mistakes": {
+        "0": "Confuses the level at which a fix may be considered with the level at which it is recommended.",
+        "1": "Thinks action starts only at double the real level.",
+        "2": "Thinks only a very high reading calls for a fix."
+      },
+      "defence": "The scale means nothing without the EPA action level, and the lower option is a real EPA figure with a different meaning.",
+      "revision": "0e794783390e58f6a81c52ffe8f80f9d348d0ddf53231a50268b2e96c662dae4",
+      "novice": "knowledge",
+      "rule": "Must know the EPA action level of 4 pCi/L.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBRKY-ENV-019": {
+      "mistakes": {
+        "0": "Confuses Zone D with the V zones for coastal waves.",
+        "1": "Thinks the letters run in order of risk, so D is a middling hazard.",
+        "3": "Thinks a letter late in the list means almost no risk."
+      },
+      "defence": "",
+      "revision": "4f78b4f38e9e33e835aeb272c064791be4af6fd93451df69bfd86769e9e9908b",
+      "novice": "knowledge",
+      "rule": "Must know Zone D means undetermined hazard.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-ENV-024": {
+      "mistakes": {
+        "0": "The candidate thinks 5 percent of the combined volume below ground is enough to bring a tank under the federal rule.",
+        "1": "The candidate thinks the federal test is one quarter of the tank and pipe volume below ground.",
+        "2": "The candidate assumes a tank is underground only when at least half of its volume is buried, as the everyday meaning of the word suggests."
+      },
+      "defence": "The novice reader reached 200 gallons only by stating the 10 percent rule, and the options-only reader chose 500. The stem gives the total volume but no percentage, so the figure cannot be worked out without knowing the federal definition.",
+      "revision": "ce160fdc1d3f4eafc3c22479441d66a527735a3ce603486c7e0ee1b20e3ffcb5",
+      "novice": "knowledge",
+      "rule": "Must know a tank system counts as underground when at least 10% of its volume, pipes included, is below ground: 200 of 2,000 gallons. The stem gives no hint of the percentage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-ENV-041": {
+      "mistakes": {
+        "0": "Thinks every house sale needs the form, however it is sold.",
+        "2": "Thinks any residential building is covered, whatever its size.",
+        "3": "Thinks a lot intended for a home counts as a dwelling."
+      },
+      "defence": "",
+      "revision": "323114ebce4a28ab96be98c50523c55d603e057f65e47919cdf475a2b7489c00",
+      "novice": "knowledge",
+      "rule": "Must know which property types Kentucky's disclosure form covers (residential up to four units, not auctions or vacant lots).",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRKY-PRACT-011": {
+      "mistakes": {
+        "0": "Nets the overdrawn ledger against money owed to the other owners.",
+        "1": "Adds the overdrawn amount as if the broker owed it to that owner.",
+        "3": "Counts only the largest ledger and ignores the second owner's money."
+      },
+      "defence": "Netting the ledgers is the ordinary arithmetic step and gives 12,500; leaving out the negative ledger needs the trust accounting rule.",
+      "revision": "8285468615b5c914a43f6051c1f1a5ba67b5e6ad508e555699d0362f540fc6e5",
+      "novice": "knowledge",
+      "rule": "Must know a negative ledger does not offset other owners' balances.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PRACT-032": {
+      "mistakes": {
+        "0": "The candidate applies the 8 percent to scheduled rent, thinking the manager is paid on rent due even when it is not collected.",
+        "1": "The candidate applies the 8 percent to net operating income, taking both unpaid rent and expenses off before the fee.",
+        "2": "The candidate takes expenses off scheduled rent but leaves the unpaid rent in, thinking the fee follows income after expenses."
+      },
+      "defence": "The options-only reader marked its pick as a guess. The novice reader reached $8,400 only by knowing that unpaid rent comes off the base and expenses do not. The stem does not name the base, and each other option is the correct 8 percent of a different base, so arithmetic alone cannot settle it.",
+      "revision": "151ba1ecac433dd092172aeb3fa7c48971a12a6e1e118b86b1547dced34f039d",
+      "novice": "knowledge",
+      "rule": "Must know management fees are usually figured on effective gross income (scheduled rent less unpaid rent, with expenses not deducted): 8% of $105,000 = $8,400. Each other figure is a plausible base.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-PRACT-041": {
+      "mistakes": {
+        "1": "Thinks half a day's warning is enough for a routine visit.",
+        "2": "Assumes the 24-hour notice common in leases is the legal minimum.",
+        "3": "Confuses entry notice with the seven days to pay overdue rent."
+      },
+      "defence": "",
+      "revision": "4f5c7d941f00788bb8f36a0872b84711df493d772ba1df7e4a421d04acd0f13d",
+      "novice": "knowledge",
+      "rule": "Must know the entry notice period under Kentucky's act.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PRACT-042": {
+      "mistakes": {
+        "0": "Assumes the short three-day pay or quit notice used elsewhere applies.",
+        "2": "Uses the 14-day notice for other lease breaches.",
+        "3": "Uses the month's notice for ending a monthly tenancy."
+      },
+      "defence": "All four periods are used in some landlord notice, and 14 days is in the same section for a different breach, so the unpaid rent rule must be known.",
+      "revision": "df90db9a51dd0a5e2a79a9b059c9197e7b26973f72c73f83e76e5879e10ad1cf",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for unpaid rent.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-TITLE-019": {
+      "mistakes": {
+        "0": "Thinks any dispute linked to land is a quiet title case.",
+        "1": "Thinks a court would divide the money as it divides co-owned land.",
+        "3": "Thinks the holder can ask the court to force the sale through."
+      },
+      "defence": "All four are real court actions with technical names; the stem never describes the word, so the meaning of interpleader has to be known.",
+      "revision": "b0c54f3db7f43a0ce8ed93b2ad1f026f397110fab7483bb8bfc0c4fd82fde592",
+      "novice": "knowledge",
+      "rule": "Must know the term interpleader.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-TITLE-042": {
+      "mistakes": {
+        "0": "Ranks mortgages by the date they were signed.",
+        "1": "Looks for a compromise between early signing and recording and ignores the recording order.",
+        "2": "Thinks a middle date is safer because signing and recording were closer together."
+      },
+      "defence": "",
+      "revision": "e5637d41d638badfe1e616f421aad06ddb2d468c6847c7f7225957430f12e963",
+      "novice": "knowledge",
+      "rule": "Must know priority follows recording order, not signing date.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-TITLE-043": {
+      "mistakes": {
+        "1": "Uses half the appraised value as the test.",
+        "2": "Uses three quarters of the appraised value as the test.",
+        "3": "Uses 80 percent of the appraised value, a familiar loan ratio."
+      },
+      "defence": "",
+      "revision": "f0aaab08a10c5ee07573d5e929656c1d115e801f349708ebb960b28595d13255",
+      "novice": "knowledge",
+      "rule": "Must know the two-thirds-of-appraisal redemption rule.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-TITLE-044": {
+      "mistakes": {
+        "0": "Thinks the one-third share is full ownership, not a life estate.",
+        "2": "Uses the one-half share that applies to property owned at death.",
+        "3": "Thinks a spouse has no claim to land sold before the death."
+      },
+      "defence": "Most people assume a sale ends any claim; the one-third life estate in land conveyed without a release is specific to dower and curtesy law.",
+      "revision": "f18ce572d8f3f745107be48a819ca2a2ecbe7dde6a1a39ac3a09260191c7ec67",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky dower and curtesy shares in land conveyed without a release.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-PRACT-043": {
+      "mistakes": {
+        "0": "Thinks the exemption covers the owner's unit plus two rentals.",
+        "1": "Uses the four-unit limit in the federal fair housing law.",
+        "3": "Thinks all small buildings short of an apartment complex are exempt."
+      },
+      "defence": "Students usually learn the federal four-unit rule first, so choosing two requires the Kentucky statute.",
+      "revision": "dda634a83f09cc5c9270ac86e21ece7a45e2873d4d679e79febfb947914861bb",
+      "novice": "knowledge",
+      "rule": "Must know the owner-occupied unit limit in Kentucky fair housing law.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PRACT-044": {
+      "mistakes": {
+        "0": "Uses the short 180-day limit known from employment complaints.",
+        "1": "Uses the time for an administrative housing complaint instead of a lawsuit.",
+        "2": "Uses the general five-year limit for claims created by statute."
+      },
+      "defence": "Each period is a real filing limit for some discrimination or statutory claim; the one for a housing lawsuit has to be known.",
+      "revision": "317535cedec71acfe800b8715321c3bd4da42a086194f4487074ee5e01aa6cbf",
+      "novice": "knowledge",
+      "rule": "Must know the Circuit Court limitation for housing discrimination.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-PRACT-045": {
+      "mistakes": {
+        "1": "Thinks an opt-out must be honoured overnight.",
+        "2": "Borrows the three-business-day period used in lending rules.",
+        "3": "Confuses the deadline with the 30 days the opt-out link must keep working."
+      },
+      "defence": "",
+      "revision": "a631d69bb47b81afef85050a4ebe53395732e6657c8259effdbf68699140aa7d",
+      "novice": "knowledge",
+      "rule": "Must know the CAN-SPAM opt-out deadline of 10 business days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-PRACT-046": {
+      "mistakes": {
+        "0": "Uses the three-month period that follows an inquiry, not a completed sale.",
+        "2": "Assumes about six months of contact is allowed after a sale.",
+        "3": "Assumes the relationship lasts one year from the sale."
+      },
+      "defence": "",
+      "revision": "c1f6efd794e8478ae42bf4c863d883c94536163cb1941c0331ef259bd3fe76a3",
+      "novice": "knowledge",
+      "rule": "Must know the established business relationship period under the Telemarketing Sales Rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-PRACT-047": {
+      "mistakes": {
+        "0": "Uses the limit for an individual instead of a corporation.",
+        "1": "Recalls the lower corporate limit from before it was raised.",
+        "3": "Assumes the cap for a large company must be higher than it is."
+      },
+      "defence": "",
+      "revision": "c625618d4c066c4f6e6efeaae363dd6cb6b3c8e0d4c666eaee8d8982a56698bb",
+      "novice": "knowledge",
+      "rule": "Must know the Sherman Act corporate fine maximum.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-PRACT-048": {
+      "mistakes": {
+        "0": "Uses the 80 percent test for communities for people 55 or older.",
+        "1": "Thinks a three-quarters majority of older residents is enough.",
+        "2": "Thinks a small allowance for younger residents is built into the rule."
+      },
+      "defence": "",
+      "revision": "23872b28aa16fc811f8e620ee059b3b5bc4d22bfe122d88d9a51718a5f9a7d5c",
+      "novice": "knowledge",
+      "rule": "Must know the 62-and-older exemption needs all residents, unlike the 80% rule for 55-plus.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-PRACT-049": {
+      "mistakes": {
+        "1": "Thinks a regulator's list covers only people who hold a licence.",
+        "2": "Confuses the list with the separate duty to report the team leader.",
+        "3": "Thinks the list tracks whom the team represents."
+      },
+      "defence": "A licensing rule suggests a list of licensees only, so the inclusion of unlicensed staff has to be known.",
+      "revision": "08a77688e5b0002303f3765402466ceac3a4b1144d956d3d564c5742116f6464",
+      "novice": "knowledge",
+      "rule": "Must know who has to be on a team list.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRKY-PRACT-050": {
+      "mistakes": {
+        "0": "Confuses the $10,000 amount with the number of days.",
+        "2": "Assumes a monthly reporting period.",
+        "3": "Thinks large cash receipts are simply shown on the annual return."
+      },
+      "defence": "",
+      "revision": "36390ebd34c7eb5d6b62d43b5ba1c155b3de3138c8eced4e5fc768e80a4ac252",
+      "novice": "knowledge",
+      "rule": "Must know the Form 8300 filing period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-PRACT-051": {
+      "mistakes": {
+        "0": "Thinks a missing poster is a fixed daily penalty like a posting violation.",
+        "1": "Thinks the firm first gets a warning and time to put it up.",
+        "3": "Thinks the poster matters only if the person was actually turned away."
+      },
+      "defence": "A fine or a warning is what people expect for a missing notice; its effect as prima facie evidence is specific to the HUD rule.",
+      "revision": "0b44afce8e6a44de7256e7196533f5730f1dd8695b69b8b3938bc4ece2bfc44a",
+      "novice": "knowledge",
+      "rule": "Must know a missing poster is prima facie evidence.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRKY-MATH-041": {
+      "mistakes": {
+        "0": "Drops the part unit and taxes only 375 full units.",
+        "1": "Prorates the last part unit instead of charging it in full.",
+        "2": "Counts the units correctly but charges a dollar for each."
+      },
+      "defence": "Three options sit within 50 cents of each other, so the choice depends on rounding the fraction of a unit up.",
+      "revision": "9dd4055d831e247db1586f67c89b81c1a4fc682010dd8ba5117cb802fc13f9d2",
+      "novice": "knowledge",
+      "rule": "Must round up to 376 units of $500 at 50 cents.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-MATH-042": {
+      "mistakes": {
+        "1": "Ignores the franchise fee and takes 35% of the whole commission.",
+        "2": "Gives the agent's share instead of what the firm keeps.",
+        "3": "Takes 35% of the whole commission and then deducts the full fee from the firm's share."
+      },
+      "defence": "Each figure comes from a believable order of steps, so the off the top deduction must be applied before the split.",
+      "revision": "0dafa048e344a4809e899bdf200c56fa174755c6d3645557c03e39a1585d1635",
+      "novice": "knowledge",
+      "rule": "Must deduct the franchise fee first and take the firm's 35 percent.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-MATH-043": {
+      "mistakes": {
+        "0": "Credits the buyer for the buyer's own 219 days.",
+        "2": "Splits the yearly tax in half and ignores the day count.",
+        "3": "Uses a 360-day year although the stem gives 365 days."
+      },
+      "defence": "The four credits come from different day counts or years, so the seller's days at the daily rate must be worked out.",
+      "revision": "45299003f9673a5e6fb4cdd467b06ad2d88833723e78f1edc9162ff880f21c54",
+      "novice": "knowledge",
+      "rule": "Must compute the seller's daily share of unpaid taxes as the buyer's credit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-MATH-044": {
+      "mistakes": {
+        "0": "Thinks a one point rise in the rate cuts value by one percent.",
+        "1": "Estimates the loss as a tenth of the old value.",
+        "3": "Slips a decimal place and takes a tenth of the new value for the loss."
+      },
+      "defence": "",
+      "revision": "aa8b021f7688aaad50507a8431bbf4cdcd1c13dc4ee33f37125c3605baa9052d",
+      "novice": "knowledge",
+      "rule": "Must apply value equals NOI divided by rate at both rates and subtract.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-COM-001": {
+      "mistakes": {
+        "0": "Adds the four claims and misses the total cap for one licensee.",
+        "1": "Applies the cap for one claimant to all of them together.",
+        "2": "Multiplies the $20,000 cap by four claimants."
+      },
+      "defence": "",
+      "revision": "e3776e51354176149052889bb176db3137d14bbd5322c8cdea3729edf77383d3",
+      "novice": "knowledge",
+      "rule": "Must know the recovery fund's per-licensee aggregate cap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-COM-002": {
+      "mistakes": {
+        "1": "Assumes the general legal interest rate of six percent.",
+        "2": "Assumes the eight percent rate used for some other debts.",
+        "3": "Assumes the twelve percent rate once charged on court judgments."
+      },
+      "defence": "",
+      "revision": "5581579efd2ca1167af66de965fafb27fb0ab46c57fca542dbd8e7d159edf42d",
+      "novice": "knowledge",
+      "rule": "Must know the interest rate on repayment to the recovery fund.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-COM-003": {
+      "mistakes": {
+        "0": "Confuses the fine cap with the $500 threshold for an escrow emergency.",
+        "2": "Thinks the cap is raised for serious violations.",
+        "3": "Assumes the larger fines licensing boards elsewhere may levy."
+      },
+      "defence": "The four amounts are all usual board fines and one is a figure from another Kentucky rule, so the statutory cap must be known.",
+      "revision": "2d70a68c847da78aae995b6709ae5a71f1bc600bc589cdc4a1ce52a2a9d2d48d",
+      "novice": "knowledge",
+      "rule": "Must know the KRS 324.160 fine maximum.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-COM-004": {
+      "mistakes": {
+        "0": "Uses the ten days given to a complainant to fix a defective complaint.",
+        "1": "Uses the 30 days allowed to appeal a final order.",
+        "3": "Assumes a longer period like a court schedule."
+      },
+      "defence": "",
+      "revision": "edcc902e0ebfe3dfe3170c5eabf78d7f442312a1c4cf0bd624d8a23a0efc985c",
+      "novice": "knowledge",
+      "rule": "Must know the answer period for a Commission complaint.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-COM-005": {
+      "mistakes": {
+        "0": "Thinks almost any missing escrow money is an emergency.",
+        "1": "Confuses the threshold with the $1,000 maximum fine.",
+        "2": "Thinks only a large loss justifies acting before a hearing."
+      },
+      "defence": "",
+      "revision": "32194a9eb1047b4a3523e786f6df65f39f795dd814b294cce07119c819541039",
+      "novice": "knowledge",
+      "rule": "Must know the dollar threshold for emergency action.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-COM-006": {
+      "mistakes": {
+        "1": "Knows the court but doubles the time to appeal.",
+        "2": "Knows the period but thinks agency orders go straight to the appellate court.",
+        "3": "Gets both wrong by treating the order like a trial court judgment with a longer period."
+      },
+      "defence": "Court and deadline must both be known, and the name Court of Appeals attracts anyone who reasons from the word appeal.",
+      "revision": "4c1ce89f99eef73c0ebd45ebbf5b0e944da380548690949faa2cfbc1c6ee0292",
+      "novice": "knowledge",
+      "rule": "Must know the appeal court and the deadline for a final disciplinary order.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-COM-007": {
+      "mistakes": {
+        "0": "Uses the class for a first offense.",
+        "2": "Thinks repeat licensing offenses stay a minor misdemeanor.",
+        "3": "Knows it becomes a felony but picks a more serious class."
+      },
+      "defence": "",
+      "revision": "42a6cee3f2a99f1803a5b28a5f87a9888c43f117138684d895e214a8acf0161b",
+      "novice": "knowledge",
+      "rule": "Must know the penalty class for a second unlicensed brokerage offense.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-LIC-001": {
+      "mistakes": {
+        "0": "Thinks a degree can replace most of the experience.",
+        "1": "Thinks a degree takes only six months off the two years.",
+        "3": "Thinks education never reduces the experience requirement."
+      },
+      "defence": "Six months, a year and 18 months are all believable reductions, so the statute's figure must be known.",
+      "revision": "3aec49379e6d725b3b68b05e96d3394f5b58a8df09411ae7987c05d4d000b5b9",
+      "novice": "knowledge",
+      "rule": "Must know the reduced experience requirement for a real estate degree.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-LIC-002": {
+      "mistakes": {
+        "0": "Uses the five-year period for misdemeanors.",
+        "1": "Uses the seven-year period common in credit and background reports.",
+        "2": "Thinks felonies are looked at for longer than the rule requires."
+      },
+      "defence": "",
+      "revision": "aa75b86c109c3f505cc882b8d2f9d344583f77c901f1f172c56d97c6ed9d1976",
+      "novice": "knowledge",
+      "rule": "Must know the felony lookback period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-LIC-003": {
+      "mistakes": {
+        "1": "Uses the ten days for reporting changes to the Commission.",
+        "2": "Assumes two months to find a new firm.",
+        "3": "Assumes a full quarter to find a new firm."
+      },
+      "defence": "Ten days is a real deadline in the same regulation, so 30 has to be tied to release notices specifically.",
+      "revision": "5b05e21e994c198ecb8acaf2dfea3098a07cd78596341f3df9d601e699b625a0",
+      "novice": "knowledge",
+      "rule": "Must know the time to re-affiliate after release.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-LIC-004": {
+      "mistakes": {
+        "0": "Uses the aggregate for firms of up to 40 licensees.",
+        "2": "Multiplies the $100,000 limit for one claim by the number of licensees.",
+        "3": "Thinks firm coverage may be lower than the individual minimum."
+      },
+      "defence": "",
+      "revision": "d5ab1daacdb8fff0c2585e4e559e9eaa93bb96b358363899433d53167c64f0a0",
+      "novice": "knowledge",
+      "rule": "Must know the errors and omissions aggregate for a firm of this size.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-LIC-005": {
+      "mistakes": {
+        "0": "Uses the six hours required for a sales associate license.",
+        "1": "Uses the nine hours of other real estate courses.",
+        "3": "Uses the total for real estate courses, of which management is only a part."
+      },
+      "defence": "",
+      "revision": "e98f0cb4e9b4fefc014b6bcc3d065d0b04c77e23d282e9e44b2eaf1d2cd03066",
+      "novice": "knowledge",
+      "rule": "Must know the broker management credit hour count.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-LIC-006": {
+      "mistakes": {
+        "0": "Confuses the core course with the two-year renewal cycle.",
+        "1": "Assumes a three-year education cycle.",
+        "2": "Confuses the interval with the five years for keeping records."
+      },
+      "defence": "",
+      "revision": "4617cb4471625585be9b529827c0f5a36d3df77a5f93f330e5bb2e8e576d9c75",
+      "novice": "knowledge",
+      "rule": "Must know the core course cycle.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-LIC-007": {
+      "mistakes": {
+        "1": "Confuses the notice with the three business days for depositing money.",
+        "2": "Uses the 30 days given to a released licensee.",
+        "3": "Assumes office changes can wait two months."
+      },
+      "defence": "Three and 30 days are both real Kentucky deadlines for other duties, so the ten-day change rule must be known.",
+      "revision": "49d3d78d4d54e8ef1a13fb45c3176c4ee99663760914cc04524907876c1c7950",
+      "novice": "knowledge",
+      "rule": "Must know the notice period for an escrow account change.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-LIC-008": {
+      "mistakes": {
+        "0": "Thinks anyone who leases units must be licensed, even an owner's own employee.",
+        "2": "Thinks free rent is compensation that triggers the license rule.",
+        "3": "Thinks signing a sale for someone else always needs a license."
+      },
+      "defence": "The buyer seems to be selling her own interest, which looks exempt; the Kentucky definition that covers wholesaling must be known.",
+      "revision": "9121bde7b91f2ab67bb4572aa7ae347284abf3a895a0fabdb5b4e71d39ebed54",
+      "novice": "knowledge",
+      "rule": "Must know the licensing exemptions and that advertising a purchase contract counts as brokerage.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-BRK-001": {
+      "mistakes": {
+        "0": "Counts the day of receipt as the first of the three days.",
+        "1": "Allows two days after the broker receives the money.",
+        "3": "Starts the three business days when the broker gets the money, not the associate."
+      },
+      "defence": "",
+      "revision": "78c52e242fdb1196280eb0cdb63c18af4ac3a3c5b314589452a8fe8d194bf40b",
+      "novice": "knowledge",
+      "rule": "Must know the escrow deposit deadline and when it starts running.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-BRK-002": {
+      "mistakes": {
+        "0": "Thinks the permit belongs to each account and is signed when it is opened.",
+        "1": "Thinks the first permit lasts for the whole career.",
+        "2": "Thinks permission to audit is needed only once there is a complaint."
+      },
+      "defence": "Opening an account and a complaint are both sensible moments for audit consent, so the statute's timing must be known.",
+      "revision": "46078bd27220323d548c71224fec467375f6b720f3ec6dc8b11ca86f08847dfe",
+      "novice": "knowledge",
+      "rule": "Must know when the escrow audit permit is signed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRKY-BRK-003": {
+      "mistakes": {
+        "1": "Thinks the owners can agree to mix the two kinds of money.",
+        "2": "Confuses this with the three business days allowed to deposit money.",
+        "3": "Knows separate accounts are the usual rule and misses the alternative in the statute."
+      },
+      "defence": "",
+      "revision": "0a3f983734f55dd97044d0e6778fc5958fb22d44ecdb96bdd35896b7bf1c7767",
+      "novice": "knowledge",
+      "rule": "Must know whether rent money and sale deposits may share an escrow account.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRKY-BRK-004": {
+      "mistakes": {
+        "0": "Thinks long experience qualifies a sales associate for any branch.",
+        "2": "Thinks leading the team at a branch includes the right to manage it.",
+        "3": "Thinks the principal broker can approve any licensee in writing."
+      },
+      "defence": "",
+      "revision": "6f18405b54ea6645f1d48281f66c96486311494c2ac03781ff95c4a4b3257331",
+      "novice": "knowledge",
+      "rule": "Must know branch manager qualifications and the distance rule.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRKY-BRK-005": {
+      "mistakes": {
+        "0": "Counts the five years from the offer date, not the failure.",
+        "1": "Uses the three-year period for federal lead records.",
+        "3": "Uses a tax-style seven-year period."
+      },
+      "defence": "Both the starting event and the length must be known; March 2031 has the right length with the wrong start.",
+      "revision": "1eb40847998d1da9f7a55b1bc5e336e84dd7c0e6c68af1358d4e173fa8362d49",
+      "novice": "knowledge",
+      "rule": "Must know the record retention period and its starting event.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-BRK-006": {
+      "mistakes": {
+        "0": "Uses the 30-day period for a released licensee.",
+        "1": "Assumes a quarter is enough to wind up a firm.",
+        "2": "Assumes a full year, as in settling an estate."
+      },
+      "defence": "",
+      "revision": "300d1d994db183d76ed31cfb56f9491908497fee516eb26cacdf07df2994700d",
+      "novice": "knowledge",
+      "rule": "Must know how long an associate may wind up a dead principal broker's business.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-BRK-007": {
+      "mistakes": {
+        "1": "Thinks the word team may stand anywhere in the name.",
+        "2": "Thinks the word group is enough even when it is not last.",
+        "3": "Thinks any word that shows people work together is allowed."
+      },
+      "defence": "Three of the names contain team or group, so spotting the word is not enough; its required position must be known.",
+      "revision": "c41802a8bd3718a898eed88a7a0f0b5ac292e66a4546f9af10405ce27a68b7c5",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's required wording and word order for registered team names; two options contain Team and Group also appears.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-BRK-008": {
+      "mistakes": {
+        "0": "Thinks the rule sets a fixed ratio of half the firm's name.",
+        "2": "Thinks the principal broker can approve any size.",
+        "3": "Thinks being readable is the only size rule."
+      },
+      "defence": "A half-size ratio and a legibility test are both common advertising rules; the not larger than standard has to be known.",
+      "revision": "386c7821d7860547cb3d3b64e8cf9388e3be29c246299159510d2b7bd6e1ae76",
+      "novice": "knowledge",
+      "rule": "Must know the size rule for an agent's name against the brokerage name; half is a plausible rival.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRKY-BRK-009": {
+      "mistakes": {
+        "0": "Assumes a short monthly filing period.",
+        "1": "Assumes a 90-day construction notice period applies.",
+        "3": "Uses the 12 months allowed to sue after the statement is filed."
+      },
+      "defence": "",
+      "revision": "ca7a18fd1f21e8a130cd2688ee36aebdc398ac204feb4ac46c8ce26be180e884",
+      "novice": "knowledge",
+      "rule": "Must know the commission lien filing period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-BRK-010": {
+      "mistakes": {
+        "0": "Thinks the owner's listing is the special rule for new homes, when a written agreement with the owner matters for homes of any age.",
+        "1": "Thinks an unfinished house is what makes the lien rule for new homes different.",
+        "2": "Thinks the commission is secured by whoever funds the closing."
+      },
+      "defence": "An owner's listing is the obvious source of a commission right; that a buyer's written promise is also needed on new homes is specific to the statute.",
+      "revision": "9c6e8aa1ce92a0e85df9c610cf65c1722cc4d3fa1640e6a6737c48f5d27ef5a7",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's commission lien statute requires the buyer's written promise to pay the broker directly on new construction. The builder, lender and owner promises are all plausible for a new home.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRKY-BRK-011": {
+      "mistakes": {
+        "1": "Thinks an owner's written consent makes a net listing proper.",
+        "2": "Thinks a limit on the excess removes the problem.",
+        "3": "Thinks the Commission can approve an unusual fee."
+      },
+      "defence": "",
+      "revision": "311250250d06bdd72e5f429d6c441bc93f2d3f712a1c8a29cfe5665b24d79218",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's condition for a net listing.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRKY-BRK-012": {
+      "mistakes": {
+        "0": "Thinks small print is acceptable at a tenth of the largest letter.",
+        "2": "Thinks the disclosures must be half the size of the headline.",
+        "3": "Thinks the disclosures must match the largest letter."
+      },
+      "defence": "Any of the four ratios could be a legibility rule and nothing in the wording favours one, so the 25 percent figure must be known.",
+      "revision": "14c659712e5d436a9858dbca0714b6e823fe8f7007e2b3d60cc2bb6502b6dbab",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky size ratio for guaranteed sales plan disclosures.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-BRK-013": {
+      "mistakes": {
+        "0": "Thinks a broker may work under another broker as well as lead a firm.",
+        "1": "Thinks taking a lower role at the second firm avoids the conflict.",
+        "3": "Thinks managing an office is not the same as being affiliated."
+      },
+      "defence": "Leading two firms sounds like the greater conflict, so a beginner would favour a junior second role; the regulation says the opposite.",
+      "revision": "9ea8a25de59ef231a5caa1effa3f490b268c9f0878ba2d77d0e36e41f8306a49",
+      "novice": "knowledge",
+      "rule": "Must know which second affiliation a principal broker may hold.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRKY-BRK-014": {
+      "mistakes": {
+        "0": "Confuses the name with the six months allowed to close a dead broker's business.",
+        "1": "Thinks a licensed relative must carry the name on.",
+        "2": "Thinks using a dead person's name is always misleading advertising."
+      },
+      "defence": "",
+      "revision": "97cf894b53f421a9d23204b68be745fe5fc7d55444cf1cc079f53236ad39f156",
+      "novice": "knowledge",
+      "rule": "Must know whether a firm may keep a dead broker's name.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRKY-BRK-015": {
+      "mistakes": {
+        "1": "Confuses the $10 fee for a change request with a charge by the broker.",
+        "2": "Confuses the $60 license fee with a charge by the broker.",
+        "3": "Thinks a modest yearly desk or membership charge for the license is allowed."
+      },
+      "defence": "Firms do charge agents for many things, so some fee looks normal; the statutory ban on affiliation fees must be known.",
+      "revision": "c772d118b6a2fe5905f6743660e8857b8d65292fe9f4b215ea3c36a834e4173d",
+      "novice": "knowledge",
+      "rule": "Must know the cap on an annual license placement fee.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-BRK-016": {
+      "mistakes": {
+        "0": "Thinks listings follow the associate to the new firm.",
+        "2": "Thinks the person who won the listing owns it.",
+        "3": "Thinks a listing ends when the agent named on it leaves."
+      },
+      "defence": "The associate did the work and has the client relationship, which makes other answers tempting; ownership by the principal broker is a rule to be learned.",
+      "revision": "064f2bb1093c766617f8177101e630d1f1b58849859df68717cb7fcc612a4fb0",
+      "novice": "knowledge",
+      "rule": "Must know listings belong to the brokerage she left, not the agent.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-BRK-017": {
+      "mistakes": {
+        "0": "Thinks any building with more than one unit is commercial.",
+        "1": "Thinks a fourplex already counts as commercial.",
+        "3": "Thinks only larger complexes count as commercial."
+      },
+      "defence": "",
+      "revision": "102402033c31678b249a98cb921de069dd7912f9ecbfd15beef7c95bb381d153",
+      "novice": "knowledge",
+      "rule": "Must know the unit count at which Kentucky lets a cooperating out-of-state broker take part.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBRKY-BRK-018": {
+      "mistakes": {
+        "0": "Uses the 8 a.m. start in the federal rule.",
+        "1": "Assumes calls may start with ordinary office hours.",
+        "2": "Assumes the state allows calls only shortly before noon."
+      },
+      "defence": "",
+      "revision": "15bde3f8a3067bddd9e10ddf1afb3a837502d7ce48d6ce1b5661fb97bf05c166",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky's earliest solicitation hour, which differs from the federal 8 a.m.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-CON-001": {
+      "mistakes": {
+        "1": "Thinks the person bringing the case must have signed.",
+        "2": "Thinks a contract always needs both signatures to be enforced.",
+        "3": "Confuses the contract with a deed, which must be acknowledged to be recorded."
+      },
+      "defence": "",
+      "revision": "c8feacd19987f43af9a0c3b811d0dfde57bff3389dc95a0fec2655a63800383b",
+      "novice": "knowledge",
+      "rule": "Must know the writing is signed by the party to be charged.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRKY-CON-002": {
+      "mistakes": {
+        "0": "Uses the rule for listing contracts, which must name the principal broker.",
+        "2": "Thinks the offer must print the name of the person it is made to.",
+        "3": "Thinks the other side's agent must be named in the offer."
+      },
+      "defence": "The principal broker is the natural pick because listing contracts require that name; the different rule for offers must be known.",
+      "revision": "d43aa29f74b2e1ae998c33cc9e0a92b3afc29e0e6250aa99965d2d2522e0c528",
+      "novice": "knowledge",
+      "rule": "Must know whose printed name Kentucky requires on a purchase offer.",
+      "pick": 1,
+      "why": "S"
+    },
+    "REBRKY-CON-003": {
+      "mistakes": {
+        "0": "Thinks the person who writes the contract must be named, as in an offer.",
+        "1": "Thinks the office manager answers for the contract.",
+        "3": "Thinks the leader of the team must be named in each listing."
+      },
+      "defence": "The associate who wrote the contract is the tempting pick, and is right for offers; the listing rule names the principal broker.",
+      "revision": "d9a2f148d4b0b7ffd32e7baa6f7f234184bc4c00b3a96b998326fadc1d333fc9",
+      "novice": "knowledge",
+      "rule": "Must know which individual Kentucky requires a listing contract to name; each role is plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBRKY-CON-004": {
+      "mistakes": {
+        "0": "Thinks a simple delay is only ordinary carelessness.",
+        "1": "Thinks holding back an offer is treated as deceit.",
+        "2": "Thinks the rule files the failure under the duty of loyalty."
+      },
+      "defence": "All four labels could describe the conduct in ordinary speech, so the class the regulation uses has to be known.",
+      "revision": "4e2c0c95608f5bb134c55060e9841a1dd711a34a829725c3d1afe0bfab4d40c4",
+      "novice": "knowledge",
+      "rule": "Must know the class Kentucky rules give a delayed offer submission.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-CON-005": {
+      "mistakes": {
+        "1": "Thinks the rate must be fixed in the purchase contract.",
+        "2": "Thinks the contract must show what the buyer can afford each month.",
+        "3": "Thinks saying who underwrites the loan means naming the bank."
+      },
+      "defence": "",
+      "revision": "6670c7173d68c3369608a848728f53d8f634327bc990fa7fe99e9f304d439e3c",
+      "novice": "knowledge",
+      "rule": "Must know which loan term the contract has to state.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-CON-006": {
+      "mistakes": {
+        "0": "Thinks professional courtesy notice to the other firm is the legal test.",
+        "2": "Thinks the listing broker can waive the no-contact rule.",
+        "3": "Thinks a listing close to its end is open to competitors."
+      },
+      "defence": "",
+      "revision": "9f43ed3b00e1040f029dfb57ba0ffeda5f4228828a0233a26352627b515d2da3",
+      "novice": "knowledge",
+      "rule": "One has to know whether Kentucky lets a new broker discuss a listing with a seller who makes the first contact, or requires the listing broker's consent or notice; a beginner would guess consent or notice, and no wording or elimination settles it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBRKY-AGY-001": {
+      "mistakes": {
+        "0": "Assumes delivery is due the next day.",
+        "1": "Assumes a two-day delivery period.",
+        "3": "Uses the 72-hour rule for listed homes."
+      },
+      "defence": "",
+      "revision": "d1add7aea82de7311cd0d8a7631110c8e08c80b504d77d6506b4c63fddd2f02c",
+      "novice": "knowledge",
+      "rule": "Must know the delivery deadline for the form without a listing.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-AGY-002": {
+      "mistakes": {
+        "0": "Thinks a buyer can sign away the disclosure form.",
+        "1": "Thinks a licensed builder is treated differently from other sellers.",
+        "2": "Thinks being new and never lived in is enough by itself."
+      },
+      "defence": "Never lived in is the common-sense reason for an exemption; that the statute also asks for a warranty must be known.",
+      "revision": "5ff5d24aa336be934cf93e69814ffd2471b25094e8dab9249226d91c10288efa",
+      "novice": "knowledge",
+      "rule": "Must know which condition exempts a new home from the disclosure form.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-AGY-003": {
+      "mistakes": {
+        "1": "Thinks the right ends as soon as the certificate arrives.",
+        "2": "Counts the five days and misses that closing ends the right earlier.",
+        "3": "Uses the ten days the association has to supply the certificate."
+      },
+      "defence": "",
+      "revision": "9c3ba8b2936fd4c7598ccf315ed94af12ad077459d44a217549326a8b651b1e5",
+      "novice": "knowledge",
+      "rule": "Must know the condo voiding period and what starts it.",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBRKY-AGY-004": {
+      "mistakes": {
+        "0": "Thinks the form is only needed once buyers come to see the house.",
+        "2": "Confuses the seller's duty with the agent's 72 hours to deliver a copy.",
+        "3": "Thinks any time before title passes is soon enough."
+      },
+      "defence": "",
+      "revision": "91406edf313ed6ff852478646a126eae7670e930ceaf0564994415356852cdb1",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky timing rule for the seller's disclosure form; several listing or showing milestones sound equally reasonable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "REBRKY-AGY-005": {
+      "mistakes": {
+        "0": "Thinks only sales associates can be designated agents.",
+        "1": "Thinks a designated agent must have experience.",
+        "3": "Thinks each client may have only one designated agent."
+      },
+      "defence": "",
+      "revision": "5ccec1cc8ab8c820b92819b0eea9ac40e03507009edbe5e474df908e6a403644",
+      "novice": "knowledge",
+      "rule": "Must know a principal broker cannot designate herself; other choices are plausible limits.",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBRKY-AGY-006": {
+      "mistakes": {
+        "0": "Thinks a refusal must be witnessed to count.",
+        "1": "Thinks delivery must be proved by certified mail.",
+        "2": "Thinks the licensee cannot go on until the client signs."
+      },
+      "defence": "A witness, certified mail and a later signature are all normal ways to handle a refusal, so the regulation's own step must be known.",
+      "revision": "733fc790450263b6e16352b463513236e32a1f80c662688dcc6777ea5935b05b",
+      "novice": "knowledge",
+      "rule": "Must know the procedure when a buyer refuses to sign the agency guide.",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBRKY-AGY-007": {
+      "mistakes": {
+        "1": "Thinks good faith starts only when someone is close to becoming a client.",
+        "2": "Thinks a member of the public is owed no duty of fair dealing.",
+        "3": "Thinks a prospective client already has the full duties owed to a client."
+      },
+      "defence": "Loyalty also sounds like something owed to a would-be client; the three separate duty lists must be known.",
+      "revision": "1e169402ab3e2d1e35a2f237a516dc7ed40978e41d1b4c6b56af0a4773668bb4",
+      "novice": "knowledge",
+      "rule": "Must know the Kentucky split between prospective client and consumer duties.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBRKY-AGY-008": {
+      "mistakes": {
+        "0": "Thinks the secret minimum price must be announced.",
+        "2": "Thinks bidders must be told what the seller owes on the property.",
+        "3": "Thinks the auctioneer's fee must be announced before bidding."
+      },
+      "defence": "Reserve price and commission are familiar auction facts, so the duty about his own bidding must be known.",
+      "revision": "702e2bc78696757be25d00e48267cbed7c9abe1503588691977e31e8edc2094d",
+      "novice": "knowledge",
+      "rule": "Must know what a licensee-auctioneer has to disclose at the opening of an auction.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-MGT-001": {
+      "mistakes": {
+        "0": "Assumes accounts are closed within about two weeks.",
+        "1": "Assumes the final account follows the usual monthly cycle.",
+        "3": "Assumes a full quarter is allowed."
+      },
+      "defence": "",
+      "revision": "84f4e6fcacfe1a03d32ff63299a5e8bb213ccd809a9974529c73303987e7de5b",
+      "novice": "knowledge",
+      "rule": "Must know the final accounting deadline.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBRKY-MGT-002": {
+      "mistakes": {
+        "0": "The candidate thinks that once the tenant has moved out owing rent, the landlord can set the deposit off against the debt with no waiting period.",
+        "1": "The candidate carries over a short two-week deposit deadline used in some other states' landlord and tenant laws.",
+        "2": "The candidate confuses this case with the 60 days a landlord waits for a reply to a refund notice when the tenant owes no rent."
+      },
+      "defence": "The novice reader reached 30 days by stating the Kentucky rule and noted that 14 and 60 days are believable too; the options-only reader chose at once. The 60-day period is a real one in the same section, so the candidate must know which period goes with unpaid rent.",
+      "revision": "b8df56366cff2f04dd9e756ee818774c298b3e5c7dea5ffe1e48db0f79dd7d80",
+      "novice": "knowledge",
+      "rule": "Must know Kentucky lets the landlord apply an unclaimed deposit to unpaid last-month rent after 30 days. 14 and 60 days are believable statutory periods; 30 is only a common-default guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBRKY-MGT-003": {
+      "mistakes": {
+        "1": "Thinks the manager must have proof that the building is insured.",
+        "2": "Thinks the owner must prove title before hiring a manager.",
+        "3": "Thinks the agreement must list who lives in the building."
+      },
+      "defence": "",
+      "revision": "feef1e61dbeb3d3a270b8389c8fb559c60ff3147a916b005792b0c753c745f4c",
+      "novice": "knowledge",
+      "rule": "Must know the required attachment to a management agreement.",
+      "pick": 2,
+      "why": "G"
+    }
+  }
+}

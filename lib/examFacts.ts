@@ -45,6 +45,85 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cfer: {
+    answer:
+      "The CFER (Certified Flexible Endoscope Reprocessor) exam is the GI Scope certification of the Certification Board for Sterile Processing and Distribution (CBSPD). It is taken by computer at PSI test centers: 100 scored multiple-choice questions plus 20 unscored pretest questions in 2 hours, with a passing scaled score of 70.",
+    rows: [
+      { label: "Questions", value: "100 scored multiple choice, plus 20 unscored pretest" },
+      { label: "Time", value: "2 hours" },
+      { label: "Passing score", value: "Scaled score of 70" },
+      { label: "Delivery", value: "Computer, at PSI test centers" },
+    ],
+    basedOn: "the CBSPD GI Scope Candidate Bulletin (2026 Version) and the CBSPD GI Scope exam page, checked December 2026",
+    source: { name: "CBSPD: GI Scope (C.F.E.R.) exam", url: "https://www.cbspd.net/gi-scope/" },
+  },
+  huvadasz: {
+    answer:
+      "A first Hungarian hunting card (vadászjegy) needs a passed state hunting exam after a course of at least 100 hours, finished within two years before the exam. The exam is run by the territorial organisations of the Országos Magyar Vadászkamara. The practical part comes first: three rifle shots at 50 m with at least 21 ring points and a skeet round of 15 targets with at least 6 hits. The theory part follows: a written test of 50 multiple-choice questions in 50 minutes, passed with at least 40 right, a written task naming the seasons of 10 huntable species (at least 9 right), and an oral part with 15 species and trophy pictures and one drawn topic. A failed theory part can be retaken twice within a year. Candidates must be at least 16.",
+    rows: [
+      { label: "Run by", value: "Országos Magyar Vadászkamara territorial organisations" },
+      { label: "Course", value: "At least 100 hours, within 2 years before the exam" },
+      { label: "Written test", value: "50 multiple-choice questions in 50 minutes" },
+      { label: "Pass mark", value: "At least 40 correct answers" },
+      { label: "Also in the theory part", value: "Seasons of 10 species in writing, oral part" },
+      { label: "Language", value: "Hungarian" },
+      { label: "Tigertest mock tests", value: "4 x 50 questions in Hungarian, 40 to pass" },
+    ],
+    basedOn: "19/2022. (VII. 29.) AM rendelet on the hunting exam, the hunting act (1996. évi LV. törvény) and its implementing decree 79/2004. (V. 4.) FVM rendelet, checked December 2026",
+    source: { name: "Nemzeti Jogszabálytár: 19/2022. (VII. 29.) AM rendelet (in Hungarian)", url: "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R" },
+  },
+  careco: {
+    answer:
+      "To register as a real estate salesperson in Ontario you first pass six RECO exams: four course exams and two simulation exams. Exam 1 has 75 multiple-choice questions in 2 hours, and Exams 2, 3 and 4 have 115 each in 3 hours. Results are pass or fail, and RECO does not publish the pass mark.",
+    rows: [
+      { label: "Exam 1", value: "75 multiple-choice questions, 2 hours" },
+      { label: "Exams 2, 3 and 4", value: "115 multiple-choice questions each, 3 hours each" },
+      { label: "Simulation exams", value: "50 and 46 case questions, 3 hours each" },
+      { label: "Result", value: "Pass or fail, no numeric score" },
+      { label: "Second attempt", value: "One can be bought; after a second failure you repeat the course" },
+      { label: "Deadline", value: "24 months to finish pre-registration, then one year to apply" },
+      { label: "Run by", value: "Meazure Learning for RECO" },
+    ],
+    basedOn: "the RECO Learner Exam Handbook, version 1.2 (December 2025), and RECO's Examinations and Becoming a real estate agent pages, checked December 2026",
+    source: { name: "RECO: Examinations", url: "https://www.reco.on.ca/learners/examinations" },
+  },
+  praxis5165: {
+    answer:
+      "Praxis Mathematics (5165) tests the mathematics needed to teach at the secondary level. ETS allows 180 minutes for 66 questions. About a quarter apply mathematics to teaching tasks. Tigertest offers four shorter practice tests with single-answer questions.",
+    rows: [
+      { label: "Format", value: "Computer delivered" },
+      { label: "Questions", value: "66" },
+      { label: "Time", value: "180 minutes" },
+      { label: "Calculator", value: "On-screen graphing calculator" },
+      { label: "Passing score", value: "Set by the licensing agency" },
+    ],
+    basedOn: "ETS Praxis Mathematics (5165) Study Companion, test overview and content topics.",
+    source: { name: "ETS Praxis Mathematics (5165) Study Companion", url: "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5165.pdf" },
+  },
+  mpje: {
+    answer:
+      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+    rows: [
+      { label: "Questions", value: "120 (100 scored, 20 unscored pretest)" },
+      { label: "Time", value: "2.5 hours" },
+      { label: "Passing score", value: "Scaled 75 on a 0 to 100 scale (not a percentage)" },
+      { label: "Outline", value: "New MPJE Content Outline from March 1, 2027" },
+      { label: "This practice test", value: "Federal pharmacy law; state rules are not included" },
+    ],
+    basedOn: "NABP's MPJE Content Outline (in force March 1, 2027) and current federal statutes and regulations, checked December 2026",
+    source: { name: "NABP: MPJE Content Outline", url: "https://nabp.pharmacy/news/blog/mpje-content-outline/" },
+  },
+  personallines: {
+    answer:
+      "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
+    rows: [
+      { label: "Questions", value: "Varies by state; 100 in Ohio, Indiana and Alabama" },
+      { label: "Time", value: "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana" },
+      { label: "Pass mark", value: "Set by each state; 70% in Ohio and Alabama" },
+    ],
+    basedOn: "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
+    source: { name: "PSI: Ohio Insurance License Examination bulletin", url: "https://test-takers.psiexams.com/api/content/bulletin/5493" },
+  },
   phcpa: {
     answer:
       "The Philippine CPA board exam covers six subjects. Five papers contain 70 multiple-choice questions each and Regulatory Framework for Business Transactions contains 100. Tigertest mixes all six in shorter practice tests.",

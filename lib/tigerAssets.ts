@@ -75,6 +75,11 @@ const completedSets = new Set<string>(TIGER_EXAM_IDS);
  * Remove an entry once that exam has its own eight expressions.
  */
 const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
+  cfer: "crcst",
+  huvadasz: "hunter",
+  praxis5165: "praxis",
+  mpje: "ptcb",
+  personallines: "pnc",
   phcpa: "cpafar",
   praxis5205: "praxis",
   soap: "cpafar",
@@ -592,7 +597,7 @@ const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
 
 // Use the same portrait pose in the blue general and green broker suits.
 const REAL_ESTATE_BROKER_IDS = new Set(["realestatebroker", "aerera", "phrebroker"]);
-const REAL_ESTATE_IDS = new Set(["realestate", "appraiser", "titleagent", "bcrealestate", "nzrealestate", "sgres", "hkeaqe"]);
+const REAL_ESTATE_IDS = new Set(["realestate", "careco", "appraiser", "titleagent", "bcrealestate", "nzrealestate", "sgres", "hkeaqe"]);
 
 export function getRealEstateTigerSet(examId: string): string | undefined {
   if (REAL_ESTATE_BROKER_IDS.has(examId)) return "broker-lean";

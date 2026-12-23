@@ -825,14 +825,14 @@
     },
     "NAILMN-LAW-004": {
       "mistakes": {
-        "1": "Thinks a surname is the least that identifies a person.",
-        "2": "Applies the rule for a practitioner's own advertising to the salon's.",
-        "3": "Borrows the license number rule used in other trades."
+        "1": "The candidate believes a surname is the least that can identify a licensee and that an initial is enough for the first name, although the rule requires the first name shown on the license.",
+        "3": "The candidate believes a license number must appear in ads so that clients can check the license, although the Minnesota advertising rule asks for names and not numbers.",
+        "2": "The candidate applies the full-name choice for a practitioner's own advertisement to a salon advertisement, where the minimum is only the first name."
       },
       "defence": "",
-      "revision": "e89c9499b1312a52062b77a50e4d2dee0bc976e2038117f26673e3995bad40ae",
+      "revision": "486c661fd9315c85282e40ee678f72030d16e7d58e7653842a0abb4201fd6f29",
       "novice": "knowledge",
-      "rule": "Must know the Minnesota advertising minimum: first name, full name or license number are all plausible.",
+      "rule": "Must know the minimum name form a Minnesota salon ad has to show for a named technician; 'at least' does not settle between first name as licensed, last name with initial, full licensed name or license number.",
       "pick": 2,
       "why": "S"
     },
@@ -916,16 +916,16 @@
     },
     "NAILMN-LAW-011": {
       "mistakes": {
-        "0": "Thinks being close by is what matters for supervision.",
-        "1": "Thinks one owner may use one manager for all salons.",
-        "2": "Thinks very small salons need less supervision."
+        "1": "The candidate believes that because an owner appoints the manager, one manager can serve only salons under that same owner, although the rule limits opening hours and not ownership.",
+        "0": "The candidate believes a manager must be physically close to both salons to oversee them, although the rule does not require the manager to be present at all times and sets no location condition.",
+        "2": "The candidate confuses this with the one-person salon exception for a manager who also serves as a designated school manager, and thinks small staff size lets one manager cover two salons."
       },
-      "defence": "Common ownership is the everyday reason to share a manager, so the actual exception must be known.",
-      "revision": "1a7bb7978f72f5095a4646ea70b3790efb3cb497de82bca352b1f029d996bbec",
+      "defence": "The options-only reader marked its correct pick as a guess and the blind reader had low confidence with same owner still plausible. The novice reader found nothing in the stem pointing to the key. Shared ownership, shared premises and small staff are all believable limits, so the candidate must know that Minnesota's condition concerns opening hours.",
+      "revision": "9e472f18c0f662e6a43ec1d431a4fd42a59ccd1f005e34be4113f57c041b3e30",
       "novice": "knowledge",
-      "rule": "Must know the Minnesota dual-manager condition; same building, same owner and non-overlapping hours all plausible.",
+      "rule": "Must know Minnesota's condition for one designated salon manager to cover two salons; same owner, same building and non-overlapping hours are all believable limits, and the stem points to none of them.",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "NAILMN-LAW-012": {
       "mistakes": {
@@ -968,14 +968,14 @@
     },
     "NAILMN-LAW-015": {
       "mistakes": {
-        "0": "Thinks watery products rinse the brush clean.",
-        "2": "Thinks cuticle products count as nail products under the exemption.",
-        "3": "Thinks a scrub cleans the brush by abrasion."
+        "0": "The candidate believes an alcohol soak counts as disinfection and so excuses the brush from anything further, although Minnesota does not accept alcohol as a disinfecting agent.",
+        "3": "The candidate believes antibacterial soap kills enough germs to replace disinfection, although washing with soap is only the cleaning step that comes before it.",
+        "2": "The candidate believes a brush that touches only dry dust and no product carries no infection risk and needs no disinfection, although brushes used in nail services must be cleaned and disinfected."
       },
-      "defence": "The reason, that solvents do not support microbial life, has to be known to choose it.",
-      "revision": "c60b8f17652a4d9f812c0cdb879670f0e0b2cdffcfaad87d37365c29fef99983",
+      "defence": "The options-only reader tagged its correct pick as knowledge, not as a cue in the wording. The novice reader found the dust, alcohol and soap options believable too. Choosing the key needs the trade and rule knowledge that solvent-based products may not support microbial life and that Minnesota exempts only brushes used in them.",
+      "revision": "cd5652050c4dca3818741eecb1cbb0c8ff17c9399a217b97db7f140ec25c171a",
       "novice": "knowledge",
-      "rule": "Must know Minnesota's brush exemption; solvent-based products as self-disinfecting is a reasoned guess but not obvious.",
+      "rule": "Must know which brush use Minnesota exempts from disinfection; dust-only use sounds low-risk, but solvent use (seen as self-sanitizing), alcohol soaking and antibacterial washing are also believable grounds for an exemption.",
       "pick": 1,
       "why": "K"
     },

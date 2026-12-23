@@ -1,4 +1,3 @@
-import { useId } from "react";
 import Image from "next/image";
 import type { TestLanguage } from "@/i18n";
 import { heroLine, heroTiger } from "@/lib/heroCopy";
@@ -8,6 +7,8 @@ import type { TigerExpression } from "@/lib/tigerAssets";
  * The top of every dashboard's hero card: the tiger, one line about progress
  * (lib/heroCopy.ts) and a bar with one segment per step, green when done.
  * A quiz passes its `title`, which becomes the heading above the line.
+ * The line has a fixed id (one banner per page): one from useId can differ
+ * between the server and a browser still loading the page (LanguageSwitcher).
  */
 export function ProgressBanner({ done, total, lang, locale, title, tiger, tigerAlt = "" }: {
   done: number;
@@ -18,7 +19,6 @@ export function ProgressBanner({ done, total, lang, locale, title, tiger, tigerA
   tiger: (expression: TigerExpression) => string;
   tigerAlt?: string;
 }) {
-  const lineId = useId();
   const line = heroLine(done, total, lang, locale);
   return (
     <div className="flex items-center gap-4">
@@ -26,11 +26,11 @@ export function ProgressBanner({ done, total, lang, locale, title, tiger, tigerA
       <div className="flex-1 min-w-0">
         {title && <h1 className="text-lg font-bold leading-snug text-gray-900 dark:text-gray-50">{title}</h1>}
         {title
-          ? <p id={lineId} className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{line}</p>
-          : <h1 id={lineId} className="text-balance text-lg font-bold leading-snug text-gray-900 dark:text-gray-50">{line}</h1>}
+          ? <p id="progress-line" className="mt-0.5 text-sm text-gray-600 dark:text-gray-300">{line}</p>
+          : <h1 id="progress-line" className="text-balance text-lg font-bold leading-snug text-gray-900 dark:text-gray-50">{line}</h1>}
         <div
           role="progressbar"
-          aria-labelledby={lineId}
+          aria-labelledby="progress-line"
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={done}

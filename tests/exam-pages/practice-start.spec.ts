@@ -34,7 +34,10 @@ for (const id of ["ukhs2", "nailtech-pa"].filter(id => selected.includes(id))) {
       return route.continue();
     });
     const answers = page.locator('main button[aria-pressed="false"][aria-disabled="false"]:not([disabled])');
-    // Exclude the one-off Next.js compilation from the comparison.
+    // Exclude the one-off Next.js compilation from the comparison. The question API first: a cold
+    // compile can outlast the page's own limit for that request (see verify-exam.spec.ts).
+    const warm = await page.request.post("/api/question-bank", { data: { kind: "v1", id }, timeout: 120_000 });
+    expect(warm.status(), "/api/question-bank status").toBe(200);
     await page.goto(routes.training(1), { waitUntil: "domcontentloaded" });
     await expect(answers.first()).toBeVisible();
     const samples = { cold: [] as number[], preloaded: [] as number[] };

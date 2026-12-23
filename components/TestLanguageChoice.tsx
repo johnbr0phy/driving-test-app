@@ -1,6 +1,6 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useState } from "react";
 import { Check, ChevronDown } from "lucide-react";
 import { useTranslation } from "@/contexts/LanguageContext";
 import { TEST_LANGUAGES, type TestLanguage } from "@/i18n";
@@ -60,7 +60,9 @@ export function LanguageLabel({ lang }: { lang: TestLanguage }) {
 export function TestSettingsLine({ summary, children }: { summary: React.ReactNode; children: React.ReactNode }) {
   const { t } = useTranslation();
   const [open, setOpen] = useState(false);
-  const panel = useId();
+  // Fixed, one per page: an id from useId can differ between the server and a
+  // browser still loading the page (see LanguageSwitcher).
+  const panel = "test-settings-panel";
   return (
     <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800">
       <div className="flex items-center justify-between gap-3 text-xs">

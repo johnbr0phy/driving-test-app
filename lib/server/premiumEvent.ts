@@ -2,9 +2,23 @@ import { track } from '@vercel/analytics/server';
 import { isInternalEmail } from '@/lib/internal';
 import { EXAMS } from '@/lib/exams';
 import { EXAMS_V2 } from '@/lib/v2/registry';
+import { SITE_URL } from '@/lib/siteUrl';
 
 /** Vercel Web Analytics custom event name for a new Premium purchase. */
 export const PREMIUM_EVENT = 'premium';
+
+/**
+ * Where the event is posted. Left alone, `track()` posts to the deployment's
+ * own *.vercel.app address (VERCEL_URL), which Vercel Authentication guards on
+ * this project ("all except custom domains"), so every event was turned away
+ * without an error. The public domain is not guarded.
+ */
+export const PREMIUM_EVENT_ENDPOINT = `${SITE_URL}/_vercel/insights/event`;
+
+/** Points `track()` at the public domain in production, unless an endpoint is already set. */
+export function pointAtSiteEndpoint(env: NodeJS.ProcessEnv = process.env): void {
+  if (env.VERCEL_ENV === 'production' && !env.VERCEL_WEB_ANALYTICS_ENDPOINT) env.VERCEL_WEB_ANALYTICS_ENDPOINT = PREMIUM_EVENT_ENDPOINT;
+}
 
 const EXAM_ID = /^[A-Za-z0-9][A-Za-z0-9_-]{0,79}$/;
 
@@ -37,7 +51,10 @@ export async function trackPremiumPurchase(
 ): Promise<void> {
   if (!shouldTrackPremium(livemode, email)) return;
   try {
-    await track(PREMIUM_EVENT, premiumEventProps(exam), { headers });
+    pointAtSiteEndpoint();
+    const props = premiumEventProps(exam);
+    await track(PREMIUM_EVENT, props, { headers });
+    console.log(`[premium event] sent for ${props.exam}`);
   } catch (err) {
     console.error('[premium event] not sent:', err);
   }

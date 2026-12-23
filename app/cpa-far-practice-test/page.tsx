@@ -10,20 +10,23 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpafar");
 
 const siteUrl = SITE_URL;
 
-const title = "CPA FAR Practice Test 2026 - Free Questions with Explanations";
+const title = `CPA FAR Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
-  "Free CPA Exam FAR practice: 200 original multiple-choice questions on the AICPA 2026 blueprint, four 50-question tests weighted by content area, every answer and calculation explained.";
+  "Free CPA Exam FAR practice: 200 original multiple-choice questions on the AICPA 2027 blueprint, four 50-question tests weighted by content area, every answer and calculation explained.";
 const description =
-  "Free practice for the Financial Accounting and Reporting (FAR) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA Blueprints effective January 1, 2026. Four 50-question tests weighted like the real section's three content areas, and seven training sets covering financial statements and consolidation, not-for-profit and government reporting, public company reporting and ratios, cash, receivables and inventory, PP&E, intangibles and investments, liabilities and equity, accounting changes, revenue, income taxes, fair value and leases.";
+  "Free practice for the Financial Accounting and Reporting (FAR) section of the Uniform CPA Examination: 200 original multiple-choice questions matched to the AICPA Blueprints effective January 1, 2027. Four 50-question tests weighted like the real section's three content areas, and seven training sets covering financial statements and consolidation, not-for-profit and government reporting, public company reporting and ratios, cash, receivables and inventory, PP&E, intangibles and investments, liabilities and equity, accounting changes, revenue, income taxes, fair value and leases.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa far practice test, far practice questions, cpa exam far, financial accounting and reporting practice test, cpa far mcq, cpa far 2026, free cpa practice questions, far section cpa exam",
+    `cpa far practice test, far practice questions, cpa exam far, financial accounting and reporting practice test, cpa far mcq, cpa far ${YEAR}, free cpa practice questions, far section cpa exam`,
   alternates: {
     canonical: `${siteUrl}/cpa-far-practice-test`,
   },
@@ -53,8 +56,8 @@ const faqs = [
     a: "FAR is a 4-hour section with 50 multiple-choice questions in two testlets of 25 and 7 task-based simulations in three testlets. Multiple-choice questions and simulations each count for 50% of the score. Scores run from 0 to 99 and 75 passes, but a 75 is not 75% correct: the AICPA scales scores for question difficulty. The tests here use a 75% line as a readiness target.",
   },
   {
-    q: "What content does FAR cover in 2026?",
-    a: "The AICPA Blueprints effective January 1, 2026 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). The Blueprints effective January 1, 2027 only add a reference to the section introduction and do not change the FAR content. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
+    q: "What content does FAR cover in 2027?",
+    a: "The AICPA Blueprints effective January 1, 2027 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). Compared with 2026, they only add a state and local government reference to the section introduction, and the FAR tasks and weights stay the same. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
   },
   {
     q: "Does this practice test include task-based simulations?",
@@ -116,7 +119,7 @@ export default function CpaFarLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA FAR Practice Test 2026
+            Free CPA FAR Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-far/dashboard"
@@ -169,7 +172,7 @@ export default function CpaFarLandingPage() {
                 Built on the AICPA FAR Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA Blueprints effective January 1, 2026 give FAR three content areas. Each test here has 17 Financial Reporting, 18 Balance Sheet Accounts and 15 Select Transactions questions. The 7 task-based simulations are not modelled.
+                The AICPA Blueprints effective January 1, 2027 give FAR three content areas. Each test here has 17 Financial Reporting, 18 Balance Sheet Accounts and 15 Select Transactions questions. The 7 task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -27,3 +27,13 @@ own sources.
   [Bicycle guide signs, chapter 9D](https://dot.ca.gov/-/media/dot-media/programs/safety-programs/documents/ca-mutcd/2026/2026-camutcd-2026-9d-a11y.pdf),
   sections 9D.02, 9D.09 and 9D.11, figure 9D-1. The bicycle route guide sign
   in U-028 can also be used on shared-use paths.
+
+## Colorado and New Hampshire law changes, January 1, 2027
+
+- Colorado General Assembly, House Bill 24-1021, signed act, sections 2 and 5, fetched 2026-12-23.
+  https://content.leg.colorado.gov/sites/default/files/2024a_1021_signed.pdf
+  Driver education before a permit and the supervisor's seat (CO-002, CO-006, CO-008, CO-012).
+- New Hampshire RSA 265-A:14, version effective January 1, 2027, fetched 2026-12-23.
+  https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm
+  Suspension for refusing a test. The edits to NH-022 and NH-023 wait in docs/dmv-state-sources/2027-01-01-nh-pending.json
+  until the evidence check can load this page.

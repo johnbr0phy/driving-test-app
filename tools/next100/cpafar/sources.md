@@ -63,3 +63,11 @@ review course or question bank was copied. Checked 2026-11-02.
 - SEC: Form 10-K deadlines (60/75/90 days), Form 8-K within four business days, Regulation S-X
   Rule 10-01(d) interim review of Form 10-Q statements; AICPA AU-C 800 titles for special purpose
   frameworks.
+
+## 2027 Blueprints check (2026-12-23)
+- Read in full for this section: AICPA, "Summary of revisions to the Uniform CPA Examination Blueprints
+  effective January 1, 2027" (approved September 16, 2026), https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf
+  and the "Uniform CPA Examination Blueprints", effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf
+- 4 hours, 50 MCQs and 7 simulations, areas 30-40/30-40/25-35%: unchanged.
+- Change: NCGA Statements and Interpretations added to the section introduction's references only.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

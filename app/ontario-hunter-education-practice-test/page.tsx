@@ -11,10 +11,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cahunteron");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Ontario Hunter Education Practice Test 2026 - Hunting Exam Questions";
+const title = `Free Ontario Hunter Education Practice Test ${YEAR} - Hunting Exam Questions`;
 const metaDescription =
   "Practice for the Ontario Hunter Education Course exam: 200 original questions on Ontario hunting law, the Outdoors Card, tags, hunter orange, firearm and bow rules, wildlife and field care. Four 50-question practice tests, every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ontario hunter education practice test, ontario hunting exam questions, ontario hunter safety test, ohep exam, ontario hunting licence test, outdoors card hunter accreditation, ontario hunting regulations quiz 2026",
+    `ontario hunter education practice test, ontario hunting exam questions, ontario hunter safety test, ohep exam, ontario hunting licence test, outdoors card hunter accreditation, ontario hunting regulations quiz ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/ontario-hunter-education-practice-test`,
   },
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the Ontario Hunter Education Course exam?",
-    a: "It is the exam at the end of the Ontario Hunter Education Course, which most Ontario residents must pass before they can buy hunting licences and tags or join the Hunter Apprenticeship Safety Program for 12 to 14 year olds. The Ontario Hunter Education Program runs the course for the Ministry of Natural Resources, in person with a certified instructor or online. After passing, you register your accreditation at a participating ServiceOntario location, or online through the new licensing system from December 10, 2026.",
+    a: "It is the exam at the end of the Ontario Hunter Education Course, which most Ontario residents must pass before they can buy hunting licences and tags or join the Hunter Apprenticeship Safety Program for 12 to 14 year olds. The Ontario Hunter Education Program runs the course for the Ministry of Natural Resources, in person with a certified instructor or online. After passing, you register your accreditation at a participating ServiceOntario location, or online through FishHuntON, the licensing system that opened on December 10, 2026.",
   },
   {
     q: "How many questions are on the exam, and what is the pass mark?",
@@ -63,7 +66,7 @@ const faqs = [
   },
   {
     q: "Are these the real exam questions?",
-    a: "No. Every question is original, written by Tigertest from the Fish and Wildlife Conservation Act, 1997, the Hunting regulation (O. Reg. 665/98) as consolidated in 2026 and the ministry's 2026 Hunting Regulations Summary, without copying the course manual or its exam. Tigertest is not affiliated with the Ontario Ministry of Natural Resources or the Ontario Hunter Education Program. Changes to tags and apprentices take effect on January 1, 2027, so check the current summary before you hunt.",
+    a: "No. Every question is original, written by Tigertest from the Fish and Wildlife Conservation Act, 1997, the Hunting regulation (O. Reg. 665/98) as in force from January 1, 2027 and the ministry's 2026 Hunting Regulations Summary, without copying the course manual or its exam. Tigertest is not affiliated with the Ontario Ministry of Natural Resources or the Ontario Hunter Education Program. From January 1, 2027 a tag can be paper or digital, a digital tag needs a label on the animal when its instructions say so, and a 15-year-old can hunt as an apprentice in two cases (an elk party, or a controlled deer hunt outside a bows-only season). Check the current summary before you hunt.",
   },
 ];
 
@@ -127,7 +130,7 @@ export default function OntarioHunterLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ontario Hunter Education Practice Test 2026
+            Free Ontario Hunter Education Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ontario-hunter/dashboard"

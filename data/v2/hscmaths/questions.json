@@ -559,10 +559,10 @@
     "test": 1,
     "module": 1,
     "domain": "hscmathsFinance",
-    "skill": "Reducing-balance loan (recurrence)",
+    "skill": "Reducing-balance loan, month by month",
     "difficulty": 2,
     "format": "numeric",
-    "stem": "A loan of \\$20 000 is charged 9% p.a. interest, compounded monthly. Repayments of \\$500 are made at the end of each month, so $A_{n+1} = A_n(1.0075) - 500$. What is the balance owing after 2 months, in dollars, to the nearest cent? Type the number only.",
+    "stem": "A loan of \\$20 000 is charged 9% p.a. interest, compounded monthly, with \\$500 repaid each month-end. What is the balance after 2 months, in dollars, to the nearest cent? Type the number only.",
     "numeric": {
       "answers": [
         "19297.38"
@@ -1630,10 +1630,10 @@
     "test": 2,
     "module": 1,
     "domain": "hscmathsFinance",
-    "skill": "Annuity recurrence relation",
+    "skill": "Annuity balance period by period",
     "difficulty": 2,
     "format": "numeric",
-    "stem": "An annuity grows according to $A_{n+1} = A_n(1.005) + 200$, with $A_0 = 0$. Find $A_3$, the balance after 3 months, in dollars, to the nearest cent. Type the number only.",
+    "stem": "An annuity earns 0.5% a month, with \\$200 added each month-end. Find its balance after 3 months, in dollars, to the nearest cent. Type the number only.",
     "numeric": {
       "answers": [
         "603.01"
@@ -1641,7 +1641,7 @@
       "tolerance": 0.01
     },
     "calculator": true,
-    "explanation": "$A_1 = 0 \\times 1.005 + 200 = 200$, $A_2 = 200 \\times 1.005 + 200 = 401$, $A_3 = 401 \\times 1.005 + 200 = 603.005$, which is \\$603.01."
+    "explanation": "Month 1: $0 \\times 1.005 + 200 = 200$. Month 2: $200 \\times 1.005 + 200 = 401$. Month 3: $401 \\times 1.005 + 200 = 603.005$, which is \\$603.01."
   },
   {
     "id": "HSCM-T2-040",
@@ -2883,15 +2883,15 @@
     "test": 0,
     "module": 1,
     "domain": "hscmathsFinance",
-    "skill": "Recurrence relation for a loan",
+    "skill": "Loan balance month by month",
     "difficulty": 2,
     "format": "single",
-    "stem": "A loan is charged 6% p.a. interest, compounded monthly, with \\$400 repaid at the end of each month. Which recurrence relation gives the balance $A_n$ after $n$ months?",
+    "stem": "A loan of $B$ dollars is charged 6% p.a., compounded monthly, with \\$400 repaid each month-end. What is owed after one month?",
     "options": [
-      "$A_{n+1} = A_n(1.06) - 400$",
-      "$A_{n+1} = A_n(1.005) + 400$",
-      "$A_{n+1} = A_n(1.005) - 400$",
-      "$A_{n+1} = (A_n - 400)(1.06)$"
+      "$B \\times 1.06 - 400$",
+      "$B \\times 1.005 + 400$",
+      "$B \\times 1.005 - 400$",
+      "$(B - 400) \\times 1.06$"
     ],
     "correct": [
       2
@@ -3740,7 +3740,7 @@
     "test": 0,
     "module": 1,
     "domain": "hscmathsFinance",
-    "skill": "Reducing-balance loan (recurrence)",
+    "skill": "Reducing-balance loan, month by month",
     "difficulty": 2,
     "format": "numeric",
     "stem": "A loan of \\$8000 is charged 12% p.a. interest, compounded monthly, with \\$300 repaid at the end of each month. What is the balance after 2 months, in dollars? Type the number only.",
@@ -3991,10 +3991,10 @@
     "test": 0,
     "module": 1,
     "domain": "hscmathsFinance",
-    "skill": "Annuity recurrence relation",
+    "skill": "Annuity balance period by period",
     "difficulty": 2,
     "format": "numeric",
-    "stem": "A savings plan follows $A_{n+1} = A_n(1.02) + 1000$, with $A_0 = 0$. Find $A_3$, in dollars. Type the number only.",
+    "stem": "An annuity earns 2% p.a., compounded annually, with \\$1000 added at the end of each year. Find its balance after 3 years, in dollars. Type the number only.",
     "numeric": {
       "answers": [
         "3060.40",
@@ -4003,7 +4003,7 @@
       "tolerance": 0.01
     },
     "calculator": true,
-    "explanation": "$A_1 = 1000$, $A_2 = 1000 \\times 1.02 + 1000 = 2020$, $A_3 = 2020 \\times 1.02 + 1000 = 3060.40$."
+    "explanation": "Year 1: \\$1000. Year 2: $1000 \\times 1.02 + 1000 = 2020$. Year 3: $2020 \\times 1.02 + 1000 = 3060.40$."
   },
   {
     "id": "HSCM-D-117",

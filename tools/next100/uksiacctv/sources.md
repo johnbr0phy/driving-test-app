@@ -49,3 +49,9 @@ Every question in this bank is original, written by Tigertest from the learning 
 - The National Security Act 2023 and the other additions in the August 2026 draft: not in force.
 - Scotland and Northern Ireland differences in arrest and surveillance law; law questions follow England and Wales and the landing says so.
 - The practical assessments (evidential statement, control room scenario, portfolio and workbook) are not modelled.
+
+## 2027 review check (2026-12-23)
+
+- SIA, "SIA consults on changes to security licence qualifications" (28 August 2026), https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications, and the consultation page, https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications, both read 2026-12-23. The consultation closed 23 October 2026 and is still being analysed; final specifications are due in winter 2026 and new qualifications "later in 2027", with no date. This replaces the spring 2027 date in the November 2025 notice. The first aid licence condition and the extra English test are proposals.
+
+The 2021 specifications stay in force on 1 January 2027. No question changed.

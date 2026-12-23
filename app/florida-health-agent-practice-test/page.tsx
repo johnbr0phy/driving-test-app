@@ -12,10 +12,13 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { usPremiumPriceText } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("flhealth");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Florida Health Agent Practice Test 2026";
+const title = `Free Florida Health Agent Practice Test ${YEAR}`;
 const description =
   "Study for Florida's 2-40 health-only license with 200 original questions. Four shorter 50-question practice tests cover policies, provisions and Florida law.";
 
@@ -59,7 +62,7 @@ const faq = [
   },
   {
     "q": "Which outline do these questions follow?",
-    "a": "The bank follows the outline effective January 1, 2026, as published by Pearson in November 2026. A new outline takes effect January 1, 2027. Each practice test samples all seven current domains with rounded counts."
+    "a": "The bank follows the outline effective January 1, 2027, as published by Pearson in November 2026. Its topics, weights, question count and time limit are the same as in the 2026 outline. Each practice test samples all seven current domains with rounded counts."
   },
   {
     "q": "How much practice is free?",
@@ -114,7 +117,7 @@ export default function FloridaHealthAgentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Florida Health Agent Practice Test 2026
+            Free Florida Health Agent Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/florida-health-agent/dashboard"

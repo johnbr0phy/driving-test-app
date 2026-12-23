@@ -176,3 +176,24 @@ LND-014, WLD-018, WLD-024, EQP-019). After: no length rank holds more than 37.5%
 category (all 200: 48/52/54/46 shortest to longest), a stem-word match guess scores 23%, and
 tools/check_answer_patterns.py is clean. The paused branch claude/cahunteron-stem-rewrite (a full
 rewrite of every stem and option) was not used, since its new wording had not been checked.
+
+## Changes in force January 1, 2027 (read 2026-12-23)
+
+- O. Reg. 665/98, consolidation from December 11, 2026 (last amendment O. Reg. 400/26), with its notes for January 1, 2027:
+  https://www.ontario.ca/laws/docs/980665_e.doc ; amending O. Reg. 121/26: https://www.ontario.ca/laws/docs/R26121_e.doc ;
+  decision notice 019-9441: https://ero.ontario.ca/node/13286
+  A tag may be physical or digital (s. 1). After a kill the hunter follows the tag's instructions, including attaching a
+  physical tag or, for a digital tag, a label, until the animal is at the site of processing and being prepared for long-term
+  storage (s. 19 (4) to (7)); officers may cancel or suspend a tag (s. 19.1). Apprentices stay 12 to 14, plus 15-year-olds only
+  when hunting elk in a party or deer in a controlled deer hunt unit outside a bows-only season (s. 22 (1.1)). O. Reg. 400/26
+  narrows the nest and egg exemptions for energy, line and tower work (s. 133.1); no item asks about them.
+- Ontario.ca, FishHuntON (updated December 10, 2026):
+  https://www.ontario.ca/page/fishhunton-modernizing-ontarios-fishing-and-hunting-licensing-system
+  Printed or digital tag from 2027; label rules; hunter accreditation can be submitted online.
+- The Hunting Regulations Summary online is still the 2026 one and still says tags must be on paper; no item says so.
+- All tag, licence and land items were read against the new text: no key changed. Explanations updated: CAHON-LIC-016 (15-year-old
+  apprentices) and CAHON-TAG-005 (follow the tag's instructions, tag or label).
+- O. Reg. 121/26 as printed in The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026 (PDF, read 2026-12-23; the text the evidence
+  file quotes, since the e-Laws pages cannot be read by the verifier): https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf
+- Hunting Regulations Summary 2026, Hunter Apprenticeship Safety Program chapter (read 2026-12-23):
+  https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program

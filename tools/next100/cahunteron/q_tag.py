@@ -18,7 +18,7 @@ Q = [
  'A tag may be invalidated only for an animal of the species, type, age and sex on the tag. A deer with both antlers under 7.5 cm is an antlerless deer under the regulation.'),
 ('How long must a tag stay with a harvested deer or with the hunter?',
  'Until prepared for long-term storage', ['Until it leaves the management unit', 'Until the open season has closed', 'For 48 hours after the time of kill'],
- 'The tag stays on the hunter or attached to the animal until the animal has reached the site of processing and is being prepared for long-term storage, that is cut, wrapped and frozen or preserved.'),
+ 'The hunter must follow the instructions that come with the tag, including any to attach the tag or, for a digital tag, a label, until the animal is at the site of processing and being prepared for long-term storage, that is cut, wrapped and frozen or preserved.'),
 ('Where is the tag attached on a harvested black bear?',
  'Through the nose cartilage', ['Around the base of an ear', 'On one of the hind legs', 'Through the lower lip skin'],
  "The summary's tagging table says a black bear's tag goes through the cartilage separating the nostrils. Wolf and coyote tags go there too."),

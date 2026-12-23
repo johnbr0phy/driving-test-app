@@ -97,3 +97,12 @@ Bußgelder, Punkte, fees and the reform's new rules are not asked.
 ## Integrator note (2026-11-07)
 
 FeV Anlage 7 Nr. 1.3 (read 2026-11-06 for demotorrad) lists 14 foreign languages, while the TÜV | DEKRA page still says 12. The landing (German and English) and examFacts now say "several foreign languages" without a count.
+
+## 2027 reform check (2026-12-23)
+
+- Bundesrat, Drucksache 365/26 (Beschluss), 18 December 2026, read 2026-12-23: consent to the Fahrschulmodernisierungs-Verordnung with conditions. Condition 53 deletes the early 1 January 2027 start, so the whole reform starts on 1 July 2027. https://dserver.bundestag.de/brd/2026/0365-26B.pdf
+- Bundesrat, Drucksache 365/26 (the regulation), Article 3 number 26, read 2026-12-23: new FeV Anlage 7 Nr. 1.2.2 and 1.2.3. Every question counts 1 point. First licence for AM, A1, A2, A, B, L and T: 30 questions, 3 error points allowed. Extension: 20 questions, 2 allowed. A wrong answer to a question marked "*" fails the test. The conditions leave this part as drafted. https://dserver.bundestag.de/brd/2026/0365-26.pdf
+- Bundesregierung, reform page dated 18 December 2026, read 2026-12-23: catalogue to be reduced, scoring simplified. https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/kabinett-startet-reform-fahrschulausbildung-2431088
+- FeV § 76a and Anlage 7 Nr. 1.3 m and n (Drucksache 318/26, read 2026-12-23): Kurmanji and Ukrainian apply as test languages from 1 April 2027, which is why Anlage 7 lists 14 languages and TÜV | DEKRA 12. https://dserver.bundestag.de/brd/2026/0318-26.pdf
+
+Not promulgated when read, and not in force on 1 January 2027, so the test keeps 2 to 5 error points and the 10-point limit. No question changed; only the reform lines on the landings and in the facts did.

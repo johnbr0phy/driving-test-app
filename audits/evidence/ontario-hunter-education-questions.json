@@ -1,0 +1,149 @@
+{
+  "bank": "data/ontario-hunter-education-questions.json",
+  "sources": "tools/next100/cahunteron/sources.md",
+  "items": {
+    "CAHON-LIC-016": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "From January 1, 2027 the lower limit for an apprentice hunter is 12, so 10 is too young and 14 and 16 are not the youngest age.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 13 (1), substituting O. Reg. 665/98 s. 22 (1) (b) (i) and (ii)",
+          "quote": "is at least 12 years of age but less than 15 years of age, or"
+        },
+        {
+          "claim": "The apprentice must be an Ontario resident.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 13 (1), substituting s. 22 (1)",
+          "quote": "A person who is a resident may hunt wildlife without a licence as an apprentice hunter if,"
+        },
+        {
+          "claim": "A 15-year-old may be an apprentice only in the listed circumstances.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 13 (1) and (2), s. 22 (1) (b) (ii) and (1.1)",
+          "quote": "is 15 years of age and is hunting in the circumstances set out in subsection (1.1)"
+        },
+        {
+          "claim": "First case: an elk party.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 13 (2), s. 22 (1.1) paragraph 1",
+          "quote": "The person is hunting elk as a member of a party in accordance with section 24.6."
+        },
+        {
+          "claim": "Second case: a controlled deer hunt outside a bows-only season.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 13 (2), s. 22 (1.1) paragraph 2",
+          "quote": "The person is hunting deer in a controlled deer hunt management unit during a season where hunting in the controlled deer hunt management unit is not limited to the use of bows"
+        },
+        {
+          "claim": "Subsections 13 (1) and (2) start on January 1, 2027.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 60 (2), commencement",
+          "quote": "come into force on the later of January 1, 2027 and the day this Regulation is filed."
+        },
+        {
+          "claim": "Apprentices are residents aged 12 to 14 with an Outdoors Card and hunting accreditation.",
+          "url": "https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program",
+          "edition": "Ontario Hunting Regulations Summary 2026, updated March 9, 2026",
+          "locator": "Hunter Apprenticeship Safety Program, residents only",
+          "quote": "Apprentice hunters must be residents who are 12 to 14 years old and have an Outdoors Card with hunting accreditation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec910cea536c4b0879b864dae8251d255989a44dbb0e9df0012d4676d6121491",
+        "reviewer": "north-south-2027-reader",
+        "reason": "Read s. 13 (1) and (2) of O. Reg. 121/26 in the Gazette PDF and the January 1, 2027 notes in the current O. Reg. 665/98 consolidation. New s. 22 (1)(b)(i) keeps 'at least 12 years of age but less than 15', so 12 is the floor: 10 is below it, 14 is inside the band but not the youngest, and 16 is outside it. The 12 minimum is the same before and after the change. New (1.1) allows a 15-year-old only for elk in a party (s. 24.6) or deer in a controlled deer hunt unit in a season not limited to bows, as the explanation says. Section 60 (2) starts s. 13 (1) and (2) on January 1, 2027. The Outdoors Card is in (1)(a) and hunting accreditation is on the apprenticeship page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf": "4bdd84c4390efb944578cfc590479b9fe74d57fbb7a0975be18c6629e31a3d12",
+        "https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program": "356b45840df4e4369055fa778e37bbb4e2d4d62516c10e01d34e2eba043135ab"
+      }
+    },
+    "CAHON-TAG-005": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "The hunter must follow the tag's instructions, including any to attach a physical tag or, for a digital tag, a label.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 10 (2), substituting O. Reg. 665/98 s. 19 (4) (a)",
+          "quote": "comply with the instructions that accompany the tag, including requirements to attach a physical tag, or in the case of a digital tag, a label, to the animal"
+        },
+        {
+          "claim": "The duty ends at the processing site when long-term storage is being prepared. Leaving the management unit, the close of the season and 48 hours are not the test.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 10 (2), substituting s. 19 (4) (b)",
+          "quote": "continue to comply with the instructions that accompany the tag until such time as the animal has been transported from the site of the kill to the site of processing and is being prepared for long-term storage."
+        },
+        {
+          "claim": "Subsection 10 (2) starts on January 1, 2027.",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "O. Reg. 121/26 (amending O. Reg. 665/98), The Ontario Gazette, Vol. 159, Issue 20, May 16, 2026",
+          "locator": "s. 60 (2), commencement",
+          "quote": "come into force on the later of January 1, 2027 and the day this Regulation is filed."
+        },
+        {
+          "claim": "A tag stays on the hunter or on the animal until preparation for long-term storage.",
+          "url": "https://www.ontario.ca/document/ontario-hunting-regulations-summary/tags",
+          "edition": "Ontario Hunting Regulations Summary 2026, updated March 9, 2026",
+          "locator": "Tags, Attaching your tag",
+          "quote": "The tag must remain on your person or attached to the animal (when required) until it has been transported to the site of processing and is being prepared for long-term storage."
+        },
+        {
+          "claim": "Meaning of prepared for long-term storage.",
+          "url": "https://www.ontario.ca/document/ontario-hunting-regulations-summary/tags",
+          "edition": "Ontario Hunting Regulations Summary 2026, updated March 9, 2026",
+          "locator": "Tags, Attaching your tag",
+          "quote": "The animal is being prepared for long-term storage when it is being cut, wrapped and frozen or preserved."
+        },
+        {
+          "claim": "A digital tag also stays with the hunter after the harvest.",
+          "url": "https://www.ontario.ca/page/fishhunton-modernizing-ontarios-fishing-and-hunting-licensing-system",
+          "edition": "Ontario.ca, updated December 10, 2026",
+          "locator": "Digital tags, Requirements",
+          "quote": "Hunters must keep the digital tag with them during their hunt and after harvest of the animal."
+        },
+        {
+          "claim": "A label for a digital tag has the same end point.",
+          "url": "https://www.ontario.ca/page/fishhunton-modernizing-ontarios-fishing-and-hunting-licensing-system",
+          "edition": "Ontario.ca, updated December 10, 2026",
+          "locator": "Digital tags, Requirements",
+          "quote": "must remain attached until the animal is being prepared for long term storage."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b0da47618a02136f65392a4e1868e14027f5c3fc37879aa84ad99dad5632629b",
+        "reviewer": "north-south-2027-reader",
+        "reason": "Read s. 10 (2) and (3) of O. Reg. 121/26 in the Gazette PDF, in force January 1, 2027 under s. 60 (2). New s. 19 (4) requires following the tag's instructions, including attaching a physical tag or a label and retaining the invalidated tag, until the animal is at the site of processing and being prepared for long-term storage. That is the keyed end point. Neither the text nor the tags page ends the duty on leaving the unit, at season close or after 48 hours. The tags page (still the 2026 edition) defines preparation as being cut, wrapped and frozen or preserved, and the FishHuntON page gives the same end point for a digital tag's label, with the tag itself kept by the hunter.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf": "4bdd84c4390efb944578cfc590479b9fe74d57fbb7a0975be18c6629e31a3d12",
+        "https://www.ontario.ca/document/ontario-hunting-regulations-summary/tags": "733267afef1ba1f8a65466e35a303d250cd6d48ac36d56c86ec6b11b917947ee",
+        "https://www.ontario.ca/page/fishhunton-modernizing-ontarios-fishing-and-hunting-licensing-system": "330c7f7e020f71b0f32773f019d4af72c5ebf5e887a3d168dafcc635d022bef7"
+      }
+    }
+  }
+}

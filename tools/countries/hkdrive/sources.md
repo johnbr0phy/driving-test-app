@@ -98,3 +98,12 @@ below, all checked 2026-10-31. Signs and markings are described in words (no ima
   "three children count as two passengers" rule, which the 1 November 2025 CRD law may affect.
 - Learner licence validity, test languages and retake waiting periods (not stated on the pages read).
 - Colour of the P plate (not stated in the Code text).
+
+## TD supplementary sheets (read 2026-12-23)
+- Route 9 chainage markers, for tests on or after 14 December 2026:
+  https://www.td.gov.hk/filemanager/en/content_5216/Supplementary%20to%20RUC_Updates%20on%20Route%209%20Chainage%20Markers_EN.pdf
+  A is now travelling from the Shing Mun Tunnels toward Tsuen Wan and Tuen Mun, B toward Sha Tin and Tai Po (before: A
+  anti-clockwise, B clockwise). HKDRV-CON-015 asks only what chainage markers are for and stays right.
+- Earlier sheets on the same TD page (September 2023, December 2024, and the July 2026 sheets on child restraints and mobile devices for tests
+  from 11 September 2026) agree with the bank; no item asks about dangerous goods classes in tunnels, the animals covered by
+  the duty to stop, or the Western Harbour Crossing.

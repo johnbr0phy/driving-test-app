@@ -174,3 +174,12 @@ sample test, commercial review course or app item was used. Checked 2026-11-16.
 - Not used: ASU 2025-06's new internal-use software threshold (not yet testable); highly
   inflationary economies and the private company goodwill alternative (not confirmed in a
   primary text read for this build); ESG-specific COSO guidance (not loaded).
+
+## 2027 Blueprints check (2026-12-23)
+- Read in full for this section: AICPA, "Summary of revisions to the Uniform CPA Examination Blueprints
+  effective January 1, 2027" (approved September 16, 2026), https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf
+  and the "Uniform CPA Examination Blueprints", effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf
+- 4 hours, 50 MCQs and 7 simulations, areas 40-50/35-45/10-20%: unchanged.
+- Change: the Area III long-term liabilities task now covers an OPEB liability for plans with and without a
+  trust fund. The bank has no OPEB item, so nothing contradicts it.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

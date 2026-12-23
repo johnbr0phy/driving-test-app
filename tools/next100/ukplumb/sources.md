@@ -44,3 +44,7 @@ All 200 questions are original, written from the documents below. No City & Guil
 - Underground pipe cover depths (often quoted as 750 mm to 1350 mm) are in Regulator's guidance not read here; left out, and they belong to ukwater.
 - Ladder 1 m above a landing: HSE's page gives 1 m above the working position, which is what the question uses.
 - Copper tube tables, clip spacings, pipe sizing and fluid category detail (BS, WRAS guide, paid) not asked. Gas content left to ukgas, unvented to ukg3, BS 7671 detail to uk18ed.
+
+## 2027 check (2026-12-23)
+
+- City & Guilds 6035 page re-read 2026-12-23 (URL above): 6035-03 (Level 3) closes to registrations on 31 December 2026, replaced by 6036-03; 6035-02 (Level 2) stays open to registrations until 31 December 2027. The bank and the stated test format rest on 6035-02 and ST0303, so nothing changed. Approved Document L 2026 takes effect on 24 March 2027 and is a separate dated check.

@@ -10,20 +10,23 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpaisc");
 
 const siteUrl = SITE_URL;
 
-const title = "CPA ISC Practice Test 2026 - Free Questions with Explanations";
+const title = `CPA ISC Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
-  "Free CPA Exam ISC practice: 200 original multiple-choice questions on the AICPA's 2026 Information Systems and Controls blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam ISC practice: 200 original multiple-choice questions on the AICPA's 2027 Information Systems and Controls blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Information Systems and Controls (ISC) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 ISC blueprint. Four 50-question mock tests weighted like the real section's three content areas, and five training sets covering IT infrastructure, cloud, accounting systems and availability; change and data management, including SQL; HIPAA, GDPR, PCI DSS, NIST and CIS frameworks and cyber threats; security controls, privacy and incident response; and SOC 1 and SOC 2 engagements.";
+  "Free practice for the Information Systems and Controls (ISC) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions matched to the AICPA's 2027 ISC blueprint. Four 50-question mock tests weighted like the real section's three content areas, and five training sets covering IT infrastructure, cloud, accounting systems and availability; change and data management, including SQL; HIPAA, GDPR, PCI DSS, NIST and CIS frameworks and cyber threats; security controls, privacy and incident response; and SOC 1 and SOC 2 engagements.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa isc practice test, isc cpa exam practice questions, information systems and controls practice, cpa isc discipline, free cpa isc questions, cpa isc mcq, cpa isc mock exam, soc 1 soc 2 cpa exam, cpa isc 2026",
+    `cpa isc practice test, isc cpa exam practice questions, information systems and controls practice, cpa isc discipline, free cpa isc questions, cpa isc mcq, cpa isc mock exam, soc 1 soc 2 cpa exam, cpa isc ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cpa-isc-practice-test`,
   },
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA ISC section?",
-    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). The AICPA's summary of 2027 changes removes the COSO blockchain guidance and narrows one blockchain task, and says the changes are not meant to significantly change what is tested.",
+    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2027 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). Compared with 2026, it drops the COSO blockchain guidance and the task on using COSO to evaluate blockchain risks. Blockchain stays only as an example of a system that accounting systems interact with.",
   },
   {
     q: "How many questions are on ISC and what score do I need?",
@@ -116,7 +119,7 @@ export default function CpaIscLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA ISC Practice Test 2026
+            Free CPA ISC Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-isc/dashboard"
@@ -169,7 +172,7 @@ export default function CpaIscLandingPage() {
                 Built on the AICPA&apos;s ISC Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of ISC&apos;s three content areas a range, and the 2027 blueprint only narrows its blockchain coverage. Each mock test here gives information systems and data management 20 of 50 questions, security, confidentiality and privacy 20 and SOC engagements 10, inside every range. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint gives each of ISC&apos;s three content areas a range, the same ranges as in 2026. Each mock test here gives information systems and data management 20 of 50 questions, security, confidentiality and privacy 20 and SOC engagements 10, inside every range. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

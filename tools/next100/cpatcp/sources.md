@@ -105,3 +105,7 @@ released question, sample test, commercial review course or app item was used. C
   new HSA plan types, 529 K-12 amounts, tips and overtime, the corporate 1% charitable floor),
   and state principal and income allocations of trustee fees (the trust items state the
   allocation in the stem).
+
+## 2027 Blueprints (read December 23, 2026)
+- AICPA, Summary of Changes to the Exam Blueprints effective January 1, 2027: no revisions to the TCP section.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

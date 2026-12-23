@@ -10,20 +10,23 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpabar");
 
 const siteUrl = SITE_URL;
 
-const title = "CPA BAR Practice Test 2026 - Free Questions with Explanations";
+const title = `CPA BAR Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
-  "Free CPA Exam BAR practice: 200 original multiple-choice questions on the AICPA's 2026 Business Analysis and Reporting blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam BAR practice: 200 original multiple-choice questions on the AICPA's 2027 Business Analysis and Reporting blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Business Analysis and Reporting (BAR) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 BAR blueprint. Four 50-question mock tests weighted like the real section's three content areas, and six training sets covering financial and cost analysis, budgeting, capital structure and investment decisions, intangibles, revenue and stock compensation, business combinations and consolidation, derivatives, leases and SEC reporting, and state and local governments.";
+  "Free practice for the Business Analysis and Reporting (BAR) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions matched to the AICPA's 2027 BAR blueprint. Four 50-question mock tests weighted like the real section's three content areas, and six training sets covering financial and cost analysis, budgeting, capital structure and investment decisions, intangibles, revenue and stock compensation, business combinations and consolidation, derivatives, leases and SEC reporting, and state and local governments.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa bar practice test, bar cpa exam practice questions, business analysis and reporting practice, cpa bar discipline, free cpa bar questions, cpa bar mcq, cpa bar mock exam, cpa bar 2026",
+    `cpa bar practice test, bar cpa exam practice questions, business analysis and reporting practice, cpa bar discipline, free cpa bar questions, cpa bar mcq, cpa bar mock exam, cpa bar ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cpa-bar-practice-test`,
   },
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA BAR section?",
-    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). The AICPA's summary of 2027 changes revises the wording of one state and local government task and does not change what is tested.",
+    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2027 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). Compared with 2026, only one state and local government task is reworded, to make clear that it covers other post-employment benefit (OPEB) plans with and without a trust fund.",
   },
   {
     q: "How many questions are on BAR and what score do I need?",
@@ -116,7 +119,7 @@ export default function CpaBarLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA BAR Practice Test 2026
+            Free CPA BAR Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-bar/dashboard"
@@ -169,7 +172,7 @@ export default function CpaBarLandingPage() {
                 Built on the AICPA&apos;s BAR Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of BAR&apos;s three content areas a range, and the 2027 blueprint changes the wording of only one government task. Each mock test here gives business analysis 22 of 50 questions, technical accounting 20 and state and local governments 8, inside every range. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint gives each of BAR&apos;s three content areas a range, the same ranges as in 2026. Each mock test here gives business analysis 22 of 50 questions, technical accounting 20 and state and local governments 8, inside every range. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

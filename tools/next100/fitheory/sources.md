@@ -169,3 +169,9 @@ recognition items are written as situations in words (no images). Checked 2026-1
 - MRK-001: centre lines have been white since the 2020 Road Traffic Act (transition ended June 2023), so the question now asks
   which lines to follow when road works add yellow ones.
 - SGN-022 uses 30 minutes, as on the plate in its picture.
+
+## 2027 check (2026-12-23)
+
+- Traficom, "Driving examination" (English page, updated 4 December 2026), https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination, read 2026-12-23. What ends on 31 December 2026: oral-test requirements imposed before the 29 May 2026 reform, and exemptions for remote interpreting or for an interpreter without a qualification. What stays: the oral test with 60 minutes (no good Finnish, Swedish or English, cannot read and write, 75 or over after a failed test, health reasons, earlier misconduct) and a qualified interpreter in the oral test.
+
+The oral test and interpreter lines on the landing and in the facts therefore stay right in 2027. No question changed.

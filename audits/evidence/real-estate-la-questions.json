@@ -1,0 +1,48 @@
+{
+  "bank": "data/real-estate-la-questions.json",
+  "sources": "tools/realestate/sources.md",
+  "items": {
+    "RELA-LACOM-001": {
+      "author": "law-change-editor",
+      "citations": [
+        {
+          "claim": "The commission has 11 members appointed by the governor.",
+          "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1480664",
+          "edition": "Act 708 of 2026, enrolled, effective January 1, 2027",
+          "locator": "Section 2, R.S. 37:1432(A), page 5",
+          "quote": "The commission shall consist of eleven members appointed by the"
+        },
+        {
+          "claim": "One member comes from each congressional district and the rest are at large.",
+          "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1480664",
+          "edition": "Act 708 of 2026, enrolled, effective January 1, 2027",
+          "locator": "Section 2, R.S. 37:1432(A), page 5, underscored additions (the supreme court district text is struck through)",
+          "quote": "be appointed from each congressional district, and the remaining members shall be"
+        },
+        {
+          "claim": "Senate confirmation.",
+          "url": "https://legis.la.gov/legis/ViewDocument.aspx?d=1480664",
+          "edition": "Act 708 of 2026, enrolled, effective January 1, 2027",
+          "locator": "Section 2, R.S. 37:1432(A), page 5",
+          "quote": "Each appointment by the governor shall be submitted to the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aa773aed5194b33c88bfb97c30d7dc843ddb80a0db9c1ed0eefd6f1fd0e5ff2c",
+        "reviewer": "dmv-2027-reader",
+        "reason": "Act 708 of 2026 s. 2, R.S. 37:1432(A): eleven members appointed by the governor, one per congressional district and the rest at large, submitted to the Senate for confirmation; s. 4 gives January 1, 2027. 7, 9 and 13 contradict \"eleven\". The uncited broker sentence is gone and everything left is in the act.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://legis.la.gov/legis/ViewDocument.aspx?d=1480664": "bf29b65c9420b50825212269830a2db7c4b16923fff5137f67e6e159cb1ca63a"
+      }
+    }
+  }
+}

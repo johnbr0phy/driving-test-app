@@ -91,3 +91,13 @@ simulation, commercial review course or question bank was copied. Checked 2026-1
 Stems compared (token overlap above 50%) against every `data/*-questions.json`, including
 `cpa-far-questions.json` and `cpa-reg-questions.json`: no repeat. FAR's subsequent-events accounting
 items and REG's Circular 230 and preparer ethics are avoided; AUD items take the auditor's side.
+
+## 2027 Blueprints check (2026-12-23)
+- Read in full for this section: AICPA, "Summary of revisions to the Uniform CPA Examination Blueprints
+  effective January 1, 2027" (approved September 16, 2026), https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf
+  and the "Uniform CPA Examination Blueprints", effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf
+- 4 hours, 78 MCQs and 7 simulations, areas 15-25/25-35/30-40/10-20%: unchanged.
+- Changes: Area III tasks on reliability of data, sufficient appropriate evidence, sampling methods and
+  investments in securities. The bank's items on client reports (EVD-015), stratified variables sampling
+  (SMP-013) and pricing services (SPC-006) still fit the revised tasks.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

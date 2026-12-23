@@ -1,6 +1,6 @@
 # CII IF1 Insurance, Legal and Regulatory
 
-Insurance, Legal and Regulatory (IF1) is a Chartered Insurance Institute unit covering the principles of insurance and the legal and regulatory framework for insurance business. The real exam has 100 multiple-choice questions in two hours. The CII lists a standard pass mark of 70%. The October 2025 syllabus is in force through 31 December 2026.
+Insurance, Legal and Regulatory (IF1) is a Chartered Insurance Institute unit covering the principles of insurance and the legal and regulatory framework for insurance business. The real exam has 100 multiple-choice questions in two hours. The CII lists a standard pass mark of 70%. The October 2026 syllabus applies from 1 January to 31 December 2027; its outcomes and question allocations are the same as in the 2026 edition.
 
 The four v1 tests each contain 50 single-answer questions. The practice pass threshold is 35/50. The two outcomes on risk are grouped and the syllabus weights are rounded for shorter tests. The full two-hour sitting is not modelled.
 

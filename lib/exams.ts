@@ -9548,7 +9548,7 @@ const cpatcp: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your TCP section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpatcp",
   },
 };
@@ -10170,8 +10170,8 @@ const cpaisc: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 75,
-  // AICPA Uniform CPA Examination Blueprints, effective January 1, 2026 (checked 2026-11-19;
-  // the summary of 2027 changes removes the COSO blockchain reference and task only). ISC is a
+  // AICPA Uniform CPA Examination Blueprints, effective January 1, 2027 (checked 2026-12-23;
+  // from 2026 only the COSO blockchain reference and task are removed). ISC is a
   // Discipline section: 82 MCQs (two testlets of 41) + 6 TBSs in 4 hours, MCQ 60% of score,
   // 75 scaled to pass. Areas I Information Systems and Data Management 35-45%, II Security,
   // Confidentiality and Privacy 35-45%, III Considerations for SOC Engagements 15-25%.
@@ -10227,7 +10227,7 @@ const cpaisc: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your ISC section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpaisc",
   },
 };
@@ -10247,8 +10247,8 @@ const cpabar: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 75,
-  // AICPA Uniform CPA Examination Blueprints, effective January 1, 2026 (checked 2026-11-16;
-  // the summary of 2027 changes rewords one Area III task only). BAR is a Discipline section:
+  // AICPA Uniform CPA Examination Blueprints, effective January 1, 2027 (checked 2026-12-23;
+  // from 2026 only one Area III task is reworded). BAR is a Discipline section:
   // 50 MCQs + 7 TBSs in 4 hours, MCQ 50% of score, 75 scaled to pass. Areas I Business Analysis
   // 40-50%, II Technical Accounting and Reporting 35-45%, III State and Local Governments 10-20%.
   // Per 50-question test: I 22 (statement and performance analysis 5, cost accounting 5,
@@ -10313,7 +10313,7 @@ const cpabar: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your BAR section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpabar",
   },
 };
@@ -11316,8 +11316,8 @@ const esccse: ExamConfig = {
     fullName: "Spain's CCSE test of constitutional and sociocultural knowledge for Spanish nationality by residence (Instituto Cervantes), in Spanish",
   },
   review: { es: "model" },
-  // Instituto Cervantes, Guía para la prueba CCSE and Manual de preparación CCSE 2026, checked
-  // 2026-11-23: 25 closed-answer items in 45 minutes (three options, or true/false in Tarea 2),
+  // Instituto Cervantes, Guía para la prueba CCSE (checked 2026-11-23) and Manual de preparación
+  // CCSE 2027 (checked 2026-12-23): 25 closed-answer items in 45 minutes (three options, or true/false in Tarea 2),
   // APTO with 15 correct (passPct 60 = 15 of 25), no penalty. Parte 1 (60 %): Tarea 1 Gobierno,
   // legislación y participación 10, Tarea 2 Derechos y deberes 3, Tarea 3 Geografía 2; Parte 2
   // (40 %): Tarea 4 Cultura e historia 3, Tarea 5 Sociedad 7. Tarea 1 is split into instituciones 6
@@ -11360,7 +11360,7 @@ const esccse: ExamConfig = {
       "Repasa tus fallos y vuelve a hacer un test. Estudia también el manual oficial del Instituto Cervantes.",
       "Has completado todos los pasos. Inscríbete en una convocatoria de la prueba CCSE.",
     ],
-    sourceLine: "Preguntas propias escritas a partir de la Constitución y del Manual de preparación CCSE 2026 del Instituto Cervantes, revisado el 23 de noviembre de 2026. Tigertest no tiene relación con el Instituto Cervantes.",
+    sourceLine: "Preguntas propias escritas a partir de la Constitución y del Manual de preparación CCSE 2027 del Instituto Cervantes, revisado el 23 de diciembre de 2026. Tigertest no tiene relación con el Instituto Cervantes.",
     analyticsKey: "esccse",
   },
 };
@@ -33954,8 +33954,8 @@ const detheorie: ExamConfig = {
   // B first licence, 30 questions (20 Grundstoff, 10 Zusatzstoff), 2 to 5 error points each (110),
   // pass with at most 10, two wrong 5-point questions fail; no fixed time, guide time 45 minutes;
   // German plus 12 foreign languages; catalogue revised each 1 April and 1 October; up to three
-  // video tasks; multi-answer and image-selection tasks. A reform (smaller catalogue, equal
-  // weighting) passed cabinet on 20 May 2026 for early 2027, not in force. Categories are the
+  // video tasks; multi-answer and image-selection tasks. A reform (1 point a question,
+  // at most 3 wrong, starred questions fail) passed the Bundesrat on 18 Dec 2026 for 1 July 2027, not in force. Categories are the
   // eight Sachgebiete of FeV Anlage 7 Nr. 1.1; the 7/6/4/5/2/2/2/2 split is Tigertest's own.
   // Seven tests of 30, pools exactly 7x each count (210, all original, written in German).
   // Single best answer of four, equal weight, so passPct 93 (28 of 30) is Tigertest's target.
@@ -35894,8 +35894,8 @@ const cpafar: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 75,
-  // AICPA Uniform CPA Examination Blueprints effective January 1, 2026 (the 2027 Blueprints,
-  // approved Sept 16, 2026, only add an NCGA reference to the FAR introduction; checked Nov 2026).
+  // AICPA Uniform CPA Examination Blueprints effective January 1, 2027 (approved
+  // Sept 16, 2026; from 2026 only an NCGA reference is added to the FAR introduction; checked 2026-12-23).
   // Real FAR: 4 hours, 50 MCQs + 7 TBSs, scored 50/50, 75 on a 0-99 scale to pass. MCQ half only.
   // Area I Financial Reporting 30-40% -> 17, Area II Select Balance Sheet Accounts 30-40% -> 18,
   // Area III Select Transactions 25-35% -> 15 per 50-question test. All items original.
@@ -35942,7 +35942,7 @@ const cpafar: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit FAR.",
     ],
-    sourceLine: "Based on the AICPA's 2026 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpafar",
   },
 };
@@ -35962,8 +35962,8 @@ const cpareg: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 75,
-  // AICPA Uniform CPA Examination Blueprints, effective January 2026 (approved Aug. 18, 2025;
-  // checked 2026-11-02), REG: 72 MCQs + 8 TBSs in 4 hours, MCQ 50% of score, 75 scaled to pass.
+  // AICPA Uniform CPA Examination Blueprints, effective January 2027 (approved Sept 16, 2026;
+  // checked 2026-12-23), REG: 72 MCQs + 8 TBSs in 4 hours, MCQ 50% of score, 75 scaled to pass.
   // Areas I 10-20%, II 15-25%, III 5-15%, IV 22-32%, V 23-33%; midpoints scaled to 50:
   // I 7 (ethics 3, procedures 4), II 10 (agency/contracts 5, debtor-creditor/federal laws 3,
   // structure 2), III 5, IV 14 (income 5, deductions/losses 5, filing status/credits 4),
@@ -36015,7 +36015,7 @@ const cpareg: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your REG section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpareg",
   },
 };
@@ -37554,8 +37554,8 @@ const cpaaud: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 75,
-  // AICPA Uniform CPA Examination Blueprints effective January 1, 2026 (the 2027 Blueprints, approved
-  // Sept 16, 2026, only revise examples in four Area III tasks; checked Nov 2026).
+  // AICPA Uniform CPA Examination Blueprints effective January 1, 2027 (approved
+  // Sept 16, 2026; from 2026 only four Area III tasks are clarified; checked 2026-12-23).
   // Real AUD: 4 hours, 78 MCQs (39 + 39) + 7 TBSs, scored 50/50, 75 on a 0-99 scale to pass. MCQ half only.
   // Area I Ethics, Professional Responsibilities and General Principles 15-25% -> 10,
   // Area II Assessing Risk and Developing a Planned Response 25-35% -> 15,
@@ -37605,7 +37605,7 @@ const cpaaud: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit AUD.",
     ],
-    sourceLine: "Based on the AICPA's 2026 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
+    sourceLine: "Based on the AICPA's 2027 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
     analyticsKey: "cpaaud",
   },
 };
@@ -39192,7 +39192,7 @@ const ukif1: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // CII IF1 examination syllabus, October 2025, for calendar year 2026.
+  // CII IF1 examination syllabus, October 2026, for calendar year 2027 (outcomes and weights as in 2026).
   // Round its fourteen outcome weights to 50 questions and combine the two risk outcomes.
   blueprint: {
     ukif1Risk: 5,
@@ -39243,7 +39243,7 @@ const ukif1: ExamConfig = {
       "Finish the remaining topics and retake a test to check your progress.",
       "All steps complete. Revisit missed questions or retake a practice test.",
     ],
-    sourceLine: "Based on the CII IF1 syllabus for examinations in 2026. Each practice test is half the length of the official exam.",
+    sourceLine: "Based on the CII IF1 syllabus for examinations in 2027. Each practice test is half the length of the official exam.",
     analyticsKey: "ukif1",
   },
 };
@@ -42646,7 +42646,7 @@ const cahunteron: ExamConfig = {
   // regulations, hunter responsibilities, wildlife management, hunting techniques, wildlife
   // identification. Ontario publishes no question count or topic weights, so the counts are
   // Tigertest's and lean on the law: Fish and Wildlife Conservation Act, 1997 and O. Reg. 665/98
-  // (Hunting) as consolidated July 1, 2026, plus the 2026 Hunting Regulations Summary. 80% is
+  // (Hunting) as in force January 1, 2027, plus the 2026 Hunting Regulations Summary. 80% is
   // the final exam pass mark of the ministry's delegated online course (HUNTERcourse.com,
   // checked 2026-11-16); instructor-led exams are set by the course. All items original.
   blueprint: {

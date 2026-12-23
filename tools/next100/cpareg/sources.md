@@ -24,7 +24,7 @@ commercial review course or app item was used. Checked 2026-11-02.
   - References: RMBCA, RULPA, RUPA, Uniform Accountancy Act, UCC, Internal Revenue Code,
     Circular 230, Treasury Regulations, P.L. 86-272, BAPCPA 2005, ACA, FCPA, UDITPA.
 - The same AICPA page lists a "CPA Exam Blueprints 2027" document effective January 1, 2027. Its
-  REG changes could not be read on 2026-11-02; the landing describes the 2026 blueprint only.
+  REG changes could not be read on 2026-11-02; they were read on 2026-12-23 (last section).
 - One Big Beautiful Bill Act (H.R. 1, 2025) provisions became eligible for REG testing on
   July 1, 2026 (AICPA "Testing of H.R. 1 on the CPA Exam", listed on the page above; dates as
   reported by review providers, e.g. https://accounting.uworld.com/cpa-review/cpa-exam/changes/).
@@ -86,3 +86,12 @@ commercial review course or app item was used. Checked 2026-11-02.
   accounting items, so REG asks them as Schedule M-1 computations instead),
   `data/series-7-questions.json`, `data/sie-questions.json`, `data/cca-questions.json` and the
   insurance banks; items with the same fact and framing were rewritten.
+
+## 2027 Blueprints check (2026-12-23)
+- Read in full for this section: AICPA, "Summary of revisions to the Uniform CPA Examination Blueprints
+  effective January 1, 2027" (approved September 16, 2026), https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf
+  and the "Uniform CPA Examination Blueprints", effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf
+- 4 hours, 72 MCQs and 8 simulations, areas 10-20/15-25/5-15/22-32/23-33%, no indexed amounts: unchanged.
+- Change: the Area IV capital gain task now names sales of investments including digital assets. The bank's
+  virtual currency items (INC-009 income for services, INC-010 short-term gain on spending) already fit.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

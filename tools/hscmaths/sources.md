@@ -28,8 +28,7 @@
 - Topic detail for focus areas whose pages render only Life Skills text to a fetcher (finance,
   trigonometry, rates, bivariate, normal distribution) follows the matching 2017 Year 12 Standard 2
   content (MS-A4, MS-F4, MS-F5, MS-M6, MS-M7, MS-S4, MS-S5), which the 2024 focus area names mirror.
-  Not confirmed point by point against the 2024 text: whether the trapezoidal rule and credit cards
-  sit in Year 11 or Year 12, and the exact layout of the new reference sheet. The reference sheet in
+  Confirmed against the 2024 text on 2026-12-23 (below), except the exact layout of the new reference sheet. The reference sheet in
   `lib/v2/exams/hscmaths.ts` is Tigertest's own summary of the formulas a Standard 2 student is given,
   not a copy of NESA's sheet.
 
@@ -44,3 +43,21 @@
   trigonometry and statistics answer is computed in its `q_*.py`.
 - Normal distribution percentages use the 68-95-99.7 rule only (no z-tables), as Standard 2 does.
 - 200 items: 80 in the two tests, 120 drill-only (20 per drill). All original.
+
+## Re-read for the 2027 HSC (2026-12-23)
+- Syllabus and HSC examination specification pages above: first HSC examination 2027; format unchanged from the notes above.
+- Content points of the Year 12 Standard 2 focus areas, read from the page data of
+  https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35
+  (investment and loans) and its sister pages faa14f8aa3 (annuities), fa96edbda5 (ratios and rates), fa6dd765ae (trigonometry),
+  fa92309f60 (normal distribution), fadb5e412c (bivariate), fae778ced4 (probability), faf5e47f4a (algebraic relationships).
+  Credit cards are in investment and loans; the trapezoidal rule is in ratios and rates (land areas). Both are Year 12.
+- Loans and annuities are modelled "in tabular form for up to four time periods" and with tables of interest factors; recurrence
+  relation notation is not in the content. HSCM-T1-027, HSCM-T2-039, HSCM-D-062 and HSCM-D-116 used it and were reworded to
+  period-by-period balances with the same numbers and answers.
+- Definitions and rates for the reworded finance items, read 2026-12-23:
+  - NESA, annuities focus area (tabular form for up to four time periods):
+    https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3
+  - NESA, Mathematics Standard 11-12 (2024) glossary (reducing balance loan, annuity, compound interest):
+    https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary
+  - ASIC Moneysmart, compound interest (monthly rate is the annual rate divided by 12):
+    https://moneysmart.gov.au/saving/compound-interest

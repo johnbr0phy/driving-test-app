@@ -50,3 +50,9 @@ Every question in this bank is original, written by Tigertest from the learning 
 
 - Health and Safety (Safety Signs and Signals) Regulations 1996, Schedule 1 (shape and colour of prohibitory, warning, mandatory, emergency escape and fire-fighting signs), https://www.legislation.gov.uk/uksi/1996/341/schedule/1/made, fetched 2026-11-30.
 - Ask for Angela (the scheme the unit content names as a current safety initiative: a discreet way to ask venue staff for help), https://askforangela.co.uk/, fetched 2026-11-30.
+
+## 2027 review check (2026-12-23)
+
+- SIA, "SIA consults on changes to security licence qualifications" (28 August 2026), https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications, and the consultation page, https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications, both read 2026-12-23. The consultation closed 23 October 2026 and is still being analysed; final specifications are due in winter 2026 and new qualifications "later in 2027", with no date. This replaces the spring 2027 date in the November 2025 notice. The first aid licence condition and the extra English test are proposals.
+
+The 2021 specifications stay in force on 1 January 2027. No question changed.

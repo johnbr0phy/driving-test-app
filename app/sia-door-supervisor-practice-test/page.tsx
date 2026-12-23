@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uksia");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SIA Door Supervisor Practice Test 2026 - Mock Exams";
+const title = `Free SIA Door Supervisor Practice Test ${YEAR} - Mock Exams`;
 const metaDescription =
   "Free SIA door supervisor mock exams: 200 original questions on the law, arrest, searching, licensing, drugs, terrorism, conflict and physical intervention. All explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SIA door supervisor practice test, SIA mock exam, door supervisor exam questions, SIA licence test 2026, level 2 award door supervisor, door supervisor revision, bouncer licence test UK, SIA conflict management questions, physical intervention exam",
+    `SIA door supervisor practice test, SIA mock exam, door supervisor exam questions, SIA licence test ${YEAR}, level 2 award door supervisor, door supervisor revision, bouncer licence test UK, SIA conflict management questions, physical intervention exam`,
   alternates: {
     canonical: `${siteUrl}/sia-door-supervisor-practice-test`,
   },
@@ -64,7 +67,7 @@ const faqs = [
   },
   {
     q: "Is the SIA door supervisor qualification changing?",
-    a: "The SIA began a review of all licence-linked qualifications in November 2025, with new qualifications expected to become mandatory in spring 2027. Until then the units and exams are those introduced in April 2021, which these practice questions follow. One question covers Martyn's Law, the Terrorism (Protection of Premises) Act 2025, because the SIA is its regulator.",
+    a: "Yes, but not yet. The SIA is reviewing all licence-linked qualifications. Its consultation closed on 23 October 2026, and it says the new qualifications will launch later in 2027, with no exact date published. Until then the units and exams are those introduced in April 2021, which these practice questions follow. One question covers Martyn's Law, the Terrorism (Protection of Premises) Act 2025, because the SIA is its regulator.",
   },
 ];
 
@@ -126,7 +129,7 @@ export default function UksiaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SIA Door Supervisor Practice Test 2026
+            Free SIA Door Supervisor Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/sia-door-supervisor/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ukif1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CII IF1 Practice Test 2026";
+const title = `Free CII IF1 Practice Test ${YEAR}`;
 const metaDescription =
   "Revise for CII IF1 with 200 original insurance questions. Practise insurance law, risk, claims, regulation and consumer protection in four 50-question tests.";
 const description =
@@ -79,7 +82,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Which IF1 syllabus do these questions follow?",
-          acceptedAnswer: { "@type": "Answer", text: "The practice bank follows the syllabus for exams taken from 1 January to 31 December 2026. The CII publishes a separate edition for 2027." },
+          acceptedAnswer: { "@type": "Answer", text: "The practice bank follows the CII syllabus for exams taken from 1 January to 31 December 2027. The learning outcomes and question allocations are the same as in the 2026 edition." },
         },
         {
           "@type": "Question",
@@ -121,7 +124,7 @@ export default function Ukif1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CII IF1 Practice Test 2026
+            Free CII IF1 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cii-if1/dashboard"
@@ -174,7 +177,7 @@ export default function Ukif1LandingPage() {
                 What Each IF1 Practice Test Covers
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                These are the topic weights on a 50-question practice test. They follow the CII 2026 syllabus, with the two risk outcomes grouped and the weights rounded to whole questions.
+                These are the topic weights on a 50-question practice test. They follow the CII 2027 syllabus, with the two risk outcomes grouped and the weights rounded to whole questions.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -278,7 +281,7 @@ export default function Ukif1LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which IF1 syllabus do these questions follow?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The practice bank follows the syllabus for exams taken from 1 January to 31 December 2026. The CII publishes a separate edition for 2027.
+              The practice bank follows the CII syllabus for exams taken from 1 January to 31 December 2027. The learning outcomes and question allocations are the same as in the 2026 edition.
             </p>
           </div>
           <div>

@@ -3148,7 +3148,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Split", value: "Task 1: 10, task 2: 3, task 3: 2, task 4: 3, task 5: 7" },
       { label: "Run by", value: "Instituto Cervantes; certificate valid four years" },
     ],
-    basedOn: "the Instituto Cervantes Guía para la prueba CCSE and Manual de preparación CCSE 2026, checked November 23, 2026",
+    basedOn: "the Instituto Cervantes Guía para la prueba CCSE and Manual de preparación CCSE 2027, checked December 23, 2026",
     source: { name: "Instituto Cervantes: prueba CCSE", url: "https://cervantes.org/es/examenes/ccse" },
     tigertest: "200 original Spanish-language questions in eight real-length 25-question tests, split by task like the real test. Free to start. Questions have four options instead of three, and none is copied from the official manual, which candidates should also study. Model language review only.",
   },
@@ -4172,7 +4172,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaisc: {
     answer:
-      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
+      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the only change from 2026 is narrower blockchain coverage.",
     rows: [
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "82, in two testlets of 41" },
@@ -4182,12 +4182,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Smallest area", value: "SOC engagements, 15 to 25%" },
       { label: "Run by", value: "AICPA, with NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2026, its summary of 2027 changes and NASBA's score information, checked November 2026",
+    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2027, its summary of changes and NASBA's score information, checked December 2026",
     source: { name: "AICPA: Learn what is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam" },
   },
   cpabar: {
     answer:
-      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, with only one task reworded for 2027, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
+      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027, with only one task reworded from 2026, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
     rows: [
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "50, in two testlets of 25" },
@@ -4197,7 +4197,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Largest area", value: "Business analysis, 40 to 50%" },
       { label: "Run by", value: "AICPA, with NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2026, its summary of 2027 changes and NASBA's score information, checked November 2026",
+    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2027, its summary of changes and NASBA's score information, checked December 2026",
     source: { name: "AICPA: Learn what is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam" },
   },
   cehrs: {
@@ -4251,7 +4251,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpatcp: {
     answer:
-      "TCP, Tax Compliance and Planning, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. TCP runs 4 hours with 68 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, unchanged for 2027, it covers tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). Candidates are not tested on tax amounts indexed to inflation.",
+      "TCP, Tax Compliance and Planning, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. TCP runs 4 hours with 68 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027, unchanged from 2026, it covers tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "68, in two testlets of 34" },
@@ -4261,7 +4261,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Largest areas", value: "Individuals and personal financial planning, and entity compliance, 30 to 40% each" },
       { label: "Run by", value: "AICPA, with NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2026, its summary of 2027 changes and NASBA's score information, checked November 2026",
+    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2027, its summary of 2027 changes and NASBA's score information, checked December 2026",
     source: { name: "AICPA: Learn what is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam" },
   },
   jncia: {
@@ -4282,17 +4282,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   pl900: {
     answer:
-      "PL-900, Microsoft Power Platform Fundamentals, is Microsoft's beginner exam for people starting to build solutions with Power Platform, and the only exam for the Microsoft Certified: Power Platform Fundamentals certification. It covers the business value of Power Platform, Microsoft Dataverse and environment administration, Power Apps, Power Automate and agents in Microsoft Copilot Studio. The skills measured as of July 24, 2026 dropped Power BI and the separate Power Pages area and added Copilot Studio at 20 to 25 percent. Candidates have 45 minutes; Microsoft publishes no question count for PL-900. Scores run from 1 to 1000 and 700 is needed to pass. Microsoft says the English exam will be updated on December 18, 2026. It is offered in English and 11 other languages, and the price depends on the country where it is taken.",
+      "PL-900, Microsoft Power Platform Fundamentals, is Microsoft's beginner exam for people starting to build solutions with Power Platform, and the only exam for the Microsoft Certified: Power Platform Fundamentals certification. It covers the business value of Power Platform, Microsoft Dataverse and environment administration, Power Apps, Power Automate and agents in Microsoft Copilot Studio. The July 2026 update dropped Power BI and added Copilot Studio at 20 to 25 percent; the current skills measured, as of December 18, 2026, keep the same weights with minor edits. Candidates have 45 minutes; Microsoft publishes no question count for PL-900. Scores run from 1 to 1000 and 700 is needed to pass. It is offered in English and 11 other languages, and the price depends on the country where it is taken.",
     rows: [
       { label: "Time", value: "45 minutes, proctored" },
       { label: "Questions", value: "Not published for PL-900" },
       { label: "Passing score", value: "700 on a scale of 1 to 1000" },
       { label: "Skill areas", value: "Business value 5-10%, environment 20-25%, Power Apps 20-25%, Power Automate 20-25%, Copilot Studio agents 20-25%" },
-      { label: "Next update", value: "English exam updated December 18, 2026" },
+      { label: "Last update", value: "English exam, December 18, 2026; other languages about eight weeks later" },
       { label: "Languages", value: "English and 11 others, including Spanish, German, French and Japanese" },
       { label: "Given by", value: "Microsoft" },
     ],
-    basedOn: "the Microsoft Learn PL-900 study guide (skills measured as of July 24, 2026) and the Power Platform Fundamentals certification page, checked November 2026",
+    basedOn: "the Microsoft Learn PL-900 study guide (skills measured as of December 18, 2026) and the Power Platform Fundamentals certification page, checked December 2026",
     source: { name: "Microsoft Learn: Study guide for Exam PL-900", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900" },
   },
   ai901: {
@@ -7542,7 +7542,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "After passing", value: "Probationary licence for at least 12 months" },
       { label: "Run by", value: "Transport Department, Hong Kong" },
     ],
-    basedOn: "td.gov.hk Part A written test page and the Road Users' Code, checked October 2026",
+    basedOn: "td.gov.hk Part A written test page and the Road Users' Code, checked October 2026, with its supplementary sheets to October 2026, checked December 2026",
     source: { name: "Transport Department: Part A Test (Written Test)", url: "https://www.td.gov.hk/en/public_services/licences_and_permits/driving_test/wt/index.html" },
   },
   iedtt: {
@@ -9488,7 +9488,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   detheorie: {
     answer:
-      "The German theory test (theoretische Fahrerlaubnisprüfung) for a first class B car licence has 30 questions, answered on screen at a TÜV or DEKRA test centre: 20 from the basic material that applies to every licence class (Grundstoff) and 10 class B questions (Zusatzstoff). Each question carries 2 to 5 error points depending on its importance for road safety, 110 in all. You pass with no more than 10 error points, but two wrong 5-point questions always fail. There is no fixed time limit; the guide time is 45 minutes. The test is in German and can also be taken in several foreign languages (the FeV now lists 14), including English, Turkish, Russian and Arabic. Questions come from the official catalogue published by TÜV | DEKRA arge tp 21, revised each April and October; some have several correct answers, some ask for a number, and up to three are short videos. A reform with a smaller catalogue and equal weighting is planned for 2027.",
+      "The German theory test (theoretische Fahrerlaubnisprüfung) for a first class B car licence has 30 questions, answered on screen at a TÜV or DEKRA test centre: 20 from the basic material that applies to every licence class (Grundstoff) and 10 class B questions (Zusatzstoff). Each question carries 2 to 5 error points depending on its importance for road safety, 110 in all. You pass with no more than 10 error points, but two wrong 5-point questions always fail. There is no fixed time limit; the guide time is 45 minutes. The test is in German and can also be taken in several foreign languages, including English, Turkish, Russian and Arabic; Ukrainian and Kurmanji join from 1 April 2027. Questions come from the official catalogue published by TÜV | DEKRA arge tp 21, revised each April and October; some have several correct answers, some ask for a number, and up to three are short videos. A reform approved by the Bundesrat on 18 December 2026 is due to take effect on 1 July 2027: every question then counts one point, at most 3 of 30 may be wrong, and a wrong answer to a specially marked question fails the test.",
     rows: [
       { label: "Run by", value: "TÜV and DEKRA test centres (official test bodies)" },
       { label: "Questions", value: "30 (20 basic, 10 class B)" },
@@ -9499,12 +9499,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Catalogue updates", value: "Each 1 April and 1 October" },
       { label: "Tigertest mock tests", value: "7 x 30 questions in German, 28 to pass" },
     ],
-    basedOn: "Fahrerlaubnis-Verordnung Anlage 7, TÜV NORD and TÜV | DEKRA arge tp 21 guidance on the theory test, StVO, StVZO and StVG as in force, checked November 2026",
+    basedOn: "Fahrerlaubnis-Verordnung Anlage 7, TÜV NORD and TÜV | DEKRA arge tp 21 guidance on the theory test, StVO, StVZO and StVG as in force, checked November 2026; reform status from Bundesrat Drucksache 365/26 (Beschluss), checked December 2026",
     source: { name: "TÜV | DEKRA arge tp 21: driving licence test", url: "https://fahrerlaubnis.tuev-dekra.de/en/" },
   },
   demotorrad: {
     answer:
-      "The German motorcycle theory test (theoretische Fahrerlaubnisprüfung for classes A, A1 and A2) is taken on screen at a TÜV or DEKRA test centre. For a first licence it has 30 questions, 20 from the basic material shared by every class (Grundstoff) and 10 motorcycle questions (Zusatzstoff), each worth 2 to 5 error points, 110 in all; you pass with no more than 10 error points, but two wrong 5-point questions always fail. If you already hold another licence, such as class B, the extension test has 20 questions, 72 points and at most 6 error points. There is no fixed time limit. Moving up from A1 to A2 or from A2 to A after two years needs only a practical test, and the B196 entitlement for light motorcycles needs a training course, not a test. The test is in German and can also be taken in several foreign languages, including English.",
+      "The German motorcycle theory test (theoretische Fahrerlaubnisprüfung for classes A, A1 and A2) is taken on screen at a TÜV or DEKRA test centre. For a first licence it has 30 questions, 20 from the basic material shared by every class (Grundstoff) and 10 motorcycle questions (Zusatzstoff), each worth 2 to 5 error points, 110 in all; you pass with no more than 10 error points, but two wrong 5-point questions always fail. If you already hold another licence, such as class B, the extension test has 20 questions, 72 points and at most 6 error points. There is no fixed time limit. Moving up from A1 to A2 or from A2 to A after two years needs only a practical test, and the B196 entitlement for light motorcycles needs a training course, not a test. The test is in German and can also be taken in several foreign languages, including English. A reform approved by the Bundesrat on 18 December 2026 is due to take effect on 1 July 2027: every question then counts one point, with at most 3 wrong of 30 for a first licence or 2 of 20 for an extension, and a wrong answer to a specially marked question fails the test.",
     rows: [
       { label: "Run by", value: "TÜV and DEKRA test centres (official test bodies)" },
       { label: "Questions, first licence", value: "30 (20 basic, 10 motorcycle)" },
@@ -9515,7 +9515,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Languages", value: "German and several foreign languages incl. English" },
       { label: "Tigertest mock tests", value: "7 x 30 questions in German, half motorcycle topics, 28 to pass" },
     ],
-    basedOn: "Fahrerlaubnis-Verordnung Anlage 7, §§ 6, 6b and 15 FeV, TÜV NORD and TÜV | DEKRA arge tp 21 guidance on the theory test, StVO and StVZO as in force, checked November 2026",
+    basedOn: "Fahrerlaubnis-Verordnung Anlage 7, §§ 6, 6b and 15 FeV, TÜV NORD and TÜV | DEKRA arge tp 21 guidance on the theory test, StVO and StVZO as in force, checked November 2026; reform status from Bundesrat Drucksache 365/26 (Beschluss), checked December 2026",
     source: { name: "TÜV | DEKRA arge tp 21: driving licence test", url: "https://fahrerlaubnis.tuev-dekra.de/en/" },
   },
   deaevo: {
@@ -11123,22 +11123,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpafar: {
     answer:
-      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
+      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
     rows: [
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "50 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
       { label: "Passing score", value: "75 on a 0 to 99 scale" },
       { label: "Content areas", value: "Financial Reporting, Balance Sheet Accounts, Select Transactions" },
-      { label: "Blueprint", value: "AICPA, effective January 1, 2026" },
+      { label: "Blueprint", value: "AICPA, effective January 1, 2027" },
       { label: "Run by", value: "AICPA, NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA CPA Exam Blueprints effective January 1, 2026 and the 2027 summary of changes, checked November 2026",
+    basedOn: "the AICPA CPA Exam Blueprints effective January 1, 2027 and the AICPA's summary of changes, checked December 2026",
     source: { name: "AICPA: What is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam" },
   },
   cpareg: {
     answer:
-      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
+      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "72, in two testlets of 36" },
@@ -11148,7 +11148,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Largest areas", value: "Taxation of entities and of individuals, about 55%" },
       { label: "Run by", value: "AICPA, with NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2026 and NASBA's score information, checked November 2026",
+    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2027, its summary of changes and NASBA's score information, checked December 2026",
     source: { name: "AICPA: Learn what is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam" },
   },
   nmls: {
@@ -11485,17 +11485,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaaud: {
     answer:
-      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
+      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
     rows: [
       { label: "Time", value: "4 hours" },
       { label: "Questions", value: "78 multiple choice, 7 task-based simulations" },
       { label: "Score weighting", value: "50% multiple choice, 50% simulations" },
       { label: "Passing score", value: "75 on a 0 to 99 scale" },
       { label: "Content areas", value: "Ethics and General Principles, Risk Assessment, Further Procedures and Evidence, Reporting" },
-      { label: "Blueprint", value: "AICPA, effective January 1, 2026" },
+      { label: "Blueprint", value: "AICPA, effective January 1, 2027" },
       { label: "Run by", value: "AICPA, NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA CPA Exam Blueprints effective January 1, 2026 and the 2027 summary of changes, checked November 2026",
+    basedOn: "the AICPA CPA Exam Blueprints effective January 1, 2027 and the AICPA's summary of changes, checked December 2026",
     source: { name: "AICPA: What is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam" },
   },
   accafa: {
@@ -11997,11 +11997,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Awarding body", value: "Chartered Insurance Institute" },
       { label: "Exam length", value: "100 multiple-choice questions in two hours" },
       { label: "Standard pass mark", value: "70%" },
-      { label: "Syllabus", value: "1 January to 31 December 2026" },
+      { label: "Syllabus", value: "1 January to 31 December 2027" },
       { label: "Practice format", value: "Four 50-question tests" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
-    basedOn: "CII IF1 examination syllabus for 2026 and unit assessment information, checked November 2026",
+    basedOn: "CII IF1 examination syllabus and exam guide for 2027 and unit assessment information, checked December 2026",
     source: { name: "Chartered Insurance Institute, IF1", url: "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-insurance-legal-and-regulatory-if1/" },
   },
   hklesfi7: {
@@ -12084,7 +12084,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     source: { name: "NYC TLC Licensing Education", url: "https://www.nyc.gov/site/tlc/drivers/driver-education.page" },
   },
   fllifeonly: {
-    answer: "Florida's standalone 2-14 Life Agent exam covers life policies, annuities, provisions, underwriting, retirement and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 2026.",
+    answer: "Florida's standalone 2-14 Life Agent exam covers life policies, annuities, provisions, underwriting, retirement and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 1, 2027.",
     rows: [
       { label: "Real exam", value: "85 scored plus 10 unscored questions" },
       { label: "Time", value: "2 hours" },
@@ -12092,22 +12092,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Practice", value: "200 original questions; four 50-question tests" },
       { label: "Scope", value: "Standalone life-only 2-14, not combined 2-15" },
       { label: "Bank language", value: "English" },
-      { label: "Edition", value: "January 2026 outline; new outline begins January 1, 2027" },
+      { label: "Edition", value: "Outline effective January 1, 2027" },
     ],
-    basedOn: "Pearson Florida 121003 and candidate handbook, checked November 28, 2026",
+    basedOn: "Pearson Florida 121003 and candidate handbook, checked December 23, 2026",
     source: { name: "Pearson Florida insurance content outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
   },
   flhealth: {
-    answer: "Florida's standalone 2-40 Health Agent exam covers health policies, provisions, social insurance, underwriting and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 2026.",
+    answer: "Florida's standalone 2-40 Health Agent exam covers health policies, provisions, social insurance, underwriting and Florida law. Pearson's current outline specifies 85 scored questions plus 10 unscored pretest questions in two hours. The handbook sets a 70% pass mark. Tigertest provides four shorter, nonoverlapping 50-question practice tests and four topic sets, using the outline effective January 1, 2027.",
     rows: [
       { label: "Real exam", value: "85 scored plus 10 unscored questions" },
       { label: "Time", value: "2 hours" },
       { label: "Pass mark", value: "70%" },
       { label: "Practice", value: "200 original questions; four 50-question tests" },
       { label: "Scope", value: "Standalone health-only 2-40, not combined 2-15" },
-      { label: "Edition", value: "January 2026 outline; new outline begins January 1, 2027" },
+      { label: "Edition", value: "Outline effective January 1, 2027" },
     ],
-    basedOn: "Pearson Florida 121003 and candidate handbook, checked November 28, 2026",
+    basedOn: "Pearson Florida 121003 and candidate handbook, checked December 23, 2026",
     source: { name: "Pearson Florida insurance content outlines", url: "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf" },
   },
   mtlptv: {
@@ -12210,7 +12210,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Before the exam", value: "Approved RES course of at least 65 hours" },
       { label: "Run by", value: "Council for Estate Agencies (CEA)" },
     ],
-    basedOn: "CEA's Prepare for the RES Examination page and RES Examination Syllabus 2027, checked November 2026",
+    basedOn: "CEA's Prepare for the RES Examination page and RES Examination Syllabus 2027, checked December 2026",
     source: { name: "CEA: Prepare for the real estate salesperson examination", url: "https://www.cea.gov.sg/real-estate-professionals/for-aspiring-real-estate-salespersons/real-estate-salesperson-examination/prepare-for-the-real-estate-salesperson-examination/" },
   },
   hkiiqe1: {
@@ -12458,11 +12458,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Topics", value: "Safety and equipment, laws, responsibilities, wildlife management, techniques, wildlife identification" },
       { label: "Pass mark", value: "No provincial pass mark published; the online course's final exam needs at least 80%, and instructor-led exams are set by the course" },
       { label: "Question count", value: "Not published by the ministry" },
-      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14)" },
-      { label: "After passing", value: "Register accreditation at ServiceOntario, or online from December 10, 2026" },
+      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14, and 15 in two cases from January 1, 2027)" },
+      { label: "After passing", value: "Register accreditation at ServiceOntario, or online through FishHuntON" },
       { label: "Gun hunting", value: "Also needs a PAL, minor's licence or CFSC proof" },
     ],
-    basedOn: "ontario.ca hunter education page, the Ontario Hunter Education Program site, the ministry's delegated online course (HUNTERcourse.com) and the 2026 Ontario Hunting Regulations Summary, checked November 2026",
+    basedOn: "ontario.ca hunter education page, the Ontario Hunter Education Program site, the ministry's delegated online course (HUNTERcourse.com) and the 2026 Ontario Hunting Regulations Summary, checked November 2026, and O. Reg. 665/98 as in force from January 1, 2027, checked December 2026",
     source: { name: "Ontario: Hunter education", url: "https://www.ontario.ca/page/hunter-education" },
   },
   cacore: {

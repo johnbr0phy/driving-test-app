@@ -26,7 +26,8 @@ Commission duties and powers 4-6 (5); licensing requirements 7-9 (8); statutory 
 - La. R.S. 9:3891 to 9:3899 (agency, d=107857 to 107863), 9:3196 to 9:3200 (Residential Property Disclosure Act, 9:3198 d=181357), 9:3251 (security deposits, d=107468, as amended by Acts 2026 No. 63)
 - LAC 46:LXVII Subpart 1 (LREC rules, compiled through August 2026): https://www.doa.la.gov/media/mtuakm0q/46v67.docx, linked from https://lrec.gov/laws-and-rules/rules-and-regulations
 - Louisiana Civil Code arts. 462-466, 535, 753, 1493, 1833, 1839, 1918-1919, 1966, 2338, 2341, 2347, 2440, 2442, 2520, 2589-2591, 2624, 2721, 2723, 3473-3475, 3486 (legis.la.gov)
-- Not tested because they are new or unconfirmed: wholesaling (Acts 2026 No. 807, 37:1448.5, effective Aug 1, 2026), Acts 2026 No. 708 (vacant residential property under the disclosure act, effective Jan 1, 2027), recovery fund and fine amounts, homestead exemption, bond for deed.
+- Not tested because they are new or unconfirmed: wholesaling (Acts 2026 No. 807, 37:1448.5, effective Aug 1, 2026), recovery fund and fine amounts, homestead exemption, bond for deed.
+- Acts 2026 No. 708 (HB 1166, enrolled text, https://legis.la.gov/legis/ViewDocument.aspx?d=1480664) and the LREC notice of November 23, 2026 (https://lrec.gov/blog/the-louisiana-real-estate-commission-adopts-mandatory-vacant-residential-property-disclosure), both read 2026-12-23, effective January 1, 2027. The act extends the property disclosure duty (R.S. 9:3196 to 9:3199) to vacant residential property and appoints commissioners by congressional district instead of supreme court district (R.S. 37:1432(A)). RELA-LACOM-001: explanation updated, key (11 members) unchanged. RELA-LAACT-013 and RELA-LAACT-014 stay correct: the delivery time and the 72-hour right were not amended. No question tests the vacant property form by name.
 
 ## Item-to-source map (Louisiana items)
 | Item | Source |

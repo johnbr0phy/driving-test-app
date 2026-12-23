@@ -163,3 +163,13 @@ key (availability percentages, restore counts, row counts) is asserted by `build
   scenario and answer (pretexting by a help desk caller, SaaS customer duties, fictitious
   employee payroll control, report dating, referential integrity, COBIT EDM, lessons-learned
   phase) were replaced.
+
+## 2027 Blueprints check (2026-12-23)
+- Read in full for this section: AICPA, "Summary of revisions to the Uniform CPA Examination Blueprints
+  effective January 1, 2027" (approved September 16, 2026), https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf
+  and the "Uniform CPA Examination Blueprints", effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf
+- 4 hours, 82 MCQs and 6 simulations, areas 35-45/35-45/15-25%: unchanged.
+- Change: the COSO blockchain reference and the task on using COSO to evaluate blockchain risks are removed;
+  blockchain stays as an example of a system that interacts with accounting systems. The bank has no
+  blockchain item.
+- No question changed. The landing, facts, catalog and source line now name the 2027 Blueprints.

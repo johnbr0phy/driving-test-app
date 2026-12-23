@@ -72,7 +72,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Colorado requiere que los titulares de permiso menores de 18 años mantengan su permiso durante 12 meses completos antes de tomar el examen de manejo.",
       "Los conductores menores tienen toque de queda nocturno: no pueden conducir entre la medianoche y las 5:00 AM durante el primer año.",
-      "Colorado requiere que todos los titulares de permiso menores de 18 años completen 50 horas de conducción supervisada (10 horas de noche)."
+      "Colorado requiere que todos los titulares de permiso menores de 18 años completen 50 horas de conducción supervisada (10 horas de noche).",
+      "Desde el 1 de enero de 2027, los solicitantes de permiso de 15 a 17 años en Colorado deben completar primero un curso de educación vial de 30 horas. Los de 18 a 20 años eligen entre ese curso y un programa de concientización vial de 4 horas."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
     onlineTestInfo: "Sí. Colorado ofrece el examen de conocimientos @Home. Los menores de 19 años necesitan a un adulto mayor de 19 como representante. También puedes presentarlo en una oficina del DMV o en una escuela autorizada."
@@ -542,7 +543,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Tennessee requiere que los titulares de permiso mantengan el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
       "Los titulares de licencia restringida intermedia menores de 18 años no pueden conducir entre las 11:00 PM y las 6:00 AM.",
-      "Tennessee requiere 50 horas de conducción supervisada (10 de noche) para titulares de permiso menores de 18 años."
+      "Tennessee requiere 50 horas de conducción supervisada (10 de noche) para titulares de permiso menores de 18 años.",
+      "Desde el 1 de enero de 2027, una licencia de conducir de Tennessee emitida tras un examen escrito en otro idioma es válida por 36 meses y no se puede renovar. Después, el titular debe aprobar el examen escrito en inglés."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
     onlineTestInfo: "Sí, para edades de 15 a 17 años. Un padre o tutor legal supervisa el examen en línea en casa. Los demás se examinan en un centro de servicios para conductores."

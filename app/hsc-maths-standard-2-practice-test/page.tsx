@@ -109,7 +109,7 @@ const jsonLd = {
 };
 
 const topics = [
-  { name: "Investment, loans and annuities", topics: "Compound interest, depreciation, shares, credit cards, annuity tables, recurrence relations", weight: "8 per paper" },
+  { name: "Investment, loans and annuities", topics: "Compound interest, depreciation, shares, credit cards, annuity tables, balances period by period", weight: "8 per paper" },
   { name: "Trigonometry, ratios and rates", topics: "Sine and cosine rules, bearings, radial surveys, energy, fuel, scale, trapezoidal rule", weight: "8 per paper" },
   { name: "Probability and the normal distribution", topics: "Relative frequency, two-way tables, z-scores, the 68-95-99.7 rule", weight: "7 per paper" },
   { name: "Algebraic relationships", topics: "Break-even, simultaneous equations, exponential, quadratic and reciprocal models", weight: "6 per paper" },

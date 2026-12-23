@@ -10,20 +10,23 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpaaud");
 
 const siteUrl = SITE_URL;
 
-const title = "CPA AUD Practice Test 2026 - Free Questions with Explanations";
+const title = `CPA AUD Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
-  "Free CPA Exam AUD practice: 200 original multiple-choice questions on the AICPA 2026 blueprint, four 50-question tests weighted by content area, every answer explained.";
+  "Free CPA Exam AUD practice: 200 original multiple-choice questions on the AICPA 2027 blueprint, four 50-question tests weighted by content area, every answer explained.";
 const description =
-  "Free practice for the Auditing and Attestation (AUD) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA Blueprints effective January 1, 2026. Four 50-question tests weighted like the real section's four content areas, and six training sets covering ethics and independence, engagement terms and quality management, planning, materiality and internal control, fraud and specific risk areas, evidence and sampling, special matters and subsequent events, and audit, attestation and SSARS reports.";
+  "Free practice for the Auditing and Attestation (AUD) section of the Uniform CPA Examination: 200 original multiple-choice questions matched to the AICPA Blueprints effective January 1, 2027. Four 50-question tests weighted like the real section's four content areas, and six training sets covering ethics and independence, engagement terms and quality management, planning, materiality and internal control, fraud and specific risk areas, evidence and sampling, special matters and subsequent events, and audit, attestation and SSARS reports.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpa aud practice test, aud practice questions, cpa exam aud, auditing and attestation practice test, cpa aud mcq, cpa aud 2026, free cpa practice questions, aud section cpa exam",
+    `cpa aud practice test, aud practice questions, cpa exam aud, auditing and attestation practice test, cpa aud mcq, cpa aud ${YEAR}, free cpa practice questions, aud section cpa exam`,
   alternates: {
     canonical: `${siteUrl}/cpa-aud-practice-test`,
   },
@@ -53,8 +56,8 @@ const faqs = [
     a: "AUD is a 4-hour section with 78 multiple-choice questions in two testlets of 39 and 7 task-based simulations in three testlets. Multiple-choice questions and simulations each count for 50% of the score. Scores run from 0 to 99 and 75 passes, but a 75 is not 75% correct: the AICPA scales scores for question difficulty. The tests here have 50 questions each and use a 75% line as a readiness target.",
   },
   {
-    q: "What content does AUD cover in 2026?",
-    a: "The AICPA Blueprints effective January 1, 2026 split AUD into four areas: Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%), and Forming Conclusions and Reporting (10 to 20%). The Blueprints effective January 1, 2027 only revise examples in a few Area III tasks, on data reliability, evidence, sampling and investments, and do not change the scope of AUD.",
+    q: "What content does AUD cover in 2027?",
+    a: "The AICPA Blueprints effective January 1, 2027 split AUD into four areas: Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%), and Forming Conclusions and Reporting (10 to 20%). Compared with 2026, they only revise a few Area III tasks: data reliability and evidence now name information generated with artificial intelligence, and the sampling and investments in securities tasks are clarified. The AICPA says the revisions are not intended to significantly change what AUD tests.",
   },
   {
     q: "Does this practice test include task-based simulations?",
@@ -117,7 +120,7 @@ export default function CpaAudLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPA AUD Practice Test 2026
+            Free CPA AUD Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpa-aud/dashboard"
@@ -170,7 +173,7 @@ export default function CpaAudLandingPage() {
                 Built on the AICPA AUD Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA Blueprints effective January 1, 2026 give AUD four content areas. Each test here has 10 ethics and general principles, 15 risk assessment, 17 further procedures and evidence, and 8 reporting questions. The real section has 78 multiple-choice questions; the 7 task-based simulations are not modelled.
+                The AICPA Blueprints effective January 1, 2027 give AUD four content areas. Each test here has 10 ethics and general principles, 15 risk assessment, 17 further procedures and evidence, and 8 reporting questions. The real section has 78 multiple-choice questions; the 7 task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

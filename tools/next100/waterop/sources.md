@@ -134,3 +134,9 @@ Fees, state classification rules, training hours, lead action levels (in transit
 2025 WPI sample items, figure and drawing items, metric-only versions of the calculations
 (the real exam prints US and metric units side by side; the bank uses US units), and the
 operator's own state reporting forms.
+
+## 2027 check (2026-12-23)
+- Missouri DNR, operator certification exams:
+  https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams :
+  Missouri moves to WPI's standardized exams on January 1, 2027 (100 scored and 10 unscored questions). The
+  landing already says states set their own program and many use WPI's exam, so nothing changed.

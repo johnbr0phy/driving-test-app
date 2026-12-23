@@ -170,3 +170,9 @@ a linked-brakes item because `fitruck` asks brake fade on descents.
   bemoto, hukreszmoto, dkmoto, nzmoto, ukmoto) and the EU car banks: 22 items that repeated another
   bank's scenario and answer were rewritten (see the reviewer report); licence-category items keep
   the EU-wide figures but with Finland-specific stems.
+
+## 2027 check (2026-12-23)
+
+- Traficom, "Driving examination" (English page, updated 4 December 2026), https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination, read 2026-12-23. What ends on 31 December 2026: oral-test requirements imposed before the 29 May 2026 reform, and exemptions for remote interpreting or for an interpreter without a qualification. What stays: the oral test with 60 minutes (no good Finnish, Swedish or English, cannot read and write, 75 or over after a failed test, health reasons, earlier misconduct) and a qualified interpreter in the oral test.
+
+The oral test and interpreter lines on the landing and in the facts therefore stay right in 2027. No question changed.

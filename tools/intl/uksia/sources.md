@@ -29,3 +29,9 @@
 - Counter-terrorism content (threat levels, Run Hide Tell, HOT, Four Cs, 100/200/400 m, 15 m radios, SCaN, ACT, Anti-Terrorist Hotline) as listed in Unit 1 LO9 indicative content; threat level definitions per MI5 https://www.mi5.gov.uk/threat-levels
 
 All 200 questions are original. Nothing copied from awarding body sample papers, past papers or commercial mock tests.
+
+## 2027 review check (2026-12-23)
+
+- SIA, "SIA consults on changes to security licence qualifications" (28 August 2026), https://www.gov.uk/government/news/sia-consults-on-changes-to-security-licence-qualifications, and the consultation page, https://www.gov.uk/government/consultations/proposed-changes-to-sia-licence-linked-qualifications, both read 2026-12-23. The consultation closed 23 October 2026 and is still being analysed; final specifications are due in winter 2026 and new qualifications "later in 2027", with no date. This replaces the spring 2027 date in the November 2025 notice. The first aid licence condition and the extra English test are proposals.
+
+The 2021 specifications stay in force on 1 January 2027. No question changed.

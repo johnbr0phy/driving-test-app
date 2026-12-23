@@ -1,0 +1,151 @@
+{
+  "about": "Edits for the New Hampshire refusal periods in force January 1, 2027 (RSA 265-A:14). Not applied: gc.nh.gov refused the evidence check. Apply to the banks and audits/evidence, then review.",
+  "data/questions.json": [
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-022",
+      "category": "duiStateLaws",
+      "question": "What happens if you refuse a BAC test for the first time in New Hampshire?",
+      "optionA": "No penalty until convicted",
+      "optionB": "9-month license suspension",
+      "optionC": "One-year license suspension",
+      "optionD": "Mandatory jail time",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A first refusal to take a BAC test results in a 9-month license suspension. The period was 180 days before January 1, 2027."
+    },
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-023",
+      "category": "duiStateLaws",
+      "question": "How long is the license suspension for refusing a BAC test a second time in New Hampshire?",
+      "optionA": "90-day suspension",
+      "optionB": "One-year suspension",
+      "optionC": "Three-year suspension",
+      "optionD": "Six-month suspension",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A driver who has refused a test before, or who has a prior DWI conviction, faces a three-year suspension for refusing a BAC test. The period was two years before January 1, 2027."
+    }
+  ],
+  "data/questions_es.json": [
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-022",
+      "category": "duiStateLaws",
+      "question": "¿Qué sucede si rechaza una prueba de concentración de alcohol en sangre por primera vez en New Hampshire?",
+      "optionA": "Sin penalidad hasta condena",
+      "optionB": "Suspensión de licencia de 9 meses",
+      "optionC": "Suspensión de licencia de un año",
+      "optionD": "Tiempo de cárcel obligatorio",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Rechazar por primera vez una prueba de BAC resulta en una suspensión de licencia de 9 meses. El plazo era de 180 días antes del 1 de enero de 2027."
+    },
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-023",
+      "category": "duiStateLaws",
+      "question": "¿Cuánto dura la suspensión de la licencia por rechazar por segunda vez una prueba de concentración de alcohol en sangre en New Hampshire?",
+      "optionA": "Suspensión de 90 días",
+      "optionB": "Suspensión de un año",
+      "optionC": "Suspensión de tres años",
+      "optionD": "Suspensión de seis meses",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Un conductor que ya rechazó una prueba, o que tiene una condena previa por DWI, recibe una suspensión de tres años por rechazar una prueba de BAC. El plazo era de dos años antes del 1 de enero de 2027."
+    }
+  ],
+  "data/questions_ko.json": [
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-022",
+      "category": "duiStateLaws",
+      "question": "뉴햄프셔에서 BAC 검사를 처음 거부하면 어떻게 됩니까?",
+      "optionA": "유죄 판결 전까지는 처벌 없음",
+      "optionB": "9개월 면허 정지",
+      "optionC": "1년 면허 정지",
+      "optionD": "의무 구금",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "BAC 검사를 처음 거부하면 9개월간 면허가 정지됩니다. 2027년 1월 1일 전에는 180일이었습니다."
+    },
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-023",
+      "category": "duiStateLaws",
+      "question": "뉴햄프셔에서 BAC 검사를 두 번째로 거부하면 면허가 얼마 동안 정지됩니까?",
+      "optionA": "90일 정지",
+      "optionB": "1년 정지",
+      "optionC": "3년 정지",
+      "optionD": "6개월 정지",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "이전에 검사를 거부했거나 DWI 유죄 판결을 받은 적이 있는 운전자가 BAC 검사를 거부하면 면허가 3년간 정지됩니다. 2027년 1월 1일 전에는 2년이었습니다."
+    }
+  ],
+  "data/questions_vi.json": [
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-022",
+      "category": "duiStateLaws",
+      "question": "Điều gì xảy ra nếu bạn từ chối xét nghiệm BAC lần đầu ở New Hampshire?",
+      "optionA": "Không phạt cho đến khi bị kết tội",
+      "optionB": "đình chỉ bằng lái 9 tháng",
+      "optionC": "Đình chỉ bằng lái một năm",
+      "optionD": "Bắt buộc ngồi tù",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Lần đầu từ chối kiểm tra BAC dẫn đến đình chỉ bằng lái 9 tháng. Trước ngày 1 tháng 1 năm 2027, thời hạn này là 180 ngày."
+    },
+    {
+      "type": "State-Specific",
+      "state": "NH",
+      "questionId": "NH-023",
+      "category": "duiStateLaws",
+      "question": "Bằng lái bị đình chỉ bao lâu nếu từ chối xét nghiệm BAC lần thứ hai ở New Hampshire?",
+      "optionA": "Đình chỉ 90 ngày",
+      "optionB": "Đình chỉ một năm",
+      "optionC": "Đình chỉ ba năm",
+      "optionD": "Đình chỉ sáu tháng",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Tài xế đã từng từ chối xét nghiệm, hoặc đã từng bị kết án DWI, sẽ bị đình chỉ bằng lái ba năm nếu từ chối kiểm tra BAC. Trước ngày 1 tháng 1 năm 2027, thời hạn này là hai năm."
+    }
+  ],
+  "evidence": {
+    "NH-022": {
+      "author": "law-change-editor",
+      "citations": [
+        {
+          "claim": "A first refusal brings a 9-month suspension.",
+          "url": "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm",
+          "edition": "RSA 265-A:14, version effective January 1, 2027",
+          "locator": "Paragraph I(a)",
+          "quote": "for a period of 9 months"
+        }
+      ],
+      "calculations": []
+    },
+    "NH-023": {
+      "author": "law-change-editor",
+      "citations": [
+        {
+          "claim": "A prior refusal or DWI conviction brings a 3-year suspension.",
+          "url": "https://gc.nh.gov/rsa/html/XXI/265-A/265-A-14.htm",
+          "edition": "RSA 265-A:14, version effective January 1, 2027",
+          "locator": "Paragraph I(b)",
+          "quote": "for a period of 3 years"
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

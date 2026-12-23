@@ -51,7 +51,7 @@ Q = [
  'Section 63 says a person shall not hold more than one licence to hunt any one species of big game, except where the regulations allow it.'),
 ('What is the youngest age at which an Ontario resident may hunt as an apprentice?',
  '12', ['10', '14', '16'],
- 'The program is for Ontario residents who are 12 to 14 years old and hold an Outdoors Card with hunting accreditation. At 15 and older a hunter generally needs their own licences and tags.'),
+ 'Apprentices are Ontario residents aged 12 to 14 with an Outdoors Card and hunting accreditation. From January 1, 2027 a 15-year-old may also be one in two cases: an elk party, or a controlled deer hunt outside a bows-only season.'),
 ('What age must the mentor of an apprentice hunter be?',
  'At least 18', ['At least 16', 'At least 19', 'At least 21'],
  'The apprentice must hunt under the direct and immediate supervision of a licensed hunter who is at least 18 years old and holds a licence for the species being hunted.'),

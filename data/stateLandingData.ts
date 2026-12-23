@@ -1,3 +1,5 @@
+import { examYear } from "@/lib/siteYear";
+
 export interface StateLandingInfo {
   retakeWaitTime: string;
   retakeInfo: string;
@@ -99,9 +101,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     neighboringSlugs: ["oregon", "nevada", "arizona", "hawaii"],
     onlineTestInfo: "",
     seo: {
-      title: "California DMV Practice Test 2026 - Free CA Permit Test | Tigertest",
+      title: `California DMV Practice Test ${examYear("dmv-ca")} - Free CA Permit Test | Tigertest`,
       description: "Free California DMV practice test for the CA permit test. The real test has 46 questions and you need 38 right. 200 practice questions from the California Driver Handbook.",
-      h1: "Free California DMV Practice Test 2026: CA Permit Test Prep",
+      h1: `Free California DMV Practice Test ${examYear("dmv-ca")}: CA Permit Test Prep`,
       faq: [
         {
           question: "What is on the California permit test?",
@@ -122,7 +124,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Colorado requires permit holders under 18 to hold their permit for 12 full months before taking the driving test.",
       "Minor drivers have a nighttime curfew: no driving between midnight and 5:00 AM for the first year.",
-      "Colorado requires all permit holders under 18 to complete 50 hours of supervised driving (10 hours at night)."
+      "Colorado requires all permit holders under 18 to complete 50 hours of supervised driving (10 hours at night).",
+      "From January 1, 2027, Colorado permit applicants aged 15 to 17 must complete a 30-hour driver education course first. Applicants aged 18 to 20 choose that course or a 4-hour driver awareness program."
     ],
     neighboringSlugs: ["wyoming", "nebraska", "kansas", "new-mexico", "utah"],
     onlineTestInfo: "Yes. Colorado offers the @Home Driving Knowledge Test. Test-takers younger than 19 need an adult older than 19 as a proxy. You can also test at a DMV office or a third-party school."
@@ -183,9 +186,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
       linkText: "Practice for the Florida TLSAE course test",
     },
     seo: {
-      title: "Florida Permit Practice Test 2026 - Free FLHSMV 50-Question Test | Tigertest",
+      title: `Florida Permit Practice Test ${examYear("dmv-fl")} - Free FLHSMV 50-Question Test | Tigertest`,
       description: "Free Florida permit practice test: 50-question practice tests like the FLHSMV Class E knowledge exam, which has 50 questions and needs 40 right to pass. 200 questions from the Florida Driver's Handbook.",
-      h1: "Free Florida Permit Practice Test 2026: FLHSMV 50-Question Test Prep",
+      h1: `Free Florida Permit Practice Test ${examYear("dmv-fl")}: FLHSMV 50-Question Test Prep`,
     },
     onlineTestInfo: "Yes, if you are under 18. Approved third-party administrators give the Class E Knowledge Exam online, with a Parent Proctoring Form. Everyone else takes it at a service center."
   },
@@ -202,9 +205,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     neighboringSlugs: ["florida", "alabama", "tennessee", "north-carolina", "south-carolina"],
     onlineTestInfo: "Knowledge exams are given on a walk-in basis at every DDS Customer Service Center.",
     seo: {
-      title: "Georgia Permit Practice Test 2026 - Free DDS Practice Test (GA) | Tigertest",
+      title: `Georgia Permit Practice Test ${examYear("dmv-ga")} - Free DDS Practice Test (GA) | Tigertest`,
       description: "Free Georgia DDS practice test for the Georgia permit test: 40 questions on the DDS knowledge exam and 30 right to pass. 200 questions from the Georgia DDS Driver's Manual.",
-      h1: "Free Georgia Permit Practice Test 2026: DDS Knowledge Test Prep",
+      h1: `Free Georgia Permit Practice Test ${examYear("dmv-ga")}: DDS Knowledge Test Prep`,
       faq: [
         {
           question: "Is a Georgia DDS practice test the same as a Georgia permit practice test?",
@@ -501,9 +504,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Yes, if you are under 18: the DMV gives you the option to take the permit test online. Applicants 18 and older test at a DMV office.",
     examManualChapters: "According to the New York State DMV, the material on the written knowledge test is drawn from Chapters 4 through 11 of the New York State Driver's Manual, covering traffic signs, signals and lane markings, intersections and turns, safe driving and passing techniques, defensive driving, sharing the road, the effects of alcohol and other drugs, parking rules, and handling emergencies. Tigertest's 200 New York practice questions are built from this same material, so anything you miss can be cross-checked directly against the official manual.",
     seo: {
-      title: "NY Permit Practice Test 2026 - Free New York DMV Test | Tigertest",
+      title: `NY Permit Practice Test ${examYear("dmv-ny")} - Free New York DMV Test | Tigertest`,
       description: "Free NY permit practice test for the New York DMV written test: 20 questions, 4 of them on road signs, and 14 right to pass. 200 questions from the New York State Driver's Manual.",
-      h1: "Free NY Permit Practice Test 2026: New York DMV Written Test",
+      h1: `Free NY Permit Practice Test ${examYear("dmv-ny")}: New York DMV Written Test`,
       faq: [
         {
           question: "What is on the NY permit test?",
@@ -634,7 +637,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Tennessee requires permit holders to hold the permit for at least 180 days before taking the road test.",
       "Intermediate restricted license holders under 18 cannot drive between 11:00 PM and 6:00 AM.",
-      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18."
+      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18.",
+      "From January 1, 2027, a Tennessee driver license issued after a written test in another language is valid for 36 months and cannot be renewed. The holder must then pass the written test in English."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
     onlineTestInfo: "Yes, for ages 15 to 17. A parent or legal guardian proctors the online test at home. Everyone else tests at a Driver Services Center."

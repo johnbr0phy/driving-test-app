@@ -84,3 +84,11 @@ discretion rule). Rewritten for overlap with series7: TAX-002 (now carryover bas
 appreciated stock instead of step-up), ANL-015 (Sharpe numbers changed so the key differs from
 SERIES7-SUI-020). ETH-007 reworded so it is not about a website (adviser advertising rules change
 in 2027).
+
+## 2027 check (2026-12-23)
+- https://www.nasaa.org/exams/study-guides/series-65-exam-content-outline/ : the adviser advertising update
+  (model rules 102(a)(4)-1, 502(b), 203(a)-2, 411(c)-1) is still "early 2027 with the exact date to be
+  provided", so it is not applied. The bank still has no adviser advertising or testimonial item.
+- https://www.nasaa.org/exams/exam-faqs/ : from January 4, 2027 no remote testing for the Series 63, 65 and
+  66, and a 60-day wait (was 180) after a third failure for windows opened from that date. No page here
+  mentions remote testing, and lib/examCosts.json already gives both waits. No question changed.

@@ -4,7 +4,7 @@ All questions are original, written from primary rules and guidance. No official
 
 ## Outline and format
 
-- Pearson VUE, Florida Insurance Examination Content Outlines, publication 121003, November 2026, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf, fetched 2026-11-28. PDF pages 5-7 are the standalone Health Insurance outline effective January 1, 2026. The same PDF contains a future outline effective January 1, 2027; it is not the edition used here.
+- Pearson VUE, Florida Insurance Examination Content Outlines, publication 121003, November 2026, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121003.pdf, fetched 2026-11-28 and again 2026-12-23. PDF pages 31-33 are the standalone Health Insurance outline effective January 1, 2027, the edition used here. Compared line by line on 2026-12-23 with the 2026 outline on PDF pages 5-7: only the effective date differs, so no question changed.
 - Pearson VUE, Florida Candidate Handbook, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121000.pdf, fetched 2026-11-28. Score Reporting states 70% for all examinations, and unscored pretest responses do not affect the score. The outline specifies 85 scored plus 10 pretest questions in two hours.
 - Florida DFS, 2-40 Resident Health Agent License, https://www.myfloridacfo.com/docs-sf/insurance-agents-and-agency-services-libraries/agents-docs/licensure/agents-adjusters/2-40-resident-health-agent-license.pdf, fetched 2026-11-28. Establishes health-only authority and the separate resident license.
 

@@ -87,3 +87,11 @@ Numeric items that share a template with Series 65 use different numbers and ans
   S66-COM-009 (surface cues). S66-COM-009's key now names all three Form CRS triggers (order,
   recommendation, account opening), per SEC Form CRS Rule 17a-14 (eCFR, fetched 2026-11-22).
   Key letters now come from a seeded balanced shuffle instead of a fixed A-D cycle.
+
+## 2027 check (2026-12-23)
+- https://www.nasaa.org/exams/study-guides/series-66-exam-content-outline/ : the adviser advertising update
+  (model rules 102(a)(4)-1, 502(b), 203(a)-2, 411(c)-1) is still "early 2027 with the exact date to be
+  provided", so it is not applied. The bank still has no adviser advertising or testimonial item.
+- https://www.nasaa.org/exams/exam-faqs/ : from January 4, 2027 no remote testing for the Series 63, 65 and
+  66, and a 60-day wait (was 180) after a third failure for windows opened from that date. No page here
+  mentions remote testing, and lib/examCosts.json already gives both waits. No question changed.

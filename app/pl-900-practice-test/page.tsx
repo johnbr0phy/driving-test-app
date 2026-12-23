@@ -13,20 +13,23 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pl900");
 
 const siteUrl = SITE_URL;
 
-const title = "Free PL-900 Practice Test 2026: Power Platform Fundamentals";
+const title = `Free PL-900 Practice Test ${YEAR}: Power Platform Fundamentals`;
 const metaDescription =
   "Free PL-900 practice tests: 198 original questions on Dataverse, environments and governance, Power Apps, Power Automate and Copilot Studio agents, all explained.";
 const description =
-  "Free Microsoft Power Platform Fundamentals (PL-900) practice tests with 198 original questions weighted to the Microsoft Learn study guide (skills measured as of July 24, 2026): the business value of Power Platform; Microsoft Dataverse, environments, security, data policies, monitoring and pipelines; canvas, model-driven and code apps, Plans, building apps with Copilot and the vibe experience; cloud and desktop flows, approvals and building flows with Copilot; and building and managing agents in Microsoft Copilot Studio.";
+  "Free Microsoft Power Platform Fundamentals (PL-900) practice tests with 198 original questions weighted to the Microsoft Learn study guide (skills measured as of December 18, 2026): the business value of Power Platform; Microsoft Dataverse, environments, security, data policies, monitoring and pipelines; canvas, model-driven and code apps, Plans, building apps with Copilot and the vibe experience; cloud and desktop flows, approvals and building flows with Copilot; and building and managing agents in Microsoft Copilot Studio.";
 
 export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PL-900 practice test, PL-900 practice exam, PL-900 questions, Power Platform Fundamentals practice test, Microsoft Power Platform Fundamentals exam prep 2026, free PL-900 practice test, Power Apps practice questions, Copilot Studio practice questions",
+    `PL-900 practice test, PL-900 practice exam, PL-900 questions, Power Platform Fundamentals practice test, Microsoft Power Platform Fundamentals exam prep ${YEAR}, free PL-900 practice test, Power Apps practice questions, Copilot Studio practice questions`,
   alternates: {
     languages: v2LandingAlternates("pl900"),
     canonical: `${siteUrl}/pl-900-practice-test`,
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What changed on the PL-900 exam in 2026?",
-    a: "Microsoft updated the skills measured on July 24, 2026. Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. Microsoft has also announced that the English exam will be updated again on December 18, 2026, so check the study guide before you book.",
+    a: "Microsoft updated the skills measured twice. On July 24, 2026, Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. On December 18, 2026, the English exam got minor edits with no change to the weights: the business value of Power Pages is listed, and Microsoft Agent 365 no longer is. Microsoft says other languages are updated about eight weeks after English.",
   },
   {
     q: "How many questions are on the PL-900 exam?",
@@ -124,7 +127,7 @@ export default function Pl900LandingPage() {
         <LandingLanguageLink examId="pl900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PL-900 Power Platform Fundamentals Practice Test 2026
+            Free PL-900 Power Platform Fundamentals Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"
@@ -178,7 +181,7 @@ export default function Pl900LandingPage() {
                 Built on the PL-900 Study Guide
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Microsoft publishes the skills measured for PL-900, last updated July 24, 2026. Power BI is gone and Copilot Studio agents are now a fifth of the exam, so older notes miss a lot. Every practice test here follows the new weighting and uses current product names, such as Plans in Power Apps, code apps, the vibe experience, agent flows, MCP servers and Microsoft Agent 365. Microsoft has announced another update to the English exam on December 18, 2026.
+                Microsoft publishes the skills measured for PL-900, last updated December 18, 2026. Power BI is gone and Copilot Studio agents are now a fifth of the exam, so older notes miss a lot. Every practice test here follows the new weighting and uses current product names, such as Plans in Power Apps, code apps, the vibe experience, agent flows, MCP servers and agent evaluation.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

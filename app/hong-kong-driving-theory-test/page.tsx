@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/hkdrive";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hkdrive");
 
 const siteUrl = SITE_URL;
 
-const title = "Hong Kong Driving Theory Test 2026 - Free Written Test Practice";
+const title = `Hong Kong Driving Theory Test ${YEAR} - Free Written Test Practice`;
 const metaDescription =
   "Free Hong Kong driving written test practice: 200 original Road Users' Code questions, seven 20-question mock tests with the real 16-of-20 pass mark, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "hong kong driving test, hong kong driving theory test, hk driving written test, transport department written test, part a written test, road users code test, hong kong learner driver test, private car written test hong kong, hk driving test questions 2026",
+    `hong kong driving test, hong kong driving theory test, hk driving written test, transport department written test, part a written test, road users code test, hong kong learner driver test, private car written test hong kong, hk driving test questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/hong-kong-driving-theory-test`,
   },
@@ -57,8 +60,8 @@ const faqs = [
     a: "You must be at least 18 to drive a private car. A learner may drive only with a licensed driving instructor, must show L-plates at the front and rear, must not carry passengers other than the instructor, another learner under instruction or an examiner, and must never drive on an expressway. Learners may drive only at set times: the standard conditions bar weekday rush hours and late nights, and some roads are closed to learners by sign. After passing you hold a probationary licence for at least 12 months, with P plates and a 70 km/h top speed.",
   },
   {
-    q: "Which recent rule changes should I know for 2026?",
-    a: "Since 15 September 2025 you can show an electronic driving licence (eDL) on your phone instead of the card. Since 1 November 2025 children under 8 must use a child restraint in a private car, front or rear, unless they are at least 1.35 metres tall. From 25 January 2026 no more than two phones, tablets or laptops may be placed in front of the driver, each screen no more than 19 cm across the diagonal. These are all in the question bank, so check the Transport Department for anything newer before you sit the test.",
+    q: "Which recent rule changes should I know?",
+    a: "Since 15 September 2025 you can show an electronic driving licence (eDL) on your phone instead of the card. Since 1 November 2025 children under 8 must use a child restraint in a private car, front or rear, unless they are at least 1.35 metres tall. From 25 January 2026 no more than two phones, tablets or laptops may be placed in front of the driver, each screen no more than 19 cm across the diagonal. These are all in the question bank. For tests from 14 December 2026 the Transport Department also added a sheet on the Route 9 chainage markers: A means travelling from the Shing Mun Tunnels toward Tsuen Wan and Tuen Mun, and B toward Sha Tin and Tai Po. Check the Transport Department for anything newer before you sit the test.",
   },
   {
     q: "Are these the real written test questions?",
@@ -121,7 +124,7 @@ export default function HongKongDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hong Kong Driving Theory Test 2026
+            Free Hong Kong Driving Theory Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/hong-kong-driving-test/dashboard"

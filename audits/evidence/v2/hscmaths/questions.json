@@ -1,0 +1,361 @@
+{
+  "bank": "data/v2/hscmaths/questions.json",
+  "sources": "tools/hscmaths/sources.md",
+  "items": {
+    "HSCM-T1-027": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "Each period, interest is charged on the amount still owing, then the repayment reduces it.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, reducing balance loan",
+          "quote": "the loan is repaid by making regular payments and the interest paid is calculated on the amount still owing (the reducing balance of the loan) after each payment is made."
+        },
+        {
+          "claim": "With monthly compounding, the monthly rate is the annual rate divided by 12.",
+          "url": "https://moneysmart.gov.au/saving/compound-interest",
+          "edition": "ASIC Moneysmart, read 2026-12-23",
+          "locator": "How to calculate compound interest, step 1",
+          "quote": "Find the monthly rate: (0.05) / 12 (as interest compounds monthly)"
+        },
+        {
+          "claim": "Loans are modelled as compound interest with periodic repayments, period by period, for up to four periods.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Investment and loans, Loans",
+          "quote": "in tabular form for up to four time periods"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(20000*(1+0.09/12)-500)*(1+0.09/12)-500",
+          "result": "19297.38",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "1+0.09/12",
+          "result": "1.0075",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f285a12655778c0fcfd422313e3bd681b78cc924845590a292c920ad663efbcd",
+        "reviewer": "north-south-2027-reader",
+        "reason": "The NESA glossary has interest charged on the amount still owing with regular payments reducing it, and the loans content models this for up to four periods. Recomputed: 9%/12 = 0.75%; 20000 x 1.0075 = 20150, less 500 = 19650; 19650 x 1.0075 = 19797.375, less 500 = 19297.375, an exact half cent that rounds up to 19297.38. The spaced figures 19 650, 19 297.375 and 19 297.38 are right. Month-end repayment fixes the order as interest first, so no other balance fits.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary": "c537e6304dd119299a62cf158362f67ad70d7e3354194b2f935b6f2e427d28d2",
+        "https://moneysmart.gov.au/saving/compound-interest": "69bbc1d422953dad8de05308a4cc0da45a5c04dd48311a7bc6ae141c124231cc",
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35": "4f6d5d8fc07b79e773ecdc3e694545e07b594066260733ec4ef49b42d5cbda92"
+      }
+    },
+    "HSCM-T2-039": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "An annuity is a compound interest investment to which regular payments are made, so payments are added.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, annuity",
+          "quote": "A compound interest investment to which payments are made, or a single sum invested from which payments are received, on a regular basis for a fixed period of time."
+        },
+        {
+          "claim": "Interest each period is worked out on the balance including earlier interest.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, compound interest",
+          "quote": "each successive interest payment is added to the principal for calculating the next interest payment."
+        },
+        {
+          "claim": "Interest compounds at the end of each period. A payment made at a period end earns nothing in that period, so the first balance is one payment.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Annuities",
+          "quote": "compounding at the end of each period"
+        },
+        {
+          "claim": "Annuities are modelled period by period for up to four periods.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Annuities",
+          "quote": "Model an annuity in tabular form for up to four time periods"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "((0*1.005+200)*1.005+200)*1.005+200",
+          "result": "603.01",
+          "unit": "",
+          "target": "answer",
+          "places": 2
+        },
+        {
+          "expression": "1+0.5/100",
+          "result": "1.005",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "0*1.005+200",
+          "result": "200",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "200*1.005+200",
+          "result": "401",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "401*1.005+200",
+          "result": "603.005",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "401*1.005+200",
+          "result": "603.01",
+          "unit": "$",
+          "target": "explanation",
+          "places": 2
+        }
+      ],
+      "review": {
+        "revision": "cd4102d82c930c03e01b52a3d2c45284bd4b261d60c1553fc7979114c3a5b402",
+        "reviewer": "north-south-2027-reader",
+        "reason": "The stem says annuity, which the NESA glossary defines as a compound interest investment, and the annuities content has regular equal contributions compounding at the end of each period. That supplies compounding and a start from nothing. Recomputed: 200; 200 x 1.005 + 200 = 401; 401 x 1.005 = 403.005, plus 200 = 603.005, an exact half cent that rounds up to 603.01. Month-end payments exclude the start-of-month result of 606.02.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary": "c537e6304dd119299a62cf158362f67ad70d7e3354194b2f935b6f2e427d28d2",
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3": "0f4ef93c29c84afffbb4681d3ab838929e378de8ce7210e74838d85677668f07"
+      }
+    },
+    "HSCM-D-062": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "Each period, interest is charged on the amount still owing, then the repayment reduces it.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, reducing balance loan",
+          "quote": "the loan is repaid by making regular payments and the interest paid is calculated on the amount still owing (the reducing balance of the loan) after each payment is made."
+        },
+        {
+          "claim": "With monthly compounding, the monthly rate is the annual rate divided by 12.",
+          "url": "https://moneysmart.gov.au/saving/compound-interest",
+          "edition": "ASIC Moneysmart, read 2026-12-23",
+          "locator": "How to calculate compound interest, step 1",
+          "quote": "Find the monthly rate: (0.05) / 12 (as interest compounds monthly)"
+        },
+        {
+          "claim": "An annuity is a compound interest investment to which regular payments are made, so payments are added.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, annuity",
+          "quote": "A compound interest investment to which payments are made, or a single sum invested from which payments are received, on a regular basis for a fixed period of time."
+        },
+        {
+          "claim": "Loans are modelled as compound interest with periodic repayments, period by period, for up to four periods.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Investment and loans, Loans",
+          "quote": "in tabular form for up to four time periods"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1+0.06/12",
+          "result": "1.005",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "6/12",
+          "result": "0.5",
+          "unit": "%",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "096f3f050042f528671ad01fb0481b6f83d735cce67461ff946e8cb8b53a1c20",
+        "reviewer": "north-south-2027-reader",
+        "reason": "6% a year compounded monthly is 6/12 = 0.5% a month (method shown by Moneysmart), so one month multiplies B by 1.005. The month-end repayment is then subtracted, matching the NESA reducing balance loan definition: B x 1.005 - 400. Option A charges a full year's 6% in one month, option B adds the repayment as a savings plan would, and option D takes the repayment before interest and also uses the annual rate. All three differ from the key.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary": "c537e6304dd119299a62cf158362f67ad70d7e3354194b2f935b6f2e427d28d2",
+        "https://moneysmart.gov.au/saving/compound-interest": "69bbc1d422953dad8de05308a4cc0da45a5c04dd48311a7bc6ae141c124231cc",
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35": "4f6d5d8fc07b79e773ecdc3e694545e07b594066260733ec4ef49b42d5cbda92"
+      }
+    },
+    "HSCM-D-104": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "Each period, interest is charged on the amount still owing, then the repayment reduces it.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, reducing balance loan",
+          "quote": "the loan is repaid by making regular payments and the interest paid is calculated on the amount still owing (the reducing balance of the loan) after each payment is made."
+        },
+        {
+          "claim": "With monthly compounding, the monthly rate is the annual rate divided by 12.",
+          "url": "https://moneysmart.gov.au/saving/compound-interest",
+          "edition": "ASIC Moneysmart, read 2026-12-23",
+          "locator": "How to calculate compound interest, step 1",
+          "quote": "Find the monthly rate: (0.05) / 12 (as interest compounds monthly)"
+        },
+        {
+          "claim": "Loans are modelled as compound interest with periodic repayments, period by period, for up to four periods.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Investment and loans, Loans",
+          "quote": "in tabular form for up to four time periods"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(8000*(1+0.12/12)-300)*(1+0.12/12)-300",
+          "result": "7557.80",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "12/12",
+          "result": "1",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "8000*1.01-300",
+          "result": "7780",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "7780*1.01-300",
+          "result": "7557.80",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "f9513410e8aa05c3524f16913f3d69348a4a8f9130c93564f48ed8fd2b667958",
+        "reviewer": "north-south-2027-reader",
+        "reason": "12% a year compounded monthly is 1% a month. Recomputed: 8000 x 1.01 = 8080, less 300 = 7780; 7780 x 1.01 = 7857.80, less 300 = 7557.80 exactly, with no rounding. The stem puts repayments at the end of each month, so interest is charged first, as in the NESA reducing balance loan definition. Both accepted answers are the same value.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary": "c537e6304dd119299a62cf158362f67ad70d7e3354194b2f935b6f2e427d28d2",
+        "https://moneysmart.gov.au/saving/compound-interest": "69bbc1d422953dad8de05308a4cc0da45a5c04dd48311a7bc6ae141c124231cc",
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/fac80cab35": "4f6d5d8fc07b79e773ecdc3e694545e07b594066260733ec4ef49b42d5cbda92"
+      }
+    },
+    "HSCM-D-116": {
+      "author": "change-evidence-collector",
+      "citations": [
+        {
+          "claim": "An annuity is a compound interest investment to which regular payments are made, so payments are added.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, annuity",
+          "quote": "A compound interest investment to which payments are made, or a single sum invested from which payments are received, on a regular basis for a fixed period of time."
+        },
+        {
+          "claim": "Interest each period is worked out on the balance including earlier interest.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Glossary, compound interest",
+          "quote": "each successive interest payment is added to the principal for calculating the next interest payment."
+        },
+        {
+          "claim": "Interest compounds at the end of each period. A payment made at a period end earns nothing in that period, so the first balance is one payment.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Annuities",
+          "quote": "compounding at the end of each period"
+        },
+        {
+          "claim": "Annuities are modelled period by period for up to four periods.",
+          "url": "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3",
+          "edition": "NESA Mathematics Standard 11-12 Syllabus (2024), read 2026-12-23",
+          "locator": "Year 12 Standard 2, Annuities",
+          "quote": "Model an annuity in tabular form for up to four time periods"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "((0*1.02+1000)*1.02+1000)*1.02+1000",
+          "result": "3060.40",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "0*1.02+1000",
+          "result": "1000",
+          "unit": "$",
+          "target": "explanation"
+        },
+        {
+          "expression": "1000*1.02+1000",
+          "result": "2020",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "2020*1.02+1000",
+          "result": "3060.40",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0dbb6d08fb8c1f70f2e4d630affd8c6647dcfc8a31f4ac7e0968ae6e8209b656",
+        "reviewer": "dmv-2027-reader",
+        "reason": "Recomputed: 1000, then 1000 x 1.02 + 1000 = 2020, then 2020 x 1.02 + 1000 = 3060.40, exact with no rounding. The stem fixes payments at year end, so start-of-year deposits (3121.61) are excluded, and \"after 3 years\" includes the third payment. The NESA annuities page (compounding at the end of each period, tables up to four periods) and the glossary support the method and scope.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-23",
+      "documents": {
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/glossary": "c537e6304dd119299a62cf158362f67ad70d7e3354194b2f935b6f2e427d28d2",
+        "https://curriculum.nsw.edu.au/learning-areas/mathematics/mathematics-standard-11-12-2024/content/year-12-tba2/faa14f8aa3": "0f4ef93c29c84afffbb4681d3ab838929e378de8ce7210e74838d85677668f07"
+      }
+    }
+  }
+}

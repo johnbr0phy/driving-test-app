@@ -60,3 +60,8 @@
   developments under 10 years old, 80% for 10 years or older (syllabus 4.3.1; long-standing rule).
 - Not used, as they change often: stamp duty and ABSD rates, SSD holding period, LTV, TDSR and MSR
   percentages, CPF housing limits, option fees, CPD credit counts, penalties in dollars.
+
+## Re-read for 2027 (2026-12-23)
+- CEA exam page above (updated 2 December 2026) and the RES Examination Syllabus 2027 (version 1.0, date issued 1 January 2027):
+  same document and format as recorded above. The page's 2027 exam dates are 13 and 14 March, 17 and 18 July, 30 and 31 October.
+  The bank was already written to this syllabus; nothing changed.

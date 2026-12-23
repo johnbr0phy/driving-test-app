@@ -42,3 +42,7 @@ Every question in this bank is original, written from the primary law and offici
 - Fees, penalty levels, WRAS product approval processes, the content of the Water Regulations Guide, and Type AUK4 (in force 6 May 2027).
 - Unvented cylinder G3 detail beyond Schedule 2 paragraphs 17 to 24 (the ukg3 bank covers it).
 - Exam format, pass marks and certificate validity (landing only).
+
+## 2027 check (2026-12-23)
+
+- City & Guilds 3345 page re-read 2026-12-23 (URL above): 3345-20 has its last certification on 31 December 2026; 3345-21 is open to registrations until 31 August 2027 (last certification 31 August 2028). The copy names only 3345, so nothing changed. The backflow specification and Type AUK4 start on 6 May 2027 and are a separate dated check.

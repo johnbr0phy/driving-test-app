@@ -108,3 +108,12 @@ All sources below were fetched 2026-11-27. The questions are original. Item refe
 - MKT 023 and 026: International Underwriting Association, About the IUA, company market and differences from Lloyd's and the ABI. https://www.iua.co.uk/IUA_Member/About/IUA_Background/IUANew/About.aspx?hkey=067cefda-3920-41e8-a2a5-66b435e2b7ed
 - MKT 024: Lloyd's Market Association, Who we are, advocacy for managing agents and members' agents. https://lmalloyds.com/who-we-are/
 - MKT 025: Association of British Insurers, About us, representation of insurance and long-term savings providers. https://www.abi.org.uk/about-us
+
+## 2027 syllabus check (2026-12-23)
+
+- CII, IF1 examination syllabus, published October 2026, examined 1 January to 31 December 2027, fetched 2026-12-23. Same 14 learning outcomes and question allocations as the October 2025 edition (compared line by line; wording and layout only), 100 questions in two hours. https://media.umbraco.io/ciigroup-dxp/5xxl5x44/if1_insurance_legal_and_regulatory_examination_syllabus.pdf
+- CII, IF1 indicative content 2027, fetched 2026-12-23. Compared with the 2026 edition: no topic added or removed. https://media.umbraco.io/ciigroup-dxp/wcaects2/if1-indicative-content-2027.pdf
+- CII, IF1 examination guide for 2027, fetched 2026-12-23. Legislative and industry changes are generally not examined until three months after they take effect. https://media.umbraco.io/ciigroup-dxp/ueal03np/if1_examination_guide_for_exams_from_1_january_2027_to_31_december_2027.pdf
+- CII, IF1 web update 1, 26 May 2026, fetched 2026-12-23. New Financial Ombudsman award limits, examined from 1 July 2026. No question states an award limit. https://media.umbraco.io/ciigroup-dxp/eglgpjzw/if1_2026_web_update_1_26_05-2026.pdf
+
+No question changed. The landing, facts and source line now name the 2027 syllabus.

@@ -29,3 +29,6 @@ DocumentDB); NAT gateway regional availability mode (Nov 2025) noted, so the NAT
 says "zonal"; Database Savings Plans (Dec 2025, one-year term) noted in the RDS RI explanation; exam guide
 revisions page lists SAA-C03 v1.1 (Oct 29, 2026), so SAA-C03 is still current. Eight stems that
 paraphrased Cloud Practitioner items were rewritten to new scenarios.
+
+Check 2026-12-23: the certification page (https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+retires the Italian exam after December 31, 2026. No page here lists exam languages, so nothing changed.

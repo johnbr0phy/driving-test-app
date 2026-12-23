@@ -20,6 +20,10 @@ Official material read and item-specific clarifications are recorded in:
 - [Arizona, Colorado, Florida, Georgia, Illinois, Louisiana, Missouri, Tennessee, Texas and Washington](west-south-sources.md)
 - [Michigan, North Carolina, Ohio and Virginia](mid-atlantic-sources.md)
 
+Louisiana law change, read 2026-12-23: Act 708 of 2026 (HB 1166), enrolled text,
+https://legis.la.gov/legis/ViewDocument.aspx?d=1480664, effective January 1, 2027. Commissioners are appointed by
+congressional district (RELA-LACOM-001 explanation).
+
 The existing exam outlines and item-to-statute maps under `docs/re-state-sources/` remain
 the historical provenance. This is an editorial review against the listed primary texts,
 not a claim that every unrelated provision in each state's law has been re-audited.

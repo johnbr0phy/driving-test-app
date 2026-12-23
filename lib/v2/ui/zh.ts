@@ -137,19 +137,7 @@ export const ZH: V2UiTranslation = {
     selectPlaceholder: "请选择...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `完成全部 ${total} 个步骤`;
-      if (done === total) return completedTitle ?? "你已准备好了";
-      if (done === total - 1) return "只剩一个了";
-      if (done === 1) return `开了个好头。已完成 1 / ${total}`;
-      const frac = done / total;
-      if (frac < 0.45) return `已完成 ${done} / ${total}`;
-      if (frac < 0.55) return "已经过半";
-      if (frac < 0.8) return "已完成一大半";
-      return `${done} / ${total}，快完成了`;
-    },
     tigerAlt: "老虎吉祥物",
-    complete: "已完成",
     goalChangeTitle: "修改目标",
     goalPickHint: "选一个目标。当一次完整模拟考试达到这个分数，你的计划就完成了。",
     keepGoal: (goal: number) => `保持 ${goal}`,

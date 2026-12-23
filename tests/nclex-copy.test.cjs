@@ -95,11 +95,9 @@ test('completed NCLEX dashboard describes completed practice, including a saved 
     state.results[result.key] = result;
   }
   const html = render(DashboardV2, { exam: NCLEX });
-  assert.match(html, /Practice steps complete/);
-  assert.match(html, /10\/10/);
-  const defaultCopy = { ...NCLEX, copy: { ...NCLEX.copy, completedTitle: undefined } };
-  assert.match(render(DashboardV2, { exam: defaultCopy }), /You&#x27;re ready/);
-  assert.match(html, /Practice goal hit/);
+  assert.match(html, /All 10 green! Nice work\./);
+  assert.match(html, /aria-valuetext="10\/10"/);
+  assert.match(html, /goal 75 hit/);
   assert.match(html, limitation);
   assert.doesNotMatch(html, unsupported);
 });

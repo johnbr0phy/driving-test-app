@@ -155,19 +155,7 @@ export const DA: V2UiTranslation = {
     selectPlaceholder: "Vælg...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Gennemfør alle ${total} trin`;
-      if (done === total) return completedTitle ?? "Du er klar";
-      if (done === total - 1) return "Én tilbage";
-      if (done === 1) return `Godt begyndt. 1 af ${total} klaret`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} af ${total} klaret`;
-      if (frac < 0.55) return "Halvvejs";
-      if (frac < 0.8) return "Mere end halvvejs";
-      return `${done} af ${total}, næsten i mål`;
-    },
     tigerAlt: "Tigermaskot",
-    complete: "gennemført",
 
     goalChangeTitle: "Skift dit mål",
     goalPickHint: "Vælg et mål. Din plan er færdig, når en hel øvelsesprøve når det.",

@@ -138,19 +138,7 @@ export const KO: V2UiTranslation = {
     selectPlaceholder: "선택...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `${total}단계를 모두 완료하세요`;
-      if (done === total) return completedTitle ?? "준비 완료";
-      if (done === total - 1) return "하나 남았어요";
-      if (done === 1) return `좋은 출발이에요. ${total}단계 중 1단계 완료`;
-      const frac = done / total;
-      if (frac < 0.45) return `${total}단계 중 ${done}단계 완료`;
-      if (frac < 0.55) return "절반 왔어요";
-      if (frac < 0.8) return "절반 넘게 왔어요";
-      return `${done}/${total}, 거의 다 왔어요`;
-    },
     tigerAlt: "호랑이 마스코트",
-    complete: "완료",
     goalChangeTitle: "목표 바꾸기",
     goalPickHint: "목표를 고르세요. 전체 모의고사에서 이 점수에 도달하면 계획이 끝납니다.",
     keepGoal: (goal: number) => `${goal} 유지`,

@@ -153,19 +153,7 @@ export const NL: V2UiTranslation = {
     selectPlaceholder: "Kies...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Rond alle ${total} stappen af`;
-      if (done === total) return completedTitle ?? "Je bent er klaar voor";
-      if (done === total - 1) return "Nog één te gaan";
-      if (done === 1) return `Goed begin. 1 van ${total} klaar`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} van ${total} klaar`;
-      if (frac < 0.55) return "Halverwege";
-      if (frac < 0.8) return "Meer dan halverwege";
-      return `${done} van ${total}, bijna klaar`;
-    },
     tigerAlt: "Tijger-mascotte",
-    complete: "voltooid",
 
     goalChangeTitle: "Wijzig je doel",
     goalPickHint: "Kies een doel. Je plan is klaar zodra een volledige oefentoets dat doel haalt.",

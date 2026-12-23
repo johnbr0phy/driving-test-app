@@ -159,19 +159,7 @@ export const FI: V2UiTranslation = {
   },
 
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Suorita kaikki ${total} vaihetta`;
-      if (done === total) return completedTitle ?? "Olet valmis";
-      if (done === total - 1) return "Yksi jäljellä";
-      if (done === 1) return `Hyvä alku. 1/${total} tehty`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done}/${total} tehty`;
-      if (frac < 0.55) return "Puolivälissä";
-      if (frac < 0.8) return "Yli puolivälin";
-      return `${done}/${total}, melkein perillä`;
-    },
     tigerAlt: "Tiikerimaskotti",
-    complete: "valmiina",
 
     goalChangeTitle: "Vaihda tavoitettasi",
     goalPickHint: "Valitse tavoite. Suunnitelmasi on valmis, kun täysi harjoituskoe yltää siihen.",

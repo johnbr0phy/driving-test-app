@@ -42,7 +42,6 @@ export const UKCABSERU: ExamV2Config = {
   goalNotes: { 60: "TfL pass mark", 70: "70% practice target", 80: "80% practice target", 90: "90% practice target", 100: "Every item correct" },
   testLength: "1 hour",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Work through the six topics, then take a timed mock.",
     scoreLabel: "Practice percentage",
     heroSubs: ["Choose a topic to start.", "Review the explanations for your missed questions.", "Try Practice Test 1.", "Take the second test with fresh questions.", "Review your results by topic."],

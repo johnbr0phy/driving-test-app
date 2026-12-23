@@ -86,7 +86,6 @@ export const REXPN: ExamV2Config = {
   },
   testLength: "3 hr",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your REx-PN result or tell you when to write the exam.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

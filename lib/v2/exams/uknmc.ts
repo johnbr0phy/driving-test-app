@@ -91,7 +91,6 @@ export const UKNMC: ExamV2Config = {
   },
   testLength: "3 hr",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your NMC CBT result.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

@@ -159,19 +159,7 @@ export const EL: V2UiTranslation = {
   },
 
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Ολοκλήρωσε και τα ${total} βήματα`;
-      if (done === total) return completedTitle ?? "Τα κατάφερες";
-      if (done === total - 1) return "Μένει ένα";
-      if (done === 1) return `Καλή αρχή. 1 από ${total} έγινε`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} από ${total} έγιναν`;
-      if (frac < 0.55) return "Στη μέση της διαδρομής";
-      if (frac < 0.8) return "Πάνω από τη μέση";
-      return `${done} από ${total}, σχεδόν εκεί`;
-    },
     tigerAlt: "Η μασκότ τίγρης",
-    complete: "ολοκληρώθηκαν",
 
     goalChangeTitle: "Άλλαξε τον στόχο σου",
     goalPickHint: "Διάλεξε έναν στόχο. Το πλάνο σου ολοκληρώνεται όταν ένα πλήρες δοκιμαστικό τεστ τον πιάσει.",

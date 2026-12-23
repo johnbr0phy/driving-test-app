@@ -245,15 +245,11 @@ export interface ExamV2Config {
     benefits: string[];
   };
   copy: {
-    /** Optional completion heading; otherwise the dashboard uses its standard heading. */
-    completedTitle?: string;
     /** Optional guidance shown beside goal selection and dashboard progress. */
     progressNote?: string;
     /** Optional results label replacing the default composite estimate label. */
     scoreLabel?: string;
-    /** Use only exam-specific subtitles when generic pass/readiness copy is unsuitable. */
-    heroSubsOnly?: boolean;
-    /** Five hero subtitles for 0%, <40%, <70%, <100%, 100% of steps complete. */
+    /** Not shown since Dec 23 2026: the dashboard banner has one shared line (lib/heroCopy.ts). */
     heroSubs: [string, string, string, string, string];
     sourceLine: string;
     /** One line under the composite on the results page saying what the score is. */

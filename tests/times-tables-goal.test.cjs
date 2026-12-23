@@ -86,6 +86,7 @@ function loadView(relativePath) {
   return exports;
 }
 stubs['@/components/AchievementCelebration'] = loadView('components/AchievementCelebration.tsx');
+stubs['@/components/dashboard/ProgressBanner'] = loadView('components/dashboard/ProgressBanner.tsx');
 const { DashboardV2 } = loadView('components/v2/DashboardV2.tsx');
 const { ResultsV2 } = loadView('components/v2/ResultsV2.tsx');
 
@@ -160,13 +161,13 @@ test('new and returning Times Tables learners skip the score picker and cannot e
     assert.doesNotMatch(html, /What score are you aiming for\?|Change your goal|Pick a target/);
     assert.doesNotMatch(plainText(html), /Change/);
     assert.match(plainText(html), /Goal 100%/);
-    assert.match(plainText(html), /0\/16/);
+    assert.match(html, /aria-valuetext="0\/16"/);
     assert.equal(cards[0].stamp.label, 'Start here');
     assert.equal(cards[0].href, routes.basics(firstDrill.key, firstSkill.id));
     assert.equal(cards[0].href, '/times-tables/practice/1?skill=ttGroupsOf');
     assert.equal(cards[0].isPremiumLocked, false);
     assert.equal(celebration.allComplete, false);
-    assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, 8));
+    assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, 4));
   }
 });
 
@@ -177,7 +178,7 @@ test('returning Times Tables progress stays visible with a fixed target', () => 
   const html = dashboard();
   assert.doesNotMatch(html, /What score are you aiming for\?|Pick a target/);
   assert.match(plainText(html), /Goal 100%/);
-  assert.match(plainText(html), /1\/16/);
+  assert.match(html, /aria-valuetext="1\/16"/);
   assert.equal(cards[0].completed, true);
   assert.equal(cards[0].stamp.label, 'Complete!');
   assert.equal(cards[0].href, v2Routes(TIMESTABLES).drill(TIMESTABLES.drills[0].key));
@@ -236,7 +237,7 @@ test('Basics completion does not depend on test scores or a saved target', () =>
     if (savedGoal !== undefined) state.goals.timestables = savedGoal;
     for (const drill of TIMESTABLES.drills) learnBasics(drill);
     const html = dashboard();
-    assert.match(plainText(html), /6\/16/);
+    assert.match(html, /aria-valuetext="6\/16"/);
     for (const [index, drill] of TIMESTABLES.drills.entries()) {
       assert.equal(basicsComplete(state.basics, TIMESTABLES, drill), true);
       assert.equal(cards[index * 2].completed, true);
@@ -247,14 +248,14 @@ test('Basics completion does not depend on test scores or a saved target', () =>
   }
 });
 
-test('test stamps, step counter, tiger and Super Amazing require full marks on every check', () => {
+test('test stamps, step bar, tiger and Super Amazing require full marks on every check', () => {
   for (const savedGoal of [60, 80, 90]) {
     state = emptyState();
     state.goals.timestables = savedGoal;
     completePhoneSteps();
     for (const check of TIMESTABLES.tests) saveResult(timesTablesResult(24, check.number));
     let html = dashboard();
-    assert.match(plainText(html), /12\/16/);
+    assert.match(html, /aria-valuetext="12\/16"/);
     assert.ok(testCards().every((card) => !card.completed && card.stamp.label === 'Retake it'));
     assert.ok(testCards().every((card) => card.subtitle === 'Best 96 · 4 to your goal of 100'));
     assert.equal(heroTiger(), getTigerAsset(TIMESTABLES.id, 2));
@@ -265,7 +266,7 @@ test('test stamps, step counter, tiger and Super Amazing require full marks on e
       state.results[`perfect-${check.number}`] = timesTablesResult(25, check.number);
       html = dashboard();
       const done = 13 + index;
-      assert.match(plainText(html), new RegExp(`${done}/16`));
+      assert.match(html, new RegExp(`aria-valuetext="${done}/16"`));
       assert.equal(testCards().filter((card) => card.completed).length, index + 1);
       assert.equal(testCards()[index].stamp.label, 'Goal hit!');
       assert.equal(testCards()[index].subtitle, 'Best 100 · goal 100 hit');

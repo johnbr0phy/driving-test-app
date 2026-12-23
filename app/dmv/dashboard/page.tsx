@@ -23,6 +23,7 @@ import { auth } from "@/lib/firebase";
 import { states } from "@/data/states";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
 import { computeMissSummary, isDrillFree, testMissNote } from "@/lib/missedQuestions";
+import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { DmvStatePrompt, DmvStateLine, useSuggestedState } from "@/components/dashboard/DmvStatePicker";
@@ -75,29 +76,6 @@ function DashboardContent() {
   // Bumped by a tap on a step while no state is chosen; DmvStatePrompt answers it.
   const [stateNudge, setStateNudge] = useState(0);
   const trainingSets = useStore((state) => state.trainingSets);
-
-  // Hero subtitle variants (5 per progress state, picked randomly on mount)
-  const heroSubVariants: string[][] = [
-    [t("dashboard.heroSub0_0"), t("dashboard.heroSub0_1"), t("dashboard.heroSub0_2"), t("dashboard.heroSub0_3"), t("dashboard.heroSub0_4")],
-    [t("dashboard.heroSub1_0"), t("dashboard.heroSub1_1"), t("dashboard.heroSub1_2"), t("dashboard.heroSub1_3"), t("dashboard.heroSub1_4")],
-    [t("dashboard.heroSub2_0"), t("dashboard.heroSub2_1"), t("dashboard.heroSub2_2"), t("dashboard.heroSub2_3"), t("dashboard.heroSub2_4")],
-    [t("dashboard.heroSub3_0"), t("dashboard.heroSub3_1"), t("dashboard.heroSub3_2"), t("dashboard.heroSub3_3"), t("dashboard.heroSub3_4")],
-    [t("dashboard.heroSub4_0"), t("dashboard.heroSub4_1"), t("dashboard.heroSub4_2"), t("dashboard.heroSub4_3"), t("dashboard.heroSub4_4")],
-    [t("dashboard.heroSub5_0"), t("dashboard.heroSub5_1"), t("dashboard.heroSub5_2"), t("dashboard.heroSub5_3"), t("dashboard.heroSub5_4")],
-    [t("dashboard.heroSub6_0"), t("dashboard.heroSub6_1"), t("dashboard.heroSub6_2"), t("dashboard.heroSub6_3"), t("dashboard.heroSub6_4")],
-    [t("dashboard.heroSub7_0"), t("dashboard.heroSub7_1"), t("dashboard.heroSub7_2"), t("dashboard.heroSub7_3"), t("dashboard.heroSub7_4")],
-    [t("dashboard.heroSub8_0"), t("dashboard.heroSub8_1"), t("dashboard.heroSub8_2"), t("dashboard.heroSub8_3"), t("dashboard.heroSub8_4")],
-  ];
-
-  const trainingNudgeVariants: string[] = [
-    t("dashboard.trainingNudge0"), t("dashboard.trainingNudge1"), t("dashboard.trainingNudge2"),
-    t("dashboard.trainingNudge3"), t("dashboard.trainingNudge4"),
-  ];
-
-  // Picked after mount: a random pick during render differs between the
-  // server HTML and the first client render, which breaks hydration.
-  const [heroVariantIndex, setHeroVariantIndex] = useState(0);
-  useEffect(() => setHeroVariantIndex(Math.floor(Math.random() * 5)), []);
 
   // Paywall state
   const [paywallOpen, setPaywallOpen] = useState(false);
@@ -305,33 +283,6 @@ function DashboardContent() {
   const totalSteps = 8;
   const allComplete = completedSteps === totalSteps;
 
-  // Training-heavy nudge: 2+ training sets done, no completed tests, <10 test questions answered
-  const trainingSetsCompleted = hydrated ? [1, 2, 3, 4].filter(trainingSetComplete).length : 0;
-  const anyTestCompleted = hydrated ? [1, 2, 3, 4].some((id) => !!getTestAttemptStats(id)) : false;
-  const totalTestQuestionsAnswered = hydrated
-    ? [1, 2, 3, 4].reduce((sum, id) => {
-        if (getTestAttemptStats(id)) return sum + 50;
-        const current = getCurrentTest(id);
-        return sum + (current ? Object.keys(current.answers).length : 0);
-      }, 0)
-    : 0;
-  const isTrainingHeavy =
-    hydrated && trainingSetsCompleted >= 2 && !anyTestCompleted && totalTestQuestionsAnswered < 10;
-
-  const heroSub = isTrainingHeavy
-    ? trainingNudgeVariants[heroVariantIndex]
-    : (heroSubVariants[completedSteps] ?? heroSubVariants[0])[heroVariantIndex];
-
-  // Get tiger face image based on completion
-  const getTigerFace = (complete: number, total: number): string => {
-    const pct = Math.round((complete / total) * 100);
-    if (pct >= 100) return getTigerAsset("dmv", 1);
-    if (pct >= 75) return getTigerAsset("dmv", 2);
-    if (pct >= 50) return getTigerAsset("dmv", 4);
-    if (pct >= 25) return getTigerAsset("dmv", 6);
-    return getTigerAsset("dmv", 8);
-  };
-
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
       <div className="relative">
@@ -423,27 +374,13 @@ function DashboardContent() {
 
         {/* Hero section - card with progress */}
         <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-          <div className="flex items-center gap-4">
-            <Image
-              src={getTigerFace(completedSteps, totalSteps)}
-              alt="Tiger mascot"
-              width={48}
-              height={48}
-              className="w-12 h-12 flex-shrink-0"
-            />
-            <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">
-                {t(`dashboard.heroTitle${completedSteps}`)}
-              </h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {heroSub}
-              </p>
-            </div>
-            <div className="flex-shrink-0 text-right">
-              <div className="text-2xl font-bold tabular-nums text-gray-900 dark:text-gray-50">{completedSteps}/{totalSteps}</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{t("dashboard.stampComplete").toLowerCase().replace(/\s*[!！]/g, "")}</div>
-            </div>
-          </div>
+          <ProgressBanner
+            done={completedSteps}
+            total={totalSteps}
+            lang={language}
+            tiger={(expression) => getTigerAsset("dmv", expression)}
+            tigerAlt="Tiger mascot"
+          />
           <DmvStateLine
             language={{
               offered: dmvLanguages.offered,

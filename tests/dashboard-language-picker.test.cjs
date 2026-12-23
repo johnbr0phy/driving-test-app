@@ -78,6 +78,6 @@ test("all three dashboard entry points place the shared picker in the progress c
   assert.match(state, /<TestLanguageSettings[^>]*state=\{displayName\}>/);
   assert.match(state, /ownVersion \? \(lang === "es" \? "Versión nacional" : "National version"\) : name/);
   assert.doesNotMatch(v1, /testLanguagePicked\s*\|\|/);
-  assert.match(v2, /Hero: tiger, steps title, counter[\s\S]*?<TestLanguageSettings offered=\{v2Languages\(exam\)\}/);
+  assert.match(v2, /Hero: tiger, one line and the step bar[\s\S]*?<TestLanguageSettings offered=\{v2Languages\(exam\)\}/);
   assert.doesNotMatch(v2, /<TestLanguageChoice/);
 });

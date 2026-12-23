@@ -95,7 +95,6 @@ export const NCCPTCPT: ExamV2Config = {
   goalNotes: { 70: "70% study target", 75: "75% study target", 80: "80% study target", 85: "85% study target", 90: "90% study target" },
   testLength: "1 hr 26 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Six domain drills and two representative practice tests.",
     scoreLabel: "Practice percentage",
     heroSubs: [

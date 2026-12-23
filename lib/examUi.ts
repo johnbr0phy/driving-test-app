@@ -8,13 +8,10 @@ import type { TestLanguage } from "@/i18n";
 import { testOnlyCopy } from "@/i18n/testOnly";
 
 export interface ExamUi {
-  heroTitle: (done: number, total: number) => string;
   questionsCount: (n: number) => string;
   needToPass: (pct: number) => string;
   /** Dashboard test subtitle for an exam with no numeric pass mark (`passPct: null`). */
   rawPracticeScore: string;
-  /** Neutral completion copy in place of the usual dashboard hero. */
-  rawPracticeComplete?: { title: string; description: string };
   fullLengthExam: string;
   testN: (n: number) => string;
   /** "CDL Test 2" in the test page's progress heading. */
@@ -53,24 +50,9 @@ export interface ExamUiMock {
 export type ExamUiFull = ExamUi & ExamUiMock;
 
 const en: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Complete all ${total} steps`;
-    if (done === total) return "You're ready";
-    if (done === total - 1) return "One left";
-    if (done === 1) return `Good start. 1 of ${total} done`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} of ${total} done`;
-    if (frac < 0.55) return "Halfway there";
-    if (frac < 0.8) return "More than halfway";
-    return `${done} of ${total}, almost there`;
-  },
   questionsCount: (n) => `${n} questions`,
   needToPass: (pct) => `Need ${pct}%+ to pass`,
   rawPracticeScore: "Raw practice score",
-  rawPracticeComplete: {
-    title: "Practice complete",
-    description: "Check your results by topic and revisit any questions you missed.",
-  },
   fullLengthExam: "🎯 Full-length exam",
   testN: (n) => `🎯 Test ${n}`,
   examTestN: (shortName, n) => `${shortName} Test ${n}`,
@@ -115,17 +97,6 @@ const esMock: ExamUiMock = {
 
 
 const es: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Completa los ${total} pasos`;
-    if (done === total) return "Estás listo";
-    if (done === total - 1) return "Te falta uno";
-    if (done === 1) return `Buen comienzo. 1 de ${total} listo`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} de ${total} listos`;
-    if (frac < 0.55) return "Vas a la mitad";
-    if (frac < 0.8) return "Más de la mitad";
-    return `${done} de ${total}, ya casi`;
-  },
   questionsCount: (n) => `${n} preguntas`,
   needToPass: (pct) => `Necesitas ${pct}% o más para aprobar`,
   rawPracticeScore: "Puntuación de práctica sin escala",
@@ -150,17 +121,6 @@ const es: ExamUi = {
 };
 
 const vi: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Hoàn thành cả ${total} bước`;
-    if (done === total) return `Bạn đã sẵn sàng`;
-    if (done === total - 1) return `Còn một bước`;
-    if (done === 1) return `Khởi đầu tốt. Xong 1/${total}`;
-    const frac = done / total;
-    if (frac < 0.45) return `Xong ${done}/${total}`;
-    if (frac < 0.55) return `Đã được một nửa`;
-    if (frac < 0.8) return `Đã hơn một nửa`;
-    return `${done}/${total}, sắp xong rồi`;
-  },
   questionsCount: (n) => `${n} câu hỏi`,
   needToPass: (pct) => `Cần đạt ${pct}% trở lên để đậu`,
   rawPracticeScore: "Điểm luyện tập thô",
@@ -184,17 +144,6 @@ const vi: ExamUi = {
 };
 
 const ko: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `${total}단계를 모두 완료하세요`;
-    if (done === total) return `준비됐어요`;
-    if (done === total - 1) return `하나 남았어요`;
-    if (done === 1) return `좋은 출발이에요. ${total}개 중 1개 완료`;
-    const frac = done / total;
-    if (frac < 0.45) return `${total}개 중 ${done}개 완료`;
-    if (frac < 0.55) return `절반 왔어요`;
-    if (frac < 0.8) return `절반 넘었어요`;
-    return `${total}개 중 ${done}개, 거의 다 왔어요`;
-  },
   questionsCount: (n) => `${n}문항`,
   needToPass: (pct) => `합격하려면 ${pct}% 이상 필요해요`,
   rawPracticeScore: "연습 원점수",
@@ -218,17 +167,6 @@ const ko: ExamUi = {
 };
 
 const zh: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `完成全部 ${total} 个步骤`;
-    if (done === total) return "你已经准备好了";
-    if (done === total - 1) return "只剩一个";
-    if (done === 1) return `好的开始。已完成 1/${total}`;
-    const frac = done / total;
-    if (frac < 0.45) return `已完成 ${done}/${total}`;
-    if (frac < 0.55) return "已经完成一半";
-    if (frac < 0.8) return "已经过半";
-    return `${done}/${total}，快完成了`;
-  },
   questionsCount: (n) => `${n} 道题`,
   needToPass: (pct) => `需达到 ${pct}% 以上才能通过`,
   rawPracticeScore: "练习原始分",
@@ -252,22 +190,9 @@ const zh: ExamUi = {
 };
 
 const ja: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `全${total}ステップに挑戦`;
-    if (done === total) return "全ステップ完了！";
-    if (done === total - 1) return "あと1ステップ！";
-    if (done === 1) return "1ステップ完了！";
-    if (done * 2 === total) return "半分まで進みました";
-    if (done * 2 > total) return `残り${total - done}ステップ`;
-    return `${done}ステップ完了`;
-  },
   questionsCount: (n) => `全${n}問`,
   needToPass: (pct) => `正答率${pct}%以上で合格`,
   rawPracticeScore: "練習テストの正解数と正答率",
-  rawPracticeComplete: {
-    title: "全ステップ完了！",
-    description: "成績を確認して、間違えた問題を解き直しましょう。",
-  },
   fullLengthExam: "🎯 本番形式の練習テスト",
   testN: (n) => `🎯 練習テスト${n}`,
   examTestN: (shortName, n) => `${shortName} 練習テスト${n}`,
@@ -299,17 +224,6 @@ const jaMock: ExamUiMock = {
 };
 
 const de: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Schaffe alle ${total} Schritte`;
-    if (done === total) return "Du bist bereit";
-    if (done === total - 1) return "Noch einer";
-    if (done === 1) return `Guter Start. 1 von ${total} geschafft`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} von ${total} geschafft`;
-    if (frac < 0.55) return "Halbzeit";
-    if (frac < 0.8) return "Mehr als die Hälfte";
-    return `${done} von ${total}, fast geschafft`;
-  },
   questionsCount: (n) => `${n} Fragen`,
   needToPass: (pct) => `${pct} % zum Bestehen nötig`,
   rawPracticeScore: "Reine Übungspunktzahl",
@@ -333,17 +247,6 @@ const de: ExamUi = {
 };
 
 const fr: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Terminez les ${total} étapes`;
-    if (done === total) return "Vous êtes prêt";
-    if (done === total - 1) return "Plus qu'une";
-    if (done === 1) return `Bon début. 1 sur ${total}`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} sur ${total}`;
-    if (frac < 0.55) return "À mi-chemin";
-    if (frac < 0.8) return "Plus de la moitié";
-    return `${done} sur ${total}, presque fini`;
-  },
   questionsCount: (n) => `${n} questions`,
   needToPass: (pct) => `${pct}\u00a0% ou plus pour réussir`,
   rawPracticeScore: "Score brut d'entraînement",
@@ -367,17 +270,6 @@ const fr: ExamUi = {
 };
 
 const it: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Completa tutti i ${total} passaggi`;
-    if (done === total) return "Sei pronto";
-    if (done === total - 1) return "Ne manca uno";
-    if (done === 1) return `Bell'inizio. 1 su ${total}`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} su ${total}`;
-    if (frac < 0.55) return "A metà strada";
-    if (frac < 0.8) return "Oltre la metà";
-    return `${done} su ${total}, quasi fatto`;
-  },
   questionsCount: (n) => `${n} domande`,
   needToPass: (pct) => `Serve almeno il ${pct}% per passare`,
   rawPracticeScore: "Punteggio grezzo di esercitazione",
@@ -401,17 +293,6 @@ const it: ExamUi = {
 };
 
 const pl: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Ukończ wszystkie kroki (${total})`;
-    if (done === total) return "Jesteś gotów";
-    if (done === total - 1) return "Został jeden";
-    if (done === 1) return `Dobry start. 1 z ${total}`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} z ${total}`;
-    if (frac < 0.55) return "Połowa za tobą";
-    if (frac < 0.8) return "Ponad połowa";
-    return `${done} z ${total}, prawie gotowe`;
-  },
   questionsCount: (n) => `Pytania: ${n}`,
   needToPass: (pct) => `Do zdania potrzeba ${pct}%`,
   rawPracticeScore: "Surowy wynik próbny",
@@ -435,17 +316,6 @@ const pl: ExamUi = {
 };
 
 const nl: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Rond alle ${total} stappen af`;
-    if (done === total) return "Je bent er klaar voor";
-    if (done === total - 1) return "Nog één";
-    if (done === 1) return `Goed begin. 1 van ${total} klaar`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} van ${total} klaar`;
-    if (frac < 0.55) return "Halverwege";
-    if (frac < 0.8) return "Meer dan de helft";
-    return `${done} van ${total}, bijna klaar`;
-  },
   questionsCount: (n) => `${n} vragen`,
   needToPass: (pct) => `${pct}% of meer nodig om te slagen`,
   rawPracticeScore: "Ruwe oefenscore",
@@ -469,17 +339,6 @@ const nl: ExamUi = {
 };
 
 const pt: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Concluir os ${total} passos`;
-    if (done === total) return "Está pronto";
-    if (done === total - 1) return "Falta um";
-    if (done === 1) return `Bom começo. 1 de ${total} feito`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} de ${total} feitos`;
-    if (frac < 0.55) return "A meio caminho";
-    if (frac < 0.8) return "Mais de metade";
-    return `${done} de ${total}, quase lá`;
-  },
   questionsCount: (n) => `${n} perguntas`,
   needToPass: (pct) => `São precisos ${pct}% ou mais para passar`,
   rawPracticeScore: "Pontuação bruta de treino",
@@ -503,17 +362,6 @@ const pt: ExamUi = {
 };
 
 const sv: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Klara alla ${total} steg`;
-    if (done === total) return "Du är redo";
-    if (done === total - 1) return "Ett kvar";
-    if (done === 1) return `Bra start. 1 av ${total} klart`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} av ${total} klara`;
-    if (frac < 0.55) return "Halvvägs";
-    if (frac < 0.8) return "Mer än halvvägs";
-    return `${done} av ${total}, nästan klart`;
-  },
   questionsCount: (n) => `${n} frågor`,
   needToPass: (pct) => `${pct} % krävs för godkänt`,
   rawPracticeScore: "Rå övningspoäng",
@@ -537,17 +385,6 @@ const sv: ExamUi = {
 };
 
 const da: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Gør alle ${total} trin færdige`;
-    if (done === total) return "Du er klar";
-    if (done === total - 1) return "Ét tilbage";
-    if (done === 1) return `Godt begyndt. 1 af ${total} færdig`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} af ${total} færdige`;
-    if (frac < 0.55) return "Halvvejs";
-    if (frac < 0.8) return "Mere end halvdelen";
-    return `${done} af ${total}, næsten klar`;
-  },
   questionsCount: (n) => `${n} spørgsmål`,
   needToPass: (pct) => `Du skal have ${pct}% for at bestå`,
   rawPracticeScore: "Rå øvelsesscore",
@@ -571,7 +408,6 @@ const da: ExamUi = {
 };
 
 const nb: ExamUi = {
-  heroTitle: (done, total) => done === total ? "Alle trinn er fullført" : `${done} av ${total} trinn fullført`,
   questionsCount: (n) => `${n} spørsmål`,
   needToPass: (pct) => `Du trenger ${pct} % for å bestå`,
   rawPracticeScore: "Rå øvingspoengsum",
@@ -595,17 +431,6 @@ const nb: ExamUi = {
 };
 
 const fi: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Tee kaikki ${total} vaihetta`;
-    if (done === total) return "Olet valmis";
-    if (done === total - 1) return "Yksi jäljellä";
-    if (done === 1) return `Hyvä alku. 1/${total} tehty`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done}/${total} tehty`;
-    if (frac < 0.55) return "Puolivälissä";
-    if (frac < 0.8) return "Yli puolivälin";
-    return `${done}/${total}, melkein valmis`;
-  },
   questionsCount: (n) => `${n} kysymystä`,
   needToPass: (pct) => `Läpäisyyn tarvitaan ${pct} %`,
   rawPracticeScore: "Harjoituksen raakapisteet",
@@ -640,17 +465,6 @@ const huMock: ExamUiMock = {
 };
 
 const hu: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Teljesítsd mind a(z) ${total} lépést`;
-    if (done === total) return "Készen állsz";
-    if (done === total - 1) return "Már csak egy";
-    if (done === 1) return `Jó kezdés. ${total} lépésből 1 kész`;
-    const frac = done / total;
-    if (frac < 0.45) return `${total} lépésből ${done} kész`;
-    if (frac < 0.55) return "Félúton vagy";
-    if (frac < 0.8) return "Túl vagy a felén";
-    return `${total} lépésből ${done} kész, majdnem megvan`;
-  },
   questionsCount: (n) => `${n} kérdés`,
   needToPass: (pct) => `A sikerhez ${pct.toLocaleString("hu-HU")}% kell`,
   rawPracticeScore: "Nyers gyakorlópontszám",
@@ -680,17 +494,6 @@ const roDe = (n: number, noun: string) => {
 };
 
 const ro: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Fă toți cei ${roDe(total, "pași")}`;
-    if (done === total) return "Ești pregătit";
-    if (done === total - 1) return "Încă unul";
-    if (done === 1) return `Început bun. 1 din ${total} gata`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} din ${total} gata`;
-    if (frac < 0.55) return "La jumătatea drumului";
-    if (frac < 0.8) return "Peste jumătate";
-    return `${done} din ${total}, aproape gata`;
-  },
   questionsCount: (n) => roDe(n, "întrebări"),
   needToPass: (pct) => `Ai nevoie de ${pct}% ca să treci`,
   rawPracticeScore: "Scor brut de exersare",
@@ -714,17 +517,6 @@ const ro: ExamUi = {
 };
 
 const el: ExamUi = {
-  heroTitle: (done, total) => {
-    if (done === 0) return `Ολοκλήρωσε και τα ${total} βήματα`;
-    if (done === total) return "Τα κατάφερες";
-    if (done === total - 1) return "Μένει ένα";
-    if (done === 1) return `Καλή αρχή. 1/${total} έτοιμο`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done}/${total} έτοιμα`;
-    if (frac < 0.55) return "Στα μισά του δρόμου";
-    if (frac < 0.8) return "Πέρα από τη μέση";
-    return `${done}/${total}, σχεδόν έτοιμο`;
-  },
   questionsCount: (n) => `${n} ερωτήσεις`,
   needToPass: (pct) => `Χρειάζεσαι ${pct} % για να περάσεις`,
   rawPracticeScore: "Ακατέργαστη βαθμολογία εξάσκησης",
@@ -756,12 +548,6 @@ export function examUi(lang: TestLanguage, locale: "en-US" | "en-GB" | "pt-BR" =
     return {
       ...pt, ...mock,
       dateLocale: locale,
-      heroTitle: (done, total) => {
-        if (done === 0) return `Complete as ${total} etapas`;
-        if (done === total) return "Tudo concluído";
-        if (done === total - 1) return "Falta só uma etapa";
-        return `${done} de ${total} etapas`;
-      },
       questionsCount: (n) => `${n} questões`,
       needToPass: (pct) => `Acerte pelo menos ${pct}% das questões para passar`,
       testN: (n) => `🎯 Simulado ${n}`,

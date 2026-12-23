@@ -48,7 +48,6 @@ export const FMGADMIN: ExamV2Config = {
   goalNotes: { 60: "60% study target", 65: "65% study target", 70: "70% study target", 75: "75% study target", 80: "80% study target", 85: "85% study target", 90: "90% study target" },
   testLength: "1 hr 10 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Six domain drills and two 40-question practice tests.",
     scoreLabel: "Practice percentage",
     heroSubs: [

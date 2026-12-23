@@ -85,7 +85,6 @@ export const NZIQN: ExamV2Config = {
   },
   testLength: "1 hr 38 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your Nursing Council result.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

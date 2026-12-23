@@ -3,21 +3,7 @@
 // Premium locks (DrillLockScreen, V2TestGate) and the paywall label (V2Paywall).
 export const dashboard = {
   // ---- Hero ----
-  /** Hero headline by progress; `completedTitle` is the exam's own when it has one. */
-  heroTitle: (done: number, total: number, completedTitle?: string): string => {
-    if (done === 0) return `Complete all ${total} steps`;
-    if (done === total) return completedTitle ?? "You're ready";
-    if (done === total - 1) return "One left";
-    if (done === 1) return `Good start. 1 of ${total} done`;
-    const frac = done / total;
-    if (frac < 0.45) return `${done} of ${total} done`;
-    if (frac < 0.55) return "Halfway there";
-    if (frac < 0.8) return "More than halfway";
-    return `${done} of ${total}, almost there`;
-  },
   tigerAlt: "Tiger mascot",
-  /** Under the N/N counter. */
-  complete: "complete",
 
   // ---- Goal picker ----
   goalChangeTitle: "Change your goal",

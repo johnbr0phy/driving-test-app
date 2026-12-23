@@ -1,11 +1,11 @@
 "use client";
 
 import { observeGuestStats } from "@/lib/guestStatsEntry";
-import { FirstQuestionStep, practiceCopy, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
+import { FirstQuestionStep, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 
 // v2 dashboard in the Tigertest style: progress and goal, then a numbered step list
 // (one mastery drill per skill area, then the full timed test) with stamps
-// that turn green, and the tiger calming down as steps complete. Built on the
+// that turn green, and the tiger cheering up as steps complete. Built on the
 // same ProgressCard and tiger artwork as the v1 exam dashboards.
 
 import { Suspense, useContext, useEffect, useMemo, useState } from "react";
@@ -27,9 +27,10 @@ import { v2Languages } from "@/lib/v2/languages";
 import { useAuth } from "@/contexts/AuthContext";
 import { CheckoutRetry } from "@/components/CheckoutRetry";
 import { GuestSaveCard, v2GuestAnswered } from "@/components/GuestSaveCard";
+import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
-import { getTigerAsset, TigerExpression } from "@/lib/tigerAssets";
+import { getTigerAsset } from "@/lib/tigerAssets";
 import { useV2Premium } from "@/hooks/useV2Premium";
 import { DashboardPurchase } from "./DashboardPurchase";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
@@ -40,19 +41,10 @@ import { SuperAmazingCard } from "@/components/SuperAmazingCard";
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { TeachNudge } from "@/components/TeachNudge";
-import { heroLine } from "@/lib/heroCopy";
-import { useHeroVariant } from "@/hooks/useHeroVariant";
 import { regionOfTest } from "@/lib/region";
 import { useV2Language, useV2Ui } from "@/lib/v2/ui";
 import type { Language } from "@/i18n";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
-
-/** Same ladder as the v1 dashboards: worried at 0, beaming at 100%. */
-function tigerFace(done: number, total: number, examId: string): string {
-  const pct = total ? Math.round((done / total) * 100) : 0;
-  const expr: TigerExpression = pct >= 100 ? 1 : pct >= 75 ? 2 : pct >= 50 ? 4 : pct >= 25 ? 6 : 8;
-  return getTigerAsset(examId, expr);
-}
 
 function shortDate(iso: string, examId: string, lang: Language) {
   const locale = lang === "en" ? (regionOfTest(examId) === "UK" ? "en-GB" : "en-US") : lang;
@@ -64,7 +56,6 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
   const routes = v2Routes(exam);
   const language = useV2Language();
   const { dashboard: ui, runner, results: resultLabels } = useV2Ui();
-  const heroVariant = useHeroVariant();
   const hydrated = useHydration();
   // Opening this dashboard makes it the current test (the logo's home).
   const setPrimaryExam = useStore((s) => s.setPrimaryExam);
@@ -234,24 +225,15 @@ export function DashboardV2({ exam }: { exam: ExamV2Config }) {
           ) : !fixedGoal && editingGoal ? (
             goalPicker
           ) : (
-            /* Hero: tiger, steps title, counter, then the goal strip */
+            /* Hero: tiger, one line and the step bar, then the goal strip */
             <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-              <div className="flex items-center gap-4">
-                <Image src={tigerFace(doneSteps, totalSteps, exam.id)} alt={ui.tigerAlt} width={48} height={48} className="w-12 h-12 flex-shrink-0" />
-                <div className="flex-1 min-w-0">
-                  <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{ui.heroTitle(doneSteps, totalSteps, exam.copy.completedTitle)}</h1>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                    {justStarted ? practiceCopy[language].rule
-                      : heroLine(exam.copy.heroSubs, doneSteps, totalSteps, exam.copy.heroSubsOnly ? 0 : heroVariant, exam.language ?? "en")}
-                  </p>
-                </div>
-                <div className="flex-shrink-0 text-right">
-                  <div className={`text-2xl font-bold tabular-nums ${doneSteps === totalSteps ? "text-green-600 dark:text-green-400" : "text-gray-900 dark:text-gray-50"}`}>
-                    {doneSteps}/{totalSteps}
-                  </div>
-                  <div className="text-xs text-gray-500 dark:text-gray-400">{ui.complete}</div>
-                </div>
-              </div>
+              <ProgressBanner
+                done={doneSteps}
+                total={totalSteps}
+                lang={language}
+                tiger={(expression) => getTigerAsset(exam.id, expression)}
+                tigerAlt={ui.tigerAlt}
+              />
               <TestLanguageSettings offered={v2Languages(exam)} value={language}
                 onChange={lang => setTestLanguage(exam.id, lang)} />
               <GoalStrip exam={exam} goal={goal} best={bestOverall} onEdit={fixedGoal ? undefined : () => setEditingGoal(true)} />

@@ -11,10 +11,13 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nzfirstaid");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NZ First Aid Practice Test 2026 - Unit Standards 6401 and 6402";
+const title = `Free NZ First Aid Practice Test ${YEAR} - Unit Standards 6401 and 6402`;
 const metaDescription =
   "Free-to-start practice for the New Zealand workplace first aid course: 200 original questions on NZQA skill standards 41052 and 41053 (formerly 6401 and 6402), written to the ANZCOR guidelines, in four 50-question tests.";
 const description =
@@ -125,7 +128,7 @@ export default function NzFirstAidLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ First Aid Practice Test 2026
+            Free NZ First Aid Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-first-aid/dashboard"

@@ -10,11 +10,14 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aufasa");
 
 const siteUrl = SITE_URL;
 const path = "/sa-firearms-safety-test-practice-test";
 
-const title = "Free SA Firearms Safety Practice Test 2026 - South Australia Gun Licence Questions";
+const title = `Free SA Firearms Safety Practice Test ${YEAR} - South Australia Gun Licence Questions`;
 const metaDescription =
   "Free-to-start South Australia firearms safety practice test: 200 original questions on the Firearms Act 2015 (SA), the Firearms Regulations 2017, storage levels, permits and safe handling, four 50-question tests, every answer explained.";
 const description =
@@ -118,7 +121,7 @@ export default function SaFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SA Firearms Safety Practice Test 2026
+            Free SA Firearms Safety Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/sa-firearms-licence/dashboard"

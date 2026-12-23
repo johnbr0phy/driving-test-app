@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("inbde");
 
 const siteUrl = SITE_URL;
 
-const title = "Free INBDE Practice Test 2026 - Dental Board Questions";
+const title = `Free INBDE Practice Test ${YEAR} - Dental Board Questions`;
 const metaDescription =
   "Free INBDE practice test: 200 original dental board questions on the JCNDE Domain of Dentistry, including written patient cases, four 50-question mock exams and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "inbde practice test, inbde practice questions, integrated national board dental examination, dental boards practice test, inbde review 2026, jcnde inbde, national board dental exam questions, inbde case questions",
+    `inbde practice test, inbde practice questions, integrated national board dental examination, dental boards practice test, inbde review ${YEAR}, jcnde inbde, national board dental exam questions, inbde case questions`,
   alternates: {
     canonical: `${siteUrl}/inbde-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function InbdeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free INBDE Practice Test 2026
+            Free INBDE Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/inbde/dashboard"

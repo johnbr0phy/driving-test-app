@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/kentsa";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("kentsa");
 
 const siteUrl = SITE_URL;
 
-const title = "Kenya NTSA Driving Test Practice 2026 - Free Highway Code Test";
+const title = `Kenya NTSA Driving Test Practice ${YEAR} - Free Highway Code Test`;
 const metaDescription =
   "Free Kenya NTSA driving test practice: 200 original Highway Code and Traffic Act questions, four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ntsa driving test, kenya driving test questions, ntsa theory test, kenya highway code test, ntsa driving test practice, kenya driving licence test, highway code kenya questions, ntsa test questions and answers 2026, class b driving test kenya",
+    `ntsa driving test, kenya driving test questions, ntsa theory test, kenya highway code test, ntsa driving test practice, kenya driving licence test, highway code kenya questions, ntsa test questions and answers ${YEAR}, class b driving test kenya`,
   alternates: {
     canonical: `${siteUrl}/kenya-ntsa-driving-test`,
   },
@@ -120,7 +123,7 @@ export default function KenyaNtsaDrivingTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Kenya NTSA Driving Test Practice 2026
+            Free Kenya NTSA Driving Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/kenya-driving-test/dashboard"

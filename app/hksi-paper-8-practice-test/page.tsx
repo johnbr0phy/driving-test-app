@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hklesfi8");
 
 const siteUrl = SITE_URL;
 
-const title = "Free HKSI LE Paper 8 Practice Test 2026";
+const title = `Free HKSI LE Paper 8 Practice Test ${YEAR}`;
 const metaDescription =
   "Revise for HKSI LE Paper 8 Securities with 200 original questions on Hong Kong markets, traded products, dealing, settlement and securities analysis.";
 const description =
@@ -114,7 +117,7 @@ export default function Hklesfi8LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HKSI LE Paper 8 Practice Test 2026
+            Free HKSI LE Paper 8 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/hksi-paper-8/dashboard"

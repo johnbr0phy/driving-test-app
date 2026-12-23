@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ea2");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Enrolled Agent Exam Part 2 Practice Test 2026 - SEE Businesses";
+const title = `Free Enrolled Agent Exam Part 2 Practice Test ${YEAR} - SEE Businesses`;
 const metaDescription =
   "Free Enrolled Agent (SEE) Part 2 practice: 200 original questions on the IRS Part 2 Businesses outline and 2025 tax law, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "enrolled agent exam part 2 practice test, see part 2 practice questions, ea exam part 2, special enrollment examination businesses, free enrolled agent practice test, irs ea exam questions, see part 2 2026",
+    `enrolled agent exam part 2 practice test, see part 2 practice questions, ea exam part 2, special enrollment examination businesses, free enrolled agent practice test, irs ea exam questions, see part 2 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/enrolled-agent-part-2-practice-test`,
   },
@@ -116,7 +119,7 @@ export default function EnrolledAgentPart2LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Enrolled Agent Part 2 Practice Test 2026
+            Free Enrolled Agent Part 2 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/enrolled-agent-part-2/dashboard"

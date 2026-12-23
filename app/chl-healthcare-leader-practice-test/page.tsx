@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hspachl");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CHL Practice Test 2026 - HSPA Certified Healthcare Leader Questions";
+const title = `Free CHL Practice Test ${YEAR} - HSPA Certified Healthcare Leader Questions`;
 const metaDescription =
   "Free-to-start CHL practice test: 200 original questions on the 2026 HSPA Certified Healthcare Leader outline, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "chl practice test, chl exam, hspa chl practice test, certified healthcare leader practice exam, sterile processing leadership certification, chl exam questions 2026, hspa leadership exam, sterile processing manager exam",
+    `chl practice test, chl exam, hspa chl practice test, certified healthcare leader practice exam, sterile processing leadership certification, chl exam questions ${YEAR}, hspa leadership exam, sterile processing manager exam`,
   alternates: {
     canonical: `${siteUrl}/chl-healthcare-leader-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function HspaChlLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CHL Healthcare Leader Practice Test 2026
+            Free CHL Healthcare Leader Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/chl/dashboard"

@@ -12,10 +12,13 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { formatPrice, premiumPriceFor } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("mtlptv");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Malta LPTV Driver Practice Test 2026";
+const title = `Free Malta LPTV Driver Practice Test ${YEAR}`;
 const description =
   "Practise Malta LPTV driver knowledge with 200 original questions on vehicle operation, safety, current law, destinations and passenger service. Free to start.";
 
@@ -112,7 +115,7 @@ export default function MaltaLptvLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta LPTV Driver Practice Test 2026
+            Free Malta LPTV Driver Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-lptv/dashboard"

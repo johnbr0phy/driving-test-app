@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ccst");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Cisco CCST Networking Practice Test 2026";
+const title = `Free Cisco CCST Networking Practice Test ${YEAR}`;
 const metaDescription =
   "Free Cisco CCST Networking (100-150) practice tests: 208 original questions on network models, subnets, IPv6, cables, Wi-Fi, switches, troubleshooting and security, all explained.";
 const description =
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CCST Networking practice test, Cisco CCST practice exam, 100-150 practice test, Cisco Certified Support Technician practice test, free CCST questions, CCST Networking exam prep 2026",
+    `CCST Networking practice test, Cisco CCST practice exam, 100-150 practice test, Cisco Certified Support Technician practice test, free CCST questions, CCST Networking exam prep ${YEAR}`,
   alternates: {
     languages: v2LandingAlternates("ccst"),
     canonical: `${siteUrl}/ccst-networking-practice-test`,
@@ -131,7 +134,7 @@ export default function CcstLandingPage() {
         <LandingLanguageLink examId="ccst" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Cisco CCST Networking Practice Test 2026
+            Free Cisco CCST Networking Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/uklgv";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uklgv");
 
 const siteUrl = SITE_URL;
 
-const title = "LGV Theory Test Practice 2026 - Free Lorry Mock Tests";
+const title = `LGV Theory Test Practice ${YEAR} - Free Lorry Mock Tests`;
 const metaDescription =
   "Free LGV theory test practice for Driver CPC part 1: 200 questions on drivers' hours, tachographs, loading, brakes and signs, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "LGV theory test, HGV theory test, lorry theory test practice, LGV theory test 2026, Driver CPC part 1, free HGV theory test questions, DVSA lorry theory test, Cat C theory test",
+    `LGV theory test, HGV theory test, lorry theory test practice, LGV theory test ${YEAR}, Driver CPC part 1, free HGV theory test questions, DVSA lorry theory test, Cat C theory test`,
   alternates: {
     canonical: `${siteUrl}/lgv-theory-test`,
   },
@@ -134,7 +137,7 @@ export default function LgvTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LGV Theory Test Practice 2026
+            Free LGV Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/lgv-theory/dashboard"

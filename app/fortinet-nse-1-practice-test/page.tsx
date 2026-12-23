@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fortinse");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Fortinet NSE 1 (FCF) Practice Test 2026";
+const title = `Free Fortinet NSE 1 (FCF) Practice Test ${YEAR}`;
 const metaDescription =
   "Free practice for Fortinet NSE 1 Cybersecurity and Cloud Fundamentals, the course exam that replaced FCF: 200 original questions on all ten modules, all explained.";
 const description =
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Fortinet NSE 1 practice test, FCF practice test, Fortinet Certified Fundamentals exam, NSE 1 Cybersecurity and Cloud Fundamentals, Fortinet FCF questions, free Fortinet practice exam, NSE 1 exam questions 2026",
+    `Fortinet NSE 1 practice test, FCF practice test, Fortinet Certified Fundamentals exam, NSE 1 Cybersecurity and Cloud Fundamentals, Fortinet FCF questions, free Fortinet practice exam, NSE 1 exam questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/fortinet-nse-1-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function FortinetNse1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Fortinet NSE 1 (FCF) Practice Test 2026
+            Free Fortinet NSE 1 (FCF) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/fortinet-nse-1/dashboard"

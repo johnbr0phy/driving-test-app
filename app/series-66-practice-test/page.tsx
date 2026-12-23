@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("series66");
 
 const siteUrl = SITE_URL;
 
-const title = "Series 66 Practice Test 2026 - Free Questions with Explanations";
+const title = `Series 66 Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
   "Free Series 66 practice: 200 original questions on NASAA's test specifications, four 50-question mock tests weighted like the real exam, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "series 66 practice test, series 66 exam practice, series 66 practice questions, uniform combined state law exam, nasaa series 66, series 66 mock exam, uniform securities act questions, series 66 2026",
+    `series 66 practice test, series 66 exam practice, series 66 practice questions, uniform combined state law exam, nasaa series 66, series 66 mock exam, uniform securities act questions, series 66 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/series-66-practice-test`,
   },
@@ -117,7 +120,7 @@ export default function Series66LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 66 Practice Test 2026
+            Free Series 66 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/series-66/dashboard"

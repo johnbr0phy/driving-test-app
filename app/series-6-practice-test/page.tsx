@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("series6");
 
 const siteUrl = SITE_URL;
 
-const title = "Series 6 Practice Test 2026 - Free Questions with Explanations";
+const title = `Series 6 Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
   "Free Series 6 practice: 200 original questions on FINRA's content outline, four full-length 50-question mock tests in the real mix, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "series 6 practice test, series 6 exam practice, series 6 practice questions, investment company and variable contracts products representative, finra series 6, series 6 mock exam, mutual fund license exam, series 6 2026",
+    `series 6 practice test, series 6 exam practice, series 6 practice questions, investment company and variable contracts products representative, finra series 6, series 6 mock exam, mutual fund license exam, series 6 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/series-6-practice-test`,
   },
@@ -117,7 +120,7 @@ export default function Series6LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 6 Practice Test 2026
+            Free Series 6 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/series-6/dashboard"

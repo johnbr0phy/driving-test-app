@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("foodhandler");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Food Handlers Card Practice Test 2026 - Food Handler Test";
+const title = `Free Food Handlers Card Practice Test ${YEAR} - Food Handler Test`;
 const metaDescription =
   "Free food handler practice test: 200 FDA Food Code questions on hygiene, handwashing, cross-contamination, allergens and temperatures. Pass your card test.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "food handler practice test, food handler card test, food handler certificate practice questions, food safety test answers, servsafe food handler practice test, food handler exam 2026, free food handler test",
+    `food handler practice test, food handler card test, food handler certificate practice questions, food safety test answers, servsafe food handler practice test, food handler exam ${YEAR}, free food handler test`,
   alternates: {
     canonical: `${siteUrl}/food-handler-practice-test`,
     languages: examLandingAlternates("foodhandler"),
@@ -133,7 +136,7 @@ export default function FoodhandlerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Food Handler Practice Test 2026
+            Free Food Handler Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/food-handler/dashboard"

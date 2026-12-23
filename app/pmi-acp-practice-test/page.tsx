@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pmiacp");
 
 const siteUrl = SITE_URL;
 
-const title = "Free PMI-ACP Practice Test 2026 - Agile Certified Practitioner";
+const title = `Free PMI-ACP Practice Test ${YEAR} - Agile Certified Practitioner`;
 const metaDescription =
   "Free PMI-ACP practice exam: 204 original situational questions on PMI's current outline, with two 60-question mock exams at the real pace and an explanation on every answer.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PMI-ACP practice test, PMI-ACP practice exam, PMI ACP questions, agile certified practitioner practice test, PMI-ACP mock exam, PMI-ACP 2026, agile certification practice questions",
+    `PMI-ACP practice test, PMI-ACP practice exam, PMI ACP questions, agile certified practitioner practice test, PMI-ACP mock exam, PMI-ACP ${YEAR}, agile certification practice questions`,
   alternates: {
     languages: v2LandingAlternates("pmiacp"),
     canonical: `${siteUrl}/pmi-acp-practice-test`,
@@ -125,7 +128,7 @@ export default function PmiAcpLandingPage() {
         <LandingLanguageLink examId="pmiacp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PMI-ACP Practice Test 2026
+            Free PMI-ACP Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/sgrtt";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgrtt");
 
 const siteUrl = SITE_URL;
 
-const title = "Singapore RTT Practice Test 2026 - Free Riding Theory Test Questions";
+const title = `Singapore RTT Practice Test ${YEAR} - Free Riding Theory Test Questions`;
 const metaDescription =
   "Free Singapore Riding Theory Test practice for a class 2B licence: 200 original questions from the 2026 Riding Theory handbook, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "singapore rtt practice test, riding theory test singapore, rtt questions 2026, rtt mock test, riding theory booklet, class 2b theory test, motorcycle theory test singapore, bbdc rtt, ssdc rtt, cdc rtt, rtt singapore free",
+    `singapore rtt practice test, riding theory test singapore, rtt questions ${YEAR}, rtt mock test, riding theory booklet, class 2b theory test, motorcycle theory test singapore, bbdc rtt, ssdc rtt, cdc rtt, rtt singapore free`,
   alternates: {
     canonical: `${siteUrl}/singapore-rtt-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function SingaporeRttLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore RTT Practice Test 2026
+            Free Singapore RTT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-rtt/dashboard"

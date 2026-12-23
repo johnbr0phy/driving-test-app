@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jambmath");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JAMB Mathematics Practice Test 2027 - UTME CBT";
+const title = `Free JAMB Mathematics Practice Test ${YEAR} - UTME CBT`;
 const metaDescription =
   "Free JAMB UTME Mathematics practice: 200 original questions across the whole syllabus, with 40-question timed tests. Every answer worked out and explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JAMB Mathematics practice test, JAMB maths past questions alternative, UTME Mathematics practice, JAMB CBT practice maths, JAMB Mathematics 2027, JAMB maths 2027, JAMB number bases, JAMB logarithms, JAMB calculus questions, JAMB statistics questions",
+    `JAMB Mathematics practice test, JAMB maths past questions alternative, UTME Mathematics practice, JAMB CBT practice maths, JAMB Mathematics ${YEAR}, JAMB maths ${YEAR}, JAMB number bases, JAMB logarithms, JAMB calculus questions, JAMB statistics questions`,
   alternates: {
     canonical: `${siteUrl}/jamb-mathematics-practice-test`,
   },

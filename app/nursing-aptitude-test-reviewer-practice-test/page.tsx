@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/phnat";
 import { examOffers } from "@/lib/examSeo";
 import { SITE_URL } from "@/lib/siteUrl";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phnat");
 
 const siteUrl = SITE_URL;
 
-const title = "Nursing Aptitude Test Reviewer 2026 - Free NAT Practice Test (Philippines)";
+const title = `Nursing Aptitude Test Reviewer ${YEAR} - Free NAT Practice Test (Philippines)`;
 const metaDescription =
   "Free Nursing Aptitude Test (NAT) reviewer for BSN applicants in the Philippines: 200 original questions on verbal, numerical, science and health, and mental ability, with four 50-question mock tests.";
 const description =
@@ -123,7 +126,7 @@ export default function PhnatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nursing Aptitude Test Reviewer 2026
+            Free Nursing Aptitude Test Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nursing-aptitude-test/dashboard"

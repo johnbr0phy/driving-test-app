@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("gcppca");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Google Cloud Professional Cloud Architect Practice Test 2026";
+const title = `Free Google Cloud Professional Cloud Architect Practice Test ${YEAR}`;
 const metaDescription =
   "Free Google Cloud Professional Cloud Architect practice tests: 200 original scenario questions with case studies, weighted to the six sections of the current exam guide.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Google Cloud Professional Cloud Architect practice test, GCP Professional Cloud Architect practice exam, PCA practice questions, Professional Cloud Architect case studies, GCP architect exam prep 2026, Google Cloud certification practice test",
+    `Google Cloud Professional Cloud Architect practice test, GCP Professional Cloud Architect practice exam, PCA practice questions, Professional Cloud Architect case studies, GCP architect exam prep ${YEAR}, Google Cloud certification practice test`,
   alternates: {
     canonical: `${siteUrl}/google-cloud-professional-cloud-architect-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function GcppcaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Google Cloud Professional Cloud Architect Practice Test 2026
+            Free Google Cloud Professional Cloud Architect Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/google-cloud-professional-cloud-architect/dashboard"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nswsel");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSW Selective Test Practice 2026 - Reading, Maths, Thinking Skills";
+const title = `Free NSW Selective Test Practice ${YEAR} - Reading, Maths, Thinking Skills`;
 const metaDescription =
   "Free NSW Selective High School Placement Test practice: Reading, Mathematical Reasoning and Thinking Skills, timed like the real computer-based Year 6 test, with explanations for every question.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NSW selective test practice, selective high school placement test, free selective test practice, selective school test Year 6, thinking skills practice test, mathematical reasoning practice, selective reading practice test, NSW selective trial test, selective test 2026",
+    `NSW selective test practice, selective high school placement test, free selective test practice, selective school test Year 6, thinking skills practice test, mathematical reasoning practice, selective reading practice test, NSW selective trial test, selective test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/nsw-selective-test-practice-test`,
   },

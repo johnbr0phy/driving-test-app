@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uksqe1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SQE1 Practice Test 2026 - FLK1 and FLK2 Questions";
+const title = `Free SQE1 Practice Test ${YEAR} - FLK1 and FLK2 Questions`;
 const metaDescription =
   "Free-to-start SQE1 practice test: 200 original single best answer questions across FLK1 and FLK2, four 50-question mixed tests and six training sets, every answer explained.";
 const description =
@@ -119,7 +122,7 @@ export default function UkSqe1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SQE1 Practice Test 2026
+            Free SQE1 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/sqe1/dashboard"

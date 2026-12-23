@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/zasaps";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("zasaps");
 
 const siteUrl = SITE_URL;
 
-const title = "SAPS Recruitment Test 2026 - Free Police Trainee Assessment Practice";
+const title = `SAPS Recruitment Test ${YEAR} - Free Police Trainee Assessment Practice`;
 const metaDescription =
   "Free SAPS police trainee assessment practice: 200 original literacy, numeracy and reasoning questions, four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "saps recruitment test, saps police trainee assessment, saps psychometric test practice, saps aptitude test questions, police trainee test south africa, saps literacy and numeracy test, saps recruitment 2026, how to pass the saps assessment",
+    `saps recruitment test, saps police trainee assessment, saps psychometric test practice, saps aptitude test questions, police trainee test south africa, saps literacy and numeracy test, saps recruitment ${YEAR}, how to pass the saps assessment`,
   alternates: {
     canonical: `${siteUrl}/saps-recruitment-test-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function SapsRecruitmentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SAPS Recruitment Test Practice 2026
+            Free SAPS Recruitment Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/saps-trainee-assessment/dashboard"

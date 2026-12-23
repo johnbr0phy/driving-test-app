@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aufirstaid");
 
 const siteUrl = SITE_URL;
 
-const title = "First Aid Test Questions and Answers Australia 2026 - Free HLTAID011 Practice";
+const title = `First Aid Test Questions and Answers Australia ${YEAR} - Free HLTAID011 Practice`;
 const metaDescription =
   "Free HLTAID011 Provide First Aid practice: 200 original questions on DRSABCD, CPR and AEDs, choking, asthma, anaphylaxis, snake bite and more, to current ARC guidelines.";
 const description =
@@ -138,7 +141,7 @@ export default function AuFirstAidLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free First Aid Course Practice Test (HLTAID011) 2026
+            Free First Aid Course Practice Test (HLTAID011) {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/au-first-aid/dashboard"

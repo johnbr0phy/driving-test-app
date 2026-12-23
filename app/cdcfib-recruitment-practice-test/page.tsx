@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/cdcfib";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cdcfib");
 
 const siteUrl = SITE_URL;
 
-const title = "CDCFIB Recruitment Practice Test 2026 - Free CBT Questions";
+const title = `CDCFIB Recruitment Practice Test ${YEAR} - Free CBT Questions`;
 const metaDescription =
   "Free CDCFIB recruitment CBT practice for Civil Defence, Correctional, Fire and Immigration: 200 original questions, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cdcfib recruitment cbt, cdcfib past questions, cdcfib practice test, civil defence recruitment test, nscdc aptitude test, immigration recruitment cbt, nis recruitment exam, correctional service recruitment test, federal fire service recruitment exam, cdcfib online test 2026",
+    `cdcfib recruitment cbt, cdcfib past questions, cdcfib practice test, civil defence recruitment test, nscdc aptitude test, immigration recruitment cbt, nis recruitment exam, correctional service recruitment test, federal fire service recruitment exam, cdcfib online test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cdcfib-recruitment-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function CdcfibLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CDCFIB Recruitment Practice Test 2026
+            Free CDCFIB Recruitment Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cdcfib-recruitment/dashboard"

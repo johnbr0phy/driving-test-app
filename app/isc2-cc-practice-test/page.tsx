@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("isc2cc");
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISC2 CC Practice Test 2026";
+const title = `Free ISC2 CC Practice Test ${YEAR}`;
 const metaDescription =
   "Free ISC2 Certified in Cybersecurity (CC) practice tests: 224 original questions on security principles, governance, IAM, networks and cloud, and incident response.";
 const description =
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ISC2 CC practice test, Certified in Cybersecurity practice exam, free CC exam questions, ISC2 CC exam prep 2026, ISC2 certified in cybersecurity practice questions, CC cybersecurity practice test",
+    `ISC2 CC practice test, Certified in Cybersecurity practice exam, free CC exam questions, ISC2 CC exam prep ${YEAR}, ISC2 certified in cybersecurity practice questions, CC cybersecurity practice test`,
   alternates: {
     languages: v2LandingAlternates("isc2cc"),
     canonical: `${siteUrl}/isc2-cc-practice-test`,
@@ -131,7 +134,7 @@ export default function Isc2CcLandingPage() {
         <LandingLanguageLink examId="isc2cc" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISC2 CC Practice Test 2026
+            Free ISC2 CC Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

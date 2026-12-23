@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("staarbio");
 
 const siteUrl = SITE_URL;
 
-const title = "Free STAAR Biology Practice Test 2027 - Texas EOC";
+const title = `Free STAAR Biology Practice Test ${YEAR} - Texas EOC`;
 const metaDescription =
   "Free STAAR Biology practice tests on TEA's 2026 blueprint: all four strands, cluster sets with data tables, untimed like the real EOC, 202 original questions.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "STAAR Biology practice test, free STAAR Biology practice test, Biology EOC practice test, Texas Biology EOC, STAAR Biology 2027, STAAR Bio practice, Biology STAAR review, STAAR EOC Biology questions",
+    `STAAR Biology practice test, free STAAR Biology practice test, Biology EOC practice test, Texas Biology EOC, STAAR Biology ${YEAR}, STAAR Bio practice, Biology STAAR review, STAAR EOC Biology questions`,
   alternates: {
     canonical: `${siteUrl}/staar-biology-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function StaarBiologyLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free STAAR Biology Practice Test 2027
+            Free STAAR Biology Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/staar-biology/dashboard"

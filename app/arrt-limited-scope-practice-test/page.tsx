@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("lmrt");
 
 const siteUrl = SITE_URL;
 
-const title = "ARRT Limited Scope Practice Test 2026 - Free Limited X-Ray Exam Prep";
+const title = `ARRT Limited Scope Practice Test ${YEAR} - Free Limited X-Ray Exam Prep`;
 const metaDescription =
   "Free ARRT Limited Scope practice test: 200 original questions on the core module and the chest, extremities, skull and sinuses, spine and podiatric modules, from radiation safety to positioning.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "arrt limited scope practice test, limited scope x-ray exam, limited scope radiography practice test, limited x-ray machine operator exam, bxmo practice test, lxmo exam, limited medical radiologic technologist exam, limited scope core module practice, limited scope x-ray practice test 2026",
+    `arrt limited scope practice test, limited scope x-ray exam, limited scope radiography practice test, limited x-ray machine operator exam, bxmo practice test, lxmo exam, limited medical radiologic technologist exam, limited scope core module practice, limited scope x-ray practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/arrt-limited-scope-practice-test`,
   },
@@ -126,7 +129,7 @@ export default function LimitedScopeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ARRT Limited Scope Practice Test 2026
+            Free ARRT Limited Scope Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/limited-scope-xray/dashboard"

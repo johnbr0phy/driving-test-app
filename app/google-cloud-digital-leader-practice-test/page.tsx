@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("gcdl");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Google Cloud Digital Leader Practice Test 2026";
+const title = `Free Google Cloud Digital Leader Practice Test ${YEAR}`;
 const metaDescription =
   "Free Google Cloud Digital Leader practice tests: 200 original questions on cloud, data, AI and agents, infrastructure, security and operations, weighted to the 2026 exam guide.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Google Cloud Digital Leader practice test, Cloud Digital Leader practice exam, GCP Cloud Digital Leader questions, Cloud Digital Leader exam prep 2026, free Google Cloud certification practice test, Google Cloud foundational certification",
+    `Google Cloud Digital Leader practice test, Cloud Digital Leader practice exam, GCP Cloud Digital Leader questions, Cloud Digital Leader exam prep ${YEAR}, free Google Cloud certification practice test, Google Cloud foundational certification`,
   alternates: {
     languages: v2LandingAlternates("gcdl"),
     canonical: `${siteUrl}/google-cloud-digital-leader-practice-test`,
@@ -128,7 +131,7 @@ export default function GcdlLandingPage() {
         <LandingLanguageLink examId="gcdl" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Google Cloud Digital Leader Practice Test 2026
+            Free Google Cloud Digital Leader Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

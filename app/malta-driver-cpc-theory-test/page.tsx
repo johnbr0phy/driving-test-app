@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/mtcpc";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("mtcpc");
 
 const siteUrl = SITE_URL;
 
-const title = "Malta Driver CPC Theory Test 2026 - Free Practice";
+const title = `Malta Driver CPC Theory Test ${YEAR} - Free Practice`;
 const metaDescription =
   "Free practice for the Malta Driver CPC initial qualification theory test for bus and truck drivers: 200 original questions on drivers' hours, tachographs, loads and passengers, 60% to pass.";
 const description =
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Malta Driver CPC theory test, CPC Malta practice test, Driver CPC initial qualification Malta, Transport Malta CPC test, bus driver CPC Malta, truck driver CPC Malta, code 95 Malta, CPC multiple choice Malta 2026",
+    `Malta Driver CPC theory test, CPC Malta practice test, Driver CPC initial qualification Malta, Transport Malta CPC test, bus driver CPC Malta, truck driver CPC Malta, code 95 Malta, CPC multiple choice Malta ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/malta-driver-cpc-theory-test`,
   },
@@ -125,7 +128,7 @@ export default function MaltaDriverCpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta Driver CPC Theory Test Practice 2026
+            Free Malta Driver CPC Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-driver-cpc/dashboard"

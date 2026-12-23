@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgm9a");
 
 const siteUrl = SITE_URL;
 
-const title = "CMFAS M9A Practice Test 2026 - Free Module 9A Structured Products and ILP Questions";
+const title = `CMFAS M9A Practice Test ${YEAR} - Free Module 9A Structured Products and ILP Questions`;
 const metaDescription =
   "Free practice for CMFAS Module 9A, Life Insurance and Investment-Linked Policies II: 200 original questions on structured products, their risks, derivatives, Structured ILPs, portfolio insurance and case studies, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cmfas m9a practice test, cmfas module 9a, m9a mock exam, life insurance and investment-linked policies ii, cmfas m9a questions, structured ilp exam, structured products exam singapore, sci m9a, cm-lip, m9a mock test 2026",
+    `cmfas m9a practice test, cmfas module 9a, m9a mock exam, life insurance and investment-linked policies ii, cmfas m9a questions, structured ilp exam, structured products exam singapore, sci m9a, cm-lip, m9a mock test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cmfas-m9a-practice-test`,
   },
@@ -119,7 +122,7 @@ export default function CmfasM9aLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS M9A Practice Test 2026
+            Free CMFAS M9A Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m9a/dashboard"

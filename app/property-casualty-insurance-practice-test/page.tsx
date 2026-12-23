@@ -12,6 +12,9 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { insuranceStatePractice } from "@/lib/stateLandings";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pnc");
 
 const siteUrl = SITE_URL;
 
@@ -32,7 +35,7 @@ const statePractice = insuranceStatePractice("pnc", {
 });
 const stateCoverage = `We offer practice for ${statePractice.length} states. Choose your state above for three shorter tests and a full practice exam covering general topics and state law. If your state is missing, use the 200 general questions here and study your state laws separately.`;
 
-const title = "Free Property & Casualty Insurance Practice Test 2026";
+const title = `Free Property & Casualty Insurance Practice Test ${YEAR}`;
 const metaDescription =
   "Free property and casualty insurance practice tests: 200 questions on the general portion of the license exam, from homeowners and auto to commercial lines.";
 const description =
@@ -42,7 +45,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "property and casualty insurance practice test, P&C license exam prep, property casualty practice questions, insurance producer exam 2026, homeowners insurance exam questions, personal auto policy practice test, free P&C practice exam",
+    `property and casualty insurance practice test, P&C license exam prep, property casualty practice questions, insurance producer exam ${YEAR}, homeowners insurance exam questions, personal auto policy practice test, free P&C practice exam`,
   alternates: {
     canonical: `${siteUrl}/property-casualty-insurance-practice-test`,
   },
@@ -154,7 +157,7 @@ export default function PncLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Property &amp; Casualty Insurance Practice Test 2026
+            Free Property &amp; Casualty Insurance Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/property-casualty-insurance/dashboard"

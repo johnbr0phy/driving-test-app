@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/pakarmy";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pakarmy");
 
 const siteUrl = SITE_URL;
 
-const title = "Pak Army Initial Test Practice 2026 - Free Soldier Recruitment Questions";
+const title = `Pak Army Initial Test Practice ${YEAR} - Free Soldier Recruitment Questions`;
 const metaDescription =
   "Free Pak Army soldier initial test practice: 200 original questions in English, maths, verbal and non-verbal intelligence, everyday science, the Army, Islamiat and Pakistan, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pak army initial test, pak army soldier test, join pak army test preparation, pak army intelligence test, pak army written test mcqs, army selection and recruitment centre test, sipahi test, pak army general duty soldier test, verbal non verbal intelligence test pak army, pak army test 2026",
+    `pak army initial test, pak army soldier test, join pak army test preparation, pak army intelligence test, pak army written test mcqs, army selection and recruitment centre test, sipahi test, pak army general duty soldier test, verbal non verbal intelligence test pak army, pak army test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/pak-army-initial-test-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function PakArmyInitialTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Pak Army Initial Test Practice 2026
+            Free Pak Army Initial Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/pak-army-test/dashboard"

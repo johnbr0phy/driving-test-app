@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hspt");
 
 const siteUrl = SITE_URL;
 
-const title = "Free HSPT Practice Test 2026 - Verbal, Quantitative, Reading, Math, Language";
+const title = `Free HSPT Practice Test ${YEAR} - Verbal, Quantitative, Reading, Math, Language`;
 const metaDescription =
   "Free HSPT practice for eighth graders: all five High School Placement Test subtests in STS's own mix of question types, timed practice tests and an explanation for every question.";
 const description =

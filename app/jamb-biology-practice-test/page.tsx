@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jambbio");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JAMB Biology Practice Test 2027 - UTME CBT";
+const title = `Free JAMB Biology Practice Test ${YEAR} - UTME CBT`;
 const metaDescription =
   "Free JAMB UTME Biology practice: 203 original questions on the whole syllabus, with 40-question timed tests in 30 minutes. Every answer explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JAMB Biology practice test, JAMB Biology past questions alternative, UTME Biology practice, JAMB CBT practice Biology, JAMB Biology 2027, JAMB Biology syllabus questions, JAMB ecology questions, JAMB genetics questions",
+    `JAMB Biology practice test, JAMB Biology past questions alternative, UTME Biology practice, JAMB CBT practice Biology, JAMB Biology ${YEAR}, JAMB Biology syllabus questions, JAMB ecology questions, JAMB genetics questions`,
   alternates: {
     canonical: `${siteUrl}/jamb-biology-practice-test`,
   },

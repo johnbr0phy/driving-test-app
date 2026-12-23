@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rdexam");
 
 const siteUrl = SITE_URL;
 
-const title = "RD Exam Practice Test 2026 - Free Registered Dietitian Exam Questions";
+const title = `RD Exam Practice Test ${YEAR} - Free Registered Dietitian Exam Questions`;
 const metaDescription =
   "Free RD exam practice test: 200 original questions on the CDR test specifications, four 50-question mock exams and six training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rd exam practice test, registered dietitian exam practice questions, cdr exam practice, rdn exam practice test, dietitian registration exam questions, rd exam 2026, rd exam 2027 test specifications, free rd exam questions",
+    `rd exam practice test, registered dietitian exam practice questions, cdr exam practice, rdn exam practice test, dietitian registration exam questions, rd exam ${YEAR}, rd exam 2027 test specifications, free rd exam questions`,
   alternates: {
     canonical: `${siteUrl}/registered-dietitian-exam-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function RdExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RD Exam Practice Test 2026
+            Free RD Exam Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/registered-dietitian/dashboard"

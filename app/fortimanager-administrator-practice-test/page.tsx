@@ -12,10 +12,13 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { usPremiumPriceText } from "@/lib/pricing";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fmgadmin");
 
 const siteUrl = SITE_URL;
 
-const title = "Free FortiManager Administrator Practice Test 2026";
+const title = `Free FortiManager Administrator Practice Test ${YEAR}`;
 const metaDescription = "Prepare for Fortinet NSE 6 FortiManager Administrator with 200 original questions, six drills and two 40-question tests in 70 minutes. Free to start.";
 const description = "Fortinet NSE 6 FortiManager 7.6 Administrator practice across the current outline. Two original 40-question tests in 70 minutes, with single-choice and tap-based matching items. Practice percentages are not official passing scores.";
 
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "FortiManager Administrator practice test, Fortinet NSE 6 FortiManager 7.6, FortiManager exam questions, FortiManager certification 2026",
+    `FortiManager Administrator practice test, Fortinet NSE 6 FortiManager 7.6, FortiManager exam questions, FortiManager certification ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/fortimanager-administrator-practice-test`,
   },
@@ -140,7 +143,7 @@ export default function FortiManagerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FortiManager Administrator Practice Test 2026
+            Free FortiManager Administrator Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/fortimanager-administrator/dashboard"

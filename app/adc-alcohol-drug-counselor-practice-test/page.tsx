@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cadc");
 
 const siteUrl = SITE_URL;
 
-const title = "Free ADC Practice Test 2026 - IC&RC Alcohol and Drug Counselor Questions";
+const title = `Free ADC Practice Test ${YEAR} - IC&RC Alcohol and Drug Counselor Questions`;
 const metaDescription =
   "Free-to-start IC&RC ADC practice test for the CADC, LADC and CAC credential: 200 original questions on the four ADC domains, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "adc practice test, ic&rc adc exam, cadc practice test, alcohol and drug counselor practice exam, ladc practice test, cac exam questions, icrc adc 2026, substance abuse counselor exam practice, addiction counselor exam",
+    `adc practice test, ic&rc adc exam, cadc practice test, alcohol and drug counselor practice exam, ladc practice test, cac exam questions, icrc adc ${YEAR}, substance abuse counselor exam practice, addiction counselor exam`,
   alternates: {
     canonical: `${siteUrl}/adc-alcohol-drug-counselor-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function AdcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ADC (IC&amp;RC) Practice Test 2026
+            Free ADC (IC&amp;RC) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/adc/dashboard"

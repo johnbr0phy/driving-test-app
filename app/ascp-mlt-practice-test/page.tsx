@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ascpmlt");
 
 const siteUrl = SITE_URL;
 
-const title = "MLT(ASCP) Practice Test 2026 - Free ASCP Medical Laboratory Technician Questions";
+const title = `MLT(ASCP) Practice Test ${YEAR} - Free ASCP Medical Laboratory Technician Questions`;
 const metaDescription =
   "Free-to-start MLT(ASCP) practice test: 200 original medical laboratory technician questions on the ASCP BOC content guideline, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "mlt ascp practice test, ascp mlt exam, mlt practice test, medical laboratory technician practice test, ascp boc mlt, mlt(ascp) 2026, mlt exam questions, medical lab technician certification",
+    `mlt ascp practice test, ascp mlt exam, mlt practice test, medical laboratory technician practice test, ascp boc mlt, mlt(ascp) ${YEAR}, mlt exam questions, medical lab technician certification`,
   alternates: {
     canonical: `${siteUrl}/ascp-mlt-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function AscpMltLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MLT(ASCP) Practice Test 2026
+            Free MLT(ASCP) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ascp-mlt/dashboard"

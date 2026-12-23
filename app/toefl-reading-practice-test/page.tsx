@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("toeflread");
 
 const siteUrl = SITE_URL;
 
-const title = "Free TOEFL Reading Practice Test 2026 - New TOEFL iBT Format";
+const title = `Free TOEFL Reading Practice Test ${YEAR} - New TOEFL iBT Format`;
 const metaDescription =
   "Free TOEFL iBT Reading practice in the 2026 format: Complete the Words, Read in Daily Life and Read an Academic Passage, two adaptive 50-question sections and 194 original questions.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "TOEFL reading practice test, TOEFL iBT reading, new TOEFL 2026, TOEFL mock test, complete the words practice, read in daily life, read an academic passage, TOEFL reading questions, free TOEFL practice, TOEFL 1 to 6 score",
+    `TOEFL reading practice test, TOEFL iBT reading, new TOEFL ${YEAR}, TOEFL mock test, complete the words practice, read in daily life, read an academic passage, TOEFL reading questions, free TOEFL practice, TOEFL 1 to 6 score`,
   alternates: {
     canonical: `${siteUrl}/toefl-reading-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function ToeflReadingLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free TOEFL Reading Practice Test 2026
+            Free TOEFL Reading Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/toefl-reading/dashboard"

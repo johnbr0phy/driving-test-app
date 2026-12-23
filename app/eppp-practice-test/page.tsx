@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("eppp");
 
 const siteUrl = SITE_URL;
 
-const title = "Free EPPP Practice Test 2026 - Psychology Licensing Exam Questions";
+const title = `Free EPPP Practice Test ${YEAR} - Psychology Licensing Exam Questions`;
 const metaDescription =
   "Free EPPP practice test: 200 original Part 1 questions across all eight ASPPB content areas, four 50-question mock exams and four training sets, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "eppp practice test, eppp practice questions, eppp part 1, eppp exam, psychology licensing exam, eppp mock exam, eppp 2026, asppb eppp, psychologist licensing exam practice, eppp study questions",
+    `eppp practice test, eppp practice questions, eppp part 1, eppp exam, psychology licensing exam, eppp mock exam, eppp ${YEAR}, asppb eppp, psychologist licensing exam practice, eppp study questions`,
   alternates: {
     canonical: `${siteUrl}/eppp-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function EpppLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free EPPP Practice Test 2026
+            Free EPPP Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/eppp/dashboard"

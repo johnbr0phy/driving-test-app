@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ibpsrrb");
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS RRB Office Assistant Prelims Mock Test 2026";
+const title = `Free IBPS RRB Office Assistant Prelims Mock Test ${YEAR}`;
 const metaDescription =
   "Free IBPS RRB Clerk (Office Assistant) Prelims mock tests: 200 original questions in Reasoning and Numerical Ability, timed 25 and 20 minutes like the real exam.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS RRB Clerk mock test, IBPS RRB Office Assistant mock test, IBPS RRB Clerk prelims mock test free, IBPS RRB Office Assistant prelims 2026, RRB Clerk practice test, CRP RRBs XV, gramin bank clerk mock test, IBPS RRB reasoning puzzles, IBPS RRB numerical ability, IBPS RRB sectional timing",
+    `IBPS RRB Clerk mock test, IBPS RRB Office Assistant mock test, IBPS RRB Clerk prelims mock test free, IBPS RRB Office Assistant prelims ${YEAR}, RRB Clerk practice test, CRP RRBs XV, gramin bank clerk mock test, IBPS RRB reasoning puzzles, IBPS RRB numerical ability, IBPS RRB sectional timing`,
   alternates: {
     canonical: `${siteUrl}/ibps-rrb-office-assistant-practice-test`,
   },

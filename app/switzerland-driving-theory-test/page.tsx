@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/chtheory";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("chtheory");
 
 const siteUrl = SITE_URL;
 
-const title = "Swiss Driving Theory Test in English 2026 - Free Practice Test";
+const title = `Swiss Driving Theory Test in English ${YEAR} - Free Practice Test`;
 const metaDescription =
   "Free Swiss basic theory test practice in English: 200 original questions on Swiss road rules and signs, four 50-question mock tests with 45 to pass, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "swiss driving theory test, switzerland theory test english, basistheorieprüfung english, swiss learner test, switzerland driving licence theory, theory test switzerland practice, swiss road rules test, strassenverkehrsamt theory test, examen théorique de base, driving theory test switzerland 2026",
+    `swiss driving theory test, switzerland theory test english, basistheorieprüfung english, swiss learner test, switzerland driving licence theory, theory test switzerland practice, swiss road rules test, strassenverkehrsamt theory test, examen théorique de base, driving theory test switzerland ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/switzerland-driving-theory-test`,
   },
@@ -121,7 +124,7 @@ export default function SwitzerlandDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Swiss Driving Theory Test Practice 2026
+            Free Swiss Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/switzerland-driving-theory/dashboard"

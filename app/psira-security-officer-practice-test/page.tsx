@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("zapsira");
 
 const siteUrl = SITE_URL;
 
-const title = "PSIRA Security Officer Practice Test 2026 - Free Grade E, D and C Questions";
+const title = `PSIRA Security Officer Practice Test ${YEAR} - Free Grade E, D and C Questions`;
 const metaDescription =
   "Free practice for the PSIRA Grade E, D and C security officer assessments in South Africa: 200 original questions on the PSIRA Act, arrest and use of force, access control, patrols, occurrence books, first response and OHS. Four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "psira exam, psira test questions, psira grade e questions and answers, psira grade d, psira grade c, security officer exam south africa, psira practice test, security guard test south africa, psira training questions, psira mock test 2026",
+    `psira exam, psira test questions, psira grade e questions and answers, psira grade d, psira grade c, security officer exam south africa, psira practice test, security guard test south africa, psira training questions, psira mock test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/psira-security-officer-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function PsiraSecurityLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PSIRA Security Officer Practice Test 2026
+            Free PSIRA Security Officer Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/psira-security/dashboard"

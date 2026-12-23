@@ -119,7 +119,7 @@ only the content: same sections, same classes, same order. Do not write a shorte
 (a batch of ten did in Nov 2026: left-aligned hero copy, no How It Works cards, plain sections).
 `tests/landing-template.test.cjs` fails a landing without the centred hero, `id="how-it-works"`,
 facts, sample questions, related tests and the final gradient CTA. Keep the structure: the `<h1>` reads "Free <Name> Practice
-Test <year>" and the metadata title says Free too (`tests/landing-free-to-start.test.cjs`), metadata (title with the
+Test {YEAR}" (`const YEAR = examYear("<id>")` from `lib/siteYear.ts`, never a typed year) and the metadata title says Free too (`tests/landing-free-to-start.test.cjs`), metadata (title with the
 year, description, keywords, canonical, OG image `/og/<id>`), `WebApplication` + `Organization`
 + `FAQPage` JSON-LD, `<ExamLandingHero>` with `shots` at
 `/landing/<id>-mobile.png` and `/landing/<id>-desktop.png` (it shows the dark twins and turns the

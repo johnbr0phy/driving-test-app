@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dp900");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Microsoft DP-900 Practice Test 2026";
+const title = `Free Microsoft DP-900 Practice Test ${YEAR}`;
 const metaDescription =
   "Free DP-900 practice tests: 200 original questions on data formats, SQL, Azure SQL, Blob storage, Cosmos DB, Microsoft Fabric, Databricks and Power BI, all explained.";
 const description =
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "DP-900 practice test, Microsoft DP-900 practice exam, free DP-900 questions, Azure Data Fundamentals practice test, DP-900 exam prep 2026, Azure Data Fundamentals practice questions, DP-900 exam questions",
+    `DP-900 practice test, Microsoft DP-900 practice exam, free DP-900 questions, Azure Data Fundamentals practice test, DP-900 exam prep ${YEAR}, Azure Data Fundamentals practice questions, DP-900 exam questions`,
   alternates: {
     languages: v2LandingAlternates("dp900"),
     canonical: `${siteUrl}/dp-900-practice-test`,
@@ -130,7 +133,7 @@ export default function Dp900LandingPage() {
         <LandingLanguageLink examId="dp900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Microsoft DP-900 Practice Test 2026
+            Free Microsoft DP-900 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cmaa");
 
 const siteUrl = SITE_URL;
 
-const title = "CMAA Practice Test 2026 - Free NHA Medical Administrative Assistant Questions";
+const title = `CMAA Practice Test ${YEAR} - Free NHA Medical Administrative Assistant Questions`;
 const metaDescription =
   "Free-to-start CMAA (NHA) practice test: 200 original questions on the NHA CMAA test plan, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cmaa practice test, cmaa exam, nha cmaa practice test, certified medical administrative assistant practice exam, medical administrative assistant exam questions, cmaa certification 2026, nha medical administrative assistant, medical office assistant practice test",
+    `cmaa practice test, cmaa exam, nha cmaa practice test, certified medical administrative assistant practice exam, medical administrative assistant exam questions, cmaa certification ${YEAR}, nha medical administrative assistant, medical office assistant practice test`,
   alternates: {
     canonical: `${siteUrl}/cmaa-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function CmaaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMAA (NHA) Practice Test 2026
+            Free CMAA (NHA) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cmaa/dashboard"

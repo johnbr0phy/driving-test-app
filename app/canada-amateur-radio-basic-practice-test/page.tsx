@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cahambasic");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Canadian Amateur Radio Basic Practice Test 2026 - Ham Radio Exam Questions";
+const title = `Free Canadian Amateur Radio Basic Practice Test ${YEAR} - Ham Radio Exam Questions`;
 const metaDescription =
   "Free-to-start practice for Canada's Amateur Radio Operator Certificate with Basic Qualification: 200 original questions on ISED's Basic syllabus, RBR-4 and the Radiocommunication Regulations, four 50-question tests, every answer explained.";
 const description =
@@ -126,7 +129,7 @@ export default function CahambasicLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Canadian Amateur Radio Basic Practice Test 2026
+            Free Canadian Amateur Radio Basic Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/canada-amateur-radio-basic/dashboard"

@@ -13,11 +13,14 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { formatPrice, premiumPriceFor } from "@/lib/pricing";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgpgi");
 
 const siteUrl = SITE_URL;
 const SG_PRICE = formatPrice(premiumPriceFor("SG"));
 
-const title = "Free Singapore PGI Practice Test 2026 - Personal General Insurance";
+const title = `Free Singapore PGI Practice Test ${YEAR} - Personal General Insurance`;
 const metaDescription = "Practice Singapore PGI with 200 original questions across seven personal insurance topics, four 50-question tests and explanations. Free to start.";
 const description = "Study Singapore Personal General Insurance with 200 original questions across SCI public outline areas. Four 50-question practice tests and four topic sets explain coverage, claims and exclusions using primary Singapore sources.";
 
@@ -122,7 +125,7 @@ export default function SingaporePgiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore PGI Practice Test 2026
+            Free Singapore PGI Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-pgi/dashboard"

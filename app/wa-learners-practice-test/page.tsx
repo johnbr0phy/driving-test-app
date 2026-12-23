@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/auwa";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("auwa");
 
 const siteUrl = SITE_URL;
 
-const title = "WA Learners Test Practice 2026 - Free Driving Theory Test";
+const title = `WA Learners Test Practice ${YEAR} - Free Driving Theory Test`;
 const metaDescription =
   "Free WA road rules theory test practice: 200 questions from Drive Safe on give way, roundabouts, P plates, demerits and BAC limits, every answer explained.";
 const description =
@@ -135,7 +138,7 @@ export default function WaLearnersLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free WA Learner&apos;s Practice Test 2026
+            Free WA Learner&apos;s Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/wa-learners/dashboard"

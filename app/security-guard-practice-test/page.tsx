@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("security");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Security Guard Practice Test 2026 - Guard Card";
+const title = `Free Security Guard Practice Test ${YEAR} - Guard Card`;
 const metaDescription =
   "Free security guard practice tests: 200 questions for the guard card exam on arrest powers, use of force, patrol, report writing and emergency response.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "security guard practice test, guard card practice test, security guard license test, unarmed security exam, security guard test questions, security officer exam prep 2026, free security guard practice test",
+    `security guard practice test, guard card practice test, security guard license test, unarmed security exam, security guard test questions, security officer exam prep ${YEAR}, free security guard practice test`,
   alternates: {
     canonical: `${siteUrl}/security-guard-practice-test`,
   },
@@ -135,7 +138,7 @@ export default function SecurityGuardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Security Guard Practice Test 2026
+            Free Security Guard Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/security-guard/dashboard"

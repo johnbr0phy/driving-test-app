@@ -10,11 +10,14 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aufirearmswa");
 
 const siteUrl = SITE_URL;
 const path = "/wa-firearm-safety-course-practice-test";
 
-const title = "Free WA Firearm Safety Training Practice Test 2026 - WA Gun Licence Questions";
+const title = `Free WA Firearm Safety Training Practice Test ${YEAR} - WA Gun Licence Questions`;
 const metaDescription =
   "Free-to-start WA firearm safety practice test: 200 original questions on the Firearms Act 2024 and Firearms Regulations 2024, licences, hunting permissions, storage levels and safe handling, five 40-question tests, every answer explained.";
 const description =
@@ -118,7 +121,7 @@ export default function WaFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free WA Firearm Safety Training Practice Test 2026
+            Free WA Firearm Safety Training Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/wa-firearms-licence/dashboard"

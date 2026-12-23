@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/fimoto";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fimoto");
 
 const siteUrl = SITE_URL;
 
-const title = "Finland Motorcycle Theory Test 2026 in English - Free A1, A2 and A Practice";
+const title = `Finland Motorcycle Theory Test ${YEAR} in English - Free A1, A2 and A Practice`;
 const metaDescription =
   "Free practice for the Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A, in English: 200 original questions, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "finland motorcycle theory test, finnish motorcycle theory test in english, teoriakoe a2, teoriakoe a1, moottoripyörä teoriakoe, a2 ajokortti theory test, motorcycle licence finland, ajovarma motorcycle theory test, traficom a1 a2 a, finland motorcycle test questions 2026",
+    `finland motorcycle theory test, finnish motorcycle theory test in english, teoriakoe a2, teoriakoe a1, moottoripyörä teoriakoe, a2 ajokortti theory test, motorcycle licence finland, ajovarma motorcycle theory test, traficom a1 a2 a, finland motorcycle test questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/finland-motorcycle-theory-test`,
   },
@@ -122,7 +125,7 @@ export default function FinlandMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Finland Motorcycle Theory Test Practice 2026
+            Free Finland Motorcycle Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/finland-motorcycle-theory/dashboard"

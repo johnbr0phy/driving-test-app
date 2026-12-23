@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phmidwife");
 
 const siteUrl = SITE_URL;
 
-const title = "Midwife Board Exam Reviewer 2026 - Free Practice Test (MLE)";
+const title = `Midwife Board Exam Reviewer ${YEAR} - Free Practice Test (MLE)`;
 const metaDescription =
   "Free midwife board exam reviewer: 200 original questions on the five subjects of the PRC Midwife Licensure Examination, four 50-question mock exams, every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "midwife board exam reviewer, midwifery board exam reviewer 2026, midwife licensure examination reviewer, mle reviewer, midwife board exam practice test, prc midwife exam questions, obstetrics reviewer, primary health care reviewer midwife, infant care and feeding reviewer",
+    `midwife board exam reviewer, midwifery board exam reviewer ${YEAR}, midwife licensure examination reviewer, mle reviewer, midwife board exam practice test, prc midwife exam questions, obstetrics reviewer, primary health care reviewer midwife, infant care and feeding reviewer`,
   alternates: {
     canonical: `${siteUrl}/midwife-board-exam-reviewer-practice-test`,
   },
@@ -135,7 +138,7 @@ export default function MidwifeBoardExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Midwife Board Exam Reviewer 2026
+            Free Midwife Board Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/midwife-board-exam/dashboard"

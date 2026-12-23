@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("neet");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NEET Mock Test 2026 - Physics, Chemistry, Biology";
+const title = `Free NEET Mock Test ${YEAR} - Physics, Chemistry, Biology`;
 const metaDescription =
   "Free NEET mock tests: 234 original Physics, Chemistry and Biology questions on the NCERT syllabus, with two timed mock tests at the real pace and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NEET mock test, NEET mock test free, NEET practice test, NEET 2026, NEET physics questions, NEET chemistry questions, NEET biology questions, NEET UG online test, NCERT NEET practice, NEET MCQ",
+    `NEET mock test, NEET mock test free, NEET practice test, NEET ${YEAR}, NEET physics questions, NEET chemistry questions, NEET biology questions, NEET UG online test, NCERT NEET practice, NEET MCQ`,
   alternates: {
     canonical: `${siteUrl}/neet-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function NeetLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NEET Mock Test 2026
+            Free NEET Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/neet/dashboard"

@@ -11,11 +11,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nziqn");
 
 const siteUrl = SITE_URL;
 const path = "/nz-iqn-theoretical-examination-practice-test";
 
-const title = "Free NZ IQN Theoretical Examination Practice Test 2026";
+const title = `Free NZ IQN Theoretical Examination Practice Test ${YEAR}`;
 const metaDescription =
   "Start for free: practice for the Nursing Council of New Zealand IQN theoretical exam, Part A medication safety calculations and Part B nursing knowledge on the 2025 standards, with rationales.";
 const description =
@@ -127,7 +130,7 @@ export default function NzIqnLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ IQN Theoretical Examination Practice Test 2026
+            Free NZ IQN Theoretical Examination Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-iqn-exam/dashboard"

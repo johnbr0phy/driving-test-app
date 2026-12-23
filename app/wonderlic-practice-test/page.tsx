@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("wonderlic");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Wonderlic Practice Test 2026 - 50 Questions in 12 Minutes";
+const title = `Free Wonderlic Practice Test ${YEAR} - 50 Questions in 12 Minutes`;
 const metaDescription =
   "Wonderlic practice tests, free to start: 200 original cognitive ability questions with explanations, timed 50-question, 12-minute tests and drills on math, vocabulary, series, logic and spatial reasoning.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Wonderlic practice test, free Wonderlic practice test 2026, Wonderlic test questions, Wonderlic personnel test practice, WonScore practice, cognitive ability test practice, pre-employment test practice, 12 minute 50 question test",
+    `Wonderlic practice test, free Wonderlic practice test ${YEAR}, Wonderlic test questions, Wonderlic personnel test practice, WonScore practice, cognitive ability test practice, pre-employment test practice, 12 minute 50 question test`,
   alternates: {
     canonical: `${siteUrl}/wonderlic-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function WonderlicLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Wonderlic Practice Test 2026
+            Free Wonderlic Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/wonderlic/dashboard"

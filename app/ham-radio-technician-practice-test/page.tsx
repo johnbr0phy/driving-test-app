@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ham");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Ham Radio Technician Practice Test 2026";
+const title = `Free Ham Radio Technician Practice Test ${YEAR}`;
 const metaDescription =
   "Free ham radio Technician practice exams from the official NCVEC 2026-2030 pool, with a plain-English explanation for every question. 35 questions, 26 to pass.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ham radio technician practice test, technician class exam practice, amateur radio license test, NCVEC technician question pool 2026, ham radio test questions, FCC element 2 practice exam",
+    `ham radio technician practice test, technician class exam practice, amateur radio license test, NCVEC technician question pool ${YEAR}, ham radio test questions, FCC element 2 practice exam`,
   alternates: {
     canonical: `${siteUrl}/ham-radio-technician-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function HamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ham Radio Technician Practice Test 2026
+            Free Ham Radio Technician Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ham-radio/dashboard"

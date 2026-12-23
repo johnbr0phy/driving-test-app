@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cosmetology");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Cosmetology Practice Test 2026 - State Board Theory Exam Prep";
+const title = `Free Cosmetology Practice Test ${YEAR} - State Board Theory Exam Prep`;
 const metaDescription =
   "Free cosmetology state board practice tests: 200 questions on infection control, anatomy, chemistry, haircutting, texture services, color, skin and nails. All explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cosmetology practice test, cosmetology state board practice test, NIC cosmetology theory exam practice, cosmetology written exam questions, beauty school state board test prep 2026, free cosmetology practice test",
+    `cosmetology practice test, cosmetology state board practice test, NIC cosmetology theory exam practice, cosmetology written exam questions, beauty school state board test prep ${YEAR}, free cosmetology practice test`,
   alternates: {
     canonical: `${siteUrl}/cosmetology-practice-test`,
   },
@@ -148,7 +151,7 @@ export default function CosmetologyLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Cosmetology Practice Test 2026
+            Free Cosmetology Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cosmetology/dashboard"

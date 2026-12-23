@@ -11,10 +11,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("iehcap");
 
 const siteUrl = SITE_URL;
 
-const title = "Free HCAP Practice Test 2026 - Irish Deer Hunter Competence Questions";
+const title = `Free HCAP Practice Test ${YEAR} - Irish Deer Hunter Competence Questions`;
 const metaDescription =
   "Free practice for the HCAP written test, the Deer Alliance deer hunter competence assessment accepted by NPWS: 200 original questions on Irish deer species, deer management, rifles, firearms safety, the Wildlife Acts and carcase handling. Four 50-question mock tests, every answer explained.";
 const description =
@@ -125,7 +128,7 @@ export default function HcapLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HCAP Practice Test 2026
+            Free HCAP Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/hcap/dashboard"

@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/aunsw";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aunsw");
 
 const siteUrl = SITE_URL;
 
-const title = "NSW DKT Practice Test 2026 - Free Knowledge Test";
+const title = `NSW DKT Practice Test ${YEAR} - Free Knowledge Test`;
 const metaDescription =
   "Free NSW DKT practice: 200 questions from the Road User Handbook on give way, speed limits, alcohol, demerits and L and P plate rules, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NSW DKT practice test, driver knowledge test NSW, DKT practice test 2026, NSW learner licence test, free DKT practice questions, Road User Handbook test, NSW L plates test, Service NSW DKT",
+    `NSW DKT practice test, driver knowledge test NSW, DKT practice test ${YEAR}, NSW learner licence test, free DKT practice questions, Road User Handbook test, NSW L plates test, Service NSW DKT`,
   alternates: {
     canonical: `${siteUrl}/nsw-dkt-practice-test`,
     languages: examLandingAlternates("aunsw"),
@@ -136,7 +139,7 @@ export default function NswDktLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NSW DKT Practice Test 2026
+            Free NSW DKT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nsw-dkt/dashboard"

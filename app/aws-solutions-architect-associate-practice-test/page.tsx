@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("awssaa");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AWS Solutions Architect Associate Practice Test 2026";
+const title = `Free AWS Solutions Architect Associate Practice Test ${YEAR}`;
 const metaDescription =
   "Free AWS Solutions Architect Associate SAA-C03 practice tests: 200 scenario questions on secure, resilient, high-performing and cost-optimized architectures, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS Solutions Architect Associate practice test, SAA-C03 practice exam, AWS SAA practice questions, AWS solutions architect exam prep 2026, free SAA-C03 practice test, AWS associate certification questions",
+    `AWS Solutions Architect Associate practice test, SAA-C03 practice exam, AWS SAA practice questions, AWS solutions architect exam prep ${YEAR}, free SAA-C03 practice test, AWS associate certification questions`,
   alternates: {
     languages: v2LandingAlternates("awssaa"),
     canonical: `${siteUrl}/aws-solutions-architect-associate-practice-test`,
@@ -126,7 +129,7 @@ export default function AwsSaaLandingPage() {
         <LandingLanguageLink examId="awssaa" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Solutions Architect Associate Practice Test 2026
+            Free AWS Solutions Architect Associate Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

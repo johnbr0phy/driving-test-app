@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cca");
 
 const siteUrl = SITE_URL;
 
-const title = "CCA Practice Test 2026 - Free AHIMA Certified Coding Associate Questions";
+const title = `CCA Practice Test ${YEAR} - Free AHIMA Certified Coding Associate Questions`;
 const metaDescription =
   "Free CCA practice test: 200 original questions on the AHIMA Certified Coding Associate exam outline, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cca practice test, cca exam practice, ahima cca practice test, certified coding associate practice test, cca exam questions, cca mock exam, ahima cca exam 2026, entry level medical coding exam, cca coding exam",
+    `cca practice test, cca exam practice, ahima cca practice test, certified coding associate practice test, cca exam questions, cca mock exam, ahima cca exam ${YEAR}, entry level medical coding exam, cca coding exam`,
   alternates: {
     canonical: `${siteUrl}/cca-practice-test`,
   },
@@ -136,7 +139,7 @@ export default function CcaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCA Practice Test 2026
+            Free CCA Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cca/dashboard"

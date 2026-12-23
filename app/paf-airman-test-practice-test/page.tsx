@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/pkpaf";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pkpaf");
 
 const siteUrl = SITE_URL;
 
-const title = "PAF Airman Test Practice 2026 - Free Pakistan Air Force Recruitment Questions";
+const title = `PAF Airman Test Practice ${YEAR} - Free Pakistan Air Force Recruitment Questions`;
 const metaDescription =
   "Free PAF airman test practice: 200 original questions in English, maths, physics, electricity, verbal and non-verbal intelligence, aviation and the Air Force, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "paf airman test, paf initial test, join paf airman, paf aero apprentice test, paf airman intelligence test, paf academic test mcqs, paf selection and recruitment centre test, pakistan air force airman test preparation, paf airman test 2026",
+    `paf airman test, paf initial test, join paf airman, paf aero apprentice test, paf airman intelligence test, paf academic test mcqs, paf selection and recruitment centre test, pakistan air force airman test preparation, paf airman test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/paf-airman-test-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function PafAirmanTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PAF Airman Test Practice 2026
+            Free PAF Airman Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/paf-airman-test/dashboard"

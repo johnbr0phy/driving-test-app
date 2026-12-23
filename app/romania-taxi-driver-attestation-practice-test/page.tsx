@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/rotaxi";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rotaxi");
 
 const siteUrl = SITE_URL;
 
-const title = "Romania Taxi Driver Attestation Test 2026 in English - Free ARR Practice";
+const title = `Romania Taxi Driver Attestation Test ${YEAR} in English - Free ARR Practice`;
 const metaDescription =
   "Free practice in English for the ARR taxi and ride-hailing driver attestation test in Romania: 200 original questions on Law 38/2003, eight 20-question mock tests, 14 to pass.";
 const description =
@@ -121,7 +124,7 @@ export default function RomaniaTaxiAttestationLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Romania Taxi Driver Attestation Practice 2026
+            Free Romania Taxi Driver Attestation Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/romania-taxi-attestation/dashboard"

@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sfadmin");
 
 const siteUrl = SITE_URL;
 
-const title = "Salesforce Admin Practice Test 2026 - Free Platform Administrator Questions";
+const title = `Salesforce Admin Practice Test ${YEAR} - Free Platform Administrator Questions`;
 const metaDescription =
   "Free Salesforce Certified Platform Administrator practice: 200 original questions on the 2026 exam guide, Agentforce included, three 60-question tests with the 68% pass line, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "salesforce admin practice test, salesforce platform administrator exam, salesforce certified administrator practice questions, adm 201 practice test, salesforce admin certification 2026, salesforce admin exam agentforce",
+    `salesforce admin practice test, salesforce platform administrator exam, salesforce certified administrator practice questions, adm 201 practice test, salesforce admin certification ${YEAR}, salesforce admin exam agentforce`,
   alternates: {
     canonical: `${siteUrl}/salesforce-administrator-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function SalesforceAdminLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Salesforce Admin Practice Test 2026
+            Free Salesforce Admin Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/salesforce-admin/dashboard"

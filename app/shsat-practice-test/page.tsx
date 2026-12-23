@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("shsat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SHSAT Practice Test 2026 - NYC Specialized High Schools ELA and Math";
+const title = `Free SHSAT Practice Test ${YEAR} - NYC Specialized High Schools ELA and Math`;
 const metaDescription =
   "Free SHSAT practice for the NYC Specialized High Schools Admissions Test: two full tests of 50 ELA and 50 Math questions in 3 hours, Revising/Editing, reading passages and no-calculator math.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SHSAT practice test, free SHSAT practice test, SHSAT 2026, SHSAT practice questions, SHSAT math practice, SHSAT ELA practice, SHSAT revising editing, Specialized High Schools Admissions Test, Stuyvesant test, Bronx Science test, Brooklyn Tech test, NYC specialized high school test prep",
+    `SHSAT practice test, free SHSAT practice test, SHSAT ${YEAR}, SHSAT practice questions, SHSAT math practice, SHSAT ELA practice, SHSAT revising editing, Specialized High Schools Admissions Test, Stuyvesant test, Bronx Science test, Brooklyn Tech test, NYC specialized high school test prep`,
   alternates: {
     canonical: `${siteUrl}/shsat-practice-test`,
   },

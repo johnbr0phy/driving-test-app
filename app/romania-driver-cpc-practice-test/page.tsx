@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/rocpi";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rocpi");
 
 const siteUrl = SITE_URL;
 
-const title = "Romania Driver CPC (CPI) Practice Test 2026 in English - Free ARR Questions";
+const title = `Romania Driver CPC (CPI) Practice Test ${YEAR} in English - Free ARR Questions`;
 const metaDescription =
   "Free English practice for the ARR CPI theory exam for truck and bus drivers in Romania: 200 original questions on drivers' hours, tachographs, loads and passengers, four 50-question mock tests, 70% to pass.";
 const description =
@@ -122,7 +125,7 @@ export default function RomaniaDriverCpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Romania Driver CPC (CPI) Practice Test 2026
+            Free Romania Driver CPC (CPI) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/romania-driver-cpc/dashboard"

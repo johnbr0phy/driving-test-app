@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("mhtcet");
 
 const siteUrl = SITE_URL;
 
-const title = "Free MHT-CET Mock Test 2027 - PCM Practice";
+const title = `Free MHT-CET Mock Test ${YEAR} - PCM Practice`;
 const metaDescription =
   "Free MHT-CET PCM mock tests: 214 original Physics, Chemistry and Mathematics questions on the Maharashtra Std XI and XII syllabus, with two timed mock tests at the real pace and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "MHT-CET mock test, MHT CET mock test free, MHT CET practice test, MHT CET 2027, MHT CET PCM mock test, MHT CET physics questions, MHT CET chemistry questions, MHT CET maths mock test, Maharashtra CET engineering, MHT CET online test",
+    `MHT-CET mock test, MHT CET mock test free, MHT CET practice test, MHT CET ${YEAR}, MHT CET PCM mock test, MHT CET physics questions, MHT CET chemistry questions, MHT CET maths mock test, Maharashtra CET engineering, MHT CET online test`,
   alternates: {
     canonical: `${siteUrl}/mht-cet-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function MhtCetLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MHT-CET Mock Test 2027
+            Free MHT-CET Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/mht-cet/dashboard"

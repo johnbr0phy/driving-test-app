@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("crcst");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CRCST Practice Test 2026 - 50 Questions";
+const title = `Free CRCST Practice Test ${YEAR} - 50 Questions`;
 const metaDescription =
   "Try a free 50-question CRCST practice test for the HSPA sterile processing exam. Get answer explanations and three free training sets. Premium adds three more tests.";
 
@@ -119,7 +122,7 @@ export default function CRCSTLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CRCST Practice Test 2026
+            Free CRCST Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/crcst/dashboard"

@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/iedtt";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("iedtt");
 
 const siteUrl = SITE_URL;
 
-const title = "Driver Theory Test Ireland 2026 - Free Mock Theory Test Practice";
+const title = `Driver Theory Test Ireland ${YEAR} - Free Mock Theory Test Practice`;
 const metaDescription =
   "Free Irish Driver Theory Test practice: 200 original questions from the RSA Rules of the Road, five 40-question tests with the real 35 to pass, all explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Driver Theory Test Ireland, Irish theory test, DTT practice test, RSA theory test, theory test Ireland 2026, Rules of the Road test, learner permit test Ireland, free theory test questions Ireland",
+    `Driver Theory Test Ireland, Irish theory test, DTT practice test, RSA theory test, theory test Ireland ${YEAR}, Rules of the Road test, learner permit test Ireland, free theory test questions Ireland`,
   alternates: {
     canonical: `${siteUrl}/ireland-driver-theory-test`,
   },
@@ -135,7 +138,7 @@ export default function IrelandDriverTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ireland Driver Theory Test Practice 2026
+            Free Ireland Driver Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ireland-driver-theory/dashboard"

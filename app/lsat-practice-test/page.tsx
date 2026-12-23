@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("lsat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free LSAT Practice Test 2026 - Logical Reasoning & Reading";
+const title = `Free LSAT Practice Test ${YEAR} - Logical Reasoning & Reading`;
 const metaDescription =
   "LSAT practice tests, free to start: 203 original Logical Reasoning and Reading Comprehension questions with explanations, timed 35-minute sections and a 120 to 180 score estimate.";
 const description =
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "LSAT practice test, free LSAT practice test 2026, LSAT logical reasoning practice, LSAT reading comprehension practice, LSAT practice questions, law school admission test practice, LSAT comparative reading",
+    `LSAT practice test, free LSAT practice test ${YEAR}, LSAT logical reasoning practice, LSAT reading comprehension practice, LSAT practice questions, law school admission test practice, LSAT comparative reading`,
   alternates: {
     languages: v2LandingAlternates("lsat"),
     canonical: `${siteUrl}/lsat-practice-test`,
@@ -129,7 +132,7 @@ export default function LsatLandingPage() {
         <LandingLanguageLink examId="lsat" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LSAT Practice Test 2026
+            Free LSAT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

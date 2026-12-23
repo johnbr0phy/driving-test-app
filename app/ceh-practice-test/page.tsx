@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ceh");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CEH Practice Test 2026 (Certified Ethical Hacker v13)";
+const title = `Free CEH Practice Test ${YEAR} (Certified Ethical Hacker v13)`;
 const metaDescription =
   "Free CEH v13 practice tests: 200 original questions on footprinting, scanning, system, network, web, wireless, mobile, cloud and crypto attacks, all explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CEH practice test, Certified Ethical Hacker practice exam, CEH v13 practice test, free CEH questions, 312-50 practice test, CEH exam prep 2026, EC-Council CEH sample questions, ethical hacking practice exam",
+    `CEH practice test, Certified Ethical Hacker practice exam, CEH v13 practice test, free CEH questions, 312-50 practice test, CEH exam prep ${YEAR}, EC-Council CEH sample questions, ethical hacking practice exam`,
   alternates: {
     canonical: `${siteUrl}/ceh-practice-test`,
   },
@@ -131,7 +134,7 @@ export default function CehLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CEH Practice Test 2026
+            Free CEH Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ceh/dashboard"

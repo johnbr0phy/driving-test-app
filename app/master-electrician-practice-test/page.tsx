@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("masterelec");
 
 const siteUrl = SITE_URL;
 
-const title = "Master Electrician Practice Test 2026 - Free, 2023 NEC";
+const title = `Master Electrician Practice Test ${YEAR} - Free, 2023 NEC`;
 const metaDescription =
   "Free master electrician practice test: 200 original 2023 NEC questions on load calculations, services, transformers, motors, wiring methods and special occupancies, with every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "master electrician practice test, master electrician exam, master electrician license test, icc master electrician exam, 2023 nec practice test, electrical load calculation practice, master electrician test questions, electrical exam prep 2026",
+    `master electrician practice test, master electrician exam, master electrician license test, icc master electrician exam, 2023 nec practice test, electrical load calculation practice, master electrician test questions, electrical exam prep ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/master-electrician-practice-test`,
   },
@@ -138,7 +141,7 @@ export default function MasterElectricianLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Master Electrician Practice Test 2026
+            Free Master Electrician Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/master-electrician/dashboard"

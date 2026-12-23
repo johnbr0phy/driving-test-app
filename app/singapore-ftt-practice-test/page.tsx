@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/sgftt";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgftt");
 
 const siteUrl = SITE_URL;
 
-const title = "Singapore FTT Mock Test 2026 - Free Final Theory Test Practice";
+const title = `Singapore FTT Mock Test ${YEAR} - Free Final Theory Test Practice`;
 const metaDescription =
   "Free Singapore Final Theory Test practice: 200 original questions from the 2026 Final Theory of Driving handbook, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "singapore ftt practice test, final theory test singapore, ftt questions 2026, ftt mock test, final theory of driving handbook, class 3 theory test, class 3a ftt, bbdc ftt, ssdc ftt, cdc ftt, ftt singapore free",
+    `singapore ftt practice test, final theory test singapore, ftt questions ${YEAR}, ftt mock test, final theory of driving handbook, class 3 theory test, class 3a ftt, bbdc ftt, ssdc ftt, cdc ftt, ftt singapore free`,
   alternates: {
     canonical: `${siteUrl}/singapore-ftt-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function SingaporeFttLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore FTT Practice Test 2026
+            Free Singapore FTT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-ftt/dashboard"

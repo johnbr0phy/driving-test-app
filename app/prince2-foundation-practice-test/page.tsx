@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("prince2");
 
 const siteUrl = SITE_URL;
 
-const title = "Free PRINCE2 7 Foundation Practice Test 2026 - 60 Questions";
+const title = `Free PRINCE2 7 Foundation Practice Test ${YEAR} - 60 Questions`;
 const metaDescription =
   "Free PRINCE2 7 Foundation practice exam: 200 original questions on the PRINCE2 7 Foundation syllabus, with two full 60-question mock exams in 60 minutes and an explanation on every answer.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PRINCE2 Foundation practice test, PRINCE2 7 Foundation practice exam, PRINCE2 mock exam, free PRINCE2 questions, PRINCE2 exam prep, PRINCE2 Foundation 2026, PRINCE2 principles questions, PRINCE2 practices, PeopleCert PRINCE2 exam",
+    `PRINCE2 Foundation practice test, PRINCE2 7 Foundation practice exam, PRINCE2 mock exam, free PRINCE2 questions, PRINCE2 exam prep, PRINCE2 Foundation ${YEAR}, PRINCE2 principles questions, PRINCE2 practices, PeopleCert PRINCE2 exam`,
   alternates: {
     languages: v2LandingAlternates("prince2"),
     canonical: `${siteUrl}/prince2-foundation-practice-test`,
@@ -126,7 +129,7 @@ export default function Prince2LandingPage() {
         <LandingLanguageLink examId="prince2" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PRINCE2 7 Foundation Practice Test 2026
+            Free PRINCE2 7 Foundation Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

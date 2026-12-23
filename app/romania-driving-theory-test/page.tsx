@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/rodrpciv";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rodrpciv");
 
 const siteUrl = SITE_URL;
 
-const title = "Romania Driving Theory Test 2026 in English - Free DRPCIV Practice";
+const title = `Romania Driving Theory Test ${YEAR} in English - Free DRPCIV Practice`;
 const metaDescription =
   "Free practice for the Romanian category B theory exam in English: 200 original questions on the Codul rutier, seven 26-question mock tests, 22 to pass, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "romania driving theory test, drpciv test english, chestionare drpciv in english, romanian driving licence theory exam, category b theory test romania, permis auto romania english, dgpci theory exam, codul rutier english, romania driving test questions 2026, foreigner driving licence romania",
+    `romania driving theory test, drpciv test english, chestionare drpciv in english, romanian driving licence theory exam, category b theory test romania, permis auto romania english, dgpci theory exam, codul rutier english, romania driving test questions ${YEAR}, foreigner driving licence romania`,
   alternates: {
     canonical: `${siteUrl}/romania-driving-theory-test`,
     languages: examLandingAlternates("rodrpciv"),
@@ -123,7 +126,7 @@ export default function RomaniaDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Romania Driving Theory Test Practice 2026
+            Free Romania Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/romania-driving-theory/dashboard"

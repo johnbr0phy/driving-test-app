@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import "@/lib/banks/ngpolice";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ngpolice");
 
 const siteUrl = SITE_URL;
 
-const title = "Nigeria Police Recruitment Test 2026 - Free CBT Practice";
+const title = `Nigeria Police Recruitment Test ${YEAR} - Free CBT Practice`;
 const metaDescription =
   "Free Nigeria Police constable recruitment aptitude test practice: 200 original questions on English, mathematics, reasoning, the 1999 Constitution and policing, four 50-question mock CBTs and every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nigeria police recruitment test, police cbt practice, police aptitude test questions, npf recruitment past questions, police constable exam nigeria, psc police recruitment, npfapplication psc gov ng, police recruitment english and maths, police recruitment 2026",
+    `nigeria police recruitment test, police cbt practice, police aptitude test questions, npf recruitment past questions, police constable exam nigeria, psc police recruitment, npfapplication psc gov ng, police recruitment english and maths, police recruitment ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/nigeria-police-recruitment-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function NigeriaPoliceRecruitmentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nigeria Police Recruitment Test Practice 2026
+            Free Nigeria Police Recruitment Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nigeria-police-recruitment/dashboard"

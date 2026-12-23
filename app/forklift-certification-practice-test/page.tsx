@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("forklift");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Forklift Certification Practice Test 2026 - OSHA";
+const title = `Free Forklift Certification Practice Test ${YEAR} - OSHA`;
 const metaDescription =
   "Free forklift certification practice tests: 200 questions on OSHA 1910.178, from the stability triangle and inspections to pedestrians, ramps and docks.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "forklift certification practice test, forklift test questions and answers, OSHA forklift test, forklift operator written test, forklift license practice test, powered industrial truck test, free forklift practice test 2026",
+    `forklift certification practice test, forklift test questions and answers, OSHA forklift test, forklift operator written test, forklift license practice test, powered industrial truck test, free forklift practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/forklift-certification-practice-test`,
     languages: examLandingAlternates("forklift"),
@@ -135,7 +138,7 @@ export default function ForkliftLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Forklift Certification Practice Test 2026
+            Free Forklift Certification Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/forklift/dashboard"

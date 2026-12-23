@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/auqld";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("auqld");
 
 const siteUrl = SITE_URL;
 
-const title = "QLD Learner Licence Practice Test 2026 - Free";
+const title = `QLD Learner Licence Practice Test ${YEAR} - Free`;
 const metaDescription =
   "Free Queensland learner licence practice: 200 questions on giving way, road rules, signs and licence conditions for the written test and PrepL, all explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "QLD learner licence practice test, Queensland road rules test, QLD learners test, PrepL practice test, Queensland learner licence test 2026, free QLD road rules quiz, Your Keys to Driving in Queensland practice questions",
+    `QLD learner licence practice test, Queensland road rules test, QLD learners test, PrepL practice test, Queensland learner licence test ${YEAR}, free QLD road rules quiz, Your Keys to Driving in Queensland practice questions`,
   alternates: {
     canonical: `${siteUrl}/qld-learner-licence-practice-test`,
   },
@@ -132,7 +135,7 @@ export default function QldLearnerLicenceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free QLD Learner Licence Practice Test 2026
+            Free QLD Learner Licence Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/qld-learner-licence/dashboard"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("caguard");
 
 const siteUrl = SITE_URL;
 
-const title = "Ontario Security Guard Practice Test 2026 - Free Licence Test";
+const title = `Ontario Security Guard Practice Test ${YEAR} - Free Licence Test`;
 const metaDescription =
   "Free Ontario security guard practice test: 200 questions on the PSISA, arrest and trespass powers, use of force, reports and emergencies, all explained.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Ontario security guard practice test, Ontario security guard test, security guard licence test Ontario, PSISA practice test, Ontario security guard exam 2026, security guard test questions Ontario, Serco security guard test, 40 hour security guard course",
+    `Ontario security guard practice test, Ontario security guard test, security guard licence test Ontario, PSISA practice test, Ontario security guard exam ${YEAR}, security guard test questions Ontario, Serco security guard test, 40 hour security guard course`,
   alternates: {
     canonical: `${siteUrl}/ontario-security-guard-practice-test`,
   },
@@ -127,7 +130,7 @@ export default function OntarioSecurityGuardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ontario Security Guard Practice Test 2026
+            Free Ontario Security Guard Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ontario-security-guard/dashboard"

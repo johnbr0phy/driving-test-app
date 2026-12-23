@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rajpolice");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Rajasthan Police Constable Mock Test 2026 - Practice Test";
+const title = `Free Rajasthan Police Constable Mock Test ${YEAR} - Practice Test`;
 const metaDescription =
   "Free Rajasthan Police Constable mock tests: 232 original questions on reasoning, basic computer, general knowledge, laws on women and children, and Rajasthan GK, with two 100-question tests at the real pace.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Rajasthan Police Constable mock test, Rajasthan Police mock test, Rajasthan Police Constable practice test free, Rajasthan Police Constable 2026, Rajasthan Police constable exam questions, Rajasthan GK questions, Rajasthan Police reasoning and computer practice",
+    `Rajasthan Police Constable mock test, Rajasthan Police mock test, Rajasthan Police Constable practice test free, Rajasthan Police Constable ${YEAR}, Rajasthan Police constable exam questions, Rajasthan GK questions, Rajasthan Police reasoning and computer practice`,
   alternates: {
     canonical: `${siteUrl}/rajasthan-police-constable-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function RajPoliceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Rajasthan Police Constable Mock Test 2026
+            Free Rajasthan Police Constable Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rajasthan-police-constable/dashboard"

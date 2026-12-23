@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ukplumb");
 
 const siteUrl = SITE_URL;
 
-const title = "Plumbing Theory Practice Test 2026 - Free Level 2 & 3 Mock Exams";
+const title = `Plumbing Theory Practice Test ${YEAR} - Free Level 2 & 3 Mock Exams`;
 const metaDescription =
   "Free UK plumbing theory practice for City & Guilds 6035 and the ST0303 apprenticeship: 200 original questions on water, heating, drainage and safety.";
 const description =
@@ -119,7 +122,7 @@ export default function UkplumbLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Plumbing Theory Practice Test 2026
+            Free Plumbing Theory Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/plumbing-theory/dashboard"

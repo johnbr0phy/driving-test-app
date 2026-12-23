@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jelec");
 
 const siteUrl = SITE_URL;
 
-const title = "Journeyman Electrician Practice Test 2026 - Free, 2023 NEC";
+const title = `Journeyman Electrician Practice Test ${YEAR} - Free, 2023 NEC`;
 const metaDescription =
   "Free journeyman electrician practice test: 200 original 2023 NEC questions on grounding, wiring methods, load calculations, motors and theory, with every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "journeyman electrician practice test, journeyman electrician exam, journeyman electrical exam practice, 2023 nec practice test, nec code exam questions, electrician license test, journeyman electrician test questions, electrical exam prep 2026",
+    `journeyman electrician practice test, journeyman electrician exam, journeyman electrical exam practice, 2023 nec practice test, nec code exam questions, electrician license test, journeyman electrician test questions, electrical exam prep ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/journeyman-electrician-practice-test`,
   },
@@ -139,7 +142,7 @@ export default function JourneymanElectricianLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Journeyman Electrician Practice Test 2026
+            Free Journeyman Electrician Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/journeyman-electrician/dashboard"

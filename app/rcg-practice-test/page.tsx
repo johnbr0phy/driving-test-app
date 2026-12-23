@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aurcg");
 
 const siteUrl = SITE_URL;
 
-const title = "RCG Practice Test 2026 - Free RSG and SITHGAM022 Questions";
+const title = `RCG Practice Test ${YEAR} - Free RSG and SITHGAM022 Questions`;
 const metaDescription =
   "Free RCG and RSG practice test for SITHGAM022 Provide responsible gambling services: 200 original questions on gambling harm, odds, self-exclusion and support, every answer explained.";
 const description =
@@ -137,7 +140,7 @@ export default function RcgPracticeTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RCG Practice Test 2026
+            Free RCG Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rcg/dashboard"

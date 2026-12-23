@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("faacax");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Commercial Pilot Practice Test 2026 - FAA Written Exam (CAX)";
+const title = `Free Commercial Pilot Practice Test ${YEAR} - FAA Written Exam (CAX)`;
 const metaDescription =
   "Free FAA commercial pilot written test practice: 210 original three-choice questions on commercial regulations, weather, aerodynamics, complex airplane systems, performance and commercial maneuvers, with explanations.";
 const description =

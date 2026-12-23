@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rpt");
 
 const siteUrl = SITE_URL;
 
-const title = "RPT Practice Test 2026 - Free AMT Registered Phlebotomy Technician Questions";
+const title = `RPT Practice Test ${YEAR} - Free AMT Registered Phlebotomy Technician Questions`;
 const metaDescription =
   "Free-to-start RPT (AMT) practice test: 200 original phlebotomy questions on the AMT RPT exam specifications, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rpt practice test, rpt exam, amt rpt practice test, registered phlebotomy technician practice exam, amt phlebotomy exam questions, rpt certification 2026, american medical technologists phlebotomy, phlebotomy certification practice test",
+    `rpt practice test, rpt exam, amt rpt practice test, registered phlebotomy technician practice exam, amt phlebotomy exam questions, rpt certification ${YEAR}, american medical technologists phlebotomy, phlebotomy certification practice test`,
   alternates: {
     canonical: `${siteUrl}/rpt-practice-test`,
   },
@@ -126,7 +129,7 @@ export default function RptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RPT (AMT) Practice Test 2026
+            Free RPT (AMT) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rpt/dashboard"

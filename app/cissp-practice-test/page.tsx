@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cissp");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CISSP Practice Test 2026";
+const title = `Free CISSP Practice Test ${YEAR}`;
 const metaDescription =
   "Free CISSP practice tests: 224 original manager-level questions across all eight ISC2 domains, two 100-question mocks with no going back, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CISSP practice test, CISSP practice exam, CISSP practice questions, free CISSP test 2026, ISC2 CISSP exam prep, CISSP CAT practice, CISSP domains quiz",
+    `CISSP practice test, CISSP practice exam, CISSP practice questions, free CISSP test ${YEAR}, ISC2 CISSP exam prep, CISSP CAT practice, CISSP domains quiz`,
   alternates: {
     languages: v2LandingAlternates("cissp"),
     canonical: `${siteUrl}/cissp-practice-test`,
@@ -130,7 +133,7 @@ export default function CisspLandingPage() {
         <LandingLanguageLink examId="cissp" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CISSP Practice Test 2026
+            Free CISSP Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

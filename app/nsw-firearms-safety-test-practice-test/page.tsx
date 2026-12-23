@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aufirearmsnsw");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSW Firearms Safety Test Practice 2026 - NSW Gun Licence Questions";
+const title = `Free NSW Firearms Safety Test Practice ${YEAR} - NSW Gun Licence Questions`;
 const metaDescription =
   "Free-to-start NSW firearms safety practice test: 200 original questions on the Firearms Act 1996, licence categories, permits, storage and safe handling, four 50-question tests, every answer explained.";
 const description =
@@ -125,7 +128,7 @@ export default function NswFirearmsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NSW Firearms Safety Practice Test 2026
+            Free NSW Firearms Safety Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nsw-firearms-licence/dashboard"

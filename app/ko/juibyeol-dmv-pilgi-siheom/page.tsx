@@ -5,11 +5,14 @@ import { ChevronRight, Info } from "lucide-react";
 import { getStateByCode } from "@/data/states";
 import { KO_STATE_CODES } from "@/data/koStates";
 import { SITE_URL } from "@/lib/siteUrl";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dmv");
 
 const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "주별 DMV 필기시험 연습문제 2026 - 무료 | Tigertest" },
+  title: { absolute: `주별 DMV 필기시험 연습문제 ${YEAR} - 무료 | Tigertest` },
   description:
     "미국 주별 무료 DMV 운전면허 필기시험 연습문제. 각 주의 공식 운전자 교본을 바탕으로 주당 200문제를 제공합니다. 한 번에 합격하세요.",
   alternates: {
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "주별 DMV 필기시험 연습문제 2026 | Tigertest",
+    title: `주별 DMV 필기시험 연습문제 ${YEAR} | Tigertest`,
     description:
       "무료 DMV 운전면허 필기시험 연습문제. 주당 200문제, 풀 때마다 즉시 해설을 확인하세요.",
     type: "website",

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ccma");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CCMA Practice Test 2026 - NHA Medical Assistant";
+const title = `Free CCMA Practice Test ${YEAR} - NHA Medical Assistant`;
 const metaDescription =
   "Free CCMA practice tests: 200 questions on the NHA test plan, from vitals and patient care to phlebotomy, EKG, infection control and medical law.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CCMA practice test, NHA CCMA practice exam, clinical medical assistant exam questions, medical assistant certification practice test, CCMA exam prep 2026, free CCMA practice questions, medical assistant test",
+    `CCMA practice test, NHA CCMA practice exam, clinical medical assistant exam questions, medical assistant certification practice test, CCMA exam prep ${YEAR}, free CCMA practice questions, medical assistant test`,
   alternates: {
     canonical: `${siteUrl}/ccma-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function CcmaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCMA Practice Test 2026
+            Free CCMA Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ccma/dashboard"

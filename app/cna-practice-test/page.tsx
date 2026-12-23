@@ -12,10 +12,13 @@ import { ExamPriceFaq, priceFaqJsonLd } from "@/components/exam/ExamPriceFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cna");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CNA Practice Test 2026 - Nurse Aide Exam Prep";
+const title = `Free CNA Practice Test ${YEAR} - Nurse Aide Exam Prep`;
 const metaDescription =
   "Free CNA practice tests: 200 questions on the NNAAP written exam outline, from daily living and basic nursing skills to client rights. Every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CNA practice test, nurse aide practice test, CNA written exam questions, NNAAP practice test, certified nursing assistant exam prep, CNA test 2026, free CNA practice questions",
+    `CNA practice test, nurse aide practice test, CNA written exam questions, NNAAP practice test, certified nursing assistant exam prep, CNA test ${YEAR}, free CNA practice questions`,
   alternates: {
     canonical: `${siteUrl}/cna-practice-test`,
     languages: examLandingAlternates("cna"),
@@ -126,7 +129,7 @@ export default function CnaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CNA Practice Test 2026
+            Free CNA Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cna/dashboard"

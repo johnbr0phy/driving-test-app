@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/dkteori";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dkteori");
 
 const siteUrl = SITE_URL;
 
-const title = "Denmark Driving Theory Test 2026 in English - Free Practice";
+const title = `Denmark Driving Theory Test ${YEAR} in English - Free Practice`;
 const metaDescription =
   "Free Danish theory test (teoriprøve) practice in English: 200 original questions on Danish road rules, eight 25-question mock tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "denmark driving theory test, danish theory test in english, teoriprøve english, teoriprøve practice, danish driving licence theory test, kørekort theory test english, færdselsstyrelsen theory test, category b theory test denmark, danish road rules quiz, teoriprøve 2026",
+    `denmark driving theory test, danish theory test in english, teoriprøve english, teoriprøve practice, danish driving licence theory test, kørekort theory test english, færdselsstyrelsen theory test, category b theory test denmark, danish road rules quiz, teoriprøve ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/denmark-driving-theory-test`,
     languages: examLandingAlternates("dkteori"),
@@ -122,7 +125,7 @@ export default function DenmarkDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Denmark Driving Theory Test Practice 2026
+            Free Denmark Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/denmark-driving-theory/dashboard"

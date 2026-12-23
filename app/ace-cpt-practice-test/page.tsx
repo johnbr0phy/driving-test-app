@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("acecpt");
 
 const siteUrl = SITE_URL;
 
-const title = "ACE CPT Practice Test 2026 - Free Questions with Explanations";
+const title = `ACE CPT Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
   "Free ACE Personal Trainer practice: 200 original questions on ACE's exam content outline, four 50-question mock tests weighted like the real exam, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ace cpt practice test, ace personal trainer practice test, ace personal trainer exam questions, american council on exercise exam, ace cpt exam, ace ift model questions, ace personal trainer 2026",
+    `ace cpt practice test, ace personal trainer practice test, ace personal trainer exam questions, american council on exercise exam, ace cpt exam, ace ift model questions, ace personal trainer ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/ace-cpt-practice-test`,
   },
@@ -117,7 +120,7 @@ export default function AceCptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ACE CPT Practice Test 2026
+            Free ACE CPT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ace-cpt/dashboard"

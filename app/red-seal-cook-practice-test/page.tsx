@@ -12,11 +12,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("carscook");
 
 const siteUrl = SITE_URL;
 const path = "/red-seal-cook-practice-test";
 
-const title = "Free Red Seal Cook Practice Test 2026 - 415A Exam Prep";
+const title = `Free Red Seal Cook Practice Test ${YEAR} - 415A Exam Prep`;
 const metaDescription =
   "Free Red Seal Cook practice: 200 original questions on food safety, stocks, sauces, produce, meats, fish, pastry and more, weighted like the real exam. 70% to pass.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal cook practice test, 415A practice exam, Red Seal cook exam questions, interprovincial cook exam, cook certificate of qualification, Red Seal cook 2026, culinary exam practice Canada",
+    `Red Seal cook practice test, 415A practice exam, Red Seal cook exam questions, interprovincial cook exam, cook certificate of qualification, Red Seal cook ${YEAR}, culinary exam practice Canada`,
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -144,7 +147,7 @@ export default function RedSealCookLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Cook Practice Test 2026
+            Free Red Seal Cook Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-cook/dashboard"

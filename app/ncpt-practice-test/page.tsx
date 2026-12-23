@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ncpt");
 
 const siteUrl = SITE_URL;
 
-const title = "NCPT Practice Test 2026 - Free NCCT Phlebotomy Technician Questions";
+const title = `NCPT Practice Test ${YEAR} - Free NCCT Phlebotomy Technician Questions`;
 const metaDescription =
   "Free-to-start NCPT (NCCT) practice test: 200 original questions on the NCCT NCPT detailed test plan, four 50-question practice tests and four training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ncpt practice test, ncpt exam, ncct phlebotomy practice test, national certified phlebotomy technician practice exam, ncct phlebotomy exam questions, ncpt certification 2026, ncct practice test, phlebotomy practice test",
+    `ncpt practice test, ncpt exam, ncct phlebotomy practice test, national certified phlebotomy technician practice exam, ncct phlebotomy exam questions, ncpt certification ${YEAR}, ncct practice test, phlebotomy practice test`,
   alternates: {
     canonical: `${siteUrl}/ncpt-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function NcptLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCPT (NCCT) Practice Test 2026
+            Free NCPT (NCCT) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ncpt/dashboard"

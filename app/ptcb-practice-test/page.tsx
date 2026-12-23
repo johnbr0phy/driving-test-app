@@ -12,10 +12,13 @@ import { ExamPriceFaq, priceFaqJsonLd } from "@/components/exam/ExamPriceFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ptcb");
 
 const siteUrl = SITE_URL;
 
-const title = "Free PTCB Practice Test 2026 - Pharmacy Technician";
+const title = `Free PTCB Practice Test ${YEAR} - Pharmacy Technician`;
 const metaDescription =
   "Free PTCB practice tests: 200 questions on the 2026 PTCE outline, covering medications, patient safety, order entry, pharmacy math and federal law.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "PTCB practice test, PTCE practice exam, pharmacy technician practice test, pharmacy tech exam questions, PTCB exam prep 2026, pharmacy math practice, free PTCB practice questions",
+    `PTCB practice test, PTCE practice exam, pharmacy technician practice test, pharmacy tech exam questions, PTCB exam prep ${YEAR}, pharmacy math practice, free PTCB practice questions`,
   alternates: {
     canonical: `${siteUrl}/ptcb-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function PtcbLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PTCB Practice Test 2026
+            Free PTCB Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ptcb/dashboard"

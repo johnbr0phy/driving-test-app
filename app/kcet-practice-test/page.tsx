@@ -11,11 +11,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("kcet");
 
 const siteUrl = SITE_URL;
 const COUNT = 246;
 
-const title = "Free KCET Mock Test 2027 - Karnataka CET PCM Practice";
+const title = `Free KCET Mock Test ${YEAR} - Karnataka CET PCM Practice`;
 const metaDescription = `Free KCET mock tests: ${COUNT} original Physics, Chemistry and Mathematics questions on the I and II PUC syllabus, with two timed mock tests at the real pace and an explanation on every answer.`;
 const description = `Free KCET (Karnataka CET) practice for the engineering stream with ${COUNT} original questions on the I and II PUC syllabus: Physics (mechanics, matter, heat and waves, electricity and magnetism, optics and modern physics), Chemistry (physical, inorganic and organic) and Mathematics (algebra, calculus, trigonometry, vectors and geometry, statistics, probability and linear programming). Two timed mock tests at the real pace, eleven topic drills, and a worked explanation on every answer.`;
 
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "KCET mock test, KCET mock test free, KCET practice test, KCET 2027, Karnataka CET mock test, KCET physics questions, KCET chemistry questions, KCET maths mock test, UGCET, KEA CET, KCET online test",
+    `KCET mock test, KCET mock test free, KCET practice test, KCET ${YEAR}, Karnataka CET mock test, KCET physics questions, KCET chemistry questions, KCET maths mock test, UGCET, KEA CET, KCET online test`,
   alternates: {
     canonical: `${siteUrl}/kcet-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function KcetLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free KCET Mock Test 2027
+            Free KCET Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/kcet/dashboard"

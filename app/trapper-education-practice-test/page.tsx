@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("trapper");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Trapper Education Practice Test 2026 - Trapper Ed Exam Prep";
+const title = `Free Trapper Education Practice Test ${YEAR} - Trapper Ed Exam Prep`;
 const metaDescription =
   "Trapper education practice test, free to start: 200 original questions on furbearer management, regulations, Best Management Practices, foothold and body-gripping traps, cable devices, water and land sets, trapping safety and fur handling, every answer explained.";
 const description =
@@ -129,7 +132,7 @@ export default function TrapperLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Trapper Education Practice Test 2026
+            Free Trapper Education Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/trapper-education/dashboard"

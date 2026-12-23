@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hkiiqe1");
 
 const siteUrl = SITE_URL;
 
-const title = "IIQE Paper 1 Practice Test 2026 - Free Mock Exam Questions (Hong Kong)";
+const title = `IIQE Paper 1 Practice Test ${YEAR} - Free Mock Exam Questions (Hong Kong)`;
 const metaDescription =
   "Free IIQE Paper 1 practice for Hong Kong insurance intermediaries: 200 original questions on Principles and Practice of Insurance, weighted like the Study Notes chapters, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "iiqe paper 1 practice test, iiqe paper 1 mock exam, iiqe paper 1 questions, principles and practice of insurance exam, hong kong insurance agent exam, iiqe practice test 2026, insurance intermediaries qualifying examination paper 1, iiqe paper 1 study notes questions",
+    `iiqe paper 1 practice test, iiqe paper 1 mock exam, iiqe paper 1 questions, principles and practice of insurance exam, hong kong insurance agent exam, iiqe practice test ${YEAR}, insurance intermediaries qualifying examination paper 1, iiqe paper 1 study notes questions`,
   alternates: {
     canonical: `${siteUrl}/iiqe-paper-1-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function IiqePaper1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free IIQE Paper 1 Practice Test 2026
+            Free IIQE Paper 1 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/iiqe-paper-1/dashboard"

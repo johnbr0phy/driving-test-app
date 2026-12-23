@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("smartserve");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Smart Serve Practice Test 2026 - Ontario Responsible Alcohol Service";
+const title = `Free Smart Serve Practice Test ${YEAR} - Ontario Responsible Alcohol Service`;
 const metaDescription =
   "Free practice for the Smart Serve Ontario test: 200 original questions on Ontario's liquor law, the legal age and checking ID, standard drinks, recognizing intoxication, refusing service and service hours. Six 33-question mock tests at the 80% pass mark, every answer explained.";
 const description =
@@ -121,7 +124,7 @@ export default function SmartServeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Smart Serve Practice Test 2026
+            Free Smart Serve Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/smart-serve/dashboard"

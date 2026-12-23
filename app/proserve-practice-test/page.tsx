@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("proserve");
 
 const siteUrl = SITE_URL;
 
-const title = "ProServe Practice Test 2026 - Free AGLC Liquor Staff Training Questions";
+const title = `ProServe Practice Test ${YEAR} - Free AGLC Liquor Staff Training Questions`;
 const metaDescription =
   "Free ProServe practice test for Alberta: 200 original questions on the Gaming, Liquor and Cannabis Act and AGLC policy: minors and ID, signs of intoxication, refusing service, standard drinks and safety. Four 50-question tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "proserve practice test, proserve test, proserve exam, aglc proserve, proserve alberta, alberta liquor staff training, alberta bartender certification, proserve answers, proserve questions 2026",
+    `proserve practice test, proserve test, proserve exam, aglc proserve, proserve alberta, alberta liquor staff training, alberta bartender certification, proserve answers, proserve questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/proserve-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function ProServeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ProServe Practice Test 2026
+            Free ProServe Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/proserve/dashboard"

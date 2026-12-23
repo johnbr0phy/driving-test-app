@@ -29,6 +29,9 @@ import { translatedLandings, ALL_EXAMS, examLandingPath } from "@/lib/exams";
 import { EXAMS_V2 } from "@/lib/v2/registry";
 
 const ROOT = join(__dirname, "..");
+/** A commit with this in its message changed no landing's content (a mechanical
+ *  edit across all of them), so it does not count as an update. */
+const NO_DATE_TAG = "[no landing date]";
 const OUT = join(ROOT, "lib/landingDates.json");
 const LAUNCH_OUT = join(ROOT, "lib/examLaunchDates.json");
 
@@ -66,7 +69,7 @@ function variantBank(id: string): string[] {
 
 function lastCommitDate(paths: string[]): string | null {
   if (paths.length === 0) return null;
-  const out = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim();
+  const out = execFileSync("git", ["log", "-1", "--format=%cs", "--fixed-strings", "--invert-grep", `--grep=${NO_DATE_TAG}`, "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim();
   return out || null;
 }
 

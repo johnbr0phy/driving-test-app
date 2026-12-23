@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phr");
 
 const siteUrl = SITE_URL;
 
-const title = "PHR Practice Test 2026 - Free HRCI PHR Exam Questions with Explanations";
+const title = `PHR Practice Test ${YEAR} - Free HRCI PHR Exam Questions with Explanations`;
 const metaDescription =
   "Free PHR practice: 200 original questions on HRCI's seven functional areas, four 50-question mock tests weighted like the real exam, every answer explained with current federal employment law.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "phr practice test, phr exam questions, hrci phr practice exam, professional in human resources practice test, phr certification practice, phr exam prep 2026, free phr practice questions",
+    `phr practice test, phr exam questions, hrci phr practice exam, professional in human resources practice test, phr certification practice, phr exam prep ${YEAR}, free phr practice questions`,
   alternates: {
     canonical: `${siteUrl}/phr-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function PhrLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PHR Practice Test 2026
+            Free PHR Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/phr/dashboard"

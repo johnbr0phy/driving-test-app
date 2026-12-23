@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sc900");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SC-900 Practice Test 2026: Security, Compliance, Identity";
+const title = `Free SC-900 Practice Test ${YEAR}: Security, Compliance, Identity`;
 const metaDescription =
   "Free SC-900 practice tests: 201 original questions on security, compliance and identity concepts, Microsoft Entra, Defender, Sentinel and Purview, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SC-900 practice test, SC-900 practice exam, SC-900 questions, Microsoft Security Compliance and Identity Fundamentals exam prep 2026, free SC-900 practice test, Microsoft security certification practice questions, SC-900 sample questions",
+    `SC-900 practice test, SC-900 practice exam, SC-900 questions, Microsoft Security Compliance and Identity Fundamentals exam prep ${YEAR}, free SC-900 practice test, Microsoft security certification practice questions, SC-900 sample questions`,
   alternates: {
     languages: v2LandingAlternates("sc900"),
     canonical: `${siteUrl}/sc-900-practice-test`,
@@ -122,7 +125,7 @@ export default function Sc900LandingPage() {
         <LandingLanguageLink examId="sc900" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SC-900 Security, Compliance, and Identity Fundamentals Practice Test 2026
+            Free SC-900 Security, Compliance, and Identity Fundamentals Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

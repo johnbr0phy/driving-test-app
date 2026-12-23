@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ea1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Enrolled Agent Exam Part 1 Practice Test 2026 - SEE Individuals";
+const title = `Free Enrolled Agent Exam Part 1 Practice Test ${YEAR} - SEE Individuals`;
 const metaDescription =
   "Free Enrolled Agent (SEE) Part 1 practice: 200 original questions on the IRS Part 1 Individuals outline and 2025 tax law, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "enrolled agent exam part 1 practice test, see part 1 practice questions, ea exam part 1, special enrollment examination individuals, free enrolled agent practice test, irs ea exam questions, see part 1 2026",
+    `enrolled agent exam part 1 practice test, see part 1 practice questions, ea exam part 1, special enrollment examination individuals, free enrolled agent practice test, irs ea exam questions, see part 1 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/enrolled-agent-part-1-practice-test`,
   },
@@ -119,7 +122,7 @@ export default function EnrolledAgentPart1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Enrolled Agent Part 1 Practice Test 2026
+            Free Enrolled Agent Part 1 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/enrolled-agent-part-1/dashboard"

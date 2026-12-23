@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("r410a");
 
 const siteUrl = SITE_URL;
 
-const title = "Free R-410A Certification Practice Test 2026 - R-410A Safety Exam Prep";
+const title = `Free R-410A Certification Practice Test ${YEAR} - R-410A Safety Exam Prep`;
 const metaDescription =
   "R-410A safety certification practice, free to start: 200 original questions on safe handling, cylinders, pressures, POE oil, evacuation, charging and the EPA rules for HFCs, with every answer explained.";
 const description =
@@ -124,7 +127,7 @@ export default function R410aLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free R-410A Certification Practice Test 2026
+            Free R-410A Certification Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/r410a/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SAT Practice Test 2026 - Full-Length, Adaptive";
+const title = `Free SAT Practice Test ${YEAR} - Full-Length, Adaptive`;
 const metaDescription =
   "Free full-length digital SAT practice test: Reading and Writing plus Math in timed adaptive modules, a built-in calculator and a 400 to 1600 score estimate.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SAT practice test, free SAT practice test, digital SAT practice test, full length SAT practice test, SAT math practice, SAT reading and writing practice, PSAT practice, SAT score calculator, SAT prep 2026",
+    `SAT practice test, free SAT practice test, digital SAT practice test, full length SAT practice test, SAT math practice, SAT reading and writing practice, PSAT practice, SAT score calculator, SAT prep ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/sat-practice-test`,
   },
@@ -132,7 +135,7 @@ export default function SatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SAT Practice Test 2026
+            Free SAT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/sat/dashboard"

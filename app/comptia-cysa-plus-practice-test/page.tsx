@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cysa");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA CySA+ Practice Test 2026 (CS0-004)";
+const title = `Free CompTIA CySA+ Practice Test ${YEAR} (CS0-004)`;
 const metaDescription =
   "Free CySA+ CS0-004 practice tests: 194 original questions on logs, threat hunting, vulnerability scans, CVSS, incident response and reporting, all explained.";
 const description =
@@ -53,7 +56,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CySA+ practice test, CompTIA CySA+ CS0-004 practice exam, free CySA+ questions, CySA+ exam prep 2026, CS0-003 practice test, CySA+ sample questions, cybersecurity analyst practice exam",
+    `CySA+ practice test, CompTIA CySA+ CS0-004 practice exam, free CySA+ questions, CySA+ exam prep ${YEAR}, CS0-003 practice test, CySA+ sample questions, cybersecurity analyst practice exam`,
   alternates: {
     languages: v2LandingAlternates("cysa"),
     canonical: `${siteUrl}/comptia-cysa-plus-practice-test`,
@@ -130,7 +133,7 @@ export default function CysaPlusLandingPage() {
         <LandingLanguageLink examId="cysa" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA CySA+ Practice Test 2026
+            Free CompTIA CySA+ Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

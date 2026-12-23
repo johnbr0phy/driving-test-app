@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgm9");
 
 const siteUrl = SITE_URL;
 
-const title = "CMFAS M9 Practice Test 2026 - Free Life Insurance and ILP Questions";
+const title = `CMFAS M9 Practice Test ${YEAR} - Free Life Insurance and ILP Questions`;
 const metaDescription =
   "Free practice for CMFAS M9, Life Insurance and Investment-Linked Policies: 200 original questions on life products, riders, par policies, ILPs and their calculations, annuities, claims, contract law, tax relief and nominations, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cmfas m9 practice test, cmfas module 9, m9 life insurance and investment-linked policies, m9 mock exam, cmfas m9 questions, sci m9, ilp exam singapore, life insurance exam singapore, m9 mock test 2026, cm-lip",
+    `cmfas m9 practice test, cmfas module 9, m9 life insurance and investment-linked policies, m9 mock exam, cmfas m9 questions, sci m9, ilp exam singapore, life insurance exam singapore, m9 mock test ${YEAR}, cm-lip`,
   alternates: {
     canonical: `${siteUrl}/cmfas-m9-practice-test`,
   },
@@ -118,7 +121,7 @@ export default function CmfasM9LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS M9 Practice Test 2026
+            Free CMFAS M9 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m9/dashboard"

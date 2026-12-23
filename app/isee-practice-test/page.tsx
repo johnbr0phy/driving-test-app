@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("isee");
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISEE Practice Test 2026 - Middle Level, Timed, All Four Sections";
+const title = `Free ISEE Practice Test ${YEAR} - Middle Level, Timed, All Four Sections`;
 const metaDescription =
   "Free ISEE Middle Level practice for students applying to grades 7 and 8: Verbal Reasoning, Quantitative Reasoning, Reading Comprehension and Math Achievement, timed at the real pace, with an explanation for every question.";
 const description =

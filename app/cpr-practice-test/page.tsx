@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpr");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CPR Practice Test 2026 - AED & First Aid";
+const title = `Free CPR Practice Test ${YEAR} - AED & First Aid`;
 const metaDescription =
   "Free CPR practice tests: 200 questions on adult, child and infant CPR, AED use, choking and first aid under current guidelines. Every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CPR practice test, CPR test questions and answers, BLS practice test, AED practice questions, first aid practice test, CPR certification exam prep 2026, free CPR practice test, infant CPR quiz",
+    `CPR practice test, CPR test questions and answers, BLS practice test, AED practice questions, first aid practice test, CPR certification exam prep ${YEAR}, free CPR practice test, infant CPR quiz`,
   alternates: {
     canonical: `${siteUrl}/cpr-practice-test`,
   },
@@ -134,7 +137,7 @@ export default function CprLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPR Practice Test 2026
+            Free CPR Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpr/dashboard"

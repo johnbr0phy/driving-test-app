@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("arrtmri");
 
 const siteUrl = SITE_URL;
 
-const title = "ARRT MRI Practice Test 2026 - Free MRI Registry Questions";
+const title = `ARRT MRI Practice Test ${YEAR} - Free MRI Registry Questions`;
 const metaDescription =
   "Free ARRT MRI practice test: 200 original magnetic resonance imaging questions on the ARRT MRI content specifications, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "arrt mri practice test, mri registry practice exam, magnetic resonance imaging practice test, arrt mri registry review questions, mri technologist exam questions, arrt mri exam 2026, mri boards practice, arrt mri content specifications",
+    `arrt mri practice test, mri registry practice exam, magnetic resonance imaging practice test, arrt mri registry review questions, mri technologist exam questions, arrt mri exam ${YEAR}, mri boards practice, arrt mri content specifications`,
   alternates: {
     canonical: `${siteUrl}/arrt-mri-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function ArrtMriLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ARRT MRI Practice Test 2026
+            Free ARRT MRI Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/arrt-mri/dashboard"

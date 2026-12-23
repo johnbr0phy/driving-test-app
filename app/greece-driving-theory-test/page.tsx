@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/grdriving";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("grdriving");
 
 const siteUrl = SITE_URL;
 
-const title = "Greece Driving Theory Test 2026 in English - Free Category B Practice";
+const title = `Greece Driving Theory Test ${YEAR} in English - Free Category B Practice`;
 const metaDescription =
   "Free Greek driving theory test practice in English: 200 original category B questions on Greek road rules and signs, six 30-question mock tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "greece driving theory test, greek driving theory test in english, greek driving licence test, category b theory test greece, greek highway code test, kok theory test, driving licence greece english, greek road signs test, driving test athens, driving test thessaloniki, theory test practice 2026",
+    `greece driving theory test, greek driving theory test in english, greek driving licence test, category b theory test greece, greek highway code test, kok theory test, driving licence greece english, greek road signs test, driving test athens, driving test thessaloniki, theory test practice ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/greece-driving-theory-test`,
     languages: examLandingAlternates("grdriving"),
@@ -123,7 +126,7 @@ export default function GreeceDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Greece Driving Theory Test Practice 2026
+            Free Greece Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/greece-driving-theory/dashboard"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("arrt");
 
 const siteUrl = SITE_URL;
 
-const title = "ARRT Radiography Practice Test 2026 - Free Registry Exam Questions";
+const title = `ARRT Radiography Practice Test ${YEAR} - Free Registry Exam Questions`;
 const metaDescription =
   "Free ARRT Radiography practice test: 200 original registry review questions on the ARRT content specifications, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "arrt practice test, arrt radiography practice test, radiography registry practice exam, arrt registry review questions, rad tech board exam practice, arrt exam 2026, radiologic technologist exam questions, arrt content specifications",
+    `arrt practice test, arrt radiography practice test, radiography registry practice exam, arrt registry review questions, rad tech board exam practice, arrt exam ${YEAR}, radiologic technologist exam questions, arrt content specifications`,
   alternates: {
     canonical: `${siteUrl}/arrt-radiography-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function ArrtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ARRT Radiography Practice Test 2026
+            Free ARRT Radiography Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/arrt-radiography/dashboard"

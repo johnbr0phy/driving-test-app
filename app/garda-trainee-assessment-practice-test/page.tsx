@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("iegarda");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Garda Trainee Assessment Practice Test 2026 - Verbal and Numerical Reasoning";
+const title = `Free Garda Trainee Assessment Practice Test ${YEAR} - Verbal and Numerical Reasoning`;
 const metaDescription =
   "Garda Trainee Stage 1 practice, free to start: 200 original verbal and numerical reasoning questions with explanations, two timed tests and four drills for the publicjobs online assessments.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Garda Trainee test, Garda recruitment test, Garda aptitude test, Garda Trainee assessment, Garda verbal reasoning, Garda numerical reasoning, publicjobs Garda, Garda stage 1, An Garda Síochána recruitment, Garda practice test 2026",
+    `Garda Trainee test, Garda recruitment test, Garda aptitude test, Garda Trainee assessment, Garda verbal reasoning, Garda numerical reasoning, publicjobs Garda, Garda stage 1, An Garda Síochána recruitment, Garda practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/garda-trainee-assessment-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function GardaTraineeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Garda Trainee Assessment Practice Test 2026
+            Free Garda Trainee Assessment Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/garda-trainee/dashboard"

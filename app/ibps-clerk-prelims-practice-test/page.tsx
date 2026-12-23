@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ibpsclerk");
 
 const siteUrl = SITE_URL;
 
-const title = "Free IBPS Clerk Prelims Mock Test 2026 - Sectional Timing";
+const title = `Free IBPS Clerk Prelims Mock Test ${YEAR} - Sectional Timing`;
 const metaDescription =
   "Free IBPS Clerk Prelims mock tests: 227 original questions in English, Numerical Ability and Reasoning, timed 20 minutes per section like the real exam.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "IBPS Clerk mock test, IBPS Clerk prelims mock test free, IBPS Clerk practice test, IBPS Clerk prelims 2026, IBPS CSA mock test, bank clerk mock test, IBPS Clerk reasoning puzzles, IBPS Clerk numerical ability, IBPS Clerk English practice, IBPS Clerk sectional timing",
+    `IBPS Clerk mock test, IBPS Clerk prelims mock test free, IBPS Clerk practice test, IBPS Clerk prelims ${YEAR}, IBPS CSA mock test, bank clerk mock test, IBPS Clerk reasoning puzzles, IBPS Clerk numerical ability, IBPS Clerk English practice, IBPS Clerk sectional timing`,
   alternates: {
     canonical: `${siteUrl}/ibps-clerk-prelims-practice-test`,
   },

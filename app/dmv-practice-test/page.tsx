@@ -18,11 +18,14 @@ import { landingUpdatedAt } from "@/lib/landingDates";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/siteSchema";
 import { examOffers } from "@/lib/examSeo";
 import { usPremiumPriceText } from "@/lib/pricing";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dmv");
 
 const siteUrl = SITE_URL;
 
 const pageUrl = `${siteUrl}/dmv-practice-test`;
-const title = "Free DMV Practice Test 2026 - All 50 States";
+const title = `Free DMV Practice Test ${YEAR} - All 50 States`;
 const description =
   "Free DMV practice tests for all 50 states and DC: 200+ questions per state from the driver's manual, with instant feedback and an explanation on every answer.";
 

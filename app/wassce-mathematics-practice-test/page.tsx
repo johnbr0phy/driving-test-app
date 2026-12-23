@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("wasscemath");
 
 const siteUrl = SITE_URL;
 
-const title = "Free WASSCE Mathematics Practice Test 2027 - WAEC Paper 1";
+const title = `Free WASSCE Mathematics Practice Test ${YEAR} - WAEC Paper 1`;
 const metaDescription =
   "Free WAEC WASSCE General Mathematics (Core Maths) practice: 200 original objective questions with full 50-question Paper 1 tests and worked answers.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "WAEC Mathematics practice test, WASSCE Mathematics, WAEC maths objective, WAEC general mathematics, core maths WASSCE, SSCE maths practice, May/June WAEC maths, WAEC maths 2027, WAEC Ghana core mathematics, WAEC Nigeria mathematics",
+    `WAEC Mathematics practice test, WASSCE Mathematics, WAEC maths objective, WAEC general mathematics, core maths WASSCE, SSCE maths practice, May/June WAEC maths, WAEC maths ${YEAR}, WAEC Ghana core mathematics, WAEC Nigeria mathematics`,
   alternates: {
     canonical: `${siteUrl}/wassce-mathematics-practice-test`,
   },

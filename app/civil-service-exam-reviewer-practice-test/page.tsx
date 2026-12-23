@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phcse");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Civil Service Exam Reviewer 2026 - Professional and Subprofessional";
+const title = `Free Civil Service Exam Reviewer ${YEAR} - Professional and Subprofessional`;
 const metaDescription =
   "Free Civil Service Exam reviewer for the Philippines: 245 original CSE-PPT questions on verbal, analytical, clerical and numerical ability and general information, with two 100-item mock exams and every answer explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "civil service exam reviewer, civil service exam reviewer 2026, CSE-PPT reviewer, civil service exam professional reviewer, civil service exam subprofessional reviewer, civil service exam practice test, CSC exam reviewer philippines, RA 6713 reviewer, Philippine Constitution reviewer, career service exam",
+    `civil service exam reviewer, civil service exam reviewer ${YEAR}, CSE-PPT reviewer, civil service exam professional reviewer, civil service exam subprofessional reviewer, civil service exam practice test, CSC exam reviewer philippines, RA 6713 reviewer, Philippine Constitution reviewer, career service exam`,
   alternates: {
     canonical: `${siteUrl}/civil-service-exam-reviewer-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function CivilServiceExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Civil Service Exam Reviewer 2026
+            Free Civil Service Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/civil-service-exam/dashboard"

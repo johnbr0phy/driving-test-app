@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("auforklift");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Forklift Licence Practice Test Australia (LF) 2026";
+const title = `Free Forklift Licence Practice Test Australia (LF) ${YEAR}`;
 const metaDescription =
   "Free forklift licence practice test for the Australian LF high risk work licence (TLILIC0003): 200 original questions on load charts, calculations, checks and safe operation.";
 const description =

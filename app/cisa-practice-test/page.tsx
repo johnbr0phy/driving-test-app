@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cisa");
 
 const siteUrl = SITE_URL;
 
-const title = "CISA Practice Test 2026 - Free ISACA IS Auditor Questions";
+const title = `CISA Practice Test ${YEAR} - Free ISACA IS Auditor Questions`;
 const metaDescription =
   "Free CISA practice: 200 original questions on ISACA's five job practice domains, four 50-question tests weighted like the real exam, and every answer explained from the auditor's point of view.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cisa practice test, cisa exam questions, isaca cisa practice exam, certified information systems auditor practice test, cisa 2026, it audit certification practice questions",
+    `cisa practice test, cisa exam questions, isaca cisa practice exam, certified information systems auditor practice test, cisa ${YEAR}, it audit certification practice questions`,
   alternates: {
     canonical: `${siteUrl}/cisa-practice-test`,
     languages: examLandingAlternates("cisa"),
@@ -119,7 +122,7 @@ export default function CisaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CISA Practice Test 2026
+            Free CISA Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cisa/dashboard"

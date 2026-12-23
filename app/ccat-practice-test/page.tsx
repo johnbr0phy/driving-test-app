@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ccat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CCAT Practice Test 2026 - 50 Questions in 15 Minutes";
+const title = `Free CCAT Practice Test ${YEAR} - 50 Questions in 15 Minutes`;
 const metaDescription =
   "Criteria Cognitive Aptitude Test (CCAT) practice tests, free to start: 200 original questions with explanations, timed 50-question, 15-minute tests and drills on verbal, math, logic and spatial reasoning.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CCAT practice test, free CCAT practice test 2026, Criteria Cognitive Aptitude Test practice, CCAT test questions, Criteria aptitude test, cognitive aptitude test practice, pre-employment aptitude test, 15 minute 50 question test",
+    `CCAT practice test, free CCAT practice test ${YEAR}, Criteria Cognitive Aptitude Test practice, CCAT test questions, Criteria aptitude test, cognitive aptitude test practice, pre-employment aptitude test, 15 minute 50 question test`,
   alternates: {
     canonical: `${siteUrl}/ccat-practice-test`,
   },
@@ -129,7 +132,7 @@ export default function CcatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CCAT Practice Test 2026
+            Free CCAT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ccat/dashboard"

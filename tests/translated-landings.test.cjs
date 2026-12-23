@@ -13,6 +13,7 @@ const { pickLandingTryQuestion } = require("../lib/landingTryQuestion.ts");
 const { getExamQuestions } = require("../lib/examData.ts");
 const { SAMPLE_COPY } = require("../components/exam/ExamSampleQuestions.tsx");
 const { EXAM_FACTS } = require("../lib/examFacts.ts");
+const { withExamYear } = require("../lib/siteYear.ts");
 const { states } = require("../data/states.ts");
 
 // Read the actual page exports, so a route left off disk or wired to another
@@ -66,7 +67,7 @@ test("each selectable registry translation has a matching, reciprocal landing", 
         assert.equal(props.examId, exam.id, path);
         assert.equal(props.lang, lang, path);
         assert.deepEqual(props.content, content, path);
-        assert.equal(metadata.title, content.metaTitle, path);
+        assert.equal(metadata.title, withExamYear(content, exam.id).metaTitle, path);
         assert.equal(metadata.description, content.metaDescription, path);
         assert.ok(content.facts.source?.url || EXAM_FACTS[exam.id]?.source?.url, path);
         assert.ok(props.samples && SAMPLE_COPY[lang], "missing localized examples at " + path);

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ascpht");
 
 const siteUrl = SITE_URL;
 
-const title = "Free HT(ASCP) Practice Test 2026 - ASCP Histotechnician Questions";
+const title = `Free HT(ASCP) Practice Test ${YEAR} - ASCP Histotechnician Questions`;
 const metaDescription =
   "Free-to-start HT(ASCP) practice test: 200 original histotechnician questions on the ASCP BOC content guideline, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ht ascp practice test, ascp ht exam, histotechnician practice test, histotechnician exam, ascp boc ht, ht(ascp) 2026, histology technician exam questions, histotechnician certification",
+    `ht ascp practice test, ascp ht exam, histotechnician practice test, histotechnician exam, ascp boc ht, ht(ascp) ${YEAR}, histology technician exam questions, histotechnician certification`,
   alternates: {
     canonical: `${siteUrl}/ascp-ht-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function AscpHtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free HT(ASCP) Practice Test 2026
+            Free HT(ASCP) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ascp-ht/dashboard"

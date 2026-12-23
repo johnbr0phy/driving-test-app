@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("istqb");
 
 const siteUrl = SITE_URL;
 
-const title = "Free ISTQB CTFL Practice Test 2026 - Foundation Level v4.0";
+const title = `Free ISTQB CTFL Practice Test ${YEAR} - Foundation Level v4.0`;
 const metaDescription =
   "Free ISTQB Foundation Level practice exam: 200 original questions on the CTFL v4.0 syllabus, with two full 40-question mock exams in 60 minutes and an explanation on every answer.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ISTQB practice test, ISTQB Foundation Level practice exam, CTFL practice test, CTFL v4.0 mock exam, ISTQB CTFL questions, ISTQB Foundation 2026, ISTQB sample questions, software testing certification practice",
+    `ISTQB practice test, ISTQB Foundation Level practice exam, CTFL practice test, CTFL v4.0 mock exam, ISTQB CTFL questions, ISTQB Foundation ${YEAR}, ISTQB sample questions, software testing certification practice`,
   alternates: {
     languages: v2LandingAlternates("istqb"),
     canonical: `${siteUrl}/istqb-ctfl-practice-test`,
@@ -127,7 +130,7 @@ export default function IstqbLandingPage() {
         <LandingLanguageLink examId="istqb" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free ISTQB CTFL Practice Test 2026
+            Free ISTQB CTFL Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

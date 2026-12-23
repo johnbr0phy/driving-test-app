@@ -45,7 +45,7 @@ test("the hub page has no em dashes and keeps the landing copy rules", () => {
   const src = fs.readFileSync(path.join(__dirname, "..", "app", "concealed-carry-practice-test", "page.tsx"), "utf8");
   assert.ok(!src.includes("—"), "em dash in the hub page");
   assert.ok(src.includes("Free to start, no account needed."));
-  assert.match(src, /title = "Free .*Practice Test/);
+  assert.match(src, /title = ["`]Free .*Practice Test/);
   assert.ok(!/guarantee|you will pass/i.test(src));
 });
 

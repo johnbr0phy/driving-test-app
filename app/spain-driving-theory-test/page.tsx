@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/esdgt";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("esdgt");
 
 const siteUrl = SITE_URL;
 
-const title = "Spain DGT Theory Test in English 2026 - Free Practice";
+const title = `Spain DGT Theory Test in English ${YEAR} - Free Practice`;
 const metaDescription =
   "Free practice for the Spain DGT theory exam (permiso B) in English: 200 original questions on Spanish traffic rules, six 30-question tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "dgt theory test english, spain driving theory test, spanish driving test in english, permiso b test, dgt exam practice, examen teorico dgt ingles, spain driving licence theory, carnet de conducir test english, dgt test questions 2026, driving in spain test",
+    `dgt theory test english, spain driving theory test, spanish driving test in english, permiso b test, dgt exam practice, examen teorico dgt ingles, spain driving licence theory, carnet de conducir test english, dgt test questions ${YEAR}, driving in spain test`,
   alternates: {
     canonical: `${siteUrl}/spain-driving-theory-test`,
     languages: examLandingAlternates("esdgt"),
@@ -123,7 +126,7 @@ export default function SpainDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Spain DGT Theory Test Practice 2026
+            Free Spain DGT Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/spain-driving-theory/dashboard"

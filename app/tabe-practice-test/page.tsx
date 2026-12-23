@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("tabe");
 
 const siteUrl = SITE_URL;
 
-const title = "Free TABE Practice Test 2026 - Reading, Math and Language";
+const title = `Free TABE Practice Test ${YEAR} - Reading, Math and Language`;
 const metaDescription =
   "Free TABE practice test at Level D: Reading, Mathematics and Language on DRC's TABE 13&14 blueprints, timed at the real pace, with a percent score for each subject.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "TABE practice test, free TABE practice test, TABE test 2026, TABE 13 and 14 practice, TABE 11 and 12 practice test, TABE level D, TABE math practice test, TABE reading practice test, TABE language practice test, Tests of Adult Basic Education practice",
+    `TABE practice test, free TABE practice test, TABE test ${YEAR}, TABE 13 and 14 practice, TABE 11 and 12 practice test, TABE level D, TABE math practice test, TABE reading practice test, TABE language practice test, Tests of Adult Basic Education practice`,
   alternates: {
     canonical: `${siteUrl}/tabe-practice-test`,
   },
@@ -130,7 +133,7 @@ export default function TabeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free TABE Practice Test 2026
+            Free TABE Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/tabe/dashboard"

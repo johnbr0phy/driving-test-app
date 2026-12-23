@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("osslt");
 
 const siteUrl = SITE_URL;
 
-const title = "Free OSSLT Practice Test 2026 - Ontario Literacy Test";
+const title = `Free OSSLT Practice Test ${YEAR} - Ontario Literacy Test`;
 const metaDescription =
   "Free OSSLT practice for Grade 10: two practice tests with the four reading forms (information paragraph, news report, dialogue, real-life narrative) and the writing questions, plus drills that teach the basics first.";
 const description =

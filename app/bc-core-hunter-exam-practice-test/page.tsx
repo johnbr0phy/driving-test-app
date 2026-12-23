@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cacore");
 
 const siteUrl = SITE_URL;
 
-const title = "BC CORE Exam Practice Test 2026 - Free CORE Hunter Exam Questions";
+const title = `BC CORE Exam Practice Test ${YEAR} - Free CORE Hunter Exam Questions`;
 const metaDescription =
   "Free practice for the BC CORE hunter exam: 200 original questions on the Wildlife Act, the Hunting Regulation, firearm law, migratory bird rules, first aid and Aboriginal rights, written from the law itself.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "bc core exam, core exam practice test, bc hunting test, core hunter exam, conservation and outdoor recreation education, bc hunter education, core manual questions, bc hunting licence test, bcwf core exam 2026",
+    `bc core exam, core exam practice test, bc hunting test, core hunter exam, conservation and outdoor recreation education, bc hunter education, core manual questions, bc hunting licence test, bcwf core exam ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/bc-core-hunter-exam-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function BcCoreLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free BC CORE Hunter Exam Practice Test 2026
+            Free BC CORE Hunter Exam Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/bc-core-hunter-exam/dashboard"

@@ -28,6 +28,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { execFileSync, execSync } from "node:child_process";
 import { examIdBaseFor, rangesFromIdBases } from "../../lib/idBlocks";
+import { SITE_YEAR } from "../../lib/siteYear";
 
 // ---------- spec ----------
 interface Category { key: string; label: string; perTest: number; pool?: number; english?: string }
@@ -145,7 +146,8 @@ const LANGUAGE_NAMES: Record<string, string> = {
 };
 const langName = NATIVE ? LANGUAGE_NAMES[NATIVE] ?? NATIVE : "English";
 const today = new Date().toISOString().slice(0, 10);
-const year = today.slice(0, 4);
+// Specs type the year; the pages it writes read it from lib/siteYear.ts.
+const year = String(SITE_YEAR);
 
 // ---------- file helpers ----------
 const cache = new Map<string, string>();
@@ -204,6 +206,13 @@ function newFile(p: string, content: string) {
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const q = (s: string) => JSON.stringify(s); // a double-quoted JS string
 /** JSX text: & and apostrophes as entities, nothing that JSX would parse. */
+/** The typed year becomes ${YEAR}, so the page follows lib/siteYear.ts. */
+const yearTemplate = (s: string) =>
+  s.includes(year) ? "`" + s.replace(/[`\\]|\$\{/g, "\\$&").replaceAll(year, "${YEAR}") + "`" : q(s);
+const yearTokens = (l: NativeLanding): NativeLanding => {
+  const token = (s: string) => s.replaceAll(year, "{year}");
+  return { ...l, metaTitle: token(l.metaTitle), h1: token(l.h1), keywords: token(l.keywords) };
+};
 const jsx = (s: string) => {
   if (/[{}<>]/.test(s)) fail(`JSX text may not contain { } < >: ${s.slice(0, 60)}`);
   return s.replace(/&/g, "&amp;").replace(/'/g, "&apos;");
@@ -548,6 +557,7 @@ import { ExamFacts } from "@/components/exam/ExamFacts";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
+import { examYear } from "@/lib/siteYear";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
 
@@ -555,7 +565,8 @@ import { examOffers } from "@/lib/examSeo";
 const siteUrl = SITE_URL;
 const path = ${q(spec.landingPath)};
 
-const title = ${q(L.title)};
+const YEAR = examYear("${id}");
+const title = ${yearTemplate(L.title)};
 const metaDescription =
   ${q(L.metaDescription)};
 const description =
@@ -565,7 +576,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    ${q(L.keywords)},
+    ${yearTemplate(L.keywords)},
   alternates: {
     canonical: \`\${siteUrl}\${path}\`,
   },
@@ -628,7 +639,7 @@ export default function ${pascal}LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            ${jsx(h1)}
+            ${jsx(h1).replaceAll(year, "{YEAR}")}
           </h1>
           <ExamLandingHero
             dashboardHref=${q(dash)}
@@ -933,7 +944,7 @@ for (const [name, label] of [
 newFile(`app${spec.landingPath}/page.tsx`, landingSrc);
 if (NATIVE) {
   // The landing content, and its registration for the country homepage that quotes it.
-  newFile(`lib/landings/${id}.${NATIVE}.json`, JSON.stringify(spec.landing, null, 2) + "\n");
+  newFile(`lib/landings/${id}.${NATIVE}.json`, JSON.stringify(yearTokens(spec.landing as NativeLanding), null, 2) + "\n");
   const p = "lib/landingContent.ts";
   const name = `${id}${NATIVE.charAt(0).toUpperCase()}${NATIVE.slice(1)}`;
   const s = read(p);

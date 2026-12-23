@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("mtguard");
 
 const siteUrl = SITE_URL;
 
-const title = "Malta Private Guard Licence Practice Test 2026 - Free Award in Private Security Guard Services Questions";
+const title = `Malta Private Guard Licence Practice Test ${YEAR} - Free Award in Private Security Guard Services Questions`;
 const metaDescription =
   "Free practice for the Award in Private Security Guard Services you need for a private guard licence in Malta: 200 original questions on Cap. 389 and the Private Guards Regulations, arrest by a private person, minimum force, patrols, CCTV, fire classes, fire and flood drills, bomb threats and reports. Four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "malta private guard licence, private guard course malta questions, award in private security guard services, security guard exam malta, private guard licence test, jobsplus security course, cap 389 private guards, security guard malta practice test, private guard mock test 2026",
+    `malta private guard licence, private guard course malta questions, award in private security guard services, security guard exam malta, private guard licence test, jobsplus security course, cap 389 private guards, security guard malta practice test, private guard mock test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/malta-private-guard-licence-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function MtGuardLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta Private Guard Practice Test 2026
+            Free Malta Private Guard Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-private-guard/dashboard"

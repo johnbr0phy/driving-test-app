@@ -12,11 +12,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("caplumb");
 
 const siteUrl = SITE_URL;
 const path = "/red-seal-plumber-practice-test";
 
-const title = "Red Seal Plumber Practice Test 2026 - Free 306A Exam Prep";
+const title = `Red Seal Plumber Practice Test ${YEAR} - Free 306A Exam Prep`;
 const metaDescription =
   "Free Red Seal Plumber practice: 200 original questions on DWV, sewers and septic, water distribution, backflow, fixtures, hydronics and pipe joining. 70% to pass.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Red Seal plumber practice test, 306A practice exam, Red Seal plumbing exam questions, interprovincial plumber exam, plumber certificate of qualification, National Plumbing Code practice questions, Red Seal plumber 2026, plumbing exam practice Canada",
+    `Red Seal plumber practice test, 306A practice exam, Red Seal plumbing exam questions, interprovincial plumber exam, plumber certificate of qualification, National Plumbing Code practice questions, Red Seal plumber ${YEAR}, plumbing exam practice Canada`,
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -126,7 +129,7 @@ export default function RedSealPlumberLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Red Seal Plumber Practice Test 2026
+            Free Red Seal Plumber Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/red-seal-plumber/dashboard"

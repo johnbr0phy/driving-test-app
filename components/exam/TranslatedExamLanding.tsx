@@ -22,6 +22,7 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { ExamLanguageLinks, ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { isHeld } from "@/lib/indexHold";
 import { SITE_URL } from "@/lib/siteUrl";
+import { withExamYear } from "@/lib/siteYear";
 
 export type { TranslatedLandingContent };
 
@@ -59,7 +60,8 @@ function landingUrls(examId: string, lang: TestLanguage) {
   return path ? { exam, url: `${siteUrl}${path}` } : null;
 }
 
-export function translatedLandingMetadata(examId: string, lang: TestLanguage, c: TranslatedLandingContent): Metadata {
+export function translatedLandingMetadata(examId: string, lang: TestLanguage, content: TranslatedLandingContent): Metadata {
+  const c = withExamYear(content, examId);
   // Metadata is built when the page module loads, where notFound() cannot run.
   const found = landingUrls(examId, lang);
   if (!found) return { title: c.metaTitle, robots: { index: false, follow: false } };
@@ -88,7 +90,7 @@ export function translatedLandingMetadata(examId: string, lang: TestLanguage, c:
 export function TranslatedExamLanding({
   examId,
   lang,
-  content: c,
+  content,
   samples = false,
   related = false,
 }: {
@@ -98,6 +100,7 @@ export function TranslatedExamLanding({
   samples?: boolean;
   related?: boolean;
 }) {
+  const c = withExamYear(content, examId);
   const { exam, url } = urls(examId, lang);
   const v1 = !!getExamById(examId);
   const localized = v1 ? localizeExam(exam, lang) : exam;

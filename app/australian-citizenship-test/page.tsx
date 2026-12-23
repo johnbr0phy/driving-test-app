@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aucit");
 
 const siteUrl = SITE_URL;
 
-const title = "Australian Citizenship Test Practice 2026 - Free Mock Tests";
+const title = `Australian Citizenship Test Practice ${YEAR} - Free Mock Tests`;
 const metaDescription =
   "Free Australian citizenship test practice: 200 original questions from Our Common Bond, eight 20-question mock tests and a separate Australian values set, every answer explained.";
 const description =
@@ -122,7 +125,7 @@ export default function AustralianCitizenshipLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Australian Citizenship Test Practice 2026
+            Free Australian Citizenship Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/australian-citizenship/dashboard"

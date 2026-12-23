@@ -12,11 +12,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pkpnmc");
 
 const siteUrl = SITE_URL;
 const path = "/pnmc-licensing-exam-practice-test";
 
-const title = "PNMC Licensing Exam Practice Test 2026 - Free Nursing MCQs";
+const title = `PNMC Licensing Exam Practice Test ${YEAR} - Free Nursing MCQs`;
 const metaDescription =
   "Free practice for the PNMC nursing licensing exam in Pakistan: 200 original MCQs on fundamentals, adult health, midwifery, paediatrics and EPI, community health and nursing law, every answer explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pnmc licensing exam, pnmc exam, pakistan nursing council exam, pnmc licensing exam mcqs, nursing licensing exam pakistan 2026, bsn licensing exam pakistan, pnc exam mcqs, pakistan nursing and midwifery council exam, staff nurse test mcqs pakistan, nursing mcqs with answers",
+    `pnmc licensing exam, pnmc exam, pakistan nursing council exam, pnmc licensing exam mcqs, nursing licensing exam pakistan ${YEAR}, bsn licensing exam pakistan, pnc exam mcqs, pakistan nursing and midwifery council exam, staff nurse test mcqs pakistan, nursing mcqs with answers`,
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -128,7 +131,7 @@ export default function PkpnmcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PNMC Licensing Exam Practice Test 2026
+            Free PNMC Licensing Exam Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/pnmc-licensing-exam/dashboard"

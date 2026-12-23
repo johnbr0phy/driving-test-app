@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aufss");
 
 const siteUrl = SITE_URL;
 
-const title = "Food Safety Supervisor Practice Test 2026 - Free Australian Quiz";
+const title = `Food Safety Supervisor Practice Test ${YEAR} - Free Australian Quiz`;
 const metaDescription =
   "Free food safety supervisor practice for Australia: 200 original questions on Standard 3.2.2A, the 5°C and 60°C rules, cooling, the 2-hour/4-hour rule, allergens and eggs, every answer explained.";
 const description =
@@ -137,7 +140,7 @@ export default function FoodSafetySupervisorLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Food Safety Supervisor Practice Test 2026
+            Free Food Safety Supervisor Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/food-safety-supervisor/dashboard"

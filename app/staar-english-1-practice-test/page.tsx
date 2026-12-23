@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("staareng1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free STAAR English I Practice Test 2026 - Reading, Revising and Editing";
+const title = `Free STAAR English I Practice Test ${YEAR} - Reading, Revising and Editing`;
 const metaDescription =
   "Free STAAR English I practice for Texas: original passages and student drafts at TEA's blueprint mix, two practice tests and nine drills, with an explanation for every question.";
 const description =

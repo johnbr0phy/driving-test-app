@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("iimcat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CAT Mock Test 2026 - VARC, DILR and QA";
+const title = `Free CAT Mock Test ${YEAR} - VARC, DILR and QA`;
 const metaDescription =
   "Start CAT practice for free: 193 original questions in VARC, DILR and QA on the IIM pattern, 40 minutes per section in a fixed order, with typed TITA answers and explanations.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CAT mock test, CAT mock test free, CAT practice test, CAT 2026 mock test, IIM CAT mock test, CAT exam practice, CAT VARC practice, CAT DILR practice, CAT quant practice, CAT TITA questions, MBA entrance exam practice, common admission test",
+    `CAT mock test, CAT mock test free, CAT practice test, CAT ${YEAR} mock test, IIM CAT mock test, CAT exam practice, CAT VARC practice, CAT DILR practice, CAT quant practice, CAT TITA questions, MBA entrance exam practice, common admission test`,
   alternates: {
     canonical: `${siteUrl}/cat-exam-practice-test`,
   },

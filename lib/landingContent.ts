@@ -31,6 +31,7 @@ export interface TranslatedLandingContent {
   faqs: { q: string; a: string }[];
   finalCta: { h2: string; p: string };
 }
+import { withExamYear } from "@/lib/siteYear";
 import nocarbNb from "@/lib/landings/nocarb.nb.json";
 import detheorieDe from "@/lib/landings/detheorie.de.json";
 import esdgtEs from "@/lib/landings/esdgt.es.json";
@@ -201,5 +202,6 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
 
 /** The landing content of `examId` in `lang`, if one is registered. */
 export function landingContent(examId: string, lang: string): TranslatedLandingContent | undefined {
-  return LANDINGS[`${examId}.${lang}`];
+  const content = LANDINGS[`${examId}.${lang}`];
+  return content && withExamYear(content, examId);
 }

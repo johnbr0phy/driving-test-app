@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free DAT Practice Test 2026 - Sciences, Reading and Quantitative";
+const title = `Free DAT Practice Test ${YEAR} - Sciences, Reading and Quantitative`;
 const metaDescription =
   "DAT practice test: 214 original questions in biology, general chemistry, organic chemistry, reading comprehension and quantitative reasoning, with explanations on every answer.";
 const description =
@@ -127,7 +130,7 @@ export default function DatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free DAT Practice Test 2026
+            Free DAT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/dat/dashboard"

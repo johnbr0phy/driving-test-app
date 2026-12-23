@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("gcsescience");
 
 const siteUrl = SITE_URL;
 
-const title = "Free GCSE Combined Science Practice Test 2026";
+const title = `Free GCSE Combined Science Practice Test ${YEAR}`;
 const metaDescription =
   "Free GCSE Combined Science practice: biology, chemistry and physics questions with explanations, two timed practice tests and drills that teach the maths skills first.";
 const description =

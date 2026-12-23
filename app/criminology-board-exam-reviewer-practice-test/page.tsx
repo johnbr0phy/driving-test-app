@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phcle");
 
 const siteUrl = SITE_URL;
 
-const title = "Criminology Board Exam Reviewer 2026 - Free CLE Practice Test";
+const title = `Criminology Board Exam Reviewer ${YEAR} - Free CLE Practice Test`;
 const metaDescription =
   "Free criminology board exam reviewer: 200 original questions on all six CLE subjects, four 50-question mock exams weighted like the PRC program, every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "criminology board exam reviewer, cle reviewer, criminologist licensure exam reviewer, criminology board exam 2026, criminal law and jurisprudence reviewer, law enforcement administration reviewer, forensic science reviewer, correctional administration reviewer, criminology mock exam, prc criminology",
+    `criminology board exam reviewer, cle reviewer, criminologist licensure exam reviewer, criminology board exam ${YEAR}, criminal law and jurisprudence reviewer, law enforcement administration reviewer, forensic science reviewer, correctional administration reviewer, criminology mock exam, prc criminology`,
   alternates: {
     canonical: `${siteUrl}/criminology-board-exam-reviewer-practice-test`,
   },
@@ -136,7 +139,7 @@ export default function CriminologyReviewerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Criminology Board Exam Reviewer 2026
+            Free Criminology Board Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/criminologist-licensure-exam/dashboard"

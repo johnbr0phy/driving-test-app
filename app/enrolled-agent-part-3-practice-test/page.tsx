@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ea3");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Enrolled Agent Exam Part 3 Practice Test 2026 - SEE Representation";
+const title = `Free Enrolled Agent Exam Part 3 Practice Test ${YEAR} - SEE Representation`;
 const metaDescription =
   "Enrolled Agent (SEE) Part 3 practice, free to start: 200 original questions on Circular 230, powers of attorney, collections, audits, appeals, penalties and e-file, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "enrolled agent exam part 3 practice test, see part 3 practice questions, ea exam part 3, special enrollment examination representation practices and procedures, circular 230 practice questions, free enrolled agent practice test, see part 3 2026",
+    `enrolled agent exam part 3 practice test, see part 3 practice questions, ea exam part 3, special enrollment examination representation practices and procedures, circular 230 practice questions, free enrolled agent practice test, see part 3 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/enrolled-agent-part-3-practice-test`,
   },
@@ -117,7 +120,7 @@ export default function EnrolledAgentPart3LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Enrolled Agent Part 3 Practice Test 2026
+            Free Enrolled Agent Part 3 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/enrolled-agent-part-3/dashboard"

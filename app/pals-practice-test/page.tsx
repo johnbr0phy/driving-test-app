@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pals");
 
 const siteUrl = SITE_URL;
 
-const title = "Free PALS Practice Test 2026 - 2025 Guidelines Questions";
+const title = `Free PALS Practice Test ${YEAR} - 2025 Guidelines Questions`;
 const metaDescription =
   "Free-to-start PALS practice test: 200 original questions on the 2025 pediatric guidelines and PALS algorithms, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pals practice test, pals test, pals exam questions, pediatric advanced life support practice test, pals pretest, pals 2025 guidelines, pals 2026",
+    `pals practice test, pals test, pals exam questions, pediatric advanced life support practice test, pals pretest, pals 2025 guidelines, pals ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/pals-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function PalsLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PALS Practice Test 2026
+            Free PALS Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/pals/dashboard"

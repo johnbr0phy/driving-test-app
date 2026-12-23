@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("wassceeng");
 
 const siteUrl = SITE_URL;
 
-const title = "Free WASSCE English Practice Test 2027 - WAEC Objectives and Orals";
+const title = `Free WASSCE English Practice Test ${YEAR} - WAEC Objectives and Orals`;
 const metaDescription =
   "Free WAEC WASSCE English Language practice: 270 original questions on Paper 1 lexis and structure and the Test of Orals, with full 80-question timed tests. Every answer explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "WASSCE English practice test, WAEC English objective questions, WAEC English Language practice, SSCE English practice, May/June WAEC English, WAEC test of orals, WAEC lexis and structure, oral English WAEC, WAEC English 2027",
+    `WASSCE English practice test, WAEC English objective questions, WAEC English Language practice, SSCE English practice, May/June WAEC English, WAEC test of orals, WAEC lexis and structure, oral English WAEC, WAEC English ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/wassce-english-practice-test`,
   },

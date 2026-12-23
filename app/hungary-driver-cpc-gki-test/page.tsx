@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/hugki";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hugki");
 
 const siteUrl = SITE_URL;
 
-const title = "Hungary GKI Test 2026 - Free Driver CPC Theory Practice in English";
+const title = `Hungary GKI Test ${YEAR} - Free Driver CPC Theory Practice in English`;
 const metaDescription =
   "Free practice in English for Hungary's GKI (Driver CPC) theory exams for truck and bus drivers: 200 original questions, four 40-question tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "gki test english, gki vizsga angolul, hungary driver cpc test, gépjárművezetői képesítési igazolvány, gki elméleti vizsga, gki teszt, code 95 hungary, hungarian truck driver exam english, hungary bus driver cpc, kav gki vizsga, gki practice test 2026",
+    `gki test english, gki vizsga angolul, hungary driver cpc test, gépjárművezetői képesítési igazolvány, gki elméleti vizsga, gki teszt, code 95 hungary, hungarian truck driver exam english, hungary bus driver cpc, kav gki vizsga, gki practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/hungary-driver-cpc-gki-test`,
   },
@@ -123,7 +126,7 @@ export default function HungaryGkiLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hungary GKI Driver CPC Practice Test in English 2026
+            Free Hungary GKI Driver CPC Practice Test in English {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/hungary-gki/dashboard"

@@ -13,10 +13,13 @@ import { ExamPriceFaq, priceFaqJsonLd } from "@/components/exam/ExamPriceFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nclexpn");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NCLEX-PN Practice Test 2026 - LPN/LVN Questions";
+const title = `Free NCLEX-PN Practice Test ${YEAR} - LPN/LVN Questions`;
 const metaDescription =
   "Free NCLEX-PN practice questions on the 2026 NCSBN test plan, written for the LPN/LVN scope with NGN case studies: two 85-question tests plus drills for all eight Client Needs areas.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NCLEX-PN practice test, NCLEX-PN practice questions, free NCLEX-PN questions, LPN practice test, LVN practice test, NCLEX-PN SATA practice, NGN practice questions, NCLEX-PN pharmacology practice, NCLEX-PN 2026",
+    `NCLEX-PN practice test, NCLEX-PN practice questions, free NCLEX-PN questions, LPN practice test, LVN practice test, NCLEX-PN SATA practice, NGN practice questions, NCLEX-PN pharmacology practice, NCLEX-PN ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/nclex-pn-practice-test`,
   },
@@ -129,7 +132,7 @@ export default function NclexPnLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCLEX-PN Practice Test 2026
+            Free NCLEX-PN Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nclex-pn/dashboard"

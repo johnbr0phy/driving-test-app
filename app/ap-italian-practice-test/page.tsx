@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("apitalian");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AP Italian Practice Test 2027 - Reading Multiple Choice";
+const title = `Free AP Italian Practice Test ${YEAR} - Reading Multiple Choice`;
 const metaDescription =
   "Free AP Italian practice tests: 30 reading questions in Italian in 40 minutes, in sets of five on articles, charts, literary texts and ads. 210 original questions.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AP Italian practice test, free AP Italian practice test, AP Italian Language and Culture, AP Italian multiple choice, AP Italian reading practice, AP Italian exam 2027, AP Italiano",
+    `AP Italian practice test, free AP Italian practice test, AP Italian Language and Culture, AP Italian multiple choice, AP Italian reading practice, AP Italian exam ${YEAR}, AP Italiano`,
   alternates: {
     canonical: `${siteUrl}/ap-italian-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function ApItalianLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AP Italian Practice Test 2027
+            Free AP Italian Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ap-italian/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sfpd1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Salesforce Platform Developer Practice Test 2026 (PDI)";
+const title = `Free Salesforce Platform Developer Practice Test ${YEAR} (PDI)`;
 const metaDescription =
   "Free Salesforce Platform Developer (formerly PD1) practice tests: 201 original questions on Apex, SOQL, triggers, Lightning Web Components, security, testing and deployment, all explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Salesforce Platform Developer practice test, Platform Developer I practice exam, PD1 practice test, PDI exam questions, Salesforce developer certification practice, Plat-Dev-201, Apex practice questions, free Salesforce developer exam prep 2026",
+    `Salesforce Platform Developer practice test, Platform Developer I practice exam, PD1 practice test, PDI exam questions, Salesforce developer certification practice, Plat-Dev-201, Apex practice questions, free Salesforce developer exam prep ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/salesforce-platform-developer-practice-test`,
   },
@@ -126,7 +129,7 @@ export default function SalesforcePlatformDeveloperLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Salesforce Platform Developer Practice Test 2026
+            Free Salesforce Platform Developer Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/salesforce-platform-developer/dashboard"

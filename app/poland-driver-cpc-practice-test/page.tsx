@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/plcpc";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("plcpc");
 
 const siteUrl = SITE_URL;
 
-const title = "Poland Driver CPC Qualification Test 2026 - Free Practice";
+const title = `Poland Driver CPC Qualification Test ${YEAR} - Free Practice`;
 const metaDescription =
   "Practice for the Polish professional driver qualification test (kwalifikacja wstępna) at the WORD, for truck and bus drivers: 200 original questions in English, basic part plus C and D specialist blocks. Free to start.";
 const description =
@@ -46,7 +49,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Poland driver CPC test, kwalifikacja wstępna test, test kwalifikacyjny kierowcy zawodowego, Polish CPC practice test in English, WORD qualification test, code 95 Poland, truck driver Poland test, bus driver Poland test 2026",
+    `Poland driver CPC test, kwalifikacja wstępna test, test kwalifikacyjny kierowcy zawodowego, Polish CPC practice test in English, WORD qualification test, code 95 Poland, truck driver Poland test, bus driver Poland test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/poland-driver-cpc-practice-test`,
     languages: examLandingAlternates("plcpc"),
@@ -129,7 +132,7 @@ export default function PolandDriverCpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Poland Driver CPC Qualification Test Practice 2026
+            Free Poland Driver CPC Qualification Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/poland-driver-cpc/dashboard"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rma");
 
 const siteUrl = SITE_URL;
 
-const title = "RMA Practice Test 2026 - Free AMT Registered Medical Assistant Questions";
+const title = `RMA Practice Test ${YEAR} - Free AMT Registered Medical Assistant Questions`;
 const metaDescription =
   "Free-to-start RMA (AMT) practice test: 200 original questions on the AMT exam specifications, four 50-question practice tests and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rma practice test, rma exam, amt rma practice test, registered medical assistant practice exam, amt medical assistant exam questions, rma certification 2026, american medical technologists rma, medical assistant certification practice test",
+    `rma practice test, rma exam, amt rma practice test, registered medical assistant practice exam, amt medical assistant exam questions, rma certification ${YEAR}, american medical technologists rma, medical assistant certification practice test`,
   alternates: {
     canonical: `${siteUrl}/rma-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function RmaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RMA (AMT) Practice Test 2026
+            Free RMA (AMT) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rma/dashboard"

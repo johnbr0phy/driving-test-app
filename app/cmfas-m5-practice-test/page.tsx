@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgm5");
 
 const siteUrl = SITE_URL;
 
-const title = "CMFAS RES5 (M5) Practice Test 2026 - Free Singapore FAA Rules and Ethics Questions";
+const title = `CMFAS RES5 (M5) Practice Test ${YEAR} - Free Singapore FAA Rules and Ethics Questions`;
 const metaDescription =
   "Free practice for CMFAS RES5, Rules, Ethics and Skills for Financial Advisory Services (which replaced Module 5): 200 original questions on the FAA, MAS notices, the balanced scorecard, AML, ILPs, ethics and advisory skills, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cmfas m5 practice test, cmfas module 5, res5 practice test, cmfas res5, rules ethics and skills for financial advisory services, m5 mock exam, cmfas m5 questions, financial advisers act exam singapore, sci res5, res5 mock test 2026",
+    `cmfas m5 practice test, cmfas module 5, res5 practice test, cmfas res5, rules ethics and skills for financial advisory services, m5 mock exam, cmfas m5 questions, financial advisers act exam singapore, sci res5, res5 mock test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cmfas-m5-practice-test`,
   },
@@ -119,7 +122,7 @@ export default function CmfasM5LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CMFAS RES5 (M5) Practice Test 2026
+            Free CMFAS RES5 (M5) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cmfas-m5/dashboard"

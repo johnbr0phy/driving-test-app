@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hklesfi1");
 
 const siteUrl = SITE_URL;
 
-const title = "LE Paper 1 Practice Test 2026 - Free HKSI Licensing Exam Questions (Hong Kong)";
+const title = `LE Paper 1 Practice Test ${YEAR} - Free HKSI Licensing Exam Questions (Hong Kong)`;
 const metaDescription =
   "Free practice for HKSI LE Paper 1, Fundamentals of Securities and Futures Regulation: 200 original questions on the SFO, licensing, the Code of Conduct, AML and market misconduct, three 60-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "le paper 1 practice test, hksi paper 1, hksi le paper 1 questions, fundamentals of securities and futures regulation, hong kong licensing examination paper 1, sfc licensing exam, hksi mock exam, le paper 1 mock test, hksi paper 1 practice test 2026",
+    `le paper 1 practice test, hksi paper 1, hksi le paper 1 questions, fundamentals of securities and futures regulation, hong kong licensing examination paper 1, sfc licensing exam, hksi mock exam, le paper 1 mock test, hksi paper 1 practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/le-paper-1-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function LePaper1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free LE Paper 1 Practice Test 2026
+            Free LE Paper 1 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/le-paper-1/dashboard"

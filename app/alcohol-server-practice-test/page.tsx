@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("alcohol");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Alcohol Server Certification Practice Test 2026";
+const title = `Free Alcohol Server Certification Practice Test ${YEAR}`;
 const metaDescription =
   "Free alcohol server certification practice tests: 200 questions on BAC, spotting intoxication, checking IDs, refusing service and dram shop liability.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "alcohol server certification practice test, bartender license test, responsible beverage service practice test, TABC practice test, RBS practice test, alcohol seller server training questions, free alcohol server exam practice 2026",
+    `alcohol server certification practice test, bartender license test, responsible beverage service practice test, TABC practice test, RBS practice test, alcohol seller server training questions, free alcohol server exam practice ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/alcohol-server-practice-test`,
   },
@@ -132,7 +135,7 @@ export default function AlcoholServerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Alcohol Server Certification Practice Test 2026
+            Free Alcohol Server Certification Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/alcohol-server/dashboard"

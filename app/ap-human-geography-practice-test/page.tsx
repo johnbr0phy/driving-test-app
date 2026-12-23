@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aphug");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AP Human Geography Practice Test 2027 - APHG Multiple Choice";
+const title = `Free AP Human Geography Practice Test ${YEAR} - APHG Multiple Choice`;
 const metaDescription =
   "Free AP Human Geography practice tests: 60 multiple-choice questions in 60 minutes, all seven units, 204 original questions with explanations.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AP Human Geography practice test, APHG practice test, free AP Human Geography practice test, AP Human Geography multiple choice, AP Human Geo MCQ, AP Human Geography exam 2027, AP Human Geography units, APHG review",
+    `AP Human Geography practice test, APHG practice test, free AP Human Geography practice test, AP Human Geography multiple choice, AP Human Geo MCQ, AP Human Geography exam ${YEAR}, AP Human Geography units, APHG review`,
   alternates: {
     canonical: `${siteUrl}/ap-human-geography-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function ApHumanGeographyLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AP Human Geography Practice Test 2027
+            Free AP Human Geography Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ap-human-geography/dashboard"

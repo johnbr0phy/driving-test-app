@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("contractorlaw");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Contractor Business and Law Practice Test 2026";
+const title = `Free Contractor Business and Law Practice Test ${YEAR}`;
 const metaDescription =
   "Free contractor Business and Law practice test: 200 original questions on estimating, contracts, payroll tax, labor law, OSHA, bonds, insurance and liens, every answer explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "contractor business and law practice test, business and law exam, contractor business and law exam, nascla business and law, contractor license exam practice, business and project management exam, contractor exam questions, general contractor business law test 2026",
+    `contractor business and law practice test, business and law exam, contractor business and law exam, nascla business and law, contractor license exam practice, business and project management exam, contractor exam questions, general contractor business law test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/contractor-business-and-law-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function ContractorBusinessLawLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Contractor Business and Law Practice Test 2026
+            Free Contractor Business and Law Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/contractor-business-law/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("biharpolice");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Bihar Police Constable Mock Test 2026 - CSBC Practice Test";
+const title = `Free Bihar Police Constable Mock Test ${YEAR} - CSBC Practice Test`;
 const metaDescription =
   "Free Bihar Police Constable mock tests: 232 original questions on Hindi, English, Mathematics, Social Science, Science and GK at Class 10 level, with two full 100-question CSBC-pattern tests and every answer explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Bihar Police Constable mock test, Bihar Police mock test, CSBC constable practice test free, Bihar Police Constable 2026, CSBC sipahi exam questions, Bihar Police GK questions, Bihar Police Hindi questions, Bihar sipahi bharti practice set",
+    `Bihar Police Constable mock test, Bihar Police mock test, CSBC constable practice test free, Bihar Police Constable ${YEAR}, CSBC sipahi exam questions, Bihar Police GK questions, Bihar Police Hindi questions, Bihar sipahi bharti practice set`,
   alternates: {
     canonical: `${siteUrl}/bihar-police-constable-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function BiharPoliceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Bihar Police Constable Mock Test 2026
+            Free Bihar Police Constable Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/bihar-police-constable/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sbiclerk");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SBI Clerk Prelims Mock Test 2026 - Sectional Timing";
+const title = `Free SBI Clerk Prelims Mock Test ${YEAR} - Sectional Timing`;
 const metaDescription =
   "Free SBI Clerk (Junior Associates) Prelims mock tests: 227 original questions in English, Numerical Ability and Reasoning, timed 20 minutes per section like the real exam.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SBI Clerk mock test, SBI Clerk prelims mock test free, SBI Clerk practice test, SBI Clerk prelims 2026, SBI Junior Associate mock test, bank clerk mock test, SBI Clerk reasoning puzzles, SBI Clerk numerical ability, SBI Clerk English practice, SBI Clerk sectional timing",
+    `SBI Clerk mock test, SBI Clerk prelims mock test free, SBI Clerk practice test, SBI Clerk prelims ${YEAR}, SBI Junior Associate mock test, bank clerk mock test, SBI Clerk reasoning puzzles, SBI Clerk numerical ability, SBI Clerk English practice, SBI Clerk sectional timing`,
   alternates: {
     canonical: `${siteUrl}/sbi-clerk-prelims-practice-test`,
   },

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("gmat");
 
 const siteUrl = SITE_URL;
 
-const title = "Free GMAT Practice Test 2026 - GMAT Focus Edition";
+const title = `Free GMAT Practice Test ${YEAR} - GMAT Focus Edition`;
 const metaDescription =
   "Free GMAT Focus practice tests: 169 original Quant, Verbal and Data Insights questions with explanations, timed 45-minute sections and a 205 to 805 score estimate.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "GMAT practice test, GMAT Focus practice test, free GMAT practice test 2026, GMAT Focus Edition practice questions, GMAT data insights practice, data sufficiency practice, GMAT critical reasoning practice, GMAT quant practice",
+    `GMAT practice test, GMAT Focus practice test, free GMAT practice test ${YEAR}, GMAT Focus Edition practice questions, GMAT data insights practice, data sufficiency practice, GMAT critical reasoning practice, GMAT quant practice`,
   alternates: {
     canonical: `${siteUrl}/gmat-focus-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function GmatLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free GMAT Practice Test 2026
+            Free GMAT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/gmat/dashboard"

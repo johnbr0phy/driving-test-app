@@ -12,11 +12,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phpharm");
 
 const siteUrl = SITE_URL;
 const path = "/pharmacist-board-exam-reviewer-practice-test";
 
-const title = "Pharmacist Board Exam Reviewer 2026 - Free PhLE Practice Test";
+const title = `Pharmacist Board Exam Reviewer ${YEAR} - Free PhLE Practice Test`;
 const metaDescription =
   "Free pharmacist board exam reviewer: 200 original PhLE questions on all six PRC subjects, four 50-question mock exams weighted like the real exam, every answer explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pharmacist board exam reviewer, phle reviewer, pharmacist licensure exam reviewer 2026, pharmacy board exam philippines, phle practice test, pharmacy board exam questions, prc pharmacist exam, pharmacist licensure examination mock exam",
+    `pharmacist board exam reviewer, phle reviewer, pharmacist licensure exam reviewer ${YEAR}, pharmacy board exam philippines, phle practice test, pharmacy board exam questions, prc pharmacist exam, pharmacist licensure examination mock exam`,
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +140,7 @@ export default function PharmacistBoardExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Pharmacist Board Exam Reviewer 2026
+            Free Pharmacist Board Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/pharmacist-board-exam/dashboard"

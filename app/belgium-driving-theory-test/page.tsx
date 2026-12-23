@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/bedriving";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("bedriving");
 
 const siteUrl = SITE_URL;
 
-const title = "Belgium Driving Theory Test 2026 - Free Practice in English";
+const title = `Belgium Driving Theory Test ${YEAR} - Free Practice in English`;
 const metaDescription =
   "Free Belgian driving theory practice in English: 200 original questions on the Highway Code, four 50-question mock tests at the real 41/50 pass mark, every answer explained.";
 const description =
@@ -124,7 +127,7 @@ export default function BelgiumDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Belgium Driving Theory Test Practice 2026
+            Free Belgium Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/belgium-driving-theory/dashboard"

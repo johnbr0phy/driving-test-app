@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phmedtech");
 
 const siteUrl = SITE_URL;
 
-const title = "MedTech Board Exam Reviewer 2026 - Free MTLE Practice Test";
+const title = `MedTech Board Exam Reviewer ${YEAR} - Free MTLE Practice Test`;
 const metaDescription =
   "Free MedTech board exam reviewer: 200 original MTLE questions on the PRC table of specifications, four 50-question mock exams weighted like the six subjects, every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "medtech board exam reviewer, mtle reviewer, mtle reviewer 2026, medical technologist licensure examination reviewer, medtech board exam questions, clinical chemistry reviewer, hematology reviewer, blood banking reviewer, microbiology and parasitology reviewer, clinical microscopy reviewer, mt laws reviewer, prc medtech board exam",
+    `medtech board exam reviewer, mtle reviewer, mtle reviewer ${YEAR}, medical technologist licensure examination reviewer, medtech board exam questions, clinical chemistry reviewer, hematology reviewer, blood banking reviewer, microbiology and parasitology reviewer, clinical microscopy reviewer, mt laws reviewer, prc medtech board exam`,
   alternates: {
     canonical: `${siteUrl}/medtech-board-exam-reviewer-practice-test`,
   },
@@ -136,7 +139,7 @@ export default function MedtechBoardExamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free MedTech Board Exam Reviewer 2026
+            Free MedTech Board Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/medtech-board-exam/dashboard"

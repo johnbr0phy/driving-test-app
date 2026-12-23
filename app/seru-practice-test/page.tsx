@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ukseru");
 
 const siteUrl = SITE_URL;
 
-const title = "SERU Practice Test 2026 - Free London PHV SERU Mock Tests";
+const title = `SERU Practice Test ${YEAR} - Free London PHV SERU Mock Tests`;
 const metaDescription =
   "Free SERU practice for London private hire drivers: 200 original questions based on the published PHV Driver's Handbook, five 36-question mock tests with a 60% pass line, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "seru practice test, seru assessment, seru mock test, tfl seru test questions, pco seru test, private hire seru, phv driver handbook questions, seru test 2026, london minicab driver test",
+    `seru practice test, seru assessment, seru mock test, tfl seru test questions, pco seru test, private hire seru, phv driver handbook questions, seru test ${YEAR}, london minicab driver test`,
   alternates: {
     canonical: `${siteUrl}/seru-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function SeruLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SERU Practice Test 2026
+            Free SERU Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/seru/dashboard"

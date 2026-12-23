@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jeemain");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JEE Main Mock Test 2027 - Maths, Physics, Chemistry";
+const title = `Free JEE Main Mock Test ${YEAR} - Maths, Physics, Chemistry`;
 const metaDescription =
   "Free JEE Main mock tests: 204 original questions on Mathematics, Physics and Chemistry, with two full 75-question mock tests in 3 hours, numerical value questions and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JEE Main mock test, JEE Main mock test free, JEE Main practice test, JEE Main 2027, JEE Main Paper 1 mock test, JEE Main numerical value questions, JEE Main physics questions, JEE Main chemistry questions, JEE Main maths questions, NTA JEE Main online test",
+    `JEE Main mock test, JEE Main mock test free, JEE Main practice test, JEE Main ${YEAR}, JEE Main Paper 1 mock test, JEE Main numerical value questions, JEE Main physics questions, JEE Main chemistry questions, JEE Main maths questions, NTA JEE Main online test`,
   alternates: {
     canonical: `${siteUrl}/jee-main-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function JeeMainLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free JEE Main Mock Test 2027
+            Free JEE Main Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/jee-main/dashboard"

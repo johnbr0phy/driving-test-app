@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aws");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AWS Cloud Practitioner Practice Test 2026 - CCP CLF-C02";
+const title = `Free AWS Cloud Practitioner Practice Test ${YEAR} - CCP CLF-C02`;
 const metaDescription =
   "Free AWS Cloud Practitioner CLF-C02 practice tests: 200 questions on cloud concepts, security and IAM, core services, and billing and pricing, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AWS Cloud Practitioner practice test, CLF-C02 practice exam, AWS certified cloud practitioner questions, AWS CCP exam prep 2026, free AWS practice test, AWS certification practice questions, cloud practitioner sample questions",
+    `AWS Cloud Practitioner practice test, CLF-C02 practice exam, AWS certified cloud practitioner questions, AWS CCP exam prep ${YEAR}, free AWS practice test, AWS certification practice questions, cloud practitioner sample questions`,
   alternates: {
     languages: v2LandingAlternates("aws"),
     canonical: `${siteUrl}/aws-cloud-practitioner-practice-test`,
@@ -138,7 +141,7 @@ export default function AwsLandingPage() {
         <LandingLanguageLink examId="aws" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AWS Cloud Practitioner Practice Test 2026
+            Free AWS Cloud Practitioner Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

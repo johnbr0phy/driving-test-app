@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fortigate");
 
 const siteUrl = SITE_URL;
 
-const title = "FortiGate Administrator Practice Test 2026 - Free NSE 4 FortiOS 7.6 Questions";
+const title = `FortiGate Administrator Practice Test ${YEAR} - Free NSE 4 FortiOS 7.6 Questions`;
 const metaDescription =
   "Free practice for Fortinet's NSE 4 - FortiOS 7.6 Administrator exam (formerly FCP - FortiGate 7.6 Administrator): 200 original questions, four 50-question tests weighted like Fortinet's outline, every answer explained.";
 const description =
@@ -118,7 +121,7 @@ export default function FortigateLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free FortiGate Administrator Practice Test 2026
+            Free FortiGate Administrator Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/fortigate/dashboard"

@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("capm");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CAPM Practice Test 2026 - PMI CAPM Exam Prep";
+const title = `Free CAPM Practice Test ${YEAR} - PMI CAPM Exam Prep`;
 const metaDescription =
   "Free CAPM practice exam questions on the current PMI CAPM outline: 180 original questions on project management fundamentals, predictive and agile methods, and business analysis.";
 const description =
@@ -49,7 +52,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CAPM practice test, CAPM practice exam, free CAPM questions, CAPM exam prep, certified associate in project management practice test, CAPM exam questions 2026, PMI CAPM mock exam",
+    `CAPM practice test, CAPM practice exam, free CAPM questions, CAPM exam prep, certified associate in project management practice test, CAPM exam questions ${YEAR}, PMI CAPM mock exam`,
   alternates: {
     languages: v2LandingAlternates("capm"),
     canonical: `${siteUrl}/capm-practice-test`,
@@ -126,7 +129,7 @@ export default function CapmLandingPage() {
         <LandingLanguageLink examId="capm" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CAPM Practice Test 2026
+            Free CAPM Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

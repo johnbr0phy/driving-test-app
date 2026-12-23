@@ -10,6 +10,7 @@ import { SEHP } from "@/lib/v2/exams/sehp";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
+import { withExamYear } from "@/lib/siteYear";
 import { examOffers } from "@/lib/examSeo";
 
 // Högskoleprovet's own landing, in Swedish (its base language). The same
@@ -17,7 +18,7 @@ import { examOffers } from "@/lib/examSeo";
 // lib/landings/sehp.sv.json; written out here because that component looks
 // exams up in the v1 registry and sehp is a v2 exam.
 
-const c = content as TranslatedLandingContent;
+const c = withExamYear(content as TranslatedLandingContent, "sehp");
 const url = `${SITE_URL}${SEHP.landingPath}`;
 const dashboardHref = `${SEHP.slug}/dashboard`;
 

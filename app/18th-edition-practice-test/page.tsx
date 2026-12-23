@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uk18ed");
 
 const siteUrl = SITE_URL;
 
-const title = "18th Edition Practice Test 2026 - Free BS 7671 Mock Exams";
+const title = `18th Edition Practice Test ${YEAR} - Free BS 7671 Mock Exams`;
 const metaDescription =
   "Free 18th Edition practice for City & Guilds 2382-26 (BS 7671:2018+A4:2026): 200 original questions with explanations, four 60% pass mock exams.";
 const description =
@@ -138,7 +141,7 @@ export default function EighteenthEditionLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free 18th Edition Practice Test 2026
+            Free 18th Edition Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/18th-edition/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("apgov");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AP US Government Practice Test 2027 - AP Gov Multiple Choice";
+const title = `Free AP US Government Practice Test ${YEAR} - AP Gov Multiple Choice`;
 const metaDescription =
   "Free AP Gov practice tests: 55 multiple-choice questions in 80 minutes, all five units, required cases and documents, 201 original questions with explanations.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AP US Government practice test, AP Gov practice test, free AP Gov practice test, AP US Government and Politics multiple choice, AP Gov MCQ, AP Gov exam 2027, AP Gov required Supreme Court cases, AP Gov foundational documents, AP Gov review",
+    `AP US Government practice test, AP Gov practice test, free AP Gov practice test, AP US Government and Politics multiple choice, AP Gov MCQ, AP Gov exam ${YEAR}, AP Gov required Supreme Court cases, AP Gov foundational documents, AP Gov review`,
   alternates: {
     canonical: `${siteUrl}/ap-us-government-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function ApUsGovernmentLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AP US Government Practice Test 2027
+            Free AP US Government Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ap-us-government/dashboard"

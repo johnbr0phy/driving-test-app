@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/inrto";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("inrto");
 
 const siteUrl = SITE_URL;
 
-const title = "RTO Learner's Licence Mock Test 2026 - Free Practice for the Parivahan LL Test";
+const title = `RTO Learner's Licence Mock Test ${YEAR} - Free Practice for the Parivahan LL Test`;
 const metaDescription =
   "Free RTO learner's licence practice: 200 original LL test questions on road signs, traffic rules, helmets, seat belts and documents, all explained.";
 const description =
@@ -127,7 +130,7 @@ export default function RtoLearnersLicenceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RTO Learner&apos;s Licence Test Practice 2026
+            Free RTO Learner&apos;s Licence Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/india-learners-licence/dashboard"

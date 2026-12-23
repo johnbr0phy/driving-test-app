@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jncia");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JNCIA-Junos Practice Test 2026: JN0-106 Exam Questions";
+const title = `Free JNCIA-Junos Practice Test ${YEAR}: JN0-106 Exam Questions`;
 const metaDescription =
   "Free JNCIA-Junos (JN0-106) practice tests: 186 original questions on Junos OS, the CLI, configuration, monitoring, routing, policy and firewall filters, all explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JNCIA-Junos practice test, JN0-106 practice exam, JN0-106 questions, JNCIA practice test, Junos associate practice test, Juniper certification practice test 2026, free JNCIA practice test, Junos CLI practice questions",
+    `JNCIA-Junos practice test, JN0-106 practice exam, JN0-106 questions, JNCIA practice test, Junos associate practice test, Juniper certification practice test ${YEAR}, free JNCIA practice test, Junos CLI practice questions`,
   alternates: {
     canonical: `${siteUrl}/jncia-junos-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function JnciaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free JNCIA-Junos Practice Test 2026
+            Free JNCIA-Junos Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/jncia/dashboard"

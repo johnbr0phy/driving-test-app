@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jambphys");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JAMB Physics Practice Test 2027 - UTME CBT";
+const title = `Free JAMB Physics Practice Test ${YEAR} - UTME CBT`;
 const metaDescription =
   "Free JAMB UTME Physics practice: 200 original questions on the whole syllabus, from motion and heat to electricity and modern physics, with 40-question timed tests. Every calculation explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JAMB Physics practice test, JAMB Physics past questions alternative, UTME Physics practice, JAMB CBT practice Physics, JAMB Physics 2027, JAMB Physics syllabus questions, JAMB Physics calculations, UTME Physics mock exam",
+    `JAMB Physics practice test, JAMB Physics past questions alternative, UTME Physics practice, JAMB CBT practice Physics, JAMB Physics ${YEAR}, JAMB Physics syllabus questions, JAMB Physics calculations, UTME Physics mock exam`,
   alternates: {
     canonical: `${siteUrl}/jamb-physics-practice-test`,
   },

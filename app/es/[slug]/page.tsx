@@ -23,6 +23,7 @@ import { isKoState } from "@/data/koStates";
 import { SITE_URL } from "@/lib/siteUrl";
 import { DmvStateLandingFacts, dmvStateDescription, dmvStateHeroText } from "@/components/dmv/DmvStateLandingFacts";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
 
 const siteUrl = SITE_URL;
 
@@ -58,7 +59,7 @@ export async function generateMetadata({
     return { title: "Estado No Encontrado" };
   }
 
-  const title = `Examen de Práctica DMV de ${state.name} 2026 - Gratis | Tigertest`;
+  const title = `Examen de Práctica DMV de ${state.name} ${examYear(`dmv-${state.code.toLowerCase()}`)} - Gratis | Tigertest`;
   const description = dmvStateDescription("es", state);
   const canonicalUrl = `${siteUrl}/es/${state.slug}-examen-practica-dmv`;
   const enUrl = `${siteUrl}/${state.slug}-dmv-practice-test`;
@@ -273,7 +274,7 @@ export default async function SpanishStateDMVPage({ params }: PageProps) {
         {/* Hero */}
         <div className="text-center mb-12">
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-            Examen de Práctica DMV Gratis de {state.name} 2026
+            Examen de Práctica DMV Gratis de {state.name} {examYear(`dmv-${state.code.toLowerCase()}`)}
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-8 max-w-2xl mx-auto">
             {dmvStateHeroText("es", state, landingInfo)}

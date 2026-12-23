@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/nzmoto";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nzmoto");
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Motorcycle Learner Licence Practice Test 2026 - Free Class 6 Test";
+const title = `NZ Motorcycle Learner Licence Practice Test ${YEAR} - Free Class 6 Test`;
 const metaDescription =
   "Free NZ motorcycle learner licence practice test: 200 original Class 6 Road Code questions for riders, five 35-question mock tests with a 32-of-35 pass line, every answer explained.";
 const description =
@@ -120,7 +123,7 @@ export default function NzMotorcycleLearnerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Motorcycle Learner Licence Practice Test 2026
+            Free NZ Motorcycle Learner Licence Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-motorcycle-learner/dashboard"

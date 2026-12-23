@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nlvca");
 
 const siteUrl = SITE_URL;
 
-const title = "Free VCA Basic Safety Practice Test 2026 - B-VCA Exam Questions in English";
+const title = `Free VCA Basic Safety Practice Test ${YEAR} - B-VCA Exam Questions in English`;
 const metaDescription =
   "Free practice for the B-VCA (VCA Basic Safety) exam in the Netherlands and Belgium: 200 original questions on safety law, LMRA, signs, PPE, machines, work at height, confined spaces, hazardous substances, electricity, fire and emergencies. Four 40-question mock tests, every answer explained.";
 const description =
@@ -124,7 +127,7 @@ export default function VcaBasicSafetyLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free VCA Basic Safety Practice Test 2026
+            Free VCA Basic Safety Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/vca-basic-safety/dashboard"

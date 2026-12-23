@@ -12,11 +12,14 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgsnb");
 
 const siteUrl = SITE_URL;
 const path = "/singapore-snb-rn-licensure-exam-practice-test";
 
-const title = "SNB RN Licensure Exam Practice Test 2026 - Free Questions";
+const title = `SNB RN Licensure Exam Practice Test ${YEAR} - Free Questions`;
 const metaDescription =
   "Free practice for the Singapore Nursing Board RN Licensure Examination: 200 original questions on the SNB test plan and the Code for Nurses and Midwives, every answer explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "snb exam, snb licensure exam, singapore nursing board exam, snb rn licensure examination, singapore nurse registration exam, snb le practice questions, singapore nursing exam for foreign nurses, snb rn exam practice 2026, snb pearson vue exam, overseas nurse singapore registration",
+    `snb exam, snb licensure exam, singapore nursing board exam, snb rn licensure examination, singapore nurse registration exam, snb le practice questions, singapore nursing exam for foreign nurses, snb rn exam practice ${YEAR}, snb pearson vue exam, overseas nurse singapore registration`,
   alternates: {
     canonical: `${siteUrl}${path}`,
   },
@@ -137,7 +140,7 @@ export default function SgsnbLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SNB RN Licensure Exam Practice Test 2026
+            Free SNB RN Licensure Exam Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-snb-rn-exam/dashboard"

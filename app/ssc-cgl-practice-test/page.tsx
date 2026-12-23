@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ssccgl");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SSC CGL Mock Test 2026 - Tier 1 Practice";
+const title = `Free SSC CGL Mock Test ${YEAR} - Tier 1 Practice`;
 const metaDescription =
   "Free SSC CGL Tier 1 mock tests: 232 original questions on reasoning, general awareness, quantitative aptitude and English, with two full 100-question, 60-minute tests and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SSC CGL mock test, SSC CGL Tier 1 mock test free, SSC CGL practice test, SSC CGL 2026, SSC CGL previous year pattern, SSC CGL reasoning questions, SSC CGL GK questions, SSC CGL quant practice, SSC CGL English practice, SSC CGL online test",
+    `SSC CGL mock test, SSC CGL Tier 1 mock test free, SSC CGL practice test, SSC CGL ${YEAR}, SSC CGL previous year pattern, SSC CGL reasoning questions, SSC CGL GK questions, SSC CGL quant practice, SSC CGL English practice, SSC CGL online test`,
   alternates: {
     canonical: `${siteUrl}/ssc-cgl-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function SscCglLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SSC CGL Mock Test 2026
+            Free SSC CGL Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ssc-cgl/dashboard"

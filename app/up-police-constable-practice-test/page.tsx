@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uppolice");
 
 const siteUrl = SITE_URL;
 
-const title = "Free UP Police Constable Mock Test 2026 - Practice Test";
+const title = `Free UP Police Constable Mock Test ${YEAR} - Practice Test`;
 const metaDescription =
   "Free UP Police Constable mock tests: 232 original questions on General Knowledge, General Hindi, Numerical Ability and Reasoning, with two 100-question tests at the real pace and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "UP Police Constable mock test, UP Police mock test, UP Police Constable practice test free, UP Police Constable 2026, UPPRPB constable exam questions, UP Police GK questions, UP Police Hindi questions, UP Police reasoning practice",
+    `UP Police Constable mock test, UP Police mock test, UP Police Constable practice test free, UP Police Constable ${YEAR}, UPPRPB constable exam questions, UP Police GK questions, UP Police Hindi questions, UP Police reasoning practice`,
   alternates: {
     canonical: `${siteUrl}/up-police-constable-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function UpPoliceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free UP Police Constable Mock Test 2026
+            Free UP Police Constable Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/up-police-constable/dashboard"

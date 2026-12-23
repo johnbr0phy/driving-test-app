@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("safe");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SAFe Agilist Practice Test 2026";
+const title = `Free SAFe Agilist Practice Test ${YEAR}`;
 const metaDescription =
   "Free SAFe Agilist (Leading SAFe) practice tests: 202 original questions on SAFe's values and principles, ARTs, WSJF, PI Planning and Lean Portfolio Management, all explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SAFe Agilist practice test, Leading SAFe exam practice, SAFe Agilist exam questions, SA exam practice, Scaled Agile Framework practice test, SAFe certification practice test 2026",
+    `SAFe Agilist practice test, Leading SAFe exam practice, SAFe Agilist exam questions, SA exam practice, Scaled Agile Framework practice test, SAFe certification practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/safe-agilist-practice-test`,
   },
@@ -127,7 +130,7 @@ export default function SafeLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SAFe Agilist Practice Test 2026
+            Free SAFe Agilist Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/safe-agilist/dashboard"

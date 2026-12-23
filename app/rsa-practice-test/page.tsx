@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("aursa");
 
 const siteUrl = SITE_URL;
 
-const title = "RSA Practice Test 2026 - Free SITHFAB021 Questions (Australia)";
+const title = `RSA Practice Test ${YEAR} - Free SITHFAB021 Questions (Australia)`;
 const metaDescription =
   "Free RSA practice test for SITHFAB021: 200 original questions on standard drinks, proof of age, signs of intoxication and refusing service, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "RSA practice test, RSA quiz Australia, SITHFAB021 questions, responsible service of alcohol test, RSA course practice questions, RSA certificate test 2026, RSA answers NSW Victoria Queensland",
+    `RSA practice test, RSA quiz Australia, SITHFAB021 questions, responsible service of alcohol test, RSA course practice questions, RSA certificate test ${YEAR}, RSA answers NSW Victoria Queensland`,
   alternates: {
     canonical: `${siteUrl}/rsa-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function RsaPracticeTestLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RSA Practice Test 2026
+            Free RSA Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rsa/dashboard"

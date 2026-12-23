@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("agniveervayu");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Agniveer Vayu Mock Test 2026 - Indian Air Force Science Exam";
+const title = `Free Agniveer Vayu Mock Test ${YEAR} - Indian Air Force Science Exam`;
 const metaDescription =
   "Free Agniveer Vayu Science mock tests: 204 original questions on English, Physics and Mathematics to the 10+2 CBSE syllabus, with two full 70-question tests in 60 minutes and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Agniveer Vayu mock test, Agniveer Vayu mock test free, Agniveervayu practice test, Agniveer Vayu science, Air Force Agniveer mock test, Agniveer Vayu 2026, Agniveer Vayu physics questions, Agniveer Vayu maths questions, Agniveer Vayu English, IAF Group X mock test, Agniveer Vayu online test",
+    `Agniveer Vayu mock test, Agniveer Vayu mock test free, Agniveervayu practice test, Agniveer Vayu science, Air Force Agniveer mock test, Agniveer Vayu ${YEAR}, Agniveer Vayu physics questions, Agniveer Vayu maths questions, Agniveer Vayu English, IAF Group X mock test, Agniveer Vayu online test`,
   alternates: {
     canonical: `${siteUrl}/agniveer-vayu-practice-test`,
   },
@@ -121,7 +124,7 @@ export default function AgniveerVayuLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Agniveer Vayu Mock Test 2026
+            Free Agniveer Vayu Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/agniveer-vayu/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nzrealestate");
 
 const siteUrl = SITE_URL;
 
-const title = "NZ Real Estate Salesperson Practice Test 2026 - Free Licence Questions (NZ)";
+const title = `NZ Real Estate Salesperson Practice Test ${YEAR} - Free Licence Questions (NZ)`;
 const metaDescription =
   "Free New Zealand real estate salesperson practice: 200 original questions on the Real Estate Agents Act 2008, the Code of Conduct, agency agreements, disclosure, trust money and sale and purchase agreements, four 50-question mock tests, every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "nz real estate practice test, nz real estate licence, nz real estate salesperson, rea licence, level 4 real estate nz, new zealand certificate in real estate salesperson, real estate agents act 2008 quiz, code of conduct real estate nz, real estate practice questions nz 2026",
+    `nz real estate practice test, nz real estate licence, nz real estate salesperson, rea licence, level 4 real estate nz, new zealand certificate in real estate salesperson, real estate agents act 2008 quiz, code of conduct real estate nz, real estate practice questions nz ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/nz-real-estate-salesperson-practice-test`,
   },
@@ -128,7 +131,7 @@ export default function NzRealEstateLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NZ Real Estate Salesperson Practice Test 2026
+            Free NZ Real Estate Salesperson Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nz-real-estate/dashboard"

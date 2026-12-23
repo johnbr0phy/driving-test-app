@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uptet");
 
 const siteUrl = SITE_URL;
 
-const title = "Free UPTET Paper 1 Mock Test 2026 - Practice Questions";
+const title = `Free UPTET Paper 1 Mock Test ${YEAR} - Practice Questions`;
 const metaDescription =
   "Free UPTET Paper 1 mock tests: 200 original questions on Child Development and Pedagogy, Hindi, English, Maths and EVS, with content and pedagogy items and explanations.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "UPTET mock test, UPTET practice test, UPTET Paper 1 mock test, UP TET free mock test 2026, UPTET CDP questions, UPTET Hindi questions, UPTET EVS pedagogy, UPTET maths pedagogy, Uttar Pradesh teacher eligibility test",
+    `UPTET mock test, UPTET practice test, UPTET Paper 1 mock test, UP TET free mock test ${YEAR}, UPTET CDP questions, UPTET Hindi questions, UPTET EVS pedagogy, UPTET maths pedagogy, Uttar Pradesh teacher eligibility test`,
   alternates: {
     canonical: `${siteUrl}/uptet-paper-1-practice-test`,
   },

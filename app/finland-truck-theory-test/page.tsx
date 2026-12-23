@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/fitruck";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fitruck");
 
 const siteUrl = SITE_URL;
 
-const title = "Finland Truck and Bus Theory Test 2026 in English - Free Practice";
+const title = `Finland Truck and Bus Theory Test ${YEAR} in English - Free Practice`;
 const metaDescription =
   "Free practice for the Finnish C, CE, D and DE theory test (teoriakoe) in English: 200 original questions on drivers' hours, tachographs, loads, passengers, brakes and winter driving.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "finland truck theory test, finland bus theory test, c theory test finland, teoriakoe c, teoriakoe english, kuorma-auto teoriakoe, linja-auto teoriakoe, ce theory test finland, d theory test finland, ajovarma theory test, traficom truck licence, finnish truck licence test 2026",
+    `finland truck theory test, finland bus theory test, c theory test finland, teoriakoe c, teoriakoe english, kuorma-auto teoriakoe, linja-auto teoriakoe, ce theory test finland, d theory test finland, ajovarma theory test, traficom truck licence, finnish truck licence test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/finland-truck-theory-test`,
   },
@@ -122,7 +125,7 @@ export default function FinlandTruckTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Finland Truck and Bus Theory Test Practice 2026
+            Free Finland Truck and Bus Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/finland-truck-theory/dashboard"

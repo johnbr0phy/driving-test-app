@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("staaralg1");
 
 const siteUrl = SITE_URL;
 
-const title = "Free STAAR Algebra I Practice Test 2027 - Texas Algebra 1 EOC";
+const title = `Free STAAR Algebra I Practice Test ${YEAR} - Texas Algebra 1 EOC`;
 const metaDescription =
   "Free STAAR Algebra I EOC practice: two full 50-question tests on TEA's blueprint and assessed TEKS, seven topic drills and an explanation for every question.";
 const description =

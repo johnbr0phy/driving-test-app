@@ -11,6 +11,7 @@ import { ORGANIZATION_ID } from "@/lib/siteSchema";
 import { stateLandingUpdatedAt } from "@/lib/landingDates";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { SITE_URL } from "@/lib/siteUrl";
+import { examYear } from "@/lib/siteYear";
 import {
   FAMILY_TERMS,
   STATE_FAMILIES,
@@ -29,13 +30,11 @@ import {
  * component: the route imports the family's state banks first.
  */
 
-const YEAR = 2026;
-
 function pageCopy(variant: ExamConfig) {
   const family = variant.variantOf as StateFamily;
   const terms = FAMILY_TERMS[family];
   const state = variant.jurisdiction!.name;
-  const title = `${state} ${terms.title} ${YEAR}`;
+  const title = `${state} ${terms.title} ${examYear(variant.id)}`;
   const lengths = Array.from({ length: variant.statePracticeCount ?? 0 }, (_, i) => String(examTestLength(variant, i + 2)));
   const sizes = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(lengths);
   const stateOnly = STATE_ONLY_FAMILIES.has(family);

@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ieqfa");
 
 const siteUrl = SITE_URL;
 
-const title = "QFA Regulation Practice Test 2026 - Free MCC Exam Questions (Ireland)";
+const title = `QFA Regulation Practice Test ${YEAR} - Free MCC Exam Questions (Ireland)`;
 const metaDescription =
   "Free practice for the QFA regulation exam and Ireland's Minimum Competency Code: 200 original questions on the Central Bank, Fitness and Probity, the Consumer Protection Code 2025, anti-money laundering, ethics and core products, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "qfa regulation practice test, qfa exam questions, minimum competency code exam, mcc exam ireland, qfa regulation module, consumer protection code 2025 questions, lia qfa practice, fitness and probity questions, central bank of ireland regulation exam, qfa practice test 2026",
+    `qfa regulation practice test, qfa exam questions, minimum competency code exam, mcc exam ireland, qfa regulation module, consumer protection code 2025 questions, lia qfa practice, fitness and probity questions, central bank of ireland regulation exam, qfa practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/qfa-mcc-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function IeQfaLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free QFA Regulation Practice Test 2026
+            Free QFA Regulation Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/qfa-mcc/dashboard"

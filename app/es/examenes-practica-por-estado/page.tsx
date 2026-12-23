@@ -4,11 +4,14 @@ import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { states } from "@/data/states";
 import { SITE_URL } from "@/lib/siteUrl";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("dmv");
 
 const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
-  title: { absolute: "Exámenes de Práctica DMV por Estado 2026 - Gratis | Tigertest" },
+  title: { absolute: `Exámenes de Práctica DMV por Estado ${YEAR} - Gratis | Tigertest` },
   description:
     "Exámenes de práctica DMV gratuitos para los 50 estados. Elige tu estado y empieza a practicar con 200 preguntas basadas en el manual de conducir de tu estado. Aprueba tu examen de permiso en el primer intento.",
   alternates: {
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Exámenes de Práctica DMV por Estado 2026 | Tigertest",
+    title: `Exámenes de Práctica DMV por Estado ${YEAR} | Tigertest`,
     description:
       "Exámenes de práctica DMV gratuitos para los 50 estados. 200 preguntas por estado con retroalimentación instantánea.",
     type: "website",

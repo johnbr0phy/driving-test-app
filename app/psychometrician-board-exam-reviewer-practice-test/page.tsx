@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("phpsychom");
 
 const siteUrl = SITE_URL;
 
-const title = "Psychometrician Board Exam Reviewer 2026 - Free PmLE Practice Test";
+const title = `Psychometrician Board Exam Reviewer ${YEAR} - Free PmLE Practice Test`;
 const metaDescription =
   "Free psychometrician board exam reviewer: 200 original questions on developmental, abnormal and industrial-organizational psychology and psychological assessment, four 50-question mock exams, every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "psychometrician board exam reviewer, pmle reviewer, psychometrician licensure exam reviewer, psychometrician reviewer 2026, psychological assessment reviewer, abnormal psychology reviewer, industrial organizational psychology reviewer, developmental psychology reviewer, prc psychometrician exam, blepp reviewer",
+    `psychometrician board exam reviewer, pmle reviewer, psychometrician licensure exam reviewer, psychometrician reviewer ${YEAR}, psychological assessment reviewer, abnormal psychology reviewer, industrial organizational psychology reviewer, developmental psychology reviewer, prc psychometrician exam, blepp reviewer`,
   alternates: {
     canonical: `${siteUrl}/psychometrician-board-exam-reviewer-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function PsychometricianReviewerLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Psychometrician Board Exam Reviewer 2026
+            Free Psychometrician Board Exam Reviewer {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/psychometrician-board-exam/dashboard"

@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import "@/lib/banks/punjabpolice";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("punjabpolice");
 
 const siteUrl = SITE_URL;
 
-const title = "Punjab Police Constable Test 2026 - Free Practice MCQs";
+const title = `Punjab Police Constable Test ${YEAR} - Free Practice MCQs`;
 const metaDescription =
   "Free Punjab Police constable written test practice: 200 original MCQs on English, maths, reasoning, Punjab, the Police Order 2002, the PPC and CrPC and computers, with four 50-question mock tests and every answer explained.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "punjab police constable test, punjab police written test, punjab police test mcqs, punjab police constable past papers, lady constable test punjab, punjab police recruitment 2026, police order 2002 mcqs, ppc crpc mcqs, punjab police test preparation",
+    `punjab police constable test, punjab police written test, punjab police test mcqs, punjab police constable past papers, lady constable test punjab, punjab police recruitment ${YEAR}, police order 2002 mcqs, ppc crpc mcqs, punjab police test preparation`,
   alternates: {
     canonical: `${siteUrl}/punjab-police-constable-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function PunjabPoliceConstableLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Punjab Police Constable Test Practice 2026
+            Free Punjab Police Constable Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/punjab-police-constable/dashboard"

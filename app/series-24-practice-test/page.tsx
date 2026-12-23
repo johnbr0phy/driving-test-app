@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("series24");
 
 const siteUrl = SITE_URL;
 
-const title = "Series 24 Practice Test 2026 - Free Questions with Explanations";
+const title = `Series 24 Practice Test ${YEAR} - Free Questions with Explanations`;
 const metaDescription =
   "Series 24 practice, free to start: 200 original questions on FINRA's General Securities Principal outline, four 50-question mock tests in the real mix, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "series 24 practice test, series 24 exam practice, series 24 practice questions, general securities principal exam, finra series 24, series 24 mock exam, principal license exam, series 24 2026",
+    `series 24 practice test, series 24 exam practice, series 24 practice questions, general securities principal exam, finra series 24, series 24 mock exam, principal license exam, series 24 ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/series-24-practice-test`,
   },
@@ -118,7 +121,7 @@ export default function Series24LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Series 24 Practice Test 2026
+            Free Series 24 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/series-24/dashboard"

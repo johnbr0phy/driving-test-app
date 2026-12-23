@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/zak53";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("zak53");
 
 const siteUrl = SITE_URL;
 
-const title = "K53 Learner's Licence Practice Test 2026 - Free Code 2 Test";
+const title = `K53 Learner's Licence Practice Test ${YEAR} - Free Code 2 Test`;
 const metaDescription =
   "Free K53 learner's licence practice test for South Africa: 200 original questions on rules of the road, road signs and markings and Code 2 vehicle controls, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "k53 learners test, k53 learners licence practice test, learners licence test south africa, code 2 learners test, k53 road signs test, k53 rules of the road, k53 vehicle controls, learners licence questions and answers 2026, free k53 test",
+    `k53 learners test, k53 learners licence practice test, learners licence test south africa, code 2 learners test, k53 road signs test, k53 rules of the road, k53 vehicle controls, learners licence questions and answers ${YEAR}, free k53 test`,
   alternates: {
     canonical: `${siteUrl}/k53-learners-test`,
   },
@@ -116,7 +119,7 @@ export default function K53LearnersLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free K53 Learner&apos;s Licence Practice Test 2026
+            Free K53 Learner&apos;s Licence Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/k53-learners/dashboard"

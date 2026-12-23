@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ukgas");
 
 const siteUrl = SITE_URL;
 
-const title = "Gas Safe ACS CCN1 Practice Test 2026 - Free Gas Safety Mock Exams";
+const title = `Gas Safe ACS CCN1 Practice Test ${YEAR} - Free Gas Safety Mock Exams`;
 const metaDescription =
   "Free ACS CCN1 practice: 200 original questions on gas safety law, unsafe situations, CO, ventilation, flues, tightness testing, meters and safety devices.";
 const description =
@@ -120,7 +123,7 @@ export default function UkgasLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Gas Safe ACS (CCN1) Practice Test 2026
+            Free Gas Safe ACS (CCN1) Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/gas-safe-acs/dashboard"

@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cssyb");
 
 const siteUrl = SITE_URL;
 
-const title = "Six Sigma Yellow Belt Practice Test 2026 - Free ASQ CSSYB Questions";
+const title = `Six Sigma Yellow Belt Practice Test ${YEAR} - Free ASQ CSSYB Questions`;
 const metaDescription =
   "Free ASQ Certified Six Sigma Yellow Belt practice: 200 original questions on the 2022 Body of Knowledge, from DMAIC and lean basics to DPMO, FMEA, PDCA and control charts, with every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "six sigma yellow belt practice test, cssyb practice exam, asq yellow belt questions, six sigma yellow belt exam 2026, cssyb sample questions, lean six sigma yellow belt test",
+    `six sigma yellow belt practice test, cssyb practice exam, asq yellow belt questions, six sigma yellow belt exam ${YEAR}, cssyb sample questions, lean six sigma yellow belt test`,
   alternates: {
     canonical: `${siteUrl}/six-sigma-yellow-belt-practice-test`,
   },
@@ -118,7 +121,7 @@ export default function SixSigmaYellowBeltLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Six Sigma Yellow Belt Practice Test 2026
+            Free Six Sigma Yellow Belt Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/six-sigma-yellow-belt/dashboard"

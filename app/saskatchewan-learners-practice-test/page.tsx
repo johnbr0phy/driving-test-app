@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/cask";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cask");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SGI Learner's Practice Test 2026 - Saskatchewan Class 7";
+const title = `Free SGI Learner's Practice Test ${YEAR} - Saskatchewan Class 7`;
 const metaDescription =
   "Free Saskatchewan Class 7 learner's practice test: 200 original questions from the SGI Driver's Handbook on signs, rules of the road and GDL rules, all explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SGI practice test, Saskatchewan learner's test, Class 7 practice test, SGI written test, Saskatchewan driver's licence test, SGI sign test, Saskatchewan knowledge test 2026, free SGI practice questions",
+    `SGI practice test, Saskatchewan learner's test, Class 7 practice test, SGI written test, Saskatchewan driver's licence test, SGI sign test, Saskatchewan knowledge test ${YEAR}, free SGI practice questions`,
   alternates: {
     canonical: `${siteUrl}/saskatchewan-learners-practice-test`,
   },
@@ -134,7 +137,7 @@ export default function SaskatchewanLearnersLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SGI Learner&apos;s Practice Test 2026
+            Free SGI Learner&apos;s Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/saskatchewan-learners/dashboard"

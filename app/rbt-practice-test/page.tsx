@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("rbt");
 
 const siteUrl = SITE_URL;
 
-const title = "RBT Practice Test 2026 - Free RBT Exam Questions (3rd Ed.)";
+const title = `RBT Practice Test ${YEAR} - Free RBT Exam Questions (3rd Ed.)`;
 const metaDescription =
   "RBT practice test: 250 original questions on the BACB RBT Test Content Outline (3rd ed.), five 50-question practice tests, a full-length timed mock and four training sets, every answer explained. Free to start.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "rbt practice test, rbt exam practice, registered behavior technician practice test, rbt exam questions, rbt mock exam, rbt 3rd edition test content outline, rbt exam 2026, aba technician exam, bacb rbt exam",
+    `rbt practice test, rbt exam practice, registered behavior technician practice test, rbt exam questions, rbt mock exam, rbt 3rd edition test content outline, rbt exam ${YEAR}, aba technician exam, bacb rbt exam`,
   alternates: {
     canonical: `${siteUrl}/rbt-practice-test`,
   },
@@ -145,7 +148,7 @@ export default function RbtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free RBT Practice Test 2026
+            Free RBT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/rbt/dashboard"

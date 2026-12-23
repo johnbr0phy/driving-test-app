@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ocnsw");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NSW OC Practice Test 2026 - Reading, Maths, Thinking Skills";
+const title = `Free NSW OC Practice Test ${YEAR} - Reading, Maths, Thinking Skills`;
 const metaDescription =
   "Free NSW Opportunity Class (OC) Placement Test practice for Year 4: Reading, Mathematical Reasoning and Thinking Skills, timed like the real computer-based test, with explanations for every question.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "OC test practice, opportunity class placement test, free OC practice test, OC test Year 4, OC thinking skills practice, OC mathematical reasoning practice, OC reading practice test, NSW OC trial test, OC test 2026",
+    `OC test practice, opportunity class placement test, free OC practice test, OC test Year 4, OC thinking skills practice, OC mathematical reasoning practice, OC reading practice test, NSW OC trial test, OC test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/oc-test-practice-test`,
   },

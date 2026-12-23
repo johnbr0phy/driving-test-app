@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sfappbuilder");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Salesforce Platform App Builder Practice Test 2026";
+const title = `Free Salesforce Platform App Builder Practice Test ${YEAR}`;
 const metaDescription =
   "Free Salesforce Platform App Builder practice tests: 200 original questions on data models, security, formulas, Flow, Lightning pages and deployment, all explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "Platform App Builder practice test, Salesforce App Builder practice exam, free App Builder questions, App Builder exam prep 2026, Salesforce Certified Platform App Builder, App Builder sample questions",
+    `Platform App Builder practice test, Salesforce App Builder practice exam, free App Builder questions, App Builder exam prep ${YEAR}, Salesforce Certified Platform App Builder, App Builder sample questions`,
   alternates: {
     canonical: `${siteUrl}/salesforce-platform-app-builder-practice-test`,
   },
@@ -127,7 +130,7 @@ export default function SalesforceAppBuilderLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Salesforce Platform App Builder Practice Test 2026
+            Free Salesforce Platform App Builder Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/salesforce-app-builder/dashboard"

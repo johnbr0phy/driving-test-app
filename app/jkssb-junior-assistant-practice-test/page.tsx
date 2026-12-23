@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jkssbja");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JKSSB Junior Assistant Mock Test 2026 - Practice Test";
+const title = `Free JKSSB Junior Assistant Mock Test ${YEAR} - Practice Test`;
 const metaDescription =
   "Free JKSSB Junior Assistant mock tests: 200 original questions on General English, General Awareness with J&K, numerical and reasoning ability and computers, with two full 80-question, 80-minute tests and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JKSSB Junior Assistant mock test, JKSSB mock test, JKSSB Junior Assistant practice test free, JKSSB Junior Assistant 2026, JKSSB Junior Assistant syllabus, JKSSB exam questions, J&K GK questions, Jammu and Kashmir GK, JKSSB computer questions",
+    `JKSSB Junior Assistant mock test, JKSSB mock test, JKSSB Junior Assistant practice test free, JKSSB Junior Assistant ${YEAR}, JKSSB Junior Assistant syllabus, JKSSB exam questions, J&K GK questions, Jammu and Kashmir GK, JKSSB computer questions`,
   alternates: {
     canonical: `${siteUrl}/jkssb-junior-assistant-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function JkssbJuniorAssistantLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free JKSSB Junior Assistant Mock Test 2026
+            Free JKSSB Junior Assistant Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/jkssb-junior-assistant/dashboard"

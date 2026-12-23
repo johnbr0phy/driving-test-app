@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/iedttcv";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("iedttcv");
 
 const siteUrl = SITE_URL;
 
-const title = "Ireland Truck and Bus Theory Test 2026 - Free Practice";
+const title = `Ireland Truck and Bus Theory Test ${YEAR} - Free Practice`;
 const metaDescription =
   "Free practice for Ireland's category C and D Driver Theory Test: 200 original questions on drivers' hours, tachographs, air brakes, loads and passengers, 74% to pass.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "truck theory test Ireland, bus theory test Ireland, category C theory test, category D theory test, CD theory test practice, RSA truck theory test, Driver CPC theory test Ireland, HGV theory test Ireland 2026",
+    `truck theory test Ireland, bus theory test Ireland, category C theory test, category D theory test, CD theory test practice, RSA truck theory test, Driver CPC theory test Ireland, HGV theory test Ireland ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/ireland-truck-bus-theory-test`,
   },
@@ -136,7 +139,7 @@ export default function IrelandTruckBusTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Ireland Truck and Bus Theory Test Practice 2026
+            Free Ireland Truck and Bus Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ireland-truck-bus-theory/dashboard"

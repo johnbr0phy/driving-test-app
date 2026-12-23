@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ncmhce");
 
 const siteUrl = SITE_URL;
 
-const title = "NCMHCE Practice Test 2026 - Free Clinical Counseling Exam Questions";
+const title = `NCMHCE Practice Test ${YEAR} - Free Clinical Counseling Exam Questions`;
 const metaDescription =
   "Free NCMHCE practice test: 200 original clinical vignette questions on the NBCC content outline, four 50-question mock exams and five training sets, every answer explained.";
 const description =
@@ -48,7 +51,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "ncmhce practice test, ncmhce practice exam, ncmhce questions, nbcc clinical exam, clinical mental health counseling exam, lcmhc exam practice, lmhc exam practice, ncmhce 2026, ncmhce case study practice",
+    `ncmhce practice test, ncmhce practice exam, ncmhce questions, nbcc clinical exam, clinical mental health counseling exam, lcmhc exam practice, lmhc exam practice, ncmhce ${YEAR}, ncmhce case study practice`,
   alternates: {
     canonical: `${siteUrl}/ncmhce-practice-test`,
   },
@@ -123,7 +126,7 @@ export default function NcmhceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NCMHCE Practice Test 2026
+            Free NCMHCE Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ncmhce/dashboard"

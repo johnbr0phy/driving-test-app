@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("part107");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Part 107 Practice Test 2026 - FAA Drone Exam";
+const title = `Free Part 107 Practice Test ${YEAR} - FAA Drone Exam`;
 const metaDescription =
   "Free FAA Part 107 practice tests: 200 questions on the Remote Pilot ACS, covering regulations, airspace, weather, loading and operations, with explanations.";
 const description =
@@ -115,7 +118,7 @@ export default function Part107LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Part 107 Practice Test 2026
+            Free Part 107 Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/part-107/dashboard"

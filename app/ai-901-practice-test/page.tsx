@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ai901");
 
 const siteUrl = SITE_URL;
 
-const title = "Free AI-901 Practice Test 2026: Azure AI Fundamentals";
+const title = `Free AI-901 Practice Test ${YEAR}: Azure AI Fundamentals`;
 const metaDescription =
   "Free AI-901 practice tests: 198 original questions on responsible AI, models, prompts, agents, speech, vision and Content Understanding in Microsoft Foundry, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "AI-901 practice test, AI-901 practice exam, AI-901 questions, AI-900 practice test, Azure AI Fundamentals practice test, Microsoft Azure AI Fundamentals exam prep 2026, free AI-901 practice test, Microsoft Foundry practice questions",
+    `AI-901 practice test, AI-901 practice exam, AI-901 questions, AI-900 practice test, Azure AI Fundamentals practice test, Microsoft Azure AI Fundamentals exam prep ${YEAR}, free AI-901 practice test, Microsoft Foundry practice questions`,
   alternates: {
     languages: v2LandingAlternates("ai901"),
     canonical: `${siteUrl}/ai-901-practice-test`,
@@ -120,7 +123,7 @@ export default function Ai901LandingPage() {
         <LandingLanguageLink examId="ai901" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free AI-901 Azure AI Fundamentals Practice Test 2026
+            Free AI-901 Azure AI Fundamentals Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

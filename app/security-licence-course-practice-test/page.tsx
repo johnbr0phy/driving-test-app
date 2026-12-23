@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ausecurity");
 
 const siteUrl = SITE_URL;
 
-const title = "Security Licence Course Practice Test 2026 - Free CPP20218 Questions";
+const title = `Security Licence Course Practice Test ${YEAR} - Free CPP20218 Questions`;
 const metaDescription =
   "Free practice test for the Australian security licence course (CPP20218 Certificate II in Security Operations): 200 original questions on arrest and use of force, trespass, evidence, WHS, counter-terrorism, patrols, screening and crowd control. Four 50-question tests, every answer explained.";
 const description =
@@ -125,7 +128,7 @@ export default function AuSecurityLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Security Licence Course Practice Test 2026
+            Free Security Licence Course Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/au-security-licence/dashboard"

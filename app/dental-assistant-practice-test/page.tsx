@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("danb");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Dental Assistant Practice Test 2026 - DANB CDA";
+const title = `Free Dental Assistant Practice Test ${YEAR} - DANB CDA`;
 const metaDescription =
   "Free dental assistant practice tests: 200 questions across the three DANB CDA exams, General Chairside, Radiation Health and Safety, and Infection Control.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "dental assistant practice test, DANB practice test, CDA exam questions, DANB RHS practice test, DANB ICE practice test, general chairside practice exam, dental assistant certification prep 2026, free DANB practice questions",
+    `dental assistant practice test, DANB practice test, CDA exam questions, DANB RHS practice test, DANB ICE practice test, general chairside practice exam, dental assistant certification prep ${YEAR}, free DANB practice questions`,
   alternates: {
     canonical: `${siteUrl}/dental-assistant-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function DentalAssistantLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Dental Assistant Practice Test 2026
+            Free Dental Assistant Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/dental-assistant/dashboard"

@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("auham");
 
 const siteUrl = SITE_URL;
 
-const title = "Australian Amateur Radio Foundation Practice Test 2026 - Free ACMA Exam Questions";
+const title = `Australian Amateur Radio Foundation Practice Test ${YEAR} - Free ACMA Exam Questions`;
 const metaDescription =
   "Free-to-start practice for Australia's Foundation amateur radio exam: 200 original questions on the ACMA syllabus and the Amateur Class Licence, eight 25-question tests, every answer explained.";
 const description =
@@ -125,7 +128,7 @@ export default function AuhamLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Australian Amateur Radio Foundation Practice Test 2026
+            Free Australian Amateur Radio Foundation Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/au-amateur-radio/dashboard"

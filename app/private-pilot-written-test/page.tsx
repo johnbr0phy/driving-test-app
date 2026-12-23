@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("faapvt");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Private Pilot Practice Test 2026 - FAA Written Exam (PAR)";
+const title = `Free Private Pilot Practice Test ${YEAR} - FAA Written Exam (PAR)`;
 const metaDescription =
   "Free FAA private pilot written test practice: 202 original three-choice questions on regulations, airspace, weather, aerodynamics, performance, navigation and human factors, with explanations.";
 const description =

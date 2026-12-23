@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ieltsread");
 
 const siteUrl = SITE_URL;
 
-const title = "Free IELTS Reading Practice Test 2026 - Academic, Band Score";
+const title = `Free IELTS Reading Practice Test ${YEAR} - Academic, Band Score`;
 const metaDescription =
   "Free IELTS Academic Reading practice: two full 60-minute tests of 3 passages and 40 questions, every question type, 212 original questions and a band score estimate.";
 const description =
@@ -124,7 +127,7 @@ export default function IeltsReadingLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free IELTS Reading Practice Test 2026
+            Free IELTS Reading Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ielts-reading/dashboard"

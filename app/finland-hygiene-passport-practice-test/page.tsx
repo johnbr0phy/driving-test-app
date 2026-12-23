@@ -11,10 +11,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/fihygiene";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fihygiene");
 
 const siteUrl = SITE_URL;
 
-const title = "Finland Hygiene Passport Test 2026 in English - Free Practice";
+const title = `Finland Hygiene Passport Test ${YEAR} in English - Free Practice`;
 const metaDescription =
   "Free practice in English for the Finnish Hygiene Passport test (hygieniapassi): 200 original questions on microbes, food poisoning, Finnish temperature rules, hygiene, cleaning, self-monitoring and food law.";
 const description =
@@ -24,7 +27,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "hygiene passport finland, hygieniapassi, hygiene passport test english, hygieniapassitesti, hygieniaosaamistesti, finnish hygiene passport practice test, hygiene passport questions, ruokavirasto hygiene passport, food hygiene test finland, hygienpass, hygiene passport test 2026",
+    `hygiene passport finland, hygieniapassi, hygiene passport test english, hygieniapassitesti, hygieniaosaamistesti, finnish hygiene passport practice test, hygiene passport questions, ruokavirasto hygiene passport, food hygiene test finland, hygienpass, hygiene passport test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/finland-hygiene-passport-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function FinlandHygienePassportLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Finland Hygiene Passport Practice Test 2026
+            Free Finland Hygiene Passport Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/finland-hygiene-passport/dashboard"

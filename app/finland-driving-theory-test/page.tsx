@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/fitheory";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("fitheory");
 
 const siteUrl = SITE_URL;
 
-const title = "Finland Driving Theory Test 2026 in English - Free Practice";
+const title = `Finland Driving Theory Test ${YEAR} in English - Free Practice`;
 const metaDescription =
   "Free practice for the Finnish category B theory test (teoriakoe) in English: 200 original questions on Finnish traffic rules, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "finland driving theory test, finnish theory test in english, teoriakoe, teoriakoe english, ajokortti theory test, category b theory test finland, finnish driving licence test, ajovarma theory test, traficom theory test, finland driving test questions 2026",
+    `finland driving theory test, finnish theory test in english, teoriakoe, teoriakoe english, ajokortti theory test, category b theory test finland, finnish driving licence test, ajovarma theory test, traficom theory test, finland driving test questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/finland-driving-theory-test`,
     languages: examLandingAlternates("fitheory"),
@@ -123,7 +126,7 @@ export default function FinlandDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Finland Driving Theory Test Practice 2026
+            Free Finland Driving Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/finland-driving-theory/dashboard"

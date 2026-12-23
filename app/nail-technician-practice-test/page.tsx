@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("nailtech");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Nail Technician Practice Test 2026 - NIC Nail Technology Theory Exam";
+const title = `Free Nail Technician Practice Test ${YEAR} - NIC Nail Technology Theory Exam`;
 const metaDescription =
   "Nail technician state board practice, free to start: 200 original questions on the NIC Nail Technology theory outline, four 50-question practice tests, every answer explained.";
 const description =
@@ -126,7 +129,7 @@ export default function NailTechLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Nail Technician Practice Test 2026
+            Free Nail Technician Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nail-technician/dashboard"

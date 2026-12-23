@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("cpc");
 
 const siteUrl = SITE_URL;
 
-const title = "CPC Practice Test 2026 - Free AAPC Medical Coding Exam Prep";
+const title = `CPC Practice Test ${YEAR} - Free AAPC Medical Coding Exam Prep`;
 const metaDescription =
   "Free CPC practice test: 200 original medical coding questions on the 17 AAPC areas, ICD-10-CM and CPT guidelines, modifiers, E/M and coding cases, with every answer explained.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "cpc practice test, cpc exam practice, aapc cpc practice exam, medical coding practice test, certified professional coder exam, cpc exam questions, icd-10-cm practice questions, cpt modifiers quiz, cpc practice test 2026",
+    `cpc practice test, cpc exam practice, aapc cpc practice exam, medical coding practice test, certified professional coder exam, cpc exam questions, icd-10-cm practice questions, cpt modifiers quiz, cpc practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/cpc-practice-test`,
   },
@@ -124,7 +127,7 @@ export default function CpcLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CPC Practice Test 2026
+            Free CPC Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/cpc/dashboard"

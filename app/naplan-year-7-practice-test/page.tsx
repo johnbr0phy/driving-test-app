@@ -12,10 +12,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("naplan7");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NAPLAN Year 7 Practice Test 2027 - Reading, Conventions, Numeracy";
+const title = `Free NAPLAN Year 7 Practice Test ${YEAR} - Reading, Conventions, Numeracy`;
 const metaDescription =
   "Free NAPLAN Year 7 practice test: reading, spelling, grammar and punctuation, and numeracy with a non-calculator section, in tailored testlets like the real online NAPLAN.";
 const description =
@@ -25,7 +28,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "NAPLAN Year 7 practice test, free NAPLAN practice test, NAPLAN practice Year 7, NAPLAN numeracy Year 7, NAPLAN reading Year 7, NAPLAN conventions of language Year 7, NAPLAN spelling practice, NAPLAN grammar and punctuation, NAPLAN online practice, Year 7 NAPLAN 2027",
+    `NAPLAN Year 7 practice test, free NAPLAN practice test, NAPLAN practice Year 7, NAPLAN numeracy Year 7, NAPLAN reading Year 7, NAPLAN conventions of language Year 7, NAPLAN spelling practice, NAPLAN grammar and punctuation, NAPLAN online practice, Year 7 NAPLAN ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/naplan-year-7-practice-test`,
   },

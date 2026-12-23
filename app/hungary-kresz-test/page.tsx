@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/hukresz";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("hukresz");
 
 const siteUrl = SITE_URL;
 
-const title = "Hungary KRESZ Test 2026 - Free Driving Theory Practice in English";
+const title = `Hungary KRESZ Test ${YEAR} - Free Driving Theory Practice in English`;
 const metaDescription =
   "Free KRESZ theory exam practice for Hungary in English: 200 original questions on the Hungarian Highway Code, three full 55-question tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "kresz test english, hungary driving theory test, hungarian driving test in english, kresz vizsga angolul, kresz teszt, közlekedési alapismeretek, hungary driving licence theory exam, budapest driving test english, hungarian highway code questions, kresz practice test 2026",
+    `kresz test english, hungary driving theory test, hungarian driving test in english, kresz vizsga angolul, kresz teszt, közlekedési alapismeretek, hungary driving licence theory exam, budapest driving test english, hungarian highway code questions, kresz practice test ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/hungary-kresz-test`,
     languages: examLandingAlternates("hukresz"),
@@ -123,7 +126,7 @@ export default function HungaryKreszLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Hungary KRESZ Theory Test Practice in English 2026
+            Free Hungary KRESZ Theory Test Practice in English {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/hungary-driving-theory/dashboard"

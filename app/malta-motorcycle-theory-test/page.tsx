@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/mtmoto";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("mtmoto");
 
 const siteUrl = SITE_URL;
 
-const title = "Malta Motorcycle Theory Test 2026 - Free Practice Test";
+const title = `Malta Motorcycle Theory Test ${YEAR} - Free Practice Test`;
 const metaDescription =
   "Free Malta motorcycle theory test practice: 200 original questions for categories AM, A1, A2 and A, five 35-question mock tests with 30 to pass, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "malta motorcycle theory test, malta motorbike theory test, transport malta motorcycle test, category a theory test malta, a1 licence malta, a2 licence malta, moped licence malta, am licence malta, malta motorcycle licence questions, motorcycle theory test malta 2026",
+    `malta motorcycle theory test, malta motorbike theory test, transport malta motorcycle test, category a theory test malta, a1 licence malta, a2 licence malta, moped licence malta, am licence malta, malta motorcycle licence questions, motorcycle theory test malta ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/malta-motorcycle-theory-test`,
   },
@@ -122,7 +125,7 @@ export default function MaltaMotorcycleTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Malta Motorcycle Theory Test Practice 2026
+            Free Malta Motorcycle Theory Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/malta-motorcycle-theory/dashboard"

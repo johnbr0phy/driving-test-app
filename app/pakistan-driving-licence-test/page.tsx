@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/pkdrive";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pkdrive");
 
 const siteUrl = SITE_URL;
 
-const title = "Pakistan Driving Licence Test 2026 - Free Sign Test Practice";
+const title = `Pakistan Driving Licence Test ${YEAR} - Free Sign Test Practice`;
 const metaDescription =
   "Free Pakistan driving licence test practice: 200 original questions on road signs and traffic rules, four 50-question mock tests and every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pakistan driving licence test, driving license test pakistan, e sign test punjab, road sign test pakistan, traffic signs test, dlims sign test practice, islamabad driving license test, karachi driving license test, learner permit test pakistan, driving test questions 2026",
+    `pakistan driving licence test, driving license test pakistan, e sign test punjab, road sign test pakistan, traffic signs test, dlims sign test practice, islamabad driving license test, karachi driving license test, learner permit test pakistan, driving test questions ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/pakistan-driving-licence-test`,
   },
@@ -122,7 +125,7 @@ export default function PakistanDrivingLicenceLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Pakistan Driving Licence Test Practice 2026
+            Free Pakistan Driving Licence Test Practice {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/pakistan-driving-test/dashboard"

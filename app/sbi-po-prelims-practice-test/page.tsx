@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sbipo");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SBI PO Prelims Mock Test 2026 - New 40/30/30 Pattern";
+const title = `Free SBI PO Prelims Mock Test ${YEAR} - New 40/30/30 Pattern`;
 const metaDescription =
   "Free SBI PO Prelims mock tests on the 2026 pattern: English 40, Quant 30, Reasoning 30, timed 20 minutes per section. 231 original questions, every answer explained.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SBI PO mock test, SBI PO prelims mock test free, SBI PO practice test, SBI PO prelims 2026, SBI PO new pattern, bank PO mock test, SBI PO reasoning puzzles, SBI PO quant data interpretation, SBI PO English practice, SBI PO sectional timing",
+    `SBI PO mock test, SBI PO prelims mock test free, SBI PO practice test, SBI PO prelims ${YEAR}, SBI PO new pattern, bank PO mock test, SBI PO reasoning puzzles, SBI PO quant data interpretation, SBI PO English practice, SBI PO sectional timing`,
   alternates: {
     canonical: `${siteUrl}/sbi-po-prelims-practice-test`,
   },

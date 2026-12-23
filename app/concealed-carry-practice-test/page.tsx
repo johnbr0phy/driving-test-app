@@ -7,6 +7,9 @@ import { getCatalogEntry } from "@/lib/testCatalog";
 import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/siteSchema";
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import { SITE_URL } from "@/lib/siteUrl";
+import { SITE_YEAR } from "@/lib/siteYear";
+
+const YEAR = SITE_YEAR;
 
 // Hub landing for generic carry searches ("concealed carry test", "CCW practice
 // test", "carry permit test"). It links to each state's own carry landing; the
@@ -14,8 +17,8 @@ import { SITE_URL } from "@/lib/siteUrl";
 // exam's EXAM_FACTS entry. See docs/claude/seo.md ("Hub landings").
 
 const url = `${SITE_URL}${hub.path}`;
-const title = "Free Concealed Carry Practice Test 2026 - CCW Permit Test by State";
-const h1 = "Free Concealed Carry Practice Test 2026";
+const title = `Free Concealed Carry Practice Test ${YEAR} - CCW Permit Test by State`;
+const h1 = `Free Concealed Carry Practice Test ${YEAR}`;
 const description =
   "Concealed carry practice tests for Texas, California, Illinois, New Jersey, Massachusetts and New York, with each state's official course and test rules. Start free.";
 const states = hub.rows.map((r) => r.state);

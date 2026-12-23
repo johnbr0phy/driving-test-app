@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("jambchem");
 
 const siteUrl = SITE_URL;
 
-const title = "Free JAMB Chemistry Practice Test 2027 - UTME CBT";
+const title = `Free JAMB Chemistry Practice Test ${YEAR} - UTME CBT`;
 const metaDescription =
   "Free JAMB UTME Chemistry practice: 208 original questions on the whole syllabus, with 40-question timed tests and every calculation worked out. No account needed.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "JAMB Chemistry practice test, JAMB Chemistry past questions alternative, UTME Chemistry practice, JAMB CBT practice Chemistry, JAMB Chemistry 2027, JAMB Chemistry syllabus, JAMB Chemistry calculations, UTME Chemistry mock",
+    `JAMB Chemistry practice test, JAMB Chemistry past questions alternative, UTME Chemistry practice, JAMB CBT practice Chemistry, JAMB Chemistry ${YEAR}, JAMB Chemistry syllabus, JAMB Chemistry calculations, UTME Chemistry mock`,
   alternates: {
     canonical: `${siteUrl}/jamb-chemistry-practice-test`,
   },

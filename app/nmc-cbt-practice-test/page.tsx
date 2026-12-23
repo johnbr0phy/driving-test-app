@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("uknmc");
 
 const siteUrl = SITE_URL;
 
-const title = "Free NMC CBT Practice Test 2026 - Numeracy and Clinical Mock";
+const title = `Free NMC CBT Practice Test ${YEAR} - Numeracy and Clinical Mock`;
 const metaDescription =
   "Free NMC CBT mock tests for internationally educated nurses: Part A numeracy with typed answers and Part B clinical questions on the NMC Code, NEWS2 and UK practice, with rationales.";
 const description =
@@ -124,7 +127,7 @@ export default function NmcCbtLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free NMC CBT Practice Test 2026
+            Free NMC CBT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/nmc-cbt/dashboard"

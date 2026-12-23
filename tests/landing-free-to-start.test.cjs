@@ -85,12 +85,12 @@ test('an English exam landing headline starts with "Free" and its title says Fre
   for (const file of pages(path.join(root, 'app'))) {
     const source = fs.readFileSync(file, 'utf8');
     if (!source.includes('ExamLandingHero')) continue;
-    const h1 = source.match(/<h1[^>]*>\s*([^<{]+?)\s*<\/h1>/);
+    const h1 = source.match(/<h1[^>]*>\s*([^<{]+?)\s*(?:\{YEAR\}[^<{]*)?<\/h1>/);
     if (!h1) continue;
     const where = path.relative(root, file);
     if (/^app\/(es|pt|de|fr|nl|it|pl|sv|da|fi|hu|ro|el|vi|ko|zh)\//.test(where)) continue;
     assert.ok(h1[1].startsWith('Free '), `${where}: the headline must start with "Free" (it reads "${h1[1]}")`);
-    const title = source.match(/const title = "([^"]*)"/);
+    const title = source.match(/const title = ["`]([^"`]*)["`]/);
     if (title) assert.ok(/\bfree\b/i.test(title[1]), `${where}: the page title must say Free`);
     checked++;
   }

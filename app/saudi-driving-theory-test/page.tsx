@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/samuroor";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("samuroor");
 
 const siteUrl = SITE_URL;
 
-const title = "Free Saudi Driving Theory Practice Test 2026 - Muroor Signs and Rules";
+const title = `Free Saudi Driving Theory Practice Test ${YEAR} - Muroor Signs and Rules`;
 const metaDescription =
   "Free Saudi driving theory practice test: 200 original questions on the Traffic Law, SHC 602 road signs, markings and signals, and right of way. Start for free.";
 const description =
@@ -121,7 +124,7 @@ export default function SaudiDrivingTheoryLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Saudi Driving Theory Practice Test 2026
+            Free Saudi Driving Theory Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/saudi-driving-theory/dashboard"

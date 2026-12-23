@@ -10,10 +10,13 @@ import { ExamRelatedTests } from "@/components/exam/ExamRelatedTests";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("pcoc");
 
 const siteUrl = SITE_URL;
 
-const title = "PCOC Practice Test 2026 - Free Canadian Boating Licence Test";
+const title = `PCOC Practice Test ${YEAR} - Free Canadian Boating Licence Test`;
 const metaDescription =
   "Free Pleasure Craft Operator Card practice test: 200 original questions on Canadian safety equipment, rules of the road, buoys and emergencies. Four 50-question tests, 75% to pass.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "pcoc practice test, pleasure craft operator card practice test, canadian boating licence test, boating licence canada practice test, pcoc test questions, canada boating exam, boat licence ontario practice test, pcoc 2026",
+    `pcoc practice test, pleasure craft operator card practice test, canadian boating licence test, boating licence canada practice test, pcoc test questions, canada boating exam, boat licence ontario practice test, pcoc ${YEAR}`,
   alternates: {
     canonical: `${siteUrl}/pcoc-practice-test`,
   },
@@ -119,7 +122,7 @@ export default function PcocLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free PCOC Practice Test 2026
+            Free PCOC Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/boating-canada/dashboard"

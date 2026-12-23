@@ -10,10 +10,13 @@ import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import "@/lib/banks/sgbtt";
 import { SITE_URL } from "@/lib/siteUrl";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("sgbtt");
 
 const siteUrl = SITE_URL;
 
-const title = "Singapore BTT Practice Test 2026 - Free Basic Theory Test Questions";
+const title = `Singapore BTT Practice Test ${YEAR} - Free Basic Theory Test Questions`;
 const metaDescription =
   "Free Singapore Basic Theory Test practice: 200 original questions from the 2026 Basic Theory of Driving handbook, four 50-question mock tests, every answer explained.";
 const description =
@@ -23,7 +26,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "singapore btt practice test, basic theory test singapore, btt questions 2026, btt mock test, singapore driving theory test, basic theory of driving handbook, bbdc btt, ssdc btt, cdc btt, btt singapore free",
+    `singapore btt practice test, basic theory test singapore, btt questions ${YEAR}, btt mock test, singapore driving theory test, basic theory of driving handbook, bbdc btt, ssdc btt, cdc btt, btt singapore free`,
   alternates: {
     canonical: `${siteUrl}/singapore-btt-practice-test`,
   },
@@ -120,7 +123,7 @@ export default function SingaporeBttLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free Singapore BTT Practice Test 2026
+            Free Singapore BTT Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/singapore-btt/dashboard"

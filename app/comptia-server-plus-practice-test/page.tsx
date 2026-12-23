@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("serverplus");
 
 const siteUrl = SITE_URL;
 
-const title = "Free CompTIA Server+ Practice Test 2026";
+const title = `Free CompTIA Server+ Practice Test ${YEAR}`;
 const metaDescription =
   "Free CompTIA Server+ (SK0-005) practice tests: 207 original questions on server hardware, RAID and storage, administration, virtualization, security, backups and troubleshooting, all explained.";
 const description =
@@ -51,7 +54,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "CompTIA Server+ practice test, Server+ practice exam, SK0-005 practice test, free Server+ questions, Server+ exam prep 2026, RAID practice questions, server administration practice test",
+    `CompTIA Server+ practice test, Server+ practice exam, SK0-005 practice test, free Server+ questions, Server+ exam prep ${YEAR}, RAID practice questions, server administration practice test`,
   alternates: {
     canonical: `${siteUrl}/comptia-server-plus-practice-test`,
   },
@@ -125,7 +128,7 @@ export default function ServerPlusLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free CompTIA Server+ Practice Test 2026
+            Free CompTIA Server+ Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/comptia-server-plus/dashboard"

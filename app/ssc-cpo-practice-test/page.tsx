@@ -11,10 +11,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("ssccpo");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SSC CPO Mock Test 2026 - Paper-I Practice";
+const title = `Free SSC CPO Mock Test ${YEAR} - Paper-I Practice`;
 const metaDescription =
   "Free SSC CPO Paper-I mock tests for Sub-Inspector in Delhi Police and CAPFs: 232 original questions on reasoning, general knowledge, quantitative aptitude and English, two full 100-question, 60-minute tests timed 15 minutes per part, and an explanation on every answer.";
 const description =
@@ -47,7 +50,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SSC CPO mock test, SSC CPO Paper 1 mock test free, SSC CPO practice test, SSC CPO 2026, SSC CPO exam pattern 2026, SSC CPO new pattern, Delhi Police SI mock test, CAPF SI exam practice, SSC CPO reasoning questions, SSC CPO GK questions, SSC CPO maths practice, SSC CPO English practice",
+    `SSC CPO mock test, SSC CPO Paper 1 mock test free, SSC CPO practice test, SSC CPO ${YEAR}, SSC CPO exam pattern 2026, SSC CPO new pattern, Delhi Police SI mock test, CAPF SI exam practice, SSC CPO reasoning questions, SSC CPO GK questions, SSC CPO maths practice, SSC CPO English practice`,
   alternates: {
     canonical: `${siteUrl}/ssc-cpo-practice-test`,
   },
@@ -122,7 +125,7 @@ export default function SscCpoLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SSC CPO Mock Test 2026
+            Free SSC CPO Mock Test {YEAR}
           </h1>
           <ExamLandingHero
             dashboardHref="/ssc-cpo/dashboard"

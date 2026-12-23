@@ -2,6 +2,7 @@ import { type ExamConfig, examTestLength, localizeExam } from "./exams";
 import { v1FreeCounts } from "./examFreeCounts";
 import type { TranslatedLandingContent } from "./landingContent";
 import { stateExamFacts } from "./stateLandings";
+import { examYear } from "./siteYear";
 import { stateNameEs } from "./stateSpanish";
 import formats from "./stateExamFormats.es.json";
 
@@ -68,7 +69,7 @@ export function stateSpanishLanding(variant: ExamConfig): TranslatedLandingConte
   const focus = exam.categoryLabels[largest];
   const first = exam.trainingSets[0].name;
   return {
-    metaTitle: `${exam.shortName} en español 2026 - Examen de práctica gratis`,
+    metaTitle: `${exam.shortName} en español ${examYear(exam.id)} - Examen de práctica gratis`,
     metaDescription: `${exam.name} en español. Repasa ${total} preguntas con explicaciones. Consulta el formato oficial y empieza gratis.`,
     keywords: `${exam.examLabel} en español, ${exam.shortName}, simulacro de ${state}`,
     breadcrumb: { home: "Inicio", allTests: "Todos los exámenes", current: exam.shortName },

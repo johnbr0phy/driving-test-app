@@ -13,10 +13,13 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { examOffers } from "@/lib/examSeo";
+import { examYear } from "@/lib/siteYear";
+
+const YEAR = examYear("snowpro");
 
 const siteUrl = SITE_URL;
 
-const title = "Free SnowPro Core Practice Test 2026 (COF-C03)";
+const title = `Free SnowPro Core Practice Test ${YEAR} (COF-C03)`;
 const metaDescription =
   "Free Snowflake SnowPro Core practice tests: 200 original COF-C03 questions on architecture, Time Travel, roles and governance, loading, performance, streams and tasks, and data sharing, all explained.";
 const description =
@@ -26,7 +29,7 @@ export const metadata: Metadata = {
   title,
   description: metaDescription,
   keywords:
-    "SnowPro Core practice test, COF-C03 practice exam, COF-C03 questions, SnowPro Core Certification practice questions, Snowflake certification practice test 2026, free SnowPro Core practice test, Snowflake exam questions",
+    `SnowPro Core practice test, COF-C03 practice exam, COF-C03 questions, SnowPro Core Certification practice questions, Snowflake certification practice test ${YEAR}, free SnowPro Core practice test, Snowflake exam questions`,
   alternates: {
     languages: v2LandingAlternates("snowpro"),
     canonical: `${siteUrl}/snowpro-core-practice-test`,
@@ -123,7 +126,7 @@ export default function SnowProLandingPage() {
         <LandingLanguageLink examId="snowpro" lang="en" />
         <div className="relative max-w-4xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28 text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-50 mb-6 tracking-tight">
-            Free SnowPro Core Practice Test 2026
+            Free SnowPro Core Practice Test {YEAR}
           </h1>
           <ExamLandingHero
             lang="en"

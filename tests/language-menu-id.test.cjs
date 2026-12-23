@@ -8,11 +8,11 @@ const read = (p) => readFileSync(p, "utf8");
 test("the language button and its menu share a fixed id", () => {
   const s = read("components/LanguageSwitcher.tsx");
   assert.match(s, /aria-controls=\{menuId\}/);
-  assert.equal(s.match(/\bid=\{menuId\}/g).length, 2, "both menu forms carry the id");
+  assert.equal(s.match(/\bid=\{menuId\}/g).length, 3, "the inline footer and both popovers carry the id");
 });
 
 test("each place that can share a page with the footer names its own menu", () => {
-  assert.match(read("components/Footer.tsx"), /<LanguageSwitcher \/>/);
+  assert.match(read("components/Footer.tsx"), /<LanguageSwitcher[^>]* footer \/>/);
   for (const p of ["components/SiteHeader.tsx", "app/settings/page.tsx"]) {
     for (const use of read(p).match(/<LanguageSwitcher[^>]*/g)) assert.match(use, /menuId="/, p);
   }

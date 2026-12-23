@@ -32,7 +32,7 @@ Preload the likely next route (first or current step, first test, stats and dash
 
 ### Languages
 
-`components/LanguageSwitcher.tsx` opens at the current language. Long lists scroll inside the menu, which takes up at most 45% of the visible screen height. Translated landing pages keep their language links in the server HTML even when the menu is closed.
+`components/LanguageSwitcher.tsx` uses a globe for language and leaves flags to the country picker. The footer expands in the page with native language names in two columns on phones and more on wider screens. It brings the choices into view and focuses the current one. Selecting a language or pressing Escape closes the list and returns focus to the button. Settings and header menus still use a popover. Translated landing pages keep their language links in the server HTML even when the menu is closed.
 
 Links to `/unsubscribe` and `/request-test` can include a supported `lang` for readers on a different device. This changes the current page, header, footer and document language only. See `email.md` for the email preference.
 

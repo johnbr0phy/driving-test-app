@@ -16,7 +16,7 @@ Every header logo is `components/BrandLockup.tsx`, the same everywhere: the DMV 
 
 State exam dashboards and results inherit their registered family tiger unless the variant has its own artwork or alias. The site header keeps its separate brand tiger.
 
-On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title.
+On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title. Expression 03 portraits with unusually large transparent margins use the asset-family framing in `components/exam/landingTigerScale.ts`; the shared CSS scales the artwork, not its layout box, to avoid moving the heading or question. Review visible height and clipping when adding a new mascot.
 
 D (and C before it) grades the opening question normally. Its single "Keep going" button opens the full dashboard. A saved attempt, right or wrong, earns the green free `FirstQuestionStep` at the head of the list. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
 
@@ -31,6 +31,8 @@ Animated product illustrations are built with the Stageshow skill (`.claude/skil
 Preload the likely next route (first or current step, first test, stats and dashboard) when the link comes into view. Search warms only the highlighted route after a pause. Keep question downloads separate from route prefetching (see `premium.md`). A tap can join an active download. A warm response installs before paint, and slow starts have a delayed, slim progress indicator. Keep the answer buttons' double-tap protection.
 
 ### Languages
+
+Multilingual DMV, v1 (including state versions), and v2 dashboards show the same compact state (when selected) and language row in the main progress card, even before any answers. Change expands the settings inside the card; the supported languages are a vertical list with a checkmark for the current language. Exams with one language retain only the state selector if applicable. Language and state persistence, progress, and access are unchanged.
 
 `components/LanguageSwitcher.tsx` uses a globe for language and leaves flags to the country picker. The footer expands in the page with native language names in two columns on phones and more on wider screens. It brings the choices into view and focuses the current one. Selecting a language or pressing Escape closes the list and returns focus to the button. Settings and header menus still use a popover. Translated landing pages keep their language links in the server HTML even when the menu is closed.
 

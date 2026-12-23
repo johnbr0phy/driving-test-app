@@ -449,7 +449,6 @@ function DashboardContent() {
               offered: dmvLanguages.offered,
               value: dmvLanguages.lang,
               onChange: dmvLanguages.setLang,
-              settled: dmvLanguages.picked || completedSteps > 0,
             }}
           />
         </div>

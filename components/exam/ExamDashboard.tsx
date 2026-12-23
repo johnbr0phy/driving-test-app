@@ -33,7 +33,6 @@ import { computeMissSummary, testMissNote } from "@/lib/missedQuestions";
 import { ExamConfig, TrainingPart, examFamilyId, examLandingPath, examTestLength, getExamById, examTrainingParts, getExamVariant, isMockTest, statePaperAt, trainingPartName, trainingPartOf } from "@/lib/exams";
 import { useTestSetMigration } from "@/hooks/useTestSetMigration";
 import { ExamStateLine, ExamStatePrompt } from "@/components/exam/ExamStatePicker";
-import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/components/TestLanguageChoice";
 import { ClassBanner } from "@/components/exam/ClassBanner";
 import { GiftPlacement } from "@/components/gift/GiftPlacement";
 import { ClassMissRecovery } from "@/components/exam/ClassMissRecovery";
@@ -70,7 +69,7 @@ export function ExamDashboard({ exam }: { exam: ExamConfig }) {
 
 function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   useTrackDashboardView();
-  const { exam, routes, ui, lang, interfaceLang, testLanguages, testLanguagePicked, setTestLanguage } = useLocalizedExam(source);
+  const { exam, routes, ui, lang, interfaceLang, testLanguages, setTestLanguage } = useLocalizedExam(source);
   const heroVariant = useHeroVariant();
   // Premium: the last half of the steps (lib/examLocks.ts).
   const locks = useExamLocks(source);
@@ -485,21 +484,7 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
               <div className="text-xs text-gray-500 dark:text-gray-400">{t("dashboard.stampComplete").toLowerCase().replace(/\s*[!！]/g, "")}</div>
             </div>
           </div>
-          <ExamStateLine exam={exam} lang={lang} />
-          {testLanguages.length > 1 &&
-            (testLanguagePicked || completedPractice > 0 ? (
-              <TestSettingsLine
-                summary={
-                  <>
-                    {t("languageChoice.questionsIn")} · <LanguageLabel lang={lang} />
-                  </>
-                }
-              >
-                <TestLanguageChoice offered={testLanguages} value={lang} onChange={setTestLanguage} className="justify-start" />
-              </TestSettingsLine>
-            ) : (
-              <TestLanguageChoice offered={testLanguages} value={lang} onChange={setTestLanguage} className="mt-3" />
-            ))}
+          <ExamStateLine exam={exam} lang={lang} offered={testLanguages} onLanguageChange={setTestLanguage} />
           <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedPractice} />
         </div>
 

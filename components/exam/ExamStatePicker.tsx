@@ -24,6 +24,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useStore } from "@/store/useStore";
 import { useHydration } from "@/hooks/useHydration";
 import { useAuth } from "@/contexts/AuthContext";
+import { TestLanguageSettings } from "@/components/TestLanguageChoice";
 import { useSuggestedState } from "@/components/dashboard/DmvStatePicker";
 import { ExamConfig, examBaseLanguage, examFamilyId, examPracticeLanguages, getExamById, getExamVariant, getExamVariants } from "@/lib/exams";
 import { useTestLanguage } from "@/hooks/useTestLanguage";
@@ -177,21 +178,22 @@ function useMayForward(exam: ExamConfig) {
 }
 
 /** One line in the dashboard hero: the chosen state, its coverage and a Change control. */
-export function ExamStateLine({ exam, lang }: { exam: ExamConfig; lang: TestLanguage }) {
+export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
+  exam: ExamConfig;
+  lang: TestLanguage;
+  offered: TestLanguage[];
+  onLanguageChange: (lang: TestLanguage) => void;
+}) {
   const hydrated = useHydration();
   const { familyId, code, choose } = useExamStateChoice(exam, lang);
-  if (!hydrated || getExamVariants(familyId).length === 0 || !code) return null;
+  if (!hydrated || getExamVariants(familyId).length === 0 || !code) return <TestLanguageSettings offered={offered} value={lang} onChange={onLanguageChange} />;
   const name = stateOptions(familyId, lang).find((s) => s.code === code)?.name;
-  if (!name) return null;
+  if (!name) return <TestLanguageSettings offered={offered} value={lang} onChange={onLanguageChange} />;
   // On the national dashboard with a state that has its own version (kept
   // here because of national progress): link to it instead of "not covered".
   const ownVersion = exam.jurisdiction ? undefined : getExamVariant(familyId, code);
 
-  return (
-    <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs">
-      <span className="text-gray-500 dark:text-gray-400 min-w-0">
-        <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
-        {lang === "es"
+  const coverage = lang === "es"
           ? exam.jurisdiction
             ? ` · ${exam.testCount * exam.questionsPerTest} preguntas del temario estatal`
             : ownVersion
@@ -207,7 +209,32 @@ export function ExamStateLine({ exam, lang }: { exam: ExamConfig; lang: TestLang
             ? <>{" · national version · "}<Link href={`${ownVersion.slug}/dashboard`} className="text-brand-dark font-medium underline underline-offset-2">open the {name} version</Link></>
             : code === OTHER_STATE && OTHER_NOTE[familyId]
               ? ` · ${OTHER_NOTE[familyId]}`
-              : " · national topics only, state law not covered yet"}
+              : " · national topics only, state law not covered yet";
+
+  if (offered.length > 1) {
+    return (
+      <TestLanguageSettings offered={offered} value={lang} onChange={onLanguageChange} state={name}>
+        <StateSelect
+          familyId={familyId}
+          lang={lang}
+          value={code}
+          onChange={(next) => choose(next)}
+          placeholder={lang === "es" ? "Elige un estado" : "Choose a state"}
+          className="h-9 w-full text-sm"
+        />
+        <p className="text-xs text-gray-500 dark:text-gray-400">
+          {name}
+          {coverage}
+        </p>
+      </TestLanguageSettings>
+    );
+  }
+
+  return (
+    <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs">
+      <span className="text-gray-500 dark:text-gray-400 min-w-0">
+        <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
+        {coverage}
       </span>
       <StateSelect
         familyId={familyId}

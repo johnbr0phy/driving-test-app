@@ -69,7 +69,7 @@ export function TopicTryCard({ q, rich }: { q: TryQuestion; rich?: TryRichNodes 
   );
 }
 
-export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first, continueHref }: {
+export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAnswer, savedLabel, first, continueHref, pending = false, stateName }: {
   q: TryQuestion;
   rich?: TryRichNodes;
   lang?: TestLanguage;
@@ -81,6 +81,8 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   /** Only the exam landing participates in the layout test. */
   first?: { topic?: string };
   continueHref?: string;
+  pending?: boolean;
+  stateName?: string;
 }) {
   const { user, loading } = useAuth();
   const isGuest = useStore((s) => s.isGuest);
@@ -172,7 +174,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   }, [answered]);
 
   const choose = (i: number) => {
-    if (answered) return;
+    if (answered || pending) return;
     setPicked(i);
     const ok = i === q.correctIndex;
     if (ok) playCorrectSound();
@@ -195,7 +197,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
   };
 
   return (
-    <div ref={cardRef} className={`${inView && !answered ? "try-seen " : ""}try-card mx-auto mt-10 w-full max-w-xl text-left rounded-2xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-lg dark:shadow-black/40 dark:ring-1 dark:ring-white/5 p-5 sm:p-6`}>
+    <div ref={cardRef} aria-busy={pending || undefined} className={`${inView && !answered ? "try-seen " : ""}try-card mx-auto mt-10 w-full max-w-xl text-left rounded-2xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-lg dark:shadow-black/40 dark:ring-1 dark:ring-white/5 p-5 sm:p-6`}>
       {prompt && (
         <div className="answer-first landing-topic">
           <span>{prompt.question}</span>
@@ -203,7 +205,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
         </div>
       )}
       <div className="try-caption flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-        <p className="-mx-1.5 rounded-md px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-brand">{copy.label}</p>
+        <p className="-mx-1.5 rounded-md px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-brand">{copy.label}{stateName && " · " + stateName}</p>
         {!answered && (
           <p className="inline-flex items-center gap-1 rounded-full bg-gray-100 dark:bg-gray-700 px-2.5 py-1 text-xs font-semibold text-gray-700 dark:text-gray-100">
             <MousePointerClick className="h-3.5 w-3.5" aria-hidden />
@@ -245,7 +247,7 @@ export function LandingTryQuestion({ q, rich, lang, switchLanguage = true, onAns
               key={i}
               type="button"
               onClick={() => choose(i)}
-              disabled={answered}
+              disabled={answered || pending}
               aria-pressed={picked === i}
               style={{ "--i": i } as CSSProperties}
               className={`group flex w-full items-center gap-3 rounded-xl border px-3 py-3 text-left text-sm sm:text-base transition ${

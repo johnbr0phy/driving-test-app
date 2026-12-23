@@ -2,10 +2,19 @@ import { ExamLandingHeroClient } from "@/components/exam/ExamLandingHeroClient";
 import { RichTextStatic } from "@/components/v2/richTextNodes";
 import { TopicTryCard, type TryRichNodes } from "@/components/exam/LandingTryQuestion";
 import { pickLandingTryQuestion, type LandingTryQuestion, type TryTopic } from "@/lib/landingTryQuestion";
-import { getExamById, localizeExam } from "@/lib/exams";
+import { examBaseLanguage, getExamById, localizeExam } from "@/lib/exams";
 import { getExamV2 } from "@/lib/v2/registry";
 import { getTigerAsset } from "@/lib/tigerAssets";
 import type { TestLanguage } from "@/i18n";
+import { stateLandingFamily } from "@/lib/landingState";
+import { buildStateOpeners } from "@/lib/server/landingStateOpeners";
+import type { ComponentProps } from "react";
+
+async function StateLandingHero(props: ComponentProps<typeof ExamLandingHeroClient> & { familyId: string; language: TestLanguage }) {
+  const { familyId, language, ...hero } = props;
+  const stateOpeners = await buildStateOpeners(familyId, language);
+  return <ExamLandingHeroClient {...hero} stateOpeners={stateOpeners} />;
+}
 
 export { ExamLandingCTA } from "@/components/exam/ExamLandingHeroClient";
 
@@ -31,19 +40,20 @@ export function ExamLandingHero({
   tryFrom?: { examId: string; mention: string };
 }) {
   const q = tryQuestion ? pickLandingTryQuestion(props.dashboardHref, props.lang, tryFrom) : null;
-  return (
-    <ExamLandingHeroClient
-      key={props.dashboardHref}
-      {...props}
-      tryQuestion={q}
-      tryRich={tryRichNodes(q)}
-      first={q ? {
-        mascot: getTigerAsset(q.examId, 3),
-        topic: questionTopic(q, props.lang),
-        facts: tryFrom ? "#state-facts" : "#exam-facts",
-      } : undefined}
-    />
-  );
+  const family = stateLandingFamily(q?.examId);
+  const hero = {
+    ...props,
+    tryQuestion: q,
+    tryRich: tryRichNodes(q),
+    first: q ? {
+      mascot: getTigerAsset(q.examId, 3),
+      topic: questionTopic(q, props.lang),
+      facts: tryFrom ? "#state-facts" : "#exam-facts",
+    } : undefined,
+  };
+  return family
+    ? <StateLandingHero key={props.dashboardHref} {...hero} familyId={family.id} language={props.lang ?? examBaseLanguage(family)} />
+    : <ExamLandingHeroClient key={props.dashboardHref} {...hero} />;
 }
 
 // Keep the badge to one short, localized topic. Never use an internal key.

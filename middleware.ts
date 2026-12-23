@@ -10,6 +10,7 @@ import {
 } from "@/lib/region";
 import { CRAWLER_UA } from "@/lib/botUserAgent";
 import { LANG_COOKIE, isHomeLanguage } from "@/lib/homeLanguages";
+import { LANDING_STATE_COOKIE } from "@/lib/landingStateGeo";
 
 const HOME_REGION = new Map(REGIONS.map((r) => [regionHomePath(r.code), r]));
 
@@ -26,8 +27,33 @@ const HOME_REGION = new Map(REGIONS.map((r) => [regionHomePath(r.code), r]));
 // "bot" in their user-agent, so they are named.
 const CRAWLER = CRAWLER_UA;
 
+// Only national landings of state-based exam families, not the state URLs.
+// The registry coverage test keeps the literal Next matcher in sync.
+export const STATE_LANDING_PATHS = new Set([
+  "/claims-adjuster-practice-test", "/title-insurance-agent-practice-test",
+  "/real-estate-broker-practice-test", "/real-estate-practice-test",
+  "/life-health-insurance-practice-test", "/property-casualty-insurance-practice-test",
+  "/notary-practice-test", "/cna-practice-test", "/es/examen-cna",
+  "/security-guard-practice-test", "/cosmetology-practice-test",
+  "/esthetician-practice-test", "/barber-practice-test",
+  "/nail-technician-practice-test", "/contractor-business-and-law-practice-test",
+  "/pesticide-applicator-practice-test",
+]);
+
 export function middleware(req: NextRequest) {
   const crawler = CRAWLER.test(req.headers.get("user-agent") ?? "");
+  // Set the hint in the original HTML/RSC response. The same cached static
+  // page serves every state; no redirect, dynamic render or geolocation call.
+  if (STATE_LANDING_PATHS.has(req.nextUrl.pathname)) {
+    const res = NextResponse.next();
+    const region = req.headers.get("x-vercel-ip-country-region")?.toUpperCase();
+    const state = !crawler && req.headers.get("x-vercel-ip-country") === "US" &&
+      region && /^[A-Z]{2}$/.test(region) ? region : "";
+    if (!crawler && (req.cookies.get(LANDING_STATE_COOKIE)?.value ?? "") !== state) res.cookies.set(LANDING_STATE_COOKIE, state, {
+      path: "/", sameSite: "lax", maxAge: state ? 3600 : 0, secure: req.nextUrl.protocol === "https:",
+    });
+    return res;
+  }
   const saved = req.cookies.get(REGION_COOKIE)?.value;
   let region = isRegion(saved) ? saved : null;
   let source: "geo" | "default" | null = null;
@@ -73,5 +99,13 @@ export const config = {
     "/", "/tests",
     "/ca", "/uk", "/ie", "/au", "/nz", "/in", "/ph", "/my", "/sg", "/hk", "/ae", "/za", "/ng", "/ke", "/pk", "/sa",
     "/es", "/pt", "/br", "/ro", "/se", "/gr", "/jp", "/dk", "/no", "/hu", "/be", "/fi", "/mt", "/de", "/it", "/fr", "/ch", "/pl", "/nl", "/at",
+    "/claims-adjuster-practice-test", "/title-insurance-agent-practice-test",
+    "/real-estate-broker-practice-test", "/real-estate-practice-test",
+    "/life-health-insurance-practice-test", "/property-casualty-insurance-practice-test",
+    "/notary-practice-test", "/cna-practice-test", "/es/examen-cna",
+    "/security-guard-practice-test", "/cosmetology-practice-test",
+    "/esthetician-practice-test", "/barber-practice-test",
+    "/nail-technician-practice-test", "/contractor-business-and-law-practice-test",
+    "/pesticide-applicator-practice-test",
   ],
 };

@@ -1,4 +1,10 @@
 import spanishRelease from "./spanishRelease.json";
+import releaseRecord from "../public/spanish-release.json";
+
+// The production build freezes one snapshot for headers, static pages and
+// request-time routes. Development and CI preview the initial batch.
+export const spanishReleaseDates: readonly string[] = releaseRecord.releasedOn;
+export const publishedBatches = spanishReleaseDates.length || (spanishRelease.paused ? 0 : 1);
 
 /**
  * New pages held back from search until they are ready (docs/claude/seo.md,
@@ -22,7 +28,7 @@ import spanishRelease from "./spanishRelease.json";
  */
 export const HELD_FROM_INDEX: readonly string[] = [
   // Practice and direct links work in every batch, including those awaiting indexing.
-  ...spanishRelease.batches.slice(spanishRelease.publishedBatches).flat(),
+  ...spanishRelease.batches.slice(publishedBatches).flat(),
   // Dec 13 2026, held at launch: each has under 21 questions of its own (the
   // rest come from the national bank). Release when the state bank grows.
   "/life-health-insurance-practice-test/new-hampshire",

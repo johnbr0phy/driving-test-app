@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/release-spanish.cjs --build && next build",
     "start": "next start",
     "lint": "next lint",
     "review:questions": "python3 scripts/review-question-banks.py",

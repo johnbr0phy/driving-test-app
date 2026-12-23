@@ -17,6 +17,12 @@ How a merge to main reaches www.tigertest.io, and how to undo the Dec 2026 move 
 
 Vercel builds nothing on its own: `vercel.json` has `"git": {"deploymentEnabled": false}`, so pushes to any branch create no Vercel deployment. Crons, env vars, domains and functions are unchanged; they come from the project and from `vercel.json` in the build output.
 
+## Spanish batch releases
+
+The Vercel build command is `npm run build`. In production, `scripts/release-spanish.cjs --build` runs before Next reads headers, server code or page metadata. It writes the build's public `spanish-release.json` from the live site's previous record and the plan in `lib/spanishRelease.json`. The committed empty file is for development. Keep it empty in Git. The same logic runs on fallback builds. Build-only runs have no effect on the live record.
+
+If a batch is due but the sitemap is unavailable, the build keeps the known live batches. If the record cannot be read after retries, has been reordered, or disagrees with a more advanced sitemap, the build stops to protect existing pages. Check `/spanish-release.json` and `/sitemaps/exams.xml` on the live site and restore the published plan order if necessary. Retry Deploy production with force once the record is readable. A missing record is valid for the first release only when the sitemap has none of these URLs. See [seo.md](seo.md) for the schedule and pause switch.
+
 ## Why
 
 Nov to Dec 2026, Vercel build machines were about 61% of the bill (~$170 to $185 a month): each production build ran ~15 minutes on an Elastic-chosen Turbo machine because the webpack compile needed over 13.6 GB. The repo is public, so GitHub's standard runners are free.

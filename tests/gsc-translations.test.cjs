@@ -1,7 +1,7 @@
 require("tsx/cjs");
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { inspectionSample, translationReport, translationSection, translationTargets } = require("../lib/gscTranslations.ts");
+const { inspectionSample, liveTranslationTargets, translationReport, translationSection, translationTargets } = require("../lib/gscTranslations.ts");
 
 test("the NYC pilot has four translated pages, its English comparison and all prior registry translations", () => {
   const targets = translationTargets();
@@ -21,6 +21,52 @@ test("inspection prioritizes live translations without duplicates or more quota"
   assert.deepEqual(sample(0), []);
   assert.deepEqual(sample(2), ["es", "en"]);
   assert.deepEqual(sample(10), ["es", "en", "other"]);
+});
+
+test("production sitemap membership decides the Spanish batches even when main differs", () => {
+  const site = "https://example.com";
+  const { batches } = require("../lib/spanishRelease.json");
+  const deployed = batches.slice(0, 2).flat();
+  const live = new Set([...deployed.map(path => site + path), site + batches[2][0] + "?extra"]);
+  const targets = liveTranslationTargets(site, live);
+  const spanish = targets.filter(t => t.kind === "spanish");
+  assert.deepEqual(spanish.map(t => t.path).sort(), [...deployed].sort());
+  assert.deepEqual(targets.filter(t => t.kind !== "spanish"), translationTargets().filter(t => t.kind !== "spanish"));
+  assert.equal(liveTranslationTargets(site, new Set()).some(t => t.kind === "spanish"), false);
+  assert.deepEqual(inspectionSample(targets.map(t => site + t.path), live, [], 600).sort(), [...live].filter(url => !url.includes("?")).sort());
+});
+
+test("batch totals weight positions by impressions, track row coverage and distinguish missing inspections", () => {
+  const site = "https://example.com";
+  const periods = { start: "2026-02-01", end: "2026-02-28", prevStart: "2026-01-04", prevEnd: "2026-01-31" };
+  const group = (batch, path) => ({ batch, path, kind: "spanish", lang: "es", examId: path.slice(1) });
+  const targets = [
+    group(1, "/a"), group(1, "/b"), group(1, "/c"), group(2, "/d"),
+    { kind: "pilot", path: "/pilot", lang: "es", examId: "nycfood" }
+  ];
+  const row = (path, clicks, impressions, position) => ({ keys: [site + path], clicks, impressions, ctr: clicks / impressions, position });
+  const report = translationReport(periods, site, targets, [
+    row("/a", 1, 10, 2), row("/b", 0, 90, 12), row("/c?variant", 4, 4, 1), row("/pilot", 75, 100, 1),
+  ], [row("/c", 0, 5, 17)], new Map([
+    [site + "/a", { verdict: "PASS", canonical: site + "/a" }],
+    [site + "/b", { verdict: "FAIL", canonical: site + "/en/b" }],
+    [site + "/c", { verdict: "VERDICT_UNSPECIFIED" }],
+  ]), ["2026-02-09", "2026-02-27"]);
+  assert.deepEqual(report.batches, [
+    { batch: 2, releasedOn: "2026-02-27", pages: 1, inspected: 0, indexed: 0, canonicalMismatches: 0,
+      current: null, previous: null, currentRows: 0, previousRows: 0 },
+    { batch: 1, releasedOn: "2026-02-09", pages: 3, inspected: 2, indexed: 1, canonicalMismatches: 1,
+      current: { clicks: 1, impressions: 100, ctr: 0.01, position: 11 },
+      previous: { clicks: 0, impressions: 5, ctr: 0, position: 17 }, currentRows: 2, previousRows: 1 }
+  ]);
+  assert.deepEqual(JSON.parse(JSON.stringify(report)), report);
+  const md = translationSection(report).join("\n");
+  assert.ok(md.includes("| 1 | 2026-02-09 | 3 | 2 / 1 | 1 / 100 / 1.0% / 11.0 | 0 / 5 / 0.0% / 17.0 | 1 / 2 | 1 |"));
+  assert.ok(md.includes("| 2 | 2026-02-27 | 1 | 0 / 0 | No row | No row | No result | No result |"));
+  assert.ok(md.includes("| Spanish batch 2 | /d |"));
+  const noDates = translationReport(periods, site, targets, [], [], new Map());
+  assert.equal(noDates.batches[0].releasedOn, undefined);
+  assert.ok(translationSection(noDates).join("\n").includes("| 2 | Unknown |"));
 });
 
 test("exact URL metrics keep zero clicks, missing periods and Google's selected canonical separate", () => {
@@ -48,7 +94,8 @@ test("exact URL metrics keep zero clicks, missing periods and Google's selected 
 });
 
 test("Spanish release batches match actual practice pages, the sitemap and Search Console", async () => {
-  const { publishedBatches, batches } = require("../lib/spanishRelease.json");
+  const { batches } = require("../lib/spanishRelease.json");
+  const { publishedBatches } = require("../lib/indexHold.ts");
   const { buildSegment, buildSegmentAll, SITE_URL } = require("../lib/sitemaps.ts");
   const { isHeld } = require("../lib/indexHold.ts");
   const paths = batches.flat();

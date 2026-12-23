@@ -37,12 +37,24 @@ import { SITE_URL } from "@/lib/siteUrl";
 import { REGIONS, regionHomePath } from "@/lib/region";
 import { stateLandingUpdatedAt, landingUpdatedAt, latestLandingUpdate } from "@/lib/landingDates";
 import { allStateLandings } from "./stateLandings";
-import { withoutHeld } from "./indexHold";
+import { spanishReleaseDates, withoutHeld } from "./indexHold";
+import spanishRelease from "./spanishRelease.json";
+
 import { EXAM_HUBS } from "./examHubs";
 import { teachPagePath, teachPageTests } from "./teachPages";
 import { STATE_EXAM_LANDINGS_UPDATED_AT, TOPIC_PAGES_UPDATED_AT } from "./seoDates";
 import { examTopics, mostMissedPath, topicExams, topicPath } from "./topicPages";
 import { examTopicsV2, topicExamsV2, topicPathV2 } from "./v2/topicPages";
+
+// Only the newly listed translations need a new lastmod for IndexNow.
+// Later content edits take precedence over the release date.
+const listedOn = new Map(spanishReleaseDates.flatMap((date, i) =>
+  spanishRelease.batches[i].map(path => [path, date] as const)
+));
+function translatedLastModified(path: string, updated: string) {
+  const released = listedOn.get(path);
+  return released && released > updated ? released : updated;
+}
 
 export function isSitemapSegment(value: string): value is SitemapSegment {
   return (SITEMAP_SEGMENTS as readonly string[]).includes(value);
@@ -186,7 +198,7 @@ export async function buildSegmentAll(segment: SitemapSegment): Promise<SitemapE
           const path = spanishV2Path(exam);
           return path ? [{
             url: `${SITE_URL}${path}`,
-            lastModified: landingUpdatedAt(exam.id),
+            lastModified: translatedLastModified(path, landingUpdatedAt(exam.id)),
             changeFrequency: "monthly" as const,
             priority: 0.7,
           }] : [];
@@ -194,7 +206,7 @@ export async function buildSegmentAll(segment: SitemapSegment): Promise<SitemapE
         ...ALL_EXAMS.flatMap((exam) =>
           translatedLandings(exam).map(([, tr]) => ({
             url: `${SITE_URL}${tr.landingPath}`,
-            lastModified: exam.variantOf ? stateLandingUpdatedAt(exam.id) : landingUpdatedAt(exam.id),
+            lastModified: translatedLastModified(tr.landingPath, exam.variantOf ? stateLandingUpdatedAt(exam.id) : landingUpdatedAt(exam.id)),
             changeFrequency: "monthly" as const,
             priority: 0.7,
           }))
@@ -273,6 +285,7 @@ export function renderIndex(): string {
     STATE_PAGES_UPDATED_AT,
     DMV_LANGUAGE_PAGES_UPDATED_AT,
     latestLandingUpdate(),
+    ...spanishReleaseDates,
     STATE_EXAM_LANDINGS_UPDATED_AT,
     HUB_PAGES_UPDATED_AT,
     QUIZZES_PAGES_UPDATED_AT,

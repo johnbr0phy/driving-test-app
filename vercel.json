@@ -2,6 +2,7 @@
   "git": {
     "deploymentEnabled": false
   },
+  "buildCommand": "npm run build",
   "ignoreCommand": "bash scripts/vercel-ignore-build.sh",
   "crons": [
     {

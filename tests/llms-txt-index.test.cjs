@@ -2,7 +2,8 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { renderLlmsTxt, renderLlmsFullTxt } = require("../lib/llmsTxt.ts");
-const { batches, publishedBatches } = require("../lib/spanishRelease.json");
+const { batches } = require("../lib/spanishRelease.json");
+const { publishedBatches } = require("../lib/indexHold.ts");
 const { TEST_CATALOG } = require("../lib/testCatalog.ts");
 const { SITE_URL } = require("../lib/siteUrl.ts");
 

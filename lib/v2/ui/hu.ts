@@ -156,19 +156,7 @@ export const HU: V2UiTranslation = {
   },
 
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `${total} lépés vár rád`;
-      if (done === total) return completedTitle ?? "Készen állsz";
-      if (done === total - 1) return "Már csak egy van hátra";
-      if (done === 1) return `Jó kezdés. 1/${total} kész`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done}/${total} kész`;
-      if (frac < 0.55) return "Félúton vagy";
-      if (frac < 0.8) return "Túl vagy a felén";
-      return `${done}/${total}, majdnem kész`;
-    },
     tigerAlt: "Tigris kabala",
-    complete: "kész",
 
     goalChangeTitle: "Módosítsd a célodat",
     goalPickHint: "Válassz egy célt. A terved akkor teljesül, amikor egy teljes gyakorló teszten eléred.",

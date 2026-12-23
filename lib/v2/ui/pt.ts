@@ -154,19 +154,7 @@ export const PT: V2UiTranslation = {
     selectPlaceholder: "Escolha...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Conclua os ${total} passos`;
-      if (done === total) return completedTitle ?? "Está pronto";
-      if (done === total - 1) return "Falta um";
-      if (done === 1) return `Bom começo. 1 de ${total} feito`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} de ${total} feitos`;
-      if (frac < 0.55) return "A meio caminho";
-      if (frac < 0.8) return "Mais de metade";
-      return `${done} de ${total}, quase lá`;
-    },
     tigerAlt: "Mascote tigre",
-    complete: "concluído",
 
     goalChangeTitle: "Mude o seu objetivo",
     goalPickHint: "Escolha um objetivo. O seu plano termina quando um teste de treino completo o alcança.",

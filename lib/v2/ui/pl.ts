@@ -149,19 +149,7 @@ export const PL: V2UiTranslation = {
     selectPlaceholder: "Wybierz...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Ukończ wszystkie kroki: ${total}`;
-      if (done === total) return completedTitle ?? "Wszystko gotowe";
-      if (done === total - 1) return "Został jeszcze jeden krok";
-      if (done === 1) return `Dobry start. Ukończono 1 z ${total}`;
-      const frac = done / total;
-      if (frac < 0.45) return `Ukończono ${done} z ${total}`;
-      if (frac < 0.55) return "Połowa drogi za Tobą";
-      if (frac < 0.8) return "Ponad połowa za Tobą";
-      return `${done} z ${total}, już prawie`;
-    },
     tigerAlt: "Maskotka tygrys",
-    complete: "ukończone",
     goalChangeTitle: "Zmień swój cel",
     goalPickHint: "Wybierz cel. Twój plan jest ukończony, gdy osiągniesz go w pełnym teście próbnym.",
     keepGoal: (goal: number) => `Zostaw ${goal}`,

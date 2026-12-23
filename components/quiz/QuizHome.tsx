@@ -5,7 +5,7 @@ import { useQuizPlay } from "./useQuizPlay";
 import { quizJoinError } from "@/i18n/quizPlay";
 
 // A quiz's dashboard (/q/<code>/dashboard), laid out like an exam dashboard
-// (components/exam/ExamDashboard.tsx): the tiger hero with an N/M step count,
+// (components/exam/ExamDashboard.tsx): the tiger hero with a step bar,
 // numbered practice sets (quizPracticeSets: one per topic, or about 25
 // questions each), then the practice test as the last step. Flashcards and
 // the share link sit below as entry cards; the owner gets See who played and
@@ -13,12 +13,10 @@ import { quizJoinError } from "@/i18n/quizPlay";
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { heroLine } from "@/lib/heroCopy";
-import { useHeroVariant } from "@/hooks/useHeroVariant";
-import Image from "next/image";
 import { BarChart3, Check, ChevronRight, Copy, Layers, Pencil, Share2, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard } from "@/components/dashboard/ProgressCard";
 import { useHydration } from "@/hooks/useHydration";
 import { getSiteTigerAsset } from "@/lib/tigerAssets";
@@ -35,19 +33,9 @@ type Stamp = { label: string; color: "green" | "amber" | "red" };
 const card = "rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800";
 const anonKey = (code: string) => `tigertest-quiz-anon-${code}`;
 
-function getTigerFace(complete: number, total: number): string {
-  const pct = Math.round((complete / total) * 100);
-  if (pct >= 100) return getSiteTigerAsset(1);
-  if (pct >= 75) return getSiteTigerAsset(2);
-  if (pct >= 50) return getSiteTigerAsset(4);
-  if (pct >= 25) return getSiteTigerAsset(6);
-  return getSiteTigerAsset(8);
-}
-
 export function QuizHome({ code, initial }: { code: string; initial: QuizPublic | null }) {
   const { c, t, language } = useQuizPlay();
   useTrackDashboardView();
-  const heroVariant = useHeroVariant();
   const state = useQuiz(code, initial);
   const hydrated = useHydration();
   const quiz = state.quiz;
@@ -235,23 +223,7 @@ export function QuizHome({ code, initial }: { code: string; initial: QuizPublic 
 
         {/* Hero card with progress */}
         <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-          <div className="flex items-center gap-4">
-            <Image
-              src={getTigerFace(completedSteps, totalSteps)}
-              alt=""
-              width={48}
-              height={48}
-              className="w-12 h-12 flex-shrink-0"
-            />
-            <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{quiz.title}</h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">{heroLine(c.heroSubs, completedSteps, totalSteps, heroVariant, language)}</p>
-            </div>
-            <div className="flex-shrink-0 text-right">
-              <div className="text-2xl font-bold tabular-nums text-gray-900 dark:text-gray-50">{completedSteps}/{totalSteps}</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{t("common.complete")}</div>
-            </div>
-          </div>
+          <ProgressBanner done={completedSteps} total={totalSteps} lang={language} title={quiz.title} tiger={getSiteTigerAsset} />
           <p className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 text-xs text-gray-500 dark:text-gray-400">
             {mine ? c.yourQuiz : c.author(owner)} · {c.count(total)}{playerLine}
           </p>

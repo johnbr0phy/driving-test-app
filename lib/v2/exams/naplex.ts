@@ -82,7 +82,6 @@ export const NAPLEX: ExamV2Config = {
   },
   testLength: "2 hr 40 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your NAPLEX result or tell you when to schedule the exam.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

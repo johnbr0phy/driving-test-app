@@ -330,12 +330,6 @@ export const ru: Record<string, string> = {
 };
 
 export const ruUi: ExamUi = {
-  heroTitle: (done, total) => {
-    if (!done) return `Пройдите все этапы (${total})`;
-    if (done === total) return "Все этапы пройдены";
-    if (done === total - 1) return "Остался один этап";
-    return `Пройдено этапов: ${done} из ${total}`;
-  },
   questionsCount: (n) => `Вопросов: ${n}`,
   needToPass: (pct) => `Для сдачи нужно не менее ${pct}%`,
   rawPracticeScore: "Результат тренировки",

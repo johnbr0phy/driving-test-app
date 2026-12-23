@@ -159,19 +159,7 @@ export const RO: V2UiTranslation = {
   },
 
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Completează toți cei ${total}${de(total)} pași`;
-      if (done === total) return completedTitle ?? "Ești pregătit";
-      if (done === total - 1) return "A mai rămas unul";
-      if (done === 1) return `Început bun. 1 din ${total} gata`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} din ${total} gata`;
-      if (frac < 0.55) return "La jumătatea drumului";
-      if (frac < 0.8) return "Peste jumătate";
-      return `${done} din ${total}, aproape gata`;
-    },
     tigerAlt: "Mascota tigru",
-    complete: "finalizat",
 
     goalChangeTitle: "Schimbă-ți obiectivul",
     goalPickHint: "Alege o țintă. Planul tău se încheie când un test complet de exersare o atinge.",

@@ -1,7 +1,7 @@
 "use client";
 
 import { useQuestionBank } from "@/components/exam/useSharedExamRoute";
-import { FirstQuestionStep, practiceCopy, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
+import { FirstQuestionStep, useDashboardSteps } from "@/components/exam/FirstQuestionStep";
 import { observeGuestStats } from "@/lib/guestStatsEntry";
 
 import { practiceStepComplete } from "@/lib/examScoring";
@@ -18,7 +18,6 @@ import { examStepGroups } from "@/lib/examLocks";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { BarChart3, CheckCircle, ChevronRight, Users } from "lucide-react";
 import { useStore } from "@/store/useStore";
 import { CheckoutRetry } from "@/components/CheckoutRetry";
@@ -26,6 +25,7 @@ import { GuestSaveCard, v1GuestCounts } from "@/components/GuestSaveCard";
 import { useAuth } from "@/contexts/AuthContext";
 import { useHydration } from "@/hooks/useHydration";
 import { useTranslation } from "@/contexts/LanguageContext";
+import { ProgressBanner } from "@/components/dashboard/ProgressBanner";
 import { ProgressCard, Collapse } from "@/components/dashboard/ProgressCard";
 import { useWalletPreload } from "@/hooks/useWalletPreload";
 import { AttemptChart, sessionsToAttemptPoints } from "@/components/AttemptChart";
@@ -41,22 +41,11 @@ import { getTigerAsset } from "@/lib/tigerAssets";
 import { SuperAmazingCard } from "@/components/SuperAmazingCard";
 import { useLocalizedExam } from "@/hooks/useLocalizedExam";
 import { useCommunityAvailable } from "@/hooks/useCommunityStats";
-import { heroLine } from "@/lib/heroCopy";
-import { useHeroVariant } from "@/hooks/useHeroVariant";
 import { useExamLocks } from "@/hooks/useExamLocks";
 import { usePurchaseReturn } from "@/hooks/usePurchaseReturn";
 import { useExamPaywall } from "@/components/exam/ExamLockScreen";
 import { useTrackDashboardView } from "@/hooks/useTrackDashboardView";
 import { mayForwardToVariant, stateDashboardHref } from "@/lib/stateForward";
-
-function getTigerFace(complete: number, total: number, examId: string): string {
-  const pct = Math.round((complete / total) * 100);
-  if (pct >= 100) return getTigerAsset(examId, 1);
-  if (pct >= 75) return getTigerAsset(examId, 2);
-  if (pct >= 50) return getTigerAsset(examId, 4);
-  if (pct >= 25) return getTigerAsset(examId, 6);
-  return getTigerAsset(examId, 8);
-}
 
 export function ExamDashboard({ exam }: { exam: ExamConfig }) {
   // usePurchaseReturn reads the URL's search params.
@@ -70,7 +59,6 @@ export function ExamDashboard({ exam }: { exam: ExamConfig }) {
 function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   useTrackDashboardView();
   const { exam, routes, ui, lang, interfaceLang, testLanguages, setTestLanguage } = useLocalizedExam(source);
-  const heroVariant = useHeroVariant();
   // Premium: the last half of the steps (lib/examLocks.ts).
   const locks = useExamLocks(source);
   const paywall = useExamPaywall(source, routes, "dashboard");
@@ -236,8 +224,6 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
   );
   const justStarted = first === 1 && !completedPractice &&
     (guestProgress ?? v1GuestCounts(exam.stateCode, completedTests, trainingAnswerHistory)).answered === 1;
-  // Completing every step on a raw-score exam says nothing about passing it.
-  const completedRawPractice = exam.passPct === null && completedSteps === totalSteps ? ui.rawPracticeComplete : undefined;
   const anyProgress =
     completedSteps > 0 ||
     exam.trainingSets.some((s) => hydrated && getTrainingSetProgress(s.id).correct > 0);
@@ -462,28 +448,14 @@ function ExamDashboardContent({ exam: source }: { exam: ExamConfig }) {
 
         {/* Hero card with progress */}
         <div className="rounded-xl bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-4 mb-6">
-          <div className="flex items-center gap-4">
-            <Image
-              src={getTigerFace(completedSteps, totalSteps, exam.id)}
-              alt={lang === "ja" ? "トラのマスコット" : lang === "hu" ? "A Tigertest tigrise" : "Tiger mascot"}
-              width={48}
-              height={48}
-              className="w-12 h-12 flex-shrink-0"
-              priority
-            />
-            <div className="flex-1 min-w-0">
-              <h1 className="text-lg font-bold text-gray-900 dark:text-gray-50">{completedRawPractice?.title ?? ui.heroTitle(completedSteps, totalSteps)}</h1>
-              <p className="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                {completedRawPractice?.description ?? (justStarted
-                  ? practiceCopy[lang].rule
-                  : heroLine(exam.copy.heroSubs, completedSteps, totalSteps, lang === interfaceLang ? heroVariant : 0, interfaceLang, exam.locale))}
-              </p>
-            </div>
-            <div className="flex-shrink-0 text-right">
-              <div className="text-2xl font-bold tabular-nums text-gray-900 dark:text-gray-50">{completedSteps}/{totalSteps}</div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{t("dashboard.stampComplete").toLowerCase().replace(/\s*[!！]/g, "")}</div>
-            </div>
-          </div>
+          <ProgressBanner
+            done={completedSteps}
+            total={totalSteps}
+            lang={lang}
+            locale={exam.locale}
+            tiger={(expression) => getTigerAsset(exam.id, expression)}
+            tigerAlt={lang === "ja" ? "トラのマスコット" : lang === "hu" ? "A Tigertest tigrise" : "Tiger mascot"}
+          />
           <ExamStateLine exam={exam} lang={lang} offered={testLanguages} onLanguageChange={setTestLanguage} />
           <TeachNudge dashboardKey={exam.id} examId={exam.variantOf ?? exam.id} done={completedPractice} />
         </div>

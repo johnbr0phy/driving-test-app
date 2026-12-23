@@ -171,19 +171,7 @@ export const DE: V2UiTranslation = {
 
   dashboard: {
     // ---- Hero ----
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Schaff alle ${total} Schritte`;
-      if (done === total) return completedTitle ?? "Du bist bereit";
-      if (done === total - 1) return "Noch einer";
-      if (done === 1) return `Guter Anfang. 1 von ${total} geschafft`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} von ${total} geschafft`;
-      if (frac < 0.55) return "Halbzeit";
-      if (frac < 0.8) return "Mehr als die Hälfte";
-      return `${done} von ${total}, fast geschafft`;
-    },
     tigerAlt: "Tiger-Maskottchen",
-    complete: "geschafft",
 
     // ---- Goal picker ----
     goalChangeTitle: "Ändere dein Ziel",

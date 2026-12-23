@@ -138,19 +138,7 @@ export const VI: V2UiTranslation = {
     selectPlaceholder: "Chọn...",
   },
   dashboard: {
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Hoàn thành cả ${total} bước`;
-      if (done === total) return completedTitle ?? "Bạn đã sẵn sàng";
-      if (done === total - 1) return "Chỉ còn một bước";
-      if (done === 1) return `Khởi đầu tốt. Xong 1/${total}`;
-      const frac = done / total;
-      if (frac < 0.45) return `Xong ${done}/${total}`;
-      if (frac < 0.55) return "Đã được một nửa";
-      if (frac < 0.8) return "Đã hơn một nửa";
-      return `${done}/${total}, sắp xong rồi`;
-    },
     tigerAlt: "Linh vật hổ",
-    complete: "hoàn thành",
     goalChangeTitle: "Đổi mục tiêu",
     goalPickHint: "Chọn một mục tiêu. Kế hoạch của bạn hoàn tất khi một bài thi thử đầy đủ đạt mức này.",
     keepGoal: (goal: number) => `Giữ ${goal}`,

@@ -75,7 +75,6 @@ export const NCLEX: ExamV2Config = {
   },
   testLength: "2 hr 50 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your NCLEX result or tell you when to schedule the exam.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

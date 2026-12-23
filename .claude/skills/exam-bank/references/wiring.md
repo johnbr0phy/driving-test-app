@@ -51,15 +51,9 @@ shared one (and check the other exams) or add a field to `ExamConfig`. The share
   never sort `getExamTrainingSetQuestions()` any other way. Code that needs the order a student
   meets questions in (a server tool picking the next question, a test that asserts the first one)
   goes through `examTrainingAskOrder()`.
-  The five heroSubs are the line under the dashboard hero title, by progress: 0 nothing done, 1 under
-  40%, 2 from 40 to 70%, 3 from 70% up, 4 all done. Write them for someone who has never seen the
-  outline: name only what is on the dashboard (line 0: "Four training sets, four practice tests. Start
-  with Safety & Compliance.", naming the first set), never count topics the dashboard does not show, say "has the most questions"
-  not "weighs most", and never say "halfway" in line 2 (the title above already says it). Copy lines
-  1 to 3 from a recent exam with the same layout.
-  Each visit shows either that line or one of four shared encouraging lines for the stage
-  (`lib/heroCopy.ts`, every interface language, picked by `hooks/useHeroVariant.ts`), so the exam's
-  own lines carry the facts (where to start, the pass mark, what to book) and need no cheerleading.
+  The five heroSubs are still a required field but are not shown (Dec 23 2026): the dashboard banner
+  has one shared line in every language (`lib/heroCopy.ts`, `components/dashboard/ProgressBanner.tsx`).
+  Copy five plain lines from a recent exam with the same layout and spend no time on them.
 - Append `<id>` to the `EXAMS` array before `htl`.
 
 ## 2. Bank module `lib/banks/<id>.ts`

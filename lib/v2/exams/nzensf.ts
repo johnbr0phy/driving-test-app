@@ -92,7 +92,6 @@ export const NZENSF: ExamV2Config = {
   },
   testLength: "1 hr 30 min",
   copy: {
-    completedTitle: "Practice steps complete",
     progressNote: "Your goal tracks practice progress only. Practice percentages do not predict your State Final result.",
     scoreLabel: "Practice percent correct",
     heroSubs: [

@@ -97,15 +97,13 @@ test("Brazilian practice controls preserve every placeholder and leave other dic
   assert.equal(createT("en", "pt-BR")("common.signIn"), createT("en")("common.signIn"));
 });
 
-test("Brazilian dashboard variants use the local wording across all progress stages", () => {
-  const { heroLine, HERO_VARIANTS } = require("../lib/heroCopy.ts");
-  assert.equal(examUi("pt", "pt-BR").heroTitle(0, 9), "Complete as 9 etapas");
-  assert.equal(examUi("pt").heroTitle(0, 9), "Concluir os 9 passos");
-  for (const done of [0, 1, 4, 7, 8, 9]) {
-    for (let variant = 1; variant < HERO_VARIANTS; variant++) {
-      const local = heroLine([], done, 9, variant, "pt", "pt-BR");
-      assert.notEqual(local, heroLine([], done, 9, variant, "pt", "pt-PT"));
-      assert.doesNotMatch(local, /[{}]|deixa-o|à primeira/);
-    }
+test("the Brazilian dashboard banner uses the local wording at every stage", () => {
+  const { heroLine } = require("../lib/heroCopy.ts");
+  assert.equal(heroLine(0, 9, "pt", "pt-BR"), "Deixe as 9 etapas verdes");
+  assert.equal(heroLine(0, 9, "pt"), "Ponha os 9 passos a verde");
+  for (const done of [0, 1, 3, 5, 8, 9]) {
+    const local = heroLine(done, 9, "pt", "pt-BR");
+    assert.notEqual(local, heroLine(done, 9, "pt", "pt-PT"));
+    assert.doesNotMatch(local, /[{}]/);
   }
 });

@@ -330,12 +330,6 @@ export const bn: Record<string, string> = {
 };
 
 export const bnUi: ExamUi = {
-  heroTitle: (done, total) => {
-    if (!done) return `সব ${total}টি ধাপ শেষ করুন`;
-    if (done === total) return "সব ধাপ শেষ হয়েছে";
-    if (done === total - 1) return "আর একটি ধাপ বাকি";
-    return `${total}টি ধাপের মধ্যে ${done}টি শেষ হয়েছে`;
-  },
   questionsCount: (n) => `${n}টি প্রশ্ন`,
   needToPass: (pct) => `পাস করতে অন্তত ${pct}% চাই`,
   rawPracticeScore: "অনুশীলনের নম্বর",

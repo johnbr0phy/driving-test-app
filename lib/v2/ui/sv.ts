@@ -170,19 +170,7 @@ export const SV: V2UiTranslation = {
 
   dashboard: {
     // ---- Hero ----
-    heroTitle: (done: number, total: number, completedTitle?: string): string => {
-      if (done === 0) return `Klara alla ${total} steg`;
-      if (done === total) return completedTitle ?? "Du är redo";
-      if (done === total - 1) return "Ett kvar";
-      if (done === 1) return `Bra start. 1 av ${total} klart`;
-      const frac = done / total;
-      if (frac < 0.45) return `${done} av ${total} klara`;
-      if (frac < 0.55) return "Halvvägs";
-      if (frac < 0.8) return "Mer än halvvägs";
-      return `${done} av ${total}, nästan i mål`;
-    },
     tigerAlt: "Tigermaskot",
-    complete: "klara",
 
     // ---- Goal picker ----
     goalChangeTitle: "Ändra ditt mål",

@@ -193,11 +193,12 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
   // here because of national progress): link to it instead of "not covered".
   const ownVersion = exam.jurisdiction ? undefined : getExamVariant(familyId, code);
 
+  const displayName = ownVersion ? (lang === "es" ? "Versión nacional" : "National version") : name;
   const coverage = lang === "es"
           ? exam.jurisdiction
             ? ` · ${exam.testCount * exam.questionsPerTest} preguntas del temario estatal`
             : ownVersion
-              ? <>{" · versión nacional · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Ver práctica estatal</Link></>
+              ? <>{" · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Cambiar a {name}</Link></>
               : " · temario nacional"
           : exam.jurisdiction
           ? exam.theoryProvider
@@ -206,14 +207,14 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
               ? ` · ${exam.questionsPerTest} questions including ${name} law`
               : ` · every question written from ${name} law`
           : ownVersion
-            ? <>{" · national version · "}<Link href={`${ownVersion.slug}/dashboard`} className="text-brand-dark font-medium underline underline-offset-2">open the {name} version</Link></>
+            ? <>{" · "}<Link href={stateDashboardHref(ownVersion, lang)} className="text-brand-dark font-medium underline underline-offset-2">Switch to {name}</Link></>
             : code === OTHER_STATE && OTHER_NOTE[familyId]
               ? ` · ${OTHER_NOTE[familyId]}`
               : " · national topics only, state law not covered yet";
 
   if (offered.length > 1) {
     return (
-      <TestLanguageSettings offered={offered} value={lang} onChange={onLanguageChange} state={name}>
+      <TestLanguageSettings offered={offered} value={lang} onChange={onLanguageChange} state={displayName}>
         <StateSelect
           familyId={familyId}
           lang={lang}
@@ -223,7 +224,7 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
           className="h-9 w-full text-sm"
         />
         <p className="text-xs text-gray-500 dark:text-gray-400">
-          {name}
+          {displayName}
           {coverage}
         </p>
       </TestLanguageSettings>
@@ -233,7 +234,7 @@ export function ExamStateLine({ exam, lang, offered, onLanguageChange }: {
   return (
     <div className="mt-3 pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between gap-3 text-xs">
       <span className="text-gray-500 dark:text-gray-400 min-w-0">
-        <span className="font-semibold text-gray-800 dark:text-gray-100">{name}</span>
+        <span className="font-semibold text-gray-800 dark:text-gray-100">{displayName}</span>
         {coverage}
       </span>
       <StateSelect

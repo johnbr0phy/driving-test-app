@@ -1,6 +1,6 @@
 "use client";
 
-import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent } from "react";
 import Link from "next/link";
 import { ChevronDown } from "lucide-react";
 import { useStartDashboard } from "@/hooks/useDashboardNavigation";
@@ -17,7 +17,11 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useStore } from "@/store/useStore";
 import { hasStartedExam, useExamStarted } from "@/hooks/useExamStarted";
 import { LANDING_RESUME_SCRIPT } from "@/lib/landingResume";
-import { getExamByPath } from "@/lib/exams";
+import { getExamById, getExamByPath, localizeExam } from "@/lib/exams";
+import { useLandingState } from "@/hooks/useLandingState";
+import { stateNameEs } from "@/lib/stateSpanish";
+import { examHasWork } from "@/lib/stateForward";
+import { useHydration } from "@/hooks/useHydration";
 import { getExamV2ByPath } from "@/lib/v2/registry";
 import { selectLandingLanguage } from "@/hooks/useTestLanguage";
 import { examForAppPath, pageEnglishLocale } from "@/lib/pageLanguage";
@@ -225,7 +229,10 @@ function useStartCta(dashboardHref: string, lang?: TestLanguage, examId?: string
   const family = examId ? undefined : getExamByPath(dashboardHref);
   const id = examId ?? (family ? examForAppPath(family, dashboardHref).id : getExamV2ByPath(dashboardHref)?.id ?? "");
   const started = useExamStarted(id);
-  const hasSession = (!!user || isGuest) && started;
+  const variant = getExamById(id);
+  const stateWork = useStore(s => !!variant?.variantOf && examHasWork(variant, s));
+  const hydrated = useHydration();
+  const hasSession = (!!user || isGuest) && (started || (hydrated && stateWork));
   const start = useStartDashboard();
   const onStart = () => {
     start(dashboardHref);
@@ -247,6 +254,7 @@ export function ExamLandingHeroClient({
   tryQuestion,
   tryRich,
   first,
+  stateOpeners,
 }: {
   dashboardHref: string;
   subtitle: string;
@@ -258,8 +266,21 @@ export function ExamLandingHeroClient({
   /** Server-drawn rich text for a v2 question with markup or KaTeX. */
   tryRich?: TryRichNodes;
   first?: { mascot: string; topic?: string; facts: string };
+  stateOpeners?: Record<string, TryQuestion>;
 }) {
-  const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang, tryQuestion?.examId);
+  const original = getExamByPath(dashboardHref);
+  const originalId = tryQuestion?.examId ?? (original ? examForAppPath(original, dashboardHref).id : undefined);
+  const state = useLandingState(originalId, lang, stateOpeners);
+  if (state.target) {
+    dashboardHref = state.target.dashboardHref;
+    tryQuestion = tryQuestion ? state.target.question ?? undefined : undefined;
+    tryRich = undefined;
+    const jurisdiction = state.target.exam.jurisdiction!;
+    const name = lang === "es" ? stateNameEs(jurisdiction) : jurisdiction.name;
+    const topic = tryQuestion && localizeExam(state.target.exam, lang ?? "en").categoryLabels[tryQuestion.category];
+    first = first ? { ...first, topic: topic && topic.length <= 26 ? name + " · " + topic : name } : first;
+  }
+  const { hasSession, user, loading, onStart, copy } = useStartCta(dashboardHref, lang, state.target?.exam.id ?? tryQuestion?.examId);
   // Answering the try card starts a guest session, which would turn
   // "Start practicing" into "Go to Dashboard" and shift the page while the
   // visitor reads. Hold the label it had when they answered.
@@ -272,8 +293,9 @@ export function ExamLandingHeroClient({
   const markExamStarted = useStore((state) => state.markExamStarted);
   const returning = hasSession && !heldLabel;
   const layoutMarker = useRef<HTMLScriptElement>(null);
-  const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning, loading);
+  const recordAnswer = useLandingLayoutTest(layoutMarker, !!tryQuestion && !returning && !state.pending, loading);
   const hold = () => {
+    state.remember();
     if (recordAnswer() && tryQuestion) {
       rememberFirstQuestion(tryQuestion);
       setContinueToDashboard(true);
@@ -284,7 +306,7 @@ export function ExamLandingHeroClient({
   };
   const startPill = (offerResume = false) => (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href={dashboardHref} onClick={onStart} prefetch={true}>
+      <Link href={dashboardHref} aria-disabled={state.pending || undefined} onClick={(event: MouseEvent) => { if (state.pending) { event.preventDefault(); return; } state.remember(); onStart(); }} prefetch={!state.pending}>
         {offerResume ? <>
           <span className="landing-start-label">{label}</span>
           <span className="landing-resume-label">{copy.dashboard}</span>
@@ -332,7 +354,7 @@ export function ExamLandingHeroClient({
         />
         {!continueToDashboard && <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>}
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>
-        <LandingTryQuestion q={tryQuestion} rich={tryRich} lang={lang} onAnswer={hold} first={first}
+        <LandingTryQuestion q={tryQuestion} key={tryQuestion.questionId} pending={state.pending} stateName={state.target?.exam.jurisdiction && (lang === "es" ? stateNameEs(state.target.exam.jurisdiction) : state.target.exam.jurisdiction.name)} rich={tryRich} lang={lang} onAnswer={hold} first={first}
           continueHref={continueToDashboard ? dashboardHref : undefined} />
         <a href={first?.facts} className="answer-first landing-explore">
           {prompt.explore} <ChevronDown size={17} aria-hidden />
@@ -342,6 +364,8 @@ export function ExamLandingHeroClient({
   }
 
   if (tryQuestion) return <LandingIntro subtitle={subtitle} action={startPill()} />;
+
+  if (state.target) return <LandingIntro subtitle={subtitle} action={startPill()} />;
 
   return (
     <LandingIntro subtitle={subtitle} action={startPill()}>
@@ -382,11 +406,15 @@ export function ExamLandingHeroClient({
 }
 
 export function ExamLandingCTA({ dashboardHref, lang }: { dashboardHref: string; lang?: TestLanguage }) {
-  const { hasSession, onStart, copy } = useStartCta(dashboardHref, lang);
+  const family = getExamByPath(dashboardHref);
+  const id = family ? examForAppPath(family, dashboardHref).id : undefined;
+  const state = useLandingState(id, lang);
+  const href = state.target?.dashboardHref ?? dashboardHref;
+  const { hasSession, onStart, copy } = useStartCta(href, lang, state.target?.exam.id);
 
   return (
     <Button asChild className="bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-200 px-8 py-6 text-lg rounded-full">
-      <Link href={dashboardHref} onClick={onStart} prefetch={true}>
+      <Link href={href} aria-disabled={state.pending || undefined} onClick={(event: MouseEvent) => { if (state.pending) { event.preventDefault(); return; } state.remember(); onStart(); }} prefetch={!state.pending}>
         {hasSession ? copy.dashboard : copy.start}
       </Link>
     </Button>

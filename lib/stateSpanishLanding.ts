@@ -25,6 +25,9 @@ function languageNote(exam: ExamConfig): string {
   if (state === "VA" && exam.theoryProvider) {
     return "Puedes practicar todo en español. En el examen oficial, las preguntas sobre las leyes de Virginia solo se presentan en inglés. Repasa también el enunciado en inglés que aparece en la explicación de esas preguntas.";
   }
+  if (state === "CA" && ["cosmetology", "esthetician", "barber", "nailtech"].includes(exam.variantOf!)) return "California ofrece el examen escrito de licencia en español. Desde 2022 no exige una prueba práctica para obtener estas licencias. Cuando la junta apruebe tu solicitud, consulta el manual de PSI para reservar en español.";
+  if (exam.id === "cna-fl") return "Prometric ofrece la prueba escrita en español, pero la evaluación de destrezas clínicas se hace en inglés. Practica también cómo explicar los pasos y dar instrucciones al paciente en inglés.";
+  if (exam.id === "realestate-fl") return "Puedes presentar el examen de agente inmobiliario en español. Indica que quieres la versión en español cuando reserves con el proveedor de exámenes.";
   if (exam.id === "cna-tx") return "La prueba escrita u oral está disponible en español. En Texas debes demostrar las destrezas en inglés. Practica también cómo dar instrucciones al paciente en ese idioma.";
   if (exam.id === "cna-ut") return "La prueba escrita está en inglés. TMU permite ver la traducción de cada pregunta al español. También hay una versión con audio.";
   if (exam.id === "cna-nm") return "Puedes cambiar entre español e inglés durante la prueba de conocimientos. Headmaster también ofrece una versión con audio.";
@@ -113,6 +116,9 @@ export function stateSpanishLanding(variant: ExamConfig): TranslatedLandingConte
       { q: "¿Son preguntas oficiales?", a: `Tigertest crea sus propias preguntas para repasar el temario de ${state}. Para obtener la credencial debes cumplir los requisitos de la entidad examinadora.` },
       { q: "¿Qué incluye la práctica gratuita?", a: `Puedes empezar sin cuenta con ${access.freeQuestions} preguntas de entrenamiento y ${tests(access.freeTests)} de práctica. Tigertest Premium añade ${access.questions - access.freeQuestions} preguntas de entrenamiento y ${tests(access.tests - access.freeTests)} más.` },
     ],
+    ...(exam.jurisdiction!.code === "CA" && ["cosmetology", "esthetician", "barber", "nailtech"].includes(exam.variantOf!) ? { faqLink: { prompt: "Más información:", label: "idiomas y requisitos de la junta de California", href: "https://barbercosmo.ca.gov/applicants/national.shtml" } } :
+      exam.id === "cna-fl" ? { faqLink: { prompt: "Más información:", label: "boletín de candidatos de Florida de Prometric", href: "https://www.prometric.com/files/Nurse-Aide/FL-CNA-CIB.pdf" } } :
+      exam.id === "realestate-fl" ? { faqLink: { prompt: "Más información:", label: "instrucciones de solicitud de la licencia de Florida", href: "https://www2.myfloridalicense.com/re/documents/DBPR_RE_1_Sales_Associate_Application.pdf" } } : {}),
     finalCta: { h2: `Practica ${exam.shortName} en español`, p: `Empieza gratis por «${first}» y comprueba cada respuesta con su explicación.` },
   };
 }

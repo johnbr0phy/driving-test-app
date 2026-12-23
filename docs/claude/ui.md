@@ -16,7 +16,7 @@ Every header logo is `components/BrandLockup.tsx`, the same everywhere: the DMV 
 
 State exam dashboards and results inherit their registered family tiger unless the variant has its own artwork or alias. The site header keeps its separate brand tiger.
 
-On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title.
+On desktop, the question-first landing aligns the upright tiger with the top of the question card and the left edge of the heading. The margin in `components/exam/landingAnswerFirst.css` accounts for the transparent edges of the smiling portraits. The mobile layout keeps the tiger perched beside the title. Expression 03 portraits with unusually large transparent margins use the asset-family framing in `components/exam/landingTigerScale.ts`; the shared CSS scales the artwork, not its layout box, to avoid moving the heading or question. Review visible height and clipping when adding a new mascot.
 
 D (and C before it) grades the opening question normally. Its single "Keep going" button opens the full dashboard. A saved attempt, right or wrong, earns the green free `FirstQuestionStep` at the head of the list. Include that row in both displayed counts and offset all remaining numbers by one. Show Start here on step 2 until the learner continues. Use the normal scoring, retry, access and completion rules for the original steps. This is specific to the playable exam landing, so quizzes and the separate DMV hero are unchanged.
 

@@ -9,6 +9,7 @@ import { rememberFirstQuestion } from "./FirstQuestionStep";
 import { LANDING_LAYOUT_SCRIPT } from "@/lib/landingLayoutTest";
 import { answerFirstCopy, landingCopyLanguage } from "@/lib/landingAnswerFirstCopy";
 import "./landingAnswerFirst.css";
+import { landingTigerFraming } from "./landingTigerScale";
 import { LandingIntro } from "@/components/exam/LandingIntro";
 import { ThemedScreenshot } from "@/components/ThemedScreenshot";
 import { Button } from "@/components/ui/button";
@@ -327,7 +328,7 @@ export function ExamLandingHeroClient({
         <span
           className="answer-first landing-tiger"
           aria-hidden
-          style={{ "--portrait": `url("${first?.mascot}")` } as CSSProperties}
+          style={{ "--portrait": `url("${first?.mascot}")`, ...landingTigerFraming(first?.mascot) } as CSSProperties}
         />
         {!continueToDashboard && <p className="answer-first landing-invite">{heldLabel ? prompt.explanation : prompt.instruction}</p>}
         <div className="landing-try-start flex flex-col items-center gap-3">{startPill(!tryQuestion.v2)}</div>

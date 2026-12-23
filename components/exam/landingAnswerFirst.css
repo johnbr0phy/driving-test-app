@@ -40,7 +40,7 @@
   align-self: start;
   width: 158px;
   aspect-ratio: 1;
-  background: var(--portrait) center bottom / contain no-repeat;
+  background: var(--portrait) center var(--portrait-y, 100%) / var(--portrait-size, 100%) auto no-repeat;
   /* Account for the transparent border around the smiling portraits. */
   margin: -8px 0 12px -16px;
 }

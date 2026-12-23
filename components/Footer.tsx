@@ -147,8 +147,8 @@ export function Footer() {
             })}
           </nav>
         )}
-        <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
-          <p className="text-center md:text-left text-gray-600 dark:text-gray-300">
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 md:justify-end">
+          <p className="basis-full text-center text-gray-600 dark:text-gray-300 md:mr-auto md:basis-auto md:text-left">
             {t("footer.madeWith")}{" "}
             <span className="text-red-500 dark:text-red-400" role="img" aria-label={footerLabels[language].heart}>
               ❤️
@@ -164,10 +164,10 @@ export function Footer() {
             </a>
             .
           </p>
-          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-4 gap-y-2">
-            <CountrySwitcher />
-            {showLanguageToggle && <LanguageSwitcher />}
-            <ThemeToggle className="h-7 w-7" />
+          <CountrySwitcher />
+          {showLanguageToggle && <LanguageSwitcher key={pathname} footer />}
+          <ThemeToggle className="h-7 w-7" />
+          <div className="order-2 flex basis-full flex-wrap justify-center gap-x-4 gap-y-2 md:order-none md:basis-auto">
             <Link href="/gift?from=footer" prefetch={false} className={link}>
               {t("footer.sendAGift")}
             </Link>

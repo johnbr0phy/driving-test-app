@@ -203,7 +203,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
 
   // Languages: the DMV landing and a translated exam's landings switch by URL here.
   let languages: ReactNode = null;
-  if (path === "/dmv-practice-test") languages = <LanguageSwitcher menuId="header-language-menu" languages={DMV_LANGUAGES} />;
+  if (path === "/dmv-practice-test") languages = <LanguageSwitcher compact menuId="header-language-menu" languages={DMV_LANGUAGES} />;
   if (exam && landingLang && !path.startsWith(`${examLandingPath(exam)}/`)) {
     const langs = examLandingLanguages(exam);
     if (langs.length > 1) {
@@ -213,7 +213,7 @@ function HeaderBar({ path, themePath, examId, v2Id }: { path: string; themePath:
         if (href) hrefs[lang] = href;
       }
       languages = (
-        <LanguageSwitcher menuId="header-language-menu"
+        <LanguageSwitcher compact menuId="header-language-menu"
           languages={langs}
           current={landingLang}
           hrefs={hrefs}

@@ -10,7 +10,7 @@ export async function GET(request: NextRequest) {
   const running = process.env.US_PREMIUM_PRICE_TEST === "split";
   try {
     const { payload, cache, at } = await cachedAdminPayload({
-      key: `us-premium-price-${PRICE_TESTS.split}-${running ? "running" : "inactive"}`,
+      key: `us-premium-price-v2-${PRICE_TESTS.split}-${running ? "running" : "inactive"}`,
       ttlMs: 5 * 60_000,
       staleMs: 24 * 3_600_000,
       refresh: wantsRefresh(request),

@@ -67,12 +67,17 @@ test("admin price results are private, cached by mode and scoped to the split", 
     },
   };
   let reads = 0;
+  const learnerDays = [];
   const db = {
     collection(name) {
       reads++;
       if (name === "adminCache") return { doc: () => ({
         get: async () => ({ get: () => undefined }), set: async () => {},
       }) };
+      if (name === "learnerDays") return { doc: day => ({ get: async () => {
+        learnerDays.push(day);
+        return { data: () => day === "2026-12-01" ? { guests: ["guest-browser-1"], guestMeta: { "guest-browser-1": { c: "US" } } } : undefined };
+      } }) };
       return { where: (field, op, value) => {
         assert.equal(field, name === "payments" ? "priceTest" : "test");
         assert.equal(op, "==");
@@ -115,8 +120,10 @@ test("admin price results are private, cached by mode and scoped to the split", 
   assert.equal(report.control.exposedBrowsers, 0);
   assert.equal(report.higher.exposedBrowsers, 1);
   assert.equal(report.higher.netCents, 1399);
+  assert.equal(report.control.assignedGuests + report.higher.assignedGuests, 1);
+  assert.deepEqual([...new Set(learnerDays)], ["2026-11-30", "2026-12-01"]);
   assert.equal(report.higher.pendingNetCents, 0);
-  assert.doesNotMatch(JSON.stringify(report), /guest@|browser-hash|session-id|staff-uid/);
+  assert.doesNotMatch(JSON.stringify(report), /guest@|guest-browser|browser-hash|session-id|staff-uid/);
   assert.equal((await request("guest")).status, 403);
   assert.equal((await request("admin")).headers.get("x-cache"), "HIT");
   data[PRICE_EXPOSURES] = {};

@@ -102,8 +102,9 @@ test("revenue is net of full and partial refunds for unique browsers with a full
   const report = priceReport(t, exposures, checkouts, payments, new Set(["staff"]), Date.parse("2026-12-09"));
   assert.equal(report.control.exposedBrowsers, 2);
   assert.equal(report.control.matureBrowsers, 2);
-  assert.equal(report.control.payingBrowsers, 1);
-  assert.equal(report.control.conversion, 0.5);
+  // b was fully refunded: still a buyer, but worth nothing in net revenue.
+  assert.equal(report.control.payingBrowsers, 2);
+  assert.equal(report.control.conversion, 1);
   assert.equal(report.control.settledPurchases, 2);
   assert.equal(report.control.fullyRefunded, 1);
   assert.equal(report.control.netCents, 800);
@@ -115,6 +116,22 @@ test("revenue is net of full and partial refunds for unique browsers with a full
   assert.equal(report.unmatchedPurchases, 1);
   assert.equal(report.priceMismatches, 1);
   assert.equal(priceReport(t, [], [], [], new Set()).control.conversion, null);
+});
+
+test("the split check recomputes arms for US guests and counts each browser once", () => {
+  const t = PRICE_TESTS.split;
+  const pick = arm => Array.from({ length: 60 }, (_, i) => "guest-browser-" + i).filter(id => priceAssignment(t, id).arm === arm);
+  const [c1, c2, c3, c4] = pick("control");
+  const [h1, h2] = pick("higher");
+  const shown = [c1, h1].map(id => ({ key: priceAssignment(t, id).id, arm: priceAssignment(t, id).arm, test: t, exposedAt: "2026-12-01" }));
+  const us = { c: "US", ua: "Mozilla/5.0 (iPhone)" };
+  const days = [
+    { guests: [c1, c2, c3, h1, "../bad"], guestMeta: { [c1]: us, [c2]: us, [c3]: { c: "CA" }, [h1]: us, "../bad": us } },
+    { guests: [c1, h2, c4], guestMeta: { [c1]: us, [h2]: us, [c4]: { c: "US", ua: "Googlebot/2.1" } } }, {},
+  ];
+  const report = priceReport(t, shown, [], [], new Set(), Date.parse("2026-12-03"), days);
+  assert.deepEqual([report.control.assignedGuests, report.control.assignedGuestsShown], [2, 1]);
+  assert.deepEqual([report.higher.assignedGuests, report.higher.assignedGuestsShown], [2, 1]);
 });
 
 test("historical opens count repeats and exclude non-US, gifts, unpaid, internal and out-of-window purchases", () => {

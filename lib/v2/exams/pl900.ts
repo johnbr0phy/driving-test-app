@@ -4,12 +4,11 @@ import { percentScale, overallPercent } from "../scales";
 // Microsoft Power Platform Fundamentals (PL-900). Fundamentals exams run 45
 // minutes; Microsoft publishes no question count for PL-900 and scores 1 to
 // 1000 with 700 to pass (Microsoft Learn study guide and certification page).
-// Weighted to the study guide, skills measured as of July 24, 2026: business
+// Weighted to the study guide, skills measured as of December 18, 2026: business
 // value 5-10%, environment (Dataverse, administration) 20-25%, Power Apps
 // 20-25%, Power Automate 20-25%, Copilot Studio agents 20-25% (4/11/11/12/12
-// of 50 per test). The English exam updates on December 18, 2026
-// (lib/examFreshness.json). Product names as of 2026 (Copilot Studio, Plans,
-// code apps, the vibe experience, agent flows, Microsoft Agent 365).
+// of 50 per test). Product names as of 2026 (Copilot Studio, Plans,
+// code apps, the vibe experience, agent flows).
 const minutes = (n: number) => n * 60;
 
 export const PL900: ExamV2Config = {
@@ -56,7 +55,7 @@ export const PL900: ExamV2Config = {
     { key: "flowsUse", name: "Flow Use Cases", section: "pl900", domains: ["pl900FlowsUse"], blurb: "Cloud and desktop flows, approvals, Teams, Outlook, SharePoint and Forms scenarios, and invoice processing." },
     { key: "flowsBuild", name: "Building Flows", section: "pl900", domains: ["pl900FlowsBuild"], blurb: "Connector triggers and actions, and creating and editing cloud and desktop flows with Copilot." },
     { key: "agentBuild", name: "Building Agents", section: "pl900", domains: ["pl900AgentBuild"], blurb: "Agent use cases, topics and nodes, knowledge sources, tools such as MCP servers and agent flows, and publishing to channels." },
-    { key: "agentManage", name: "Managing Agents", section: "pl900", domains: ["pl900AgentManage"], blurb: "Microsoft Agent 365, the Copilot Studio Monitor page and agent evaluations." },
+    { key: "agentManage", name: "Managing Agents", section: "pl900", domains: ["pl900AgentManage"], blurb: "Tracking an agent's usage, adoption and outcomes on the Copilot Studio Monitor page, and agent evaluations." },
   ],
   composite: { name: "Percent correct", min: 0, max: 100, combine: overallPercent },
   defaultGoal: 80,
@@ -77,7 +76,7 @@ export const PL900: ExamV2Config = {
       "Hit your goal on both practice tests.",
       "Goal hit. Book your PL-900 exam.",
     ],
-    sourceLine: "Weighted to the Microsoft Learn PL-900 study guide (skills measured as of July 24, 2026). Product names as of 2026. Not affiliated with Microsoft.",
+    sourceLine: "Weighted to the Microsoft Learn PL-900 study guide (skills measured as of December 18, 2026). Product names as of 2026. Not affiliated with Microsoft.",
     scoreNote: "Percent correct. Microsoft reports a scaled score from 1 to 1000 with 700 to pass, which is not a fixed percent; aim for 80 percent here.",
   },
 };

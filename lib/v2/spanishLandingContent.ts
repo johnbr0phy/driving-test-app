@@ -12,31 +12,31 @@ export const SPANISH_LANDING_CONTENT: Record<string, LandingContent> = {
   aws: {
     name: "AWS Cloud Practitioner",
     intro: "Repasa los servicios básicos de AWS, la seguridad y la facturación en la nube.",
-    format: "AWS Certified Cloud Practitioner (CLF-C02) incluye 65 preguntas en 90 minutos. AWS ofrece el examen en español de Latinoamérica y de España. Esta práctica sirve para ambas variantes.",
+    format: "AWS Certified Cloud Practitioner (CLF-C02) incluye 65 preguntas en 90 minutos. AWS ofrece el examen en español de Latinoamérica y de España. Esta práctica sirve para ambas variantes. En la prueba oficial traducida, puedes alternar al inglés para comprobar un término técnico.",
     example: "Si una tienda guarda facturas en Amazon S3, AWS se encarga de proteger la infraestructura física. La tienda decide qué personas pueden leer las facturas y configura los permisos. Identificar quién controla cada tarea ayuda a aplicar el modelo de responsabilidad compartida.",
   },
   awsaif: {
     name: "AWS AI Practitioner",
     intro: "Explora el aprendizaje automático, la IA generativa y el uso responsable de modelos en AWS.",
-    format: "AWS Certified AI Practitioner (AIF-C01) incluye 65 preguntas en 90 minutos. El examen está disponible en español de Latinoamérica y de España. Aquí puedes practicar para las dos variantes.",
+    format: "AWS Certified AI Practitioner (AIF-C01) incluye 65 preguntas en 90 minutos. El examen está disponible en español de Latinoamérica y de España. Aquí puedes practicar para las dos variantes. En la prueba oficial traducida, puedes alternar al inglés para comprobar un término técnico.",
     example: "Una empresa quiere que un asistente conteste a partir de sus políticas internas, que cambian cada mes. Con la generación aumentada por recuperación (RAG), el asistente puede consultar los documentos vigentes antes de redactar la respuesta.",
   },
   awsdva: {
     name: "AWS Developer Associate",
     intro: "Practica el desarrollo, las pruebas y la implementación de aplicaciones en AWS.",
-    format: "AWS Certified Developer - Associate (DVA-C03) consta de 65 preguntas en 130 minutos. Puedes presentarlo en español de Latinoamérica. La prueba incluye preguntas con una o varias respuestas correctas.",
+    format: "AWS Certified Developer - Associate (DVA-C03) consta de 65 preguntas en 130 minutos. Puedes presentarlo en español de Latinoamérica. La prueba incluye preguntas con una o varias respuestas correctas. En la prueba oficial traducida, puedes alternar al inglés para comprobar un término técnico.",
     example: "Una función de AWS Lambda recibe dos veces el mismo pedido. Si guarda el identificador del pedido y comprueba si ya se procesó, puede evitar que un reintento produzca un segundo cobro. Esa propiedad se llama idempotencia.",
   },
   awssaa: {
     name: "AWS Solutions Architect Associate",
     intro: "Diseña soluciones seguras y resistentes en AWS según el rendimiento y el costo requeridos.",
-    format: "AWS Certified Solutions Architect - Associate (SAA-C03) incluye 65 preguntas en 130 minutos. AWS ofrece la prueba en español de Latinoamérica y de España. Estos ejercicios sirven para las dos variantes.",
+    format: "AWS Certified Solutions Architect - Associate (SAA-C03) incluye 65 preguntas en 130 minutos. AWS ofrece la prueba en español de Latinoamérica y de España. Estos ejercicios sirven para las dos variantes. En la prueba oficial traducida, puedes alternar al inglés para comprobar un término técnico.",
     example: "Si una aplicación debe seguir disponible cuando falla una zona de disponibilidad, distribuye las instancias entre varias zonas y usa un balanceador de carga para enviar tráfico a las que siguen en servicio.",
   },
   awssap: {
     name: "AWS Solutions Architect Professional",
     intro: "Evalúa diseños de arquitectura, migraciones y planes de continuidad en AWS.",
-    format: "AWS Certified Solutions Architect - Professional (SAP-C03) consta de 75 preguntas en 180 minutos. Se ofrece en español de Latinoamérica. Los casos combinan requisitos de seguridad, costos y continuidad del negocio.",
+    format: "AWS Certified Solutions Architect - Professional (SAP-C03) consta de 75 preguntas en 180 minutos. Se ofrece en español de Latinoamérica. Los casos combinan requisitos de seguridad, costos y continuidad del negocio. En la prueba oficial traducida, puedes alternar al inglés para comprobar un término técnico.",
     example: "Una organización necesita recuperar una aplicación en 30 minutos y acepta perder hasta 5 minutos de datos. El primer límite corresponde al objetivo de tiempo de recuperación (RTO) y el segundo al objetivo de punto de recuperación (RPO). Evalúa cada diseño con ambos límites.",
   },
   ged: {
@@ -110,13 +110,13 @@ export const SPANISH_LANDING_CONTENT: Record<string, LandingContent> = {
   az900: {
     name: "AZ-900",
     intro: "Aprende a elegir servicios de Azure y repasa los fundamentos de la nube.",
-    format: "Microsoft concede 45 minutos para el AZ-900 de Azure Fundamentals. Evalúa conceptos de nube, arquitectura y servicios de Azure, administración y gobernanza. La cantidad de preguntas puede variar.",
+    format: "Microsoft concede 45 minutos para el AZ-900 de Azure Fundamentals. Evalúa conceptos de nube, arquitectura y servicios de Azure, administración y gobernanza. La cantidad de preguntas puede variar. Microsoft ofrece el examen en español.",
     example: "Si solo quieres publicar una aplicación web y dejar que Microsoft mantenga el sistema operativo, considera Azure App Service. En una máquina virtual, tu equipo también tendría que administrar ese sistema.",
   },
   az104: {
     name: "AZ-104",
     intro: "Repasa identidades, almacenamiento, redes y supervisión en Azure.",
-    format: "El AZ-104 de Microsoft para administradores de Azure dura 100 minutos. Evalúa cómo se configuran, administran y supervisan los recursos. La cantidad de preguntas puede variar.",
+    format: "El AZ-104 de Microsoft para administradores de Azure dura 100 minutos. Evalúa cómo se configuran, administran y supervisan los recursos. La cantidad de preguntas puede variar. Microsoft ofrece el examen en español.",
     example: "Si una persona solo necesita consultar los recursos de un grupo, asigna el rol Lector en ese grupo. Así limitas tanto las operaciones permitidas como el alcance del permiso.",
   },
   dp900: {
@@ -158,7 +158,7 @@ export const SPANISH_LANDING_CONTENT: Record<string, LandingContent> = {
   gcdl: {
     name: "Google Cloud Digital Leader",
     intro: "Relaciona los servicios de Google Cloud con necesidades de negocio.",
-    format: "La versión estándar del examen Cloud Digital Leader de Google incluye entre 50 y 60 preguntas en 90 minutos. Abarca transformación digital, datos, IA, infraestructura, seguridad y operaciones.",
+    format: "La versión estándar del examen Cloud Digital Leader de Google incluye entre 50 y 60 preguntas en 90 minutos. Abarca transformación digital, datos, IA, infraestructura, seguridad y operaciones. Google ofrece el examen en español; confirma el idioma al reservar.",
     example: "Una cadena de tiendas quiere analizar años de ventas con SQL sin mantener servidores. BigQuery permite hacer ese análisis. Cloud Storage sirve para guardar los archivos de origen.",
   },
   pmp: {

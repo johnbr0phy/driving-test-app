@@ -32,6 +32,8 @@ Preload the likely next route (first or current step, first test, stats and dash
 
 ### Languages
 
+Multilingual DMV, v1 (including state versions), and v2 dashboards show the same compact state (when selected) and language row in the main progress card, even before any answers. Change expands the settings inside the card; the supported languages are a vertical list with a checkmark for the current language. Exams with one language retain only the state selector if applicable. Language and state persistence, progress, and access are unchanged.
+
 `components/LanguageSwitcher.tsx` opens at the current language. Long lists scroll inside the menu, which takes up at most 45% of the visible screen height. Translated landing pages keep their language links in the server HTML even when the menu is closed.
 
 Links to `/unsubscribe` and `/request-test` can include a supported `lang` for readers on a different device. This changes the current page, header, footer and document language only. See `email.md` for the email preference.

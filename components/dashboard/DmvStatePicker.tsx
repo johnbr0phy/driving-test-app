@@ -16,7 +16,7 @@ import { states } from "@/data/states";
 import { trackStateSelected } from "@/lib/analytics";
 import { trackFunnelStep } from "@/lib/funnel";
 import type { Language } from "@/i18n";
-import { LanguageLabel, TestLanguageChoice, TestSettingsLine } from "@/components/TestLanguageChoice";
+import { TestLanguageSettings } from "@/components/TestLanguageChoice";
 
 // The visitor's state from IP geolocation (/api/geo). The DMV dashboard sets
 // it for anyone with no state yet, as if they had chosen it; Change switches
@@ -125,15 +125,13 @@ export type TestLanguageSetting = {
   offered: Language[];
   value: Language;
   onChange: (lang: Language) => void;
-  /** Picked for this test, or the test is already under way: fold it into the line. */
-  settled: boolean;
 };
 
 export function DmvStateLine({ language }: { language?: TestLanguageSetting }) {
   const { t } = useTranslation();
   const { selectedState, choose } = useDmvStateChoice();
   const name = states.find((s) => s.code === selectedState)?.name;
-  if (!selectedState || !name) return null;
+  if (!selectedState || !name) return language ? <TestLanguageSettings {...language} /> : null;
 
   const stateSelect = (trigger: React.ReactNode, triggerClass: string) => (
     <Select onValueChange={choose} value={selectedState}>
@@ -151,19 +149,11 @@ export function DmvStateLine({ language }: { language?: TestLanguageSetting }) {
   );
   const choosesLanguage = !!language && language.offered.length > 1;
 
-  // State and language chosen: one line, both choices behind Change.
-  if (choosesLanguage && language.settled) {
+  if (choosesLanguage) {
     return (
-      <TestSettingsLine
-        summary={
-          <>
-            {name} · <LanguageLabel lang={language.value} />
-          </>
-        }
-      >
+      <TestLanguageSettings {...language} state={name}>
         {stateSelect(<SelectValue />, "h-9 w-full text-sm")}
-        <TestLanguageChoice offered={language.offered} value={language.value} onChange={language.onChange} className="justify-start" />
-      </TestSettingsLine>
+      </TestLanguageSettings>
     );
   }
 
@@ -176,9 +166,6 @@ export function DmvStateLine({ language }: { language?: TestLanguageSetting }) {
           "w-auto h-auto px-0 py-1 -my-1 border-none shadow-none focus:ring-0 focus:ring-offset-0 text-brand-dark font-medium text-xs gap-1 flex-shrink-0"
         )}
       </div>
-      {choosesLanguage && (
-        <TestLanguageChoice offered={language.offered} value={language.value} onChange={language.onChange} className="mt-3" />
-      )}
     </>
   );
 }

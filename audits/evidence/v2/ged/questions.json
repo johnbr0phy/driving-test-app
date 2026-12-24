@@ -1,0 +1,163 @@
+{
+  "bank": "data/v2/ged/questions.json",
+  "sources": "tools/ged/sources.md",
+  "items": {
+    "GED-D-021": {
+      "author": "ged-evidence-collector",
+      "citations": [
+        {
+          "claim": "Prices in dollars and cents are added, and the total is taken from the payment, place by place with the decimal points lined up.",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations",
+          "edition": "OpenStax, Prealgebra 2e, web edition",
+          "locator": "Section 5.2, Add and Subtract Decimals, How To: Add or subtract decimals",
+          "quote": "Step 1. Write the numbers vertically so the decimal points line up. Step 2. Use zeros as place holders, as needed. Step 3. Add or subtract the numbers as if they were whole numbers. Then place the decimal in the answer under the decimal points in the given numbers."
+        },
+        {
+          "claim": "Change from a $20 bill is $20 minus the cost of the purchase.",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations",
+          "edition": "OpenStax, Prealgebra 2e, web edition",
+          "locator": "Section 5.2, Add and Subtract Decimals, text before Example 5.13 and Example 5.13",
+          "quote": "We will show the steps to calculate this in the next example. Example 5.13 Subtract: 20−14.65."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20.00-(4.79+12.50+0.99)",
+          "result": "1.72",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "4.79+12.50+0.99",
+          "result": "18.28",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "20.00-18.28",
+          "result": "1.72",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "20.00-18.72",
+          "result": "1.28",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "20.00-(4.79+12.50+1.09)",
+          "result": "1.62",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "20.00-18.28-1",
+          "result": "0.72",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "133422e8b4a1588486af4901af4748122b9f132f7a5a309bbd14cde284b5f028",
+        "reviewer": "reader-ged-math",
+        "reason": "4.79 + 12.50 + 0.99 = 18.28 and 20.00 - 18.28 = 1.72, following OpenStax 5.2, which lines up decimals and poses the same change-from-a-$20-bill question. Each remark on a wrong option recomputes: 20 - 18.72 = 1.28; with 1.09 for 0.99 the total is 18.38, leaving 1.62; and 1.72 less a dropped dollar is 0.72. The stem gives all prices and mentions no tax, so only $1.72 fits.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://openstax.org/books/prealgebra-2e/pages/5-2-decimal-operations": "e78a2cb5a747c22927aee680fa43dcb15b8b87944345ad362b72755a4cb75f2b"
+      }
+    },
+    "GED-D-037": {
+      "author": "ged-evidence-collector",
+      "citations": [
+        {
+          "claim": "The numerator 18 - 6 is worked out before dividing by 2.",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/4-3-multiply-and-divide-mixed-numbers-and-complex-fractions",
+          "edition": "OpenStax, Prealgebra 2e, web edition",
+          "locator": "Section 4.3, Simplify Expressions with a Fraction Bar",
+          "quote": "Fraction bars act as grouping symbols. The expressions above and below the fraction bar should be treated as if they were in parentheses."
+        },
+        {
+          "claim": "Division and multiplication come before addition, so 4 is not added until 4 x 3 has been worked out.",
+          "url": "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra",
+          "edition": "OpenStax, Prealgebra 2e, web edition",
+          "locator": "Section 2.1, Order of Operations, steps 3 and 4",
+          "quote": "3. Multiplication and Division Perform all multiplication and division in order from left to right. These operations have equal priority. 4. Addition and Subtraction Perform all addition and subtraction in order from left to right."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(18-6)/2+4*3",
+          "result": "18",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "18-6",
+          "result": "12",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(18-6)/2",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "4*3",
+          "result": "12",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "6+12",
+          "result": "18",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "((18-6)/2+4)*3",
+          "result": "30",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "(18-6)/2+4",
+          "result": "10",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "12/2",
+          "result": "6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "416b15b3bc352fdb0f45434305e7da1e31c0a0c11fdf1fbc369c453695c3bd89",
+        "reviewer": "reader-ged-math",
+        "reason": "OpenStax 4.3 treats a fraction bar as parentheses, so (18 - 6)/2 = 6, and 2.1 puts multiplication before addition, so 4 x 3 = 12 and the value is 18. Each remark on a wrong option recomputes: (6 + 4) x 3 = 30, 6 + 4 = 10 with the 3 never used, and 12/2 = 6 with the second term left off. The notation allows no other reading.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2026-12-24",
+      "documents": {
+        "https://openstax.org/books/prealgebra-2e/pages/4-3-multiply-and-divide-mixed-numbers-and-complex-fractions": "fce8c45d1bfd2a1b9cec9aa13e3e0b56c39fe2a4bc89714495fc4947d1be6ca8",
+        "https://openstax.org/books/prealgebra-2e/pages/2-1-use-the-language-of-algebra": "4e62e056d2b70cde55a31604fd048cbfab2c05a643bba776b5bec7408fdc9901"
+      }
+    }
+  }
+}

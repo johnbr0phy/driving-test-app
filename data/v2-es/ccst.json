@@ -1,148 +1,148 @@
 {
  "questions": {
   "CCST-T1-001": {
-   "stem": "¿En qué capa OSI un router elige el camino para un paquete?",
+   "stem": "¿En qué capa del modelo OSI elige un router la ruta de un paquete?",
    "options": [
     "Enlace de datos",
-    "Período de sesiones",
+    "Sesión",
     "Red",
     "Transporte"
    ],
-   "explanation": "El enrutamiento en direcciones IP es Layer 3, la capa de red. Interruptores de los marcos de avance en Layer 2, la capa de enlace de datos."
+   "explanation": "El enrutamiento según las direcciones IP corresponde a la capa 3, la capa de red. Los switches reenvían tramas en la capa 2, la capa de enlace de datos."
   },
   "CCST-T1-002": {
-   "stem": "¿Cuál dirección es una dirección IPv4 privada?",
+   "stem": "¿Qué dirección es una dirección IPv4 privada?",
    "options": [
     "172.31.200.4",
     "11.0.0.5",
     "172.32.0.9",
     "192.169.100.1"
    ],
-   "explanation": "RFC 1918 se reserva 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 a 172.31.255.255) y 192.168.0.0/16. 172.32.0.9 está justo fuera del /12."
+   "explanation": "La RFC 1918 reserva 10.0.0.0/8, 172.16.0.0/12 (de 172.16.0.0 a 172.31.255.255) y 192.168.0.0/16. 172.32.0.9 queda justo fuera del /12."
   },
   "CCST-T1-003": {
-   "stem": "¿Qué cable se une a una tarjeta de red de PC de escritorio a un gato de pared de oficina?",
+   "stem": "¿Qué cable conecta la tarjeta de red de un PC de escritorio a una toma de pared de la oficina?",
    "options": [
-    "Cable de parche de parche con doble pliegue",
-    "Cable de gota coaxial",
+    "Cable de conexión de par trenzado",
+    "Cable coaxial de acometida",
     "Cable de consola",
-    "Cable de parche de fibra"
+    "Cable de conexión de fibra"
    ],
-   "explanation": "Los conectores de pared de oficina son generalmente cobre Ethernet, alcanzado con un cable corto de parche de cable retorcido. Los cables de consola administran dispositivos de red, no PCs."
+   "explanation": "Las tomas de pared de oficina suelen ser de Ethernet de cobre y se conectan mediante un cable corto de par trenzado. Los cables de consola sirven para administrar dispositivos de red, no para conectar PC."
   },
   "CCST-T1-004": {
-   "stem": "Poner estos pasos de escritorio de ayuda para un nuevo informe de problemas:",
+   "stem": "Ordena estos pasos de la mesa de ayuda al recibir un nuevo aviso de incidencia:",
    "options": [
-    "Abrir un billete",
-    "Recoger detalles del usuario",
+    "Abrir un ticket",
+    "Recopilar detalles del usuario",
     "Resolver o escalar",
-    "Grabar el resultado y cerrar"
+    "Registrar el resultado y cerrar"
    ],
-   "explanation": "Inicia la llamada primero para que nada se pierda, recoge hechos, lo corrija o lo pase dentro de la política, y termine con notas antes de cerrar."
+   "explanation": "Registra primero la llamada para no perder información, recopila los datos, resuelve o escala según la política y documenta el resultado antes de cerrar."
   },
   "CCST-T1-005": {
-   "stem": "En muchos interruptores de Cisco, ¿qué significa un puerto de luz parpadeando verde?",
+   "stem": "En muchos switches Cisco, ¿qué significa que el indicador de un puerto parpadee en verde?",
    "options": [
-    "Puerto está deshabilitado por admin",
-    "El suministro de energía tiene una falla",
-    "El tráfico está pasando",
-    "No hay cable adjunto"
+    "El administrador ha deshabilitado el puerto",
+    "La fuente de alimentación presenta un fallo",
+    "Hay tráfico en el puerto",
+    "No hay cable conectado"
    ],
-   "explanation": "Verde de alta significa que un enlace está arriba; marcos de medios verdes parpadeantes se mueven en él. Un puerto sin iluminar no tiene enlace."
+   "explanation": "El verde fijo indica que el enlace está activo; el verde intermitente indica que circulan tramas. Un puerto con el indicador apagado no tiene enlace."
   },
   "CCST-T1-006": {
-   "stem": "Una lista de reglas de cortafuegos termina con una negación implícita. ¿Qué pasa con el tráfico que ninguna regla permite?",
+   "stem": "Una lista de reglas de firewall termina con una denegación implícita. ¿Qué ocurre con el tráfico que ninguna regla permite?",
    "options": [
-    "Se ha registrado sólo",
-    "Está bloqueado",
-    "Está permitido",
-    "Es limitado por la tasa"
+    "Solo se registra",
+    "Se bloquea",
+    "Se permite",
+    "Se limita su velocidad"
    ],
-   "explanation": "Las reglas se revisan en orden y el primer partido gana. Cualquier cosa que coincida con ninguna regla de permiso cae a la última negación."
+   "explanation": "Las reglas se evalúan en orden y se aplica la primera coincidencia. El tráfico que no coincide con una regla de permiso queda sujeto a la denegación final."
   },
   "CCST-T1-007": {
-   "stem": "¿Cuál es la unidad de datos en la capa de enlace de datos llamada?",
+   "stem": "¿Cómo se llama la unidad de datos de la capa de enlace de datos?",
    "options": [
-    "Un poco",
+    "Bit",
     "Paquete",
     "Trama",
     "Segmento"
    ],
-   "explanation": "Layer 2 envuelve un paquete en un marco con direcciones MAC de origen y destino. El paquete es la unidad Layer 3."
+   "explanation": "La capa 2 encapsula un paquete en una trama con direcciones MAC de origen y destino. El paquete es la unidad de la capa 3."
   },
   "CCST-T1-008": {
-   "stem": "¿Qué permite que muchos anfitriones con direcciones privadas compartan una dirección pública para llegar a Internet?",
+   "stem": "¿Qué permite que muchos hosts con direcciones privadas compartan una dirección pública para acceder a Internet?",
    "options": [
     "NAT",
     "DNS",
     "ARP",
     "DHCP"
    ],
-   "explanation": "Traducción de direcciones de red, generalmente traducción de dirección portuaria en un router de casa, reescribe direcciones de fuente privada a la dirección pública del router."
+   "explanation": "La traducción de direcciones de red, normalmente la traducción de direcciones de puerto en un router doméstico, sustituye las direcciones de origen privadas por la dirección pública del router."
   },
   "CCST-T1-009": {
    "stem": "¿Por qué la fibra se utiliza a menudo entre dos edificios con fuentes de alimentación separadas?",
    "options": [
-    "No lleva corriente eléctrica",
-    "Es más barato que el cobre",
+    "No transporta corriente eléctrica",
+    "Es más barata que el cobre",
     "No necesita conectores",
-    "Funciona sin interruptores"
+    "Funciona sin switches"
    ],
-   "explanation": "La cobre entre edificios puede llevar diferencias de potencia terrestre y relámpagos. La fibra de vidrio sólo tiene luz, por lo que aisla los edificios eléctricamente."
+   "explanation": "El cobre entre edificios puede conducir corrientes debidas a diferencias de potencial de tierra y sobretensiones por rayos. La fibra de vidrio transmite únicamente luz, por lo que aísla eléctricamente los edificios."
   },
   "CCST-T1-010": {
-   "stem": "Tres entradas llegan a la vez. ¿Qué debe trabajar un técnico primero bajo una política de prioridad habitual?",
+   "stem": "Llegan tres tickets a la vez. ¿Cuál debe atender primero un técnico según una política habitual de prioridades?",
    "options": [
     "Una impresora lenta",
-    "Pregunta de fondo",
-    "Nueva solicitud de ratón",
-    "Piso completo fuera de línea"
+    "Una consulta sobre el fondo de pantalla",
+    "Una solicitud de un ratón nuevo",
+    "Una planta completa sin conexión"
    ],
-   "explanation": "La prioridad sigue el impacto y la urgencia. Un outage que afecta a muchos usuarios viene antes de solicitudes de usuarios únicos."
+   "explanation": "La prioridad depende del impacto y la urgencia. Una interrupción que afecta a muchos usuarios tiene prioridad sobre las solicitudes individuales."
   },
   "CCST-T1-011": {
-   "stem": "El diagrama de un ingeniero muestra Gi1/0/24 en SW1 cableado a Gi0/0/1 en R1. ¿Cómo se llama Gi1/0/24?",
+   "stem": "El diagrama de un ingeniero muestra Gi1/0/24 de SW1 conectado a Gi0/0/1 de R1. ¿Qué identifica Gi1/0/24?",
    "options": [
-    "Subnet",
-    "Interfaz en SW1",
-    "VLAN en R1",
-    "Posición de la cubierta"
+    "Subred IP",
+    "Interfaz de SW1",
+    "VLAN de R1",
+    "Posición en el rack"
    ],
    "explanation": "Cisco nombra una interfaz por tipo y número. Gi1/0/24 es el puerto GigabitEthernet 24 en SW1."
   },
   "CCST-T1-012": {
-   "stem": "Un enlace de 1 Gbps mueve sólo 380 Mbps de datos reales durante una copia de archivo. ¿Cuál es la figura de 380 Mbps?",
+   "stem": "Un enlace de 1 Gbps transmite solo 380 Mbps de datos reales durante la copia de un archivo. ¿Qué representa la cifra de 380 Mbps?",
    "options": [
     "Jitter",
     "Ancho de banda",
     "Latencia",
     "Throughput (rendimiento real)"
    ],
-   "explanation": "El ancho de banda es el más que un enlace puede llevar. La entrada es lo que realmente consigue a través de una vez por encima, congestión y el dispositivo más lento se cuentan."
+   "explanation": "El ancho de banda es la capacidad máxima de un enlace. El rendimiento real es lo que se transmite efectivamente, teniendo en cuenta la sobrecarga, la congestión y el dispositivo más lento."
   },
   "CCST-T1-013": {
-   "stem": "Un archivo se cambia en tránsito sin que nadie se dé cuenta. ¿Qué parte de la triada de la CIA falló?",
+   "stem": "Un archivo cambia durante la transmisión sin que nadie lo detecte. ¿Qué parte de la tríada CIA falló?",
    "options": [
     "Contabilidad (Accounting)",
     "Disponibilidad",
     "Confidencialidad",
     "Integridad"
    ],
-   "explanation": "La integridad significa que los datos no se alteran sin detección. La confidencialidad es sobre quién puede leerlo, disponibilidad sobre llegar a ella cuando sea necesario."
+   "explanation": "La integridad significa que los datos no se alteran sin que se detecte. La confidencialidad se refiere a quién puede leerlos y la disponibilidad, a poder acceder a ellos cuando sea necesario."
   },
   "CCST-T1-014": {
-   "stem": "¿Cuántas direcciones de host utilizables tiene una subred /26? Introduzca el número sólo.",
-   "explanation": "Un /26 deja 6 bits de host: 2^6 = 64 direcciones, menos la red y direcciones de transmisión, es 62 hosts utilizables."
+   "stem": "¿Cuántas direcciones de host utilizables tiene una subred /26? Introduce solo el número.",
+   "explanation": "Una subred /26 deja 6 bits para hosts: 2^6 = 64 direcciones, menos las direcciones de red y de difusión, quedan 62 hosts utilizables."
   },
   "CCST-T1-015": {
-   "stem": "Un portátil ve las redes de 2.4 GHz y 5 GHz de la oficina pero nunca su 6 GHz. ¿Cuál es la razón probable?",
+   "stem": "Un portátil detecta las redes de 2,4 GHz y 5 GHz de la oficina, pero nunca la de 6 GHz. ¿Cuál es la causa probable?",
    "options": [
-    "6 GHz es una banda de portadores con licencia",
-    "Su tarjeta Wi-Fi preda Wi-Fi 6E",
-    "Su dirección IP está fijada a mano",
-    "Su contrato de arrendamiento con DHCP ha expirado"
+    "6 GHz es una banda con licencia para operadores",
+    "Su tarjeta Wi-Fi es anterior a Wi-Fi 6E",
+    "Su dirección IP se configuró manualmente",
+    "Su concesión DHCP ha caducado"
    ],
-   "explanation": "Sólo Wi-Fi 6E y radios posteriores pueden usar la banda de 6 GHz, por lo que una tarjeta más antigua nunca ve esas redes. Los ajustes IP no deciden qué bandas puede escuchar una radio."
+   "explanation": "Solo las radios Wi-Fi 6E y posteriores pueden utilizar la banda de 6 GHz, por lo que una tarjeta más antigua no detecta esas redes. La configuración IP no determina qué bandas puede recibir una radio."
   },
   "CCST-T1-016": {
    "stem": "¿Qué formato de archivo guarda Wireshark capturas por defecto?",

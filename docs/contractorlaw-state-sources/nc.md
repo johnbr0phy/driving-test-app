@@ -86,3 +86,13 @@ Questions appear in bank order. 21 NCAC references are to the board's law book.
 | CBLNC-PAY-001 | G.S. 22C-3. |
 | CBLNC-PAY-002 | G.S. 22C-5. |
 | CBLNC-PAY-003 | G.S. 22C-2. |
+
+## Questions added from other state banks
+
+`data/universal/contractorlaw-nc.json` lists 1 general question of 1 other contractor state bank by ID, which
+brings the practice bank to 41. The counts above are for the 40 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `CBLNC-X...`) are in the training
+sets and in the three short tests, which split all 41. Each one keeps the evidence and
+difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
+payment rules are never shared. The independent state-fit review of the list is recorded in its
+`review` field; while that is null the list is unreviewed.

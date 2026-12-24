@@ -1,0 +1,100 @@
+{
+  "exam": "contractorlaw-sc",
+  "bank": [
+    "data/contractor-business-law-fl-questions.json",
+    "data/contractor-business-law-ga-questions.json",
+    "data/contractor-business-law-ms-questions.json",
+    "data/contractor-business-law-nc-questions.json",
+    "data/contractor-business-law-ut-questions.json",
+    "data/contractor-business-law-va-questions.json"
+  ],
+  "categories": {
+    "scCblBusiness": [
+      "CBLGA-ORG-003"
+    ],
+    "scCblEstimate": [
+      "CBLFL-BID-002",
+      "CBLVA-EST-044",
+      "CBLVA-EST-045",
+      "CBLVA-EST-046",
+      "CBLVA-EST-050"
+    ],
+    "scCblContract": [
+      "CBLMS-CON-004",
+      "CBLVA-CON-019",
+      "CBLVA-CON-046",
+      "CBLVA-CON-047",
+      "CBLVA-CON-048",
+      "CBLVA-CON-049",
+      "CBLVA-CON-051"
+    ],
+    "scCblProject": [
+      "CBLFL-CON-001",
+      "CBLUT-PRJ-003",
+      "CBLUT-UTPRJ-003",
+      "CBLVA-PRJ-041",
+      "CBLVA-PRJ-043",
+      "CBLVA-PRJ-046"
+    ],
+    "scCblInsurance": [
+      "CBLGA-RSK-011",
+      "CBLMS-RSK-002",
+      "CBLVA-RSK-043"
+    ],
+    "scCblSafety": [
+      "CBLFL-TRD-003",
+      "CBLFL-TRD-004",
+      "CBLFL-TRD-006",
+      "CBLVA-SAF-043"
+    ],
+    "scCblLabor": [
+      "CBLFL-STF-001",
+      "CBLFL-STF-007",
+      "CBLGA-LAB-007",
+      "CBLGA-LAB-010",
+      "CBLMS-LAB-014",
+      "CBLMS-LAB-017",
+      "CBLUT-LAB-009",
+      "CBLVA-LAB-002",
+      "CBLVA-LAB-042"
+    ],
+    "scCblFinance": [
+      "CBLFL-ACC-004",
+      "CBLFL-ACC-009",
+      "CBLFL-ACC-010",
+      "CBLFL-ACC-012",
+      "CBLFL-ACC-013",
+      "CBLFL-ACC-018",
+      "CBLFL-ACC-020",
+      "CBLFL-ACC-021",
+      "CBLFL-ACC-022",
+      "CBLFL-ACC-023",
+      "CBLFL-BID-011",
+      "CBLFL-BID-012",
+      "CBLFL-TRD-007",
+      "CBLFL-TRD-008",
+      "CBLFL-TRD-011",
+      "CBLFL-TRD-012",
+      "CBLMS-FIN-005",
+      "CBLUT-UTFIN-001",
+      "CBLVA-FIN-004",
+      "CBLVA-FIN-012"
+    ],
+    "scCblTax": [
+      "CBLFL-TAX-002",
+      "CBLFL-TAX-003",
+      "CBLFL-TAX-007",
+      "CBLFL-TAX-015",
+      "CBLFL-TAX-016",
+      "CBLGA-TAX-005",
+      "CBLUT-TAX-006",
+      "CBLUT-TAX-014",
+      "CBLVA-TAX-044"
+    ],
+    "scCblEnvironment": [
+      "CBLGA-SAF-018",
+      "CBLNC-SAF-020"
+    ]
+  },
+  "review": null
+}

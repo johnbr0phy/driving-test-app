@@ -1,0 +1,63 @@
+{
+  "exam": "contractorlaw-fl",
+  "bank": [
+    "data/contractor-business-law-ga-questions.json",
+    "data/contractor-business-law-ms-questions.json",
+    "data/contractor-business-law-sc-questions.json",
+    "data/contractor-business-law-ut-questions.json",
+    "data/contractor-business-law-va-questions.json"
+  ],
+  "categories": {
+    "cblFLBusiness": [
+      "CBLGA-ORG-003"
+    ],
+    "cblFLRules": [
+      "CBLGA-SAF-018",
+      "CBLSC-SAF-004",
+      "CBLUT-SAF-005",
+      "CBLVA-SAF-041",
+      "CBLVA-SAF-042",
+      "CBLVA-SAF-045"
+    ],
+    "cblFLBids": [
+      "CBLVA-EST-044",
+      "CBLVA-EST-045",
+      "CBLVA-EST-046",
+      "CBLVA-EST-050"
+    ],
+    "cblFLContracts": [
+      "CBLGA-CON-003",
+      "CBLUT-UTPRJ-003",
+      "CBLVA-CON-019",
+      "CBLVA-CON-046",
+      "CBLVA-CON-047",
+      "CBLVA-CON-048",
+      "CBLVA-CON-049",
+      "CBLVA-CON-051",
+      "CBLVA-PRJ-041",
+      "CBLVA-RSK-043"
+    ],
+    "cblFLTrade": [
+      "CBLGA-SAF-006",
+      "CBLVA-PRJ-043",
+      "CBLVA-PRJ-046",
+      "CBLVA-SAF-043"
+    ],
+    "cblFLAccount": [
+      "CBLUT-FIN-014",
+      "CBLVA-FIN-004",
+      "CBLVA-FIN-012"
+    ],
+    "cblFLTaxes": [
+      "CBLVA-TAX-044"
+    ],
+    "cblFLStaff": [
+      "CBLGA-LAB-007",
+      "CBLGA-LAB-010",
+      "CBLMS-LAB-017",
+      "CBLUT-LAB-009",
+      "CBLVA-LAB-042"
+    ]
+  },
+  "review": null
+}

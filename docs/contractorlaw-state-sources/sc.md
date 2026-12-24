@@ -48,3 +48,13 @@ Main South Carolina sources: [Title 40, Chapter 11](https://www.scstatehouse.gov
 
 - Whether a 2027 act changes Chapter 11 of Title 40, the license group figures or the Procurement Code limits.
 - Any new PSI bulletin for commercial contractors.
+
+## Questions added from other state banks
+
+`data/universal/contractorlaw-sc.json` lists 66 general questions of 6 other contractor state banks by ID, which
+bring the practice bank to 116. The counts above are for the 50 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `CBLSC-X...`) are in the training
+sets and in the three short tests, which split all 116. Each one keeps the evidence and
+difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
+payment rules are never shared. The independent state-fit review of the list is recorded in its
+`review` field; while that is null the list is unreviewed.

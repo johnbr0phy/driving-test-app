@@ -55,3 +55,13 @@ the source of each inherited item. Rebuild with
 
 The bulletin's reference list names older editions (2014 board rules and older erosion
 materials). The questions follow the law in force on 2026-12-22. Recheck in 2027.
+
+## Questions added from other state banks
+
+`data/universal/contractorlaw-va.json` lists 33 general questions of 4 other contractor state banks by ID, which
+bring the practice bank to 131. The counts above are for the 98 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `CBLVA-X...`) are in the training
+sets and in the three short tests, which split all 131. Each one keeps the evidence and
+difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
+payment rules are never shared. The independent state-fit review of the list is recorded in its
+`review` field; while that is null the list is unreviewed.

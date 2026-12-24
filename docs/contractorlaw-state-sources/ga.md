@@ -45,3 +45,13 @@ Main Georgia sources: the [board rules, Department 553](https://rules.sos.ga.gov
 
 - Whether a 2026 or later act changed Chapter 41 of Title 43.
 - The next supplement to each code volume, and any new PSI bulletin.
+
+## Questions added from other state banks
+
+`data/universal/contractorlaw-ga.json` lists 64 general questions of 5 other contractor state banks by ID, which
+bring the practice bank to 114. The counts above are for the 50 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `CBLGA-X...`) are in the training
+sets and in the three short tests, which split all 114. Each one keeps the evidence and
+difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
+payment rules are never shared. The independent state-fit review of the list is recorded in its
+`review` field; while that is null the list is unreviewed.

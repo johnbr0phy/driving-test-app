@@ -28,12 +28,17 @@ const ownRows = (exam) => json(`data/${STATE_FAMILY_REGISTRY.find((f) => f.id ==
 const BEAUTY = ['cosmetology', 'esthetician', 'nailtech', 'barber'];
 const related = (a, b) => a === b || (BEAUTY.includes(a) && BEAUTY.includes(b));
 
+// These families' lists stop where the shared questions with a source record run out, so their banks may hold fewer than 200.
+const BELOW_200 = ['contractorlaw'];
+
 test('every list belongs to a state version with a larger bank, and brings it to 200', () => {
   assert.ok(filled.length > 0);
   assert.deepEqual(lists.sort(), filled.map((e) => e.id).sort());
   for (const exam of filled) {
-    assert.equal(stateBankTotal(exam), 200, exam.id);
-    assert.equal(new Set(ids(getExamQuestions(exam.id))).size, 200, exam.id);
+    const total = stateBankTotal(exam);
+    if (BELOW_200.includes(exam.variantOf)) assert.ok(total > exam.questionsPerTest && total <= 200, exam.id);
+    else assert.equal(total, 200, exam.id);
+    assert.equal(new Set(ids(getExamQuestions(exam.id))).size, total, exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
     for (const [category, n] of Object.entries(exam.stateBank)) {
       const added = listOf(exam).categories[category]?.length ?? 0;

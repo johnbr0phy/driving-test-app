@@ -1,186 +1,186 @@
 {
  "questions": {
   "AZ104-T1-001": {
-   "stem": "Contoso quiere un grupo cuyos miembros se añaden automáticamente del atributo de departamento de cada usuario. ¿Qué licencia necesita?",
+   "stem": "Contoso quiere un grupo al que se agreguen miembros automáticamente según el atributo de departamento de cada usuario. ¿Qué licencia se necesita?",
    "options": [
     "Microsoft Entra ID P1",
     "Microsoft Entra ID Free",
-    "Suscripción de Azure",
+    "Rol Propietario de una suscripción de Azure",
     "Microsoft Entra External ID"
    ],
-   "explanation": "Los grupos de miembros dinámicos necesitan Microsoft Entra ID P1 (o superior) para cada usuario que sea miembro. El nivel libre solo admite la membresía asignada."
+   "explanation": "Los grupos de pertenencia dinámica requieren Microsoft Entra ID P1 (o superior) para cada usuario miembro. El nivel Free solo admite la pertenencia asignada."
   },
   "AZ104-T1-002": {
-   "stem": "¿Cuántos días mantiene las métricas de la plataforma Azure Monitor? Introduzca el número solamente.",
-   "explanation": "Las métricas de la plataforma se mantienen durante 93 días. Para mantenerlas o consultarlas más tiempo, envíelas a un espacio de trabajo Log Analytics con un entorno de diagnóstico."
+   "stem": "¿Durante cuántos días conserva Azure Monitor las métricas de plataforma? Escribe solo el número.",
+   "explanation": "Las métricas de plataforma se conservan durante 93 días. Para conservarlas o consultarlas durante más tiempo, envíalas a un área de trabajo de Log Analytics mediante una configuración de diagnóstico."
   },
   "AZ104-T1-003": {
-   "stem": "Un despliegue completo del modo a la cuenta de almacenamiento existente de RG1 omite RG1. ¿Qué le pasa a esa cuenta?",
+   "stem": "Una implementación en modo Completo en RG1 omite una cuenta de almacenamiento existente en RG1. ¿Qué le sucede a esa cuenta?",
    "options": [
-    "Se deja sin cambios",
-    "El despliegue no funciona",
+    "No se modifica",
+    "La implementación falla",
     "Se elimina",
-    "Se añade a la plantilla"
+    "Se agrega a la plantilla"
    ],
-   "explanation": "El modo completo elimina los recursos en el grupo de recursos que no están en la plantilla. El modo intestinal, el predeterminado, los deja solos."
+   "explanation": "El modo Completo elimina los recursos del grupo de recursos que no aparecen en la plantilla. El modo Incremental, que es el predeterminado, no los modifica."
   },
   "AZ104-T1-004": {
-   "stem": "¿Cuál es el mayor número de dominios de fallas que un conjunto de disponibilidad puede tener? Introduzca el número sólo.",
-   "explanation": "Un conjunto de disponibilidad tiene hasta tres dominios de falla, dependiendo de la región, y hasta 20 dominios de actualización."
+   "stem": "¿Cuál es el número máximo de dominios de error de un conjunto de disponibilidad? Escribe solo el número.",
+   "explanation": "Un conjunto de disponibilidad tiene hasta tres dominios de error, dependiendo de la región, y hasta 20 dominios de actualización."
   },
   "AZ104-T1-005": {
-   "stem": "Un NSG obtiene una regla personalizada en prioridad 4000 negando todo el tráfico de VirtualNetwork. ¿Pueden las VM en la misma VNet todavía alcanzarse?",
+   "stem": "Un NSG recibe una regla personalizada con prioridad 4000 que deniega todo el tráfico entrante procedente de VirtualNetwork. ¿Todavía pueden comunicarse entre sí las máquinas virtuales de la misma red virtual?",
    "options": [
-    "Sí, el tráfico VNet salta NSGs",
-    "Sí, AllowVnetInBound siempre tiene prioridad",
-    "No, 4000 se procesan antes de 65000",
-    "Sólo en puertos inferiores a 1024"
+    "Sí, el tráfico de VNet omite los NSG",
+    "Sí, AllowVnetInBound siempre prevalece",
+    "No, la prioridad 4000 se procesa antes de la 65000",
+    "Solo en puertos inferiores a 1024"
    ],
-   "explanation": "Los números de prioridad inferiores se procesan primero, por lo que la negación personalizada en 4000 partidos antes de la regla AllowVnetInBound predeterminada en 65000."
+   "explanation": "Los números de prioridad menores se procesan primero, por lo que la regla de denegación personalizada con prioridad 4000 coincide antes que la regla predeterminada AllowVnetInBound con prioridad 65000."
   },
   "AZ104-T1-006": {
-   "stem": "Las solicitudes de crear recursos fuera de EE.UU. Oriental y Europa Occidental deben fracasar. ¿Qué efecto de política hace esto?",
+   "stem": "Las solicitudes para crear recursos fuera de East US y West Europe deben fallar. ¿Qué efecto de directiva permite hacerlo?",
    "options": [
     "Append",
     "Modify",
     "Audit",
     "Deny"
    ],
-   "explanation": "La denegación detiene una solicitud de creación o actualización que rompe la regla. La auditoría sólo registra el incumplimiento, y Apéndice y Modifica las propiedades de cambio en lugar de bloquear la solicitud."
+   "explanation": "Deny impide que se ejecute una solicitud de creación o actualización que infrinja la regla. Audit solo registra el incumplimiento, y Append y Modify cambian propiedades en lugar de bloquear la solicitud."
   },
   "AZ104-T1-007": {
-   "stem": "Una cuenta de almacenamiento utiliza ZRS, y un intento de mover bloques al nivel del Archivo falla. ¿Cuál es la causa?",
+   "stem": "Una cuenta de almacenamiento utiliza ZRS y falla un intento de mover blobs al nivel Archivo (Archive). ¿Cuál es la causa?",
    "options": [
-    "Archivo necesita LRS, GRS o RA-GRS",
-    "Versión de las necesidades de archivo",
-    "Archivo necesita un espacio jerárquico de nombres",
-    "Archivo necesita una cuenta de bloque de bloques premium"
+    "Archive requiere LRS, GRS o RA-GRS",
+    "Archive requiere que el control de versiones esté habilitado",
+    "Archive requiere un espacio de nombres jerárquico",
+    "Archive requiere una cuenta de blobs en bloques prémium"
    ],
-   "explanation": "El nivel de archivo se soporta sólo en las cuentas LRS, GRS y RA-GRS, no en ZRS, GZRS o RA-GZRS. Moving a un ajuste de redundancia compatible lo fija."
+   "explanation": "El nivel Archive solo es compatible con cuentas LRS, GRS y RA-GRS, no con ZRS, GZRS ni RA-GZRS. Cambiar a una configuración de redundancia compatible soluciona el problema."
   },
   "AZ104-T1-008": {
-   "stem": "¿Qué tipo de firma de acceso compartido se firma con las credenciales de Microsoft Entra en lugar de una clave de cuenta de almacenamiento?",
+   "stem": "¿Qué tipo de firma de acceso compartido se firma con credenciales de Microsoft Entra en lugar de con una clave de cuenta de almacenamiento?",
    "options": [
-    "Account SAS",
-    "delegación de usuarios SAS",
-    "Servicio SAS con una política almacenada",
-    "Service SAS"
+    "SAS de cuenta",
+    "SAS de delegación de usuario",
+    "SAS de servicio con una directiva almacenada",
+    "SAS de servicio"
    ],
-   "explanation": "Una delegación de usuarios SAS se firma con una clave de delegación de usuarios obtenida con credenciales de Entra. Servicio y cuenta Las tokens SAS se firman con la clave de la cuenta."
+   "explanation": "Una SAS de delegación de usuario se firma con una clave de delegación de usuario obtenida mediante credenciales de Entra. Los tokens SAS de servicio y cuenta se firman con la clave de la cuenta."
   },
   "AZ104-T1-009": {
-   "stem": "¿Cuántas direcciones IP pueden usar VMs en una subred /28 en Azure? Introduzca el número sólo.",
-   "explanation": "A /28 tiene 16 direcciones, y Azure se reserva cinco en cada subred (los primeros cuatro y el último), dejando 11."
+   "stem": "¿Cuántas direcciones IP pueden utilizar las máquinas virtuales en una subred /28 de Azure? Escribe solo el número.",
+   "explanation": "Una subred /28 tiene 16 direcciones y Azure reserva cinco en cada subred (las primeras cuatro y la última), por lo que quedan 11."
   },
   "AZ104-T1-010": {
-   "stem": "Una asignación de licencia directa a un nuevo usuario de la nube falla. ¿Qué propiedad debe ser llenado primero?",
+   "stem": "Falla la asignación directa de una licencia a un usuario nuevo de la nube. ¿Qué propiedad debe completarse primero?",
    "options": [
     "Departamento",
-    "Localización de uso",
+    "Ubicación de uso",
     "Gerente",
-    "Título de trabajo"
+    "Puesto de trabajo"
    ],
-   "explanation": "Una licencia no puede ser asignada a un usuario que no tiene ubicación de uso, porque algunos servicios no se ofrecen en cada país. Título de trabajo y departamento son campos de perfil opcional."
+   "explanation": "No se puede asignar una licencia a un usuario sin ubicación de uso porque algunos servicios no se ofrecen en todos los países. El puesto de trabajo y el departamento son campos de perfil opcionales."
   },
   "AZ104-T1-011": {
-   "stem": "Los eventos de auditoría de una bóveda clave deben ser buscados con KQL junto con otros registros. ¿Qué debe configurarse?",
+   "stem": "Los eventos de auditoría de un almacén de claves deben poder consultarse mediante KQL junto con otros registros. ¿Qué se debe configurar?",
    "options": [
-    "Un entorno de diagnóstico a un espacio de trabajo",
-    "Una prueba de monitor de conexión en la bóveda",
-    "Una regla de alerta métrica",
-    "Un grupo de acción"
+    "Una configuración de diagnóstico hacia un área de trabajo",
+    "Una prueba de Connection Monitor en el almacén",
+    "Una regla de alerta de métricas",
+    "Un grupo de acciones"
    ],
-   "explanation": "Los registros de recursos no se recogen hasta que un entorno de diagnóstico los recorre en algún lugar. Un espacio de trabajo Log Analytics los hace cuestionables con KQL."
+   "explanation": "Los registros de recursos no se recopilan hasta que una configuración de diagnóstico los dirige a algún destino. Un área de trabajo de Log Analytics permite consultarlos mediante KQL."
   },
   "AZ104-T1-012": {
-   "stem": "Un administrador tiene una plantilla ARM JSON existente y quiere que un archivo Bicep comience. ¿Qué comando hace eso?",
+   "stem": "Un administrador dispone de una plantilla ARM JSON existente y quiere un archivo Bicep como punto de partida. ¿Qué comando lo permite?",
    "options": [
     "$\\texttt{az bicep build}$",
     "$\\texttt{az group export}$",
     "$\\texttt{az bicep build-params}$",
     "$\\texttt{az bicep decompile}$"
    ],
-   "explanation": "az bicep decompile convierte ARM JSON en Bicep. az bicep build va de otra manera, compilando Bicep en JSON."
+   "explanation": "exttt{az bicep build}$|$"
   },
   "AZ104-T1-013": {
-   "stem": "Una VM existente debe ser colocado en un conjunto de disponibilidad. ¿Qué hay que hacer?",
+   "stem": "Una máquina virtual existente debe incluirse en un conjunto de disponibilidad. ¿Qué se debe hacer?",
    "options": [
-    "Muévete al grupo de recursos del set",
-    "Recrear el VM en el set",
-    "Redimensionar el VM",
-    "Redistribuir el VM en el conjunto"
+    "Moverla al grupo de recursos del conjunto",
+    "Volver a crear la máquina virtual en el conjunto",
+    "Cambiar el tamaño de la máquina virtual",
+    "Volver a implementar la máquina virtual en el conjunto"
    ],
-   "explanation": "Una VM sólo puede unirse a un conjunto de disponibilidad cuando se crea. Para añadir uno existente, eliminar el VM, guardar sus discos, y crearlo de nuevo en el conjunto."
+   "explanation": "Una máquina virtual solo puede unirse a un conjunto de disponibilidad durante su creación. Para agregar una máquina virtual existente, elimínala, conserva sus discos y vuelve a crearla en el conjunto."
   },
   "AZ104-T1-014": {
-   "stem": "Un subnet NSG permite el TCP 80 en la entrada, y el NSG de NIC tiene reglas por defecto. ¿Está permitido TCP 80 de Internet?",
+   "stem": "El NSG de una subred permite TCP 80 entrante y el NSG de la NIC solo tiene reglas predeterminadas. ¿Se permite TCP 80 desde internet?",
    "options": [
     "No, el NSG de la NIC lo bloquea",
-    "Sí, el subnet NSG lo permite",
-    "Sólo después de que el VM se reinicia",
-    "Sí, las reglas de la NIC se saltan"
+    "Sí, lo permite el NSG de la subred",
+    "Solo cuando se reinicie la máquina virtual",
+    "Sí, se omiten las reglas de la NIC"
    ],
-   "explanation": "El tráfico de entrada es controlado por el NSG subnet y luego el NSG NIC, y ambos deben permitirlo. El DenyAllInBound predeterminado del NIC bloquea el tráfico desde el Internet."
+   "explanation": "El tráfico entrante se comprueba primero mediante el NSG de la subred y luego mediante el NSG de la NIC, y ambos deben permitirlo. La regla predeterminada DenyAllInBound de la NIC bloquea el tráfico desde internet."
   },
   "AZ104-T1-015": {
-   "stem": "Los administradores deben seguir cambiando la configuración de una base de datos de producción, pero nadie puede eliminarla. ¿Qué bloqueo encaja?",
+   "stem": "Los administradores deben poder seguir cambiando la configuración de una base de datos de producción, pero nadie debe poder eliminarla. ¿Qué bloqueo encaja?",
    "options": [
     "CanNotDelete",
-    "Política de auditoría",
-    "Una negación de la asignación",
+    "Una directiva Audit",
+    "Una asignación de denegación",
     "ReadOnly"
    ],
-   "explanation": "CanNotDelete permite lecturas y actualizaciones pero bloquea la eliminación. ReadOnly también bloquearía los cambios de configuración."
+   "explanation": "CanNotDelete permite lecturas y actualizaciones, pero bloquea la eliminación. ReadOnly también bloquearía los cambios de configuración."
   },
   "AZ104-T1-016": {
-   "stem": "Una regla de ciclo de vida debe actuar en bloques que nadie ha leído durante 60 días. ¿Qué debe ser habilitado primero?",
+   "stem": "Una regla de ciclo de vida debe actuar sobre blobs que nadie ha leído durante 60 días. ¿Qué se debe habilitar primero?",
    "options": [
-    "Reparación puntual para los bloques",
-    "Última hora de acceso",
-    "Cambio de alimento",
-    "Versión de bloques"
+    "Restauración a un momento dado de blobs",
+    "Seguimiento de la hora del último acceso",
+    "Fuente de cambios",
+    "Control de versiones de blobs"
    ],
-   "explanation": "Reglas basadas en días desde el último acceso necesitan tiempo de seguimiento encendido, o la condición no tiene datos. Reglas en el último tiempo modificado o de creación no necesitan nada extra."
+   "explanation": "Las reglas basadas en los días transcurridos desde el último acceso necesitan que esté habilitado el seguimiento de la hora de acceso. De lo contrario, la condición no dispone de datos. Las reglas basadas en la última modificación o creación no requieren nada adicional."
   },
   "AZ104-T1-017": {
-   "stem": "40 ordenadores portátiles Windows deben ir en un grupo Microsoft Entra para una política. ¿Qué tipo de grupo puede contener dispositivos?",
+   "stem": "Se deben incluir 40 portátiles Windows en un grupo de Microsoft Entra para aplicar una directiva. ¿Qué tipo de grupo puede contener dispositivos?",
    "options": [
     "Seguridad",
-    "Correo-permitido Microsoft 365",
+    "Microsoft 365 habilitado para correo electrónico",
     "Distribución",
     "Microsoft 365"
    ],
-   "explanation": "Los grupos de seguridad pueden contener usuarios, dispositivos y directores de servicio. Los grupos Microsoft 365 sólo tienen usuarios, por lo que no pueden apuntar a los portátiles."
+   "explanation": "Los grupos de seguridad pueden contener usuarios, dispositivos y entidades de servicio. Los grupos de Microsoft 365 solo contienen usuarios, por lo que no pueden aplicarse a los portátiles."
   },
   "AZ104-T1-018": {
-   "stem": "Las notificaciones de alerta deben ser silenciadas durante una ventana de mantenimiento del sábado, mientras que las alertas todavía se disparan. ¿Qué debe ser utilizado?",
+   "stem": "Las notificaciones de alerta deben silenciarse durante una ventana de mantenimiento el sábado, pero las alertas deben seguir activándose. ¿Qué debe utilizarse?",
    "options": [
-    "Un grupo de acción",
-    "Desactivar cada regla de alerta para la ventana",
-    "Una regla de procesamiento de alerta",
-    "Una cerradura de recursos"
+    "Un grupo de acciones",
+    "Deshabilitar cada regla de alerta durante la ventana",
+    "Una regla de procesamiento de alertas",
+    "Un bloqueo de recursos"
    ],
-   "explanation": "Las reglas de procesamiento de alerta pueden suprimir grupos de acción en un horario sin cambiar las reglas de alerta. Desactivar las reglas también detendrá las alertas."
+   "explanation": "Las reglas de procesamiento de alertas pueden suprimir grupos de acciones según una programación sin modificar las reglas de alerta. Deshabilitar las reglas detendría también las alertas."
   },
   "AZ104-T1-019": {
-   "stem": "Servicio de contratistas Las tokens SAS deben ser revocadas sin las claves de la cuenta regeneradora. ¿Qué deben haber hecho referencia las tokens?",
+   "stem": "Se deben revocar tokens SAS de servicio de contratistas sin regenerar las claves de cuenta. ¿A qué debían hacer referencia esos tokens?",
    "options": [
-    "Una regla de gestión del ciclo de vida",
-    "Una cuenta SAS",
-    "Una política de acceso almacenado",
-    "Política de caducidad de las SAS"
+    "Una regla de administración del ciclo de vida",
+    "Una SAS de cuenta",
+    "Una directiva de acceso almacenada",
+    "Una directiva de expiración de SAS"
    ],
-   "explanation": "Un servicio SAS vinculado a una política de acceso almacenado puede ser revocado cambiando o eliminando esa política. Un SAS ad hoc sólo puede ser revocado girando la clave que la firmó."
+   "explanation": "Una SAS de servicio vinculada a una directiva de acceso almacenada se puede revocar modificando o eliminando esa directiva. Una SAS ad hoc solo puede revocarse rotando la clave con la que se firmó."
   },
   "AZ104-T1-020": {
-   "stem": "VNet Un pares con B, y B pares con C. A no puede llegar a C. ¿Cuál es la solución más simple?",
+   "stem": "La VNet A está emparejada con B y B con C. A no puede comunicarse con C. ¿Cuál es la solución más sencilla?",
    "options": [
-    "Agregue una regla NSG en B",
-    "Permitir el tráfico en el B",
-    "Peer A con C",
-    "Use un espacio de dirección"
+    "Agregar una regla de NSG en B",
+    "Permitir el tráfico reenviado en B",
+    "Emparejar A con C",
+    "Utilizar un solo espacio de direcciones"
    ],
-   "explanation": "Peering no es transitivo, por lo que A y C necesitan su propia búsqueda. Permitir el tráfico reenviado sólo ayuda si una red de aprovisionamiento en B recorre el tráfico."
+   "explanation": "El emparejamiento no es transitivo, por lo que A y C necesitan su propio emparejamiento. Permitir tráfico reenviado solo ayuda si un dispositivo de red en B enruta el tráfico."
   },
   "AZ104-T1-021": {
    "stem": "Una aplicación web necesita una ranura de estadificación para cambiar en producción. ¿Cuál es el nivel de plan más bajo con ranuras?",

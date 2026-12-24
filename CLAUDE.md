@@ -69,7 +69,7 @@ Run the [blind difficulty review](docs/difficulty.md) for new questions. Require
 - Exams with Premium steps: say "Start for free" / "free to start", never that everything is free. Landing hero subtitles end "Free to start, no account needed." Page titles keep "Free ... Practice Test". Only the free v2 exams (school and children's tests) may say everything is free.
 - Premium copy says what it adds (more questions, tests, timed mocks, full stats) and never guarantees a pass (no "guaranteed", "you will pass", money-back-if-you-fail). A motivational headline like the paywall's "Study smart. Pass first time." is fine. No readiness verdicts anywhere.
 - Never state a fee, figure or percentile that is not from an official source or live data. Real exam costs live only in `lib/examCosts.json`, each from the official site.
-- Machine-translated and model-written copy and banks are final: no human review is planned; never hold work back or flag it for review. A translated bank goes live only after an independent agent read a sample of it beside the English and found it good.
+- Machine-translated and model-written copy and banks are final: no human review is planned; never hold work back or flag it for review. A translated bank goes live only after an independent agent read a sample of it beside the English and found it good. The independent bilingual review record is required by CI whenever a practice language is newly offered or restored; see the translation review gate in docs/claude/v1-engine.md. Never generate the record as the translator.
 
 **Questions and banks**
 - Original questions only: never copy an official bank, sample paper, past paper or commercial prep.

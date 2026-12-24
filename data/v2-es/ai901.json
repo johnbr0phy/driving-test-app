@@ -863,232 +863,232 @@
    "explanation": "La responsabilidad significa que la IA no tiene la autoridad definitiva sobre decisiones que afectan a las vidas de las personas y que los humanos conservan un control efectivo. Una revisión humana antes de denegar una reclamación mantiene a una persona como responsable de la decisión."
   },
   "AI901-T2-031": {
-   "stem": "Coincide cada característica de una aplicación de adopción de mascotas a la capacidad que necesita.",
+   "stem": "Relaciona cada función de una aplicación de adopción de mascotas con la capacidad que necesita.",
    "rows": [
-    "Describa la raza y el abrigo de una mascota en una foto subida",
-    "Crear un cartel de dibujos animados de una mascota de una descripción escrita",
+    "Describir la raza y el pelaje de una mascota en una fotografía cargada",
+    "Crear un cartel de una mascota con estilo de dibujos animados a partir de una descripción escrita",
     "Bloquear una solicitud que pide una imagen violenta"
    ],
    "columns": [
-    "Imagen de entrada a un modelo multimodal",
+    "Entrada de imágenes en un modelo multimodal",
     "Generación de imágenes",
     "Filtrado de contenido"
    ],
-   "explanation": "Entender una foto cargada utiliza un modelo que acepta la entrada de imagen. Hacer un nuevo póster utiliza la generación de imagen. Rechazar las solicitudes dañinas es el trabajo de filtrado de contenido."
+   "explanation": "Comprender una fotografía cargada requiere un modelo que acepte imágenes como entrada. Crear un cartel nuevo requiere generación de imágenes. Rechazar solicitudes perjudiciales es función del filtrado de contenido."
   },
   "AI901-T2-032": {
-   "stem": "Para cada declaración sobre los modelos de IA generativos, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre modelos de IA generativa, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Pocos ejemplos de disparo en un instrucción reentren permanentemente el modelo.",
-    "Las palabras raras se dividen a menudo en más de una señal.",
-    "Las respuestas de un modelo provienen de buscar una base de datos de hechos.",
-    "Un modelo puede producir texto fluido que es de hecho incorrecto."
+    "Los ejemplos few-shot de una instrucción vuelven a entrenar el modelo de forma permanente.",
+    "Las palabras poco habituales suelen dividirse en más de un token.",
+    "Las respuestas de un modelo proceden de consultar una base de datos de hechos.",
+    "Un modelo puede producir texto fluido que contenga errores de hecho."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los modelos pueden generar contenido fluido pero falso, por lo que las respuestas necesitan comprobación. Ejemplos en una forma rápida sólo que una petición; nada se reentrenace. Las palabras poco comunes se rompen en varias tokens. Los modelos predicen texto en lugar de preguntar una base de datos de hecho."
+   "explanation": "Los modelos pueden generar contenido fluido pero falso, por lo que se deben comprobar sus respuestas. Los ejemplos de una instrucción solo determinan esa solicitud; no se vuelve a entrenar nada. Las palabras poco habituales se dividen en varios tokens. Los modelos predicen texto en lugar de consultar una base de datos de hechos."
   },
   "AI901-T2-033": {
-   "stem": "Coincide cada necesidad con la herramienta integrada de agente que se ajusta a ella.",
+   "stem": "Relaciona cada necesidad con la herramienta integrada de agente adecuada.",
    "rows": [
-    "Respuesta del manual de RRHHH subido de la compañía",
-    "Parcela mensual de ventas de una hoja de cálculo que el usuario adjunta",
-    "Encuentra las noticias públicas de esta semana sobre un competidor"
+    "Responder a partir del manual de recursos humanos de la empresa que se ha cargado",
+    "Graficar ventas mensuales a partir de la hoja de cálculo adjunta por el usuario",
+    "Buscar noticias públicas de esta semana sobre un competidor"
    ],
    "columns": [
-    "Búsqueda en la Web",
+    "Búsqueda web",
     "Búsqueda de archivos",
-    "Intérprete en el Código"
+    "Intérprete de código"
    ],
-   "explanation": "La información pública actual necesita búsqueda web. Respuestas de sus propios documentos necesitan búsqueda de archivos. Computing y registro de datos necesita un intérprete de código."
+   "explanation": "La información pública actual necesita búsqueda web. Las respuestas a partir de documentos propios requieren búsqueda de archivos. Calcular y representar datos gráficamente requiere el intérprete de código."
   },
   "AI901-T2-034": {
-   "stem": "Para cada declaración sobre el análisis de texto, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre análisis de texto, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Los resúmenes abstractos sólo pueden reutilizar las oraciones exactamente como están escritas.",
-    "El análisis de la sensibilidad devuelve una lista de cada persona que se menciona en el texto.",
-    "La detección de PII puede encontrar detalles como números de teléfono y direcciones para que puedan ser redactados.",
-    "La detección de idiomas le dice en qué idioma se escribe un pasaje."
+    "Los resúmenes abstractivos solo pueden reutilizar oraciones tal como se escribieron.",
+    "El análisis de sentimiento devuelve una lista de todas las personas mencionadas en el texto.",
+    "La detección de PII puede localizar datos como números de teléfono y direcciones para ocultarlos.",
+    "La detección de idioma identifica en qué idioma está escrito un fragmento."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La detección de idiomas identifica el idioma y la detección de PII encuentra detalles personales para redactar. La inclusión de personas es reconocimiento de entidad. Resúmenes abstractos escriben nuevas oraciones; las extractivas reutilizan las oraciones originales."
+   "explanation": "La detección de idioma identifica el idioma y la detección de PII encuentra datos personales que se deben ocultar. Enumerar personas corresponde al reconocimiento de entidades. Los resúmenes abstractivos redactan oraciones nuevas; los extractivos reutilizan las originales."
   },
   "AI901-T2-035": {
-   "stem": "En el portal, un equipo cambia las instrucciones y la temperatura del modelo y ve las respuestas cambian antes de compartir el código. ¿Dónde están trabajando?",
+   "stem": "En el portal, un equipo cambia las instrucciones y la temperatura del modelo y ve cómo cambian las respuestas antes de compartir código. ¿Dónde trabaja?",
    "options": [
-    "En alertas de Azure Monitor",
-    "En la herramienta de voz personalizada Speech Studio para el proyecto",
-    "En el analizador de Entendimiento de Contenidos",
-    "En el patio de juegos del modelo en el portal Foundry"
+    "En las alertas de Azure Monitor",
+    "En la herramienta de voz personalizada de Speech Studio del proyecto",
+    "En el analizador de Content Understanding",
+    "En el entorno de pruebas del modelo en el portal Foundry"
    ],
-   "explanation": "El parque es donde se prototipo de instrucciones y ajustes contra un modelo implementado sin código. Las otras herramientas sirven monitoreo, extracción y voces."
+   "explanation": "El entorno de pruebas permite probar instrucciones y configuraciones en un modelo implementado sin código. Las otras herramientas sirven para supervisión, extracción y voz."
   },
   "AI901-T2-036": {
-   "stem": "Una aplicación de transcripción sigue malinterpretando los términos médicos que usan sus médicos. ¿Qué debe hacer el equipo?",
+   "stem": "Una aplicación de transcripción sigue interpretando mal los términos médicos que utilizan los doctores. ¿Qué debe hacer el equipo?",
    "options": [
-    "Bajar la temperatura modelo",
-    "Cambiar de transcripción en tiempo real a lotes para que el audio se lea dos veces",
-    "Entrena un modelo de habla personalizado con vocabulario de dominio y audio",
-    "Usar una voz diferente en el neural"
+    "Reducir la temperatura del modelo",
+    "Cambiar de transcripción en tiempo real a transcripción por lotes para que el audio se lea dos veces",
+    "Entrenar un modelo de voz personalizado con vocabulario especializado y audio",
+    "Utilizar una voz neuronal diferente"
    ],
-   "explanation": "Cuando el audio tiene jerga de dominio o ruido de fondo, el modelo base puede luchar. Modelos de habla personalizados entrenados en datos acústicos, de lenguaje y de pronunciación mejorar la precisión."
+   "explanation": "Cuando el audio contiene jerga especializada o ruido de fondo, el modelo base puede tener dificultades. Los modelos de voz personalizados entrenados con datos acústicos, lingüísticos y de pronunciación mejoran la precisión."
   },
   "AI901-T2-037": {
-   "stem": "¿Qué dos cosas hace el paso de extracción de contenido de Content Understanding para documentos? (Elija dos.)",
+   "stem": "¿Qué dos tareas realiza la etapa de extracción de contenido de Content Understanding en documentos? (Elige dos opciones).",
    "options": [
-    "Reconoce la distribución, como tablas y párrafos",
-    "Genera nuevas imágenes de marketing",
-    "Texto leído con reconocimiento de caracteres ópticos",
-    "Traduce cada página en audio hablado para la accesibilidad"
+    "Reconoce el diseño, como tablas y párrafos",
+    "Genera imágenes nuevas de marketing",
+    "Lee texto mediante reconocimiento óptico de caracteres",
+    "Traduce todas las páginas a audio hablado para fines de accesibilidad"
    ],
-   "explanation": "La extracción de contenidos utiliza OCR, detecta marcas de selección, códigos de barras y fórmulas, y reconoce elementos de diseño como párrafos, secciones y tablas."
+   "explanation": "La extracción de contenido utiliza OCR, detecta marcas de selección, códigos de barras y fórmulas, y reconoce elementos de diseño, como párrafos, secciones y tablas."
   },
   "AI901-T2-038": {
-   "stem": "Para cada declaración sobre los seis principios, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre los seis principios, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Transparencia requiere publicar los datos de entrenamiento del modelo en su totalidad.",
-    "Un sistema puede ser justo para cada grupo y aún así ser inconfiable.",
-    "La inclusión se cumple una vez que un sistema funciona bien para la mayoría de los usuarios.",
-    "Microsoft es responsable AI Standard está construido sobre seis principios."
+    "La transparencia exige publicar íntegramente los datos de entrenamiento del modelo.",
+    "Un sistema puede ser equitativo con todos los grupos y aun así no ser confiable.",
+    "La inclusión se alcanza cuando el sistema funciona bien para la mayoría de usuarios.",
+    "El estándar de IA responsable de Microsoft se basa en seis principios."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "La norma se basa en seis principios: equidad, fiabilidad y seguridad, privacidad y seguridad, inclusión, transparencia y rendición de cuentas. Los principios son separados, por lo que el cumplimiento de uno no se cumple con otro. La transparencia es sobre una explicación útil, no publicar todos los datos, y la inclusión va más allá de la mayoría."
+   "explanation": "El estándar se basa en seis principios: equidad, confiabilidad y seguridad, privacidad y seguridad, inclusión, transparencia y responsabilidad. Los principios son independientes, de modo que cumplir uno no implica cumplir otro. La transparencia se refiere a explicaciones útiles, no a publicar todos los datos, y la inclusión va más allá de la mayoría."
   },
   "AI901-T2-039": {
-   "stem": "Un minorista debe resumir dos millones de reseñas de productos para mañana y cuesta más que velocidad. ¿Qué tipo de implementación se ajusta mejor?",
+   "stem": "Un comercio debe resumir dos millones de reseñas de productos para mañana y el costo importa más que la rapidez. ¿Qué tipo de implementación encaja mejor?",
    "options": [
     "Global Batch",
     "Developer",
     "Standard",
     "Global Provisioned"
    ],
-   "explanation": "Las implementaciones de lotes procesan trabajos asincrónicos grandes desde un archivo con un giro de 24 horas al precio aproximado de la mitad del precio de Global Standard. Capacidad de reservas proporcionada para el tráfico en tiempo real constante."
+   "explanation": "Las implementaciones Batch procesan trabajos grandes asincrónicos a partir de un archivo, con un objetivo de respuesta de 24 horas y aproximadamente la mitad del precio de Global Standard. Provisioned reserva capacidad para tráfico estable en tiempo real."
   },
   "AI901-T2-040": {
-   "stem": "Un equipo quiere que los empleados usen su agente acabado dentro de Microsoft Teams. ¿Qué deben hacer?",
+   "stem": "Un equipo quiere que sus empleados usen el agente terminado dentro de Microsoft Teams. ¿Qué debe hacer?",
    "options": [
-    "Mueva el agente a un despliegue de lote",
-    "Recompilar al agente como modelo de discurso personalizado",
+    "Mover el agente a una implementación Batch",
+    "Volver a crear el agente como modelo de voz personalizado",
     "Exportar las instrucciones del agente como PDF",
-    "Publicar el agente y compartirlo con los equipos"
+    "Publicar el agente y compartirlo en Teams"
    ],
-   "explanation": "La publicación promueve un agente a un punto final estable, y los agentes publicados pueden ser compartidos a través de los equipos Microsoft, Microsoft Copilot y Entra Agent Registry."
+   "explanation": "Publicar promociona el agente a un punto de conexión estable. Los agentes publicados pueden compartirse mediante Microsoft Teams, Microsoft Copilot y Entra Agent Registry."
   },
   "AI901-T2-041": {
-   "stem": "¿Qué tarea es una carga de trabajo de IA generativa típica?",
+   "stem": "¿Qué tarea es una carga de trabajo típica de IA generativa?",
    "options": [
     "Detectar el idioma de un ticket de soporte",
-    "Ordenar las facturas del mes pasado por su cantidad total, la mayor primero",
-    "Contando cuántas veces aparece una palabra",
-    "Escribir una respuesta a una opinión del cliente en la voz de la marca"
+    "Ordenar las facturas del mes pasado por importe total, de mayor a menor",
+    "Contar cuántas veces aparece una palabra",
+    "Escribir una respuesta a una reseña de cliente con la voz de la marca"
    ],
-   "explanation": "Generative AI crea nuevos contenidos como texto, imágenes o código de un rápido. La clasificación, detección de idiomas y conteos de palabras son tareas de análisis."
+   "explanation": "La IA generativa crea contenido nuevo, como texto, imágenes o código, a partir de una instrucción. La ordenación, detección de idioma y recuento de palabras son tareas de análisis."
   },
   "AI901-T2-042": {
-   "stem": "Para cada declaración sobre el despliegue y el llamado de modelos en Foundry, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre implementar y llamar a modelos en Foundry, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "El mismo punto final del proyecto se utiliza para llamadas y agentes modelo.",
-    "Cada modelo en el catálogo debe ser ajustado antes de que pueda ser implementado.",
-    "El parámetro modelo en responses.create denomina el despliegue a llamar.",
-    "Una implementación es una copia del modelo que debe albergar en sus propios servidores."
+    "Se utiliza el mismo punto de conexión del proyecto para llamadas a modelos y agentes.",
+    "Todos los modelos del catálogo deben ajustarse antes de poder implementarse.",
+    "El parámetro model de responses.create nombra la implementación a la que se llama.",
+    "Una implementación es una copia del modelo que debes alojar en tus propios servidores."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "El argumento modelo es el nombre de implementación, como gpt-5-mini, y un endpoint de proyecto sirve modelos y agentes. Modelos de catálogo implementados como son, y modelos vendidos por Azure ejecutan en Azure, no sus servidores."
+   "explanation": "El argumento model es el nombre de la implementación, como gpt-5-mini, y un punto de conexión de proyecto sirve para modelos y agentes. Los modelos del catálogo se implementan tal como están y los modelos vendidos por Azure se ejecutan en Azure, no en tus servidores."
   },
   "AI901-T2-043": {
-   "stem": "Un desarrollador envía 14 fotos en una solicitud de chat a un modelo habilitado para la visión. ¿Qué pasa?",
+   "stem": "Un desarrollador envía 14 fotografías en una sola solicitud de chat a un modelo con capacidades de visión. ¿Qué sucede?",
    "options": [
-    "El modelo lee los 14 a bajo detalle solamente",
+    "El modelo lee las 14 imágenes solo con bajo detalle",
     "Las imágenes se procesan en dos lotes de siete",
-    "Sólo la primera imagen es leída y la otra trece son ignoradas silenciosamente",
-    "La solicitud se encuentra por encima del límite de 10 imágenes por solicitud de chat"
+    "Solo se lee la primera imagen y se ignoran las otras trece sin aviso",
+    "La solicitud supera el límite de 10 imágenes por solicitud de chat"
    ],
-   "explanation": "La guía de visión de Microsoft establece un límite de 10 imágenes por solicitud de chat."
+   "explanation": "La guía de visión de Microsoft establece un límite de 10 imágenes por solicitud de chat. Divide conjuntos mayores en varias solicitudes."
   },
   "AI901-T2-044": {
-   "stem": "¿Qué capacidad Azure Speech se construye para conversaciones rápidas y humanas habladas entre una persona y un agente?",
+   "stem": "¿Qué capacidad de Azure Speech está diseñada para conversaciones habladas rápidas y naturales entre una persona y un agente?",
    "options": [
-    "Identificación de idiomas",
+    "Identificación de idioma",
     "Voice Live",
-    "Evaluación de la denuncia",
-    "Trascripción de lotes"
+    "Evaluación de pronunciación",
+    "Transcripción por lotes"
    ],
-   "explanation": "Voice Live crea interfaces conversacionales humanas con una interacción rápida entre un humano y un agente. Los agentes de instrucción basados en voz se conectan a través de ella."
+   "explanation": "Voice Live crea interfaces de conversación naturales, con interacción rápida entre personas y agentes. Los agentes de instrucciones basados en voz se conectan a través de Voice Live."
   },
   "AI901-T2-045": {
-   "stem": "Una empresa de medios quiere un largo vídeo roto en escenas para que cada escena pueda ser descrita por separado. ¿Qué configuración analizador apoya esto?",
+   "stem": "Una empresa de medios quiere dividir un video largo en escenas para que cada una pueda describirse por separado. ¿Qué configuración del analizador lo admite?",
    "options": [
     "Segmentación",
-    "Codificación de confianza",
+    "Puntuación de confianza",
     "Fundamentación",
     "Filtrado de contenido"
    ],
-   "explanation": "La segmentación divide documentos o vídeos en secciones lógicas, como dividir un vídeo en escenas, para procesamiento específico. Se configura con enableSegment."
+   "explanation": "La segmentación divide documentos o videos en secciones lógicas para procesarlas de forma dirigida, por ejemplo separando un video por escenas. Se configura mediante enableSegment."
   },
   "AI901-T2-046": {
-   "stem": "Los clientes deben poder elegir cómo el sistema AI de una empresa utiliza sus datos personales. ¿Qué principio responsable de AI requiere esto?",
+   "stem": "Los clientes deben poder elegir cómo utiliza sus datos personales el sistema de IA de una empresa. ¿Qué principio de IA responsable exige esto?",
    "options": [
     "Confiabilidad y seguridad",
-    "Rendición de cuentas",
+    "Responsabilidad",
     "Privacidad y seguridad",
     "Inclusión"
    ],
-   "explanation": "Las leyes de privacidad requieren transparencia sobre cómo se recopilan, utilizan y almacenan los datos, y proporcionan controles a los consumidores sobre cómo se utilizan sus datos."
+   "explanation": "Las leyes de privacidad exigen transparencia acerca de cómo se recopilan, utilizan y almacenan los datos, y proporcionan a los consumidores controles sobre el uso de sus datos. Esto corresponde al principio de privacidad y seguridad."
   },
   "AI901-T2-047": {
-   "stem": "¿Qué dos factores deben guiar la elección de un modelo del catálogo de modelos de Foundry? (Elija dos.)",
+   "stem": "¿Qué dos factores deben orientar la elección de un modelo del catálogo de modelos de Foundry? (Elige dos opciones).",
    "options": [
-    "Los modelos de un proveedor no pueden utilizarse con agentes",
-    "El modelo con los parámetros más importantes es siempre la mejor opción para cualquier tarea",
-    "Los tipos de despliegue y las regiones del modelo están disponibles en",
-    "El ingreso y salida de las necesidades de la tarea, como imágenes o audio"
+    "Los modelos de un proveedor no se pueden utilizar con agentes",
+    "El modelo con más parámetros siempre es la mejor opción para todas las tareas",
+    "Los tipos de implementación y las regiones en los que está disponible el modelo",
+    "Los tipos de entrada y salida que requiere la tarea, por ejemplo imágenes o audio"
    ],
-   "explanation": "Escoge un modelo cuyas capacidades coinciden con la tarea y que está disponible en un tipo de implementación y región que puedes utilizar. El más grande no es automáticamente mejor, y el Servicio de Agentes trabaja con modelos de muchos proveedores."
+   "explanation": "Elige un modelo cuyas capacidades se ajusten a la tarea y que esté disponible en un tipo de implementación y una región que puedas utilizar. Un modelo más grande no es automáticamente mejor, y Agent Service funciona con modelos de numerosos proveedores."
   },
   "AI901-T2-048": {
-   "stem": "Para cada declaración sobre agentes de Foundry, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre los agentes de Foundry, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Un agente de voz que se conecta a través de Voice Live para conversaciones habladas.",
-    "Un agente rápido requiere que usted administre su computador de contenedores.",
-    "Las versiones de los agentes te permiten volver a una definición anterior.",
-    "Los agentes sólo pueden utilizar modelos hechos por Microsoft."
+    "Un agente de instrucciones basado en voz se conecta a través de Voice Live para conversaciones habladas.",
+    "Un agente de instrucciones requiere que administres su capacidad de cómputo en contenedores.",
+    "Las versiones de agentes permiten volver a una definición anterior.",
+    "Los agentes solo pueden usar modelos creados por Microsoft."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los agentes de instrucción basados en voz utilizan Voice Live. Las versiones son instantáneas para que puedas volver a rodar. Los agentes de imprevisto no necesitan ningún compute para manejar, y el Agente Service trabaja con muchos modelos de catálogo, como GPT-4o, Llama y DeepSeek."
+   "explanation": "Los agentes de instrucciones basados en voz utilizan Voice Live. Se conservan instantáneas de las versiones para que puedas revertirlas. Los agentes de instrucciones no requieren administrar cómputo, y Agent Service funciona con muchos modelos del catálogo, como GPT-4o, Llama y DeepSeek."
   },
   "AI901-T2-049": {
-   "stem": "¿Cuáles dos tareas son el análisis de visión informática en lugar de la generación de imagen? (Elija dos.)",
+   "stem": "¿Qué dos tareas son de análisis de visión por computadora, en lugar de generación de imágenes? (Elige dos opciones).",
    "options": [
-    "Leyendo el texto en un letrero callejero en una foto",
-    "Describa lo que está sucediendo en una imagen",
-    "Hacer una nueva ilustración para la parte superior de un blog post",
-    "Crear un logotipo de una descripción escrita"
+    "Leer el texto de un letrero de calle en una fotografía",
+    "Describir lo que ocurre en una imagen",
+    "Crear una ilustración nueva para la parte superior de una publicación de blog",
+    "Crear un logotipo a partir de una descripción escrita"
    ],
-   "explanation": "Leer texto (OCR) y describir una imagen existente analizan la entrada visual. Crear un logotipo o ilustración produce nuevas imágenes, que es la generación de imágenes."
+   "explanation": "Leer texto (OCR) y describir una imagen existente analizan entradas visuales. Crear un logotipo o una ilustración produce imágenes nuevas, lo que corresponde a generación de imágenes."
   },
   "AI901-T2-050": {
-   "stem": "¿Qué papel de mensaje lleva la pregunta que un tipo de persona en una aplicación de chat?",
+   "stem": "¿Qué rol de mensaje contiene la pregunta que una persona escribe en una aplicación de chat?",
    "options": [
     "Usuario",
-    "Auxiliar",
+    "Asistente",
     "Sistema",
-    "Herramientas para desarrolladores"
+    "Herramienta de desarrollador"
    ],
-   "explanation": "En el chat se pide que el mensaje del sistema contenga instrucciones, el mensaje del usuario sostiene lo que pide la persona y los mensajes adjuntos sostienen las respuestas del modelo."
+   "explanation": "En instrucciones de chat, el mensaje del sistema contiene instrucciones, el mensaje del usuario contiene lo que pregunta la persona y los mensajes del asistente contienen respuestas del modelo."
   },
   "AI901-D-001": {
    "stem": "¿Qué hace que la IA generativa sea diferente de un modelo que sólo clasifica la entrada?",

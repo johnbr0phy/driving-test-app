@@ -2797,18 +2797,18 @@
       "author": "writer-contractor-ms-sc-ut",
       "citations": [
         {
-          "claim": "Lecturing earns double credit.",
+          "claim": "At least three hours must be core education.",
           "url": "https://adminrules.utah.gov/Rule/284",
           "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
-          "locator": "R156-55a-303b(5)",
-          "quote": "shall receive two hours of continuing education for each hour spent lecturing."
+          "locator": "R156-55a-303b(1)",
+          "quote": "A minimum of three hours shall be core education; the remaining three hours may be professional education or core education."
         },
         {
-          "claim": "Panels earn nothing.",
+          "claim": "Core subjects include codes, laws and safety.",
           "url": "https://adminrules.utah.gov/Rule/284",
           "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
-          "locator": "R156-55a-303b(5)",
-          "quote": "no lecturing or teaching credit is available for participation in a panel discussion."
+          "locator": "R156-55a-303b(1)(e)",
+          "quote": "\"Core continuing education\" means education related to construction codes, construction laws, job site safety"
         }
       ],
       "calculations": []
@@ -2849,6 +2849,13 @@
           "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
           "locator": "R156-55a-302g(3)",
           "quote": "shall successfully pass the following licensing examinations: (a) Utah Contractor Business and Law Examination under Section R156-55a-302a; and (b) the Utah HVAC written examination"
+        },
+        {
+          "claim": "Existing interim HVAC qualifiers have a separate route.",
+          "url": "https://adminrules.utah.gov/Rule/284",
+          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
+          "locator": "R156-55a-302g(1)(a)(i)",
+          "quote": "an Interim H100 Qualifier may petition the Division to become a regular H100 Qualifier by submitting proof that the individual is a Certified Natural Gas Technician"
         }
       ],
       "calculations": []
@@ -2930,11 +2937,32 @@
       "author": "writer-contractor-ms-sc-ut",
       "citations": [
         {
-          "claim": "The exemption covers the past five years.",
-          "url": "https://adminrules.utah.gov/Rule/284",
-          "edition": "Utah Admin. Code R156-55a, effective August 7, 2026",
-          "locator": "R156-55a-302f(10)(c)",
-          "quote": "a person who is or has been a qualifier on an active and unrestricted Utah contractor license within the past five years;"
+          "claim": "The current law puts the number on bids.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S304_1800010118000101.pdf",
+          "edition": "Utah Code 58-55-304, version as amended in 2004 (superseded January 1, 2027)",
+          "locator": "58-55-304(2)",
+          "quote": "The contractor's license number shall be made a part of all permit applications, contracts, agreements, or bids when a license is required."
+        },
+        {
+          "claim": "The 2027 law keeps the rule.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S107_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-107, version effective January 1, 2027",
+          "locator": "58-55-107(3)",
+          "quote": "The division shall require the contractor's license number on permit applications, contracts, agreements, or bids that require a license."
+        },
+        {
+          "claim": "The current vehicle rule is for sign contractors.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S501_2020051220200512.pdf",
+          "edition": "Utah Code 58-55-501, version effective May 12, 2020 (superseded January 1, 2027)",
+          "locator": "58-55-501(25)",
+          "quote": "the failure of a sign installation contractor or nonelectrical outdoor advertising sign contractor"
+        },
+        {
+          "claim": "The 2027 vehicle rule is for sign contractors.",
+          "url": "https://le.utah.gov/xcode/Title58/Chapter55/C58-55-S601_2026050620270101.pdf",
+          "edition": "Utah Code 58-55-601, version effective January 1, 2027",
+          "locator": "58-55-601(22)",
+          "quote": "as a sign installation contractor or nonelectrical outdoor advertising sign contractor"
         }
       ],
       "calculations": []
@@ -3072,7 +3100,15 @@
           "quote": "A person abuses the registry if that person files a notice in the registry: (a) without a good faith basis for doing so;"
         }
       ],
-      "calculations": []
+      "calculations": [
+        {
+          "expression": "2*600",
+          "result": "1,200",
+          "format": "grouped-en",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
     }
   }
 }

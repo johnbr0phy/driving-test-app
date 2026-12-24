@@ -1417,18 +1417,18 @@
    ]
   },
   "SAA-D-011": {
-   "stem": "Una empresa capacita modelos de aprendizaje profundo y necesita instancias con GPUs NVIDIA potentes. ¿Qué familia encaja?",
-   "explanation": "Los casos de P llevan GPUs de alta gama para la formación de machine learning y HPC. C son casos sólo CPU.",
+   "stem": "Una empresa entrena modelos de aprendizaje profundo y necesita instancias con GPU NVIDIA potentes. ¿Qué familia es adecuada?",
+   "explanation": "Las instancias P incorporan GPU de gama alta para entrenamiento de aprendizaje automático y HPC. Las instancias C tienen solo CPU.",
    "options": [
-    "propósito general burstable (familia T)",
-    "Compute optimizado (C familia)",
-    "Computación acelerada (familia P)",
-    "Memoria optimizada (R familia)"
+    "De uso general con rendimiento ampliable (familia T)",
+    "Optimizada para cómputo (familia C)",
+    "Cómputo acelerado (familia P)",
+    "Optimizada para memoria (familia R)"
    ]
   },
   "SAA-D-012": {
-   "stem": "Una empresa gestiona una base de datos monogoDB autogestionada de documentos de productos JSON en EC2. Quiere una base de datos AWS gestionada que funciona con sus controladores y consultas existentes de MongoDB. ¿Qué base de datos diseñada para propósitos encaja?",
-   "explanation": "DocumentDB es una base de datos de documentos gestionada que soporta la API MongoDB, por lo que los controladores existentes y la mayoría de las consultas trabajan con poco cambio. Neptune es una base de datos gráfica, Keyspaces es Cassandra-compatible, y Redshift es un almacén de datos.",
+   "stem": "Una empresa administra su propia base de datos MongoDB de documentos de productos JSON en EC2. Quiere una base de datos administrada de AWS que funcione con los controladores y consultas existentes de MongoDB. ¿Qué base de datos especializada es adecuada?",
+   "explanation": "DocumentDB es una base de datos de documentos administrada que admite la API de MongoDB, por lo que los controladores existentes y la mayoría de las consultas funcionan con pocos cambios. Neptune es una base de datos de grafos, Keyspaces es compatible con Cassandra y Redshift es un almacén de datos.",
    "options": [
     "Amazon Neptune",
     "Amazon Redshift",
@@ -1437,73 +1437,73 @@
    ]
   },
   "SAA-D-013": {
-   "stem": "Una solicitud llama a AssumeRole y recibe credenciales para un papel de IAM. ¿Qué declaración sobre esas credenciales es verdad?",
-   "explanation": "AWS STS devuelve un ID clave de acceso, una clave de acceso secreto y una token de sesión que expira después de la duración de la sesión (15 minutos hasta el máximo del rol, 1 hora por defecto).",
+   "stem": "Una aplicación llama a AssumeRole y recibe credenciales de un rol de IAM. ¿Qué afirmación sobre esas credenciales es cierta?",
+   "explanation": "AWS STS devuelve un ID de clave de acceso, una clave de acceso secreta y un token de sesión que caducan al finalizar la sesión (desde 15 minutos hasta el máximo permitido por el rol, una hora de forma predeterminada). Los roles no tienen claves de acceso propias a largo plazo.",
    "options": [
-    "Ellos trabajan sólo en el registro AWS Management Console",
-    "Son las claves de acceso a largo plazo del papel enviados por correo electrónico",
-    "Son temporales, incluyen un período de sesiones de token y expiran",
-    "Nunca caducan hasta que el papel se elimina de IAM"
+    "Solo funcionan para iniciar sesión en la consola de administración de AWS",
+    "Son las claves de acceso a largo plazo del rol enviadas por correo electrónico",
+    "Son temporales, incluyen un token de sesión y caducan",
+    "No caducan nunca hasta que el rol se elimina de IAM"
    ]
   },
   "SAA-D-014": {
-   "stem": "Las instalaciones en una subred privada tienen sólo direcciones IPv6. Deben iniciar conexiones a servidores de actualización de Internet, pero nada en Internet puede comenzar una conexión con ellos. ¿Qué debe apuntar la tabla de ruta?",
-   "explanation": "Una puerta de entrada de Internet de egress es el contraparte IPv6 de NAT para este propósito: permite conexiones IPv6 de salida y sus respuestas pero bloquea las conexiones que comenzaron desde el Internet. Las direcciones IPv6 son globalmente routable, por lo que una ruta de acceso a Internet simple permitiría conexiones en línea. Los puntos finales de la puerta de entrada existen sólo para S3 y DynamoDB.",
+   "stem": "Las instancias de una subred privada tienen solo direcciones IPv6. Deben iniciar conexiones a servidores de actualizaciones de Internet, pero nada en Internet puede iniciar una conexión hacia ellas. ¿A qué debe apuntar la tabla de rutas?",
+   "explanation": "Una puerta de enlace de Internet de solo salida es el equivalente IPv6 de NAT para este propósito: permite conexiones IPv6 salientes y sus respuestas, pero bloquea conexiones iniciadas desde Internet. Las direcciones IPv6 son enrutables globalmente, por lo que una ruta a una puerta de enlace de Internet normal permitiría conexiones entrantes. Los puntos de conexión de tipo gateway existen solo para S3 y DynamoDB.",
    "options": [
-    "Una puerta de entrada privada virtual en el VPC",
-    "Una entrada de Internet de un solo egreso",
-    "Un punto final de la puerta de entrada VPC para los servidores de actualización",
-    "Una puerta de entrada de Internet con enrutamiento IPv6 público"
+    "Una puerta de enlace privada virtual en la VPC",
+    "Una puerta de enlace de Internet de solo salida",
+    "Un punto de conexión de VPC de tipo gateway para los servidores de actualizaciones",
+    "Una puerta de enlace de Internet con enrutamiento IPv6 público"
    ]
   },
   "SAA-D-015": {
    "stem": "Una aplicación en la Cuenta B debe descifrar datos cifrados con una clave KMS gestionada por el cliente en la Cuenta A. ¿Qué debe configurarse?",
-   "explanation": "El uso cruzado de una clave de KMS necesita ambas partes: la política clave debe confiar en la otra cuenta, y esa cuenta debe conceder permiso a sus directores. Una política de IAM por sí sola no puede llegar a una clave que la política clave no abra.",
+   "explanation": "El uso de una clave KMS entre cuentas requiere ambos lados: la política de clave debe confiar en la otra cuenta y esa cuenta debe conceder permiso a sus entidades principales. Una política de IAM por sí sola no puede acceder a una clave cuya política no le conceda acceso.",
    "options": [
-    "La política clave en A permite la cuenta B, y una política IAM en B permite kms:Decrypt",
-    "Sólo una política IAM en la cuenta B que permite kms:Decrypt en el ARN de la llave",
-    "Sólo una política de bucket en la Cuenta A que permite a la Cuenta B leer los objetos",
-    "Nada, porque las teclas KMS se comparten en todas las cuentas por defecto"
+    "La política de clave en A permite a la cuenta B, y una política de IAM en B permite kms:Decrypt",
+    "Solo una política de IAM en la cuenta B que permita kms:Decrypt en el ARN de la clave",
+    "Solo una política de bucket en la cuenta A que permita a la cuenta B leer los objetos",
+    "Nada, porque las claves de KMS se comparten entre todas las cuentas de forma predeterminada"
    ]
   },
   "SAA-D-016": {
    "stem": "Los objetos se trasladan a S3 Standard-IA y luego se eliminan después de 10 días. ¿Qué sucede con los cargos?",
-   "explanation": "Standard-IA y One Zone-IA tienen un cargo mínimo de almacenamiento de 30 días, por lo que los objetos de corta duración cuestan más allá que en Standard. Glacier Instant y Flexible Retrieval tienen mínimos de 90 días y Deep Archive 180.",
+   "explanation": "Standard-IA y One Zone-IA tienen un cargo mínimo de almacenamiento de 30 días, de modo que los objetos de corta duración cuestan más allí que en Standard. Glacier Instant Retrieval y Flexible Retrieval tienen mínimos de 90 días y Deep Archive de 180 días.",
    "options": [
-    "Eliminar objetos en Standard-IA dentro de 30 días está bloqueado",
-    "Se facturan por 10 días sin cargo alguno",
-    "Se facturan por la duración mínima de almacenamiento de 30 días",
-    "Se facturan por la duración mínima del Glaciar de 90 días"
+    "No se permite eliminar objetos de Standard-IA antes de los 30 días",
+    "Se facturan 10 días sin ningún cargo adicional",
+    "Se facturan los 30 días de duración mínima de almacenamiento",
+    "Se facturan los 90 días de duración mínima de Glacier"
    ]
   },
   "SAA-D-017": {
    "stem": "Una aplicación debe mantener cada nuevo mensaje en una cola SQS durante 5 minutos antes de que cualquier consumidor pueda verlo. ¿Qué característica hace esto?",
-   "explanation": "El retraso de entrega (hasta 15 minutos) oculta nuevos mensajes de los consumidores para el tiempo de configuración. El tiempo de visibilidad sólo se aplica después de que un consumidor haya recibido un mensaje.",
+   "explanation": "El retraso de entrega (hasta 15 minutos) oculta los mensajes nuevos a los consumidores durante el tiempo indicado. El tiempo de espera de visibilidad solo se aplica después de que un consumidor haya recibido un mensaje.",
    "options": [
-    "Un tiempo de visibilidad de 5 minutos en la cola",
-    "Una cola de demora con un retraso de entrega de 5 minutos",
+    "Un tiempo de espera de visibilidad de 5 minutos en la cola",
+    "Una cola de retraso con un retraso de entrega de 5 minutos",
     "Un período de retención de mensajes de 5 minutos",
-    "Una cola de letras muertas que reenroja después de 5 minutos"
+    "Una cola de mensajes fallidos con redireccionamiento después de 5 minutos"
    ]
   },
   "SAA-D-018": {
-   "stem": "Un grupo de escalado automático detrás de un ALB utiliza sólo cheques de estado EC2. Las instancias con un servidor web colgado nunca se reemplazan. ¿Qué fija esto?",
-   "explanation": "Con los controles de salud del ELB habilitados, el grupo de escalado automático trata un caso que el balanceador de carga reporta insalubr como insalubr y lo reemplaza. Los controles de estado EC2 solo ven problemas de instancia y de acogida.",
+   "stem": "Un grupo de Auto Scaling detrás de un ALB utiliza solo las comprobaciones de estado de EC2. Las instancias con un servidor web bloqueado nunca se reemplazan. ¿Qué soluciona esto?",
+   "explanation": "Con las comprobaciones de estado de ELB habilitadas, el grupo de Auto Scaling considera que una instancia no está en buen estado si el balanceador de carga la reporta así, y la reemplaza. Las comprobaciones de estado de EC2 solo detectan problemas de instancia y host.",
    "options": [
-    "Activa la protección de la terminación para cada instancia",
-    "Activar cheques de salud ELB para el grupo",
-    "Bajar el tamaño máximo del grupo al tamaño deseado",
-    "Aumente la refrigeración predeterminada hasta 15 minutos"
+    "Activar la protección contra terminación para cada instancia",
+    "Activar las comprobaciones de estado de ELB para el grupo",
+    "Reducir el tamaño máximo del grupo al tamaño deseado",
+    "Aumentar el período de recuperación predeterminado a 15 minutos"
    ]
   },
   "SAA-D-019": {
-   "stem": "Una base de datos NoSQL en EC2 necesita un I/O aleatorio muy alto en almacenamiento SSD NVMe conectado localmente y replica sus propios datos. ¿Qué familia de instancia encaja?",
-   "explanation": "Las instancias familiares tienen un almacenamiento de instancia local NVMe en gran escala para bases de datos I/O-heavy que manejan su propia replicación. Los datos son efímeros, por lo que la base de datos debe replicarse.",
+   "stem": "Una base de datos NoSQL en EC2 necesita un rendimiento de E/S aleatoria muy alto en almacenamiento SSD NVMe conectado localmente y replica sus propios datos. ¿Qué familia de instancias es adecuada?",
+   "explanation": "Las instancias de la familia I tienen almacén de instancias NVMe local rápido y de gran capacidad para bases de datos con uso intensivo de E/S que gestionan su propia replicación. Los datos son efímeros, por eso la base de datos debe replicarlos.",
    "options": [
-    "Función de tabla (padre T)",
-    "Almacenamiento optimizado (I familia)",
-    "Compute optimizado (C familia)",
-    "Computación acelerada (familia G)"
+    "Rendimiento ampliable (familia T)",
+    "Optimizada para almacenamiento (familia I)",
+    "Optimizada para cómputo (familia C)",
+    "Cómputo acelerado (familia G)"
    ]
   },
   "SAA-D-020": {
@@ -1517,18 +1517,18 @@
    ]
   },
   "SAA-D-021": {
-   "stem": "Una empresa quiere que los administradores puedan terminar con las instancias EC2 solo cuando se firmaron con MFA. ¿Cómo se puede hacer esto en el IAM?",
-   "explanation": "The aws:MultiFactorAuthPresent condition key permite a una política permitir o negar una acción dependiendo de si la sesión fue autenticada con MFA. MFA en el usuario raíz no hace nada por otras identidades.",
+   "stem": "Una empresa quiere que los administradores puedan terminar instancias EC2 únicamente si iniciaron sesión con MFA. ¿Cómo puede exigirse esto en IAM?",
+   "explanation": "La clave de condición aws:MultiFactorAuthPresent permite que una política autorice o deniegue una acción según si la sesión se autenticó con MFA. MFA para el usuario raíz no tiene ningún efecto sobre las demás identidades.",
    "options": [
-    "Activar el MFA para el usuario raíz y dejar las políticas de IAM como están",
-    "Añádase una condición aws:MultiFactorAuthPresent a la declaración de política",
-    "Use un SCP que permita el ec2:TerminateInstances para toda la cuenta",
-    "Consultar HTTPS para la página de inicio de sesión AWS Management Console"
+    "Activar MFA para el usuario raíz y dejar las políticas de IAM como están",
+    "Agregar una condición aws:MultiFactorAuthPresent a la instrucción de política",
+    "Usar una SCP que permita ec2:TerminateInstances para toda la cuenta",
+    "Exigir HTTPS para la página de inicio de sesión de la consola de administración de AWS"
    ]
   },
   "SAA-D-022": {
    "stem": "Una empresa almacena miles de archivos en Amazon S3 y debe encontrar qué objetos contienen información personal identificable como nombres y números de tarjetas de crédito. ¿Qué servicio hace esto?",
-   "explanation": "Macie utiliza el aprendizaje automático y el patrón de coincidencia para descubrir datos sensibles en S3 y reportarlo. Inspector busca vulnerabilidades de software, y Config registra configuraciones de recursos.",
+   "explanation": "Macie usa aprendizaje automático y coincidencia de patrones para descubrir datos confidenciales en S3 e informar sobre ellos. Inspector busca vulnerabilidades de software y Config registra configuraciones de recursos.",
    "options": [
     "Amazon Detective",
     "Amazon Macie",
@@ -1538,17 +1538,17 @@
   },
   "SAA-D-023": {
    "stem": "Una empresa quiere que cada nuevo volumen de EBS y instantánea en una Región se encripten automáticamente, incluso si un usuario olvida seleccionar el cifrado. ¿Qué debe habilitar?",
-   "explanation": "El cifrado EBS por defecto es un ajuste de nivel de cuenta, por registro que obliga a cifrar en nuevos volúmenes y copias instantáneas. Una regla de Config sólo detectaría y reaccionaría después.",
+   "explanation": "El cifrado predeterminado de EBS es una configuración a nivel de cuenta, por región, que obliga a cifrar los volúmenes nuevos y las copias de instantáneas. Una regla de Config solo detectaría el problema y reaccionaría después.",
    "options": [
-    "Encriptación predeterminada S3 en el bucket utilizado para instantáneas",
-    "Cifrado EBS por defecto para esa Región",
-    "Una regla AWS Config que elimina volúmenes no cifrados",
-    "Rotación automática en la tecla AWS gestionada para EBS"
+    "Cifrado predeterminado de S3 en el bucket usado para instantáneas",
+    "Cifrado predeterminado de EBS para esa región",
+    "Una regla de AWS Config que elimine volúmenes sin cifrar",
+    "Rotación automática de la clave administrada por AWS para EBS"
    ]
   },
   "SAA-D-024": {
    "stem": "Un tema SNS publica todos los eventos de pedido. Una cola suscrita SQS debe recibir sólo eventos donde la región de pedidos es UE. ¿Cuál es la manera más simple de hacer esto?",
-   "explanation": "Las políticas de filtro de suscripción SNS coinciden con los atributos de mensaje (o el cuerpo del mensaje) por lo que cada suscriptor recibe sólo los mensajes que desea. Filtrar en la entrega y procesamiento de residuos de consumo.",
+   "explanation": "Las políticas de filtro de suscripción de SNS hacen coincidir los atributos del mensaje (o su contenido), por lo que cada suscriptor recibe únicamente los mensajes deseados. Filtrar en el consumidor desperdicia recursos de entrega y procesamiento.",
    "options": [
     "Utilice una cola SQS FIFO con la región como grupo de mensajes",
     "Crear un tema SNS separado para cada región de pedido",
@@ -1558,12 +1558,12 @@
   },
   "SAA-D-025": {
    "stem": "Un grupo pequeño de instancias críticas no debe compartir el hardware subyacente, de modo que el fallo de un solo rack afecte como máximo a una instancia. ¿Qué opción de ubicación corresponde?",
-   "explanation": "Un grupo de colocación de la propagación pone cada instancia en distintos racks con potencia y red separadas (hasta siete instancias de funcionamiento por grupo AZ). Un grupo de clúster hace lo contrario, empaquetando instancias cerca para baja latencia.",
+   "explanation": "Un grupo de ubicación dispersa coloca cada instancia en racks distintos con suministro eléctrico y redes separados (hasta siete instancias en ejecución por AZ y por grupo). Un grupo de clúster hace lo contrario, agrupando instancias próximas para reducir la latencia.",
    "options": [
-    "Un grupo de colocación en clúster",
-    "Un anfitrión dedicado para el grupo",
-    "Un grupo de colocación de esparcimiento",
-    "Reserva de capacidades On-Demand"
+    "Un grupo de ubicación de clúster",
+    "Un Dedicated Host para el clúster",
+    "Un grupo de ubicación dispersa",
+    "Una reserva de capacidad bajo demanda"
    ]
   },
   "SAA-D-026": {

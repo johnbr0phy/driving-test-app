@@ -60,6 +60,13 @@ jobs:
 
       - run: npm ci
 
+      - name: Independent bilingual review before enablement
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "${PR_BASE:-production}"
+          node scripts/translation-review.cjs --base FETCH_HEAD
+
       - name: Typecheck
         run: npm run typecheck
 

@@ -1,29 +1,29 @@
 {
  "questions": {
   "SAP-T1-001": {
-   "stem": "Un equipo de plataforma debe bloquear cualquier pila que crearía un bucket S3 sin encriptación predeterminada SSE-KMS, antes de que comience el suministro. ¿Qué cabe?",
-   "explanation": "CloudFormation Gana la configuración de los recursos de inspección, la pila y el cambio antes de proporcionar y puede fallar la operación; las reglas de la Guardia son una forma de escribirlas. La remediación de Config actúa sólo después de que exista el bucket, y un aspecto CDK cubre sólo la aplicación que lo agrega.",
+   "stem": "Un equipo de plataforma debe bloquear cualquier pila que vaya a crear un bucket de S3 sin cifrado predeterminado SSE-KMS, antes de que comience el aprovisionamiento. ¿Qué opción es adecuada?",
+   "explanation": "Los hooks de CloudFormation inspeccionan la configuración de recursos, pilas y conjuntos de cambios antes del aprovisionamiento y pueden impedir la operación; las reglas de Guard son una forma de crearlos. La corrección de Config solo actúa después de que exista el bucket, y un aspecto de CDK solo abarca la aplicación que lo incorpora.",
    "options": [
-    "CloudFormation Gancho con reglas de la Guardia",
-    "Detección de derivación después de cada despliegue",
-    "Aspectos CDK en la aplicación de un equipo",
-    "AWS Config regla con auto-remediación"
+    "Hook de CloudFormation con reglas de Guard",
+    "Detección de desviaciones tras cada despliegue",
+    "Aspecto de CDK en la aplicación de un equipo",
+    "Regla de AWS Config con corrección automática"
    ]
   },
   "SAP-T1-002": {
    "stem": "Tres equipos comparten una cuenta. Finanzas quiere costo mensual por equipo en Cost Explorer. ¿Qué dos pasos ayudan? (Elija dos.)",
-   "explanation": "Las etiquetas sólo muestran en las herramientas de facturación después de que la cuenta de gestión las active, y una categoría de costes puede agrupar los costos por etiqueta, cuenta o servicio en los valores de equipo. Detección de anomalías y optimizador de computación encontrar puntos y posibilidades de tamaño adecuado pero no dividir los costos por equipo.",
+   "explanation": "Las etiquetas solo aparecen en las herramientas de facturación después de que las activa la cuenta de administración; una categoría de costos puede agrupar costos por etiqueta, cuenta o servicio en valores por equipo. Cost Anomaly Detection y Compute Optimizer detectan picos y oportunidades de ajustar tamaños, pero no dividen los costos por equipo.",
    "options": [
-    "Opt in para Compute Optimizer",
-    "Activar una etiqueta de asignación de costos de equipo",
-    "Construir una categoría de costes con reglas de etiqueta",
-    "Enciende Cost Anomaly Detection",
-    "Comprar un Plan de Ahorros por equipo"
+    "Activar Compute Optimizer",
+    "Activar una etiqueta de asignación de costos por equipo",
+    "Crear una categoría de costos con reglas de etiquetas",
+    "Activar Cost Anomaly Detection",
+    "Comprar un Savings Plan por equipo"
    ]
   },
   "SAP-T1-003": {
-   "stem": "Una empresa debe inventario de sus servidores locales, mapear sus dependencias y planificar las olas migratorias priorizadas en un solo servicio. ¿Qué se ajusta?",
-   "explanation": "AWS Transform descubre inventarios locales, mapea dependencias y construye ondas migratorias priorizadas. El evaluador de migración construye un caso de negocio de costos y no mapea dependencias de aplicaciones o plan ondas, y AWS Transform MGN replica y corta servidores agrupados en ondas en lugar de descubrirlos.",
+   "stem": "Una empresa necesita inventariar sus servidores locales, mapear sus dependencias y planificar oleadas de migración priorizadas en un solo servicio. ¿Qué opción es adecuada?",
+   "explanation": "AWS Transform descubre el inventario local, mapea dependencias y crea oleadas de migración priorizadas. Migration Evaluator prepara un caso de negocio basado en costos, pero no mapea dependencias de aplicaciones ni planifica oleadas; AWS Transform MGN replica y migra los servidores agrupados en oleadas, en lugar de descubrirlos.",
    "options": [
     "AWS Transform",
     "Migration Evaluator",
@@ -32,120 +32,120 @@
    ]
   },
   "SAP-T1-004": {
-   "stem": "Okta firma a los usuarios en IAM Identity Center. ¿Cómo pueden aparecer automáticamente nuevos alquileres y sus grupos?",
-   "explanation": "IAM Identity Center apoya la provisión automática de usuarios y grupos de un IdP externo sobre SCIM v2.0. SAML maneja el registro solamente; sin SCIM, los usuarios y grupos deben ser creados a mano en el Centro de Identidad.",
+   "stem": "Okta gestiona el inicio de sesión de usuarios en IAM Identity Center. ¿Cómo pueden aparecer automáticamente los empleados nuevos y sus grupos?",
+   "explanation": "IAM Identity Center admite el aprovisionamiento automático de usuarios y grupos desde un proveedor de identidad externo mediante SCIM v2.0. SAML solo gestiona el inicio de sesión; sin SCIM, los usuarios y grupos deben crearse manualmente en Identity Center.",
    "options": [
-    "AD Connector señaló Okta",
-    "script de importación de usuario Nightly IAM",
-    "SCIM provisioning from Okta",
-    "SAML afirmaciones en el primer registro"
+    "AD Connector dirigido a Okta",
+    "Script nocturno de importación de usuarios de IAM",
+    "Aprovisionamiento SCIM desde Okta",
+    "Aserciones SAML en el primer inicio de sesión"
    ]
   },
   "SAP-T1-005": {
-   "stem": "Una empresa quiere que AWS Control Tower gobierne 120 cuentas existentes en un OU, sin movimientos de carga. Sus portales de Internet deben dejar de pasar tráfico, y los administradores locales no deben deshacer esto. Nuevas cuentas deben comenzar de los compromisos de Git revisados. ¿Qué tres pasos caben? (Elija tres.)",
-   "explanation": "Registrar un OU inscribe las cuentas ya en él, por lo que no hay que mover la carga de trabajo. Una política declarativa puede activar el acceso público del bloque VPC en modo bidireccional, que bloquea el tráfico a través de las puertas de Internet existentes, y las cuentas no pueden cambiar un entorno gestionado de esa manera, o eximir un VPC cuando la política no permite exclusiones; un SCP en creación de puerta de entrada deja las puertas ya en marcha. Account Factory for Terraform crea cuentas de los archivos de solicitud empujados a Git, que el formulario de consola no hace.",
+   "stem": "Una empresa quiere que AWS Control Tower gobierne 120 cuentas existentes de una OU sin trasladar cargas de trabajo. Sus puertas de enlace de internet deben dejar de transmitir tráfico y los administradores locales no deben poder revertirlo. Las cuentas nuevas deben partir de commits de Git revisados. ¿Qué tres pasos son adecuados? (Elige tres).",
+   "explanation": "Registrar una OU inscribe las cuentas que ya contiene, por lo que no hace falta trasladar cargas de trabajo. Una política declarativa puede habilitar VPC Block Public Access en modo bidireccional, que bloquea el tráfico de las puertas de enlace de internet existentes; las cuentas no pueden modificar una configuración administrada de este modo ni eximir una VPC cuando la política no permite exclusiones. Una SCP que impide crear puertas de enlace deja funcionando las existentes. Account Factory for Terraform crea cuentas desde archivos de solicitud enviados a Git, algo que el formulario de consola no hace.",
    "options": [
-    "Crear nuevas cuentas de la fábrica de cuentas y migrar cada carga de trabajo",
-    "Establecer una zona de aterrizaje y registrar la OU existente",
-    "Dar equipo lidera el formulario de la fábrica de cuentas en la consola",
-    "Adjuntar una política declarativa para el acceso público del bloque VPC",
-    "Adjuntar un SCP que niega crear o adjuntar las puertas de Internet",
-    "Implementar Account Factory for Terraform para las solicitudes de cuentas"
+    "Crear nuevas cuentas de Account Factory y migrar cada carga de trabajo",
+    "Configurar una zona de aterrizaje y registrar la OU existente",
+    "Dar a los responsables de equipo el formulario de Account Factory de la consola",
+    "Adjuntar una política declarativa para VPC Block Public Access",
+    "Adjuntar una SCP que deniegue la creación o asociación de puertas de enlace de internet",
+    "Desplegar Account Factory for Terraform para las solicitudes de cuentas"
    ]
   },
   "SAP-T1-006": {
    "stem": "Los pagos deben ser procesados en orden por cliente, con diferentes clientes procesados en paralelo. ¿Qué diseño se ajusta?",
-   "explanation": "Las colas SQS FIFO mantienen un orden estricto dentro de un grupo de mensajes ID y procesan diferentes grupos en paralelo, por lo que un grupo por cliente da ambos. Un grupo único serializa cada cliente, y una clave de partición Kinesis aleatoria disipa los eventos de un cliente a través de shards.",
+   "explanation": "Las colas FIFO de SQS mantienen un orden estricto dentro de un mismo ID de grupo de mensajes y procesan grupos distintos en paralelo, así que un grupo por cliente consigue ambas cosas. Un grupo único serializa a todos los clientes, y una clave aleatoria de Kinesis dispersa los eventos de un cliente entre fragmentos.",
    "options": [
-    "cola FIFO, un grupo para todos los clientes",
-    "Kinesis stream con una clave de partición aleatoria",
-    "cola de la FIFO, grupo de mensajes por cliente",
-    "Carga estándar con un solo consumidor"
+    "Cola FIFO, un grupo para todos los clientes",
+    "Flujo de Kinesis con clave de partición aleatoria",
+    "Cola FIFO, un grupo de mensajes por cliente",
+    "Cola estándar con un único consumidor"
    ]
   },
   "SAP-T1-007": {
-   "stem": "Un estudio de juego necesita la entrada más extra de Bedrock que puede conseguir para las explosiones de tráfico mundial. Sus instrucciones no tienen datos personales, y no hay límites de reglas donde se procesan. ¿Qué cabe?",
-   "explanation": "Un perfil global de inferencias de la región puede enrutar las solicitudes de apoyo a las regiones comerciales de todo el mundo, por lo que se basa en más capacidad que un perfil limitado a una geografía. Un perfil geográfico se adapta a las empresas cuyos datos deben ser procesados dentro de esa geografía, que no es un límite aquí, y los llamados a una Región no obtienen ninguna capacidad extra de otros.",
+   "stem": "Un estudio de videojuegos necesita la mayor capacidad adicional de procesamiento posible de Bedrock para picos de tráfico mundial. Sus instrucciones no contienen datos personales y ninguna regla limita dónde se procesan. ¿Qué opción es adecuada?",
+   "explanation": "Un perfil de inferencia global entre regiones puede dirigir solicitudes a regiones comerciales compatibles de todo el mundo, por lo que aprovecha más capacidad que un perfil limitado a una geografía. Un perfil geográfico sirve a empresas cuyos datos deben procesarse dentro de esa geografía, lo que aquí no es una restricción; las llamadas a una sola región no obtienen capacidad adicional de otras.",
    "options": [
-    "Llamadas a una región de Estados Unidos",
-    "Perfil de inferencia de la región mundial",
-    "Perfil de inferencia geográfica de los Estados Unidos",
-    "Modelo de estudio en una región de Estados Unidos"
+    "Llamadas bajo demanda a una región de EE. UU.",
+    "Perfil de inferencia global entre regiones",
+    "Perfil de inferencia geográfico de EE. UU.",
+    "Modelo ajustado en una región de EE. UU."
    ]
   },
   "SAP-T1-008": {
-   "stem": "Cientos de VPCs clientes deben llegar a una API interna sin ninguna ruta en la red del proveedor. ¿Qué se ajusta?",
-   "explanation": "Con AWS PrivateLink el proveedor pone un Network Load Balancer detrás de un servicio de endpoint y los consumidores crean puntos finales de interfaz, por lo que sólo llegan a ese servicio y la conexión se inicia desde su lado. Peering y una ruta de entrada de tránsito completa redes juntas, que es la exposición que el proveedor quiere evitar.",
+   "stem": "Cientos de VPC de clientes deben acceder a una API interna sin tener ninguna ruta hacia la red del proveedor. ¿Qué opción es adecuada?",
+   "explanation": "Con AWS PrivateLink, el proveedor coloca un Network Load Balancer detrás de un servicio de punto de conexión y los consumidores crean puntos de conexión de interfaz, de modo que solo acceden a ese servicio y la conexión se inicia desde su lado. El emparejamiento y una Transit Gateway conectan redes completas mediante rutas, exposición que el proveedor quiere evitar.",
    "options": [
-    "Transit gateway compartido por RAM",
-    "VPN de sitio a satélite por cliente",
+    "Transit Gateway compartida mediante RAM",
+    "VPN de sitio a sitio por cliente",
     "Servicio de punto de conexión detrás de un NLB",
-    "VPC pare con cada cliente"
+    "Emparejamiento de VPC con cada cliente"
    ]
   },
   "SAP-T1-009": {
-   "stem": "Una plantilla debe establecer una contraseña maestra RDS que está encriptada donde se guarda, y el valor no debe aparecer en la plantilla o ser almacenado por CloudFormation. ¿Qué debe usar?",
-   "explanation": "Una referencia dinámica resolve:secretsmanager mantiene sólo la referencia en la plantilla, y CloudFormation nunca almacena la contraseña resuelta. Una referencia ssm lee un parámetro String, que Parameter Store mantiene sin encriptar, y un valor predeterminado o una asignación pone la contraseña en la plantilla misma.",
+   "stem": "Una plantilla debe establecer una contraseña maestra de RDS cifrada en el lugar donde se almacena, y el valor no debe aparecer en la plantilla ni almacenarse en CloudFormation. ¿Qué debe usar?",
+   "explanation": "Una referencia dinámica resolve:secretsmanager mantiene solo la referencia en la plantilla y CloudFormation nunca almacena la contraseña resuelta. Una referencia ssm lee un parámetro String que Parameter Store conserva sin cifrar; un valor predeterminado o una asignación introduce la contraseña en la propia plantilla.",
    "options": [
-    "Parámetro NoEcho con predeterminado",
-    "Valor mantenido en Mappings",
-    "Referencia dinámica de ssm de texto",
-    "Referencia dinámica Secrets Manager"
+    "Parámetro NoEcho con valor predeterminado",
+    "Valor guardado en Mappings",
+    "Referencia dinámica ssm en texto claro",
+    "Referencia dinámica de Secrets Manager"
    ]
   },
   "SAP-T1-010": {
-   "stem": "Los servidores de tres AZs llegan a S3, DynamoDB y API de Internet ocupadas a través de una puerta de entrada NAT en una AZ. ¿Qué dos cambios cortan los cargos de datos? (Elija dos.)",
-   "explanation": "Gateway endpoints llevan tráfico S3 y DynamoDB sin cargo, por lo que salta el procesamiento NAT. El tráfico de la API de Internet todavía necesita NAT, y una puerta de entrada por AZ elimina su transferencia cross-AZ de los otros dos AZs. Un egress compartido VPC añade cargos de procesamiento de Transit Gateway encima de los cargos de NAT.",
+   "stem": "Los servidores de tres zonas de disponibilidad acceden a S3, DynamoDB y API de internet con mucho tráfico mediante una única puerta de enlace NAT en una de las zonas. ¿Qué dos cambios reducen los costos de datos? (Elige dos).",
+   "explanation": "Los puntos de conexión de puerta de enlace transportan tráfico de S3 y DynamoDB sin cargo, evitando el procesamiento de NAT. El tráfico de API de internet sigue necesitando NAT, y una puerta de enlace por zona elimina las transferencias entre zonas desde las otras dos. Una VPC de salida compartida añade costos de procesamiento de Transit Gateway a los de NAT.",
    "options": [
-    "Egreso compartido VPC vía Transit Gateway",
-    "Puntos de entrada para S3 y DynamoDB",
-    "Registros de flujo en la puerta de entrada NAT ENI",
-    "Puerta NAT en cada zona de disponibilidad",
-    "Segundo portal NAT en el mismo AZ"
+    "VPC de salida compartida mediante Transit Gateway",
+    "Puntos de conexión de puerta de enlace para S3 y DynamoDB",
+    "Registros de flujo en la ENI de la puerta de enlace NAT",
+    "Puerta de enlace NAT en cada zona de disponibilidad",
+    "Segunda puerta de enlace NAT en la misma zona"
    ]
   },
   "SAP-T1-011": {
-   "stem": "Cientos de servidores VMware deben pasar a EC2 sin cambios, con ventanas de corte de minutos. ¿Qué enfoque encaja?",
-   "explanation": "AWS Transform MGN (antes AWS Application Migration Service) mantiene la replicación continua de nivel de bloques en funcionamiento y convierte servidores para ejecutar en AWS, por lo que la reducción tarda minutos. DataSync mueve archivos, no servidores de arranque, y refactoring significa cambios de código.",
+   "stem": "Cientos de servidores VMware deben migrar a EC2 sin cambios y con ventanas de transición de minutos. ¿Qué estrategia es adecuada?",
+   "explanation": "AWS Transform MGN (antes AWS Application Migration Service) mantiene la replicación continua a nivel de bloques y convierte servidores para que se ejecuten en AWS, por lo que el cambio al nuevo entorno tarda minutos. DataSync mueve archivos, no servidores arrancables, y refactorizar implica cambiar el código.",
    "options": [
-    "Rehost con AWS Transform MGN",
-    "Refactor cada aplicación en Lambda",
-    "Copiar discos por noche con DataSync",
-    "Recuperar servidores desde CloudFormation"
+    "Realojamiento (rehost) con AWS Transform MGN",
+    "Refactorizar cada aplicación para Lambda",
+    "Copiar discos cada noche con DataSync",
+    "Reconstruir servidores desde CloudFormation"
    ]
   },
   "SAP-T1-012": {
-   "stem": "Los clientes de negocios de una empresa SaaS comparten registros individuales entre su personal. Cada cliente escribe sus propias reglas de acceso y esquema, vive sin una versión de la aplicación. Las reglas de un cliente que sale deben ser eliminadas en una acción. ¿Qué diseño se ajusta?",
-   "explanation": "Permissions verificadas mantiene políticas de gran envergadura fuera del código de aplicación, y una tienda por cliente aísla sus políticas y esquemas y se elimina simplemente cuando el cliente sale. Una tienda compartida debe hacer un esquema para todos, y las políticas de un cliente que sale tienen que ser encontradas y eliminadas. Grupos de cognito describen tipos de usuarios en lugar de acceder a registros individuales, y las reglas empaquetadas en una función necesitan una liberación para cambiar.",
+   "stem": "Los clientes empresariales de una firma SaaS comparten registros individuales entre su personal. Cada cliente define sus propias reglas de acceso y esquema, aplicables sin publicar una versión nueva de la aplicación. Las reglas de un cliente que se marcha deben eliminarse en una acción. ¿Qué diseño es adecuado?",
+   "explanation": "Verified Permissions mantiene políticas de acceso detalladas fuera del código de aplicación y un almacén por cliente aísla sus políticas y esquema, y se elimina directamente cuando el cliente se marcha. Un almacén compartido debe tener un único esquema que sirva a todos y hay que localizar y eliminar las políticas del cliente que se marcha. Los grupos de Cognito describen tipos de usuarios en lugar del acceso a registros individuales, y las reglas empaquetadas en una función requieren un despliegue para modificarlas.",
    "options": [
-    "Tienda de políticas de Permisos Verificados separados por cliente",
-    "Una tienda de políticas de Permisos Verificados, con identificación de clientes verificados en políticas",
-    "Grupos de grupo de usuarios Cognito, con reclamaciones de clientes verificadas en la API",
-    "Autorizador de Lambda para la API, con reglas de cliente comprobadas en su código"
+    "Un almacén de políticas independiente de Verified Permissions por cliente",
+    "Un almacén de políticas de Verified Permissions con comprobación de ID de cliente en las políticas",
+    "Grupos de un grupo de usuarios de Cognito con declaraciones de cliente comprobadas en la API",
+    "Autorizador Lambda de la API que comprueba las reglas del cliente en su código"
    ]
   },
   "SAP-T1-013": {
-   "stem": "Seguridad quiere un sendero CloudTrail que cubre cada cuenta actual y futura que los administradores miembros no pueden parar. ¿Qué cabe?",
-   "explanation": "Una organización registra la cuenta de gestión y cada cuenta miembro, se añade a nuevas cuentas automáticamente, y las cuentas de miembros no pueden eliminarla, apagar o cambiarla. Un sendero desplegado en cada cuenta por StackSets es un sendero normal que los administradores locales con permisos de CloudTrail pueden detener.",
+   "stem": "Seguridad quiere un único registro de seguimiento de CloudTrail que abarque todas las cuentas actuales y futuras y que los administradores de cuentas miembro no puedan detener. ¿Qué opción es adecuada?",
+   "explanation": "Un registro de seguimiento de organización registra la actividad de la cuenta de administración y de cada cuenta miembro, se aplica automáticamente a cuentas nuevas y las cuentas miembro no pueden eliminarlo, desactivar el registro ni modificarlo. Un registro de seguimiento desplegado mediante StackSets en cada cuenta es un registro normal que los administradores locales con permisos de CloudTrail pueden detener.",
    "options": [
-    "Organization Config aggregator",
-    "Trail en cada cuenta a través de StackSets",
-    "Sendero de la Multi-Región para la organización",
-    "Security Lake con Región de enrollamiento"
+    "Agregador de Config de la organización",
+    "Registro de seguimiento en cada cuenta mediante StackSets",
+    "Registro de seguimiento multirregional para la organización",
+    "Security Lake con región de consolidación"
    ]
   },
   "SAP-T1-014": {
-   "stem": "Cada nueva cuenta se trasladó a una OU debe obtener automáticamente una pila de referencia en dos Regiones. ¿Qué cabe?",
-   "explanation": "StackSets con permisos gestionados por servicios funcionan con AWS Organizations y pueden desplegarse automáticamente en cuentas agregadas para apuntar a OUs. Los permisos autogestionados necesitan roles establecidos a mano y no se despliegan por su cuenta.",
+   "stem": "Cada cuenta nueva que se traslada a una OU debe recibir automáticamente una pila de referencia en dos regiones. ¿Qué opción es adecuada?",
+   "explanation": "StackSets con permisos administrados por el servicio funciona con AWS Organizations y puede desplegar automáticamente en cuentas añadidas a las OU de destino. Los permisos autoadministrados requieren configurar roles manualmente y no se despliegan por sí solos.",
    "options": [
-    "StackSet gestionado por el servicio, autodesplegable",
-    "CDK pipeline run per new account",
-    "StackSet autogestionado para cada cuenta",
-    "Apilados anidados en cada cuenta"
+    "StackSet administrado por el servicio con despliegue automático",
+    "Ejecución de canalización de CDK por cuenta nueva",
+    "StackSet autoadministrado por cuenta",
+    "Pilas anidadas en cada cuenta"
    ]
   },
   "SAP-T1-015": {
-   "stem": "Un flujo de trabajo de pedidos espera hasta cinco días para un callback de almacén y nunca debe doble carga. ¿Qué cabe?",
+   "stem": "Un flujo de trabajo de pedidos espera hasta cinco días una respuesta del almacén y nunca debe cobrar dos veces. ¿Qué opción es adecuada?",
    "explanation": "Los flujos Standard de Step Functions pueden durar hasta un año, se ejecutan exactamente una vez y admiten el patrón de devolución de llamada (.waitForTaskToken). Los flujos Express terminan en cinco minutos como máximo y no admiten devoluciones de llamada. Las ejecuciones Express asíncronas ocurren al menos una vez.",
    "options": [
     "Flujo de trabajo Express iniciado por EventBridge",

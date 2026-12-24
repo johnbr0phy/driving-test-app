@@ -1618,7 +1618,7 @@
     "Firma digital",
     "Cifrado AES con el secreto compartido"
    ],
-   "explanation": "Un MAC con clave proporciona autenticación de mensajes mediante una clave compartida sin cifrar. Un hash simple no tiene clave y una firma permite la verificación pública."
+   "explanation": "Un MAC con clave proporciona autenticación de mensajes mediante una clave compartida, sin cifrar el mensaje. Un hash simple no tiene clave y una firma permite la verificación pública."
   },
   "SSCP-CRYPTO-007": {
    "stem": "Un almacén de contraseñas no debe conservar contraseñas recuperables y debe producir verificadores distintos para contraseñas idénticas. ¿Qué mecanismo corresponde?",
@@ -1781,7 +1781,7 @@
    "explanation": "Sigue los requisitos de nonce de la construcción criptográfica. Reutilizarlo con la misma clave puede socavar la seguridad de GCM, mientras que el nonce en sí no necesita ser secreto."
   },
   "SSCP-CRYPTO-023": {
-   "stem": "Una organización inventaría sus algoritmos para poder sustituir criptografía débil sin rediseñar las aplicaciones. ¿Qué capacidad es esta?",
+   "stem": "Una organización hace un inventario de sus algoritmos para poder sustituir criptografía débil sin rediseñar las aplicaciones. ¿Qué capacidad es esta?",
    "options": [
     "Secreto hacia adelante perfecto (PFS)",
     "Defensa en profundidad",
@@ -2021,14 +2021,14 @@
    "explanation": "Un adversario en la ruta puede interceptar el tráfico; los canales protegidos y autenticados ayudan a abordar esta amenaza."
   },
   "SSCP-NETWORK-023": {
-   "stem": "Un solucionador DNS almacena una correspondencia falsificada entre un nombre y una dirección y envía a los usuarios al host equivocado. ¿Qué amenaza es esta?",
+   "stem": "Un resolvedor DNS almacena una correspondencia falsificada entre un nombre y una dirección y envía a los usuarios al host equivocado. ¿Qué amenaza es esta?",
    "options": [
     "Typosquatting de dominios",
     "Amplificación DNS",
     "Envenenamiento de la caché DNS",
     "Suplantación ARP"
    ],
-   "explanation": "El envenenamiento de la caché DNS introduce datos de resolución falsos en la caché del solucionador. El typosquatting depende, en cambio, de que los usuarios escriban mal un nombre."
+   "explanation": "El envenenamiento de la caché DNS introduce datos de resolución falsos en la caché del resolvedor. El typosquatting depende, en cambio, de que los usuarios escriban mal un nombre."
   },
   "SSCP-NETWORK-024": {
    "stem": "Un visitante conecta su portátil personal a una toma de pared y obtiene una dirección interna destinada a dispositivos administrados. ¿Qué amenaza es esta?",
@@ -2061,7 +2061,7 @@
    "explanation": "Un canal protegido y autenticado proporciona validación de la contraparte e integridad cuando está configurado correctamente. Un atacante puede volver a calcular un hash sin clave."
   },
   "SSCP-NETWORK-027": {
-   "stem": "Un solucionador con validación debe detectar datos DNS firmados falsificados mediante una cadena de confianza. ¿Qué mecanismo lo permite?",
+   "stem": "Un resolvedor DNS con validación debe detectar datos DNS firmados falsificados mediante una cadena de confianza. ¿Qué mecanismo lo permite?",
    "options": [
     "DNS de horizonte dividido (split-horizon)",
     "Limitación de la tasa de respuestas DNS",
@@ -2221,7 +2221,7 @@
    "explanation": "EDR registra la actividad de los procesos y dispositivos finales para la detección y la investigación."
   },
   "SSCP-SYSTEMS-003": {
-   "stem": "Una organización quiere limitar la divulgación de un portátil robado y apagado. ¿Qué protección de endpoint aborda esto?",
+   "stem": "Una organización quiere limitar la divulgación de los datos de un portátil robado y apagado. ¿Qué protección de endpoint aborda esto?",
    "options": [
     "Firewall basado en host",
     "Contraseña de firmware",

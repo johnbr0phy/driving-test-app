@@ -195,7 +195,7 @@
    "explanation": "El sistema Exploit Prediction Scoring System de FIRST estima la probabilidad, de 0 a 1, de que se explote una CVE en el mundo real en los próximos 30 días. La gravedad, es decir, el daño si se explota, es lo que mide CVSS."
   },
   "CYSA-T1-021": {
-   "stem": "Un analista encuentra un nuevo valor bajo $\\texttt{HKLM\\textbackslash{}Software\\textbackslash{}Microsoft\\textbackslash{}Windows\\textbackslash{}CurrentVersion\\textbackslash{}Run}$ que apunta a un ejecutable en una carpeta temporal. ¿Qué valor hace?",
+   "stem": "Un analista encuentra un nuevo valor bajo $\\texttt{HKLM\\textbackslash{}Software\\textbackslash{}Microsoft\\textbackslash{}Windows\\textbackslash{}CurrentVersion\\textbackslash{}Run}$ que apunta a un ejecutable en una carpeta temporal. ¿Qué hace este valor?",
    "options": [
     "Carga el programa como controlador de arranque",
     "Inicia el programa cada vez que un usuario inicia sesión",
@@ -205,7 +205,7 @@
    "explanation": "Los valores de la clave Run del equipo inician programas cada vez que cualquier usuario inicia sesión, razón por la que el malware los usa para persistir. Una clave RunOnce ejecuta un programa una sola vez; los controladores se registran en la clave Services, no Run."
   },
   "CYSA-T1-022": {
-   "stem": "La CPU de un servidor lleva dos días cerca del 100%, y el proceso superior es $\\texttt{svchost.exe}$ desde $\\texttt{C:\\textbackslash{}Users\\textbackslash{}Public\\textbackslash{}}$. ¿Qué indica esto lo más probable?",
+   "stem": "La CPU de un servidor lleva dos días cerca del 100%, y el proceso que más CPU consume es $\\texttt{svchost.exe}$ desde $\\texttt{C:\\textbackslash{}Users\\textbackslash{}Public\\textbackslash{}}$. ¿Qué indica esto con mayor probabilidad?",
    "options": [
     "Malware que se hace pasar por un proceso del sistema",
     "Una tarea bloqueada del servicio Windows Update",
@@ -1016,7 +1016,7 @@
    "explanation": "La revocación se publica mediante respondedores OCSP y listas de revocación de certificados, así que los clientes que los comprueban rechazan un certificado revocado antes de que expire. Aquí aún parecen válidos la caducidad, la longitud de clave y el nombre."
   },
   "CYSA-T2-016": {
-   "stem": "EDR banderas $\\texttt{explorer.exe}$ haciendo conexiones salientes, y el análisis de memoria encuentra código ejecutable en él que no coincide con ningún archivo en el disco. ¿Qué tipo de amenaza sugiere esto?",
+   "stem": "El EDR detecta que $\\texttt{explorer.exe}$ establece conexiones salientes, y el análisis de memoria encuentra código ejecutable en él que no coincide con ningún archivo en el disco. ¿Qué tipo de amenaza sugiere esto?",
    "options": [
     "Un complemento de navegador realizando comprobaciones rutinarias de actualizaciones",
     "Malware sin archivos mediante inyección de procesos",
@@ -1110,7 +1110,7 @@
    "explanation": "Con SASE, la inspección se realiza en puntos de presencia de la nube del proveedor, por lo que los registros web se conservan y consultan allí o se exportan al SIEM. El tráfico de la sucursal nunca pasa por un proxy de la sede."
   },
   "CYSA-T2-026": {
-   "stem": "Un cortafuegas de centro de datos deja caer las sondas de descubrimiento TCP de ICMP y Nmap, por lo que $\\texttt{nmap 10.30.5.0/24}$ informa que no hay anfitriones a pesar de que los servidores están funcionando. ¿Qué opción debería añadir el analista?",
+   "stem": "Un firewall de un centro de datos descarta ICMP y las sondas TCP de descubrimiento de Nmap, por lo que $\\texttt{nmap 10.30.5.0/24}$ informa que no hay anfitriones a pesar de que los servidores están funcionando. ¿Qué opción debería añadir el analista?",
    "options": [
     "$\\texttt{-sn}$ para omitir el análisis de puertos",
     "$\\texttt{-F}$ para analizar menos puertos",
@@ -1130,7 +1130,7 @@
    "explanation": "Ante una vulnerabilidad de día cero explotada y sin parche, la mitigación del proveedor más una supervisión estrecha reduce ahora el riesgo. Esperar al parche deja expuesto el sistema explotado y volver a analizar solo confirma lo que ya se sabe."
   },
   "CYSA-T2-028": {
-   "stem": "Una aplicación web pública devuelve errores HTTP 503. ¿Sus registros muestran decenas de miles de solicitudes a $\\texttt{/search?q=}$ con términos aleatorios de cientos de IPs, mientras que el ancho de banda de la red se mantiene normal. ¿Cuál es la causa más probable?",
+   "stem": "Una aplicación web pública devuelve errores HTTP 503. Sus registros muestran decenas de miles de solicitudes a $\\texttt{/search?q=}$ con términos aleatorios de cientos de IPs, mientras que el ancho de banda de la red se mantiene normal. ¿Cuál es la causa más probable?",
    "options": [
     "Registro DNS mal dirigido para el sitio",
     "Ataque DoS de capa de aplicación",

@@ -153,12 +153,12 @@
   "GCDL-T1-016": {
    "stem": "¿Qué ocurre en la fase de descubrimiento y evaluación de una migración en la nube?",
    "options": [
-    "Reescribir cada aplicación en microservicios antes de planificar",
-    "Desactivando el antiguo centro de datos el mismo día que comienza el proyecto",
-    "Inventar cargas de trabajo y sus dependencias para decidir qué moverse y cómo",
-    "Inscribir a cada empleado para cuentas de Google Workspace en un lote"
+    "Reescribir todas las aplicaciones como microservicios antes de planificar",
+    "Apagar el antiguo centro de datos el mismo día que comienza el proyecto",
+    "Inventariar cargas de trabajo y sus dependencias para decidir qué migrar y cómo",
+    "Registrar a todos los empleados en cuentas de Google Workspace en un solo lote"
    ],
-   "explanation": "Descubre y evalúa los catálogos servidores, aplicaciones y dependencias y evalúa cada carga de trabajo, por lo que el equipo puede elegir un enfoque (retire, retenga, rehost, replatforme, refactor, reimagine) y planificar el orden de movimientos."
+   "explanation": "El descubrimiento y la evaluación catalogan los servidores, aplicaciones y dependencias y evalúan cada carga de trabajo, de modo que el equipo pueda elegir un enfoque (retirar, conservar, realojar, cambiar de plataforma, refactorizar o rediseñar) y planificar el orden de migración."
   },
   "GCDL-T1-017": {
    "stem": "¿En qué orden funciona la jerarquía de recursos de Google Cloud, desde arriba hasta abajo?",
@@ -168,37 +168,37 @@
     "Organización, carpetas, proyectos, recursos",
     "Proyectos, organización, recursos, carpetas"
    ],
-   "explanation": "El nodo de organización se encuentra en la parte superior, los proyectos de grupo de carpetas (por ejemplo, por departamento), los proyectos poseen recursos, y recursos como VMs y cubos se sientan en la parte inferior."
+   "explanation": "El nodo de organización está en la parte superior, las carpetas agrupan proyectos (por ejemplo, por departamento), los proyectos contienen recursos y los recursos, como las máquinas virtuales y los buckets, están en la parte inferior."
   },
   "GCDL-T1-018": {
-   "stem": "Los líderes de un banco preguntan qué sucede si mantienen todo en locales mientras los competidores se mueven a la nube. ¿Qué riesgo es más probable?",
+   "stem": "Los directivos de un banco preguntan qué ocurre si mantienen todo en sus instalaciones mientras sus competidores migran a la nube. ¿Qué riesgo es el más probable?",
    "options": [
-    "Estar legalmente prohibido de almacenar registros financieros en su propio centro de datos",
-    "Perder todos los datos del cliente porque los servidores locales no pueden ser respaldados",
-    "Las versiones de producto más lentas que permiten que más rivales ágiles ganen clientes",
-    "Ser forzado a reescribir cada aplicación en un lenguaje de programación diferente"
+    "Que se les prohíba legalmente almacenar registros financieros en su propio centro de datos",
+    "Perder todos los datos de clientes porque no se pueden realizar copias de seguridad de los servidores locales",
+    "Lanzar productos más lentamente, permitiendo que rivales más ágiles capten clientes",
+    "Verse obligados a reescribir todas las aplicaciones en otro lenguaje de programación"
    ],
-   "explanation": "El principal riesgo de no adoptar la nube está cayendo detrás: una innovación más lenta y el tiempo de mercado, mayores costos fijos y un acceso más débil a los datos y la IA. Los sistemas locales pueden ser respaldados, y permanecer en los locales no fuerza reescrituras ni quebrantar la ley."
+   "explanation": "El riesgo principal de no adoptar la nube es quedarse atrás: menor velocidad de innovación y de lanzamiento al mercado, mayores costos fijos y menor acceso a datos e IA. Es posible hacer copias de seguridad de los sistemas locales, y mantenerlos no obliga a reescribir aplicaciones ni infringe la ley."
   },
   "GCDL-T1-019": {
-   "stem": "Una empresa quiere analizar los petabytes de datos de ventas con SQL sin gestionar ningún servidor o clúster. ¿Qué producto se ajusta?",
+   "stem": "Una empresa quiere analizar petabytes de datos de ventas con SQL sin administrar servidores ni clústeres. ¿Qué producto encaja?",
    "options": [
     "Cloud SQL",
-    "Almacenamiento de bomberos",
+    "Firestore",
     "BigQuery",
-    "Igual grande"
+    "Bigtable"
    ],
-   "explanation": "BigQuery es el almacén de datos sin servidor de Google Cloud para análisis SQL. Cloud SQL es para cargas de trabajo relacionales transaccionales, Firestore para documentos de aplicaciones y Bigtable para búsquedas de teclas NoSQL de alta velocidad."
+   "explanation": "BigQuery es el almacén de datos sin servidores y altamente escalable de Google Cloud para análisis con SQL. Cloud SQL sirve para cargas de trabajo relacionales transaccionales, Firestore para documentos de aplicaciones y Bigtable para consultas NoSQL por clave con un rendimiento muy alto."
   },
   "GCDL-T1-020": {
-   "stem": "Un modelo que predice los tiempos de entrega se realiza mal porque un tercio de los registros no tienen fecha de entrega. ¿Cuál es la dimensión de calidad de los datos?",
+   "stem": "Un modelo que predice los tiempos de entrega tiene un rendimiento deficiente porque un tercio de los registros no contiene la fecha de entrega. ¿Qué dimensión de calidad de datos presenta problemas?",
    "options": [
-    "Carácter único",
-    "Oportunidad",
-    "Completación",
+    "Unicidad",
+    "Actualidad",
+    "Completitud",
     "Consistencia"
    ],
-   "explanation": "Medidas de integridad si los valores requeridos están presentes. La unicidad es sobre duplicados, puntualidad sobre cómo es actual los datos y coherencia sobre si los valores coinciden entre los sistemas."
+   "explanation": "La completitud mide si los valores requeridos están presentes. La unicidad se refiere a los duplicados, la actualidad a qué tan recientes son los datos y la consistencia a si los valores coinciden entre sistemas."
   },
   "GCDL-T1-021": {
    "stem": "Los datos se mueven desde el navegador de un usuario a una aplicación web. ¿Qué estado de cifrado lo protege?",
@@ -208,77 +208,77 @@
     "Cifrado en uso",
     "Cifrado en reposo"
    ],
-   "explanation": "La cifrado en tránsito, por ejemplo TLS, protege los datos a medida que viaja a través de redes. La cifrado en reposo protege los datos almacenados y la cifrado en uso (Computación Confidental) protege los datos mientras se está procesando."
+   "explanation": "El cifrado en tránsito, por ejemplo TLS, protege los datos mientras viajan por las redes. El cifrado en reposo protege los datos almacenados y el cifrado en uso (Computación confidencial) protege los datos mientras se procesan."
   },
   "GCDL-T1-022": {
    "stem": "¿Qué es un contenedor?",
    "options": [
-    "Una máquina virtual completa que incluye su propio sistema operativo invitado y el núcleo",
-    "Un gabinete de servidor físico que mantiene el hardware en un centro de datos de Google Cloud",
-    "Clase de almacenamiento en Cloud Storage para objetos que solo se acceden una vez al año",
-    "Un paquete ligero de una aplicación y sus dependencias que corren el mismo lugar"
+    "Una máquina virtual completa que incluye su propio sistema operativo invitado y kernel",
+    "Un gabinete físico de servidores que contiene hardware en un centro de datos de Google Cloud",
+    "Una clase de Cloud Storage para objetos a los que se accede aproximadamente una vez al año",
+    "Un paquete ligero de una aplicación y sus dependencias que se ejecuta igual en cualquier lugar"
    ],
-   "explanation": "Los contenedores tienen código de paquete con sus bibliotecas y configuraciones y comparten el núcleo del sistema operativo host, por lo que comienzan rápido y se comportan de la misma manera en entornos."
+   "explanation": "Los contenedores agrupan el código con sus bibliotecas y configuraciones y comparten el kernel del sistema operativo anfitrión. Por eso se inician rápidamente y se comportan igual en distintos entornos. Las máquinas virtuales incluyen un sistema operativo invitado completo."
   },
   "GCDL-T1-023": {
-   "stem": "Una organización se preocupa por el bloqueo del vendedor. ¿Por qué ayuda Google Cloud para obtener código abierto y estándares abiertos, como Kubernetes, ayuda?",
+   "stem": "Una organización se preocupa por la dependencia de un proveedor. ¿Por qué ayuda el soporte de Google Cloud para el código abierto y los estándares abiertos, como Kubernetes?",
    "options": [
-    "Los volúmenes de trabajo construidos sobre ellos pueden moverse entre ambientes con menos rework",
-    "Software de código abierto nunca necesita actualizaciones de seguridad o ningún mantenimiento",
-    "Los estándares abiertos hacen que cada producto de Google Cloud sea gratuito para usar",
-    "Los volúmenes de trabajo construidos sobre ellos pueden funcionar sólo en los centros de datos de Google"
+    "Las cargas de trabajo basadas en ellos pueden migrar entre entornos con menos modificaciones",
+    "El software de código abierto nunca necesita actualizaciones de seguridad ni mantenimiento",
+    "Los estándares abiertos hacen que todos los productos de Google Cloud sean gratuitos",
+    "Las cargas de trabajo basadas en ellos solo pueden ejecutarse en centros de datos de Google"
    ],
-   "explanation": "Las normas abiertas y abiertas dan portabilidad: una aplicación envasada para Kubernetes, por ejemplo, puede funcionar en locales, en Google Cloud o en otra nube. Fuente abierta todavía necesita parche y no es un modelo de precios."
+   "explanation": "El código abierto y los estándares abiertos facilitan la portabilidad: por ejemplo, una aplicación empaquetada para Kubernetes puede ejecutarse en las instalaciones, en Google Cloud o en otra nube. El código abierto sigue necesitando parches y no constituye un modelo de precios."
   },
   "GCDL-T1-024": {
-   "stem": "Una empresa global de pagos necesita una base de datos relacional que es fuertemente consistente en todos los continentes y escala horizontalmente para lecturas y escrituras. ¿Qué producto encaja?",
+   "stem": "Una empresa global de pagos necesita una base de datos relacional con consistencia fuerte entre continentes y escalado horizontal para lecturas y escrituras. ¿Qué producto encaja?",
    "options": [
-    "Almacenamiento de bomberos",
+    "Firestore",
     "Cloud SQL",
-    "Almacenamiento en la nube",
-    "Espantáneo"
+    "Cloud Storage",
+    "Spanner"
    ],
-   "explanation": "Spanner es una base de datos relacional totalmente gestionada con fuerte consistencia y escala horizontal en todas las regiones, adaptada a los sistemas de transacción globales. Cloud SQL es gestionado MySQL, PostgreSQL o SQL Server para cargas de trabajo regionales."
+   "explanation": "Spanner es una base de datos relacional totalmente administrada con consistencia fuerte y escalado horizontal entre regiones, adecuada para sistemas transaccionales globales. Cloud SQL ofrece MySQL, PostgreSQL o SQL Server administrados para cargas de trabajo regionales."
   },
   "GCDL-T1-025": {
-   "stem": "Un prestamista utiliza un modelo de AI para aprobar préstamos. ¿Por qué importa AI explicable aquí?",
+   "stem": "Un prestamista usa un modelo de IA para aprobar préstamos. ¿Por qué importa la IA explicable aquí?",
    "options": [
-    "Explicabilidad elimina la necesidad de probar el modelo con cualquier dato real",
-    "Explicable AI permite al banco saltar recopilando datos de entrenamiento",
-    "Los modelos explicables siempre funcionan más rápido y usan menos computación que otros",
-    "Los clientes y reguladores pueden necesitar saber por qué se declinó una solicitud"
+    "La explicabilidad elimina la necesidad de probar el modelo con datos reales",
+    "La IA explicable permite al banco omitir la recopilación de datos de entrenamiento",
+    "Los modelos explicables siempre funcionan más rápido y utilizan menos recursos de cómputo que otros",
+    "Los clientes y reguladores pueden necesitar saber por qué se rechazó una solicitud"
    ],
-   "explanation": "Explicable AI ayuda a las personas a entender qué factores impulsaron una predicción. En decisiones de alto impacto como el préstamo, que apoya las revisiones de equidad, el cumplimiento regulatorio y la confianza del cliente, que son parte de la AI responsable."
+   "explanation": "La IA explicable ayuda a entender qué factores impulsaron una predicción. En decisiones de alto impacto, como la concesión de préstamos, permite comprobar la equidad, favorece el cumplimiento normativo y la confianza del cliente, elementos de la IA responsable."
   },
   "GCDL-T1-026": {
-   "stem": "Un usuario se registra con una contraseña y un código de una aplicación de teléfono, entonces puede ver pero no eliminar archivos. ¿Qué paso decide qué puede hacer el usuario?",
+   "stem": "Un usuario inicia sesión con una contraseña y un código de una aplicación del teléfono, y luego puede ver archivos, pero no eliminarlos. ¿Qué paso decide qué puede hacer el usuario?",
    "options": [
     "Autorización",
     "Cifrado",
     "Autenticación",
     "Auditoría"
    ],
-   "explanation": "La autenticación demuestra quién es alguien, aquí con autenticación multifactorial. La autorización decide qué puede hacer esa identidad, por ejemplo a través de roles de IAM."
+   "explanation": "La autenticación demuestra quién es una persona, aquí mediante autenticación multifactor. La autorización decide qué puede hacer esa identidad, por ejemplo, mediante roles de IAM. La auditoría registra lo que se hizo."
   },
   "GCDL-T1-027": {
-   "stem": "Un equipo quiere ser enviado por correo electrónico cuando el gasto de un proyecto alcanza el 50, 90 y 100 por ciento de su plan mensual. ¿Qué debe configurar?",
+   "stem": "Un equipo quiere recibir un correo electrónico cuando el gasto de un proyecto alcance el 50, el 90 y el 100 por ciento de su presupuesto mensual. ¿Qué debe configurar?",
    "options": [
-    "Un contingente de recursos sobre el número de UPU por región",
-    "Una regla de ciclo de vida de almacenamiento en la nube en los cubos del proyecto",
-    "Un papel de IAM que bloquea todo el gasto en el proyecto",
-    "Un presupuesto de facturación de nubes con reglas de alerta umbral"
+    "Una cuota de recursos sobre el número de CPU por región",
+    "Una regla del ciclo de vida de Cloud Storage en los buckets del proyecto",
+    "Un rol de IAM que bloquee todo gasto en el proyecto",
+    "Un presupuesto de Cloud Billing con reglas de alerta por umbral"
    ],
-   "explanation": "Los presupuestos de Cloud Billing envían alertas cuando los costos reales o previstos cruzan los umbrales. Las alertas no dejan de gastar por sí mismas; las cuotas y las respuestas automatizadas pueden imponer límites."
+   "explanation": "Los presupuestos de Cloud Billing envían alertas cuando los costos reales o previstos superan umbrales definidos. Las alertas no detienen los gastos por sí solas; las cuotas y las respuestas automatizadas pueden imponer límites."
   },
   "GCDL-T1-028": {
    "stem": "Una empresa necesita control completo sobre el sistema operativo para ejecutar una aplicación heredada que requiere ajustes específicos de OS. ¿Qué producto se ajusta?",
    "options": [
-    "Mirador",
-    "Motor de carga",
-    "Funciones de funcionamiento de cloud",
-    "Almacenamiento de bomberos"
+    "Looker",
+    "Compute Engine",
+    "Cloud Run functions",
+    "Firestore"
    ],
-   "explanation": "Compute Engine proporciona máquinas virtuales en la infraestructura de Google, con control completo del sistema operativo, tipo de máquina y software. Es IaaS y un lugar de aterrizaje común para aplicaciones rehosted."
+   "explanation": "Compute Engine proporciona máquinas virtuales en la infraestructura de Google, con control completo del sistema operativo, tipo de máquina y software. Es IaaS y un destino habitual para aplicaciones realojadas."
   },
   "GCDL-T1-029": {
    "stem": "Un hospital mantiene registros de pacientes en su propio centro de datos pero ejecuta su nueva aplicación de citas en Google Cloud, y los dos están conectados. ¿Qué arquitectura es esta?",
@@ -288,57 +288,57 @@
     "Nube privada",
     "Multicloud"
    ],
-   "explanation": "La nube híbrida combina infraestructura en locales (o nube privada) con la nube pública, trabajando juntos. Multicloud significa utilizar más de un proveedor de nube pública."
+   "explanation": "La nube híbrida combina infraestructura local (o nube privada) con nube pública para que funcionen en conjunto. Multinube significa utilizar más de un proveedor de nube pública."
   },
   "GCDL-T1-030": {
-   "stem": "Una empresa debe seguir escaneando contratos durante diez años por razones legales y espera leerlos menos de una vez al año. ¿Qué clase de almacenamiento de Cloud cuesta menos para almacenamiento?",
+   "stem": "Una empresa debe conservar contratos escaneados durante diez años por motivos legales y espera leerlos menos de una vez al año. ¿Qué clase de Cloud Storage tiene el menor costo de almacenamiento?",
    "options": [
-    "Archivo",
+    "Archive",
     "Coldline",
-    "Estándar",
-    "Directline"
+    "Standard",
+    "Nearline"
    ],
-   "explanation": "Archive tiene el precio de almacenamiento más bajo y se adapta a los datos a menos de una vez al año, con una duración mínima de almacenamiento más larga y un coste de recuperación más alto."
+   "explanation": "Archive tiene el menor precio de almacenamiento y es adecuada para datos consultados menos de una vez al año, con una duración mínima de almacenamiento más larga y mayor costo de recuperación. Nearline es apropiada para accesos aproximadamente mensuales y Coldline para accesos aproximadamente trimestrales."
   },
   "GCDL-T1-031": {
    "stem": "Una empresa necesita añadir etiquetado de imagen a su aplicación la semana próxima y no tiene equipo ML. El etiquetado no necesita ser único para la empresa. ¿Qué enfoque cabe?",
    "options": [
-    "Entrena un modelo personalizado desde cero en TPU",
-    "Contratar un equipo de investigación para diseñar un nuevo modelo",
+    "Entrenar un modelo personalizado desde cero en TPU",
+    "Contratar a un equipo de investigación para diseñar un modelo completamente nuevo",
     "Construir un sistema basado en reglas para cada imagen",
-    "Utilice una API pre-entrenada como la API de Visión"
+    "Usar una API preentrenada como Vision API"
    ],
    "explanation": "Las API pre-entrenadas ofrecen la implementación más rápida y menos esfuerzo, sin necesidad de conocimientos ML. Los modelos personalizados toman más tiempo y habilidad y valen la pena cuando el caso de uso es una fuente de diferenciación."
   },
   "GCDL-T1-032": {
-   "stem": "Un equipo de seguridad quiere un lugar para encontrar malfiguraciones, vulnerabilidades y amenazas a través de sus recursos de Google Cloud, clasificados por riesgo. ¿Qué producto encaja?",
+   "stem": "Un equipo de seguridad quiere un lugar donde encontrar configuraciones incorrectas, vulnerabilidades y amenazas en todos sus recursos de Google Cloud, clasificadas por riesgo. ¿Qué producto encaja?",
    "options": [
-    "Centro de Mando de Seguridad",
-    "Administrador de certificados",
-    "Interconexión en la nube",
-    "Los informes de facturación de nubes"
+    "Security Command Center",
+    "Certificate Manager",
+    "Cloud Interconnect",
+    "Vista de informes de Cloud Billing"
    ],
-   "explanation": "El Centro de Mando de Seguridad es la plataforma de seguridad y gestión de riesgos de Google Cloud. Descubre activos y encuentra malfiguraciones, vulnerabilidades y amenazas, y ayuda a priorizarlas y corregirlas."
+   "explanation": "Security Command Center es la plataforma de seguridad y gestión de riesgos de Google Cloud. Descubre activos, identifica configuraciones incorrectas, vulnerabilidades y amenazas, y ayuda a priorizarlas y corregirlas."
   },
   "GCDL-T1-033": {
-   "stem": "Una empresa ejecuta docenas de microservicios containerizzatos y quiere que Google administre el plano de control Kubernetes. ¿Qué producto cabe?",
+   "stem": "Una empresa ejecuta decenas de microservicios en contenedores y quiere que Google administre el plano de control de Kubernetes. ¿Qué producto encaja?",
    "options": [
-    "Cubos de almacenamiento en la nube",
-    "Motor de Computación con un VM grande",
+    "Buckets Nearline de Cloud Storage",
+    "Compute Engine con una máquina virtual grande",
     "BigQuery ML con modelos SQL",
-    "Google Kubernetes Motor (GKE)"
+    "Google Kubernetes Engine (GKE)"
    ],
    "explanation": "GKE es el servicio gestionado de Google Kubernetes para el despliegue, escalado y manejo de contenedores. En modo Autopilot Google también gestiona los nodos."
   },
   "GCDL-T1-034": {
-   "stem": "¿Cuáles son las cuatro señales de oro para monitorizar un sistema de localización de usuarios?",
+   "stem": "¿Cuáles son las cuatro señales doradas para monitorizar un sistema orientado a los usuarios?",
    "options": [
-    "Tiempo de actualización, presupuestos, roles y carpetas",
+    "Tiempo de actividad, presupuestos, roles y carpetas",
     "Latencia, tráfico, errores y saturación",
     "Costo, regiones, zonas y proyectos",
-    "Cifrado, respaldos, registros de auditoría y claves"
+    "Cifrado, copias de seguridad, registros de auditoría y claves"
    ],
-   "explanation": "La práctica de Google SRE mide latencia (cuánta largas solicitudes toman), tráfico (demand), errores (requisitos fallidos) y saturación (cuánta recursos son)."
+   "explanation": "La práctica de SRE de Google mide la latencia (cuánto tardan las solicitudes), el tráfico (demanda), los errores (solicitudes fallidas) y la saturación (hasta qué punto están ocupados los recursos)."
   },
   "GCDL-T1-035": {
    "stem": "¿Cómo están relacionadas las regiones y zonas de Google Cloud?",
@@ -348,87 +348,87 @@
     "Una zona es una ubicación de borde de red utilizada sólo para caché",
     "Una región es una zona geográfica que contiene varias zonas"
    ],
-   "explanation": "Una región es una ubicación geográfica específica, como una zona de la ciudad, y se divide en zonas separadas que se encuentran en zonas de despliegue. La zona de una región protege contra el fracaso de una zona."
+   "explanation": "Una región es una ubicación geográfica específica, como el área de una ciudad, y se divide en zonas que son áreas de implementación separadas. Operar en varias zonas de una región protege frente a la falla de una zona."
   },
   "GCDL-T1-036": {
    "stem": "¿Cómo ayuda Looker a democratizar el acceso a los datos?",
    "options": [
-    "Elimina la necesidad de definir cualquier métrica, ya que cada usuario es libre de calcular los ingresos de su propia manera",
-    "Reemplaza el almacén de datos con una sola hoja de cálculo compartida que todos editan al mismo tiempo",
-    "Da a los usuarios de negocios gobernados, métricas consistentes en tableros de mando e informes que pueden explorarse ellos mismos",
-    "Copia cada tabla a las computadoras portátiles de los empleados para hojas de cálculo privadas"
+    "Elimina la necesidad de definir métricas, ya que cada usuario puede calcular los ingresos a su manera",
+    "Sustituye el almacén de datos por una única hoja de cálculo compartida que todos editan a la vez",
+    "Ofrece a los usuarios de negocio métricas coherentes y sujetas a gobernanza, en paneles e informes que pueden explorar por sí mismos",
+    "Copia todas las tablas en los portátiles de los empleados para hojas de cálculo privadas"
    ],
-   "explanation": "Looker es la plataforma de inteligencia empresarial de Google Cloud. Su modelo semántico define métricas una vez, por lo que todos ven los mismos números gobernados, y los usuarios de negocios pueden explorar datos y construir paneles sin escribir SQL."
+   "explanation": "Looker es la plataforma de inteligencia empresarial de Google Cloud. Su modelo semántico define las métricas una vez para que todos vean las mismas cifras sujetas a gobernanza, y los usuarios de negocio puedan explorar los datos y crear paneles sin escribir SQL."
   },
   "GCDL-T1-037": {
    "stem": "¿Qué es Gemini Enterprise Agent Platform?",
    "options": [
-    "Un complemento de hoja de cálculo que sólo los formatos gráficos y no tiene acceso a modelos AI",
-    "Una clase de almacenamiento de Google Cloud para mantener los datos de aprendizaje de máquina a bajo costo",
-    "Una plataforma de hardware en el local que los clientes instalan para ejecutar acciones de correo electrónico y archivos",
-    "El entorno unificado de Google Cloud para la construcción, el despliegue y la gestión de modelos y agentes de IA"
+    "Un complemento de hoja de cálculo que solo da formato a gráficos y no tiene acceso a modelos de IA",
+    "Una clase de almacenamiento de Google Cloud para conservar datos antiguos de aprendizaje automático a bajo costo",
+    "Una plataforma de hardware local que los clientes instalan para ejecutar correo electrónico y compartir archivos",
+    "El entorno unificado de Google Cloud para crear, implementar y administrar modelos y agentes de IA"
    ],
-   "explanation": "Gemini Enterprise Agent Platform (el sucesor de Vertex AI) reúne el acceso a Gemini y otros modelos, herramientas para construir y sintonizar modelos y agentes personalizados, y el tiempo de ejecución y gobernanza para desplegarlos y gestionarlos."
+   "explanation": "Gemini Enterprise Agent Platform (sucesora de Vertex AI) reúne el acceso a Gemini y otros modelos, herramientas para crear y ajustar modelos y agentes personalizados, y el entorno de ejecución y la gobernanza para implementarlos y administrarlos."
   },
   "GCDL-T1-038": {
-   "stem": "¿Qué poderes Google Threat Intelligence?",
+   "stem": "¿Qué recursos sustentan Google Threat Intelligence?",
    "options": [
-    "Datos de facturación de clientes, que muestra dónde cada empresa gasta la mayor parte de su dinero",
-    "visibilidad global de Google, experiencia de respuesta de Mandiant y detección de recursos de VirusTotal",
-    "Contraseñas que los clientes envían a Google cada mes para comprobar la fuerza",
-    "Un único producto antivirus instalado en cada una de las laptops y teléfonos del cliente"
+    "Datos de facturación de clientes que indican dónde gasta más dinero cada empresa",
+    "La visibilidad global de Google, la experiencia de respuesta a incidentes de Mandiant y la detección colaborativa de VirusTotal",
+    "Contraseñas que los clientes envían a Google cada mes para comprobar su solidez",
+    "Un único producto antivirus instalado en cada portátil y teléfono de un cliente"
    ],
-   "explanation": "Google Threat Intelligence combina lo que Google ve a través de sus productos y red, el conocimiento de respuesta de incidentes de Mandiant y los datos de malware crowdsourced de VirusTotal para dar una visión proactiva de las amenazas."
+   "explanation": "Google Threat Intelligence combina lo que Google observa en sus productos y su red, el conocimiento práctico de respuesta a incidentes de Mandiant y los datos de malware recopilados de forma colaborativa por VirusTotal para ofrecer información proactiva sobre amenazas."
   },
   "GCDL-T1-039": {
-   "stem": "Un equipo quiere desplegar una aplicación web containerizzate que escala a cero cuando esté ocioso, sin servidores o clústeres para gestionar, pagando sólo mientras maneja las solicitudes. ¿Qué producto se ajusta?",
+   "stem": "Un equipo quiere desplegar una aplicación web en contenedores que reduzca su escala a cero cuando esté inactiva, sin servidores ni clústeres por administrar, pagando solo mientras atienda solicitudes. ¿Qué producto encaja?",
    "options": [
     "Cloud Run",
-    "VPN en la nube",
-    "Motor de carga",
-    "Igual grande"
+    "Cloud VPN",
+    "Compute Engine",
+    "Bigtable"
    ],
-   "explanation": "Cloud Run es una plataforma sin servidor que ejecuta contenedores, escala automáticamente con el tráfico, incluyendo hasta cero, y facturas para los recursos utilizados mientras se sirve."
+   "explanation": "Cloud Run es una plataforma sin servidores que ejecuta contenedores, escala automáticamente con el tráfico, incluso hasta cero, y factura los recursos utilizados mientras atiende solicitudes."
   },
   "GCDL-T1-040": {
    "stem": "Los usuarios de Sydney se quejan de que una aplicación web hospedada lejos se siente lento para responder a cada clic, aunque las descargas son rápidas una vez que comienzan. ¿Qué medida de red describe el problema?",
    "options": [
     "Latencia",
-    "Dirección IP",
+    "Direccionamiento IP",
     "Ancho de banda",
-    "Gorra de entrada"
+    "Límite de rendimiento"
    ],
-   "explanation": "Latency es el retraso para que los datos viajen de un punto a otro, se sienten como respuestas lentas. Bandwidth es cuánto los datos pueden moverse por segundo, por lo que las descargas grandes todavía pueden ser rápidas. Servir a los usuarios de una región cercana o de un borde de ubicación corta latencia."
+   "explanation": "La latencia es el retraso de los datos al viajar de un punto a otro, percibido como respuestas lentas. El ancho de banda es cuántos datos pueden transmitirse por segundo, por lo que las descargas grandes aun pueden ser rápidas. Atender a los usuarios desde una región o ubicación perimetral cercana reduce la latencia."
   },
   "GCDL-T1-041": {
    "stem": "Miles de camiones de entrega envían eventos de ubicación cada pocos segundos. ¿Qué producto ingiere estos eventos de forma fiable para que otros sistemas puedan procesarlos?",
    "options": [
-    "Almacenamiento de archivos",
+    "Almacenamiento Archive",
     "Pub/Sub",
-    "Mirador",
+    "Looker",
     "Cloud SQL"
    ],
-   "explanation": "Pub/Sub es un servicio de mensajería y de ingestión de eventos escalables: los productores publican mensajes y los suscriptores los reciben de forma asincrónica. Es un punto de entrada común para la transmisión de canalizacións, seguido a menudo por Dataflow."
+   "explanation": "Pub/Sub es un servicio escalable de mensajería e ingestión de eventos: los productores publican mensajes y los suscriptores los reciben de manera asíncrona. Es un punto de entrada habitual para canalizaciones de datos en streaming, a menudo seguido de Dataflow."
   },
   "GCDL-T1-042": {
    "stem": "Una tienda online quiere páginas de productos disponibles en 20 idiomas sin entrenar su propio modelo. ¿Qué ofrece cabe?",
    "options": [
     "BigQuery ML",
-    "API de traducción de cloud",
+    "Cloud Translation API",
     "Speech-to-Text API para audio",
-    "API de visión"
+    "Vision API"
    ],
-   "explanation": "La API de traducción de Cloud es un modelo pre-entrenado que traduce texto entre muchos idiomas a través de una simple llamada API. Speech-to-Text convierte audio a texto, y la API de Vision analiza imágenes."
+   "explanation": "Cloud Translation API es un modelo preentrenado que traduce texto entre muchos idiomas mediante una simple llamada a la API. Speech-to-Text convierte audio en texto y Vision API analiza imágenes."
   },
   "GCDL-T1-043": {
-   "stem": "Una empresa lanza un chatbot de AI generativo y se preocupa por la inyección rápida y el bot filtrando datos sensibles en sus respuestas. ¿Qué ofrece las indicaciones y respuestas de las pantallas?",
+   "stem": "Una empresa lanza un chatbot de IA generativa y teme la inyección de instrucciones y la filtración de datos sensibles en las respuestas. ¿Qué servicio examina las instrucciones y las respuestas?",
    "options": [
     "BigQuery Omni",
     "Cloud CDN",
-    "VPN en la nube",
-    "Armadura modelo"
+    "Cloud VPN",
+    "Model Armor"
    ],
-   "explanation": "Modelo Armor inspecciona los impulsos y las respuestas modelo para detectar y bloquear riesgos tales como inyección rápida, intentos de corte de cárceles, contenido dañino y fuga de datos sensibles. Es una de las ofertas de seguridad centradas en Google Cloud."
+   "explanation": "Model Armor inspecciona las instrucciones y respuestas de los modelos para detectar y bloquear riesgos como la inyección de instrucciones, los intentos de eludir restricciones, el contenido perjudicial y la filtración de datos sensibles. Es uno de los servicios de seguridad de Google Cloud centrados en IA."
   },
   "GCDL-T1-044": {
    "stem": "¿Qué es una interfaz de programación de aplicaciones (API)?",
@@ -441,14 +441,14 @@
    "explanation": "Una API es un contrato que permite que los sistemas de software se comuniquen: uno expone las operaciones y los datos, el otro los llama, sin necesidad de saber cómo se construyen dentro."
   },
   "GCDL-T1-045": {
-   "stem": "Un equipo se compromete internamente en que el 99,9% de las solicitudes cada mes tendrán éxito, medido por la parte de solicitudes exitosas. ¿Cuál es el objetivo del 99,9%?",
+   "stem": "Un equipo se compromete internamente a que el 99,9 % de las solicitudes de cada mes se completen correctamente, medido mediante la proporción de solicitudes exitosas. ¿Qué término corresponde al objetivo del 99,9 %?",
    "options": [
-    "Objetivo del nivel de servicio (SLO)",
+    "Objetivo de nivel de servicio (SLO)",
     "Indicador de nivel de servicio (SLI)",
-    "umbral de presentación de datos sobre errores",
+    "Umbral de notificación de errores",
     "Acuerdo de nivel de servicio (SLA)"
    ],
-   "explanation": "El SLI es la medida (compartido de solicitudes exitosas). El SLO es el objetivo para él (99.9 por ciento). El SLA es un contrato con los clientes, generalmente más flojo que el SLO, con consecuencias si se pierde."
+   "explanation": "El SLI es la medida (proporción de solicitudes exitosas). El SLO es su objetivo (99,9 %). El SLA es un contrato con clientes, normalmente menos exigente que el SLO, con consecuencias si no se cumple."
   },
   "GCDL-T1-046": {
    "stem": "Un equipo quiere implementar su código sin gestionar sistemas operativos o servidores, pero aún escribir y poseer su aplicación. ¿Qué modelo de servicio se ajusta?",

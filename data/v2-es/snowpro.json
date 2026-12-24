@@ -151,144 +151,144 @@
    "explanation": "Las colas causadas por muchos usuarios concurrentes son un problema de escalado horizontal, que se resuelve con un almacén multiclúster. Un tamaño mayor acelera principalmente las consultas individuales grandes."
   },
   "SNOWPRO-T1-016": {
-   "stem": "¿Cuándo se mueve un flujo de compensación hacia adelante?",
+   "stem": "¿Cuándo avanza el desplazamiento (offset) de un stream?",
    "options": [
-    "Cuando su mesa es clonada",
+    "Cuando se clona su tabla",
     "Cada 24 horas",
-    "Cada vez que alguien lo pregunta",
-    "Cuando DML lo lee y se compromete"
+    "Cada vez que alguien lo consulta",
+    "Cuando una operación DML lo lee y confirma la transacción"
    ],
-   "explanation": "Sólo una declaración de DML que lee la corriente, como INSERT o MERGE, avanza la compensación cuando su transacción se compromete. Un SELECT claro lo deja en su lugar."
+   "explanation": "Solo una instrucción DML que lee el stream, como INSERT o MERGE, avanza el desplazamiento cuando se confirma su transacción. Una consulta SELECT simple no lo modifica."
   },
   "SNOWPRO-T1-017": {
    "stem": "¿Quién paga por computación cuando un consumidor consulta datos compartidos?",
    "options": [
     "Consumidor",
-    "Dividido uniformemente por ambos",
-    "Nadie; las acciones son libres",
-    "Proveedor, para cada consulta de consumidor"
+    "Ambos a partes iguales",
+    "Nadie; los datos compartidos son gratuitos",
+    "Proveedor, por cada consulta del consumidor"
    ],
    "explanation": "Los consumidores pagan sólo por los almacenes que usan para consulta. El proveedor sigue pagando por el almacenamiento de lo que comparte."
   },
   "SNOWPRO-T1-018": {
-   "stem": "¿Cuál es la edición más baja que ofrece almacenes virtuales multi-cluster?",
+   "stem": "¿Cuál es la edición mínima que ofrece almacenes virtuales multiclúster?",
    "options": [
-    "Crítica de negocios",
-    "Empresa",
-    "Estándar",
+    "Business Critical",
+    "Enterprise",
+    "Standard",
     "Virtual Private Snowflake"
    ],
-   "explanation": "Los almacenes multi-cluster aparecen primero en Enterprise Edition. Las ediciones superiores incluyen todo por debajo de ellos, por lo que Business Critical y VPS también los tienen, pero no son los más bajos."
+   "explanation": "Los almacenes multiclúster aparecen por primera vez en Enterprise Edition. Las ediciones superiores incluyen las funciones de las inferiores; Business Critical y VPS también los ofrecen, pero no son las ediciones mínimas."
   },
   "SNOWPRO-T1-019": {
-   "stem": "¿Qué tipo de mesa persiste hasta que se cae y tiene Time Travel pero no Fail-safe?",
+   "stem": "¿Qué tipo de tabla persiste hasta eliminarse y tiene Time Travel, pero no Fail-safe?",
    "options": [
     "Permanente",
     "Temporal",
-    "Transiente",
-    "Externo"
+    "Transitoria",
+    "Externa"
    ],
-   "explanation": "Los cuadros transitorios persisten en sesiones como permanentes pero saltan Fail-safe, que reduce el costo de almacenamiento. Los cuadros temporales también carecen de seguridad fáil pero desaparecen cuando termina la sesión."
+   "explanation": "Las tablas transitorias persisten entre sesiones como las permanentes, pero no tienen Fail-safe, lo que reduce el costo de almacenamiento. Las tablas temporales tampoco tienen Fail-safe, pero desaparecen al finalizar la sesión."
   },
   "SNOWPRO-T1-020": {
-   "stem": "¿Qué referencia apunta a la etapa personal del usuario actual?",
+   "stem": "¿Qué referencia apunta al stage personal del usuario actual?",
    "options": [
     "@%",
-    "Ubicación",
+    "@user",
     "@.",
     "@~"
    ],
-   "explanation": "@~ es la etapa de usuario que cada usuario obtiene automáticamente. @% seguido por un nombre de tabla es la etapa de esa tabla."
+   "explanation": "@~ es el stage de usuario que cada usuario recibe automáticamente. @% seguido del nombre de una tabla indica el stage de esa tabla."
   },
   "SNOWPRO-T1-021": {
-   "stem": "¿La arquitectura de Snowflake combina dos diseños tradicionales de bases de datos?",
+   "stem": "¿Qué dos diseños tradicionales de bases de datos combina la arquitectura de Snowflake?",
    "options": [
-    "Dibujo compartido y nada compartido",
+    "Disco compartido y sin recursos compartidos",
     "Memoria compartida y disco compartido",
     "Memoria compartida y federada",
-    "Grupos temáticos primarios y de réplica"
+    "Clústeres primario y de réplica"
    ],
-   "explanation": "Snowflake mantiene una tienda central de datos, como en sistemas de disco compartido, y procesa consultas con grupos de computación independientes que cada uno tiene parte de los datos, como en sistemas compartidos de nada."
+   "explanation": "Snowflake mantiene un almacén de datos central, como en sistemas de disco compartido, y procesa consultas con clústeres de cómputo independientes que cada uno contiene parte de los datos, como en sistemas sin recursos compartidos."
   },
   "SNOWPRO-T1-022": {
-   "stem": "Una mesa fue bajada hace una hora y su retención es de 1 día. ¿Qué comando lo trae de vuelta?",
+   "stem": "Una tabla fue eliminada hace una hora y tiene una retención de 1 día. ¿Qué comando permite recuperarla?",
    "options": [
-    "DESPUÉS DE LA CUADRAGÉS",
+    "ALTER TABLE ... RECOVER",
     "UNDROP TABLE",
-    "CUADRO DE CREADO ... como",
+    "CREATE TABLE ... LIKE",
     "RESTORE TABLE"
    ],
-   "explanation": "La UNDROP restablece una tabla, esquema o base de datos desmontados a su estado más reciente, mientras que todavía está dentro de su período de retención de Time Travel."
+   "explanation": "UNDROP restaura una tabla, esquema o base de datos eliminados a su estado más reciente mientras aún estén dentro del período de retención de Time Travel."
   },
   "SNOWPRO-T1-023": {
    "stem": "En un esquema de acceso controlado, ¿quién puede otorgar privilegios en los objetos dentro de él?",
    "options": [
-    "Sólo ACCOUNTADMIN",
-    "Cualquier papel con USAGE",
-    "Propietario o GRANTES DE MANAGE",
-    "El papel de cada objeto"
+    "Solo ACCOUNTADMIN",
+    "Cualquier rol con USAGE",
+    "Propietario del esquema o MANAGE GRANTS",
+    "Rol propietario de cada objeto"
    ],
-   "explanation": "El acceso gestionado toma decisiones de subvención lejos de los propietarios de objetos. Sólo el propietario del esquema o un papel que tiene GRANTS MANAGE puede otorgar privilegios allí."
+   "explanation": "El acceso gestionado retira a los propietarios de objetos las decisiones de concesión de privilegios. Solo el propietario del esquema o un rol con MANAGE GRANTS puede conceder privilegios allí."
   },
   "SNOWPRO-T1-024": {
    "stem": "¿Qué política limita una tabla para que los analistas de cada región vean sólo los registros de su región?",
    "options": [
     "Política de proyección",
     "Política de agregación",
-    "Política de protección",
+    "Política de enmascaramiento",
     "Política de acceso a filas"
    ],
-   "explanation": "Una política de acceso a filas devuelve TRUE o FALSE por fila para el papel de consulta, filtrando lo que se devuelve. Las políticas de enmascaramiento cambian los valores de columna en su lugar."
+   "explanation": "Una política de acceso a filas devuelve TRUE o FALSE por fila para el rol que consulta, filtrando los resultados. Las políticas de enmascaramiento modifican en cambio los valores de columna."
   },
   "SNOWPRO-T1-025": {
-   "stem": "¿Qué compute utiliza Snowpipe para cargar archivos?",
+   "stem": "¿Qué recursos de cómputo utiliza Snowpipe para cargar archivos?",
    "options": [
-    "Computación desinteresada de copos de nieve",
-    "Un almacén X-Small por tubería",
-    "La máquina cliente que ha preparado los archivos",
+    "Cómputo sin servidor gestionado por Snowflake",
+    "Un almacén X-Small por pipe",
+    "La máquina cliente que colocó los archivos en el stage",
     "El almacén predeterminado de la cuenta"
    ],
-   "explanation": "Snowpipe funciona en un compute sin servidor que Snowflake tamaños y administra, facturado por GB cargado. Bulk COPY utiliza un almacén que usted elige."
+   "explanation": "Snowpipe se ejecuta sobre cómputo sin servidor cuyo tamaño gestiona Snowflake y se factura por GB cargado. COPY masivo utiliza el almacén que se elija."
   },
   "SNOWPRO-T1-026": {
-   "stem": "Perfil de consulta muestra bytes derramados al almacenamiento remoto. ¿Qué suele ayudar más?",
+   "stem": "Query Profile muestra bytes volcados a almacenamiento remoto. ¿Qué suele ayudar más?",
    "options": [
-    "Apaga el caché de resultado",
-    "Ejecutarlo en un almacén más grande",
-    "Agregue una clave de agrupación",
-    "Elevar el tiempo autosuficiente"
+    "Desactivar la caché de resultados",
+    "Ejecutar la consulta en un almacén mayor",
+    "Añadir una clave de agrupamiento",
+    "Aumentar el tiempo de suspensión automática"
    ],
-   "explanation": "El especiado significa que la consulta se ha quedado sin memoria y disco local. Un almacén más grande le da más de ambos, como puede procesar menos datos a la vez."
+   "explanation": "El volcado significa que la consulta agotó la memoria y el disco local. Un almacén mayor aporta más de ambos; también puede ayudar procesar menos datos a la vez."
   },
   "SNOWPRO-T1-027": {
-   "stem": "Una tarea acaba de crearse con un horario. ¿Qué debe pasar antes de que se ejecute en ese horario?",
+   "stem": "Se acaba de crear una tarea con una programación. ¿Qué debe ocurrir para que se ejecute según ella?",
    "options": [
     "GRANT USAGE ON TASK",
-    "Llama SYSTEM\\$START_TASK ()",
-    "Después de TASK",
+    "CALL SYSTEM\\$START_TASK()",
+    "ALTER TASK ... RESUME",
     "ALTER TASK ... ENABLE"
    ],
-   "explanation": "Las nuevas tareas comienzan suspendidas. Resumiendo la tarea le permite seguir su horario."
+   "explanation": "Las tareas nuevas se crean suspendidas. Reanudar la tarea permite que siga su programación."
   },
   "SNOWPRO-T1-028": {
    "stem": "El socio de un proveedor no tiene cuenta de Snowflake. ¿Qué permite que el socio consulta datos compartidos?",
    "options": [
     "Vista segura",
-    "Cuadro externo",
-    "Lista pública",
-    "Cuenta de lectura"
+    "Tabla externa",
+    "Listado público",
+    "Cuenta de lector"
    ],
    "explanation": "Un proveedor puede crear una cuenta de lector para un socio sin su propia cuenta de Snowflake. El proveedor posee y paga por ella."
   },
   "SNOWPRO-T1-029": {
-   "stem": "Dos almacenes virtuales consultan la misma mesa al mismo tiempo. ¿Cómo afecta la velocidad del otro?",
+   "stem": "Dos almacenes virtuales consultan la misma tabla al mismo tiempo. ¿Cómo afecta uno a la velocidad del otro?",
    "options": [
     "En absoluto",
-    "Ambos se desaceleran por igual",
-    "Segundo espera para el primero",
-    "Más grande se requiere prioridad"
+    "Ambos se ralentizan por igual",
+    "El segundo espera al primero",
+    "El mayor tiene prioridad"
    ],
-   "explanation": "Cada almacén virtual es un grupo de computación independiente que no comparte ningún compute con otros almacenes, así que el trabajo pesado en uno no tiene ningún impacto en otro."
+   "explanation": "Cada almacén virtual es un clúster de cómputo independiente que no comparte recursos de cómputo con otros almacenes, así que una carga intensiva en uno no afecta al otro."
   },
   "SNOWPRO-T1-030": {
    "stem": "¿Cuánto nuevo almacenamiento utiliza un clon de copia cero en el momento en que se crea?",
@@ -298,27 +298,27 @@
     "Copia completa de la fuente",
     "La mitad del tamaño de la fuente"
    ],
-   "explanation": "Un clon comparte las microparticiones de la fuente, por lo que no agrega almacenamiento de datos cuando se crea. El almacenamiento crece sólo a medida que se cambia la copia."
+   "explanation": "Un clon comparte las microparticiones del origen, por lo que no añade almacenamiento de datos cuando se crea. El almacenamiento aumenta solo cuando se modifica cualquiera de las copias."
   },
   "SNOWPRO-T1-031": {
-   "stem": "¿Qué opción COPY INTO comprueba los archivos escenificados para errores sin cargar ninguna fila?",
+   "stem": "¿Qué opción de COPY INTO comprueba los errores en archivos de un stage sin cargar filas?",
    "options": [
     "FORCE = TRUE",
     "PURGE = TRUE",
     "VALIDATION_MODE",
     "ON_ERROR = CONTINUE"
    ],
-   "explanation": "VALIDACIÓN_MODE devuelve errores o hileras de muestras en lugar de cargar. ON_ERROR = CONTINUE carga las buenas hileras y salta las malas."
+   "explanation": "VALIDATION_MODE devuelve errores o filas de muestra en vez de realizar la carga. ON_ERROR = CONTINUE carga las filas válidas y omite las erróneas."
   },
   "SNOWPRO-T1-032": {
-   "stem": "¿Qué característica Snowflake ofrece funciones SQL integradas que llaman modelos de lenguaje grande?",
+   "stem": "¿Qué función de Snowflake ofrece funciones SQL integradas que invocan modelos de lenguaje grandes?",
    "options": [
     "Servicio de optimización de búsqueda",
-    "Servicios de contenedores de Snowpark",
-    "Flujo de la nieve",
-    "Funciones de Cortex AI"
+    "Snowpark Container Services",
+    "Snowpipe Streaming",
+    "Cortex AI Functions"
    ],
-   "explanation": "Las funciones de Cortex AI ejecutan tareas de LLM como la terminación, clasificación y resummarización de SQL en datos en Snowflake. Servicios de contenedores acoge sus propios contenedores en su lugar."
+   "explanation": "Cortex AI Functions ejecuta tareas de LLM, como generación de texto, clasificación y resumen, desde SQL sobre datos de Snowflake. Container Services aloja en cambio los propios contenedores del usuario."
   },
   "SNOWPRO-T1-033": {
    "stem": "¿Qué tipo de datos contiene los valores JSON en una sola columna?",
@@ -328,77 +328,77 @@
     "BINARY",
     "TEXT"
    ],
-   "explanation": "VARIANT almacena valores semiestructurados como JSON, Avro o Parquet y puede ser consultado con la notación de ruta. TEXT almacenaría el JSON como una cuerda simple."
+   "explanation": "VARIANT guarda valores semiestructurados, como registros JSON, Avro o Parquet, que pueden consultarse mediante notación de rutas. TEXT guardaría el JSON como una cadena de texto simple."
   },
   "SNOWPRO-T1-034": {
-   "stem": "¿De qué objeto limitan las direcciones IP de los usuarios?",
+   "stem": "¿Qué objeto restringe las direcciones IP desde las que se pueden conectar los usuarios?",
    "options": [
     "Política de contraseña",
     "Política de red",
     "Política de la sesión",
     "Política de acceso a filas"
    ],
-   "explanation": "Una política de red mantiene listas IP permitidas y bloqueadas, a menudo mediante reglas de red, y se puede establecer en la cuenta o un usuario. Una política de sesión establece plazos ociosos en su lugar."
+   "explanation": "Una política de red contiene listas de IP permitidas y bloqueadas, a menudo mediante reglas de red, y se puede configurar para la cuenta o un usuario. Una política de sesión establece en cambio tiempos de espera por inactividad."
   },
   "SNOWPRO-T1-035": {
-   "stem": "¿Qué fuente guarda un año de historia e incluye objetos caídos?",
+   "stem": "¿Qué fuente conserva un año de historial e incluye objetos eliminados?",
    "options": [
     "INFORMATION_SCHEMA",
     "Historia de las consultas en Snowsight",
     "ACCOUNT_USAGE",
     "Salida RESULT_SCAN"
    ],
-   "explanation": "ACCOUNT_USAGE las vistas mantienen un año de historia e incluyen objetos caídos, con cierta latencia. INFORMATION_SCHEMA no tiene latencia pero mantiene 7 días a 6 meses y no se han caído objetos."
+   "explanation": "Las vistas ACCOUNT_USAGE mantienen un año de historial e incluyen objetos eliminados, con cierta latencia. INFORMATION_SCHEMA no tiene latencia, pero conserva entre 7 días y 6 meses de historial y no incluye objetos eliminados."
   },
   "SNOWPRO-T1-036": {
-   "stem": "¿Qué filtro es menos capaz de prismas microparticiones?",
+   "stem": "¿Qué filtro es menos capaz de descartar microparticiones (pruning)?",
    "options": [
-    "Rango de fecha en una columna agrupada",
-    "EN la lista en una columna de bajo rendimiento",
-    "Igualdad en un documento de identidad clasificado",
-    "Una comparación con una subquería"
+    "Intervalo de fechas en una columna agrupada",
+    "Lista IN en una columna de poco solapamiento",
+    "Igualdad sobre un ID ordenado",
+    "Comparación con una subconsulta"
    ],
-   "explanation": "Snowflake no utiliza predicados que contienen una subquería para podar, incluso cuando la subquería devuelve una constante. Filtros simples en columnas bien incluidas prune bien."
+   "explanation": "Snowflake no utiliza predicados que contienen una subconsulta para el pruning, incluso si la subconsulta devuelve una constante. Los filtros simples sobre columnas bien agrupadas descartan microparticiones eficazmente."
   },
   "SNOWPRO-T1-037": {
-   "stem": "¿Qué se establece TARGET_LAG en una mesa dinámica?",
+   "stem": "¿Qué establece TARGET_LAG en una tabla dinámica?",
    "options": [
-    "¿Cuánto tiempo puede caer",
-    "Delay antes de construir primero",
-    "Tiempo de retención de viajes",
-    "Tamaño del almacén de reserva"
+    "Cuánto retraso puede acumular",
+    "Tiempo antes de su primera construcción",
+    "Retención de Time Travel",
+    "Tamaño del almacén de actualización"
    ],
-   "explanation": "TARGET_LAG dice lo lejos que hay detrás de sus tablas base la mesa dinámica puede caer, y los horarios de Snowflake se refrescan para satisfacerla. El retraso real puede superarlo cuando los refrescos funcionan mucho tiempo."
+   "explanation": "TARGET_LAG indica el retraso permitido de la tabla dinámica con respecto a sus tablas base, y Snowflake programa las actualizaciones para cumplirlo. El retraso real puede superarlo cuando las actualizaciones tardan demasiado."
   },
   "SNOWPRO-T1-038": {
    "stem": "Un consumidor está en una región diferente del proveedor. ¿Qué opción hace que los datos estén disponibles allí?",
    "options": [
-    "Acciones directas en su forma actual",
-    "Listado con auto-cumplimiento",
-    "Almacén de consumo más grande",
-    "Cuenta de lectura"
+    "Compartición directa existente",
+    "Listado con aprovisionamiento automático (auto-fulfillment)",
+    "Almacén del consumidor de mayor tamaño",
+    "Cuenta de lector"
    ],
-   "explanation": "Una cuota directa funciona sólo dentro de una región. Los listados pueden llegar a consumidores en cualquier región o nube a través de la auto-cumplimiento."
+   "explanation": "Una compartición directa funciona solo dentro de una región. Los listados pueden llegar a consumidores en cualquier región o nube mediante aprovisionamiento automático."
   },
   "SNOWPRO-T1-039": {
-   "stem": "¿Qué comando descarga los resultados de la consulta en una etapa?",
+   "stem": "¿Qué comando descarga los resultados de una consulta en un stage?",
    "options": [
     "PUT",
     "GET",
-    "COPY INTO ■location",
-    "INSERT INTO .Etapa SELECT"
+    "COPY INTO <location>",
+    "INSERT INTO @stage SELECT"
    ],
-   "explanation": "COPY INTO יlocazione Escribe filas de una tabla o consulta a archivos en una etapa. Obtener luego descarga archivos de una etapa interna a una máquina local."
+   "explanation": "COPY INTO <location> escribe filas de una tabla o consulta en archivos de un stage. GET descarga después archivos de un stage interno a una máquina local."
   },
   "SNOWPRO-T1-040": {
-   "stem": "¿Dónde guarda físicamente Snowflake datos de mesa?",
+   "stem": "¿Dónde almacena físicamente Snowflake los datos de las tablas?",
    "options": [
-    "Volumen de bloques gestionados por el cliente",
+    "Volúmenes de bloques gestionados por el cliente",
     "Discos locales de cada almacén",
-    "Tienda de metadatos de servicios en la nube",
-    "Almacenamiento de objetos de proveedor de cloud"
+    "Almacén de metadatos de los servicios en la nube",
+    "Almacenamiento de objetos del proveedor de nube"
    ],
-   "explanation": "Los datos de la tabla se reorganizan en microparticiones comprimidos y columnares y se almacenan en almacenamiento de objetos en la nube que Snowflake administra. Almacenes sólo datos de caché mientras se ejecuta."
+   "explanation": "Los datos de las tablas se reorganizan en microparticiones comprimidas y columnares, y se guardan en almacenamiento de objetos en la nube gestionado por Snowflake. Los almacenes solo mantienen datos en caché mientras funcionan."
   },
   "SNOWPRO-T1-041": {
    "stem": "¿Por qué crear una vista segura en lugar de una vista estándar?",
@@ -414,90 +414,90 @@
    "stem": "Una aplicación Java necesita ejecutar SQL contra Snowflake. ¿Qué cliente encaja?",
    "options": [
     "Conector Kafka",
-    "Conductor de JDBC",
-    "Conector de pitón",
-    "Snowpipe REST API"
+    "Controlador JDBC",
+    "Conector Python",
+    "API REST de Snowpipe"
    ],
-   "explanation": "Los programas Java se conectan a través del controlador Snowflake JDBC. El conector Kafka solo transmite datos de temas, y la API de Snowpipe REST sólo envía archivos a una tubería."
+   "explanation": "Los programas Java se conectan mediante el controlador JDBC de Snowflake. El conector Kafka solo transmite datos de topics y la API REST de Snowpipe solo envía archivos a un pipe."
   },
   "SNOWPRO-T1-043": {
-   "stem": "¿Qué dos métodos de registro se adaptan a una cuenta de servicio sin persona en el teclado? (Elija dos.)",
+   "stem": "¿Qué dos métodos de inicio de sesión son adecuados para una cuenta de servicio sin intervención humana? (Elige dos opciones).",
    "options": [
-    "Autenticación de pares clave",
-    "Passkey en un teléfono",
-    "Contraseña más aprobación de Duo push",
+    "Autenticación con par de claves",
+    "Clave de acceso (passkey) en un teléfono",
+    "Contraseña más aprobación de Duo Push",
     "Federación de identidad de carga de trabajo",
-    "SAT navegador login"
+    "Inicio de sesión SAML en navegador"
    ],
-   "explanation": "Los programas autentican sin una persona a través de pares clave o federación de identidad de carga con su identidad nublada. Apruebe las aprobaciones, navegador SSO y passkeys todos necesitan un ser humano."
+   "explanation": "Los programas se autentican sin una persona mediante pares de claves o federación de identidad de carga de trabajo con su identidad en la nube. Las aprobaciones push, SSO en navegador y passkeys necesitan intervención humana."
   },
   "SNOWPRO-T1-044": {
-   "stem": "¿Qué papel puede crear un monitor de recursos?",
+   "stem": "¿Qué rol puede crear un monitor de recursos?",
    "options": [
     "SECURITYADMIN",
     "Propietario de almacén",
     "ACCOUNTADMIN",
     "SYSADMIN"
    ],
-   "explanation": "Sólo ACCOUNTADMIN puede crear monitores de recursos, y puede otorgar a MONITOR y MODIFY un monitor para que otros roles puedan verlo o cambiarlo."
+   "explanation": "Solo ACCOUNTADMIN puede crear monitores de recursos. Puede conceder MONITOR y MODIFY sobre un monitor para que otros roles lo vean o modifiquen."
   },
   "SNOWPRO-T1-045": {
-   "stem": "¿Cuáles son dos cuando un almacén en funcionamiento es más grande? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones son ciertas al aumentar el tamaño de un almacén en funcionamiento? (Elige dos opciones).",
    "options": [
-    "Reiniciales de las consultas",
-    "Debe ser suspendido antes de redimensionarlo",
-    "Las consultas de correr mantienen el tamaño antiguo",
-    "Pausas de facturación durante el tamaño",
-    "Las consultas deseadas pueden utilizar nueva capacidad"
+    "Las consultas en ejecución se reinician",
+    "Debe suspenderse antes de cambiar su tamaño",
+    "Las consultas en ejecución mantienen el tamaño anterior",
+    "La facturación se pausa durante el cambio de tamaño",
+    "Las consultas en cola pueden utilizar la nueva capacidad"
    ],
-   "explanation": "Un almacén puede ser redimensionado mientras se ejecuta. Las consultas ya se ejecutan no se ven afectadas; los recursos añadidos sirven consultas nuevas y solicitadas una vez que se suministran."
+   "explanation": "Se puede cambiar el tamaño de un almacén en funcionamiento. Las consultas que ya se ejecutan no se ven afectadas; una vez aprovisionados, los recursos añadidos sirven a las consultas nuevas y en cola."
   },
   "SNOWPRO-T1-046": {
-   "stem": "¿En qué dos idiomas puede escribir un manejador UDF? (Elija dos.)",
+   "stem": "¿En cuáles dos lenguajes se puede escribir un controlador de UDF? (Elige dos opciones).",
    "options": [
-    "Objetivo-C",
+    "Objective-C",
     "C#",
-    "Vamos",
+    "Go",
     "JavaScript",
-    "Pitón"
+    "Python"
    ],
-   "explanation": "Los manipuladores UDF pueden ser escritos en SQL, JavaScript, Python, Java y Scala."
+   "explanation": "Los controladores de UDF pueden escribirse en SQL, JavaScript, Python, Java y Scala."
   },
   "SNOWPRO-T1-047": {
-   "stem": "¿Cuáles son dos para un consumidor de una cuota? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones son ciertas para el consumidor de una compartición (share)? (Elige dos opciones).",
    "options": [
-    "Una base de datos por acción",
-    "Puede re-compartirlo a otros",
+    "Una base de datos por compartición",
+    "Puede volver a compartirla con otros",
     "Puede ejecutar UPDATE en tablas compartidas",
-    "Pagos por el almacenamiento compartido",
-    "Los objetos compartidos son sólo lectura"
+    "Paga el almacenamiento compartido",
+    "Los objetos compartidos son de solo lectura"
    ],
-   "explanation": "Cada objeto compartido es leído sólo al consumidor, y un consumidor crea sólo una base de datos de cada parte. El proveedor paga el almacenamiento."
+   "explanation": "Todos los objetos compartidos son de solo lectura para el consumidor, y este crea una sola base de datos a partir de cada compartición. El proveedor paga el almacenamiento."
   },
   "SNOWPRO-T1-048": {
    "stem": "¿Cuáles dos características aparecen primero en Enterprise Edition? (Elija dos.)",
    "options": [
     "Vistas materializadas",
-    "Segura Tri-Secret",
+    "Tri-Secret Secure",
     "Monitores de recursos",
     "Optimización de búsqueda",
-    "Cero copia clonación de tablas"
+    "Clonación de tablas sin copia"
    ],
    "explanation": "Vistas materializadas y optimización de búsqueda comienzan en Enterprise. Tri-Secret Secure necesita Business Critical, mientras que los monitores de recursos y la clonación están en cada edición."
   },
   "SNOWPRO-T1-049": {
-   "stem": "¿Qué dos cláusulas consultan una tabla como era en un punto anterior? (Elija dos.)",
+   "stem": "¿Qué dos cláusulas permiten consultar una tabla tal como estaba en un momento anterior? (Elige dos opciones).",
    "options": [
-    "Dónde METADATA\\$TIME - CURRENT-DATE ()",
-    "HISTORIA (DÍAS = título 1)",
-    "ANTES (STATEMENT =- '-query id')",
-    "AT (OFFSET = confianza -3600)",
-    "ASÍNTO DEL VERSIÓN 3"
+    "WHERE METADATA\\$TIME < CURRENT_DATE()",
+    "HISTORY (DAYS => 1)",
+    "BEFORE (STATEMENT => '<query id>')",
+    "AT (OFFSET => -3600)",
+    "AS OF VERSION 3"
    ],
    "explanation": "Time Travel usa AT o BEFORE con TIMESTAMP, OFFSET en segundos o STATEMENT con un identificador de consulta. AS OF VERSION y HISTORY no forman parte de la sintaxis de Snowflake."
   },
   "SNOWPRO-T1-050": {
-   "stem": "¿Qué dos formatos de archivo pueden COPY INTO ⁇ location? (Elija dos.)",
+   "stem": "¿Qué dos formatos de archivo puede escribir COPY INTO <location>? (Elige dos opciones).",
    "options": [
     "ORC",
     "JSON",
@@ -505,84 +505,84 @@
     "XML",
     "Parquet"
    ],
-   "explanation": "La descarga escribe archivos CSV, JSON o Parquet. Avro, ORC y XML pueden ser cargados pero no son objetivos de descarga."
+   "explanation": "La descarga de datos escribe archivos CSV, JSON o Parquet. Avro, ORC y XML se pueden cargar, pero no son formatos de salida de descarga."
   },
   "SNOWPRO-T2-001": {
-   "stem": "¿Cuánto tiempo guarda una tubería metadatos sobre los archivos cargados?",
+   "stem": "¿Cuánto tiempo conserva un pipe los metadatos de los archivos que cargó?",
    "options": [
     "64 días",
     "7 días",
     "1 año",
     "14 días"
    ],
-   "explanation": "Cada tubería recuerda los archivos que procesaba durante 14 días y salta un archivo con la misma ruta y nombre. Los metadatos de Bulk COPY duran 64 días sobre la mesa."
+   "explanation": "Cada pipe recuerda los archivos procesados durante 14 días y omite los archivos con la misma ruta y nombre. Los metadatos de COPY masivo duran 64 días en la tabla."
   },
   "SNOWPRO-T2-002": {
-   "stem": "¿Cómo se crean microparticiones para una mesa?",
+   "stem": "¿Cómo se crean las microparticiones de una tabla?",
    "options": [
     "Automáticamente durante la carga",
     "Por un trabajo nocturno de mantenimiento",
     "Con un comando CREATE PARTITION",
     "De una clave de partición en la tabla"
    ],
-   "explanation": "Las microparticiones se derivan automáticamente de los datos del pedido llegan, por lo que los usuarios nunca definen ni mantienen. Una clave de agrupación puede guiar la ubicación conjunta, pero no define particiones."
+   "explanation": "Las microparticiones se derivan automáticamente del orden de llegada de los datos, por lo que los usuarios no las definen ni mantienen. Una clave de agrupamiento puede orientar la colocación conjunta de datos, pero no define particiones."
   },
   "SNOWPRO-T2-003": {
-   "stem": "En Enterprise Edition, ¿cuál es la retención de tiempo más larga para una tabla permanente?",
+   "stem": "En Enterprise Edition, ¿cuál es la retención máxima de Time Travel de una tabla permanente?",
    "options": [
     "30 días",
     "90 días",
     "1 día",
     "7 días"
    ],
-   "explanation": "Enterprise Edition y superior permiten de 0 a 90 días para objetos permanentes. La edición estándar se detiene a 1 día."
+   "explanation": "Enterprise Edition y superior permiten entre 0 y 90 días para objetos permanentes. Standard Edition permite un máximo de 1 día."
   },
   "SNOWPRO-T2-004": {
-   "stem": "¿Qué papel del sistema tiene el privilegio de GRANTS MANAGE por defecto?",
+   "stem": "¿Qué rol del sistema posee MANAGE GRANTS de forma predeterminada?",
    "options": [
     "USERADMIN",
     "PUBLIC",
     "SECURITYADMIN",
     "SYSADMIN"
    ],
-   "explanation": "SEGURADMIN tiene GRANTES DE GESTIÓN, por lo que puede otorgar o revocar cualquier privilegio en la cuenta. SYSADMIN crea almacenes, bases de datos y otros objetos."
+   "explanation": "SECURITYADMIN posee MANAGE GRANTS, por lo que puede conceder o revocar cualquier privilegio de la cuenta. SYSADMIN crea almacenes, bases de datos y otros objetos."
   },
   "SNOWPRO-T2-005": {
    "stem": "Una columna tiene una política de enmascaramiento asignada directamente y una basada en etiquetas. ¿Qué se aplica?",
    "options": [
-    "Ambos, uno tras otro",
-    "Política basada en la etiqueta",
-    "Sea lo que sea nuevo",
-    "Política asignada directamente"
+    "Ambas, una después de otra",
+    "La política basada en etiquetas",
+    "La más reciente",
+    "La política asignada directamente"
    ],
    "explanation": "Una política de enmascaramiento establecida directamente en una columna tiene precedencia sobre una política que alcanza la columna a través de una etiqueta."
   },
   "SNOWPRO-T2-006": {
-   "stem": "Bajo la política de escalado de Economía, ¿cuándo comienza un almacén multi-cluster otro grupo?",
+   "stem": "Con la política de escalado Economy, ¿cuándo inicia otro clúster un almacén multiclúster?",
    "options": [
-    "Cuando la carga la mantendría ocupada 6 minutos",
-    "Tan pronto como una cola de consulta",
-    "Sólo cuando un administrador lo inicia a mano",
-    "Cada 6 minutos, independientemente"
+    "Cuando la carga lo mantendría ocupado durante 6 minutos",
+    "En cuanto una consulta entra en cola",
+    "Solo cuando un administrador lo inicia manualmente",
+    "Cada 6 minutos, independientemente de la carga"
    ],
-   "explanation": "La economía favorece mantener los racimos llenos, por lo que añade uno solo para el trabajo suficiente para durar unos 6 minutos. La política estándar comienza los racimos rápidamente para evitar el colado."
+   "explanation": "Economy favorece mantener los clústeres plenamente ocupados, por lo que añade uno solo si hay suficiente trabajo para unos 6 minutos. Standard inicia clústeres rápidamente para evitar colas."
   },
   "SNOWPRO-T2-007": {
-   "stem": "¿Qué tipo de flujo registra solamente las filas insertadas en una tabla estándar?",
+   "stem": "¿Qué tipo de stream registra solo filas insertadas en una tabla estándar?",
    "options": [
-    "Solo inserto",
-    "Apéndices únicamente",
+    "Insert-only (solo inserciones)",
+    "Append-only (solo anexado)",
     "Delta",
     "Estándar"
    ],
-   "explanation": "Sólo para el apéndice de las pistas de flujos se insertan en tablas estándar, tablas dinámicas y vistas. Los flujos insertados hacen lo mismo para tablas de Iceberg externas y gestionadas externamente."
+   "explanation": "Los streams append-only registran inserciones en tablas estándar, tablas dinámicas y vistas. Los streams insert-only hacen lo mismo para tablas externas y tablas Iceberg gestionadas externamente."
   },
   "SNOWPRO-T2-008": {
    "stem": "¿Qué tipo de lista es visible para muchos consumidores en Snowflake Marketplace?",
    "options": [
-    "Cuenta de lectura",
-    "Acciones directas",
-    "Lista pública",
+    "Cuenta de lector",
+    "Compartición directa",
+    "Listado público",
     "Listado privado"
    ],
    "explanation": "Los listados públicos aparecen en Snowflake Marketplace para que cualquier cuenta descubra. Los anuncios privados van sólo a los consumidores que el proveedor elige."
@@ -595,167 +595,167 @@
     "ABORT_STATEMENT",
     "SKIP_FILE"
    ],
-   "explanation": "Snowpipe salta un archivo que tiene errores por defecto, por lo que un archivo malo no mantiene el resto. Bulk COPY aborta la declaración en su lugar."
+   "explanation": "De forma predeterminada, Snowpipe omite un archivo con errores, de modo que un archivo erróneo no bloquea el resto. COPY masivo cancela en cambio la instrucción."
   },
   "SNOWPRO-T2-010": {
-   "stem": "¿Qué característica requiere de la edición crítica de negocios o superior?",
+   "stem": "¿Qué función requiere Business Critical Edition o una edición superior?",
    "options": [
-    "Segura Tri-Secret",
+    "Tri-Secret Secure",
     "Vistas materializadas",
-    "Almacenes multicluster",
-    "Condiciones de acceso al volante"
+    "Almacenes multiclúster",
+    "Políticas de acceso a filas"
    ],
    "explanation": "Tri-Secret Secure, que combina una llave gestionada por el cliente con la llave de Snowflake, comienza en Business Critical. Los otros tres comienzan en Enterprise."
   },
   "SNOWPRO-T2-011": {
    "stem": "¿Qué tipo de tabla desaparece cuando termina la sesión que la creó?",
    "options": [
-    "híbrido",
+    "Híbrida",
     "Temporal",
-    "Transiente",
-    "Dinámica dinámica"
+    "Transitoria",
+    "Dinámica"
    ],
-   "explanation": "Un cuadro temporal existe sólo para su sesión y no es visible para otras sesiones. Una tabla transitoria persiste hasta que alguien la deja caer."
+   "explanation": "Una tabla temporal existe solo durante su sesión y no es visible desde otras sesiones. Una tabla transitoria persiste hasta que se elimina."
   },
   "SNOWPRO-T2-012": {
-   "stem": "¿Qué hace la FUERZA = VERDAD en COPY INTO ?",
+   "stem": "¿Qué hace FORCE = TRUE en COPY INTO <table>?",
    "options": [
     "Elimina archivos cargados",
-    "Truncates la mesa primero",
-    "Carga archivos cargados antes",
-    "Errores de formato de archivo Ignores"
+    "Trunca primero la tabla",
+    "Vuelve a cargar archivos ya cargados",
+    "Ignora errores de formato de archivo"
    ],
-   "explanation": "FORCE ignora los metadatos de carga y carga cada archivo de coincidencia de nuevo, que puede duplicar filas. PURGE es la opción que elimina los archivos cargados."
+   "explanation": "FORCE ignora los metadatos de carga y vuelve a cargar todos los archivos coincidentes, lo que puede duplicar filas. PURGE es la opción que elimina los archivos cargados."
   },
   "SNOWPRO-T2-013": {
-   "stem": "¿Qué función se otorga automáticamente a cada usuario y a cada función?",
+   "stem": "¿Qué rol se concede automáticamente a todos los usuarios y roles?",
    "options": [
     "SYSADMIN",
     "ORGADMIN",
     "USERADMIN",
     "PUBLIC"
    ],
-   "explanation": "PUBLIC es sostenido por todos, así que todo lo que posee o se otorga está abierto a todos los usuarios de la cuenta."
+   "explanation": "Todos poseen PUBLIC, por lo que cualquier objeto que este posea o privilegio que se le conceda estará disponible para los usuarios de la cuenta."
   },
   "SNOWPRO-T2-014": {
-   "stem": "¿Qué hacen los monitores de recursos?",
+   "stem": "¿Qué supervisan los monitores de recursos?",
    "options": [
-    "Uso del crédito de almacén",
-    "Cargos de almacenamiento por base de datos",
+    "Consumo de créditos de almacenes",
+    "Bytes de almacenamiento por base de datos",
     "Créditos de tareas sin servidor",
-    "Cuentas de consulta por usuario"
+    "Recuento de consultas por usuario"
    ],
-   "explanation": "Los monitores de recursos trabajan sólo para almacenes, incluyendo los créditos de servicios de nube que los apoyan. Las características sin servidor son rastreadas con presupuestos en su lugar."
+   "explanation": "Los monitores de recursos se aplican solo a almacenes, incluidos los créditos de servicios en la nube que les dan soporte. En cambio, los presupuestos supervisan funciones sin servidor."
   },
   "SNOWPRO-T2-015": {
-   "stem": "¿Qué significa una profundidad de agrupación más pequeña para una tabla?",
+   "stem": "¿Qué indica una menor profundidad de agrupamiento de una tabla?",
    "options": [
-    "Corrimiento más lento",
-    "Mejor agrupación",
-    "Más partición sola",
+    "Pruning más lento",
+    "Mejor agrupamiento",
+    "Más solapamiento de particiones",
     "Microparticiones más grandes"
    ],
-   "explanation": "La profundidad de la mezcla es la profundidad media de las microparticiones superpuestas para las columnas dadas. Más abajo significa menos solapamiento, y una tabla vacía tiene una profundidad de 0."
+   "explanation": "La profundidad de agrupamiento es la profundidad media de microparticiones solapadas para las columnas indicadas. Una profundidad menor significa menos solapamiento, y una tabla vacía tiene profundidad 0."
   },
   "SNOWPRO-T2-016": {
-   "stem": "¿Qué objeto puede ejecutar declaraciones DDL y DML con lógica procesal como los bucles?",
+   "stem": "¿Qué objeto puede ejecutar instrucciones DDL y DML con lógica procedimental como bucles?",
    "options": [
     "Vista materializada segura",
     "Función de tabla definida por el usuario",
     "Procedimiento almacenado",
-    "Scalar SQL UDF"
+    "UDF SQL escalar"
    ],
-   "explanation": "Los procedimientos almacenados ejecutan declaraciones y flujo de control y se llaman con CALL. UDF calculan y devuelven valores dentro de una consulta."
+   "explanation": "Los procedimientos almacenados ejecutan instrucciones y flujo de control y se invocan mediante CALL. Las UDF calculan y devuelven valores dentro de una consulta."
   },
   "SNOWPRO-T2-017": {
-   "stem": "¿Qué pueden hacer los usuarios de una cuenta de lector con los datos compartidos a ellos?",
+   "stem": "¿Qué pueden hacer los usuarios de una cuenta de lector con los datos que se les comparten?",
    "options": [
-    "Compartilo en adelante",
-    "Carguen nuevas filas en él",
-    "Actualice sus filas",
-    "Que lo haga sólo"
+    "Compartirlos con otros",
+    "Cargar nuevas filas",
+    "Actualizar las filas",
+    "Solo consultarlos"
    ],
    "explanation": "Los usuarios de la cuenta de lector pueden consultar datos importados pero no pueden ejecutar DML como cargar, insertar o actualizar."
   },
   "SNOWPRO-T2-018": {
-   "stem": "¿Cuál interfaz es la interfaz de usuario basada en el navegador de Snowflake para hojas de trabajo y administración?",
+   "stem": "¿Qué interfaz web de Snowflake permite utilizar hojas de trabajo y realizar tareas administrativas?",
    "options": [
-    "Snowight",
-    "Copo de nieve CLI",
+    "Snowsight",
+    "Snowflake CLI",
     "Snowpark",
     "SnowSQL"
    ],
-   "explanation": "SnowSQL y Snowflake CLI son clientes de línea de comandos, y Snowpark es una biblioteca de desarrolladores para DataFrame."
+   "explanation": "Snowsight es la interfaz web. SnowSQL y Snowflake CLI son clientes de línea de comandos, y Snowpark es una biblioteca de desarrollo para código con DataFrames."
   },
   "SNOWPRO-T2-019": {
-   "stem": "¿Qué pasa cuando DATA_RETENTION_TIME_IN_DAYS está listo para 0 en una mesa permanente?",
+   "stem": "¿Qué ocurre cuando DATA_RETENTION_TIME_IN_DAYS se establece en 0 para una tabla permanente?",
    "options": [
-    "Fail-safe también es saltado",
-    "El viaje del tiempo se apaga",
-    "La tabla se vuelve sólo lectura",
-    "Ya no puede ser clonado"
+    "También se omite Fail-safe",
+    "Se desactiva Time Travel",
+    "La tabla se convierte en solo lectura",
+    "Ya no se puede clonar"
    ],
-   "explanation": "Una retención de 0 se apaga Time Travel, por lo que una tabla desmontada no puede ser desactivada. Los datos modificados todavía se mueven en Fail-safe para una tabla permanente."
+   "explanation": "Una retención de 0 desactiva Time Travel, por lo que una tabla eliminada no puede recuperarse mediante UNDROP. Los datos modificados de una tabla permanente todavía pasan a Fail-safe."
   },
   "SNOWPRO-T2-020": {
-   "stem": "¿Qué limitación se aplica a una etapa de tabla como @%orders?",
+   "stem": "¿Qué limitación se aplica a un stage de tabla como @%orders?",
    "options": [
     "No puede contener archivos CSV",
-    "Debe ser creado a mano",
-    "No hay transformaciones durante la carga",
-    "Compartido entre cuadros"
+    "Debe crearse manualmente",
+    "No admite transformaciones durante la carga",
+    "Se comparte entre tablas"
    ],
-   "explanation": "Las etapas de la tabla existen automáticamente, una por tabla, y no pueden ser alteradas o caídas. No soportan una transformación SELECT como fuente COPY."
+   "explanation": "Los stages de tabla existen automáticamente, uno por tabla, y no se pueden modificar ni eliminar. No admiten una transformación SELECT como origen de COPY."
   },
   "SNOWPRO-T2-021": {
-   "stem": "¿Qué característica permite que el código Python DataFrame sea empujado hacia abajo para ejecutar en el computador Snowflake?",
+   "stem": "¿Qué función permite trasladar la ejecución de código Python DataFrame al cómputo de Snowflake?",
    "options": [
     "Funciones externas",
-    "Nieve",
-    "Cuaderno de Snowsight sólo",
+    "Snowpipe",
+    "Solo notebooks de Snowsight",
     "Snowpark"
    ],
-   "explanation": "Snowpark traduce las operaciones DataFrame en SQL que se ejecuta en un almacén, por lo que los datos no salen Snowflake. Las funciones externas llaman un servicio fuera de Snowflake en lugar."
+   "explanation": "Snowpark traduce las operaciones de DataFrame a SQL que se ejecuta en un almacén, por lo que los datos no salen de Snowflake. Las funciones externas invocan en cambio un servicio fuera de Snowflake."
   },
   "SNOWPRO-T2-022": {
-   "stem": "Una base de datos está clonada. ¿Qué subvenciones en la base de datos fuente en sí llevan a la nueva base de datos?",
+   "stem": "Se clona una base de datos. ¿Qué privilegios concedidos sobre la propia base de datos de origen se transfieren a la nueva?",
    "options": [
-    "Ninguno de ellos",
-    "Todos ellos",
-    "Sólo USAGE",
-    "Sólo OWNERSHIP"
+    "Ninguno",
+    "Todos",
+    "Solo USAGE",
+    "Solo OWNERSHIP"
    ],
-   "explanation": "Los objetos infantiles en una base de datos clonada mantienen las donaciones que sus fuentes tenían, pero la base de datos clonada no hereda subvenciones en el contenedor fuente."
+   "explanation": "Los objetos secundarios de una base de datos clonada conservan las concesiones de sus orígenes, pero la base de datos clonada no hereda los privilegios del contenedor de origen. Deben concederse nuevamente."
   },
   "SNOWPRO-T2-023": {
-   "stem": "¿Cuál es la verdad de los papeles de la base de datos?",
+   "stem": "¿Qué afirmación es cierta sobre los roles de base de datos?",
    "options": [
-    "Puede poseer almacenes virtuales",
-    "Escondido a una sola base de datos",
-    "Alcance de la cuenta",
-    "Activado con ROLE DE USO"
+    "Pueden poseer almacenes virtuales",
+    "Limitados al ámbito de una sola base de datos",
+    "Tienen el ámbito de toda la cuenta",
+    "Se activan con USE ROLE"
    ],
-   "explanation": "Una base de datos limita el acceso a objetos en una base de datos, no puede activarse directamente en una sesión; otorgarlo a una función de cuenta en su lugar."
+   "explanation": "Un rol de base de datos limita el acceso a objetos de una base de datos. No se puede activar directamente en una sesión; en su lugar, se concede a un rol de cuenta."
   },
   "SNOWPRO-T2-024": {
-   "stem": "¿Qué vista ACCOUNT_USAGE muestra qué columnas cada consulta leen, para una auditoría?",
+   "stem": "¿Qué vista de ACCOUNT_USAGE muestra para una auditoría qué columnas leyó cada consulta?",
    "options": [
     "STAGES",
     "LOGIN_HISTORY",
     "ACCESS_HISTORY",
-    "WAREHOUSE_LOAD_HISTORIA"
+    "WAREHOUSE_LOAD_HISTORY"
    ],
-   "explanation": "ACCES_HISTORIA registra los objetos y columnas cada consulta leída o escrita. Necesita Enterprise Edition y tiene unas 3 horas de latencia."
+   "explanation": "ACCESS_HISTORY registra los objetos y columnas leídos o escritos por cada consulta. Requiere Enterprise Edition y tiene unas 3 horas de latencia."
   },
   "SNOWPRO-T2-025": {
-   "stem": "¿Qué comando carga archivos de una máquina local a una etapa interna?",
+   "stem": "¿Qué comando sube archivos de una máquina local a un stage interno?",
    "options": [
     "COPY INTO",
     "GET",
     "LIST",
     "PUT"
    ],
-   "explanation": "PUT sube y por defecto comprime archivos locales en una etapa interna. GET los descarga, y LIST muestra lo que se está preparando."
+   "explanation": "PUT sube y, de forma predeterminada, comprime archivos locales en un stage interno. GET los descarga y LIST muestra el contenido del stage."
   },
   "SNOWPRO-T2-026": {
    "stem": "¿Qué característica descarga partes de grandes escaneos con filtros selectivos para compartir compute?",

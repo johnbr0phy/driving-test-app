@@ -203,185 +203,185 @@
    ]
   },
   "AWS-T1-021": {
-   "stem": "Una empresa ejecuta cargas de trabajo en Amazon EC2, AWS Lambda y AWS Fargate y quiere un compromiso flexible que descuentos los tres. ¿Qué modelo de fijación de precios encaja?",
-   "explanation": "El Compute Savings Plans se aplica a EC2 en cualquier familia o Región, Lambda y Fargate a cambio de un compromiso de gasto de 1 o 3 años por hora. EC2 Instance Savings Plans ofrece un descuento más grande pero cubre sólo una familia de instancia en una Región y no cubre Lambda o Fargate.",
+   "stem": "Una empresa ejecuta cargas de trabajo en Amazon EC2, AWS Lambda y AWS Fargate. Quiere un único compromiso flexible que ofrezca descuentos en los tres. ¿Qué modelo de precios es adecuado?",
+   "explanation": "Compute Savings Plans se aplica a EC2 en cualquier familia o región, a Lambda y a Fargate, a cambio de un compromiso de gasto por hora durante 1 o 3 años. EC2 Instance Savings Plans ofrece mayor descuento, pero solo cubre una familia de instancias en una región y no cubre Lambda ni Fargate.",
    "options": [
     "EC2 Instance Savings Plans",
-    "Standard Reserved Instances",
+    "Instancias reservadas estándar",
     "Compute Savings Plans",
-    "Dedicated Hosts"
+    "Hosts dedicados"
    ]
   },
   "AWS-T1-022": {
-   "stem": "Un desarrollador de aplicaciones móviles quiere código de aplicación escrito en Java para leer y escribir objetos en Amazon S3 y artículos en DynamoDB directamente. ¿Qué debe utilizar el desarrollador?",
-   "explanation": "AWS SDKs proporciona bibliotecas específicas para el lenguaje que permiten llamar programadamente a las APIs AWS APIs. El CLI también llama a las API, pero desde un terminal en lugar de desde el código propio de la aplicación.",
+   "stem": "Un desarrollador de aplicaciones móviles quiere que el código de una aplicación escrito en Java lea y escriba directamente objetos en Amazon S3 y elementos en DynamoDB. ¿Qué debe usar?",
+   "explanation": "Los SDK de AWS proporcionan bibliotecas específicas para cada lenguaje que permiten llamar a las API de AWS mediante programación. La CLI también llama a las API, pero desde un terminal en lugar de desde el propio código de la aplicación.",
    "options": [
-    "La consola de administración de AWS",
+    "AWS Management Console",
     "Plantillas de AWS CloudFormation",
-    "El SDK de AWS para Java",
-    "La interfaz de línea de comandos de AWS"
+    "AWS SDK para Java",
+    "AWS Command Line Interface"
    ]
   },
   "AWS-T1-023": {
-   "stem": "¿Cómo se maneja el modelo de responsabilidad compartida de la AWS con la conciencia y la capacitación en materia de seguridad?",
-   "explanation": "La conciencia y la formación son un control compartido: cada parte lo aplica dentro de su propio alcance, por lo que el personal de AWS y los clientes de AWS capacitan a su propia gente. AWS no se hace cargo de la formación del personal del cliente.",
+   "stem": "¿Cómo contempla el modelo de responsabilidad compartida de AWS la concienciación y capacitación en seguridad?",
+   "explanation": "La concienciación y capacitación es un control compartido: cada parte lo aplica dentro de su ámbito. AWS capacita a su personal y los clientes al suyo. AWS no asume la capacitación del personal del cliente.",
    "options": [
-    "AWS entrena a cada empleado de cliente en seguridad sin cargo",
-    "AWS entrena a sus empleados; los clientes entrenan a sus propios empleados",
-    "Los clientes deben entrenar personal del centro de datos AWS",
-    "Sólo AWS Partners puede ofrecer capacitación en seguridad"
+    "AWS capacita gratuitamente en seguridad a todos los empleados de sus clientes",
+    "AWS capacita a sus empleados y los clientes capacitan a los suyos",
+    "Los clientes deben capacitar al personal de los centros de datos de AWS",
+    "Solo los socios de AWS pueden impartir capacitación en seguridad"
    ]
   },
   "AWS-T1-024": {
-   "stem": "Una empresa quiere servir a los clientes en Asia y Europa con baja latencia en días, sin construir nuevos centros de datos. ¿Qué ventaja de la nube es esta?",
-   "explanation": "Regiones de AWS alrededor del mundo permiten que una empresa despliegue cerca de los clientes en unos pocos clics. Dejar de adivinar la capacidad es sobre el tamaño de la infraestructura, no sobre el alcance geográfico.",
+   "stem": "Una empresa quiere prestar servicio a clientes en Asia y Europa con baja latencia en cuestión de días, sin construir centros de datos nuevos. ¿Qué ventaja de la nube representa?",
+   "explanation": "Las regiones de AWS en todo el mundo permiten a una empresa implementar recursos cerca de sus clientes con unos pocos clics. Dejar de adivinar la capacidad se refiere al dimensionamiento de infraestructura, no al alcance geográfico.",
    "options": [
-    "Deja de adivinar la capacidad",
-    "Ir global en minutos",
-    "Gastos fijos de comercio para gastos variables",
-    "Beneficios de economías masivas de escala"
+    "Dejar de adivinar la capacidad necesaria",
+    "Expandirse globalmente en minutos",
+    "Cambiar gastos fijos por gastos variables",
+    "Aprovechar las grandes economías de escala"
    ]
   },
   "AWS-T1-025": {
-   "stem": "Una empresa está eligiendo la AWS Region para una nueva aplicación. ¿Qué factores debe considerar? (Elija tres.)",
-   "explanation": "La elección de la región se debe al cumplimiento y la residencia de datos, la proximidad a los usuarios para una baja latencia, la disponibilidad de servicios y los precios. El número de puntos de borde es tentador porque los puntos de borde reducen latencia, pero la red de bordes es global y la misma que sea elegida Región, y los planes de IAM y Apoyo se aplican a toda la cuenta.",
+   "stem": "Una empresa está eligiendo la región de AWS para una nueva aplicación. ¿Qué factores debe considerar? (Elige tres opciones).",
+   "explanation": "La elección de región depende de los requisitos de cumplimiento y residencia de datos, la proximidad a los usuarios para reducir latencia, la disponibilidad de servicios y los precios. El número de ubicaciones de borde parece una opción plausible porque reducen latencia, pero la red de borde es global e idéntica sea cual sea la región elegida. IAM y los planes de soporte se aplican a toda la cuenta.",
    "options": [
     "Requisitos de residencia de datos",
-    "Número de usuarios de IAM en la cuenta",
-    "Proximidad para usuarios finales",
-    "Nivel del plan AWS Support",
-    "Servicios disponibles en la Región",
-    "Número de puntos de borde en todo el mundo"
+    "Número de usuarios de IAM de la cuenta",
+    "Proximidad a los usuarios finales",
+    "Nivel de plan de AWS Support",
+    "Servicios disponibles en la región",
+    "Número de ubicaciones de borde en todo el mundo"
    ]
   },
   "AWS-T1-026": {
-   "stem": "Una empresa ejecuta contenedores en Amazon ECS y está decidiendo entre las instancias EC2 y AWS Fargate. ¿Cómo es que Fargate cambia sus responsabilidades?",
-   "explanation": "Fargate es un compute sin servidor para contenedores, por lo que las provisiones de AWS, parches y escalas de los hosts subyacentes. El cliente todavía posee sus imágenes de contenedores, código de aplicación y configuración IAM.",
+   "stem": "Una empresa ejecuta contenedores en Amazon ECS y debe elegir entre instancias EC2 y AWS Fargate. ¿Cómo cambia la elección de Fargate sus responsabilidades?",
+   "explanation": "Fargate es cómputo sin servidor para contenedores, por lo que AWS aprovisiona, aplica parches y escala los hosts subyacentes. El cliente sigue siendo responsable de sus imágenes de contenedores, código de aplicación y configuración de IAM.",
    "options": [
-    "La empresa debe ahora parchear el núcleo host",
-    "AWS se hace responsable del código de imagen de contenedor",
+    "La empresa debe aplicar parches al núcleo del host",
+    "AWS asume la responsabilidad del código de la imagen del contenedor",
     "La empresa ya no necesita permisos de IAM",
-    "AWS gestiona y remplaza los servidores subyacentes"
+    "AWS administra los servidores subyacentes y les aplica parches"
    ]
   },
   "AWS-T1-027": {
-   "stem": "Un equipo está revisando su carga de trabajo contra el pilar de fiabilidad del AWS Well-Architected Framework. ¿Qué principios de diseño pertenecen a este pilar? (Elija tres.)",
-   "explanation": "Recuperar automáticamente de fallo, probar los procedimientos de recuperación y escalar horizontalmente para aumentar la disponibilidad agregada son principios de diseño de confiabilidad. Utilizar arquitecturas sin servidor suena resistente, pero es un principio de eficiencia de rendimiento; una sólida fundación de identidad pertenece a la seguridad y atribuyó los gastos a la optimización de costos.",
+   "stem": "Un equipo revisa su carga de trabajo según el pilar de confiabilidad del marco AWS Well-Architected. ¿Qué principios de diseño pertenecen a este pilar? (Elige tres opciones).",
+   "explanation": "Recuperarse automáticamente de los fallos, probar los procedimientos de recuperación y escalar horizontalmente para aumentar la disponibilidad agregada son principios de diseño de confiabilidad. Usar arquitecturas sin servidor parece favorecer la resiliencia, pero es un principio de eficiencia del rendimiento. Una base de identidad sólida pertenece a seguridad y atribuir gastos a optimización de costos.",
    "options": [
-    "Recuperar automáticamente del fracaso",
-    "Implementar una sólida base de identidad",
-    "Procedimientos de recuperación de pruebas",
-    "Utilice arquitecturas sin servidor",
-    "Escala horizontal para disponibilidad",
+    "Recuperarse automáticamente de los fallos",
+    "Implementar una base de identidad sólida",
+    "Probar los procedimientos de recuperación",
+    "Usar arquitecturas sin servidor",
+    "Escalar horizontalmente para mejorar disponibilidad",
     "Analizar y atribuir los gastos"
    ]
   },
   "AWS-T1-028": {
-   "stem": "La aplicación web de una empresa debe permanecer disponible si un solo centro de datos falla. ¿Qué arquitectura proporciona esta alta disponibilidad a la complejidad más baja?",
-   "explanation": "Cada Zona de Disponibilidad es uno o más centros de datos discretos con poder independiente y redes de redes, por lo que la difusión de instancias a través de AZs detrás de un balanceador de carga sobrevive un fallo del centro de datos.",
+   "stem": "La aplicación web de una empresa debe seguir disponible si falla un centro de datos. ¿Qué arquitectura ofrece esta alta disponibilidad con menor complejidad?",
+   "explanation": "Cada zona de disponibilidad comprende uno o más centros de datos separados con alimentación y redes independientes. Distribuir instancias entre zonas detrás de un equilibrador de carga permite soportar la falla de un centro de datos. Una instancia mayor en una sola zona sigue siendo un punto único de fallo.",
    "options": [
-    "EC2 casos en múltiples Zonas de Disponibilidad detrás de un balanceador de carga",
-    "Principales instancias EC2 en una sola zona de disponibilidad",
+    "Instancias de EC2 en distintas zonas de disponibilidad detrás de un equilibrador de carga",
+    "Instancias EC2 más grandes en una sola zona de disponibilidad",
     "Una instancia EC2 en una zona local",
-    "Contenido enganchado en múltiples ubicaciones de borde"
+    "Contenido almacenado en caché en varias ubicaciones de borde"
    ]
   },
   "AWS-T1-029": {
-   "stem": "Una empresa quiere reducir los costos de Amazon EC2 con Spot Instances. ¿Qué cargas de trabajo son buenos candidatos? (Elija dos.)",
-   "explanation": "Spot Instances se puede recuperar con una advertencia de dos minutos, por lo que se adaptan a trabajos flexibles y tolerantes a la interrupción, como la entrega de lotes y trabajadores apátridas de construcción. Un trabajo largo que no puede controlar parece un trabajo barato de lote, pero una interrupción desperdicia todo su progreso, y las bases de datos y los servicios de checkout necesitan una capacidad constante.",
+   "stem": "Una empresa quiere reducir los costos de Amazon EC2 mediante instancias de spot. ¿Qué cargas de trabajo son adecuadas? (Elige dos opciones).",
+   "explanation": "Las instancias de spot se pueden recuperar con un aviso de dos minutos. Son adecuadas para tareas flexibles que toleran interrupciones, como renderizados por lotes y procesos de compilación sin estado. Un trabajo largo que no guarda puntos de control parece un trabajo por lotes económico, pero una interrupción descarta todo su progreso. Las bases de datos y los servicios de pagos necesitan capacidad estable.",
    "options": [
-    "Imagen que hace trabajos de lote",
-    "Base de datos de producción primaria",
-    "Trabajadores de la CI sin Estado",
-    "Servicio de checkout para una tienda",
-    "Trabajos largos que no pueden poner en control"
+    "Trabajos por lotes de renderizado de imágenes",
+    "Base de datos principal de producción",
+    "Procesos de compilación de CI sin estado",
+    "Servicio de pagos de una tienda",
+    "Trabajos largos que no pueden guardar puntos de control"
    ]
   },
   "AWS-T1-030": {
-   "stem": "El oficial de seguridad de una empresa pregunta quién protege los edificios del centro de datos que acogen las instancias de Amazon EC2. ¿Cuál es la respuesta correcta?",
-   "explanation": "La seguridad física y ambiental de las instalaciones de AWS es totalmente responsabilidad de AWS bajo el modelo de responsabilidad compartida. Los clientes nunca gestionan el acceso a los centros de datos, sea cual sea el servicio que utilicen.",
+   "stem": "El responsable de seguridad de una empresa pregunta quién protege los edificios de los centros de datos que alojan sus instancias de Amazon EC2. ¿Cuál es la respuesta correcta?",
+   "explanation": "La seguridad física y ambiental de las instalaciones de AWS es responsabilidad exclusiva de AWS según el modelo de responsabilidad compartida. Los clientes nunca administran el acceso a los centros de datos, cualquiera que sea el servicio que utilicen.",
    "options": [
     "El cliente",
     "AWS",
-    "El cliente y AWS por igual",
-    "El AWS Partner que revende la cuenta"
+    "El cliente y AWS a partes iguales",
+    "El socio de AWS que revende la cuenta"
    ]
   },
   "AWS-T1-031": {
-   "stem": "¿Qué término describe la capacidad de un sistema para manejar una carga de trabajo creciente añadiendo recursos, como más casos o almacenamiento?",
-   "explanation": "La escalabilidad es la capacidad de crecer para satisfacer una mayor carga, ya sea mediante la adición de casos o mediante el uso de más grandes. La dureza se refiere a la protección de datos almacenados de la pérdida, no a la manipulación de más carga de trabajo.",
+   "stem": "¿Qué término describe la capacidad de un sistema para manejar una carga de trabajo creciente agregando recursos, como instancias o almacenamiento?",
+   "explanation": "La escalabilidad es la capacidad de crecer para abordar mayores cargas, ya sea agregando instancias o usando instancias de mayor tamaño. La durabilidad se refiere a proteger los datos almacenados contra pérdidas, no a admitir una mayor carga.",
    "options": [
     "Escalabilidad",
     "Durabilidad",
-    "Tolerancia por defecto",
+    "Tolerancia a fallos",
     "Residencia de datos"
    ]
   },
   "AWS-T1-032": {
-   "stem": "Un proveedor de atención médica está legalmente obligado a mantener los registros de pacientes almacenados dentro de su propio país. ¿Qué debe considerar primero al diseñar su implementación de AWS?",
-   "explanation": "Los datos almacenados en una Región se quedan en esa Región a menos que el cliente lo mueva, por lo que la elección de Región es cómo se cumple la residencia de datos. Lugares de bordes de contenido de caché para la entrega y no son donde una empresa elige almacenar sus datos primarios.",
+   "stem": "Un proveedor de servicios de salud tiene la obligación legal de mantener los registros de pacientes almacenados en su propio país. ¿Qué debe considerar primero al diseñar su implementación en AWS?",
+   "explanation": "Los datos almacenados en una región permanecen allí a menos que el cliente los mueva. Por ello, elegir la región permite cumplir los requisitos de residencia de datos. Las ubicaciones de borde almacenan contenido en caché para su entrega, pero no son el lugar en el que una empresa elige almacenar sus datos principales.",
    "options": [
-    "Elegir una ubicación de borde dentro de ese país",
-    "Facilitación de AWS Global Accelerator para la aplicación",
-    "Difundir datos en múltiples zonas de disponibilidad",
-    "Elegir una AWS Region situada en ese país"
+    "Elegir una ubicación de borde dentro del país",
+    "Habilitar AWS Global Accelerator para la aplicación",
+    "Distribuir los datos entre varias zonas de disponibilidad",
+    "Elegir una región de AWS ubicada en ese país"
    ]
   },
   "AWS-T1-033": {
-   "stem": "Una empresa almacena datos de aplicaciones en Amazon DynamoDB. Bajo el modelo de responsabilidad compartida, ¿qué tareas maneja AWS? (Elija dos.)",
-   "explanation": "DynamoDB es totalmente gestionado, por lo que AWS remplaza los servidores subyacentes y reemplaza el hardware fallido. La recuperación puntual es tentadora porque es una función de copia de seguridad de DynamoDB, pero el cliente debe elegir encenderlo, al igual que escribe políticas IAM y clasifica sus propios datos.",
+   "stem": "Una empresa almacena datos de aplicaciones en Amazon DynamoDB. Según el modelo de responsabilidad compartida, ¿de qué tareas se encarga AWS? (Elige dos opciones).",
+   "explanation": "DynamoDB es un servicio totalmente administrado: AWS aplica parches a los servidores subyacentes y reemplaza el hardware averiado. La recuperación a un momento dado parece una opción plausible porque es una función de copia de seguridad de DynamoDB, pero el cliente debe elegir activarla, igual que debe redactar las políticas de IAM y clasificar sus datos.",
    "options": [
-    "Pasear los servidores de bases de datos",
-    "Escribir políticas de IAM para las tablas",
-    "Reemplazamiento del hardware de almacenamiento fallido",
-    "Clasificación de los datos en las tablas",
-    "Activando la recuperación puntual"
+    "Aplicar parches a los servidores de base de datos",
+    "Redactar las políticas de IAM de las tablas",
+    "Reemplazar hardware de almacenamiento averiado",
+    "Clasificar los datos de las tablas",
+    "Activar la recuperación a un momento dado"
    ]
   },
   "AWS-T1-034": {
-   "stem": "Una startup quiere ejecutar código sin proporcionar o gestionar servidores.¿Qué servicios de computación AWS son sin servidor? (Elija dos.)",
-   "explanation": "Lambda ejecuta funciones y Fargate ejecuta contenedores sin ningún servidor para que el cliente pueda suministrar, parche o escala. Lightsail es tentador porque es simple de usar, pero todavía le da un servidor virtual que tamaño y mantenimiento.",
+   "stem": "Una empresa emergente quiere ejecutar código sin aprovisionar ni administrar servidores. ¿Qué servicios de cómputo de AWS son sin servidor? (Elige dos opciones).",
+   "explanation": "Lambda ejecuta funciones y Fargate ejecuta contenedores sin que el cliente aprovisione, aplique parches o escale servidores. Lightsail parece una opción plausible porque es fácil de usar, pero sigue proporcionando un servidor virtual que debes dimensionar y mantener.",
    "options": [
     "Amazon EC2",
     "AWS Lambda",
     "Amazon Lightsail",
     "AWS Fargate",
-    "EC2 Dedicated Hosts"
+    "Hosts dedicados de EC2"
    ]
   },
   "AWS-T1-035": {
-   "stem": "Una empresa quiere que su personal de TI construya funciones de clientes en lugar de atornillar servidores y gestionar energía y refrigeración. ¿Qué ventaja de la nube se aplica?",
-   "explanation": "AWS maneja el elevador pesado de servidores de racking, apilado y potencia, por lo que el personal puede centrarse en los clientes. La velocidad y la agilidad está relacionada pero describe lo rápido que se pueden proporcionar recursos, no eliminando el trabajo de las instalaciones.",
+   "stem": "Una empresa quiere que el personal de TI desarrolle funciones para clientes en vez de instalar servidores en bastidores y administrar la energía y la refrigeración. ¿Qué ventaja de la nube se aplica?",
+   "explanation": "AWS se encarga del trabajo pesado de instalar, organizar y alimentar servidores, por lo que el personal puede centrarse en los clientes. La velocidad y la agilidad se relacionan con la rapidez con que se aprovisionan recursos, no con eliminar tareas de mantenimiento de las instalaciones.",
    "options": [
-    "Deja de gastar dinero en funcionamiento y manteniendo centros de datos",
-    "Ir global en minutos",
+    "Dejar de gastar dinero en administrar y mantener centros de datos",
+    "Expandirse globalmente en minutos",
     "Aumentar la velocidad y la agilidad",
-    "Deja de adivinar la capacidad"
+    "Dejar de adivinar la capacidad necesaria"
    ]
   },
   "AWS-T1-036": {
-   "stem": "Una empresa almacena datos sensibles en los volúmenes de Amazon EBS adjuntos a instancias EC2. ¿Quién es responsable de habilitar el cifrado de esos datos en reposo?",
-   "explanation": "La protección de datos de los clientes, incluyendo la elección de cifrar volúmenes EBS con claves KMS, es responsabilidad del cliente. AWS proporciona la función de cifrado, pero el cliente debe habilitarlo y gestionarlo.",
+   "stem": "Una empresa almacena datos confidenciales en volúmenes de Amazon EBS conectados a instancias EC2. ¿Quién es responsable de habilitar el cifrado de esos datos en reposo?",
+   "explanation": "Proteger los datos del cliente, incluida la decisión de cifrar volúmenes de EBS con claves KMS, es responsabilidad del cliente. AWS proporciona la función de cifrado, pero el cliente debe habilitarla y administrarla.",
    "options": [
-    "AWS, automáticamente por cada volumen de trabajo",
-    "AWS Support, once a support plan exists",
+    "AWS, automáticamente para todas las cargas de trabajo",
+    "AWS Support, una vez contratado un plan de soporte",
     "El cliente",
-    "El equipo de cumplimiento de AWS a través de AWS Artifact"
+    "El equipo de cumplimiento de AWS mediante AWS Artifact"
    ]
   },
   "AWS-T1-037": {
-   "stem": "Una empresa debe traer licencias de software existentes con un servidor precio por núcleo físico y socket a AWS. ¿Qué opción EC2 proporciona esa visibilidad?",
-   "explanation": "Los Dedicated Hosts dan un servidor físico completo con visibilidad en sockets y núcleos, que traen los términos de su propio-license a menudo requieren. Instances Dedicados también se ejecutan en hardware de un solo soporte pero no dan control o visibilidad en el host subyacente.",
+   "stem": "Una empresa debe llevar a AWS licencias de software existentes vinculadas a servidores cuyos precios se calculan por núcleo y socket físicos. ¿Qué opción de EC2 ofrece esa visibilidad?",
+   "explanation": "Los hosts dedicados proporcionan un servidor físico completo con visibilidad de sus sockets y núcleos, algo que suelen exigir las condiciones de uso de licencias propias. Las instancias dedicadas también se ejecutan en hardware de un solo cliente, pero no proporcionan control ni visibilidad del host subyacente.",
    "options": [
-    "Dedicated Instances",
-    "Dedicated Hosts",
-    "Spot Instances",
-    "Convertible Reserved Instances"
+    "Instancias dedicadas",
+    "Hosts dedicados",
+    "Instancias de spot",
+    "Instancias reservadas convertibles"
    ]
   },
   "AWS-T1-038": {
-   "stem": "Una compañía de juegos en línea ejecuta una aplicación basada en UDP y quiere direcciones IP fijas estáticas que enruinen a los jugadores de la red global AWS al punto final regional más saludable. ¿Qué servicio se ajusta mejor?",
-   "explanation": "Global Accelerator ofrece dos direcciones IP de cualquiercast estáticas y envía tráfico TCP o UDP a través de la columna vertebral AWS al punto final óptimo saludable. CloudFront está diseñado para el contenido de caché HTTP, no para el tráfico de juegos no HTTP con IPs estáticas.",
+   "stem": "Una empresa de videojuegos en línea ejecuta una aplicación basada en UDP y quiere direcciones IP estáticas que dirijan a sus jugadores por la red global de AWS hasta el punto de conexión regional con mejor estado. ¿Qué servicio encaja mejor?",
+   "explanation": "Global Accelerator proporciona dos direcciones IP estáticas anycast y envía el tráfico TCP o UDP por la red troncal de AWS hasta el punto de conexión saludable óptimo. CloudFront está diseñado para almacenar contenido HTTP en caché, no para tráfico de videojuegos no HTTP con direcciones IP estáticas.",
    "options": [
     "Amazon CloudFront",
     "Network Load Balancer en una región",
@@ -390,28 +390,28 @@
    ]
   },
   "AWS-T1-039": {
-   "stem": "Una empresa que se traslada a AWS quiere saber qué beneficio de seguridad gana automáticamente para la infraestructura física. ¿Qué declaración es correcta?",
-   "explanation": "Bajo el modelo de responsabilidad compartida, AWS es responsable de la seguridad de la nube: instalaciones, hardware e infraestructura de red. Pasar el sistema operativo invitado en EC2 sigue siendo el trabajo del cliente.",
+   "stem": "Una empresa que migra a AWS quiere saber qué beneficio de seguridad obtiene automáticamente para la infraestructura física. ¿Qué afirmación es correcta?",
+   "explanation": "Según el modelo de responsabilidad compartida, AWS es responsable de la seguridad de la nube: instalaciones, hardware e infraestructura de red. Aplicar parches al sistema operativo invitado de EC2 sigue siendo tarea del cliente.",
    "options": [
-    "AWS remplaza los sistemas operativos invitados en todas las instancias EC2",
-    "AWS configura las reglas del grupo de seguridad del cliente",
-    "AWS gestiona permisos para los usuarios de IAM del cliente",
-    "AWS asegura los centros de datos, hardware y red global"
+    "AWS aplica parches a los sistemas operativos invitados de todas las instancias EC2",
+    "AWS configura las reglas de grupos de seguridad del cliente",
+    "AWS administra los permisos de usuarios de IAM del cliente",
+    "AWS protege los centros de datos, el hardware y la red global"
    ]
   },
   "AWS-T1-040": {
-   "stem": "¿Qué responsabilidad pertenece a AWS por cada servicio de AWS, independientemente de si es infraestructura, contenedor o gestionado?",
-   "explanation": "AWS siempre protege la infraestructura global: hardware, software, redes e instalaciones que gestionan los servicios de AWS. Grupos de seguridad, credenciales de IAM y opciones de cifrado de datos siguen siendo tareas de clientes.",
+   "stem": "¿Qué responsabilidad corresponde a AWS en todos sus servicios, sean de infraestructura, contenedores o servicios administrados?",
+   "explanation": "AWS siempre protege su infraestructura global: hardware, software, redes e instalaciones que ejecutan los servicios de AWS. Los grupos de seguridad, las credenciales de IAM y las decisiones de cifrado de datos siguen siendo responsabilidad del cliente.",
    "options": [
-    "Configuración de las reglas del grupo de seguridad para las instancias de clientes",
-    "Gestión de credenciales de usuario de IAM cliente",
-    "Protección de la infraestructura que gestiona los servicios",
-    "Datos de la aplicación del cliente encriptado"
+    "Configurar las reglas de grupos de seguridad de las instancias del cliente",
+    "Administrar las credenciales de usuarios de IAM del cliente",
+    "Proteger la infraestructura que ejecuta los servicios",
+    "Cifrar los datos de las aplicaciones del cliente"
    ]
   },
   "AWS-T1-041": {
-   "stem": "Un socio de telecomunicaciones quiere desplegar aplicaciones para dispositivos móviles 5G con latencia ultra-bajo ejecutando redes de portadores de computación. ¿Qué oferta AWS está diseñada para esto?",
-   "explanation": "Zonas de Wavelength incrustan AWS compute y storage dentro de las redes 5G de proveedores de telecomunicaciones, por lo que el tráfico no deja la red de transportistas. Zonas locales colocan infraestructura AWS cerca de grandes ciudades pero no dentro de las redes de transporte 5G.",
+   "stem": "Un socio de telecomunicaciones quiere implementar aplicaciones para dispositivos móviles 5G con latencia ultrabaja, ejecutando recursos de cómputo dentro de redes de operadores. ¿Qué oferta de AWS está diseñada para esto?",
+   "explanation": "Las zonas de Wavelength incorporan cómputo y almacenamiento de AWS dentro de las redes 5G de los operadores de telecomunicaciones, de modo que el tráfico no sale de la red del operador. Local Zones sitúa infraestructura de AWS cerca de grandes ciudades, pero no dentro de redes 5G de operadores.",
    "options": [
     "AWS Local Zones",
     "AWS Wavelength",
@@ -420,28 +420,28 @@
    ]
   },
   "AWS-T1-042": {
-   "stem": "Una empresa ejecuta una carga de trabajo de reportaje sólo durante los últimos tres días de cada mes. ¿Qué beneficio de la nube reduce su costo más directamente?",
-   "explanation": "Con los precios de pago como-vase, la empresa paga sólo mientras los recursos de presentación de informes funcionan y pueden cerrarlos durante el resto del mes. Multi-AZ implementa mejoras en la disponibilidad pero añade costes en lugar de eliminarlo.",
+   "stem": "Una empresa ejecuta una carga de trabajo de informes solo durante los tres últimos días de cada mes. ¿Qué ventaja de la nube reduce su costo de forma más directa?",
+   "explanation": "Con los precios de pago por uso, la empresa solo paga mientras se ejecutan los recursos de informes y puede apagarlos el resto del mes. Una implementación Multi-AZ mejora disponibilidad, pero suma costos en vez de reducirlos.",
    "options": [
-    "Pagar como-va-a-que-go precios para los recursos realmente utilizados",
-    "Alcance global a través de cientos de puntos de borde CloudFront",
-    "Once nueves de durabilidad en Amazon S3",
-    "Multi-AZ implementado para alta disponibilidad"
+    "Precios de pago por uso de los recursos que realmente utiliza",
+    "Alcance global mediante cientos de ubicaciones de borde de CloudFront",
+    "Durabilidad de once nueves en Amazon S3",
+    "Implementación Multi-AZ para alta disponibilidad"
    ]
   },
   "AWS-T1-043": {
-   "stem": "Una empresa reemplaza MySQL autogestionado en Amazon EC2 con Amazon RDS for MySQL. ¿Qué responsabilidad se mueve de la empresa a AWS?",
-   "explanation": "Moviéndose a RDS motor de bases de datos y sistema operativo parcheando a AWS. El acceso de los usuarios, cifrado de nivel de aplicación y reglas de grupo de seguridad se mantienen con el cliente.",
+   "stem": "Una empresa sustituye MySQL autoadministrado en Amazon EC2 por Amazon RDS para MySQL. ¿Qué responsabilidad pasa de la empresa a AWS?",
+   "explanation": "Migrar a RDS transfiere a AWS la aplicación de parches al motor de base de datos y al sistema operativo. El acceso de usuarios, el cifrado a nivel de aplicación y las reglas del grupo de seguridad siguen siendo responsabilidad del cliente.",
    "options": [
     "Controlar qué usuarios pueden consultar los datos",
-    "Instalación de motores de base y parches OS",
-    "Cifrando columnas sensibles en la aplicación",
-    "Limitar el acceso de red al puerto de la base de datos"
+    "Instalar parches del motor de base de datos y del sistema operativo",
+    "Cifrar columnas confidenciales en la aplicación",
+    "Restringir el acceso de red al puerto de la base de datos"
    ]
   },
   "AWS-T1-044": {
-   "stem": "Un fabricante debe ejecutar los servicios de AWS dentro de su propio centro de datos de fábrica para el acceso de baja latencia a los sistemas locales, utilizando las mismas API y herramientas de AWS. ¿Qué servicio debe elegir?",
-   "explanation": "Outposts ofrece racks o servidores gestionados por AWS en la propia instalación del cliente, ejecutando servicios AWS con las mismas APIs. Zonas locales son sitios operados por AWS cerca de centros de población, no hardware instalado en las instalaciones del cliente.",
+   "stem": "Un fabricante debe ejecutar servicios de AWS en el centro de datos de su propia fábrica para acceder a sistemas locales con baja latencia, usando las mismas API y herramientas de AWS. ¿Qué servicio debe elegir?",
+   "explanation": "Outposts instala servidores o bastidores administrados por AWS en las propias instalaciones del cliente, que ejecutan servicios de AWS mediante las mismas API. Local Zones son instalaciones operadas por AWS cerca de núcleos de población, no hardware instalado en las instalaciones del cliente.",
    "options": [
     "AWS Local Zones",
     "AWS Wavelength",
@@ -450,13 +450,13 @@
    ]
   },
   "AWS-T1-045": {
-   "stem": "Un minorista necesita garantizar la capacidad EC2 en una Zona de Disponibilidad para un evento de ventas de dos semanas y no quiere compromiso a largo plazo. ¿Qué opción debe utilizar?",
-   "explanation": "On-Demand Capacidad de reserva de reserva en una zona de disponibilidad específica para cualquier duración y puede ser cancelada en cualquier momento. Savings Plans baja el precio pero no la capacidad de reserva, y requieren un compromiso de 1 o 3 años.",
+   "stem": "Un comercio necesita capacidad garantizada de EC2 en una zona de disponibilidad para un evento de ventas de dos semanas y no quiere comprometerse a largo plazo. ¿Qué opción debe utilizar?",
+   "explanation": "Las reservas de capacidad bajo demanda reservan capacidad en una zona de disponibilidad específica durante cualquier período y pueden cancelarse en cualquier momento. Savings Plans reduce el precio, pero no reserva capacidad y requiere un compromiso de 1 o 3 años.",
    "options": [
     "Compute Savings Plans",
-    "Spot Instances",
-    "On-Demand Capacity Reservations",
-    "Dedicated Instances"
+    "Instancias de spot",
+    "Reservas de capacidad bajo demanda",
+    "Instancias dedicadas"
    ]
   },
   "AWS-T1-046": {

@@ -16,6 +16,10 @@ for (const correct of [true, false]) {
       return url.pathname.startsWith("/api/") && url.pathname !== "/api/question-bank" ? route.fulfill({ json: {} }) : route.continue();
     });
     await page.goto("/wassce-mathematics-practice-test?layoutTest=d", { waitUntil: "domcontentloaded" });
+    // The pulse class is set by the card's client-side IntersectionObserver.
+    // Wait for real hydration before clicking a server-rendered option.
+    await page.locator(".try-card").scrollIntoViewIfNeeded();
+    await expect(page.locator(".try-card.try-seen")).toBeVisible();
     const buttons = page.locator(".try-options button");
     const picked = correct ? opener.correctIndex : (opener.correctIndex + 1) % opener.options.length;
     await buttons.nth(picked).click();
@@ -25,7 +29,7 @@ for (const correct of [true, false]) {
     for (const reload of [false, true]) {
       if (reload) await page.reload({ waitUntil: "domcontentloaded" });
       await expect(page.getByRole("progressbar").first()).toHaveAttribute("aria-valuetext", "1/17");
-      await expect(page.getByText("Answer your first question", { exact: true })).toBeVisible();
+      await expect(page.getByText("Answer your first question", { exact: true })).toHaveClass(/text-green-800/);
       await expect(page.getByText("Start here", { exact: true }).first()).toBeVisible();
       const credit = await page.evaluate(() => JSON.parse(localStorage.getItem("tigertest-v2")!).state.firstQuestions.wasscemath);
       expect(credit).toEqual({ step: opener.v2!.drillKey, question: opener.questionId });

@@ -25,7 +25,7 @@ require('../lib/v2/banks/sat.ts');
 require('../lib/v2/banks/nclex.ts');
 
 const root = path.resolve(__dirname, '..');
-const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, setGoal() {}, removeSession() {} });
+const emptyState = () => ({ sessions: {}, results: {}, drills: {}, basics: {}, goals: {}, firstQuestions: {}, syncedUid: null, restoreFirstQuestion() {}, setGoal() {}, removeSession() {} });
 let state = emptyState();
 let cards = [];
 let images = [];
@@ -87,6 +87,7 @@ function loadView(relativePath) {
 }
 stubs['@/components/AchievementCelebration'] = loadView('components/AchievementCelebration.tsx');
 stubs['@/components/dashboard/ProgressBanner'] = loadView('components/dashboard/ProgressBanner.tsx');
+stubs['@/components/exam/FirstQuestionStep'] = loadView('components/exam/FirstQuestionStep.tsx');
 const { DashboardV2 } = loadView('components/v2/DashboardV2.tsx');
 const { ResultsV2 } = loadView('components/v2/ResultsV2.tsx');
 
@@ -182,6 +183,21 @@ test('returning Times Tables progress stays visible with a fixed target', () => 
   assert.equal(cards[0].completed, true);
   assert.equal(cards[0].stamp.label, 'Complete!');
   assert.equal(cards[0].href, v2Routes(TIMESTABLES).drill(TIMESTABLES.drills[0].key));
+});
+
+test('a restored account opener renders its green step without a browser reference', () => {
+  state = emptyState();
+  const drill = TIMESTABLES.drills[0];
+  const question = drillQuestions(getBank(TIMESTABLES.id).questions, drill, TIMESTABLES)[0];
+  state.firstQuestions.timestables = { step: drillKey(TIMESTABLES.id, drill.key), question: question.id };
+  const html = dashboard();
+  assert.match(html, /aria-valuetext="1\/17"/);
+  assert.equal(cards[0].title, 'Answer your first question');
+  assert.equal(cards[0].completed, true);
+  assert.equal(cards[0].stamp.color, 'green');
+  assert.equal(cards[1].stamp.label, 'Start here');
+  assert.equal(cards[1].stepNumber, 2);
+  assert.doesNotMatch(dashboard(SAT), /Answer your first question/);
 });
 
 test('completion return links have focusable progress rows on the dashboard', () => {

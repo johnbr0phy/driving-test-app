@@ -3,9 +3,9 @@ require.extensions[".css"] = () => {}; // The browser loads the landing styleshe
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.React = require("react");
-const { StateExamLanding } = require("../components/exam/StateExamLanding.tsx");
+const { StateExamLanding, stateLandingMetadata } = require("../components/exam/StateExamLanding.tsx");
 const { ExamSampleQuestions, pickSampleQuestions, SAMPLE_COPY } = require("../components/exam/ExamSampleQuestions.tsx");
-const { EXAM_VARIANTS, getExamById } = require("../lib/exams.ts");
+const { EXAM_VARIANTS, getExamById, stateBankTotal } = require("../lib/exams.ts");
 const { getExamQuestions } = require("../lib/examData.ts");
 const { STATE_FAMILY_REGISTRY } = require("../lib/stateFamilies.ts");
 for (const family of STATE_FAMILY_REGISTRY) require("../lib/banks/" + family.bankModule + ".ts");
@@ -61,4 +61,26 @@ test("insurance FAQs use the official counts, including separate papers", () => 
     assert.doesNotMatch(text, /does not publish a single numeric/);
   }
   assert.doesNotMatch(JSON.stringify(landing("pnc-nd").faqs), /full-length/i);
+});
+
+test("a state landing counts the whole practice bank, and the main practice test by its own length", () => {
+  const text = (node) => Array.isArray(node) ? node.map(text).join("")
+    : node === null || node === undefined || typeof node === "boolean" ? ""
+    : typeof node === "object" ? `\n${node.props.subtitle ?? ""}\n${text(node.props.children)}\n` : String(node);
+  const grown = EXAM_VARIANTS.filter(v => v.stateBank);
+  assert.ok(grown.some(v => v.variantOf === "pesticide") && grown.some(v => v.variantOf === "titleagent"));
+  for (const variant of EXAM_VARIANTS.filter(v => v.statePracticeCount)) {
+    const total = stateBankTotal(variant);
+    assert.equal(total, getExamQuestions(variant.id).length, variant.id);
+    const page = text(StateExamLanding({ variant, shots: { mobile: "", desktop: "" } }));
+    assert.ok(stateLandingMetadata(variant).description.startsWith(`${total} `), variant.id);
+    for (const [, n] of page.matchAll(/(\d+) questions (?:covering|based on)/g)) assert.equal(Number(n), total, variant.id);
+    assert.equal([...page.matchAll(/\d+ questions (?:covering|based on)/g)].length, 2, `${variant.id}: hero and closing line`);
+    if (!variant.stateBank) continue;
+    assert.ok(total > variant.questionsPerTest, variant.id);
+    assert.ok(page.includes(`Main practice test: ${variant.questionsPerTest} questions`), variant.id);
+    const answer = landing(variant.id).faqs.find(f => f.name.endsWith("practice exam?") && f.name.startsWith("How many")).acceptedAnswer.text;
+    assert.ok(answer.startsWith(`The main practice test has ${variant.questionsPerTest} questions.`), variant.id);
+    assert.ok(answer.includes(`our full bank of ${total} questions`), variant.id);
+  }
 });

@@ -51,8 +51,8 @@ Main South Carolina sources: [Title 40, Chapter 11](https://www.scstatehouse.gov
 
 ## Questions added from other banks
 
-`data/universal/contractorlaw-sc.json` lists 65 general questions of 6 other contractor state banks and 75 of the
-national bank by ID, which with the 10 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
+`data/universal/contractorlaw-sc.json` lists 65 general questions of 6 other contractor state banks and 76 of the
+national bank by ID, which with the 9 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLSC-X...`) are in
 the training sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
@@ -61,8 +61,8 @@ payment rules are never shared. The independent state-fit review of the list is 
 
 ## New state-law questions (Dec 24 2026)
 
-10 questions on state law, written for this bank: Liens 8 and Environmental Laws and Regulations 2. Their IDs
-(`CBLSC-SCLIE-004` to `CBLSC-SCLIE-012`, without 008, and `CBLSC-SCENV-002` to `CBLSC-SCENV-003`) sort after the ones in the full-length exam, so that exam keeps its questions.
+9 questions on state law, written for this bank: Liens 7 and Environmental Laws and Regulations 2. Their IDs
+(`CBLSC-SCLIE-004` to `CBLSC-SCLIE-012`, without 008 and 010, and `CBLSC-SCENV-002` to `CBLSC-SCENV-003`) sort after the ones in the full-length exam, so that exam keeps its questions.
 They cite documents already in the item references file. The passages are in
 `audits/evidence/contractor-business-law-sc-questions.json`, because that file's own list of questions
 stops at the full-length exam.

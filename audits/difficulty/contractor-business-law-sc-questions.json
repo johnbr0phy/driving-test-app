@@ -1,8 +1,8 @@
 {
-  "author": "builder-contractorlaw-sc",
-  "novice": "novice-contractorlaw-sc",
-  "choices": "options-contractorlaw-sc",
-  "reviewer": "reader-contractorlaw-sc",
+  "author": "builder-contractorlaw-sc, writer-contractor-ms-sc-ut",
+  "novice": "novice-contractorlaw-sc, novice-contractor-r1, novice-contractor-r2, novice-contractor-r3",
+  "choices": "options-contractorlaw-sc, choices-contractor-r1, choices-contractor-r2, choices-contractor-r3",
+  "reviewer": "reader-contractorlaw-sc, subject-contractor-ms-sc-ut, subject-contractor-va-ga, subject-contractor-final",
   "items": {
     "CBLSC-SCBUS-001": {
       "mistakes": {
@@ -653,6 +653,123 @@
       "rule": "Must know the SPCC aboveground threshold is over 1,320 gallons; neither the order of values nor the stem singles it out from 660.",
       "pick": 3,
       "why": "K"
+    },
+    "CBLSC-SCLIE-004": {
+      "mistakes": {
+        "1": "Carries over the 20-day preliminary notice used in some other states.",
+        "2": "Assumes a filing tied to the start of work gets a full month.",
+        "3": "Assumes it is due only around the first or second progress payment."
+      },
+      "defence": "",
+      "revision": "eec0bb59e3aac7029b50b2c6f21a14ff8a5d63da08aefebd9e7fdd4023f28b61",
+      "novice": "knowledge",
+      "rule": "Needs the filing window for a notice of project commencement; 15, 20, 30 and 45 days are all routine deadlines.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-005": {
+      "mistakes": {
+        "0": "Expects the exception to cover only very small wage claims of under $1,000.",
+        "2": "Uses the $5,000 figure from the landscape service lien.",
+        "3": "Thinks the law exempts nearly all individual wage claims, so expects a high limit."
+      },
+      "defence": "",
+      "revision": "21c09304f1608b844da2ddfe054366083859d120e18ee5ac994a253ca3adc374",
+      "novice": "knowledge",
+      "rule": "The dollar ceiling under which a laborer's lien escapes the cap.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-006": {
+      "mistakes": {
+        "0": "Assumes two missed monthly payments are enough to sue on the bond.",
+        "2": "Assumes the surety gets a four-month period to pay first.",
+        "3": "Confuses the wait with the six months for suing on a mechanics' lien."
+      },
+      "defence": "",
+      "revision": "7454dfb8e665f1b2bd75a6294786cb332a971883582d575755d5b1e600d05267",
+      "novice": "knowledge",
+      "rule": "Needs the waiting period before a private payment bond suit; 60, 90, 120 and 180 days are all believable, and the separate suit-deadline question does not reveal it.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLSC-SCLIE-007": {
+      "mistakes": {
+        "0": "Uses the 90 days for filing a lien, or the 90-day wait before a bond suit.",
+        "1": "Uses the six months allowed for a suit on the lien.",
+        "3": "Assumes a bond, as a written contract, allows a longer time to sue."
+      },
+      "defence": "",
+      "revision": "988af0b656f7d2f8ed929ab4b6b02ef6248b03852b37dd8eb55985984861edd5",
+      "novice": "knowledge",
+      "rule": "Needs the limitation period on a private payment bond; 90 days, 6 months, 1 year and 2 years are each used for construction claims.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLSC-SCLIE-009": {
+      "mistakes": {
+        "0": "Thinks the cutoff only screens out routine yard maintenance bills.",
+        "1": "Halves the cutoff, as if it covered labor without materials.",
+        "3": "Assumes the special lien is kept for large site design contracts."
+      },
+      "defence": "",
+      "revision": "6f535c250af4e624eadbba04e1459120de31c1e8bbb78fca43dbe65bb48f9702",
+      "novice": "knowledge",
+      "rule": "The minimum service value for a landscape service lien.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-011": {
+      "mistakes": {
+        "0": "Treats a bad lien as a minor paperwork offense with a small fine.",
+        "1": "Uses the $2,000 figure the chapter has for small laborer liens.",
+        "2": "Expects the fine to reach only half of the real cap because license loss is also possible."
+      },
+      "defence": "",
+      "revision": "75a9d571a3125205c9b16b4b630ecc44b2b989a5e3e6077a397e43fafb21c4f1",
+      "novice": "knowledge",
+      "rule": "The statutory maximum fine for a frivolous lien.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLSC-SCLIE-012": {
+      "mistakes": {
+        "1": "Assumes a supplier one tier further from the contractor gets an extra month beyond the 90 days known from lien filing.",
+        "2": "Carries over the six months for suing on a mechanics' lien to the bond notice.",
+        "3": "Confuses the notice with the one-year limit for filing suit on the bond."
+      },
+      "defence": "",
+      "revision": "dbe0cb2df58bf6e434124179f6145b90e7188e139304bd9ef5e05e49b18b4283",
+      "novice": "knowledge",
+      "rule": "Need South Carolina's payment bond notice period for a claimant with no direct contract with the bonded contractor, counted from last delivery. 90 days, 120 days, 6 months and 1 year are all ordinary legal deadlines; choosing the shortest because it is a notice is only a guess.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLSC-SCENV-002": {
+      "mistakes": {
+        "0": "Thinks stormwater approvals are renewed every year like a business license.",
+        "1": "Assumes the approval lasts about as long as a normal building project.",
+        "2": "Uses the three-year limit on delegating the program to a local government."
+      },
+      "defence": "",
+      "revision": "85fd68d0f6b55f5dcbd447ce5c46ee413c50dabd6a22eb3a845ffe14fe7de379",
+      "novice": "knowledge",
+      "rule": "The validity period of an approved stormwater and sediment control plan.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLSC-SCENV-003": {
+      "mistakes": {
+        "0": "Expects a decision within one working week.",
+        "1": "Uses the 10-working-day review for sites of more than two and less than five acres.",
+        "3": "Reads the period as about six calendar weeks, as in many permit reviews."
+      },
+      "defence": "",
+      "revision": "2eef14037813607f475cd83e0f6a07ecee635496744f0b2108e6950d57b273c6",
+      "novice": "knowledge",
+      "rule": "The working-day review period after which a complete plan is deemed approved.",
+      "pick": 1,
+      "why": "G"
     }
   }
 }

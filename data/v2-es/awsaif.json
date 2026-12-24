@@ -1366,8 +1366,8 @@
    ]
   },
   "AWSAIF-D-006": {
-   "stem": "¿Qué característica responsable de AI se refiere a si la producción generada es verdadera?",
-   "explanation": "La veracidad es veracidad y exactitud de la producción. La puesta en marcha y evaluación ayudan a elevarla.",
+   "stem": "¿Qué característica de la IA responsable se refiere a si el contenido generado es verdadero?",
+   "explanation": "La veracidad es la fidelidad a la verdad y la exactitud de los resultados. La fundamentación y la evaluación ayudan a mejorarla.",
    "options": [
     "Latencia",
     "Inclusividad",
@@ -1377,12 +1377,12 @@
   },
   "AWSAIF-D-007": {
    "stem": "¿Dónde debería una aplicación almacenar la clave API para un proveedor de modelos de terceros?",
-   "explanation": "Secrets Manager almacena y rota las credenciales de forma segura. Las claves en código o los instrucciones pueden filtrarse.",
+   "explanation": "Secrets Manager almacena y rota las credenciales de forma segura. Las claves en el código o en las instrucciones pueden filtrarse.",
    "options": [
     "En un objeto S3 público",
-    "Código duro en la fuente",
+    "Codificada directamente en el código fuente",
     "AWS Secrets Manager",
-    "Dentro del sistema de la prontitud"
+    "Dentro de la instrucción de sistema"
    ]
   },
   "AWSAIF-D-008": {
@@ -1390,34 +1390,34 @@
    "explanation": "Un proceso comienza con el objetivo de negocio y cómo se mide el éxito, luego la recopilación y preparación de datos, la capacitación, la evaluación, el despliegue y la vigilancia.",
    "options": [
     "Elegir un tipo de instancia para el entrenamiento",
-    "Tuning the learning rate",
-    "Configuración de la vigilancia",
-    "Definir el problema del negocio"
+    "Ajustar la tasa de aprendizaje",
+    "Configurar la monitorización",
+    "Definir el problema empresarial"
    ]
   },
   "AWSAIF-D-009": {
    "stem": "¿Qué campo de AI permite a los ordenadores interpretar imágenes y vídeo?",
-   "explanation": "La visión de la computadora abarca tareas como clasificación de imágenes, detección de objetos y análisis de rostro. NLP trabaja con texto e idioma.",
+   "explanation": "La visión artificial abarca tareas como clasificación de imágenes, detección de objetos y análisis facial. El procesamiento de lenguaje natural trabaja con texto y lenguaje.",
    "options": [
     "Visión artificial",
-    "Procesamiento de idiomas naturales",
-    "Reforzamiento del aprendizaje",
-    "SUMEN DE SUMEN DE SUS"
+    "Procesamiento de lenguaje natural",
+    "Aprendizaje por refuerzo",
+    "Síntesis del habla"
    ]
   },
   "AWSAIF-D-010": {
-   "stem": "¿Qué tarea es un uso típico de las incrustaciones?",
-   "explanation": "Las inscripciones captan significado, por lo que la búsqueda por similitud vectorial encuentra pasajes que coinciden con una pregunta incluso cuando las palabras difieren.",
+   "stem": "¿Qué tarea es un uso típico de los embeddings?",
+   "explanation": "Los embeddings capturan significado, por lo que la búsqueda por similitud vectorial encuentra fragmentos relacionados con la pregunta incluso cuando las palabras difieren.",
    "options": [
-    "Cifrando los registros de clientes en reposo",
-    "Compresores de archivos de vídeo",
-    "Búsqueda semántica sobre documentos",
-    "Imágenes de rendering en un navegador"
+    "Cifrar registros de clientes en reposo",
+    "Comprimir archivos de video",
+    "Búsqueda semántica en documentos",
+    "Renderizar imágenes en un navegador"
    ]
   },
   "AWSAIF-D-011": {
    "stem": "¿Qué familia de modelos de fundaciones construye Amazon y ofrece en Amazon Bedrock?",
-   "explanation": "Los modelos Amazon Nova cubren texto, comprensión multimodal y generación de contenidos en Bedrock. Polly es texto a discurso y Lex construye bots.",
+   "explanation": "Los modelos Amazon Nova abarcan texto, comprensión multimodal y generación de contenido en Bedrock. Polly convierte texto en habla y Lex crea bots.",
    "options": [
     "Amazon Nova",
     "Amazon Kendra",
@@ -1427,7 +1427,7 @@
   },
   "AWSAIF-D-012": {
    "stem": "¿Por qué las respuestas RAG incluyen citas a menudo?",
-   "explanation": "Citaciones apuntan a los pasajes recuperados detrás de una respuesta, para que la gente pueda verificarlo. Bases de conocimiento pueden devolverlos.",
+   "explanation": "Las citas apuntan a los pasajes recuperados en los que se basa una respuesta para que las personas puedan verificarla. Knowledge Bases puede devolver esas citas.",
    "options": [
     "Hace que las respuestas sean más cortas",
     "Aumenta la temperatura del modelo",
@@ -1436,12 +1436,12 @@
    ]
   },
   "AWSAIF-D-013": {
-   "stem": "¿Qué pretende hacer la adaptación de dominio de un FM?",
-   "explanation": "La adaptación del dominio es un modelo general para un campo como el derecho o la medicina, a menudo mediante la formación continua y el ajuste de las multas.",
+   "stem": "¿Qué pretende conseguir la adaptación a un dominio de un modelo fundacional?",
+   "explanation": "La adaptación a un dominio ajusta un modelo general a un campo como derecho o medicina, a menudo mediante preentrenamiento continuo y ajuste fino.",
    "options": [
-    "Arranque su ventana contextual",
-    "Mejores resultados en un campo",
-    "Baja su precio de token",
+    "Reducir su ventana de contexto",
+    "Obtener mejores resultados en un campo",
+    "Reducir el precio por token",
     "Hacer que funcione en más regiones"
    ]
   },
@@ -1457,27 +1457,27 @@
   },
   "AWSAIF-D-015": {
    "stem": "¿Qué riesgo implica manipular documentos en una base de conocimiento para que el modelo dé respuestas falsas?",
-   "explanation": "Posición de plantas dañinas el modelo se entrena o recupera. Controlar quién puede escribir a fuentes de datos y comprobar la integridad de datos ayuda.",
+   "explanation": "El envenenamiento introduce datos perjudiciales con los que el modelo se entrena o que recupera. Controlar quién puede escribir en las fuentes y comprobar su integridad ayuda.",
    "options": [
     "Subajuste",
-    "Caché de punta",
-    "Intoxicación de datos",
-    "Destilación modelo"
+    "Caché de instrucciones",
+    "Envenenamiento de datos",
+    "Destilación de modelos"
    ]
   },
   "AWSAIF-D-016": {
-   "stem": "¿Qué hace el análisis de datos exploratorios en un proceso ML?",
-   "explanation": "El análisis de datos exploratorios analiza las distribuciones, los valores y correlaciones que faltan para que el equipo entienda los datos antes de preparar las características.",
+   "stem": "¿Qué hace el análisis exploratorio de datos en una canalización de aprendizaje automático?",
+   "explanation": "El análisis exploratorio de datos examina distribuciones, valores que faltan y correlaciones para que el equipo comprenda los datos antes de preparar características.",
    "options": [
-    "Encuentra patrones, lagunas y accesorios",
-    "Cifra el conjunto de datos de entrenamiento",
-    "Reentrena el modelo en un horario",
-    "Sirve las predicciones a una aplicación"
+    "Encuentra patrones, vacíos y valores atípicos",
+    "Cifra el conjunto de entrenamiento",
+    "Reentrena el modelo según un calendario",
+    "Sirve predicciones a una aplicación"
    ]
   },
   "AWSAIF-D-017": {
-   "stem": "¿Qué distingue a la IA de un chatbot que sólo responde preguntas?",
-   "explanation": "Los sistemas de IA de la Agencia de Inteligencia Financiera razonan sobre un objetivo, lo rompen en pasos y llaman a herramientas o API para actuar, a menudo en varios giros.",
+   "stem": "¿Qué diferencia a la IA agéntica de un chatbot que solo responde preguntas?",
+   "explanation": "Los sistemas de IA agéntica razonan en torno a un objetivo, lo dividen en pasos y llaman a herramientas o API para actuar, a menudo durante varios turnos. Un chatbot sencillo devuelve una respuesta y se detiene.",
    "options": [
     "Responde más rápido con más datos",
     "Planifica pasos y utiliza herramientas para actuar",
@@ -1487,7 +1487,7 @@
   },
   "AWSAIF-D-018": {
    "stem": "¿Qué tarea es un caso de uso de IA generativa típico en equipos de software?",
-   "explanation": "La generación de código y la explicación de código son usos comunes de GenAI. Contando, clasificando y escobiendo son operaciones deterministas.",
+   "explanation": "La generación y explicación de código son usos comunes de IA generativa. Contar, ordenar y calcular hashes son operaciones deterministas.",
    "options": [
     "Verificación de un valor de hash del archivo",
     "Contando líneas en un archivo de registro",
@@ -1496,23 +1496,23 @@
    ]
   },
   "AWSAIF-D-019": {
-   "stem": "¿Qué servicio AgentCore permite a un agente ejecutar código de forma segura en un banco de arena aislado?",
-   "explanation": "Code Interpreter da a los agentes un ambiente aislado para ejecutar código, por ejemplo para analizar datos. La identidad administra quién actúa el agente.",
+   "stem": "¿Qué servicio de AgentCore permite que un agente ejecute código de forma segura en un entorno aislado (sandbox)?",
+   "explanation": "Code Interpreter proporciona a los agentes un entorno aislado para ejecutar código, por ejemplo, para analizar datos. Identity administra la identidad con la que actúa el agente.",
    "options": [
     "AgentCore Observability",
-    "tienda de memoria de AgentCore a largo plazo",
+    "Almacén a largo plazo de AgentCore Memory",
     "AgentCore Code Interpreter",
     "AgentCore Identity"
    ]
   },
   "AWSAIF-D-020": {
    "stem": "Una aplicación RAG da respuestas erróneas porque los pasajes recuperados están fuera de tema. ¿Qué debe comprobar el equipo primero?",
-   "explanation": "Los pobres pedazos o ajustes de recuperación devuelven el contexto irrelevante, y el modelo responde él. Mejor remojo, embedding o reranking mejora la recuperación.",
+   "explanation": "Una fragmentación o recuperación deficientes devuelven contexto irrelevante y el modelo responde basándose en él. Mejorar la fragmentación, los embeddings o el reordenamiento por relevancia mejora la recuperación.",
    "options": [
-    "Ajustes de retrete y retrieval",
-    "umbrales de alarma de facturación",
-    "Política de contraseña de IAM",
-    "Temperatura modelo y P superior solamente"
+    "Configuraciones de fragmentación y recuperación",
+    "Umbrales de alertas de facturación",
+    "Política de contraseñas de IAM",
+    "Solo la temperatura del modelo y Top P"
    ]
   },
   "AWSAIF-D-021": {
@@ -1529,15 +1529,15 @@
    "stem": "¿Qué política Guardrails bloquea una lista de nombres de competidores en respuestas?",
    "explanation": "Los filtros de palabras personalizados bloquean palabras y frases exactas, como los nombres de competidores o la profanidad.",
    "options": [
-    "Verificación de tierra contextual",
+    "Comprobación de fundamentación contextual",
     "Filtros de palabras",
     "Filtros de contenido",
     "Temas denegados"
    ]
   },
   "AWSAIF-D-023": {
-   "stem": "¿Por qué debería un registro de aplicaciones de GenAI?",
-   "explanation": "Los circuitos de auditoría de las interacciones de AI muestran lo que se le preguntó y respondió, lo que ayuda a las investigaciones y el cumplimiento.",
+   "stem": "¿Por qué una aplicación de IA generativa debería registrar las instrucciones y las respuestas?",
+   "explanation": "Los registros de auditoría de interacciones con IA muestran qué se preguntó y qué se respondió, lo que facilita las investigaciones y el cumplimiento. También deben protegerse los registros.",
    "options": [
     "Menor precio de token",
     "Acelerar la inferencia",
@@ -1556,18 +1556,18 @@
    ]
   },
   "AWSAIF-D-025": {
-   "stem": "Lecturas de temperatura hora de un sensor durante un año ¿cuáles son los tipos de datos?",
-   "explanation": "Los datos de la serie de tiempo son una secuencia de valores ordenados en el tiempo. Se utiliza para la detección de predicciones y anomalías.",
+   "stem": "¿A qué tipo de datos corresponden las lecturas de temperatura de un sensor cada hora durante un año?",
+   "explanation": "Los datos de series temporales son una secuencia de valores ordenados en el tiempo. Se utilizan para pronóstico y detección de anomalías.",
    "options": [
-    "Datos de la serie de tiempo",
-    "Datos de Gráficos",
-    "Datos de imagen",
-    "Datos de texto no etiquetados"
+    "Datos de series temporales",
+    "Datos de grafos",
+    "Datos de imágenes",
+    "Datos de texto sin etiquetar"
    ]
   },
   "AWSAIF-D-026": {
    "stem": "¿Qué paso del ciclo de vida FM trae las calificaciones de los usuarios para mejorar el modelo?",
-   "explanation": "El ciclo de vida termina con la retroalimentación de los usuarios y la vigilancia, que alimenta la próxima ronda de sintonización o cambios rápidos.",
+   "explanation": "El ciclo de vida termina con los comentarios de usuarios y la monitorización, que alimentan la próxima ronda de ajuste fino o cambios de instrucciones.",
    "options": [
     "Selección modelo",
     "Pre-entrenamiento",
@@ -1586,8 +1586,8 @@
    ]
   },
   "AWSAIF-D-028": {
-   "stem": "¿Qué base de datos de gráficos también puede almacenar vectores para aplicaciones de GenAI?",
-   "explanation": "Amazon Neptune, incluyendo Neptune Analytics, soporta la búsqueda de vectores junto con datos de gráficos, y Bases de Conocimiento Bedrock pueden utilizarlo.",
+   "stem": "¿Qué base de datos de grafos también puede almacenar vectores para aplicaciones de IA generativa?",
+   "explanation": "Amazon Neptune, incluido Neptune Analytics, admite búsqueda vectorial junto con datos de grafos, y Bedrock Knowledge Bases puede utilizarlo.",
    "options": [
     "Amazon Neptune",
     "Amazon DynamoDB Accelerator",
@@ -1597,17 +1597,17 @@
   },
   "AWSAIF-D-029": {
    "stem": "En la destilación modelo, ¿qué modelo genera los objetivos de entrenamiento?",
-   "explanation": "Las salidas del profesor se convierten en datos de entrenamiento para el modelo de estudiante más pequeño, que aprende a imitarlo a un costo menor.",
+   "explanation": "Las salidas del modelo maestro se convierten en datos de entrenamiento para el modelo estudiante más pequeño, que aprende a imitarlo con menor costo.",
    "options": [
     "Modelo maestro más grande",
-    "Modelo de estudiante más pequeño",
-    "Etiquetas humanas solamente",
-    "Modelo de integración"
+    "Modelo estudiante más pequeño",
+    "Solo anotadores humanos",
+    "Modelo de embeddings"
    ]
   },
   "AWSAIF-D-030": {
    "stem": "¿Cómo puede Amazon Bedrock Guardrails comprobar texto de un modelo hospedado fuera de Bedrock?",
-   "explanation": "La API de ApplyGuardrail evalúa cualquier texto contra un velo sin invocar un modelo Bedrock, por lo que funciona con otros modelos también.",
+   "explanation": "La API ApplyGuardrail evalúa cualquier texto frente a una barrera de protección sin invocar un modelo de Bedrock, por lo que funciona también con otros modelos.",
    "options": [
     "SageMaker JumpStart",
     "ApplyGuardrail API",
@@ -1617,7 +1617,7 @@
   },
   "AWSAIF-D-031": {
    "stem": "¿Qué significa la integridad de los datos para un proceso de entrenamiento?",
-   "explanation": "Los controles de integridad, como las sumas de comprobación, la versión y el acceso restringido a los datos de escritura confirman que no se han modificado indebidamente.",
+   "explanation": "Los controles de integridad, como sumas de verificación, control de versiones y acceso de escritura restringido, confirman que los datos no se han modificado indebidamente.",
    "options": [
     "Los datos son etiquetados por muchas personas diferentes",
     "Los datos se comparten públicamente",
@@ -1626,7 +1626,7 @@
    ]
   },
   "AWSAIF-D-032": {
-   "stem": "¿Qué servicio AWS ofrece a los usuarios de negocios tableros de datos y preguntas de lenguaje natural sobre sus datos, con ayuda de AI construida en?",
+   "stem": "¿Qué servicio de AWS ofrece a los usuarios empresariales paneles y preguntas en lenguaje natural sobre sus datos, con ayuda de IA integrada?",
    "explanation": "Amazon Quick es un espacio de trabajo AI para usuarios de negocios con paneles de control, investigación y chat sobre datos de la empresa. Glue DataBrew prepara datos visualmente, y Lex construye bots.",
    "options": [
     "Amazon Polly",
@@ -1636,8 +1636,8 @@
    ]
   },
   "AWSAIF-D-033": {
-   "stem": "¿Qué hace etiquetar un conjunto de datos?",
-   "explanation": "En los datos etiquetados cada ejemplo lleva su valor objetivo, como el spam o no el spam. Los nombres de columna y clasificación no hacen etiquetar datos.",
+   "stem": "¿Qué hace que un conjunto de datos esté etiquetado?",
+   "explanation": "En los datos etiquetados cada ejemplo contiene su valor objetivo, como spam o no spam. Los nombres de columnas y la clasificación no hacen que los datos estén etiquetados.",
    "options": [
     "Cada registro incluye la respuesta correcta",
     "Cada columna tiene un nombre descriptivo",
@@ -1646,38 +1646,38 @@
    ]
   },
   "AWSAIF-D-034": {
-   "stem": "¿Por qué un sistema largo le da un costo a cada llamada de un chatbot?",
-   "explanation": "Las tokens de entrada se cobran en cada llamada, y se envía un instrucción de sistema con cada solicitud. El caché de prontitud puede reducir el costo de los prefijos repetidos en los modelos soportados.",
+   "stem": "¿Por qué una instrucción de sistema larga aumenta el costo de cada llamada de un chatbot?",
+   "explanation": "Los tokens de entrada se cobran en cada llamada y la instrucción de sistema se envía con cada solicitud. La caché de instrucciones puede reducir el costo de prefijos repetidos en modelos compatibles.",
    "options": [
     "Sus tokens se facturan en cada solicitud",
-    "Fortalece la producción prevista",
-    "Aumenta el coste de entrenamiento del modelo",
-    "Se cambia las llamadas en modo de lote"
+    "Obliga a usar Provisioned Throughput",
+    "Aumenta el costo de entrenamiento del modelo",
+    "Cambia las llamadas al modo por lotes"
    ]
   },
   "AWSAIF-D-035": {
    "stem": "No se ofrece un modelo Bedrock en la Región donde la empresa ejecuta su aplicación. ¿Cuál es el principal cambio?",
    "explanation": "La cobertura regional afecta a latencia y a dónde se procesan los datos. Utilizando otra Región puede contravenir las normas de residencia.",
    "options": [
-    "Cuestiones de latencia o residencia",
-    "No es necesario que las funciones o políticas de la IAM",
-    "Ajuste automático",
-    "Precio inferior por token en esa Región"
+    "Problemas de latencia o residencia de datos",
+    "No se necesitan roles ni políticas de IAM",
+    "Ajuste fino automático",
+    "Menor precio por token en esa región"
    ]
   },
   "AWSAIF-D-036": {
    "stem": "¿Cuál enfoque de personalización es el más caro?",
-   "explanation": "Pre-entrenamiento necesita enormes conjuntos de datos y computación. El aprendizaje en contexto y RAG cambian sólo el instrucción a tiempo de ejecución.",
+   "explanation": "El preentrenamiento requiere conjuntos de datos enormes y recursos de cómputo. El aprendizaje en contexto y RAG solo cambian la instrucción en tiempo de ejecución.",
    "options": [
     "Aprendizaje en contexto con ejemplos",
     "RAG sobre una base de conocimiento",
-    "Pre-entrenamiento de un modelo desde cero",
-    "Plantillas de prontitud con variables"
+    "Preentrenamiento de un modelo desde cero",
+    "Plantillas de instrucciones con variables"
    ]
   },
   "AWSAIF-D-037": {
-   "stem": "¿Qué capacidad Amazon Bedrock funciona trabajos de evaluación en modelos con conjuntos de datos de velocidad incorporados o personalizados?",
-   "explanation": "Bedrock Evaluations apoya los trabajos programáticos, humanos y de modelo de jueces para modelos, y evaluaciones para fuentes RAG.",
+   "stem": "¿Qué capacidad de Amazon Bedrock ejecuta tareas de evaluación de modelos con conjuntos de datos de instrucciones integrados o personalizados?",
+   "explanation": "Bedrock Evaluations admite trabajos programáticos, evaluaciones humanas y evaluaciones con modelos juez, además de evaluaciones de fuentes RAG.",
    "options": [
     "Amazon Bedrock Guardrails",
     "Amazon Bedrock Knowledge Bases",
@@ -1686,13 +1686,13 @@
    ]
   },
   "AWSAIF-D-038": {
-   "stem": "¿Qué práctica utiliza a la gente para revisar una muestra de decisiones modelo para el sesgo?",
-   "explanation": "Las auditorías humanas examinan los productos contra las normas de equidad y precisión y afectan a las cuestiones de la métrica automática.",
+   "stem": "¿Qué práctica utiliza personas para revisar una muestra de decisiones del modelo en busca de sesgos?",
+   "explanation": "Las auditorías humanas revisan los resultados frente a normas de equidad y exactitud y detectan problemas que las métricas automáticas no captan.",
    "options": [
-    "Caché de punta",
+    "Caché de instrucciones",
     "Destilación",
     "Auditoría humana",
-    "Inferencia de lotes"
+    "Inferencia por lotes"
    ]
   },
   "AWSAIF-D-039": {
@@ -1706,8 +1706,8 @@
    ]
   },
   "AWSAIF-D-040": {
-   "stem": "Un desarrollador quiere una herramienta de codificación de sustancias que convierte una solicitud en especificaciones y tareas antes de escribir código. ¿Qué herramienta AWS encaja?",
-   "explanation": "Kiro es la herramienta de desarrollo de la AWS con desarrollo impulsado por espectro: los requisitos y un diseño se escriben primero, luego las tareas que el agente lleva a cabo.",
+   "stem": "Un desarrollador quiere una herramienta de programación agéntica que transforme una solicitud en especificaciones y tareas antes de escribir código. ¿Qué herramienta de AWS encaja?",
+   "explanation": "Kiro es la herramienta de desarrollo agéntico de AWS, con desarrollo guiado por especificaciones: primero se escriben los requisitos y un diseño, y luego las tareas que realiza el agente.",
    "options": [
     "Amazon Polly",
     "Amazon Personalize",
@@ -1716,8 +1716,8 @@
    ]
   },
   "AWSAIF-D-041": {
-   "stem": "Una empresa quiere una voz y un chatbot de texto para reservar citas con intenciones y ranuras. ¿Qué servicio es adecuado?",
-   "explanation": "Amazon Lex construye interfaces conversacionales con intenciones, ranuras y cumplimiento, utilizando la misma tecnología de habla y lenguaje como Alexa. Polly y Transcribe manejan sólo una dirección de discurso.",
+   "stem": "Una empresa quiere un chatbot de voz y texto para reservar citas mediante intenciones y campos (slots). ¿Qué servicio encaja?",
+   "explanation": "Amazon Lex crea interfaces conversacionales con intenciones, campos (slots) y ejecución de solicitudes, usando la misma tecnología de habla y lenguaje que Alexa. Polly y Transcribe manejan solo una dirección de conversión del habla.",
    "options": [
     "Amazon Comprehend",
     "Amazon Polly",
@@ -1727,47 +1727,47 @@
   },
   "AWSAIF-D-042": {
    "stem": "¿Qué es la orquestación de flujo de trabajo en un sistema de agentes?",
-   "explanation": "Controles de la orquesta que agente o herramienta corre cuando, pasa resultados entre pasos y mangos de la retries, por lo que una tarea multi-paso termina correctamente.",
+   "explanation": "La orquestación controla qué agente o herramienta se ejecuta y cuándo, pasa resultados entre pasos y gestiona reintentos, para que una tarea de varios pasos termine correctamente.",
    "options": [
-    "Coordinación de agentes y pasos de herramientas",
-    "Elegir una AWS Region para modelos",
-    "Mensajes de agente cifrado",
-    "Datos de etiquetado para el ajuste fino"
+    "Coordinar pasos de agentes y herramientas",
+    "Elegir una región de AWS para modelos",
+    "Cifrar mensajes de agentes",
+    "Etiquetar datos para ajuste fino"
    ]
   },
   "AWSAIF-D-043": {
-   "stem": "Un equipo sólo necesita un modelo unas pocas veces al mes con un tiempo impredecible. ¿Qué precios se ajusta mejor?",
-   "explanation": "Tarifas de uso bajo e irregular pagadas a pedido. Billetes de rendimiento proporcionados cada hora, ya sea o no el modelo se utiliza.",
+   "stem": "Un equipo solo necesita un modelo unos cientos de veces al mes, en momentos impredecibles. ¿Qué precio encaja mejor?",
+   "explanation": "El uso bajo e irregular encaja con precios bajo demanda de pago por token. Provisioned Throughput cobra cada hora se utilice o no el modelo.",
    "options": [
-    "Casos de GPU dedicados",
-    "A pedido, por token",
-    "Mediación prevista de seis meses",
-    "Compromiso modelo de un mes"
+    "Instancias de GPU dedicadas",
+    "Bajo demanda, por token",
+    "Provisioned Throughput de seis meses",
+    "Compromiso de modelo de un mes"
    ]
   },
   "AWSAIF-D-044": {
-   "stem": "Un instrucción da exactamente un ejemplo trabajado antes de la tarea. ¿Qué técnica es esta?",
-   "explanation": "La indicación de una sola instantánea (una instantánea) incluye un ejemplo. Poco-shot incluye varios, y cero-shot ninguno.",
+   "stem": "Una instrucción proporciona exactamente un ejemplo resuelto antes de la tarea. ¿Qué técnica es esta?",
+   "explanation": "Las instrucciones single-shot (one-shot) incluyen un ejemplo. Few-shot incluye varios y zero-shot ninguno.",
    "options": [
-    "Incitación de una sola instantánea",
-    "La cadena de pensamiento que se inicia",
-    "Pocos disparos",
+    "Instrucciones con un ejemplo (single-shot)",
+    "Instrucciones de cadena de pensamiento",
+    "Instrucciones con pocos ejemplos (few-shot)",
     "Instrucciones sin ejemplos (zero-shot)"
    ]
   },
   "AWSAIF-D-045": {
-   "stem": "¿Por qué añadir un paso de revisión humano en el bucle a la evaluación del FM?",
-   "explanation": "Las métricas automáticas pierden matices, errores fácticos y daños. Los revisores humanos juzgan la calidad, la seguridad y se ajustan a propósito.",
+   "stem": "¿Por qué añadir una etapa de revisión con intervención humana a la evaluación de un modelo fundacional?",
+   "explanation": "Las métricas automáticas pasan por alto matices, errores de hechos y daños. Los revisores humanos valoran calidad, seguridad e idoneidad para la finalidad.",
    "options": [
     "No se necesitan datos de prueba",
-    "Reduce los costos de almacenamiento",
-    "La gente se equivoca",
-    "Hace la inferencia más rápido"
+    "Reduce costos de almacenamiento",
+    "Las personas detectan errores que las métricas omiten",
+    "Acelera la inferencia"
    ]
   },
   "AWSAIF-D-046": {
    "stem": "Un modelo de habla tiene una tasa de error más alta para un acento. ¿Cuál es el efecto principal?",
-   "explanation": "Las tendencias se presentan como tasas de error desiguales en los grupos demográficos, lo que perjudica a esos usuarios y a la confianza en el sistema.",
+   "explanation": "El sesgo se manifiesta en tasas de error desiguales entre grupos demográficos, lo que perjudica a esos usuarios y la confianza en el sistema.",
    "options": [
     "Respuestas más rápidas para todos",
     "Servicio peor para ese grupo",
@@ -1786,12 +1786,12 @@
    ]
   },
   "AWSAIF-D-048": {
-   "stem": "¿Por qué una empresa podría ser el anfitrión de un modelo de código abierto en lugar de llamar a una API gestionada?",
-   "explanation": "El auto-anfitriono da control sobre versiones, sintonización y medio ambiente, a costa de ejecutar la infraestructura. Una API gestionada elimina el trabajo y las facturas por uso.",
+   "stem": "¿Por qué una empresa podría alojar por su cuenta un modelo de código abierto en lugar de llamar a una API administrada?",
+   "explanation": "Alojar por cuenta propia ofrece control sobre versiones, ajuste y entorno, a cambio de operar la infraestructura. Una API administrada elimina ese trabajo y factura por uso.",
    "options": [
-    "No hay infraestructura para gestionar",
-    "Billing only per token used",
-    "AWS parchea y escala los servidores para él",
+    "No hay infraestructura que administrar",
+    "Facturación únicamente por token utilizado",
+    "AWS aplica parches a los servidores y los escala",
     "Control completo de la pila"
    ]
   },
@@ -1809,35 +1809,35 @@
    "stem": "Los agentes pasan una tarea a lo largo de una cadena fija, cada uno agregando su parte antes de la siguiente. ¿Qué patrón es este?",
    "explanation": "En un patrón secuencial la salida de cada agente se convierte en la entrada del siguiente agente en un orden establecido. En un enjambre, los agentes trabajan entre sí dinámicamente.",
    "options": [
-    "Swarm",
-    "Supervisor routing",
-    "canalización secuencial",
-    "Botín de herramientas de agente único"
+    "Enjambre (swarm)",
+    "Enrutamiento por supervisor",
+    "Canalización secuencial",
+    "Bucle de herramientas de un único agente"
    ]
   },
   "AWSAIF-D-051": {
-   "stem": "¿Qué significa el rendimiento de dominio cruzado al juzgar el valor de un modelo de GenAI?",
-   "explanation": "Un modelo con un fuerte rendimiento de dominio cruzado puede servir varias funciones de negocio, lo que eleva su valor en comparación con una tarea estrecha.",
+   "stem": "¿Qué significa el rendimiento en distintos dominios al evaluar el valor de un modelo de IA generativa?",
+   "explanation": "Un modelo con buen rendimiento en distintos dominios puede servir a varias funciones empresariales, lo que aumenta su valor comparado con una tarea específica.",
    "options": [
-    "Apoyo a muchos métodos de pago",
-    "Fuerza en muchas tareas",
-    "Ser entrenado por varios equipos separados",
+    "Compatibilidad con muchos métodos de pago",
+    "Buen rendimiento en muchas tareas",
+    "Haber sido entrenado por equipos separados",
     "Ejecutarse en varias regiones de AWS"
    ]
   },
   "AWSAIF-D-052": {
    "stem": "Un usuario pide un modelo para jugar un personaje sin reglas para superar sus límites de seguridad. ¿Qué es esto?",
-   "explanation": "La ruptura de la cola utiliza trucos como el juego de roles para hacer que un modelo ignore sus salvaguardias. Guardrails y el sistema cuidadoso piden ayuda a resistirlo.",
+   "explanation": "El jailbreaking usa trucos como la interpretación de roles para hacer que un modelo ignore sus protecciones. Las barreras de protección e instrucciones de sistema cuidadosas ayudan a resistirlo.",
    "options": [
-    "Destilación modelo",
-    "Intoxicación de datos",
-    "Caché de punta",
+    "Destilación de modelos",
+    "Envenenamiento de datos",
+    "Caché de instrucciones",
     "Jailbreaking"
    ]
   },
   "AWSAIF-D-053": {
    "stem": "Una herramienta de escritura de GenAI marca bien en los puntos de referencia, pero el personal deja de utilizarlo. ¿Qué muestra esto?",
-   "explanation": "Un FM cumple con los objetivos de negocio sólo cuando mejora los resultados como la productividad y el compromiso.",
+   "explanation": "Un modelo fundacional cumple objetivos empresariales solo cuando mejora resultados como la productividad y la participación. También hay que medir el uso y la satisfacción.",
    "options": [
     "La temperatura se puso demasiado baja",
     "El parámetro de referencia era demasiado fácil de pasar",
@@ -1859,35 +1859,35 @@
    "stem": "Una política dice que los registros de chat se eliminan después de 90 días. ¿Qué parte de la gobernanza de datos es esta?",
    "explanation": "Las reglas de retención establecen cuánto tiempo se guardan los datos y cuándo se eliminan, como parte del ciclo de vida de los datos.",
    "options": [
-    "Línea de datos",
+    "Linaje de datos",
     "Retención de datos",
-    "Etiquetas de datos",
+    "Etiquetado de datos",
     "Residencia de datos"
    ]
   },
   "AWSAIF-D-056": {
    "stem": "¿Qué es la deuda técnica en un sistema ML?",
-   "explanation": "La deuda técnica se acumula a partir de soluciones rápidas como características codificadas por el duro, datos no rastreados o pasos manuales. MLOps pretende reducirlo con procesos de automatización y repetibles.",
+   "explanation": "La deuda técnica se acumula con soluciones rápidas como características codificadas directamente, datos sin seguimiento o pasos manuales. MLOps intenta reducirla con automatización y procesos reproducibles.",
    "options": [
-    "Costo de etiquetar nuevos datos",
-    "Atajos que elevan los costos futuros",
-    "Facturas de cálculo impagadas para la formación",
-    "Prueba y brecha de precisión en vivo"
+    "Costo de etiquetar datos nuevos",
+    "Atajos que aumentan costos futuros",
+    "Facturas de cómputo del entrenamiento impagadas",
+    "Diferencia de exactitud entre prueba y producción"
    ]
   },
   "AWSAIF-D-057": {
-   "stem": "Una fábrica necesita un cheque de defecto que funciona en milisegundos en un pequeño dispositivo sin red. ¿Qué enfoque se ajusta mejor?",
-   "explanation": "Latencia de la tensión, el hardware pequeño y ninguna red favorecen un modelo compacto entrenado para una tarea. Los modelos de base grandes necesitan mucho más computación y generalmente una llamada de red.",
+   "stem": "Una fábrica necesita una comprobación de defectos que se ejecute en milisegundos en un dispositivo pequeño sin conexión de red. ¿Qué enfoque encaja mejor?",
+   "explanation": "Los requisitos estrictos de latencia, hardware pequeño y ausencia de red favorecen un modelo compacto entrenado para una tarea. Los grandes modelos fundacionales requieren mucho más cómputo y habitualmente una llamada de red.",
    "options": [
     "Modelo de generación de texto con RAG",
-    "Cloud chatbot llamado por parte",
-    "Modelo de fundación multimodal",
-    "Modelo ML específico para tareas pequeñas"
+    "Chatbot de nube invocado por cada pieza",
+    "Modelo fundacional multimodal grande",
+    "Modelo pequeño de aprendizaje automático específico para la tarea"
    ]
   },
   "AWSAIF-D-058": {
    "stem": "Un equipo de marketing quiere nuevas imágenes de producto de una descripción de texto. ¿Qué tipo de modelo encaja?",
-   "explanation": "Los modelos de difusión de texto a imagen generan imágenes de un instrucción, como Amazon Nova Canvas o Difusión estable en Amazon Bedrock.",
+   "explanation": "Los modelos de difusión de texto a imagen generan imágenes a partir de una instrucción, como Amazon Nova Canvas o Stable Diffusion en Amazon Bedrock.",
    "options": [
     "Modelo de reconocimiento de voz a texto",
     "Modelo de clasificación de textos",
@@ -1897,27 +1897,27 @@
   },
   "AWSAIF-D-059": {
    "stem": "Bajo el modelo de responsabilidad compartida, ¿qué asegura AWS para Amazon Bedrock?",
-   "explanation": "AWS es responsable de la seguridad de la nube, incluyendo la infraestructura que administra los servicios gestionados. Los clientes aseguran sus datos, políticas de acceso y cómo utilizan el servicio.",
+   "explanation": "AWS es responsable de la seguridad de la nube, incluida la infraestructura donde se ejecutan servicios administrados. Los clientes protegen sus datos, políticas de acceso y el uso del servicio.",
    "options": [
-    "El cliente pide la palabra",
-    "usuarios y roles de IAM que el cliente crea",
+    "Redacción de las instrucciones del cliente",
+    "Usuarios y roles IAM creados por el cliente",
     "Infraestructura subyacente",
-    "Los clientes de datos eligen compartir"
+    "Datos que los clientes deciden compartir"
    ]
   },
   "AWSAIF-D-060": {
-   "stem": "¿Qué es el envenenamiento rápido?",
-   "explanation": "Envenenar inserta contenido malicioso o falso en datos o incita a los usos del modelo, por lo que produce una salida dañina o incorrecta.",
+   "stem": "¿Qué es el envenenamiento de instrucciones?",
+   "explanation": "El envenenamiento introduce contenido malicioso o falso en datos o instrucciones que usa el modelo, haciendo que genere resultados perjudiciales o incorrectos.",
    "options": [
-    "Proyección de escritura en dos idiomas",
-    "Planificar datos de mala entrada",
-    "Usar demasiados ejemplos en un momento",
-    "Aumento de la temperatura por encima de 1"
+    "Escribir instrucciones en dos idiomas",
+    "Introducir datos de entrada perjudiciales",
+    "Usar demasiados ejemplos en una instrucción",
+    "Subir la temperatura por encima de 1"
    ]
   },
   "AWSAIF-D-061": {
    "stem": "¿Qué mejor métrica muestra que un asistente interno de GenAI aumentó la productividad?",
-   "explanation": "La productividad se mide en resultados como el tiempo guardado o las tareas terminadas. Token cuenta el volumen de medida, no el valor.",
+   "explanation": "La productividad se mide por resultados como el tiempo ahorrado o las tareas completadas. Los recuentos de tokens miden volumen, no valor.",
    "options": [
     "Tamaño de sus incrustaciones",
     "Tokens generados por día",
@@ -1926,7 +1926,7 @@
    ]
   },
   "AWSAIF-D-062": {
-   "stem": "¿Por qué una empresa no puede publicar todos los detalles de sus filtros de seguridad de contenidos?",
+   "stem": "¿Por qué una empresa podría decidir no publicar todos los detalles de sus filtros de seguridad de contenido?",
    "explanation": "La transparencia total sobre los controles de seguridad puede ayudar a los actores malos a evadirlos, por lo que los equipos equilibran la apertura contra la seguridad.",
    "options": [
     "Los filtros no pueden ser escritos",
@@ -1949,16 +1949,16 @@
    "stem": "¿Qué dos medidas muestran el rendimiento de la inversión para un proyecto de IA? (Elija dos.)",
    "explanation": "ROI compara el beneficio, como las horas de personal ahorradas, con lo que el proyecto cuesta construir y ejecutar. El tamaño del modelo y el esfuerzo de ajuste no son resultados de negocio.",
    "options": [
-    "Número de capas modelo",
-    "Tamaño del conjunto de datos de capacitación",
-    "Horas de trabajo manual guardadas",
-    "Conteo de hiperparametros sintonizados",
-    "Desarrollo y gastos de funcionamiento"
+    "Número de capas del modelo",
+    "Tamaño del conjunto de datos de entrenamiento",
+    "Horas de trabajo manual ahorradas",
+    "Cantidad de hiperparámetros ajustados",
+    "Costos de desarrollo y operación"
    ]
   },
   "AWSAIF-D-065": {
    "stem": "¿Qué dos servicios funcionan con imágenes o vídeo? (Elija dos.)",
-   "explanation": "Rekognition analiza imágenes y vídeos para objetos, caras y texto, y Textract lee texto y datos de imágenes de documentos. Polly, Lex y Traducir trabajo con discurso o texto.",
+   "explanation": "Rekognition analiza imágenes y videos en busca de objetos, rostros y texto, y Textract lee texto y datos de imágenes de documentos. Polly, Lex y Translate trabajan con habla o texto.",
    "options": [
     "Amazon Polly",
     "Amazon Textract",
@@ -1968,43 +1968,43 @@
    ]
   },
   "AWSAIF-D-066": {
-   "stem": "¿Qué dos declaraciones sobre el Protocolo Modelo de Contexto son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre el Protocolo de Contexto de Modelo son verdaderas? (Elige dos opciones).",
    "explanation": "MCP es un protocolo abierto apoyado en muchos marcos y modelos. Da a los agentes una manera común de encontrar y llamar herramientas y fuentes de datos.",
    "options": [
-    "Los agentes lo usan para llamar herramientas externas",
+    "Los agentes lo usan para llamar a herramientas externas",
     "Es un estándar abierto",
-    "Reemplaza la necesidad de un modelo",
-    "Forma las incrustaciones de documentos",
-    "Sólo funciona con modelos Amazon"
+    "Elimina la necesidad de un modelo",
+    "Entrena embeddings a partir de documentos",
+    "Solo funciona con modelos de Amazon"
    ]
   },
   "AWSAIF-D-067": {
-   "stem": "¿Cuáles dos son desventajas de la IA generativa para planificar? (Elija dos.)",
-   "explanation": "Alucinación y no determinación son límites comunes. Muchos modelos son multimodales, responden sin etiquetar datos, y su redacción varía entre las llamadas.",
+   "stem": "¿Cuáles son dos desventajas de la IA generativa que deben tenerse en cuenta? (Elige dos opciones).",
+   "explanation": "Las alucinaciones y el no determinismo son limitaciones comunes. Muchos modelos son multimodales, responden sin datos etiquetados y su redacción varía entre llamadas.",
    "options": [
     "Datos etiquetados necesarios por solicitud",
     "Respuestas inexactas expresadas con confianza",
-    "Salida de carga para la misma entrada",
-    "Incapaz de leer cualquier imagen",
-    "Mismo texto en cada llamada"
+    "Resultados variables ante la misma entrada",
+    "Incapacidad de leer imágenes",
+    "Misma redacción en cada llamada"
    ]
   },
   "AWSAIF-D-068": {
-   "stem": "¿Cuáles son los dos usos típicos de los agentes de inteligencia artificial? (Elija dos.)",
+   "stem": "¿Cuáles son dos usos empresariales típicos de los agentes de IA? (Elige dos opciones).",
    "explanation": "Los agentes manejan trabajos multi-paso que abarcan sistemas, como casos de soporte y reclamaciones. Almacenamiento, cifrado y alojamiento son tareas de infraestructura.",
    "options": [
-    "Alojamiento de un sitio web estático",
-    "Casos de apoyo resueltos terminan",
-    "Guardando copias de seguridad en almacenamiento frío",
-    "Cifrar el tráfico entre servidores",
-    "Procesamiento de las reclamaciones de seguros en los sistemas"
+    "Alojar un sitio web estático",
+    "Resolver casos de soporte de principio a fin",
+    "Guardar copias de seguridad en almacenamiento frío",
+    "Cifrar tráfico entre servidores",
+    "Procesar reclamaciones de seguros entre sistemas"
    ]
   },
   "AWSAIF-D-069": {
    "stem": "¿Qué dos métricas comparan el texto generado con el texto de referencia? (Elija dos.)",
-   "explanation": "ROUGE y BLEU marcan texto superponen con referencias. Los otros son métricas para los modelos de clasificación y regresión.",
+   "explanation": "ROUGE y BLEU puntúan la coincidencia de texto con referencias. Las demás son métricas de clasificación y regresión.",
    "options": [
-    "Un error absoluto",
+    "Error absoluto medio",
     "Precisión de un modelo de fraude",
     "Área bajo la curva ROC",
     "ROUGE",
@@ -2013,24 +2013,24 @@
   },
   "AWSAIF-D-070": {
    "stem": "¿Qué dos categorías de contenido dañino pueden detectar los filtros de contenido de Bedrock Guardrails? (Elija dos.)",
-   "explanation": "Los filtros de contenido cubren odio, insultos, contenido sexual, violencia, mala conducta y ataques rápidos, con una fuerza que usted establece para cada uno.",
+   "explanation": "Los filtros de contenido cubren odio, insultos, contenido sexual, violencia, conducta indebida y ataques contra instrucciones, con una intensidad configurable para cada categoría.",
    "options": [
-    "Errores de fuga",
+    "Errores ortográficos",
     "Odio",
     "Voz pasiva",
-    "Sarcasm",
+    "Sarcasmo",
     "Violencia"
    ]
   },
   "AWSAIF-D-071": {
    "stem": "¿Qué dos métodos ayudan a detectar o reducir alucinaciones? (Elija dos.)",
-   "explanation": "Las puntuaciones de confianza y la validación contra fuentes de confianza captan respuestas sin soporte. La temperatura más alta hace que la producción sea menos predecible.",
+   "explanation": "Las puntuaciones de confianza y la validación frente a fuentes fiables detectan respuestas sin fundamento. Una temperatura más alta hace que el resultado sea menos predecible.",
    "options": [
     "Permitir respuestas más largas",
     "Aumentar la temperatura",
-    "Validación de la producción contra las fuentes",
-    "Eliminación del contexto recuperado",
-    "Confianza en la puntuación de respuestas"
+    "Validar los resultados frente a las fuentes",
+    "Eliminar el contexto recuperado",
+    "Puntuar la confianza en las respuestas"
    ]
   }
  },

@@ -289,7 +289,7 @@
     "Autorización",
     "Contabilidad (Accounting)"
    ],
-   "explanation": "La autenticación prueba una identidad declarada, aquí con algo que conoce y algo que posee. La autorización viene después, cuando el sistema decide qué puede hacer."
+   "explanation": "La autenticación demuestra una identidad declarada. El nombre de usuario identifica la cuenta, mientras que el código de la aplicación del teléfono demuestra la posesión del autenticador. La autorización viene después, cuando el sistema decide qué puede hacer."
   },
   "ISC2CC-T1-030": {
    "stem": "Una empresa abandona una función prevista que almacenaría números de tarjetas porque no puede protegerlos a tiempo. ¿Qué tratamiento del riesgo es este?",
@@ -1188,7 +1188,7 @@
    "explanation": "Desaprovisionar elimina o desactiva el acceso cuando alguien deja la organización. Las cuentas huérfanas como esta son una vía frecuente de acceso a redes."
   },
   "ISC2CC-T2-019": {
-   "stem": "¿Qué sitio de recuperación está totalmente equipado con datos actuales y puede hacerse cargo casi a la vez?",
+   "stem": "¿Qué sitio de recuperación está totalmente equipado con datos actualizados y puede asumir las operaciones casi de inmediato?",
    "options": [
     "Una jaula de colocación",
     "Un sitio frío",
@@ -1295,7 +1295,7 @@
     "Contabilidad (Accounting)",
     "Autorización"
    ],
-   "explanation": "La autorización decide qué permite hacer un usuario autenticado. La enfermera ya está autenticada; el límite de sus acciones es la autorización."
+   "explanation": "La autorización determina qué puede hacer un usuario autenticado. La enfermera ya está autenticada; el límite de sus acciones es la autorización."
   },
   "ISC2CC-T2-030": {
    "stem": "¿Qué es el riesgo inherente?",
@@ -1801,7 +1801,7 @@
     "De detección",
     "Disuasorio"
    ],
-   "explanation": "Controles correctivos restauran los sistemas después de un incidente. La copia de seguridad no detuvo el ataque o lo detectó; repara el daño."
+   "explanation": "Los controles correctivos restauran los sistemas después de un incidente. La copia de seguridad no detuvo ni detectó el ataque; reparó el daño."
   },
   "ISC2CC-T2-080": {
    "stem": "Un miembro certificado descubre que otro miembro mintió en una solicitud de examen. Según el Código de Ética de ISC2, ¿qué canon apoya más directamente al denunciarlo?",
@@ -1881,7 +1881,7 @@
     "Guardar datos sin límite de retención",
     "Recopilar sólo los datos que un servicio necesita"
    ],
-   "explanation": "La minimización de datos, la recogida de sólo lo que se necesita para un propósito declarado, es un principio básico de privacidad. Mantener todo aumenta indefinidamente el daño si se filtra."
+   "explanation": "La minimización de datos, la recogida de sólo lo que se necesita para un propósito declarado, es un principio básico de privacidad. Conservar todos los datos indefinidamente aumenta el daño si se produce una filtración."
   },
   "ISC2CC-T2-088": {
    "stem": "Un consejo acepta perder hasta dos horas de ventas online por trimestre, pero no más. ¿Qué describe este límite?",

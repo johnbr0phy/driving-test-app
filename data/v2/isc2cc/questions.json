@@ -614,7 +614,7 @@
     "correct": [
       1
     ],
-    "explanation": "Authentication proves a claimed identity, here with something she knows and something she has. Authorization comes after, when the system decides what she may do."
+    "explanation": "Authentication proves a claimed identity. The username identifies the account, while the code from the phone app proves possession of the authenticator. Authorization comes after, when the system decides what she may do."
   },
   {
     "id": "ISC2CC-T1-030",

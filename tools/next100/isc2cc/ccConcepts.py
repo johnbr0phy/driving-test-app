@@ -21,7 +21,7 @@ ITEMS = [
       "A user types a username, then enters a code from an app on her phone. What process is the system carrying out?",
       "Authentication",
       ["Authorization", "Accounting", "Provisioning"],
-      "Authentication proves a claimed identity, here with something she knows and something she has. Authorization comes after, when the system decides what she may do."),
+      "Authentication proves a claimed identity. The username identifies the account, while the code from the phone app proves possession of the authenticator. Authorization comes after, when the system decides what she may do."),
     S(1, 2, "Accounting",
       "An investigator needs to know which account changed a firewall rule last Tuesday. Which part of AAA provides this?",
       "Accounting",

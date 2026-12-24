@@ -25,6 +25,9 @@ All items are original, written from ISC2's own CC exam outline and from primary
 - Standing concepts from NIST publications, not quoted line by line: SP 800-12 Rev. 1 (An Introduction to Information Security: CIA, control types, risk), SP 800-34 Rev. 1 (contingency planning, BIA, RTO and RPO, hot, warm and cold sites), SP 800-207 (Zero Trust architecture), FIPS 203 (August 2024 post-quantum key encapsulation, ML-KEM). https://csrc.nist.gov/pubs/sp/800/12/r1/final https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final https://csrc.nist.gov/pubs/sp/800/207/final https://csrc.nist.gov/pubs/fips/203/final
 - Well-known port numbers (22 SSH, 23 Telnet, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS, 3389 RDP) from the IANA Service Name and Transport Protocol Port Number Registry. https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
 
+- **NIST SP 800-63B-4**, Authentication and Authenticator Management (2025), read 2026-12-24. https://pages.nist.gov/800-63-4/sp800-63b.html
+  Sections 3.1.1 and 3.1.4: a password is a secret knowledge factor; an OTP from a phone authenticator proves possession and control of the authenticator. ISC2CC-T1-029 explanation corrected: an account identifier alone is not a second authentication factor.
+
 ## Not modelled or left out
 - The real exam is adaptive (CAT) and scaled 0 to 1000; Tigertest's tests are linear 100-item mocks scored as percent correct, and the copy says so.
 - Advanced item types other than ordering and matching are not modelled.

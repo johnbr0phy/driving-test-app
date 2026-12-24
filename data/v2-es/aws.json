@@ -460,121 +460,121 @@
    ]
   },
   "AWS-T1-046": {
-   "stem": "Un estudio de cine en una gran ciudad lejos de la AWS Region más cercana necesita un solo dígitos de latencia milisegunda para realizar estaciones de trabajo sin instalar hardware en el sitio. ¿Qué opción debería utilizar?",
-   "explanation": "Zonas locales extienden una Región con computación y almacenamiento operados por AWS cerca de grandes áreas metropolitanas para muy baja latencia. Los puestos también darían baja latencia, pero requiere instalar hardware AWS en la propia instalación del estudio.",
+   "stem": "Un estudio cinematográfico de una gran ciudad alejada de la región de AWS más cercana necesita latencias inferiores a diez milisegundos para sus estaciones de trabajo de renderizado, sin instalar hardware local. ¿Qué opción debe utilizar?",
+   "explanation": "Local Zones amplía una región con recursos de cómputo y almacenamiento operados por AWS cerca de grandes áreas metropolitanas para ofrecer una latencia muy baja. Outposts también ofrece baja latencia, pero requiere instalar hardware de AWS en las instalaciones del estudio.",
    "options": [
     "AWS Local Zones",
     "AWS Outposts",
-    "Amazon CloudFront edge locations",
+    "Ubicaciones de borde de Amazon CloudFront",
     "AWS Wavelength"
    ]
   },
   "AWS-T1-047": {
-   "stem": "Una empresa acoge una solicitud en Amazon EC2. ¿Quién es responsable de configurar las reglas del grupo de seguridad que controlan el tráfico enlimitado a las instancias?",
-   "explanation": "La configuración de red y cortafuegos, incluyendo reglas de grupo de seguridad, es seguridad en la nube y pertenece al cliente. AWS proporciona la característica pero no decide qué tráfico debe permitir un volumen de trabajo.",
+   "stem": "Una empresa aloja una aplicación en Amazon EC2. ¿Quién se encarga de configurar las reglas de los grupos de seguridad que controlan el tráfico entrante a las instancias?",
+   "explanation": "La configuración de red y del firewall, incluidas las reglas de los grupos de seguridad, forma parte de la seguridad en la nube y corresponde al cliente. AWS proporciona la función, pero no decide qué tráfico debe permitir una carga de trabajo.",
    "options": [
     "La empresa",
     "AWS",
-    "AWS Support, upon request",
-    "AWS Managed Services, por cada cuenta"
+    "AWS Support, previa solicitud",
+    "AWS Managed Services, para todas las cuentas"
    ]
   },
   "AWS-T1-048": {
-   "stem": "¿Qué declaraciones describen correctamente AWS Availability Zones? (Elija dos.)",
-   "explanation": "Una Zona de Disponibilidad es uno o más centros de datos discretos con potencia redundante y redes de redes, y el AZs en una Región están conectados por enlaces de baja latencia y de alta ancho de banda. El contenido de la caché CloudFront es tentador porque también mejora el rendimiento, pero ese es el trabajo de los puntos de borde; el AZs de una Región se encuentra en la misma zona geográfica, no en diferentes países.",
+   "stem": "¿Qué afirmaciones describen correctamente las zonas de disponibilidad de AWS? (Elige dos opciones).",
+   "explanation": "Una zona de disponibilidad comprende uno o más centros de datos independientes con alimentación y redes redundantes. Las zonas de una región están conectadas por enlaces de baja latencia y gran ancho de banda. Almacenar contenido de CloudFront en caché parece una opción plausible porque también mejora el rendimiento, pero lo hacen las ubicaciones de borde. Las zonas de una misma región están en la misma área geográfica, no en países distintos.",
    "options": [
-    "Uno o más centros de datos discretos",
-    "Cada uno ubicado en un país diferente",
-    "Enlaces por redes de baja latencia",
-    "Sitios que cache CloudFront content",
-    "Compartir una fuente de alimentación por región"
+    "Uno o más centros de datos independientes",
+    "Cada una está ubicada en un país distinto",
+    "Conectadas mediante redes de baja latencia",
+    "Instalaciones que almacenan en caché contenido de CloudFront",
+    "Comparten una fuente de alimentación por región"
    ]
   },
   "AWS-T1-049": {
-   "stem": "Una empresa ejecuta trabajos nocturnos de procesamiento de imágenes que pueden ser detenido y reiniciado en cualquier momento sin daño. ¿Cuál opción de compra EC2 es más rentable?",
-   "explanation": "Spot Instances utilizan la capacidad EC2 de repuesto hasta un 90% de descuento y la carga de trabajo de interrupción tolerante. On-Demand funciona pero cuesta mucho más para trabajos que pueden tolerar ser interrumpidos.",
+   "stem": "Una empresa realiza trabajos nocturnos de procesamiento de imágenes que pueden detenerse y reiniciarse en cualquier momento sin consecuencias negativas. ¿Qué opción de compra de EC2 es más económica?",
+   "explanation": "Las instancias de spot utilizan capacidad sobrante de EC2 con descuentos de hasta el 90 % y son adecuadas para cargas de trabajo que toleran interrupciones. Las instancias bajo demanda funcionan, pero cuestan mucho más para tareas que pueden interrumpirse sin problemas.",
    "options": [
-    "On-Demand Instances",
-    "Spot Instances",
-    "Standard Reserved Instances",
-    "Dedicated Hosts"
+    "Instancias bajo demanda",
+    "Instancias de spot",
+    "Instancias reservadas estándar",
+    "Hosts dedicados"
    ]
   },
   "AWS-T1-050": {
-   "stem": "Una empresa debe asegurarse de que los datos enviados desde los navegadores de los usuarios a su aplicación en AWS estén cifrados. ¿Quién es responsable de configurar ese cifrado en tránsito?",
-   "explanation": "La protección del tráfico de red para la aplicación de un cliente es responsabilidad del cliente, por lo general mediante HTTPS con certificados TLS. AWS Shield protege contra ataques DDoS y no encripta el tráfico.",
+   "stem": "Una empresa debe garantizar que los datos enviados desde los navegadores de los usuarios a su aplicación en AWS estén cifrados. ¿Quién se encarga de configurar ese cifrado en tránsito?",
+   "explanation": "Proteger el tráfico de red de una aplicación del cliente es responsabilidad de este, normalmente mediante HTTPS con certificados TLS. AWS Shield protege frente a ataques DDoS y no cifra el tráfico.",
    "options": [
-    "AWS, que cifra todo tráfico automáticamente",
-    "AWS Shield, que encripta las solicitudes web",
-    "El cliente, por ejemplo, mediante la aplicación de TLS",
-    "Los operadores de ubicación de bordes en cada Región"
+    "AWS, que cifra todo el tráfico automáticamente",
+    "AWS Shield, que cifra solicitudes web",
+    "El cliente, por ejemplo al exigir TLS",
+    "Los operadores de las ubicaciones de borde de cada región"
    ]
   },
   "AWS-T1-051": {
-   "stem": "Una empresa quiere ejecutar y monitorear sistemas, hacer cambios reversibles frecuentes y aprender de fallas operativas. ¿Qué pilar bien-Arquitectado es este?",
-   "explanation": "La excelencia operacional abarca los sistemas de funcionamiento y vigilancia, la ejecución de las operaciones como código y la realización de cambios frecuentes, pequeños y reversibles. La fiabilidad se centra en la recuperación de los fallos y la demanda de reuniones, no en la mejora de los procedimientos operacionales.",
+   "stem": "Una empresa quiere ejecutar y supervisar sistemas, efectuar cambios frecuentes, pequeños y reversibles, y aprender de fallos operativos. ¿Qué pilar del marco Well-Architected representa esto?",
+   "explanation": "La excelencia operativa abarca ejecutar y supervisar sistemas, realizar operaciones como código y hacer cambios frecuentes, pequeños y reversibles. La confiabilidad se centra en recuperarse de fallos y satisfacer la demanda, no en mejorar los procedimientos operativos.",
    "options": [
     "Eficiencia del rendimiento",
-    "Excelencia operacional",
-    "Fiabilidad",
+    "Excelencia operativa",
+    "Confiabilidad",
     "Optimización de costos"
    ]
   },
   "AWS-T1-052": {
-   "stem": "¿Qué cargas de trabajo son las mejores adecuadas para Amazon EC2 compute casos optimizados? (Elija dos.)",
-   "explanation": "Los casos optimizados de alta calidad tienen una alta relación de CPU a memoria para trabajos de computación como servidores web de alto rendimiento, servidores de juego dedicados, procesamiento de lotes y transcodificación de medios. Los sonidos de entrenamiento de modelos GPU son pesados, pero se ejecuta en casos de computación acelerados; bases de datos en memoria se adaptan a la memoria optimizada y almacenamiento de almacenes locales-disk optimizados instancias.",
+   "stem": "¿Qué cargas de trabajo se ajustan mejor a las instancias de Amazon EC2 optimizadas para cómputo? (Elige dos opciones).",
+   "explanation": "Las instancias optimizadas para cómputo tienen una proporción alta de CPU respecto a memoria para tareas intensivas en cómputo, como servidores web de alto rendimiento, servidores de videojuegos dedicados, procesamiento por lotes y transcodificación multimedia. Entrenar modelos en GPU parece exigir mucho cómputo, pero se hace en instancias de cómputo acelerado. Las bases de datos en memoria corresponden a instancias optimizadas para memoria y los almacenes en discos locales a las optimizadas para almacenamiento.",
    "options": [
     "Servidores web de alto rendimiento",
     "Bases de datos en memoria",
-    "Servidores de juego dedicados",
-    "Formación de aprendizaje automático en GPUs",
+    "Servidores de videojuegos dedicados",
+    "Entrenamiento de modelos de aprendizaje automático en GPU",
     "Almacenes de datos en discos locales"
    ]
   },
   "AWS-T1-053": {
-   "stem": "Una empresa está estimando el precio por hora de una instancia On-Demand Amazon EC2. ¿Cuáles factores cambian ese precio? (Elija dos.)",
-   "explanation": "Los precios On-Demand EC2 dependen del tipo y tamaño de instancia, la Región y el sistema operativo. El plan de soporte es tentador porque también es un cargo AWS, pero se factura por separado y no cambia el tipo de instancia por hora.",
+   "stem": "Una empresa estima el precio por hora de una instancia de Amazon EC2 bajo demanda. ¿Qué factores modifican ese precio? (Elige dos opciones).",
+   "explanation": "Los precios de EC2 bajo demanda dependen del tipo y tamaño de la instancia, la región y el sistema operativo. El plan de soporte parece una opción plausible porque también supone un cargo de AWS, pero se factura por separado y no modifica la tarifa por hora de una instancia.",
    "options": [
     "Tipo y tamaño de la instancia",
-    "El número de usuarios de IAM",
-    "La región de AWS",
-    "El plan AWS Support",
+    "Número de usuarios de IAM",
+    "Región de AWS",
+    "Plan de AWS Support",
     "Número de grupos de seguridad"
    ]
   },
   "AWS-T1-054": {
-   "stem": "Una startup quiere minimizar la infraestructura que debe asegurar, parchear y gestionar. ¿Qué opción de cálculo cambia la mayor responsabilidad a AWS?",
-   "explanation": "Con Lambda, AWS gestiona servidores, sistemas operativos, tiempos de ejecución y escalado, dejando al cliente principalmente su código y permisos. EC2 instancias, Dedicated Hosts y Puestos todos dejan el sistema operativo invitado al cliente.",
+   "stem": "Una empresa emergente quiere minimizar la infraestructura que debe proteger, actualizar con parches y administrar. ¿Qué opción de cómputo transfiere la mayor responsabilidad a AWS?",
+   "explanation": "En Lambda, AWS administra servidores, sistemas operativos, entornos de ejecución y escalado, y deja al cliente principalmente su código y permisos. Las instancias EC2, los hosts dedicados y Outposts dejan el sistema operativo invitado a cargo del cliente.",
    "options": [
     "AWS Lambda",
-    "Amazon EC2 casos",
-    "Amazon EC2 Dedicated Hosts",
-    "Percheros AWS Outposts"
+    "Instancias de Amazon EC2",
+    "Hosts dedicados de Amazon EC2",
+    "Bastidores de AWS Outposts"
    ]
   },
   "AWS-T1-055": {
-   "stem": "Una aplicación analítica procesa conjuntos de datos muy grandes completamente en RAM y necesita una alta relación de memoria a vCPU. ¿Cuál familia de instancia EC2 debe ser elegido?",
-   "explanation": "Las instancias optimizadas de memoria se construyen para cargas de trabajo que procesan grandes conjuntos de datos en memoria, como bases de datos y análisis en memoria. Compute optimizados instancias favorecen un alto rendimiento de CPU en relación con la memoria.",
+   "stem": "Una aplicación de análisis procesa conjuntos de datos muy grandes íntegramente en RAM y necesita una proporción alta de memoria por vCPU. ¿Qué familia de instancias EC2 debe elegir?",
+   "explanation": "Las instancias optimizadas para memoria se diseñan para cargas que procesan grandes conjuntos de datos en memoria, como bases de datos en memoria y aplicaciones de análisis. Las instancias optimizadas para cómputo favorecen el rendimiento de CPU en relación con la memoria disponible.",
    "options": [
-    "Memoria optimizada",
-    "Compute optimizado",
-    "Almacenamiento optimizado",
-    "Computación acelerada"
+    "Optimizadas para memoria",
+    "Optimizadas para cómputo",
+    "Optimizadas para almacenamiento",
+    "Cómputo acelerado"
    ]
   },
   "AWS-T1-056": {
-   "stem": "¿Qué pilar bien-Arquitectado incluye los principios de diseño de implementar una sólida base de identidad y trazabilidad que permita?",
-   "explanation": "Una sólida base de identidad, trazabilidad y aplicación de seguridad en todas las capas son principios de diseño del pilar de seguridad. La excelencia operativa incluye la observabilidad, pero la identidad y trazabilidad de la protección pertenecen a la seguridad.",
+   "stem": "¿Qué pilar del marco Well-Architected incluye los principios de diseño de implementar una base de identidad sólida y habilitar la trazabilidad?",
+   "explanation": "Una base de identidad sólida, la trazabilidad y aplicar seguridad en todas las capas son principios del pilar de seguridad. La excelencia operativa incluye la observabilidad, pero la identidad y la trazabilidad para proteger sistemas pertenecen a seguridad.",
    "options": [
-    "Fiabilidad",
-    "Excelencia operacional",
+    "Confiabilidad",
+    "Excelencia operativa",
     "Seguridad",
     "Sostenibilidad"
    ]
   },
   "AWS-T1-057": {
-   "stem": "Los auditores externos de una empresa solicitan una copia del informe AWS SOC 2.¿Qué servicio AWS debería utilizar la empresa para descargarlo?",
-   "explanation": "AWS Artifact es el portal de autoservicio para informes de cumplimiento de AWS como SOC, PCI e ISO, además de acuerdos como el Administrador de Auditoría BAA. recopila evidencia sobre el propio uso del cliente, no los informes de AWS.",
+   "stem": "Los auditores externos de una empresa solicitan una copia del informe SOC 2 de AWS. ¿Qué servicio debe utilizar la empresa para descargarlo?",
+   "explanation": "AWS Artifact es el portal de autoservicio de informes de cumplimiento de AWS, como SOC, PCI e ISO, además de acuerdos como el BAA. Audit Manager recopila evidencia del uso de AWS por parte del cliente, no los informes del propio AWS.",
    "options": [
     "AWS Audit Manager",
     "AWS Config",
@@ -583,8 +583,8 @@
    ]
   },
   "AWS-T1-058": {
-   "stem": "El tráfico a un sitio web de noticias aumenta impredeciblemente durante las noticias de ruptura. ¿Qué servicio añade automáticamente las instancias EC2 durante los picos y las elimina cuando la demanda cae?",
-   "explanation": "EC2 Auto Scaling lanza y termina instancias para satisfacer la demanda, que proporciona elasticidad. CloudWatch suministra las métricas y alarmas que pueden desencadenar el escalado, pero no lanza instancias por sí mismo.",
+   "stem": "El tráfico hacia un sitio de noticias aumenta de forma impredecible durante las noticias de última hora. ¿Qué servicio agrega automáticamente instancias EC2 durante los picos y las elimina cuando disminuye la demanda?",
+   "explanation": "EC2 Auto Scaling inicia y termina instancias para adaptarse a la demanda, lo que proporciona elasticidad. CloudWatch proporciona las métricas y alarmas que pueden desencadenar el escalado, pero no inicia instancias por sí solo.",
    "options": [
     "Elastic Load Balancing",
     "Amazon CloudWatch",
@@ -593,18 +593,18 @@
    ]
   },
   "AWS-T1-059": {
-   "stem": "¿Una empresa quiere que su carga de trabajo se recupere automáticamente de las fallas de infraestructura y que cumpla su función prevista de forma sistemática?",
-   "explanation": "El pilar de fiabilidad cubre automáticamente la recuperación de fallos, los procedimientos de recuperación de pruebas y el escalado horizontalmente. La eficiencia de rendimiento es sobre el uso de recursos eficientemente, no sobre la recuperación de fallos.",
+   "stem": "Una empresa quiere que su carga de trabajo se recupere automáticamente de fallos de infraestructura y ejecute su función prevista de manera uniforme. ¿Qué pilar aborda esto?",
+   "explanation": "El pilar de confiabilidad abarca la recuperación automática frente a fallos, las pruebas de procedimientos de recuperación y el escalado horizontal. La eficiencia del rendimiento se refiere a usar recursos de manera eficiente, no a recuperarse de fallos.",
    "options": [
-    "Fiabilidad",
+    "Confiabilidad",
     "Eficiencia del rendimiento",
     "Seguridad",
     "Sostenibilidad"
    ]
   },
   "AWS-T1-060": {
-   "stem": "Una empresa quiere recoger de forma continua y automática pruebas de su propio uso de AWS para prepararse para una auditoría de PCI DSS. ¿Qué servicio debe utilizar?",
-   "explanation": "El administrador de auditorías mapea el uso de AWS de un cliente a marcos como PCI DSS y reúne pruebas de auditoría de forma automática. Artifact sólo proporciona los propios informes y acuerdos de cumplimiento de AWS.",
+   "stem": "Una empresa quiere recopilar evidencia de forma continua y automática de su propio uso de AWS para preparar una auditoría PCI DSS. ¿Qué servicio debe utilizar?",
+   "explanation": "Audit Manager relaciona el uso de AWS del cliente con marcos como PCI DSS y recopila automáticamente evidencia preparada para auditorías. Artifact solo proporciona informes y acuerdos de cumplimiento del propio AWS.",
    "options": [
     "AWS Audit Manager",
     "AWS Artifact",
@@ -613,38 +613,38 @@
    ]
   },
   "AWS-T1-061": {
-   "stem": "Una empresa ejecuta varios microservicios y necesita hacer un recorrido por las solicitudes HTTPS a diferentes objetivos basados en la ruta URL, como /api o /images. ¿Qué tipo de balanceador de carga debe utilizar?",
-   "explanation": "Un Application Load Balancer funciona en la capa 7 y soporta la ruta basada en el camino y basado en el host para HTTP y HTTPS. Un Network Load Balancer funciona en la capa 4 y no puede inspeccionar las rutas URL.",
+   "stem": "Una empresa ejecuta varios microservicios y necesita dirigir solicitudes HTTPS a diferentes destinos según la ruta de URL, por ejemplo /api o /images. ¿Qué tipo de equilibrador de carga debe usar?",
+   "explanation": "Application Load Balancer opera en la capa 7 y admite enrutamiento basado en ruta y host para HTTP y HTTPS. Network Load Balancer opera en la capa 4 y no puede inspeccionar las rutas de URL.",
    "options": [
     "Network Load Balancer",
     "Gateway Load Balancer",
-    "Amazon Route 53 pesos de enrutamiento",
+    "Enrutamiento ponderado de Amazon Route 53",
     "Application Load Balancer"
    ]
   },
   "AWS-T1-062": {
-   "stem": "Una empresa está estimando los cargos de red para una nueva aplicación web. ¿Qué tipo de transferencia de datos es generalmente gratuita?",
-   "explanation": "La transferencia de datos de entrada desde Internet no se cobra generalmente. Transferencia de salida a Internet, transferencia de la región y la mayoría de transferencias de cross-AZ se facturan por GB.",
+   "stem": "Una empresa estima los cargos de red de una nueva aplicación web. ¿Qué tipo de transferencia de datos suele ser gratuita?",
+   "explanation": "Por lo general, no hay cargos por transferencias de datos entrantes desde internet. Las transferencias salientes hacia internet, entre regiones y la mayoría entre zonas de disponibilidad se facturan por GB.",
    "options": [
     "Datos transferidos a AWS desde internet",
-    "Datos transferidos fuera de AWS a Internet",
-    "Datos transferidos entre dos regiones del AWS",
-    "Datos transferidos entre Zonas de Disponibilidad"
+    "Datos transferidos desde AWS hacia internet",
+    "Datos transferidos entre dos regiones de AWS",
+    "Datos transferidos entre zonas de disponibilidad"
    ]
   },
   "AWS-T1-063": {
-   "stem": "Una empresa quiere seleccionar los tipos de recursos más adecuados, adoptar arquitecturas sin servidor y experimentar con más frecuencia a medida que cambian los requisitos. ¿Qué pilar se aplica?",
-   "explanation": "La eficiencia del rendimiento se centra en utilizar los recursos informáticos de manera eficiente, incluyendo arquitecturas sin servidor, democratizando tecnologías avanzadas y experimentando con más frecuencia. La optimización de costos también implica elegir recursos, pero su objetivo es el precio más bajo en lugar de satisfacer los requisitos de rendimiento.",
+   "stem": "Una empresa quiere seleccionar los tipos de recursos más adecuados, adoptar arquitecturas sin servidor y experimentar con mayor frecuencia a medida que cambian los requisitos. ¿Qué pilar se aplica?",
+   "explanation": "La eficiencia del rendimiento se centra en utilizar de manera eficiente los recursos de cómputo, incluidas las arquitecturas sin servidor, democratizar tecnologías avanzadas y experimentar con mayor frecuencia. La optimización de costos también implica elegir recursos, pero su objetivo es el menor precio, en lugar de cumplir requisitos de rendimiento.",
    "options": [
     "Optimización de costos",
-    "Fiabilidad",
+    "Confiabilidad",
     "Eficiencia del rendimiento",
-    "Excelencia operacional"
+    "Excelencia operativa"
    ]
   },
   "AWS-T1-064": {
-   "stem": "Un equipo de seguridad debe saber qué usuario de IAM borró un bucket de Amazon S3 la semana pasada. ¿Qué servicio de AWS registra esta información?",
-   "explanation": "CloudTrail registra llamadas API, incluyendo quién hizo la llamada, desde dónde y cuándo, por lo que responde quién borró el bucket. CloudWatch rastrea métricas y registros para el rendimiento, no una auditoría de la actividad de API.",
+   "stem": "Un equipo de seguridad necesita averiguar qué usuario de IAM eliminó un bucket de Amazon S3 la semana pasada. ¿Qué servicio de AWS registra esta información?",
+   "explanation": "CloudTrail registra llamadas a las API, incluidos quién hizo cada llamada, desde dónde y cuándo, por lo que permite saber quién eliminó el bucket. CloudWatch supervisa métricas y registros de rendimiento, no audita la actividad de API.",
    "options": [
     "Amazon CloudWatch",
     "AWS Config",
@@ -653,8 +653,8 @@
    ]
   },
   "AWS-T1-065": {
-   "stem": "Una aplicación de fotoparticipación debe crear una miniatura cuando un usuario suba una imagen a Amazon S3, sin que el equipo administre ningún servidor. ¿Qué servicio debe ejecutar el código de miniaturas?",
-   "explanation": "Lambda ejecuta código en respuesta a eventos como subidas S3, escalas automáticas y facturas sólo para el tiempo de ejecución. EC2 podría ejecutar el código pero requeriría al equipo para proporcionar y administrar servidores.",
+   "stem": "Una aplicación para compartir fotografías debe generar una miniatura cada vez que un usuario carga una imagen en Amazon S3, sin que el equipo administre servidores. ¿Qué servicio debe ejecutar el código de generación de miniaturas?",
+   "explanation": "Lambda ejecuta código en respuesta a eventos, como cargas en S3, se escala automáticamente y factura solo el tiempo de ejecución. EC2 podría ejecutar el código, pero exigiría al equipo aprovisionar y administrar servidores.",
    "options": [
     "Amazon EC2",
     "AWS Batch",

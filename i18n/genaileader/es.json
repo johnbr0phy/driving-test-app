@@ -1,11 +1,11 @@
 {
  "GAL-FUN-001": {
-  "question": "¿Qué tienen en común los clientes en el mismo grupo?",
-  "optionA": "Igual en las características elegidas",
-  "optionB": "Gasto igual el año próximo",
-  "optionC": "Mismo grado de riesgo predeterminado",
-  "optionD": "Igualdad de ganancia en su vida",
-  "explanation": "Clustering grupos ejemplos que se parecen a las características medida. Estar en un grupo no significa que los clientes gastarán o ganarán lo mismo, y no les da una etiqueta preestablecida."
+  "question": "¿Qué tienen en común los clientes de un mismo grupo (clúster)?",
+  "optionA": "Similitud en las características seleccionadas",
+  "optionB": "El mismo gasto el próximo año",
+  "optionC": "La misma calificación de riesgo preestablecida",
+  "optionD": "La misma rentabilidad durante toda su relación",
+  "explanation": "El agrupamiento reúne ejemplos similares en las características medidas. Pertenecer al mismo grupo no significa que los clientes vayan a gastar o generar los mismos ingresos, ni les asigna una etiqueta preestablecida."
  },
  "GAL-FUN-002": {
   "question": "Un agente de aprendizaje de refuerzo cambia lo probable que es elegir cada acción en un estado. ¿Qué cambió?",
@@ -16,44 +16,44 @@
   "explanation": "Una política establece lo probable que el agente es elegir cada acción en cada estado. Una recompensa es la puntuación que el agente obtiene después de actuar, así que cambiar las probabilidades de acción cambia la política."
  },
  "GAL-FUN-003": {
-  "question": "Un modelo predice cuando se pagarán las facturas. ¿Cuál campo anterior debe ser su etiqueta?",
-  "optionA": "Fecha de emisión de facturación",
-  "optionB": "Fecha límite contractual",
+  "question": "Un modelo predice cuándo se pagarán las facturas. ¿Qué campo de datos históricos debería ser su etiqueta?",
+  "optionA": "Fecha de emisión de factura",
+  "optionB": "Fecha de vencimiento contractual",
   "optionC": "Fecha de pago real",
-  "optionD": "Fecha de pedido de compra",
-  "explanation": "La etiqueta es el resultado que el modelo aprende a predecir. La emisión y las fechas debidas pueden ser insumos útiles, pero la fecha de pago real es el resultado real."
+  "optionD": "Fecha de orden de compra",
+  "explanation": "La etiqueta es el resultado que el modelo aprende a predecir. Las fechas de emisión y vencimiento pueden ser entradas útiles, pero la fecha de pago real es el resultado observado."
  },
  "GAL-FUN-004": {
-  "question": "¿Cómo comprobar si un documento encaja en la ventana contextual de un modelo?",
-  "optionA": "Cuenta sus palabras",
-  "optionB": "Cuenta sus personajes",
-  "optionC": "Compruebe su tamaño de archivo",
-  "optionD": "Cuenta su tokens",
-  "explanation": "La ventana contextual se mide en tokens. Una palabra puede dividirse en varios tokens, por lo que el número de palabras, el conteo de caracteres y el tamaño de archivo no le dicen el conteo token."
+  "question": "¿Cómo se comprueba si un documento cabe en la ventana de contexto de un modelo?",
+  "optionA": "Contando sus palabras",
+  "optionB": "Contando sus caracteres",
+  "optionC": "Comprobando el tamaño del archivo",
+  "optionD": "Contando sus tokens",
+  "explanation": "La ventana de contexto se mide en tokens. Una palabra puede dividirse en varios tokens, por lo que el número de palabras, caracteres y el tamaño del archivo no indican la cantidad de tokens."
  },
  "GAL-FUN-005": {
-  "question": "¿Cómo es un modelo multimodal diferente de un multilingüe?",
-  "optionA": "Funciona con texto, imágenes y audio",
-  "optionB": "Interruptores entre modelos separados",
+  "question": "¿En qué se diferencia un modelo multimodal de uno multilingüe?",
+  "optionA": "Trabaja con texto, imágenes y audio",
+  "optionB": "Alterna entre modelos distintos",
   "optionC": "Ejecuta varias tareas a la vez",
   "optionD": "Comprende varios idiomas humanos",
-  "explanation": "Multimodal significa que el modelo funciona con diferentes tipos de datos, como texto, imágenes y audio. Multilingual significa que funciona en varios idiomas humanos; ejecutar muchas tareas o cambiar modelos es algo más."
+  "explanation": "Un modelo multimodal trabaja con diferentes tipos de datos, como texto, imágenes y audio. Un modelo multilingüe trabaja en varios idiomas humanos; ejecutar varias tareas o cambiar de modelo son otras cosas."
  },
  "GAL-FUN-006": {
-  "question": "Un equipo quiere pesos modelo que puede personalizar y ejecutar en su propio hardware. ¿Qué familia de Google encaja?",
+  "question": "Un equipo quiere pesos de un modelo que pueda personalizar y ejecutar en su propio hardware. ¿Qué familia de Google es adecuada?",
   "optionA": "Imagen",
   "optionB": "Gemma",
   "optionC": "Veo",
   "optionD": "Gemini API",
-  "explanation": "Gemma es una familia de modelos abiertos que los desarrolladores pueden personalizar y desplegarse. Un servicio API le da acceso a un modelo pero no a sus pesos."
+  "explanation": "Gemma es una familia de modelos abiertos que los desarrolladores pueden personalizar e implementar por sí mismos. Un servicio de API proporciona acceso a un modelo, pero no a sus pesos."
  },
  "GAL-FUN-007": {
-  "question": "¿Cuál de estos es un ejemplo de aumento de datos para imágenes?",
-  "optionA": "Escalar valores de píxel a un rango de conjunto",
+  "question": "¿Cuál de estos es un ejemplo de aumento de datos de imágenes?",
+  "optionA": "Escalar los valores de píxeles a un intervalo establecido",
   "optionB": "Dividir imágenes en conjuntos de entrenamiento y prueba",
-  "optionC": "Realización de copias rotativas de imágenes etiquetadas",
-  "optionD": "Eliminación de imágenes repetidas de un conjunto de datos",
-  "explanation": "El aumento de datos añade ejemplos de capacitación transformando las imágenes existentes, como imágenes rotativas. Los valores de escala, dividir datos y eliminar duplicados son otros pasos de preparación de datos."
+  "optionC": "Crear copias rotadas de imágenes etiquetadas",
+  "optionD": "Eliminar imágenes duplicadas de un conjunto de datos",
+  "explanation": "El aumento de datos añade ejemplos de entrenamiento transformando los existentes, por ejemplo rotando imágenes. Escalar valores, dividir datos y eliminar duplicados son otros pasos de preparación de datos."
  },
  "GAL-FUN-008": {
   "question": "¿Qué hace que una red neuronal sea un modelo de aprendizaje profundo?",
@@ -64,28 +64,28 @@
   "explanation": "El aprendizaje profundo utiliza redes neuronales con muchas capas. Los datos frescos, los insumos mixtos o muchas etiquetas no hacen una red profunda."
  },
  "GAL-FUN-009": {
-  "question": "Un modelo discriminativo puede predecir un número, no sólo una categoría. ¿Cuál tarea es un ejemplo?",
-  "optionA": "Tiempo estimado de entrega de los datos de paquetes",
-  "optionB": "Escriba una política de entrega de instrucciones",
-  "optionC": "Dibujar una imagen de un paquete de una descripción",
-  "optionD": "Generar registros de entrega de datos",
-  "explanation": "Los modelos descriminativos predicen una etiqueta de características y esa etiqueta puede ser un número. Estimar el tiempo de entrega es la regresión; escribir, dibujar o generar nuevos datos es un tipo diferente de tarea."
+  "question": "Un modelo discriminativo puede predecir un número, no solo una categoría. ¿Qué tarea es un ejemplo?",
+  "optionA": "Estimar el tiempo de entrega a partir de datos de paquetes",
+  "optionB": "Redactar una política de entrega a partir de instrucciones",
+  "optionC": "Dibujar una imagen de un paquete a partir de una descripción",
+  "optionD": "Generar registros de entrega inventados",
+  "explanation": "Los modelos discriminativos predicen una etiqueta a partir de características, y esa etiqueta puede ser un número. Estimar el tiempo de entrega es regresión; redactar, dibujar o generar datos nuevos son tareas de otro tipo."
  },
  "GAL-FUN-010": {
-  "question": "¿Qué tarea utiliza el entendimiento del lenguaje natural, no la generación del lenguaje?",
-  "optionA": "Redacción de una respuesta a una denuncia",
-  "optionB": "Trabajar en lo que una solicitud significa",
+  "question": "¿Qué tarea utiliza comprensión del lenguaje natural, y no generación de lenguaje?",
+  "optionA": "Redactar una respuesta a una queja",
+  "optionB": "Determinar qué significa una solicitud",
   "optionC": "Escribir un resumen de una reunión",
-  "optionD": "Escribir una nueva descripción del producto",
-  "explanation": "La comprensión del lenguaje natural se basa en la intención del lenguaje hablado o escrito. Redacción, resumen y descripciones de escritura producen un nuevo idioma en su lugar."
+  "optionD": "Escribir una nueva descripción de producto",
+  "explanation": "La comprensión del lenguaje natural determina la intención del lenguaje hablado o escrito. Redactar, resumir y escribir descripciones generan lenguaje nuevo."
  },
  "GAL-FUN-011": {
-  "question": "¿Qué configuración es el aprendizaje supervisado?",
-  "optionA": "Registros de agrupación que no tienen resultados",
-  "optionB": "Cobertura de acciones con retroalimentación ambiental",
+  "question": "¿Qué enfoque corresponde al aprendizaje supervisado?",
+  "optionA": "Agrupar registros que no tienen resultados",
+  "optionB": "Puntuar acciones con retroalimentación del entorno",
   "optionC": "Aprender de ejemplos emparejados con etiquetas",
-  "optionD": "Escondiendo palabras en texto y prediciéndolos",
-  "explanation": "Trenes de aprendizaje supervisados en ejemplos que vienen con etiquetas de destino. La formación de refuerzo, el aprendizaje autosupervisado reciben su señal de entrenamiento de otras maneras."
+  "optionD": "Ocultar palabras en texto y predecirlas",
+  "explanation": "El aprendizaje supervisado entrena con ejemplos que incluyen etiquetas objetivo. El agrupamiento, el aprendizaje por refuerzo y el aprendizaje autosupervisado obtienen sus señales de entrenamiento de otras maneras."
  },
  "GAL-FUN-012": {
   "question": "Un modelo de regresión logística produce 0,78 antes de que elija una clase. ¿Qué es 0,78?",
@@ -96,92 +96,92 @@
   "explanation": "La regresión logística produce una probabilidad entre 0 y 1, que el sistema luego mapea a una clase. La probabilidad de una predicción no es la precisión general del modelo."
  },
  "GAL-FUN-013": {
-  "question": "Un modelo de soporte clasifica las solicitudes en facturación, entrega o devoluciones. ¿Qué tipo de salida predice?",
-  "optionA": "Clase de una lista fija",
-  "optionB": "Cantidad pagada",
-  "optionC": "Cluster sin etiqueta",
-  "optionD": "Documento escrito recientemente",
-  "explanation": "Esta es la clasificación: el modelo elige una clase de un conjunto fijo. Facturación, entrega y devoluciones son categorías, no cantidades medida o grupos recién encontrados."
+  "question": "Un modelo de soporte clasifica solicitudes en facturación, entrega o devoluciones. ¿Qué tipo de salida predice?",
+  "optionA": "Una clase de una lista fija",
+  "optionB": "Una cantidad medida",
+  "optionC": "Un clúster sin etiqueta",
+  "optionD": "Un documento recién redactado",
+  "explanation": "Se trata de clasificación: el modelo selecciona una clase de un conjunto fijo. Facturación, entrega y devoluciones son categorías, no cantidades medidas ni grupos recién descubiertos."
  },
  "GAL-FUN-014": {
-  "question": "En el agrupamiento basado en el centroide, ¿qué es un centroide?",
-  "optionA": "Ejemplo más lejano en un grupo",
-  "optionB": "Centro de un grupo",
-  "optionC": "Clase predecida de un ejemplo etiquetado",
-  "optionD": "La oportunidad de tomar una acción",
-  "explanation": "Un centroide es el centro de un cluster, como en k-medios. No es un ejemplo de salida, una predicción de clase o una probabilidad de acción."
+  "question": "En el agrupamiento basado en centroides, ¿qué es un centroide?",
+  "optionA": "El ejemplo más alejado dentro de un grupo",
+  "optionB": "El centro de un grupo",
+  "optionC": "La clase predicha de un ejemplo etiquetado",
+  "optionD": "La probabilidad de tomar una acción",
+  "explanation": "Un centroide es el centro de un clúster, como en k-means. No es un ejemplo atípico, una predicción de clase ni una probabilidad de acción."
  },
  "GAL-FUN-015": {
-  "question": "En el aprendizaje autosupervisado, ¿de dónde vienen las etiquetas de entrenamiento?",
-  "optionA": "Panel de clasificación de los agentes humanos",
-  "optionB": "Anotadores usando una taxonomía de la empresa",
-  "optionC": "Patrones en los datos no etiquetados",
-  "optionD": "Resultados reales obtenidos después del lanzamiento",
-  "explanation": "Los métodos autosupervisados hacen etiquetas independientes de los datos no etiquetados en sí. Ninguna persona tiene que etiquetar cada ejemplo de entrenamiento."
+  "question": "En el aprendizaje autosupervisado, ¿de dónde proceden las etiquetas de entrenamiento?",
+  "optionA": "Un panel contratado de evaluadores humanos",
+  "optionB": "Anotadores que utilizan una taxonomía de la empresa",
+  "optionC": "Patrones de los datos sin etiquetar",
+  "optionD": "Resultados reales recogidos después del lanzamiento",
+  "explanation": "Los métodos autosupervisados construyen etiquetas sustitutivas a partir de los propios datos sin etiquetar. Ninguna persona tiene que etiquetar cada ejemplo de entrenamiento."
  },
  "GAL-FUN-016": {
-  "question": "Una simulación marca lo bien que la acción de un agente sirvió su objetivo. ¿Cómo se llama esa puntuación?",
-  "optionA": "Descripción del Estado",
-  "optionB": "Establecimiento de políticas",
+  "question": "Una simulación asigna una puntuación a la medida en que la acción de un agente contribuyó a su objetivo. ¿Cómo se llama esa puntuación?",
+  "optionA": "Descripción del estado",
+  "optionB": "Configuración de la política",
   "optionC": "Elección de la acción",
   "optionD": "Señal de recompensa",
-  "explanation": "En el aprendizaje de refuerzo, una recompensa es la retroalimentación numérica sobre una acción. El estado describe el medio ambiente, y la política decide qué acción tomar."
+  "explanation": "En aprendizaje por refuerzo, una recompensa es la retroalimentación numérica sobre una acción. El estado describe el entorno y la política determina qué acción tomar."
  },
  "GAL-FUN-017": {
-  "question": "¿Qué hace que los registros de ventas estructuran datos en lugar de texto libre?",
-  "optionA": "Campos fijos para la fecha, el artículo y la cantidad",
-  "optionB": "Imagen escaneada de cada recibo manuscrito",
-  "optionC": "Grabación de audio que describe cada venta",
-  "optionD": "Párrafo de cada visita al cliente",
-  "explanation": "Los datos estructurados se organizan en campos definidos, como columnas en una tabla. Ser sobre las ventas no hace un escaneo, registro o párrafo estructurado."
+  "question": "¿Qué hace que los registros de ventas sean datos estructurados en lugar de texto libre?",
+  "optionA": "Campos fijos para fecha, artículo e importe",
+  "optionB": "Una imagen escaneada de cada recibo manuscrito",
+  "optionC": "Una grabación de audio que describe cada venta",
+  "optionD": "Un párrafo sobre cada visita de un cliente",
+  "explanation": "Los datos estructurados se organizan en campos definidos, como columnas de una tabla. Que traten sobre ventas no convierte un escaneo, una grabación o un párrafo en datos estructurados."
  },
  "GAL-FUN-018": {
-  "question": "¿Qué configuración es el aprendizaje semisupervisado?",
+  "question": "¿Qué enfoque corresponde al aprendizaje semisupervisado?",
   "optionA": "Ejemplos etiquetados con validación repetida",
-  "optionB": "Mezcla de ejemplos etiquetados y no etiquetados",
-  "optionC": "Ejemplos no etiquetados agrupados por semejanza",
-  "optionD": "Reacción de las medidas adoptadas por un medio ambiente",
-  "explanation": "Los trenes de aprendizaje semisupervisados en algunos ejemplos con etiquetas y algunos sin. Ayuda cuando las etiquetas son costosas pero no etiquetadas los datos son abundantes."
+  "optionB": "Una combinación de ejemplos etiquetados y no etiquetados",
+  "optionC": "Ejemplos no etiquetados agrupados por similitud",
+  "optionD": "Retroalimentación del entorno sobre acciones",
+  "explanation": "El aprendizaje semisupervisado entrena con algunos ejemplos etiquetados y otros sin etiquetar. Es útil cuando las etiquetas son costosas pero abundan los datos sin etiquetar."
  },
  "GAL-FUN-019": {
-  "question": "¿Qué campo es una categoría en lugar de un número medido?",
+  "question": "¿Qué campo es una categoría en lugar de una cantidad medida?",
   "optionA": "Peso del paquete en kilogramos",
   "optionB": "Tiempo de viaje en minutos",
-  "optionC": "Servicio de entrega",
-  "optionD": "Invocación total en dólares",
-  "explanation": "Un nivel de servicio es un grupo llamado. Peso, tiempo y dinero son cantidades donde los números tienen significado real."
+  "optionC": "Nivel del servicio de entrega",
+  "optionD": "Importe total de la factura en dólares",
+  "explanation": "Un nivel de servicio es un grupo con nombre. El peso, el tiempo y el dinero son cantidades cuyo valor numérico tiene significado real."
  },
  "GAL-FUN-020": {
-  "question": "Un ID de cliente está hecho de dígitos. ¿Cuándo debe ser tratado como un número?",
-  "optionA": "Cuando cada personaje es un dígito",
-  "optionB": "Cuando sus valores encajan en una base de datos",
-  "optionC": "Cuando se puede ordenar de bajo a alto",
-  "optionD": "Al agregar IDs tiene sentido",
-  "explanation": "IDs que parecen numéricos son a menudo categorías. Los datos son numéricos sólo cuando añadir o subcontratar valores da una cantidad significativa; ser todos dígitos o clasificables no es suficiente."
+  "question": "Un ID de cliente está formado por dígitos. ¿Cuándo debería tratarse como un número?",
+  "optionA": "Cuando todos sus caracteres sean dígitos",
+  "optionB": "Cuando sus valores quepan en una base de datos",
+  "optionC": "Cuando pueda ordenarse de menor a mayor",
+  "optionD": "Cuando tenga sentido sumar los ID",
+  "explanation": "Los ID de aspecto numérico suelen ser categorías. Los datos son numéricos solo cuando sumar o restar sus valores da una cantidad significativa; estar formado por dígitos o poder ordenarse no es suficiente."
  },
  "GAL-FUN-021": {
   "question": "Un clasificador hace predicciones para casos no etiquetados. ¿Qué más se necesita para medir su exactitud?",
-  "optionA": "Resultados reales para esos casos",
+  "optionA": "Los resultados reales para esos casos",
   "optionB": "La puntuación de confianza de cada predicción",
-  "optionC": "Tiempo medio para responder a una solicitud",
-  "optionD": "¿Con qué frecuencia se predice cada clase?",
-  "explanation": "La precisión compara las predicciones con los resultados reales (verdad del suelo). Las puntuaciones de confianza y los recuentos de clase no le dicen si las predicciones eran correctas."
+  "optionC": "El tiempo medio de respuesta a una solicitud",
+  "optionD": "La frecuencia con la que se predice cada clase",
+  "explanation": "La exactitud compara las predicciones con los resultados reales (ground truth). Las puntuaciones de confianza y los recuentos de clases no indican si las predicciones eran correctas."
  },
  "GAL-FUN-022": {
-  "question": "Un equipo llena las lagunas en sus datos en lugar de dejar caer ejemplos incompletos. ¿Cómo se llama esto?",
-  "optionA": "Escalada de características",
-  "optionB": "Valor imputación",
+  "question": "Un equipo rellena los valores que faltan en sus datos en vez de descartar ejemplos incompletos. ¿Cómo se denomina esto?",
+  "optionA": "Escalado de características",
+  "optionB": "Imputación de valores",
   "optionC": "Codificación de etiquetas",
-  "optionD": "Selladora aleatoria",
-  "explanation": "La imputación de valor reemplaza un valor perdido con un sustituto razonable para que el ejemplo pueda ser guardado. Escalar cambios rangos de números, codificación convierte categorías en valores, y muestreo de ejemplos."
+  "optionD": "Muestreo aleatorio",
+  "explanation": "La imputación sustituye un valor ausente por un valor razonable para conservar el ejemplo. El escalado cambia los rangos numéricos, la codificación convierte categorías en valores y el muestreo selecciona ejemplos."
  },
  "GAL-FUN-023": {
-  "question": "Los registros de peso mezclan kilogramos y libras. ¿Cómo debe el equipo hacerlas consistentes antes de combinar?",
-  "optionA": "Renombrar las etiquetas de la unidad, mantener valores",
-  "optionB": "Redondear todos los valores a los mismos decimales",
-  "optionC": "Convertir todos los valores en una unidad",
-  "optionD": "Ordenar los registros por unidad original",
-  "explanation": "Los números mismos deben ser convertidos para que cada registro utilice una unidad. Renombrar etiquetas, redondear o clasificar hojas kilogramos y libras mezcladas."
+  "question": "Los registros de peso mezclan kilogramos y libras. ¿Cómo debería uniformarlos el equipo antes de combinarlos?",
+  "optionA": "Renombrar las unidades y conservar los valores",
+  "optionB": "Redondear todos los valores al mismo número de decimales",
+  "optionC": "Convertir todos los valores a una sola unidad",
+  "optionD": "Ordenar los registros por la unidad original",
+  "explanation": "Deben convertirse los propios números para que todos los registros utilicen una unidad. Renombrar las etiquetas, redondear u ordenar deja mezcladas libras y kilogramos."
  },
  "GAL-FUN-024": {
   "question": "Un modelo de soporte se capacita en registros completos y precisos de un proceso de ventas no relacionado. ¿Cuál es el problema de los datos?",
@@ -208,12 +208,12 @@
   "explanation": "Los datos accesibles están disponibles en un formato que el equipo puede utilizar. Los datos pueden ser correctos y completos pero todavía no están disponibles."
  },
  "GAL-FUN-027": {
-  "question": "¿Qué es la ingestión de datos en un proceso ML?",
-  "optionA": "Remoción de filas duplicadas de una tabla",
-  "optionB": "Pesos del modelo de aprendizaje de datos de entrenamiento",
-  "optionC": "Tirando registros de fuentes en el sistema",
-  "optionD": "Esconder el modelo en un conjunto de pruebas retenido",
-  "explanation": "La ingestión trae datos de origen en el proceso. La eliminación de duplicados es la preparación, el aprendizaje de pesos es la capacitación y la puntuación de los datos de retención es la evaluación."
+  "question": "¿Qué es la ingesta de datos en un flujo de trabajo de ML?",
+  "optionA": "Eliminar filas duplicadas de una tabla",
+  "optionB": "Aprender pesos del modelo a partir de datos de entrenamiento",
+  "optionC": "Incorporar los registros de origen al sistema",
+  "optionD": "Evaluar el modelo en un conjunto de prueba reservado",
+  "explanation": "La ingesta incorpora datos de origen al flujo. Eliminar duplicados es preparación, aprender los pesos es entrenamiento y evaluar con datos reservados es evaluación."
  },
  "GAL-FUN-028": {
   "question": "Un equipo estandariza los formatos de fecha y elimina los registros duplicados. ¿Qué paso de ciclo de vida ML es este?",
@@ -224,92 +224,92 @@
   "explanation": "La preparación de datos limpia y transforma los datos recogidos para que pueda ser utilizado. Funciona en los datos, no en la formación o en la prestación del modelo."
  },
  "GAL-FUN-029": {
-  "question": "Durante el entrenamiento supervisado, ¿qué medidas de pérdida?",
-  "optionA": "¿Cuán lejos está la predicción de su etiqueta",
-  "optionB": "Cuantas parámetros tiene el modelo",
-  "optionC": "¿Cuánto tiempo tarda el modelo en responder una solicitud",
-  "optionD": "¿Cuántos ejemplos tiene el conjunto de datos",
-  "explanation": "La pérdida mide hasta qué punto la predicción del modelo es de la etiqueta de destino durante el entrenamiento. El tamaño del modelo, la latencia y el tamaño de los datasets son medidas diferentes."
+  "question": "Durante el entrenamiento supervisado, ¿qué mide la pérdida?",
+  "optionA": "La distancia entre una predicción y su etiqueta",
+  "optionB": "Cuántos parámetros tiene el modelo",
+  "optionC": "Cuánto tarda el modelo en responder a una solicitud",
+  "optionD": "Cuántos ejemplos tiene el conjunto de datos",
+  "explanation": "La pérdida mide cuánto se desvía la predicción del modelo de la etiqueta objetivo durante el entrenamiento. El tamaño del modelo, la latencia y el tamaño del conjunto de datos son métricas distintas."
  },
  "GAL-FUN-030": {
-  "question": "¿Cuál es el propósito del despliegue modelo?",
-  "optionA": "Aprende los parámetros de ejemplos",
-  "optionB": "Poner un modelo entrenado en uso",
-  "optionC": "Error de medición en un conjunto de validación",
-  "optionD": "Convierte los registros brutos en funciones",
-  "explanation": "El despliegue pone el modelo entrenado donde las aplicaciones o usuarios pueden llamarlo. La formación, evaluación y preparación de datos son otros pasos del ciclo de vida."
+  "question": "¿Cuál es el propósito del despliegue de un modelo?",
+  "optionA": "Aprender parámetros a partir de ejemplos",
+  "optionB": "Poner en uso un modelo entrenado",
+  "optionC": "Medir el error en un conjunto de validación",
+  "optionD": "Convertir registros sin procesar en características",
+  "explanation": "El despliegue pone el modelo entrenado a disposición de aplicaciones o usuarios que pueden invocarlo. El entrenamiento, la evaluación y la preparación de datos son otras etapas del ciclo de vida."
  },
  "GAL-FUN-031": {
-  "question": "¿Qué tarea es parte de la gestión de modelos?",
-  "optionA": "Carga de registros fuente en almacenamiento",
-  "optionB": "Convertir registros en características",
-  "optionC": "Modelos de vigilancia y sus versiones",
-  "optionD": "Elaboración de un nuevo modelo de datos de validación",
-  "explanation": "La gestión de modelos se ocupa de los modelos mientras se utilizan, incluyendo el seguimiento de rendimiento y la gestión de versiones. La ingestión, preparación y evaluación son pasos separados del ciclo de vida."
+  "question": "¿Qué tarea forma parte de la gestión de modelos?",
+  "optionA": "Cargar registros de origen en almacenamiento",
+  "optionB": "Convertir registros sin procesar en características",
+  "optionC": "Supervisar los modelos y sus versiones",
+  "optionD": "Evaluar un modelo nuevo con datos de validación",
+  "explanation": "La gestión de modelos se ocupa de los modelos durante su uso, incluida la supervisión del rendimiento y la gestión de versiones. La ingesta, preparación y evaluación son etapas distintas del ciclo de vida."
  },
  "GAL-FUN-032": {
-  "question": "Un modelo implementado asigna una categoría a una nueva solicitud. ¿Cuál es este paso llamado?",
+  "question": "Un modelo desplegado asigna una categoría a una solicitud nueva. ¿Cómo se llama este paso?",
   "optionA": "Ajuste fino",
   "optionB": "Preentrenamiento",
   "optionC": "Validación",
-  "optionD": "Inferencias",
-  "explanation": "La inferencia está ejecutando un modelo entrenado sobre nuevas entradas para obtener una predicción. La fijación y preentrenamiento de multas cambian el modelo; la validación revisa un modelo candidato."
+  "optionD": "Inferencia",
+  "explanation": "La inferencia consiste en ejecutar un modelo entrenado sobre entradas nuevas para obtener una predicción. El ajuste fino y preentrenamiento modifican el modelo; la validación comprueba un modelo candidato."
  },
  "GAL-FUN-033": {
-  "question": "¿Qué trabajo es un buen ejemplo de inferencia offline?",
-  "optionA": "Pronóstico de computación por adelantado",
-  "optionB": "Eligiendo una respuesta a un mensaje de chat en vivo",
-  "optionC": "Esconder una compra antes de los fines de la salida",
-  "optionD": "Escribir capciones durante una llamada en vivo",
-  "explanation": "Sin conexión inferencia computa las predicciones por adelantado y las almacena para más adelante. Cuando se necesita un resultado fresco durante la interacción, es decir, la inferencia en línea."
+  "question": "¿Qué tarea es un buen ejemplo de inferencia sin conexión?",
+  "optionA": "Calcular previsiones por adelantado",
+  "optionB": "Seleccionar una respuesta a un mensaje de chat en vivo",
+  "optionC": "Puntuar una compra antes de que finalice el pago",
+  "optionD": "Redactar subtítulos durante una llamada en vivo",
+  "explanation": "La inferencia sin conexión calcula las predicciones por adelantado y las almacena para usarlas después. Cuando se necesita un resultado nuevo durante la interacción, se trata de inferencia en línea."
  },
  "GAL-FUN-034": {
-  "question": "Un equipo compara versiones de modelos muchas veces antes de las pruebas finales. ¿Qué conjunto de datos debería usar?",
-  "optionA": "Set de prueba final de retroceso",
-  "optionB": "Conjunto de validación separada",
-  "optionC": "Logros de futuras solicitudes de producción",
-  "optionD": "Datos de capacitación y ensayo combinados",
-  "explanation": "El set de validación es para cheques repetidos mientras que elija un modelo. El set de prueba se mantiene intacto para que el cheque final sea menos parcial."
+  "question": "Un equipo compara repetidamente versiones de modelos antes de la prueba final. ¿Qué conjunto de datos debería utilizar?",
+  "optionA": "Un conjunto de prueba final reservado",
+  "optionB": "Un conjunto de validación separado",
+  "optionC": "Registros de solicitudes de producción futuras",
+  "optionD": "Datos de entrenamiento y prueba combinados",
+  "explanation": "El conjunto de validación se utiliza para comprobaciones repetidas mientras se elige un modelo. El conjunto de prueba se mantiene intacto para que la evaluación final tenga menos sesgo."
  },
  "GAL-FUN-035": {
-  "question": "¿Por qué mantener ejemplos de prueba final fuera de la formación y selección de modelos?",
-  "optionA": "Para dar más parámetros al modelo",
-  "optionB": "Hacer que los ejemplos no estén relacionados con la tarea",
-  "optionC": "Mantener la evaluación menos parcial",
+  "question": "¿Por qué mantener los ejemplos de prueba final fuera del entrenamiento y de la selección del modelo?",
+  "optionA": "Para proporcionar más parámetros al modelo",
+  "optionB": "Para que los ejemplos no tengan relación con la tarea",
+  "optionC": "Para reducir el sesgo de la evaluación",
   "optionD": "Para eliminar la necesidad de un conjunto de validación",
-  "explanation": "Un juego de prueba que no participó en el entrenamiento o elegir el modelo da una puntuación final menos parcial. Reutilizarlo para esos pasos rompe esa separación."
+  "explanation": "Un conjunto de prueba que no participó en el entrenamiento ni en la elección del modelo da una puntuación final menos sesgada. Reutilizarlo en esas etapas rompe esa separación."
  },
  "GAL-FUN-036": {
-  "question": "¿Qué patrón de pérdida sugiere detenerse temprano podría evitar más exceso de adaptación?",
-  "optionA": "Aumento de la pérdida de entrenamiento, caídas de la pérdida de validación",
-  "optionB": "Ambas pérdidas siguen cayendo",
-  "optionC": "Ambas pérdidas permanecen elevadas",
-  "optionD": "Caídas de la pérdida de entrenamiento, aumento de la pérdida de validación",
-  "explanation": "La caída de la pérdida de entrenamiento con la creciente pérdida de validación significa que el modelo se ajusta mejor a sus datos de entrenamiento, pero empeora en los datos no vistos."
+  "question": "¿Qué patrón de pérdida indica que la detención temprana podría evitar un mayor sobreajuste?",
+  "optionA": "Aumenta la pérdida de entrenamiento y disminuye la de validación",
+  "optionB": "Ambas pérdidas siguen disminuyendo",
+  "optionC": "Ambas pérdidas siguen elevadas",
+  "optionD": "Disminuye la pérdida de entrenamiento y aumenta la de validación",
+  "explanation": "Una reducción de la pérdida de entrenamiento junto con un aumento de la pérdida de validación significa que el modelo se ajusta mejor a sus datos de entrenamiento, pero empeora con datos no vistos. La detención temprana interrumpe el entrenamiento antes de que empeore."
  },
  "GAL-FUN-037": {
-  "question": "Comparado con su profesor, ¿cómo es un modelo estudiantil destilado?",
-  "optionA": "Más rápido, con una calidad ligeramente inferior",
-  "optionB": "Más rápido, con una calidad ligeramente superior",
-  "optionC": "Más lento, con una calidad ligeramente superior",
-  "optionD": "Más lento, con una calidad ligeramente inferior",
-  "explanation": "Un estudiante destilado es más pequeño, por lo que generalmente funciona más rápido que su maestro pero predice ligeramente menos bien. La destilación mantiene comportamiento útil mientras corta el computador; no suele vencer al maestro."
+  "question": "En comparación con su modelo maestro, ¿cómo suele ser un modelo estudiante destilado?",
+  "optionA": "Más rápido, con calidad ligeramente inferior",
+  "optionB": "Más rápido, con calidad ligeramente superior",
+  "optionC": "Más lento, con calidad ligeramente superior",
+  "optionD": "Más lento, con calidad ligeramente inferior",
+  "explanation": "Un estudiante destilado es más pequeño, por lo que suele funcionar más rápido que su maestro, pero sus predicciones son ligeramente peores. La destilación conserva comportamiento útil y reduce el cómputo; normalmente no supera al maestro."
  },
  "GAL-FUN-038": {
-  "question": "¿Cómo se relacionan los modelos de lenguaje grande con los modelos de fundición?",
-  "optionA": "Grupo más ancho que contiene modelos de fundición",
-  "optionB": "Modelo de fundación centrado en textos",
-  "optionC": "Servicios que acogen modelos de fundición",
-  "optionD": "Índices de búsqueda que utilizan los modelos de fundación",
-  "explanation": "Un LLM es una especie de modelo de base enfocado en el lenguaje. Los servicios de hospedaje y los índices de búsqueda pueden apoyar una aplicación, pero no son modelos."
+  "question": "¿Cómo se relacionan los modelos de lenguaje de gran tamaño con los modelos fundacionales?",
+  "optionA": "Un grupo más amplio que contiene modelos fundacionales",
+  "optionB": "Un tipo de modelo fundacional centrado en texto",
+  "optionC": "Servicios que alojan modelos fundacionales",
+  "optionD": "Índices de búsqueda que utilizan los modelos fundacionales",
+  "explanation": "Un LLM es un tipo de modelo fundacional centrado en el lenguaje. Los servicios de alojamiento y los índices de búsqueda pueden apoyar una aplicación, pero no son modelos."
  },
  "GAL-FUN-039": {
-  "question": "¿Cómo genera un modelo de difusión una imagen?",
-  "optionA": "Predictos imagen tokens uno a uno",
-  "optionB": "Decodifica una imagen comprimida en un solo paso",
-  "optionC": "Elimina el ruido paso a paso",
-  "optionD": "Los puntos juntos recuperaron parches de imagen",
-  "explanation": "Un modelo de difusión comienza de una muestra ruidosa y elimina el paso a paso del ruido. Las otras opciones describen diferentes maneras de generar imágenes."
+  "question": "¿Cómo genera una imagen un modelo de difusión?",
+  "optionA": "Predice tokens de imagen uno por uno",
+  "optionB": "Decodifica una imagen comprimida en una pasada",
+  "optionC": "Elimina ruido paso a paso",
+  "optionD": "Combina fragmentos de imágenes recuperados",
+  "explanation": "Un modelo de difusión comienza con una muestra ruidosa y elimina el ruido paso a paso. Las otras opciones describen métodos distintos de generar imágenes."
  },
  "GAL-FUN-040": {
   "question": "En el ajuste de instrucciones (prompt tuning), los pesos del modelo permanecen fijos. ¿Qué se aprende en su lugar?",
@@ -328,52 +328,52 @@
   "explanation": "Gemini soporta comprensión multimodal, conversación, creación de contenidos y respuesta de preguntas. Imagen y Veo se centran en la generación de imágenes y vídeos."
  },
  "GAL-FUN-042": {
-  "question": "¿Cuál petición se ajusta a la capacidad principal de Imagen?",
-  "optionA": "Discurso que lee un párrafo en voz alta",
-  "optionB": "Ilustración de un escrito breve",
-  "optionC": "Video continuando una foto",
-  "optionD": "Campos extraídos de una factura",
-  "explanation": "Imagen genera imágenes de descripciones de texto. Extractores de campo de voz, video y factura son otras capacidades."
+  "question": "¿Qué solicitud corresponde a la capacidad principal de Imagen?",
+  "optionA": "Generar voz que lea un párrafo en voz alta",
+  "optionB": "Crear una ilustración a partir de una descripción escrita",
+  "optionC": "Generar un vídeo continuando una fotografía fija",
+  "optionD": "Extraer campos de una factura",
+  "explanation": "Imagen genera imágenes a partir de descripciones textuales. Generar voz, generar vídeo y extraer campos de facturas son otras capacidades."
  },
  "GAL-FUN-043": {
-  "question": "Un equipo tiene una imagen fija y quiere convertirla en imágenes móviles. ¿Qué familia modelo encaja?",
+  "question": "Un equipo tiene una imagen fija y quiere convertirla en vídeo en movimiento. ¿Qué familia de modelos corresponde?",
   "optionA": "Gemma",
   "optionB": "Imagen",
   "optionC": "Veo",
   "optionD": "Cloud Vision",
-  "explanation": "Veo genera vídeo de descripciones de texto o imágenes todavía. Cloud Vision analiza imágenes; no genera vídeo."
+  "explanation": "Veo genera vídeo a partir de descripciones textuales o imágenes fijas. Cloud Vision analiza imágenes; no genera vídeo."
  },
  "GAL-FUN-044": {
-  "question": "Un servicio toma fotos y escribe leyendas. ¿Cuáles son sus tipos de entrada y salida?",
-  "optionA": "Texto en, imagen fuera",
-  "optionB": "Imagen en, imagen fuera",
-  "optionC": "Texto en, texto fuera",
-  "optionD": "Imagen en, texto fuera",
-  "explanation": "Una foto es entrada de imagen y una capción es salida de texto. Compruebe la modalidad de entrada y salida por separado al elegir un modelo."
+  "question": "Un servicio recibe fotografías y escribe pies de foto. ¿Cuáles son sus tipos de entrada y salida?",
+  "optionA": "Entrada de texto, salida de imagen",
+  "optionB": "Entrada de imagen, salida de imagen",
+  "optionC": "Entrada de texto, salida de texto",
+  "optionD": "Entrada de imagen, salida de texto",
+  "explanation": "Una fotografía es una entrada de imagen y un pie de foto es una salida de texto. Hay que comprobar por separado la modalidad de entrada y de salida al elegir un modelo."
  },
  "GAL-FUN-045": {
-  "question": "¿Qué medida captura cuánto tiempo espera un usuario para una respuesta?",
+  "question": "¿Qué métrica refleja cuánto tiempo espera un usuario una respuesta?",
   "optionA": "Latencia",
-  "optionB": "Rendimiento",
+  "optionB": "Rendimiento (throughput)",
   "optionC": "Disponibilidad",
   "optionD": "Exactitud",
-  "explanation": "Latency es el retraso antes de una respuesta. La rentabilidad es cuánto trabajo se maneja, la disponibilidad es si el servicio puede ser utilizado, y la precisión es si los productos son correctos."
+  "explanation": "La latencia es la demora antes de responder. Throughput es cuánto trabajo se procesa, la disponibilidad indica si puede utilizarse el servicio y la exactitud indica si los resultados son correctos."
  },
  "GAL-FUN-046": {
-  "question": "Dos modelos satisfacen las necesidades de calidad y velocidad. ¿Qué ayuda a comparar lo eficiente que son para funcionar?",
-  "optionA": "El parámetro total cuenta con su propio",
-  "optionB": "Costo para sufragar el volumen de trabajo previsto",
-  "optionC": "Número de documentos utilizados en la capacitación",
-  "optionD": "Tamaño de la ventana contextual más grande",
-  "explanation": "Una vez que se satisfacen las necesidades de rendimiento, compare el costo de servir al volumen de trabajo real. El tamaño del modelo y la ventana contextual pueden importar, pero no son el costo de funcionamiento."
+  "question": "Dos modelos cumplen los requisitos de calidad y velocidad. ¿Qué ayuda a comparar su eficiencia operativa?",
+  "optionA": "El número total de parámetros por sí solo",
+  "optionB": "El costo de atender la carga de trabajo prevista",
+  "optionC": "El número de documentos usados en el entrenamiento",
+  "optionD": "El tamaño de la ventana de contexto más grande",
+  "explanation": "Una vez satisfechos los requisitos de rendimiento, compara el costo de atender la carga de trabajo real. El tamaño del modelo y la ventana de contexto pueden importar, pero no son el costo operativo."
  },
  "GAL-FUN-047": {
-  "question": "En tiempos ocupados, un servicio modelo deja de aceptar solicitudes. ¿Qué criterio de selección no fue suficientemente comprobado?",
-  "optionA": "Precisión del producto",
-  "optionB": "Capacidad de ventana de contexto",
-  "optionC": "Disponibilidad en carga",
+  "question": "En momentos de gran demanda, un servicio de modelos deja de aceptar solicitudes. ¿Qué criterio de selección no se comprobó suficientemente?",
+  "optionA": "Exactitud de la salida",
+  "optionB": "Capacidad de la ventana de contexto",
+  "optionC": "Disponibilidad bajo carga",
   "optionD": "Modalidad de entrada",
-  "explanation": "Disponibilidad y fiabilidad significan que el servicio sigue funcionando, incluso bajo la carga esperada. Calidad de salida o tipos de entrada soportados no dicen nada acerca de mantenerse accesible."
+  "explanation": "La disponibilidad y la fiabilidad implican que el servicio sigue funcionando incluso con la carga prevista. La calidad de las salidas o los tipos de entrada compatibles no indican si sigue siendo accesible."
  },
  "GAL-FUN-048": {
   "question": "¿Qué cambio prueba principalmente si un despliegue de IA puede escalar?",
@@ -384,28 +384,28 @@
   "explanation": "La escalabilidad significa manejar más necesidades de demanda y recursos. Más usuarios a la vez eleva directamente la demanda de servicio; los otros cambios sólo alteran el contenido o formato."
  },
  "GAL-FUN-049": {
-  "question": "En el paisaje de la IA gen, ¿qué capa sostiene que los empleados de la interfaz utilizan directamente?",
+  "question": "En el ecosistema de IA generativa, ¿qué capa contiene la interfaz que los empleados utilizan directamente?",
   "optionA": "Capa de aplicación",
-  "optionB": "Capa modelo",
+  "optionB": "Capa de modelo",
   "optionC": "Capa de infraestructura",
-  "optionD": "Capa de ingestión de datos",
-  "explanation": "La aplicación es la capa de interfaz de usuario de gen AI. Modelos e infraestructura se sientan debajo y la potencian, pero no son la interfaz."
+  "optionD": "Capa de ingesta de datos",
+  "explanation": "La aplicación es la capa de IA generativa orientada al usuario. Los modelos y la infraestructura subyacentes la hacen funcionar, pero no son la interfaz."
  },
  "GAL-FUN-050": {
-  "question": "¿Qué flujo de trabajo muestra a un agente haciendo más que dar una respuesta modelo?",
-  "optionA": "Escribir una respuesta a la pronta respuesta dada",
-  "optionB": "Revisión de resultados para elegir las próximas acciones",
-  "optionC": "Alcanzar una respuesta contra una referencia",
+  "question": "¿Qué flujo de trabajo muestra a un agente haciendo algo más que dar una sola respuesta del modelo?",
+  "optionA": "Escribir una respuesta al prompt dado",
+  "optionB": "Revisar resultados para elegir acciones posteriores",
+  "optionC": "Puntuar una respuesta frente a una referencia",
   "optionD": "Escribir varios borradores del mismo texto",
-  "explanation": "Un agente puede observar, razonar y actuar de nuevo hacia una meta. Escribir o anotar respuestas individuales no implica ese bucle."
+  "explanation": "Un agente puede observar, razonar y actuar repetidamente para alcanzar un objetivo. Escribir o puntuar respuestas aisladas no implica ese bucle."
  },
  "GAL-FUN-051": {
-  "question": "¿Qué capa suministra herramientas de implementación y API de datos que conectan modelos a aplicaciones y agentes?",
+  "question": "¿Qué capa proporciona herramientas de despliegue y APIs de datos que conectan modelos con aplicaciones y agentes?",
   "optionA": "Infraestructura física",
-  "optionB": "Aplicación de localización de usuarios",
-  "optionC": "Plataforma de acción",
-  "optionD": "Conjunto de datos sobre capacitación",
-  "explanation": "La capa de plataforma proporciona API, herramientas de gestión de datos y despliegue. vincula modelos a aplicaciones y agentes y oculta la complejidad de la infraestructura."
+  "optionB": "Aplicación orientada al usuario",
+  "optionC": "Plataforma de IA",
+  "optionD": "Conjunto de datos de entrenamiento",
+  "explanation": "La capa de plataforma proporciona APIs, herramientas de gestión de datos y despliegue. Conecta modelos con aplicaciones y agentes y oculta la complejidad de la infraestructura."
  },
  "GAL-FUN-052": {
   "question": "Una aplicación envía avisos a un algoritmo entrenado que escribe respuestas. ¿Cuál capa de la pila de IA es ese algoritmo?",
@@ -416,60 +416,60 @@
   "explanation": "El modelo es el algoritmo entrenado que aprende patrones y genera respuestas. La aplicación y la plataforma llaman o administran pero no son el modelo."
  },
  "GAL-FUN-053": {
-  "question": "¿Qué pertenece a la capa de infraestructura en lugar de a la interfaz de aplicación?",
-  "optionA": "Aceleradores y almacenamiento de alta calidad",
+  "question": "¿Qué pertenece a la capa de infraestructura y no a la interfaz de aplicación?",
+  "optionA": "Aceleradores de cómputo y almacenamiento",
   "optionB": "Pantalla de chat orientada al cliente",
-  "optionC": "Plantilla de reunión reutilizable",
-  "optionD": "Descripción del producto generada",
-  "explanation": "La infraestructura suministra el cálculo y almacenamiento que los modelos y los datos de formación necesitan. Las pantallas de chat y el contenido generado pertenecen a otras partes del sistema."
+  "optionC": "Plantilla reutilizable de resumen de reuniones",
+  "optionD": "Descripciones de productos generadas",
+  "explanation": "La infraestructura proporciona el cómputo y almacenamiento que necesitan los modelos y datos de entrenamiento. Las pantallas de chat y el contenido generado pertenecen a otras partes del sistema."
  },
  "GAL-FUN-054": {
-  "question": "¿Qué te dice la dimensionalidad de una incrustación?",
-  "optionA": "¿Cuántos documentos se utilizaron para entrenarla?",
-  "optionB": "¿Cuántos números describen un elemento",
-  "optionC": "¿Cuántas palabras puede haber una respuesta?",
-  "optionD": "¿Cuántos elementos tiene un índice de búsqueda",
-  "explanation": "Una incrustación representa un elemento como una lista de números (coordinados). Su dimensionalidad es cuántos números hay en ese vector, no documentos de entrenamiento, palabras de respuesta o artículos indexados."
+  "question": "¿Qué indica la dimensionalidad de un embedding (representación vectorial)?",
+  "optionA": "Cuántos documentos se utilizaron para entrenarlo",
+  "optionB": "Cuántos números describen un elemento",
+  "optionC": "Cuántas palabras puede tener una respuesta",
+  "optionD": "Cuántos elementos contiene un índice de búsqueda",
+  "explanation": "Un embedding representa un elemento como una lista de números (coordenadas). Su dimensionalidad es el número de valores de ese vector, no de documentos de entrenamiento, palabras de respuesta ni elementos indexados."
  },
  "GAL-FUN-055": {
-  "question": "Un resumen reanuda los puntos principales en oraciones recién escritas. ¿Qué método es este?",
-  "optionA": "Sumas extractivas",
+  "question": "Un resumen reformula los puntos principales en oraciones nuevas. ¿Qué método es?",
+  "optionA": "Resumen extractivo",
   "optionB": "Extracción de palabras clave",
-  "optionC": "Sumasificación abstracta",
-  "optionD": "Indización de documentos",
-  "explanation": "La sumaria abstracta escribe nuevas oraciones para los puntos principales. La sumamarización extractiva copia las oraciones clave de la fuente en su lugar."
+  "optionC": "Resumen abstractivo",
+  "optionD": "Indexación de documentos",
+  "explanation": "El resumen abstractivo redacta nuevas oraciones para expresar los puntos principales. En cambio, el resumen extractivo copia oraciones clave de la fuente."
  },
  "GAL-FUN-056": {
-  "question": "¿Qué característica utiliza el contexto de un visitante y patrones de navegación para adaptar un alimento de contenido?",
-  "optionA": "Clasificación crónica",
-  "optionB": "Clasificación mundial de popularidad",
-  "optionC": "Curaría editorial",
+  "question": "¿Qué función utiliza el contexto de un visitante y sus patrones de navegación para adaptar un flujo de contenido?",
+  "optionA": "Orden cronológico",
+  "optionB": "Clasificación por popularidad global",
+  "optionC": "Selección editorial",
   "optionD": "Navegación personalizada",
-  "explanation": "Usos personalizados de navegación utiliza patrones de contexto y navegación para mostrar contenido relevante. Clasificación por fecha, popularidad general o selección de editores son otras maneras de ordenar un pienso."
+  "explanation": "La navegación personalizada utiliza el contexto y los patrones de navegación para mostrar contenido pertinente. Ordenar por fecha, popularidad general o selección editorial son otras formas de organizar un flujo."
  },
  "GAL-FUN-057": {
-  "question": "En un flujo de trabajo de solicitud de rutina, ¿qué paso es la automatización en lugar de consejos?",
-  "optionA": "Pasando una solicitud aprobada a continuación",
-  "optionB": "Redacción de una respuesta para una persona que pueda verificar",
+  "question": "En un flujo de trabajo de solicitudes rutinarias, ¿qué paso es automatización en lugar de asesoramiento?",
+  "optionA": "Enviar una solicitud aprobada a la siguiente etapa",
+  "optionB": "Redactar una respuesta para que alguien la revise",
   "optionC": "Sugerir una lista de tareas de seguimiento",
-  "optionD": "Explicando por qué se recomienda un desvío",
-  "explanation": "La automatización realiza una tarea en el flujo de trabajo. Un borrador, sugerencia o explicación ayuda a una persona pero no hace el siguiente paso."
+  "optionD": "Explicar por qué se aconseja un traspaso",
+  "explanation": "La automatización ejecuta una tarea del flujo de trabajo. Un borrador, sugerencia o explicación ayuda a una persona, pero no ejecuta por sí mismo el paso siguiente."
  },
  "GAL-FUN-058": {
-  "question": "¿Qué datos se utilizan para preparar primero un modelo de base para fines generales?",
-  "optionA": "Ejemplos de actualización para pruebas finales",
-  "optionB": "Grandes conjuntos de datos que abarcan muchos temas",
-  "optionC": "Respuestas de la aplicación corregidas",
-  "optionD": "Conjunto estrecho de ejemplos de dominio",
-  "explanation": "Preentrenamiento utiliza datos amplios para desarrollar habilidades generales. Ejemplos de dominio y respuestas corregidas se adaptan más tarde, ajuste más estrecho y datos retenidos se mantienen para la evaluación."
+  "question": "¿Qué datos se utilizan en el preentrenamiento inicial de un modelo fundacional de propósito general?",
+  "optionA": "Ejemplos reservados para la prueba final",
+  "optionB": "Conjuntos de datos enormes que abarcan muchos temas",
+  "optionC": "Un conjunto pequeño de respuestas de una aplicación corregidas",
+  "optionD": "Un conjunto limitado de ejemplos de un dominio",
+  "explanation": "El preentrenamiento utiliza datos amplios para desarrollar capacidades generales. Los ejemplos de dominio y las respuestas corregidas sirven para un ajuste posterior más específico, y los datos reservados se conservan para la evaluación."
  },
  "GAL-FUN-059": {
-  "question": "¿Qué método ofrece un modelo preentrenamiento extra para una tarea especializada?",
-  "optionA": "Añadiendo documentos recuperados a cada solicitud",
-  "optionB": "Poner ejemplos en un solo aviso",
-  "optionC": "Ajuste del modelo sobre los datos de tareas",
-  "optionD": "Aumento de la salida máxima tokens",
-  "explanation": "El ajuste de las multas es una formación adicional de un modelo preentrenado sobre datos de tareas. Los ejemplos de recuperación, en el proceso y los límites de token cambian la solicitud o la salida, no el modelo."
+  "question": "¿Qué método proporciona entrenamiento adicional a un modelo preentrenado para una tarea especializada?",
+  "optionA": "Añadir documentos recuperados a cada solicitud",
+  "optionB": "Incluir ejemplos en un único prompt",
+  "optionC": "Ajuste fino del modelo con datos de la tarea",
+  "optionD": "Aumentar el máximo de tokens de salida",
+  "explanation": "El ajuste fino es entrenamiento adicional de un modelo preentrenado con datos de la tarea. La recuperación, los ejemplos en el prompt y los límites de tokens modifican la solicitud o la salida, no el modelo."
  },
  "GAL-FUN-060": {
   "question": "¿Qué valor aprende un modelo durante el entrenamiento en lugar de tenerlo puesto de antemano?",
@@ -496,12 +496,12 @@
   "explanation": "Gemini Notebook te ayuda a investigar usando fuentes que suministras. Google AI Studio es principalmente para prototipado con modelos, no un espacio de trabajo para la investigación de documentos."
  },
  "GAL-APP-003": {
-  "question": "Document Translation no obtiene código fuente de idioma, modelo glosario o elegido. ¿Qué sucede?",
-  "optionA": "Detecta el lenguaje fuente",
-  "optionB": "Se cae de nuevo al proyecto locale",
-  "optionC": "Supone inglés",
-  "optionD": "Copia el idioma objetivo",
-  "explanation": "Sin un modelo glosario o elegido, Document Translation detecta el propio lenguaje fuente. Pide que nombre un glosario o modelo debe incluir el código fuente del idioma, y el lugar del proyecto y el idioma objetivo nunca se utilizan como un defecto."
+  "question": "Document Translation no recibe un código de idioma de origen, un glosario ni un modelo seleccionado. ¿Qué ocurre?",
+  "optionA": "Detecta el idioma de origen",
+  "optionB": "Utiliza la configuración regional del proyecto",
+  "optionC": "Supone que el idioma es inglés",
+  "optionD": "Copia el idioma de destino",
+  "explanation": "Sin glosario ni modelo seleccionado, Document Translation detecta el idioma de origen. Las solicitudes que especifican un glosario o modelo deben incluir el código del idioma de origen, y nunca se utilizan la configuración regional del proyecto ni el idioma de destino como valor predeterminado."
  },
  "GAL-APP-004": {
   "question": "Un vendedor quiere ayuda para escribir una respuesta en un hilo de correo electrónico. ¿Qué herramienta del espacio de trabajo encaja?",
@@ -512,44 +512,44 @@
   "explanation": "Gemini en Gmail ayuda a redactar correos electrónicos y a extraer detalles de un hilo. Las otras herramientas funcionan en reuniones, diapositivas o hojas de cálculo."
  },
  "GAL-APP-005": {
-  "question": "¿Dónde guarda Meet las notas Gemini después de una reunión?",
-  "optionA": "Organizador Google Drive",
-  "optionB": "Cada asistente de Google Keep",
-  "optionC": "Historia de la reunión Google Chat",
-  "optionD": "La cubierta Slides compartida del presentador",
-  "explanation": "Meet guarda el documento de notas en el Google Drive del organizador de reuniones. Un enlace puede ser compartido en otro lugar, pero el archivo todavía vive en ese Drive."
+  "question": "¿Dónde guarda Meet las notas que Gemini redacta después de una reunión?",
+  "optionA": "En Google Drive del organizador",
+  "optionB": "En Google Keep de cada asistente",
+  "optionC": "En el historial de Google Chat de la reunión",
+  "optionD": "En la presentación compartida de Slides del presentador",
+  "explanation": "Meet guarda el documento de notas en Google Drive del organizador de la reunión. Puede compartirse un enlace en otro lugar, pero el archivo sigue estando en ese Drive."
  },
  "GAL-APP-006": {
-  "question": "Un presentador quiere que Gemini cree una imagen dentro de su presentación. ¿Qué herramienta encaja?",
+  "question": "Un presentador quiere que Gemini cree una imagen dentro de su presentación. ¿Qué herramienta corresponde?",
   "optionA": "Gemini en Drive",
   "optionB": "Gemini en Slides",
   "optionC": "Gemini en Gmail",
   "optionD": "Gemini en Meet",
-  "explanation": "La guía de estudio enumera la generación de imagen en Slides como característica del espacio de trabajo, por lo que la imagen se hace en la cubierta. Drive, Gmail y Meet no crean imágenes en una presentación."
+  "explanation": "La guía de estudio incluye la generación de imágenes en Slides como función de Workspace, por lo que la imagen se crea directamente dentro de la presentación. Drive, Gmail y Meet no crean imágenes dentro de una presentación."
  },
  "GAL-APP-007": {
-  "question": "Un equipo quiere construir y organizar ventas tablas escribiendo solicitudes sencillas. ¿Qué herramienta del espacio de trabajo encaja?",
+  "question": "Un equipo quiere crear y organizar tablas de ventas escribiendo solicitudes en lenguaje común. ¿Qué herramienta de Workspace corresponde?",
   "optionA": "Gemini en Vids",
   "optionB": "Gemini en Meet",
   "optionC": "Gemini en Sheets",
   "optionD": "Gemini en Gmail",
-  "explanation": "Gemini en Sheets crea y trabaja con tablas desde instrucciones de lenguaje simple. Vids, Meet y Gmail manejan vídeo, reuniones y correo electrónico."
+  "explanation": "Gemini en Sheets crea y trabaja con tablas mediante prompts en lenguaje natural. Vids, Meet y Gmail se ocupan de vídeo, reuniones y correo electrónico."
  },
  "GAL-APP-008": {
-  "question": "¿Qué herramienta Google es un asistente diario de chat AI para la creación de cerebros y escritura?",
+  "question": "¿Qué herramienta de Google es un asistente cotidiano de chat con IA para generar ideas y redactar?",
   "optionA": "Customer Experience Insights",
   "optionB": "Agent Assist",
   "optionC": "Gemini Notebook",
   "optionD": "Gemini app",
-  "explanation": "El Gemini app es el asistente diario para la creación de cerebros, escritura y análisis. El cuaderno funciona de las fuentes que agregas, y Agent Assist y Customer Experience Insights son para centros de contacto."
+  "explanation": "La aplicación Gemini es un asistente cotidiano para generar ideas, escribir y analizar. Notebook trabaja con las fuentes que añades, y Agent Assist y Customer Experience Insights están orientados a centros de contacto."
  },
  "GAL-APP-009": {
-  "question": "Un analista le da a Gemini las mismas instrucciones de revisión cada vez. ¿Qué característica les ahorra para reutilizar?",
+  "question": "Un analista da a Gemini las mismas instrucciones de revisión cada vez. ¿Qué función las guarda para reutilizarlas?",
   "optionA": "Gem",
   "optionB": "Perfil de conversación",
-  "optionC": "Punto de control modelo",
-  "optionD": "Buscar la tienda de datos",
-  "explanation": "Un Gem es un asistente personal de Gemini que sigue las instrucciones que se guardan al configurarlo. Los perfiles de conversación configuran Agent Assist y los puntos de control y almacenes de datos tienen otras funciones."
+  "optionC": "Punto de control del modelo",
+  "optionD": "Almacén de datos de búsqueda",
+  "explanation": "Un Gem es un asistente personal de Gemini que sigue instrucciones configuradas una vez. Los perfiles de conversación configuran Agent Assist, y los puntos de control y los almacenes de datos cumplen otras funciones."
  },
  "GAL-APP-010": {
   "question": "En el chat de Gemini Notebook, ¿qué pasa cuando haces clic en una cita en una respuesta?",
@@ -584,20 +584,20 @@
   "explanation": "Gemini Enterprise conecta agentes de búsqueda y chat a fuentes internas y sitios de empresa o paneles de control. Los otros productos traducen texto, hacen discursos o ejecutan centros de contacto."
  },
  "GAL-APP-014": {
-  "question": "¿Qué característica Agent Search permite una página web de búsqueda de aplicaciones y documentar las tiendas de datos juntos?",
+  "question": "¿Qué función de Agent Search permite que una aplicación consulte juntos almacenes de datos de sitios web y documentos?",
   "optionA": "Expansión de consultas",
-  "optionB": "Búsqueda encubierta",
-  "optionC": "Caracterización dinámica",
+  "optionB": "Búsqueda combinada (blended search)",
+  "optionC": "Facetado dinámico",
   "optionD": "Búsqueda mientras se escribe",
-  "explanation": "Búsqueda de Blended vincula varias tiendas de datos, como sitios web y documentos, a una aplicación de búsqueda. Los otros reescribir consultas, filtrar resultados o sugerir como escribe."
+  "explanation": "La búsqueda combinada vincula varios almacenes de datos, como sitios web y documentos, a una aplicación de búsqueda. Las otras funciones reformulan consultas, filtran resultados o sugieren mientras se escribe."
  },
  "GAL-APP-015": {
-  "question": "¿Qué enfoque encuentra resultados por lo que una consulta significa, no sólo sus palabras exactas?",
-  "optionA": "Clasificación crónica",
-  "optionB": "Título exacto que coincide",
+  "question": "¿Qué enfoque encuentra resultados según el significado de una consulta, no solo sus palabras exactas?",
+  "optionA": "Orden cronológico",
+  "optionB": "Coincidencia exacta de títulos",
   "optionC": "Búsqueda semántica",
-  "optionD": "Filtro tipo archivo",
-  "explanation": "La búsqueda semántica coincide con el significado y la intención y funciona junto con la búsqueda de palabras clave. Orden de fecha, títulos exactos y tipos de archivos no miren el significado."
+  "optionD": "Filtrado por tipo de archivo",
+  "explanation": "La búsqueda semántica busca coincidencias de significado e intención y funciona junto con la búsqueda por palabras clave. El orden cronológico, los títulos exactos y los tipos de archivo no tienen en cuenta el significado."
  },
  "GAL-APP-016": {
   "question": "¿Qué se adjunta Agent Search a una respuesta fundamentada para mostrar de dónde vino?",

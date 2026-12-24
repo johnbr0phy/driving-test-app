@@ -59,11 +59,17 @@ materials). The questions follow the law in force on 2026-12-22. Recheck in 2027
 ## Questions added from other banks
 
 `data/universal/contractorlaw-va.json` lists 33 general questions of 4 other contractor state banks and 43 of the
-national bank by ID, which bring the practice bank to 174. The counts above are for the 98 questions of
+national bank by ID, which with the 26 new questions below bring the practice bank to 200. The counts above are for the 98 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLVA-X...`) are in
-the training sets and in the three short tests, which split all 174. Each one keeps the evidence and
+the training sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
 payment rules are never shared. The independent state-fit review of the list is recorded in its
 `review` field; while that is null the list is unreviewed.
 
-Still needed for 200, each a new state-law question: Virginia: Regulation of Contractors 7, Virginia: Board Rules and Regulations 5, Virginia: Building Codes 5, Virginia: Transaction Recovery Fund 5, Virginia: Erosion and Sediment Control 2 and Virginia: Lien Laws 2.
+## New state-law questions (Dec 24 2026)
+
+26 questions on state law, written for this bank: Virginia: Regulation of Contractors 7, Virginia: Board Rules and Regulations 5, Virginia: Building Codes 5, Virginia: Transaction Recovery Fund 5, Virginia: Erosion and Sediment Control 2 and Virginia: Lien Laws 2. Their IDs
+(`CBLVA-LIC-008` to `CBLVA-LIC-014`, `CBLVA-RUL-006` to `CBLVA-RUL-010`, `CBLVA-COD-006` to `CBLVA-COD-010`, `CBLVA-FND-006` to `CBLVA-FND-010`, `CBLVA-ERO-003` to `CBLVA-ERO-004` and `CBLVA-LIE-003` to `CBLVA-LIE-004`) sort after the ones in the full-length exam, so that exam keeps its questions.
+They cite documents already in the item references file. The passages are in
+`audits/evidence/contractor-business-law-va-questions.json`, because that file's own list of questions
+stops at the full-length exam.

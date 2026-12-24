@@ -35,9 +35,13 @@ test('every list belongs to a state version with a larger bank, and brings it to
     assert.equal(stateBankTotal(exam), 200, exam.id);
     assert.equal(new Set(ids(getExamQuestions(exam.id))).size, 200, exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
+    const own = ownRows(exam);
     for (const [category, n] of Object.entries(exam.stateBank)) {
       const added = listOf(exam).categories[category]?.length ?? 0;
-      assert.equal(n, exam.blueprint[category] + added, `${exam.id}: ${category}`);
+      // The state's own file fills the full-length form and may hold more of its own questions (contractor).
+      const mine = own.filter((q) => q.category === category).length;
+      assert.ok(mine >= exam.blueprint[category], `${exam.id}: ${category}`);
+      assert.equal(n, mine + added, `${exam.id}: ${category}`);
       assert.equal(listed.filter((q) => q.category === category).length, added, `${exam.id}: ${category}`);
     }
   }
@@ -67,15 +71,18 @@ test('listed questions show the text of the bank they come from and never repeat
 test('listed IDs sort after every original ID, so the full-length exam people took keeps its questions', () => {
   for (const exam of filled) {
     const own = ownRows(exam);
-    assert.equal(own.length, exam.questionsPerTest, exam.id);
+    assert.ok(own.length >= exam.questionsPerTest, exam.id);
     assert.ok(!own.some(isListed(exam)), exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
     for (const q of listed) {
       for (const o of own) if (o.category === q.category) assert.ok(o.questionId.localeCompare(q.questionId) < 0, `${q.questionId} sorts before ${o.questionId}`);
     }
-    // The form exactly as the state's own file alone makes it: same questions, same order.
+    // The form exactly as the state's own file alone makes it: same questions, same order. The file lists the
+    // form's questions first, so one of its own added later that sorted among them would change the form.
+    const first = own.slice(0, exam.questionsPerTest);
+    for (const [category, n] of Object.entries(exam.blueprint)) assert.equal(first.filter((q) => q.category === category).length, n, `${exam.id}: ${category}`);
     const form = Object.keys(exam.blueprint).flatMap((category) =>
-      own.filter((q) => q.category === category).map((q) => q.questionId).sort((a, b) => a.localeCompare(b)));
+      first.filter((q) => q.category === category).map((q) => q.questionId).sort((a, b) => a.localeCompare(b)));
     assert.deepEqual(examTestQuestions(exam, 1).map((q) => q.questionId), form, exam.id);
     assert.equal(examTestLength(exam, 1), exam.questionsPerTest);
     // No test was added: the full-length exam, three short tests and any separate papers keep their store IDs and names.

@@ -57,11 +57,17 @@ Main Utah sources: Utah Code [Title 58, Chapter 55](https://le.utah.gov/xcode/Ti
 ## Questions added from other banks
 
 `data/universal/contractorlaw-ut.json` lists 54 general questions of 4 other contractor state banks and 57 of the
-national bank by ID, which bring the practice bank to 171. The counts above are for the 60 questions of
+national bank by ID, which with the 29 new questions below bring the practice bank to 200. The counts above are for the 60 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLUT-X...`) are in
-the training sets and in the three short tests, which split all 171. Each one keeps the evidence and
+the training sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
 payment rules are never shared. The independent state-fit review of the list is recorded in its
 `review` field; while that is null the list is unreviewed.
 
-Still needed for 200, each a new state-law question: Licensing 22 and Lien Laws 7.
+## New state-law questions (Dec 24 2026)
+
+29 questions on state law, written for this bank: Licensing 22 and Lien Laws 7. Their IDs
+(`CBLUT-UTLIC-011` to `CBLUT-UTLIC-032` and `CBLUT-UTLIEN-004` to `CBLUT-UTLIEN-010`) sort after the ones in the full-length exam, so that exam keeps its questions.
+They cite documents already in the item references file. The passages are in
+`audits/evidence/contractor-business-law-ut-questions.json`, because that file's own list of questions
+stops at the full-length exam.

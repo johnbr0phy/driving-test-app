@@ -52,11 +52,17 @@ Main Mississippi sources: the board's [commercial law and rules](https://www.msb
 ## Questions added from other banks
 
 `data/universal/contractorlaw-ms.json` lists 64 general questions of 5 other contractor state banks and 68 of the
-national bank by ID, which bring the practice bank to 182. The counts above are for the 50 questions of
+national bank by ID, which with the 18 new questions below bring the practice bank to 200. The counts above are for the 50 questions of
 the full-length practice exam, which stays as it was: the added questions (IDs `CBLMS-X...`) are in
-the training sets and in the three short tests, which split all 182. Each one keeps the evidence and
+the training sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
 payment rules are never shared. The independent state-fit review of the list is recorded in its
 `review` field; while that is null the list is unreviewed.
 
-Still needed for 200, each a new state-law question: Licensing 15 and Lien Law 3.
+## New state-law questions (Dec 24 2026)
+
+18 questions on state law, written for this bank: Licensing 15 and Lien Law 3. Their IDs
+(`CBLMS-MSLIC-006` to `CBLMS-MSLIC-020` and `CBLMS-MSLIEN-002` to `CBLMS-MSLIEN-004`) sort after the ones in the full-length exam, so that exam keeps its questions.
+They cite documents already in the item references file. The passages are in
+`audits/evidence/contractor-business-law-ms-questions.json`, because that file's own list of questions
+stops at the full-length exam.

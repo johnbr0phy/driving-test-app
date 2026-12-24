@@ -1677,8 +1677,8 @@
    ]
   },
   "AWS-D-036": {
-   "stem": "Para construir una aplicación generativa de IA, un equipo quiere acceso a API a modelos de fundaciones de varios proveedores sin modelos de capacitación ni gestionar cualquier infraestructura. ¿Qué servicio se ajusta mejor?",
-   "explanation": "Bedrock es un servicio totalmente gestionado y sin servidor que ofrece modelos de fundación de Amazon y otros proveedores a través de una API. SageMaker es para la construcción, entrenamiento e implementación de sus propios modelos, lo que implica más experiencia ML y opciones de infraestructura.",
+   "stem": "Para crear una aplicación de IA generativa, un equipo quiere acceder mediante API a modelos fundacionales de varios proveedores sin entrenar modelos ni administrar infraestructura. ¿Qué servicio encaja mejor?",
+   "explanation": "Bedrock es un servicio totalmente administrado y sin servidor que ofrece modelos fundacionales de Amazon y otros proveedores mediante una sola API. SageMaker permite crear, entrenar e implementar modelos propios, lo que requiere más conocimientos de aprendizaje automático y decisiones sobre infraestructura.",
    "options": [
     "Amazon SageMaker",
     "Amazon Comprehend",
@@ -1687,8 +1687,8 @@
    ]
   },
   "AWS-D-037": {
-   "stem": "¿Qué servicio de AWS emite las credenciales de seguridad temporales proporcionadas cuando se asume un papel de IAM?",
-   "explanation": "AWS STS emite credenciales de corta duración cuando se asume un papel o se firma un usuario federado. Secrets Manager almacena y rota secretos pero no emite credenciales de rol.",
+   "stem": "¿Qué servicio de AWS emite las credenciales de seguridad temporales que se proporcionan al asumir un rol de IAM?",
+   "explanation": "AWS STS emite credenciales de corta duración cuando se asume un rol o inicia sesión un usuario federado. Secrets Manager almacena y rota secretos, pero no emite las credenciales de los roles.",
    "options": [
     "AWS Key Management Service",
     "AWS Secrets Manager",
@@ -1697,18 +1697,18 @@
    ]
   },
   "AWS-D-038": {
-   "stem": "Una empresa quiere utilizar sus licencias Microsoft Windows Server y SQL Server existentes en AWS para reducir costos. ¿Qué enfoque de licencias admite esto?",
-   "explanation": "BYOL permite a una empresa aplicar licencias que ya posee, a menudo en Dedicated Hosts, y AWS License Manager ayuda a rastrearlas. Las instancias incluidas en la licencia bultan el costo de la licencia en el precio por hora, por lo que la empresa pagaría por licencias dos veces.",
+   "stem": "Una empresa quiere utilizar sus licencias existentes de Microsoft Windows Server y SQL Server en AWS para reducir costos. ¿Qué método de licenciamiento admite esto?",
+   "explanation": "BYOL permite utilizar las licencias que una empresa ya posee, a menudo en hosts dedicados, y AWS License Manager ayuda a hacer su seguimiento. Las instancias con licencia incluida incorporan el costo de licencia al precio por hora, por lo que la empresa pagaría dos veces las licencias.",
    "options": [
-    "Traiga su propia licencia (BYOL)",
-    "Casos incluidos en la licencia Amazon EC2",
+    "Traer tu propia licencia (BYOL)",
+    "Instancias de Amazon EC2 con licencia incluida",
     "Ofertas de AWS Free Tier",
-    "Valores de la instalación"
+    "Precios de instancias de spot"
    ]
   },
   "AWS-D-039": {
-   "stem": "Los analistas quieren ejecutar consultas SQL estándar directamente contra los archivos CSV y Parquet en Amazon S3, pagando por consulta sin servidores o clústeres para administrar. ¿Qué servicio deben utilizar?",
-   "explanation": "Athena es un servicio de consulta interactivo sin servidor que ejecuta SQL en datos en S3 y carga por cantidad de datos escaneados. EMR ejecuta grandes marcos de datos como Spark en grupos que deben ser tamaño y gestionados.",
+   "stem": "Unos analistas quieren ejecutar consultas SQL estándar directamente en archivos CSV y Parquet de Amazon S3, pagando por consulta y sin administrar servidores ni clústeres. ¿Qué servicio deben usar?",
+   "explanation": "Athena es un servicio de consultas interactivas sin servidor que ejecuta SQL en datos de S3 y cobra según la cantidad de datos analizados. EMR ejecuta marcos para big data, como Spark, en clústeres que deben dimensionarse y administrarse.",
    "options": [
     "Amazon Athena",
     "Amazon EMR",
@@ -1717,8 +1717,8 @@
    ]
   },
   "AWS-D-040": {
-   "stem": "¿Qué función de AWS Enterprise Support ofrece a los clientes un equipo de expertos en facturación y cuenta para preguntas no técnicas de facturación?",
-   "explanation": "El Equipo de Apoyo al Conserjería, incluido en Enterprise Support, maneja preguntas de facturación y cuenta. El Administrador de Cuentas Técnicas es el defensor técnico del cliente para la arquitectura y las operaciones, no facturación.",
+   "stem": "¿Qué función de AWS Enterprise Support ofrece a los clientes un equipo de expertos en facturación y cuentas para consultas de facturación no técnicas?",
+   "explanation": "Concierge Support Team, incluido en Enterprise Support, atiende consultas de facturación y cuentas. Technical Account Manager representa al cliente en cuestiones técnicas de arquitectura y operaciones, no de facturación.",
    "options": [
     "Concierge Support Team",
     "Technical Account Manager",
@@ -1727,28 +1727,28 @@
    ]
   },
   "AWS-D-041": {
-   "stem": "La función AWS Lambda de una empresa debe escribir registros a Amazon CloudWatch Logs y leer desde DynamoDB. ¿Cómo debe la empresa conceder estos permisos?",
-   "explanation": "Los servicios de AWS actúan en nombre de un cliente a través de funciones de servicio, y Lambda utiliza un papel de ejecución para sus permisos. Las claves de usuario de IAM a largo plazo en una función son innecesarias y más riesgosas.",
+   "stem": "Una función AWS Lambda de una empresa debe escribir registros en Amazon CloudWatch Logs y leer datos de DynamoDB. ¿Cómo debe conceder la empresa esos permisos?",
+   "explanation": "Los servicios de AWS actúan en nombre del cliente mediante roles de servicio, y Lambda utiliza un rol de ejecución para sus permisos. Las claves de usuarios IAM de larga duración dentro de una función son innecesarias y más arriesgadas.",
    "options": [
-    "Un papel de ejecución que la función asume",
+    "Un rol de ejecución que asume la función",
     "Un usuario de IAM con claves de acceso para la función",
-    "Una etiqueta de recursos en el grupo de registro",
-    "Una red ACL que permite la función"
+    "Una etiqueta de recursos en el grupo de registros",
+    "Una ACL de red que permite la función"
    ]
   },
   "AWS-D-042": {
-   "stem": "Una empresa quiere reducir los costos para detener automáticamente sus casos de desarrollo EC2 cada noche y fin de semana. ¿Qué enfoque debe utilizar?",
-   "explanation": "Automatización como el Programador de Instance en AWS o Systems Manager detiene casos cuando nadie los necesita, por lo que la empresa no paga nada por el cálculo mientras se apagan. Reserved Instances factura a todo el plazo, ya sea o no los casos ejecutados, que se adapta a cargas de trabajo constantes en lugar de a tiempo parcial.",
+   "stem": "Una empresa quiere reducir costos deteniendo automáticamente instancias EC2 de desarrollo cada noche y fin de semana. ¿Qué enfoque debe utilizar?",
+   "explanation": "Mediante automatización como Instance Scheduler on AWS o Systems Manager se detienen las instancias cuando nadie las necesita, por lo que la empresa no paga por cómputo mientras están apagadas. Las instancias reservadas se facturan durante todo el plazo, tanto si se ejecutan como si no, lo cual es adecuado para cargas estables, no intermitentes.",
    "options": [
-    "Compra Reserved Instances trienal para el desarrollo",
-    "Mover las instancias de desarrollo a Dedicated Hosts",
-    "Aumentar los tamaños de instancia para terminar el trabajo más rápido",
-    "Automatizar los horarios de parada y comenzar para los casos"
+    "Comprar instancias reservadas de tres años para desarrollo",
+    "Trasladar instancias de desarrollo a hosts dedicados",
+    "Aumentar el tamaño de las instancias para terminar tareas más rápido",
+    "Automatizar horarios de detención e inicio de las instancias"
    ]
   },
   "AWS-D-043": {
-   "stem": "Un sitio de comercio electrónico debe ingerir y procesar millones de eventos de clickstream por segundo en tiempo real para análisis en vivo. ¿Qué servicio AWS está diseñado para esto?",
-   "explanation": "Kinesis Data Streams captura y procesa grandes secuencias de registros de datos en tiempo real. Glue es un servicio sin servidor ETL y catálogo de datos para la preparación de los datos por lotes, no la ingestión de secuencias en tiempo real.",
+   "stem": "Un sitio de comercio electrónico debe incorporar y procesar millones de eventos de navegación por clics por segundo en tiempo real para realizar análisis en directo. ¿Qué servicio está diseñado para ello?",
+   "explanation": "Kinesis Data Streams captura y procesa grandes flujos de registros de datos en tiempo real. Glue es un servicio sin servidor de ETL y catálogo de datos para preparar datos por lotes, no para incorporar flujos en tiempo real.",
    "options": [
     "Amazon Kinesis Data Streams",
     "Amazon Athena",
@@ -1757,18 +1757,18 @@
    ]
   },
   "AWS-D-044": {
-   "stem": "Un equipo de seguridad requiere que cada contraseña de usuario de IAM sea por lo menos 14 caracteres e incluya símbolos. ¿Qué característica cumple este requisito?",
-   "explanation": "La política de contraseña de la cuenta IAM establece reglas de longitud, complejidad y rotación para las contraseñas de usuario IAM. Una regla AWS Config puede informar si existe tal política, pero no hace cumplir la complejidad de la contraseña.",
+   "stem": "Un equipo de seguridad exige que las contraseñas de todos los usuarios de IAM tengan al menos 14 caracteres e incluyan símbolos. ¿Qué función hace cumplir este requisito?",
+   "explanation": "La política de contraseñas de la cuenta de IAM establece reglas de longitud, complejidad y rotación de contraseñas de usuarios IAM. Una regla de AWS Config puede informar si existe esa política, pero no impone la complejidad de contraseñas.",
    "options": [
     "Una política de control de servicios",
-    "Política de contraseña de una cuenta IAM",
+    "Una política de contraseñas de la cuenta de IAM",
     "Una regla administrada de AWS Config",
     "Un límite de permisos de IAM"
    ]
   },
   "AWS-D-045": {
-   "stem": "Los gerentes de negocios necesitan paneles interactivos y visualizaciones de datos de ventas, con conocimientos de aprendizaje automático, que pueden compartir en toda la empresa. ¿Qué servicio AWS debe ser utilizado?",
-   "explanation": "QuickSight es un servicio de inteligencia empresarial en la nube para construir y compartir paneles interactivos. Data Exchange es para encontrar y suscribirse a conjuntos de datos de terceros, no para visualizarlos.",
+   "stem": "Los gerentes empresariales necesitan paneles interactivos y visualizaciones de datos de ventas, con información obtenida mediante aprendizaje automático, que puedan compartir en toda la empresa. ¿Qué servicio deben utilizar?",
+   "explanation": "QuickSight es un servicio de inteligencia empresarial en la nube para crear y compartir paneles interactivos. Data Exchange sirve para buscar conjuntos de datos de terceros y suscribirse a ellos, no para visualizarlos.",
    "options": [
     "AWS Glue",
     "Amazon EMR",
@@ -1777,28 +1777,28 @@
    ]
   },
   "AWS-D-046": {
-   "stem": "Al estimar el costo total de propiedad, ¿qué costo suele reducir una empresa al mover una base de datos autogestionada a Amazon RDS?",
-   "explanation": "Los servicios gestionados se encargan de tareas operacionales no diferenciadas, reduciendo los costos laborales que son una gran parte de la TCO. Se sigue cobrando la transferencia de datos si la base de datos está gestionada por sí misma o en la RDS.",
+   "stem": "Al estimar el costo total de propiedad, ¿qué costo suele reducir una empresa al migrar una base de datos autoadministrada a Amazon RDS?",
+   "explanation": "Los servicios administrados asumen tareas operativas no diferenciadoras, lo que reduce costos de mano de obra, que constituyen gran parte del costo total de propiedad. Las transferencias de datos salientes se facturan tanto con una base de datos autoadministrada como con RDS.",
    "options": [
-    "Cargos de transferencia de datos para el tráfico hacia fuera a Internet",
-    "Cargos por autor para datos almacenados de la base de datos",
-    "Tiempo de personal para el remiendo, respaldos y mantenimiento",
-    "Honorarios mensuales para un plan AWS Support"
+    "Cargos de transferencia de datos por tráfico saliente a internet",
+    "Cargos por GB de datos almacenados en la base de datos",
+    "Tiempo del personal dedicado a aplicar parches, realizar copias de seguridad y mantenimiento",
+    "Tarifas mensuales de un plan de AWS Support"
    ]
   },
   "AWS-D-047": {
-   "stem": "Una empresa que utiliza AWS Organizations debe detener todas las cuentas de miembros, incluyendo sus administradores, de utilizar AWS Regions fuera de Europa. ¿Qué característica debe utilizar?",
-   "explanation": "SCPs establece los controles de los permisos máximos en las cuentas de miembros, para que puedan negar acciones en las regiones desatendidas incluso para los administradores. La autorización establece el acceso a los usuarios pero no puede restringir los administradores de una cuenta.",
+   "stem": "Una empresa que utiliza AWS Organizations debe impedir que todas las cuentas miembro, incluidos sus administradores, usen regiones de AWS fuera de Europa. ¿Qué función debe usar?",
+   "explanation": "Las SCP establecen límites a los permisos máximos de las cuentas miembro, por lo que pueden denegar acciones en regiones no permitidas incluso a administradores. Los conjuntos de permisos conceden acceso a usuarios, pero no pueden restringir a los administradores de una cuenta.",
    "options": [
-    "Políticas de control de servicios (SCPs)",
-    "Políticas de contraseña de IAM",
-    "IAM Identity Center conjuntos de permiso",
-    "Grupos de seguridad de la VPC"
+    "Políticas de control de servicios (SCP)",
+    "Políticas de contraseñas de IAM",
+    "Conjuntos de permisos de IAM Identity Center",
+    "Grupos de seguridad de VPC"
    ]
   },
   "AWS-D-048": {
-   "stem": "Una empresa quiere que sus componentes de aplicación cambien mensajes para que se desvinculan entre sí. ¿Qué servicios de AWS están diseñados para esto? (Elija dos.)",
-   "explanation": "Amazon SQS realiza mensajes hasta que un consumidor los procesa, y Amazon SNS publica mensajes a muchos suscriptores, por lo que los remitentes y receptores no se llaman directamente. AWS Glue está tentando porque mueve datos entre sistemas, pero es un servicio de ETL de lotes, no una capa de mensajería.",
+   "stem": "Una empresa quiere que los componentes de su aplicación intercambien mensajes para desacoplarse entre sí. ¿Qué servicios de AWS están diseñados para ello? (Elige dos opciones).",
+   "explanation": "Amazon SQS pone los mensajes en cola hasta que un consumidor los procesa, y Amazon SNS publica mensajes a muchos suscriptores, de modo que los emisores y receptores no se llamen directamente entre sí. AWS Glue parece una opción plausible porque mueve datos entre sistemas, pero es un servicio ETL por lotes, no una capa de mensajería.",
    "options": [
     "Amazon SQS",
     "Amazon Athena",
@@ -1808,8 +1808,8 @@
    ]
   },
   "AWS-D-049": {
-   "stem": "Un equipo financiero quiere entender lo que la empresa ya ha gastado en AWS. ¿Qué herramientas proporcionan datos sobre el gasto pasado? (Elija dos.)",
-   "explanation": "Cost Explorer traza costos históricos y uso, y el Cost and Usage Report (ahora entregado a través de AWS Data Exports) da detalles de los gastos pasados. Calculadora de precios es tentador porque muestra costos, pero estima arquitecturas que no se han desplegado todavía, y Compute Optimizer informa de utilización en lugar de gastar.",
+   "stem": "Un equipo financiero quiere conocer cuánto ha gastado ya la empresa en AWS. ¿Qué herramientas proporcionan datos de gastos anteriores? (Elige dos opciones).",
+   "explanation": "Cost Explorer genera gráficos de costos y uso históricos, y Cost and Usage Report (que ahora se proporciona mediante AWS Data Exports) ofrece detalles por partidas de cargos anteriores. Pricing Calculator parece una opción plausible porque muestra costos, pero estima arquitecturas aún no implementadas, y Compute Optimizer informa sobre utilización, no sobre gastos.",
    "options": [
     "AWS Cost Explorer",
     "AWS Pricing Calculator",
@@ -1819,30 +1819,30 @@
    ]
   },
   "AWS-D-050": {
-   "stem": "¿Qué declaración sobre políticas de control de servicios (SCPs) en las Organizaciones AWS es correcta?",
-   "explanation": "SCPs define los permisos máximos disponibles para cuentas o OUs pero nunca se concede acceso a ellos mismos. Las políticas IAM todavía son necesarias para conceder permisos dentro de esos límites.",
+   "stem": "¿Qué afirmación acerca de las políticas de control de servicios (SCP) en AWS Organizations es correcta?",
+   "explanation": "Las SCP definen los permisos máximos disponibles para las cuentas o las unidades organizativas (OU), pero nunca conceden acceso por sí solas. Las políticas de IAM siguen siendo necesarias para conceder permisos dentro de esos límites.",
    "options": [
-    "Conceden permisos a los usuarios de cuentas de miembros",
-    "Reemplazan las políticas de IAM en cuentas de miembros",
-    "Pueden ser apegados sólo a usuarios individuales de IAM",
-    "Limitan los permisos máximos y no conceden ninguno"
+    "Conceden permisos a usuarios de las cuentas miembro",
+    "Sustituyen políticas de IAM en las cuentas miembro",
+    "Solo se pueden asociar a usuarios IAM individuales",
+    "Limitan permisos máximos y no conceden ninguno"
    ]
   },
   "AWS-D-051": {
-   "stem": "Una empresa está construyendo un costo total de la comparación de propiedad (TCO). ¿Qué costes pertenecen al lado local de la comparación? (Elija tres.)",
-   "explanation": "Una TCO en el local incluye refrigeración y energía, espacio de instalaciones y actualizaciones periódicas de hardware, junto con tiempo de personal. La comisión es un costo importante en ambas partes, pero los cargos por segundo EC2 son un costo AWS, así como las solicitudes S3 y los honorarios del plan de apoyo.",
+   "stem": "Una empresa está comparando el costo total de propiedad (TCO). ¿Qué costos corresponden al entorno local en esta comparación? (Elige tres opciones).",
+   "explanation": "El TCO de un entorno local incluye electricidad y refrigeración, espacio de instalaciones y renovación periódica del hardware, además del tiempo del personal. El cómputo representa un costo elevado en ambos entornos, pero los cargos de EC2 por segundo son costos de AWS, al igual que las solicitudes de S3 y las tarifas de soporte.",
    "options": [
-    "Potencia y enfriamiento",
-    "Amazon S3 solicitud de cargos",
-    "Espacio de planta de centro de datos",
-    "EC2 por segundo cargo por computación",
-    "Refrigerios de hardware del servidor",
-    "Gastos de plan AWS Support"
+    "Alimentación eléctrica y refrigeración",
+    "Cargos por solicitudes de Amazon S3",
+    "Espacio físico del centro de datos",
+    "Cargos de cómputo EC2 por segundo",
+    "Renovaciones de hardware de servidores",
+    "Tarifas del plan de AWS Support"
    ]
   },
   "AWS-D-052": {
-   "stem": "Un equipo debe coordinar varias funciones de Lambda en un flujo de trabajo visual con secuenciación, ramificación, retries y manejo de errores. ¿Qué servicio de AWS ofrece esta orquestación?",
-   "explanation": "Step Functions orquesta múltiples servicios en flujos de trabajo de máquina-estado con ramificación integrada, retries y manejo de errores. EventBridge recorre eventos entre servicios pero no gestiona un flujo de trabajo multi-paso.",
+   "stem": "Un equipo debe coordinar varias funciones de Lambda en un flujo de trabajo visual con secuencias, ramificaciones, reintentos y gestión de errores. ¿Qué servicio proporciona esa orquestación?",
+   "explanation": "Step Functions orquesta varios servicios en flujos de trabajo de máquina de estados con ramificaciones, reintentos y gestión de errores integrados. EventBridge enruta eventos entre servicios, pero no administra un flujo de trabajo de varios pasos.",
    "options": [
     "Amazon EventBridge",
     "Amazon SQS",
@@ -1851,18 +1851,18 @@
    ]
   },
   "AWS-D-053": {
-   "stem": "Una empresa quiere una segunda capa de protección para los registros de consolas de usuarios de IAM en caso de que se robe una contraseña. ¿Qué debe habilitar?",
-   "explanation": "MFA requiere un segundo factor, como una aplicación autenticadora o clave de seguridad, por lo que una contraseña robada por sí sola no es suficiente. Una política de contraseña más fuerte todavía depende un solo factor.",
+   "stem": "Una empresa quiere una segunda capa de protección en los inicios de sesión en consola de usuarios IAM, en caso de robo de una contraseña. ¿Qué debe habilitar?",
+   "explanation": "MFA requiere un segundo factor, como una aplicación de autenticación o una llave de seguridad, de modo que una contraseña robada por sí sola no basta. Una política de contraseñas más estricta sigue dependiendo de un solo factor.",
    "options": [
-    "Autentificación multifactorial (MFA)",
-    "Una política de contraseña más estricta de IAM",
+    "Autenticación multifactor (MFA)",
+    "Una política de contraseñas de IAM más estricta",
     "AWS Shield Advanced",
-    "Rotación de acceso ordinario"
+    "Rotación periódica de claves de acceso"
    ]
   },
   "AWS-D-054": {
-   "stem": "Cada vez que los desarrolladores presionan código, una empresa quiere construir, probar y desplegar automáticamente la aplicación a través de etapas de liberación definidas. ¿Qué servicio orquesta este proceso de liberación?",
-   "explanation": "CodePipeline es un servicio de entrega continuo que modela y automatiza las etapas de liberación de la fuente a través de la construcción, prueba y despliegue. CodeBuild sólo compila y prueba código, y CodeDeploy sólo maneja el paso de implementación.",
+   "stem": "Cada vez que los desarrolladores envían código, una empresa quiere compilar, probar e implementar automáticamente la aplicación mediante etapas de publicación definidas. ¿Qué servicio orquesta ese proceso?",
+   "explanation": "CodePipeline es un servicio de entrega continua que modela y automatiza etapas de publicación, desde el código fuente hasta compilación, pruebas e implementación. CodeBuild solo compila y prueba código, y CodeDeploy solo se encarga de la etapa de implementación.",
    "options": [
     "AWS CodeBuild",
     "AWS CodeDeploy",
@@ -1871,13 +1871,13 @@
    ]
   },
   "AWS-D-055": {
-   "stem": "Una empresa quiere comparar el costo total de la carga de trabajo en funcionamiento en locales contra AWS, incluyendo hardware, instalaciones y personal. ¿Qué concepto debería evaluar?",
-   "explanation": "TCO captura costos directos e indirectos, incluyendo hardware, instalaciones, poder y mano de obra, durante la vida de la carga de trabajo. RPO y RTO son objetivos de recuperación en casos de desastre, no medidas de coste.",
+   "stem": "Una empresa quiere comparar el costo completo de ejecutar cargas de trabajo localmente frente a AWS, incluidos hardware, instalaciones y personal. ¿Qué concepto debe evaluar?",
+   "explanation": "El TCO abarca costos directos e indirectos, incluidos hardware, instalaciones, energía y trabajo del personal, a lo largo de la vida de la carga de trabajo. RPO y RTO son objetivos de recuperación ante desastres, no medidas de costos.",
    "options": [
-    "Objetivo del punto de recuperación (RPO)",
+    "Objetivo de punto de recuperación (RPO)",
     "Acuerdo de nivel de servicio (SLA)",
     "Costo total de propiedad (TCO)",
-    "Objetivo del tiempo de recuperación (RTO)"
+    "Objetivo de tiempo de recuperación (RTO)"
    ]
   },
   "AWS-D-056": {

@@ -507,7 +507,7 @@
    "optionB": "Good-faith costs plus the lien amount",
    "optionC": "Good-faith costs until the amendment came",
    "optionD": "Good-faith costs plus the lost profit",
-   "explanation": "Liability is limited to actual expense from good-faith reliance between delivery of the commitment and of the amended one. It cannot exceed the Amount of Insurance."
+   "explanation": "Liability is limited to actual expense from good-faith reliance between delivery of the commitment and of the amended one. It cannot exceed the Proposed Amount of Insurance."
   }
  },
  {
@@ -1774,7 +1774,13 @@
    "state": "SC",
    "questionId": "TIASC-XSRC-017",
    "category": "taSCClearing",
-   "sourceQuestionId": "TA-SRC-017"
+   "sourceQuestionId": "TA-SRC-017",
+   "question": "On a title commitment, minerals severed from the surface by an earlier deed are shown as:",
+   "optionD": "A requirement for closing",
+   "explanation": "A severed mineral estate is an outstanding interest in the land, so the commitment lists it as an exception in Schedule B, Part II. ALTA's Endorsement 9 for loan policies can insure improvements against damage from future development of excepted minerals.",
+   "optionA": "An exception from coverage",
+   "optionB": "Part of the insured estate",
+   "optionC": "An exclusion from coverage"
   }
  },
  {

@@ -187,9 +187,9 @@ were read again 2026-12-24 with every citation below.
 - ALTA Closing Protection Letter, Single Transaction, v. 02.00 (04-02-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2135&type=pdf> , fetched 2026-12-22.
   TIASC-XTRM-105, TIASC-XTRM-106.
 - ALTA Commitment for Title Insurance 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2159&type=pdf> , fetched 2026-12-22.
-  TIASC-XPOL-003, TIASC-XPOL-006, TIASC-XPOL-008, TIASC-XPOL-013, TIASC-XPRI-016, TIASC-XPRI-019.
+  TIASC-XPOL-003, TIASC-XPOL-006, TIASC-XPOL-008, TIASC-XPOL-013, TIASC-XPRI-016, TIASC-XPRI-019, TIASC-XSRC-017.
 - ALTA Endorsement 9 (2021 v. 01.00, 08-01-2025), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2266&type=pdf> , fetched 2026-12-22.
-  TIASC-XPOL-109.
+  TIASC-XPOL-109, TIASC-XSRC-017.
 - ALTA Homeowner's Policy 2021 v. 01.01 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2201&type=pdf> , fetched 2026-12-22.
   TIASC-XPOL-034, TIASC-XPOL-105, TIASC-XPOL-106, TIASC-XPOL-327, TIASC-XTRM-107.
 - ALTA Loan Policy comparison chart, 2021 v. 01.00 (07-01-2021) column. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2156&type=pdf> , fetched 2026-12-22.
@@ -198,8 +198,6 @@ were read again 2026-12-24 with every citation below.
   TIASC-XDES-009, TIASC-XDES-019, TIASC-XPOL-006, TIASC-XPOL-010, TIASC-XPOL-011, TIASC-XPOL-012, TIASC-XPOL-013, TIASC-XPOL-014, TIASC-XPOL-015, TIASC-XPOL-017, TIASC-XPOL-019, TIASC-XPOL-021, TIASC-XPOL-027, TIASC-XPOL-030, TIASC-XPOL-037, TIASC-XPOL-039, TIASC-XPRI-003, TIASC-XPRI-004, TIASC-XSRC-014, TIASC-XSRC-024, TIASC-XTRM-103, TIASC-XTRM-107.
 - ALTA Short Form Commitment 2021 v. 01.00 (07-01-2021), ALTA redline. <https://www.alta.org/policies-and-standards/policy-forms/downloadSub?formSubID=2160&type=pdf> , fetched 2026-12-22.
   TIASC-XPOL-107.
-- ALTA endorsement chart, 2006 and 2021 forms. <https://www.alta.org/policies-and-standards/policy-forms/download?formID=716&type=pdf> , fetched 2026-12-22.
-  TIASC-XSRC-017.
 - BLM Specifications for Descriptions of Land. <https://www.blm.gov/sites/default/files/SpecificationsForDescriptionsOfLand.pdf> , fetched 2026-12-22.
   TIASC-XDES-001, TIASC-XDES-003, TIASC-XDES-004, TIASC-XDES-006, TIASC-XSRC-205.
 - Business Law and the Legal Environment, v. 1.0, open textbook. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s16-03-interpretation-of-agreements-p.html> , fetched 2026-12-22.

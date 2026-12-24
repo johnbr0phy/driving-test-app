@@ -8,6 +8,8 @@ const { EXAM_VARIANTS, examTestLength } = require('../lib/exams.ts');
 const { getExamQuestions } = require('../lib/examData.ts');
 const { examTestQuestions } = require('../lib/examTestGenerator.ts');
 
+const { isUniversalQuestion } = require('../lib/stateUniversal.ts');
+
 const ids = (questions) => questions.map((q) => q.questionId);
 const spread = (counts) => Math.max(...counts) - Math.min(...counts);
 
@@ -21,7 +23,8 @@ test('short state tests cover the approved full-length form exactly once, with a
   for (const exam of EXAM_VARIANTS) {
     if (STATE_FAMILY_REGISTRY.find((f) => f.id === exam.variantOf).stateOnly) continue;
     assert.equal(exam.statePracticeCount, 3, exam.id);
-    const bank = getExamQuestions(exam.id);
+    // Universal questions have their own tests (tests/state-universal.test.cjs).
+    const bank = getExamQuestions(exam.id).filter((q) => !isUniversalQuestion(q, exam.questionIdPrefix));
     const full = examTestQuestions(exam, 1);
     assert.deepEqual(ids(full).sort(), ids(bank).sort(), `${exam.id}: full-length test 1`);
     assert.equal(examTestLength(exam, 1), full.length, exam.id);

@@ -9,6 +9,24 @@ from passages import Sources
 from verify import LEDGERS, check, digest, ledger, load, require, summary
 
 
+UNIVERSAL = "data/universal/"
+
+
+def universal_ids(root, name, banks_known):
+    """National questions a state version adds by reference (lib/stateUniversal.ts).
+    Adding one to a state needs the same evidence as copying its text would."""
+    book = json.loads((root / name).read_text(encoding="utf-8"))
+    require(book["bank"] in banks_known, f"{name}: unknown bank {book['bank']}")
+    ids = [qid for group in book["categories"].values() for qid in group]
+    require(ids and len(set(ids)) == len(ids), f"{name}: empty list or repeated question")
+    review = book.get("review")
+    if not (isinstance(review, dict) and review.get("reader") and review.get("date")
+            and review.get("list") == digest(book["categories"])):
+        print(f"{name}: no independent state-fit review of the current list ({digest(book['categories'])})")
+        return book["bank"], set(ids), False
+    return book["bank"], set(ids), True
+
+
 def gate(root, base, allow_unreachable=False):
     def git(*args):
         return subprocess.check_output(["git", *args], cwd=root).decode()
@@ -32,6 +50,15 @@ def gate(root, base, allow_unreachable=False):
             if bank in paths:
                 affected.add(bank)
 
+    listed = {}
+    lists_reviewed = True
+    for name in sorted(changed):
+        if name.startswith(UNIVERSAL) and (root / name).is_file():
+            bank, ids, reviewed = universal_ids(root, name, paths)
+            listed.setdefault(bank, set()).update(ids)
+            lists_reviewed &= reviewed
+            affected.add(bank)
+
     # An unchanged question may depend on an edited list, fact sheet or fact link.
     source_dirs = {Path(p).parent for p in changed if Path(p).name in
                    ("sources.md", "facts.py", "keysources.json", "spec.json")}
@@ -40,7 +67,7 @@ def gate(root, base, allow_unreachable=False):
             if ledger(root, path).is_file() and Path(load(root, path)["sources"]).parent in source_dirs:
                 affected.add(path)
 
-    passed = True
+    passed = lists_reviewed
     live = Sources()
     for path in sorted(paths if images_changed else affected):
         rows = dict(banks.items(root, path))
@@ -51,6 +78,8 @@ def gate(root, base, allow_unreachable=False):
             existed = git("cat-file", "blob", f"{base}:{path}").strip() != "[]"
         before = dict(banks.items(root, path, base)) if existed else {}
         needed = {qid for qid, row in rows.items() if digest(row) != digest(before.get(qid))}
+        require(listed.get(path, set()) <= rows.keys(), f"a universal list names questions missing from {path}")
+        needed |= listed.get(path, set())
         # A shared image edit requires comparing every bank, including the
         # resolved image paths, descriptions and file hashes. Only unchanged,
         # unrelated banks can skip the live source downloads.

@@ -42,6 +42,10 @@ The editable file `tools/pesticide/states/pa.json` maps 12 existing questions by
 
 Left out: fees, exam booking, insurance amounts, and the 16-year minimum ages in Chapter 128 (the federal minimum in 40 CFR part 171 is 18). National questions on two-year federal records and on advisory label statements were not reused, because Pennsylvania sets three years and treats some advisory statements as restrictions.
 
+## Questions added from the national bank
+
+`data/universal/pesticide-pa.json` lists 150 questions of `data/pesticide-applicator-questions.json` by ID, which brings the practice bank to 200. The real exam stays at 50 questions, and so does the full-length practice exam: the added questions are in the training sets and in three extra tests of 50. The file also names the 50 national questions left out and why (12 already adapted here, 6 that Pennsylvania rules make risky, 8 near repeats, 24 of the easiest). The independent state-fit review of the list is recorded in its `review` field; while that is null the list is unreviewed.
+
 ## References by question
 
 | Question | Reuses | Source and passage |

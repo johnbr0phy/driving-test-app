@@ -54,7 +54,8 @@ test('state exams preserve the full form URL and keep both it and the first prac
   for (const exam of EXAM_VARIANTS.filter((e) => e.statePracticeCount)) {
     const routes = getExamRoutes(exam.id);
     const [full, first, second, third, ...papers] = routes.testIds;
-    assert.equal(papers.length, exam.statePapers?.length ?? 0, exam.id);
+    // After the papers come a topped-up state's universal tests (lib/stateUniversal.ts).
+    assert.equal(papers.length, (exam.statePapers?.length ?? 0) + (exam.universal?.tests ?? 0), exam.id);
     assert.deepEqual(routes.dashboardTestIds, [first, second, third, ...papers, full], exam.id);
     assert.equal(testIdFromParam(routes, '1'), full, exam.id);
     assert.equal(testIdFromParam(routes, full), full, exam.id);

@@ -92,6 +92,28 @@ class InitialReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "missing"):
             difficulty.gate(self.root, "HEAD")
 
+    def test_a_state_list_needs_a_review_and_evidence_for_every_question(self):
+        self.git("commit", "-qm", "national bank already live")
+        categories = {"rules": ["EX-1", "EX-2"]}
+
+        def passes(review_row, status):
+            write(self.root / "data/universal/example-pa.json",
+                  dict(exam="example-pa", bank=self.bank, categories=categories, review=review_row))
+            self.git("add", ".")
+            with patch.object(changes, "check", return_value={"EX-1": status, "EX-2": status}) as check:
+                result = changes.gate(self.root, "HEAD")
+            self.assertEqual(set(check.call_args.args[2]), {"EX-1", "EX-2"})
+            return result
+
+        reviewed = dict(reader="fresh reader", date="2026-12-24", list=changes.digest(categories))
+        self.assertTrue(passes(reviewed, "verified"))
+        self.assertFalse(passes(reviewed, "missing"))
+        self.assertFalse(passes(None, "verified"))
+        self.assertFalse(passes(dict(reviewed, list="an older list"), "verified"))
+        categories["rules"][1] = "EX-404"
+        with self.assertRaisesRegex(ValueError, "missing from"):
+            passes(reviewed, "verified")
+
     def test_detailed_records_still_require_full_verification(self):
         write(ledger(self.root, self.bank), {})
         self.git("add", ".")

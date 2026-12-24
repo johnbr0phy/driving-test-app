@@ -1,6 +1,7 @@
 import { Question } from "@/types";
 import { shuffleQuestionOptions } from "./shuffleOptions";
-import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf } from "./exams";
+import { ExamConfig, examTestTotal, isMockTest, statePaperAt, trainingPartOf, universalTestAt } from "./exams";
+import { isUniversalQuestion } from "./stateUniversal";
 import { getExamQuestions } from "./examData";
 import type { TestLanguage } from "@/i18n";
 import { hasFishPhoto, photoIdentificationQuestion } from "./photoIdentification";
@@ -15,9 +16,15 @@ function shuffle<T>(array: T[]): T[] {
   return shuffled;
 }
 
+/** The bank behind an exam's own tests: a state version's universal questions have their own tests. */
+function ownQuestions(exam: ExamConfig, language?: TestLanguage): Question[] {
+  const bank = getExamQuestions(exam.id, language);
+  return exam.universal ? bank.filter((q) => !isUniversalQuestion(q, exam.questionIdPrefix)) : bank;
+}
+
 /** Questions for one category, sorted by questionId for determinism. */
 function getCategoryQuestions(exam: ExamConfig, category: string, language?: TestLanguage): Question[] {
-  return getExamQuestions(exam.id, language)
+  return ownQuestions(exam, language)
     .filter((q) => q.category === category)
     .sort((a, b) => a.questionId.localeCompare(b.questionId));
 }
@@ -41,7 +48,7 @@ function stateLawQuestion(q: Question): boolean {
 /** Deal each source and topic across the short forms. Keeping the deal
  * running across groups balances each form's length and share of state law. */
 function statePracticeQuestions(exam: ExamConfig, index: number, count: number, language?: TestLanguage): Question[] {
-  const bank = [...getExamQuestions(exam.id, language)].sort((a, b) =>
+  const bank = [...ownQuestions(exam, language)].sort((a, b) =>
     Number(stateLawQuestion(a)) - Number(stateLawQuestion(b)) ||
     a.category.localeCompare(b.category) ||
     a.questionId.localeCompare(b.questionId)
@@ -49,11 +56,21 @@ function statePracticeQuestions(exam: ExamConfig, index: number, count: number, 
   return bank.filter((_, i) => i % count === index);
 }
 
+/** Universal test `index` (1-based): the added questions dealt out by topic, each in one test. */
+function universalTestQuestions(exam: ExamConfig, index: number, language?: TestLanguage): Question[] {
+  return getExamQuestions(exam.id, language)
+    .filter((q) => isUniversalQuestion(q, exam.questionIdPrefix))
+    .sort((a, b) => a.category.localeCompare(b.category) || a.questionId.localeCompare(b.questionId))
+    .filter((_, i) => i % exam.universal!.tests === index - 1);
+}
+
 /** Practice test N's fixed questions, unshuffled (blueprint order). */
 export function examTestQuestions(exam: ExamConfig, testNumber: number, language?: TestLanguage): Question[] {
   if (testNumber < 1 || testNumber > examTestTotal(exam)) {
     throw new Error(`Test number must be between 1 and ${examTestTotal(exam)}`);
   }
+  const universal = universalTestAt(exam, testNumber);
+  if (universal) return universalTestQuestions(exam, universal, language);
   const paper = statePaperAt(exam, testNumber);
   if (paper) return paper.categories.flatMap(category => getCategoryQuestions(exam, category, language));
   if (exam.statePracticeCount && testNumber > exam.testCount) {

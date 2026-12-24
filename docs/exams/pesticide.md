@@ -7,4 +7,4 @@ The pesticide test is a state family since Dec 22 2026: rows under `pesticide` i
 - `pesticide-nc` (`/pesticide-applicator/nc/dashboard`): block 19207450, 100 questions, 30 on North Carolina rules, 70% to pass. The state publishes no question count.
 - `pesticide-va` (`/pesticide-applicator/va/dashboard`): block 17361150, 100 questions, 29 on Virginia rules. The state publishes no count or pass mark, so 70% is a practice target.
 - `pesticide-ga` (`/pesticide-applicator/ga/dashboard`): block 18232500, 100 questions on the ten areas of Rule 40-21-3-.01 (amended December 21, 2026), 70% to pass. The state publishes no question count.
-- `pesticide-pa` (`/pesticide-applicator/pa/dashboard`): block 10921850, 50 questions, the official length, 70% to pass.
+- `pesticide-pa` (`/pesticide-applicator/pa/dashboard`): block 10921850, 70% to pass. The full-length exam has 50 questions, the official length; the practice bank has 200: those 50 plus 150 from the national bank by ID (`data/universal/pesticide-pa.json`), in the training sets and three extra tests of 50.

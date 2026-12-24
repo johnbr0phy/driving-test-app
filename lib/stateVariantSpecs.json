@@ -13573,6 +13573,7 @@
       "vendor": "Pennsylvania Department of Agriculture",
       "sourceLine": "Based on the Pennsylvania Department of Agriculture's exam page, 7 Pa. Code Chapter 128, federal pesticide rules and the National Pesticide Applicator Certification Core Manual. Independent practice, unaffiliated with the department.",
       "trainingCovers": "Pennsylvania pesticide law, labels, formulations, application, hazards, protective equipment, pests, the environment and storage",
+      "universal": {"pestMgmt": 17, "pestLaws": 18, "pestLabel": 19, "pestForm": 17, "pestHazard": 20, "pestPpe": 10, "pestEnv": 18, "pestStore": 12, "pestApply": 19},
       "setNames": {
         "1": "Pennsylvania & Federal Pesticide Law",
         "2": "Labels, Formulations & Application",
@@ -13600,10 +13601,10 @@
           "pestStore"
         ]
       },
-      "heroLead": "The real Core exam has 50 multiple choice questions, and so does this form. Start with Pennsylvania pesticide law.",
-      "testsHeading": "Full practice exam with 50 questions",
+      "heroLead": "The real Core exam has 50 multiple choice questions. Practice with 200, starting with Pennsylvania pesticide law.",
+      "testsHeading": "Full practice exam with 50 questions, plus six shorter or extra tests",
       "passLine": "You need 35 of 50 (70%) on the Core exam.",
-      "note": "Pennsylvania commercial/public applicator Core exam, PDA exam page read 2026-12-22: 50 multiple choice questions, 35 to pass. No time limit is published for one exam (PDA sessions last 3 hours and may cover several exams). 7 Pa. Code 128.43(a) lists the areas of knowledge without weights, so the split is Tigertest's practice choice. 12 adapted national items and 38 new items, 14 of them on Pennsylvania rules. Category exams and the private applicator exam are not modelled. Dashboard: four training sets (17, 14, 8 and 11 questions), three short tests and the full exam, eight steps."
+      "note": "Pennsylvania commercial/public applicator Core exam, PDA exam page read 2026-12-22: 50 multiple choice questions, 35 to pass. No time limit is published for one exam (PDA sessions last 3 hours and may cover several exams). 7 Pa. Code 128.43(a) lists the areas of knowledge without weights, so the split is Tigertest's practice choice. 12 adapted national items and 38 new items, 14 of them on Pennsylvania rules. Category exams and the private applicator exam are not modelled. 150 more questions come from the national bank by ID (data/universal/pesticide-pa.json). Dashboard: four training sets (35, 69, 38 and 58 questions, the second in two parts), three short tests, three tests of 50 national questions and the full exam, 12 steps."
     }
   ]
 }

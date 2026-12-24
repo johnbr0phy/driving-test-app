@@ -11,6 +11,7 @@ import { ExamClassFaq, classFaqJsonLd } from "@/components/exam/ExamClassFaq";
 import { SITE_URL } from "@/lib/siteUrl";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
 import { examOffers } from "@/lib/examSeo";
+import { examQuestionTotal } from "@/lib/exams";
 import { stateLandingPath, stateVariants } from "@/lib/stateLandings";
 
 const siteUrl = SITE_URL;
@@ -105,7 +106,7 @@ const statePractice = stateVariants("realestate").map((exam) => {
   return stateSummaries.find((summary) => summary.name === name) ?? {
     name,
     href: stateLandingPath(exam),
-    body: `${exam.questionsPerTest} practice questions covering national topics and ${name} law.`,
+    body: `${examQuestionTotal(exam)} practice questions covering national topics and ${name} law.`,
   };
 });
 const stateCoverage = `Choose from ${statePractice.length} state versions. Each includes three shorter practice tests and a full-length exam covering national topics and state law. Your progress is saved separately for each state. Choose Other states for 200 questions on national topics only.`;

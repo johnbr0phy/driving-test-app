@@ -1,7 +1,7 @@
 import { states } from "@/data/states";
 import { getStateLandingInfo } from "@/data/stateLandingData";
 import { EXAM_COSTS_CHECKED, EXAM_FACTS, examCostRows } from "./examFacts";
-import { ALL_EXAMS, translatedLandings } from "./exams";
+import { ALL_EXAMS, examQuestionTotal, translatedLandings } from "./exams";
 import { EXAMS_V2 } from "./v2/registry";
 import { spanishV2Path } from "./v2/spanishLandings";
 import spanishNames from "./v2/spanishNames.json";
@@ -174,6 +174,7 @@ function stateExamSection(): string {
       if (v.statePapers) return `${link}: ${v.questionsPerTest} questions, ${v.statePapers.length} separate papers, ${v.statePracticeCount} short tests and combined practice ${scoring}.`;
       if (v.theoryProvider) return `${link}: ${v.questionsPerTest} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests and a full practice exam ${scoring}.`;
       if (!v.statePracticeCount) return `${link}: ${v.testCount} practice tests of ${v.questionsPerTest} questions each, including ${state} law.`;
+      if (v.universal) return `${link}: ${examQuestionTotal(v)} questions, ${v.questionsPerTest} in the main practice test and ${v.universal.questions} more on national topics, ${v.statePracticeCount! + v.universal.tests} other practice tests ${scoring}.`;
       return `${link}: ${v.questionsPerTest} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests and a main practice test ${scoring}.`;
     });
     return `### ${FAMILY_TERMS[family].title} by state\n\n${lines.join("\n")}`;

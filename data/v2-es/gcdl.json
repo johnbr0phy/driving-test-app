@@ -706,14 +706,14 @@
    "explanation": "El phishing engaña a las personas para obtener sus credenciales. Una verificación sólida en dos pasos, especialmente con claves de seguridad resistentes al phishing, significa que una contraseña robada por sí sola no basta para tomar control de la cuenta."
   },
   "GCDL-T2-011": {
-   "stem": "Una empresa reescribe su sistema de pedidos monolíticos en microservicios containerizzatos para utilizar servicios autocalificados y gestionados. ¿Qué enfoque es este?",
+   "stem": "Una empresa reescribe su sistema monolítico de pedidos como microservicios en contenedores para utilizar el escalado automático y los servicios administrados. ¿Qué enfoque es este?",
    "options": [
-    "Replataforma",
-    "Cambiar de alojamiento",
+    "Cambiar de plataforma",
+    "Realojar",
     "Refactorizar",
     "Retirar"
    ],
-   "explanation": "Refactoring cambia el código y la arquitectura de la aplicación para convertirse en nublado. Cuesta más esfuerzo que reanudar o replataformar, pero da el beneficio más grande de la nube, sin reimaginar la solución por completo."
+   "explanation": "La refactorización modifica el código y la arquitectura de la aplicación para que sea nativa de la nube. Requiere más esfuerzo que realojar o cambiar de plataforma, pero permite obtener el mayor beneficio de la nube sin rediseñar por completo la solución."
   },
   "GCDL-T2-012": {
    "stem": "El programa de nube de una compañía se está estancando a pesar de que la tecnología funciona. ¿Cuál obstáculo es la causa más común?",
@@ -723,27 +723,27 @@
     "La nube no puede ejecutar ningún tipo de base de datos",
     "Regiones de nube que no pueden llegar a las sucursales de la empresa"
    ],
-   "explanation": "La transformación es tanto sobre la gente y la cultura como la tecnología. Las brechas de habilidad, los equipos de silo y el miedo al cambio son obstáculos líderes; la formación y el patrocinio ejecutivo se dirigen a ellos."
+   "explanation": "La transformación depende tanto de las personas y la cultura como de la tecnología. Las carencias de habilidades, los equipos aislados y el miedo al cambio son obstáculos principales; la capacitación y el respaldo de la dirección ayudan a superarlos."
   },
   "GCDL-T2-013": {
    "stem": "¿Qué es un ejemplo de datos semiestructurados?",
    "options": [
-    "JSON registra cuyos campos varían de un registro a otro",
+    "Registros JSON cuyos campos varían de un registro a otro",
     "Una fotografía de una nota de entrega escrita a mano",
-    "Una grabación de vídeo de un carril de checkout de una tienda",
-    "Una tabla relacional con un conjunto fijo de columnas tipo"
+    "Una grabación de video de una caja de una tienda",
+    "Una tabla relacional con un conjunto fijo de columnas con tipos de datos definidos"
    ],
-   "explanation": "Los datos semiestructurados tienen etiquetas o claves que le dan alguna organización pero ningún esquema rígido; JSON y XML son típicos. Los vídeos y las imágenes no se estructuran; las tablas de columna fija están estructuradas."
+   "explanation": "Los datos semiestructurados tienen etiquetas o claves que aportan cierta organización, pero no un esquema rígido; JSON y XML son ejemplos típicos. Los videos y las imágenes son datos no estructurados; las tablas de columnas fijas son estructuradas."
   },
   "GCDL-T2-014": {
-   "stem": "Un modelo de previsión de la demanda se capacita en datos de ventas de dos años, y sus pronósticos pierden tendencias recientes. ¿Qué dimensión de calidad de los datos falta?",
+   "stem": "Un modelo de previsión de demanda se entrena con datos de ventas de hace dos años y sus pronósticos no reflejan tendencias recientes. ¿Qué dimensión de calidad de datos falta?",
    "options": [
-    "Oportunidad",
+    "Actualidad",
     "Validez",
-    "Carácter único",
-    "Completación"
+    "Unicidad",
+    "Completitud"
    ],
-   "explanation": "La puntualidad significa que los datos son lo suficientemente actuales para su uso. Los datos antiguos pueden ser completos y precisos, pero aún así lideran un modelo descarriamiento cuando las condiciones han cambiado."
+   "explanation": "La actualidad significa que los datos son lo suficientemente recientes para su uso. Los datos antiguos pueden ser completos y precisos y aun así conducir a resultados incorrectos cuando cambian las condiciones."
   },
   "GCDL-T2-015": {
    "stem": "¿Qué principio de seguridad garantiza que los datos no se hayan modificado sin autorización?",
@@ -753,24 +753,24 @@
     "Disponibilidad",
     "Confidencialidad"
    ],
-   "explanation": "La integridad significa que los datos son exactos y no se alteran excepto por cambios autorizados. La confidencialidad mantiene los datos de personas no autorizadas, y la disponibilidad mantiene los sistemas utilizables cuando sea necesario."
+   "explanation": "La integridad significa que los datos son exactos y no se alteran salvo mediante cambios autorizados. La confidencialidad impide el acceso de personas no autorizadas y la disponibilidad mantiene los sistemas utilizables cuando se necesitan."
   },
   "GCDL-T2-016": {
    "stem": "En la migración en la nube, ¿qué es una carga de trabajo?",
    "options": [
     "El número de horas que un empleado de TI trabaja cada semana en proyectos",
-    "Un contrato que fija el precio de Google Cloud por un año",
-    "Una aplicación o servicio y los recursos que necesita para ejecutar",
-    "Una lista de cada archivo guardado en un cubo de clase de almacenamiento de archivos"
+    "Un contrato que fija el precio de Google Cloud durante un año",
+    "Una aplicación o servicio y los recursos que necesita para ejecutarse",
+    "Una lista de cada archivo guardado en un bucket de clase Archive"
    ],
-   "explanation": "La carga de trabajo es una aplicación, servicio o capacidad específicas, junto con los recursos de computación, almacenamiento y red que utiliza. La carga de trabajo está prevista."
+   "explanation": "Una carga de trabajo es una aplicación, servicio o capacidad específica junto con los recursos de cómputo, almacenamiento y red que utiliza. Las migraciones se planifican carga de trabajo por carga de trabajo."
   },
   "GCDL-T2-017": {
-   "stem": "Un administrador otorga a un grupo un papel en una carpeta. ¿Qué pasa con los proyectos dentro de esa carpeta?",
+   "stem": "Un administrador concede un rol a un grupo en una carpeta. ¿Qué ocurre con los proyectos de esa carpeta?",
    "options": [
-    "Los proyectos se eliminan y recrean con nuevos IDs",
-    "Los proyectos se mueven para convertirse en parte de la organización",
-    "Los proyectos lo ignoran hasta que cada uno se concede de nuevo",
+    "Los proyectos se eliminan y se vuelven a crear con nuevos ID",
+    "Los proyectos ascienden para pasar a formar parte de la organización",
+    "Los proyectos lo ignoran hasta que se conceda el rol en cada uno",
     "Los proyectos heredan el acceso concedido en la carpeta"
    ],
    "explanation": "Las políticas de IAM se propagan por la jerarquía de recursos: el acceso otorgado a una organización o carpeta se aplica a los proyectos y recursos que hay debajo de ella, lo que hace que sea eficiente gestionar el acceso a departamentos enteros."
@@ -783,35 +783,35 @@
     "Una regla que los clientes utilizan sólo un lenguaje de programación",
     "Una plataforma de datos lista para AI con AI integrada en sus productos"
    ],
-   "explanation": "Google Cloud destaca la IA líder mundial, una plataforma de datos preparada por IA, la IA Hypercomputer, seguridad, su red global y un compromiso con la apertura e interoperabilidad."
+   "explanation": "Google Cloud destaca su IA líder mundial, una plataforma de datos preparada para IA, AI Hypercomputer, la seguridad, su red global y su compromiso con la apertura y la interoperabilidad."
   },
   "GCDL-T2-019": {
    "stem": "En la cadena de suministro de datos, ¿qué significa la activación de datos?",
    "options": [
-    "Poner ideas a trabajar, como activar ofertas o decisiones en sistemas empresariales",
-    "Crear los datos por primera vez, como cuando un cliente pone un pedido en línea",
-    "Eliminar datos antiguos que ya no es necesario para que el almacenamiento permanezca ordenado",
-    "Trasladar datos sin procesar de un sistema a otro sin modificar su formato"
+    "Aplicar la información obtenida, por ejemplo, activando ofertas o decisiones en sistemas empresariales",
+    "Crear datos por primera vez, por ejemplo, cuando un cliente hace un pedido en línea",
+    "Eliminar datos antiguos que ya no se necesitan para mantener ordenado el almacenamiento",
+    "Trasladar datos sin procesar entre sistemas sin cambiar su formato"
    ],
-   "explanation": "La cadena de suministro de datos se ejecuta desde génesis (se crea datos) mediante la recogida, procesamiento, almacenamiento y análisis para activar, donde la acción de las unidades de información, como recomendaciones personalizadas o decisiones automatizadas."
+   "explanation": "La cadena de suministro de datos va desde su génesis (creación de datos) hasta la activación, pasando por la recopilación, el procesamiento, el almacenamiento y el análisis. En la activación, la información impulsa acciones, como recomendaciones personalizadas o decisiones automatizadas."
   },
   "GCDL-T2-020": {
-   "stem": "Un conjunto de datos contiene fechas de nacimiento en el futuro y en las edades de 300 años. ¿Qué dimensión de calidad de datos fallan estos registros?",
+   "stem": "Un conjunto de datos contiene fechas de nacimiento futuras y edades de 300 años. ¿En qué dimensión de calidad de datos fallan estos registros?",
    "options": [
     "Validez",
-    "Oportunidad",
-    "Carácter único",
-    "Completación"
+    "Actualidad",
+    "Unicidad",
+    "Completitud"
    ],
-   "explanation": "La validez verifica si los valores siguen las reglas y permiten rangos para el campo. Una fecha de nacimiento futura o edad imposible es inválida incluso si el campo está lleno."
+   "explanation": "La validez comprueba si los valores cumplen las reglas y los intervalos permitidos del campo. Una fecha de nacimiento futura o una edad imposible no es válida aunque el campo esté rellenado."
   },
   "GCDL-T2-021": {
    "stem": "¿Cómo trata Google Cloud los datos de los clientes almacenados en sus servicios?",
    "options": [
-    "Está encriptado en reposo por defecto, con opciones para que los clientes administren las claves",
-    "Se almacena sin cifrar a menos que el cliente escriba su propio código de encriptación",
-    "Está encriptado sólo para clientes que compran un plan de soporte premium cada año",
-    "Está encriptado sólo cuando se envía por Internet y nunca se almacena"
+    "Se cifran en reposo de forma predeterminada, con opciones para que los clientes administren las claves",
+    "Se almacenan sin cifrar a menos que el cliente escriba su propio código de cifrado",
+    "Solo se cifran para los clientes que compran un plan de soporte prémium cada año",
+    "Solo se cifran cuando se envían por Internet y nunca una vez almacenados"
    ],
    "explanation": "Google Cloud cifra los datos de los clientes en reposo por defecto. Los clientes que necesitan más control pueden utilizar claves de cifrado gestionadas por el cliente en Cloud KMS o suministrar sus propias claves."
   },
@@ -823,44 +823,44 @@
     "No hay servidores en ningún lugar, así que el código no funciona en ningún hardware",
     "El proveedor administra los servidores y escalado, y el equipo paga por lo que su código utiliza"
    ],
-   "explanation": "Las plataformas sin servidor, como Cloud Run y Cloud Run, funcionan todavía en servidores, pero las provisiones del proveedor, escalas y las mantiene, por lo que los desarrolladores se centran en el código y pagan por uso."
+   "explanation": "Las plataformas sin servidores, como Cloud Run y Cloud Run functions, siguen ejecutándose en servidores, pero el proveedor los aprovisiona, escala y mantiene. Los desarrolladores se concentran en el código y pagan según el uso."
   },
   "GCDL-T2-023": {
    "stem": "Una compañía de medios de comunicación ejecuta su análisis en Google Cloud y su sistema de facturación en otro proveedor de nube pública. ¿Cómo se llama este arreglo?",
    "options": [
-    "Híbridos en locales",
-    "Multicloud",
-    "Nube de un solo contenedor",
+    "Nube híbrida con infraestructura local",
+    "Multinube",
+    "Nube de inquilino único",
     "Nube privada"
    ],
    "explanation": "Utilizar servicios de dos o más proveedores públicos de nube es multicloud. Las organizaciones lo eligen para servicios de mejor calidad, resiliencia o para satisfacer necesidades regulatorias, y a menudo lo administran con herramientas abiertas y portátiles."
   },
   "GCDL-T2-024": {
-   "stem": "Una plataforma IoT almacena miles de millones de lecturas de sensores y necesita un solo dígitos milisegundos lee y escribe a una velocidad muy alta. ¿Qué base de datos encaja?",
+   "stem": "Una plataforma IoT almacena miles de millones de lecturas de sensores y necesita latencias de lectura y escritura de pocos milisegundos (un solo dígito) con un rendimiento muy alto. ¿Qué base de datos encaja?",
    "options": [
-    "Mirador",
-    "Espantáneo",
+    "Looker",
+    "Spanner",
     "Cloud SQL",
-    "Igual grande"
+    "Bigtable"
    ],
-   "explanation": "Bigtable es una base de datos de amplio alcance NoSQL totalmente gestionada, construida para volúmenes muy grandes y alta lectura y escritura de rendimiento con baja latencia, que se adapta a series temporales y datos de IoT. Spanner es relacional y elegido cuando usted necesita transacciones globales."
+   "explanation": "Bigtable es una base de datos NoSQL de columnas anchas totalmente administrada, diseñada para volúmenes muy grandes y alto rendimiento de lectura y escritura con baja latencia, adecuada para series temporales y datos de IoT. Spanner es relacional y se elige cuando se necesitan transacciones globales."
   },
   "GCDL-T2-025": {
-   "stem": "Un minorista quiere un modelo que reconoce su propia línea de productos en los estantes de tiendas, que marcan mal las API de imagen genérica. Su equipo tiene poca experiencia en ML. ¿Qué opción encaja mejor?",
+   "stem": "Una empresa minorista quiere un modelo que reconozca su propia línea de productos en los estantes, que las API genéricas de imágenes etiquetan mal. Su equipo tiene poca experiencia en aprendizaje automático. ¿Qué opción encaja mejor?",
    "options": [
-    "Utilice BigQuery ML para ejecutar una consulta SQL que cuenta productos en la tabla de ventas",
-    "Entrena un modelo personalizado con AutoML en Agent Platform usando sus propias imágenes etiquetadas",
-    "Escribe miles de reglas codificadas a mano que describen los píxeles de cada producto",
-    "Utilice la API de traducción de Cloud para traducir los nombres de los productos a otros idiomas"
+    "Usar BigQuery ML para ejecutar una consulta SQL que cuente productos en la tabla de ventas",
+    "Entrenar un modelo personalizado con AutoML en Agent Platform usando sus propias imágenes etiquetadas",
+    "Escribir miles de reglas codificadas manualmente que describan los píxeles de cada producto",
+    "Usar Cloud Translation API para traducir los nombres de productos a otros idiomas"
    ],
-   "explanation": "AutoML capacita modelos personalizados en los propios datos etiquetados con poca experiencia ML, que se adapta a necesidades especializadas que las API pre-entrenadas no cubren. Se encuentra en Gemini Enterprise Agent Platform (antes Vertex AI)."
+   "explanation": "AutoML entrena modelos personalizados con datos etiquetados propios de una organización y poca experiencia en aprendizaje automático. Es adecuado para necesidades especializadas que no cubren las API preentrenadas. Forma parte de Gemini Enterprise Agent Platform (antes Vertex AI)."
   },
   "GCDL-T2-026": {
    "stem": "Una empresa de salud quiere que los datos se queden cifrados incluso mientras se está procesando en memoria. ¿Qué oferta encaja?",
    "options": [
     "Computación confidencial",
-    "Interruptor de seguridad de la red de armaduras",
-    "VPN en la nube",
+    "Firewall web de Cloud Armor",
+    "Cloud VPN",
     "Cloud CDN"
    ],
    "explanation": "Confidential Computing cifra datos en uso, dentro de la memoria del procesador, utilizando entornos de ejecución confiables basados en hardware. Cloud VPN protege los datos en tránsito y Cloud Armor protege las aplicaciones web."
@@ -876,14 +876,14 @@
    "explanation": "Google recomienda un enfoque multifuncional, a menudo un equipo central de costos de nube, con una clara propiedad de los costos, visibilidad a través de etiquetas e informes, y revisión regular. Se trata de personas y procesos así como herramientas."
   },
   "GCDL-T2-028": {
-   "stem": "Un equipo quiere que una pequeña pieza de código funcione automáticamente cada vez que un archivo se suba a un cubo de almacenamiento en la nube. ¿Qué producto encaja?",
+   "stem": "Un equipo quiere ejecutar automáticamente un pequeño fragmento de código cada vez que se suba un archivo a un bucket de Cloud Storage. ¿Qué producto encaja?",
    "options": [
-    "Espantáneo",
+    "Spanner",
     "Apigee",
-    "Funciones de funcionamiento de cloud",
-    "Flota VM de motor de alta velocidad"
+    "Cloud Run functions",
+    "Flota de máquinas virtuales de Compute Engine"
    ],
-   "explanation": "Las funciones de Cloud Run (antes funciones de Cloud) ejecutan código de uso único en respuesta a eventos, como una carga de archivos o un mensaje Pub/Sub, sin servidores que administrar."
+   "explanation": "Cloud Run functions (antes Cloud Functions) ejecuta código de propósito específico en respuesta a eventos, como la subida de un archivo o un mensaje de Pub/Sub, sin servidores que administrar."
   },
   "GCDL-T2-029": {
    "stem": "¿Cuándo es una nube privada más probable la elección correcta?",
@@ -893,47 +893,47 @@
     "Cuando la empresa necesita escalar a millones de nuevos usuarios en los próximos minutos",
     "Cuando la empresa quiere que un proveedor maneje todo el parche de su hardware para él"
    ],
-   "explanation": "Una nube privada da autoservicio al estilo de la nube en infraestructura dedicada a una organización, que se adapta a estrictos requisitos de control o regulación. Devuelve gran parte de la elasticidad y la carga de hardware reducida de la nube pública."
+   "explanation": "Una nube privada proporciona autoservicio al estilo de la nube sobre infraestructura dedicada a una organización, lo que satisface requisitos estrictos de control o regulación. Se renuncia a gran parte de la elasticidad y la reducción de la carga de administrar hardware que ofrece la nube pública."
   },
   "GCDL-T2-030": {
    "stem": "Una aplicación móvil necesita una base de datos de documentos sin servidor que sincroniza datos a teléfonos en tiempo real y funciona fuera de línea. ¿Qué producto encaja?",
    "options": [
     "Cloud SQL",
     "BigQuery",
-    "Igual grande",
-    "Almacenamiento de bomberos"
+    "Bigtable",
+    "Firestore"
    ],
-   "explanation": "Firestore es una base de datos de documentos NoSQL sin servidor con oyentes en tiempo real y soporte offline para aplicaciones móviles y web. BigQuery es para análisis y no para aplicaciones de fondo."
+   "explanation": "Firestore es una base de datos NoSQL de documentos sin servidores con escuchas en tiempo real y soporte sin conexión para aplicaciones móviles y web. BigQuery sirve para análisis, no para el backend de aplicaciones."
   },
   "GCDL-T2-031": {
    "stem": "Un centro de llamadas quiere transcripciones escritas de sus llamadas registradas para buscar quejas comunes. ¿Qué API pre-entrenada encaja?",
    "options": [
-    "API de traducción de cloud",
+    "Cloud Translation API",
     "BigQuery ML",
-    "API de visión",
-    "API de discurso-de Texto"
+    "Vision API",
+    "Speech-to-Text API"
    ],
    "explanation": "La API de Speech-to-Text convierte audio a texto usando modelos pre-entrenados. Las transcripciones pueden ser buscadas o analizadas, por ejemplo con Gemini, para temas y sentimientos."
   },
   "GCDL-T2-032": {
    "stem": "Un auditor pregunta quién cambió una regla de cortafuegos el martes pasado. ¿Qué función de seguridad responde esto?",
    "options": [
-    "Cifrado de la regla del cortafuegos en reposo",
-    "Auditoría a través de los registros de auditoría de la nube",
+    "Cifrado en reposo de la regla del firewall",
+    "Auditoría mediante Cloud Audit Logs",
     "Autenticación con contraseña y código en un teléfono",
-    "Autorización mediante un rol de IAM"
+    "Autorización mediante una asignación de rol de IAM"
    ],
-   "explanation": "Los registros de auditoría que hicieron qué, dónde y cuándo. Los registros de auditoría de Cloud, vistos en Cloud Logging, mantienen registros de acciones administrativas y acceso de datos para su revisión."
+   "explanation": "La auditoría registra quién hizo qué, dónde y cuándo. Cloud Audit Logs, que se consulta en Cloud Logging, conserva registros de acciones administrativas y acceso a datos para su revisión."
   },
   "GCDL-T2-033": {
-   "stem": "El tráfico de una tienda online se triplica durante una venta. ¿Qué hacen los equilibrios de autoscalización y carga juntos?",
+   "stem": "El tráfico de una tienda en línea se triplica durante una oferta. ¿Qué hacen juntos el escalado automático y el balanceo de carga?",
    "options": [
-    "Agregue casos como aumento de la demanda y difunda solicitudes en los sanos",
-    "Mueva todo el tráfico a un servidor más grande para que sea más fácil de manejar",
-    "Bloquear a todos los visitantes nuevos hasta que el tráfico regrese a su nivel diario habitual",
-    "Almacene copias de la base de datos de la tienda en un cubo de clase de almacenamiento de archivos"
+    "Añaden instancias a medida que aumenta la demanda y distribuyen las solicitudes entre las que funcionan correctamente",
+    "Trasladan todo el tráfico a un solo servidor más grande para facilitar su administración",
+    "Bloquean a todos los visitantes nuevos hasta que el tráfico vuelve al nivel habitual",
+    "Guardan copias de la base de datos de la tienda en un bucket de clase Archive"
    ],
-   "explanation": "Autoescaling añade o elimina instancias para satisfacer la demanda, y el balance de carga distribuye las solicitudes entrantes a través de ellas y lejos de las no saludables, manteniendo el sitio sensible."
+   "explanation": "El escalado automático añade o elimina instancias según la demanda, y el balanceo de carga distribuye las solicitudes entrantes entre ellas, evitando las que no funcionan bien, para mantener la capacidad de respuesta del sitio."
   },
   "GCDL-T2-034": {
    "stem": "¿Cómo puede una organización detener un proyecto de prueba de crear más de 50 CPU virtuales en una región?",
@@ -943,25 +943,25 @@
     "Crear una alerta presupuestaria mensual",
     "Activar Cloud Trace para el proyecto"
    ],
-   "explanation": "Las cuotas cubren cuánto de un recurso puede utilizar un proyecto, que controla el consumo y el costo. Los presupuestos alertan sobre el gasto pero no lo capten por sí mismos."
+   "explanation": "Las cuotas limitan cuánto puede utilizar un proyecto de un recurso y así controlan el consumo y el costo. Los presupuestos avisan de los gastos pero no los limitan por sí solos."
   },
   "GCDL-T2-035": {
-   "stem": "¿Qué papel juegan los puntos de ventaja de Google (puntos de presencia)?",
+   "stem": "¿Qué función cumplen las ubicaciones perimetrales de Google (puntos de presencia)?",
    "options": [
-    "Traen tráfico a la red de Google cerca de los usuarios, cortando latencia",
-    "Almacenan la copia maestra de los registros de bases de datos de cada cliente",
-    "Son los únicos lugares donde los VM de clientes pueden funcionar",
-    "Reemplazan regiones, de modo que ya no se requieren zonas en absoluto"
+    "Incorporan tráfico a la red de Google cerca de los usuarios, reduciendo la latencia",
+    "Almacenan la copia maestra de los registros de la base de datos de cada cliente",
+    "Son los únicos lugares en los que se pueden ejecutar máquinas virtuales de clientes",
+    "Sustituyen a las regiones, de modo que ya no se necesitan zonas"
    ],
-   "explanation": "Puntos de presencia de borde conectan la red global privada de Google a proveedores de Internet cerca de usuarios y cajas de contenido de host. El tráfico luego viaja en la propia columna vertebral de Google, que disminuye la latencia."
+   "explanation": "Los puntos de presencia perimetrales conectan la red privada global de Google con proveedores de Internet cercanos a los usuarios y alojan cachés de contenido. El tráfico viaja por la propia red troncal de Google, lo que reduce la latencia. Las cargas de trabajo se ejecutan en regiones y zonas."
   },
   "GCDL-T2-036": {
    "stem": "Una empresa ejecuta una exigente aplicación PostgreSQL y quiere una base de datos totalmente gestionada, compatible con PostgreSQL con mayor rendimiento tanto para transacciones como para consultas analíticas. ¿Qué producto se ajusta mejor?",
    "options": [
-    "Igual grande",
-    "Almacenamiento de bomberos",
-    "Almacenamiento de archivos",
-    "AleaciónDB"
+    "Bigtable",
+    "Firestore",
+    "Almacenamiento Archive",
+    "AlloyDB"
    ],
    "explanation": "AlloyDB es una base de datos totalmente gestionada, compatible con PostgreSQL, construida para un alto rendimiento en cargas de trabajo transaccionales con consultas analíticas rápidas. Firestore y Bigtable son NoSQL y significaría reescribir la aplicación."
   },
@@ -973,27 +973,27 @@
     "Son bases de datos que almacenan los registros de cada cliente para informar",
     "Son multimodales: pueden trabajar con texto, imágenes, audio, vídeo y código"
    ],
-   "explanation": "Gemini es la familia de Google de modelos de fundaciones multimodales. Debido a que comprende y genera a través de texto, imágenes, audio, vídeo y código, una familia modelo puede servir muchos casos de uso, desde la síntesis de documentos a analizar imágenes."
+   "explanation": "Gemini es la familia de modelos fundacionales multimodales de Google. Como comprende y genera contenido de texto, imágenes, audio, video y código, una familia de modelos puede servir para muchos casos de uso, desde resumir documentos hasta analizar imágenes."
   },
   "GCDL-T2-038": {
-   "stem": "Un centro de operaciones de seguridad quiere ingerir grandes volúmenes de troncos y telemetría, detectar amenazas y respuestas automatizadas en una plataforma. ¿Qué producto encaja?",
+   "stem": "Un centro de operaciones de seguridad quiere ingerir grandes volúmenes de registros y telemetría, detectar amenazas y automatizar respuestas en una sola plataforma. ¿Qué producto encaja?",
    "options": [
-    "Administrador de certificados",
-    "API de traducción de cloud",
-    "Operaciones de seguridad de Google",
-    "Cubos de almacenamiento en la nube Autoclass"
+    "Certificate Manager",
+    "Cloud Translation API",
+    "Google Security Operations",
+    "Buckets de Cloud Storage Autoclass"
    ],
-   "explanation": "Operaciones de Seguridad de Google (Google SecOps) es una plataforma de operaciones de seguridad unificada con capacidades SIEM y SOAR: ingiere telemetría a escala, aplica inteligencia de amenazas y velocidades de detección, investigación y respuesta. Gemini en Google SecOps ayuda a analistas."
+   "explanation": "Google Security Operations (Google SecOps) es una plataforma unificada de operaciones de seguridad con capacidades SIEM y SOAR: ingiere telemetría a gran escala, aplica inteligencia de amenazas y acelera la detección, la investigación y la respuesta. Gemini en Google SecOps ayuda a los analistas."
   },
   "GCDL-T2-039": {
-   "stem": "Un equipo de investigación ejecuta trabajos de lotes que pueden ser detenido y reiniciado sin daño. ¿Cómo puede reducir los costos del Motor de Computación?",
+   "stem": "Un equipo de investigación ejecuta trabajos por lotes que pueden detenerse y reiniciarse sin perjuicio. ¿Cómo puede reducir los costos de Compute Engine?",
    "options": [
-    "Use Spot VMs, que están profundamente descontados pero se puede recuperar a corto plazo",
-    "Utilice el tipo de máquina más grande, que siempre cuesta menos por hora que los pequeños",
-    "Mantenga todas sus VMs funcionando toda la semana, incluso cuando no hay empleos esperando correr",
-    "Mueva los trabajos de lotes a la clase de almacenamiento del archivo en lugar de ejecutarlos"
+    "Usar máquinas virtuales Spot, que tienen un gran descuento pero pueden recuperarse con poca antelación",
+    "Usar el tipo de máquina más grande, que siempre cuesta menos por hora que los pequeños",
+    "Mantener todas las máquinas virtuales en funcionamiento toda la semana incluso cuando no hay trabajos pendientes",
+    "Trasladar los trabajos por lotes a la clase Archive en vez de ejecutarlos"
    ],
-   "explanation": "Spot VMs utilizan la capacidad de Compute Engine de repuesto en un gran descuento, pero Google puede detenerlos cuando necesita la capacidad de vuelta. Eso se adapta a la labor de lote tolerante a fallas, no los servicios siempre críticos."
+   "explanation": "Las máquinas virtuales Spot usan capacidad sobrante de Compute Engine con un gran descuento, pero Google puede detenerlas cuando necesita recuperar la capacidad. Son adecuadas para trabajos por lotes tolerantes a fallos, no para servicios críticos que deben estar siempre activos."
   },
   "GCDL-T2-040": {
    "stem": "Un estudio de vídeo carga archivos muy grandes cada noche, y las cargas tardan demasiado. ¿Qué propiedad de la red debería aumentar?",
@@ -1003,7 +1003,7 @@
     "Nombres de dominio",
     "Ancho de banda"
    ],
-   "explanation": "El ancho de banda es la cantidad máxima de datos que una conexión puede llevar por segundo, por lo que más ancho de banda mueve archivos grandes más rápido. Latency es el retraso por viaje redondo, que importa más para aplicaciones interactivas."
+   "explanation": "El ancho de banda es la cantidad máxima de datos que una conexión puede transportar por segundo, por lo que un mayor ancho de banda permite mover archivos grandes más rápido. La latencia es el retraso de ida y vuelta, más importante para las aplicaciones interactivas."
   },
   "GCDL-T2-041": {
    "stem": "Un equipo almacena millones de objetos en Cloud Storage y no puede predecir qué se leerá a menudo. ¿Qué hace Autoclass por ellos?",

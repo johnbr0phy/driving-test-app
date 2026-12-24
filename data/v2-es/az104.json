@@ -1544,204 +1544,204 @@
    "explanation": "Si no se establecen límites, una aplicación de contenedores escala entre 0 y 10 réplicas. Aumentar el máximo (hasta 1000) permite que la regla de escalado HTTP agregue más réplicas. El mínimo ya es 0 de forma predeterminada."
   },
   "AZ104-D-061": {
-   "stem": "Antes de una actualización arriesgada, un administrador quiere una copia puntual de un disco gestionado. ¿Qué debe tomarse?",
+   "stem": "Antes de una actualización arriesgada, un administrador quiere una copia de un disco administrado de un momento dado. ¿Qué debe crear?",
    "options": [
     "Una instantánea de disco",
-    "Una captura de diagnóstico de bota",
+    "Una captura de diagnósticos de arranque",
     "Una versión de imagen",
-    "Un modelo de escala"
+    "Un modelo de conjunto de escalado"
    ],
-   "explanation": "Una instantánea es una copia completa y leída de un disco gestionado en un momento en el tiempo, desde el que se puede hacer un nuevo disco."
+   "explanation": "Una instantánea es una copia completa de solo lectura de un disco administrado en un momento determinado, a partir de la cual se puede crear un disco nuevo."
   },
   "AZ104-D-062": {
-   "stem": "Las solicitudes de /images deben ir a un grupo y /api a otra. ¿Qué servicio hace esto?",
+   "stem": "Las solicitudes a /images deben dirigirse a un grupo y las de /api a otro. ¿Qué servicio hace esto?",
    "options": [
-    "NSG",
+    "Un NSG",
     "Application Gateway",
     "Azure DNS",
     "Azure Load Balancer"
    ],
-   "explanation": "Azure Load Balancer trabaja en la capa 4 y no puede ver las rutas URL. Application Gateway es un balanceador de capa 7 con la ruta por ruta."
+   "explanation": "Azure Load Balancer funciona en la capa 4 y no puede ver las rutas de URL. Application Gateway es un equilibrador de capa 7 con enrutamiento basado en rutas."
   },
   "AZ104-D-063": {
-   "stem": "Contoso quiere pilotar la SSPR con el grupo financiero solamente. ¿Cómo se debe habilitar la SSPR?",
+   "stem": "Contoso quiere probar SSPR solo con el grupo Finance. ¿Cómo se debe habilitar SSPR?",
    "options": [
-    "Todos, excluyendo a otros grupos",
-    "Ninguno, con Finanzas como propietario",
-    "Por usuario, en la página de perfil de cada usuario",
-    "Seleccionado, con el grupo de Finanzas"
+    "All y luego excluir los demás grupos",
+    "None, con Finance como propietario",
+    "Por usuario en la página de perfil de cada usuario",
+    "Selected, con el grupo Finance"
    ],
-   "explanation": "SSPR se puede configurar en Ninguno, seleccionado o todo, y Selected lo alcance a un grupo para un piloto. No hay ningún interruptor de usuario en los perfiles."
+   "explanation": "SSPR puede establecerse en None, Selected o All, y Selected limita su ámbito a un grupo para realizar una prueba piloto. No existe una opción por usuario en los perfiles."
   },
   "AZ104-D-064": {
-   "stem": "El grupo de recursos RG4 está en el este de Estados Unidos. ¿Puede contener una VM ubicado en Europa Occidental?",
+   "stem": "El grupo de recursos RG4 está en East US. ¿Puede contener una máquina virtual ubicada en West Europe?",
    "options": [
-    "Sí, las regiones pueden diferir",
-    "Sólo para los recursos mundiales",
+    "Sí, las regiones pueden ser diferentes",
+    "Solo para recursos globales",
     "No, las regiones deben coincidir",
-    "Sólo después de que RG4 se mueva"
+    "Solo después de trasladar RG4"
    ],
-   "explanation": "La ubicación de un grupo de recursos sólo almacena sus metadatos. Los recursos en él pueden ser en otras regiones."
+   "explanation": "La ubicación de un grupo de recursos solo almacena sus metadatos. Los recursos que contiene pueden estar en otras regiones."
   },
   "AZ104-D-065": {
-   "stem": "Los administradores deben ser advertidos cuando alguien crea un servicio o cuenta SAS válido durante más de 7 días. ¿Qué debe configurarse?",
+   "stem": "Se debe advertir a los administradores cuando alguien crea una SAS de servicio o cuenta válida por más de 7 días. ¿Qué se debe configurar?",
    "options": [
-    "Una política de acceso almacenado",
-    "Una política de caducidad de SAS en la cuenta",
-    "Una regla de gestión del ciclo de vida",
-    "Una política clave de caducidad"
+    "Una directiva de acceso almacenada",
+    "Una directiva de expiración de SAS en la cuenta",
+    "Una regla de administración del ciclo de vida",
+    "Una directiva de expiración de claves"
    ],
-   "explanation": "Una política de caducidad SAS establece un límite superior recomendado para la validez de un SAS, y los más largos producen una advertencia y una entrada de registro. Las políticas de acceso almacenado sólo rigen las tokens SAS que las hacen referencia."
+   "explanation": "Una directiva de expiración de SAS establece un límite superior recomendado para la duración de una SAS. Las que duran más generan una advertencia y una entrada de registro. Las directivas de acceso almacenadas solo regulan tokens SAS que hacen referencia a ellas."
   },
   "AZ104-D-066": {
-   "stem": "En la subred 10.0.1.0/24, ¿qué dirección se reserva Azure para la puerta de entrada predeterminada?",
+   "stem": "En la subred 10.0.1.0/24, ¿qué dirección reserva Azure para la puerta de enlace predeterminada?",
    "options": [
     "10.0.1.0",
     "10.0.1.4",
     "10.0.1.255",
     "10.0.1.1"
    ],
-   "explanation": "Azure se reserva .0 para la red, .1 para la puerta de entrada predeterminada, .2 y .3 para Azure DNS, y .255 para la transmisión."
+   "explanation": "Azure reserva .0 para la red, .1 para la puerta de enlace predeterminada, .2 y .3 para DNS de Azure y .255 para difusión."
   },
   "AZ104-D-067": {
-   "stem": "Un archivo borrado es necesario desde la copia de seguridad de un Azure VM. ¿Cuál es la restauración más rápida?",
+   "stem": "Se necesita un solo archivo eliminado de la copia de seguridad de ayer de una máquina virtual de Azure. ¿Cuál es la restauración más rápida?",
    "options": [
-    "Fallo con la recuperación del sitio",
-    "Restaurar los discos sólo",
-    "Restaurar todo el VM",
+    "Conmutar por error mediante Site Recovery",
+    "Restaurar únicamente los discos",
+    "Restaurar toda la máquina virtual",
     "Recuperación de archivos"
    ],
-   "explanation": "Recuperación de archivos monta un punto de recuperación como una unidad para que los archivos individuales puedan ser copiados, sin restaurar el VM o sus discos."
+   "explanation": "File Recovery monta un punto de recuperación como una unidad para poder copiar archivos individuales sin restaurar la máquina virtual ni sus discos."
   },
   "AZ104-D-068": {
-   "stem": "Los usuarios anónimos deben leer bloques individuales por URL pero no deben enumerar el contenedor. ¿Qué nivel de acceso encaja?",
+   "stem": "Los usuarios anónimos deben poder leer blobs individuales mediante URL, pero no deben poder enumerar el contenedor. ¿Qué nivel de acceso encaja?",
    "options": [
     "Blob",
-    "Contenedor",
-    "Cuenta",
-    "Privado"
+    "Container",
+    "Account",
+    "Private"
    ],
-   "explanation": "El nivel Blob permite lecturas anónimas de bloques pero no listado. Container también permite la inclusión, y Privado no permite acceso anónimo. El acceso anónimo también debe ser permitido en la cuenta."
+   "explanation": "El nivel Blob permite lecturas anónimas de blobs, pero no enumerarlos. Container también permite enumerarlos, y Private no permite acceso anónimo. También debe permitirse el acceso anónimo en la cuenta."
   },
   "AZ104-D-069": {
-   "stem": "Una aplicación web necesita un certificado TLS gratuito para su dominio personalizado www.contoso.com. ¿Qué opción se ajusta?",
+   "stem": "Una aplicación web necesita un certificado TLS gratuito para su dominio personalizado www.contoso.com. ¿Qué opción encaja?",
    "options": [
-    "Un certificado de comodín de Key Vault",
-    "Un certificado en el App Service plan",
-    "Certificado gestionado App Service",
-    "Un certificado autosignificado"
+    "Un certificado comodín de Key Vault",
+    "Un certificado en el plan de App Service",
+    "Certificado administrado de App Service",
+    "Un certificado autofirmado"
    ],
-   "explanation": "El certificado gestionado gratuitamente App Service cubre dominios personalizados como www.contoso.com, pero no admite dominios de comodín."
+   "explanation": "El certificado administrado gratuito de App Service cubre dominios personalizados como www.contoso.com, pero no admite dominios comodín."
   },
   "AZ104-D-070": {
-   "stem": "Una VM se atasca durante la puesta en marcha. ¿Qué característica muestra una captura de pantalla de su consola?",
+   "stem": "Una máquina virtual se bloquea durante el inicio. ¿Qué característica muestra una captura de pantalla de su consola?",
    "options": [
-    "Mapa de rendimiento de las perspectivas de VM",
+    "Mapa de rendimiento de VM Insights",
     "Diagnósticos de arranque",
-    "Corre el comando",
-    "Redistribución"
+    "Run command",
+    "Redeploy"
    ],
-   "explanation": "El diagnóstico de arranque captura la salida del registro en serie y una captura de pantalla de la consola de VM. El comando Run necesita un agente de invitados de trabajo."
+   "explanation": "Los diagnósticos de arranque capturan la salida del registro en serie y una captura de pantalla de la consola de la máquina virtual. Run command necesita que el agente del sistema invitado funcione."
   },
   "AZ104-D-071": {
-   "stem": "Una subred tiene un punto final de servicio para Azure Storage. ¿Qué dirección de origen ve la cuenta de almacenamiento desde sus VMs?",
+   "stem": "Una subred tiene un punto de conexión de servicio para Azure Storage. ¿Qué dirección de origen ve la cuenta de almacenamiento cuando se conecta una de sus máquinas virtuales?",
    "options": [
-    "IP pública de la VM",
-    "Una puerta de entrada NAT IP",
-    "El balanceador de carga IP",
-    "Dirección IP privada de la VM"
+    "La IP pública de la máquina virtual",
+    "Una IP de puerta de enlace NAT",
+    "La IP del equilibrador de carga",
+    "La dirección IP privada de la máquina virtual"
    ],
-   "explanation": "Con un punto final de servicio, el tráfico alcanza el servicio sobre la columna vertebral de Azure con la dirección de origen privada de VM, mientras que el servicio mantiene su punto final público."
+   "explanation": "Con un punto de conexión de servicio, el tráfico llega al servicio mediante la red troncal de Azure, con la dirección privada de la máquina virtual como origen, mientras que el servicio conserva su punto de conexión público."
   },
   "AZ104-D-072": {
-   "stem": "¿Qué parte de una definición de rol personalizado Azure limita donde se puede asignar el papel?",
+   "stem": "¿Qué parte de una definición de rol personalizado de Azure limita dónde puede asignarse el rol?",
    "options": [
     "AssignableScopes",
-    "Acciones",
+    "Actions",
     "NotActions",
     "DataActions"
    ],
-   "explanation": "AssignableScopes enumera los grupos de gestión, suscripciones o grupos de recursos donde está disponible el papel. Acciones, NotActions y DataActions describen lo que el papel permite."
+   "explanation": "AssignableScopes enumera los grupos de administración, suscripciones o grupos de recursos en los que el rol está disponible. Actions, NotActions y DataActions describen lo que permite."
   },
   "AZ104-D-073": {
-   "stem": "Los administradores quieren que los costos mensuales se descompongan por proyecto, y cada proyecto abarca varios grupos de recursos. ¿Qué se debe utilizar?",
+   "stem": "Los gerentes quieren desglosar los costos mensuales por proyecto y cada proyecto abarca varios grupos de recursos. ¿Qué debe utilizarse?",
    "options": [
-    "Un grupo de gestión separado",
-    "Un presupuesto para cada grupo de recursos",
-    "Una etiqueta de proyecto y un filtro de costes",
-    "Una recomendación de coste de Azure Advisor"
+    "Un grupo de administración independiente",
+    "Un presupuesto por cada grupo de recursos",
+    "Una etiqueta Project y un filtro de costos",
+    "Una recomendación de costo de Azure Advisor"
    ],
-   "explanation": "Los recursos etiquetados con el proyecto permiten a grupo de Cost Management y filtrar los cargos por etiqueta entre grupos de recursos y suscripciones."
+   "explanation": "Etiquetar los recursos con el proyecto permite a Cost Management agrupar y filtrar los cargos por etiqueta entre grupos de recursos y suscripciones."
   },
   "AZ104-D-074": {
-   "stem": "¿Por qué recuperar una VM a un punto desde los últimos días más rápido?",
+   "stem": "¿Por qué es más rápido recuperar una máquina virtual hasta un punto de los últimos días?",
    "options": [
-    "Puntos de recuperación de más archivo",
-    "réplicas de recuperación del sitio",
-    "Instant restauradas instantáneas",
-    "Controles de integridad de la bóveda saltada"
+    "Puntos de recuperación del nivel Archivo",
+    "Réplicas de Site Recovery",
+    "Instantáneas de restauración instantánea",
+    "Omisión de las comprobaciones de integridad del almacén"
    ],
-   "explanation": "Restauración instantánea mantiene instantáneas recientes con los discos de VM, así que restaura de ellos evitar copiar datos de la cámara."
+   "explanation": "La restauración instantánea conserva instantáneas recientes junto a los discos de la máquina virtual, por lo que la recuperación desde ellas evita copiar los datos de vuelta desde el almacén."
   },
   "AZ104-D-075": {
-   "stem": "¿Qué ajuste SAS impide que se utilice una señal de identificación en HTTP simple?",
+   "stem": "¿Qué configuración de SAS impide utilizar un token mediante HTTP sin cifrar?",
    "options": [
     "Direcciones IP permitidas",
     "Versión firmada",
     "Clave de firma",
-    "Protocolos permitidos: HTTPS solamente"
+    "Protocolos permitidos: solo HTTPS"
    ],
-   "explanation": "Configuración de protocolos permitidos a HTTPS sólo rechaza las solicitudes enviadas a través de HTTP. Microsoft recomienda siempre utilizar HTTPS con un SAS."
+   "explanation": "Configurar los protocolos permitidos en solo HTTPS rechaza solicitudes enviadas por HTTP. Microsoft recomienda utilizar siempre HTTPS con una SAS."
   },
   "AZ104-D-076": {
-   "stem": "Un administrador debe comprobar TCP de VM1 a VM2 en el puerto 1433 y ver dónde se rompe el camino. ¿Qué herramienta encaja?",
+   "stem": "Un administrador debe comprobar TCP desde VM1 a VM2 en el puerto 1433 y ver en qué punto se interrumpe la ruta. ¿Qué herramienta es adecuada?",
    "options": [
     "Rutas efectivas de la NIC de VM1",
-    "Solución de problemas de conexión",
-    "Captura de paquete",
-    "Siguiente hop"
+    "Connection troubleshoot",
+    "Captura de paquetes",
+    "Next hop"
    ],
-   "explanation": "La solución de problemas de conexión verifica el final de conexión e informa el aro o regla que lo bloquea. Siguiente aro muestra sólo la ruta para un destino."
+   "explanation": "Connection troubleshoot comprueba una conexión de extremo a extremo e informa sobre el salto o regla que la bloquea. Next hop solo muestra la ruta para un destino."
   },
   "AZ104-D-077": {
-   "stem": "¿Qué tipo de cuenta de almacenamiento se utiliza para las acciones de archivo SSD (premium) Azure?",
+   "stem": "¿Qué tipo de cuenta de almacenamiento se utiliza para recursos compartidos de archivos SSD (prémium) de Azure?",
    "options": [
     "BlobStorage",
     "FileStorage",
     "BlockBlobStorage",
-    "Propósito general estándar v2"
+    "Uso general v2 estándar"
    ],
-   "explanation": "Las acciones de archivo SSD en vivo en cuentas de FileStorage. BlockBlobStorage es el tipo de cuenta premium para bloques, y GPv2 estándar tiene acciones HDD."
+   "explanation": "Los recursos compartidos de archivos SSD se encuentran en cuentas FileStorage. BlockBlobStorage es el tipo de cuenta prémium para blobs en bloques y GPv2 estándar contiene recursos compartidos en HDD."
   },
   "AZ104-D-078": {
-   "stem": "Una cadena de conexión debe permanecer con la ranura de montaje cuando las ranuras son intercambiadas. ¿Qué debe hacerse?",
+   "stem": "Una cadena de conexión debe permanecer con la ranura de ensayo cuando se intercambian ranuras. ¿Qué debe hacerse?",
    "options": [
-    "Añádalo a ambas ranuras antes del swap",
-    "Utilice un dominio personalizado",
-    "Marcarlo como un ajuste de ranura",
-    "Almacénalo en el código"
+    "Agregarla a ambas ranuras antes del intercambio",
+    "Utilizar un dominio personalizado",
+    "Marcarla como configuración de ranura",
+    "Almacenarla en el código"
    ],
-   "explanation": "Ajustes marcados como ajustes de la ranura de despliegue se pegan a su ranura y no se mueven durante un intercambio."
+   "explanation": "Las configuraciones marcadas como configuraciones de ranura de implementación se mantienen con su ranura y no se trasladan durante un intercambio."
   },
   "AZ104-D-079": {
-   "stem": "Cada nuevo Windows VM debe instalar un servidor web, sin necesidad de supervisión, justo después del despliegue. ¿Qué característica hace esto?",
+   "stem": "Cada máquina virtual Windows nueva debe instalar un servidor web de forma desatendida inmediatamente después de su implementación. ¿Qué función lo permite?",
    "options": [
-    "Consola de serie",
+    "Consola en serie",
     "Diagnósticos de arranque",
-    "Azure Policy con efecto de auditoría",
-    "Extensión de scripts personalizados"
+    "Azure Policy con efecto Audit",
+    "Custom Script Extension"
    ],
-   "explanation": "La extensión de script personalizada descarga y ejecuta scripts en una VM después de que se proporciona, a menudo de una cuenta de almacenamiento."
+   "explanation": "Custom Script Extension descarga y ejecuta scripts en una máquina virtual después de aprovisionarla, a menudo desde una cuenta de almacenamiento."
   },
   "AZ104-D-080": {
-   "stem": "¿Qué Azure Bastion SKU, significa para el dev y el test, funciona sin un AzureBastionSubnet dedicado?",
+   "stem": "¿Qué SKU de Azure Bastion, pensado para desarrollo y pruebas, funciona sin una subred AzureBastionSubnet dedicada?",
    "options": [
     "Standard",
     "Premium",
     "Developer",
     "Basic"
    ],
-   "explanation": "El desarrollador SKU es una opción compartida ligera que no necesita su propia subred. Necesidad básica, estándar y Premium AzureBastionSubnet."
+   "explanation": "El SKU Developer es una opción compartida y ligera que no necesita su propia subred. Basic, Standard y Premium requieren AzureBastionSubnet."
   },
   "AZ104-D-081": {
    "stem": "Una lista de roles personalizados VM eliminar en NotActions, y el mismo usuario tiene Distribuidor en el grupo. ¿Pueden eliminar VMs?",

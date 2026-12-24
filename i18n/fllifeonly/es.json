@@ -130,9 +130,9 @@
  "FLLIFE-PRO-017": {
   "question": "Un jubilado paga una prima y quiere ingresos a partir del mes que viene. ¿Qué anualidad encaja en este momento?",
   "optionA": "anualidad inmediata",
-  "optionB": "Aplazado fijo",
-  "optionC": "Diferencia variable",
-  "optionD": "Prima flexible aplazada",
+  "optionB": "Anualidad fija diferida",
+  "optionC": "Anualidad variable diferida",
+  "optionD": "Anualidad diferida de prima flexible",
   "explanation": "Una anualidad inmediata comienza el ingreso al final del primer período de pago. Las anualidades diferidas posponen el comienzo de los ingresos."
  },
  "FLLIFE-PRO-018": {
@@ -168,7 +168,7 @@
   "explanation": "La fase de acumulación es el período de aportaciones y crecimiento. La fase de anualización o pago empieza cuando el contrato comienza a abonar el flujo de ingresos elegido."
  },
  "FLLIFE-PRO-022": {
-  "question": "¿Qué riesgo puede afectar aún a los pagos prometidos por un propietario de una anualidad fija tradicional?",
+  "question": "¿Qué riesgo puede afectar aún a los pagos prometidos al titular de una anualidad fija tradicional?",
   "optionA": "Pérdidas en subcuentas seleccionadas por el propietario",
   "optionB": "Incapacidad de pago de la aseguradora",
   "optionC": "Tasas de mortalidad crecientes por asegurados",
@@ -205,7 +205,7 @@
   "optionB": "Tasa mínima garantizada",
   "optionC": "Última tasa de renovación",
   "optionD": "Promedio histórico",
-  "explanation": "La tasa de renovación puede cambiar, pero el mínimo contractual sigue siendo. La tasa de promoción original no debe continuar."
+  "explanation": "La tasa de renovación puede cambiar, pero el mínimo contractual se mantiene. La tasa promocional original no tiene por qué continuar."
  },
  "FLLIFE-PRO-027": {
   "question": "¿Qué pago generalmente proporciona el mayor ingreso mensual de vida para la misma prima de anualidad?",
@@ -229,7 +229,7 @@
   "optionB": "Solo vida",
   "optionC": "Cantidad fija",
   "optionD": "Vitalicia con reembolso",
-  "explanation": "Un pago de periodo fijo paga el número seleccionado de años. Es distinto de un pago único de la vida, que termina a la muerte."
+  "explanation": "Una modalidad de pago de período fijo paga durante el número de años elegido. Es distinta de los pagos exclusivamente vitalicios, que terminan al fallecer el rentista."
  },
  "FLLIFE-PRO-030": {
   "question": "¿Qué factor determina cuánto duran los pagos en la modalidad de pago de importe fijo de una anualidad?",
@@ -266,7 +266,7 @@
  "FLLIFE-PRO-034": {
   "question": "¿Qué beneficio opcional puede continuar permitiendo retiros anuales para la vida después de que el valor de cuenta de anualidad alcance cero?",
   "optionA": "Prestación de acumulación mínima garantizada",
-  "optionB": "Prestación de retiro de vida garantizada",
+  "optionB": "Prestación de retiros vitalicios garantizados",
   "optionC": "Prestación por fallecimiento mejorada durante acumulación",
   "optionD": "Crédito inicial de bonificación de pago de compra",
   "explanation": "Una prestación de retiro vitalicio garantizado puede seguir pagando el importe de retiro permitido después de agotarse el valor del contrato. La garantía depende del cumplimiento de las condiciones de la cláusula adicional."
@@ -298,7 +298,7 @@
  "FLLIFE-PRV-002": {
   "question": "Un asegurado terminalmente enfermo utiliza un beneficio de muerte acelerado. ¿Qué ocurre generalmente con el pago de muerte posterior?",
   "optionA": "Permanece el capital asegurado original",
-  "optionB": "Se reduce por el avance",
+  "optionB": "Se reduce por el adelanto",
   "optionC": "Es igual a las primas acumuladas",
   "optionD": "Se convierte en el valor de rescate en efectivo",
   "explanation": "Los beneficios acelerados pagan parte de la prestación de muerte antes de la muerte, lo que reduce la cantidad que posteriormente se dispone a los beneficiarios."
@@ -424,7 +424,7 @@
   "explanation": "La designación contingente surte efecto cuando el beneficiario primario fallece antes que el asegurado. La prestación no se destina automáticamente a ninguno de los patrimonios sucesorios cuando hay un beneficiario contingente superviviente designado."
  },
  "FLLIFE-PRV-018": {
-  "question": "Un propietario quiere eliminar un beneficiario irrevocable. ¿De quién debe acompañar generalmente la solicitud del propietario?",
+  "question": "Un titular quiere retirar a un beneficiario irrevocable. ¿De quién debe obtener normalmente el consentimiento para acompañar su solicitud?",
   "optionA": "El asegurado, si es distinto del titular",
   "optionB": "El beneficiario al que se pretende retirar",
   "optionC": "Nuevo beneficiario propuesto",
@@ -469,7 +469,7 @@
   "optionB": "$10,600",
   "optionC": "$10,000",
   "optionD": "$12,800",
-  "explanation": "Del valor neto de rescate en efectivo se deducen los cargos de rescate y la deuda de la póliza. Aquí $12,000 menos $600 menos $1,400 da $10,000."
+  "explanation": "El valor neto de rescate en efectivo se calcula deduciendo los cargos de rescate y la deuda de la póliza del valor en efectivo. Aquí $12,000 menos $600 menos $1,400 da $10,000."
  },
  "FLLIFE-PRV-024": {
   "question": "¿Qué clasificación de políticas no proporciona al propietario una parte de excedente a través de dividendos?",
@@ -482,7 +482,7 @@
  "FLLIFE-PRV-025": {
   "question": "Una ilustración de la política participante muestra futuros dividendos anuales. ¿Cómo debe interpretar el propietario esas cantidades?",
   "optionA": "Proyecciones en lugar de garantías",
-  "optionB": "Créditos por contrata fijos",
+  "optionB": "Intereses acreditados fijos por contrato",
   "optionC": "Retorno requerido de cada prima",
   "optionD": "Adiciones predeterminadas al valor nominal",
   "explanation": "Los dividendos de políticas participantes dependen de la experiencia de asegurador y no están garantizados. Las cantidades futuras ilustradas no deben ser tratadas como promesas."
@@ -629,7 +629,7 @@
   "optionB": "Las promesas de ambas partes",
   "optionC": "Solo la promesa de la aseguradora",
   "optionD": "La promesa de ninguna parte",
-  "explanation": "El asegurador hace la promesa legalmente ejecutable de pagar bajo el contrato. El propietario puede dejar de pagar primas, aunque la cobertura puede entonces caer bajo las condiciones de la política."
+  "explanation": "La aseguradora hace la promesa jurídicamente exigible de pagar conforme al contrato. El titular puede dejar de pagar las primas, aunque la cobertura podría entonces caducar conforme a las condiciones de la póliza."
  },
  "FLLIFE-APP-008": {
   "question": "¿Qué requisito del contrato implica un asegurador que acepta los términos exactos de la propuesta de un solicitante?",
@@ -637,7 +637,7 @@
   "optionB": "Partes contratantes competentes",
   "optionC": "Fines legítimos",
   "optionD": "Oferta y aceptación",
-  "explanation": "El manual del DFS identifica la oferta y aceptación como un elemento contractual esencial y describe la aceptación de los términos exactos de la oferta. La consideración se refiere al cambio de valor en su lugar."
+  "explanation": "El manual del DFS identifica la oferta y la aceptación como un elemento contractual esencial y describe la aceptación de los términos exactos de la oferta. En cambio, la contraprestación se refiere al intercambio de valor."
  },
  "FLLIFE-APP-009": {
   "question": "¿Qué producto se encuentra dentro de la definición de producto cubierto de FinCEN para el programa de la compañía de seguros contra el blanqueo de dinero?",
@@ -697,7 +697,7 @@
  },
  "FLLIFE-APP-016": {
   "question": "¿Cómo trata Florida la promesa aún no cumplida de un menor no emancipado de 16 años de pagar primas de seguro de vida?",
-  "optionA": "Aplicables después de la ejecución de las políticas",
+  "optionA": "Exigible tras la entrega de la póliza",
   "optionB": "Aplicable si se declara por escrito",
   "optionC": "Aplicable después del primer pago",
   "optionD": "Inaplicable contra el menor",
@@ -709,7 +709,7 @@
   "optionB": "En cada renovación premium",
   "optionC": "En la muerte del asegurado",
   "optionD": "En cada cambio beneficiario",
-  "explanation": "Florida requiere un interés insurable cuando se hace el contrato. La sección 627.404 dice que el interés no debe continuar después de que comience la cobertura."
+  "explanation": "Florida exige un interés asegurable al celebrarse el contrato. El artículo 627.404 indica que no es necesario que ese interés continúe después de que comience la cobertura."
  },
  "FLLIFE-UND-002": {
   "question": "¿Qué consentimiento debe obtener un negocio de Florida de un empleado clave para el seguro de vida?",
@@ -725,7 +725,7 @@
   "optionB": "Registro de vehículos motorizados",
   "optionC": "Información médica",
   "optionD": "Condena penal",
-  "explanation": "La FTC identifica la información médica como la necesidad de permiso del solicitante antes de que la agencia de reportes la provea. Otros informes de consumo todavía requieren un propósito permisible, como el seguro de subescritura que involucra al consumidor."
+  "explanation": "La FTC identifica la información médica como aquella para la que se requiere el permiso del solicitante antes de que la agencia de informes la suministre. Otros informes del consumidor siguen requiriendo una finalidad permitida, como la suscripción de seguros relativos a ese consumidor."
  },
  "FLLIFE-UND-004": {
   "question": "Un informe de consumo causa en parte un aumento de la prima del seguro de vida. ¿Qué aviso se requiere?",
@@ -784,12 +784,12 @@
   "explanation": "La guía DFS distingue los riesgos preferidos de los riesgos estándar porque sus características son más favorables. Un solicitante menos favorable puede ser calificado o rechazado."
  },
  "FLLIFE-UND-011": {
-  "question": "¿Qué organización mantiene información de subescritura suministrada por compañías de seguros de vida de miembros sobre solicitantes de seguros?",
+  "question": "¿Qué organización conserva información de suscripción sobre solicitantes de seguros, proporcionada por sus compañías de seguros de vida afiliadas?",
   "optionA": "NAIC",
   "optionB": "FINRA",
   "optionC": "MIB, Inc.",
   "optionD": "Departamento de seguros estatales",
-  "explanation": "La guía del DFS describe el MIB como un banco de datos que contiene información suministrada por los aseguradores miembros. Sus registros pueden incluir información de aplicación y información de laboratorio legalmente obtenida."
+  "explanation": "La guía del DFS describe MIB como un banco de datos con información proporcionada por las aseguradoras afiliadas. Sus registros pueden incluir información de las solicitudes y de exámenes médicos o de laboratorio que pueda obtenerse legalmente."
  },
  "FLLIFE-UND-012": {
   "question": "Una vez cumplidos los requisitos de prima, ¿qué plazo permite la ley de Florida para entregar la póliza después de que entre en vigor la cobertura?",
@@ -850,7 +850,7 @@
  "FLLIFE-RET-007": {
   "question": "Un empleador se declara insolvente. ¿Qué tipo de crédito respalda normalmente las prestaciones de remuneración diferida no cualificada y sin fondos separados de su participante?",
   "optionA": "Reclamación garantizada sobre activos comerciales",
-  "optionB": "Previsión prioritaria sobre los prestamistas garantizados",
+  "optionB": "Crédito con prioridad sobre los prestamistas garantizados",
   "optionC": "Reclamación general no garantizada",
   "optionD": "Derecho de propiedad sobre fondos separados",
   "explanation": "El IRS describe el beneficio no financiado como una promesa de empleador que no está garantizada. Incluso un fideicomiso utilizado para apoyar el pago sigue siendo parte de los activos generales del empleador y está sujeto a reclamaciones de acreedor por insolvencia."
@@ -889,10 +889,10 @@
  },
  "FLLIFE-RET-012": {
   "question": "Para que un hijo adulto pueda recibir prestaciones de supervivencia del Seguro Social, ¿antes de qué cumpleaños debe haber comenzado una incapacidad que reúna los requisitos?",
-  "optionA": "18 años",
-  "optionB": "21 cumpleaños",
-  "optionC": "26 cumpleaños",
-  "optionD": "22 cumpleaños",
+  "optionA": "18.º cumpleaños",
+  "optionB": "21.º cumpleaños",
+  "optionC": "26.º cumpleaños",
+  "optionD": "22.º cumpleaños",
   "explanation": "La SSA indica que un hijo adulto puede tener derecho a prestaciones basadas en el historial de un progenitor fallecido si su incapacidad comenzó antes de cumplir 22 años. Aún se aplican otras condiciones de elegibilidad."
  },
  "FLLIFE-RET-013": {
@@ -1010,7 +1010,7 @@
  "FLLIFE-COM-011": {
   "question": "¿Qué debe mantener un individuo normalmente antes de actuar como agente de seguros en Florida?",
   "optionA": "Licencia y membresía de agencia",
-  "optionB": "Formación de nombramientos y empleadores",
+  "optionB": "Nombramiento y capacitación del empleador",
   "optionC": "Licencia y nombramiento adecuado",
   "optionD": "Propiedad y certificación del Organismo",
   "explanation": "El artículo 626.112 exige tanto la licencia actual como un nombramiento adecuado. El empleo o la propiedad no reemplaza ninguno de los requisitos."
@@ -1117,7 +1117,7 @@
   "optionB": "Período seleccionado por el proveedor",
   "optionC": "Período siguiente para las horas éticas solamente",
   "optionD": "Inmediatamente después del período",
-  "explanation": "Las horas de exceso acumuladas durante un período de cumplimiento de dos años pueden llevarse al siguiente período de cumplimiento en virtud de la sección 626.2815(3) g) Esta disposición no da al proveedor una opción entre períodos futuros o limite la duración de las horas de ética."
+  "explanation": "Las horas excedentes acumuladas durante un período de cumplimiento de dos años pueden trasladarse al período siguiente conforme al artículo 626.2815(3)(g). Esta disposición no permite al proveedor elegir entre períodos futuros ni limita el traslado a las horas de ética."
  },
  "FLLIFE-COM-025": {
   "question": "¿Qué regla de selección de cursos de actualización se aplica a un agente de Florida que tiene múltiples licencias de seguro?",
@@ -1224,7 +1224,7 @@
   "explanation": "En la sección 626.9541 se señalan declaraciones falsas o maliciosas despectivas calculadas para injuriar a otra persona como difamación, y la conducta no requiere un reemplazo de políticas."
  },
  "FLLIFE-COM-038": {
-  "question": "Las comparaciones engañosas inducen a un cliente a entregar cobertura para la política de otro asegurador. ¿Qué práctica ocurre?",
+  "question": "Comparaciones engañosas inducen a un cliente a rescatar su cobertura para contratar una póliza con otra aseguradora. ¿Qué práctica se produce?",
   "optionA": "Reemplazo abusivo de pólizas de la misma aseguradora (churning)",
   "optionB": "Sustitución engañosa de una póliza (twisting)",
   "optionC": "Inclusión no autorizada de cobertura (sliding)",
@@ -1248,12 +1248,12 @@
   "explanation": "El sliding incluye presentar falsamente una cobertura o producto accesorio como legalmente obligatorio al contratar el seguro. También incluye determinados cargos no divulgados y la falta de consentimiento informado."
  },
  "FLLIFE-COM-041": {
-  "question": "¿La prohibición de la publicidad de Florida que implica el respaldo del gobierno aplica una prueba de impresión engañosa basada en su comprensión?",
+  "question": "¿En la prohibición de Florida de la publicidad que da a entender que existe respaldo gubernamental, a quién se aplica la prueba de impresión engañosa?",
   "optionA": "Persona razonable que ve el anuncio",
   "optionB": "Agente autorizado que revisa el anuncio",
   "optionC": "Ejecutivo del asegurador que aprueba el anuncio",
   "optionD": "Regulador que examina el anuncio",
-  "explanation": "El artículo 626.9541(1)(a)9 utiliza un estándar de persona razonable. Prohibe anuncios que malinterpreten a esa persona para creer erróneamente que el Estado o el Gobierno Federal es responsable de ventas, créditos de respaldo, garantías de devolución o de pago de obligaciones de seguro."
+  "explanation": "El artículo 626.9541(1)(a)9 utiliza el criterio de una persona razonable. Prohíbe anuncios que induzcan a esa persona a creer erróneamente que el Estado o el Gobierno federal es responsable de las ventas, respalda el crédito, garantiza rendimientos o paga obligaciones de seguros."
  },
  "FLLIFE-COM-042": {
   "question": "¿Qué comparación es esencial en la prohibición de Florida de discriminar injustamente en las tarifas y prestaciones de seguros de vida?",
@@ -1365,7 +1365,7 @@
   "optionB": "Quince días antes de la terminación",
   "optionC": "Treinta días antes de la terminación",
   "optionD": "Sesenta días antes de la terminación",
-  "explanation": "Cuando la deuda política alcanza el valor del préstamo, la política puede terminar sólo después de al menos 30 días de aviso enviado por correo al propietario o asegurado y registrado cesionario. Alcanzar el umbral no permite la terminación inmediata."
+  "explanation": "Cuando la deuda de la póliza alcanza el valor del préstamo, la póliza solo puede terminar tras enviar un aviso por correo con al menos 30 días de antelación al titular o asegurado pertinente y al cesionario registrado. Alcanzar ese umbral no permite terminarla de inmediato."
  },
  "FLLIFE-LAW-008": {
   "question": "¿Qué plazo para solicitar rehabilitación debe ofrecer una póliza individual de vida de Florida después del impago de primas?",
@@ -1404,7 +1404,7 @@
   "optionA": "Fechas de pago y acciones de los beneficiarios",
   "optionB": "Pronóstico de intereses y hipótesis de mortalidad",
   "optionC": "Frecuencia de pago y retención de impuestos",
-  "optionD": "Pagos y períodos de pago",
+  "optionD": "Importes y períodos de pago",
   "explanation": "El artículo 627.462 exige una tabla que muestre los importes y períodos de los pagos en cuotas. La Oficina puede permitir omitir tablas cuya inclusión considere poco práctica."
  },
  "FLLIFE-LAW-013": {
@@ -1429,7 +1429,7 @@
   "optionB": "Cada empleado asegurado por separado",
   "optionC": "El empleador o fiduciarios del fondo de prestaciones",
   "optionD": "El productor designado del asegurador",
-  "explanation": "La sección 627.552 trata al empleador o a los administradores de su fondo establecido como titular de la política."
+  "explanation": "El artículo 627.552 considera titular de la póliza al empleador o a los fiduciarios del fondo que este haya establecido. Los empleados reciben protección bajo ese seguro colectivo."
  },
  "FLLIFE-LAW-016": {
   "question": "¿Qué clase de empleado está específicamente prohibido para elegibilidad de vida de grupo de empleadores de Florida?",

@@ -28,7 +28,7 @@
   "optionA": "Accidentes y salud",
   "optionB": "Vida y anualidades fijas",
   "optionC": "Crédito de línea limitada",
-  "optionD": "Vida variable y anualidades",
+  "optionD": "Seguros de vida variables y anualidades variables",
   "explanation": "Kansas asigna los productos que reflejan las inversiones de una cuenta separada al ramo de productos variables. El seguro de vida fijo ordinario corresponde al ramo de vida. (K.S.A. 40-4903)"
  },
  "LHKS-KSREG-005": {
@@ -101,7 +101,7 @@
   "optionB": "10 días hábiles",
   "optionC": "30 días naturales",
   "optionD": "15 días naturales",
-  "explanation": "Kansas requiere un informe al comisario dentro de los 30 días calendarios de la acción disciplinaria. Esperar hasta que la renovación puede perder ese plazo. (K.S.A. 40-4905)"
+  "explanation": "Kansas exige informar al comisionado dentro de los 30 días naturales siguientes a la medida disciplinaria. Esperar hasta la renovación podría hacer que se incumpla ese plazo. (K.S.A. 40-4905)"
  },
  "LHKS-KSREG-014": {
   "question": "¿Qué infracción de Kansas consiste en usar comparaciones incompletas de pólizas para inducir su rescate?",
@@ -113,7 +113,7 @@
  },
  "LHKS-KSREG-015": {
   "question": "Un agente de Kansas ofrece devolver personalmente la mitad de la prima para cerrar una venta de seguro de vida. ¿Qué constituye esto?",
-  "optionA": "Excluir del crédito a determinadas zonas (redlining)",
+  "optionA": "Discriminación geográfica en seguros (redlining)",
   "optionB": "Reemplazo abusivo de pólizas de la misma aseguradora (churning)",
   "optionC": "Devolución indebida de parte de la prima (rebating)",
   "optionD": "Coacción",
@@ -461,7 +461,7 @@
   "optionB": "45 días",
   "optionC": "30 días",
   "optionD": "10 días",
-  "explanation": "Una póliza de vida individual ordinaria debe permanecer en vigor por lo menos 30 días después de que se dé una prima de renovación. La vida del grupo tiene una regla separada. (K.S.A. 40-420)"
+  "explanation": "Una póliza de vida individual ordinaria debe permanecer en vigor al menos 30 días después del vencimiento de una prima de renovación. Los seguros de vida colectivos tienen una regla aparte. (K.S.A. 40-420)"
  },
  "LHKS-KSLPRO-002": {
   "question": "En Kansas, se produce una reclamación de seguro de vida entera durante el período de gracia. ¿Qué importe impagado puede reducir la prestación?",
@@ -516,7 +516,7 @@
   "optionA": "Toma prestado contra el valor en efectivo",
   "optionB": "Compra cobertura temporal prorrogada",
   "optionC": "Utiliza dividendos futuros",
-  "optionD": "Reduce la cantidad de pago",
+  "optionD": "Reduce el capital del seguro totalmente pagado",
   "explanation": "La aseguradora presta el importe de la prima vencida contra el valor de la póliza para mantener la cobertura vigente. Comprar seguro temporal utilizaría una opción de conservación del valor acumulado (nonforfeiture)."
  },
  "LHKS-PROV-010": {
@@ -603,7 +603,7 @@
   "question": "Una póliza de vida exime del pago de primas después de seis meses de incapacidad total. ¿Qué debe hacer el titular mientras espera?",
   "optionA": "Sigue haciendo pagos programados",
   "optionB": "Deja de pagar en la fecha de discapacidad",
-  "optionC": "Solicitar una prestación pagada en su lugar",
+  "optionC": "Solicitar en su lugar una prestación de un seguro totalmente pagado",
   "optionD": "Pagos suspendidos después de presentar la prueba",
   "explanation": "La exención empieza únicamente después del plazo indicado. Pagar las primas mientras espera protege la póliza contra la caducidad."
  },
@@ -873,7 +873,7 @@
  },
  "LHKS-HPRV-020": {
   "question": "Kim paga todas las primas de incapacidad con dinero después de impuestos. Su empleador financia los reembolsos médicos. ¿Qué prestaciones generalmente tributan?",
-  "optionA": "Pagos por discapacidad",
+  "optionA": "Solo los pagos por incapacidad",
   "optionB": "Reembolsos médicos por sí solos",
   "optionC": "Ambos tipos de beneficio",
   "optionD": "Ninguna clase de beneficio",
@@ -972,7 +972,7 @@
   "optionA": "Paga un beneficio completo",
   "optionB": "Paga una prestación secundaria",
   "optionC": "Excluye la reclamación",
-  "optionD": "Compensa otras prestaciones",
+  "optionD": "Reduce la prestación en función de otras prestaciones",
   "explanation": "La cobertura que excluye riesgos laborales no cubre las incapacidades relacionadas con el trabajo. Una póliza que cubre lesiones tanto laborales como no laborales puede coordinar las prestaciones con el seguro de compensación para trabajadores."
  },
  "LHKS-HTYP-012": {
@@ -1028,7 +1028,7 @@
   "optionA": "Días de reserva vitalicia de la Parte A",
   "optionB": "Días ordinarios de la Parte A",
   "optionC": "Prestaciones ambulatorias de la Parte B",
-  "optionD": "Días de la Parte A en un centro de enfermería",
+  "optionD": "Días de la Parte A en un centro residencial de cuidados de enfermería",
   "explanation": "Después de 90 días de hospitalización en un período de prestaciones, un paciente puede utilizar días de reserva vitalicia con coseguro diario. Esos días de reserva no se renuevan en cada período de prestaciones."
  },
  "LHKS-HTYP-021": {
@@ -1068,11 +1068,11 @@
   "optionA": "Cocinar y comer",
   "optionB": "Hacer compras y vestirse",
   "optionC": "Baño y conducción",
-  "optionD": "Vestir y bañarse",
+  "optionD": "Vestirse y bañarse",
   "explanation": "Bañarse y vestirse cuentan ambas. Para esta prueba, un profesional sanitario con licencia debe haber certificado dentro de los últimos 12 meses que la pérdida de capacidad funcional exige ayuda considerable con al menos dos actividades durante al menos 90 días. El pago también depende del plan de cuidados y de las condiciones de la póliza."
  },
  "LHKS-HTYP-028": {
-  "question": "¿Qué disposición de renovación debe incluir una póliza federal de cuidado a largo plazo con derecho fiscal?",
+  "question": "¿Qué disposición de renovación debe incluir una póliza de cuidados a largo plazo que reúna los requisitos fiscales federales?",
   "optionA": "Opcionalmente renovable",
   "optionB": "De renovación condicional",
   "optionC": "Con renovación garantizada",
@@ -1090,7 +1090,7 @@
  "LHKS-KSHTYP-002": {
   "question": "¿Qué entorno se encuentra fuera de la definición de Kansas de servicios de atención a largo plazo?",
   "optionA": "Centro de atención residencial",
-  "optionB": "Unidad de enfermería",
+  "optionB": "Unidad de un centro residencial de cuidados de enfermería",
   "optionC": "El propio hogar del paciente",
   "optionD": "Unidad de hospitalización aguda",
   "explanation": "Kansas define los cuidados a largo plazo como servicios prestados fuera de una unidad de cuidados agudos hospitalarios. La póliza determina qué otros entornos cumplen los requisitos. (K.S.A. 40-2227)"
@@ -1105,7 +1105,7 @@
  },
  "LHKS-KSHTYP-004": {
   "question": "Un solicitante de respuesta directa de Kansas nunca pide el resumen de cobertura de cuidados a largo plazo. ¿Cuándo debe proporcionarlo la aseguradora a más tardar?",
-  "optionA": "Al principio de renovación",
+  "optionA": "En la primera renovación",
   "optionB": "Al terminar el período de revisión (free look)",
   "optionC": "Aumento de la tasa",
   "optionD": "Con la póliza",

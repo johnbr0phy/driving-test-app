@@ -752,14 +752,14 @@
    "explanation": "PostgreSQL es una base de datos híbrida relacional de objetos que admite tipos de datos personalizados y geométricos, como líneas, círculos y polígonos."
   },
   "DP900-T2-023": {
-   "stem": "¿La mayoría de los modelos semánticos incluyen una tabla de dimensión para qué atributo común?",
+   "stem": "¿Para qué atributo común suelen incluir los modelos semánticos una tabla de dimensiones?",
    "options": [
     "Fuente",
     "Tema de color",
-    "Hora",
+    "Tiempo",
     "Contraseña"
    ],
-   "explanation": "Casi todos los modelos analíticos tienen una dimensión temporal, por lo que las medidas pueden ser agregadas por día, mes, cuarto o año."
+   "explanation": "Casi todos los modelos analíticos tienen una dimensión temporal, de modo que las medidas pueden agregarse por día, mes, trimestre o año."
   },
   "DP900-T2-024": {
    "stem": "Un archivo Avro comienza con un encabezado que describe sus datos. ¿En qué formato es ese encabezado?",
@@ -772,41 +772,41 @@
    "explanation": "Avro es un formato basado en filas cuyo encabezado, almacenado como JSON, describe la estructura; los propios registros se almacenan como bloques binarios."
   },
   "DP900-T2-025": {
-   "stem": "¿Blobs se almacenan dentro de qué, que también establece el nivel donde el acceso es controlado?",
+   "stem": "¿Dentro de qué se almacenan los blobs y se establece el nivel en que se controla el acceso?",
    "options": [
     "Contenedores",
     "Particiones",
-    "Cargos",
-    "Compartir archivos"
+    "Colas",
+    "Recursos compartidos de archivos"
    ],
-   "explanation": "Blobs viven en contenedores, y el acceso se controla a nivel de contenedores. Carpetas en Blob simple Almacenamiento son sólo virtuales."
+   "explanation": "Los blobs residen en contenedores y el acceso se controla a nivel de contenedor. Las carpetas de Blob Storage sin espacio de nombres jerárquico son solamente virtuales."
   },
   "DP900-T2-026": {
    "stem": "Una compañía de tarjetas de crédito imprime la factura de cada cliente una vez al mes de todas las compras de ese mes. ¿Qué enfoque es este?",
    "options": [
-    "Cambio de datos",
-    "Contratación de eventos",
-    "Procesamiento de lotes",
-    "Proceso de tramitación de la corriente"
+    "Captura de cambios de datos",
+    "Origen de eventos (event sourcing)",
+    "Procesamiento por lotes",
+    "Procesamiento de flujos"
    ],
-   "explanation": "El procesamiento de lotes recopila datos y lo procesa en un calendario, como una factura mensual. Maneja grandes volúmenes de manera eficiente pero añade retraso."
+   "explanation": "El procesamiento por lotes recopila datos y los procesa conjuntamente según una programación, como en una factura mensual. Gestiona grandes volúmenes eficientemente, pero introduce demora."
   },
   "DP900-T2-027": {
    "stem": "¿Cuáles dos características describen datos estructurados? (Elija dos.)",
    "options": [
     "Un esquema fijo compartido por todos los registros",
-    "Normalmente se sostiene como filas y columnas",
+    "Normalmente almacenados como filas y columnas",
     "Principalmente imágenes y archivos de audio",
     "Campos que varían de un registro a otro"
    ],
-   "explanation": "Los datos estructurados tienen un esquema fijo, por lo que todos los registros tienen los mismos campos, más a menudo en tablas de filas y columnas. Los campos de carga marcan datos semiestructurados, y las imágenes no se estructuran."
+   "explanation": "Los datos estructurados tienen un esquema fijo, por lo que todos los registros tienen los mismos campos, generalmente en tablas de filas y columnas. Los campos variables caracterizan los datos semiestructurados y las imágenes son no estructuradas."
   },
   "DP900-T2-028": {
    "stem": "¿Quién es generalmente responsable de conceder y negar el acceso de los usuarios a una base de datos?",
    "options": [
     "Administrador de bases de datos",
-    "Científicos de datos",
-    "Informe al consumidor",
+    "Científico de datos",
+    "Consumidor de informes",
     "Analista de datos"
    ],
    "explanation": "Los administradores de bases de datos gestionan la seguridad, otorgan y niegan privilegios, junto con la disponibilidad, el rendimiento y las copias de seguridad."
@@ -816,96 +816,96 @@
    "options": [
     "PL/pgSQL",
     "PL/SQL",
-    "Cifra",
+    "Cypher",
     "Transact-SQL"
    ],
-   "explanation": "Transact-SQL (T-SQL) es el dialecto para SQL Server, Azure SQL Database, Azure SQL Gestionó la Instance y SQL Server en Azure VMs. PL/pgSQL es PostgreSQL y PL/SQL es de Oracle."
+   "explanation": "Transact-SQL (T-SQL) es el dialecto de SQL Server, Azure SQL Database, Azure SQL Managed Instance y SQL Server en máquinas virtuales de Azure. PL/pgSQL corresponde a PostgreSQL y PL/SQL a Oracle."
   },
   "DP900-T2-030": {
-   "stem": "¿Qué opción mejor se adapta a la construcción de una nueva aplicación de nube que quiere las últimas funciones estables SQL Server?",
+   "stem": "¿Qué opción es la más adecuada para crear una aplicación en la nube desde cero que necesita las últimas características estables de SQL Server?",
    "options": [
     "SQL Server en Azure VMs",
     "Azure SQL Database",
     "Azure Database for MySQL",
     "Azure SQL Managed Instance"
    ],
-   "explanation": "Azure SQL Database es la opción PaaS recomendada para nuevas soluciones en la nube. Gestionado Instance se dirige principalmente a las migraciones que necesitan características de instancia."
+   "explanation": "Azure SQL Database es la opción PaaS recomendada para nuevas soluciones en la nube. Managed Instance se dirige principalmente a migraciones que necesitan características de instancia."
   },
   "DP900-T2-031": {
    "stem": "¿Qué modo Power BI carga las tablas Delta de OneLake en memoria sin importar una copia?",
    "options": [
-    "Importación",
-    "Doble",
+    "Import",
+    "Dual",
     "Direct Lake",
     "DirectQuery a SQL"
    ],
-   "explanation": "El lago directo carga tablas Delta de OneLake directamente en memoria sin copia de importación separada. El modo de importación copia los datos en el motor VertiPaq."
+   "explanation": "Direct Lake carga las tablas Delta desde OneLake directamente en memoria sin crear una copia de importación independiente. El modo Import copia los datos en el motor VertiPaq."
   },
   "DP900-T2-032": {
    "stem": "¿Qué elemento de Inteligencia en tiempo real de Fabric observa datos y activa una alerta o acción cuando se cumple una condición?",
    "options": [
-    "Centro en tiempo real",
-    "Casa de eventos",
+    "Real-Time hub",
+    "Eventhouse",
     "Eventstream",
-    "Activador"
+    "Activator"
    ],
-   "explanation": "El activador convierte la información en acciones, como alertas, cuando los datos cumplen una condición. El hub en tiempo real es el catálogo para descubrir datos de streaming."
+   "explanation": "Activator convierte los hallazgos en acciones, como alertas, cuando los datos cumplen una condición. Real-Time hub es el catálogo para descubrir flujos de datos."
   },
   "DP900-T2-033": {
    "stem": "¿Cuál es el nivel de consistencia de Cosmos DB más utilizado?",
    "options": [
-    "Estabilidad en ruinas",
-    "Continguida",
-    "Período de sesiones",
+    "Obsolescencia limitada (Bounded staleness)",
+    "Eventual",
+    "Sesión",
     "Fuerte"
    ],
-   "explanation": "Cosmos DB ofrece cinco niveles: fuerte, firmeza, sesión, prefijo consistente y eventual. La sesión es la más utilizada."
+   "explanation": "Cosmos DB ofrece cinco niveles: fuerte, obsolescencia limitada, sesión, prefijo coherente y eventual. Sesión es el más utilizado."
   },
   "DP900-T2-034": {
-   "stem": "Un sistema legado envía registros donde cada campo toma un número de caracteres conjunto. ¿Qué formato es este?",
+   "stem": "Un sistema heredado envía registros en los que cada campo ocupa un número fijo de caracteres. ¿Qué formato es este?",
    "options": [
     "Parquet",
     "Texto de ancho fijo",
     "JSON",
-    "Valores separados por pestañas"
+    "Valores separados por tabulaciones"
    ],
-   "explanation": "En datos de ancho fijo cada campo se asigna un número fijo de caracteres, por lo que no se necesita delimitador. TSV separa campos con pestañas."
+   "explanation": "En los datos de ancho fijo, a cada campo se le asigna un número fijo de caracteres, por lo que no se necesitan delimitadores. TSV separa los campos mediante tabulaciones."
   },
   "DP900-T2-035": {
-   "stem": "Las oficinas de la rama quieren un acceso rápido a una cuota de nube. ¿Qué servicio lo engancha en sus servidores locales?",
+   "stem": "Las sucursales quieren un acceso local rápido a un recurso compartido en la nube. ¿Qué servicio lo almacena en caché en sus servidores locales?",
    "options": [
-    "Atajos de OneLake",
+    "Accesos directos de OneLake",
     "Azure Data Factory",
     "AzCopy",
     "Azure File Sync"
    ],
-   "explanation": "Azure File Sync caches Azure comparte el archivo en los servidores locales de Windows y los mantiene sincronizados. AzCopy copia archivos pero no guarda un caché en sincronización."
+   "explanation": "Azure File Sync almacena en caché los recursos compartidos de archivos de Azure en servidores Windows locales y los mantiene sincronizados. AzCopy copia archivos, pero no mantiene una caché sincronizada."
   },
   "DP900-T2-036": {
-   "stem": "Para cada rasgo, seleccione si describe el procesamiento de lotes o de la secuencia:",
+   "stem": "Para cada característica, selecciona si describe el procesamiento por lotes o de flujos:",
    "rows": [
     "Latencia de segundos o menos",
     "Procesa todos los datos del conjunto",
-    "Usa una ventana de tiempo de rodadura"
+    "Usa una ventana de tiempo móvil"
    ],
    "columns": [
-    "Bata",
-    "Corriente"
+    "Por lotes",
+    "De flujos"
    ],
-   "explanation": "La transmisión de obras en los datos más recientes o una ventana de rodadura con muy baja latencia. El procesamiento de lotes cubre todo el conjunto de datos y su latencia es típicamente horas."
+   "explanation": "El procesamiento de flujos opera sobre los datos más recientes o una ventana móvil con latencia muy baja. El procesamiento por lotes abarca todo el conjunto de datos y su latencia suele ser de horas."
   },
   "DP900-T2-037": {
    "stem": "¿Cuáles dos rasgos describen un sistema OLTP? (Elija dos.)",
    "options": [
-    "Apoyo a las operaciones de CRUD",
-    "Optimizado para lecturas y escritos",
-    "Almacenes en su mayoría de los totales preaglobados",
-    "Refresca una vez cada noche"
+    "Admite operaciones CRUD",
+    "Optimizado para lecturas y escrituras",
+    "Almacena principalmente totales agregados previamente",
+    "Se actualiza una vez cada noche"
    ],
-   "explanation": "Las bases de datos OLTP se ajustan tanto para lecturas como para escribir para que las aplicaciones de línea de negocio en vivo puedan crear, recuperar, actualizar y eliminar registros."
+   "explanation": "Las bases de datos OLTP están optimizadas para lecturas y escrituras de forma que las aplicaciones de negocio en tiempo real pueden crear, recuperar, actualizar y eliminar registros. Los totales agregados previamente son propios de los modelos analíticos."
   },
   "DP900-T2-038": {
-   "stem": "Para cada declaración sobre la normalización, seleccione Sí si es verdad o No si es falso:",
+   "stem": "Para cada afirmación sobre normalización, selecciona Sí si es verdadera o No si es falsa:",
    "rows": [
     "Cada atributo discreto va en su propia columna.",
     "El cambio de dirección de un cliente se hace en una fila.",
@@ -918,52 +918,52 @@
    "explanation": "Los esquemas normalizados mantienen cada atributo en su propia columna y cada hecho en un lugar, por lo que una actualización toca una fila. La normalización elimina la duplicación en lugar de añadirla."
   },
   "DP900-T2-039": {
-   "stem": "Coincide cada opción Azure SQL a su modelo de servicio o mejor uso:",
+   "stem": "Relaciona cada opción de Azure SQL con su modelo de servicio o uso más adecuado:",
    "rows": [
-    "SQL Server en Azure VMs",
+    "SQL Server en máquinas virtuales de Azure",
     "Azure SQL Managed Instance",
     "Azure SQL Database"
    ],
    "columns": [
-    "PaaS para nuevas aplicaciones de nube",
-    "PaaS, por ejemplo, migraciones",
-    "IaaS con control OS completo"
+    "PaaS para nuevas aplicaciones en la nube",
+    "PaaS para migraciones de instancias",
+    "IaaS con control total del sistema operativo"
    ],
-   "explanation": "SQL Server en VMs es IaaS con control completo. Managed Instance es PaaS con compatibilidad casi completa para las migraciones. SQL Database es PaaS adecuado para nuevas soluciones de nube."
+   "explanation": "SQL Server en máquinas virtuales es IaaS con control total. Managed Instance es PaaS con compatibilidad casi total para migraciones. SQL Database es PaaS adecuado para nuevas soluciones en la nube."
   },
   "DP900-T2-040": {
-   "stem": "Coincide cada pregunta al visual que mejor responde:",
+   "stem": "Relaciona cada pregunta con el objeto visual que mejor la responde:",
    "rows": [
-    "¿Qué parte de las ventas proviene de cada región?",
-    "¿Dónde están ubicados nuestros clientes?",
-    "¿Qué valores exactos reportaron cada tienda?"
+    "¿Qué proporción de las ventas procede de cada región?",
+    "¿Dónde se encuentran nuestros clientes?",
+    "¿Qué valores exactos informó cada tienda?"
    ],
    "columns": [
-    "Cuadro",
-    "Gráfico de piezas",
+    "Tabla",
+    "Gráfico circular",
     "Mapa"
    ],
-   "explanation": "Los gráficos de piezas muestran proporciones de un total, mapas comparan valores por geografía y tablas enumeran valores exactos."
+   "explanation": "Los gráficos circulares muestran las proporciones de un total, los mapas comparan valores por ubicación geográfica y las tablas enumeran valores exactos."
   },
   "DP900-T2-041": {
-   "stem": "¿Qué servicio Azure mantiene los datos como archivos en las acciones con carpetas, en lugar de como bloques o entidades de tabla?",
+   "stem": "¿Qué servicio de Azure conserva los datos como archivos en recursos compartidos con carpetas, y no como blobs o entidades de tabla?",
    "options": [
     "Azure Cosmos DB",
     "Azure SQL Database",
     "Azure Files",
     "Azure Event Hubs"
    ],
-   "explanation": "Azure Files proporciona acciones de archivo en la nube alcanzadas sobre SMB (o NFS de Linux), por lo que puede reemplazar un servidor de archivos en locales. Blob Storage contiene objetos en contenedores y almacenamiento de tabla contiene entidades de valor clave."
+   "explanation": "Azure Files ofrece recursos compartidos de archivos en la nube accesibles mediante SMB (o NFS desde Linux), por lo que puede reemplazar un servidor local de archivos. Blob Storage contiene objetos en contenedores y Table Storage contiene entidades de clave-valor."
   },
   "DP900-T2-042": {
-   "stem": "Una empresa fuera de Fabric necesita un trabajo PaaS que ejecuta una consulta como SQL perpetua sobre un flujo de eventos. ¿Qué servicio es adecuado?",
+   "stem": "Una empresa fuera de Fabric necesita un trabajo PaaS que ejecute una consulta permanente similar a SQL sobre un flujo de eventos. ¿Qué servicio es adecuado?",
    "options": [
     "Azure Data Factory",
     "Microsoft Purview",
     "Azure Stream Analytics",
     "Azure SQL Managed Instance"
    ],
-   "explanation": "Azure Stream Analytics opera trabajos de streaming con una consulta perpetua de entradas a salidas, y se adapta a soluciones independientes o híbridas fuera de Fabric."
+   "explanation": "Azure Stream Analytics ejecuta trabajos de procesamiento de flujos con una consulta permanente desde las entradas hasta las salidas y es adecuado para soluciones independientes o híbridas fuera de Fabric."
   },
   "DP900-T2-043": {
    "stem": "Para cada declaración sobre Azure Cosmos DB, seleccione Sí si es verdad o No si es falso:",

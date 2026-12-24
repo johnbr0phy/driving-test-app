@@ -9,7 +9,7 @@
     "Identificar las principales quejas en miles de reseñas escritas"
    ],
    "columns": [
-    "Reconocimiento de voz",
+    "Voz (Speech)",
     "Visión por computadora",
     "Análisis de texto",
     "IA agéntica"
@@ -451,12 +451,12 @@
   "AI901-T1-042": {
    "stem": "¿Qué dos elementos necesita el inicio rápido de Python para autenticar y conectarse a un proyecto Foundry? (Elige dos opciones).",
    "options": [
-    "Una cadena de conexión a un proyecto basado en un centro del portal clásico",
+    "Una cadena de conexión a un proyecto basado en un hub del portal clásico",
     "El paquete azure-ai-projects",
     "DefaultAzureCredential después de iniciar sesión con az login",
     "Una clave de suscripción del SDK de Speech"
    ],
-   "explanation": "El SDK actual es azure-ai-projects (2.x) y los ejemplos se autentican con DefaultAzureCredential de azure-identity después de az login. Las cadenas de conexión de proyectos basados en centros pertenecen a la experiencia clásica."
+   "explanation": "El SDK actual es azure-ai-projects (2.x) y los ejemplos se autentican con DefaultAzureCredential de azure-identity después de az login. Las cadenas de conexión de proyectos basados en hubs pertenecen a la experiencia clásica."
   },
   "AI901-T1-043": {
    "stem": "Por cada afirmación sobre generación de imágenes con modelos gpt-image, selecciona Sí si es verdadera o No si es falsa.",
@@ -1423,7 +1423,7 @@
   "AI901-D-034": {
    "stem": "¿Qué función de Azure Speech convierte texto en video de una persona de aspecto fotorrealista hablando?",
    "options": [
-    "Voz personalizada (Custom speech)",
+    "Reconocimiento de voz personalizado (Custom speech)",
     "Avatar de texto a voz",
     "Identificación de idioma",
     "Traducción de voz"
@@ -1571,7 +1571,7 @@
    "explanation": "Content Understanding hereda las barreras de protección de la implementación del modelo de Foundry. Estas pueden restringir la generación de campos y conservar el contenido extraído, por lo que el análisis puede completarse con advertencias."
   },
   "AI901-D-049": {
-   "stem": "Microsoft señala que algunas técnicas clásicas de instrucciones, como pedir al modelo que piense paso a paso, no se recomiendan para ¿qué tipo de modelo?",
+   "stem": "¿Para qué tipo de modelo indica Microsoft que no se recomiendan algunas técnicas clásicas de instrucciones, como pedir al modelo que piense paso a paso?",
    "options": [
     "Modelos de representación vectorial",
     "Modelos de voz a texto",
@@ -1793,7 +1793,7 @@
    "explanation": "Una evaluación de equidad compara el rendimiento y las decisiones de un modelo entre grupos sensibles. La velocidad, el costo y el número de características no indican si se trata por igual a personas en situaciones similares."
   },
   "AI901-D-068": {
-   "stem": "Un asistente de viajes busca vuelos, revisa el calendario del usuario y luego retiene una reserva. ¿Qué lo hace agéntico y no solo generativo?",
+   "stem": "Un asistente de viajes busca vuelos, revisa el calendario del usuario y luego mantiene una reserva provisional. ¿Qué lo hace agéntico y no solo generativo?",
    "options": [
     "Redacta sus respuestas en un lenguaje fluido y natural",
     "Devuelve respuestas en menos de un segundo",

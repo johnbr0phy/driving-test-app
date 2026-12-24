@@ -37,7 +37,7 @@ weight for any section, so the practice counts are Tigertest's own split.
 Section VII is the only section devoted to state insurance law. It cites
 [Article 26](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_26.html) and
 [Article 33](https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_58/Article_33.html) of
-G.S. Chapter 58. The three short tests divide up the full form.
+G.S. Chapter 58. The three short tests divide up the whole bank.
 
 ## Sources and state mapping
 
@@ -45,3 +45,10 @@ The [item references](../../tools/titleagent/states/titleagent-nc/sources.md) gi
 question. Of 50 practice questions, 6 use national questions with North Carolina overrides and 44 are new.
 The [editable rows](../../tools/titleagent/states/nc.json) identify the source of each inherited item.
 Rebuild with `python3 -I tools/statefamily/build.py titleagent`.
+
+## The bank behind the form
+
+The full-length exam is the 50 questions above. The bank adds 71 general questions (ids `TIANC-X...`), so it holds
+121. They come from the national bank, or are general questions first written for another state's title agent
+bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

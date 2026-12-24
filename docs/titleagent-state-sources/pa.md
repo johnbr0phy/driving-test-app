@@ -21,7 +21,7 @@ the PSI content outline for Series 16-10.
 Bulletin effective 12/3/2026. The outline gives a percentage per section and no item
 counts. The counts below are those percentages of 60 items, rounded to a whole form.
 Sections 5.0 (12.6) and 6.0 (18.6) tie for the last item, and it went to section 5.0.
-The three short tests divide up the full form.
+The three short tests divide up the whole bank.
 
 | Outline section | Weight | Practice items |
 |---|---:|---:|
@@ -44,3 +44,10 @@ source of each question. Of 60 practice questions, 18 use national questions wit
 Pennsylvania overrides and 42 are new. The [editable
 rows](../../tools/titleagent/states/pa.json) identify the source of each inherited item.
 Rebuild with `python3 -I tools/statefamily/build.py titleagent`.
+
+## The bank behind the form
+
+The full-length exam is the 60 questions above. The bank adds 90 general questions (ids `TIAPA-X...`), so it holds
+150. They come from the national bank, or are general questions first written for another state's title agent
+bank. They feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

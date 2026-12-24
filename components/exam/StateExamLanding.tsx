@@ -4,7 +4,7 @@ import { ExternalLink } from "lucide-react";
 import { ExamLandingHero, ExamLandingCTA } from "@/components/exam/ExamLandingHero";
 import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
 import { ExamSampleQuestions } from "@/components/exam/ExamSampleQuestions";
-import { ExamConfig, examTestLength, getExamById } from "@/lib/exams";
+import { ExamConfig, examTestLength, getExamById, stateBankTotal } from "@/lib/exams";
 import { examLandingAlternates, examOffers } from "@/lib/examSeo";
 import { ExamLanguageLinks } from "@/components/exam/ExamRelatedTests";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
@@ -39,7 +39,7 @@ function pageCopy(variant: ExamConfig) {
   const lengths = Array.from({ length: variant.statePracticeCount ?? 0 }, (_, i) => String(examTestLength(variant, i + 2)));
   const sizes = new Intl.ListFormat("en-US", { style: "long", type: "conjunction" }).format(lengths);
   const stateOnly = STATE_ONLY_FAMILIES.has(family);
-  const bankSize = variant.testCount * variant.questionsPerTest;
+  const bankSize = stateBankTotal(variant);
   // Notary outside CA and NY mixes general questions with questions on the state's own law.
   const mixed = stateOnly && variant.stateQuestionCount !== undefined;
   const lawPhrase = mixed ? `on general notary practice and ${state} notary law` : `written from ${state} notary law`;
@@ -102,7 +102,7 @@ function pageCopy(variant: ExamConfig) {
       q: `How many questions are in the ${state} practice exam?`,
       a: papers
         ? `${paperSummary} Each paper has its own score. The shorter tests and combined practice use the same ${variant.questionsPerTest} questions.`
-        : `The main practice test has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split those questions into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `The bank covers general topics and ${state} rules.`}`,
+        : `The main practice test has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split ${variant.stateBank ? `our full bank of ${bankSize} questions` : "those questions"} into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `The bank covers general topics and ${state} rules.`}`,
     },
     {
       q: `What score do I need on the ${state} practice exam?`,

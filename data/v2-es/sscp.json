@@ -151,24 +151,24 @@
    "explanation": "La política define la autoridad organizativa y es administrativa. No actúa directamente como barrera física ni como mecanismo automatizado de aplicación."
   },
   "SSCP-CONCEPTS-016": {
-   "stem": "Los operadores obtienen práctica específica para el papel y se evalúan en tareas de recuperación seguras. ¿Qué tipo de control es este?",
+   "stem": "Los operadores practican tareas específicas de su función y se evalúa su capacidad para realizar tareas de recuperación segura. ¿Qué tipo de control es este?",
    "options": [
-    "Control de recuperación técnica",
-    "Control de la seguridad física",
-    "Control de vigilancia de detectives",
-    "Control de la capacitación de personal"
+    "Control técnico de recuperación",
+    "Control de seguridad física",
+    "Control de supervisión para detección",
+    "Control de capacitación del personal"
    ],
    "explanation": "La capacitación y la competencia demostrada son controles administrativos de personal que preparan a las personas para sus funciones. Un mecanismo de sistema no puede establecer la competencia de los operadores."
   },
   "SSCP-CONCEPTS-017": {
-   "stem": "Un servicio de transacción rechaza las comunicaciones que carecen de la autorización requerida. ¿Cuál propósito funcional sirve?",
+   "stem": "Un servicio de transacciones rechaza las solicitudes que carecen de la autorización requerida. ¿Qué propósito funcional cumple?",
    "options": [
     "Preventivo",
     "De detección",
     "Correctivo",
     "Disuasorio"
    ],
-   "explanation": "El control impide que la presentación no autorizada termine. Una auditoría posterior serviría a un propósito detective."
+   "explanation": "El control impide que la solicitud no autorizada se complete. Una auditoría posterior cumpliría una función de detección."
   },
   "SSCP-CONCEPTS-018": {
    "stem": "Una revisión automatizada encuentra una cuenta privilegiada usada fuera de su ventana aprobada ayer. ¿Cuál propósito sirve?",
@@ -178,234 +178,234 @@
     "Preventivo",
     "Recuperación"
    ],
-   "explanation": "La revisión identifica una violación anterior, y no detuvo la actividad original de ocurrir."
+   "explanation": "La revisión identifica una infracción anterior. No impidió que se produjera la actividad original."
   },
   "SSCP-CONCEPTS-019": {
    "stem": "Un proceso restaura un ajuste de seguridad alterado accidentalmente a su valor aprobado. ¿Cuál es el propósito funcional?",
    "options": [
     "Preventivo",
-    "Directiva",
+    "Directivo",
     "Correctivo",
     "De detección"
    ],
-   "explanation": "Regresar el estado aprobado es correcto. La generación de una alerta meramente dejaría el estado alterado en su lugar."
+   "explanation": "Restaurar el estado aprobado es una acción correctiva. Generar solamente una alerta dejaría el estado alterado."
   },
   "SSCP-CONCEPTS-020": {
-   "stem": "Un aparato legado no puede ejecutar el agente requerido, por lo que una puerta restringida cubre la misma exposición. ¿Qué papel sirve la puerta de entrada?",
+   "stem": "Un dispositivo antiguo no puede ejecutar el agente requerido, por lo que una puerta de enlace restringida cubre la misma exposición. ¿Qué función cumple la puerta de enlace?",
    "options": [
     "Correctivo",
     "Disuasorio",
     "Recuperación",
     "Compensatorio"
    ],
-   "explanation": "Sustituye a un control requerido que no puede ser implementado, lo que requiere aprobación y evaluación en lugar de un supuesto de equivalencia automática."
+   "explanation": "Sustituye un control requerido que no se puede implementar. Esto requiere aprobación y evaluación, en lugar de asumir una equivalencia automática."
   },
   "SSCP-CONCEPTS-021": {
-   "stem": "Un equipo virtual procesa datos de producción, pero ningún equipo lo posee. ¿Qué registro lo lleva bajo administración?",
+   "stem": "Una máquina virtual procesa datos de producción, pero ningún equipo es responsable de ella. ¿Qué registro permite someterla a gestión?",
    "options": [
-    "Inventario de entrada nombrando a un propietario responsable",
-    "Informe de exploración de vulnerabilidad para la máquina",
-    "Programa de parche para su sistema operativo invitado",
-    "Una etiqueta de clasificación para los datos que contiene"
+    "Entrada del inventario que identifica a un responsable del activo",
+    "Informe de análisis de vulnerabilidades de la máquina",
+    "Calendario de parches de su sistema operativo invitado",
+    "Etiqueta de clasificación de los datos que contiene"
    ],
-   "explanation": "Un inventario exacto con propiedad permite la rendición de cuentas y acciones de control posteriores. El escaneo o el parche por sí solo no establece quién es responsable."
+   "explanation": "Un inventario exacto con responsables asignados permite la rendición de cuentas y acciones de control posteriores. Analizar vulnerabilidades o aplicar parches no establece por sí solo quién es responsable."
   },
   "SSCP-CONCEPTS-022": {
-   "stem": "El período de soporte de proveedores de un producto y la tala de troncos pueden no cumplir con la política. ¿Qué actividad pertenece antes de la aprobación de compra?",
+   "stem": "Es posible que el periodo de soporte del proveedor de un producto y sus funciones de registro de eventos no cumplan la política. ¿Qué actividad se debe realizar antes de aprobar la compra?",
    "options": [
-    "Etiquetar el activo cuando se entrega",
-    "Evaluándolo frente a las necesidades de seguridad",
-    "Bajeando su configuración después del despliegue",
-    "Escánerlo para vulnerabilidades después de la instalación"
+    "Etiquetar el activo cuando se entregue",
+    "Evaluarlo respecto a los requisitos de seguridad",
+    "Establecer su configuración de referencia después del despliegue",
+    "Analizar sus vulnerabilidades después de instalarlo"
    ],
-   "explanation": "Evaluar los requisitos de adquisición antes de comprometerse con el producto. Inventario o escaneo posterior no resuelve las capacidades inadecuadas."
+   "explanation": "Evalúa los requisitos de adquisición antes de comprometerte a comprar el producto. Un inventario o análisis posterior no resuelve la insuficiencia de sus funciones."
   },
   "SSCP-CONCEPTS-023": {
-   "stem": "Una aplicación tiene una base de referencia aprobada y un parche compatible listo para su ventana. ¿Qué actividad la mantiene segura?",
+   "stem": "Una aplicación tiene una configuración de referencia aprobada y un parche compatible listo para la ventana de mantenimiento. ¿Qué actividad la mantiene segura?",
    "options": [
-    "Repetir el test de aceptación original sin parchear",
-    "Actualización del registro de inventario sin cambiar el sistema",
-    "Instalarlo a través del control de cambio",
-    "Diferir el parche hasta la próxima actualización de la versión principal"
+    "Repetir la prueba de aceptación original sin aplicar el parche",
+    "Actualizar el inventario sin modificar el sistema",
+    "Instalar el parche mediante el control de cambios",
+    "Posponer el parche hasta la siguiente actualización de versión principal"
    ],
-   "explanation": "Mantener la configuración soportada a través del proceso de cambio aprobado. La aceptación inicial no es el fin de la gestión de la seguridad."
+   "explanation": "Mantén la configuración compatible mediante el proceso de cambios aprobado. La aceptación inicial no pone fin a la gestión de la seguridad."
   },
   "SSCP-CONCEPTS-024": {
-   "stem": "Un dispositivo arrendado que contiene datos de organización se debe a la devolución, y la retención se verifica. ¿Qué debe ocurrir antes de la liberación?",
+   "stem": "Se debe devolver un dispositivo arrendado que contiene datos de la organización y ya se han comprobado los requisitos de conservación. ¿Qué debe hacerse antes de entregarlo?",
    "options": [
     "Eliminar las carpetas de usuario y devolver el dispositivo",
-    "Marcar el dispositivo como se dispone en el inventario",
-    "Realizar un reajuste de fábrica sin verificar el resultado",
-    "Sanitize su almacenamiento y registre el resultado"
+    "Marcar el dispositivo como retirado en el inventario",
+    "Restablecer los valores de fábrica sin verificar el resultado",
+    "Eliminar los datos de su almacenamiento de forma segura y registrar el resultado"
    ],
-   "explanation": "La disposición autorizada especifica los requisitos de sanitización y liberación. Eliminar carpetas, un reset no verificado o una actualización de inventario por sí sola no protege la información almacenada."
+   "explanation": "La retirada autorizada especifica los requisitos de eliminación segura de datos y entrega. Eliminar carpetas, realizar un restablecimiento no verificado o actualizar el inventario no protege por sí solo la información almacenada."
   },
   "SSCP-CONCEPTS-025": {
    "stem": "Un cambio de red no aprobado alteraría las vías de acceso a un servicio regulado. ¿Qué evaluación debería informar de la aprobación?",
    "options": [
-    "Análisis de los efectos de la seguridad",
-    "Examen de la ejecución posterior",
-    "Reensayo de remolino",
+    "Análisis del impacto en la seguridad",
+    "Revisión posterior a la implementación",
+    "Ensayo de la reversión",
     "Previsión de capacidad"
    ],
-   "explanation": "Evaluar los efectos y las dependencias de seguridad antes de la autorización. Un cambio técnicamente viable puede todavía crear una exposición inaceptable."
+   "explanation": "Evalúa el impacto en la seguridad y las dependencias antes de autorizar el cambio. Un cambio técnicamente viable puede crear una exposición inaceptable."
   },
   "SSCP-CONCEPTS-026": {
-   "stem": "Un cambio probado tiene un plan de evaluación de impacto y reversión, pero su propietario del cambio no ha acordado. ¿Qué paso sigue siendo?",
+   "stem": "Se ha probado un cambio y cuenta con evaluación de impacto y plan de reversión, pero su responsable no lo ha aprobado. ¿Qué paso falta?",
    "options": [
-    "Actualizar la configuración de referencia primero",
-    "Obtenga el registro del propietario del cambio designado",
-    "Deplorarlo, ya que las pruebas ya han logrado",
-    "Ensayar el plan de devolución por segunda vez"
+    "Actualizar primero la configuración de referencia",
+    "Obtener la aprobación del responsable del cambio designado",
+    "Implementarlo, porque las pruebas ya han tenido éxito",
+    "Ensayar el plan de reversión por segunda vez"
    ],
-   "explanation": "Obtenga la autorización necesaria antes de la implementación. La prueba exitosa no reemplaza el límite de aprobación de la organización."
+   "explanation": "Obtén la autorización requerida antes de implementar el cambio. El éxito de las pruebas no sustituye los requisitos de aprobación de la organización."
   },
   "SSCP-CONCEPTS-027": {
-   "stem": "Una actualización golpea una condición de parada pre-acuerda, y el plan de recuperación requiere un retroceso. ¿Qué acción sigue?",
+   "stem": "Una actualización alcanza una condición de detención acordada previamente y el plan de recuperación exige revertirla. ¿Qué acción corresponde?",
    "options": [
     "Aplicar una solución rápida en producción para terminar",
-    "Extender la ventana y mantener la solución de problemas",
-    "Regrese el servicio a su versión anterior",
-    "Continuar la implantación mientras se monitorea de cerca"
+    "Ampliar la ventana y seguir buscando la causa del problema",
+    "Restaurar el servicio a su versión anterior",
+    "Continuar el despliegue mientras se supervisa de cerca"
    ],
-   "explanation": "Ejecute el rollback aprobado cuando se cumple su gatillo. Continuar una salida fallida a pesar de la condición de parada ignora el plan autorizado."
+   "explanation": "Ejecuta la reversión aprobada cuando se cumpla la condición que la activa. Continuar un despliegue fallido a pesar de la condición de detención ignora el plan autorizado."
   },
   "SSCP-CONCEPTS-028": {
    "stem": "Un script de cambio terminó sin error, pero los permisos y otras funciones no están confirmados. ¿Qué paso completa el cambio?",
    "options": [
-    "Cierre el disco porque el script tuvo éxito",
-    "Programación del próximo cambio en la serie",
-    "Notificar a los usuarios que el trabajo está terminado",
-    "Resultados de prueba contra los criterios de aceptación"
+    "Cerrar el registro porque el script se ejecutó correctamente",
+    "Programar el siguiente cambio de la serie",
+    "Notificar a los usuarios que el trabajo ha finalizado",
+    "Comprobar los resultados respecto a los criterios de aceptación"
    ],
-   "explanation": "Verifique los resultados reales contra los criterios de aceptación. La terminación del script por sí sola no establece el comportamiento correcto."
+   "explanation": "Verifica los resultados reales respecto a los criterios de aceptación. Finalizar la ejecución del script no garantiza por sí solo el comportamiento correcto."
   },
   "SSCP-CONCEPTS-029": {
-   "stem": "El personal no puede reconocer signos de insonorización en solicitudes urgentes de pago. ¿Qué actividad de sensibilización apunta a esta brecha?",
+   "stem": "El personal no reconoce los indicios de suplantación de identidad en solicitudes urgentes de pago. ¿Qué actividad de concienciación aborda esta carencia?",
    "options": [
-    "Enséñale los signos de advertencia y el cheque de llamada",
-    "Ejecutar una prueba de impersonación sin previo aviso antes de cualquier enseñanza",
+    "Enseñar las señales de alerta y la verificación mediante llamada de retorno",
+    "Realizar una prueba de suplantación sin previo aviso antes de impartir la formación",
     "Publicar cifras de finalización del curso existente",
-    "Recopilar firmas anuales de reconocimiento de políticas"
+    "Recopilar las firmas anuales de reconocimiento de políticas"
    ],
-   "explanation": "Enseñar el reconocimiento de los signos de advertencia relevantes y el proceso de verificación aprobado. El análisis de comportamiento antes de explicar la expectativa no cierra la brecha de conocimiento."
+   "explanation": "Enseña a reconocer las señales de alerta pertinentes y el proceso de verificación aprobado. Evaluar el comportamiento antes de explicar lo esperado no remedia la falta de conocimientos."
   },
   "SSCP-CONCEPTS-030": {
-   "stem": "Un ejercicio muestra contactos con incidentes no conoce sus deberes de entrega. ¿Qué entrenamiento se necesita?",
+   "stem": "Un ejercicio demuestra que los contactos designados para los incidentes no conocen sus responsabilidades de traspaso. ¿Qué formación se necesita?",
    "options": [
-    "Correo electrónico de la lista de contactos actualizada",
-    "Rehearsal de roles para los equipos de respuesta nombrados",
-    "Módulo general de sensibilización sobre el phishing",
-    "Quiz en la sección de desvío del plan"
+    "Enviar por correo la lista de contactos actualizada",
+    "Ensayar los roles de los responsables de respuesta designados",
+    "Módulo general de concienciación sobre phishing",
+    "Cuestionario sobre la sección de traspaso del plan"
    ],
-   "explanation": "El ensayo de roles permite a los participantes practicar coordinación y entregas. Un examen o conciencia general no construye la habilidad práctica."
+   "explanation": "Ensayar las funciones permite practicar la coordinación y los traspasos. Un cuestionario o la concienciación general no desarrollan la habilidad práctica."
   },
   "SSCP-CONCEPTS-031": {
-   "stem": "La administración quiere evidencia de que una campaña de sensibilización mejoró el manejo, no sólo la asistencia. ¿Qué debe ser evaluado?",
+   "stem": "La dirección quiere pruebas de que una campaña de concienciación mejoró la gestión de amenazas, no solo la asistencia. ¿Qué se debe evaluar?",
    "options": [
     "Número de carteles mostrados en oficinas",
     "Las puntuaciones de satisfacción del personal para la campaña",
     "Cambios en la forma en que el personal informa y maneja amenazas",
     "Porcentaje de funcionarios que terminaron el curso"
    ],
-   "explanation": "Medir comportamiento y resultados apropiados utilizando un método justo y aprobado. Conteos de compleción establecen la exposición al entrenamiento, no la eficacia."
+   "explanation": "Mide los comportamientos y resultados pertinentes mediante un método justo y aprobado. Las cifras de finalización demuestran la exposición a la formación, no su eficacia."
   },
   "SSCP-CONCEPTS-032": {
-   "stem": "Un nuevo canal de presentación de informes reemplaza el que se muestra en cada cartel de conciencia. ¿Qué acción de mantenimiento es necesaria?",
+   "stem": "Un nuevo canal de notificación sustituye al que aparece en todos los carteles de concienciación. ¿Qué acción de mantenimiento se requiere?",
    "options": [
     "Mantenga los carteles, ya que el personal aprenderá el cambio",
     "Mencione el nuevo canal sólo en el curso del año próximo",
     "Derriba todos los carteles hasta la próxima campaña",
     "Revise los materiales para mostrar la nueva ruta"
    ],
-   "explanation": "Actualizar el material para que los empleados puedan seguir el proceso actual. Las instrucciones obsoletas socavan la conciencia de otra manera efectiva."
+   "explanation": "Actualiza los materiales para que los empleados puedan seguir el proceso vigente. Las instrucciones obsoletas perjudican una campaña de concienciación que, por lo demás, es eficaz."
   },
   "SSCP-CONCEPTS-033": {
-   "stem": "Un vendedor no en la lista de visitantes llega a un sitio seguro con una tarjeta de visita convincente. ¿Qué debe pasar antes de la entrada?",
+   "stem": "Un proveedor que no figura en la lista de visitantes llega a unas instalaciones seguras con una tarjeta de presentación convincente. ¿Qué debe ocurrir antes de permitirle entrar?",
    "options": [
-    "Confirme la visita con el host nombrado a través del procedimiento del sitio",
-    "Admite el vendedor porque la tarjeta de visita se ve genuina",
-    "Emite una placa ahora y compruebe con el anfitrión después",
-    "Que el vendedor firme el registro y proceda sin escorte"
+    "Confirmar la visita con el anfitrión designado siguiendo el procedimiento de las instalaciones",
+    "Admitir al proveedor porque su tarjeta parece auténtica",
+    "Emitir una credencial ahora y comprobar después con el anfitrión",
+    "Pedir que firme el registro y permitirle continuar sin acompañante"
    ],
-   "explanation": "Verificar la autorización mediante el proceso del sitio. Una afiliación reclamada no es el permiso de entrada."
+   "explanation": "Verifica la autorización mediante el procedimiento de las instalaciones. Una afiliación declarada no constituye por sí sola permiso de entrada."
   },
   "SSCP-CONCEPTS-034": {
-   "stem": "Un visitante es aprobado para inspeccionar una sala de equipos bajo supervisión. ¿Qué control mantiene la visita en alcance?",
+   "stem": "Un visitante está autorizado a inspeccionar una sala de equipos bajo supervisión. ¿Qué control mantiene la visita dentro de su alcance autorizado?",
    "options": [
     "Cámara que cubre la entrada del edificio",
-    "escort para el personal de toda la visita",
-    "Insignia del visitante válida en todo el edificio",
-    "Firmó acuerdo de confidencialidad"
+    "Acompañamiento por personal durante toda la visita",
+    "Credencial de visitante válida en todo el edificio",
+    "Acuerdo de confidencialidad firmado"
    ],
-   "explanation": "Proveer la escolta necesaria y restringir el movimiento a áreas aprobadas. El registro, una placa o un acuerdo no limita donde va el visitante."
+   "explanation": "Proporciona el acompañamiento requerido y restringe el desplazamiento a las áreas autorizadas. Un registro, una credencial o un acuerdo no limitan por sí solos adónde va el visitante."
   },
   "SSCP-CONCEPTS-035": {
-   "stem": "Un contratista se va después de una visita con una placa temporal todavía activa. ¿Qué acción cierra ese acceso?",
+   "stem": "Un contratista se marcha después de una visita con una credencial temporal aún activa. ¿Qué acción cierra ese acceso?",
    "options": [
-    "Dejar que la placa se desplome en su fecha de vencimiento mensual",
-    "Pídale al contratista que lo destruya después de salir",
-    "Recoger y desactivar la credencial antes de la salida",
-    "Grabar el tiempo de salida en el registro de visitantes sólo"
+    "Dejar que la credencial caduque en su fecha mensual de vencimiento",
+    "Pedir al contratista que la destruya después de salir",
+    "Recoger y desactivar la credencial antes de que se marche",
+    "Registrar únicamente la hora de salida en el registro de visitantes"
    ],
-   "explanation": "Recuperar o desactivar la credencial temporal según procedimiento. Un registro de visitantes completado solo puede dejar la insignia usable."
+   "explanation": "Recupera o desactiva la credencial temporal según el procedimiento. Completar el registro de visitantes no impide por sí solo que la credencial siga siendo utilizable."
   },
   "SSCP-CONCEPTS-036": {
    "stem": "Los investigadores deben determinar si un técnico entró en una habitación restringida en un momento en disputa. ¿Qué evidencia es relevante?",
    "options": [
-    "Los derechos de placa actuales del técnico",
-    "Hoja de inscripción de visitantes de recepción",
-    "Calendario de mantenimiento planeado de la habitación",
-    "Registros de acceso de puerta para esa habitación y período"
+    "Permisos actuales de la credencial del técnico",
+    "Hoja de registro de visitantes de recepción",
+    "Calendario de mantenimiento previsto de la sala",
+    "Registros de acceso de la puerta de esa sala durante ese periodo"
    ],
-   "explanation": "Los registros de acceso físico pueden apoyar el cronograma, sujeto a su fiabilidad. Un derecho actual no prueba una entrada pasada, y el personal no firma la hoja de visita."
+   "explanation": "Los registros de acceso físico pueden respaldar la cronología, en función de su fiabilidad. Un permiso actual no demuestra una entrada anterior, y el personal no firma la hoja de visitantes."
   },
   "SSCP-CONCEPTS-037": {
-   "stem": "Un filtro de seguridad actualizado de AI rechaza las transacciones legítimas conocidas en el estadismo. ¿Qué debe pasar antes de la promoción?",
+   "stem": "Un filtro de seguridad de IA actualizado rechaza transacciones legítimas conocidas en el entorno de preproducción. ¿Qué debe ocurrir antes de pasarlo a producción?",
    "options": [
-    "Probar contra casos de aceptación representativa",
-    "Promocionarlo, ya que el vendedor certificó el modelo",
-    "Promoverlo y ajustar los umbrales de producción",
-    "Retráctalo en producción sobre las transacciones rechazadas"
+    "Probarlo con casos representativos de aceptación",
+    "Pasarlo a producción porque el proveedor certificó el modelo",
+    "Pasarlo a producción y ajustar los umbrales allí",
+    "Volver a entrenarlo en producción con las transacciones rechazadas"
    ],
-   "explanation": "Validar la actualización contra los criterios de aceptación antes de la promoción. Una actualización modelo necesita pruebas de resultados al igual que otros cambios de control de seguridad."
+   "explanation": "Valida la actualización respecto a los criterios de aceptación antes de pasarla a producción. Las actualizaciones de modelos requieren comprobar los resultados igual que otros cambios de controles de seguridad."
   },
   "SSCP-CONCEPTS-038": {
    "stem": "Un servicio de clasificación automatizado afecta a datos sensibles, pero ningún equipo responde por sus errores o cambios. ¿Qué brecha debe cerrarse?",
    "options": [
-    "Actualización de informes de error al mostrador de ayuda del proveedor",
-    "Nombrada rendición de cuentas para ejecutarla y revisarla",
-    "umbral de precisión superior para el modelo",
-    "Publicación de las fuentes de datos de entrenamiento del modelo"
+    "Enviar los informes de errores a la mesa de ayuda del proveedor",
+    "Designar a un responsable de su funcionamiento y revisión",
+    "Aumentar el umbral de exactitud del modelo",
+    "Publicar las fuentes de los datos de entrenamiento del modelo"
    ],
-   "explanation": "Asignar responsabilidades de la operación y el examen. Un modelo técnicamente preciso todavía necesita responsabilidad organizativa."
+   "explanation": "Asigna un responsable de su operación y revisión. Incluso un modelo técnicamente exacto necesita responsabilidad organizativa."
   },
   "SSCP-CONCEPTS-039": {
-   "stem": "Un proceso de entrenamiento conserva registros personales que no añaden nada a su objetivo aprobado. ¿Qué cambio reduce la exposición a la privacidad?",
+   "stem": "Un proceso de entrenamiento conserva registros personales que no contribuyen a su objetivo aprobado. ¿Qué cambio reduce el riesgo para la privacidad?",
    "options": [
-    "Mantenerlos en caso de que surja un propósito futuro",
-    "Mueva los registros extras a almacenamiento de archivos más barato",
-    "Dejar de mantener los datos el propósito declarado no necesita",
-    "Cifra los registros extra y mantén todos ellos"
+    "Conservarlos por si surge un propósito futuro",
+    "Trasladar los registros adicionales a un archivo más económico",
+    "Dejar de conservar los datos que el propósito declarado no necesita",
+    "Cifrar los registros adicionales y conservarlos todos"
    ],
-   "explanation": "Minimizar los datos retenidos con el propósito y las obligaciones justificadas. El cifrado o almacenamiento más barato mantiene los datos innecesarios, y la precisión no autoriza la retención no relacionada."
+   "explanation": "Limita los datos conservados al propósito y las obligaciones justificadas. El cifrado o un almacenamiento más barato siguen conservando los datos innecesarios; la exactitud tampoco autoriza una conservación ajena al propósito."
   },
   "SSCP-CONCEPTS-040": {
    "stem": "La política requiere explicar más adelante cómo se elaboró una recomendación de acceso automatizado y quién la aprobó. ¿Qué debe mantenerse?",
    "options": [
-    "Resultado final del negocio almacenado en el archivo de caso",
-    "Estadísticas de precisión general del modelo",
-    "Documentación de producto del vendedor para el modelo",
-    "Entradas, versión modelo y que se firmaron"
+    "Resultado empresarial final almacenado en el expediente",
+    "Estadísticas generales de exactitud del modelo",
+    "Documentación del producto del proveedor",
+    "Datos de entrada, versión del modelo y quién lo aprobó"
    ],
-   "explanation": "Documentar la procedencia de la decisión y la autorización humana. Un resultado, la exactitud general o la documentación de los proveedores no pueden explicar cómo se utilizó esta recomendación."
+   "explanation": "Documenta la procedencia de la decisión y la autorización humana. El resultado, la exactitud general o la documentación del proveedor no explican cómo se utilizó esa recomendación."
   },
   "SSCP-ACCESS-001": {
    "stem": "Un verificador comprueba una contraseña memorizada. ¿Qué categoría describe esta evidencia?",
    "options": [
     "Factor de conocimiento",
     "Factor de posesión",
-    "Factor de heredencia",
+    "Factor de inherencia",
     "Factor de ubicación"
    ],
    "explanation": "Un secreto memorizado es un factor de conocimiento."
@@ -421,11 +421,11 @@
    "explanation": "El control del autenticador es un factor de posesión; el dispositivo que es familiar al usuario no lo convierte en un factor de conocimiento."
   },
   "SSCP-ACCESS-003": {
-   "stem": "Un autenticador compara una huella con su plantilla inscrita. ¿Qué categoría describe la característica biométrica?",
+   "stem": "Un autenticador compara una huella dactilar con su plantilla registrada. ¿Qué categoría describe esta característica biométrica?",
    "options": [
     "Factor de posesión",
     "Señal de riesgo conductual",
-    "Factor de heredencia",
+    "Factor de inherencia",
     "Factor de conocimiento"
    ],
    "explanation": "Una característica biométrica es un factor de inherencia. Su uso dentro de un autenticador no lo convierte en un secreto memorizado."
@@ -433,92 +433,92 @@
   "SSCP-ACCESS-004": {
    "stem": "Un servicio de acceso señala una ubicación inusual de inicio de sesión junto con la autenticación. ¿Cuál es la ubicación?",
    "options": [
-    "Un factor de posesión que el usuario tiene",
-    "Factor de conocimiento que el usuario suministra",
-    "Factor de herencia del usuario",
-    "La señal de riesgo en lugar de un factor"
+    "Factor de posesión que el usuario tiene",
+    "Factor de conocimiento que proporciona el usuario",
+    "Factor de inherencia del usuario",
+    "Una señal de riesgo, no un factor"
    ],
    "explanation": "La ubicación puede influir en la evaluación del riesgo, pero no es por sí misma prueba de conocimiento, posesión o una característica biométrica."
   },
   "SSCP-ACCESS-005": {
-   "stem": "Antes de emitir una cuenta, una organización valida pruebas que vinculan a un solicitante a una identidad reclamada. ¿Qué proceso es este?",
+   "stem": "Antes de emitir una cuenta, una organización valida pruebas que vinculan al solicitante con la identidad que afirma tener. ¿Qué proceso es este?",
    "options": [
-    "Identidad en la prueba",
+    "Verificación de identidad",
     "Autenticación",
     "Federación de identidad",
     "Aprovisionamiento"
    ],
-   "explanation": "La prueba de identidad establece confianza en la identidad reclamada antes de la inscripción. La provisión sigue una vez que se acepta la identidad."
+   "explanation": "La verificación de identidad establece confianza en la identidad declarada antes del registro. El aprovisionamiento se realiza una vez aceptada la identidad."
   },
   "SSCP-ACCESS-006": {
    "stem": "Un empleado inscrito utiliza una credencial registrada para probar el control de una cuenta existente. ¿Qué proceso es este?",
    "options": [
     "Federación",
     "Autenticación",
-    "Identidad en la prueba",
+    "Verificación de identidad",
     "Autorización"
    ],
-   "explanation": "La autenticación verifica al reclamante utilizando un autenticador asociado a la cuenta."
+   "explanation": "La autenticación verifica al solicitante mediante un autenticador asociado a la cuenta."
   },
   "SSCP-ACCESS-007": {
-   "stem": "Una solicitud verifica si un analista firmado puede leer un informe confidencial específico. ¿Qué proceso es este?",
+   "stem": "Una aplicación comprueba si un analista que ha iniciado sesión puede leer un informe confidencial específico. ¿Qué proceso es este?",
    "options": [
     "Contabilidad (Accounting)",
     "Identificación",
     "Autorización",
     "Autenticación"
    ],
-   "explanation": "La autorización decide si el director autenticado puede realizar la acción solicitada."
+   "explanation": "La autorización determina si la entidad autenticada puede realizar la acción solicitada."
   },
   "SSCP-ACCESS-008": {
-   "stem": "Un registro de servicio que cuenta exportó un archivo, cuándo y el resultado. ¿Qué función apoya?",
+   "stem": "Un servicio registra qué cuenta exportó un archivo, cuándo y con qué resultado. ¿Qué función respalda?",
    "options": [
     "Autorización",
-    "Provisión de cuentas",
+    "Aprovisionamiento de cuentas",
     "Identificación",
-    "Contabilidad (audición)"
+    "Registro de actividad (Accounting, auditoría)"
    ],
-   "explanation": "Actividad de contabilidad de registros para la atribución y revisión. No otorga permiso."
+   "explanation": "El registro de actividad permite atribuir las acciones y revisarlas. No concede por sí mismo permisos."
   },
   "SSCP-ACCESS-009": {
-   "stem": "Un nuevo contrato pasó los cheques de identidad y el gerente aprobó un papel de trabajo. ¿Qué acción del ciclo de vida implementa esto?",
+   "stem": "Una persona recién contratada ha superado las comprobaciones de identidad y su responsable ha aprobado un rol laboral. ¿Qué acción del ciclo de vida lo implementa?",
    "options": [
-    "Prestación de los derechos a esa función",
-    "Recertificar los derechos de esa función",
-    "Conceder amplio acceso y recortarlo más tarde",
-    "Deprovisionar la cuenta de invitados del alquiler"
+    "Aprovisionar los permisos correspondientes al rol",
+    "Recertificar los permisos de ese rol",
+    "Conceder acceso amplio y reducirlo después",
+    "Desaprovisionar la cuenta de invitado de la persona contratada"
    ],
-   "explanation": "Provisión de la función aprobada y sólo sus derechos requeridos. Recertificación revisa el acceso existente; no lo crea."
+   "explanation": "Aprovisiona el rol aprobado y únicamente los permisos que exige. La recertificación revisa el acceso existente; no lo crea."
   },
   "SSCP-ACCESS-010": {
-   "stem": "Un empleado pasa de la compra a apoyar y ya no necesita permisos de compra. ¿Qué acción del ciclo de vida encaja?",
+   "stem": "Un empleado pasa del departamento de compras al de soporte y ya no necesita los permisos de compras. ¿Qué acción del ciclo de vida corresponde?",
    "options": [
     "Crear una segunda cuenta para el trabajo de soporte",
-    "Subsidios de apoyo y eliminación de los derechos de compra",
-    "Subsidios de apoyo y mantenimiento de los derechos de compra",
-    "Los derechos de licencia no cambian hasta el próximo examen trimestral"
+    "Conceder permisos de soporte y retirar los de compras",
+    "Conceder permisos de soporte y conservar los de compras",
+    "Mantener los permisos sin cambios hasta la próxima revisión trimestral"
    ],
-   "explanation": "Revisar y ajustar el acceso para el nuevo papel, eliminando los derechos obsoletos en lugar de acumularlos."
+   "explanation": "Revisa y ajusta el acceso al nuevo rol, eliminando los permisos obsoletos en lugar de acumularlos."
   },
   "SSCP-ACCESS-011": {
-   "stem": "Un empleado sale en un momento acordado. ¿Qué acción del ciclo de vida de identidad debe coordinarse con él?",
+   "stem": "Un empleado deja la organización en un momento acordado. ¿Qué acción del ciclo de vida de identidad debe coordinarse con su salida?",
    "options": [
-    "Reiniciar la contraseña y mantener activa la cuenta",
-    "Retire el buzón de correo pero mantenga sus miembros de grupo",
-    "Desactivar la cuenta y terminar sus períodos de sesiones a la salida",
-    "Desactivar la cuenta en el próximo examen trimestral"
+    "Restablecer la contraseña y mantener la cuenta activa",
+    "Eliminar el buzón, pero conservar sus pertenencias a grupos",
+    "Desactivar la cuenta y cerrar sus sesiones al producirse la salida",
+    "Desactivar la cuenta en la siguiente revisión trimestral"
    ],
-   "explanation": "Acceso deshabilitado y sesiones o credenciales asociadas con arreglo al procedimiento de separación, con tiempo de salida."
+   "explanation": "Desactiva el acceso y las sesiones o credenciales asociadas siguiendo el procedimiento de desvinculación, en el momento de la salida."
   },
   "SSCP-ACCESS-012": {
    "stem": "Una revisión trimestral pide a los propietarios que confirmen los permisos asignados todavía están justificados. ¿Qué actividad es esta?",
    "options": [
-    "Acceso a la oferta",
-    "Identidad en la prueba",
+    "Aprovisionamiento de acceso",
+    "Verificación de identidad",
     "Desaprovisionamiento de cuentas",
     "Recertificación de acceso"
    ],
-   "explanation": "La recertificación evalúa la necesidad continua; es diferente de la disposición inicial o la eliminación."
+   "explanation": "La recertificación evalúa si la necesidad continúa; es diferente del aprovisionamiento inicial o de retirar el acceso."
   },
   "SSCP-ACCESS-013": {
    "stem": "Dentro de la política, un propietario de archivos elige a qué colegas acceden al archivo. ¿Qué modelo de acceso es éste?",
@@ -531,214 +531,214 @@
    "explanation": "El control discrecional permite que un propietario autorizado determine el acceso al objeto."
   },
   "SSCP-ACCESS-014": {
-   "stem": "Un sistema impone etiquetas y autorizaciones centrales de clasificación que los propietarios de archivos no pueden anular. ¿Qué modelo es este?",
+   "stem": "Un sistema impone etiquetas centrales de clasificación y autorizaciones de seguridad que los propietarios de archivos no pueden anular. ¿Qué modelo es este?",
    "options": [
     "Control de acceso basado en normas",
     "Control de acceso obligatorio",
     "Control de acceso discrecional",
     "Control de acceso basado en atributos"
    ],
-   "explanation": "El control obligatorio impone reglas de etiqueta gobernadas centralmente en lugar de la discreción del propietario."
+   "explanation": "El control obligatorio aplica reglas de etiquetado gobernadas de forma centralizada, en lugar de depender de la discreción del propietario."
   },
   "SSCP-ACCESS-015": {
-   "stem": "Las permisos se asignan a la función de trabajo de nómina-clerk, y los usuarios las heredan a través de ella. ¿Qué modelo es este?",
+   "stem": "Los permisos se asignan al rol laboral de personal de nómina y los usuarios los heredan a través de él. ¿Qué modelo es este?",
    "options": [
     "Control de acceso obligatorio",
     "Control de acceso basado en atributos",
     "Control de acceso basado en roles",
     "Control de acceso discrecional"
    ],
-   "explanation": "El control basado en el papel asigna permisos mediante funciones definidas como una función de trabajo."
+   "explanation": "El control basado en roles asigna permisos mediante roles definidos, como una función laboral."
   },
   "SSCP-ACCESS-016": {
-   "stem": "Una regla evalúa el departamento de usuario, la sensibilidad de los recursos y el cumplimiento de los dispositivos juntos. ¿Qué modelo es este?",
+   "stem": "Una regla evalúa conjuntamente el departamento del usuario, la sensibilidad del recurso y el cumplimiento normativo del dispositivo. ¿Qué modelo es este?",
    "options": [
     "Control de acceso basado en roles",
     "Control de acceso basado en normas",
     "Control de acceso obligatorio",
     "Control de acceso basado en atributos"
    ],
-   "explanation": "El control basado en atributos evalúa los atributos del sujeto, objeto y medio ambiente juntos."
+   "explanation": "El control basado en atributos evalúa conjuntamente los atributos del sujeto, el objeto y el entorno."
   },
   "SSCP-ACCESS-017": {
-   "stem": "Un proveedor de identidad envía una afirmación basada en XML a un servicio de socio para el registro federado. ¿Qué mecanismo encaja?",
+   "stem": "Un proveedor de identidad envía una aserción basada en XML al servicio de un socio para el inicio de sesión federado. ¿Qué mecanismo corresponde?",
    "options": [
     "SAML 2.0",
     "OpenID Connect",
     "OAuth 2.0",
     "Kerberos"
    ],
-   "explanation": "SAML utiliza afirmaciones XML para la federación. OpenID Connect utiliza tokens JSON ID, y Kerberos es un protocolo de ticket para un reino o reinos de confianza."
+   "explanation": "SAML utiliza aserciones XML para la federación. OpenID Connect utiliza tokens de identidad JSON y Kerberos es un protocolo de tickets para un dominio de autenticación o varios dominios de confianza."
   },
   "SSCP-ACCESS-018": {
-   "stem": "Un usuario permite que un servicio de programación llegue a una parte de otro servicio con fichas de alcance, no la contraseña. ¿Qué mecanismo se ajusta?",
+   "stem": "Un usuario permite que un servicio de programación acceda a parte de otro servicio mediante tokens con alcance limitado, sin proporcionar la contraseña. ¿Qué mecanismo corresponde?",
    "options": [
     "LDAP",
     "OAuth 2.0",
     "SAML 2.0",
     "Kerberos"
    ],
-   "explanation": "OAuth apoya la autorización delegada mediante fichas de acceso de alcance; no solo define la autenticación del usuario."
+   "explanation": "OAuth admite la autorización delegada mediante tokens de acceso de alcance limitado; no define por sí solo la autenticación del usuario."
   },
   "SSCP-ACCESS-019": {
-   "stem": "Un cliente necesita una capa de identidad sobre OAuth que devuelve una ficha de identificación. ¿Qué mecanismo encaja?",
+   "stem": "Un cliente necesita una capa de identidad sobre OAuth que devuelva un token de identidad (ID token). ¿Qué mecanismo corresponde?",
    "options": [
     "SAML 2.0",
     "RADIUS",
     "OpenID Connect",
     "OAuth 2.0 por su cuenta"
    ],
-   "explanation": "OpenID Connect añade una capa de autenticación e identidad, incluyendo fichas de identificación, a OAuth. OAuth solo emite fichas de acceso, no fichas de identificación."
+   "explanation": "OpenID Connect añade una capa de autenticación e identidad, incluidos los tokens de identidad, a OAuth. OAuth por sí solo emite tokens de acceso, no tokens de identidad."
   },
   "SSCP-ACCESS-020": {
    "stem": "Un servidor de archivos otorga acceso porque la cuenta está en un grupo aprobado en el controlador de dominio. ¿Qué mecanismo es este?",
    "options": [
-    "Atributo del grupo SAML afirmado por un socio",
+    "Atributo de grupo SAML declarado por un socio",
     "Alcance de OAuth concedido a una aplicación cliente",
-    "OpenID Connect reclamo de grupo de un login social",
-    "Grupo de directorios de membresía"
+    "Declaración de grupo de OpenID Connect procedente de un inicio de sesión social",
+    "Pertenencia a un grupo del directorio"
    ],
-   "explanation": "La pertenencia a un grupo de directorios mapea la cuenta a la prestación local. No hay federación ni intercambio de fichas con un partido externo está involucrado."
+   "explanation": "La pertenencia a un grupo del directorio vincula la cuenta con el permiso local. No interviene la federación ni el intercambio de tokens con una entidad externa."
   },
   "SSCP-ACCESS-021": {
-   "stem": "Se emitió un token firmado válidamente para una aplicación diferente. ¿Qué cheque detiene este servicio aceptandolo?",
+   "stem": "Se emitió un token firmado válidamente para otra aplicación. ¿Qué comprobación evita que este servicio lo acepte?",
    "options": [
-    "validación de audiencia (aud)",
-    "Validación de los gastos (exp)",
-    "Validación del emisor (ess)",
-    "Validación de firmas"
+    "Validación de audiencia (aud)",
+    "Validación de caducidad (exp)",
+    "Validación del emisor (iss)",
+    "Validación de firma"
    ],
-   "explanation": "La validación de audiencias garantiza que una señal de tono esté destinada al servicio de recepción. La firma puede ser válida incluso cuando la ficha fue destinada a otra aplicación."
+   "explanation": "La validación de audiencia garantiza que el token esté destinado al servicio receptor. La firma puede ser válida aunque el token esté destinado a otra aplicación."
   },
   "SSCP-ACCESS-022": {
-   "stem": "Una ficha válida previamente se presenta después de su vida permitida. ¿Qué cheque rechaza este uso?",
+   "stem": "Un token antes válido se presenta después de su periodo de validez. ¿Qué comprobación rechaza este uso?",
    "options": [
-    "Validación de la fuerza",
-    "Validación de los gastos (exp)",
-    "No antes de la validación (nbf)",
-    "validación de audiencia (aud)"
+    "Validación del nonce",
+    "Validación de caducidad (exp)",
+    "Validación de inicio de validez (nbf)",
+    "Validación de audiencia (aud)"
    ],
-   "explanation": "La aceptación de los límites de cumplimiento de la carga más allá de la ventana de validez de la ficha. No antes cubre una señal utilizada demasiado temprano, no demasiado tarde."
+   "explanation": "Comprobar la caducidad impide aceptar el token más allá de su periodo de validez. El campo nbf se refiere a un token utilizado demasiado pronto, no demasiado tarde."
   },
   "SSCP-ACCESS-023": {
-   "stem": "Un token nombra a un proveedor de identidad que este servicio nunca aceptó confiar. ¿Qué cheque falta si se acepta?",
+   "stem": "Un token identifica a un proveedor de identidad en el que este servicio nunca acordó confiar. ¿Qué comprobación falta si se acepta?",
    "options": [
-    "Validación del algoritmo de firmas",
-    "Validación de la droga",
-    "Validación del emisor (ess)",
-    "validación de audiencia (aud)"
+    "Validación del algoritmo de firma",
+    "Validación del alcance",
+    "Validación del emisor (iss)",
+    "Validación de audiencia (aud)"
    ],
-   "explanation": "El servicio debe confiar y validar al emisor, no sólo aceptar una ficha estructuralmente válida."
+   "explanation": "El servicio debe confiar en el emisor y validarlo, no aceptar simplemente un token estructuralmente válido."
   },
   "SSCP-ACCESS-024": {
-   "stem": "Una señal válida para este servicio permite la lectura, pero el solicitante solicita la eliminación. ¿Qué cheque debe negarlo?",
+   "stem": "Un token válido para este servicio permite leer, pero el solicitante pide eliminar información. ¿Qué comprobación debe denegarlo?",
    "options": [
-    "validación de firmas de la ficha presentada",
-    "validación de la ficha",
-    "Validación de la ficha",
-    "Verificación de permisos para esa operación"
+    "Validación de firma del token presentado",
+    "Validación de audiencia del token",
+    "Validación de caducidad del token",
+    "Comprobación de permisos para esa operación"
    ],
-   "explanation": "La autorización debe comparar la operación solicitada con los permisos concedidos; el token es válido, actual y destinado para este servicio no es suficiente."
+   "explanation": "La autorización debe comparar la operación solicitada con los permisos concedidos. No basta con que el token sea válido, vigente y esté destinado a ese servicio."
   },
   "SSCP-ACCESS-025": {
-   "stem": "Los administradores necesitan derechos elevados sólo en las ventanas de mantenimiento, pero mantenerlos todo el mes. ¿Qué mejora cabe?",
+   "stem": "Los administradores solo necesitan permisos elevados durante las ventanas de mantenimiento, pero los conservan todo el mes. ¿Qué mejora corresponde?",
    "options": [
     "Acceso privilegiado justo a tiempo",
-    "Recertificación trimestral de los derechos de administración",
-    "Las cuentas de administración separadas se mantuvieron activas durante todo el mes",
-    "contraseñas más largas en las cuentas de administración"
+    "Recertificación trimestral de los permisos de administrador",
+    "Cuentas de administrador separadas que permanecen activas todo el mes",
+    "Contraseñas más largas para las cuentas de administrador"
    ],
-   "explanation": "La elevación con plazos reduce el privilegio permanente al tiempo que apoya el trabajo autorizado. Reseñas y contraseñas más fuertes dejan los derechos en su lugar todo el mes."
+   "explanation": "La elevación temporal reduce los privilegios permanentes y permite el trabajo autorizado. Las revisiones y las contraseñas más sólidas mantienen los permisos vigentes todo el mes."
   },
   "SSCP-ACCESS-026": {
    "stem": "Un empleado puede solicitar y autorizar un pago sensible. ¿Qué mejora aborda este conflicto?",
    "options": [
-    "Rotación de empleo",
+    "Rotación de puestos",
     "Separación de funciones",
     "Mínimo privilegio",
-    "Necesita saber"
+    "Necesidad de conocer"
    ],
-   "explanation": "La solicitud y aprobación de división entre las personas reduce la capacidad de una persona para completar los pasos conflictivos sin control."
+   "explanation": "Separar la solicitud y la aprobación entre distintas personas reduce la posibilidad de que una sola persona complete pasos incompatibles sin supervisión."
   },
   "SSCP-ACCESS-027": {
-   "stem": "Un trabajo de lote lee una cola, pero su cuenta de máquina puede administrar toda la plataforma. ¿Qué mejora cabe?",
+   "stem": "Una tarea por lotes lee una cola, pero su cuenta de máquina puede administrar toda la plataforma. ¿Qué mejora corresponde?",
    "options": [
-    "Rotación de la cuenta de la máquina",
-    "Tiempos de sesión más cortos para la cuenta de máquina",
-    "Menos privilegios para la cuenta de máquina",
+    "Rotación de credenciales de la cuenta de máquina",
+    "Tiempos de espera de sesión más cortos para la cuenta de máquina",
+    "Mínimo privilegio para la cuenta de máquina",
     "Separación de funciones para la cuenta de máquina"
    ],
-   "explanation": "Limitar la identidad de servicio a las operaciones y recursos que el trabajo realmente necesita. Rotar su credencial deja los derechos excesivos en su lugar."
+   "explanation": "Limita la identidad de servicio a las operaciones y recursos que realmente necesita la tarea. Rotar su credencial no elimina los permisos excesivos."
   },
   "SSCP-ACCESS-028": {
    "stem": "Un usuario sin permiso directo llega a una carpeta restringida a través de grupos anidados. ¿Qué investigación explica esto?",
    "options": [
-    "Remarque los permisos directos del usuario solamente",
-    "Retirar al usuario de cada grupo y retestar",
-    "Revisar la configuración de cifrado de la carpeta",
-    "Trace permisos a través de la herencia de grupo"
+    "Volver a comprobar solo los permisos directos del usuario",
+    "Retirar al usuario de todos los grupos y repetir la prueba",
+    "Revisar los ajustes de cifrado de la carpeta",
+    "Rastrear permisos a través de la herencia de grupos"
    ],
-   "explanation": "Las subvenciones de grupo heredadas y anidadas pueden crear acceso efectivo más allá de las asignaciones directas. La eliminación de todos los grupos rompería el acceso justificado sin explicar la causa."
+   "explanation": "Los permisos heredados y de grupos anidados pueden generar acceso efectivo más allá de las asignaciones directas. Eliminar todos los grupos rompería el acceso justificado sin explicar la causa."
   },
   "SSCP-ACCESS-029": {
-   "stem": "La autenticación debe estar vinculada al verdadero verificador para que un sitio parecido no pueda transmitir un secreto tipo. ¿Qué enfoque encaja?",
+   "stem": "La autenticación debe vincularse al verificador auténtico para que un sitio de imitación no pueda retransmitir un secreto introducido. ¿Qué enfoque corresponde?",
    "options": [
-    "FIDO2 / WebAuthn-keys",
-    "SMS contraseñas únicas",
-    "Authenticator-app códigos de una sola vez",
-    "Empuje notificaciones para aprobar el registro"
+    "Claves de acceso (passkeys) FIDO2 / WebAuthn",
+    "Códigos de un solo uso por SMS",
+    "Códigos de un solo uso de una aplicación de autenticación",
+    "Notificaciones push para aprobar el inicio de sesión"
    ],
-   "explanation": "Los autenticadores de clave pública con origen resisten el phishing. Un código de una sola vez o un empuje aprobado puede ser retransmitido por un sitio parecido en tiempo real."
+   "explanation": "Los autenticadores de clave pública vinculados al origen resisten el phishing. Un sitio de imitación puede retransmitir en tiempo real un código de un solo uso o una aprobación push."
   },
   "SSCP-ACCESS-030": {
-   "stem": "Una respuesta de autenticación capturada no debe trabajar en un login posterior. ¿Qué diseño cumple con esto?",
+   "stem": "Una respuesta de autenticación capturada no debe servir para iniciar sesión posteriormente. ¿Qué diseño cumple este requisito?",
    "options": [
-    "Cifrar la respuesta bajo una clave estática",
-    "Desafío aleatorio fresco para cada login",
-    "contraseña estática más larga",
-    "Tiempo de duración más largo de la sesión"
+    "Cifrar la respuesta con una clave estática",
+    "Un nuevo desafío aleatorio para cada inicio de sesión",
+    "Contraseña estática más larga",
+    "Tiempo de espera de sesión más largo"
    ],
-   "explanation": "La resistencia a la repetición proviene de desafíos frescos o noces, por lo que una respuesta previamente aceptada no es válida de nuevo."
+   "explanation": "La resistencia a la repetición se obtiene mediante desafíos nuevos o nonces, de modo que una respuesta aceptada previamente no vuelve a ser válida."
   },
   "SSCP-ACCESS-031": {
-   "stem": "En la inscripción, el sistema rechaza contraseñas comprometidas comunes y conocidas. ¿Qué salvaguardia es esta?",
+   "stem": "Al registrar al usuario, el sistema rechaza contraseñas comunes y aquellas que se sabe que están comprometidas. ¿Qué salvaguarda es esta?",
    "options": [
-    "Reglas de composición que requieren símbolos",
-    "Insinuaciones de contraseña almacenadas para la recuperación",
-    "Selección de bloques de nuevas contraseñas",
-    "Caducidad de contraseña periódica obligatoria"
+    "Reglas de composición que exigen símbolos",
+    "Pistas de contraseñas almacenadas para la recuperación",
+    "Comprobación de nuevas contraseñas mediante una lista de bloqueo",
+    "Caducidad periódica obligatoria de las contraseñas"
    ],
-   "explanation": "El control de bloques rechaza las opciones de contraseña inadecuadas en el establecimiento o cambio. Las reglas de la exploración y composición no rechazan valores comprometidos conocidos."
+   "explanation": "La comprobación mediante una lista de bloqueo rechaza contraseñas inadecuadas al establecerlas o cambiarlas. La caducidad y las reglas de composición no rechazan valores que se sabe que están comprometidos."
   },
   "SSCP-ACCESS-032": {
-   "stem": "Un llamante que perdió a todos los autenticadores pide una credencial de reemplazo. ¿Qué proceso debe confirmar su reclamación?",
+   "stem": "Una persona que llama ha perdido todos sus autenticadores y pide una credencial de sustitución. ¿Qué proceso debe verificar su identidad declarada?",
    "options": [
-    "Reiniciar basado en el ID de llamada mostrado",
-    "Reiniciar después de responder preguntas de seguridad solamente",
-    "Correo electrónico una contraseña temporal al callador",
-    "Recuperación de la cuenta verificada por identidad"
+    "Restablecer la cuenta según el identificador de llamada mostrado",
+    "Restablecerla solo tras responder preguntas de seguridad",
+    "Enviar una contraseña temporal por correo a quien llama",
+    "Recuperación de cuenta con verificación de identidad"
    ],
-   "explanation": "La verificación de recuperación protege la cuenta cuando no se dispone de autenticadores normales; la conveniencia no debe evitar el aseguramiento de identidad."
+   "explanation": "La verificación de recuperación protege la cuenta cuando los autenticadores habituales no están disponibles. La comodidad no debe eludir la comprobación de identidad."
   },
   "SSCP-ACCESS-033": {
-   "stem": "La sesión existente de una cuenta discapacitada todavía funciona porque la aplicación nunca la invalidó. ¿Qué acción arregla esto?",
+   "stem": "La sesión existente de una cuenta desactivada aún funciona porque la aplicación nunca la invalidó. ¿Qué acción lo soluciona?",
    "options": [
-    "Terminar la sesión en el lado servidor",
-    "Esperar el período de sesiones en curso para que se produzca un tiempo",
-    "Reiniciar la contraseña de la cuenta deshabilitada",
-    "Cierra la cuenta por segunda vez"
+    "Cerrar la sesión en el servidor",
+    "Esperar a que caduque la sesión existente",
+    "Restablecer la contraseña de la cuenta desactivada",
+    "Bloquear la cuenta por segunda vez"
    ],
-   "explanation": "Invalidar sesiones activas con el apoyo de la aplicación; desactivar la cuenta o restablecer su contraseña no puede terminar una sesión que ya está abierta."
+   "explanation": "Invalida las sesiones activas según lo que permita la aplicación. Desactivar la cuenta o restablecer su contraseña puede no cerrar una sesión ya abierta."
   },
   "SSCP-ACCESS-034": {
-   "stem": "Un usuario ya no quiere que una aplicación de terceros alcance sus documentos a través de una delegación aprobada. ¿Qué debe retirarse?",
+   "stem": "Un usuario ya no quiere que una aplicación de terceros acceda a sus documentos mediante una delegación aprobada. ¿Qué se debe revocar?",
    "options": [
-    "Intercambio de documentos vincula al usuario creado",
-    "La prima OAuth de App y sus fichas",
-    "contraseña de cuenta propia del usuario",
-    "Miembros de grupos de directorios del usuario"
+    "Enlaces para compartir documentos que creó el usuario",
+    "Concesión OAuth de la aplicación y sus tokens",
+    "Contraseña de la cuenta del usuario",
+    "Pertenencias del usuario a grupos del directorio"
    ],
-   "explanation": "Revoque la concesión de autorización delegada y su acceso a fichas. Cambiar la contraseña del usuario puede no revocar las fichas ya emitidas a la aplicación."
+   "explanation": "Revoca la concesión de autorización delegada y su acceso mediante tokens. Cambiar la contraseña del usuario puede no revocar los tokens ya emitidos a la aplicación."
   },
   "SSCP-ACCESS-035": {
    "stem": "Un empleado transferido mantiene el acceso sólo a través de un grupo departamental antiguo. ¿Qué cambio elimina ese acceso?",
@@ -748,7 +748,7 @@
     "Saque al usuario del viejo grupo departamental",
     "Renombrar el antiguo grupo departamental"
    ],
-   "explanation": "Eliminar la subvención obsoleta del grupo preservando los permisos justificados para el nuevo papel. Renombrar o esperar deja el acceso en su lugar."
+   "explanation": "Elimina la concesión de acceso del grupo obsoleto y conserva los permisos justificados para el nuevo rol. Cambiar el nombre o esperar deja el acceso vigente."
   },
   "SSCP-ACCESS-036": {
    "stem": "Una credencial de aplicación se reveló en un apego de apoyo. ¿Qué acción del ciclo de vida aborda su validez?",

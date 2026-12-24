@@ -152,7 +152,7 @@
   },
   "AWSAIF-T1-016": {
    "stem": "¿Qué característica de Amazon Bedrock proporciona RAG gestionado sobre documentos almacenados en Amazon S3?",
-   "explanation": "Bases de Conocimiento ingieren documentos, crean incrustaciones, los almacenan en una tienda vectorial y recuperan pasajes en el momento de la consulta, con citas en respuestas.",
+   "explanation": "Knowledge Bases ingiere documentos, crea embeddings, los guarda en un almacén vectorial y recupera fragmentos al consultar, con citas en las respuestas.",
    "options": [
     "Bedrock Model Evaluation",
     "Bedrock Provisioned Throughput",
@@ -161,18 +161,18 @@
    ]
   },
   "AWSAIF-T1-017": {
-   "stem": "Un modelo es demasiado simple y no hace mal en los datos de entrenamiento y prueba. ¿Cuál es el problema?",
-   "explanation": "La adaptación proviene de un alto sesgo: el modelo pierde patrones reales. La sobreajuste proviene de una alta varianza y sólo lo hace bien en datos de entrenamiento.",
+   "stem": "Un modelo es demasiado simple y tiene bajo rendimiento tanto con los datos de entrenamiento como con los de prueba. ¿Cuál es el problema?",
+   "explanation": "El subajuste se debe al sesgo alto: el modelo no capta patrones reales. El sobreajuste se debe a una varianza alta y solo funciona bien con los datos de entrenamiento.",
    "options": [
-    "Alta diferencia, exceso de ajuste",
-    "Sesgo elevado, inadaptado",
-    "Pérdida de datos",
+    "Varianza alta, sobreajuste",
+    "Sesgo alto, subajuste",
+    "Fuga de datos",
     "Sesgo bajo, buen ajuste"
    ]
   },
   "AWSAIF-T1-018": {
-   "stem": "Antes de utilizar datos S3 para realizar un ajuste de calidad, un equipo debe encontrar datos personales en él. ¿Qué servicio ayuda?",
-   "explanation": "Macie utiliza ML para descubrir e informar datos sensibles como PII en Amazon S3. El inspector analiza la carga de trabajo para vulnerabilidades de software.",
+   "stem": "Antes de usar datos de S3 para ajuste fino, un equipo debe localizar datos personales que contengan. ¿Qué servicio ayuda?",
+   "explanation": "Macie utiliza aprendizaje automático para descubrir y notificar datos sensibles, como información de identificación personal (PII), en Amazon S3. Amazon Inspector analiza cargas de trabajo en busca de vulnerabilidades de software.",
    "options": [
     "AWS Artifact",
     "Amazon Polly",
@@ -181,13 +181,13 @@
    ]
   },
   "AWSAIF-T1-019": {
-   "stem": "Un modelo de fraude debe atrapar tantos casos de fraude real como sea posible, incluso si algunos buenos pagos se insignifican. ¿Qué más importa métrica?",
-   "explanation": "Recordar es la parte de los positivos reales que el modelo encuentra, por lo que la alta memoria significa pocos casos de fraude perdido. La precisión es la parte de los casos marcados que son fraude real.",
+   "stem": "Un modelo de fraude debe detectar tantos casos reales de fraude como sea posible, aunque algunos pagos legítimos se marquen también. ¿Qué métrica importa más?",
+   "explanation": "La exhaustividad es la proporción de positivos reales que el modelo encuentra: una exhaustividad alta implica pocos casos de fraude no detectados. La precisión es la proporción de casos marcados que realmente son fraude.",
    "options": [
-    "Exhaustividad",
+    "Exhaustividad (recall)",
     "Exactitud",
     "Precisión",
-    "Especificación"
+    "Especificidad"
    ]
   },
   "AWSAIF-T1-020": {
@@ -204,15 +204,15 @@
    "stem": "¿Qué tipo de modelo crea imágenes eliminando gradualmente el ruido de un punto de partida aleatorio?",
    "explanation": "Los modelos de difusión aprenden a revertir un proceso de ruido, convirtiendo el ruido aleatorio en una imagen coherente paso a paso. Son comunes para la generación de imágenes.",
    "options": [
-    "Modelo de derrame",
-    "Modelo de lenguaje transformador",
+    "Modelo de difusión",
+    "Modelo de lenguaje Transformer",
     "Clasificador recurrente",
     "Modelo de árbol de decisión"
    ]
   },
   "AWSAIF-T1-022": {
-   "stem": "Una startup quiere probar modelos de Amazon, Antropopic y Meta a través de una API sin servidor, cambiando entre ellos cambiando el ID modelo. ¿Qué servicio es adecuado?",
-   "explanation": "Amazon Bedrock es un servicio totalmente gestionado que ofrece modelos de fundación de Amazon y terceros a través de una API, con herramientas para RAG, agentes y correaderos.",
+   "stem": "Una empresa emergente quiere probar modelos de Amazon, Anthropic y Meta mediante una API sin servidores, alternándolos al cambiar el ID del modelo. ¿Qué servicio encaja?",
+   "explanation": "Amazon Bedrock es un servicio totalmente administrado que ofrece modelos fundacionales de Amazon y terceros mediante una API, con herramientas para RAG, agentes y barreras de protección.",
    "options": [
     "Amazon Bedrock",
     "Amazon Lex",
@@ -222,17 +222,17 @@
   },
   "AWSAIF-T1-023": {
    "stem": "¿Por qué los datos de ajuste fino deben ser representativos de uso real?",
-   "explanation": "Si los ejemplos pierden casos o grupos comunes, el modelo sintonizado realiza mal en ellos. Datos curados, equilibrados y bien etiquetados importan más que el tamaño de la misma.",
+   "explanation": "Si los ejemplos omiten casos o grupos frecuentes, el modelo ajustado funciona mal con ellos. Los datos seleccionados, equilibrados y bien etiquetados importan más que su mero volumen.",
    "options": [
-    "Bedrock rechaza pequeños conjuntos de datos",
+    "Bedrock rechaza conjuntos de datos pequeños",
     "Elimina la necesidad de evaluar",
-    "Modelos aprenden sólo los casos que ven",
-    "Los trenes de datos no representativos son más rápidos"
+    "Los modelos aprenden solo los casos que ven",
+    "Los datos no representativos se entrenan más rápido"
    ]
   },
   "AWSAIF-T1-024": {
    "stem": "Un equipo ya ejecuta PostgreSQL en AWS y quiere almacenar incrustaciones en él. ¿Qué opción encaja?",
-   "explanation": "RDS para PostgreSQL y Aurora PostgreSQL apoyan la extensión de pgvector para almacenar y buscar vectores. Glacier es almacenamiento de archivos.",
+   "explanation": "RDS para PostgreSQL y Aurora PostgreSQL admiten la extensión pgvector para almacenar y buscar vectores. Glacier es almacenamiento de archivo.",
    "options": [
     "AWS Glue Data Catalog",
     "Amazon ElastiCache for Memcached",
@@ -252,32 +252,32 @@
   },
   "AWSAIF-T1-026": {
    "stem": "¿Qué control mejor reduce la probabilidad de que un chatbot revele los datos de otro cliente?",
-   "explanation": "Filtro y validación de salida, como filtros de Guardrails PII y controles de acceso en datos recuperados, prevengan fugas de datos.",
+   "explanation": "El filtrado y validación de salida, como los filtros de PII de Guardrails y las comprobaciones de acceso a datos recuperados, evitan fugas de datos.",
    "options": [
-    "Filtración y validación de salida",
-    "Aumentar el ajuste de temperatura",
-    "Apague la pendiente",
-    "Usando una ventana de contexto más grande"
+    "Filtrado y validación de salida",
+    "Aumentar la temperatura",
+    "Desactivar el registro de actividad",
+    "Usar una ventana de contexto más grande"
    ]
   },
   "AWSAIF-T1-027": {
-   "stem": "Un banco marca cada solicitud de préstamo una vez cada noche y revisa los resultados por la mañana. ¿Qué tipo de inferencia se adapta a esto?",
-   "explanation": "La inferencia de lotes procesa un gran conjunto de registros en un trabajo cuando nadie está esperando por cada respuesta. La inferencia en tiempo real mantiene un punto final listo para solicitudes de baja latencia, que un trabajo nocturno no necesita.",
+   "stem": "Un banco puntúa cada solicitud de préstamo una vez por la noche y revisa los resultados por la mañana. ¿Qué tipo de inferencia encaja?",
+   "explanation": "La inferencia por lotes procesa un gran conjunto de registros en un trabajo cuando nadie está esperando cada respuesta. La inferencia en tiempo real mantiene un endpoint listo para solicitudes de baja latencia, que un trabajo nocturno no necesita.",
    "options": [
     "Inferencia en tiempo real",
-    "Inferencia de lotes",
-    "Inferencia sin servidor",
-    "Racionalización de la inferencia"
+    "Inferencia por lotes",
+    "Inferencia sin servidores",
+    "Inferencia en streaming"
    ]
   },
   "AWSAIF-T1-028": {
-   "stem": "¿Por qué los documentos largos se dividen en pedazos antes de crear embeddings para RAG?",
-   "explanation": "Cada pedazo obtiene su propia incrustación, por lo que una búsqueda puede devolver los pocos pasajes que coinciden con una pregunta en lugar de un documento entero. Los trozos también encajan dentro de la ventana contextual del modelo.",
+   "stem": "¿Por qué los documentos largos se dividen en fragmentos antes de crear embeddings para RAG?",
+   "explanation": "Cada fragmento recibe su propio embedding, por lo que una búsqueda devuelve los pocos pasajes relacionados con una pregunta en lugar de todo el documento. Los fragmentos también caben en la ventana de contexto del modelo.",
    "options": [
-    "Chunking encripta el contenido",
-    "Las piezas más pequeñas recuperan con más precisión",
+    "La fragmentación cifra el contenido",
+    "Los fragmentos más pequeños permiten recuperar información con mayor precisión",
     "Los modelos no pueden leer archivos PDF",
-    "Los trozos eliminan la necesidad de incrustaciones"
+    "Los fragmentos eliminan la necesidad de embeddings"
    ]
   },
   "AWSAIF-T1-029": {
@@ -292,47 +292,47 @@
   },
   "AWSAIF-T1-030": {
    "stem": "En RLHF, ¿qué proporcionan los revisores humanos?",
-   "explanation": "El aprendizaje de la reforzamiento de la retroalimentación humana forma un modelo de recompensa de las preferencias de las personas entre respuestas, y luego sintoniza el modelo para marcar bien en él.",
+   "explanation": "El aprendizaje por refuerzo con retroalimentación humana entrena un modelo de recompensa con las preferencias de las personas entre respuestas y ajusta el modelo para lograr una buena puntuación en él.",
    "options": [
-    "Etiquetas para píxeles de imagen",
-    "Código para las capas del modelo",
-    "Rankings de mejores respuestas",
-    "Texto bruto para la pre-entrenamiento"
+    "Etiquetas para píxeles de imágenes",
+    "Código de las capas del modelo",
+    "Clasificaciones de respuestas según su calidad",
+    "Texto bruto para preentrenamiento"
    ]
   },
   "AWSAIF-T1-031": {
-   "stem": "¿Qué enfoque adapta un FM a los nuevos hechos de la empresa al menor costo, sin entrenamiento?",
-   "explanation": "RAG cambia sólo lo que entra en el instrucción a tiempo de ejecución. Pre-entrenamiento y ajuste de necesidad compute, preparación de datos y alojamiento para un modelo personalizado.",
+   "stem": "¿Qué enfoque adapta un modelo fundacional a nuevos hechos de la empresa al menor costo, sin entrenamiento?",
+   "explanation": "RAG cambia solamente lo que entra en la instrucción durante la ejecución. El preentrenamiento y el ajuste fino necesitan cómputo, preparación de datos y alojamiento de un modelo personalizado.",
    "options": [
-    "Completamente de ajuste de los datos",
-    "Continuación de la formación previa",
-    "Pre-entrenamiento de un nuevo modelo",
+    "Ajuste fino completo con los datos",
+    "Preentrenamiento continuo",
+    "Preentrenamiento de un modelo nuevo",
     "RAG sobre los documentos de la empresa"
    ]
   },
   "AWSAIF-T1-032": {
-   "stem": "¿Por qué los equipos reentrenan un modelo desplegado en un horario o cuando el monitoreo muestra la deriva?",
-   "explanation": "El comportamiento del cliente y los patrones de datos cambian con el tiempo, por lo que un modelo entrenado en la exactitud de la pérdida de datos vieja.",
+   "stem": "¿Por qué los equipos vuelven a entrenar un modelo desplegado periódicamente o cuando la monitorización muestra deriva?",
+   "explanation": "El comportamiento de los clientes y los patrones de datos cambian con el tiempo, así que un modelo entrenado con datos antiguos pierde exactitud. La monitorización detecta la deriva y el reentrenamiento restaura el rendimiento.",
    "options": [
-    "Se eliminan los datos de capacitación sobre el despliegue",
-    "Cada retrete reduce el coste de almacenamiento del modelo",
-    "Datos en vivo derivan con el tiempo",
-    "Los puntos finales expiran después de un año"
+    "Los datos de entrenamiento se eliminan al desplegar",
+    "Cada reentrenamiento reduce el costo de almacenamiento del modelo",
+    "Los datos reales cambian con el tiempo",
+    "Los endpoints caducan después de un año"
    ]
   },
   "AWSAIF-T1-033": {
    "stem": "Un modelo de imagen produce imágenes copiando de cerca el trabajo protegido de un artista. ¿Qué riesgo crea esto?",
-   "explanation": "Contenido generado que copia material protegido puede conducir a reclamaciones de violación, un riesgo legal clave de GenAI.",
+   "explanation": "El contenido generado que copia material protegido puede provocar reclamaciones por infracción de derechos, un riesgo legal central de la IA generativa.",
    "options": [
-    "Costos de token de imagen más altos",
-    "Modo de deriva",
+    "Mayores costos de tokens de imagen",
+    "Deriva del modelo",
     "Reclamaciones de propiedad intelectual",
-    "Violación de la residencia de datos"
+    "Infracción de residencia de datos"
    ]
   },
   "AWSAIF-T1-034": {
    "stem": "Un auditor pregunta qué conjuntos de datos entrenaron un modelo y de dónde procedían. ¿Qué práctica responde a esto?",
-   "explanation": "Registros de linaje de datos de dónde procedían los datos y cómo se transformó, apoyando la citación de fuentes y las auditorías.",
+   "explanation": "El linaje de datos registra de dónde proceden los datos y cómo fueron transformados, lo que facilita citar fuentes y realizar auditorías.",
    "options": [
     "Destilación modelo",
     "Inferencia de lotes",
@@ -341,38 +341,38 @@
    ]
   },
   "AWSAIF-T1-035": {
-   "stem": "Un desarrollador envía solamente la instrucción 'Translate este mensaje en francés', sin traducciones de muestra. ¿Qué técnica de incitación es esta?",
-   "explanation": "Zero-shot sólo da la instrucción. Single-shot añade un ejemplo y pocas-shot añade varios para mostrar el patrón.",
+   "stem": "Un desarrollador envía únicamente la instrucción «Traduce este mensaje al francés», sin traducciones de ejemplo. ¿Qué técnica de instrucciones utiliza?",
+   "explanation": "Zero-shot proporciona solo la instrucción. Single-shot añade un ejemplo y few-shot añade varios para mostrar el patrón.",
    "options": [
     "Instrucciones sin ejemplos (zero-shot)",
-    "La cadena de pensamiento que se inicia",
-    "Incitación de una sola instantánea",
-    "Pocos disparos"
+    "Instrucciones de cadena de pensamiento",
+    "Instrucciones con un ejemplo (single-shot)",
+    "Instrucciones con pocos ejemplos (few-shot)"
    ]
   },
   "AWSAIF-T1-036": {
    "stem": "Un sistema de nóminas debe calcular el pago de horas extraordinarias exactamente por una fórmula fija cada vez. ¿Por qué un modelo ML es una opción pobre?",
    "explanation": "ML produce predicciones con algún error. Cuando una regla da la respuesta exacta cada vez, el código ordinario es más barato y siempre correcto. ML añade valor donde el patrón es demasiado complejo para escribir como reglas.",
    "options": [
-    "Los datos de nómina de sueldos siempre no se etiquetan",
-    "Los modelos de ML no pueden ser auditados",
-    "ML no puede trabajar con datos numéricos",
-    "El producto debe ser exacto, no predecido"
+    "Los datos de nóminas siempre están sin etiquetar",
+    "Los modelos de aprendizaje automático no pueden auditarse",
+    "El aprendizaje automático no puede trabajar con datos numéricos",
+    "El resultado debe ser exacto, no una predicción"
    ]
   },
   "AWSAIF-T1-037": {
    "stem": "¿Con precios basados en tokens en Amazon Bedrock, que cambia generalmente disminuye el costo de cada solicitud?",
-   "explanation": "Los cargos de fijación de precios a pedido para tokens de entrada y salida. Recortar las tokens de salida máxima y rápida reducen ambos. Añadiendo ejemplos añade tokens de entrada.",
+   "explanation": "Los precios bajo demanda cobran por tokens de entrada y salida. Acortar la instrucción y limitar el máximo de tokens de salida reduce ambos. Añadir ejemplos aumenta los tokens de entrada.",
    "options": [
     "Más ejemplos en cada instrucción",
     "Solicitar respuestas más largas y detalladas",
-    "Ajuste de temperatura superior",
-    "Prontitud y salidas más cortas"
+    "Un ajuste de temperatura más alto",
+    "Instrucciones y respuestas más cortas"
    ]
   },
   "AWSAIF-T1-038": {
    "stem": "Un equipo construyó un agente con un marco de código abierto y necesita un lugar seguro y sin servidor para ejecutarlo con aislamiento de sesión. ¿Qué servicio se ajusta?",
-   "explanation": "AgentCore Runtime ejecuta agentes e herramientas construidas con cualquier marco y modelo, sin servidor, con sesiones aisladas. Bases de conocimiento proporcionan recuperación RAG, no un agente de tiempo de ejecución.",
+   "explanation": "AgentCore Runtime ejecuta agentes y herramientas creados con cualquier framework y modelo, sin servidores y con sesiones aisladas. Knowledge Bases proporciona recuperación RAG, no un entorno de ejecución de agentes.",
    "options": [
     "Amazon Bedrock AgentCore Runtime",
     "Amazon Bedrock Prompt Management",
@@ -381,7 +381,7 @@
    ]
   },
   "AWSAIF-T1-039": {
-   "stem": "¿Qué métrica compara el resumen de un modelo con un resumen de referencia superando palabras y frases?",
+   "stem": "¿Qué métrica compara el resumen de un modelo con un resumen de referencia mediante la coincidencia de palabras y frases?",
    "explanation": "ROUGE (Recall-Oriented Understudy for Gisting Evaluation) mide solapamiento con texto de referencia y se utiliza para resúmenes. BLEU es principalmente para la traducción.",
    "options": [
     "F1 para clases",
@@ -392,7 +392,7 @@
   },
   "AWSAIF-T1-040": {
    "stem": "¿Qué característica de AWS documenta los usos previstos de un modelo, los resultados de evaluación y calificación de riesgo?",
-   "explanation": "Modelo Las tarjetas registran los usos previstos, la calificación de riesgo, detalles de capacitación y resultados de evaluación en un solo lugar para la gobernanza.",
+   "explanation": "Model Cards registra en un solo lugar los usos previstos, clasificación de riesgos, detalles de entrenamiento y resultados de evaluación para la gobernanza. Se pueden exportar a PDF.",
    "options": [
     "Amazon SageMaker Model Cards",
     "Amazon Bedrock Agents",
@@ -412,17 +412,17 @@
   },
   "AWSAIF-T1-042": {
    "stem": "¿Qué técnica pide al modelo que trabaje a través de un problema paso a paso antes de responder?",
-   "explanation": "La búsqueda de la cadena de pensamiento pide un razonamiento intermedio, que ayuda en cuestiones de lógica y matemáticas multi-pasos.",
+   "explanation": "Las instrucciones de cadena de pensamiento solicitan razonamiento intermedio, lo que ayuda con preguntas de lógica y matemáticas de varios pasos.",
    "options": [
-    "Negativo de incitación",
+    "Instrucciones negativas",
     "Instrucciones sin ejemplos (zero-shot)",
-    "Prompt templating",
-    "La cadena de pensamiento que se inicia"
+    "Plantillas de instrucciones",
+    "Instrucciones de cadena de pensamiento"
    ]
   },
   "AWSAIF-T1-043": {
    "stem": "Una clínica quiere notas escritas de los dictados grabados por los médicos. ¿Qué servicio de AWS convierte el discurso en texto?",
-   "explanation": "Amazon Transcribe hace reconocimiento automático del habla, convirtiendo el audio en texto. Amazon Polly va de otra manera, convirtiendo el texto en un discurso de estilo vital.",
+   "explanation": "Amazon Transcribe realiza reconocimiento automático del habla, convirtiendo audio en texto. Amazon Polly hace lo contrario: convierte texto en habla natural.",
    "options": [
     "Amazon Polly",
     "Amazon Translate",
@@ -431,7 +431,7 @@
    ]
   },
   "AWSAIF-T1-044": {
-   "stem": "¿Qué prevé el Protocolo Modelo de Contexto (MCP) para agentes de IA?",
+   "stem": "¿Qué proporciona el Protocolo de Contexto de Modelo (MCP) a los agentes de IA?",
    "explanation": "MCP es un protocolo abierto que permite a los agentes descubrir y llamar a las herramientas externas y fuentes de datos a través de una interfaz común, en lugar de una integración personalizada para cada uno.",
    "options": [
     "Plan de facturación para uso de agentes",
@@ -442,12 +442,12 @@
   },
   "AWSAIF-T1-045": {
    "stem": "Un minorista espera un uso constante de un modelo Bedrock todo el año y necesita capacidad reservada. ¿Qué opción encaja?",
-   "explanation": "Mediación Provisión compra unidades modelo a un costo fijo por hora para una capacidad consistente, con descuentos para 1 o 6 meses. Billetes a pedido por token sin capacidad reservada.",
+   "explanation": "Provisioned Throughput compra unidades de modelo con costo fijo por hora para disponer de capacidad constante, con descuentos por plazos de 1 o 6 meses. Los precios bajo demanda cobran por token sin capacidad reservada.",
    "options": [
     "Provisioned Throughput",
-    "Inferencia de lotes sólo",
-    "Precio a pedido",
-    "A demanda con caché rápido"
+    "Solo inferencia por lotes",
+    "Precios bajo demanda",
+    "Bajo demanda con caché de instrucciones"
    ]
   },
   "AWSAIF-T1-046": {

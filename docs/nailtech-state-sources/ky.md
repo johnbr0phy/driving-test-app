@@ -126,3 +126,12 @@ Questions appear in bank order.
 | NAILKY-KYNAIL-008 | US EPA, Protecting the Health of Nail Salon Workers (EPA 744-F-07-001): Appendix, ingredients table, page ii, Formalin; Appendix, ingredients table notes; Appendix, ingredients table, Acetone; Appendix, Ingredients Table, p. ii. |
 | NAILKY-KYNAIL-009 | PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE: Unit 3, Session 2, Step-by-step manicure, step 12. |
 | NAILKY-KYNAIL-010 | PSS Central Institute of Vocational Education (NCERT), Beauty and Wellness: Beauty Therapist, Class XI student handbook, CBSE: Nail Shapes, The Square, How to File; Unit 3, Session 2, Nail Shapes, The Squoval. |
+
+## Questions added from other state banks
+
+`data/universal/nailtech-ky.json` lists 140 general questions of 37 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILKY-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

@@ -120,3 +120,12 @@ Questions appear in bank order.
 | NAILAL-ALNAIL-007 | EPA Protecting the Health of Nail Salon Workers, Factsheet on liquid methyl methacrylate monomer, page v. |
 | NAILAL-ALNAIL-008 | AAD Artificial nails, Tip on curing lights. |
 | NAILAL-MAN-018 | AAD 12 nail changes, Yellow nails. |
+
+## Questions added from other state banks
+
+`data/universal/nailtech-al.json` lists 140 general questions of 39 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILAL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

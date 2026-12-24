@@ -34,3 +34,12 @@ Section counts are from the [bulletin](https://www.prometric.com/files/njsbch/NJ
 The [item references](../../tools/esthetician/states/esthetician-nj/sources.md) document the source of each question. Of 105 practice questions, 53 reuse national questions and 52 are new: 5 from the New Jersey rules in N.J.A.C. 13:28 and [P.L. 2025, chapter 171](https://pub.njleg.state.nj.us/Bills/2024/PL25/171_.PDF), and 47 general questions from public texts. The [editable rows](../../tools/esthetician/states/nj.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py esthetician`.
 
 N.J.A.C. 13:28-2.15(b) bars licensees from eyebrow and eyelash tinting, so no practice question treats tinting as a permitted service.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-nj.json` lists 95 general questions of 31 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 105 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHNJ-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

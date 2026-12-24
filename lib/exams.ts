@@ -168,7 +168,7 @@ export interface ExamConfig {
   /** Category counts of a state bank larger than its full-length form ("bank" on the row).
    *  Unset: the bank is the form. The form is the first questions of each category by ID. */
   stateBank?: Record<string, number>;
-  /** Separate papers share one bank. A null duration explicitly selects untimed practice. */
+  /** Separate papers split the full-length form between them. A null duration explicitly selects untimed practice. */
   statePapers?: { label: string; minutes: number | null; categories: string[] }[];
   /** State boards that use a different written theory outline from the national bank. */
   theoryProvider?: string;
@@ -45964,8 +45964,10 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     Object.entries(bank).some(([category, n]) => n < spec.blueprint[category])) {
     throw new Error(`${familyId}-${lower}: bank must hold at least the blueprint of each category`);
   }
-  if (spec.bank && spec.statePapers) throw new Error(`${familyId}-${lower}: a state with separate papers cannot have a larger bank`);
   const bankTotal = Object.values(bank).reduce((a, b) => a + b, 0);
+  // A state can name a set beyond the family's own (Minnesota cosmetology, Nevada nail technician).
+  const sets = [...t.sets, ...Object.keys(spec.setCategories ?? {}).filter((n) => Number(n) > t.sets.length)
+    .map((n) => ({ name: spec.setNames![n], categories: spec.setCategories![n] }))];
   return {
     id: `${t.idPrefix}-${lower}` as ExamId,
     variantOf: t.family.id,
@@ -45988,7 +45990,7 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     passPct: spec.passPct,
     ...(spec.passIsTarget ? { passIsTarget: true } : {}),
     blueprint: spec.blueprint,
-    trainingSets: t.sets.map((set, i) => {
+    trainingSets: sets.map((set, i) => {
       const categories = spec.setCategories?.[String(i + 1)] ?? set.categories;
       const size = categories.reduce((n, c) => n + (bank[c] ?? 0), 0);
       const onForm = categories.reduce((n, c) => n + (spec.blueprint[c] ?? 0), 0);
@@ -46010,7 +46012,7 @@ function nationalPlusStateVariantFromSpec(familyId: string, spec: StateVariantSp
     copy: {
       guestPrompt: `to save your ${spec.name} ${t.progress} progress and track every question you miss`,
       trainingHeading: "Train by content area",
-      trainingSub: `Four sets with ${bankTotal} source-checked questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
+      trainingSub: `${sets.length === 4 ? "Four" : "Five"} sets with ${bankTotal} source-checked questions for ${spec.name}, ${spec.trainingCovers ?? `${general} topics and ${spec.name} law`}. Missed questions come back until you master them.`,
       testsHeading: spec.testsHeading ?? `Full-length practice exam · ${spec.total} questions, ${spec.general} ${general} and ${stateItems} ${spec.name}`,
       heroSubs: [
         spec.heroLead ?? `${generalWord} topics plus ${spec.name} rules.`,

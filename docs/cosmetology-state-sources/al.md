@@ -157,3 +157,12 @@ Questions appear in bank order.
 | COSMOAL-NAIL-002 | Nail Polishes: A Review (PMC11991789), Section 3.1.1, Nitrocellulose (NC); Section 1, Introduction. |
 | COSMOAL-NAIL-003 | AAD, Dermatologist's secret for removing gel nail polish at home, Growing your nails offers a safe alternative. |
 | COSMOAL-NAIL-004 | South Carolina V-TECS Guide for Cosmetology (ERIC ED264398), Performance Objective V-TECS 92, Give Manicures and Apply Nail Polish, written question 3, p. 133; Performance Objective V-TECS 92, Give Manicures and Apply Nail Polish, answer 3, p. 133. |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-al.json` lists 100 general questions of 36 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOAL-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

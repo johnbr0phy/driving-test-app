@@ -27,3 +27,12 @@ The 50 general practice items cover safety (17), analysis (9), services (16) and
 | Nail Enhancements | 8 |
 
 Review the [item references](../../tools/nailtech/states/nailtech-pa/sources.md) and [editable rows](../../tools/nailtech/states/pa.json). Rebuild with `python3 -I tools/statefamily/build.py nailtech`.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-pa.json` lists 140 general questions of 39 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILPA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

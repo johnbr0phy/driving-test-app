@@ -171,7 +171,9 @@ function stateExamSection(): string {
       const state = v.jurisdiction!.name;
       const link = `- [${state} ${FAMILY_TERMS[family].title}](${siteUrl}${stateLandingPath(v)})`;
       const scoring = v.passPct === null ? "with raw scores" : v.passIsTarget ? `with a ${v.passPct}% practice target` : `with a ${v.passPct}% practice pass line`;
-      if (v.statePapers) return `${link}: ${v.questionsPerTest} questions, ${v.statePapers.length} separate papers, ${v.statePracticeCount} short tests and combined practice ${scoring}.`;
+      const all = v.stateBank ? " that cover them all" : "";
+      if (v.statePapers) return `${link}: ${stateBankTotal(v)} questions, ${v.statePapers.length} separate papers, ${v.statePracticeCount} short tests${all} and combined practice${v.stateBank ? ` of ${v.questionsPerTest}` : ""} ${scoring}.`;
+      if (v.theoryProvider && v.stateBank) return `${link}: ${stateBankTotal(v)} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests${all} and a main practice test of ${v.questionsPerTest} ${scoring}.`;
       if (v.theoryProvider) return `${link}: ${v.questionsPerTest} questions on the ${v.theoryProvider} written exam outline, ${v.statePracticeCount} shorter tests and a full practice exam ${scoring}.`;
       if (!v.statePracticeCount) return `${link}: ${v.testCount} practice tests of ${v.questionsPerTest} questions each, including ${state} law.`;
       if (v.stateBank) return `${link}: ${stateBankTotal(v)} questions checked against ${state} law, ${v.statePracticeCount} shorter mixed tests that cover them all and a main practice test of ${v.questionsPerTest} ${scoring}.`;

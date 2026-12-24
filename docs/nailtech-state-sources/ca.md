@@ -78,3 +78,12 @@ The following ranges follow bank order. National IDs preserve the original mappi
 | NAILCA-ENH-024 | NAILCA-ENH-026 | AAD Gel manicures, sunscreen before UV curing, and removing gel polish, cutting cotton to fit. |
 | NAILCA-ENH-029 | NAILCA-ENH-029 | AAD Dip powder manicure, single-client portions and sprinkling without double dipping. |
 | NAILCA-ENH-033 | NAILCA-ENH-033 | New York Department of State Nail Specialty, sculptured acrylic task 3 and task 9, fitting a form and removing it once dry. |
+
+## Questions added from other state banks
+
+`data/universal/nailtech-ca.json` lists 140 general questions of 39 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILCA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

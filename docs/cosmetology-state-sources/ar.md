@@ -38,3 +38,12 @@ The [item references](../../tools/cosmetology/states/cosmetology-ar/sources.md) 
 The rules are cited from the clean copy filed with the Legislative Council in August 2024 (in force from September 5, 2024), because the online Code of Arkansas Rules prints a changing date. The provisions used were compared with 17 CAR Part 54 online on 2026-12-22 and say the same. Part 54 has since been renumbered and amended in other places.
 
 Practice shows raw scores, because the bulletin gives the passing score of 70 without a scale.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-ar.json` lists 85 general questions of 33 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 115 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOAR-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

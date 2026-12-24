@@ -152,3 +152,12 @@ Questions appear in bank order.
 | NAILCO-CONAIL-002 | 4 CCR 731-1, Rule 1.7(C)(1). |
 | NAILCO-CONAIL-003 | 4 CCR 731-1, Rule 1.8(A)(2)(a); Rule 1.9(F)(1)(c). |
 | NAILCO-CONAIL-004 | 4 CCR 731-1, Rule 1.9(F)(3)(a). |
+
+## Questions added from other state banks
+
+`data/universal/nailtech-co.json` lists 140 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILCO-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

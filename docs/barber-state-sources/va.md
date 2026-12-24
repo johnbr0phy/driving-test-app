@@ -38,3 +38,12 @@ Virginia teaches bleaching, permanent waving and chemical relaxing in the master
 The [item references](../../tools/barber/states/barber-va/sources.md) document the source of each question. Of 60 practice questions, 7 adapt national questions and 53 are new: 10 from the [Virginia regulations](https://law.lis.virginia.gov/admincode/title18/agency41/chapter20/) and 43 general questions from public texts. The [editable rows](../../tools/barber/states/va.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
 
 Practice shows raw scores, because the bulletin gives the passing score of 75 without a scale.
+
+## Questions added from other state banks
+
+`data/universal/barber-va.json` lists 140 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 60 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERVA-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

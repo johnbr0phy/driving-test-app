@@ -38,3 +38,12 @@ Barbering and New Jersey State Law are single lines in the outline, with no publ
 ## Sources and state mapping
 
 The [item references](../../tools/cosmetology/states/cosmetology-nj/sources.md) document the source of each question. Of 110 practice questions, 10 reuse national questions and 100 are new: 5 from the New Jersey Cosmetology and Hairstyling Act, 5 on barbering and 90 general questions from public texts. The law questions quote the Legislature's chapter-law PDFs, such as [P.L. 2025, chapter 171](https://pub.njleg.state.nj.us/Bills/2024/PL25/171_.PDF). The [editable rows](../../tools/cosmetology/states/nj.json) identify the national items. Rebuild with `python3 -I tools/statefamily/build.py cosmetology`.
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-nj.json` lists 90 general questions of 36 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 110 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMONJ-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

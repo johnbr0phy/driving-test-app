@@ -152,3 +152,12 @@ Questions appear in bank order.
 | COSMOCO-CONAIL-005 | 4 CCR 731-1, Rule 1.7(G)(3); Rule 1.7(G)(4); Rule 1.7(G)(2); Rule 1.7(G)(1). |
 | COSMOCO-CONAIL-006 | 4 CCR 731-1, Rule 1.7(K)(5). |
 | COSMOCO-CONAIL-007 | 4 CCR 731-1, Rule 1.7(C)(1). |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-co.json` lists 100 general questions of 38 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOCO-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

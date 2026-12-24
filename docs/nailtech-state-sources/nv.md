@@ -53,3 +53,12 @@ The [source list](../../tools/nailtech/states/nailtech-nv/sources.md) names the 
 - The 10 unscored pretest questions of the theory test.
 - The Nevada practical exam.
 - Two law topics, food sales in a salon (NRS 644A.630) and the criminal penalty (NRS 644A.950). No fixed document that prints them was found.
+
+## Questions added from other state banks
+
+`data/universal/nailtech-nv.json` lists 125 general questions of 35 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 75 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `NAILNV-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

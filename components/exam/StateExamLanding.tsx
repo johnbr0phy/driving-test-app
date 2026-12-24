@@ -101,7 +101,7 @@ function pageCopy(variant: ExamConfig) {
     {
       q: `How many questions are in the ${state} practice exam?`,
       a: papers
-        ? `${paperSummary} Each paper has its own score. The shorter tests and combined practice use the same ${variant.questionsPerTest} questions.`
+        ? `${paperSummary} Each paper has its own score. ${variant.stateBank ? `Combined practice uses the same ${variant.questionsPerTest} questions. The shorter tests split our full bank of ${bankSize} questions into groups of ${sizes}.` : `The shorter tests and combined practice use the same ${variant.questionsPerTest} questions.`}`
         : `The main practice test has ${variant.questionsPerTest} questions. The ${lengths.length} shorter practice tests split ${variant.stateBank ? `our full bank of ${bankSize} questions` : "those questions"} into groups of ${sizes}. ${provider ? `The practice questions follow the subject areas on the ${provider} outline.` : `The bank covers general topics and ${state} rules.`}`,
     },
     {
@@ -290,7 +290,7 @@ export function StateExamLanding({ variant, shots }: { variant: ExamConfig; shot
             {stateOnly
               ? `Study ${mixed ? `general notary practice and ${state} notary law` : `${state} notary law`} in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`
               : variant.statePapers
-                ? "Study by topic, then take each paper separately. The combined practice lets you review all the questions without a timer."
+                ? `Study by topic, then take each paper separately. The combined practice lets you review ${variant.stateBank ? "the questions of every paper" : "all the questions"} without a timer.`
                 : variant.theoryProvider
                   ? `Study the ${variant.theoryProvider} written exam topics in ${variant.trainingSets.length} sets, then practice with three short tests and one main practice test.`
                 : `Study national topics and ${state} law in ${variant.trainingSets.length} topic sets, then test yourself with the same questions.`}

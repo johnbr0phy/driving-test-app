@@ -36,3 +36,12 @@ Points left out because Kansas texts disagree: the school term in K.A.R. 61-3-2 
 ## Sources and state mapping
 
 The [item references](../../tools/barber/states/barber-ks/sources.md) document the source material. Of 125 practice questions, 7 use national sources with state-specific overrides and 118 are new. The [editable rows](../../tools/barber/states/ks.json) identify the original items. Rebuild with `python3 -I tools/statefamily/build.py barber`.
+
+## Questions added from other state banks
+
+`data/universal/barber-ks.json` lists 75 general questions of 30 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 125 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `BARBERKS-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

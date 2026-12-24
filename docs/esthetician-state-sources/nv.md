@@ -56,3 +56,12 @@ The [source list](../../tools/esthetician/states/esthetician-nv/sources.md) name
 - The Nevada practical exam.
 - The separate Advanced Esthetician exam (NV-AEST) in the same handbook.
 - Disincrustation, which the Facials outline names. No open source that states it plainly was found.
+
+## Questions added from other state banks
+
+`data/universal/esthetician-nv.json` lists 100 general questions of 32 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `ESTHNV-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

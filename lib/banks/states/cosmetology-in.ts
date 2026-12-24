@@ -2,6 +2,9 @@
 import { Question } from "@/types";
 import questions from "@/data/cosmetology-in-questions.json";
 import es from "@/i18n/cosmetology-in/es.json";
+import national from "@/data/universal/shared/cosmetology-questions.json";
+import list from "@/data/universal/cosmetology-in.json";
+import { withUniversal } from "@/lib/stateUniversal";
 import { registerExamBanks } from "@/lib/examData";
 
-registerExamBanks({ "cosmetology-in": questions as Question[] }, { "cosmetology-in": { es } });
+registerExamBanks({ "cosmetology-in": withUniversal(questions as Question[], national as Question[], list, "IN", {"state":"COSMOIN-","national":"COSMO-"}) }, { "cosmetology-in": { es } });

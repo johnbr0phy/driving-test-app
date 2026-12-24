@@ -158,3 +158,12 @@ Questions appear in bank order.
 | COSMOKY-KYNAIL-005 | Nail cosmetics review (PMC7105659), Nail hardeners. The Safety of Nail Products (PMC12256712), Section 2, Composition of Nail Polish; Section 3, Systemic Health Risks Linked to Nail Polish Ingredients. |
 | COSMOKY-KYNAIL-006 | Nail Polishes: A Review (PMC11991789), 3.2, Nail Cosmetics Based on (Meth)Acrylates. EPA nail salon worker guide, Appendix, Factsheet on Liquid Methyl Methacrylate (MMA) Monomer, page v. |
 | COSMOKY-KYNAIL-007 | South Carolina V-TECS Guide for Cosmetology (ERIC ED264398), V-TECS 92, written question; V-TECS 92, answers. |
+
+## Questions added from other state banks
+
+`data/universal/cosmetology-ky.json` lists 100 general questions of 40 other state banks (barber, cosmetology, esthetician and nail technician) by ID, which
+brings the practice bank to 200. The counts above are for the 100 questions of the full-length
+practice exam, which stays as it was: the added questions (IDs `COSMOKY-X...`) are in the training
+sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. The independent state-fit review of the list is
+recorded in its `review` field; while that is null the list is unreviewed.

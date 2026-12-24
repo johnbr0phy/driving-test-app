@@ -1582,32 +1582,32 @@
   "DP900-D-053": {
    "stem": "¿Qué dos tareas pertenecen a un analista de datos? (Elija dos.)",
    "options": [
-    "Encuentre las tendencias en los datos de negocios",
-    "Construir reportes y visuales",
-    "Patch el servidor de bases de datos",
-    "Configurar los calendarios de copia de seguridad"
+    "Encontrar tendencias en datos empresariales",
+    "Crear informes y objetos visuales",
+    "Aplicar parches al servidor de bases de datos",
+    "Configurar programaciones de copias de seguridad"
    ],
-   "explanation": "Los analistas de datos exploran y analizan datos para encontrar tendencias y crear informes y visualizaciones. Los patrones y copias de seguridad son trabajo de administrador de bases de datos."
+   "explanation": "Los analistas de datos exploran y analizan datos para encontrar tendencias y crear informes y visualizaciones. Los parches y las copias de seguridad son tareas de los administradores de bases de datos."
   },
   "DP900-D-054": {
    "stem": "Una consulta debe enumerar cada pedido con el nombre de su cliente. ¿Qué vincula las dos tablas en la consulta?",
    "options": [
-    "Un ORDER BY clause",
-    "A JOIN en las columnas clave",
-    "Un GROUP BY en nombre del cliente",
-    "Declaración de la DROP"
+    "Una cláusula ORDER BY",
+    "Un JOIN en las columnas de clave",
+    "Un GROUP BY por nombre de cliente",
+    "Una instrucción DROP"
    ],
-   "explanation": "A JOIN combina filas de tablas relacionadas, generalmente combinando una llave extranjera en una tabla a la clave principal en la otra."
+   "explanation": "Un JOIN combina filas de tablas relacionadas, normalmente haciendo coincidir una clave externa de una tabla con la clave primaria de la otra."
   },
   "DP900-D-055": {
    "stem": "¿Qué característica de Azure SQL Database mantiene una copia legible de una base de datos en otra región?",
    "options": [
-    "Grupo elástica",
-    "Titular sin servidor",
-    "Replicación geo",
-    "Tienda de Query"
+    "Grupo elástico",
+    "Nivel sin servidor",
+    "Replicación geográfica",
+    "Almacén de consultas (Query Store)"
    ],
-   "explanation": "La reproducción de la geometría mantiene una copia secundaria en otra región para la disponibilidad y recuperación en casos de desastre."
+   "explanation": "La replicación geográfica mantiene una copia secundaria en otra región para disponibilidad y recuperación ante desastres."
   },
   "DP900-D-056": {
    "stem": "¿Qué lago de datos se construye en Azure Data Lake Storage Gen2 y se crea automáticamente con cada inquilino de Microsoft Fabric?",
@@ -1617,15 +1617,15 @@
     "Azure Table Storage",
     "Azure SQL Database"
    ],
-   "explanation": "OneLake es el único lago lógico de datos para un inquilino de Fabric, construido en Data Lake Storage Gen2 y proporcionado automáticamente."
+   "explanation": "OneLake es el único lago de datos lógico de un inquilino de Fabric, basado en Data Lake Storage Gen2 y aprovisionado automáticamente."
   },
   "DP900-D-057": {
-   "stem": "En Fabric, ¿qué permite que varios informes reutilizan las mismas medidas y relaciones?",
+   "stem": "En Fabric, ¿qué permite que varios informes reutilicen las mismas medidas y relaciones?",
    "options": [
-    "Atajo de OneLake a los datos",
+    "Un acceso directo de OneLake a los datos",
     "Un modelo semántico compartido",
-    "Un eventostream",
-    "Un flujo de datos Gen2"
+    "Un Eventstream",
+    "Un Dataflow Gen2"
    ],
    "explanation": "En Fabric, los modelos semánticos sostienen medidas, relaciones y jerarquías que muchos informes pueden compartir."
   },
@@ -1637,40 +1637,40 @@
     "Azure Data Factory",
     "Azure Cosmos DB"
    ],
-   "explanation": "Azure Cosmos DB es una base de datos NoSQL distribuida a nivel mundial para documentos JSON y otros datos no relacionados. SQL Managed Instance espera un esquema relacional."
+   "explanation": "Azure Cosmos DB es una base de datos NoSQL distribuida globalmente para documentos JSON y otros datos no relacionales. SQL Managed Instance espera un esquema relacional."
   },
   "DP900-D-059": {
-   "stem": "¿Qué hace una buena partición Cosmos DB clave?",
+   "stem": "¿Qué características tiene una buena clave de partición de Cosmos DB?",
    "options": [
     "Un valor utilizado por todos los elementos",
-    "La fecha de creación del artículo sólo",
-    "Muchos valores con una difusión uniforme",
+    "Solo la fecha de creación del elemento",
+    "Muchos valores distribuidos uniformemente",
     "Un valor que cambia en cada actualización"
    ],
    "explanation": "Una buena clave de partición tiene muchos valores distintos y distribuye los datos y las solicitudes de manera uniforme, ya que una partición lógica admite como máximo 20 GB."
   },
   "DP900-D-060": {
-   "stem": "¿Qué arquitectura no tiene capa de lote y trata todos los datos como un flujo que se puede reproducir?",
+   "stem": "¿Qué arquitectura carece de capa de procesamiento por lotes y trata todos los datos como un flujo que puede volver a procesarse?",
    "options": [
     "Lambda",
     "Kappa",
     "Estrella",
-    "Medalunión"
+    "Medallón"
    ],
-   "explanation": "Una arquitectura kappa procesa todos los datos como un flujo. Una arquitectura de lambda corre una capa de lote y una capa de streaming lado a lado."
+   "explanation": "Una arquitectura Kappa procesa todos los datos como un flujo. Una arquitectura Lambda ejecuta una capa de procesamiento por lotes junto a una capa de procesamiento de flujos."
   },
   "DP900-D-061": {
-   "stem": "¿Qué tienda es relacional, optimizada para las consultas de lectura, y utilizada durante mucho tiempo para la presentación de informes?",
+   "stem": "¿Qué almacén es relacional, está optimizado para consultas de lectura y se ha utilizado durante mucho tiempo para generar informes?",
    "options": [
-    "Tienda de valor clave",
-    "Mensaje de cola",
+    "Almacén de clave-valor",
+    "Cola de mensajes",
     "Lago de datos",
-    "Almacen de datos"
+    "Almacén de datos"
    ],
-   "explanation": "Un almacén de datos almacena datos en un esquema relacional optimizado para lecturas, principalmente consultas para la presentación y visualización. Un lago de datos es una tienda de archivos."
+   "explanation": "Un almacén de datos conserva datos en un esquema relacional optimizado para lecturas, principalmente consultas para informes y visualización. Un lago de datos es un almacén de archivos."
   },
   "DP900-D-062": {
-   "stem": "Coincide cada declaración a lo que hace:",
+   "stem": "Relaciona cada instrucción con lo que hace:",
    "rows": [
     "INSERT",
     "DELETE",
@@ -1684,61 +1684,61 @@
    "explanation": "INSERT añade nuevas filas, DELETE elimina filas y SELECT lee filas. Los tres son lenguaje de manipulación de datos."
   },
   "DP900-D-063": {
-   "stem": "¿Qué característica le permite recuperar una base de datos de cómo se veía hace dos días?",
+   "stem": "¿Qué característica permite recuperar una base de datos tal como estaba en un momento de hace dos días?",
    "options": [
-    "Reparación puntual",
+    "Restauración a un momento dado",
     "Seguridad a nivel de fila",
-    "Hiperescala",
-    "Grupo elástica"
+    "Hyperscale",
+    "Grupo elástico"
    ],
-   "explanation": "Azure SQL Database mantiene copias de seguridad automatizadas para que pueda restaurar a un punto en el tiempo dentro del período de retención."
+   "explanation": "Azure SQL Database conserva copias de seguridad automatizadas para poder restaurar a un momento dado dentro del período de retención."
   },
   "DP900-D-064": {
-   "stem": "Un equipo de Linux quiere una cuota de archivo NFS en Azure. ¿Qué necesita?",
+   "stem": "Un equipo de Linux quiere un recurso compartido de archivos NFS en Azure. ¿Qué necesita?",
    "options": [
-    "El nivel de los medios SSD",
-    "El tier del archivo",
-    "Un blob de página",
+    "El nivel de almacenamiento SSD",
+    "El nivel Archive",
+    "Un blob en páginas",
     "Un controlador de dominio de Windows"
    ],
-   "explanation": "Las acciones de NFS son para clientes de Linux y requieren el nivel SSD, alcanzado a través de un endpoint privado o de servicio en una red virtual."
+   "explanation": "Los recursos compartidos NFS están destinados a clientes Linux y requieren el nivel SSD, accesible mediante un punto de conexión privado o de servicio en una red virtual."
   },
   "DP900-D-065": {
-   "stem": "Selección de una barra en un Power BI visual resalta datos relacionados en los otros. ¿Cómo se llama esto?",
+   "stem": "Seleccionar una barra en un objeto visual de Power BI resalta datos relacionados en los demás. ¿Cómo se denomina esto?",
    "options": [
-    "Rasgos cruzados",
-    "Partición",
+    "Filtrado cruzado",
+    "Particionamiento",
     "Normalización",
     "Rehidratación"
    ],
-   "explanation": "Power BI visuals interact: seleccionando un punto de datos en un cross-filters visuales o destacando a los demás en la página."
+   "explanation": "Los objetos visuales de Power BI interactúan: al seleccionar un punto de datos en un objeto visual, se filtran de forma cruzada o se resaltan los demás objetos visuales de la página."
   },
   "DP900-D-066": {
-   "stem": "Un sistema de pedidos necesita tablas, llaves extranjeras y transacciones en un servicio gestionado. ¿Qué se ajusta?",
+   "stem": "Un sistema de pedidos necesita tablas, claves externas y transacciones en un servicio administrado. ¿Qué servicio es adecuado?",
    "options": [
     "Azure Blob Storage",
     "Azure Stream Analytics",
     "Azure SQL Database",
     "Azure Table Storage"
    ],
-   "explanation": "Azure SQL Database es una base de datos relacional gestionada con claves y transacciones ACID. Table Storage es una tienda de valor clave sin claves o relaciones extranjeras."
+   "explanation": "Azure SQL Database es una base de datos relacional administrada con claves y transacciones ACID. Table Storage es un almacén de clave-valor sin claves externas ni relaciones."
   },
   "DP900-D-067": {
    "stem": "¿Cuál es el nivel de consistencia de Cosmos DB el más débil y proporciona la mayor disponibilidad?",
    "options": [
     "Fuerte",
-    "Continguida",
-    "Período de sesiones",
-    "Prefijo consistente"
+    "Eventual",
+    "Sesión",
+    "Prefijo coherente"
    ],
-   "explanation": "La consistencia eventual es la más débil de los cinco niveles y ofrece la mayor disponibilidad y latencia más baja. Fuerte es el más estricto."
+   "explanation": "La consistencia eventual es la más débil de los cinco niveles y ofrece la mayor disponibilidad y la menor latencia. La consistencia fuerte es la más estricta."
   },
   "DP900-D-068": {
-   "stem": "Ponga las partes de un flujo de procesamiento de flujo en orden:",
+   "stem": "Ordena las etapas de un flujo de procesamiento de datos en streaming:",
    "options": [
     "Se genera un evento",
-    "Alcanza una fuente",
-    "Una consulta perpetua lo procesa",
+    "Llega a un origen",
+    "Una consulta continua lo procesa",
     "Los resultados se envían a un destino"
    ],
    "explanation": "Los eventos se capturan en un origen como Event Hubs. Una consulta continua los filtra o agrupa y escribe los resultados en un destino, por ejemplo una tabla o un panel."
@@ -1749,39 +1749,39 @@
     "Bronce",
     "Plata",
     "Oro",
-    "Crudo"
+    "Sin procesar"
    ],
-   "explanation": "El oro es la capa de datos agregados que se encuentran en el negocio para la presentación de informes. La plata está limpia y conformada pero aún no agregada."
+   "explanation": "La capa de oro contiene datos agregados preparados para el negocio y modelados para generar informes. La capa de plata contiene datos limpios y normalizados que aún no se han agregado."
   },
   "DP900-D-070": {
-   "stem": "¿Qué dialecto SQL procesal pertenece a PostgreSQL?",
+   "stem": "¿Qué dialecto procedural de SQL corresponde a PostgreSQL?",
    "options": [
     "PL/SQL",
     "MQL",
     "Transact-SQL",
     "PL/pgSQL"
    ],
-   "explanation": "El lenguaje procesal de PostgreSQL es PL/pgSQL. PL/SQL es Oracle y Transact-SQL es Microsoft."
+   "explanation": "El lenguaje procedural de PostgreSQL es PL/pgSQL. PL/SQL corresponde a Oracle y Transact-SQL a Microsoft."
   },
   "DP900-D-071": {
    "stem": "¿En qué edición MySQL se basa Azure Database for MySQL?",
    "options": [
-    "Edición comunitaria",
-    "Edición de clúster",
-    "Edición empresarial",
-    "Edición estándar"
+    "Community Edition (edición comunitaria)",
+    "Cluster Edition (edición de clúster)",
+    "Enterprise Edition (edición empresarial)",
+    "Standard Edition (edición estándar)"
    ],
    "explanation": "Azure Database for MySQL es un servicio PaaS basado en la edición gratuita de MySQL Community Edition."
   },
   "DP900-D-072": {
-   "stem": "¿Qué dos declaraciones sobre Azure Table Storage son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones sobre Azure Table Storage son verdaderas? (Elige dos).",
    "options": [
-    "Las filas en una tabla pueden tener diferentes columnas",
-    "Las tablas apoyan las llaves extranjeras",
-    "Los cuadros apoyan los procedimientos almacenados",
-    "Los datos generalmente se desnormalizan"
+    "Las filas de una tabla pueden tener columnas diferentes",
+    "Las tablas admiten claves externas",
+    "Las tablas admiten procedimientos almacenados",
+    "Los datos suelen estar desnormalizados"
    ],
-   "explanation": "El almacenamiento de tabla es una tienda de valor clave NoSQL: las columnas pueden variar por fila y los datos generalmente se denormalizan. No tiene claves extranjeras, relaciones, vistas o procedimientos almacenados."
+   "explanation": "Table Storage es un almacén NoSQL de clave-valor: las columnas pueden variar de una fila a otra y los datos suelen estar desnormalizados. No tiene claves externas, relaciones, vistas ni procedimientos almacenados."
   },
   "DP900-D-073": {
    "stem": "¿Qué visual de AI muestra los factores que más afectan a un resultado, como el cliente churn?",

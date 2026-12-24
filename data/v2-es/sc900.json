@@ -633,204 +633,204 @@
    "explanation": "El riesgo de inicio de sesión es la probabilidad de que un inicio de sesión particular no proceda del titular de la cuenta, y la respuesta habitual es exigir MFA. El riesgo de usuario se refiere a si la propia cuenta está comprometida y suele responderse con un cambio de contraseña seguro."
   },
   "SC900-T2-011": {
-   "stem": "¿Dónde manejan los equipos de seguridad los incidentes de Defender for Endpoint, Office 365, Identity y Cloud Apps juntos?",
+   "stem": "¿Dónde administran los equipos de seguridad conjuntamente los incidentes de Defender for Endpoint, Office 365, Identity y Cloud Apps?",
    "options": [
-    "El portal Microsoft Defender",
-    "La página Azure Cost Management",
-    "El portal Microsoft Purview",
-    "El portal Service Trust Portal"
+    "El portal de Microsoft Defender",
+    "La página de Azure Cost Management",
+    "El portal de Microsoft Purview",
+    "Service Trust Portal"
    ],
-   "explanation": "El portal Microsoft Defender combina protección, detección, investigación y respuesta en los servicios de Defender XDR en un solo lugar, con una cola de incidentes unificada."
+   "explanation": "El portal de Microsoft Defender combina protección, detección, investigación y respuesta de todos los servicios de Defender XDR en un único lugar, con una cola de incidentes unificada."
   },
   "SC900-T2-012": {
-   "stem": "Un equipo de seguridad segmenta su red y encripta datos de fin a fin de que un atacante que entra pueda llegar lo más mínimo posible. ¿Cuál es el principio de Zero Trust?",
+   "stem": "Un equipo de seguridad segmenta su red y cifra los datos de extremo a extremo para que un atacante que entre pueda acceder al mínimo posible. ¿Qué principio de Confianza cero representa?",
    "options": [
     "Verificar explícitamente",
-    "Uso de accesos menos privilegiados",
-    "Seguridad mediante la oscuridad",
-    "Violación del consumo"
+    "Usar acceso con privilegios mínimos",
+    "Seguridad por ocultación",
+    "Asumir una vulneración"
    ],
-   "explanation": "La brecha de asombro significa actuar como si un atacante ya estuviera dentro: acceso de segmento para limitar el radio de explosión, cifrar el extremo al final y utilizar análisis para detectar amenazas. Verificar explícitamente es sobre comprobar cada solicitud."
+   "explanation": "Asumir una vulneración significa actuar como si el atacante ya estuviera dentro: segmentar el acceso para limitar el alcance del daño, cifrar de extremo a extremo y utilizar análisis para detectar amenazas. Verificar explícitamente se refiere a comprobar cada solicitud."
   },
   "SC900-T2-013": {
-   "stem": "¿Dónde puede asociarse un grupo de seguridad de red?",
+   "stem": "¿A qué puede asociarse un grupo de seguridad de red?",
    "options": [
     "Una subred o una interfaz de red",
     "Un grupo de recursos o una suscripción",
-    "Una cuenta de almacenamiento o una bóveda clave",
+    "Una cuenta de almacenamiento o un almacén de claves",
     "Un usuario o un grupo de seguridad"
    ],
-   "explanation": "Un tráfico de filtros NSG para la subred o la interfaz de red de máquinas virtuales que está asociada. No se puede adjuntar a un grupo de recursos, un usuario o una cuenta PaaS."
+   "explanation": "Un NSG filtra el tráfico de la subred o de la interfaz de red de la máquina virtual a la que está asociado. No puede asociarse a un grupo de recursos, un usuario ni una cuenta PaaS."
   },
   "SC900-T2-014": {
-   "stem": "Un equipo de seguridad quiere ver las cadenas de debilidades que un atacante podría seguir para llegar a una base de datos crítica. ¿Qué función de Defender CSPM muestra esto?",
+   "stem": "Un equipo de seguridad quiere ver las cadenas de debilidades que un atacante podría seguir para llegar a una base de datos crítica. ¿Qué función de Defender CSPM las muestra?",
    "options": [
-    "Análisis de la ruta de ataque",
-    "Puntaje seguro",
-    "La vista del inventario de activos",
-    "Automatización del flujo de trabajo"
+    "Análisis de rutas de ataque",
+    "Puntuación de seguridad",
+    "Vista de inventario de activos",
+    "Automatización de flujos de trabajo"
    ],
-   "explanation": "Análisis de la ruta de ataque mapea cómo un atacante podría explotar una serie de debilidades para alcanzar recursos de alto valor. El inventario de activos y la automatización de flujo de trabajo también están en el plan libre, pero no rastrean las rutas de ataque."
+   "explanation": "El análisis de rutas de ataque muestra cómo un atacante podría aprovechar una serie de debilidades para alcanzar recursos de gran valor. El inventario de activos y la automatización de flujos de trabajo también están en el plan gratuito, pero no rastrean rutas de ataque."
   },
   "SC900-T2-015": {
-   "stem": "Un administrador de cumplimiento quiere ver cuántos artículos de SharePoint contienen números de pasaporte y dónde están. ¿Qué herramienta encaja?",
+   "stem": "Un administrador de cumplimiento quiere saber cuántos elementos de SharePoint contienen números de pasaporte y dónde están. ¿Qué herramienta encaja?",
    "options": [
-    "Explorador de contenidos",
+    "Explorador de contenido",
     "Explorador de actividades",
-    "Auditoría (Standard)",
+    "Audit (Standard)",
     "Compliance Manager"
    ],
-   "explanation": "El explorador de contenidos muestra elementos que contienen tipos de información sensibles o llevan etiquetas, y donde se almacenan. El explorador de actividades muestra lo que se hizo para etiquetar contenido."
+   "explanation": "El explorador de contenido muestra los elementos que contienen tipos de información confidencial o tienen etiquetas, y dónde están almacenados. El explorador de actividades muestra lo que se ha hecho con el contenido etiquetado."
   },
   "SC900-T2-016": {
-   "stem": "En Compliance Manager, ¿qué tipo de acción de mejora lleva más puntos?",
+   "stem": "En Compliance Manager, ¿qué tipo de acción de mejora aporta más puntos?",
    "options": [
     "Preventiva obligatoria",
-    "Dispensario preventivo",
+    "Preventiva discrecional",
     "Correctiva obligatoria",
-    "Detective obligatorio"
+    "De detección obligatoria"
    ],
-   "explanation": "Los puntos siguen el riesgo: acciones obligatorias preventivas puntuación 27, discrecionalidad preventiva 9, y acciones obligatorias de detective o correctivo 3 cada uno."
+   "explanation": "Los puntos se basan en el riesgo: las acciones preventivas obligatorias valen 27 puntos, las preventivas discrecionales 9, y las de detección o correctivas obligatorias 3 cada una."
   },
   "SC900-T2-017": {
-   "stem": "¿Qué herramienta sincroniza a usuarios de Active Directory en el local con Microsoft Entra ID usando agentes ligeros gestionados desde la nube?",
+   "stem": "¿Qué herramienta sincroniza usuarios de Active Directory local con Microsoft Entra ID mediante agentes ligeros administrados desde la nube?",
    "options": [
     "Microsoft Entra Cloud Sync",
     "Microsoft Entra ID Protection",
     "Microsoft Entra ID Governance",
     "Microsoft Entra Domain Services"
    ],
-   "explanation": "Microsoft Entra Cloud Sync utiliza un agente de suministro ligero, con su configuración sostenida en la nube. Microsoft Entra Domain Services es un servicio diferente: ofrece dominios gestionados con Kerberos y LDAP en Azure."
+   "explanation": "Microsoft Entra Cloud Sync utiliza un agente de aprovisionamiento ligero cuya configuración se conserva en la nube. Microsoft Entra Domain Services es un servicio diferente: ofrece dominios administrados con Kerberos y LDAP en Azure."
   },
   "SC900-T2-018": {
-   "stem": "Un trabajador de escritorio de ayuda sólo necesita restablecer contraseñas para los usuarios que no son administradores. ¿Qué asignación de roles mejor sigue menos privilegio?",
+   "stem": "Un empleado de asistencia técnica solo necesita restablecer las contraseñas de usuarios que no son administradores. ¿Qué asignación de rol sigue mejor el principio de privilegios mínimos?",
    "options": [
     "Global Administrator",
     "Password Administrator",
-    "Administrador de funciones con privilegio",
-    "Administrador de usuarios"
+    "Privileged Role Administrator",
+    "User Administrator"
    ],
-   "explanation": "El Administrador de Contraseñas puede restablecer contraseñas para no administradores y otros Administradores de Contraseñas, y poco más. El Administrador de Usuario también puede crear y eliminar usuarios y gestionar grupos, lo que es más que este trabajo necesita."
+   "explanation": "Password Administrator puede restablecer contraseñas de usuarios no administradores y de otros Password Administrator, y poco más. User Administrator también puede crear y eliminar usuarios y administrar grupos, que supera las necesidades de este trabajo."
   },
   "SC900-T2-019": {
-   "stem": "¿Qué Defender for Endpoint controla el comportamiento de los dispositivos para que los analistas puedan investigar un ataque después de que ocurra?",
+   "stem": "¿Qué capacidad de Defender for Endpoint registra el comportamiento de dispositivos para que los analistas investiguen un ataque después de que ocurra?",
    "options": [
-    "Detección y respuesta de puntos finales",
+    "Detección y respuesta de puntos de conexión",
     "Reducción de la superficie de ataque",
     "Investigación y respuesta automatizadas",
     "Protección de próxima generación"
    ],
-   "explanation": "EDR recopila datos conductuales de dispositivos y eleva alertas sobre ataques avanzados, dando a los analistas la línea de tiempo que necesitan para investigar. La protección de próxima generación es la capa antivirus."
+   "explanation": "EDR recopila datos de comportamiento de dispositivos y genera alertas sobre ataques avanzados, ofreciendo a los analistas la cronología necesaria para investigar. La protección de próxima generación constituye la capa antivirus."
   },
   "SC900-T2-020": {
-   "stem": "Un atacante inunda un sitio web con tráfico para que los clientes no puedan alcanzarlo. ¿Qué parte de la triada de la CIA hace este objetivo de ataque?",
+   "stem": "Un atacante inunda un sitio web con tráfico para que los clientes no puedan acceder a él. ¿A qué componente de la tríada CIA afecta este ataque?",
    "options": [
     "Integridad",
     "Autenticidad",
     "Confidencialidad",
     "Disponibilidad"
    ],
-   "explanation": "La triada de la CIA es la confidencialidad, integridad y disponibilidad. Hacer un servicio inalcanzable ataca la disponibilidad; leer datos que no debe ver es una violación de la confidencialidad, y cambiarlo es una violación de la integridad."
+   "explanation": "La tríada CIA abarca confidencialidad, integridad y disponibilidad. Hacer que un servicio no esté disponible afecta la disponibilidad; leer datos que no deberías ver constituye una vulneración de confidencialidad, y cambiarlos vulnera la integridad."
   },
   "SC900-T2-021": {
-   "stem": "Azure Firewall puede alertar o negar el tráfico a direcciones IP y dominios conocidos maliciosos. ¿Qué es esta característica?",
+   "stem": "Azure Firewall puede generar alertas sobre el tráfico hacia y desde direcciones IP y dominios maliciosos conocidos, o denegarlo. ¿Qué función es esta?",
    "options": [
-    "Aplicación web firewall gestionado reglas",
-    "Acceso a tiempo VM",
-    "Filtro basado en la inteligencia de la amenaza",
-    "DDoS rápida respuesta"
+    "Reglas administradas del firewall de aplicaciones web",
+    "Acceso justo a tiempo a máquinas virtuales",
+    "Filtrado basado en inteligencia de amenazas",
+    "Respuesta rápida DDoS"
    ],
-   "explanation": "El filtrado basado en la inteligencia de la amenaza de Microsoft utiliza el alimento de inteligencia de amenazas de direcciones IP maliciosas y dominios conocidos, establecidos para alertar o para alertar y negar."
+   "explanation": "El filtrado basado en inteligencia de amenazas utiliza la fuente de inteligencia de Microsoft de direcciones IP y dominios maliciosos conocidos, configurada para alertar o alertar y denegar."
   },
   "SC900-T2-022": {
-   "stem": "¿Qué característica de Microsoft Sentinel da paneles interactivos para visualizar los datos que recopila?",
+   "stem": "¿Qué función de Microsoft Sentinel proporciona paneles interactivos para visualizar los datos recopilados?",
    "options": [
     "Libros de trabajo",
-    "Libros de juegos",
+    "Playbooks",
     "Conectores de datos",
     "Reglas de análisis"
    ],
-   "explanation": "Los cuadernos de análisis son libros de trabajo Azure utilizados para la visualización e interacción de datos en Sentinel. Las reglas de análisis detectan amenazas y los conectores de datos traen datos."
+   "explanation": "Los libros de trabajo (workbooks) son libros de Azure utilizados para visualizar datos e interactuar con ellos en Sentinel. Las reglas de análisis detectan amenazas y los conectores de datos incorporan información."
   },
   "SC900-T2-023": {
-   "stem": "¿Las etiquetas de sensibilidad pueden aplicar la privacidad y ajustes de compartimiento externo a cuál de estos contenedores?",
+   "stem": "Las etiquetas de confidencialidad pueden aplicar configuraciones de privacidad y uso compartido externo a ¿cuáles de estos contenedores?",
    "options": [
-    "Suscripciones y grupos de recursos Azure",
+    "Suscripciones de Azure y grupos de recursos",
     "Controladores de dominio",
-    "Equipos, grupos y sitios Microsoft 365",
-    "Redes virtuales y subnetes de Azure"
+    "Teams, grupos de Microsoft 365 y sitios",
+    "Redes virtuales y subredes de Azure"
    ],
-   "explanation": "Además de archivos y correo electrónico, etiquetas de sensibilidad pueden proteger contenedores: Microsoft Teams, Microsoft 365 grupos y sitios SharePoint, con configuraciones como privacidad y distribución externa."
+   "explanation": "Además de archivos y correo electrónico, las etiquetas de confidencialidad pueden proteger contenedores: Microsoft Teams, grupos de Microsoft 365 y sitios de SharePoint, con opciones como privacidad y uso compartido externo."
   },
   "SC900-T2-024": {
-   "stem": "Microsoft Entra Password Protection encuentra dos palabras prohibidas en una nueva contraseña, más dos caracteres más. ¿La contraseña es aceptada?",
+   "stem": "Microsoft Entra Password Protection encuentra dos palabras prohibidas en una contraseña nueva, además de otros dos caracteres. ¿Se acepta la contraseña?",
    "options": [
-    "No, puntua 4 puntos",
-    "Sí, puntua 4 puntos",
-    "Sí, puntua 6 puntos",
-    "No, puntua 2 puntos"
+    "No, obtiene 4 puntos",
+    "Sí, obtiene 4 puntos",
+    "Sí, obtiene 6 puntos",
+    "No, obtiene 2 puntos"
    ],
-   "explanation": "Cada palabra prohibida encontró puntuaciones un punto y cada personaje restante marca un punto, por lo que esta contraseña marca 2 + 2 = 4. Una contraseña necesita al menos cinco puntos para ser aceptada."
+   "explanation": "Cada palabra prohibida encontrada vale un punto y cada carácter restante vale un punto. Por tanto, esta contraseña obtiene 2 + 2 = 4. Una contraseña necesita al menos cinco puntos para aceptarse."
   },
   "SC900-T2-025": {
-   "stem": "El RRHH marca el último día de un empleado. ¿Qué función Microsoft Entra ID Governance puede eliminar automáticamente el acceso del usuario en esa fecha?",
+   "stem": "Recursos humanos marca el último día laboral de un empleado. ¿Qué función de Microsoft Entra ID Governance puede retirar automáticamente el acceso del usuario en esa fecha?",
    "options": [
-    "Opiniones de acceso trimestral",
-    "Recusar contraseña",
+    "Revisiones de acceso trimestrales",
+    "Escritura diferida de contraseñas",
     "Flujos de trabajo de ciclo de vida",
-    "Lugares designados"
+    "Ubicaciones con nombre"
    ],
-   "explanation": "Los flujos de trabajo de ciclo de vida automatizan tareas de afiliación, mudanza y licencia, como desactivar una cuenta y eliminar miembros de grupo el último día. Los comentarios de acceso dependen de los revisores y se ejecutan en un horario, no en la fecha de RRHH."
+   "explanation": "Los flujos de trabajo de ciclo de vida automatizan tareas de incorporación, traslado y salida, como deshabilitar una cuenta y retirar pertenencias a grupos el último día. Las revisiones de acceso dependen de revisores y se ejecutan según una programación, no según la fecha de recursos humanos."
   },
   "SC900-T2-026": {
-   "stem": "Una empresa quiere bloquear las descargas de una aplicación de nube sancionada en tiempo real cuando los usuarios están en dispositivos no gestionados. ¿Qué función Defender for Cloud Apps encaja?",
+   "stem": "Una empresa quiere bloquear descargas de una aplicación de nube autorizada en tiempo real cuando los usuarios utilicen dispositivos no administrados. ¿Qué función de Defender for Cloud Apps encaja?",
    "options": [
-    "Tasas de riesgo de aplicación",
+    "Puntuaciones de riesgo de aplicaciones",
     "Conditional Access App Control",
     "Cloud Discovery",
-    "Políticas de anomalías Cloud Discovery"
+    "Directivas de anomalías de Cloud Discovery"
    ],
-   "explanation": "Conditional Access App Control proxies sesiones de usuario para que Defender for Cloud Apps pueda monitorear y controlarlas en tiempo real, por ejemplo bloqueando descargas. Cloud Discovery solo informa sobre qué aplicaciones se utilizan."
+   "explanation": "Conditional Access App Control actúa como proxy de las sesiones de usuarios para que Defender for Cloud Apps pueda supervisarlas y controlarlas en tiempo real, por ejemplo bloqueando descargas. Cloud Discovery solo informa sobre qué aplicaciones se utilizan."
   },
   "SC900-T2-027": {
-   "stem": "Bajo los compromisos de privacidad de Microsoft, ¿cómo responde Microsoft cuando un gobierno lo pide para los datos de un cliente?",
+   "stem": "Según los compromisos de privacidad de Microsoft, ¿cómo responde Microsoft cuando un gobierno solicita los datos de un cliente?",
    "options": [
-    "Se revelan los datos si la agencia es local",
-    "Rediriende la solicitud al cliente",
-    "Da acceso directo a la agencia a los datos",
-    "Se revelan los datos una vez que se encripta"
+    "Divulga los datos si el organismo es local",
+    "Redirige la solicitud al cliente",
+    "Da al organismo acceso directo a los datos",
+    "Divulga los datos una vez cifrados"
    ],
-   "explanation": "La posición de Microsoft es que las solicitudes gubernamentales deben ir al cliente. No da acceso directo o sin restricciones a ningún gobierno, se revela sólo como el cliente dirige o la ley requiere, y se cuestionan las solicitudes donde legalmente puede."
+   "explanation": "La postura de Microsoft es que las solicitudes gubernamentales deben dirigirse al cliente. No da a ningún gobierno acceso directo ni irrestricto; solo divulga datos según indique el cliente o exija la ley y cuestiona las solicitudes cuando legalmente puede hacerlo."
   },
   "SC900-T2-028": {
-   "stem": "Una ley nacional dice que ciertos registros sobre los ciudadanos de un país pueden ser almacenados sólo en centros de datos dentro de ese país. ¿Qué concepto de cumplimiento es este?",
+   "stem": "Una ley nacional establece que ciertos registros relativos a los ciudadanos de un país solo pueden almacenarse en centros de datos de ese país. ¿Qué concepto de cumplimiento representa esto?",
    "options": [
-    "Reducción al mínimo de los datos",
+    "Minimización de datos",
     "Clasificación de datos",
     "Retención de datos",
     "Residencia de datos"
    ],
-   "explanation": "Las reglas de residencia de datos rigen los lugares físicos donde se pueden almacenar datos y cómo y cuándo puede moverse entre países. La retención es sobre cuánto tiempo se guardan los datos, no dónde."
+   "explanation": "Las reglas de residencia de datos regulan las ubicaciones físicas donde se almacenan los datos y cómo y cuándo se pueden trasladar entre países. La retención se refiere a cuánto tiempo se conservan, no dónde."
   },
   "SC900-T2-029": {
-   "stem": "¿Qué dos tipos de objetos pueden almacenar y gestionar Azure Key Vault? (Elija dos.)",
+   "stem": "¿Qué dos tipos de objetos puede almacenar y administrar Azure Key Vault? (Elige dos opciones).",
    "options": [
-    "Colecciones de reglas de cortafuegos",
+    "Colecciones de reglas de firewall",
     "Certificados",
-    "Claves crioptográficas",
-    "Imágenes de máquina virtual"
+    "Claves criptográficas",
+    "Imágenes de máquinas virtuales"
    ],
-   "explanation": "Key Vault gestiona secretos, claves criptográficas y certificados TLS/SSL. Las imágenes VM viven en una galería de computación, y reglas de firewall pertenecen a Azure Firewall."
+   "explanation": "Key Vault administra secretos, claves criptográficas y certificados TLS/SSL. Las imágenes de máquinas virtuales se almacenan en una galería de cómputo, y las reglas de firewall pertenecen a Azure Firewall."
   },
   "SC900-T2-030": {
-   "stem": "Defender for Cloud nota una cuenta de almacenamiento que permite el acceso a la red pública y sugiere una solución. ¿Cómo se llama esta sugerencia?",
+   "stem": "Defender for Cloud detecta una cuenta de almacenamiento que permite acceso de red pública y sugiere una corrección. ¿Cómo se denomina esa sugerencia?",
    "options": [
-    "Recomendación de seguridad",
+    "Una recomendación de seguridad",
     "Un incidente en Microsoft Sentinel",
-    "Alerta de seguridad",
-    "Un libro de juegos"
+    "Una alerta de seguridad",
+    "Un playbook"
    ],
-   "explanation": "Las recomendaciones provienen de evaluar recursos contra las normas de seguridad y decirle cómo corregir las configuraciones erróneas. Se elevan las alertas cuando se detecta una amenaza en una carga de trabajo protegida."
+   "explanation": "Las recomendaciones proceden de evaluar recursos según estándares de seguridad e indican cómo corregir configuraciones incorrectas. Las alertas se generan cuando se detecta una amenaza en una carga de trabajo protegida."
   },
   "SC900-T2-031": {
    "stem": "Una empresa quiere que los documentos que contienen números de registro de salud sean etiquetados incluso cuando los usuarios se olvidan. ¿Qué debe utilizar?",

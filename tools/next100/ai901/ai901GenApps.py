@@ -122,7 +122,7 @@ ITEMS = [
       "What is the format of a Foundry project endpoint?",
       "https://<resource-name>.services.ai.azure.com/api/projects/<project-name>",
       ["https://<project-name>.azurewebsites.net/api/chat", "https://portal.azure.com/<resource-name>/<project-name>", "https://<resource-name>.openai.azure.com/openai/deployments/<project-name>"],
-      "The project endpoint is https://<resource-name>.services.ai.azure.com/api/projects/<project-name>. The others are App Service, portal and Blob Storage addresses."),
+      "The project endpoint is https://<resource-name>.services.ai.azure.com/api/projects/<project-name>. The other options refer to the Azure portal, App Service, and Azure OpenAI, respectively."),
     M(0, 2, "System and user prompts",
       "Which two prompt practices help reduce made-up answers? (Choose two.)",
       ["Supply grounding data for the model to answer from", "Allow the model to say it doesn't know"],

@@ -663,8 +663,8 @@
    ]
   },
   "AWS-T2-001": {
-   "stem": "Una empresa quiere ejecutar contenedores Docker en Amazon ECS sin proporcionar, parchear o escalar las instancias subyacentes EC2. ¿Qué opción debería utilizar?",
-   "explanation": "Fargate es un motor de computación sin servidor para contenedores que elimina la necesidad de gestionar servidores o grupos de instancias. El tipo de lanzamiento ECS EC2 aún deja al cliente responsable de las instancias EC2 en el clúster.",
+   "stem": "Una empresa quiere ejecutar contenedores Docker en Amazon ECS sin aprovisionar, aplicar parches ni escalar las instancias EC2 subyacentes. ¿Qué opción debe utilizar?",
+   "explanation": "Fargate es un motor de cómputo sin servidor para contenedores que elimina la necesidad de administrar servidores o clústeres de instancias. El tipo de lanzamiento EC2 de ECS sigue dejando las instancias EC2 del clúster a cargo del cliente.",
    "options": [
     "AWS Fargate",
     "Amazon ECS con el tipo de lanzamiento EC2",
@@ -673,8 +673,8 @@
    ]
   },
   "AWS-T2-002": {
-   "stem": "Una empresa necesita seguir los cambios de configuración a sus recursos con el tiempo y marcar grupos de seguridad que permiten el acceso SSH sin restricciones. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Config registra el historial de configuración de recursos y lo evalúa contra reglas, como SSH restringido, para informar sobre el cumplimiento. CloudTrail registra las llamadas API pero no evalúa las configuraciones de recursos contra reglas.",
+   "stem": "Una empresa necesita registrar los cambios de configuración de sus recursos a lo largo del tiempo y detectar grupos de seguridad que permiten acceso SSH sin restricciones. ¿Qué servicio debe utilizar?",
+   "explanation": "AWS Config registra el historial de configuración de los recursos y lo evalúa según reglas, como limitar el acceso SSH, para informar sobre el cumplimiento. CloudTrail registra llamadas a las API, pero no evalúa configuraciones de recursos según reglas.",
    "options": [
     "AWS Config",
     "AWS CloudTrail",
@@ -683,18 +683,18 @@
    ]
   },
   "AWS-T2-003": {
-   "stem": "Una empresa quiere dejar de pagar por los recursos ociosos, adoptar un modelo de consumo y atribuir el gasto a los equipos. ¿Qué pilar bien-Arquitectado es este?",
-   "explanation": "Los principios de optimización de costos incluyen la adopción de un modelo de consumo, la medición de la eficiencia general y el análisis y la atribución de los gastos. La sostenibilidad también reduce los desechos, pero su objetivo es el impacto ambiental en lugar de gastar.",
+   "stem": "Una empresa quiere dejar de pagar por recursos inactivos, adoptar un modelo de consumo y atribuir gastos a equipos. ¿Qué pilar del marco Well-Architected representa esto?",
+   "explanation": "Los principios de optimización de costos incluyen adoptar un modelo de consumo, medir la eficiencia general y analizar y atribuir gastos. La sostenibilidad también reduce el desperdicio, pero su objetivo es el impacto ambiental, no el gasto.",
    "options": [
     "Eficiencia del rendimiento",
     "Sostenibilidad",
-    "Excelencia operacional",
+    "Excelencia operativa",
     "Optimización de costos"
    ]
   },
   "AWS-T2-004": {
-   "stem": "Un bufete de abogados debe seguir escaneando archivos de casos durante diez años. Los archivos casi nunca se leen, y la recuperación dentro de 12 horas es aceptable. ¿Qué clase de almacenamiento S3 cuesta menos?",
-   "explanation": "S3 Glacier Deep Archive tiene el precio de almacenamiento más bajo, con retrieval estándar completado dentro de 12 horas. Glacier Instant Retrieval devuelve los datos en milisegundos pero lo almacena a un precio más alto por GB que lo necesario aquí.",
+   "stem": "Un bufete de abogados debe conservar expedientes escaneados durante diez años. Casi nunca los consulta y acepta un tiempo de recuperación de hasta 12 horas. ¿Qué clase de almacenamiento de S3 cuesta menos?",
+   "explanation": "S3 Glacier Deep Archive tiene el precio de almacenamiento más bajo y sus recuperaciones estándar se completan en un máximo de 12 horas. Glacier Instant Retrieval devuelve datos en milisegundos, pero los almacena a un precio por GB más alto de lo necesario en este caso.",
    "options": [
     "S3 Glacier Instant Retrieval",
     "S3 Standard-Infrequent Access",
@@ -703,8 +703,8 @@
    ]
   },
   "AWS-T2-005": {
-   "stem": "Una organización ya ejecuta sus aplicaciones containerizzate en Kubernetes en locales y quiere que AWS administre el avión de control Kubernetes en la nube. ¿Qué servicio debería adoptar?",
-   "explanation": "EKS es un servicio gestionado de Kubernetes que dirige el plano de control para usted y es compatible con herramientas estándar de Kubernetes. ECS es un orquestador de contenedores nativos de AWS y no ejecuta Kubernetes.",
+   "stem": "Una organización ya ejecuta sus aplicaciones en contenedores sobre Kubernetes en sus instalaciones y quiere que AWS administre el plano de control de Kubernetes en la nube. ¿Qué servicio debe adoptar?",
+   "explanation": "EKS es un servicio administrado de Kubernetes que ejecuta el plano de control por ti y es compatible con las herramientas estándar de Kubernetes. ECS es un orquestador de contenedores nativo de AWS que no ejecuta Kubernetes.",
    "options": [
     "Amazon Elastic Container Service (Amazon ECS)",
     "Amazon Elastic Kubernetes Service (Amazon EKS)",
@@ -713,8 +713,8 @@
    ]
   },
   "AWS-T2-006": {
-   "stem": "Un equipo de seguridad debe saber qué usuario cambió ayer un grupo de seguridad y si la configuración del grupo rompe ahora una regla de la empresa. ¿Qué servicios proporcionan esta información? (Elija dos.)",
-   "explanation": "CloudTrail registra la llamada API, incluyendo quién hizo el cambio y cuándo, y AWS Config registra el historial de configuración del grupo de seguridad y lo evalúa contra las reglas. El Inspector está tentando porque es un servicio de seguridad, pero analiza la carga de trabajo para vulnerabilidades de software en lugar de seguir los cambios de configuración.",
+   "stem": "Un equipo de seguridad debe averiguar qué usuario cambió ayer un grupo de seguridad y si la configuración actual del grupo infringe una regla empresarial. ¿Qué servicios proporcionan esta información? (Elige dos opciones).",
+   "explanation": "CloudTrail registra la llamada a la API, incluidos quién hizo el cambio y cuándo. AWS Config registra el historial de configuración del grupo de seguridad y lo evalúa según reglas. Inspector parece una opción plausible porque es un servicio de seguridad, pero analiza cargas de trabajo para detectar vulnerabilidades de software, en lugar de registrar cambios de configuración.",
    "options": [
     "AWS CloudTrail",
     "Amazon Inspector",
@@ -724,28 +724,28 @@
    ]
   },
   "AWS-T2-007": {
-   "stem": "Una empresa quiere minimizar el impacto ambiental de sus cargas de trabajo al maximizar la utilización y reducir el consumo energético. ¿Qué pilar aborda esto?",
-   "explanation": "El pilar de sostenibilidad, añadido en 2021, se centra en reducir el impacto ambiental mediante una mayor utilización y un hardware y software más eficientes. La optimización de costos a menudo reduce el uso también, pero se dirige al gasto en lugar de la energía y las emisiones.",
+   "stem": "Una empresa quiere minimizar el impacto ambiental de sus cargas de trabajo maximizando la utilización y reduciendo el consumo de energía. ¿Qué pilar lo aborda?",
+   "explanation": "El pilar de sostenibilidad, incorporado en 2021, se centra en reducir el impacto ambiental mediante un mayor aprovechamiento de recursos y hardware y software más eficientes. La optimización de costos también suele reducir el uso de recursos, pero su objetivo son los gastos, no la energía y las emisiones.",
    "options": [
     "Optimización de costos",
     "Sostenibilidad",
     "Eficiencia del rendimiento",
-    "Fiabilidad"
+    "Confiabilidad"
    ]
   },
   "AWS-T2-008": {
-   "stem": "Una pequeña panadería con poca experiencia en la nube quiere lanzar un sitio web de WordPress en un servidor virtual privado simple por un precio mensual bajo y predecible. ¿Cuál servicio es el mejor ajuste?",
-   "explanation": "Lightsail agrupa un servidor virtual, almacenamiento y transferencia de datos en planes mensuales fijos simples con aplicaciones preconfiguradas como WordPress. EC2 ofrece más flexibilidad pero requiere más configuración y tiene precios menos predecibles para principiantes.",
+   "stem": "Una pequeña panadería con poca experiencia en la nube quiere lanzar un sitio de WordPress en un servidor privado virtual sencillo por un precio mensual bajo y predecible. ¿Qué servicio es el más adecuado?",
+   "explanation": "Lightsail combina un servidor virtual, almacenamiento y transferencia de datos en planes mensuales fijos sencillos, con aplicaciones preconfiguradas como WordPress. EC2 ofrece mayor flexibilidad, pero requiere más configuración y sus precios son menos predecibles para principiantes.",
    "options": [
-    "Amazon EC2 Reserved Instances",
+    "Instancias reservadas de Amazon EC2",
     "Amazon Lightsail",
     "AWS Fargate",
     "Amazon Elastic Kubernetes Service"
    ]
   },
   "AWS-T2-009": {
-   "stem": "Una empresa quiere un servicio gestionado para crear y controlar claves de encriptación que se integran nativamente con Amazon S3 y Amazon EBS. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS KMS crea y gestiona claves de cifrado, integra con S3, EBS y la mayoría de otros servicios, y registra el uso clave en CloudTrail. CloudHSM proporciona hardware dedicado pero requiere más gestión y se elige para requisitos de un solo soporte.",
+   "stem": "Una empresa quiere un servicio administrado para crear y controlar claves de cifrado que se integre de forma nativa con Amazon S3 y Amazon EBS. ¿Qué servicio debe utilizar?",
+   "explanation": "AWS KMS crea y administra claves de cifrado, se integra con S3, EBS y la mayoría de los demás servicios, y registra el uso de las claves en CloudTrail. CloudHSM proporciona hardware dedicado, pero requiere más administración y se elige cuando se requiere un solo inquilino.",
    "options": [
     "AWS CloudHSM",
     "AWS KMS",
@@ -754,18 +754,18 @@
    ]
   },
   "AWS-T2-010": {
-   "stem": "Una empresa quiere que su arquitectura asuman que cualquier componente puede fallar en cualquier momento y mantener la aplicación funcionando de todos modos. ¿Cuál principio de diseño es este?",
-   "explanation": "Diseñar para el fracaso significa construir la redundancia y la recuperación automática para que ningún fallo de componente único detenga la aplicación. Los componentes ajustados hacen lo contrario, porque una cascada de fallos a los demás.",
+   "stem": "Una empresa quiere que su arquitectura asuma que cualquier componente puede fallar en cualquier momento y mantenga la aplicación en funcionamiento aun así. ¿Qué principio de diseño es este?",
+   "explanation": "Diseñar para los fallos significa incorporar redundancia y recuperación automática para que el fallo de un solo componente no detenga la aplicación. Los componentes estrechamente acoplados producen el efecto contrario: un fallo se propaga a los demás.",
    "options": [
-    "Diseño para fracaso",
-    "Escala verticalmente",
-    "Use componentes ajustados acoplados",
-    "Tamaño derecho de cada instancia"
+    "Diseñar para los fallos",
+    "Escalar verticalmente",
+    "Usar componentes estrechamente acoplados",
+    "Ajustar el tamaño de cada instancia"
    ]
   },
   "AWS-T2-011": {
-   "stem": "Un laboratorio de investigación necesita ejecutar cientos de miles de trabajos de computación, con AWS colando los trabajos y proporcionando la cantidad adecuada de computación para cada uno. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Batch gestiona colas de trabajo y proporciona dinámicamente los recursos de computación óptimos para un gran número de puestos de lote. Lambda se adapta a funciones cortas impulsadas por eventos y tiene un tiempo máximo de 15 minutos por invocación.",
+   "stem": "Un laboratorio de investigación necesita ejecutar cientos de miles de trabajos de cómputo. AWS debe encolar los trabajos y aprovisionar los recursos adecuados para cada uno. ¿Qué servicio debe utilizar?",
+   "explanation": "AWS Batch administra colas de trabajos y aprovisiona dinámicamente los recursos de cómputo óptimos para un gran número de trabajos por lotes. Lambda es adecuado para funciones breves que se ejecutan en respuesta a eventos y tiene un máximo de 15 minutos de ejecución por invocación.",
    "options": [
     "AWS Lambda",
     "Amazon Lightsail",
@@ -774,18 +774,18 @@
    ]
   },
   "AWS-T2-012": {
-   "stem": "Las regulaciones requieren que una empresa almacene sus claves de cifrado en módulos de seguridad de hardware dedicados de un solo soporte que controla exclusivamente. ¿Qué servicio cumple con este requisito?",
-   "explanation": "CloudHSM proporciona módulos de seguridad de hardware validados por un solo soporte FIPS bajo el control exclusivo del cliente. AWS KMS también utiliza HSMs, pero son multi-tenant y gestionados por AWS.",
+   "stem": "Las normas obligan a una empresa a almacenar sus claves de cifrado en módulos de seguridad de hardware dedicados, de un solo inquilino y bajo su control exclusivo. ¿Qué servicio cumple este requisito?",
+   "explanation": "CloudHSM proporciona módulos de seguridad de hardware dedicados, de un solo inquilino, validados según FIPS y bajo el control exclusivo del cliente. AWS KMS también utiliza módulos de seguridad de hardware, pero son multiinquilino y están administrados por AWS.",
    "options": [
-    "AWS KMS con teclas de gestión AWS",
+    "AWS KMS con claves administradas por AWS",
     "AWS Secrets Manager",
     "AWS Certificate Manager",
     "AWS CloudHSM"
    ]
   },
   "AWS-T2-013": {
-   "stem": "Un equipo de análisis almacena datos con patrones de acceso impredecibles y cambia y quiere que los costos de almacenamiento se optimizan automáticamente sin pagar las tasas de recuperación. ¿Qué clase de almacenamiento S3 debe elegir?",
-   "explanation": "S3 Intelligent-Tiering mueve objetos entre los niveles de acceso basados en el uso de una pequeña cuota de monitoreo y no cobra ningún precio de recuperación. Standard-IA y One Zone-IA cobran una cuota de recuperación por GB, que agrega cuando el acceso es impredecible.",
+   "stem": "Un equipo de análisis almacena datos con patrones de acceso impredecibles y cambiantes. Quiere optimizar automáticamente los costos de almacenamiento sin pagar cargos por recuperación. ¿Qué clase de almacenamiento de S3 debe elegir?",
+   "explanation": "S3 Intelligent-Tiering traslada objetos entre niveles de acceso en función del uso a cambio de un pequeño cargo de supervisión y no cobra por recuperación. Standard-IA y One Zone-IA cobran por GB recuperado, lo que puede acumular costos cuando el acceso es impredecible.",
    "options": [
     "S3 Standard-Infrequent Access",
     "S3 One Zone-Infrequent Access",
@@ -794,28 +794,28 @@
    ]
   },
   "AWS-T2-014": {
-   "stem": "¿Cuál es una característica de computación sin servidor como AWS Lambda en comparación con máquinas virtuales en Amazon EC2?",
-   "explanation": "Con el compute sin servidor AWS gestiona los servidores y el sistema operativo, y la facturación se basa en solicitudes y tiempo de ejecución. Elegir y remiendo el sistema operativo es una tarea de cliente en las máquinas virtuales EC2 no en Lambda.",
+   "stem": "¿Cuál es una característica del cómputo sin servidor, como AWS Lambda, en comparación con las máquinas virtuales de Amazon EC2?",
+   "explanation": "Con el cómputo sin servidor, AWS administra los servidores y el sistema operativo, y la facturación se basa en las solicitudes y el tiempo de ejecución. Elegir y aplicar parches al sistema operativo es tarea del cliente en las máquinas virtuales EC2, no en Lambda.",
    "options": [
-    "No hay servidores que administrar, y usted paga sólo por el compute utilizado",
-    "Usted elige, instala y parche el sistema operativo invitado",
-    "Paga por hora por casos incluso cuando se sientan ociosos",
-    "Usted debe tamaño y manejo de los nodos obreros del cluster"
+    "No administras servidores y solo pagas por el cómputo utilizado",
+    "Eliges, instalas y aplicas parches al sistema operativo invitado",
+    "Pagas por hora las instancias, incluso cuando están inactivas",
+    "Debes dimensionar y administrar los nodos de trabajo del clúster"
    ]
   },
   "AWS-T2-015": {
-   "stem": "Una empresa quiere que su servicio de pedidos siga aceptando pedidos incluso cuando el servicio de cumplimiento de la corriente baja sea temporalmente indisponible. ¿Qué enfoque apoya esto?",
-   "explanation": "Un buffer de cola SQS ordena que el productor siga trabajando mientras el consumidor está abajo, y el consumidor procesa el atraso cuando se recupera. llamadas API sincronizadas crear acoplamiento apretado, por lo que un servicio de cumplimiento fallido bloquearía la ingesta de pedidos.",
+   "stem": "Una empresa quiere que su servicio de pedidos siga aceptándolos cuando el servicio posterior de gestión de pedidos no esté disponible temporalmente. ¿Qué enfoque lo permite?",
+   "explanation": "Una cola SQS almacena temporalmente pedidos, de modo que el productor sigue funcionando mientras el consumidor no está disponible. Cuando el consumidor se recupera, procesa las tareas pendientes. Las llamadas síncronas a API crean un acoplamiento estrecho, por lo que un fallo en el servicio de gestión de pedidos bloquearía la recepción de nuevos pedidos.",
    "options": [
-    "Ejecute ambos servicios en una gran instancia EC2",
-    "Conectar los servicios con llamadas API sincronizadas",
-    "Desacuerde los servicios con una cola de Amazon SQS",
-    "Coloca ambos servicios en la misma Zona de Disponibilidad"
+    "Ejecutar ambos servicios en una sola instancia EC2 grande",
+    "Conectar los servicios mediante llamadas síncronas a la API",
+    "Desacoplar los servicios mediante una cola de Amazon SQS",
+    "Colocar ambos servicios en la misma zona de disponibilidad"
    ]
   },
   "AWS-T2-016": {
-   "stem": "Una aplicación tiene contraseñas de base de datos codificadas en sus archivos fuente. La empresa quiere almacenarlas centralmente y rotarlas automáticamente. ¿Qué servicio debe utilizar?",
-   "explanation": "Secrets Manager almacena las credenciales de forma segura, permite que las aplicaciones las recuperen en tiempo de ejecución y las rota automáticamente. KMS administra las claves de cifrado, no los secretos de aplicación con rotación.",
+   "stem": "Una aplicación contiene contraseñas de bases de datos escritas directamente en sus archivos de código fuente. La empresa quiere almacenarlas de forma centralizada y rotarlas automáticamente. ¿Qué servicio debe utilizar?",
+   "explanation": "Secrets Manager almacena credenciales de forma segura, permite que las aplicaciones las recuperen durante la ejecución y las rota automáticamente. KMS administra claves de cifrado, no secretos de aplicaciones con rotación.",
    "options": [
     "AWS KMS",
     "AWS Certificate Manager",
@@ -824,8 +824,8 @@
    ]
   },
   "AWS-T2-017": {
-   "stem": "Una empresa está migrando una aplicación heredada que necesita control administrativo completo del sistema operativo y software personalizado del núcleo. ¿Qué servicio de cálculo debe utilizar?",
-   "explanation": "EC2 proporciona máquinas virtuales donde el cliente tiene control completo sobre el sistema operativo y software instalado. Lambda, Fargate y App Runner abstraen el sistema operativo, por lo que el software personalizado a nivel de núcleo no puede ser instalado.",
+   "stem": "Una empresa está migrando una aplicación heredada que necesita un control administrativo completo del sistema operativo y software personalizado a nivel del núcleo. ¿Qué servicio de cómputo debe usar?",
+   "explanation": "EC2 ofrece máquinas virtuales en las que el cliente tiene control completo del sistema operativo y el software instalado. Lambda, Fargate y App Runner abstraen el sistema operativo, de modo que no se puede instalar software personalizado a nivel del núcleo.",
    "options": [
     "AWS Lambda",
     "AWS Fargate",
@@ -834,19 +834,19 @@
    ]
   },
   "AWS-T2-018": {
-   "stem": "Una empresa está rediseñando una aplicación ajustadamente acoplada. ¿Qué prácticas hacen sus componentes más apegados? (Elija dos.)",
-   "explanation": "Una cola como los buffers Amazon SQS trabajan entre componentes, y API bien definidas esconden los internos de cada componente, por lo que uno puede cambiar o fallar sin romper los demás. Un esquema de base de datos compartido puede parecer eficiente, pero vincula cada componente a la misma estructura de datos, que es un acoplamiento estrecho.",
+   "stem": "Una empresa está rediseñando una aplicación estrechamente acoplada. ¿Qué prácticas reducen el acoplamiento entre sus componentes? (Elige dos opciones).",
+   "explanation": "Una cola como Amazon SQS almacena temporalmente el trabajo entre componentes, y unas API bien definidas ocultan el funcionamiento interno de cada componente. Así, uno puede cambiar o fallar sin afectar a los demás. Compartir un esquema de base de datos parece eficiente, pero vincula todos los componentes a la misma estructura de datos, lo cual constituye acoplamiento estrecho.",
    "options": [
-    "Ponga una cola de mensaje entre los componentes",
-    "Despliegue todos los componentes juntos",
-    "Tener componentes compartir un esquema de base",
-    "Comunicar a través de API bien definidas",
-    "Hacer cada llamada sincrónica y bloqueo"
+    "Colocar una cola de mensajes entre componentes",
+    "Implementar todos los componentes juntos",
+    "Hacer que los componentes compartan un esquema de base de datos",
+    "Comunicarse mediante API bien definidas",
+    "Hacer que todas las llamadas sean síncronas y bloqueantes"
    ]
   },
   "AWS-T2-019": {
-   "stem": "Una empresa necesita certificados públicos SSL/TLS para su Equilibrio de carga de aplicaciones que se proporcionan sin costo adicional y se renueven automáticamente. ¿Qué servicio debe utilizar?",
-   "explanation": "ACM emite certificados públicos de TLS para servicios integrados como ELB y CloudFront sin costo adicional y los renueva automáticamente. KMS gestiona claves de cifrado, no certificados.",
+   "stem": "Una empresa necesita certificados públicos SSL/TLS para su Application Load Balancer que se aprovisionen sin costo adicional y se renueven automáticamente. ¿Qué servicio debe utilizar?",
+   "explanation": "ACM emite certificados públicos TLS para servicios integrados como ELB y CloudFront sin costo adicional y los renueva automáticamente. KMS administra claves de cifrado, no certificados.",
    "options": [
     "AWS Key Management Service (AWS KMS)",
     "AWS CloudHSM",
@@ -855,13 +855,13 @@
    ]
   },
   "AWS-T2-020": {
-   "stem": "Una empresa ejecuta MySQL en instancias EC2 autogestionadas y quiere que AWS maneje parche, copias automatizadas y fallo Multi-AZ manteniendo su esquema relacional. ¿A qué servicio debe moverse?",
-   "explanation": "Amazon RDS es un servicio de base de datos relacional gestionado que automatiza parchear, copias de seguridad y fallo Multi-AZ. Mantenerse en EC2 mantiene la base de datos auto-alojada, por lo que la empresa todavía gestionaría esas tareas.",
+   "stem": "Una empresa ejecuta MySQL en instancias EC2 autoadministradas y quiere que AWS se encargue de los parches, las copias de seguridad automáticas y la conmutación por error Multi-AZ sin cambiar su esquema relacional. ¿A qué servicio debe migrar?",
+   "explanation": "Amazon RDS es un servicio administrado de bases de datos relacionales que automatiza la aplicación de parches, las copias de seguridad y la conmutación por error Multi-AZ. Permanecer en EC2 mantiene la base de datos autoadministrada, por lo que la empresa seguiría siendo responsable de esas tareas.",
    "options": [
-    "Amazon RDS for MySQL",
+    "Amazon RDS para MySQL",
     "Amazon DynamoDB",
     "Amazon Redshift",
-    "MySQL en casos más grandes de Amazon EC2"
+    "MySQL en instancias de Amazon EC2 de mayor tamaño"
    ]
   },
   "AWS-T2-021": {

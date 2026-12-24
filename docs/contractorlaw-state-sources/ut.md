@@ -53,3 +53,21 @@ Main Utah sources: Utah Code [Title 58, Chapter 55](https://le.utah.gov/xcode/Ti
 - In January 2027: the Prov bulletin and Rule R156-55a, for changes that follow H.B. 40.
 - After the 2027 General Session: any amendment to the chapters cited.
 - Social Security, Medicare and FUTA rates for 2027.
+
+## Questions added from other banks
+
+`data/universal/contractorlaw-ut.json` lists 53 general questions of 4 other contractor state banks and 58 of the
+national bank by ID, which with the 29 new questions below bring the practice bank to 200. The counts above are for the 60 questions of
+the full-length practice exam, which stays as it was: the added questions (IDs `CBLUT-X...`) are in
+the training sets and in the three short tests, which split all 200. Each one keeps the evidence and
+difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
+payment rules are never shared. The independent state-fit review of the list is recorded in its
+`review` field; while that is null the list is unreviewed.
+
+## New state-law questions (Dec 24 2026)
+
+29 questions on state law, written for this bank: Licensing 22 and Lien Laws 7. Their IDs
+(`CBLUT-UTLIC-011` to `CBLUT-UTLIC-032` and `CBLUT-UTLIEN-004` to `CBLUT-UTLIEN-010`) sort after the ones in the full-length exam, so that exam keeps its questions.
+They cite documents already in the item references file. The passages are in
+`audits/evidence/contractor-business-law-ut-questions.json`, because that file's own list of questions
+stops at the full-length exam.

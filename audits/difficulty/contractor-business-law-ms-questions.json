@@ -1,8 +1,8 @@
 {
-  "author": "ms-bank-author",
-  "novice": "ms-novice-reader",
-  "choices": "ms-options-reader",
-  "reviewer": "ms-subject-reviewer",
+  "author": "ms-bank-author, writer-contractor-ms-sc-ut",
+  "novice": "ms-novice-reader, novice-contractor-r1, novice-contractor-r2",
+  "choices": "ms-options-reader, choices-contractor-r1, choices-contractor-r2",
+  "reviewer": "ms-subject-reviewer, subject-contractor-ms-sc-ut, subject-contractor-va-ga",
   "items": {
     "CBLMS-MSLIC-001": {
       "mistakes": {
@@ -653,6 +653,240 @@
       "rule": "Must know the one-acre NPDES construction threshold; the four acreages give no cue.",
       "pick": 2,
       "why": "K"
+    },
+    "CBLMS-MSLIC-006": {
+      "mistakes": {
+        "0": "Thinks only small complexes are exempt and remembers a lower family limit.",
+        "2": "Remembers that sizeable low-rise housing is exempt but sets the limit too high.",
+        "3": "Thinks the three-story height does the limiting, so a 100-family low-rise complex still qualifies."
+      },
+      "defence": "",
+      "revision": "976c17d62adc83aac47cb7bf993c551aa1b312f75dee4a885bacf8c68d6dd6d4",
+      "novice": "knowledge",
+      "rule": "Needs the family-count limit in the certificate of responsibility residential exemption; 25, 50, 75 and 100 are evenly spaced with no cue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-007": {
+      "mistakes": {
+        "0": "Applies the $5,000 cutoff that belongs to fire protection work on public projects.",
+        "2": "Knows sprinkler work has a lower cutoff than $50,000 but thinks the state simply halves the general one.",
+        "3": "Applies the general $50,000 contract cutoff and misses the special rule for fire protection."
+      },
+      "defence": "",
+      "revision": "b888133c1647982f693f5549e76ad4ea0c9d36bf0aa6719b4db1ad93528eec48",
+      "novice": "knowledge",
+      "rule": "The private-work dollar threshold for a certificate of responsibility as it applies to sprinkler repair by a firm of that age.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-008": {
+      "mistakes": {
+        "0": "Believes certificates all end with the calendar year, as many business licenses do.",
+        "1": "Believes the certificate has a two-year term like contractor licenses in several other states.",
+        "2": "Believes certificates follow the state's July to June fiscal year."
+      },
+      "defence": "",
+      "revision": "b93473994d68548a527304c4fc50b2df7e34840bdd5ec3cb03901995a1bd7cee",
+      "novice": "knowledge",
+      "rule": "The first certificate's term: anniversary, two years or a fixed calendar date; one year is a fair guess but no better than year end.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-009": {
+      "mistakes": {
+        "0": "Uses the 10-day notice that applies to suspending or revoking a commercial certificate of responsibility.",
+        "1": "Borrows the 20-day answer period familiar from civil lawsuits.",
+        "3": "Uses the 45 days the board has to certify its record to the chancery court."
+      },
+      "defence": "",
+      "revision": "bc06265af37021852030257f319d2074edb65f9b87d73f86c8310c628653ab1f",
+      "novice": "knowledge",
+      "rule": "The minimum notice period for a disciplinary hearing.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-010": {
+      "mistakes": {
+        "0": "Assumes an agency must decide a license file within two months.",
+        "1": "Uses the 90 days the board has to decide after a residential disciplinary hearing.",
+        "2": "Counts the wait as four months, treating it like a quarterly board cycle plus a month."
+      },
+      "defence": "",
+      "revision": "48e9a4a93df56e625676508f3551d2c20d7d40b822534343356c2626adeb34da",
+      "novice": "knowledge",
+      "rule": "The period of board inaction after which an applicant may appeal.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-011": {
+      "mistakes": {
+        "0": "Treats the figure like the $10,000 remodeler and private sprinkler cutoffs elsewhere in Mississippi licensing.",
+        "2": "Uses the $50,000 minimum that applies only to major classifications.",
+        "3": "Thinks net worth must be a multiple of the $50,000 contract size that triggers the certificate."
+      },
+      "defence": "",
+      "revision": "ac78261c95af6d68353a58309b3a288d07282ed34ce7ca3743528074b0e1ca16",
+      "novice": "knowledge",
+      "rule": "The net worth floor when no major classification is sought; several small figures are credible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-012": {
+      "mistakes": {
+        "1": "Adds a few days for mailing and treats the period as 15 days from receipt.",
+        "2": "Uses the ordinary 30-day period for appealing a court judgment.",
+        "3": "Assumes an agency order allows 60 days, as many federal agency reviews do."
+      },
+      "defence": "",
+      "revision": "81819f067ca9e0800feaff40b35a1b66a4fbf8201e90978e2cc07f5ccc49e65f",
+      "novice": "knowledge",
+      "rule": "The deadline for appealing a board order to chancery court.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-013": {
+      "mistakes": {
+        "0": "Treats probation as a short cure period in which to fix a violation.",
+        "1": "Uses the 90 days within which the board must issue its decision after a hearing.",
+        "2": "Uses the six-month maximum jail term for bidding without a certificate."
+      },
+      "defence": "",
+      "revision": "d4cdf40f5fd55a405b4c60bd4dd57262230dd2ea311cb0882dc8142d2ec0e6e4",
+      "novice": "knowledge",
+      "rule": "The maximum probation term tied to a stayed disciplinary action.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-014": {
+      "mistakes": {
+        "0": "Sees the penalty as a modest administrative charge on the scale of license fees.",
+        "1": "Uses the $1,000 criminal fine for bidding without a certificate.",
+        "2": "Thinks a first-violation cap applies at half of the maximum."
+      },
+      "defence": "",
+      "revision": "d24d1760d5eecbd0f80f5798e2868c4d26459ac9f5cefa3720f8782446475222",
+      "novice": "knowledge",
+      "rule": "The per-violation penalty ceiling for residential builders.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-015": {
+      "mistakes": {
+        "0": "Uses the 30-day minimum jail term for unlicensed residential building.",
+        "1": "Uses the 60-day maximum jail term for unlicensed residential building.",
+        "3": "Assumes every misdemeanor carries up to one year."
+      },
+      "defence": "",
+      "revision": "24f2528a8a81f0d539627c29ee98a3591886b66a8b5b18c244dbc87846ec27fb",
+      "novice": "knowledge",
+      "rule": "The maximum jail term for bidding without a certificate of responsibility.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-016": {
+      "mistakes": {
+        "0": "Applies a six-month residency idea like those used for personal residency.",
+        "1": "Thinks one full license year with a local office is enough.",
+        "3": "Assumes the preference is reserved for firms with a five-year track record in the state."
+      },
+      "defence": "",
+      "revision": "d5f1326e158734449058c9f37d7f599273d1f604fe624eed6125773f5876dc81",
+      "novice": "knowledge",
+      "rule": "How long an office must be kept for resident contractor status.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-017": {
+      "mistakes": {
+        "1": "Thinks the prime remodeler's license covers every trade working under it.",
+        "2": "Applies the $10,000 cutoff that defines a remodeler to the trade subcontractor.",
+        "3": "Applies the $50,000 cutoff that defines a residential builder to the trade subcontractor."
+      },
+      "defence": "",
+      "revision": "eb7ca550dfe08131af87fd89bca88f764247767e93f8841752c3be1e82f8ab1e",
+      "novice": "knowledge",
+      "rule": "Whether subcontracting trades need the residential license and at what price; any price, a threshold and never are all arguable without the statute.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-018": {
+      "mistakes": {
+        "1": "Expects the bond to match a typical court filing deposit of several hundred dollars.",
+        "2": "Uses the $1,000 maximum fine for bidding without a certificate.",
+        "3": "Thinks the bond must secure the penalty under appeal, not only the court costs."
+      },
+      "defence": "",
+      "revision": "4ccf3c304cd596fcab770e6dcf90e7ed682e53c4c477c16361c2e87bd432f551",
+      "novice": "knowledge",
+      "rule": "The appeal bond amount fixed by statute.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-019": {
+      "mistakes": {
+        "0": "Uses the 45-day figure found in the board's appeal record duty.",
+        "1": "Assumes the license lasts only for a two-month cleanup period.",
+        "3": "Adds the possible 90-day extension to the first term."
+      },
+      "defence": "",
+      "revision": "f3a541c27cbb1240e92148ba908357fa818c8f07432fcb181729d1e5b31d1fa7",
+      "novice": "knowledge",
+      "rule": "The initial term of an emergency residential builder license.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIC-020": {
+      "mistakes": {
+        "1": "Uses the two-home limit that covers counties and cities with no building permit rule.",
+        "2": "Thinks a home, a second home and a rebuild all fit within personal use.",
+        "3": "Thinks the presumption needs a pattern of business-scale building."
+      },
+      "defence": "",
+      "revision": "b8536b595ccb5481329d2367b3675d63b31856501d62bcf30df19f90b01c17a0",
+      "novice": "knowledge",
+      "rule": "The number of self-built homes per year above which sale is presumed.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSLIEN-002": {
+      "mistakes": {
+        "0": "Uses the 10-day pre-lien notice owed to the owner of a single-family home.",
+        "1": "Uses the 20-day preliminary notice found in several western states.",
+        "3": "Thinks the notice runs from a monthly invoice plus a grace period, which gives about 45 days."
+      },
+      "defence": "",
+      "revision": "4bfaaf87029e73ede61dded186ac543698bf83849111d70cf02fdecdf1513ca9",
+      "novice": "knowledge",
+      "rule": "The preliminary notice period for a supplier to a subcontractor.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLMS-MSLIEN-003": {
+      "mistakes": {
+        "0": "Thinks the bond only has to equal the amount claimed.",
+        "2": "Applies a 125% bond rate, which is not the Mississippi rate.",
+        "3": "Applies the 150% rate that other states use for lien release bonds."
+      },
+      "defence": "",
+      "revision": "d87af7734866f31f199280b756cee5593238108a8f8c334c27d8f91ff763fb8c",
+      "novice": "knowledge",
+      "rule": "Mississippi's bond multiple for discharging a lien: 100, 110, 125 or 150 percent are all offered.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLMS-MSLIEN-004": {
+      "mistakes": {
+        "0": "Thinks a working week of warning is enough for a homeowner to pay.",
+        "2": "Assumes a half-month notice period between demand and filing.",
+        "3": "Uses the 30-day notice to the contractor that applies to commercial jobs."
+      },
+      "defence": "",
+      "revision": "16773064e9a93e5c0fee50c6f63e63cbe8d47ff214c91507d0a51d08b5276e99",
+      "novice": "knowledge",
+      "rule": "The pre-filing notice period to a single-family owner.",
+      "pick": 1,
+      "why": "G"
     }
   }
 }

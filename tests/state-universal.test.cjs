@@ -35,9 +35,13 @@ test('every list belongs to a state version with a larger bank, and brings it to
     assert.equal(stateBankTotal(exam), 200, exam.id);
     assert.equal(new Set(ids(getExamQuestions(exam.id))).size, 200, exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
+    const own = ownRows(exam);
     for (const [category, n] of Object.entries(exam.stateBank)) {
       const added = listOf(exam).categories[category]?.length ?? 0;
-      assert.equal(n, exam.blueprint[category] + added, `${exam.id}: ${category}`);
+      // The state's own file fills the full-length form and may hold more of its own questions (contractor).
+      const mine = own.filter((q) => q.category === category).length;
+      assert.ok(mine >= exam.blueprint[category], `${exam.id}: ${category}`);
+      assert.equal(n, mine + added, `${exam.id}: ${category}`);
       assert.equal(listed.filter((q) => q.category === category).length, added, `${exam.id}: ${category}`);
     }
   }
@@ -67,15 +71,18 @@ test('listed questions show the text of the bank they come from and never repeat
 test('listed IDs sort after every original ID, so the full-length exam people took keeps its questions', () => {
   for (const exam of filled) {
     const own = ownRows(exam);
-    assert.equal(own.length, exam.questionsPerTest, exam.id);
+    assert.ok(own.length >= exam.questionsPerTest, exam.id);
     assert.ok(!own.some(isListed(exam)), exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
     for (const q of listed) {
       for (const o of own) if (o.category === q.category) assert.ok(o.questionId.localeCompare(q.questionId) < 0, `${q.questionId} sorts before ${o.questionId}`);
     }
-    // The form exactly as the state's own file alone makes it: same questions, same order.
+    // The form exactly as the state's own file alone makes it: same questions, same order. The file lists the
+    // form's questions first, so one of its own added later that sorted among them would change the form.
+    const first = own.slice(0, exam.questionsPerTest);
+    for (const [category, n] of Object.entries(exam.blueprint)) assert.equal(first.filter((q) => q.category === category).length, n, `${exam.id}: ${category}`);
     const form = Object.keys(exam.blueprint).flatMap((category) =>
-      own.filter((q) => q.category === category).map((q) => q.questionId).sort((a, b) => a.localeCompare(b)));
+      first.filter((q) => q.category === category).map((q) => q.questionId).sort((a, b) => a.localeCompare(b)));
     assert.deepEqual(examTestQuestions(exam, 1).map((q) => q.questionId), form, exam.id);
     assert.equal(examTestLength(exam, 1), exam.questionsPerTest);
     // No test was added: the full-length exam, three short tests and any separate papers keep their store IDs and names.
@@ -111,6 +118,13 @@ test('a list over sibling banks loads only the rows it needs, and its IDs lead b
       const siblings = EXAM_VARIANTS.filter((v) => related(family, v.variantOf) && v.id !== exam.id);
       for (const q of listed) {
         const home = siblings.filter((v) => q.sourceQuestionId.startsWith(v.questionIdPrefix));
+        // A list over several banks may name the family's national bank as one of them.
+        const national = `data/${stem}-questions.json`;
+        if (!home.length && listOf(exam).bank.includes(national)) {
+          assert.ok(json(national).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
+          assert.equal(q.questionId, `${exam.questionIdPrefix}X${q.sourceQuestionId.slice(getExamById(family).questionIdPrefix.length)}`);
+          continue;
+        }
         assert.equal(home.length, 1, q.questionId);
         assert.ok(ownRows(home[0]).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
         // A sibling's ID keeps its state code, another family's its whole ID.
@@ -140,6 +154,10 @@ test('a bad list or row is refused', () => {
   assert.throws(() => from(['TGA-A-001', 'TVA-A-004']), /listed twice/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-A-009', 'NATIONAL-A-001')]), /already in the state bank/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-XZ-001', 'TPA-XZ-001')]), /must sort after/);
+  // From sibling banks and the national one together: a national question and a sibling's adaptation of it never meet.
+  const both = (list) => withUniversal([], [...rows, q('NATIONAL-A-001'), q('NATIONAL-A-002')], { exam: 't', bank: ['national', 'ga', 'va'], categories: { a: list }, review: null }, 'PA', prefixes);
+  assert.deepEqual(both(['NATIONAL-A-002', 'TGA-A-001']).map((r) => r.questionId), ['TPA-XA-002', 'TPA-XGA-A-001']);
+  assert.throws(() => both(['TGA-A-001', 'NATIONAL-A-001']), /listed twice/);
   // From a related family's banks: the ID keeps the whole home ID.
   const beauty = { state: 'NAILTX-', national: 'NAIL-' };
   const mixed = withUniversal([], [q('NAILAL-INF-002', 'NAILAL-INF-002'), q('COSMOAL-INF-002', 'COSMOAL-INF-002')], { exam: 't', bank: ['a', 'b'], categories: { a: ['COSMOAL-INF-002', 'NAILAL-INF-002'] }, review: null }, 'TX', beauty);

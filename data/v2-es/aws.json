@@ -1067,18 +1067,18 @@
    ]
   },
   "AWS-T2-041": {
-   "stem": "Los servidores de aplicaciones en una subred privada deben descargar parches del sistema operativo desde Internet, pero no deben aceptar conexiones iniciadas desde Internet. ¿Qué debe añadirse?",
-   "explanation": "Una puerta de entrada NAT permite que las instancias en subredes privados comiencen conexiones de salida a Internet mientras bloquean las conexiones iniciadas desde fuera. La rotación del subnet privado directamente a una puerta de acceso a Internet lo haría público y expondría los servidores.",
+   "stem": "Los servidores de aplicaciones de una subred privada deben descargar parches del sistema operativo desde internet, pero no deben aceptar conexiones iniciadas desde internet. ¿Qué se debe agregar?",
+   "explanation": "Una puerta de enlace NAT permite que las instancias de subredes privadas inicien conexiones salientes a internet, a la vez que bloquea las conexiones iniciadas desde el exterior. Enrutar la subred privada directamente a una puerta de enlace de internet la convertiría en pública y expondría sus servidores.",
    "options": [
-    "Una ruta de entrada de Internet desde el subnet privado",
-    "Una puerta de entrada NAT en un subnet público",
-    "Una conexión de pares VPC",
-    "Una conexión AWS Direct Connect"
+    "Una ruta a una puerta de enlace de internet desde la subred privada",
+    "Una puerta de enlace NAT en una subred pública",
+    "Una conexión de emparejamiento de VPC",
+    "Una conexión de AWS Direct Connect"
    ]
   },
   "AWS-T2-042": {
-   "stem": "Una empresa quiere abordar las deficiencias de habilidades, los nuevos roles de trabajo y la gestión del cambio organizacional mientras se mueve a la nube. ¿Qué perspectiva de AWS CAF cubre esto?",
-   "explanation": "La perspectiva de las personas puentea la tecnología y el negocio a través de la cultura, la transformación de la fuerza de trabajo y la gestión del cambio. La gobernanza se centra en la gestión de programas y riesgos en lugar de habilidades y roles.",
+   "stem": "Una empresa quiere abordar las carencias de habilidades, los nuevos puestos de trabajo y la gestión del cambio organizativo durante su migración a la nube. ¿Qué perspectiva del marco AWS CAF abarca estos temas?",
+   "explanation": "La perspectiva de Personas conecta tecnología y negocios mediante la cultura, la transformación de la fuerza laboral y la gestión del cambio. Gobernanza se centra en la gestión de programas y riesgos, no en las habilidades y los puestos de trabajo.",
    "options": [
     "Personas",
     "Negocios",
@@ -1087,8 +1087,8 @@
    ]
   },
   "AWS-T2-043": {
-   "stem": "Después de que GuardDuty reporte un hallazgo sospechoso, un analista debe investigar su causa raíz visualizando actividad relacionada con el tiempo. ¿Qué servicio debe utilizar el analista?",
-   "explanation": "El detective construye un gráfico vinculado de los registros para que los analistas puedan investigar la causa raíz y el alcance de los hallazgos. Security Hub agrega los hallazgos pero no proporciona ese gráfico de investigación.",
+   "stem": "Después de que GuardDuty notifica un hallazgo sospechoso, un analista debe investigar su causa fundamental visualizando la actividad relacionada a lo largo del tiempo. ¿Qué servicio debe usar?",
+   "explanation": "Detective crea un grafo de relaciones a partir de registros para que los analistas investiguen la causa fundamental y el alcance de los hallazgos. Security Hub agrega hallazgos, pero no ofrece ese grafo de investigación.",
    "options": [
     "Amazon Inspector",
     "Amazon Detective",
@@ -1097,18 +1097,18 @@
    ]
   },
   "AWS-T2-044": {
-   "stem": "¿Qué declaración compara correctamente los grupos de seguridad y la red ACLs en un Amazon VPC?",
-   "explanation": "Los grupos de seguridad actúan a nivel de instancia (interfase de red), son apátridas, por lo que el tráfico de retorno se permite automáticamente, y el soporte sólo permite reglas. Acto de red ACLs a nivel de subred, son apátrides, y soportan tanto permitir y negar reglas.",
+   "stem": "¿Qué afirmación compara correctamente los grupos de seguridad y las ACL de red en una Amazon VPC?",
+   "explanation": "Los grupos de seguridad actúan a nivel de instancia (interfaz de red), tienen estado, por lo que permiten automáticamente el tráfico de retorno, y solo admiten reglas de autorización. Las ACL de red actúan a nivel de subred, no tienen estado y admiten reglas de autorización y denegación.",
    "options": [
-    "Los grupos de seguridad son apátridas; la red ACLs son apátriticas",
-    "Ambos operan a nivel de subred y apoyan las reglas de denegación de apoyo",
-    "Los grupos de seguridad son apátridas; la red ACLs son apátrides",
-    "Network ACLs se adjunte a casos; grupos de seguridad se adjunten a subredes"
+    "Los grupos de seguridad no tienen estado y las ACL de red tienen estado",
+    "Ambos operan a nivel de subred y admiten reglas de denegación",
+    "Los grupos de seguridad tienen estado y las ACL de red no tienen estado",
+    "Las ACL de red se asocian a instancias y los grupos de seguridad a subredes"
    ]
   },
   "AWS-T2-045": {
-   "stem": "¿Qué recurso de facturación AWS ofrece los datos de coste y uso más granulares, de línea-item a un bucket Amazon S3 para consultar con Amazon Athena?",
-   "explanation": "El informe AWS Cost and Usage Report se entrega mediante AWS Data Exports como CUR 2.0. Guarda en S3 el desglose detallado de los cargos para analizarlos con Athena, Redshift o QuickSight. CloudTrail registra la actividad de las API y no los costos.",
+   "stem": "¿Qué recurso de facturación de AWS entrega los datos de costos y uso más detallados, desglosados por partidas, a un bucket de Amazon S3 para consultarlos con Amazon Athena?",
+   "explanation": "AWS Cost and Usage Report, que ahora se proporciona mediante AWS Data Exports como CUR 2.0, escribe en S3 los datos de facturación más completos por partidas, que se pueden analizar en Athena, Redshift o QuickSight. CloudTrail registra la actividad de API, no los costos.",
    "options": [
     "AWS Cost and Usage Report",
     "AWS Cost Explorer",
@@ -1117,30 +1117,30 @@
    ]
   },
   "AWS-T2-046": {
-   "stem": "Una empresa ejecuta 40 VPCs en varias cuentas y también conecta dos centros de datos locales. Quiere un centro en lugar de gestionar una malla completa de conexiones de pareado. ¿Qué servicio se ajusta?",
-   "explanation": "Transit Gateway actúa como un centro regional que conecta muchas redes VPCs y locales a través de una sola puerta de entrada. VPC es una par de pares y no transitiva, por lo que 40 VPCs necesitarían cientos de conexiones separadas de pares.",
+   "stem": "Una empresa administra 40 VPC en varias cuentas y conecta dos centros de datos locales. Quiere un punto de conexión central en lugar de administrar una malla completa de conexiones de emparejamiento. ¿Qué servicio es adecuado?",
+   "explanation": "Transit Gateway actúa como punto de conexión regional central que conecta varias VPC y redes locales a través de una sola puerta de enlace. El emparejamiento de VPC se establece entre dos VPC y no es transitivo, por lo que 40 VPC necesitarían cientos de conexiones distintas.",
    "options": [
-    "VPC peering",
+    "Emparejamiento de VPC",
     "AWS Global Accelerator",
-    "Puerta de entrada NAT",
+    "Puerta de enlace NAT",
     "AWS Transit Gateway"
    ]
   },
   "AWS-T2-047": {
-   "stem": "Una empresa planea realizar una prueba de penetración contra sus propios casos EC2. ¿Qué requiere la política de pruebas de penetración de AWS?",
-   "explanation": "AWS permite a los clientes realizar pruebas de penetración contra una lista de servicios permitidos, incluyendo EC2, sin aprobación previa. Actividades prohibidas como DoS flooding todavía no están permitidas.",
+   "stem": "Una empresa planea realizar una prueba de penetración en sus propias instancias EC2. ¿Qué exige la política de pruebas de penetración de AWS?",
+   "explanation": "AWS permite a sus clientes efectuar pruebas de penetración en una lista de servicios autorizados, que incluye EC2, sin aprobación previa. Las actividades prohibidas, como la saturación de denegación de servicio, siguen sin estar permitidas.",
    "options": [
-    "No se ha aprobado previamente los servicios permitidos",
-    "Aprobación escrita de AWS Support primero",
+    "No se requiere aprobación previa para los servicios permitidos",
+    "Obtener antes una aprobación por escrito de AWS Support",
     "Una suscripción a AWS Shield Advanced",
-    "Una solicitud presentada a través de AWS Artifact"
+    "Una solicitud enviada mediante AWS Artifact"
    ]
   },
   "AWS-T2-048": {
-   "stem": "Una empresa está usando el AWS Cloud Adoption Framework (AWS CAF) para planear su movimiento hacia la nube. ¿Cuál de los siguientes son las perspectivas AWS CAF? (Elija dos.)",
-   "explanation": "Las seis perspectivas AWS CAF son de Negocios, Personas, Gobernanza, Plataforma, Seguridad y Operaciones. La fiabilidad, sostenibilidad y optimización de costos son tentadores porque son como áreas de planificación, pero son pilares del AWS Well-Architected Framework, un marco separado.",
+   "stem": "Una empresa utiliza el marco de adopción de la nube de AWS (AWS CAF) para planificar su migración. ¿Cuáles son perspectivas de AWS CAF? (Elige dos opciones).",
+   "explanation": "Las seis perspectivas de AWS CAF son Negocios, Personas, Gobernanza, Plataforma, Seguridad y Operaciones. Confiabilidad, sostenibilidad y optimización de costos parecen áreas de planificación, pero son pilares del marco AWS Well-Architected, que es un marco distinto.",
    "options": [
-    "Fiabilidad",
+    "Confiabilidad",
     "Plataforma",
     "Sostenibilidad",
     "Gobernanza",
@@ -1148,19 +1148,19 @@
    ]
   },
   "AWS-T2-049": {
-   "stem": "Una empresa quiere conectar su centro de datos local a un Amazon VPC. ¿Qué servicios AWS proporcionan esta conexión? (Elija dos.)",
-   "explanation": "El VPN de sitio a satélite construye túneles cifrados en Internet, y Direct Connect proporciona un enlace privado dedicado; ambos conectan una red local a un VPC. El pareado VPC es tentador, pero conecta un VPC a otro VPC, no a una red local.",
+   "stem": "Una empresa quiere conectar su centro de datos local a una Amazon VPC. ¿Qué servicios proporcionan esa conexión? (Elige dos opciones).",
+   "explanation": "Site-to-Site VPN crea túneles cifrados a través de internet y Direct Connect proporciona un enlace privado dedicado. Ambos conectan una red local a una VPC. El emparejamiento de VPC parece una opción plausible, pero conecta una VPC con otra, no una red local.",
    "options": [
     "AWS Direct Connect",
     "Amazon CloudFront",
     "AWS Site-to-Site VPN",
-    "VPC peering",
+    "Emparejamiento de VPC",
     "AWS Global Accelerator"
    ]
   },
   "AWS-T2-050": {
-   "stem": "El sitio web público de una empresa sufre ataques DDoS frecuentes y necesita acceso 24/7 al equipo de respuesta Shield más protección contra cargos de escalado. ¿Qué servicio debe utilizar?",
-   "explanation": "Shield Advanced añade una mejor detección de DDoS, acceso de equipo de respuesta 24/7 y protección de costes para el escalado relacionado con ataques. Shield Standard es libre y automático, pero no incluye ni el equipo de respuesta ni protección de costes.",
+   "stem": "El sitio web público de una empresa sufre ataques DDoS frecuentes y necesita acceso permanente al equipo de respuesta de Shield, además de protección frente a cargos de escalado. ¿Qué servicio debe usar?",
+   "explanation": "Shield Advanced agrega detección avanzada de ataques DDoS, acceso al equipo de respuesta de Shield las 24 horas, todos los días, y protección de costos por escalado asociado con ataques. Shield Standard es gratuito y automático, pero no incluye ni el equipo de respuesta ni la protección de costos.",
    "options": [
     "AWS Shield Standard",
     "AWS WAF",
@@ -1169,28 +1169,28 @@
    ]
   },
   "AWS-T2-051": {
-   "stem": "Una empresa quiere mover cientos de máquinas virtuales en el local a Amazon EC2 rápidamente sin cambiar las aplicaciones. ¿Qué estrategia de migración debe utilizar?",
-   "explanation": "Reanudar, o levantar y cambiar, mueve aplicaciones como son y es la manera más rápida de migrar a escala. Refactoring re-arquitecta la aplicación, que toma mucho más tiempo y esfuerzo.",
+   "stem": "Una empresa quiere trasladar rápidamente cientos de máquinas virtuales locales a Amazon EC2 sin modificar las aplicaciones. ¿Qué estrategia de migración debe usar?",
+   "explanation": "El realojamiento, o lift and shift, traslada las aplicaciones tal como están y es la forma más rápida de migrar a escala. La refactorización rediseña la arquitectura de la aplicación, lo que requiere mucho más tiempo y esfuerzo.",
    "options": [
-    "Refactorizar",
-    "Repurchase",
-    "Retener",
-    "Cambiar de alojamiento"
+    "Refactorización (refactor)",
+    "Recompra (repurchase)",
+    "Retención (retain)",
+    "Realojamiento (rehost)"
    ]
   },
   "AWS-T2-052": {
-   "stem": "Una aplicación se implementa en tres regiones AWS, y la empresa quiere que Amazon Route 53 envíe a cada usuario a la Región que responda más rápido para ellos. ¿Qué política de enrutamiento debe elegir?",
-   "explanation": "Respuestas de enrutamiento basadas en la tendencia DNS consultas con la Región que tiene la latencia de red más baja medida para el usuario. Geolocalización de la enrutamiento decide por la ubicación del usuario, que no es siempre el camino más rápido.",
+   "stem": "Una aplicación está implementada en tres regiones de AWS. La empresa quiere que Amazon Route 53 envíe a cada usuario a la región que responda más rápidamente para él. ¿Qué política de enrutamiento debe elegir?",
+   "explanation": "El enrutamiento basado en latencia responde consultas DNS con la región de menor latencia de red medida para el usuario. El enrutamiento por geolocalización decide según la ubicación del usuario, lo que no siempre corresponde a la ruta más rápida.",
    "options": [
-    "Latency-based routing",
-    "Geolocalización de la enrutamiento",
-    "Respuesta multivalorada enrutamiento",
-    "Failover routing"
+    "Enrutamiento basado en latencia",
+    "Enrutamiento por geolocalización",
+    "Enrutamiento de respuestas multivalor",
+    "Enrutamiento por conmutación por error"
    ]
   },
   "AWS-T2-053": {
-   "stem": "Una empresa que planea una migración quiere estimar el costo mensual de una arquitectura propuesta antes de crear cualquier recurso AWS. ¿Qué herramienta debe utilizar?",
-   "explanation": "AWS Pricing Calculator modela el costo de los servicios que aún no has desplegado. Cost Explorer analiza el gasto que ya ha sucedido, y Compute Optimizer recursos de tamaño correcto que ya están funcionando.",
+   "stem": "Una empresa que planifica una migración quiere estimar el costo mensual de una arquitectura propuesta antes de crear recursos de AWS. ¿Qué herramienta debe usar?",
+   "explanation": "AWS Pricing Calculator modela el costo de servicios aún no implementados. Cost Explorer analiza gastos que ya se han producido y Compute Optimizer ajusta el tamaño de los recursos que ya están funcionando.",
    "options": [
     "AWS Cost Explorer",
     "AWS Pricing Calculator",
@@ -1199,18 +1199,18 @@
    ]
   },
   "AWS-T2-054": {
-   "stem": "Una empresa necesita bloquear las solicitudes de inyección SQL y scripting cruzado antes de que lleguen a su aplicación web detrás de Amazon CloudFront. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS WAF es un firewall de aplicaciones web que filtra las solicitudes HTTP con reglas para ataques como inyección SQL y XSS. Shield Standard defiende contra ataques DDoS de cadena, no las explotaciones de capa de aplicaciones.",
+   "stem": "Una empresa debe bloquear solicitudes de inyección SQL y de scripts entre sitios (XSS) antes de que lleguen a su aplicación web detrás de Amazon CloudFront. ¿Qué servicio debe usar?",
+   "explanation": "AWS WAF es un firewall de aplicaciones web que filtra solicitudes HTTP mediante reglas contra ataques como la inyección SQL y XSS. Shield Standard protege contra ataques DDoS a nivel de red, no contra ataques a nivel de aplicación.",
    "options": [
     "AWS WAF",
     "AWS Shield Standard",
-    "Network ACLs",
+    "ACL de red",
     "Amazon Inspector"
    ]
   },
   "AWS-T2-055": {
-   "stem": "¿Una empresa de medios de comunicación de streaming quiere hacer vídeos e imágenes en los puntos de borde todo el mundo para que los espectadores obtengan una entrega de baja latencia?",
-   "explanation": "CloudFront es una red de distribución de contenidos que se acumula en los puntos de borde cercanos a los espectadores. Global Accelerator también utiliza la red de bordes AWS, pero que recorre el tráfico TCP y UDP hasta los puntos finales y no cachea contenido.",
+   "stem": "Una empresa de medios de transmisión quiere almacenar videos e imágenes en caché en ubicaciones de borde de todo el mundo para entregarlos a espectadores con baja latencia. ¿Qué servicio satisface esta necesidad?",
+   "explanation": "CloudFront es una red de entrega de contenido que almacena contenido en caché en ubicaciones de borde próximas a los espectadores. Global Accelerator también utiliza la red de borde de AWS, pero enruta tráfico TCP y UDP hacia puntos de conexión y no guarda contenido en caché.",
    "options": [
     "AWS Global Accelerator",
     "AWS Direct Connect",
@@ -1219,18 +1219,18 @@
    ]
   },
   "AWS-T2-056": {
-   "stem": "Una empresa quiere trasladar su base de datos MySQL autogestionada a Amazon RDS durante la migración sin cambiar el código de aplicación. ¿Qué estrategia de migración es esta?",
-   "explanation": "La replataforma (aceleración, tinker y cambio) hace algunas optimizaciones de la nube, como pasar a una base de datos gestionada, sin cambiar la arquitectura central. La rehosting movería el servidor de la base de datos como está en EC2.",
+   "stem": "Una empresa quiere trasladar su base de datos MySQL autoadministrada a Amazon RDS durante la migración, sin modificar el código de la aplicación. ¿Qué estrategia es esta?",
+   "explanation": "El cambio de plataforma (lift, tinker, and shift) introduce algunas optimizaciones para la nube, como utilizar una base de datos administrada, sin modificar la arquitectura principal. El realojamiento trasladaría el servidor de base de datos tal como está a EC2.",
    "options": [
-    "Cambiar de alojamiento",
-    "Replataforma",
-    "Refactorizar",
-    "Retirar"
+    "Realojamiento (rehost)",
+    "Cambio de plataforma (replatform)",
+    "Refactorización (refactor)",
+    "Retiro (retire)"
    ]
   },
   "AWS-T2-057": {
-   "stem": "Una empresa necesita un firewall de red gestionado y estatal con prevención de intrusión para filtrar el tráfico en el perímetro de todo su VPC. ¿Qué servicio debe utilizar?",
-   "explanation": "AWS Network Firewall es un servicio gestionado que proporciona inspección y prevención de intrusiones de tráfico VPC. AWS WAF sólo inspecciona las solicitudes web (HTTP/HTTPS) a recursos específicos.",
+   "stem": "Una empresa necesita un firewall de red administrado, con estado y prevención de intrusiones, para filtrar tráfico en el perímetro de toda su VPC. ¿Qué servicio debe usar?",
+   "explanation": "AWS Network Firewall es un servicio administrado que proporciona inspección con estado y prevención de intrusiones para tráfico de VPC. AWS WAF solo inspecciona solicitudes web (HTTP/HTTPS) a recursos específicos.",
    "options": [
     "AWS Network Firewall",
     "AWS WAF",
@@ -1239,8 +1239,8 @@
    ]
   },
   "AWS-T2-058": {
-   "stem": "Los desarrolladores quieren publicar, asegurar y acelerar API REST que invocan funciones de AWS Lambda, incluyendo claves de API y planes de uso para los socios. ¿Qué servicio deben utilizar?",
-   "explanation": "API Gateway crea, publica y asegura REST, HTTP y API WebSocket, con el trienamiento, claves API y planes de uso incorporados. AppSync es para APIs de GraphQL gestionadas, no API de REST con planes de uso.",
+   "stem": "Unos desarrolladores quieren publicar, proteger y limitar la frecuencia de solicitudes de API REST que invocan funciones de AWS Lambda, con claves de API y planes de uso para socios. ¿Qué servicio deben utilizar?",
+   "explanation": "API Gateway crea, publica y protege API REST, HTTP y WebSocket, con limitación de frecuencia de solicitudes, claves de API y planes de uso integrados. AppSync proporciona API GraphQL administradas, no API REST con planes de uso.",
    "options": [
     "AWS AppSync",
     "Network Load Balancer",
@@ -1249,18 +1249,18 @@
    ]
   },
   "AWS-T2-059": {
-   "stem": "Una empresa quiere sustituir su aplicación de gestión de relaciones con clientes en el local con un software como producto de servicio (SaaS). ¿Qué estrategia es esta?",
-   "explanation": "La compra significa moverse a un producto diferente, comúnmente una oferta de SaaS y dejar caer la aplicación existente. La replataforma mantiene la misma aplicación al mismo tiempo que hace pequeñas optimizaciones.",
+   "stem": "Una empresa quiere reemplazar su aplicación local de gestión de relaciones con clientes por un producto de software como servicio (SaaS). ¿Qué estrategia es esta?",
+   "explanation": "La recompra consiste en cambiar a otro producto, por ejemplo una oferta SaaS, y abandonar la aplicación existente. El cambio de plataforma conserva la misma aplicación y realiza pequeñas optimizaciones.",
    "options": [
-    "Relocate",
-    "Repurchase",
-    "Replataforma",
-    "Retener"
+    "Reubicación (relocate)",
+    "Recompra (repurchase)",
+    "Cambio de plataforma (replatform)",
+    "Retención (retain)"
    ]
   },
   "AWS-T2-060": {
-   "stem": "Una empresa con muchas cuentas en AWS Organizations quiere configurar y aplicar de forma centralizada reglas de AWS WAF y políticas de grupos de seguridad en todas las cuentas. ¿Qué servicio se ajusta?",
-   "explanation": "Firewall Manager gestiona centralmente las reglas de WAF, Shield Advanced, las políticas de los grupos de seguridad y Network Firewall en cuentas en una organización. Network Firewall es el firewall en sí, no el administrador de políticas de cross-account.",
+   "stem": "Una empresa con muchas cuentas en AWS Organizations quiere configurar y aplicar de forma centralizada reglas de AWS WAF y políticas de grupos de seguridad en todas las cuentas. ¿Qué servicio encaja?",
+   "explanation": "Firewall Manager administra de forma centralizada reglas de WAF, Shield Advanced, políticas de grupos de seguridad y Network Firewall en las cuentas de una organización. Network Firewall es el propio firewall, no el administrador de políticas para múltiples cuentas.",
    "options": [
     "AWS Network Firewall",
     "AWS Security Hub",

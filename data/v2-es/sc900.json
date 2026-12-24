@@ -500,7 +500,7 @@
     "Una directiva DLP que bloquee el uso compartido",
     "Una retención de eDiscovery en el sitio"
    ],
-   "explanation": "Una etiqueta de retención que declara un elemento como registro restringe las ediciones y bloquea su eliminación durante el período de retención. La retención conserva una copia de contenido para un caso, pero no impide que usuarios editen el original."
+   "explanation": "Una etiqueta de retención que declara un elemento como registro restringe las ediciones y bloquea su eliminación durante el período de retención. Una retención de eDiscovery conserva una copia de contenido para un caso, pero no impide que usuarios editen el original."
   },
   "SC900-T1-048": {
    "stem": "Los usuarios que olvidan contraseñas siguen llamando al servicio de asistencia. ¿Qué función de Microsoft Entra ID les permite restablecer por sí mismos la contraseña después de demostrar su identidad?",
@@ -860,7 +860,7 @@
    "stem": "Por cada afirmación sobre acceso condicional de Microsoft Entra, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
     "Las directivas se aplican después del primer factor de autenticación.",
-    "Una directiva puede exigir un dispositivo marcado como compatible.",
+    "Una directiva puede exigir un dispositivo marcado como conforme con las directivas.",
     "El acceso condicional sustituye la necesidad de autenticarse.",
     "El acceso condicional se incluye en Microsoft Entra ID Free."
    ],
@@ -1713,7 +1713,7 @@
     "Pass-the-hash en AD local",
     "Un enlace malicioso de correo electrónico"
    ],
-   "explanation": "Defender for Identity supervisa Active Directory local en busca de reconocimiento, credenciales comprometidas como pass-the-hash, movimiento lateral y dominio de la infraestructura."
+   "explanation": "Defender for Identity supervisa Active Directory local en busca de reconocimiento, credenciales comprometidas como pass-the-hash, movimiento lateral y control del dominio."
   },
   "SC900-D-065": {
    "stem": "¿Qué puede utilizar la administración de riesgos internos para conocer la fecha de renuncia de un empleado?",
@@ -1993,7 +1993,7 @@
    "explanation": "Las reglas de aplicación filtran tráfico saliente por nombre de dominio completamente calificado, incluidos los comodines. Las reglas de red filtran por dirección IP, puerto y protocolo, y las reglas DNAT traducen tráfico entrante."
   },
   "SC900-D-091": {
-   "stem": "¿Qué función de Defender for Cloud puede ejecutar automáticamente una aplicación lógica cuando aparece una alerta o recomendación nueva?",
+   "stem": "¿Qué función de Defender for Cloud puede ejecutar automáticamente un flujo de trabajo de Azure Logic Apps cuando aparece una alerta o recomendación nueva?",
    "options": [
     "Automatización de flujos de trabajo",
     "Cloud security explorer",

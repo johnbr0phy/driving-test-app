@@ -1561,34 +1561,34 @@
    "explanation": "Cada recurso de Google Cloud pertenece a un proyecto. Los proyectos tienen configuraciones, API habilitadas, permisos de IAM y el enlace a una cuenta de facturación."
   },
   "GCDL-D-036": {
-   "stem": "¿Qué es el Hypercomputer AI de Google Cloud?",
+   "stem": "¿Qué es AI Hypercomputer de Google Cloud?",
    "options": [
-    "Un sistema integrado de hardware optimizado por la inteligencia artificial, software abierto y consumo flexible para las cargas de trabajo de la IA",
-    "Una sola máquina física que cada cliente alquila por mes para ejecutar sus hojas de cálculo y su correo electrónico",
-    "Un programa que certifica a la gente como ingenieros de IA después de pasar un examen escrito",
-    "Un chatbot que responde a preguntas de facturación para clientes de Google Cloud en el sitio web"
+    "Un sistema integrado de hardware optimizado para IA, software abierto y consumo flexible para cargas de trabajo de IA",
+    "Una sola máquina física que cada cliente alquila por mes para usar hojas de cálculo y correo electrónico",
+    "Un programa que certifica ingenieros de IA después de aprobar un examen escrito",
+    "Un chatbot que responde preguntas de facturación de clientes de Google Cloud en el sitio web"
    ],
-   "explanation": "AI Hypercomputer es la arquitectura de supercomputación de Google Cloud para entrenar y servir a AI: TPUs y GPUs, almacenamiento y redes, marcos abiertos y software, y modelos de consumo que ayudan a controlar el costo."
+   "explanation": "AI Hypercomputer es la arquitectura de supercomputación de Google Cloud para entrenar y servir modelos de IA: TPU y GPU, almacenamiento y redes, frameworks abiertos y software, y modelos de consumo que ayudan a controlar el costo."
   },
   "GCDL-D-037": {
    "stem": "Un sitio web sirve imágenes de productos que se leen miles de veces al día. ¿Qué clase de almacenamiento en la nube se ajusta?",
    "options": [
     "Coldline",
-    "Directline",
-    "Estándar",
-    "Archivo"
+    "Nearline",
+    "Standard",
+    "Archive"
    ],
-   "explanation": "El almacenamiento estándar no tiene una duración mínima de almacenamiento y ninguna cuota de recuperación, que se adapta a los datos calientes que se leen a menudo. Las clases más frías tienen precios de almacenamiento más bajos pero cobran por cada lectura."
+   "explanation": "El almacenamiento Standard no tiene duración mínima de almacenamiento ni cargo de recuperación, por lo que es adecuado para datos de acceso frecuente. Las clases de acceso menos frecuente tienen precios de almacenamiento más bajos, pero cobran por cada lectura."
   },
   "GCDL-D-038": {
-   "stem": "Un equipo quiere prototipos de impulsos, basar un modelo en documentos de la empresa y construir un agente en un entorno visual de código bajo. ¿Qué herramienta encaja?",
+   "stem": "Un equipo quiere probar prototipos de instrucciones, fundamentar un modelo en documentos de la empresa y crear un agente en un entorno visual de poco código. ¿Qué herramienta encaja?",
    "options": [
-    "Agente Studio en Gemini Enterprise Agent Platform",
-    "Centro de Mando de Seguridad hallazgos y alertas vista",
-    "La clase de almacenamiento de archivos en cubos de almacenamiento en la nube",
-    "Informes de facturación en la nube en la consola de Google Cloud"
+    "Agent Studio en Gemini Enterprise Agent Platform",
+    "Vista de hallazgos y alertas de Security Command Center",
+    "Clase Archive en buckets de Cloud Storage",
+    "Informes de Cloud Billing en la consola de Google Cloud"
    ],
-   "explanation": "Agent Studio (antes Vertex AI Studio) es el entorno de consola para los avisos de prueba, modelos de ajuste y de fundición y agentes de construcción con poco código."
+   "explanation": "Agent Studio (antes Vertex AI Studio) es el entorno de la consola para probar instrucciones, ajustar y fundamentar modelos y crear agentes con poco código."
   },
   "GCDL-D-039": {
    "stem": "¿Por qué una empresa puede elegir contenedores sobre máquinas virtuales para una nueva aplicación?",
@@ -1598,27 +1598,27 @@
     "Los contenedores no necesitan ningún código, por lo que los desarrolladores ya no necesitan escribir ningún código",
     "Los contenedores incluyen su propio sistema operativo completo, por lo que siempre son más seguros"
    ],
-   "explanation": "Los contenedores comparten el núcleo anfitrión, por lo que son ligeros, comienzan en segundos y corren de forma consistente desde un ordenador portátil a la nube. Los VM ofrecen mayor aislamiento y control completo del sistema operativo cuando es necesario."
+   "explanation": "Los contenedores comparten el kernel del anfitrión, por lo que son ligeros, se inician en segundos y se ejecutan de manera uniforme desde un portátil hasta la nube. Las máquinas virtuales ofrecen mayor aislamiento y control completo del sistema operativo cuando se necesita."
   },
   "GCDL-D-040": {
    "stem": "¿Qué controla la gestión de identidad y acceso (IAM) en Google Cloud?",
    "options": [
-    "¿Qué región almacena las copias de seguridad más baratas de cada recurso",
-    "¿Quién puede tomar qué acciones sobre qué recursos",
-    "Que idioma un servicio de chatbot responde a los usuarios en",
-    "Qué rápido tráfico se mueve entre dos zonas"
+    "Qué región almacena las copias de seguridad más baratas de cada recurso",
+    "Quién puede realizar qué acciones sobre qué recursos",
+    "En qué idioma responde un chatbot",
+    "Con qué rapidez se mueve el tráfico entre dos zonas"
    ],
-   "explanation": "IAM otorga funciones, que son colecciones de permisos, a directores como usuarios, grupos y cuentas de servicios sobre recursos específicos, por lo que los administradores controlan quién puede hacer qué."
+   "explanation": "IAM concede roles, que son conjuntos de permisos, a identidades como usuarios, grupos y cuentas de servicio sobre recursos específicos, para que los administradores controlen quién puede hacer qué."
   },
   "GCDL-D-041": {
    "stem": "¿Por qué la red global privada de Google se considera un diferenciador?",
    "options": [
-    "Sólo conecta oficinas de Google, así que el tráfico de clientes nunca lo utiliza para nada",
-    "Permite a los clientes saltar el cifrado, ya que una empresa posee la red",
-    "El tráfico puede viajar en la propia fibra de Google columna vertebral, dando menor latencia y más fiabilidad",
-    "Elimina la necesidad de regiones, ya que cada servicio funciona en los cables de red"
+    "Solo conecta oficinas de Google, por lo que el tráfico de clientes nunca lo utiliza",
+    "Permite a los clientes prescindir del cifrado porque una empresa posee la red",
+    "El tráfico puede viajar por la propia red troncal de fibra de Google, ofreciendo menor latencia y mayor fiabilidad",
+    "Elimina la necesidad de regiones porque todos los servicios se ejecutan sobre los cables de red"
    ],
-   "explanation": "Google dirige una de las redes privadas más grandes, con subsea y fibra terrestre que unen sus regiones y puntos de borde. El tráfico de clientes que lo ingresa cerca del usuario se queda en esa columna vertebral, mejorando la velocidad y la fiabilidad."
+   "explanation": "Google opera una de las mayores redes privadas, con fibra submarina y terrestre que conecta regiones y ubicaciones perimetrales. El tráfico de clientes que entra cerca del usuario permanece en esa red troncal, mejorando la velocidad y la fiabilidad."
   },
   "GCDL-D-042": {
    "stem": "¿Qué es SQL?",
@@ -1631,24 +1631,24 @@
    "explanation": "El lenguaje de consulta estructurado es el lenguaje estándar para la lectura y el cambio de datos en bases de datos relacionales. BigQuery y Spanner también soportan SQL."
   },
   "GCDL-D-043": {
-   "stem": "El chatbot de una empresa da respuestas seguras pero erróneas sobre su propia política de retorno. ¿Qué más mejoraría la precisión?",
+   "stem": "El chatbot de una empresa da respuestas con confianza pero incorrectas sobre su política de devoluciones. ¿Qué mejoraría más la precisión?",
    "options": [
     "Pedir al modelo que responda más rápido con respuestas más cortas a cada usuario",
     "Basando las respuestas del modelo en los documentos de política de la empresa",
     "Remoción de todos los datos de la empresa para que el modelo se base en el conocimiento general",
     "Pasar los registros del asistente virtual a una clase de Cloud Storage de acceso menos frecuente para ahorrar dinero"
    ],
-   "explanation": "La base conecta un modelo generativo a fuentes de confianza, como documentos de la empresa o búsqueda, por lo que las respuestas se basan en hechos actuales y específicos. Esto reduce las respuestas hechas, a menudo llamadas alucinaciones."
+   "explanation": "La fundamentación conecta un modelo generativo a fuentes fiables, como documentos de la empresa o la búsqueda, de modo que las respuestas se basen en hechos actuales y específicos. Reduce las respuestas inventadas, que suelen llamarse alucinaciones."
   },
   "GCDL-D-044": {
-   "stem": "Un equipo tiene una API containerizzate con tráfico arrugado y no quiere infraestructura para manejar. Otro equipo ejecuta un gran conjunto de microservicios que necesitan control fino sobre Kubernetes. ¿Qué productos caben, en ese orden?",
+   "stem": "Un equipo tiene una API en contenedores con picos de tráfico y no quiere administrar infraestructura. Otro ejecuta muchos microservicios que necesitan control detallado sobre Kubernetes. ¿Qué productos encajan, en ese orden?",
    "options": [
-    "Motor de Compute, luego Firestore",
-    "Funciones de Cloud Run, entonces Looker",
-    "Correr la nube, luego GKE",
-    "GKE, entonces Cloud Run"
+    "Compute Engine y luego Firestore",
+    "Cloud Run functions y luego Looker",
+    "Cloud Run y luego GKE",
+    "GKE y luego Cloud Run"
    ],
-   "explanation": "Cloud Run se adapta a los servicios containerizzatos individuales sin agrupación para gestionar. GKE se adapta a los equipos que quieren características de Kubernetes y control en muchos servicios."
+   "explanation": "Cloud Run es adecuado para servicios individuales en contenedores sin clústeres que administrar. GKE es adecuado para equipos que quieren funciones de Kubernetes y control sobre muchos servicios."
   },
   "GCDL-D-045": {
    "stem": "¿Qué hace una regla de cortafuegos VPC?",
@@ -1658,17 +1658,17 @@
     "Envía una alerta presupuestaria cuando el gasto pasa por un umbral establecido",
     "Permite o niega el tráfico de red a y desde instancias de VM basados en condiciones establecidas"
    ],
-   "explanation": "Control de reglas de cortafuegos VPC que las conexiones pueden alcanzar o abandonar VMs, basado en criterios como rangos IP, puertos y protocolos."
+   "explanation": "Las reglas de firewall de VPC controlan qué conexiones pueden llegar a las máquinas virtuales o salir de ellas, según criterios como intervalos de IP, puertos y protocolos."
   },
   "GCDL-D-046": {
    "stem": "¿Qué significa la fiabilidad y alta disponibilidad en operaciones en la nube?",
    "options": [
-    "Quieren decir lo mismo, y ambos describen lo rápido que se paga una factura cada mes",
-    "La fiabilidad está haciendo constantemente lo que los usuarios esperan; la alta disponibilidad se mantiene al día con mínimo tiempo de inactividad",
-    "La fiabilidad significa nunca cambiar un sistema una vez que está en vivo; la alta disponibilidad significa correr en una zona única",
-    "La fiabilidad es el precio de un servicio; la alta disponibilidad es cuántas regiones se venden en"
+    "Significan lo mismo y describen la rapidez con que se paga una factura mensual",
+    "La fiabilidad es hacer sistemáticamente lo que los usuarios esperan; la alta disponibilidad es mantenerse en funcionamiento con el mínimo tiempo de inactividad",
+    "La fiabilidad es no cambiar un sistema después de su puesta en producción; la alta disponibilidad es ejecutarlo en una única zona",
+    "La fiabilidad es el precio de un servicio; la alta disponibilidad es el número de regiones donde se vende"
    ],
-   "explanation": "Un sistema fiable cumple su función correctamente con el tiempo. Un sistema altamente disponible permanece accesible, generalmente por redundancia en zonas o regiones. La excelencia operativa está funcionando y mejorando los sistemas bien."
+   "explanation": "Un sistema fiable desempeña correctamente su función a lo largo del tiempo. Un sistema de alta disponibilidad permanece accesible, generalmente mediante redundancia entre zonas o regiones. La excelencia operativa consiste en operar y mejorar bien los sistemas."
   },
   "GCDL-D-047": {
    "stem": "¿Qué es una dirección IP?",
@@ -1681,87 +1681,87 @@
    "explanation": "Una dirección IP identifica una interfaz de red para que los datos puedan ser enrutados a ella. La gente generalmente utiliza nombres de dominio, que DNS traduce a direcciones IP."
   },
   "GCDL-D-048": {
-   "stem": "Una empresa quiere dejar de pagar las licencias de base de datos comerciales y pasar a una base de datos gestionada de código abierto en la nube. ¿Qué enfoque de migración es este?",
+   "stem": "Una empresa quiere dejar de pagar licencias comerciales de bases de datos y migrar a una base de datos administrada compatible con código abierto en la nube. ¿Qué enfoque de migración es este?",
    "options": [
-    "Retención de la base de datos en locales y no cambio alguno",
-    "Modernizar a un motor diferente, como pasar a PostgreSQL en AleaciónDB o Cloud SQL",
-    "Retiro de la base de datos y eliminación de todos sus datos sin mover ninguno de ellos",
-    "Levantar y cambiar la misma base de datos con licencia en un host como un VM de Compute Engine"
+    "Conservar la base de datos en instalaciones propias sin cambiarla",
+    "Modernizarla a un motor diferente, por ejemplo, migrar a PostgreSQL en AlloyDB o Cloud SQL",
+    "Retirar la base de datos y borrar todos sus datos sin migrarlos",
+    "Realojar la misma base de datos con licencia sin cambios en un anfitrión, como una máquina virtual de Compute Engine"
    ],
-   "explanation": "El movimiento a un motor diferente y compatible con código abierto es una modernización (replatform o refactor) que puede reducir los costos de licencia. El elevador y el cambio mantiene el mismo motor y licencias."
+   "explanation": "Migrar a un motor diferente compatible con código abierto constituye una modernización (cambio de plataforma o refactorización) que puede reducir los costos de licencia. El realojamiento conserva el mismo motor y las mismas licencias. Database Migration Service permite estas migraciones."
   },
   "GCDL-D-049": {
-   "stem": "Un asegurador recibe 50.000 reclamaciones al día y quiere cada uno triaged consistentemente en segundos. ¿Qué valor de negocio ML hace este show?",
+   "stem": "Una aseguradora recibe 50 000 reclamaciones al día y quiere clasificarlas de forma coherente en segundos. ¿Qué valor empresarial del aprendizaje automático demuestra esto?",
    "options": [
-    "Decisiones de escala que de otra manera necesitarían a mucha gente",
-    "Reemplazamiento de todo el personal de reclamaciones con una regla fija",
-    "Eliminación de la necesidad de almacenar datos de reclamaciones en absoluto",
-    "Garantizar que ninguna reclamación será fraudulenta de nuevo"
+    "Escalar la toma de decisiones que de otro modo requeriría a muchas personas",
+    "Sustituir a todo el personal de reclamaciones por una regla fija",
+    "Eliminar la necesidad de almacenar datos de reclamaciones",
+    "Garantizar que ninguna reclamación vuelva a ser fraudulenta"
    ],
-   "explanation": "ML puede aplicar el mismo juicio aprendido a grandes volúmenes de forma rápida y consistente, escalando decisiones que las personas no podían hacer lo suficientemente rápido, mientras que el personal maneja excepciones."
+   "explanation": "El aprendizaje automático puede aplicar el mismo criterio aprendido a grandes volúmenes de manera rápida y coherente, escalando decisiones que las personas no podrían tomar a tiempo, mientras el personal gestiona las excepciones."
   },
   "GCDL-D-050": {
    "stem": "Una empresa debe mantener una base de datos PostgreSQL en su propio centro de datos por razones regulatorias pero quiere el mismo motor de base que utiliza en Google Cloud. ¿Qué oferta encaja?",
    "options": [
     "Cloud Run",
-    "Modelos BigQuery ML",
-    "Almacenamiento de bomberos",
-    "AleaciónDB Omni"
+    "Modelos de BigQuery ML",
+    "Firestore",
+    "AlloyDB Omni"
    ],
    "explanation": "AlloyDB Omni es una edición descargable de AlloyDB que se ejecuta en cualquier lugar, incluyendo en locales y en otras nubes, que soporta estrategias híbridas y multicloud."
   },
   "GCDL-D-051": {
-   "stem": "Una empresa gestiona cientos de certificados TLS para sus sitios web y mantiene las renovaciones perdidas. ¿Qué producto ayuda?",
+   "stem": "Una empresa administra cientos de certificados TLS para sus sitios web y se le siguen pasando las renovaciones. ¿Qué producto ayuda?",
    "options": [
-    "Protección de datos sensibles",
-    "Administrador de certificados",
-    "Interconexión en la nube",
-    "Centro de Mando de Seguridad"
+    "Sensitive Data Protection",
+    "Certificate Manager",
+    "Cloud Interconnect",
+    "Security Command Center"
    ],
-   "explanation": "El Administrador de Certificados dispone, implementa y renueva certificados TLS para los balanceadores de carga de Google Cloud, lo que reduce los outages de certificados vencidos."
+   "explanation": "Certificate Manager aprovisiona, despliega y renueva certificados TLS para los balanceadores de carga de Google Cloud, lo que reduce las interrupciones por certificados caducados."
   },
   "GCDL-D-052": {
    "stem": "¿Cuál es el objetivo de la observabilidad en las operaciones modernas de la nube?",
    "options": [
-    "Registros de servidor de impresión cada mañana para el administrador de operaciones",
-    "Comprender la salud de un sistema desde sus métricas, registros y trazas",
-    "Leyendo cada línea de código a mano antes de que se desplegue cualquier cambio",
-    "Ver personal a través de cámaras para ver quién está en sus escritorios"
+    "Imprimir registros de servidores cada mañana para el responsable de operaciones",
+    "Comprender el estado de un sistema a partir de sus métricas, registros y trazas",
+    "Leer manualmente todas las líneas de código antes de desplegar cualquier cambio",
+    "Vigilar al personal por cámaras para ver quién está en su escritorio"
    ],
    "explanation": "La observabilidad significa recoger y usar la telemetría, como métricas en Cloud Monitoring, registros en Cloud Logging y trazas en Cloud Trace, para comprender y solucionar problemas."
   },
   "GCDL-D-053": {
    "stem": "Una empresa quiere que su aplicación siga funcionando incluso si un centro de datos falla. ¿Qué debe hacer?",
    "options": [
-    "Apaga autoscalización durante horas ocupadas",
-    "Ejecute copias de la aplicación en más de una zona",
-    "Mueva la aplicación a una ubicación de un solo borde",
-    "Ejecute la aplicación en una máquina virtual mucho más grande"
+    "Desactivar el escalado automático durante las horas de mayor actividad",
+    "Ejecutar copias de la aplicación en más de una zona",
+    "Mover la aplicación a una única ubicación perimetral",
+    "Ejecutar la aplicación en una sola máquina virtual mucho más grande"
    ],
-   "explanation": "Las zonas están aisladas de los fracasos de los demás. La difusión de copias de una aplicación en zonas, o regiones para mayor protección, lo mantiene disponible cuando una ubicación tiene un problema. Una máquina individual más grande es todavía un punto de fracaso."
+   "explanation": "Las zonas están aisladas de los fallos de otras zonas. Distribuir copias de una aplicación entre zonas, o regiones para mayor protección, la mantiene disponible cuando una ubicación tiene un problema. Una sola máquina más grande sigue siendo un punto único de fallo."
   },
   "GCDL-D-054": {
    "stem": "¿Qué gana una empresa al visualizar sus datos BigQuery en Looker?",
    "options": [
-    "Escribir transaccional más rápido para el sistema de checkout online de la empresa en tiempos pico",
-    "Una manera de almacenar archivos de vídeo no estructurados al precio más bajo posible",
-    "Dashboards actualizados e informes sobre datos de almacén en vivo, incorporados en flujos de trabajo",
-    "Una copia completa del almacén en cada portátil, refrescada por correo electrónico cada semana"
+    "Escrituras transaccionales más rápidas para el sistema de pago en línea de la empresa durante los picos",
+    "Una forma de almacenar archivos de video no estructurados al menor precio posible",
+    "Paneles e informes actualizados sobre datos en vivo del almacén de datos, integrados en flujos de trabajo",
+    "Una copia completa del almacén de datos en cada portátil, actualizada por correo cada semana"
    ],
-   "explanation": "Consultas de la búsqueda BigQuery directamente, por lo que los paneles e informes reflejan los datos actuales, y las ideas pueden ser incrustadas en aplicaciones o desencadenar acciones en los flujos de trabajo."
+   "explanation": "Looker consulta BigQuery directamente, de modo que los paneles e informes reflejan los datos actuales, y la información puede integrarse en aplicaciones o activar acciones en flujos de trabajo."
   },
   "GCDL-D-055": {
-   "stem": "Una cadena hotelera tiene años de opiniones de invitados de texto libre. ¿Cómo puede ML crear valor de negocio de ellos?",
+   "stem": "Una cadena hotelera tiene años de reseñas de huéspedes en texto libre. ¿Cómo puede el aprendizaje automático generar valor empresarial a partir de ellas?",
    "options": [
-    "Eliminando las reseñas para que los costos de almacenamiento caen a cero inmediatamente",
-    "Al mover cada revisión en una tabla relacional sin otro cambio",
-    "Convirtiendo cada examen en una regla fija para el personal de recepción",
-    "Encontrar temas y sentimientos a través de miles de opiniones de la vez"
+    "Eliminar las reseñas para que los costos de almacenamiento bajen inmediatamente a cero",
+    "Mover todas las reseñas a una tabla relacional sin otro cambio",
+    "Convertir cada reseña en una regla fija para el personal de recepción",
+    "Encontrar temas y sentimientos en miles de reseñas a la vez"
    ],
-   "explanation": "ML y generación de AI pueden analizar grandes volúmenes de texto no estructurado para hacer surgir quejas, elogios y tendencias sentimentales que llevarían meses a leer a la gente."
+   "explanation": "El aprendizaje automático y la IA generativa pueden analizar grandes volúmenes de texto no estructurado para revelar quejas recurrentes, elogios y tendencias de sentimiento que llevaría meses leer manualmente."
   },
   "GCDL-D-056": {
-   "stem": "¿Qué es un beneficio comercial de ejecutar VMs en el Motor de Compute en lugar de comprar servidores?",
+   "stem": "¿Qué beneficio empresarial tiene ejecutar máquinas virtuales en Compute Engine en vez de comprar servidores?",
    "options": [
     "Mantener cada servidor en la propia oficina de la empresa para un fácil acceso",
     "Nunca necesita administrar el sistema operativo o instalar cualquier software",
@@ -1791,84 +1791,84 @@
    "explanation": "La nube híbrida permite a una organización mantener algunos sistemas en locales, a menudo por razones de latencia, regulaciones o legados, mientras que utiliza la nube pública para otros, con los dos conectados."
   },
   "GCDL-D-059": {
-   "stem": "Una empresa tiene muchos trabajos existentes en Apache Spark en locales y quiere ejecutarlos en Google Cloud con poca reescritura. ¿Qué producto encaja?",
+   "stem": "Una empresa tiene muchos trabajos de Apache Spark en instalaciones propias y quiere ejecutarlos en Google Cloud con pocos cambios de código. ¿Qué producto encaja?",
    "options": [
-    "SQL Cloud para PostgreSQL",
-    "Servicio gestionado para Apache Spark",
-    "Base de datos de documentos Firestore con sincronización offline",
-    "Almacenamiento en la nube Autoclass"
+    "Cloud SQL para PostgreSQL",
+    "Managed Service for Apache Spark",
+    "Base de datos de documentos Firestore con sincronización sin conexión",
+    "Cloud Storage Autoclass"
    ],
-   "explanation": "Servicio gestionado para Apache Spark (antes Dataproc) funciona Spark y cargas de trabajo de código abierto relacionadas como un servicio gestionado, ya que grupos o sin servidor, por lo que los trabajos existentes se mueven con un cambio mínimo."
+   "explanation": "Managed Service for Apache Spark (antes Dataproc) ejecuta Spark y cargas de trabajo relacionadas de código abierto como servicio administrado, en clústeres o sin servidores, para que los trabajos existentes migren con cambios mínimos."
   },
   "GCDL-D-060": {
-   "stem": "¿Qué conjunto enumera los componentes básicos del Hypercomputer AI de Google Cloud?",
+   "stem": "¿Qué conjunto enumera los componentes principales de AI Hypercomputer de Google Cloud?",
    "options": [
-    "Clases de almacenamiento en la nube, funciones de IAM y la jerarquía de recursos de la organización",
-    "Paneles de control, tablas BigQuery y temas y suscripciones Pub/Sub",
-    "Reglas de Armadura de Nube, túneles de VPN de Cloud y certificados de Administrador de Certificados",
-    "hardware optimizado para el rendimiento, software abierto y modelos de consumo flexible"
+    "Clases de Cloud Storage, roles de IAM y jerarquía de recursos de organización",
+    "Paneles de Looker, tablas de BigQuery y temas y suscripciones de Pub/Sub",
+    "Reglas de Cloud Armor, túneles de Cloud VPN y certificados de Certificate Manager",
+    "Hardware optimizado para el rendimiento, software abierto y modelos de consumo flexibles"
    ],
-   "explanation": "AI Hypercomputer es un sistema integrado: TPU, GPUs, almacenamiento y redes sintonizadas para AI; marcos abiertos y software; y opciones de consumo que equilibran el rendimiento y el costo."
+   "explanation": "AI Hypercomputer es un sistema integrado: TPU, GPU, almacenamiento y redes optimizados para IA; frameworks abiertos y software; y opciones de consumo que equilibran rendimiento y costo."
   },
   "GCDL-D-061": {
    "stem": "¿Qué hace un balanceador de carga?",
    "options": [
-    "Establece una alerta presupuestaria mensual para cada proyecto en la cuenta de facturación",
-    "Distribuye tráfico entrando en varias instancias así que no hay sobrecogido",
+    "Establece una alerta presupuestaria mensual para cada proyecto de la cuenta de facturación",
+    "Distribuye el tráfico entrante entre varias instancias para que ninguna se sature",
     "Traduce nombres de dominio en direcciones IP para los navegadores de los usuarios",
-    "Cifra datos en reposo en discos persistentes con una clave de cifrado gestionada por el cliente"
+    "Cifra datos en reposo en discos persistentes con una clave administrada por el cliente"
    ],
-   "explanation": "Los balanceadores de carga distribuyen solicitudes en extremos traseros saludables, en una región o globalmente, mejorando el rendimiento y la disponibilidad. DNS resuelve nombres y Cloud Billing gestiona presupuestos."
+   "explanation": "Los balanceadores de carga distribuyen solicitudes entre backends que funcionan correctamente, en una región o globalmente, mejorando rendimiento y disponibilidad. DNS resuelve nombres y Cloud Billing administra presupuestos."
   },
   "GCDL-D-062": {
    "stem": "Una empresa quiere descubrir todos sus modelos y agentes de IA, evaluar sus riesgos y detectar amenazas contra ellos. ¿Qué oferta encaja?",
    "options": [
-    "Cloud Storage Reglas y etiquetas de ciclo de vida",
+    "Reglas de ciclo de vida y etiquetas de Cloud Storage Nearline",
     "Modelos de pronóstico de BigQuery ML",
-    "Tuneles de alta disponibilidad de la red de redes de alta disponibilidad",
-    "AI Protección en Centro de Mando de Seguridad"
+    "Túneles de alta disponibilidad de Cloud VPN",
+    "AI Protection en Security Command Center"
    ],
-   "explanation": "AI Protection ayuda a las organizaciones a inventar activos de AI, asegurarlos y gestionar amenazas a ellos, como parte del Centro de Mando de Seguridad. Funciona junto con el Armador Modelo."
+   "explanation": "AI Protection ayuda a las organizaciones a inventariar sus activos de IA, protegerlos y administrar las amenazas que los afectan como parte de Security Command Center. Funciona junto con Model Armor."
   },
   "GCDL-D-063": {
-   "stem": "Entre las señales de oro, ¿qué medida la saturación?",
+   "stem": "Entre las señales doradas, ¿qué mide la saturación?",
    "options": [
-    "Cuánto tiempo cada solicitud tarda de principio a fin para el usuario final",
-    "Cuán cerca está un sistema para completar, por ejemplo memoria o CPU cerca de su límite",
-    "¿Cuántos usuarios visitan el sitio en un minuto dado del día",
-    "Cuantas solicitudes fallan con un error de todas las solicitudes"
+    "Cuánto tarda cada solicitud de principio a fin para el usuario final",
+    "Qué tan cerca está un sistema de su capacidad máxima, por ejemplo, memoria o CPU próximas a su límite",
+    "Cuántos usuarios visitan el sitio en un minuto determinado del día",
+    "Cuántas solicitudes fallan con un error de entre todas las solicitudes"
    ],
    "explanation": "La saturación muestra lo cerca que es un sistema a sus límites de capacidad. El tráfico es demanda, la latencia es tiempo por solicitud y los errores son la tasa de solicitudes fallidas."
   },
   "GCDL-D-064": {
    "stem": "Una empresa compara ejecutar una base de datos en un VM que administra, utilizando Cloud SQL, y comprando un producto CRM terminado. En ese orden, ¿qué modelos de servicio son estos?",
    "options": [
-    "IaaaS, SaaS, PaaS (servicio gestionado)",
-    "IaaaS, PaaS (servicio gestionado), SaaS",
-    "PaaS (servicio gestionado), SaaS, IaaS",
-    "SaaS, IaaS, PaaS (servicio gestionado)"
+    "IaaS, SaaS, PaaS (servicio administrado)",
+    "IaaS, PaaS (servicio administrado), SaaS",
+    "PaaS (servicio administrado), SaaS, IaaS",
+    "SaaS, IaaS, PaaS (servicio administrado)"
    ],
-   "explanation": "Una base de datos autogestionada en un VM es IaaS. Cloud SQL es un servicio gestionado en el que Google ejecuta el motor de base de datos, parches y respaldos, que es similar a PaaS. Un producto CRM terminado es SaaS."
+   "explanation": "Una base de datos autoadministrada en una máquina virtual es IaaS. Cloud SQL es un servicio administrado en el que Google opera el motor de base de datos y se encarga de parches y copias de seguridad, por lo que es similar a PaaS. Un producto CRM terminado es SaaS."
   },
   "GCDL-D-065": {
-   "stem": "Los analistas encuentran al mismo cliente enumerado tres veces con diferentes ortografías. ¿Qué práctica de gobernanza de datos aborda esto?",
+   "stem": "Los analistas encuentran al mismo cliente registrado tres veces con diferentes formas de escribir su nombre. ¿Qué práctica de gobernanza de datos aborda esto?",
    "options": [
-    "Haciendo más copias de la mesa de clientes para que cada equipo tenga su propia versión",
-    "Moving la mesa de clientes a la clase de almacenamiento del archivo para ahorrar dinero",
-    "Reglas y administración de calidad de datos que mantienen registros únicos y precisos",
-    "Permitir a cada usuario editar los registros de clientes sin ninguna revisión"
+    "Hacer más copias de la tabla de clientes para que cada equipo tenga su propia versión",
+    "Mover la tabla de clientes a la clase Archive para ahorrar dinero",
+    "Reglas de calidad de datos y responsables que mantienen registros únicos y precisos",
+    "Permitir que todos los usuarios editen registros de clientes sin revisión"
    ],
-   "explanation": "Gobernanza asigna a los propietarios (aprobados) y reglas de calidad, como la deduplicación y validación, por lo que los datos se mantienen únicos y precisos."
+   "explanation": "La gobernanza asigna responsables de datos y reglas de calidad, como la eliminación de duplicados y la validación, para mantener los datos únicos y precisos. Más copias crean más silos e inconsistencias."
   },
   "GCDL-D-066": {
-   "stem": "¿Qué implica un negocio no practicar la AI responsable?",
+   "stem": "¿Qué consecuencia empresarial tiene no practicar la IA responsable?",
    "options": [
     "Tener que utilizar APIs pre-entrenadas en lugar de entrenar modelos personalizados más tarde",
     "No poder almacenar datos en una región de nube pública en ese país",
     "Modelos que siempre corren más lentamente que responsables en el mismo hardware",
     "Pérdida de confianza del cliente y riesgo legal si un modelo trata injustamente a las personas"
    ],
-   "explanation": "Las prácticas de inteligencia artificial responsable reducen esos riesgos y ayudan a la adopción."
+   "explanation": "La IA sesgada, opaca o insegura puede perjudicar a las personas, dañar la reputación e infringir leyes. Las prácticas de IA responsable reducen esos riesgos y facilitan la adopción."
   },
   "GCDL-D-067": {
    "stem": "¿Por qué Looker está lista entre las ofertas multicloud de Google Cloud?",
@@ -1878,7 +1878,7 @@
     "Funciona máquinas virtuales en el hardware físico de otros proveedores de la nube",
     "Sólo puede leer datos que se almacenan en Google Cloud y en ninguna otra parte"
    ],
-   "explanation": "El buscador se conecta directamente a muchas bases de datos SQL y almacenes, dondequiera que se ejecuten, y proporciona una capa semántica gobernada a través de ellas."
+   "explanation": "Looker se conecta directamente a muchas bases de datos SQL y almacenes de datos, dondequiera que se ejecuten, y proporciona una sola capa semántica sujeta a gobernanza para todos ellos."
   },
   "GCDL-D-068": {
    "stem": "¿Qué significa la resiliencia cibernética para una organización?",
@@ -1888,17 +1888,17 @@
     "Mantener todos los sistemas fuera de línea para que ningún atacante pueda alcanzarlos",
     "Nunca ser atacado en absoluto porque la organización utiliza una nube pública"
    ],
-   "explanation": "La resiliencia cibernética supone que algunos ataques se llevarán a cabo y se centran en limitar los daños, las operaciones continuas y la recuperación rápidamente, mediante copias de seguridad, la redundancia, la detección y la respuesta."
+   "explanation": "La resiliencia cibernética presupone que algunos ataques tendrán éxito y se centra en limitar el daño, mantener las operaciones y recuperarse rápidamente mediante copias de seguridad, redundancia, detección y respuesta."
   },
   "GCDL-D-069": {
    "stem": "El SLO de un servicio es 99.9 por ciento de disponibilidad, y este mes ha utilizado casi todo su tiempo de inactividad permitido. En la práctica de SRE, ¿qué debe hacer el equipo?",
    "options": [
-    "Elevar el SLA prometió a los clientes al 100 por ciento de inmediato",
-    "Liberar nuevas características más rápido, ya que el SLO ya no se aplica este mes",
-    "Liberaciones de riesgo lento y centrarse en la fiabilidad hasta que el presupuesto se recupera",
-    "Apaga el monitoreo para que no se grabe el tiempo de inactividad restante"
+    "Elevar inmediatamente al 100 % el SLA prometido a los clientes",
+    "Lanzar nuevas funciones más rápidamente porque el SLO ya no se aplica este mes",
+    "Ralentizar los lanzamientos arriesgados y centrarse en la fiabilidad hasta que se recupere el presupuesto",
+    "Desactivar la monitorización para que no se registre el tiempo de inactividad restante"
    ],
-   "explanation": "La brecha entre el 100 por ciento y el SLO es el presupuesto de error. Cuando se ejecuta bajo, los equipos SRE ralentizan los cambios riesgosos e invierten en confiabilidad; cuando se queda el presupuesto, pueden liberarse más rápido."
+   "explanation": "La diferencia entre el 100 % y el SLO es el presupuesto de errores. Cuando queda poco, los equipos SRE ralentizan cambios arriesgados e invierten en fiabilidad. Cuando aún queda presupuesto, pueden lanzar cambios más rápidamente."
   },
   "GCDL-D-070": {
    "stem": "¿Por qué una organización podría elegir una estrategia multicloud? (Elija dos.)",
@@ -1909,7 +1909,7 @@
     "Para asegurarse de que ningún dato se almacene en ninguna nube pública",
     "Para cumplir con las reglas o metas de resiliencia que requieren más de un proveedor"
    ],
-   "explanation": "Las organizaciones adoptan multicloud para los servicios de mejor calidad, las razones de regulación o resiliencia y para reducir la dependencia de un proveedor. Añade trabajo de gestión, con los que se abren herramientas como Kubernetes."
+   "explanation": "Las organizaciones adoptan multinube para utilizar los mejores servicios de cada tipo, por razones regulatorias o de resiliencia y para reducir la dependencia de un proveedor. Añade trabajo de administración, que herramientas abiertas como Kubernetes ayudan a gestionar."
   },
   "GCDL-D-071": {
    "stem": "¿Qué dos pares de necesidad y el producto de Google Cloud son correctos? (Elija dos.)",
@@ -1923,26 +1923,26 @@
    "explanation": "BigQuery es el almacén de datos sin servidor y Spanner la base de datos relacional globalmente consistente. Firestore, no Bigtable, sincroniza a las aplicaciones móviles; Cloud SQL gestiona MySQL; Archive, no Standard, es más barato para el acceso anual."
   },
   "GCDL-D-072": {
-   "stem": "¿Qué dos necesidades pueden tener una API de Google Cloud pre-entrenada sin entrenar un modelo? (Elija dos.)",
+   "stem": "¿Qué dos necesidades puede satisfacer una API preentrenada de Google Cloud sin entrenar un modelo? (Elige dos opciones).",
    "options": [
-    "Detectar defectos únicos en las piezas de una fábrica",
-    "Predecir las propias fallas de la máquina de esta compañía",
-    "Traducir artículos de ayuda en español y francés",
-    "Productos de clasificación por los márgenes únicos de esta tienda",
-    "Convirtiendo las reuniones registradas en transcripciones de texto"
+    "Detectar defectos específicos de las piezas de una fábrica",
+    "Predecir fallos de las máquinas propias de esta empresa",
+    "Traducir artículos de ayuda al español y al francés",
+    "Clasificar productos según los márgenes específicos de esta tienda",
+    "Convertir grabaciones de reuniones en transcripciones de texto"
    ],
-   "explanation": "Las predicciones sobre las propias máquinas, márgenes o defectos inusuales de una empresa necesitan modelos personalizados entrenados en sus propios datos, por ejemplo con AutoML o BigQuery ML."
+   "explanation": "Speech-to-Text y Cloud Translation realizan tareas generales sin personalización. Las predicciones sobre máquinas propias, márgenes o defectos inusuales requieren modelos personalizados entrenados con los datos de la empresa, por ejemplo, con AutoML o BigQuery ML."
   },
   "GCDL-D-073": {
    "stem": "¿Cuáles dos pares de enfoque y descripción de la migración son correctos? (Elija dos.)",
    "options": [
-    "Retención: reconstruir la solución alrededor de un nuevo proceso de negocio",
-    "Replatform: hacer algunos cambios, como pasar a una base de datos gestionada",
-    "Rehost: moverse como es, sin cambios de código",
-    "Retire: reescribir la aplicación en microservicios",
-    "Refactor: apagar la aplicación para siempre"
+    "Conservar: reconstruir la solución alrededor de un proceso empresarial nuevo",
+    "Cambiar de plataforma: hacer algunos cambios, como migrar a una base de datos administrada",
+    "Realojar: trasladar tal como está, sin cambios de código",
+    "Retirar: reescribir la aplicación como microservicios",
+    "Refactorizar: apagar definitivamente la aplicación"
    ],
-   "explanation": "Rehost es ascensor y cambio y replatform se mueve y mejora. Retire apaga una aplicación, retenga las hojas en su lugar por ahora, refactor reescribe código y reimagine reconstruye la solución."
+   "explanation": "Realojar es trasladar sin cambios y cambiar de plataforma es trasladar y mejorar. Retirar apaga una aplicación, conservar la deja donde está por el momento, refactorizar reescribe el código y rediseñar reconstruye la solución."
   },
   "GCDL-D-074": {
    "stem": "¿Qué dos pares de operaciones de seguridad término y significado son correctos? (Elija dos.)",
@@ -1956,7 +1956,7 @@
    "explanation": "La inteligencia de la amenaza es información sobre actores de la amenaza, tácticas e indicadores. La postura de seguridad es lo bien que los controles y configuraciones de una organización lo protegen. La respuesta de la amenaza son las acciones tomadas para contener y recuperarse de un incidente."
   },
   "GCDL-D-075": {
-   "stem": "¿Cuáles son dos declaraciones sobre DevOps y la ingeniería de fiabilidad de sitio? (Elija dos.)",
+   "stem": "¿Cuáles son dos afirmaciones verdaderas sobre DevOps y la ingeniería de fiabilidad de sitios (SRE)? (Elige dos opciones).",
    "options": [
     "DevOps mantiene desarrolladores y operaciones en silos separados",
     "SRE requiere que los sistemas nunca tengan tiempo de inactividad",
@@ -1974,37 +1974,37 @@
     "Los clientes ya no necesitan decidir quién tiene acceso a sus datos o aplicaciones",
     "Grandes proveedores invierten en expertos en seguridad y controles que pocas empresas pueden coincidir solos"
    ],
-   "explanation": "Los proveedores de Hyperscale traen ingeniería de seguridad, infraestructura endurecida y cifrado predeterminado a una escala que la mayoría de las empresas no pueden construir. Los clientes todavía gestionan su propio acceso, datos y configuración."
+   "explanation": "Los proveedores de gran escala aportan ingeniería de seguridad, infraestructura reforzada y cifrado predeterminado a una escala que la mayoría de empresas no puede construir por sí sola. Los clientes siguen administrando sus propios accesos, datos y configuración."
   },
   "GCDL-D-077": {
-   "stem": "Un equipo mantiene copias de recuperación de desastres que espera leer una vez al cuarto. ¿Qué clase de almacenamiento de Cloud equilibra el precio de almacenamiento y la recuperación cuesta mejor?",
+   "stem": "Un equipo mantiene copias para recuperación ante desastres que espera leer aproximadamente una vez por trimestre. ¿Qué clase de Cloud Storage equilibra mejor el precio de almacenamiento y el costo de recuperación?",
    "options": [
     "Coldline",
-    "Estándar",
-    "Archivo",
-    "Directline"
+    "Standard",
+    "Archive",
+    "Nearline"
    ],
-   "explanation": "Coldline está diseñado para los datos accedidos una vez al trimestre, con una duración mínima de almacenamiento de 90 días. El archivo es más barato para almacenar pero más costoso para leer y significa para el acceso anual; Nearline se adapta al acceso mensual."
+   "explanation": "Coldline está diseñada para datos consultados aproximadamente una vez por trimestre, con una duración mínima de almacenamiento de 90 días. Archive es más barata para almacenamiento, pero más cara para lectura y está pensada para acceso anual; Nearline es adecuada para acceso mensual."
   },
   "GCDL-D-078": {
-   "stem": "En el aprendizaje automático, ¿qué es la capacitación de datos?",
+   "stem": "En el aprendizaje automático, ¿qué son los datos de entrenamiento?",
    "options": [
-    "Los ejemplos de un modelo aprende patrones de antes de hacer predicciones",
+    "Los ejemplos de los que un modelo aprende patrones antes de hacer predicciones",
     "El chip de hardware en el que se instala un modelo en la fábrica",
-    "El informe final un modelo se imprime después de cada predicción que ha hecho",
-    "La contraseña que protege el acceso al punto final de API de un modelo"
+    "El informe final que imprime un modelo tras cada predicción",
+    "La contraseña que protege el acceso al endpoint de la API de un modelo"
    ],
    "explanation": "Un modelo aprende de datos de entrenamiento, a menudo ejemplos etiquetados, y luego se evalúa en datos separados para comprobar lo bien que se generaliza."
   },
   "GCDL-D-079": {
-   "stem": "Las API públicas de una empresa están siendo sobrecargadas por el script buggy de un socio. ¿Qué función de gestión de API ayuda más?",
+   "stem": "Las API públicas de una empresa están sobrecargadas por un script defectuoso de un socio. ¿Qué función de administración de API ayuda más?",
    "options": [
-    "Publicación de cada clave de API en el sitio web de la empresa",
-    "Tasa de limitación ( \" como) por socio, aplicada por Apigee",
-    "Apague toda la pendiente de modo que la API se ejecuta más rápido",
-    "Trasladar de inmediato la API a la clase de almacenamiento Archive"
+    "Publicar todas las claves de API en el sitio web de la empresa",
+    "Limitar la frecuencia de solicitudes (cuotas) por socio mediante Apigee",
+    "Desactivar todos los registros para que la API se ejecute más rápido",
+    "Trasladar inmediatamente la API a la clase de almacenamiento Archive"
    ],
-   "explanation": "Las plataformas de gestión de API, como Apigee, pueden imponer cuotas y límites de tarifas por consumidor, protegiendo sistemas de back-end mientras mantiene la API disponible para otros socios."
+   "explanation": "Las plataformas de administración de API, como Apigee, pueden aplicar cuotas y límites de frecuencia de solicitudes por consumidor, protegiendo los sistemas backend y manteniendo la API disponible para otros socios."
   },
   "GCDL-D-080": {
    "stem": "Una agencia gubernamental necesita seguridad sobre dónde se almacenan sus datos, quién puede acceder a ellos y que puede operar bajo reglas locales. ¿Qué concepto es este?",

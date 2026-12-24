@@ -1064,204 +1064,204 @@
    "explanation": "Defender for Office 365 cubre amenazas relacionadas con correo electrónico y colaboración, como phishing y suplantación. Defender for Endpoint cubre dispositivos, y Defender for Identity cubre Active Directory local."
   },
   "SC900-D-001": {
-   "stem": "En el modelo de defensa en profundidad, ¿qué capa está en el centro, protegida por cada otra capa?",
+   "stem": "En el modelo de defensa en profundidad, ¿qué capa está en el centro, protegida por todas las demás?",
    "options": [
     "Seguridad física",
     "Perímetro",
     "Datos",
     "Red"
    ],
-   "explanation": "Defensa en profundidad coloca capas de controles alrededor de los datos: seguridad física, identidad y acceso, perímetro, red, computación y aplicación. Los datos se sientan en el medio como el activo todas las capas protegen."
+   "explanation": "La defensa en profundidad coloca capas de controles alrededor de los datos: seguridad física, identidad y acceso, perímetro, red, cómputo y aplicación. Los datos se sitúan en el centro como el activo que todas las capas protegen."
   },
   "SC900-D-002": {
-   "stem": "El tráfico de Internet entra en una subred de VM y no coincide con ninguna de las reglas personalizadas del NSG. ¿Qué le pasa?",
+   "stem": "Entra tráfico de internet en la subred de una máquina virtual y no coincide con ninguna de las reglas personalizadas del NSG. ¿Qué le sucede?",
    "options": [
-    "Una regla predeterminada lo niega",
-    "Una regla predeterminada le permite",
+    "Una regla predeterminada lo deniega",
+    "Una regla predeterminada lo permite",
     "Se envía a Azure Firewall",
-    "Se ha registrado y dejado pasar"
+    "Se registra y se deja pasar"
    ],
-   "explanation": "Cada NSG termina con reglas predeterminadas, incluyendo una que niega todo el tráfico enriquecido no permitido por una regla de mayor prioridad. Sólo el tráfico desde la red virtual y el balanceador de carga Azure se permite por defecto."
+   "explanation": "Todo NSG termina con reglas predeterminadas, incluida una que deniega todo el tráfico entrante que no permite una regla de mayor prioridad. De forma predeterminada, solo se permite tráfico procedente de la red virtual y del equilibrador de carga de Azure."
   },
   "SC900-D-003": {
-   "stem": "¿Qué significa SIEM?",
+   "stem": "¿Qué significan las siglas SIEM?",
    "options": [
-    "Vigilancia de incidentes de seguridad y puntos finales",
-    "Gestión segura de la identidad y los derechos",
-    "Integridad del sistema y cartografía de eventos",
-    "Información de seguridad y gestión de eventos"
+    "Security incident and endpoint monitoring (supervisión de incidentes y puntos de conexión de seguridad)",
+    "Secure identity and entitlement management (administración segura de identidades y derechos)",
+    "System integrity and event mapping (integridad del sistema y mapeo de eventos)",
+    "Security information and event management (gestión de información y eventos de seguridad)"
    ],
-   "explanation": "SIEM es información de seguridad y gestión de eventos: recopilar y analizar datos de seguridad para detectar amenazas. Microsoft Sentinel es SIEM nativo de Microsoft."
+   "explanation": "SIEM significa gestión de información y eventos de seguridad: recopilar y analizar datos de seguridad para detectar amenazas. Microsoft Sentinel es el SIEM nativo de la nube de Microsoft."
   },
   "SC900-D-004": {
-   "stem": "¿Qué puede hacer una etiqueta de retención que una política de retención no puede?",
+   "stem": "¿Qué puede hacer una etiqueta de retención que no puede hacer una directiva de retención?",
    "options": [
-    "Aplicar a toda una ubicación",
-    "Eliminar el contenido después de un período",
-    "Retener contenido durante años",
-    "Declarar un artículo como un registro"
+    "Aplicar a una ubicación completa",
+    "Eliminar contenido después de un período",
+    "Conservar contenido durante años",
+    "Declarar un elemento como registro"
    ],
-   "explanation": "Las etiquetas de retención se aplican a los artículos individuales y pueden declararlos registros. Las políticas de retención se aplican a lugares enteros, y ambos pueden retener y eliminar."
+   "explanation": "Las etiquetas de retención se aplican a elementos individuales y pueden declararlos registros. Las directivas de retención se aplican a ubicaciones completas y ambas pueden conservar y eliminar contenido."
   },
   "SC900-D-005": {
-   "stem": "Una empresa utiliza Microsoft 365. ¿Dónde están almacenadas las cuentas de nube de sus usuarios?",
+   "stem": "Una empresa utiliza Microsoft 365. ¿Dónde se almacenan las cuentas de nube de sus usuarios?",
    "options": [
     "En su inquilino de Microsoft Entra ID",
     "En Microsoft Purview",
-    "Por sí solo controladores de dominio en el local",
-    "En un Azure Key Vault"
+    "En sus propios controladores de dominio locales",
+    "En un almacén de Azure Key Vault"
    ],
-   "explanation": "Microsoft 365 utiliza Microsoft Entra ID como su servicio de identidad, por lo que los usuarios de cada organización viven en su propio inquilino de entrada. Los controladores de dominio mantienen cuentas de Active Directory en locales."
+   "explanation": "Microsoft 365 utiliza Microsoft Entra ID como servicio de identidad, por lo que las cuentas de los usuarios de cada organización se encuentran en su propio inquilino Entra. Los controladores de dominio contienen las cuentas de Active Directory local."
   },
   "SC900-D-006": {
-   "stem": "¿Qué rol de Microsoft Entra permite administrar todas las funciones administrativas del inquilino?",
+   "stem": "¿Qué rol de Microsoft Entra puede administrar todas las funciones administrativas del inquilino?",
    "options": [
-    "Lector global",
+    "Global Reader",
     "Security Administrator",
-    "Administrador de usuarios",
+    "User Administrator",
     "Global Administrator"
    ],
-   "explanation": "Global Administrator tiene acceso a todas las características administrativas, por lo que Microsoft aconseja mantener a muy pocas personas en él. Global Reader puede ver los mismos ajustes pero no puede cambiarlos."
+   "explanation": "Global Administrator tiene acceso a todas las funciones administrativas, razón por la cual Microsoft aconseja mantener muy pocas personas con este rol. Global Reader puede ver las mismas configuraciones, pero no modificarlas."
   },
   "SC900-D-007": {
-   "stem": "¿Qué significa XDR en Microsoft Defender XDR?",
+   "stem": "¿Qué significan las siglas XDR en Microsoft Defender XDR?",
    "options": [
-    "Detección y respuesta ampliadas",
-    "Presentación ampliada de directorios y informes de riesgos",
-    "Retención de datos externos",
-    "Recuperación de los restos"
+    "Extended detection and response (detección y respuesta extendidas)",
+    "Extended directory and risk reporting (directorio extendido e informes de riesgos)",
+    "External data retention (retención de datos externa)",
+    "Cross-domain recovery (recuperación entre dominios)"
    ],
-   "explanation": "XDR es una detección y respuesta ampliada: detección y respuesta que se extiende más allá de un producto a puntos finales, identidades, correo electrónico, aplicaciones y más."
+   "explanation": "XDR significa detección y respuesta extendidas, es decir, detección y respuesta que van más allá de un producto y abarcan puntos de conexión, identidades, correo electrónico, aplicaciones y más."
   },
   "SC900-D-008": {
-   "stem": "¿Qué hace una evaluación en el Administrador de Cumplimiento?",
+   "stem": "¿Qué supervisa una evaluación de Compliance Manager?",
    "options": [
-    "Riesgo de registro para un grupo de usuarios",
-    "Progresos en los controles de una regulación",
+    "Riesgo de inicio de sesión de un grupo de usuarios",
+    "Progreso de los controles de una regulación",
     "Malware encontrado en dispositivos",
-    "Gasto mensual en cada licencia de cumplimiento"
+    "Gasto mensual de cada licencia de cumplimiento"
    ],
-   "explanation": "Una evaluación agrupa los controles de una norma, reglamento o directiva, como el RGPD (GDPR) o ISO 27001, y registra las acciones completadas para cumplirlos."
+   "explanation": "Una evaluación agrupa controles de una regulación, estándar o política, como RGPD o ISO 27001, y rastrea las acciones realizadas para cumplirlos."
   },
   "SC900-D-009": {
-   "stem": "¿Por qué es un valor aleatorio, llamado sal, agregado a una contraseña antes de que sea aplastado?",
+   "stem": "¿Por qué se añade a una contraseña un valor aleatorio llamado sal (salt) antes de calcular su hash?",
    "options": [
-    "Así que el hash puede ser descifrado",
-    "Así que el hash almacenado toma menos espacio",
-    "Así que contraseñas iguales hash diferente",
-    "Así que cumple con las reglas de complejidad"
+    "Para poder descifrar el hash",
+    "Para que el hash almacenado ocupe menos espacio",
+    "Para que contraseñas idénticas produzcan hashes diferentes",
+    "Para cumplir las reglas de complejidad"
    ],
-   "explanation": "Una sal hace que dos usuarios con la misma contraseña obtengan diferentes hashes, lo que derrota las tablas de búsqueda de hashes precomputados. Salting no hace que un hash reversible."
+   "explanation": "Una sal hace que dos usuarios con la misma contraseña obtengan hashes diferentes, lo que invalida tablas de consulta de hashes precalculados. Agregar sal no hace que un hash sea reversible."
   },
   "SC900-D-010": {
-   "stem": "Un NSG permite una solicitud de salida de una máquina virtual. ¿Qué pasa con el tráfico de respuesta?",
+   "stem": "Un NSG permite una solicitud saliente de una máquina virtual. ¿Qué sucede con el tráfico de respuesta?",
    "options": [
     "Se permite automáticamente",
     "Necesita su propia regla de entrada",
     "Debe pasar por Bastion",
-    "Siempre está bloqueado"
+    "Siempre se bloquea"
    ],
-   "explanation": "NSGs son apátridas: una vez que se permite un flujo en una dirección, el tráfico de retorno para ese flujo se permite sin una regla separada."
+   "explanation": "Los NSG tienen estado: cuando se autoriza un flujo en una dirección, el tráfico de retorno de ese flujo se permite sin necesidad de una regla independiente."
   },
   "SC900-D-011": {
-   "stem": "¿Dónde están los datos de registro que Microsoft Sentinel busca y correlaciona almacenados?",
+   "stem": "¿Dónde se almacenan los datos de registro que Microsoft Sentinel busca y correlaciona?",
    "options": [
     "En una cola de almacenamiento",
-    "En un espacio de trabajo Log Analytics",
-    "En un Azure Key Vault",
+    "En un área de trabajo de Log Analytics",
+    "En un almacén de Azure Key Vault",
     "En un mapa de datos de Microsoft Purview"
    ],
-   "explanation": "Sentinel está habilitado en un espacio de trabajo Log Analytics, y su extremo posterior se mantiene integrado con Log Analytics para el almacenamiento, búsqueda y correlación de datos, incluso en el portal Defender."
+   "explanation": "Sentinel se habilita en un área de trabajo de Log Analytics y su back-end sigue integrado con Log Analytics para almacenar, buscar y correlacionar datos, incluso en el portal de Defender."
   },
   "SC900-D-012": {
-   "stem": "¿Cuántas etiquetas de retención puede un correo electrónico haber aplicado a la vez?",
+   "stem": "¿Cuántas etiquetas de retención puede tener aplicadas un correo electrónico a la vez?",
    "options": [
     "Dos",
-    "No hay límite",
+    "Sin límite",
     "Cinco",
-    "Uno"
+    "Una"
    ],
-   "explanation": "Como etiquetas de sensibilidad, un artículo puede tener sólo una etiqueta de retención a la vez, aplicada manualmente o automáticamente."
+   "explanation": "Al igual que con las etiquetas de confidencialidad, un elemento solo puede tener una etiqueta de retención a la vez, aplicada manual o automáticamente."
   },
   "SC900-D-013": {
    "stem": "Se invita a un usuario de una empresa asociada a un inquilino para colaborar en un proyecto. ¿Qué tipo de objeto de usuario se crea?",
    "options": [
-    "Una identidad gestionada",
+    "Una identidad administrada",
     "Un usuario invitado",
     "Un usuario miembro",
-    "Un director de servicio"
+    "Una entidad de servicio"
    ],
-   "explanation": "Los usuarios externos invitados a través de la colaboración B2B aparecen en el inquilino invitado como usuarios invitados y acceden con sus propias credenciales. Los usuarios de los miembros son los propios empleados de la organización."
+   "explanation": "Los usuarios externos invitados mediante colaboración B2B aparecen en el inquilino que los invita como usuarios invitados e inician sesión con sus propias credenciales. Los usuarios miembros son los propios empleados de la organización."
   },
   "SC900-D-014": {
-   "stem": "No incorporados en Microsoft Entra el papel otorga exactamente los permisos que un equipo necesita. ¿Qué puede crear el administrador?",
+   "stem": "Ningún rol integrado de Microsoft Entra concede exactamente los permisos que necesita un equipo. ¿Qué puede crear el administrador?",
    "options": [
     "Un rol personalizado de Microsoft Entra",
     "Un inquilino administrativo independiente",
     "Un paquete de acceso",
     "Un grupo dinámico"
    ],
-   "explanation": "Los roles personalizados se construyen a partir de un conjunto elegido de permisos cuando los roles incorporados dan demasiado o demasiado poco. Un paquete de acceso paquetes de recursos para que los usuarios lo soliciten; no define permisos de administración."
+   "explanation": "Los roles personalizados se crean a partir de un conjunto seleccionado de permisos cuando los roles integrados conceden demasiado o demasiado poco. Un paquete de acceso agrupa recursos que los usuarios pueden solicitar; no define permisos de administración."
   },
   "SC900-D-015": {
-   "stem": "¿Qué capacidad permite al Defender XDR examinar alertas y solucionar problemas, como la eliminación de un archivo malicioso, sin esperar a un analista?",
+   "stem": "¿Qué capacidad permite a Defender XDR examinar alertas y corregir problemas, como eliminar un archivo malicioso, sin esperar a un analista?",
    "options": [
-    "Caza avanzada",
-    "Capacitación de simulación de ataque",
-    "Analítica de amenazas",
+    "Búsqueda avanzada de amenazas",
+    "Simulación de ataques para formación",
+    "Análisis de amenazas",
     "Investigación y respuesta automatizadas"
    ],
-   "explanation": "Investigación y respuesta automatizadas (AIR) investiga las alertas y toma medidas de rehabilitación automáticamente o después de la aprobación. La caza avanzada es la búsqueda dirigida por analistas."
+   "explanation": "La investigación y respuesta automatizadas (AIR) investiga alertas y toma medidas de corrección automáticamente o después de obtener aprobación. La búsqueda avanzada de amenazas consiste en consultas realizadas por analistas."
   },
   "SC900-D-016": {
    "stem": "En Compliance Manager, ¿qué son las acciones de mejora?",
    "options": [
-    "Corrección Microsoft aplica a sus centros de datos",
-    "Pasos que su organización toma para controles",
-    "Registros de auditoría de los cambios de administración",
-    "Alertas elevadas por políticas de riesgo de inmersión"
+    "Correcciones que Microsoft aplica a sus centros de datos",
+    "Pasos que realiza tu organización para cumplir controles",
+    "Registros de auditoría de cambios de administradores",
+    "Alertas generadas por directivas de riesgos internos"
    ],
-   "explanation": "Las acciones de mejora son los controles que implementa su organización, con orientación y puntos. Controles Microsoft implementa para sus propios servicios son acciones de Microsoft."
+   "explanation": "Las acciones de mejora son los controles que implementa tu organización, con orientación y puntuaciones. Los controles que Microsoft implementa en sus propios servicios son acciones de Microsoft."
   },
   "SC900-D-017": {
-   "stem": "Los datos estaban cifrados con la clave pública de Ana. ¿Qué clave puede descifrarlo?",
+   "stem": "Unos datos se cifraron con la clave pública de Ana. ¿Qué clave puede descifrarlos?",
    "options": [
-    "Un hash de la llave pública de Ana",
+    "Un hash de la clave pública de Ana",
     "Una clave simétrica compartida",
     "La clave privada de Ana",
     "La clave pública de Ana"
    ],
-   "explanation": "En el cifrado asimétrico, lo que la clave pública encripta sólo la clave privada que coincide puede descifrar. Por eso la clave privada nunca debe ser compartida."
+   "explanation": "En el cifrado asimétrico, lo que cifra la clave pública solo puede descifrarlo la clave privada correspondiente. Por eso, nunca debe compartirse la clave privada."
   },
   "SC900-D-018": {
-   "stem": "¿Cómo Azure Bastion lleva la sesión RDP o SSH al navegador del administrador?",
+   "stem": "¿Cómo lleva Azure Bastion la sesión RDP o SSH al navegador del administrador?",
    "options": [
-    "Sobre TLS en el puerto 443",
-    "Sobre un punto a sitio VPN",
-    "Sobre SSH en el puerto 22",
-    "Sobre RDP en puerto 3389"
+    "Mediante TLS por el puerto 443",
+    "Mediante una VPN de punto a sitio",
+    "Mediante SSH por el puerto 22",
+    "Mediante RDP por el puerto 3389"
    ],
-   "explanation": "El administrador se conecta a Bastion en el portal Azure sobre TLS en el puerto 443, y Bastion abre la sesión RDP o SSH a la dirección IP privada de VM. No se necesita VPN, y los puertos 3389 y 22 nunca están expuestos a internet."
+   "explanation": "El administrador se conecta a Bastion en el portal de Azure mediante TLS por el puerto 443, y Bastion abre la sesión RDP o SSH a la IP privada de la máquina virtual. No se necesita VPN y los puertos 3389 y 22 nunca se exponen a internet."
   },
   "SC900-D-019": {
-   "stem": "¿Dónde pueden los analistas manejar incidentes de Microsoft Sentinel y incidentes de Defender XDR juntos en una sola cola?",
+   "stem": "¿Dónde pueden los analistas gestionar conjuntamente incidentes de Microsoft Sentinel y Defender XDR en una sola cola?",
    "options": [
     "En el centro de administración de Microsoft Entra",
-    "En el portal Microsoft Purview",
-    "En el portal Microsoft Defender",
-    "En el Portal de Fideicomisos de Servicios"
+    "En el portal de Microsoft Purview",
+    "En el portal de Microsoft Defender",
+    "En Service Trust Portal"
    ],
-   "explanation": "Microsoft Sentinel está disponible en el portal Microsoft Defender, donde una cola de incidentes unificada reúne a los incidentes SIEM y XDR."
+   "explanation": "Microsoft Sentinel está disponible en el portal de Microsoft Defender, donde una cola de incidentes unificada reúne incidentes SIEM y XDR."
   },
   "SC900-D-020": {
-   "stem": "Una etiqueta de retención elimina un archivo después de 3 años, y una política de retención en todo el sitio lo elimina después de 1 año. Ni lo mantiene más largo. ¿Cuándo se elimina?",
+   "stem": "Una etiqueta de retención elimina un archivo después de 3 años, y una directiva de retención de todo el sitio lo elimina después de 1 año. Ninguna lo conserva más tiempo. ¿Cuándo se elimina?",
    "options": [
     "Nunca",
     "Después de 4 años",
     "Después de 3 años",
     "Después de 1 año"
    ],
-   "explanation": "El exclícito gana sobre implícito para las eliminaciones: la acción eliminatoria de una etiqueta de retención en el ítem tiene precedencia sobre una de una política de retención en todo el sitio."
+   "explanation": "Para eliminaciones, lo explícito prevalece sobre lo implícito: la acción de eliminación de una etiqueta de retención del elemento tiene prioridad sobre la directiva de retención de todo el sitio."
   },
   "SC900-D-021": {
    "stem": "Dos organizaciones quieren que los usuarios trabajen juntos en los canales compartidos de Equipos sin crear cuentas de invitados en los inquilinos de los demás. ¿Qué capacidad cabe?",

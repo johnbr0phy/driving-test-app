@@ -144,8 +144,8 @@
     "state": "ALL",
     "questionId": "PESTICIDE-MGT-025",
     "category": "pestMgmt",
-    "question": "Besides area-wide spraying and monitoring, what may a program to eradicate an introduced insect use?",
-    "optionA": "Planting resistant varieties",
+    "question": "Besides area-wide spraying and monitoring, what does the core manual say a program to eradicate an introduced insect may use?",
+    "optionA": "Adding fertilizer to crops",
     "optionB": "Setting action thresholds",
     "optionC": "Rotating the host crop",
     "optionD": "Releasing sterile insects",
@@ -284,14 +284,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-MGT-049",
     "category": "pestMgmt",
-    "question": "You check a mite sample with a hand lens. How many legs does a newly hatched mite have?",
+    "question": "How many legs does a newly hatched spider mite have?",
     "optionA": "Four",
     "optionB": "Six",
     "optionC": "Eight",
     "optionD": "Ten",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Mites and ticks hatch with six legs and reach eight later. A young mite can be mistaken for an insect by leg count alone."
+    "explanation": "Spider mites and ticks hatch with six legs and reach eight later."
   },
   {
     "type": "PESTICIDE",
@@ -473,7 +473,7 @@
     "optionD": "A reduced hourly fee",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "On another person's land, private applicator work allows no pay except trading work between farm producers. Any other pay makes it commercial applicator work."
+    "explanation": "On another farmer's land, unless you work for that farmer, private applicator work allows no pay except trading work between farm producers. Any other pay makes it commercial applicator work."
   },
   {
     "type": "PESTICIDE",
@@ -550,7 +550,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LAW-028",
     "category": "pestLaws",
-    "question": "What must be true of the active ingredients in a pesticide exempt under FIFRA Section 25(b)?",
+    "question": "What must be true of the active ingredients in a minimum risk pesticide exempt under FIFRA Section 25(b)?",
     "optionA": "Each one comes from a plant",
     "optionB": "Each one is on an EPA list",
     "optionC": "Each one is a food ingredient",
@@ -690,7 +690,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-LBL-038",
     "category": "pestLabel",
-    "question": "A liquid pesticide has a flash point of 100°F. Which hazard word does EPA require on its label?",
+    "question": "A liquid pesticide that is not pressurized has a flash point of 100°F. Which hazard word does EPA require on its label?",
     "optionA": "Combustible",
     "optionB": "Flammable",
     "optionC": "Extremely flammable",
@@ -792,7 +792,7 @@
     "optionA": "More acutely toxic",
     "optionB": "Less acutely toxic",
     "optionC": "More persistent",
-    "optionD": "Less soluble",
+    "optionD": "More likely to cause cancer",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "LD50 is the dose that kills half of test animals. The smaller the dose needed, the more toxic the product."
@@ -1084,12 +1084,12 @@
     "category": "pestForm",
     "question": "Which formulation is most likely to break down rubber hoses and gaskets?",
     "optionA": "Wettable powder",
-    "optionB": "Dry flowable",
+    "optionB": "Flowable",
     "optionC": "Soluble powder",
     "optionD": "Emulsifiable concentrate",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The solvents in emulsifiable concentrates can deteriorate rubber or plastic hoses, gaskets and pump parts. Powders and dry flowables have no petroleum solvent."
+    "explanation": "The solvents in emulsifiable concentrates can deteriorate rubber or plastic hoses, gaskets and pump parts. Flowables are fine powder suspended in a small amount of liquid, and wettable powders are dry solids."
   },
   {
     "type": "PESTICIDE",
@@ -1100,10 +1100,10 @@
     "optionA": "Water-dispersible granule",
     "optionB": "Emulsifiable concentrate",
     "optionC": "Wettable powder",
-    "optionD": "Granular bait",
+    "optionD": "Water-soluble liquid",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The core manual notes oil-based liquids such as ECs are readily absorbed, while granules, dusts and wettable powders penetrate skin less easily."
+    "explanation": "The core manual notes oil-based liquids such as ECs are readily absorbed, while water-soluble liquids, granules, dusts and wettable powders penetrate skin less easily."
   },
   {
     "type": "PESTICIDE",
@@ -1166,7 +1166,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-FRM-033",
     "category": "pestForm",
-    "question": "What kind of pesticide are most granular formulations used to deliver?",
+    "question": "By the core manual, what kind of pesticide are most granular formulations used to deliver?",
     "optionA": "Contact",
     "optionB": "Protectant",
     "optionC": "Systemic",
@@ -1237,10 +1237,10 @@
     "questionId": "PESTICIDE-FRM-013",
     "category": "pestForm",
     "question": "A ULV formulation is applied:",
-    "optionA": "Only as granules",
+    "optionA": "As dry granules",
     "optionB": "At high water rates",
     "optionC": "In tiny volumes",
-    "optionD": "Only indoors",
+    "optionD": "As a soil drench",
     "correctAnswer": "C",
     "correctIndex": 2,
     "explanation": "Ultra-low-volume concentrates are applied undiluted or nearly so, in very small amounts per area, with special equipment."
@@ -1278,7 +1278,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-FRM-028",
     "category": "pestForm",
-    "question": "Which adjuvant should go into the tank water before any pesticide is added?",
+    "question": "By the core manual, which adjuvant goes into the tank water first?",
     "optionA": "Sticker",
     "optionB": "Defoamer",
     "optionC": "Thickener",
@@ -1296,7 +1296,7 @@
     "optionA": "Sunlight",
     "optionB": "Moisture",
     "optionC": "Soil microbes",
-    "optionD": "Cold air",
+    "optionD": "Contact with metal",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "These solids give off gas in humid conditions or when water or water vapor is present."
@@ -1322,12 +1322,12 @@
     "category": "pestForm",
     "question": "Besides holding a pesticide on the leaf, what can some stickers do?",
     "optionA": "Carry the spray into the leaf",
-    "optionB": "Lower the surface tension of the spray",
+    "optionB": "Raise the pH of the spray",
     "optionC": "Reduce injury to the treated plant",
     "optionD": "Slow breakdown by sunlight",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Some stickers reduce evaporation or slow photodegradation. Getting into the leaf, lowering surface tension and reducing plant injury are jobs for other adjuvants."
+    "explanation": "Some stickers reduce evaporation or slow photodegradation. Getting into the leaf, changing the pH and reducing plant injury are jobs for other adjuvants."
   },
   {
     "type": "PESTICIDE",
@@ -1379,7 +1379,7 @@
     "question": "Effects that develop after repeated exposures over months or years are:",
     "optionA": "Acute effects",
     "optionB": "Irritant effects",
-    "optionC": "Immediate effects",
+    "optionC": "Systemic effects",
     "optionD": "Chronic effects",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -1551,7 +1551,7 @@
     "optionD": "96 hours",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The Worker Protection Standard covers symptoms during the job or within 72 hours after it. The employer must promptly offer a ride to medical care and give product details to the medical staff."
+    "explanation": "The Worker Protection Standard covers symptoms during the job or within 72 hours after it. If the worker needs emergency treatment, the employer must promptly offer a ride to medical care and give product details to the medical staff."
   },
   {
     "type": "PESTICIDE",
@@ -1729,7 +1729,7 @@
     "question": "Which type of pesticide is more difficult to wash out of cotton work clothes?",
     "optionA": "Wettable powder",
     "optionB": "Water-dispersible granules",
-    "optionC": "Soluble powder",
+    "optionC": "Water-soluble liquid",
     "optionD": "Emulsifiable concentrate",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -1873,7 +1873,7 @@
     "optionD": "Yes, and waterproof ones",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Under the Worker Protection Standard, a chemical-resistant suit may replace coveralls. The extra layer the label asks for under the coveralls is then waived, which can help in hot weather."
+    "explanation": "Under the Worker Protection Standard, a chemical-resistant suit may replace coveralls. The extra layer the label asks for under the coveralls is then waived."
   },
   {
     "type": "PESTICIDE",
@@ -2048,7 +2048,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-ENV-028",
     "category": "pestEnv",
-    "question": "What is the upper boundary of the water-filled zone under the ground called?",
+    "question": "What is the upper boundary of the saturated zone under the ground called?",
     "optionA": "Aquifer",
     "optionB": "Root zone",
     "optionC": "Bedrock",
@@ -2188,7 +2188,7 @@
     "state": "ALL",
     "questionId": "PESTICIDE-ENV-045",
     "category": "pestEnv",
-    "question": "Labels for outdoor pesticides bar applying the product to intertidal areas below which line?",
+    "question": "For land uses, outdoor pesticide labels bar applying the product to intertidal areas below which line?",
     "optionA": "Mean high water mark",
     "optionB": "Mean low water mark",
     "optionC": "Mean sea level",
@@ -2301,13 +2301,13 @@
     "questionId": "PESTICIDE-STO-060",
     "category": "pestStore",
     "question": "A pesticide shipping box carries DOT hazard class number 3. What is its main shipping hazard?",
-    "optionA": "It is a corrosive",
-    "optionB": "It is a poison",
-    "optionC": "It is a flammable liquid",
-    "optionD": "It is an oxidizer",
+    "optionA": "A corrosive liquid",
+    "optionB": "A poisonous liquid",
+    "optionC": "A flammable liquid",
+    "optionD": "An oxidizing liquid",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Class 3 is for flammable liquids, meaning those with a flash point of 140 degrees F or lower. Some emulsifiable concentrates are in this class because of their solvents."
+    "explanation": "Class 3 is for flammable liquids, meaning those with a flash point of 140 degrees F or lower."
   },
   {
     "type": "PESTICIDE",
@@ -2321,7 +2321,7 @@
     "optionD": "It could pollute drinking water",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The mark is a fire warning: water must not be used, because the product can react with it. Some fumigants carry this mark. It says nothing about water pollution."
+    "explanation": "The mark is a fire warning: water must not be used to put out the fire. Some fumigants carry this mark. It says nothing about water pollution."
   },
   {
     "type": "PESTICIDE",
@@ -2405,7 +2405,7 @@
     "optionD": "It is pressure rinsed and used to store water",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Minibulk tanks are made to be used again with the same supplier. This saves rinsing many small jugs and cuts plastic waste."
+    "explanation": "Minibulk tanks usually go back to the dealer to be filled again. This saves rinsing many small jugs and cuts plastic waste."
   },
   {
     "type": "PESTICIDE",
@@ -2440,14 +2440,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-STO-053",
     "category": "pestStore",
-    "question": "Which type of pesticide is usually stored apart from all the other types?",
+    "question": "Which type of pesticide is stored apart because its vapors can get into other products and later injure crops?",
     "optionA": "Insecticides",
     "optionB": "Herbicides",
     "optionC": "Fungicides",
     "optionD": "Rodenticides",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Herbicides are kept apart because a leak or vapor could get into another product, which might then injure the crop it is used on. Always follow the storage directions on each label."
+    "explanation": "Some herbicides are volatile and can get into other stored products, and nobody may notice until a crop is damaged. Always follow the storage directions on each label."
   },
   {
     "type": "PESTICIDE",
@@ -2468,14 +2468,14 @@
     "state": "ALL",
     "questionId": "PESTICIDE-APP-001",
     "category": "pestApply",
-    "question": "Unless the label says otherwise, which of these must it list for your use to be legal?",
+    "question": "Under federal law, unless the label says otherwise, which of these must it list for your use to be legal?",
     "optionA": "The treatment site",
     "optionB": "The target pest",
     "optionC": "Your nozzle type",
     "optionD": "Your application method",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "The site (crop, animal or location) must be on the labeling. A pest that is not listed may still be treated on a listed site unless the labeling prohibits it."
+    "explanation": "The site (crop, animal or location) must be on the labeling. Federal law lets you treat an unlisted pest on a listed site unless the labeling prohibits it; some states are stricter."
   },
   {
     "type": "PESTICIDE",
@@ -2526,7 +2526,7 @@
     "category": "pestApply",
     "question": "Granules go on at 4 pounds per 1,000 square feet. How much should fall on a 5-by-60-foot test strip?",
     "optionA": "0.12 pound",
-    "optionB": "2.4 pounds",
+    "optionB": "0.3 pound",
     "optionC": "13.3 pounds",
     "optionD": "1.2 pounds",
     "correctAnswer": "D",
@@ -2597,7 +2597,7 @@
     "question": "A 400-gallon tank sprays at 20 gallons per acre. How many acres does one tank cover?",
     "optionA": "20 acres",
     "optionB": "200 acres",
-    "optionC": "2 acres",
+    "optionC": "8,000 acres",
     "optionD": "380 acres",
     "correctAnswer": "A",
     "correctIndex": 0,
@@ -2625,7 +2625,7 @@
     "question": "A label calls for 2 ounces per 1,000 square feet. How much product treats a 5,000-square-foot lawn?",
     "optionA": "2.5 ounces",
     "optionB": "7 ounces",
-    "optionC": "20 ounces",
+    "optionC": "100 ounces",
     "optionD": "10 ounces",
     "correctAnswer": "D",
     "correctIndex": 3,
@@ -2749,7 +2749,7 @@
     "questionId": "PESTICIDE-APP-034",
     "category": "pestApply",
     "question": "A test run used 3 gallons on 0.2 acre. At 2 pints per acre, how much product goes in a 150-gallon tank?",
-    "optionA": "1.25 gallons",
+    "optionA": "20 gallons",
     "optionB": "5 gallons",
     "optionC": "2.5 gallons",
     "optionD": "12.5 gallons",
@@ -2778,7 +2778,7 @@
     "category": "pestApply",
     "question": "You need 25 gallons of spray that is 2% product by volume. How many fluid ounces of product is that?",
     "optionA": "50 fluid ounces",
-    "optionB": "640 fluid ounces",
+    "optionB": "12.5 fluid ounces",
     "optionC": "32 fluid ounces",
     "optionD": "64 fluid ounces",
     "correctAnswer": "D",

@@ -190,7 +190,7 @@
       "calculations": []
     },
     "PESTICIDE-MGT-025": {
-      "author": "collector-pesticide-2",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Eradication procedures may include releasing sterile insects.",
@@ -426,7 +426,7 @@
       "calculations": []
     },
     "PESTICIDE-MGT-049": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Newly hatched mites have six legs, later eight.",
@@ -600,7 +600,7 @@
       "calculations": []
     },
     "PESTICIDE-LAW-037": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Trading work is the only pay allowed on another person’s land.",
@@ -608,6 +608,13 @@
           "edition": "7 U.S.C. 136 (FIFRA section 2), United States Code, 2023 edition",
           "locator": "7 U.S.C. 136(e)(2)",
           "quote": "(if applied without compensation other than trading of personal services between producers of agricultural commodities) on the property of another person."
+        },
+        {
+          "claim": "Work on the applicator's own or employer's property is private applicator work.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title7/pdf/USCODE-2023-title7-chap6-subchapII-sec136.pdf",
+          "edition": "7 U.S.C. 136 (FIFRA section 2), United States Code, 2023 edition",
+          "locator": "7 U.S.C. 136(e)(2)",
+          "quote": "on property owned or rented by the applicator or the applicator’s employer or"
         }
       ],
       "calculations": []
@@ -701,7 +708,7 @@
       "calculations": []
     },
     "PESTICIDE-LAW-028": {
-      "author": "collector-pesticide-2",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Active ingredients must be on the list in the rule.",
@@ -915,7 +922,7 @@
       "calculations": []
     },
     "PESTICIDE-LBL-038": {
-      "author": "collector-pesticide-5",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "A flash point above 80°F through 150°F calls for Combustible.",
@@ -1038,6 +1045,33 @@
           "edition": "40 CFR part 156, revised as of July 1, 2025",
           "locator": "40 CFR 156.64(a)(2)",
           "quote": "Any pesticide product meeting the criteria of Toxicity Category II as the highest category by any route of exposure must bear on the front panel the signal word ‘‘WARNING.’’"
+        }
+      ],
+      "calculations": []
+    },
+    "PESTICIDE-LBL-009": {
+      "author": "collector-pesticide-7",
+      "citations": [
+        {
+          "claim": "What LD50 measures.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 90",
+          "quote": "The LD50 is the dose of a toxicant required to kill 50% of the population of test animals under a standard set of conditions."
+        },
+        {
+          "claim": "A lower value means more acutely toxic.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 90",
+          "quote": "The lower the LD50 value of a pesticide, the less it takes to kill 50% of the population of test animals"
+        },
+        {
+          "claim": "It does not measure effects of repeated exposure, such as cancer.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 91",
+          "quote": "of a single exposure, not the potential sequence of effects resulting from multiple exposures."
         }
       ],
       "calculations": []
@@ -1548,7 +1582,7 @@
       "calculations": []
     },
     "PESTICIDE-FRM-022": {
-      "author": "collector-pesticide-2",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "EC solvents deteriorate rubber hoses and gaskets.",
@@ -1563,12 +1597,19 @@
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
           "locator": "Chapter 4, PDF page 73",
           "quote": "Wettable powders are dry, finely ground solid materials."
+        },
+        {
+          "claim": "A flowable is a fine powder in a small amount of liquid.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 70",
+          "quote": "the fine powder is suspended in a very small amount of liquid (and perhaps other inert ingredients)."
         }
       ],
       "calculations": []
     },
     "PESTICIDE-FRM-003": {
-      "author": "collector-pesticide-2",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "ECs are readily absorbed; the powders and granules are not.",
@@ -1669,7 +1710,7 @@
       "calculations": []
     },
     "PESTICIDE-FRM-033": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Systemic is the usual type.",
@@ -1762,6 +1803,40 @@
       ],
       "calculations": []
     },
+    "PESTICIDE-FRM-013": {
+      "author": "collector-pesticide-7",
+      "citations": [
+        {
+          "claim": "ULV products go on at very low rates.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 69",
+          "quote": "ULV products are applied as very fine droplets at very low rates per unit area (or volume)."
+        },
+        {
+          "claim": "They are used undiluted or nearly so.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 69",
+          "quote": "Ultra-low-volume concentrates have almost 100% active ingredient. They are designed to be used “as is” or diluted with only small quantities of specified solvents."
+        },
+        {
+          "claim": "They are mostly for outdoor use, not indoors only.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 69",
+          "quote": "formulations are most suitable for outdoor applications,"
+        },
+        {
+          "claim": "Special equipment is needed.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 4, PDF page 69",
+          "quote": "High drift hazard due to small droplet size. • Specialized equipment required."
+        }
+      ],
+      "calculations": []
+    },
     "PESTICIDE-FRM-026": {
       "author": "collector-pesticide-2",
       "citations": [
@@ -1803,7 +1878,7 @@
       "calculations": []
     },
     "PESTICIDE-FRM-028": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "A buffer goes in the water first.",
@@ -1830,7 +1905,7 @@
       "calculations": []
     },
     "PESTICIDE-FRM-034": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Water or humidity starts the release of gas.",
@@ -1843,7 +1918,7 @@
       "calculations": []
     },
     "PESTICIDE-FRM-030": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Some stickers slow breakdown by sunlight.",
@@ -1874,11 +1949,11 @@
           "quote": "reduce the toxicity of a pesticide formulation to the pesticide handler or to the treated surface"
         },
         {
-          "claim": "Lowering surface tension is the job of surfactants.",
+          "claim": "Changing pH is the job of a buffer, not a sticker.",
           "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
           "locator": "Chapter 4, PDF page 79",
-          "quote": "Surfactants that reduce surface tension enable droplets to spread out instead of bead up."
+          "quote": "Buffers or pH modifiers—allow pesticides to be mixed with diluents or other pesticides of different acidity or alkalinity."
         }
       ],
       "calculations": []
@@ -1946,6 +2021,40 @@
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
           "locator": "Chapter 5, PDF page 97",
           "quote": "the first objective is usually to rinse the exposed area with water to dilute the pesticide and prevent absorption."
+        }
+      ],
+      "calculations": []
+    },
+    "PESTICIDE-HAZ-003": {
+      "author": "collector-pesticide-7",
+      "citations": [
+        {
+          "claim": "Chronic effects come from small repeated doses over time.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 93",
+          "quote": "The harmful effects that occur from small, repeated doses over time are termed chronic effects."
+        },
+        {
+          "claim": "They may include tumors and nerve disorders.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 93",
+          "quote": "The general range of suspected chronic effects from pesticide exposure includes genetic changes, noncancerous or cancerous tumors, reproductive effects, infertility, fetal toxicity, miscarriages, birth defects, blood disorders, nerve disorders,"
+        },
+        {
+          "claim": "Acute, immediate effects show within a day.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 90",
+          "quote": "Acute effects occur shortly after exposure, usually within 24 hours."
+        },
+        {
+          "claim": "Irritation is a local effect at the point of contact.",
+          "url": "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf",
+          "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
+          "locator": "Chapter 5, PDF page 86",
+          "quote": "Local effects are those that occur to the area of contact with skin, eyes, or respiratory tract."
         }
       ],
       "calculations": []
@@ -2097,7 +2206,7 @@
       "calculations": []
     },
     "PESTICIDE-HAZ-043": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The duty covers symptoms within 72 hours after the work.",
@@ -2308,7 +2417,7 @@
       "calculations": []
     },
     "PESTICIDE-PPE-040": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Emulsifiable concentrates are named as more difficult to remove.",
@@ -2508,7 +2617,7 @@
       "calculations": []
     },
     "PESTICIDE-PPE-046": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The layer under the coveralls is waived with the suit.",
@@ -2756,7 +2865,7 @@
       "calculations": []
     },
     "PESTICIDE-ENV-028": {
-      "author": "collector-pesticide-2",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The water table is the boundary of the saturated zone.",
@@ -2971,7 +3080,7 @@
       "calculations": []
     },
     "PESTICIDE-ENV-045": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The wording of the standard label statement.",
@@ -2986,6 +3095,20 @@
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
           "locator": "Chapter 7, PDF page 130",
           "quote": "EPA requires all pesticide products labeled for outdoor uses to include the following environmental hazard statement on the label"
+        },
+        {
+          "claim": "The statement applies to land (terrestrial) uses.",
+          "url": "https://www.epa.gov/sites/default/files/2018-04/documents/lrm-complete-mar-2018.pdf",
+          "edition": "EPA Label Review Manual, complete, March 2018",
+          "locator": "Chapter 8, III.A, Outdoor, Terrestrial Uses",
+          "quote": "“For terrestrial uses: Do not apply directly to water, or to areas where surface water is present or to intertidal areas below the mean high water mark."
+        },
+        {
+          "claim": "It does not cover aquatic uses.",
+          "url": "https://www.epa.gov/sites/default/files/2018-04/documents/lrm-complete-mar-2018.pdf",
+          "edition": "EPA Label Review Manual, complete, March 2018",
+          "locator": "Chapter 8, III.A, Outdoor, Terrestrial Uses",
+          "quote": "These statements are preceded by “For terrestrial uses”, to make it clear that the statements do not apply to the other general use patterns"
         }
       ],
       "calculations": []
@@ -3124,7 +3247,7 @@
       "calculations": []
     },
     "PESTICIDE-STO-060": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Class 3 is the flammable liquid class.",
@@ -3137,7 +3260,7 @@
       "calculations": []
     },
     "PESTICIDE-STO-055": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "What the struck-through W means.",
@@ -3229,7 +3352,7 @@
       "calculations": []
     },
     "PESTICIDE-STO-038": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Minibulks usually go back to the dealer for refilling.",
@@ -3275,7 +3398,7 @@
       "calculations": []
     },
     "PESTICIDE-STO-053": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Herbicides are kept apart from the other types.",
@@ -3290,6 +3413,13 @@
           "edition": "Kansas State University Extension, Pesticide Application Training General Manual (S12), May 2026",
           "locator": "Labels and Labeling Comprehension, Storage and Disposal, page 44",
           "quote": "Store herbicides away from fertilizers, insecticides, fungicides, and seeds."
+        },
+        {
+          "claim": "Volatile herbicides contaminate other products unnoticed until crops are damaged.",
+          "url": "https://pesticidestewardship.org/wp-content/uploads/sites/4/2016/06/Rutgers-Storage-Fact-seet.pdf",
+          "edition": "Rutgers Cooperative Extension fact sheet FS603, Pesticide Storage Facilities",
+          "locator": "Contamination",
+          "quote": "Do NOT store herbicides with other pesticides (especially wettable powders) since some herbicides are volatile and readily contaminate other chemicals, often going undetected until crop damage is observed."
         }
       ],
       "calculations": []
@@ -3308,7 +3438,7 @@
       "calculations": []
     },
     "PESTICIDE-APP-001": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The site must be listed; the pest need not be.",
@@ -3330,6 +3460,20 @@
           "edition": "National Pesticide Applicator Certification Core Manual, 2nd edition, 2014",
           "locator": "Chapter 2, PDF page 35",
           "quote": "Unless specifically prohibited by the labeling, FIFRA allows:"
+        },
+        {
+          "claim": "One state reviews uses that FIFRA section 2(ee) would allow.",
+          "url": "https://dec.ny.gov/environmental-protection/pesticides/product-registration/other",
+          "edition": "New York State DEC, Other Pesticide Product Registrations",
+          "locator": "FIFRA 2(ee) Recommendations, General Information",
+          "quote": "DEC must review and approve recommendations for the following variations:"
+        },
+        {
+          "claim": "An unlabeled pest is one of those variations.",
+          "url": "https://dec.ny.gov/environmental-protection/pesticides/product-registration/other",
+          "edition": "New York State DEC, Other Pesticide Product Registrations",
+          "locator": "FIFRA 2(ee) Recommendations, General Information",
+          "quote": "Unlabeled Pest: Use against any target pest not specified on the labeling."
         }
       ],
       "calculations": []
@@ -3375,7 +3519,7 @@
       "calculations": []
     },
     "PESTICIDE-APP-035": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Area of the strip.",
@@ -3559,7 +3703,7 @@
       ]
     },
     "PESTICIDE-APP-010": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The formula.",
@@ -3605,7 +3749,7 @@
       "calculations": []
     },
     "PESTICIDE-APP-012": {
-      "author": "collector-pesticide-3",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "Multiply the number of 1,000-square-foot sections by the rate per 1,000 square feet.",
@@ -3832,7 +3976,7 @@
       ]
     },
     "PESTICIDE-APP-034": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The rate per acre comes from the test run.",
@@ -3930,7 +4074,7 @@
       ]
     },
     "PESTICIDE-APP-033": {
-      "author": "collector-pesticide-6",
+      "author": "collector-pesticide-7",
       "citations": [
         {
           "claim": "The conversion used.",

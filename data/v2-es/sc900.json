@@ -833,235 +833,235 @@
    "explanation": "Las recomendaciones proceden de evaluar recursos según estándares de seguridad e indican cómo corregir configuraciones incorrectas. Las alertas se generan cuando se detecta una amenaza en una carga de trabajo protegida."
   },
   "SC900-T2-031": {
-   "stem": "Una empresa quiere que los documentos que contienen números de registro de salud sean etiquetados incluso cuando los usuarios se olvidan. ¿Qué debe utilizar?",
+   "stem": "Una empresa quiere que los documentos que contienen números de historiales médicos se etiqueten incluso cuando los usuarios lo olviden. ¿Qué debe utilizar?",
    "options": [
-    "Prioridad de la política de etiqueta",
-    "Etiquetas manual",
-    "Etiqueta obligatoria",
-    "Auto-etiquetado"
+    "Prioridad de directivas de etiquetas",
+    "Etiquetado manual",
+    "Etiquetado obligatorio",
+    "Etiquetado automático"
    ],
-   "explanation": "El etiquetado automático aplica una etiqueta cuando el contenido coincide con condiciones como un tipo de información sensible. El etiquetado obligatorio sólo obliga a los usuarios a escoger alguna etiqueta, no necesariamente la correcta."
+   "explanation": "El etiquetado automático aplica una etiqueta cuando el contenido coincide con condiciones, como un tipo de información confidencial. El etiquetado obligatorio únicamente obliga a los usuarios a elegir alguna etiqueta, no necesariamente la apropiada."
   },
   "SC900-T2-032": {
-   "stem": "Para cada declaración sobre identidades de dispositivos en Microsoft Entra ID, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre identidades de dispositivos en Microsoft Entra ID, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Un dispositivo puede ser registrado, unido o híbrido unido.",
-    "El registro está destinado a PCs de propiedad de la empresa.",
-    "Un dispositivo híbrido unido no tiene cuenta AD en el local.",
-    "Una identidad de dispositivo permite Conditional Access comprobar el dispositivo."
+    "Un dispositivo puede estar registrado, unido o unido de forma híbrida.",
+    "El registro está destinado a equipos de la empresa.",
+    "Un dispositivo unido de forma híbrida no tiene cuenta en AD local.",
+    "Una identidad de dispositivo permite al acceso condicional comprobar el dispositivo."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Los trajes registrados son personales (llevando los propios) dispositivos, los dispositivos de compañía de trajes unidos que viven en la nube, y los dispositivos híbridos unidos se unen a ambos en el local Active Directory y Microsoft Entra ID. Conditional Access puede entonces utilizar el estado del dispositivo como señal."
+   "explanation": "Los dispositivos registrados son adecuados para dispositivos personales (BYOD), los unidos para dispositivos empresariales que funcionan en la nube, y los unidos de forma híbrida están unidos tanto a Active Directory local como a Microsoft Entra ID. El acceso condicional puede utilizar el estado del dispositivo como señal."
   },
   "SC900-T2-033": {
-   "stem": "Para cada declaración sobre Microsoft Entra Conditional Access, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre acceso condicional de Microsoft Entra, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "Las políticas se aplican después de la autenticación del primer factor.",
-    "Una política puede requerir un dispositivo marcado como compatible.",
-    "Conditional Access reemplaza la necesidad de autenticar.",
-    "Conditional Access está incluido en Microsoft Entra ID Free."
+    "Las directivas se aplican después del primer factor de autenticación.",
+    "Una directiva puede exigir un dispositivo marcado como compatible.",
+    "El acceso condicional sustituye la necesidad de autenticarse.",
+    "El acceso condicional se incluye en Microsoft Entra ID Free."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Conditional Access actúa después de que el primer factor de autenticación sea completo, como un motor si-entonces para las decisiones de acceso. Se añade a la autenticación en lugar de reemplazarla, y es una característica P1 o P2."
+   "explanation": "El acceso condicional actúa después de completar el primer factor de autenticación y funciona como un motor de decisiones de acceso condicionales de tipo si-entonces. Complementa la autenticación en vez de reemplazarla, y es una función de P1 o P2."
   },
   "SC900-T2-034": {
-   "stem": "Los analistas quieren que Microsoft investigue las herramientas e infraestructura de un actor de amenazas, además de los indicadores relacionados. ¿Dónde en el portal Defender pueden navegar?",
+   "stem": "Unos analistas quieren consultar la investigación de Microsoft sobre las herramientas e infraestructura de un actor de amenazas, además de indicadores relacionados. ¿Dónde pueden examinarla en el portal de Defender?",
    "options": [
     "Inventario de dispositivos",
-    "Puntaje seguro",
-    "Explorador de Intel",
-    "El centro de acción"
+    "Puntuación de seguridad",
+    "Intel explorer",
+    "Centro de acciones"
    ],
-   "explanation": "Intel explorer permite a los analistas buscar información de amenazas de Microsoft por agentes de amenazas, campañas, herramientas, indicadores y vulnerabilidades, con informes de análisis de amenazas incluidos."
+   "explanation": "Intel explorer permite buscar inteligencia de amenazas de Microsoft por actores de amenazas, campañas, herramientas, indicadores y vulnerabilidades, incluidos informes de análisis de amenazas."
   },
   "SC900-T2-035": {
-   "stem": "¿Dónde administran los administradores ahora el Administrador de Cumplimiento, prevención de la pérdida de datos, eDiscovery y auditoría?",
+   "stem": "¿Dónde administran ahora los administradores Compliance Manager, prevención de pérdida de datos, eDiscovery y auditoría?",
    "options": [
     "El portal de Azure",
-    "El portal Service Trust Portal",
-    "El portal Microsoft Defender",
-    "El portal Microsoft Purview"
+    "Service Trust Portal",
+    "El portal de Microsoft Defender",
+    "El portal de Microsoft Purview"
    ],
-   "explanation": "El portal Microsoft Purview reúne la seguridad de datos, la gobernanza de datos y las soluciones de cumplimiento de Microsoft, reemplazando el portal de cumplimiento retirado."
+   "explanation": "El portal de Microsoft Purview reúne las soluciones de seguridad de datos, gobernanza de datos y cumplimiento de Microsoft, en sustitución del antiguo portal de cumplimiento retirado."
   },
   "SC900-T2-036": {
-   "stem": "Para cada declaración sobre identidad, seleccione Sí si es verdad o No si es falso.",
+   "stem": "Por cada afirmación sobre identidad, selecciona Sí si es verdadera o No si es falsa.",
    "rows": [
-    "La identidad se llama a menudo el perímetro de seguridad primaria.",
-    "Active Directory Domain Services es un servicio de identidad nativa de la nube.",
-    "Un proveedor de identidad puede dar un solo signo a muchas aplicaciones.",
-    "La autenticación decide lo que se permite a un usuario hacer."
+    "La identidad suele denominarse el perímetro de seguridad principal.",
+    "Active Directory Domain Services es un servicio de identidad nativo de la nube.",
+    "Un proveedor de identidad puede ofrecer inicio de sesión único en numerosas aplicaciones.",
+    "La autenticación decide lo que un usuario puede hacer."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Con personas que trabajan desde cualquier lugar, la identidad se ha convertido en el principal límite de seguridad. AD DS es el servicio tradicional de directorios locales, y decidir lo que un usuario puede hacer es la autorización, no la autenticación."
+   "explanation": "Con personas que trabajan desde cualquier lugar, la identidad se ha convertido en la principal barrera de seguridad. AD DS es el servicio tradicional de directorio local. Decidir lo que un usuario puede hacer es autorización, no autenticación."
   },
   "SC900-T2-037": {
-   "stem": "Una empresa tiene DDoS Network Protection en su red virtual. ¿Qué debe añadir para defender una aplicación web contra los ataques de capa 7?",
+   "stem": "Una empresa tiene DDoS Network Protection en su red virtual. ¿Qué debe agregar para proteger una aplicación web contra ataques de capa 7?",
    "options": [
     "Un firewall de aplicaciones web",
     "Un segundo plan de protección DDoS",
     "Un grupo de seguridad de red",
     "Azure Bastion"
    ],
-   "explanation": "Azure DDoS Protection cubre las capas 3 y 4. Proteger una aplicación web en la capa de aplicación, capa 7, necesita un WAF, por ejemplo en Application Gateway."
+   "explanation": "Azure DDoS Protection abarca capas 3 y 4. Proteger una aplicación web en la capa de aplicación, capa 7, requiere un WAF, por ejemplo en Application Gateway."
   },
   "SC900-T2-038": {
-   "stem": "¿Cómo puede Defender for Cloud proteger los servidores de una empresa en locales?",
+   "stem": "¿Cómo puede Defender for Cloud proteger servidores locales de una empresa?",
    "options": [
-    "Añadiéndolos a un NSG",
-    "Al sincronizarlos con Entra Connect",
-    "Routing them through Azure Bastion",
-    "Conectándolos a través de Azure Arc"
+    "Agregándolos a un NSG",
+    "Sincronizándolos con Entra Connect",
+    "Enrutándolos mediante Azure Bastion",
+    "Conectándolos mediante Azure Arc"
    ],
-   "explanation": "Azure Arc conecta máquinas locales y de otro tipo a Azure, por lo que Defender for Cloud puede evaluar y protegerlas. Entra Connect sincroniza identidades, no servidores."
+   "explanation": "Azure Arc conecta a Azure equipos locales y de otras nubes, para que Defender for Cloud los evalúe y proteja. Entra Connect sincroniza identidades, no servidores."
   },
   "SC900-T2-039": {
-   "stem": "¿Qué dos ubicaciones pueden proteger una política de DLP de Microsoft Purview? (Elija dos.)",
+   "stem": "¿Qué dos ubicaciones puede proteger una directiva DLP de Microsoft Purview? (Elige dos opciones).",
    "options": [
-    "Dispositivos de Windows",
+    "Dispositivos Windows",
     "Registros de controladores de dominio",
-    "Redes virtuales Azure",
-    "Correo electrónico de intercambio"
+    "Redes virtuales de Azure",
+    "Correo electrónico de Exchange"
    ],
-   "explanation": "Las políticas de DLP pueden cubrir el email de intercambio, SharePoint y OneDrive, chats y canales de equipos, y dispositivos a través de endpoint DLP. El filtrado de tráfico de redes pertenece a otras herramientas."
+   "explanation": "Las directivas DLP pueden cubrir correo electrónico de Exchange, SharePoint y OneDrive, chats y canales de Teams, y dispositivos mediante DLP de punto de conexión. El filtrado de tráfico de red pertenece a otras herramientas."
   },
   "SC900-T2-040": {
-   "stem": "Un nuevo empleado no tiene credenciales todavía y debe establecer un passkey el día uno. ¿Qué puede un problema de administración para que el empleado pueda firmar para hacer eso?",
+   "stem": "Un empleado nuevo todavía no dispone de credenciales y debe configurar una clave de paso el primer día. ¿Qué puede emitir un administrador para que inicie sesión y lo haga?",
    "options": [
-    "Un enlace de reajuste de contraseña",
-    "Un código de token OATH hardware",
-    "A Temporary Access Pass",
-    "Un código SMS de una sola vez"
+    "Un enlace de restablecimiento de contraseña",
+    "Un código de token OATH de hardware",
+    "Un pase de acceso temporal (Temporary Access Pass)",
+    "Un código SMS de un solo uso"
    ],
-   "explanation": "Un Access Pass temporal es un código de paso limitado por tiempo un problema de administración para que un usuario pueda iniciar sesión y registrar métodos sin contraseña. códigos SMS y tokens OATH son segundos factores que el usuario ya necesitaría haber registrado."
+   "explanation": "Temporary Access Pass es un código de acceso con duración limitada emitido por un administrador para que el usuario inicie sesión y registre métodos sin contraseña. Los códigos SMS y tokens OATH son segundos factores que el usuario ya necesitaría haber registrado."
   },
   "SC900-T2-041": {
-   "stem": "Los auditores preguntan por qué un administrador activó el papel del Global Administrator el martes pasado. ¿Dónde se puede encontrar la razón declarada del administrador?",
+   "stem": "Unos auditores preguntan por qué un administrador activó el rol Global Administrator el martes pasado. ¿Dónde pueden encontrar el motivo declarado?",
    "options": [
     "En Compliance Manager",
-    "En el Portal de Fideicomisos de Servicios",
-    "En el historial de auditorías de PIM",
-    "En la puntuación segura"
+    "En Service Trust Portal",
+    "En el historial de auditoría de PIM",
+    "En la puntuación de seguridad"
    ],
-   "explanation": "PIM pide una justificación cuando se activa un papel, y sus activaciones de historial de auditoría y sus razones, que pueden descargarse para auditorías."
+   "explanation": "PIM pide una justificación al activar un rol, y su historial de auditoría registra las activaciones y sus motivos, que pueden descargarse para realizar auditorías."
   },
   "SC900-T2-042": {
-   "stem": "Defender for Identity muestra cómo un atacante podría pasar de una cuenta de baja privilegio a una cuenta de administración de dominio a través de credenciales en caché. ¿Cómo se llama esto?",
+   "stem": "Defender for Identity muestra cómo un atacante podría llegar desde una cuenta con pocos privilegios a una cuenta de administrador de dominio mediante credenciales en caché. ¿Cómo se denomina esto?",
    "options": [
-    "Un camino de ataque en Defender CSPM",
-    "Una detección de riesgos de ingreso",
-    "Una regla de reducción de superficie de ataque",
-    "Un camino de movimiento lateral"
+    "Una ruta de ataque de Defender CSPM",
+    "Una detección de riesgo de inicio de sesión",
+    "Una regla de reducción de la superficie de ataque",
+    "Una ruta de movimiento lateral"
    ],
-   "explanation": "Las rutas de movimiento lateral de Defender for Identity muestran cómo las credenciales de cuentas confidenciales que quedan en equipos podrían facilitar una elevación de privilegios en el entorno local. Las rutas de Defender CSPM abarcan recursos en la nube."
+   "explanation": "Las rutas de movimiento lateral de Defender for Identity muestran cómo un atacante podría escalar privilegios localmente mediante credenciales de cuentas sensibles dejadas en equipos. Las rutas de ataque de Defender CSPM abarcan recursos de nube."
   },
   "SC900-T2-043": {
-   "stem": "¿Qué dos suma la Auditoría (Premio) a la Auditoría (Standard)? (Elija dos.)",
+   "stem": "¿Qué dos funciones agrega Audit (Premium) a Audit (Standard)? (Elige dos opciones).",
    "options": [
-    "Búsqueda en el portal Purview",
-    "Políticas de retención de registros de auditoría",
+    "Búsqueda en el portal de Purview",
+    "Directivas de retención de registros de auditoría",
     "Exportación de resultados a CSV",
-    "Introducciones inteligentes"
+    "Información inteligente"
    ],
-   "explanation": "Auditoría (Premium) añade políticas de retención, retención más larga, información inteligente como MailItemsAccessed y más ancho de banda API. Buscar el registro y exportar resultados a CSV ya están en Auditoría (Standard)."
+   "explanation": "Audit (Premium) agrega directivas de retención, retención más larga, información inteligente como MailItemsAccessed y más ancho de banda de API. La búsqueda de registros y la exportación de resultados a CSV ya están en Audit (Standard)."
   },
   "SC900-T2-044": {
-   "stem": "¿Cuál es el propósito principal de un servicio de directorios como Active Directory Domain Services?",
+   "stem": "¿Cuál es la finalidad principal de un servicio de directorio como Active Directory Domain Services?",
    "options": [
-    "Para analizar registros de seguridad",
-    "Almacenar y gestionar objetos de identidad",
-    "Para cifrar archivos en servidores",
-    "Para el tráfico entre las redes de oficinas"
+    "Analizar registros de seguridad",
+    "Almacenar y administrar objetos de identidad",
+    "Cifrar archivos en servidores",
+    "Enrutar tráfico entre redes de oficinas"
    ],
-   "explanation": "Un servicio de directorio almacena objetos como usuarios, grupos y computadoras y permite a los administradores gestionarlos y controlar el acceso a los recursos de red. Encriptación, enrutamiento y análisis de registros son trabajos para otras herramientas."
+   "explanation": "Un servicio de directorio almacena objetos como usuarios, grupos y equipos y permite a los administradores administrarlos y controlar acceso a recursos de red. El cifrado, enrutamiento y análisis de registros corresponden a otras herramientas."
   },
   "SC900-T2-045": {
-   "stem": "Coincide cada tarea al servicio Azure que lo realiza.",
+   "stem": "Relaciona cada tarea con el servicio de Azure que la realiza.",
    "rows": [
-    "Almacene una clave API que una aplicación lee en el tiempo de ejecución",
-    "Abra una sesión de SSH a una VM desde el navegador",
-    "Filtrar tráfico fuera de límites por nombre de dominio",
-    "Gestionar y renovar un certificado TLS"
+    "Almacenar una clave de API que una aplicación lee durante su ejecución",
+    "Abrir una sesión SSH en una máquina virtual desde el navegador",
+    "Filtrar tráfico saliente por nombre de dominio",
+    "Administrar y renovar un certificado TLS"
    ],
    "columns": [
     "Azure Firewall",
     "Azure Bastion",
     "Azure Key Vault"
    ],
-   "explanation": "Key Vault contiene secretos y certificados, Bastion da RDP y SSH basados en el navegador a VMs, y Azure Firewall filtra tráfico de filtros, incluyendo por nombre de dominio completamente calificado."
+   "explanation": "Key Vault almacena secretos y certificados, Bastion proporciona acceso RDP y SSH a máquinas virtuales mediante navegador y Azure Firewall filtra tráfico, incluso por nombre de dominio completamente calificado."
   },
   "SC900-T2-046": {
-   "stem": "Coincide cada tarea con la función Microsoft Sentinel que lo hace.",
+   "stem": "Relaciona cada tarea con la función de Microsoft Sentinel que la realiza.",
    "rows": [
-    "Ejecute las consultas de KQL para buscar amenazas antes de cualquier incendio de alerta",
-    "Crear incidentes de un patrón sospechoso en los registros",
-    "Asignar y etiquetar los incidentes en cuanto se creen",
-    "Detectar un patrón de fuerza bruta en un horario"
+    "Ejecutar consultas KQL en busca de amenazas antes de que se genere una alerta",
+    "Crear incidentes a partir de un patrón sospechoso de registros",
+    "Asignar y etiquetar incidentes en cuanto se crean",
+    "Detectar un patrón de fuerza bruta según una programación"
    ],
    "columns": [
     "Reglas de análisis",
     "Búsqueda de amenazas",
     "Reglas de automatización"
    ],
-   "explanation": "Las reglas analíticas convierten patrones sospechosos en alertas e incidentes. La caza es la búsqueda dirigida por analistas, y las reglas de automatización manejan incidentes, por ejemplo, asignandolos o ejecutando libros de texto."
+   "explanation": "Las reglas de análisis convierten patrones sospechosos de datos en alertas e incidentes. La búsqueda de amenazas es una búsqueda realizada por analistas y las reglas de automatización gestionan incidentes, por ejemplo asignándolos o ejecutando playbooks."
   },
   "SC900-T2-047": {
-   "stem": "Una empresa quiere que DLP reconozca sus propios números de identificación de clientes de una base de datos, con pocos falsos positivos. ¿Qué método de clasificación encaja?",
+   "stem": "Una empresa quiere que DLP reconozca sus propios números de identificación de clientes de una base de datos con pocos falsos positivos. ¿Qué método de clasificación encaja?",
    "options": [
-    "Una etiqueta de sensibilidad",
-    "Un clasificador de entrenamiento",
-    "Resultado de la coincidencia de datos",
-    "Un tipo de información sensible incorporado"
+    "Una etiqueta de confidencialidad",
+    "Un clasificador entrenable",
+    "Coincidencia exacta de datos",
+    "Un tipo de información confidencial integrado"
    ],
-   "explanation": "El partido de datos exacto compara el contenido con los valores sensibles reales de la organización, como los registros de clientes, lo que da menos falsos positivos que un patrón general."
+   "explanation": "La coincidencia exacta de datos compara contenido con valores confidenciales reales de la organización, como registros de clientes, lo que produce muchos menos falsos positivos que un patrón general."
   },
   "SC900-T2-048": {
-   "stem": "Un administrador quiere que todos los que atributo de departamento son Ventas se unan a un grupo automáticamente, y lo dejen cuando se mueven. ¿Qué debe crear el administrador?",
+   "stem": "Un administrador quiere que todas las personas cuyo atributo de departamento es Sales se unan automáticamente a un grupo y lo abandonen cuando cambien de departamento. ¿Qué debe crear?",
    "options": [
     "Una lista de distribución",
-    "Unidad administrativa",
-    "Un grupo con miembros asignados",
-    "Un grupo con membresía dinámica"
+    "Una unidad administrativa",
+    "Un grupo con pertenencia asignada",
+    "Un grupo con pertenencia dinámica"
    ],
-   "explanation": "Reglas dinámicas de membresía agregan y eliminan a los miembros de los atributos de usuario o dispositivo, como el departamento. Con la membresía asignada, los propietarios agregan y eliminan cada miembro a mano."
+   "explanation": "Las reglas de pertenencia dinámica agregan y retiran miembros a partir de atributos de usuarios o dispositivos, como el departamento. Con pertenencia asignada, los propietarios agregan y retiran cada miembro manualmente."
   },
   "SC900-T2-049": {
-   "stem": "Clasifique cada elemento en una política de Conditional Access como señal o decisión.",
+   "stem": "Clasifica cada elemento de una directiva de acceso condicional como señal o decisión.",
    "rows": [
-    "Un registro de un país desconocido",
-    "Acceso a bloques",
-    "El dispositivo está marcado de forma compatible",
-    "Requerir autenticación multifactor"
+    "Un inicio de sesión desde un país desconocido",
+    "Bloquear acceso",
+    "El dispositivo está marcado como compatible con las directivas",
+    "Exigir autenticación multifactor"
    ],
    "columns": [
-    "Señalización",
+    "Señal",
     "Decisión"
    ],
-   "explanation": "Las señales son las condiciones que una política examina, como localización, estado de dispositivo y riesgo. Las decisiones son lo que ocurre: bloquear el acceso o otorgarlo con requisitos como el MFA."
+   "explanation": "Las señales son las condiciones que examina una directiva, como ubicación, estado del dispositivo y riesgo. Las decisiones son lo que ocurre: bloquear el acceso o concederlo con requisitos como MFA."
   },
   "SC900-T2-050": {
-   "stem": "Coincide con cada amenaza al servicio Defender XDR diseñado principalmente para detenerlo.",
+   "stem": "Relaciona cada amenaza con el servicio de Defender XDR diseñado principalmente para detenerla.",
    "rows": [
-    "Un correo electrónico de phishing con un enlace malicioso",
-    "Un proceso de ransomware empezando en un portátil",
-    "Un ataque de paso contra un controlador de dominio",
-    "Un correo electrónico que impersona al CEO de la compañía"
+    "Un correo de phishing con un enlace malicioso",
+    "Un proceso de ransomware que se inicia en un portátil",
+    "Un ataque pass-the-ticket contra un controlador de dominio",
+    "Un correo que suplanta al director ejecutivo de la empresa"
    ],
    "columns": [
     "Defender for Endpoint",
     "Defender for Office 365",
     "Defender for Identity"
    ],
-   "explanation": "Defender for Office 365 cubre amenazas de correo electrónico y colaboración como phishing e impersonation, Defender for Endpoint cubre dispositivos y Defender for Identity cubre Active Directory."
+   "explanation": "Defender for Office 365 cubre amenazas relacionadas con correo electrónico y colaboración, como phishing y suplantación. Defender for Endpoint cubre dispositivos, y Defender for Identity cubre Active Directory local."
   },
   "SC900-D-001": {
    "stem": "En el modelo de defensa en profundidad, ¿qué capa está en el centro, protegida por cada otra capa?",

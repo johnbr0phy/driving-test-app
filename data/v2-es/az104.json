@@ -1341,207 +1341,207 @@
    "explanation": "La fuente de cambios del origen registra los cambios que deben replicarse. El control de versiones se necesita en ambas cuentas."
   },
   "AZ104-D-041": {
-   "stem": "La página de claves de acceso de un nuevo registro no muestra ningún nombre de usuario o contraseña para iniciar sesión. ¿Por qué?",
+   "stem": "En la página Claves de acceso de un nuevo registro no aparecen nombre de usuario ni contraseña para iniciar sesión. ¿Por qué?",
    "options": [
-    "Los accesos necesitan un punto final privado primero",
-    "El nivel básico no tiene claves de acceso",
-    "El usuario de administrador está apagado por defecto",
-    "El registro no tiene imágenes todavía"
+    "El inicio de sesión necesita primero un punto de conexión privado",
+    "El nivel Basic no tiene claves de acceso",
+    "El usuario administrador está deshabilitado de forma predeterminada",
+    "El registro todavía no contiene imágenes"
    ],
-   "explanation": "La cuenta de usuario administrador está deshabilitada en nuevos registros. Microsoft recomienda Entrar identidades o tokens, pero el usuario administrador puede ser habilitado cuando sea necesario."
+   "explanation": "La cuenta de usuario administrador está deshabilitada en registros nuevos. Microsoft recomienda usar identidades de Entra o tokens, pero se puede habilitar al usuario administrador cuando sea necesario."
   },
   "AZ104-D-042": {
-   "stem": "No se puede llegar a una VM y el apoyo sugiere trasladarlo a un nuevo anfitrión en la misma región. ¿Qué acción hace eso?",
+   "stem": "No se puede acceder a una máquina virtual y el equipo de soporte sugiere moverla a otro host de la misma región. ¿Qué acción lo permite?",
    "options": [
-    "Redistribución",
-    "Reemplazamiento",
+    "Redeploy (Volver a implementar)",
+    "Resize (Cambiar tamaño)",
     "Capturar una imagen",
-    "Reaplicación"
+    "Reapply (Volver a aplicar)"
    ],
-   "explanation": "La redistribución cierra el VM, lo mueve a un nuevo nodo y lo potencia de nuevo, manteniendo su configuración. Los datos del disco de temperatura se pierden."
+   "explanation": "Redeploy apaga la máquina virtual, la traslada a un nodo nuevo y vuelve a encenderla, conservando su configuración. Los datos del disco temporal se pierden."
   },
   "AZ104-D-043": {
-   "stem": "VNet1 ya tiene registro de autos en la zona privada zoneA. ¿Puede también registrarlo en zoneB?",
+   "stem": "VNet1 ya tiene registro automático activado con la zona privada zoneA. ¿Puede también registrar automáticamente en zoneB?",
    "options": [
     "Sí, hasta diez zonas por red",
-    "Sólo con un solucionador",
+    "Solo con un solucionador DNS",
     "Sí, si zoneB es pública",
-    "No, sólo una zona por VNet"
+    "No, solo una zona por VNet"
    ],
-   "explanation": "Una red virtual puede ser una red de registro para una zona privada de DNS, aunque puede estar vinculada a otros para su resolución."
+   "explanation": "Una red virtual puede actuar como red de registro de una sola zona DNS privada, aunque puede vincularse a otras para la resolución de nombres."
   },
   "AZ104-D-044": {
-   "stem": "Las copias de seguridad VM deben ser restaurables en la región pareada si la región primaria falla. ¿Qué debe usar la bóveda?",
+   "stem": "Las copias de seguridad de las máquinas virtuales deben poder restaurarse en la región emparejada si falla la región primaria. ¿Qué debe utilizar el almacén?",
    "options": [
-    "Una bóveda de respaldo en cada región",
+    "Un almacén de Backup en cada región",
     "ZRS con inmutabilidad",
     "LRS con eliminación temporal",
-    "GRS con la restauración de la región cruzada"
+    "GRS con restauración entre regiones"
    ],
-   "explanation": "Cross Region Restore necesita una bóveda geo-redundante. Puede ser encendido para una bóveda GRS existente pero no se puede apagar."
+   "explanation": "Cross Region Restore requiere un almacén georredundante. Puede habilitarse en un almacén GRS existente, pero no puede deshabilitarse."
   },
   "AZ104-D-045": {
-   "stem": "Sin premisos AD, Contoso se une a Azure VMs a un dominio gestionado. ¿Qué fuente de identidad se ajusta a su cuota de archivo?",
+   "stem": "Sin un AD local, Contoso une máquinas virtuales de Azure a un dominio administrado. ¿Qué origen de identidades es adecuado para su recurso compartido de archivos?",
    "options": [
     "Microsoft Entra Kerberos",
-    "AD DS en las instalaciones",
-    "La clave de la cuenta de almacenamiento en un script de montaje",
+    "AD DS local",
+    "La clave de cuenta de almacenamiento en un script de montaje",
     "Microsoft Entra Domain Services"
    ],
-   "explanation": "Azure Files soporta AD DS, Microsoft Entra Domain Services o Microsoft Entra Kerberos, y una cuenta utiliza uno. Con VMs unidos a un dominio gestionado, Entra Domain Services se ajusta."
+   "explanation": "Azure Files admite AD DS, Microsoft Entra Domain Services o Microsoft Entra Kerberos. Una cuenta utiliza uno de ellos. Si las máquinas virtuales están unidas a un dominio administrado, Entra Domain Services es adecuado."
   },
   "AZ104-D-046": {
-   "stem": "Un IP público estándar está conectado a una VM sin NSG en cualquier lugar. RDP de Internet falla. ¿Por qué?",
+   "stem": "Una IP pública Standard se conecta a una máquina virtual que no tiene ningún NSG. Falla RDP desde internet. ¿Por qué?",
    "options": [
-    "IPs estándar pasan sólo HTTP y HTTPS",
-    "RDP necesita un IP dinámico",
-    "IPs estándar bloquean el límite por defecto",
-    "El VM necesita un segundo NIC"
+    "Las IP Standard solo permiten HTTP y HTTPS",
+    "RDP requiere una IP dinámica",
+    "Las IP Standard bloquean tráfico entrante de forma predeterminada",
+    "La máquina virtual necesita una segunda NIC"
    ],
-   "explanation": "Los IPs públicos estándar están seguros por defecto: el tráfico de entrada está cerrado hasta que un NSG lo permita."
+   "explanation": "Las IP públicas Standard son seguras de forma predeterminada: el tráfico entrante permanece bloqueado hasta que un NSG lo permite."
   },
   "AZ104-D-047": {
-   "stem": "Un empleado se va esta noche. HR quiere que la cuenta se mantenga durante un mes pero inutilizable a la vez. ¿Cuál es la acción más simple?",
+   "stem": "Un empleado se marcha esta noche. Recursos humanos quiere conservar la cuenta durante un mes, pero impedir su uso de inmediato. ¿Cuál es la acción más sencilla?",
    "options": [
-    "Quitar todas las licencias",
-    "Inscripción del bloque",
+    "Retirar todas las licencias",
+    "Bloquear inicio de sesión",
     "Eliminar el usuario",
-    "Reiniciar la contraseña"
+    "Restablecer la contraseña"
    ],
-   "explanation": "El bloqueo de entrada mantiene la cuenta y sus datos al tiempo que evita el uso. Eliminar comienza la eliminación de 30 días, y un reset de contraseña no detiene a alguien que aprende la nueva contraseña."
+   "explanation": "Bloquear el inicio de sesión conserva la cuenta y sus datos, a la vez que impide utilizarla. La eliminación inicia el período de 30 días antes de eliminarla definitivamente y restablecer la contraseña no impediría el acceso de alguien que la conozca."
   },
   "AZ104-D-048": {
-   "stem": "Una política debe aplicarse a toda una suscripción excepto el grupo de recursos RG-Lab. ¿Qué se debe hacer?",
+   "stem": "Una directiva debe aplicarse a toda una suscripción excepto al grupo de recursos RG-Lab. ¿Qué debe hacerse?",
    "options": [
-    "Asignársela a otro grupo",
-    "Añadir RG-Lab como exclusión",
-    "Mueva RG-Lab a una nueva región",
-    "Ponga una cerradura en el laboratorio RG"
+    "Asignarla a cada uno de los demás grupos",
+    "Agregar RG-Lab como exclusión",
+    "Mover RG-Lab a otra región",
+    "Establecer un bloqueo en RG-Lab"
    ],
-   "explanation": "Una asignación puede enumerar los alcances excluidos, por lo que una asignación en la suscripción salta RG-Lab. Trabajos de asignaciones separadas pero son más difíciles de mantener."
+   "explanation": "Una asignación puede enumerar ámbitos excluidos, de modo que una sola asignación a la suscripción omita RG-Lab. Las asignaciones independientes funcionan, pero son más difíciles de mantener."
   },
   "AZ104-D-049": {
-   "stem": "Una cuota de archivo Azure en una cuenta estándar necesita copias en una región secundaria. ¿Qué opción es compatible?",
+   "stem": "Un recurso compartido de archivos de Azure de una cuenta estándar necesita copias en una región secundaria. ¿Qué opción es compatible?",
    "options": [
-    "SSD compartir con GZRS",
+    "Recurso compartido SSD con GZRS",
     "RA-GZRS",
     "GRS",
     "RA-GRS"
    ],
-   "explanation": "Las acciones de archivo estándar admiten GRS y GZRS, pero Azure Files no admite las opciones de acceso de lectura. El archivo SSD comparte soporte sólo LRS y ZRS."
+   "explanation": "Los recursos compartidos de archivos estándar admiten GRS y GZRS, pero Azure Files no admite las opciones con acceso de lectura a la secundaria. Los recursos compartidos SSD solo admiten LRS y ZRS."
   },
   "AZ104-D-050": {
-   "stem": "Dos contenedores deben comenzar juntos, compartir un espacio de nombres de red y montar el mismo volumen. ¿Cómo deben ser desplegados en ACI?",
+   "stem": "Dos contenedores deben iniciarse juntos, compartir un espacio de nombres de red y montar el mismo volumen. ¿Cómo deben implementarse en ACI?",
    "options": [
     "En un grupo de contenedores",
     "En dos grupos de contenedores",
     "En una tarea de registro",
-    "En dos planes App Service"
+    "En dos planes de App Service"
    ],
-   "explanation": "Un grupo de contenedores programa sus contenedores en un host, donde comparten un ciclo de vida, red y almacenamiento."
+   "explanation": "Un grupo de contenedores programa sus contenedores en el mismo host, donde comparten ciclo de vida, red y almacenamiento."
   },
   "AZ104-D-051": {
-   "stem": "Una base de datos VM necesita una alta relación de memoria a la CPU. ¿Qué serie encaja?",
+   "stem": "Una máquina virtual de base de datos necesita una proporción alta de memoria respecto de CPU. ¿Qué serie encaja?",
    "options": [
-    "B-series, irrumpible",
+    "Serie B, ampliable por ráfagas",
     "Serie E, optimizada para memoria",
     "Serie N, GPU",
-    "F-series, compute optimizado"
+    "Serie F, optimizada para cómputo"
    ],
-   "explanation": "Los tamaños de las series de E dan más memoria por vCPU para bases de datos y análisis en memoria. Las series F favorecen a la CPU."
+   "explanation": "Los tamaños de la serie E proporcionan más memoria por vCPU para bases de datos y análisis en memoria. La serie F favorece la CPU."
   },
   "AZ104-D-052": {
-   "stem": "VMs fueron agregados al grupo de backend del balanceador de carga estándar y su NICs no tiene NSGs. El tráfico de entrada no llega. ¿Por qué?",
+   "stem": "Se agregaron máquinas virtuales al grupo de back-end de un equilibrador de carga Standard y sus NIC no tienen NSG. El tráfico entrante no llega. ¿Por qué?",
    "options": [
-    "Saldos estándar TCP 80 sólo",
-    "Estándar necesita una IP pública básica para trabajar",
+    "Standard solo equilibra TCP 80",
+    "Standard necesita una IP pública Basic para funcionar",
     "Los grupos Standard necesitan un conjunto de escalado",
-    "Los bloques estándar entran por defecto"
+    "Standard bloquea el tráfico entrante de forma predeterminada"
    ],
-   "explanation": "El Balancer de carga estándar está seguro por defecto: los flujos de entrada están bloqueados a menos que un NSG los permita. El SKU básico fue retirado el 30 de septiembre de 2025."
+   "explanation": "Standard Load Balancer es seguro de forma predeterminada: los flujos entrantes se bloquean a menos que un NSG los permita. El SKU Basic se retiró el 30 de septiembre de 2025."
   },
   "AZ104-D-053": {
-   "stem": "La redundancia de almacenamiento de una bóveda debe cambiar de GRS a LRS. ¿Cuándo se puede hacer?",
+   "stem": "La redundancia de almacenamiento de un almacén debe cambiar de GRS a LRS. ¿Cuándo puede hacerse?",
    "options": [
-    "Antes de que cualquier artículo esté protegido",
-    "Después de detener los respaldos para cada elemento",
-    "Sólo mediante apoyo",
+    "Antes de proteger cualquier elemento",
+    "Después de detener las copias de seguridad de todos los elementos",
+    "Solo a través de soporte",
     "En cualquier momento"
    ],
-   "explanation": "La redundancia de almacenamiento de la bóveda puede cambiarse sólo antes de que el primer artículo esté protegido. Después de eso, crear una nueva bóveda."
+   "explanation": "La redundancia del almacenamiento de copias de seguridad del almacén solo puede cambiarse antes de proteger el primer elemento. Después, debe crearse un nuevo almacén."
   },
   "AZ104-D-054": {
-   "stem": "SSPR está activada, pero pocos usuarios han registrado cualquier método. ¿Qué configuración les pide la próxima vez que entren?",
+   "stem": "SSPR está habilitado, pero pocos usuarios han registrado métodos. ¿Qué opción les pide hacerlo la próxima vez que inicien sesión?",
    "options": [
-    "Notificar a los usuarios en reiniciamientos de contraseña",
-    "Registro en el registro",
-    "Permitir el paso a pérdidas y ganancias",
-    "Notificar todos los administradores cuando otros reasientan"
+    "Notificar a los usuarios al restablecer contraseñas",
+    "Registro al iniciar sesión",
+    "Permitir escritura diferida al entorno local",
+    "Notificar a todos los administradores cuando otros administradores restablezcan sus contraseñas"
    ],
-   "explanation": "Con el registro en encendido, se pide a los usuarios que registren sus métodos la próxima vez que se inscriban. Notificaciones sólo reportan reajustes."
+   "explanation": "Al habilitar la opción de registro, se pide a los usuarios que registren sus métodos la próxima vez que inicien sesión. Las notificaciones solo informan de restablecimientos."
   },
   "AZ104-D-055": {
-   "stem": "¿Es verdad cada declaración sobre grupos de gestión?",
+   "stem": "¿Es verdadera cada afirmación sobre los grupos de administración?",
    "rows": [
-    "Una suscripción puede sentarse en dos grupos de gestión a la vez.",
-    "Las políticas asignadas a un grupo de gestión se aplican a sus suscripciones.",
-    "El grupo de gestión de raíz puede ser eliminado por un administrador."
+    "Una suscripción puede estar en dos grupos de administración a la vez.",
+    "Las directivas asignadas a un grupo de administración se aplican a sus suscripciones.",
+    "Un administrador puede eliminar el grupo de administración raíz."
    ],
    "columns": [
     "Sí",
     "No"
    ],
-   "explanation": "Cada grupo de gestión o suscripción tiene exactamente un padre. Las asignaciones de políticas y roles fluyen por la jerarquía. El grupo de gestión raíz se construye y no se puede eliminar."
+   "explanation": "Cada grupo de administración o suscripción tiene exactamente un elemento primario. Las asignaciones de directivas y roles se propagan por la jerarquía. El grupo de administración raíz está integrado y no puede eliminarse."
   },
   "AZ104-D-056": {
-   "stem": "El acceso a nivel compartido se establece para una cuota de archivo Azure. ¿Cómo debe limitarse una carpeta al equipo de RRHH?",
+   "stem": "Ya se configuró acceso a nivel de recurso compartido para un recurso compartido de archivos de Azure. ¿Cómo se limita una carpeta al equipo de recursos humanos?",
    "options": [
-    "Una política de acceso almacenado",
-    "Una segunda función de nivel de participación",
-    "Windows ACLs en la carpeta",
-    "Nivel de acceso a contenedores"
+    "Una directiva de acceso almacenada",
+    "Un segundo rol a nivel de recurso compartido",
+    "ACL de Windows en la carpeta",
+    "El nivel de acceso del contenedor"
    ],
-   "explanation": "Después de que el RBAC de nivel de acciones, los permisos de directorio y archivos se establecen con Windows ACLs, como en un servidor de archivos de Windows. Los roles RBAC se aplican a toda la parte."
+   "explanation": "Después de establecer RBAC a nivel de recurso compartido, los permisos de directorios y archivos se configuran mediante ACL de Windows, igual que en un servidor de archivos de Windows. Los roles de RBAC se aplican a todo el recurso compartido."
   },
   "AZ104-D-057": {
-   "stem": "Se agregó un rango de dirección a una red VNet entre pares, y el otro VNet no puede alcanzar el nuevo rango. ¿Qué se debe hacer?",
+   "stem": "Se agregó un intervalo de direcciones a una red virtual emparejada y la otra red virtual no puede acceder al nuevo intervalo. ¿Qué debe hacerse?",
    "options": [
-    "Añadir una tabla de ruta",
-    "Recrear la VNet",
-    "Sincronizar el pareado",
-    "Reinicie el VM"
+    "Agregar una tabla de rutas",
+    "Volver a crear la red virtual",
+    "Sincronizar el emparejamiento",
+    "Reiniciar las máquinas virtuales"
    ],
-   "explanation": "Después de que un VNet de contactos cambia el espacio de dirección, el aparejo debe ser sincronizado para que el remoto VNet aprenda los nuevos rangos."
+   "explanation": "Después de cambiar el espacio de direcciones de una red virtual emparejada, se debe sincronizar el emparejamiento para que la red virtual remota conozca los nuevos intervalos."
   },
   "AZ104-D-058": {
-   "stem": "Los informes de respaldo en Azure no muestran datos. ¿Qué debe configurarse en las bóvedas?",
+   "stem": "Los informes de copias de seguridad de Azure no muestran datos. ¿Qué debe configurarse en los almacenes?",
    "options": [
-    "Una regla de alerta de respaldo",
-    "Restore de la Región Cruz en la bóveda",
-    "Una política mejorada",
-    "Diagnósticos enviados a un espacio de trabajo"
+    "Una regla de alerta de copias de seguridad",
+    "Cross Region Restore en el almacén",
+    "Una directiva Enhanced",
+    "Envío de diagnósticos a un área de trabajo"
    ],
-   "explanation": "Informes de respaldo leen datos de bóveda que los ajustes de diagnóstico envían a un espacio de trabajo Log Analytics."
+   "explanation": "Los informes de copias de seguridad leen datos de los almacenes que las configuraciones de diagnóstico envían a un área de trabajo de Log Analytics."
   },
   "AZ104-D-059": {
-   "stem": "Una regla de ciclo de vida no mueve ningún bloque en una cuenta de bloques premium. ¿Por qué?",
+   "stem": "Una regla de ciclo de vida no mueve ningún blob en una cuenta prémium de blobs en bloques. ¿Por qué?",
    "options": [
     "La regla se ejecuta una vez al año",
-    "Los bloques Premium no pueden estar empatados",
-    "La regla necesita versión de bloques encendido",
-    "Necesidades Premium Archivo primero"
+    "Los blobs prémium no pueden cambiar de nivel",
+    "La regla necesita el control de versiones de blobs habilitado",
+    "Premium necesita Archive primero"
    ],
-   "explanation": "Los datos en una cuenta de bloques premium no pueden estar empatados con Set Blob Tier o gestión del ciclo de vida. Debe ser copiado a una cuenta estándar para utilizar Hot, Cool, Cold o Archive."
+   "explanation": "Los datos de una cuenta prémium de blobs en bloques no pueden cambiar de nivel mediante Set Blob Tier ni la administración del ciclo de vida. Deben copiarse a una cuenta estándar para utilizar Hot, Cool, Cold o Archive."
   },
   "AZ104-D-060": {
-   "stem": "El tráfico HTTP de una aplicación contenedor sigue aumentando, pero nunca funciona más de 10 réplicas y solicitudes cola arriba. Su configuración de escala son los predeterminados. ¿Qué debe hacerse?",
+   "stem": "El tráfico HTTP de una aplicación de contenedores sigue aumentando, pero nunca ejecuta más de 10 réplicas y se acumulan solicitudes en cola. Su configuración de escalado es la predeterminada. ¿Qué debe hacerse?",
    "options": [
-    "Muévete a Azure Container Instances",
-    "Establecer la réplica mínima cuenta a 0",
-    "Añadir un segundo contenedor a la revisión",
-    "Aumentar la cuenta de réplica máxima"
+    "Moverla a Azure Container Instances",
+    "Establecer el número mínimo de réplicas en 0",
+    "Agregar un segundo contenedor a la revisión",
+    "Aumentar el número máximo de réplicas"
    ],
-   "explanation": "Si no se establecen límites, una aplicación de contenedor escala entre 0 y 10 réplicas. El aumento del máximo (hasta 1.000) permite que la regla de escala HTTP agregue más réplicas. El mínimo ya predeterminado a 0."
+   "explanation": "Si no se establecen límites, una aplicación de contenedores escala entre 0 y 10 réplicas. Aumentar el máximo (hasta 1000) permite que la regla de escalado HTTP agregue más réplicas. El mínimo ya es 0 de forma predeterminada."
   },
   "AZ104-D-061": {
    "stem": "Antes de una actualización arriesgada, un administrador quiere una copia puntual de un disco gestionado. ¿Qué debe tomarse?",

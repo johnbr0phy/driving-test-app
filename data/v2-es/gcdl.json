@@ -988,7 +988,7 @@
   "GCDL-T2-039": {
    "stem": "Un equipo de investigación ejecuta trabajos por lotes que pueden detenerse y reiniciarse sin perjuicio. ¿Cómo puede reducir los costos de Compute Engine?",
    "options": [
-    "Usar máquinas virtuales Spot, que tienen un gran descuento pero pueden recuperarse con poca antelación",
+    "Usar máquinas virtuales Spot, que tienen un gran descuento pero que Google puede retirar con poca antelación",
     "Usar el tipo de máquina más grande, que siempre cuesta menos por hora que los pequeños",
     "Mantener todas las máquinas virtuales en funcionamiento toda la semana incluso cuando no hay trabajos pendientes",
     "Trasladar los trabajos por lotes a la clase Archive en vez de ejecutarlos"
@@ -1324,7 +1324,7 @@
    "stem": "Un equipo financiero quiere ver los costos de nube descompuestos por el departamento y la aplicación. ¿Qué ayuda más?",
    "options": [
     "Poner todos los recursos en un proyecto para toda la empresa sin etiquetas",
-    "Etiqueta de recursos y uso de informes de Cloud Billing para los costos de grupo por etiqueta",
+    "Etiquetar los recursos y utilizar los informes de Cloud Billing para agrupar los costos por etiqueta",
     "Pedir a cada equipo que estima su gasto de memoria cada mes",
     "Apague las exportaciones de facturación para que la consola muestre sólo un total"
    ],
@@ -1371,7 +1371,7 @@
    "explanation": "Una máquina virtual emula una computadora completa, incluido su propio sistema operativo invitado, sobre un hipervisor que comparte hardware físico entre muchas máquinas virtuales."
   },
   "GCDL-D-017": {
-   "stem": "Un usuario escribe instrucciones en un chatbot diseñado para hacer que el modelo ignore sus reglas y revelar datos internos. ¿Cómo se llama esto?",
+   "stem": "Un usuario escribe en un chatbot instrucciones diseñadas para que el modelo ignore sus reglas y revele datos internos. ¿Cómo se llama esto?",
    "options": [
     "Phishing, un tipo de engaño mediante un correo falso",
     "Ransomware, un tipo de ataque de cifrado de archivos",
@@ -1972,7 +1972,7 @@
     "Los proveedores de cloud tienen la propiedad legal de los datos del cliente y su protección",
     "Los datos en la nube no pueden ser accesibles por nadie, incluso sus propietarios",
     "Los clientes ya no necesitan decidir quién tiene acceso a sus datos o aplicaciones",
-    "Grandes proveedores invierten en expertos en seguridad y controles que pocas empresas pueden coincidir solos"
+    "Los grandes proveedores invierten en conocimientos especializados y controles de seguridad que pocas empresas pueden igualar por sí solas"
    ],
    "explanation": "Los proveedores de gran escala aportan ingeniería de seguridad, infraestructura reforzada y cifrado predeterminado a una escala que la mayoría de empresas no puede construir por sí sola. Los clientes siguen administrando sus propios accesos, datos y configuración."
   },

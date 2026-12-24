@@ -1,6 +1,6 @@
 import { shareImageUrl } from "@/lib/shareImageUrl";
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink, Monitor, Smartphone } from "lucide-react";
@@ -11,7 +11,7 @@ import { landingUpdatedAt, stateLandingUpdatedAt } from "@/lib/landingDates";
 import { pickLandingTryQuestion } from "@/lib/landingTryQuestion";
 import { stateNameEs } from "@/lib/stateSpanish";
 import { ORGANIZATION_ID } from "@/lib/siteSchema";
-import { examBaseLanguage, getExamById, localizeExam, stateBankTotal, type ExamId } from "@/lib/exams";
+import { examBaseLanguage, examLandingPath, getExamById, installedSpanishPath, localizeExam, stateBankTotal, type ExamId } from "@/lib/exams";
 import { examLandingAlternates, examLandingLocale, examOffers, landingExam } from "@/lib/examSeo";
 import { SampleQuestionsV2 } from "@/components/v2/SampleQuestionsV2";
 import { premiumPriceFor } from "@/lib/pricing";
@@ -45,6 +45,10 @@ export function translatedLandingCurrency(region: TestRegion) {
 
 function urls(examId: string, lang: TestLanguage) {
   const found = landingUrls(examId, lang);
+  // Spanish hidden for repair (lib/hiddenSpanish.json): send visitors to the
+  // exam's own landing with a temporary redirect (307), so the URL can come back.
+  const registered = getExamById(examId);
+  if (!found && lang === "es" && registered && installedSpanishPath(registered)) redirect(examLandingPath(registered));
   // A landing written before its exam or translation is wired (a builder's
   // page ahead of the ExamConfig) is a 404, not a failed build.
   if (!found) notFound();

@@ -1,6 +1,8 @@
 require("tsx/cjs");
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const { hiddenSpanishPaths } = require("./fixtures/spanish-switch.cjs");
+const hidden = hiddenSpanishPaths();
 const { inspectionSample, liveTranslationTargets, translationReport, translationSection, translationTargets } = require("../lib/gscTranslations.ts");
 
 test("the NYC pilot has four translated pages, its English comparison and all prior registry translations", () => {
@@ -26,7 +28,7 @@ test("inspection prioritizes live translations without duplicates or more quota"
 test("production sitemap membership decides the Spanish batches even when main differs", () => {
   const site = "https://example.com";
   const { batches } = require("../lib/spanishRelease.json");
-  const deployed = batches.slice(0, 2).flat();
+  const deployed = batches.slice(0, 2).flat().filter(path => !hidden.has(path));
   const live = new Set([...deployed.map(path => site + path), site + batches[2][0] + "?extra"]);
   const targets = liveTranslationTargets(site, live);
   const spanish = targets.filter(t => t.kind === "spanish");
@@ -104,8 +106,10 @@ test("Spanish release batches match actual practice pages, the sitemap and Searc
   assert.ok(Number.isInteger(publishedBatches) && publishedBatches >= 0 && publishedBatches <= batches.length);
   for (const batch of batches) assert.ok(batch.length > 0 && batch.length <= 8);
   const batchPaths = targets => targets.filter(t => t.kind === "spanish").map(t => t.path).sort();
-  const available = batches.slice(0, publishedBatches).flat().sort();
-  assert.deepEqual(batchPaths(translationTargets([])), [...paths].sort());
+  // A version hidden for repair keeps its place in the plan and is offered nowhere.
+  const offered = paths.filter(path => !hidden.has(path));
+  const available = batches.slice(0, publishedBatches).flat().filter(path => !hidden.has(path)).sort();
+  assert.deepEqual(batchPaths(translationTargets([])), [...offered].sort());
   assert.deepEqual(batchPaths(translationTargets()), available);
   for (const target of translationTargets([]).filter(t => t.kind === "spanish")) {
     assert.equal(target.lang, "es");
@@ -115,8 +119,8 @@ test("Spanish release batches match actual practice pages, the sitemap and Searc
   const all = (await buildSegmentAll("exams")).map(entry => entry.url);
   for (const path of paths) {
     assert.match(path, /^\/es\//);
-    assert.equal(all.filter(url => url === SITE_URL + path).length, 1, path);
-    assert.equal(isHeld(path), !available.includes(path), path);
+    assert.equal(all.filter(url => url === SITE_URL + path).length, hidden.has(path) ? 0 : 1, path);
+    if (!hidden.has(path)) assert.equal(isHeld(path), !available.includes(path), path);
     assert.equal(listed.has(SITE_URL + path), available.includes(path), path);
   }
 });

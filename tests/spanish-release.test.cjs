@@ -1,7 +1,10 @@
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { nextRelease, prepare } = require("../scripts/release-spanish.cjs");
-const plan = require("../lib/spanishRelease.json");
+const { hiddenSpanishPaths } = require("./fixtures/spanish-switch.cjs");
+const committed = require("../lib/spanishRelease.json");
+// The schedule itself is tested running; the committed plan may be paused.
+const plan = { ...committed, paused: false };
 const site = "https://example.test";
 const empty = { releasedOn: [], published: [] };
 const first = nextRelease(plan, empty, "2027-01-01");
@@ -63,11 +66,12 @@ test("an actual second build updates the same holds for headers, discovery and s
   const config = require("../next.config.ts").default;
   const headers = await config.headers();
   const entries = new Map((await buildSegment("exams")).map(item => [item.url, item.lastModified]));
+  const hidden = hiddenSpanishPaths();
   for (const [n, paths] of plan.batches.slice(0, 3).entries()) {
     for (const p of paths) {
       assert.equal(isHeld(p), n === 2);
       assert.equal(headers.some(h => h.source === p && h.headers.some(v => v.key === "X-Robots-Tag" && v.value.includes("noindex"))), n === 2, p);
-      assert.equal(entries.get(SITE_URL + p), state.releasedOn[n], p);
+      assert.equal(entries.get(SITE_URL + p), hidden.has(p) ? undefined : state.releasedOn[n], p);
     }
   }
 });

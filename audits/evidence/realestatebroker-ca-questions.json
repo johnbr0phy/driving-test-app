@@ -6413,9 +6413,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "9745bfd3d6a42d28161cf7f8bf3485e9d3a49f6753fb1b28df451226e36e3fb9",
-        "reviewer": "reader-realestatebroker-ca",
-        "reason": "The CFPB page says the margin is set in the loan agreement and will not change after closing. The index moves with the market, so the adjusted rate and the payment can move too.",
+        "revision": "f018b17d3efe8ce497e2e97c9c0d9f85b8503cafef2a4dd7c09da7167c8b45e9",
+        "reviewer": "reader-broker-republished",
+        "reason": "On the current page the margin, set in the loan agreement, won't change after closing, which covers the rest of the loan. The index follows general market conditions, the adjusted rate is index plus margin, and the page says payments change with the rate. That rules out A, B and D.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6423,9 +6423,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-24",
       "documents": {
-        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "220efff82fe451dfcaad7a9427e75e3e2954f6294c8bdbc3089d2f7486e32bc9"
+        "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/": "5515c56578718c27fe184e0e7655777608d6c8c52e25285cd2a893c92f627ec0"
       }
     },
     "REBRCA-LOAN-007": {
@@ -6590,9 +6590,9 @@
         }
       ],
       "review": {
-        "revision": "f0d920105b96bd0c478126849e6da77e10435c8064160e11ab41d4e8be033620",
-        "reviewer": "reader-realestatebroker-ca",
-        "reason": "The CFPB page makes one point 1 percent of the loan: 320,000 x 0.0125 = 4,000. The others drop the quarter point or move the decimal.",
+        "revision": "1c598f599b07328e1e83a747358e696a6601d7b7d7f5d47d59394cab3c48d4ff",
+        "reviewer": "reader-broker-republished",
+        "reason": "The points page, last reviewed November 20, 2026, still says one point is one percent of the loan amount and allows fractional points. $320,000 x 1.25% = $4,000, paid at closing. $3,200 is a single point, $400 is a tenth of the right charge and $40,000 is ten times it.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -6600,9 +6600,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-22",
+      "verified_on": "2026-12-24",
       "documents": {
-        "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/": "abee00cf4e1ba9bfeb000bec24fdd73da424e1efb5d17ca67949e1f0dfbd9d65"
+        "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/": "64db032b37b3ef3f885afabca9072a450fc779e0392aa3953ac628cb68805123"
       }
     },
     "REBRCA-LOAN-009": {

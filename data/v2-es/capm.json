@@ -1333,60 +1333,60 @@
    "explanation": "El análisis multicriterio de decisiones usa una matriz de decisión para evaluar opciones según varios criterios ponderados. El análisis de causa raíz encuentra las causas de problemas, el método de ruta crítica analiza cronogramas y la simulación Monte Carlo modela la incertidumbre."
   },
   "CAPM-T2-061": {
-   "stem": "¿Qué tres elementos componen el nivel de referencia?",
+   "stem": "¿Qué tres elementos componen la línea base del alcance?",
    "options": [
-    "Charter, el caso comercial y el registro de riesgos",
-    "Cuadro, presupuesto y plan de gestión de la calidad",
-    "Declaración de alcance, el WBS y el diccionario WBS",
-    "Atraso de producto, la hoja de ruta y el plan de liberación"
+    "Acta de constitución, caso de negocio y registro de riesgos",
+    "Cronograma, presupuesto y plan de gestión de calidad",
+    "Enunciado del alcance, WBS y diccionario de la WBS",
+    "Product backlog, hoja de ruta y plan de entregas"
    ],
-   "explanation": "La declaración aprobada del alcance del proyecto, el diccionario WBS y WBS juntos forman el nivel de referencia del alcance, que sólo puede cambiar mediante el control formal del cambio."
+   "explanation": "El enunciado aprobado del alcance, la WBS y el diccionario de la WBS constituyen juntos la línea base del alcance, que solo puede cambiar mediante un control formal de cambios."
   },
   "CAPM-T2-062": {
    "stem": "¿Qué dos artículos se registran comúnmente para cada entrada en un registro de riesgo? Elige dos.",
    "options": [
-    "Sueldos de cada miembro del equipo",
-    "Número de teléfono de inicio del patrocinador",
-    "Respuesta a los riesgos prevista",
-    "La fecha en que se firmó la carta",
+    "Sueldo de cada miembro del equipo",
+    "Teléfono particular del patrocinador",
+    "Respuesta al riesgo prevista",
+    "Fecha en que se firmó el acta de constitución",
     "Responsable del riesgo"
    ],
-   "explanation": "Cada entrada de riesgo normalmente registra una descripción, propietario, probabilidad e impacto, y la respuesta planificada, entre otros detalles. Los sueldos, fechas de flete y números de teléfono personal no pertenecen al registro de riesgo."
+   "explanation": "Cada entrada de riesgo suele registrar descripción, responsable, probabilidad, impacto y respuesta planificada, entre otros detalles. Los sueldos, fechas del acta de constitución y teléfonos personales no pertenecen al registro de riesgos."
   },
   "CAPM-T2-063": {
    "stem": "Los criterios INVEST describen una buena historia de usuario. ¿Cuáles dos cualidades son parte de INVEST? Elige dos.",
    "options": [
-    "Gastos",
-    "Pruebable",
+    "Económica",
+    "Comprobable",
     "Inmutable",
-    "Exhaustivo",
+    "Exhaustiva",
     "Independiente"
    ],
-   "explanation": "INVEST significa Independiente, Negotiable, Valible, Estimable, Pequeño y Testable. Las historias deben ser negociables, no inmutables, y pequeñas en lugar de exhaustivas; el costo no es uno de los criterios."
+   "explanation": "INVEST significa Independiente, Negociable, Valiosa, Estimable, Pequeña y Comprobable (Testable). Las historias deben ser negociables, no inmutables, y pequeñas en lugar de exhaustivas; el costo no es uno de los criterios."
   },
   "CAPM-T2-064": {
    "stem": "Clasifique cada actividad como verificación o validación.",
    "rows": [
-    "Los usuarios intentan la nueva pantalla de reserva para ver si les ayuda a reservar más rápido",
-    "El equipo revisa la pantalla con los requisitos documentados",
-    "Un probador confirma que cada campo rechaza las fechas inválidas según especificado",
-    "Los clientes revisan una demo y confirman que resuelve su problema"
+    "Los usuarios prueban la nueva pantalla de reserva para ver si les permite reservar más rápido",
+    "El equipo comprueba la pantalla frente a requisitos documentados",
+    "Un evaluador confirma que cada campo rechaza fechas no válidas según lo especificado",
+    "Los clientes revisan una demostración y confirman que resuelve su problema"
    ],
    "columns": [
     "Verificación",
     "Validación"
    ],
-   "explanation": "Comprobar contra requisitos y especificaciones documentados es verificación. Tener usuarios o clientes confirmar que el producto cumple sus necesidades reales es validación."
+   "explanation": "Comprobar el cumplimiento de requisitos y especificaciones documentados es verificación. Pedir a usuarios o clientes que confirmen que el producto satisface sus necesidades reales es validación."
   },
   "CAPM-T2-065": {
    "stem": "Durante una entrevista, el analista resume lo que dijo el interesado y pregunta si el resumen es correcto. ¿Qué habilidad está utilizando?",
    "options": [
-    "Decomposición",
+    "Descomposición",
     "Negociación",
-    "Criterios",
-    "Escuchar activo"
+    "Comparación con referentes (benchmarking)",
+    "Escucha activa"
    ],
-   "explanation": "La escucha activa incluye reconocer, aclarar y confirmar lo que se escuchó, por ejemplo parafraseando, para eliminar los malentendidos. La negociación llega a un acuerdo, descomposición de trabajo y comparación de puntos de referencia con otros."
+   "explanation": "La escucha activa incluye reconocer, aclarar y confirmar lo que se oyó, por ejemplo parafraseando, para evitar malentendidos. La negociación alcanza acuerdos, la descomposición divide el trabajo y el benchmarking compara con otros."
   },
   "CAPM-T2-066": {
    "stem": "¿Cuál es el primer paso en un enfoque estructurado de solución de problemas?",
@@ -1396,7 +1396,7 @@
     "Definir claramente el problema",
     "Elija la solución más barata"
    ],
-   "explanation": "La solución de problemas comienza por definir el problema, luego identificar causas profundas, generar y elegir soluciones, implementar y comprobar que la solución funcionó. Saltar a un riesgo de solución resolver el problema incorrecto."
+   "explanation": "La resolución de problemas comienza definiendo el problema, luego identificando las causas raíz, generando y eligiendo soluciones, implementándolas y comprobando si funcionaron. Saltar directamente a una solución puede hacer que se resuelva el problema equivocado."
   },
   "CAPM-T2-067": {
    "stem": "La junta de control de cambio ha aprobado una solicitud de cambio para añadir una característica. ¿Qué debe pasar después?",
@@ -1406,32 +1406,32 @@
     "Pídale al equipo que inicie el trabajo y actualice los documentos cuando todo el proyecto termine",
     "Enviar el cambio de nuevo al patrocinador para que pueda ser aprobado por segunda vez"
    ],
-   "explanation": "Una vez aprobado un cambio, se actualizan los parámetros de referencia y otros documentos que afecta, el registro de cambios registra la decisión y se lleva a cabo la labor. Dejar las bases de referencia sin cambios haría que la medición de la actuación profesional fuera engañosa."
+   "explanation": "Una vez aprobado un cambio, se actualizan el plan de dirección del proyecto, las líneas base y los demás documentos a los que afecta, el registro de cambios recoge la decisión y se realiza el trabajo. Dejar las líneas base sin cambios haría engañosa la medición del desempeño."
   },
   "CAPM-T2-068": {
    "stem": "Al final de una fase de proyecto, el comité directivo examina el desempeño y decide si el proyecto debe continuar. ¿Cómo se llama este examen?",
    "options": [
-    "Retrospectiva de Sprint",
-    "Despliegue diario",
-    "Taller de creación de equipos",
-    "Puerta de la fase"
+    "Retrospectiva del sprint",
+    "Reunión diaria (stand-up)",
+    "Taller de desarrollo de equipo",
+    "Revisión de fin de fase"
    ],
-   "explanation": "Una puerta de fase (también llamada puerta de etapa o punto de muerte) se celebra al final de una fase para decidir si continuar a la siguiente fase, continuar con cambios o terminar el proyecto. Las otras reuniones no toman decisiones de ir o no-go."
+   "explanation": "Una revisión de fin de fase (también llamada stage gate o punto de cancelación) se realiza al final de una fase para decidir si continuar con la siguiente, hacerlo con cambios o terminar el proyecto. Las otras reuniones no deciden continuar o detener el proyecto."
   },
   "CAPM-T2-069": {
-   "stem": "Seleccione el papel de Scrum que es responsable de cada responsabilidad.",
+   "stem": "Selecciona el rol de Scrum que tiene la responsabilidad final de cada elemento.",
    "rows": [
-    "Eliminación de obstáculos al progreso del equipo",
-    "Decidir cómo convertir los artículos atrasados en un incremento de trabajo",
-    "Ordenación del producto atraso",
-    "Crear un aumento usable cada sprint"
+    "Eliminar impedimentos al progreso del equipo",
+    "Decidir cómo convertir elementos del backlog en un incremento funcional",
+    "Ordenar el product backlog",
+    "Crear un incremento utilizable en cada sprint"
    ],
    "columns": [
     "Propietario del producto",
     "Scrum Master",
     "Desarrolladores"
    ],
-   "explanation": "El Maestro de Escrúpulos causa impedimentos para ser eliminados. Los desarrolladores deciden cómo convertir los artículos atrasados en un aumento y crear que aumenta cada sprint. El propietario del producto ordena el atraso del producto."
+   "explanation": "El Scrum Master facilita la eliminación de impedimentos. Los desarrolladores deciden cómo transformar elementos del backlog en un incremento y lo crean cada sprint. El propietario del producto ordena el product backlog."
   },
   "CAPM-T2-070": {
    "stem": "Un interesado pide cambiar un requisito tarde en un proyecto predictivo. ¿Cómo ayuda una matriz de trazabilidad?",
@@ -1457,48 +1457,48 @@
    "stem": "Después de una sesión de reflexión produjo 80 ideas, el equipo quiere clasificarlas en grupos naturales. ¿Qué herramienta deben usar?",
    "options": [
     "Diagrama de afinidad",
-    "Diagrama de red de proyectos",
+    "Diagrama de red del proyecto",
     "Gráfico de control",
-    "Gráfico de grabación"
+    "Gráfico burndown"
    ],
-   "explanation": "Un diagrama de afinidad organiza un gran número de ideas en grupos basados en sus relaciones naturales. Los diagramas de control monitorean la estabilidad del proceso, los diagramas de red muestran dependencias de actividad y los diagramas de quemadura muestran el trabajo restante."
+   "explanation": "Un diagrama de afinidad organiza una gran cantidad de ideas en grupos según sus relaciones naturales. Los gráficos de control monitorizan la estabilidad de procesos, los diagramas de red muestran dependencias de actividades y los gráficos burndown muestran trabajo pendiente."
   },
   "CAPM-T2-073": {
    "stem": "Un proyecto tiene un CPI de 0.9 y un SPI de 1.1.¿Cuáles son dos declaraciones verdaderas? Elige dos.",
    "options": [
     "El proyecto está retrasado",
-    "El proyecto se ha sobrepuesto al presupuesto para la labor realizada",
-    "El proyecto está por delante de la programación",
-    "El proyecto está en el presupuesto para la labor realizada",
-    "El proyecto ha concluido toda su labor prevista"
+    "El proyecto supera el presupuesto para el trabajo realizado",
+    "El proyecto está adelantado respecto al cronograma",
+    "El proyecto está por debajo del presupuesto para el trabajo realizado",
+    "El proyecto ha completado todo el trabajo planificado"
    ],
-   "explanation": "Un CPI debajo 1.0 significa que el trabajo realizado tiene más costo que el plan, por lo que el proyecto está sobre el presupuesto. Un SPI superior 1.0 significa que se ha hecho más trabajo que el plan por ahora, por lo que está por delante de la programación."
+   "explanation": "Un CPI inferior a 1,0 significa que el trabajo realizado ha costado más de lo previsto, así que el proyecto supera el presupuesto. Un SPI superior a 1,0 significa que se ha realizado más trabajo de lo previsto a estas alturas, por lo que está adelantado. Ninguno de los índices indica que el trabajo esté terminado."
   },
   "CAPM-T2-074": {
    "stem": "Clasifique cada declaración sobre una nueva apertura de restaurante.",
    "rows": [
-    "El equipo espera que el consejo local apruebe sin demora la firma",
-    "El proveedor puede entregar el equipo de cocina dos semanas tarde",
-    "El presupuesto para la apertura no puede superar a \\$250,000",
-    "El permiso de construcción fue rechazado ayer y el trabajo ha detenido"
+    "El equipo espera que el ayuntamiento apruebe la señalización sin demora",
+    "El proveedor podría entregar el equipo de cocina dos semanas tarde",
+    "El presupuesto para la apertura no puede superar los \\$250,000",
+    "El permiso de construcción fue rechazado ayer y el trabajo se ha detenido"
    ],
    "columns": [
     "Riesgo",
-    "Cuestión",
+    "Problema",
     "Restricción",
-    "Suposición"
+    "Supuesto"
    ],
-   "explanation": "Un posible retraso en la entrega es un riesgo porque puede o no ocurrir. Un permiso rechazado que ha dejado de trabajar es un problema porque existe ahora. Un límite presupuestario es una limitación. Una expectativa de que el consejo aprobará, sin pruebas, es una suposición."
+   "explanation": "Una posible entrega tardía es un riesgo porque puede ocurrir o no. Un permiso rechazado que ha detenido el trabajo es un problema porque ya existe. Un límite presupuestario es una restricción. Esperar que el ayuntamiento apruebe sin confirmación es un supuesto."
   },
   "CAPM-T2-075": {
    "stem": "En un equipo ágil, ¿cómo se asigna el trabajo durante una iteración?",
    "options": [
-    "El patrocinador aprueba cada tarea antes de que comience",
-    "Los miembros del equipo seleccionan, o hacen, tareas propias",
+    "El patrocinador aprueba cada tarea antes de comenzar",
+    "Los miembros del equipo eligen o toman tareas por sí mismos",
     "El propietario del producto asigna tareas a cada desarrollador",
-    "El director del proyecto asigna cada tarea por adelantado"
+    "El director del proyecto asigna previamente cada tarea"
    ],
-   "explanation": "Los equipos ágiles son autogestión: los miembros sacan tareas del atraso de la iteración sobre la base de la prioridad y la capacidad. El propietario del producto decide lo más valioso, no quién hace cada tarea."
+   "explanation": "Los equipos ágiles se autogestionan: sus integrantes toman tareas del backlog de la iteración según la prioridad y capacidad. El propietario del producto decide qué aporta más valor, no quién realiza cada tarea."
   },
   "CAPM-D-001": {
    "stem": "Un departamento de finanzas procesa la nómina en el último día de cada mes. ¿Cómo es que este trabajo está mejor clasificado?",
@@ -1513,30 +1513,30 @@
   "CAPM-D-002": {
    "stem": "Después de explicar un cambio a un interesado, el director del proyecto le pide que resuma lo que entendió. ¿Qué parte del modelo de comunicación es esta?",
    "options": [
-    "Codificación del mensaje por la persona que lo envía",
-    "Comentario que confirma el mensaje fue entendido",
-    "El medio que se utiliza para transmitir el mensaje",
-    "Noise que interfiere con el mensaje que se envía"
+    "Codificación del mensaje por quien lo envía",
+    "Retroalimentación que confirma que se ha comprendido el mensaje",
+    "Medio utilizado para transmitir el mensaje",
+    "Ruido que interfiere con el mensaje enviado"
    ],
-   "explanation": "En el modelo de receptor de remitente, el receptor decodifica el mensaje y el remitente verifica la comprensión mediante el reconocimiento y la retroalimentación. Pedir un resumen es una manera de obtener esa retroalimentación."
+   "explanation": "En el modelo emisor-receptor, el receptor decodifica el mensaje y el emisor comprueba su comprensión mediante confirmación y retroalimentación. Pedir un resumen permite obtener esa retroalimentación."
   },
   "CAPM-D-003": {
    "stem": "Un equipo planea los próximos tres meses en detalle pero deja trabajar más tarde a un nivel alto hasta que se conozca más. ¿Cómo se llama esta técnica?",
    "options": [
-    "Seguimiento rápido",
-    "Aplastamiento",
-    "Planificación de ondas",
-    "Suavidad de los recursos"
+    "Ejecución rápida (fast tracking)",
+    "Intensificación (crashing)",
+    "Planificación gradual (rolling wave)",
+    "Suavizado de recursos"
    ],
-   "explanation": "La planificación de ondas es una planificación iterativa en la que se planea trabajo a corto plazo en detalle y el trabajo posterior se mantiene a un nivel más alto hasta que se acerca. El seguimiento rápido y el bloqueo de los programas de compresss, y el suavizado ajusta los recursos dentro de flotador."
+   "explanation": "La planificación gradual es iterativa: el trabajo a corto plazo se planifica con detalle y el posterior permanece a alto nivel hasta que se acerca. La ejecución rápida y la intensificación comprimen el cronograma y el suavizado ajusta recursos dentro de la holgura disponible."
   },
   "CAPM-D-004": {
    "stem": "Una start-up quiere saber si los restaurantes pagarán por su aplicación de reserva antes de construir el producto completo. Libera una versión sencilla con sólo la función de reserva a algunos restaurantes. ¿Cómo se llama esta versión?",
    "options": [
-    "radiador de información",
-    "Definición de hecho",
+    "Radiador de información",
+    "Definición de terminado",
     "Producto mínimo viable",
-    "Estructura de la degradación de las obras"
+    "Estructura de desglose del trabajo"
    ],
    "explanation": "Un producto mínimo viable tiene las características suficientes para ser utilizado por clientes reales, por lo que el equipo puede probar sus suposiciones y aprender qué construir después. Los otros términos son un desglose de alcance, un estándar de calidad para los incrementos y una pantalla de progreso visible."
   },
@@ -1558,30 +1558,30 @@
     "Reemplaza el atraso del producto, por lo que no hay necesidad de mantener el atraso",
     "Muestra prioridades sin comprometerse a fechas exactas en el futuro"
    ],
-   "explanation": "A Now, Next, Later roadmap muestra el orden de prioridades y el nivel de certeza sin prometer fechas precisas para el trabajo posterior, que lo mantiene flexible. No reemplaza la planificación detallada ni el atraso."
+   "explanation": "Una hoja de ruta de Ahora, Siguiente y Más tarde muestra el orden de prioridades y el nivel de certeza sin prometer fechas precisas para trabajo posterior, lo que la mantiene flexible. No sustituye la planificación detallada ni el backlog."
   },
   "CAPM-D-007": {
    "stem": "¿Qué término describe la serie de fases que un proyecto pasa desde su inicio hasta su finalización?",
    "options": [
     "Ciclo de vida del proyecto",
-    "Estructura de la degradación de las obras",
+    "Estructura de desglose del trabajo",
     "Ciclo de vida del producto",
-    "Base de referencia de medición de la actuación profesional"
+    "Línea base de medición del desempeño"
    ],
-   "explanation": "El ciclo de vida del proyecto es la serie de fases que un proyecto pasa de principio a finalización. El ciclo de vida del producto cubre un producto desde el concepto a través de la jubilación y generalmente abarca muchos proyectos."
+   "explanation": "El ciclo de vida del proyecto es la serie de fases por las que pasa desde su inicio hasta su finalización. El ciclo de vida del producto abarca desde su concepción hasta su retirada y suele abarcar muchos proyectos."
   },
   "CAPM-D-008": {
    "stem": "Dos ingenieros de categoría discrepan sobre un diseño. El director del proyecto los reúne para explorar ambas opiniones y encontrar una solución que responda a ambas preocupaciones. ¿Qué técnica de resolución de conflictos es esta?",
    "options": [
-    "Smoothing, también llamado acomodador",
+    "Suavizar, también llamado acomodar",
     "Retirarse, también llamado evitar",
-    "Forcing, también llamado dirección",
-    "Colaboración, también llamada solución de problemas"
+    "Forzar, también llamado dirigir",
+    "Colaborar, también llamado resolver problemas"
    ],
-   "explanation": "La colaboración incorpora múltiples puntos de vista para alcanzar el consenso y el compromiso, que a menudo conduce a un resultado duradero de ganar-ganar. Forzar impone una visión, suavizar las diferencias y retirar las hojas del conflicto sin resolver."
+   "explanation": "Colaborar incorpora múltiples puntos de vista para alcanzar consenso y compromiso, a menudo con un resultado duradero beneficioso para ambos. Forzar impone una postura, suavizar minimiza diferencias y retirarse deja el conflicto sin resolver."
   },
   "CAPM-D-009": {
-   "stem": "¿Qué puede pasar cuando un programa está nivelado de recursos?",
+   "stem": "¿Qué puede ocurrir al nivelar los recursos de un cronograma?",
    "options": [
     "La fecha final del proyecto siempre se mueve antes porque los recursos se liberan",
     "Se elimina la base de referencia para los costos de modo que los recursos puedan utilizarse según sea necesario",
@@ -1591,14 +1591,14 @@
    "explanation": "La nivelación de recursos ajusta las fechas de inicio y finalización para equilibrar la demanda con la oferta, que puede ampliar el calendario y cambiar el camino crítico. No corta el alcance ni elimina las bases de referencia."
   },
   "CAPM-D-010": {
-   "stem": "Un equipo no sabe lo suficiente sobre una nueva tecnología para estimar una historia. Se pone a un lado un corto, de tiempo de trabajo para investigarlo. ¿Cómo se llama esto?",
+   "stem": "Un equipo no sabe lo suficiente sobre una tecnología nueva para estimar una historia. Reserva una tarea breve con tiempo limitado para investigarla. ¿Cómo se llama?",
    "options": [
-    "Examen de la impresión",
-    "Liberar",
-    "Quemadura",
-    "Espiga"
+    "Revisión del sprint",
+    "Entrega",
+    "Gráfico burnup",
+    "Spike"
    ],
-   "explanation": "Un pico es una pieza corta, de tiempo en caja de investigación o experimentación utilizada para reducir la incertidumbre de modo que una historia pueda ser estimada o diseñada. No es un evento, una versión o una gráfica."
+   "explanation": "Un spike es una investigación o experimento breve y con tiempo limitado que reduce la incertidumbre para poder estimar o diseñar una historia. No es un evento, una entrega ni un gráfico."
   },
   "CAPM-D-011": {
    "stem": "¿Qué describe un plan de gestión de requisitos?",
@@ -1611,14 +1611,14 @@
    "explanation": "El plan de gestión de requisitos describe cómo se analizarán, documentarán y gestionarán los requisitos, incluyendo priorización, gestión de configuración y trazabilidad. La lista aprobada es la documentación de requisitos."
   },
   "CAPM-D-012": {
-   "stem": "¿Cuál es el propósito de la planificación de la liberación en un proyecto adaptable?",
+   "stem": "¿Cuál es el propósito de la planificación de entregas en un proyecto adaptativo?",
    "options": [
     "Para decidir qué características entrarán en una próxima liberación y aproximadamente cuando",
     "Para decidir las tareas por hora que cada desarrollador hará cada día de la sprint",
     "Atribuir la culpa por las características que no fueron entregadas en la última versión",
     "Aprobar el presupuesto para todo el producto durante los próximos cinco años"
    ],
-   "explanation": "La planificación de la liberación mira hacia delante varias iteraciones para prever qué características o historias estarán en una versión y cuándo, utilizando velocidad y prioridades."
+   "explanation": "La planificación de entregas mira varias iteraciones hacia delante para pronosticar qué funciones o historias estarán en una entrega y cuándo, usando velocidad y prioridades. Las tareas diarias se planifican dentro de los sprints."
   },
   "CAPM-D-013": {
    "stem": "Un miembro del equipo le pide que no mencione un defecto conocido en el informe de estado para que la fecha de liberación no sea cuestionada. ¿Qué debe hacer?",
@@ -1633,22 +1633,22 @@
   "CAPM-D-014": {
    "stem": "¿Qué tipo de PMO gestiona y controla directamente los proyectos?",
    "options": [
-    "Apoyo",
+    "De apoyo",
     "Consultiva",
     "Directiva",
-    "Control"
+    "De control"
    ],
-   "explanation": "Una directiva PMO toma control de proyectos gestionando directamente, por lo que su grado de control es alto. Un PMO de apoyo proporciona plantillas y lecciones, y un controlador PMO requiere el cumplimiento de marcos e instrumentos. Consultative no es uno de los tres tipos de PMI describe."
+   "explanation": "Una PMO directiva controla los proyectos gestionándolos directamente, por lo que su grado de control es alto. Una PMO de apoyo proporciona plantillas y lecciones, y una PMO de control exige el cumplimiento de marcos y herramientas. Consultiva no es uno de los tres tipos que describe PMI."
   },
   "CAPM-D-015": {
-   "stem": "En una relación entre las actividades A y B, ¿qué es verdad?",
+   "stem": "En una relación de inicio a inicio entre actividades A y B, ¿qué afirmación es verdadera?",
    "options": [
     "B no puede terminar hasta que A haya terminado",
     "B no puede comenzar hasta que A haya comenzado",
     "B no puede comenzar hasta que A haya terminado",
-    "Una no puede terminar hasta que B haya comenzado"
+    "A no puede terminar hasta que B haya comenzado"
    ],
-   "explanation": "El inicio a inicio significa que el sucesor no puede comenzar hasta que el predecesor haya comenzado, por ejemplo, el nivel de hormigón no puede comenzar hasta que haya comenzado el vertido. Las otras opciones describen acabado a arranque, acabado y comienzo a final."
+   "explanation": "Inicio a inicio significa que la sucesora no puede comenzar hasta que la predecesora haya comenzado, por ejemplo, nivelar hormigón no puede empezar hasta que se haya empezado a verterlo. Las otras opciones describen final a inicio, final a final e inicio a final."
   },
   "CAPM-D-016": {
    "stem": "En Kanban, ¿qué es el tiempo de ciclo?",
@@ -1658,17 +1658,17 @@
     "Número de artículos que el equipo completa en cada sprint",
     "El tiempo desde cuando se solicita un artículo hasta que finaliza un sprint"
    ],
-   "explanation": "El tiempo del ciclo mide cuánto tiempo tarda un artículo desde el inicio del trabajo hasta la terminación. El tiempo de plomo se extiende desde la solicitud a la entrega, los artículos de rendimiento completados, y Kanban no requiere sprints."
+   "explanation": "El tiempo de ciclo mide cuánto tarda un elemento desde que comienza el trabajo hasta terminarlo. El lead time transcurre desde la solicitud hasta la entrega, el rendimiento (throughput) cuenta elementos completados y Kanban no requiere sprints."
   },
   "CAPM-D-017": {
    "stem": "Un analista compara el proceso de checkout de la empresa con los procesos de los líderes de la industria para encontrar ideas para mejorar. ¿Qué técnica es esta?",
    "options": [
     "Prototipado",
-    "Decomposición",
-    "Criterios",
+    "Descomposición",
+    "Comparación con referentes (benchmarking)",
     "Entrevista"
    ],
-   "explanation": "Benchmarking compara prácticas, procesos o productos con los de organizaciones comparables para encontrar mejores prácticas e ideas para mejorar. Prototyping construye un modelo, descomposición rompe el trabajo y entrevistando a las personas preguntas."
+   "explanation": "El benchmarking compara prácticas, procesos o productos con los de organizaciones comparables para encontrar mejores prácticas e ideas de mejora. El prototipado crea un modelo, la descomposición divide el trabajo y las entrevistas hacen preguntas a personas."
   },
   "CAPM-D-018": {
    "stem": "¿Qué compara un análisis de brechas?",
@@ -1683,12 +1683,12 @@
   "CAPM-D-019": {
    "stem": "Al final de un proyecto, ¿dónde deberían colocarse sus lecciones aprendidas para que los proyectos futuros puedan utilizarlos?",
    "options": [
-    "En el registro de riesgos del próximo proyecto el equipo comienza",
-    "En el repositorio aprendido de la organización",
-    "En la carta del proyecto, antes de que se archiva con los registros",
-    "En el atraso de la huella del equipo para la siguiente sprint"
+    "En el registro de riesgos del siguiente proyecto que comience el equipo",
+    "En el repositorio de lecciones aprendidas de la organización",
+    "En el acta de constitución del proyecto, antes de archivarla con los registros",
+    "En el sprint backlog del equipo para el siguiente sprint"
    ],
-   "explanation": "Al finalizar, el registro de lecciones aprendidas del proyecto se transfiere al repositorio de lecciones aprendida de la organización, un activo de proceso organizativo que se basan en futuros proyectos. La carta, un registro de riesgo de un proyecto posterior y un atraso de la huella no son donde una organización mantiene su conocimiento."
+   "explanation": "Al cierre, el registro de lecciones aprendidas del proyecto se transfiere al repositorio de lecciones aprendidas de la organización, un activo de los procesos organizacionales que utilizan proyectos futuros. El acta, el registro de riesgos de otro proyecto y el sprint backlog no son donde la organización conserva su conocimiento."
   },
   "CAPM-D-020": {
    "stem": "¿Qué sugiere el principio Pareto, a menudo llamado la regla 80/20?",
@@ -1701,37 +1701,37 @@
    "explanation": "El principio de Pareto establece que un número relativamente pequeño de causas suelen producir la mayoría de los problemas o defectos, por lo que el esfuerzo debe centrarse en esos pocos vitales. Las otras declaraciones no son lo que el principio dice."
   },
   "CAPM-D-021": {
-   "stem": "¿Cuál es la base de medición de rendimiento?",
+   "stem": "¿Qué es la línea base de medición del desempeño?",
    "options": [
-    "métricas de calidad acordadas con el cliente para cada uno de los productos",
-    "Lista de indicadores clave de rendimiento establecidos para la revisión de cada miembro del equipo",
-    "Benchmark de los resultados de otras empresas utilizados para establecer objetivos de proyecto",
-    "Bases de referencia de alcance, calendario y costos integradas utilizadas para medir el desempeño"
+    "Métricas de calidad acordadas con el cliente para cada entregable",
+    "Lista de indicadores clave de desempeño establecidos para la evaluación de cada integrante",
+    "Referencia de resultados de otras empresas para fijar los objetivos del proyecto",
+    "Líneas base integradas de alcance, cronograma y costo utilizadas para medir el desempeño"
    ],
-   "explanation": "La base de referencia para la medición de la actuación profesional integra las bases de referencia de alcance, calendario y costos y se utiliza para comparar el desempeño real, por ejemplo en la gestión de los valores obtenidos."
+   "explanation": "La línea base de medición del desempeño integra las líneas base de alcance, cronograma y costo y se utiliza para comparar el desempeño real, por ejemplo, en la gestión del valor ganado."
   },
   "CAPM-D-022": {
    "stem": "¿Cuál es la diferencia entre desarrollo iterativo y incremental?",
    "options": [
-    "Iterative libera el producto una vez al final; incremental nunca lo libera en absoluto",
-    "Iterative requiere un contrato fijo; incremental requiere que el trabajo no tenga presupuesto",
-    "El iterante se utiliza sólo para hardware; incremental se utiliza sólo para proyectos de software",
-    "Iterative refina el producto a través de ciclos repetidos; incremental añade piezas utilizables"
+    "El desarrollo iterativo entrega el producto una vez al final; el incremental nunca lo entrega",
+    "El iterativo requiere un contrato fijo; el incremental requiere no tener presupuesto",
+    "El iterativo solo se usa para hardware; el incremental solo para software",
+    "El iterativo refina el producto en ciclos repetidos; el incremental añade partes utilizables"
    ],
    "explanation": "El desarrollo iterativo mejora el producto mediante ciclos repetidos de retroalimentación y refinamiento, mientras que el desarrollo incremental proporciona el producto en adiciones utilizables. Muchos enfoques ágiles combinan ambos."
   },
   "CAPM-D-023": {
    "stem": "Un analista describe a un usuario ficticio, \"Maria, una enfermera de 34 años que ordena suministros en turnos nocturnos\", para ayudar al equipo a entender a los usuarios. ¿Cómo se llama esto?",
    "options": [
-    "Rol asignado al modelo",
-    "Mapa de la historia de usuario",
+    "Persona (arquetipo de usuario)",
+    "Mapa de historias de usuario",
     "Registro de interesados",
     "Caso de uso"
    ],
-   "explanation": "Un personaje es un personaje ficticio que representa a un grupo de usuarios reales, con metas y comportamientos, para ayudar al equipo a mantener a los usuarios en mente. Un caso de uso describe pasos de interacción, un mapa de historias arregla historias, y el registro lista a los verdaderos interesados."
+   "explanation": "Una persona es un personaje ficticio que representa a un grupo de usuarios reales, con objetivos y comportamientos, para que el equipo mantenga a los usuarios presentes. Un caso de uso describe pasos de interacción, un mapa de historias organiza historias y el registro enumera interesados reales."
   },
   "CAPM-D-024": {
-   "stem": "Un criterio de aceptación dice: \"Dar a un cliente tiene artículos en la cesta, cuando aplican un código válido, entonces el total se reduce.\" ¿Qué estilo es este?",
+   "stem": "Un criterio de aceptación dice: «Dado que un cliente tiene artículos en la cesta, cuando aplica un código válido, entonces se reduce el total». ¿Qué estilo es este?",
    "options": [
     "INVEST, una lista de verificación para escribir historias de usuarios",
     "Dado, cuando, entonces, del desarrollo impulsado por el comportamiento",
@@ -1743,12 +1743,12 @@
   "CAPM-D-025": {
    "stem": "¿Qué actividad pertenece a cerrar un proyecto o fase?",
    "options": [
-    "Estimación de la duración de cada actividad planificada",
-    "Creación de la estructura de desglose de la labor",
-    "Identificar a los interesados y emitir la carta",
-    "Archivar los registros de proyectos y liberar recursos"
+    "Estimación de duración de cada actividad planificada",
+    "Creación de la estructura de desglose del trabajo",
+    "Identificación de interesados y emisión del acta de constitución",
+    "Archivo de registros del proyecto y liberación de recursos"
    ],
-   "explanation": "El cierre incluye la obtención de aceptación, transferencia del producto, archivos, captura de lecciones finales y liberación de miembros del equipo y otros recursos. El WBS y las estimaciones pertenecen a la planificación; identificación de los interesados y la carta pertenecen a la iniciación."
+   "explanation": "El cierre incluye obtener aceptación, transferir el producto, archivar registros, recoger lecciones finales y liberar integrantes del equipo y otros recursos. La WBS y las estimaciones pertenecen a la planificación; la identificación de interesados y el acta de constitución pertenecen a la iniciación."
   },
   "CAPM-D-026": {
    "stem": "¿Qué técnica reúne opiniones de expertos anónimamente en varias rondas para llegar a un consenso?",
@@ -1761,38 +1761,38 @@
    "explanation": "La técnica Delphi utiliza rondas anónimas y repetidas de insumos expertos con un facilitador resumiendo resultados, lo que reduce el sesgo y la influencia indebida. Grupos focales, técnica de grupo nominal y talleres son cara a cara y no anónimos."
   },
   "CAPM-D-027": {
-   "stem": "Un proyecto tiene un valor ganado (EV) de \\$36,000 y un valor previsto (PV) de \\$40,000. ¿Cuál es el índice de rendimiento del calendario (SPI)? Escriba el número solamente, a un decimal.",
-   "explanation": "SPI = EV / PV = 36.000 / 40,000 = 0.9. El proyecto ha completado el 90 por ciento del trabajo que planeaba haber hecho por ahora, por lo que está retrasado."
+   "stem": "Un proyecto tiene un valor ganado (EV) de \\$36,000 y un valor planificado (PV) de \\$40,000. ¿Cuál es el índice de desempeño del cronograma (SPI)? Introduce solo el número, con un decimal.",
+   "explanation": "SPI = EV / PV = 36,000 / 40,000 = 0.9. El proyecto ha completado el 90 % del trabajo que tenía previsto terminar hasta este momento, por lo que está retrasado."
   },
   "CAPM-D-028": {
-   "stem": "En parte a través de una sprint, la empresa cancela el producto el objetivo de sprint fue destinado a apoyar. En Scrum, ¿quién tiene la autoridad para cancelar la sprint?",
+   "stem": "A mitad de un sprint, la empresa cancela el producto que el objetivo del sprint debía apoyar. En Scrum, ¿quién tiene autoridad para cancelar el sprint?",
    "options": [
     "Propietario del producto",
     "Cualquier desarrollador",
     "El gerente de línea del equipo",
     "Scrum Master"
    ],
-   "explanation": "Una huella puede ser cancelada si su objetivo se vuelve obsoleto, y sólo el propietario del producto tiene la autoridad para cancelarlo. El maestro de escrúpulos y desarrolladores no, y los gerentes de línea están fuera del equipo de Scrum."
+   "explanation": "Un sprint puede cancelarse si su objetivo queda obsoleto y solo el propietario del producto tiene autoridad para cancelarlo. Ni el Scrum Master ni los desarrolladores tienen esa autoridad, y los gerentes funcionales están fuera del equipo Scrum."
   },
   "CAPM-D-029": {
    "stem": "Después de un taller, ¿qué debe hacer el analista con las notas sobre lo que dijeron los interesados?",
    "options": [
-    "Eliminar cualquier punto que discrepa con lo que el patrocinador dijo antes",
-    "Confirme con los interesados para comprobar que son exactos y completos",
-    "Envíenlos directamente a los desarrolladores para que puedan empezar a construir de una vez",
-    "Llévalas lejos, ya que todo lo que se dijo en la habitación ya está acordado"
+    "Eliminar cualquier punto que discrepe con lo que dijo antes el patrocinador",
+    "Confirmarlas con los interesados para comprobar que son precisas y completas",
+    "Enviarlas directamente a los desarrolladores para que comiencen a construir de inmediato",
+    "Archivarlas, ya que todo lo que se dijo en la sala está acordado"
    ],
-   "explanation": "Los resultados de la obtención deben confirmarse con los interesados para asegurarse de que se entendieron correctamente antes de ser analizados y utilizados."
+   "explanation": "Los resultados de la obtención de requisitos deben confirmarse con los interesados para asegurar que se comprendieron correctamente antes de analizarlos y usarlos. Omitir la confirmación implica el riesgo de construir basándose en malentendidos."
   },
   "CAPM-D-030": {
-   "stem": "Después de que los requisitos sobre un proyecto predictivo se hayan basado en la base, un interesado quiere cambiar uno. ¿Qué debe pasar?",
+   "stem": "Después de establecer los requisitos de un proyecto predictivo como línea base, un interesado quiere cambiar uno. ¿Qué debe ocurrir?",
    "options": [
     "El analista edita el documento directamente y no dice a nadie",
     "El cambio pasa por el proceso de control del cambio del proyecto",
     "La solicitud se rechaza, ya que las bases de referencia nunca pueden cambiar",
     "El equipo construye ambas versiones y permite a los usuarios elegir"
    ],
-   "explanation": "Las necesidades de Basilea pueden cambiar, pero sólo mediante el control de cambios para que el impacto en el alcance, el calendario, el costo y el riesgo se evaluen antes de una decisión."
+   "explanation": "Los requisitos de la línea base pueden cambiar, pero solo mediante control de cambios, para evaluar su impacto en el alcance, cronograma, costo y riesgo antes de tomar una decisión. Las ediciones sin registro y construir ambas versiones son malas prácticas."
   }
  },
  "stimuli": {}

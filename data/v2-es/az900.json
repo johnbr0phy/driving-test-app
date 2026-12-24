@@ -245,7 +245,7 @@
   "AZ900-T1-024": {
    "stem": "¿Qué afirmación describe una nube privada?",
    "options": [
-    "Combinación de recursos locales y públicos conectados entre sí",
+    "Combinación de recursos locales y de nube pública conectados entre sí",
     "Recursos utilizados por una sola organización, a menudo en su propio centro de datos",
     "Recursos de un proveedor compartidos por numerosos clientes por Internet",
     "Servicios de dos o más proveedores de nube pública usados en paralelo"
@@ -433,7 +433,7 @@
     "Sí",
     "No"
    ],
-   "explanation": "Todas las solicitudes desde el portal, la CLI, PowerShell o los SDK pasan por Resource Manager. Las plantillas ARM son declarativas: describen el estado final, no los pasos, y volver a implementarlas produce el mismo resultado. Bicep tiene su propio lenguaje declarativo que compila a JSON de ARM."
+   "explanation": "Todas las solicitudes desde el portal, la CLI, PowerShell o los SDK pasan por Resource Manager. Las plantillas ARM son declarativas: describen el estado final, no los pasos, y volver a implementarlas produce el mismo resultado. Bicep es un lenguaje declarativo propio que se compila a JSON de ARM."
   },
   "AZ900-T1-041": {
    "stem": "Microsoft describe dos tipos de previsibilidad como beneficios de la nube. ¿Cuáles son? (Elige dos).",
@@ -627,7 +627,7 @@
    "explanation": "Microsoft Entra Domain Services ofrece servicios de dominio administrados, como unión al dominio, directivas de grupo, LDAP y autenticación Kerberos o NTLM, sin implementar ni aplicar parches a los controladores de dominio. Así, las aplicaciones heredadas pueden funcionar sin cambios en la nube."
   },
   "AZ900-T2-009": {
-   "stem": "Una empresa tiene una carga de trabajo constante que se ejecutará todo el día durante los próximos tres años y no admite interrupciones. ¿Qué opción de precios suele costar menos?",
+   "stem": "Una empresa tiene una carga de trabajo constante que se ejecutará las 24 horas del día, todos los días, durante los próximos tres años y no admite interrupciones. ¿Qué opción de precios suele costar menos?",
    "options": [
     "Reserva de tres años",
     "Azure Spot Virtual Machines",
@@ -1041,7 +1041,7 @@
     "Sí",
     "No"
    ],
-   "explanation": "Las subredes dividen el espacio de direcciones de una red virtual. De forma predeterminada, los recursos de cualquier subred de una misma red virtual pueden comunicarse. El tráfico emparejado permanece en la red troncal de Microsoft y ExpressRoute es una conexión privada que no usa Internet público."
+   "explanation": "Las subredes dividen el espacio de direcciones de una red virtual. De forma predeterminada, los recursos de cualquier subred de una misma red virtual pueden comunicarse. El tráfico entre redes virtuales emparejadas permanece en la red troncal de Microsoft y ExpressRoute es una conexión privada que no usa Internet público."
   },
   "AZ900-T2-048": {
    "stem": "¿Qué dos afirmaciones sobre la CLI de Azure y Azure PowerShell son verdaderas? (Elige dos).",
@@ -1252,12 +1252,12 @@
   "AZ900-D-018": {
    "stem": "¿Cuál es una diferencia clave entre Azure Functions y Azure Virtual Machines?",
    "options": [
-    "El cliente no necesita aplicar revisiones al sistema operativo de las máquinas virtuales",
+    "El cliente no necesita aplicar parches al sistema operativo de las máquinas virtuales",
     "Functions se escala automáticamente y puede facturar por ejecución",
     "Functions otorga control total del sistema operativo",
     "Las máquinas virtuales solo se facturan cuando se desencadena el código"
    ],
-   "explanation": "Functions funciona sin servidor: ejecuta código cuando ocurre un evento, se escala automáticamente y puede cobrar solo por el tiempo de ejecución. Una máquina virtual se ejecuta y factura continuamente mientras está asignada, y el cliente administra y actualiza su sistema operativo."
+   "explanation": "Functions funciona sin servidor: ejecuta código cuando ocurre un evento, se escala automáticamente y puede cobrar solo por el tiempo de ejecución. Una máquina virtual funciona y genera cargos continuamente mientras está asignada, y el cliente administra su sistema operativo y le aplica parches."
   },
   "AZ900-D-019": {
    "stem": "¿Qué afirmación describe Microsoft Purview?",
@@ -1304,10 +1304,10 @@
    "options": [
     "Cuentas e identidades",
     "Red física",
-    "Aplicación de revisiones al sistema operativo",
+    "Aplicación de parches al sistema operativo",
     "Hosts físicos"
    ],
-   "explanation": "El cliente siempre es responsable de su información y datos, los dispositivos que se conectan a la nube y sus cuentas e identidades. Los hosts y la red físicos son siempre responsabilidad de Microsoft. La responsabilidad sobre las revisiones del sistema operativo cambia según se trate de IaaS, PaaS o SaaS."
+   "explanation": "El cliente siempre es responsable de su información y datos, los dispositivos que se conectan a la nube y sus cuentas e identidades. Los hosts y la red físicos son siempre responsabilidad de Microsoft. La responsabilidad sobre los parches del sistema operativo cambia según se trate de IaaS, PaaS o SaaS."
   },
   "AZ900-D-024": {
    "stem": "Relaciona cada servicio de Azure o de Microsoft con su tipo de servicio de nube.",
@@ -1436,7 +1436,7 @@
    "stem": "¿Qué afirmación acerca de PaaS es verdadera?",
    "options": [
     "El proveedor administra el sistema operativo, el middleware y el entorno de ejecución",
-    "El cliente aplica las revisiones del sistema operativo en cada uno de sus propios servidores",
+    "El cliente aplica parches al sistema operativo en cada uno de sus propios servidores",
     "La aplicación está lista para usar y solo se configura",
     "El cliente administra el hardware físico de red"
    ],
@@ -1537,7 +1537,7 @@
     "Control completo del sistema operativo del host",
     "Herramientas integradas de escalado e implementación",
     "Libertad para instalar cualquier controlador en el servidor",
-    "El equipo no tiene que aplicar revisiones al sistema operativo"
+    "El equipo no tiene que aplicar parches al sistema operativo"
    ],
    "explanation": "PaaS elimina la administración del sistema operativo e incluye funcionalidades de plataforma, como el escalado automático y las ranuras de implementación. A cambio, se pierde control: no se pueden modificar los controladores ni la configuración del sistema operativo del host. Los datos siguen siendo responsabilidad del cliente en todos los tipos de servicio."
   },

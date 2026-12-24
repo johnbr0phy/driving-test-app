@@ -1080,52 +1080,52 @@
   "explanation": "Las instrucciones de la tarea indican qué debe hacer el modelo y cómo abordarlo. El contexto y los ejemplos también ayudan, pero cumplen otras funciones en el prompt."
  },
  "GAL-PRM-004": {
-  "question": "Un impulso incluye la política de retorno de la empresa antes de pedir una respuesta. ¿Qué papel juega la política?",
-  "optionA": "Formato de salida requerido",
+  "question": "Un prompt incluye la política de devoluciones de la empresa antes de solicitar una respuesta. ¿Qué función cumple la política?",
+  "optionA": "Formato de salida obligatorio",
   "optionB": "Ejemplo de una buena respuesta",
   "optionC": "Ajuste de muestreo",
   "optionD": "Contexto para la tarea",
-  "explanation": "La política da el marco modelo que necesita para la tarea. No es una respuesta de ejemplo, una regla de formato o un ajuste de muestreo."
+  "explanation": "La política da al modelo los antecedentes que necesita para la tarea. No es una respuesta de ejemplo, una regla de formato ni un ajuste de muestreo."
  },
  "GAL-PRM-005": {
-  "question": "¿Qué parte de un aviso pide la respuesta como JSON, una tabla o una lista de balas?",
+  "question": "¿Qué parte del prompt pide la respuesta como JSON, tabla o lista con viñetas?",
   "optionA": "Formato de respuesta",
   "optionB": "Objetivo de la tarea",
   "optionC": "Rol asignado al modelo",
   "optionD": "Contexto",
-  "explanation": "El formato de respuesta dice cómo debe establecerse la respuesta. El objetivo indica el objetivo, una persona establece un papel y el contexto da antecedentes."
+  "explanation": "El formato de respuesta indica cómo debe estructurarse la contestación. El objetivo establece la meta, una persona define el rol y el contexto aporta antecedentes."
  },
  "GAL-PRM-006": {
-  "question": "¿Qué papel provoca principalmente la forma?",
-  "optionA": "JSON esquema de la respuesta",
+  "question": "¿Qué determina principalmente asignar un rol al modelo en un prompt (role prompting)?",
+  "optionA": "El esquema JSON de la respuesta",
   "optionB": "Tono y punto de vista",
-  "optionC": "Azar de la elección de la palabra",
-  "optionD": "Ranking de pasajes recuperados",
-  "explanation": "Dar al modelo un papel forma su estilo, tono y enfoque. Esquemas de salida, ajustes de muestreo y clasificación de recuperación se controlan de otras maneras."
+  "optionC": "Aleatoriedad de la elección de palabras",
+  "optionD": "Clasificación de los pasajes recuperados",
+  "explanation": "Asignar un rol al modelo determina su estilo, tono y enfoque. Los esquemas de salida, ajustes de muestreo y clasificación de resultados recuperados se controlan de otras maneras."
  },
  "GAL-PRM-007": {
-  "question": "Un aviso da instrucciones y material fuente pero no ejemplos. ¿Qué tipo de impulso es este?",
-  "optionA": "Una instantánea de la señalización",
-  "optionB": "Pocos disparos",
-  "optionC": "Instrucciones sin ejemplos (zero-shot)",
+  "question": "Un prompt ofrece instrucciones y material de origen, pero ningún ejemplo. ¿Qué tipo de prompting es?",
+  "optionA": "Prompting con un ejemplo (one-shot)",
+  "optionB": "Prompting con pocos ejemplos (few-shot)",
+  "optionC": "Prompting sin ejemplos (zero-shot)",
   "optionD": "Ajuste fino",
-  "explanation": "El impulso de cero-shot no da ejemplos trabajados. Las instrucciones y el contexto por sí solo no hacen una instantánea o unas pocas imágenes."
+  "explanation": "El prompting zero-shot no proporciona ejemplos resueltos. Instrucciones y contexto por sí solos no hacen que un prompt sea one-shot ni few-shot."
  },
  "GAL-PRM-008": {
-  "question": "En muchas API modelo, ¿qué establece reglas para el comportamiento del modelo en todas las tareas?",
+  "question": "En muchas APIs de modelos, ¿qué establece las reglas de comportamiento del modelo en todas las tareas?",
   "optionA": "Pasajes recuperados",
   "optionB": "Ejemplos de tareas",
-  "optionC": "Límites de señalización de salida",
+  "optionC": "Límites de tokens de salida",
   "optionD": "Instrucciones del sistema",
-  "explanation": "Instrucciones del sistema establecen directivas que se aplican a través de tareas, a menudo a través de su propio parámetro API. pasajes y ejemplos retrocesados dan material de tarea, y los límites de token sólo longitud de la tapa."
+  "explanation": "Las instrucciones del sistema establecen directrices que se aplican en todas las tareas, a menudo mediante un parámetro propio de la API. Los pasajes recuperados y ejemplos aportan material para la tarea y los límites de tokens solo limitan la longitud."
  },
  "GAL-PRM-009": {
-  "question": "¿Qué cuenta como un ejemplo de poca monta para una tarea de clasificación?",
-  "optionA": "Entrada de muestra con su etiqueta correcta",
-  "optionB": "Lista de categorías con definiciones",
-  "optionC": "Lista de títulos de documentos del dominio",
-  "optionD": "Párrafo en el que se describe la audiencia",
-  "explanation": "Un ejemplo de poca instantánea muestra una entrada de muestra y la salida que desea. Definiciones de categoría y ayuda de fondo, pero no muestran el patrón de entrada a salida."
+  "question": "¿Qué constituye un ejemplo few-shot en una tarea de clasificación?",
+  "optionA": "Una entrada de ejemplo con su etiqueta correcta",
+  "optionB": "Una lista de categorías con definiciones",
+  "optionC": "Una lista de títulos de documentos del dominio",
+  "optionD": "Un párrafo que describe al público",
+  "explanation": "Un ejemplo few-shot muestra una entrada de muestra y la salida deseada. Las definiciones de categorías y los antecedentes ayudan, pero no muestran el patrón de entrada y salida."
  },
  "GAL-PRM-010": {
   "question": "Un aviso pide calificaciones de números, pero sus ejemplos utilizan etiquetas de texto. ¿Qué tiene de malo el aviso?",
@@ -1152,100 +1152,100 @@
   "explanation": "Google marca demasiadas tareas de pensamiento separadas en un paso como un problema de diseño y sugiere avisos separados. A persona, ejemplos o un cambio de formato no reducen el trabajo por solicitud."
  },
  "GAL-PRM-013": {
-  "question": "¿Qué es la cadena rápida?",
-  "optionA": "Pasando una respuesta a un aviso posterior",
-  "optionB": "Enviar un mensaje a varios modelos",
-  "optionC": "Poner varios ejemplos en un solo impulso",
-  "optionD": "Reentren pesos en un conjunto de datos",
-  "explanation": "La cadena de prompta transfiere información de una respuesta a un aviso posterior. Varios ejemplos en una sola solicitud no son una cadena."
+  "question": "¿Qué es el encadenamiento de prompts (prompt chaining)?",
+  "optionA": "Pasar una respuesta a un prompt posterior",
+  "optionB": "Enviar un prompt a varios modelos",
+  "optionC": "Poner varios ejemplos en un prompt",
+  "optionD": "Reentrenar pesos con un conjunto de datos",
+  "explanation": "El encadenamiento de prompts pasa información de una respuesta a un prompt posterior. Varios ejemplos en una sola solicitud no constituyen una cadena."
  },
  "GAL-PRM-014": {
-  "question": "¿Qué enfoque mezcla el razonamiento paso a paso con acciones que buscan información a través de herramientas?",
-  "optionA": "Clasificación de la instantánea",
+  "question": "¿Qué enfoque combina razonamiento paso a paso con acciones para obtener información por medio de herramientas?",
+  "optionA": "Clasificación sin ejemplos (zero-shot)",
   "optionB": "ReAct",
-  "optionC": "Función que se debe a la sola",
-  "optionD": "Presentación de información en formato de salida",
-  "explanation": "ReAct combina el razonamiento con acciones, por lo que el modelo puede llamar herramientas mientras trabaja en una tarea. Un papel o un formato de salida por sí solo no crea ese bucle."
+  "optionC": "Solo prompting de rol",
+  "optionD": "Prompting de formato de salida",
+  "explanation": "ReAct combina razonamiento con acciones, de modo que el modelo puede llamar herramientas mientras trabaja en una tarea. Un rol o un formato de salida por sí solos no crean ese bucle."
  },
  "GAL-PRM-015": {
-  "question": "Un ejemplo muestra sus pasos de razonamiento antes de la respuesta final. ¿Qué técnica de incitación es esta?",
-  "optionA": "Función de la orientación",
-  "optionB": "Instrucciones sin ejemplos (zero-shot)",
-  "optionC": "La cadena de pensamiento que se inicia",
-  "optionD": "Tuning de punta",
-  "explanation": "Mostrar los pasos de razonamiento es la cadena de pensamiento que se incita. Puede ayudar, pero no garantiza una respuesta correcta."
+  "question": "Un ejemplo muestra sus pasos de razonamiento antes de la respuesta final. ¿Qué técnica de prompting es?",
+  "optionA": "Prompting de rol",
+  "optionB": "Prompting sin ejemplos (zero-shot)",
+  "optionC": "Prompting de cadena de pensamiento",
+  "optionD": "Prompt tuning",
+  "explanation": "Mostrar los pasos de razonamiento es prompting de cadena de pensamiento. Puede ayudar, pero no garantiza una respuesta correcta."
  },
  "GAL-PRM-016": {
-  "question": "¿En modelos que lo apoyan, que determinan principalmente cómo es aleatoria la palabra elección?",
-  "optionA": "Limito de señal de salida",
+  "question": "En los modelos que lo admiten, ¿qué ajuste controla principalmente la aleatoriedad de la selección de palabras?",
+  "optionA": "Límite de tokens de salida",
   "optionB": "Tamaño de la ventana de contexto",
   "optionC": "Número de ejemplos",
   "optionD": "Temperatura",
-  "explanation": "La temperatura cambia cómo es la elección de token aleatoria, donde el modelo lo soporta. No establece el tamaño del contexto o hace respuestas más factuales, y algunos modelos actuales ignoran la configuración de muestreo personalizado."
+  "explanation": "La temperatura modifica la aleatoriedad de elección de tokens cuando el modelo lo permite. No determina el tamaño del contexto ni hace las respuestas más factuales; algunos modelos actuales ignoran los ajustes de muestreo personalizados."
  },
  "GAL-PRM-017": {
-  "question": "Una aplicación debe tapar cuánto texto escribe el modelo en cada respuesta. ¿Qué configuración hace eso?",
-  "optionA": "Tokens de salida máxima",
+  "question": "Una aplicación debe limitar la cantidad de texto que el modelo escribe en cada respuesta. ¿Qué ajuste lo hace?",
+  "optionA": "Máximo de tokens de salida",
   "optionB": "Tamaño del contexto de entrada",
   "optionC": "Temperatura",
   "optionD": "Número de documentos de origen",
-  "explanation": "La salida máxima tokens limita cuánto tiempo puede ser una respuesta. El tamaño del contexto es sobre la entrada, y la temperatura es sobre aleatoriedad."
+  "explanation": "El máximo de tokens de salida limita la longitud de una respuesta. El tamaño del contexto se refiere a la entrada y la temperatura a la aleatoriedad."
  },
  "GAL-PRM-018": {
-  "question": "¿Qué filtros de seguridad verifican principalmente la salida de un modelo?",
-  "optionA": "Reclamaciones respaldadas por fuentes citadas",
-  "optionB": "Contenido potencialmente dañino",
-  "optionC": "Estructura de JSON válida",
+  "question": "¿Qué comprueban principalmente los filtros de seguridad en la salida de un modelo?",
+  "optionA": "Afirmaciones respaldadas por fuentes citadas",
+  "optionB": "Contenido potencialmente perjudicial",
+  "optionC": "Estructura JSON válida",
   "optionD": "Gramática fluida y correcta",
-  "explanation": "Filtros de seguridad de salida de pantalla para contenido dañino en las categorías que configura. Apoyo factual, estructura y gramática necesitan otros cheques."
+  "explanation": "Los filtros de seguridad examinan la salida en busca de contenido perjudicial dentro de las categorías configuradas. El respaldo factual, la estructura y la gramática requieren otras comprobaciones."
  },
  "GAL-PRM-019": {
-  "question": "¿Qué parte de un aviso repite las reglas y el formato clave cerca del final?",
+  "question": "¿Qué parte de un prompt repite las reglas principales y el formato hacia el final?",
   "optionA": "Rol asignado al modelo",
   "optionB": "Contexto",
   "optionC": "Recapitulación",
-  "optionD": "Pocos ejemplos de disparos",
-  "explanation": "Una recaptura renueva las limitaciones clave y el formato de salida. A persona establece un papel, contexto da fondo, y ejemplos muestran trabajo terminado."
+  "optionD": "Ejemplos few-shot",
+  "explanation": "Una recapitulación vuelve a indicar las restricciones principales y el formato de salida. Una persona define un rol, el contexto aporta antecedentes y los ejemplos muestran trabajo terminado."
  },
  "GAL-PRM-020": {
-  "question": "¿Qué es una plantilla rápida?",
-  "optionA": "Solicitud de muestra con respuesta aprobada",
-  "optionB": "Guía de selección con respuestas modelo",
-  "optionC": "Pasaje fuente con citación",
-  "optionD": "Texto reutilizable con blancos para rellenar",
-  "explanation": "Una plantilla rápida es una estructura reutilizable con los marcadores de posición para valores que cambian. Un ejemplo trabajado, guía de puntuación o pasaje citado juega un papel diferente."
+  "question": "¿Qué es una plantilla de prompt?",
+  "optionA": "Una solicitud de ejemplo con una respuesta aprobada",
+  "optionB": "Guía de puntuación con respuestas modelo",
+  "optionC": "Un pasaje de origen con una cita",
+  "optionD": "Texto reutilizable con espacios que rellenar",
+  "explanation": "Una plantilla de prompt es una estructura reutilizable con marcadores para valores que cambian. Un ejemplo resuelto, una guía de puntuación o un pasaje citado cumplen funciones distintas."
  },
  "GAL-QUA-001": {
-  "question": "En RAG Engine, ¿para qué es un corpus?",
-  "optionA": "Cuesta de pesos actualizados del modelo",
-  "optionB": "Resultados de evaluación de ahorro",
-  "optionC": "Ajuste de umbrales de seguridad",
-  "optionD": "Organización de datos para la búsqueda",
-  "explanation": "RAG Engine construye un índice llamado un corpus que organiza su base de conocimientos para que pueda ser buscado. Los pesos modelo, los resultados de evaluación y la configuración de seguridad son cosas separadas."
+  "question": "¿Para qué sirve un corpus en RAG Engine?",
+  "optionA": "Almacenar pesos actualizados del modelo",
+  "optionB": "Guardar puntuaciones de evaluación",
+  "optionC": "Establecer umbrales de seguridad",
+  "optionD": "Organizar datos para la búsqueda",
+  "explanation": "RAG Engine crea un índice llamado corpus que organiza la base de conocimiento para permitir búsquedas. Los pesos del modelo, resultados de evaluación y ajustes de seguridad son cosas distintas."
  },
  "GAL-QUA-002": {
-  "question": "Un revisor verifica si las reclamaciones generadas son respaldadas por los pasajes recuperados. ¿Qué está siendo revisado?",
-  "optionA": "Fundamentación",
-  "optionB": "Fluencia de respuesta",
+  "question": "Un revisor comprueba si las afirmaciones generadas están respaldadas por los pasajes recuperados. ¿Qué evalúa?",
+  "optionA": "Fundamentación (groundedness)",
+  "optionB": "Fluidez de respuesta",
   "optionC": "Variedad de palabras",
   "optionD": "Velocidad de respuesta",
-  "explanation": "La razón significa que la respuesta es apoyada por el material fuente proporcionado. Una respuesta fluida puede hacer afirmaciones que las fuentes no retroceden."
+  "explanation": "La fundamentación significa que la respuesta está respaldada por el material de origen proporcionado. Una respuesta fluida puede contener afirmaciones que las fuentes no respaldan."
  },
  "GAL-QUA-003": {
-  "question": "¿Qué opción de tierra permite un modelo de uso de colecciones de documentos almacenados en el servicio de búsqueda gestionado de Google?",
+  "question": "¿Qué opción de fundamentación permite a un modelo utilizar colecciones de documentos almacenadas en el servicio de búsqueda administrado de Google?",
   "optionA": "Google Search",
   "optionB": "Google Maps",
   "optionC": "Agent Search",
-  "optionD": "Búsqueda de web paralela",
-  "explanation": "El acceso a Agent Search conecta respuestas a los datos del sitio web o documentos almacenados en ese servicio. Google Search cubre la web pública y Google Maps cubre los lugares."
+  "optionD": "Búsqueda web paralela",
+  "explanation": "La fundamentación con Agent Search conecta las respuestas con datos de sitios web o documentos almacenados en ese servicio. Google Search cubre la web pública y Google Maps los lugares."
  },
  "GAL-QUA-004": {
-  "question": "Un modelo necesita información web pública amplia. ¿Qué opción de arrastre de Google encaja?",
+  "question": "Un modelo necesita información amplia de la web pública. ¿Qué opción de fundamentación de Google corresponde?",
   "optionA": "Google Maps",
   "optionB": "Agent Search",
   "optionC": "RAG Engine",
   "optionD": "Google Search",
-  "explanation": "Google Search fundamentación utiliza los resultados de búsqueda Google a través de una amplia gama de temas. Mapas cubre lugares, y Agent Search y RAG Engine se conectan a sus propios datos."
+  "explanation": "La fundamentación con Google Search utiliza resultados de búsqueda de Google sobre una amplia variedad de temas. Maps cubre lugares, y Agent Search y RAG Engine se conectan a datos propios."
  },
  "GAL-QUA-005": {
   "question": "En RAG, ¿qué encuentra el paso de recuperación para la pregunta del usuario?",
@@ -1264,20 +1264,20 @@
   "explanation": "Los pasajes recuperados se añaden al impulso como contexto junto a la consulta. RAG suministra información en tiempo de ejecución en lugar de reentrenarse el modelo."
  },
  "GAL-QUA-007": {
-  "question": "Al preparar datos para RAG, ¿qué hace el rebote a un documento?",
-  "optionA": "Rankea sus pasajes para una consulta",
+  "question": "Al preparar datos para RAG, ¿qué hace la fragmentación (chunking) de un documento?",
+  "optionA": "Clasifica sus pasajes para una consulta",
   "optionB": "Convierte su significado en un vector",
-  "optionC": "Se divide en piezas más pequeñas",
+  "optionC": "Lo divide en fragmentos más pequeños",
   "optionD": "Construye un índice de búsqueda de sus términos",
-  "explanation": "El recortado divide el contenido en piezas más pequeñas antes de que se incrusten e indúzcan. El ranking, la incrustación y el indexado son pasos de recuperación separados."
+  "explanation": "La fragmentación divide el contenido en piezas pequeñas antes de convertirlas en embeddings e indexarlas. La clasificación, generación de embeddings e indexación son pasos distintos de recuperación."
  },
  "GAL-QUA-008": {
-  "question": "Una respuesta repite fielmente una fuente que contiene un error. ¿Cómo se puede describir la respuesta?",
-  "optionA": "Correcto y sin encallar",
+  "question": "Una respuesta repite fielmente una fuente que contiene un error. ¿Cómo puede describirse la respuesta?",
+  "optionA": "Correcta y sin fundamentar",
   "optionB": "Correcta e independiente de la fuente",
-  "optionC": "No apoyado por la fuente",
-  "optionD": "Causado pero hecho por error",
-  "explanation": "Los medios fundamentados son apoyados por el material fuente. Si la fuente es errónea, una respuesta fundamentada puede ser errónea."
+  "optionC": "No respaldada por la fuente",
+  "optionD": "Fundamentada, pero incorrecta en términos factuales",
+  "explanation": "Fundamentada significa respaldada por el material de origen. Si la fuente es errónea, una respuesta fundamentada puede seguir siendo incorrecta."
  },
  "GAL-QUA-009": {
   "question": "¿Qué te dice el corte de conocimientos de un modelo?",
@@ -1288,20 +1288,20 @@
   "explanation": "El corte marca lo reciente que es la información de entrenamiento del modelo. Los hechos más recientes pueden llegar a través de los avisos o la puesta en tierra."
  },
  "GAL-QUA-010": {
-  "question": "¿Qué agente de evaluación métrica comprueba si la función del agente llama correctamente a manejar la solicitud?",
-  "optionA": "Calidad de los textos",
+  "question": "¿Qué métrica de evaluación de agentes comprueba si las llamadas a funciones del agente atienden correctamente la solicitud?",
+  "optionA": "Calidad del texto",
   "optionB": "Calidad de uso de herramientas",
-  "optionC": "Fundamentos de respuesta final",
-  "optionD": "Fluencia de conversación",
-  "explanation": "Calidad de uso de herramientas comprueba si las llamadas de función del agente fueron correctas para la solicitud. Calidad de texto y fundamento juzgan la redacción final, no las llamadas de herramienta."
+  "optionC": "Fundamentación de la respuesta final",
+  "optionD": "Fluidez de la conversación",
+  "explanation": "La calidad de uso de herramientas comprueba si las llamadas a funciones del agente fueron correctas para la solicitud. La calidad textual y la fundamentación evalúan la redacción final, no las llamadas a herramientas."
  },
  "GAL-QUA-011": {
-  "question": "¿Qué prueba la evaluación de la periferia?",
-  "optionA": "Resultados promedio de solicitudes comunes",
-  "optionB": "Acuerdo con la etiqueta más común",
-  "optionC": "Comportamiento en entradas raras pero válidas",
-  "optionD": "Velocidad bajo carga máxima",
-  "explanation": "Los casos de borde son insumos raros o inusuales que pueden exponer los puntos débiles de un modelo. Los promedios en solicitudes comunes y pruebas de carga miden otras cosas."
+  "question": "¿Qué comprueba principalmente la evaluación de casos extremos (edge cases)?",
+  "optionA": "Resultados medios en solicitudes habituales",
+  "optionB": "Coincidencia con la etiqueta más frecuente",
+  "optionC": "Comportamiento ante entradas poco frecuentes pero válidas",
+  "optionD": "Velocidad con carga máxima",
+  "explanation": "Los casos extremos son entradas inusuales o poco frecuentes que pueden poner de manifiesto debilidades del modelo. Los promedios de solicitudes habituales y las pruebas de carga miden otras cosas."
  },
  "GAL-QUA-012": {
   "question": "En el aprendizaje activo, ¿quién selecciona los datos que se enviarán para etiquetar a los humanos?",
@@ -1320,76 +1320,76 @@
   "explanation": "La revisión posterior a la generación incluye la evaluación humana continua y los comentarios después de la implementación. La comprobación de los resultados antes del lanzamiento y la creación del modelo tienen lugar antes."
  },
  "GAL-QUA-014": {
-  "question": "Un evaluador verifica si una respuesta se mantiene a las limitaciones solicitadas. ¿Qué métrica encaja?",
-  "optionA": "Calidad de los textos",
-  "optionB": "Instrucción siguiente",
-  "optionC": "Tartitud en la respuesta",
-  "optionD": "Capacitación rendimiento",
-  "explanation": "La instrucción sigue las medidas que una respuesta obedece las instrucciones y limitaciones del impulso. La calidad del texto juzga el idioma, no si se cumple cada regla."
+  "question": "Un evaluador comprueba si una respuesta respetó las restricciones solicitadas. ¿Qué métrica corresponde?",
+  "optionA": "Calidad del texto",
+  "optionB": "Seguimiento de instrucciones",
+  "optionC": "Latencia de respuesta",
+  "optionD": "Rendimiento del entrenamiento",
+  "explanation": "El seguimiento de instrucciones mide hasta qué punto una respuesta obedece las instrucciones y restricciones del prompt. La calidad del texto evalúa el lenguaje, no si se cumplió cada regla."
  },
  "GAL-QUA-015": {
-  "question": "Un evaluador marca fluidez, coherencia y gramática. ¿Qué métrica de calidad es esta?",
-  "optionA": "Fuente de base",
-  "optionB": "Corrección del uso de la herramienta",
-  "optionC": "Calidad de los textos",
-  "optionD": "Disponibilidad de servicios",
-  "explanation": "Calidad de texto es sobre lo bien que está escrito la respuesta. No mide el apoyo fáctico, llamadas de herramientas o tiempo de trabajo."
+  "question": "Un evaluador puntúa la fluidez, coherencia y gramática. ¿Qué métrica de calidad es?",
+  "optionA": "Fundamentación en fuentes",
+  "optionB": "Corrección del uso de herramientas",
+  "optionC": "Calidad del texto",
+  "optionD": "Disponibilidad del servicio",
+  "explanation": "La calidad del texto se refiere a lo bien redactada que está una respuesta. No mide respaldo factual, llamadas de herramientas ni tiempo de disponibilidad."
  },
  "GAL-QUA-016": {
-  "question": "¿Qué hace una rúbrica de evaluación estática en lugar de adaptable?",
-  "optionA": "Mismo modelo de juez para cada ejemplo",
-  "optionB": "Mismo tamaño de conjunto de datos cada ejecución",
-  "optionC": "Numéricos puntuan en lugar de texto",
-  "optionD": "Mismos criterios para cada rápida",
-  "explanation": "Una rúbrica estática utiliza los mismos criterios para cada ejemplo, mientras que un criterio de ajuste de los basureros a cada impulso. El modelo de juez, tamaño de conjunto de datos y tipo de puntuación no deciden esto."
+  "question": "¿Qué hace que una rúbrica de evaluación sea estática y no adaptativa?",
+  "optionA": "El mismo modelo evaluador para cada ejemplo",
+  "optionB": "El mismo tamaño del conjunto de datos en cada ejecución",
+  "optionC": "Puntuaciones numéricas en lugar de texto",
+  "optionD": "Los mismos criterios para cada prompt",
+  "explanation": "Una rúbrica estática utiliza los mismos criterios para cada ejemplo, mientras que una adaptativa ajusta los criterios a cada prompt. El modelo evaluador, el tamaño de datos y el tipo de puntuación no determinan esta característica."
  },
  "GAL-QUA-017": {
-  "question": "Un equipo tiene su propio código que verifica las salidas contra reglas fijas. ¿Qué método de evaluación puede utilizarlo?",
-  "optionA": "Funciones de aduana",
-  "optionB": "Rubricas de calidad de texto",
-  "optionC": "Crúrpuras adaptables",
-  "optionD": "Ru rúbricas de lodos LLM",
-  "explanation": "Las funciones personalizadas permiten que un equipo enchufe su propio código de evaluación para requisitos especiales. Los rubrics dependen de un evaluador leyendo y aplicando criterios de puntuación."
+  "question": "Un equipo tiene código propio que comprueba salidas frente a reglas fijas. ¿Qué método de evaluación puede utilizarlo?",
+  "optionA": "Funciones personalizadas",
+  "optionB": "Rúbricas de calidad textual",
+  "optionC": "Rúbricas adaptativas",
+  "optionD": "Rúbricas estáticas con LLM evaluador",
+  "explanation": "Las funciones personalizadas permiten a un equipo incorporar su propio código de evaluación para requisitos especiales. Las rúbricas dependen de un evaluador que lee y aplica criterios de puntuación."
  },
  "GAL-QUA-018": {
-  "question": "¿Qué enfoque de evaluación utiliza cálculos fijos contra respuestas de referencia?",
-  "optionA": "Juez LLM con rúbrica adaptativa",
-  "optionB": "Métricas basadas en la computación",
-  "optionC": "Cuartel de examen humano",
-  "optionD": "Encuesta de satisfacción abierta del usuario",
-  "explanation": "Las métricas basadas en la computación, como ROUGE o BLEU, comparan una respuesta con respuestas de referencia utilizando algoritmos establecidos. Un juez de LLM evalúa la respuesta en su lugar."
+  "question": "¿Qué enfoque de evaluación utiliza cálculos fijos frente a respuestas de referencia?",
+  "optionA": "LLM evaluador con rúbrica adaptativa",
+  "optionB": "Métricas basadas en cálculos",
+  "optionC": "Cola de revisión humana",
+  "optionD": "Encuesta abierta de satisfacción del usuario",
+  "explanation": "Las métricas basadas en cálculos como ROUGE o BLEU comparan una respuesta con respuestas de referencia mediante algoritmos establecidos. En cambio, un LLM evaluador valora la respuesta."
  },
  "GAL-QUA-019": {
-  "question": "¿Qué herramienta de Google vincula la guía de estudio a detectar cambios de precisión en un modelo implementado?",
+  "question": "¿Qué herramienta de Google vincula la guía de estudio con la detección de cambios de exactitud en un modelo desplegado?",
   "optionA": "Model Registry",
   "optionB": "Feature Store",
   "optionC": "Model Monitoring",
   "optionD": "Agent Platform Pipelines",
-  "explanation": "La guía vincula Model Monitoring a cambios de deriva y precisión con el tiempo. versiones de pistas Model Registry, Feature Store gestiona características y Pipelines automatiza los flujos de trabajo."
+  "explanation": "La guía relaciona Model Monitoring con la deriva y cambios de exactitud a lo largo del tiempo. Model Registry sigue versiones, Feature Store gestiona características y Pipelines automatiza flujos de trabajo."
  },
  "GAL-QUA-020": {
-  "question": "¿Qué datos de evaluación muestra cómo la gente realmente utiliza una aplicación AI?",
-  "optionA": "Direcciones de referencia pública",
+  "question": "¿Qué datos de evaluación muestran cómo utiliza realmente la gente una aplicación de IA?",
+  "optionA": "Clasificación pública de benchmarks",
   "optionB": "Datos de preentrenamiento del modelo",
-  "optionC": "Ejemplos de marketing elaborados",
-  "optionD": "Registros de solicitud de producción",
-  "explanation": "El servicio de evaluación puede probar registros de producción para ver el uso real. Los parámetros de referencia y los escenarios de preparación pueden ayudar, pero no son las solicitudes reales de esta aplicación."
+  "optionC": "Ejemplos inventados de marketing",
+  "optionD": "Registros de solicitudes de producción",
+  "explanation": "El servicio de evaluación puede muestrear registros de producción para observar el uso real. Los benchmarks y escenarios inventados pueden ayudar, pero no son las solicitudes reales de esta aplicación."
  },
  "GAL-BUS-001": {
-  "question": "Un equipo reemplaza cada dirección de correo electrónico con el mismo token criptográfico cada vez. ¿Qué técnica de privacidad es esta?",
+  "question": "Un equipo sustituye cada dirección de correo electrónico por el mismo token criptográfico cada vez. ¿Qué técnica de privacidad es?",
   "optionA": "Agregación",
   "optionB": "Seudonimización",
   "optionC": "Generalización",
-  "optionD": "Ocultación de datos",
-  "explanation": "La plomoniamización cambia valores sensibles para tokens generados criptográficamente que se mantienen consistentes. La Redacción elimina los valores en lugar de reemplazarlos."
+  "optionD": "Supresión de datos",
+  "explanation": "La seudonimización sustituye valores sensibles por tokens generados criptográficamente que se mantienen coherentes. La supresión elimina los valores en lugar de sustituirlos."
  },
  "GAL-BUS-002": {
-  "question": "En Google Cloud IAM, ¿qué es un conjunto de permisos otorgas a un director?",
+  "question": "En IAM de Google Cloud, ¿qué es un conjunto de permisos que se concede a un principal?",
   "optionA": "Organización",
   "optionB": "Cuenta de servicio",
-  "optionC": "Función",
-  "optionD": "Access token",
-  "explanation": "Un papel de IAM es un conjunto de permisos. Una cuenta de servicio es un principio que puede ser dado roles, no el conjunto de permisos en sí mismo."
+  "optionC": "Rol",
+  "optionD": "Token de acceso",
+  "explanation": "Un rol de IAM es un conjunto de permisos. Una cuenta de servicio es un principal al que se pueden conceder roles, no el conjunto de permisos en sí."
  },
  "GAL-BUS-003": {
   "question": "¿Qué hace Security Command Center y qué hace IAM?",
@@ -1400,60 +1400,60 @@
   "explanation": "Security Command Center informa de los hallazgos sobre los riesgos de seguridad en la nube, y IAM controla el acceso mediante la concesión de roles. Cloud KMS gestiona las claves de cifrado, y Cloud Armor protege el tráfico de aplicaciones."
  },
  "GAL-BUS-004": {
-  "question": "¿Qué plan mezcla la entrada de arriba abajo y abajo en una estrategia de adopción de AI?",
-  "optionA": "Los ejecutivos eligen usos; el personal los construye",
-  "optionB": "Equipos piloto solo; los líderes aprueban herramientas",
+  "question": "¿Qué plan combina aportaciones de arriba abajo y de abajo arriba en una estrategia de adopción de IA?",
+  "optionA": "Los ejecutivos eligen los usos; el personal los implementa",
+  "optionB": "Los equipos realizan pilotos de forma aislada; los líderes aprueban herramientas",
   "optionC": "El personal sugiere modelos; los líderes eligen uno",
-  "optionD": "Los líderes establecen objetivos; el personal sugiere usos",
-  "explanation": "La guía de estudio combina visión y estrategia de liderazgo con el personal que observa usos prácticos y da retroalimentación. Limitar al personal a la construcción o compra de herramientas aprobadas no es la aportación de abajo hacia arriba."
+  "optionD": "Los líderes establecen objetivos; el personal propone usos",
+  "explanation": "La guía de estudio combina la visión y estrategia del liderazgo con la identificación de usos prácticos y la retroalimentación por el personal. Limitar al personal a implementar o comprar herramientas aprobadas no es una aportación de abajo arriba."
  },
  "GAL-BUS-005": {
-  "question": "¿Qué medida es un resultado de negocios en lugar de un modelo o métrica de servicio?",
-  "optionA": "Gastos de apoyo inferiores",
+  "question": "¿Qué medida es un resultado de negocio y no una métrica del modelo o servicio?",
+  "optionA": "Menores costos de soporte",
   "optionB": "Tokens generados por segundo",
-  "optionC": "Precisión en un conjunto de datos de prueba",
-  "optionD": "Parte de las solicitudes recibidas",
-  "explanation": "Los costos de apoyo son un resultado directo de la empresa. La precisión, la velocidad y el tiempo de inactividad son medidas técnicas que pueden ayudar a producirlo."
+  "optionC": "Exactitud en un conjunto de datos de prueba",
+  "optionD": "Proporción de solicitudes atendidas",
+  "explanation": "Reducir los costos de soporte es un resultado de negocio directo. La exactitud, velocidad y disponibilidad son métricas técnicas que pueden contribuir a conseguirlo."
  },
  "GAL-BUS-006": {
-  "question": "Un flujo de trabajo registra una tabla de búsqueda completa y fija. ¿Cuál es el mejor enfoque de inicio?",
-  "optionA": "Entrena a un clasificador en la ruta pasada",
-  "optionB": "Escribe reglas simples, no se necesita inteligencia artificial",
-  "optionC": "Tener un modelo de idioma decidir rutas",
-  "optionD": "Agrupar los registros y luego encaminarlos",
-  "explanation": "La guía pregunta si una meta necesita IA generativa, IA tradicional o IA no. Una regla completa y exacta puede ser codificada directamente sin aprendizaje ni generación."
+  "question": "Un flujo de trabajo dirige registros utilizando una tabla de consulta completa y fija. ¿Cuál es el mejor enfoque inicial?",
+  "optionA": "Entrenar un clasificador con rutas históricas",
+  "optionB": "Escribir reglas simples, sin necesidad de IA",
+  "optionC": "Pedir a un modelo de lenguaje que decida las rutas",
+  "optionD": "Agrupar registros y luego encaminarlos",
+  "explanation": "La guía plantea si un objetivo necesita IA generativa, IA tradicional o ninguna IA. Una regla completa y exacta puede programarse directamente, sin aprendizaje ni generación."
  },
  "GAL-BUS-007": {
-  "question": "Un nuevo asistente leerá registros confidenciales de empleados. ¿Qué necesidad de planificación aumenta más?",
-  "optionA": "Tartitud en la respuesta",
+  "question": "Un nuevo asistente leerá registros confidenciales de empleados. ¿Qué necesidad de planificación plantea principalmente?",
+  "optionA": "Latencia de respuesta",
   "optionB": "Capacidad de servicio",
-  "optionC": "Salvaguardias de privacidad",
+  "optionC": "Salvaguardas de privacidad",
   "optionD": "Modalidad de salida",
-  "explanation": "Los datos sensibles impulsan los requisitos de privacidad. Latencia, capacidad y tipo de salida son necesidades separadas que también se evalúan."
+  "explanation": "Los datos sensibles determinan los requisitos de privacidad. Latencia, capacidad y tipo de salida son necesidades distintas que también se evalúan."
  },
  "GAL-BUS-008": {
-  "question": "Una aplicación de campo debe trabajar donde el acceso a Internet es parche. ¿Qué necesidad de planificación aumenta?",
+  "question": "Una aplicación de campo debe funcionar donde el acceso a Internet es irregular. ¿Qué necesidad de planificación plantea?",
   "optionA": "Escala",
   "optionB": "Personalización",
   "optionC": "Sensibilidad de los datos",
   "optionD": "Conectividad",
-  "explanation": "La conectividad es sobre el acceso a la red con la que puede contar la solución. El acceso a Patchy puede limitar las llamadas de servicio y las opciones de implementación."
+  "explanation": "La conectividad se refiere al acceso a red con el que puede contar la solución. Un acceso irregular puede limitar las llamadas a servicios y las opciones de despliegue."
  },
  "GAL-BUS-009": {
-  "question": "¿Qué paso comprueba lo que ya tienes antes de construir un caso de uso de AI?",
-  "optionA": "Mapa de herramientas actuales para necesidades",
-  "optionB": "Define los resultados de negocio que desea",
-  "optionC": "Efectos anticipados después de la adopción",
-  "optionD": "Planificar mensajes de adopción del personal",
-  "explanation": "Una evaluación de la capacidad examina lo que los productos y procesos actuales ya pueden contribuir al objetivo. La fijación de objetivos, pronósticos y comunicaciones son otros pasos."
+  "question": "¿Qué paso comprueba lo que ya tienes antes de desarrollar un caso de uso de IA?",
+  "optionA": "Relacionar las herramientas actuales con las necesidades",
+  "optionB": "Definir los resultados de negocio deseados",
+  "optionC": "Prever los ahorros después de la adopción",
+  "optionD": "Planificar mensajes de adopción para el personal",
+  "explanation": "Una evaluación de capacidades analiza qué pueden aportar los productos y procesos actuales al objetivo. Establecer objetivos, prever resultados y comunicar son otros pasos."
  },
  "GAL-BUS-010": {
-  "question": "Un equipo de operaciones programa la formación regular a medida que cambian las herramientas de IA. ¿Qué práctica es esta?",
+  "question": "Un equipo de operaciones programa entrenamiento periódico a medida que cambian las herramientas de IA. ¿Qué práctica es?",
   "optionA": "Escalamiento de incidentes",
   "optionB": "Aprendizaje continuo",
-  "optionC": "Pronóstico de la capacidad",
-  "optionD": "Versión de lanzamiento",
-  "explanation": "El desarrollo de habilidades continuas es compatible con una cultura de excelencia operacional. No responde a un incidente, capacidad de pronóstico o versiones de seguimiento."
+  "optionC": "Previsión de capacidad",
+  "optionD": "Gestión de versiones de publicación",
+  "explanation": "El desarrollo continuo de habilidades favorece una cultura de excelencia operativa. No es responder a incidentes, prever capacidad ni realizar seguimiento de versiones."
  },
  "GAL-BUS-011": {
   "question": "¿Qué tres recursos se denomina el estudio guía para un proyecto AI?",
@@ -1464,28 +1464,28 @@
   "explanation": "La guía enumera a las personas con las habilidades adecuadas, dinero y tiempo como recursos. Los otros grupos describen requisitos o comportamiento modelo."
  },
  "GAL-BUS-012": {
-  "question": "El personal debe revisar cada proyecto de AI antes de que se haga. ¿Qué métrica mejor muestra su esfuerzo real?",
-  "optionA": "Tiempo de respuesta modelo para cada proyecto",
-  "optionB": "Tiempo de redacción antes del examen",
-  "optionC": "Tiempo de revisión después de la redacción",
-  "optionD": "Tiempo total de redacción y examen",
-  "explanation": "El esfuerzo del personal debe incluir toda la labor para terminar un documento, incluido el examen necesario. La medición sólo muestra parte de la redacción o sólo el examen."
+  "question": "El personal debe revisar cada borrador generado por IA antes de finalizarlo. ¿Qué métrica refleja mejor el esfuerzo real del personal?",
+  "optionA": "Tiempo de respuesta del modelo para cada borrador",
+  "optionB": "Tiempo de redacción antes de revisar",
+  "optionC": "Tiempo de revisión después de redactar",
+  "optionD": "Tiempo total de redacción y revisión",
+  "explanation": "El esfuerzo del personal debe incluir todo el trabajo necesario para finalizar un documento, incluida la revisión obligatoria. Medir solo la redacción o solo la revisión muestra únicamente una parte."
  },
  "GAL-BUS-013": {
-  "question": "¿Por qué medir el proceso actual antes de una salida de IA?",
-  "optionA": "Para obtener una base de referencia para compararse",
-  "optionB": "Para prever el retorno en la salida",
+  "question": "¿Por qué medir el proceso actual antes de desplegar una solución de IA?",
+  "optionA": "Para obtener una línea base con la que comparar",
+  "optionB": "Para prever el retorno del despliegue",
   "optionC": "Para establecer el objetivo de mejora",
-  "optionD": "Para comparar empresas rivales",
-  "explanation": "Medir el proceso actual da un punto de partida real para compararlo con posterioridad. No es un pronóstico, un objetivo o un punto de referencia exterior, y un cambio antes y después por sí solo no prueba que la AI lo causó."
+  "optionD": "Para comparar empresas competidoras",
+  "explanation": "Medir el proceso actual da un punto de partida real para comparar posteriormente. No es una previsión, un objetivo ni una referencia externa, y un cambio antes y después por sí solo no demuestra que lo causara la IA."
  },
  "GAL-BUS-014": {
-  "question": "Un equipo comienza a usar un asistente de inteligencia artificial. ¿Qué debería revisar los cambios de proceso?",
-  "optionA": "Retorno previsto de la inversión",
-  "optionB": "Cómo se desempeñen las tareas",
-  "optionC": "Capacidades técnicas existentes",
-  "optionD": "Cómo se compara la precisión del modelo",
-  "explanation": "Adoptar cambios de IA que hacen qué y cómo pasa el trabajo entre personas y sistemas. Una revisión de los cambios de proceso encuentra los pasos y flujos de trabajo que necesitan adaptarse."
+  "question": "Un equipo comienza a utilizar un asistente de IA. ¿Qué debería examinar una revisión de los cambios de proceso?",
+  "optionA": "Retorno de inversión previsto",
+  "optionB": "Cómo el personal transfiere tareas a otros",
+  "optionC": "Habilidades técnicas existentes",
+  "optionD": "Cómo se compara la exactitud del modelo",
+  "explanation": "Adoptar IA cambia quién hace qué y cómo se transfiere el trabajo entre personas y sistemas. Revisar los cambios de proceso identifica los traspasos y flujos de trabajo que deben adaptarse."
  },
  "GAL-BUS-015": {
   "question": "Un equipo actualiza su servicio de inteligencia artificial usando comentarios y resultados medidos. ¿Qué práctica es esta?",
@@ -1504,12 +1504,12 @@
   "explanation": "Responsible AI es sobre uso ético y evitar daños, incluyendo equidad. Secure IA protege sistemas y activos, y los dos objetivos trabajan juntos."
  },
  "GAL-BUS-017": {
-  "question": "¿Qué idea es ayudar a la gente a ver cómo un modelo alcanza sus productos?",
+  "question": "¿Qué concepto ayuda a comprender cómo llega un modelo a sus resultados?",
   "optionA": "Explicabilidad",
   "optionB": "Escalabilidad",
   "optionC": "Disponibilidad",
   "optionD": "Seudonimización",
-  "explanation": "La explicabilidad ayuda a la gente a entender las decisiones de un modelo y lo que los influyó. Escalabilidad, disponibilidad y seudonymización son sobre otras cosas."
+  "explanation": "La explicabilidad ayuda a comprender las decisiones de un modelo y qué influyó en ellas. Escalabilidad, disponibilidad y seudonimización se refieren a otros aspectos."
  },
  "GAL-BUS-018": {
   "question": "Una empresa nombra a quién posee cada sistema AI y sus resultados. ¿Cuál es el principio de gobernanza?",
@@ -1520,20 +1520,20 @@
   "explanation": "La rendición de cuentas deja claro quién es responsable de un sistema y sus resultados. La equidad, la transparencia y la privacidad cubren otras preocupaciones."
  },
  "GAL-BUS-019": {
-  "question": "¿Qué pasa en un registro de linaje de datos?",
-  "optionA": "Precisión modelo por caso de prueba",
-  "optionB": "Funciones de acceso actuales por empleado",
+  "question": "¿Qué contiene un registro de linaje de datos?",
+  "optionA": "Exactitud del modelo por caso de prueba",
+  "optionB": "Roles de acceso actuales por empleado",
   "optionC": "Fuentes de datos y cambios realizados",
-  "optionD": "Costo mensual por recurso en la nube",
-  "explanation": "Rastreo de línea de datos de donde provienen los datos, donde se movió y cómo se cambió. Resultados de prueba, roles de acceso y facturas describen otras cosas."
+  "optionD": "Costo mensual por recurso de nube",
+  "explanation": "El linaje de datos registra de dónde proceden los datos, adónde se trasladaron y cómo se modificaron. Los resultados de prueba, roles de acceso y facturas describen otros asuntos."
  },
  "GAL-BUS-020": {
-  "question": "¿Qué método Sensitive Data Protection permite a los usuarios autorizados recuperar los valores originales?",
-  "optionA": "Máscara de caracteres",
-  "optionB": "Adormecimiento crioptográfico",
-  "optionC": "Ocultación de datos",
+  "question": "¿Qué método de Sensitive Data Protection permite a usuarios autorizados recuperar valores originales?",
+  "optionA": "Enmascaramiento de caracteres",
+  "optionB": "Hash criptográfico",
+  "optionC": "Supresión de datos",
   "optionD": "Cifrado AES-SIV",
-  "explanation": "Los valores cifrados con AES-SIV pueden ser re-identificados utilizando la clave original y los detalles de salida requeridos. El corte, enmascaramiento y la reordenación no pueden ser revertidos de esa manera."
+  "explanation": "Los valores cifrados con AES-SIV pueden volver a identificarse utilizando la clave original y los detalles de salida necesarios. El hash, enmascaramiento y supresión no pueden revertirse de esa forma."
  },
  "GAL-BUS-021": {
   "question": "¿Qué es especial en la encriptación de la conservación de formato?",
@@ -1544,28 +1544,28 @@
   "explanation": "El cifrado de preservación de formato mantiene el conjunto de caracteres y la longitud de la entrada. Usando una clave, siendo reversible y reemplazando el valor no son únicos para él."
  },
  "GAL-BUS-022": {
-  "question": "Una organización quiere un papel con sólo los permisos que elige. ¿Qué opción IAM crea eso?",
-  "optionA": "Función básica",
-  "optionB": "Función de aduana",
+  "question": "Una organización quiere un rol que contenga únicamente los permisos que elija. ¿Qué opción de IAM lo crea?",
+  "optionA": "Rol básico",
+  "optionB": "Rol personalizado",
   "optionC": "Cuenta de servicio",
-  "optionD": "Grupo Google",
-  "explanation": "Un papel personalizado tiene exactamente los permisos que la organización necesita. Cuentas de servicio y grupos son directores, no conjuntos de permisos."
+  "optionD": "Grupo de Google",
+  "explanation": "Un rol personalizado contiene exactamente los permisos necesarios para la organización. Las cuentas de servicio y los grupos son principales, no conjuntos de permisos."
  },
  "GAL-BUS-023": {
-  "question": "¿Qué tipo de director de IAM representa una carga de trabajo de aplicación?",
-  "optionA": "Grupo Google",
-  "optionB": "Google Account",
+  "question": "¿Qué tipo de principal de IAM representa una carga de trabajo de una aplicación?",
+  "optionA": "Grupo de Google",
+  "optionB": "Cuenta de Google",
   "optionC": "Cuenta de servicio",
-  "optionD": "Identidad de las fuerzas de trabajo",
-  "explanation": "Las cuentas de servicio representan cargas de trabajo en IAM. Google Accounts, grupos e identidades de la fuerza laboral son para las personas."
+  "optionD": "Identidad de la fuerza laboral",
+  "explanation": "Las cuentas de servicio representan cargas de trabajo en IAM. Las cuentas de Google, grupos e identidades de la fuerza laboral se destinan a personas."
  },
  "GAL-BUS-024": {
-  "question": "¿Qué es un registro de unión de IAM que permite la política?",
-  "optionA": "Permisos agrupados dentro de un papel",
-  "optionB": "Identidad de servicio de Workload",
+  "question": "¿Qué registra una vinculación de una política de permisos de IAM?",
+  "optionA": "Permisos agrupados dentro de un rol",
+  "optionB": "Identidad de servicio de una carga de trabajo",
   "optionC": "Proyecto dentro de una organización",
-  "optionD": "¿Quién tiene qué papel en un recurso?",
-  "explanation": "Un vínculo vinculante de política de apoyo a la autorización se dirige a un papel en un recurso. Lo que contiene una función, la identidad del volumen de trabajo y la jerarquía de recursos están relacionados pero separados."
+  "optionD": "Quién tiene qué rol sobre un recurso",
+  "explanation": "Una vinculación de una política de permisos asocia principales con un rol sobre un recurso. El contenido de un rol, la identidad de cargas de trabajo y la jerarquía de recursos son conceptos relacionados, pero distintos."
  },
  "GAL-BUS-025": {
   "question": "Los equipos ejecutan varias plataformas de IA con diferentes configuraciones de seguridad. ¿Qué elemento SAIF mantiene la protección consistente?",
@@ -1592,11 +1592,11 @@
   "explanation": "Contextualizar los riesgos de IA significa mirar el proceso de negocio alrededor del sistema y qué fallas causarían. Automatización, controles consistentes y respuesta a incidentes sirven otros propósitos."
  },
  "GAL-BUS-028": {
-  "question": "Los datos de prueba provienen de una ciudad, pero el servicio es para todos los lugares. ¿Qué tipo de sesgo es este?",
+  "question": "Los datos de prueba proceden de una ciudad, pero el servicio está destinado a todos los lugares. ¿Qué tipo de sesgo es?",
   "optionA": "Sesgo de automatización",
   "optionB": "Sesgo de confirmación",
   "optionC": "Sesgo de etiqueta",
-  "optionD": "Bisabios de selección",
-  "explanation": "El sesgo de selección ocurre cuando la muestra difiere de la gente que el sistema está destinado a servir. Los datos de una ciudad pueden no representar a los usuarios en todas partes."
+  "optionD": "Sesgo de selección",
+  "explanation": "El sesgo de selección se produce cuando la muestra difiere de la población a la que debería servir el sistema. Los datos de una ciudad pueden no representar a los usuarios de otros lugares."
  }
 }

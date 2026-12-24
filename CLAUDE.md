@@ -69,7 +69,7 @@ Run the [blind difficulty review](docs/difficulty.md) for new questions. Require
 - Exams with Premium steps: say "Start for free" / "free to start", never that everything is free. Landing hero subtitles end "Free to start, no account needed." Page titles keep "Free ... Practice Test". Only the free v2 exams (school and children's tests) may say everything is free.
 - Premium copy says what it adds (more questions, tests, timed mocks, full stats) and never guarantees a pass (no "guaranteed", "you will pass", money-back-if-you-fail). A motivational headline like the paywall's "Study smart. Pass first time." is fine. No readiness verdicts anywhere.
 - Never state a fee, figure or percentile that is not from an official source or live data. Real exam costs live only in `lib/examCosts.json`, each from the official site.
-- Machine-translated and model-written copy and banks are final: no human review is planned; never hold work back or flag it for review. A translated bank goes live only after an independent agent read a sample of it beside the English and found it good. The independent bilingual review record is required by CI whenever a practice language is newly offered or restored; see the translation review gate in docs/claude/v1-engine.md. Never generate the record as the translator.
+- For every added, repaired or restored practice language, use the [full translation workflow](docs/claude/v1-engine.md#full-translations): preflight and exact reviewed translation memory, material fixes, independent bilingual review of the final content hash. No human review is planned, but never offer an incomplete or unresolved translation or approve your own work. For a language the loader or gate does not support, implement and test that support first.
 
 **Questions and banks**
 - Original questions only: never copy an official bank, sample paper, past paper or commercial prep.
@@ -101,7 +101,7 @@ Run the [blind difficulty review](docs/difficulty.md) for new questions. Require
 **Components and themes**
 - Exam pages stay shared: a change one exam needs goes in the shared `components/exam/*` or `components/v2/*` piece or a config field, so every exam keeps the same dashboard, results and landing. Quiz dashboards have their own hero (`QuizHome`); mirror dashboard hero changes there.
 - New `[data-theme]` blocks: within 8 degrees of another hue, differ by 15+ points of saturation or 8+ of lightness, and pass white-text contrast. Re-run `tools/gen_dark_brand_css.py` after adding one; run `tools/add_dark_variants.py` after adding pages with hardcoded palette classes.
-- Interface language is the person's; a test's own pages run in the test's language (`docs/claude/ui.md`). Never machine-translate a bank just to offer a language.
+- Keep Country, Site language and Test language separate. A test's own pages run in the chosen test language; only completed, supported test languages appear on its landing and practice picker. Selecting one leaves country, site preference and saved progress unchanged (`docs/claude/ui.md`).
 
 **Git and PRs**
 - Self-merging bots (source triage, question audit, exam upkeep, alias-only search gaps) merge only after their checks pass; new tests always wait for John.

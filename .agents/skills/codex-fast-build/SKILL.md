@@ -1,11 +1,13 @@
 ---
 name: codex-fast-build
-description: Build or repair Tigertest v1 practice exams in Codex. Use for fast-build requests, state variants and question bank quality passes. Includes source verification and independent choices-only and keyless reviews.
+description: Build or repair Tigertest v1 practice exams in Codex. Use for fast-build requests, state variants, translations and question bank quality passes. Includes source verification and independent choices-only and keyless reviews.
 ---
 
 Follow [the Codex build guide](../../../docs/codex-build-tests.md) from the repository root.
 Read the project rules and exam-specific notes first. Leave the Claude command, its
 workflow and the shared builder unchanged.
+
+For any added, repaired or restored practice language, follow the [full translation workflow](../../../docs/claude/v1-engine.md#full-translations) before independent review. Run the preflight once the actual target-language loader is supported. Reuse proven display text, group repeats, and fix material defects rather than rewriting sound translations. The final bilingual review and content-hash gate still apply.
 
 For counts and replacements, apply the [priority guide](../../../docs/exam-priorities.md).
 Compare expected incremental Premium contribution worldwide, account for existing

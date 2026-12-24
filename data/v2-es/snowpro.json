@@ -758,205 +758,205 @@
    "explanation": "PUT sube y, de forma predeterminada, comprime archivos locales en un stage interno. GET los descarga y LIST muestra el contenido del stage."
   },
   "SNOWPRO-T2-026": {
-   "stem": "¿Qué característica descarga partes de grandes escaneos con filtros selectivos para compartir compute?",
+   "stem": "¿Qué función traslada partes de análisis grandes con filtros selectivos a cómputo compartido?",
    "options": [
     "Servicio de aceleración de consultas",
-    "Almacen optimizado para parques de nieve",
+    "Almacén optimizado para Snowpark",
     "Servicio de optimización de búsqueda",
     "Caché de resultados"
    ],
-   "explanation": "El servicio de aceleración de consultas alquila un compute extra sin servidor para consultas más completas elegibles. La optimización de búsqueda construye una ruta de acceso para búsquedas de puntos en su lugar."
+   "explanation": "El servicio de aceleración de consultas utiliza cómputo adicional sin servidor para consultas atípicas elegibles. La optimización de búsqueda crea en cambio una ruta de acceso para búsquedas puntuales."
   },
   "SNOWPRO-T2-027": {
-   "stem": "¿Cómo se hace una nueva tarea utilizar el compute sin servidor?",
+   "stem": "¿Cómo se hace que una tarea nueva utilice cómputo sin servidor?",
    "options": [
-    "Grant EXECUTE TASK sólo",
-    "Salga del parámetro WAREHOUSE",
-    "Usar el vestuario = 'seres'",
+    "Conceder solo EXECUTE TASK",
+    "Omitir el parámetro WAREHOUSE",
+    "Usar SCHEDULE = 'SERVERLESS'",
     "Establecer WAREHOUSE = SERVERLESS"
    ],
-   "explanation": "Una tarea sin un parámetro WAREHOUSE funciona con el compute gestionado por Snowflake, que necesita el privilegio EXECUTE MANAGED TASK. El nombrar un almacén lo hace gestionado por el usuario."
+   "explanation": "Una tarea sin parámetro WAREHOUSE se ejecuta con cómputo gestionado por Snowflake y requiere el privilegio EXECUTE MANAGED TASK. Indicar un almacén hace que el usuario lo gestione."
   },
   "SNOWPRO-T2-028": {
-   "stem": "¿Quién paga el computador que usa una cuenta de lector?",
+   "stem": "¿Quién paga el cómputo que utiliza una cuenta de lector?",
    "options": [
-    "Snowflake en sí mismo",
-    "Usuarios de la cuenta de lectura",
-    "Proveedor que lo creó",
-    "Empresa matriz de Consumer"
+    "Snowflake",
+    "Usuarios de la cuenta de lector",
+    "Proveedor que la creó",
+    "Empresa matriz del consumidor"
    ],
    "explanation": "El proveedor que crea una cuenta de lector la posee y se factura por su uso, por lo que los proveedores a menudo establecen monitores de recursos en ella."
   },
   "SNOWPRO-T2-029": {
    "stem": "¿Qué característica alberga aplicaciones interactivas de datos Python dentro de una cuenta de Snowflake?",
    "options": [
-    "Flujo de la nieve",
-    "Mercado de copos de nieve",
-    "Datos de copo de nieve Habitaciones limpias",
-    "Streamlit en copo de nieve"
+    "Snowpipe Streaming",
+    "Snowflake Marketplace",
+    "Snowflake Data Clean Rooms",
+    "Streamlit in Snowflake"
    ],
-   "explanation": "Streamlit en Snowflake construye y ejecuta aplicaciones Streamlit en Snowflak, con acceso controlado por roles Snowflake. Marketplace lista los productos de datos; no alberga tus aplicaciones."
+   "explanation": "Streamlit in Snowflake crea y ejecuta aplicaciones Streamlit en Snowflake, con acceso controlado por roles de Snowflake. Marketplace ofrece listados de productos de datos; no aloja las aplicaciones del usuario."
   },
   "SNOWPRO-T2-030": {
    "stem": "¿Qué objeto le permite consultar archivos en almacenamiento en la nube como si fueran una tabla, sin cargarlos?",
    "options": [
-    "Cuadro externo",
+    "Tabla externa",
     "Vista materializada",
-    "Etapa de la mesa",
+    "Stage de tabla",
     "Tabla transitoria"
    ],
-   "explanation": "Una tabla externa almacena metadatos de archivos y lee los archivos donde se sientan en almacenamiento externo. Una etapa de la tabla sólo tiene archivos esperando ser cargados."
+   "explanation": "Una tabla externa almacena metadatos de archivos y lee los archivos donde residen, en almacenamiento externo. Un stage de tabla solo contiene archivos pendientes de cargar."
   },
   "SNOWPRO-T2-031": {
-   "stem": "¿Cómo sabe el auto-ingest de Snowpipe que un nuevo archivo aterrizó en un cubo S3?",
+   "stem": "¿Cómo detecta el auto-ingest de Snowpipe que llegó un archivo nuevo a un bucket de S3?",
    "options": [
-    "Votar cada minuto",
+    "Sondeo cada minuto",
     "Notificaciones de eventos en la nube",
     "Una tarea programada",
-    "Llamadas de REFRESH manuales"
+    "Llamadas manuales de REFRESH"
    ],
-   "explanation": "Con AUTO_INGEST = TRUE, el servicio de almacenamiento en la nube envía notificaciones de eventos que indican la tubería que nuevos archivos cargan."
+   "explanation": "Con AUTO_INGEST = TRUE, el servicio de almacenamiento en la nube envía notificaciones de eventos que indican al pipe cuáles son los archivos nuevos que debe cargar."
   },
   "SNOWPRO-T2-032": {
    "stem": "¿Qué hay en la capa de procesamiento de consultas?",
    "options": [
-    "Archivos de micropartición",
+    "Archivos de microparticiones",
     "Servicio de autenticación",
     "Almacenes virtuales",
-    "Optimización de las estadísticas"
+    "Estadísticas del optimizador"
    ],
    "explanation": "Las consultas se ejecutan en almacenes virtuales, la capa de procesamiento de consultas. Las microparticiones viven en la capa de almacenamiento, y la autenticación y metadatos optimizadores pertenecen a servicios en la nube."
   },
   "SNOWPRO-T2-033": {
-   "stem": "¿Qué tipo de mesa está construido para muchas búsquedas y actualizaciones rápidas de una sola hoja?",
+   "stem": "¿Qué tipo de tabla está diseñado para numerosas búsquedas y actualizaciones rápidas de una única fila?",
    "options": [
-    "Mesa dinámica",
-    "Cuadro externo",
+    "Tabla dinámica",
+    "Tabla externa",
     "Tabla transitoria",
-    "Mesa híbrida"
+    "Tabla híbrida"
    ],
-   "explanation": "Las tablas híbridas utilizan el almacenamiento de filas con índices para operaciones de puntos de baja latencia, junto con la analítica columnar de Snowflake."
+   "explanation": "Las tablas híbridas utilizan almacenamiento por filas con índices para operaciones puntuales de baja latencia, junto a la analítica columnar de Snowflake. Las tablas dinámicas se actualizan a partir de una consulta."
   },
   "SNOWPRO-T2-034": {
-   "stem": "Una sesión tiene un papel primario y funciones secundarias. ¿Cuál es el papel que posee una tabla que el usuario crea?",
+   "stem": "Una sesión tiene un rol primario y roles secundarios. ¿Qué rol es propietario de la tabla que crea el usuario?",
    "options": [
-    "Función primaria",
-    "Cada función secundaria",
-    "Función más alta en el período de sesiones",
+    "Rol primario",
+    "Cada rol secundario",
+    "Rol de mayor nivel de la sesión",
     "USERADMIN"
    ],
-   "explanation": "Las declaraciones CREATE están autorizadas por el papel primario, que se convierte en el propietario. Los roles secundarios pueden autorizar otras acciones pero nunca poseen nuevos objetos."
+   "explanation": "Las instrucciones CREATE son autorizadas por el rol primario, que se convierte en propietario. Los roles secundarios pueden autorizar otras acciones, pero no son propietarios de objetos nuevos."
   },
   "SNOWPRO-T2-035": {
-   "stem": "¿Cuándo se descansen los datos en Snowflake encriptados?",
+   "stem": "¿Cuándo se cifran los datos en reposo en Snowflake?",
    "options": [
-    "Sólo en etapas internas",
-    "Siempre, por defecto",
-    "Sólo en el negocio crítico",
-    "Sólo después de que se establezca una política"
+    "Solo en stages internos",
+    "Siempre, de forma predeterminada",
+    "Solo en Business Critical",
+    "Solo después de establecer una política"
    ],
    "explanation": "Todos los datos almacenados en Snowflake se cifran en reposo por defecto con una fuerte encriptación AES, en cada edición. Business Critical añade claves gestionadas por el cliente a través de Tri-Secret Secure."
   },
   "SNOWPRO-T2-036": {
-   "stem": "¿Cuándo es una vista materializada un buen ajuste?",
+   "stem": "¿Cuándo resulta adecuada una vista materializada?",
    "options": [
-    "Cambios constantes de la mesa base",
-    "Consultas necesita funciones de ventana",
-    "Costo, a menudo leído, raramente cambiado",
-    "La consulta se une a cinco mesas"
+    "La tabla base cambia constantemente",
+    "La consulta necesita funciones de ventana",
+    "Resultados costosos, consultados a menudo y que rara vez cambian",
+    "La consulta une cinco tablas"
    ],
-   "explanation": "Las vistas materializadas pagan cuando los resultados son caros y leídos a menudo pero cambian raramente. No pueden unirse a tablas o utilizar funciones de ventana."
+   "explanation": "Las vistas materializadas resultan rentables cuando calcular los resultados es costoso, se leen a menudo y rara vez cambian. No pueden unir tablas ni utilizar funciones de ventana."
   },
   "SNOWPRO-T2-037": {
-   "stem": "En un flujo, ¿qué columna marca el par de borrado e inserción que produjo un UPDATE?",
+   "stem": "En un stream, ¿qué columna marca el par de eliminación e inserción que produjo un UPDATE?",
    "options": [
     "METADATA\\$ACTION",
     "METADATA\\$FILENAME",
     "METADATA\\$ROW_ID",
     "METADATA\\$ISUPDATE"
    ],
-   "explanation": "Una actualización aparece como un DELETE y un disco de INSERT con METADATA\\$ISUPDATE fijada para TRUE. METADATA\\$ACTION solo dice INSERT o DELETE."
+   "explanation": "Una actualización aparece como un registro DELETE y otro INSERT con METADATA\\$ISUPDATE establecido en TRUE. METADATA\\$ACTION solo indica INSERT o DELETE."
   },
   "SNOWPRO-T2-038": {
    "stem": "Un listado de Marketplace ofrece 30 días de acceso limitado antes de solicitar acceso completo. ¿Qué tipo de acceso es este?",
    "options": [
-    "Proceso limitado",
-    "Cuenta de lectura",
-    "Listado gratis",
+    "Prueba limitada",
+    "Cuenta de lector",
+    "Listado gratuito",
     "Oferta privada"
    ],
-   "explanation": "Los listados de prueba limitados dan acceso limitado instantáneo durante 1 a 90 días. El consumidor puede entonces pedir al proveedor acceso completo."
+   "explanation": "Los listados de prueba limitada ofrecen acceso limitado inmediato durante 1 a 90 días. El consumidor puede pedir después acceso completo al proveedor."
   },
   "SNOWPRO-T2-039": {
-   "stem": "Una aplicación debe enviar filas con segundos de latencia, sin tener archivos de estadificación. ¿Qué opción cabe?",
+   "stem": "Una aplicación debe enviar filas con una latencia de segundos, sin utilizar archivos de stage. ¿Qué opción encaja?",
    "options": [
-    "Cuadros externos",
-    "Flujo de la nieve",
-    "CdP de abultamiento",
-    "Nieve auto-ingest"
+    "Tablas externas",
+    "Snowpipe Streaming",
+    "COPY INTO masivo",
+    "Snowpipe auto-ingest"
    ],
-   "explanation": "Snowpipe Streaming escribe filas a través de su SDK o REST API sin archivos entre. Snowpipe auto-ingest todavía carga archivos de escenario."
+   "explanation": "Snowpipe Streaming escribe filas mediante su SDK o API REST sin archivos intermedios. Snowpipe auto-ingest sigue cargando archivos desde stages."
   },
   "SNOWPRO-T2-040": {
    "stem": "Un equipo quiere que los usuarios de negocios hagan preguntas en inglés simple y obtengan respuestas SQL sobre tablas estructuradas. ¿Qué característica encaja?",
    "options": [
-    "Historia de las consultas",
-    "Búsqueda universal",
-    "Analista de Cortex",
-    "Cortex Buscar"
+    "Historial de consultas",
+    "Universal Search",
+    "Cortex Analyst",
+    "Cortex Search"
    ],
    "explanation": "Cortex Analyst convierte preguntas de lenguaje natural en SQL sobre datos estructurados descritos por un modelo semántico. Cortex Search es para la búsqueda de baja latencia sobre texto no estructurado."
   },
   "SNOWPRO-T2-041": {
-   "stem": "¿Qué objeto genera números únicos, por ejemplo para llaves de surrogate?",
+   "stem": "¿Qué objeto genera números únicos, por ejemplo, para claves sustitutas?",
    "options": [
-    "Etiquetas de objetos",
-    "Etapa",
-    "Corriente",
+    "Etiqueta de objeto",
+    "Stage",
+    "Stream",
     "Secuencia"
    ],
-   "explanation": "Una secuencia devuelve números únicos cada vez que se llama NEXTVAL. Un flujo de seguimiento de la tabla cambia y un etiquetado de etiquetas objetos."
+   "explanation": "Una secuencia devuelve números únicos cada vez que se invoca NEXTVAL. Un stream rastrea cambios en una tabla y una etiqueta identifica objetos."
   },
   "SNOWPRO-T2-042": {
-   "stem": "¿Qué objeto mantiene la identidad de acceso a la nube para etapas externas, así que los usuarios nunca manejan claves secretas?",
+   "stem": "¿Qué objeto contiene la identidad de acceso a la nube para stages externos, para que los usuarios no gestionen claves secretas?",
    "options": [
     "Integración del almacenamiento",
     "Formato de archivo",
     "Regla de red",
     "Integración de API"
    ],
-   "explanation": "Una integración de almacenamiento almacena una entidad IAM generada para el proveedor de la nube. Las etapas lo hacen referencia en lugar de incorporar credenciales."
+   "explanation": "Una integración de almacenamiento contiene una entidad IAM generada para el proveedor de nube. Los stages hacen referencia a ella en vez de incluir credenciales."
   },
   "SNOWPRO-T2-043": {
    "stem": "¿Qué dos declaraciones sobre la propiedad de objetos son verdaderas? (Elija dos.)",
    "options": [
     "Un objeto puede tener dos propietarios",
-    "GRANT OWNERSHIP lo transfiere",
-    "Cada objeto tiene un papel propio",
+    "GRANT OWNERSHIP transfiere la propiedad",
+    "Cada objeto tiene un único rol propietario",
     "ACCOUNTADMIN posee todos los objetos",
-    "La propiedad pertenece a los usuarios, no a los roles"
+    "La propiedad corresponde a usuarios, no a roles"
    ],
-   "explanation": "Cada objeto securable es propiedad de exactamente un papel, por defecto el papel que lo creó, y GRANT OWNERSHIP lo mueve a otro papel."
+   "explanation": "Todo objeto protegible tiene exactamente un rol propietario, por defecto el que lo creó; GRANT OWNERSHIP transfiere la propiedad a otro rol."
   },
   "SNOWPRO-T2-044": {
    "stem": "¿Para qué se utiliza una etiqueta de objeto principalmente?",
    "options": [
-    "Encriptando una columna otra vez",
-    "Etiquetas de objetos para el seguimiento",
-    "Otorgar privilegios a funciones",
-    "Acelerando la poda de partición"
+    "Volver a cifrar una columna",
+    "Etiquetar objetos para seguimiento",
+    "Conceder privilegios a roles",
+    "Acelerar el pruning de particiones"
    ],
-   "explanation": "Las etiquetas son de valor clave en objetos y columnas, utilizadas para rastrear datos y costes sensibles, y pueden llevar políticas de enmascaramiento."
+   "explanation": "Las etiquetas son pares clave-valor sobre objetos y columnas, utilizados para rastrear datos sensibles y costos, y pueden llevar políticas de enmascaramiento."
   },
   "SNOWPRO-T2-045": {
-   "stem": "¿Qué le pasa a la caché de datos local de un almacén cuando el almacén suspende?",
+   "stem": "¿Qué ocurre con la caché de datos local cuando se suspende un almacén?",
    "options": [
-    "Es copiado en Fail-safe",
-    "Se mueve a los servicios de nube",
-    "Se cayó",
-    "Se mantiene durante 24 horas"
+    "Se copia a Fail-safe",
+    "Pasa a servicios en la nube",
+    "Se elimina",
+    "Se mantiene 24 horas"
    ],
-   "explanation": "El depósito vive en el computador del almacén, por lo que se pierde en suspensión. Es un intercambio al establecer auto-suspendiendo muy corto."
+   "explanation": "La caché reside en el cómputo del almacén, por lo que se pierde al suspenderlo. Es una de las contrapartidas de configurar una suspensión automática muy breve."
   },
   "SNOWPRO-T2-046": {
    "stem": "¿Qué columna de salida FLATTEN contiene el contenido de cada elemento?",
@@ -966,28 +966,28 @@
     "KEY",
     "VALUE"
    ],
-   "explanation": "FLATTEN devuelve SEQ, KEY, PATH, INDEX, VALUE y ESTO. VALUE mantiene el elemento; INDEX da su posición en un array."
+   "explanation": "FLATTEN devuelve SEQ, KEY, PATH, INDEX, VALUE y THIS. VALUE contiene el elemento; INDEX indica su posición en un array."
   },
   "SNOWPRO-T2-047": {
-   "stem": "¿Qué objeto puede añadir un proveedor a una parte?",
+   "stem": "¿Qué objeto puede añadir un proveedor a una compartición (share)?",
    "options": [
-    "Mesa dinámica",
+    "Tabla dinámica",
     "Monitor de recursos",
-    "Almacen virtual",
+    "Almacén virtual",
     "Usuario"
    ],
-   "explanation": "Las acciones pueden contener bases de datos, tablas, tablas dinámicas, tablas externas e Iceberg, vistas y algunas UDF. Almacenes, monitores y usuarios son objetos de cuenta que nunca se comparten."
+   "explanation": "Las comparticiones pueden contener bases de datos, tablas, tablas dinámicas, tablas externas e Iceberg, vistas y algunas UDF. Los almacenes, monitores y usuarios son objetos de cuenta que no se comparten."
   },
   "SNOWPRO-T2-048": {
-   "stem": "¿Cuáles son dos de los almacenes virtuales? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones son ciertas sobre los almacenes virtuales? (Elige dos opciones).",
    "options": [
-    "Mantenga los datos de la tabla después de suspender",
-    "Puede suspender automáticamente cuando esté en marcha",
-    "Billado por segundo después de un minuto",
-    "Compartir compute con otros almacenes",
-    "Necesitado para cada declaración SQL"
+    "Conservan los datos de tablas después de suspenderse",
+    "Se pueden suspender automáticamente cuando están inactivos",
+    "Se facturan por segundo después del primer minuto",
+    "Comparten cómputo con otros almacenes",
+    "Son necesarios para cada instrucción SQL"
    ],
-   "explanation": "Los almacenes facturan por segundo con un mínimo de 60 segundos cada vez que comienzan, y auto-suspend está por defecto. No tienen datos permanentes, no comparten ningún cálculo y algunas declaraciones de metadatos funcionan sin uno."
+   "explanation": "Los almacenes se facturan por segundo con un mínimo de 60 segundos cada vez que se inician, y la suspensión automática está activada por defecto. No guardan datos permanentes, no comparten cómputo y algunas instrucciones de metadatos se pueden ejecutar sin almacén."
   },
   "SNOWPRO-T2-049": {
    "stem": "¿Qué dos objetos se pueden restaurar con UNDROP? (Elija dos.)",
@@ -996,23 +996,23 @@
     "Almacén",
     "Esquema",
     "Política de red",
-    "Función"
+    "Rol"
    ],
-   "explanation": "La UNDROP trabaja para cuadros, esquemas, bases de datos y otros objetos como etiquetas. No se pueden deshacer almacenes, funciones y políticas de red."
+   "explanation": "UNDROP funciona con tablas, esquemas, bases de datos y algunos otros objetos, como etiquetas. Los almacenes, roles y políticas de red no se pueden recuperar con UNDROP."
   },
   "SNOWPRO-T2-050": {
-   "stem": "¿Cuáles son dos de las etapas internas llamadas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones son ciertas sobre los stages internos con nombre? (Elige dos opciones).",
    "options": [
-    "Pueden ser alterados o caídos",
-    "Sólo el usuario que hizo uno puede utilizarlo",
-    "Rechazan los archivos comprimidos",
-    "Los privilegios pueden concederse sobre ellos",
-    "Existe una por tabla"
+    "Se pueden modificar o eliminar",
+    "Solo el usuario que los creó puede utilizarlos",
+    "Rechazan archivos comprimidos",
+    "Se pueden conceder privilegios sobre ellos",
+    "Existe uno por tabla"
    ],
-   "explanation": "Las etapas nombradas son objetos de base de datos, por lo que se pueden otorgar acceso a los roles, la propiedad puede moverse, y pueden ser alteradas o caídas."
+   "explanation": "Los stages con nombre son objetos de base de datos; se puede conceder acceso a roles, transferir propiedad, modificarlos o eliminarlos. En cambio, los stages de usuario y de tabla son de los tipos fijos."
   },
   "SNOWPRO-D-001": {
-   "stem": "¿Qué opción COPY INTO elimina archivos del escenario después de cargar con éxito?",
+   "stem": "¿Qué opción de COPY INTO elimina archivos del stage después de cargarlos correctamente?",
    "options": [
     "FORCE = TRUE",
     "PURGE = TRUE",
@@ -1022,14 +1022,14 @@
    "explanation": "PURGE = TRUE pide Snowflake que retire los archivos cargados con éxito. Si la eliminación falla, no se devuelve ningún error."
   },
   "SNOWPRO-D-002": {
-   "stem": "Una empresa necesita una tienda de metadatos separada y un compute que no comparta hardware con otras cuentas. ¿Qué edición encaja?",
+   "stem": "Una empresa necesita un almacén de metadatos separado y cómputo que no comparta hardware con otras cuentas. ¿Qué edición encaja?",
    "options": [
-    "Crítica de negocios",
-    "Estándar con PrivateLink",
+    "Business Critical",
+    "Standard con PrivateLink",
     "Virtual Private Snowflake",
-    "Empresa"
+    "Enterprise"
    ],
-   "explanation": "Virtual Private Snowflake ofrece una tienda de metadatos y una piscina de compute en un entorno aislado. Business Critical añade cumplimiento y conectividad privada pero aún comparte infraestructura."
+   "explanation": "Virtual Private Snowflake ofrece un almacén de metadatos dedicado y un conjunto de recursos de cómputo en un entorno aislado. Business Critical añade cumplimiento y conectividad privada, pero continúa compartiendo infraestructura."
   },
   "SNOWPRO-D-003": {
    "stem": "Una cuenta establece MIN_DATA_RETENTION_TIME_IN_DAYS a 5 y una tabla establece la retención a 2. ¿Cuál es la retención efectiva de la tabla?",
@@ -1042,14 +1042,14 @@
    "explanation": "La retención efectiva es la mayor del ajuste de la tabla y el mínimo de la cuenta, por lo que 5 días. El mínimo nunca disminuye un ajuste más largo."
   },
   "SNOWPRO-D-004": {
-   "stem": "¿Qué papel del sistema encapsula tanto a SYSADMIN como a SEGURADMIN?",
+   "stem": "¿Qué rol del sistema incluye tanto SYSADMIN como SECURITYADMIN?",
    "options": [
     "ACCOUNTADMIN",
     "USERADMIN",
     "GLOBALORGADMIN",
     "ORGADMIN"
    ],
-   "explanation": "ACCOUNTADMIN se encuentra en la parte superior de los roles del sistema de la cuenta y hereda SYSADMIN y SEGURADMIN. Snowflake aconseja otorgarlo a los pocos usuarios como sea posible."
+   "explanation": "ACCOUNTADMIN ocupa la parte superior de la jerarquía de roles del sistema de la cuenta y hereda SYSADMIN y SECURITYADMIN. Snowflake aconseja concederlo al menor número posible de usuarios."
   },
   "SNOWPRO-D-005": {
    "stem": "¿A cuántos monitores de recursos por debajo del nivel de cuenta se puede asignar un almacén?",
@@ -1062,208 +1062,208 @@
    "explanation": "Un almacén sólo puede tener un monitor de recursos de nivel de almacén, y también puede caer bajo el monitor de nivel de cuenta único."
   },
   "SNOWPRO-D-006": {
-   "stem": "Cada reutilización reinicia un reloj de resultado perdurado 24 horas. ¿Cuál es el más largo que puede durar desde la primera carrera?",
+   "stem": "Cada reutilización reinicia el plazo de 24 horas de un resultado persistente. ¿Cuál es el máximo período desde la primera ejecución?",
    "options": [
     "24 horas",
     "90 días",
     "31 días",
     "7 días"
    ],
-   "explanation": "Reuse sigue extendiendo el resultado, pero se purga 31 días después de que la consulta corrió primero."
+   "explanation": "La reutilización sigue ampliando la retención del resultado, pero este se purga 31 días después de la primera ejecución de la consulta."
   },
   "SNOWPRO-D-007": {
-   "stem": "¿Qué cláusula hace que una tarea programada funcione sólo cuando una secuencia tiene nuevos registros de cambio?",
+   "stem": "¿Qué cláusula hace que una tarea programada se ejecute solo cuando un stream tiene nuevos registros de cambios?",
    "options": [
-    "Cuando STREAM_CHANGED(stream_name)",
+    "WHEN STREAM_CHANGED(stream_name)",
     "SCHEDULE = 'ON CHANGE'",
-    "DESPUsente de la corriente",
-    "CUANDO SYSTEM\\$STREAM_HAS_DATA"
+    "AFTER stream_name",
+    "WHEN SYSTEM\\$STREAM_HAS_DATA"
    ],
-   "explanation": "Cuando SYSTEM\\$STREAM_HAS_DATA se salta una carrera cuando el arroyo está vacío, lo que ahorra cómputo."
+   "explanation": "La cláusula WHEN SYSTEM\\$STREAM_HAS_DATA('<stream>') omite una ejecución cuando el stream está vacío, lo que ahorra cómputo."
   },
   "SNOWPRO-D-008": {
    "stem": "¿Qué característica copia una base de datos a una cuenta en otra región?",
    "options": [
     "Replicación de bases de datos",
-    "Cero copia clonación",
-    "Nieve auto-ingest",
-    "Cuenta de lectura"
+    "Clonación sin copia",
+    "Snowpipe auto-ingest",
+    "Cuenta de lector"
    ],
-   "explanation": "La replicación mantiene una copia secundaria de una base de datos en otra cuenta, región o nube, refrescada de la primaria. La clausura sólo funciona dentro de una cuenta."
+   "explanation": "La replicación mantiene una copia secundaria de una base de datos en otra cuenta, región o nube, actualizada desde la principal. La clonación solo funciona dentro de una cuenta."
   },
   "SNOWPRO-D-009": {
-   "stem": "¿Qué opción carga los campos de Parquet en columnas de mesa que comparten sus nombres?",
+   "stem": "¿Qué opción carga campos de Parquet en columnas de tabla con los mismos nombres?",
    "options": [
     "STRIP_OUTER_ARRAY",
     "MATCH_BY_COLUMN_NAME",
     "SKIP_HEADER",
     "ENFORCE_LENGTH"
    ],
-   "explanation": "MATCH_BY_COLUMN_NAME mapas campos de archivo a columnas por nombre, sensibles a casos o no, para JSON, Avro, ORC, Parquet y CSV."
+   "explanation": "MATCH_BY_COLUMN_NAME asigna campos de archivos a columnas por nombre, con o sin distinción entre mayúsculas y minúsculas, para JSON, Avro, ORC, Parquet y CSV."
   },
   "SNOWPRO-D-010": {
    "stem": "¿Cómo organiza Snowflake datos en su capa de almacenamiento?",
    "options": [
-    "Hierbas de fila con índices",
-    "Bloques CSV no comprimidos",
-    "Comprimida y columnar",
-    "Un archivo por cuadro"
+    "Almacenamiento de filas sin orden (heap) con índices",
+    "Bloques CSV sin comprimir",
+    "Comprimidos y organizados por columnas",
+    "Un archivo por tabla"
    ],
-   "explanation": "Snowflake almacena datos en microparticiones comprimidos y columnares y gestiona el diseño mismo. No hay índices para que los usuarios puedan construir o mantener."
+   "explanation": "Snowflake almacena datos en microparticiones comprimidas y columnares y gestiona por sí mismo su organización. No hay índices que los usuarios deban crear ni mantener."
   },
   "SNOWPRO-D-011": {
-   "stem": "En Enterprise Edition, ¿cuál es el tiempo más largo Viaja una tabla transitoria puede tener?",
+   "stem": "En Enterprise Edition, ¿qué retención máxima de Time Travel puede tener una tabla transitoria?",
    "options": [
     "30 días",
     "14 días",
     "90 días",
     "1 día"
    ],
-   "explanation": "Las tablas transitorias y temporales están cubiertas a 1 día de Time Travel en cada edición. El máximo de 90 días se aplica sólo a los objetos permanentes."
+   "explanation": "Las tablas transitorias y temporales tienen un máximo de 1 día de Time Travel en todas las ediciones. El máximo de 90 días solo se aplica a objetos permanentes."
   },
   "SNOWPRO-D-012": {
-   "stem": "¿Qué subvención cubre tablas que se crearán más adelante en un esquema?",
+   "stem": "¿Qué concesión de privilegios abarca tablas que se crearán más adelante en un esquema?",
    "options": [
-    "SELECT DE GRANTA EN CUADROS FUTUROS",
+    "GRANT SELECT ON FUTURE TABLES",
     "GRANT OWNERSHIP ON ALL TABLES",
-    "SELECT DE GRANTA EN TODAS LAS CUADROS",
+    "GRANT SELECT ON ALL TABLES",
     "GRANT USAGE ON SCHEMA"
    ],
-   "explanation": "Una futura subvención aplica privilegios a objetos creados más adelante en el esquema. ON TO ALL TABLES cubre sólo las tablas que existen cuando la subvención se ejecuta."
+   "explanation": "Una concesión futura aplica privilegios a objetos creados más adelante en el esquema. ON ALL TABLES abarca solo las tablas existentes cuando se ejecuta la concesión."
   },
   "SNOWPRO-D-013": {
-   "stem": "¿Puede un agente de acción de monitoreo de recursos desencadenar el 110% de su cuota de crédito?",
+   "stem": "¿Puede activarse una acción de un monitor de recursos al 110 % de su cuota de créditos?",
    "options": [
     "No, el 100% es el máximo",
     "Sí, por encima del 100% está permitido",
     "Sólo para notificar las acciones",
     "Sólo en Enterprise Edition"
    ],
-   "explanation": "Los puntos de apoyo pueden fijarse por encima del 100%, por ejemplo, para suspender sólo después de una pequeña sobrecostura."
+   "explanation": "Los umbrales pueden fijarse por encima del 100 %, por ejemplo, para suspender solo después de un pequeño exceso de consumo."
   },
   "SNOWPRO-D-014": {
-   "stem": "¿Qué dos detienen una consulta de reutilizar un resultado caché? (Elija dos.)",
+   "stem": "¿Qué dos condiciones impiden que una consulta reutilice un resultado en caché? (Elige dos opciones).",
    "options": [
     "Los datos de la tabla han cambiado",
-    "Otro almacén se utiliza",
-    "Funciona dos horas después",
-    "El mismo papel lo vuelve a ejecutar",
-    "Llamadas de consulta RANDOM()"
+    "Se utiliza otro almacén",
+    "Se ejecuta dos horas después",
+    "El mismo rol la ejecuta de nuevo",
+    "La consulta llama a RANDOM()"
    ],
-   "explanation": "Reutilizar necesita datos no modificados y no funciones no reutilizables como RANDOM o UUID_STRING. El caché de resultados no depende de qué almacén se ejecuta la consulta."
+   "explanation": "La reutilización exige que los datos no hayan cambiado y que no se utilicen funciones no reutilizables, como RANDOM o UUID_STRING. La caché de resultados no depende del almacén que ejecute la consulta."
   },
   "SNOWPRO-D-015": {
-   "stem": "Un programa de tareas sigue en marcha cuando se deba correr. ¿Qué pasa?",
+   "stem": "Una tarea programada aún se está ejecutando cuando llega el momento de su siguiente ejecución. ¿Qué ocurre?",
    "options": [
-    "Next run espera en una cola",
-    "Ambos circuitos van en paralelo",
-    "La próxima carrera es saltada",
-    "La primera carrera se cancela"
+    "La siguiente ejecución espera en cola",
+    "Ambas ejecuciones son paralelas",
+    "Se omite la siguiente ejecución",
+    "Se cancela la primera ejecución"
    ],
-   "explanation": "Snowflake solo tiene una instancia de una tarea programada a la vez, por lo que una carrera que se solapería se salta."
+   "explanation": "Snowflake ejecuta una sola instancia de una tarea programada a la vez, por lo que omite una ejecución que se solaparía con otra."
   },
   "SNOWPRO-D-016": {
-   "stem": "Durante un corte regional, ¿qué permite un grupo de failover hacer una cuenta?",
+   "stem": "Durante una interrupción regional, ¿qué permite hacer un grupo de failover a una cuenta?",
    "options": [
-    "Mueva los almacenes a través de las nubes",
-    "Cerrar la cuenta fallida",
-    "Deshacer el outage",
-    "Promover una secundaria"
+    "Mover almacenes entre nubes",
+    "Clonar la cuenta afectada",
+    "Deshacer la interrupción",
+    "Promover una cuenta secundaria"
    ],
-   "explanation": "Con grupos de failover, una cuenta secundaria en otra región puede ser promovida a la primaria para que continúe el trabajo."
+   "explanation": "Con grupos de failover, una cuenta secundaria de otra región puede promoverse a primaria para continuar el trabajo. Failover requiere Business Critical Edition."
   },
   "SNOWPRO-D-017": {
-   "stem": "Un archivo JSON es una gran variedad de registros. ¿Qué opción de formato de archivo carga cada elemento como su propia fila?",
+   "stem": "Un archivo JSON contiene un único array grande de registros. ¿Qué opción de formato de archivo carga cada elemento como una fila propia?",
    "options": [
     "STRIP_OUTER_ARRAY = TRUE",
     "SKIP_HEADER = 1",
     "MULTI_LINE = TRUE",
     "STRIP_NULL_VALUES = TRUE"
    ],
-   "explanation": "STRIP_OUTER_ARRAY elimina los soportes externos para que cada elemento se convierta en una fila, que también mantiene cada fila bien bajo el límite de tamaño."
+   "explanation": "STRIP_OUTER_ARRAY elimina los corchetes externos para convertir cada elemento en una fila, lo que también mantiene cada fila muy por debajo del límite de tamaño."
   },
   "SNOWPRO-D-018": {
    "stem": "¿Qué capa analiza y optimiza una consulta antes de que un almacén lo ejecute?",
    "options": [
-    "Local de almacén",
+    "Caché local del almacén",
     "Servicios en la nube",
     "Capa de almacenamiento",
-    "Conector cliente"
+    "Conector del cliente"
    ],
-   "explanation": "La consulta de pares y optimización ocurre en la capa de servicios de nube, que luego da el plan a un almacén virtual para ejecutar."
+   "explanation": "El análisis sintáctico y la optimización de consultas ocurren en la capa de servicios en la nube, que después entrega el plan a un almacén virtual para ejecutarlo."
   },
   "SNOWPRO-D-019": {
    "stem": "¿Cómo puede un cliente recuperar datos de Fail-safe?",
    "options": [
-    "Clone de la copia de seguridad de Fail",
-    "Querrá con una cláusula AT",
-    "Pregunte soporte de copo de nieve",
+    "Clonar desde la copia de Fail-safe",
+    "Consultarlos con una cláusula AT",
+    "Solicitarlo al soporte de Snowflake",
     "Ejecutar UNDROP con una opción FAILSAFE"
    ],
-   "explanation": "Los usuarios no pueden leer datos Fail-safe ellos mismos. Snowflake lo recupera sobre una base de mejor esfuerzo cuando se le pide Soporte, que puede tomar horas o días."
+   "explanation": "Los usuarios no pueden leer los datos de Fail-safe por sí mismos. Snowflake los recupera en la medida de lo posible cuando se solicita al soporte, lo que puede tardar horas o días."
   },
   "SNOWPRO-D-020": {
-   "stem": "Un papel tiene SELECT en una mesa pero todavía no puede preguntarlo. ¿Cuál es la concesión más probable que falta?",
+   "stem": "Un rol tiene SELECT sobre una tabla, pero no puede consultarla. ¿Qué concesión de privilegios probablemente falta?",
    "options": [
-    "REFERENCIAS en cada columna de ella",
-    "MONITOR en el esquema",
-    "OWNERSHIP en la mesa",
-    "USAGE en su base de datos y esquema"
+    "REFERENCES sobre cada columna",
+    "MONITOR sobre el esquema",
+    "OWNERSHIP sobre la tabla",
+    "USAGE sobre la base de datos y el esquema"
    ],
-   "explanation": "Para llegar a una tabla, un papel necesita USAGE en la base de datos y esquemas que contengan, así como SELECT en la tabla misma."
+   "explanation": "Para acceder a una tabla, un rol necesita USAGE sobre la base de datos y el esquema que la contienen, además de SELECT sobre la propia tabla."
   },
   "SNOWPRO-D-021": {
-   "stem": "¿Qué acción de monitor de recursos cancela las declaraciones que todavía están en marcha?",
+   "stem": "¿Qué acción de un monitor de recursos cancela las instrucciones que aún se están ejecutando?",
    "options": [
-    "Suspend inmediatamente",
+    "Suspender inmediatamente",
     "Notificar",
-    "Notificar, luego suspender más tarde",
+    "Notificar y después suspender",
     "Suspender"
    ],
-   "explanation": "Suspend permite que las declaraciones de ejecución terminen antes de suspenderlas. Suspend inmediatamente las cancela inmediatamente."
+   "explanation": "Suspender permite que las instrucciones en ejecución terminen antes de suspender. Suspender inmediatamente las cancela en el acto."
   },
   "SNOWPRO-D-022": {
-   "stem": "¿Qué características velocidades de búsqueda selectiva de puntos como WHERE order_id = 4471 en una mesa enorme?",
+   "stem": "¿Qué función acelera búsquedas puntuales selectivas como WHERE order_id = 4471 sobre una tabla enorme?",
    "options": [
     "Vista materializada",
     "Servicio de optimización de búsqueda",
     "Servicio de aceleración de consultas",
-    "Almacén multi-cluster más grande"
+    "Almacén multiclúster de mayor tamaño"
    ],
-   "explanation": "Búsqueda de registros de optimización que los valores pueden aparecer en cada micropartición, por lo que la igualdad y otras búsquedas selectivas saltan la mayoría de las particiones."
+   "explanation": "La optimización de búsqueda registra qué valores pueden aparecer en cada micropartición, de modo que las búsquedas de igualdad y otras búsquedas selectivas omiten la mayoría de particiones."
   },
   "SNOWPRO-D-023": {
    "stem": "¿Qué comando ejecuta una tarea de inmediato, por ejemplo para probarla?",
    "options": [
-    "Después de TASK",
+    "ALTER TASK ... RUN",
     "CALL TASK",
     "EXECUTE TASK",
     "START TASK"
    ],
-   "explanation": "EXECUTE TASK activa una sola carrera fuera del horario. CALL es para procedimientos almacenados."
+   "explanation": "EXECUTE TASK desencadena una sola ejecución fuera de la programación. CALL se utiliza para procedimientos almacenados."
   },
   "SNOWPRO-D-024": {
-   "stem": "¿Qué característica permite que dos empresas coincidan con sus clientes sin exponerse a los registros crudos de los demás?",
+   "stem": "¿Qué función permite a dos empresas encontrar clientes en común sin exponer los registros sin procesar de la otra?",
    "options": [
-    "Acciones directas",
-    "Lista pública",
-    "Cuenta de lectura",
-    "Sala limpia de datos"
+    "Compartición directa",
+    "Listado público",
+    "Cuenta de lector",
+    "Sala limpia de datos (data clean room)"
    ],
-   "explanation": "Una sala limpia de datos ejecuta análisis aprobados a través de los datos de ambas partes, manteniendo los registros subyacentes ocultos."
+   "explanation": "Una sala limpia de datos realiza análisis aprobados sobre los datos de ambas partes y mantiene ocultos los registros subyacentes."
   },
   "SNOWPRO-D-025": {
-   "stem": "Los archivos escenificados hace 70 días con un estado de carga desconocido están siendo saltados. ¿Qué opción los carga?",
+   "stem": "Se omiten archivos colocados en un stage hace 70 días cuyo estado de carga es desconocido. ¿Qué opción permite cargarlos?",
    "options": [
     "LOAD_UNCERTAIN_FILES = TRUE",
     "PURGE = TRUE",
     "VALIDATION_MODE",
     "ON_ERROR = CONTINUE"
    ],
-   "explanation": "Después de 64 días COPY no puede decir si un archivo fue cargado y se salta por defecto. LOAD_UNCERTAIN_FILES carga esos archivos."
+   "explanation": "Después de 64 días, COPY no puede determinar si un archivo se cargó y lo omite de forma predeterminada. LOAD_UNCERTAIN_FILES carga esos archivos."
   },
   "SNOWPRO-D-026": {
-   "stem": "¿Qué opción COPY INTO יlocation titulada escribe todas las filas a un archivo?",
+   "stem": "¿Qué opción de COPY INTO <location> escribe todas las filas en un solo archivo?",
    "options": [
     "MAX_FILE_SIZE = 0",
     "SINGLE = TRUE",
@@ -1283,17 +1283,17 @@
    "explanation": "Los créditos de servicios de nube se facturan sólo cuando el uso diario supera el 10% del uso de almacén de ese día. El ajuste del 10% se aplica diariamente."
   },
   "SNOWPRO-D-028": {
-   "stem": "¿Cómo haces una copia de una tabla de cero como hace dos horas?",
+   "stem": "¿Cómo se crea un clon sin copia de una tabla tal como estaba hace dos horas?",
    "options": [
-    "CUADRO DE DESARROO con un sello de AT",
-    "INSERT de RESULT.SCAN",
-    "COPY INTO de la copia de seguridad de Fail",
-    "CLONE con AT (OFFSET = ratio -7200)"
+    "UNDROP TABLE con una marca temporal AT",
+    "INSERT desde RESULT_SCAN",
+    "COPY INTO desde la copia de Fail-safe",
+    "CLONE con AT (OFFSET => -7200)"
    ],
-   "explanation": "CREATE TABLE ... CLONE acepta AT o ANTES, por lo que el clon refleja la tabla en ese punto. El OFFSET está en segundos, y 7.200 segundos es de dos horas."
+   "explanation": "CREATE TABLE ... CLONE acepta AT o BEFORE, de modo que el clon refleja la tabla en ese momento. OFFSET se expresa en segundos y 7200 segundos equivalen a dos horas."
   },
   "SNOWPRO-D-029": {
-   "stem": "¿Qué papel maneja las tareas de contabilidad del ciclo de vida para toda una organización, desde la cuenta de organización?",
+   "stem": "¿Qué rol gestiona las tareas del ciclo de vida de cuentas de toda una organización desde la cuenta de organización?",
    "options": [
     "GLOBALORGADMIN",
     "ACCOUNTADMIN",
@@ -1303,64 +1303,64 @@
    "explanation": "GLOBALORGADMIN realiza tareas a nivel de organización como la creación y gestión de cuentas y sólo existe en la cuenta de organización. ACCOUNTADMIN administra una sola cuenta."
   },
   "SNOWPRO-D-030": {
-   "stem": "¿Qué pistas de características gastan en funciones sin servidor que los monitores de recursos no pueden controlar?",
+   "stem": "¿Qué función supervisa el gasto de funciones sin servidor que los monitores de recursos no pueden controlar?",
    "options": [
-    "Auto-suspendiente",
+    "Suspensión automática",
     "Presupuestos",
-    "Etiquetas de las consultas",
+    "Etiquetas de consultas",
     "Políticas de red"
    ],
    "explanation": "Los monitores de recursos cubren sólo los almacenes. Los presupuestos establecen límites de gasto y notificaciones que también cubren funciones sin servidor."
   },
   "SNOWPRO-D-031": {
-   "stem": "¿Qué favorece la política de escalado estándar?",
+   "stem": "¿Qué favorece la política de escalado Standard?",
    "options": [
-    "Conteos fijos de racimo",
-    "Créditos ahorros a la velocidad",
-    "Evitar consultas apagadas",
-    "Carga completa de cada grupo"
+    "Cantidad fija de clústeres",
+    "Ahorrar créditos por encima de la velocidad",
+    "Evitar consultas en cola",
+    "Cargar por completo cada clúster"
    ],
-   "explanation": "Estándar es la política predeterminada y comienza los grupos en cuanto se colan las consultas. Economía ahorra créditos manteniendo los grupos cargados completamente."
+   "explanation": "Standard es la política predeterminada e inicia clústeres en cuanto las consultas quedan en cola. Economy ahorra créditos manteniendo los clústeres plenamente ocupados."
   },
   "SNOWPRO-D-032": {
-   "stem": "¿Cuándo se vuelve un arroyo estancado?",
+   "stem": "¿Cuándo queda obsoleto (stale) un stream?",
    "options": [
-    "Nadie lo pregunta por un día entero",
-    "Su tabla de fuentes es reclusterizada",
-    "Su almacén suspende",
-    "El desfase cae fuera de la retención"
+    "Nadie lo consulta durante un día entero",
+    "Su tabla de origen se reagrupa",
+    "Se suspende su almacén",
+    "El desplazamiento queda fuera del período de retención"
    ],
-   "explanation": "Un flujo se mantiene firme cuando su compensación es mayor que la retención de datos de la tabla fuente, por lo que los cambios que necesita se han ido. Consumir flujos regularmente."
+   "explanation": "Un stream queda obsoleto cuando su desplazamiento (offset) es anterior a la retención de datos de la tabla de origen, por lo que los cambios que necesita ya no existen. Hay que consumir los streams regularmente."
   },
   "SNOWPRO-D-033": {
    "stem": "¿Qué listado se ofrece sólo a los consumidores que el proveedor elige?",
    "options": [
     "Listado privado",
-    "Inicio de datos",
-    "Estudio de mercado",
-    "Lista pública"
+    "Conjunto de datos abierto",
+    "Prueba de Marketplace",
+    "Listado público"
    ],
-   "explanation": "Los listados privados van a cuentas específicas, en cualquier región, sin aparecer en el Mercado."
+   "explanation": "Los listados privados se dirigen a cuentas específicas de cualquier región sin aparecer en Marketplace."
   },
   "SNOWPRO-D-034": {
-   "stem": "¿Cuál es el tamaño de destino predeterminado para cada archivo que COPY INTO ■location escribe?",
+   "stem": "¿Cuál es el tamaño objetivo predeterminado de cada archivo que escribe COPY INTO <location>?",
    "options": [
     "100 MB",
     "16 MB",
     "5 GB",
     "250 MB"
    ],
-   "explanation": "MAX_FILE_SIZE predetermina a 16 MB y se puede elevar a 5 GB. Es un objetivo, por lo que los archivos reales pueden diferir."
+   "explanation": "MAX_FILE_SIZE tiene un valor predeterminado de 16 MB y se puede aumentar a 5 GB. Es un objetivo, por lo que los archivos reales pueden variar."
   },
   "SNOWPRO-D-035": {
-   "stem": "¿Qué característica da una búsqueda borrosa de baja latencia sobre el texto, por ejemplo para poner en tierra un chatbot?",
+   "stem": "¿Qué función proporciona búsqueda difusa de texto con baja latencia, por ejemplo, para fundamentar las respuestas de un chatbot?",
    "options": [
     "Tablas de directorio",
     "Servicio de optimización de búsqueda",
-    "Cortex Buscar",
-    "Analista de Cortex"
+    "Cortex Search",
+    "Cortex Analyst"
    ],
-   "explanation": "Cortex Search indexes texto para búsqueda de vectores híbridos y palabras clave, un paso común de recuperación para aplicaciones RAG. El servicio de optimización de búsqueda acelera búsquedas SQL selectivas en su lugar."
+   "explanation": "Cortex Search indexa texto para búsquedas híbridas de vectores y palabras clave, un paso habitual de recuperación en aplicaciones RAG. En cambio, el servicio de optimización de búsqueda acelera búsquedas SQL selectivas."
   },
   "SNOWPRO-D-036": {
    "stem": "Un esquema que contiene tareas es clonado. ¿En qué estado están las tareas clonadas?",

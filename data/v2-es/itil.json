@@ -1153,45 +1153,45 @@
   "ITIL-D-036": {
    "stem": "¿Qué práctica observa sistemáticamente componentes de servicio y registra cambios de estado que necesitan atención?",
    "options": [
-    "Supervisión y gestión de eventos",
+    "Monitoreo y gestión de eventos",
     "Gestión de problemas",
     "Gestión de incidentes",
-    "Gestión de la configuración de los servicios"
+    "Gestión de la configuración del servicio"
    ],
-   "explanation": "La supervisión y gestión de eventos observa los servicios y componentes y registros e informes seleccionados cambios de estado como eventos. Algunos eventos pueden iniciar la gestión de incidentes."
+   "explanation": "El monitoreo y la gestión de eventos observan servicios y componentes, y registran e informan determinados cambios de estado como eventos. Algunos eventos pueden iniciar luego la gestión de incidentes."
   },
   "ITIL-D-037": {
-   "stem": "¿Qué declaración sobre los cambios de emergencia es CORRECT?",
+   "stem": "¿Qué afirmación sobre los cambios de emergencia es CORRECTA?",
    "options": [
-    "Nunca necesitan autorización porque deben hacerse inmediatamente",
-    "Deben esperar a la próxima reunión programada de la autoridad de cambio",
-    "Los exámenes pueden reducirse o en casos extremos saltados, si se juzga un riesgo necesario el despliegue del cambio inmediatamente.",
-    "Son preautorizados y documentados de antemano como procedimientos estándar, por lo que nunca necesitan ser evaluados o probados de nuevo"
+    "Nunca necesitan autorización porque deben realizarse inmediatamente",
+    "Deben esperar a la próxima reunión programada de la autoridad de cambios",
+    "Las pruebas pueden reducirse o, en casos extremos, omitirse si se considera un riesgo necesario desplegar el cambio de inmediato",
+    "Se preautorizan y documentan de antemano como procedimientos estándar, por lo que no necesitan volver a evaluarse ni probarse"
    ],
-   "explanation": "Se agilizan los cambios de emergencia, se puede completar una documentación después de la aplicación, y se pueden reducir los ensayos o, en casos extremos, se salta cuando se juzga un riesgo necesario, pero el cambio todavía necesita una autoridad adecuada."
+   "explanation": "Los cambios de emergencia se agilizan. Parte de la documentación puede completarse después de la implementación y las pruebas pueden reducirse o, en casos extremos, omitirse si se considera un riesgo necesario desplegar de inmediato, pero el cambio sigue necesitando una autoridad apropiada."
   },
   "ITIL-D-038": {
    "stem": "¿Qué declaración sobre el análisis de problemas es CORRECT?",
    "options": [
-    "Está completo tan pronto como se ha encontrado un recorrido",
-    "Debe considerar sólo la tecnología implicada, ya que los problemas siempre son causados por fallas técnicas en componentes de hardware o software",
-    "Debe considerar las cuatro dimensiones de la gestión de servicios, porque las causas pueden estar en personas, procesos, proveedores o tecnología",
-    "La persona que primero informó del incidente debe hacer el informe"
+    "Se completa tan pronto como se encuentra una solución provisional",
+    "Debe considerar solo la tecnología implicada, porque los problemas siempre se deben a fallas técnicas de componentes de hardware o software",
+    "Debe considerar las cuatro dimensiones de la gestión de servicios, pues las causas pueden estar en personas, procesos, proveedores o tecnología",
+    "Debe realizarlo la persona que comunicó el incidente por primera vez"
    ],
    "explanation": "Los problemas pueden ser causados por cualquier combinación de las cuatro dimensiones, por ejemplo un problema de proveedor o una brecha de proceso, por lo que el análisis de problemas debe considerarlos todos."
   },
   "ITIL-D-039": {
-   "stem": "Una pequeña empresa mueve su almacenamiento de archivos a un servicio de nube. ¿Cuál es un riesgo IMPOSED en la empresa utilizando el servicio?",
+   "stem": "Una pequeña empresa traslada su almacenamiento de archivos a un servicio en la nube. ¿Qué riesgo se IMPONE a la empresa por usar el servicio?",
    "options": [
-    "Se agota el espacio de disco en el servidor de archivos de la oficina",
-    "Un ladrón robando el servidor de la oficina y todas sus cintas de respaldo",
-    "Perder archivos cuando fallan los discos de un servidor de oficina envejecido",
-    "Perder el acceso a archivos durante un outage en el proveedor de la nube"
+    "Agotamiento del espacio en disco del servidor de archivos de la oficina",
+    "Robo del servidor de la oficina y todas sus cintas de copia de seguridad",
+    "Pérdida de archivos por fallos de discos de un servidor de oficina antiguo",
+    "Pérdida de acceso a archivos durante una interrupción del proveedor de nube"
    ],
-   "explanation": "Utilizar un servicio elimina algunos riesgos del consumidor (faltar discos locales, robo de hardware, funcionamiento sin capacidad) e impone a otros, como la dependencia de la disponibilidad del proveedor."
+   "explanation": "El uso de un servicio elimina algunos riesgos del consumidor (fallos de discos locales, robo de hardware, agotamiento de capacidad) e impone otros, como la dependencia de la disponibilidad del proveedor."
   },
   "ITIL-D-040": {
-   "stem": "¿Qué enfoque 'mantenerlo simple y práctico' recomienda al diseñar un proceso?",
+   "stem": "¿Qué enfoque recomienda «mantenerlo sencillo y práctico» al diseñar un proceso?",
    "options": [
     "Añadir pasos adicionales de aprobación a cada proceso para que los riesgos estén siempre controlados",
     "Escribe un procedimiento separado para cada excepción que pudiera suceder, para que nada se deje nunca al juicio del personal",
@@ -1201,114 +1201,114 @@
    "explanation": "Mantenerlo sencillo y práctico favorece el pensamiento basado en resultados y el número mínimo de pasos. Tratar de proporcionar una solución para cada excepción conduce a la sobrecomplicación."
   },
   "ITIL-D-041": {
-   "stem": "¿Cuántas actividades hay en la cadena de valor de servicio ITIL?",
+   "stem": "¿Cuántas actividades hay en la cadena de valor del servicio de ITIL?",
    "options": [
     "Siete",
     "Cinco",
     "Cuatro",
     "Seis"
    ],
-   "explanation": "Las seis actividades de cadena de valor son plan, mejora, participación, diseño y transición, obtener o construir, y entregar y apoyar."
+   "explanation": "Las seis actividades de la cadena de valor son planificar, mejorar, involucrar, diseñar y realizar la transición, obtener o construir, y entregar y dar soporte."
   },
   "ITIL-D-042": {
-   "stem": "Un equipo copia una nueva versión de una aplicación a los servidores de producción el lunes, pero gira las nuevas funciones para los usuarios sólo el viernes, después del entrenamiento. ¿Qué declaración es CORRECT?",
+   "stem": "Un equipo copia una versión nueva de una aplicación a los servidores de producción el lunes, pero activa las funciones nuevas para los usuarios el viernes, después de la formación. ¿Qué afirmación es CORRECTA?",
    "options": [
-    "Despliegue y liberación ambos sucedieron el lunes",
-    "Despliegue y liberación ambos sucedieron el viernes",
-    "La liberación ocurrió el lunes y el despliegue ocurrió el viernes",
-    "El despliegue ocurrió el lunes y la liberación ocurrió el viernes"
+    "El despliegue y la liberación ocurrieron el lunes",
+    "El despliegue y la liberación ocurrieron el viernes",
+    "La liberación ocurrió el lunes y el despliegue el viernes",
+    "El despliegue ocurrió el lunes y la liberación el viernes"
    ],
-   "explanation": "La gestión del despliegue mueve componentes a entornos vivos; la gestión de la liberación hace disponibles nuevas o modificadas características para su uso. Los dos pueden ser separados, por ejemplo con banderas de características."
+   "explanation": "La gestión de despliegues traslada componentes a entornos de producción; la gestión de liberaciones pone nuevas características o características modificadas a disposición para su uso. Ambos pueden realizarse por separado, por ejemplo mediante indicadores de características (feature flags)."
   },
   "ITIL-D-043": {
-   "stem": "Una actualización de la política de contraseña mensual de rutina se ha llevado a cabo muchas veces sin problemas, sigue un procedimiento documentado y fue aprobado como modelo. ¿Qué tipo de cambio es?",
+   "stem": "Una actualización mensual rutinaria de la política de contraseñas se ha realizado muchas veces sin problemas, sigue un procedimiento documentado y se aprobó como modelo. ¿Qué tipo de cambio es?",
    "options": [
     "Cambio de emergencia",
-    "Cambios importantes",
+    "Cambio importante",
     "Cambio estándar",
     "Cambio normal"
    ],
    "explanation": "Un cambio bien entendido, de bajo riesgo con un procedimiento documentado y preautorizado es un cambio estándar."
   },
   "ITIL-D-044": {
-   "stem": "¿Qué declaración sobre los arreglos es CORRECT?",
+   "stem": "¿Qué afirmación sobre soluciones provisionales es CORRECTA?",
    "options": [
     "Son soluciones permanentes que eliminan la causa de un problema",
-    "Sólo se les permite después de que una solicitud de cambio para ellos haya sido evaluada y autorizada por la autoridad de cambio",
-    "Reducir o eliminar el impacto de un incidente o problema hasta que se disponga de una resolución completa",
-    "No deben ser documentados, porque son temporales"
+    "Solo se permiten después de evaluar y autorizar una solicitud de cambio para ellas por parte de la autoridad de cambios",
+    "Reducen o eliminan el impacto de un incidente o problema hasta disponer de una solución completa",
+    "No deben documentarse porque son temporales"
    ],
-   "explanation": "Un recorrido reduce o elimina el impacto de un incidente o problema para el cual no se dispone de resolución completa. Los resultados se documentan en los registros de problemas o en los registros de errores conocidos y mejoran con el tiempo."
+   "explanation": "Una solución provisional reduce o elimina el impacto de un incidente o problema para el que todavía no se dispone de una resolución completa. Las soluciones provisionales se documentan en registros de problemas o de errores conocidos y se mejoran con el tiempo."
   },
   "ITIL-D-045": {
-   "stem": "Identificar la palabra que falta en la siguiente frase. Utilidad es el [?] ofrecido por un producto o servicio para satisfacer una necesidad particular.",
+   "stem": "Identifica la palabra que falta en la siguiente frase. La utilidad es la [?] ofrecida por un producto o servicio para satisfacer una necesidad particular.",
    "options": [
-    "Garantía",
+    "seguridad",
     "capacidad",
     "disponibilidad",
     "funcionalidad"
    ],
-   "explanation": "Utilidad es la funcionalidad ofrecida por un producto o servicio para satisfacer una necesidad particular, a menudo resumida como 'lo que hace el servicio'. La disponibilidad y la capacidad son aspectos de la garantía."
+   "explanation": "La utilidad es la funcionalidad ofrecida por un producto o servicio para satisfacer una necesidad particular, a menudo resumida como «qué hace el servicio». La disponibilidad y la capacidad son aspectos de la garantía."
   },
   "ITIL-D-046": {
    "stem": "¿Qué declaración sobre 'optimizar y automatizar' es CORRECT?",
    "options": [
-    "Cada actividad manual debe automatizarse lo antes posible, sea cual sea el valor que contribuya, para reducir el costo del personal",
-    "No se necesita la optimización si un proceso va a ser automatizado",
-    "La automatización debe sustituir todo juicio humano, incluso para decisiones complejas",
-    "Usar la intervención humana sólo donde realmente añade valor y utiliza la automatización para liberar a las personas para ese trabajo"
+    "Automatizar toda actividad manual lo antes posible, sea cual sea el valor que aporte, para reducir el costo del personal",
+    "No optimizar si un proceso se va a automatizar",
+    "Sustituir todo juicio humano con automatización, incluidas las decisiones complejas",
+    "Recurrir a la intervención humana solo cuando realmente aporta valor y usar la automatización para liberar a las personas para ese trabajo"
    ],
    "explanation": "Este principio tiene como objetivo maximizar el valor del trabajo realizado por personas y tecnología. La tecnología ayuda con tareas frecuentes y repetitivas, liberando a las personas para la toma de decisiones complejas, y el trabajo debe optimizarse antes de que sea automatizado."
   },
   "ITIL-D-047": {
-   "stem": "¿Qué actividad de cadena de valor asegura que los servicios se prestan y apoyan de acuerdo con las especificaciones acordadas y las expectativas de los interesados?",
+   "stem": "¿Qué actividad de la cadena de valor garantiza que los servicios se entreguen y reciban soporte según las especificaciones acordadas y las expectativas de las partes interesadas?",
    "options": [
-    "Obtenga o construya",
-    "Plan del Plan",
-    "Participación",
-    "Prestación y apoyo"
+    "Obtener o construir",
+    "Planificar",
+    "Involucrar",
+    "Entregar y dar soporte"
    ],
-   "explanation": "Entrega y soporte asegura que los servicios se prestan y apoyan de acuerdo a las especificaciones acordadas y las expectativas de los interesados. La mayoría de la manipulación de incidentes y la solicitud de cumplimiento ocurre aquí."
+   "explanation": "Entregar y dar soporte garantiza que los servicios se presten y reciban soporte según las especificaciones acordadas y las expectativas de las partes interesadas. La mayoría de la gestión de incidentes y el cumplimiento de solicitudes ocurren aquí."
   },
   "ITIL-D-048": {
-   "stem": "¿Cuál es la definición de liberación de ITIL?",
+   "stem": "¿Cuál es la definición de una liberación (release) según ITIL?",
    "options": [
-    "El movimiento de hardware o software nuevo o cambiado en un entorno en vivo por primera vez",
-    "Autorización formal para un cambio a seguir en el calendario de cambio",
-    "Una versión de un servicio u otro elemento de configuración, o una colección de ellos, disponible para su uso",
-    "Una interrupción prevista a un servicio para instalar un nuevo componente"
+    "El traslado de hardware o software nuevo o modificado a un entorno de producción por primera vez",
+    "Una autorización formal para que un cambio se incorpore al calendario de cambios",
+    "Una versión de un servicio u otro elemento de configuración, o un conjunto de ellos, puesta a disposición para su uso",
+    "Una interrupción planificada de un servicio para instalar un componente nuevo"
    ],
-   "explanation": "Una versión es una versión de un servicio u otro elemento de configuración, o una colección de elementos de configuración, disponible para su uso."
+   "explanation": "Una liberación es una versión de un servicio u otro elemento de configuración, o un conjunto de elementos de configuración, puesta a disposición para su uso. Trasladar componentes a un entorno de producción corresponde al despliegue."
   },
   "ITIL-D-049": {
-   "stem": "¿Qué cambia el equilibrio de habilitación al gestionar los cambios?",
+   "stem": "¿Qué equilibra la habilitación de cambios al gestionarlos?",
    "options": [
-    "Número de cambios solicitados por los usuarios en relación con el número de funcionarios técnicos disponibles para construirlos y desplegarlos",
-    "El costo de cada cambio con cargo al presupuesto del departamento que lo solicitó",
-    "La necesidad de hacer cambios beneficiosos con la necesidad de proteger a los clientes y usuarios de sus efectos adversos",
-    "La velocidad del servicio de asistencia contra la velocidad del equipo de despliegue"
+    "Número de cambios solicitados por usuarios frente al número de técnicos disponibles para crearlos y desplegarlos",
+    "Costo de cada cambio frente al presupuesto del departamento que lo solicitó",
+    "Necesidad de hacer cambios beneficiosos frente a necesidad de proteger a clientes y usuarios de sus efectos adversos",
+    "Rapidez de la mesa de servicio frente a rapidez del equipo de despliegue"
    ],
-   "explanation": "El cambio de habilitación equilibra la necesidad de realizar cambios beneficiosos que ofrezcan valor adicional con la necesidad de proteger a los clientes y usuarios del efecto adverso de los cambios."
+   "explanation": "La habilitación de cambios equilibra la necesidad de realizar cambios beneficiosos que aporten valor adicional con la necesidad de proteger a clientes y usuarios de los efectos adversos de los cambios."
   },
   "ITIL-D-050": {
    "stem": "¿Cuál de estas es una solicitud de servicio?",
    "options": [
-    "Respondiendo a una alerta de cortafuegos sobre un ataque",
-    "Investigando por qué una base de datos sigue funcionando tan lentamente",
-    "Proporcionar un nuevo usuario con acceso a una unidad compartida",
+    "Responder a una alerta de firewall sobre un ataque",
+    "Investigar por qué una base de datos sigue funcionando tan lentamente",
+    "Dar acceso a una unidad compartida a un usuario nuevo",
     "Restaurar un sitio web que ha dejado de responder"
    ],
-   "explanation": "Las solicitudes de acceso a un recurso o servicio son solicitudes de servicios. Las bases de datos y los outages lentos son incidentes (y posiblemente problemas), y una alerta de ataque se maneja mediante procesos de seguridad e incidentes."
+   "explanation": "Las solicitudes de acceso a un recurso o servicio son solicitudes de servicio. Las bases de datos lentas y las interrupciones son incidentes (y posiblemente problemas); las alertas de ataques se gestionan mediante procesos de seguridad e incidentes."
   },
   "ITIL-D-051": {
-   "stem": "Un proveedor garantiza que su sistema de reservas estará disponible el 99,9% del tiempo, manejará 5.000 usuarios de inmediato y será restaurado dentro de cuatro horas después de un desastre. ¿Qué son estas garantías?",
+   "stem": "Un proveedor garantiza que su sistema de reservas estará disponible el 99,9 % del tiempo, admitirá 5000 usuarios simultáneos y se restaurará en un plazo de cuatro horas tras un desastre. ¿A qué se refieren estas garantías?",
    "options": [
     "Garantía",
     "Utilidad",
-    "Productos",
+    "Salidas (outputs)",
     "Consumo de servicios"
    ],
-   "explanation": "La garantía generalmente se relaciona con los niveles de servicio para la disponibilidad, capacidad, seguridad y continuidad. Estas garantías describen cómo se realizará el servicio, no lo que hace."
+   "explanation": "La garantía suele referirse a niveles de servicio de disponibilidad, capacidad, seguridad y continuidad. Estas garantías describen cómo funcionará el servicio, no qué hace."
   },
   "ITIL-D-052": {
    "stem": "Una organización planea una transformación de dos años de su gestión de servicios. ¿Cómo se debe aplicar 'progresar iterativamente con la retroalimentación'?",
@@ -1321,24 +1321,24 @@
    "explanation": "Incluso las grandes iniciativas deben ser hechas iterativamente. Romper el trabajo en piezas más pequeñas y manejables, cada una con retroalimentación, mantiene el enfoque y permite que se adapte a circunstancias cambiantes."
   },
   "ITIL-D-053": {
-   "stem": "¿Qué actividad de cadena de valor garantiza que los productos y servicios satisfagan continuamente las expectativas de los interesados por la calidad, los costos y el tiempo para el mercado?",
+   "stem": "¿Qué actividad de la cadena de valor garantiza que productos y servicios cumplan continuamente las expectativas de las partes interesadas sobre calidad, costos y tiempo de comercialización?",
    "options": [
-    "Obtenga o construya",
+    "Obtener o construir",
     "Diseño y transición",
-    "Prestación y apoyo",
+    "Entregar y dar soporte",
     "Mejorar"
    ],
-   "explanation": "El diseño y la transición garantiza que los productos y servicios satisfagan continuamente las expectativas de los interesados en cuanto a calidad, costos y tiempo para el mercado."
+   "explanation": "Diseño y transición garantiza que los productos y servicios cumplan continuamente las expectativas de las partes interesadas sobre calidad, costos y tiempo de comercialización."
   },
   "ITIL-D-054": {
-   "stem": "Durante un viaje, los ingenieros necesitan saber qué servicios dependen de un servidor de bases de datos fallido. ¿Qué práctica proporciona esta información?",
+   "stem": "Durante una interrupción, los ingenieros necesitan saber qué servicios dependen de un servidor de bases de datos que ha fallado. ¿Qué práctica proporciona esta información?",
    "options": [
-    "Gestión del despliegue",
+    "Gestión de despliegues",
     "Gestión de la seguridad de la información",
-    "Gestión de la configuración de los servicios",
-    "Gestión de activos informáticos"
+    "Gestión de la configuración del servicio",
+    "Gestión de activos de TI"
    ],
-   "explanation": "La gestión de la configuración de servicio mantiene información sobre las CIs y las relaciones entre ellas, a menudo en un sistema de gestión de la configuración, de modo que se pueda entender el impacto de un componente fallido."
+   "explanation": "La gestión de la configuración del servicio mantiene información sobre los elementos de configuración (CI) y las relaciones entre ellos, a menudo en un sistema de gestión de configuración, para que pueda comprenderse el impacto de un componente fallido."
   },
   "ITIL-D-055": {
    "stem": "¿Qué es un acuerdo de nivel de servicio?",

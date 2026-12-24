@@ -11,7 +11,8 @@ repository. They are the same rules Claude Code follows.
    `.claude/skills/exam-bank/SKILL.md` step by step, and its wiring checklist in
    `.claude/skills/exam-bank/references/wiring.md`. A run that builds several tests also follows
    `.claude/skills/build-tests/SKILL.md`, and `docs/codex-build-tests.md` says how you run one
-   (own worktree, ids from John, the fresh-session second review).
+   (own worktree, ids from John, the fresh-session second review). Every added or repaired test
+   language follows the [full translation workflow](docs/claude/v1-engine.md#full-translations).
 3. **Use the original private review for new standalone v1 exams.** Follow the
    [build guide](docs/codex-build-tests.md#independent-review) through `verify --new`.
    Check official sources, options alone, beginner shortcuts and blind answers. Commit

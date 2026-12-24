@@ -1351,154 +1351,154 @@
    "explanation": "La comparación comprueba que la copia de las pruebas coincide con la imagen registrada. No la cifra ni demuestra todos los hechos sobre su origen."
   },
   "SSCP-INCIDENT-016": {
-   "stem": "Los encuestados deben ordenar validados eventos de inicio de sesión, proceso y transferencia para ver cómo se desarrolla el compromiso. ¿Qué producto sirve para esto?",
+   "stem": "Los responsables de respuesta deben ordenar eventos validados de inicio de sesión, procesos y transferencias para comprender cómo evolucionó el compromiso. ¿Qué producto sirve para ello?",
    "options": [
-    "Existente de pruebas",
-    "Forma de cadena de custodia",
-    "Declaración de la causa raíz",
-    "c) Calendario de incidentes"
+    "Inventario de pruebas",
+    "Formulario de cadena de custodia",
+    "Declaración de causa raíz",
+    "Cronología del incidente"
    ],
-   "explanation": "Un calendario de incidentes combina eventos y supuestos de tiempo apoyados en una cuenta ordenada."
+   "explanation": "Una cronología del incidente combina eventos respaldados por pruebas y supuestos temporales en un relato ordenado."
   },
   "SSCP-INCIDENT-017": {
-   "stem": "Un plan apunta a restaurar una función de negocio dentro de cuatro horas de perturbación. ¿Qué medida es esta?",
+   "stem": "Un plan tiene como objetivo restaurar una función de negocio en las cuatro horas posteriores a la interrupción. ¿Qué medida es esta?",
    "options": [
-    "Objetivo del tiempo de recuperación (RTO)",
-    "Objetivo del punto de recuperación (RPO)",
-    "Tiempo máximo tolerable (MTD)",
-    "Tiempo de reparación (MTTR)"
+    "Objetivo de tiempo de recuperación (RTO)",
+    "Objetivo de punto de recuperación (RPO)",
+    "Tiempo máximo tolerable de inactividad (MTD)",
+    "Tiempo medio de reparación (MTTR)"
    ],
-   "explanation": "El objetivo de tiempo de recuperación es el intervalo de restauración objetivo. MTTR es un tiempo de reparación promedio, no un objetivo de negocio."
+   "explanation": "El objetivo de tiempo de recuperación es el intervalo previsto para la restauración. MTTR es un tiempo medio de reparación, no un objetivo empresarial."
   },
   "SSCP-INCIDENT-018": {
-   "stem": "Un negocio puede perder al máximo los últimos 15 minutos de registros comprometidos. ¿Qué medida expresa esto?",
+   "stem": "Una empresa puede perder como máximo los últimos 15 minutos de registros confirmados. ¿Qué medida expresa esto?",
    "options": [
-    "Tiempo máximo tolerable",
+    "Tiempo máximo tolerable de inactividad",
     "Objetivo de punto de recuperación",
     "Objetivo de tiempo de recuperación",
-    "Tiempo de recuperación de trabajo"
+    "Tiempo de recuperación del trabajo"
    ],
-   "explanation": "El objetivo del punto de recuperación expresa el intervalo tolerado de pérdida de datos medido de nuevo desde la interrupción."
+   "explanation": "El objetivo de punto de recuperación expresa el intervalo de pérdida de datos tolerable, medido hacia atrás desde la interrupción."
   },
   "SSCP-INCIDENT-019": {
-   "stem": "Un análisis de impacto encuentra el mayor desvío que la organización puede sobrevivir. ¿Qué medida es esta?",
+   "stem": "Un análisis de impacto identifica la interrupción más prolongada que la organización puede soportar. ¿Qué medida es esta?",
    "options": [
     "Objetivo de punto de recuperación",
-    "Tiempo medio entre fallas",
-    "Tiempo máximo tolerable",
+    "Tiempo medio entre fallos",
+    "Tiempo máximo tolerable de inactividad",
     "Objetivo de tiempo de recuperación"
    ],
-   "explanation": "El tiempo máximo tolerable de inactividad describe el límite de negocio exterior, que debe ser más largo que el objetivo de tiempo de recuperación establecido dentro de él."
+   "explanation": "El tiempo máximo tolerable de inactividad describe el límite máximo empresarial, que debe superar el objetivo de tiempo de recuperación fijado dentro de ese límite."
   },
   "SSCP-INCIDENT-020": {
-   "stem": "La política mantiene copias semanales de copia de seguridad durante seis meses antes de la expiración. ¿Qué medida es esta?",
+   "stem": "La política conserva copias de seguridad semanales durante seis meses antes de su caducidad. ¿Qué medida es esta?",
    "options": [
-    "Frecuencia de respaldo",
-    "Ventana de respaldo",
+    "Frecuencia de copias de seguridad",
+    "Ventana de copias de seguridad",
     "Objetivo de punto de recuperación",
-    "Período de retención de fondos"
+    "Periodo de conservación de copias de seguridad"
    ],
-   "explanation": "La retención especifica cuánto tiempo se guardan copias de seguridad. La frecuencia es la frecuencia con la que se toman, y la ventana es cuando el trabajo funciona."
+   "explanation": "La conservación especifica cuánto tiempo se guardan las copias de seguridad. La frecuencia indica con qué regularidad se realizan y la ventana, cuándo se ejecuta la tarea."
   },
   "SSCP-INCIDENT-021": {
    "stem": "Una copia de seguridad copia todos los datos en alcance, independientemente de copias de seguridad anteriores. ¿Qué enfoque es este?",
    "options": [
     "Copia de seguridad completa",
-    "Respaldo adicional",
+    "Copia de seguridad incremental",
     "Copia de seguridad diferencial",
     "Copia de seguridad del registro de transacciones"
    ],
    "explanation": "Una copia de seguridad completa copia todo el alcance seleccionado."
   },
   "SSCP-INCIDENT-022": {
-   "stem": "Una copia de seguridad cambia desde la copia de seguridad más reciente de cualquier tipo, total o incremental. ¿Qué enfoque es este?",
+   "stem": "Una copia de seguridad copia los cambios desde la copia más reciente de cualquier tipo, completa o incremental. ¿Qué enfoque es este?",
    "options": [
-    "Copia del espejo",
-    "Respaldo adicional",
+    "Copia espejo",
+    "Copia de seguridad incremental",
     "Copia de seguridad diferencial",
     "Copia de seguridad completa"
    ],
-   "explanation": "La copia de seguridad adicional captura cambios desde la copia de seguridad anterior; la restauración puede requerir la cadena completa pertinente."
+   "explanation": "La copia de seguridad incremental captura cambios desde la copia anterior; la restauración puede requerir toda la cadena pertinente."
   },
   "SSCP-INCIDENT-023": {
    "stem": "Una copia de seguridad copia todos los cambios desde la última copia de seguridad completa, incluso los copiados ayer. ¿Qué enfoque es este?",
    "options": [
     "Copia de seguridad completa",
-    "réplica continua",
+    "Réplica continua",
     "Copia de seguridad diferencial",
-    "Respaldo adicional"
+    "Copia de seguridad incremental"
    ],
-   "explanation": "La copia de seguridad diferencial acumula cambios desde la base completa, por lo que cada uno crece hasta la siguiente copia de seguridad completa."
+   "explanation": "La copia de seguridad diferencial acumula los cambios desde la copia completa de referencia, por lo que cada copia crece hasta la siguiente copia completa."
   },
   "SSCP-INCIDENT-024": {
    "stem": "Los operadores reconstruyeron un servicio aislado de una copia retenida y verificaron sus datos y funciones. ¿Qué se realizó?",
    "options": [
-    "Verificación de integridad de respaldo",
-    "Verificación de la terminación del trabajo de respaldo",
-    "Replicación de cheque de salud",
+    "Suma de comprobación de integridad de la copia",
+    "Comprobación de finalización de la tarea de copia",
+    "Comprobación del estado de replicación",
     "Prueba de restauración"
    ],
-   "explanation": "Una prueba de restauración verifica la recuperabilidad y la función; una suma de comprobación o trabajo completado no muestra que el servicio puede ser reconstruido."
+   "explanation": "Una prueba de restauración comprueba la capacidad de recuperar el servicio y su funcionamiento. Una suma de comprobación o una tarea completada no demuestran que pueda reconstruirse."
   },
   "SSCP-INCIDENT-025": {
-   "stem": "Ransomware podría alcanzar la producción y copias de seguridad siempre disponibles a través de las mismas credenciales. ¿Qué característica de diseño aborda esto?",
+   "stem": "El ransomware podría acceder a producción y a las copias de seguridad que siempre admiten escritura mediante las mismas credenciales. ¿Qué característica de diseño aborda esto?",
    "options": [
-    "Copia de copia de seguridad inmutable o inexplicable",
-    "Segunda copia en el mismo array de almacenamiento",
-    "instantáneas más frecuentes en la producción",
-    "Copias de seguridad encriptadas con la clave de producción"
+    "Copia de seguridad sin conexión o inmutable",
+    "Segunda copia en la misma matriz de almacenamiento",
+    "Instantáneas más frecuentes en producción",
+    "Copias de seguridad cifradas con la clave de producción"
    ],
    "explanation": "Una copia aislada reduce la posibilidad de que el mismo acceso comprometido pueda alterar todos los datos de recuperación. Copias adicionales o instantáneas en almacenamiento accesible comparten la misma debilidad."
   },
   "SSCP-INCIDENT-026": {
    "stem": "Las instalaciones primarias y de recuperación se encuentran en la misma zona de inundación. ¿Qué característica de diseño aborda esto?",
    "options": [
-    "Segundo bastidor en el mismo edificio",
-    "Sitio alternativo en una zona de peligro diferente",
-    "Lugar cálido en la calle",
-    "UPS y generador en el sitio principal"
+    "Segundo rack en el mismo edificio",
+    "Ubicación alternativa en una zona con riesgos diferentes",
+    "Sitio templado (warm site) al otro lado de la calle",
+    "SAI (UPS) y generador en el sitio principal"
    ],
-   "explanation": "La separación geográfica debe dar cuenta de los peligros compartidos y las dependencias, no sólo de una dirección de la calle diferente."
+   "explanation": "La separación geográfica debe tener en cuenta los peligros y dependencias compartidos, no solo una dirección distinta."
   },
   "SSCP-INCIDENT-027": {
    "stem": "Un servicio debe seguir funcionando cuando un servidor falla, sin una reconstrucción. ¿Qué característica se dirige a esto?",
    "options": [
-    "Color de standby construido bajo demanda",
-    "Contrato de soporte de hardware ampliado",
-    "Servidores de redundant con failover automático",
-    "Respaldos nocturnos del servidor"
+    "Sitio de respaldo frío preparado bajo demanda",
+    "Contrato ampliado de soporte de hardware",
+    "Servidores redundantes con conmutación automática por error",
+    "Copias de seguridad nocturnas del servidor"
    ],
-   "explanation": "La capacidad en vivo de Redundant es compatible con la continuidad después de un fallo de componente."
+   "explanation": "La capacidad redundante activa permite mantener la continuidad tras el fallo de un componente. Las copias de seguridad y la reserva en frío requieren una reconstrucción previa."
   },
   "SSCP-INCIDENT-028": {
    "stem": "Un servicio funciona en un sitio alternativo y debe volver a la normalidad sin perder nuevos registros. ¿Qué plan se requiere?",
    "options": [
-    "Fallilover runbook",
+    "Manual de conmutación por error (failover)",
     "Ejercicio de mesa (tabletop)",
-    "Calendario de rotación de respaldo",
-    "Procedimiento de incumplimiento documentado"
+    "Calendario de rotación de copias de seguridad",
+    "Procedimiento de retorno documentado (failback)"
    ],
-   "explanation": "Las coordenadas de planificación de Failback regresan, sincronizan y validan después de la operación alternativa. Un libro de falla cubre el desplazamiento, no de vuelta."
+   "explanation": "La planificación del retorno coordina el regreso, la sincronización y la validación después de operar en el sitio alternativo. El procedimiento de failover cubre el traslado al otro entorno, no el regreso."
   },
   "SSCP-INCIDENT-029": {
-   "stem": "Los participantes verifican una línea de plan de recuperación por línea para contactos y roles, sin escenario. ¿Qué actividad es esta?",
+   "stem": "Los participantes comprueban línea por línea los contactos y roles de un plan de recuperación, sin utilizar un escenario. ¿Qué actividad es esta?",
    "options": [
-    "Revisión de lectura a través",
+    "Revisión mediante lectura",
     "Ejercicio de mesa (tabletop)",
-    "Prueba de paralelo",
+    "Prueba en paralelo",
     "Prueba de interrupción completa"
    ],
-   "explanation": "Una revisión de lectura (lista de verificación) verifica el plan documentado, contactos y roles. Un cuadro o un paso estructurado añade un escenario para discutir."
+   "explanation": "Una revisión de lectura (lista de comprobación) verifica el plan documentado, los contactos y los roles. Un ejercicio de mesa o un recorrido estructurado incorpora un escenario para debatir."
   },
   "SSCP-INCIDENT-030": {
-   "stem": "Los participantes discuten decisiones y escalada durante una salida simulada, sin mover cargas de trabajo en vivo. ¿Qué ejercicio es este?",
+   "stem": "Los participantes debaten decisiones y escalamiento durante una interrupción simulada, sin mover cargas de trabajo reales. ¿Qué ejercicio es este?",
    "options": [
     "Prueba de interrupción completa",
     "Ejercicio de mesa (tabletop)",
-    "Examen de la lista de verificación",
-    "simulación de failover en vivo"
+    "Revisión con lista de comprobación",
+    "Simulación de failover en vivo"
    ],
-   "explanation": "Un cuadro utiliza un escenario para practicar la coordinación y la adopción de decisiones sin ejecutar una recuperación en vivo."
+   "explanation": "Un ejercicio de mesa utiliza un escenario para practicar la coordinación y la toma de decisiones sin ejecutar una recuperación real."
   },
   "SSCP-INCIDENT-031": {
    "stem": "Los técnicos reconstruyen una aplicación aislada de copias de datos retenidas y la prueban. ¿Qué ejercicio es este?",
@@ -1508,47 +1508,47 @@
     "Prueba de restauración de respaldo",
     "Ejercicio de mesa (tabletop)"
    ],
-   "explanation": "Un ejercicio de restauración técnica verifica la capacidad de reconstruir y utilizar el servicio de material de recuperación sin perturbar la producción."
+   "explanation": "Una prueba técnica de restauración verifica la capacidad de reconstruir y utilizar el servicio a partir del material de recuperación sin interrumpir la producción."
   },
   "SSCP-INCIDENT-032": {
    "stem": "Bajo un plan de prueba, un servicio mueve el procesamiento real a su entorno alternativo y verifica la continuidad. ¿Qué ejercicio es este?",
    "options": [
-    "Prueba de paralelo",
+    "Prueba en paralelo",
     "Ejercicio de mesa (tabletop)",
-    "Caminata estructurada",
+    "Recorrido estructurado",
     "Prueba de interrupción completa"
    ],
-   "explanation": "Una prueba de interrupción completa mueve el procesamiento real al sitio alternativo y demuestra continuidad allí. Una prueba paralela ejecuta el sitio alternativo junto a la producción sin moverlo."
+   "explanation": "Una prueba de interrupción completa traslada el procesamiento real al entorno alternativo y demuestra allí la continuidad. Una prueba en paralelo ejecuta el entorno alternativo junto a producción, sin trasladar su carga."
   },
   "SSCP-INCIDENT-033": {
    "stem": "RTO es de cuatro horas y RPO 30 minutos. La recuperación tarda tres horas y pierde 20 minutos de registros. ¿Cuál es el correcto?",
    "options": [
-    "Ambos objetivos se cumplen",
-    "Sólo se conoce el RTO",
-    "Sólo se conoce el RPO",
-    "Ninguno de los objetivos se ha cumplido"
+    "Se cumplen ambos objetivos",
+    "Solo se cumple el RTO",
+    "Solo se cumple el RPO",
+    "No se cumple ninguno de los objetivos"
    ],
-   "explanation": "Tres horas es dentro de cuatro, y 20 minutos es dentro de 30, por lo que ambos objetivos se cumplen."
+   "explanation": "Tres horas no superan cuatro, y 20 minutos no superan 30; por lo tanto, se cumplen ambos objetivos."
   },
   "SSCP-INCIDENT-034": {
    "stem": "RTO es de dos horas y RPO diez minutos. La recuperación tarda 90 minutos y pierde 25 minutos de transacciones. ¿Cuál es correcto?",
    "options": [
-    "RTO y RPO ambos se perdieron",
-    "RTO se reunió, RPO se perdió",
-    "RTO falló, RPO se reunió",
-    "RTO y RPO se reunieron ambos"
+    "No se cumplen ni el RTO ni el RPO",
+    "Se cumple el RTO, pero no el RPO",
+    "No se cumple el RTO, pero sí el RPO",
+    "Se cumplen el RTO y el RPO"
    ],
-   "explanation": "La restauración es dentro de dos horas, pero la pérdida de datos supera los diez minutos."
+   "explanation": "La restauración se realiza en menos de dos horas, pero la pérdida de datos supera los diez minutos."
   },
   "SSCP-INCIDENT-035": {
    "stem": "RTO es una hora y RPO 15 minutos. La recuperación tarda 80 minutos y pierde cinco minutos de actualizaciones. ¿Cuál es correcto?",
    "options": [
-    "Tanto el tiempo como los objetivos de pérdida de datos se cumplen",
-    "Tanto el tiempo como los objetivos de pérdida de datos se pierden",
-    "Se pierde el objetivo del tiempo, pero se cumple el objetivo de pérdida de datos",
-    "El objetivo del tiempo se cumple pero se pierde el objetivo de pérdida de datos"
+    "Se cumplen los objetivos de tiempo y pérdida de datos",
+    "No se cumple ninguno de los dos objetivos",
+    "No se cumple el objetivo de tiempo, pero sí el de pérdida de datos",
+    "Se cumple el objetivo de tiempo, pero no el de pérdida de datos"
    ],
-   "explanation": "La restauración de 80 minutos supera la RTO de una hora, mientras que cinco minutos de pérdida se encuentran dentro de la RPO."
+   "explanation": "Los 80 minutos de restauración superan el RTO de una hora, mientras que cinco minutos de pérdida están dentro del RPO."
   },
   "SSCP-INCIDENT-036": {
    "stem": "RTO es de tres horas y RPO cinco minutos. La recuperación tarda cuatro horas y pierde 12 minutos de reservas. ¿Cuál es correcto?",
@@ -1561,184 +1561,184 @@
    "explanation": "Tanto el intervalo de restauración como el intervalo de pérdida de datos exceden sus objetivos respectivos."
   },
   "SSCP-CRYPTO-001": {
-   "stem": "Una tienda de datos utiliza una clave secreta para los registros de cifrado y descifrado. ¿Qué mecanismo es este?",
+   "stem": "Un almacén de datos utiliza una única clave secreta tanto para cifrar como para descifrar registros. ¿Qué mecanismo es este?",
    "options": [
-    "Encriptación simétrica, como AES",
-    "Encriptación asimétrica, como RSA",
-    "Hashing, como SHA-256",
-    "Extremidad clave, como PBKDF2"
+    "Cifrado simétrico, como AES",
+    "Cifrado asimétrico, como RSA",
+    "Cálculo de hash, como SHA-256",
+    "Estiramiento de claves, como PBKDF2"
    ],
-   "explanation": "Encriptación simétrica utiliza una clave secreta compartida para encriptación y desciframiento. Un hash es unidireccional y no puede ser descifrado."
+   "explanation": "El cifrado simétrico utiliza una clave secreta compartida para cifrar y descifrar. Un hash es unidireccional y no se puede descifrar."
   },
   "SSCP-CRYPTO-002": {
-   "stem": "Un remitente encripta un pequeño secreto con la clave pública del destinatario, así que sólo la clave privada la recupera. ¿Qué mecanismo es este?",
+   "stem": "Un remitente cifra un pequeño secreto con la clave pública del destinatario, de modo que solo la clave privada permite recuperarlo. ¿Qué mecanismo es este?",
    "options": [
     "Firma digital",
     "Cifrado asimétrico",
     "Cifrado simétrico",
     "HMAC"
    ],
-   "explanation": "Encriptación de claves públicas utiliza un par de teclas, con la llave privada retenida por el receptor. Una firma utiliza la clave privada del remitente y no oculta el contenido."
+   "explanation": "El cifrado de clave pública utiliza un par de claves, cuya clave privada conserva el destinatario. Una firma utiliza la clave privada del remitente y no oculta el contenido."
   },
   "SSCP-CRYPTO-003": {
-   "stem": "Un digest de longitud fija de un archivo se publica por separado para que los receptores puedan comprobar las descargas. ¿Qué produce el digesto?",
+   "stem": "Se publica por separado un resumen (digest) de longitud fija de un archivo para que los destinatarios comprueben las descargas. ¿Qué produce el resumen?",
    "options": [
     "Firma digital",
-    "Corriente clave del código de secuencia",
-    "Función de la hacha crioptográfica",
+    "Flujo de claves de un cifrado de flujo",
+    "Función hash criptográfica",
     "HMAC con una clave secreta compartida"
    ],
-   "explanation": "Un hash criptográfico mapa el archivo a un digest. La entrega confiable de la referencia digest importa porque un hash desnuda no autentica su fabricante."
+   "explanation": "Un hash criptográfico transforma el archivo en un resumen. Es importante recibir el resumen de referencia de una fuente de confianza, porque un hash sin más no autentica a quien lo publica."
   },
   "SSCP-CRYPTO-004": {
-   "stem": "Un editor firma una liberación con una clave privada para que los receptores verifiquen la integridad y el origen con la clave pública. ¿Qué mecanismo es este?",
+   "stem": "Un editor firma una versión de software con una clave privada para que los destinatarios verifiquen su integridad y origen con la clave pública. ¿Qué mecanismo es este?",
    "options": [
     "HMAC",
-    "Encriptación de claves públicas de la liberación",
-    "Publicado SHA-256 hash",
+    "Cifrado de clave pública de la versión",
+    "Hash SHA-256 publicado",
     "Firma digital"
    ],
-   "explanation": "Una firma digital admite la autenticación de integridad y origen cuando se confía la clave de verificación. No oculta por sí misma el contenido del software."
+   "explanation": "Una firma digital permite comprobar la integridad y autenticar el origen si se confía en la clave de verificación. No oculta por sí misma el contenido del software."
   },
   "SSCP-CRYPTO-005": {
-   "stem": "Un diseño de almacenamiento necesita secreto y detección de manipulación de cifertexto de una construcción simétrica. ¿Qué mecanismo encaja?",
+   "stem": "Un diseño de almacenamiento necesita confidencialidad y detección de manipulaciones del texto cifrado mediante una única construcción simétrica. ¿Qué mecanismo corresponde?",
    "options": [
-    "Encriptación autenticada como AES-GCM",
-    "AES en modo CBC por su cuenta",
-    "AES en modo BCE",
-    "SHA-256 digesto almacenado con el cifertexto"
+    "Cifrado autenticado, como AES-GCM",
+    "AES en modo CBC por sí solo",
+    "AES en modo ECB",
+    "Resumen SHA-256 almacenado junto con el texto cifrado"
    ],
-   "explanation": "El cifrado autenticado combina la confidencialidad con la protección de la integridad cuando se utiliza correctamente. CBC o BCE solo no da detección de manipuladores."
+   "explanation": "El cifrado autenticado combina confidencialidad y protección de la integridad cuando se utiliza correctamente. CBC o ECB por sí solos no detectan manipulaciones."
   },
   "SSCP-CRYPTO-006": {
    "stem": "Dos servicios comparten un secreto y deben verificar la autenticidad del mensaje sin ocultarlo o verificarlo públicamente. ¿Qué mecanismo encaja?",
    "options": [
-    "Plain SHA-256 digiere",
+    "Resumen SHA-256 sin clave",
     "HMAC",
     "Firma digital",
-    "Encriptación AES bajo el secreto compartido"
+    "Cifrado AES con el secreto compartido"
    ],
-   "explanation": "Un MAC clave es compatible con la autenticación de mensajes compartidos sin cifrado. Un hash simple no tiene llave, y una firma es para la verificación pública."
+   "explanation": "Un MAC con clave proporciona autenticación de mensajes mediante una clave compartida sin cifrar. Un hash simple no tiene clave y una firma permite la verificación pública."
   },
   "SSCP-CRYPTO-007": {
-   "stem": "Una tienda de contraseñas no debe mantener contraseñas recuperables y dar contraseñas idénticas verificadores distintos. ¿Qué mecanismo encaja?",
+   "stem": "Un almacén de contraseñas no debe conservar contraseñas recuperables y debe producir verificadores distintos para contraseñas idénticas. ¿Qué mecanismo corresponde?",
    "options": [
     "Un hash SHA-256 sin sal por contraseña",
-    "Base64 codificación de cada contraseña",
-    "Hachís lento, salado como la bcrypt o Argon2",
-    "Encriptación AES de cada contraseña"
+    "Codificación Base64 de cada contraseña",
+    "Función hash lenta con sal, como bcrypt o Argon2",
+    "Cifrado AES de cada contraseña"
    ],
-   "explanation": "Un esquema de almacenamiento de contraseña adecuado con sales únicas protege los verificadores almacenados. Las contraseñas cifradas son recuperables, y los hashes sin sal hacen que las contraseñas idénticas coincidan."
+   "explanation": "Un esquema adecuado de cálculo de hash de contraseñas con sales únicas protege los verificadores almacenados. Las contraseñas cifradas son recuperables y los hashes sin sal coinciden para contraseñas idénticas."
   },
   "SSCP-CRYPTO-008": {
-   "stem": "Un sistema necesita material clave impredecible, no valores derivados de un timetamp. ¿Qué debe suministrarlo?",
+   "stem": "Un sistema necesita material de claves impredecible, no valores derivados de una marca de tiempo. ¿Qué debe proporcionarlo?",
    "options": [
-    "Semillas tomadas del reloj del sistema",
-    "Función aleatoria no criptográfica estándar",
-    "Hash del nombre de host y el tiempo",
-    "CSPRNG inicializado con la entropía del sistema"
+    "Semilla obtenida del reloj del sistema",
+    "Función aleatoria estándar no criptográfica",
+    "Hash del nombre de host y de la hora",
+    "CSPRNG inicializado con entropía del sistema"
    ],
-   "explanation": "Un generador aleatorio criptográfico asegura suministros de imprevisibilidad adecuada. Los valores de bloqueo y las funciones aleatorias comunes pueden ser predichas."
+   "explanation": "Un generador de números aleatorios criptográficamente seguro proporciona la imprevisibilidad adecuada. Los valores del reloj y las funciones aleatorias ordinarias pueden predecirse."
   },
   "SSCP-CRYPTO-009": {
-   "stem": "Una organización debe detener a otros produciendo firmas bajo su identidad de software-publicador. ¿Qué salvaguardia aborda esto?",
+   "stem": "Una organización debe impedir que otros produzcan firmas con su identidad de editor de software. ¿Qué salvaguarda aborda esto?",
    "options": [
-    "Mantenga la clave de firma en un HSM con uso controlado",
+    "Mantener la clave de firma en un HSM con uso controlado",
     "Publicar la clave pública en más servidores",
-    "Extienda la validez del certificado de firma de código",
-    "Mantenga el secreto clave de verificación"
+    "Ampliar la validez del certificado de firma de código",
+    "Mantener en secreto la clave de verificación"
    ],
    "explanation": "Protege la clave de firma privada y controla su uso; las claves de verificación pública no necesitan ser secretas."
   },
   "SSCP-CRYPTO-010": {
-   "stem": "Un cliente debe confirmar que un certificado de servidor fue emitido, a través de cualquier intermedio, por un CA que confía. ¿Qué cheque es este?",
+   "stem": "Un cliente debe confirmar que un certificado de servidor ha sido emitido, mediante los intermediarios que correspondan, por una autoridad de certificación (CA) en la que confía. ¿Qué comprobación es esta?",
    "options": [
-    "Verificación de uso clave",
-    "Validación de cadena de certificados",
-    "Nombre de host certificado que coincide",
-    "Verificación de la demanda"
+    "Comprobación del uso de la clave",
+    "Validación de la cadena de certificados",
+    "Coincidencia del nombre del host con el certificado",
+    "Comprobación de revocación"
    ],
-   "explanation": "La validación de cadena establece la relación del certificado con un ancla de confianza aceptado, sujeto a los otros cheques pertinentes."
+   "explanation": "La validación de la cadena establece la relación del certificado con un anclaje de confianza aceptado, sujeto a las demás comprobaciones pertinentes."
   },
   "SSCP-CRYPTO-011": {
-   "stem": "Un certificado es válido pero emitido para un nombre de servidor diferente. ¿Qué paso de validación captura esto?",
+   "stem": "Un certificado es válido en los demás aspectos, pero se emitió para un nombre de servidor diferente. ¿Qué paso de validación detecta esto?",
    "options": [
-    "Verificación de estado de revocación",
-    "Verificación del período de validez",
-    "Título nombre alternativo que coincida",
-    "Validación de cadena de certificados"
+    "Comprobación del estado de revocación",
+    "Comprobación del periodo de validez",
+    "Coincidencia del nombre alternativo del sujeto (SAN)",
+    "Validación de la cadena de certificados"
    ],
-   "explanation": "Identidad comprueba que el certificado se aplica al par previsto, no sólo que un emisor de confianza lo haya firmado."
+   "explanation": "Comprobar la identidad garantiza que el certificado corresponde a la contraparte prevista, no solo que lo firmó un emisor de confianza."
   },
   "SSCP-CRYPTO-012": {
-   "stem": "La clave de un certificado no explorado se vio comprometida y su emisor retiró confianza. ¿Qué cheque detecta esto?",
+   "stem": "La clave de un certificado aún no caducado se vio comprometida y su emisor retiró la confianza. ¿Qué comprobación detecta esto?",
    "options": [
-    "Verificación de las fechas de validez",
-    "Revisando la cadena a la raíz",
-    "Revisar el nombre del sujeto",
-    "Comprobación de OCSP o de CRL"
+    "Comprobar las fechas de validez",
+    "Comprobar la cadena hasta la raíz",
+    "Comprobar el nombre del sujeto",
+    "Comprobar OCSP o la CRL"
    ],
-   "explanation": "La comprobación de la calificación de la revocación puede identificar un certificado retirado antes de la caducidad normal, según la política de validación."
+   "explanation": "La comprobación del estado de revocación puede identificar un certificado revocado antes de su vencimiento normal, según la política de validación."
   },
   "SSCP-CRYPTO-013": {
-   "stem": "Un nuevo servicio cifrado necesita una llave generada de forma segura que se le entrega. ¿Qué actividad del ciclo de vida es necesaria?",
+   "stem": "Un nuevo servicio cifrado necesita una clave generada de forma segura y entregada únicamente a ese servicio. ¿Qué actividad del ciclo de vida se necesita?",
    "options": [
-    "Creación y provisión clave",
-    "Rotación clave a una nueva versión",
-    "Cierre clave con un tercero",
-    "Destrucción clave y ceroización"
+    "Creación y aprovisionamiento de claves",
+    "Rotación de la clave a una nueva versión",
+    "Custodia de claves por un tercero (key escrow)",
+    "Destrucción y puesta a cero de claves"
    ],
-   "explanation": "La generación segura y el suministro establecen el material inicial y el acceso clave adecuados. La rotación necesita una clave existente para reemplazar."
+   "explanation": "La generación y el aprovisionamiento seguros establecen el material inicial de claves y el acceso adecuados. La rotación requiere una clave existente para sustituirla."
   },
   "SSCP-CRYPTO-014": {
    "stem": "Una clave alcanza su límite de uso; los nuevos datos necesitan una clave de reemplazo mientras que los datos antiguos permanecen legibles. ¿Qué actividad es necesaria?",
    "options": [
-    "Revocación clave",
-    "Rotación clave",
-    "Destrucción clave",
+    "Revocación de claves",
+    "Rotación de claves",
+    "Destrucción de claves",
     "Custodia de claves (key escrow)"
    ],
-   "explanation": "La rotación introduce un reemplazo y gestiona la transición; las viejas necesidades de desciframiento deben ser manejadas deliberadamente en lugar de destruir la vieja llave."
+   "explanation": "La rotación introduce una clave de sustitución y gestiona la transición. Las necesidades de descifrado de datos antiguos deben gestionarse deliberadamente, en lugar de destruir la clave anterior."
   },
   "SSCP-CRYPTO-015": {
    "stem": "Hay que leer un archivo legalmente retenido, y su antigua clave se encuentra en un sistema de recuperación aprobado. ¿Qué actividad sirve para esto?",
    "options": [
-    "Rotating la clave del archivo para una nueva",
-    "Re-encriptación con una nueva clave",
-    "Recuperar la clave archivada en la política",
-    "Generando una llave nueva para el archivo"
+    "Rotar la clave del archivo por una nueva",
+    "Volver a cifrar con una clave nueva",
+    "Recuperar la clave archivada según la política",
+    "Generar una clave nueva para el archivo"
    ],
-   "explanation": "La recuperación clave autorizada es compatible con el acceso legítimo al material histórico protegido. Una nueva clave no puede descifrar datos protegidos bajo el antiguo."
+   "explanation": "La recuperación autorizada de claves permite acceder legítimamente al material histórico protegido. Una clave nueva no puede descifrar datos protegidos con la clave antigua."
   },
   "SSCP-CRYPTO-016": {
-   "stem": "Una llave retirada no tiene necesidad de uso o retención restante y debe ser permanentemente inutilizable. ¿Qué actividad se aplica?",
+   "stem": "Una clave retirada ya no tiene uso ni requisitos de conservación y debe quedar permanentemente inutilizable. ¿Qué actividad corresponde?",
    "options": [
-    "Archivo clave",
-    "Suspensión clave",
+    "Archivado de claves",
+    "Suspensión de claves",
     "Custodia de claves (key escrow)",
-    "Destrucción clave"
+    "Destrucción de claves"
    ],
-   "explanation": "Destruir material clave retirado según el procedimiento aplicable una vez que se resuelven las dependencias y la retención. Archival o suspensión lo mantiene disponible."
+   "explanation": "Destruye el material de claves retirado según el procedimiento aplicable una vez resueltas las dependencias y la conservación. El archivado o la suspensión lo mantienen disponible."
   },
   "SSCP-CRYPTO-017": {
    "stem": "Una aplicación web necesita protección HTTPS para el tráfico cliente-servidor. ¿Qué mecanismo proporciona el canal seguro?",
    "options": [
     "TLS",
-    "IPs",
+    "IPsec",
     "SSH",
     "S/MIME"
    ],
-   "explanation": "HTTPS utiliza TLS para proteger la conexión de aplicación cuando la validación y configuración de pares son correctas."
+   "explanation": "HTTPS utiliza TLS para proteger la conexión de aplicación cuando la validación de la contraparte y la configuración son correctas."
   },
   "SSCP-CRYPTO-018": {
-   "stem": "Dos portales deben proteger el tráfico IP seleccionado entre redes sin cambiar aplicaciones. ¿Qué mecanismo cabe?",
+   "stem": "Dos puertas de enlace deben proteger el tráfico IP seleccionado entre redes sin modificar las aplicaciones. ¿Qué mecanismo corresponde?",
    "options": [
     "WPA3",
     "IPsec en modo túnel",
     "TLS",
-    "Avanzado por puerto SSH"
+    "Reenvío de puertos SSH"
    ],
-   "explanation": "IPsec protege el tráfico IP según las políticas configuradas y puede soportar túneles de puerta. TLS y SSH trabajan por conexión de aplicación."
+   "explanation": "IPsec protege el tráfico IP según las políticas configuradas y admite túneles entre puertas de enlace. TLS y SSH operan por conexión de aplicación."
   },
   "SSCP-CRYPTO-019": {
    "stem": "Un administrador necesita una sesión de comandos interactivos cifrados a un servidor remoto. ¿Qué mecanismo se ajusta?",
@@ -1751,7 +1751,7 @@
    "explanation": "SSH admite administración remota segura con autenticación de host y usuario. Telnet no está encriptado, y SFTP es para transferencia de archivos."
   },
   "SSCP-CRYPTO-020": {
-   "stem": "Los volúmenes de respaldo in situ deben mantenerse protegidos si uno se toma sin su llave sujeta por separado. ¿Qué mecanismo aborda esto?",
+   "stem": "Los volúmenes de copias de seguridad almacenados fuera de las instalaciones deben permanecer protegidos si alguien se apodera de uno sin su clave, que se conserva por separado. ¿Qué mecanismo aborda esto?",
    "options": [
     "TLS en la red de respaldo",
     "IPsec entre los sitios",
@@ -1761,174 +1761,174 @@
    "explanation": "El cifrado de datos almacenados protege el volumen bajo la condición de clave declarada. El cifrado de canales protege los datos en tránsito, y un hash no oculta nada."
   },
   "SSCP-CRYPTO-021": {
-   "stem": "Una aplicación mantiene las teclas de descifrado legibles junto a los registros cifrados en una ubicación muy accesible. ¿Qué cambio arregla esto?",
+   "stem": "Una aplicación conserva claves de descifrado legibles junto a los registros cifrados en una ubicación ampliamente accesible. ¿Qué cambio lo soluciona?",
    "options": [
-    "Mover las llaves en un servicio de gestión clave separado",
-    "Use una longitud de tecla más larga",
-    "Compre los registros antes de encriptarlos",
-    "Cifrar las teclas con una clave de código duro en la aplicación"
+    "Trasladar las claves a un servicio independiente de gestión de claves",
+    "Utilizar claves de mayor longitud",
+    "Comprimir los registros antes de cifrarlos",
+    "Cifrar las claves con una clave incorporada directamente en el código de la aplicación"
    ],
-   "explanation": "Acceso clave separado del acceso al cifrado. La cifrado ofrece poca protección cuando la misma parte no autorizada puede obtener fácilmente la clave, sea cual sea su longitud."
+   "explanation": "Separa el acceso a las claves del acceso al texto cifrado. El cifrado ofrece poca protección cuando la misma persona no autorizada puede conseguir fácilmente la clave, sea cual sea su longitud."
   },
   "SSCP-CRYPTO-022": {
-   "stem": "AES-GCM toma una entrada por mensaje que debe ser única bajo una clave. ¿Qué obligación debe ser aplicada?",
+   "stem": "AES-GCM utiliza un valor de entrada por mensaje que debe ser único para cada clave. ¿Qué obligación debe hacerse cumplir?",
    "options": [
-    "Deducir la nonza del texto",
-    "Escoge un nuevo nonce cada vez",
-    "Mantener el secreto de la nonce del destinatario",
-    "Reutilizar un aviso al azar por sesión"
+    "Derivar el nonce del texto plano",
+    "Elegir un nuevo nonce cada vez",
+    "Mantener oculto el nonce al destinatario",
+    "Reutilizar un nonce aleatorio por sesión"
    ],
-   "explanation": "Siga los requisitos de la construcción de la nonce. Reutilizar bajo la misma llave puede socavar la seguridad GCM, mientras que la nonce en sí no necesita ser secreta."
+   "explanation": "Sigue los requisitos de nonce de la construcción criptográfica. Reutilizarlo con la misma clave puede socavar la seguridad de GCM, mientras que el nonce en sí no necesita ser secreto."
   },
   "SSCP-CRYPTO-023": {
-   "stem": "Una organización inventa algoritmos para que pueda cambiar la criptografía débil sin rediseñar aplicaciones. ¿Qué capacidad es esta?",
+   "stem": "Una organización inventaría sus algoritmos para poder sustituir criptografía débil sin rediseñar las aplicaciones. ¿Qué capacidad es esta?",
    "options": [
-    "Secreto perfecto para el futuro",
+    "Secreto hacia adelante perfecto (PFS)",
     "Defensa en profundidad",
-    "Agilidad crioptográfica",
-    "Ciclo de claves críptográficas"
+    "Agilidad criptográfica",
+    "Custodia de claves criptográficas"
    ],
-   "explanation": "La agilidad críptográfica admite algoritmo controlado y transiciones clave como requisitos y cambios de amenazas."
+   "explanation": "La agilidad criptográfica permite gestionar las transiciones de algoritmos y claves a medida que cambian los requisitos y las amenazas."
   },
   "SSCP-CRYPTO-024": {
-   "stem": "Un registro firmado debe permanecer años verificables después de que el certificado del firmante expira. ¿Qué debe ser planificado?",
+   "stem": "Un registro firmado debe poder verificarse años después de que caduque el certificado del firmante. ¿Qué se debe planificar?",
    "options": [
-    "Re-signar el registro con una clave actual cada año",
-    "Mantenga sólo el archivo firmado y la clave pública",
-    "Extender el certificado del firmante indefinidamente",
-    "Mantenga los tiempos de confianza y datos de revocación con él"
+    "Volver a firmar el registro con una clave vigente cada año",
+    "Conservar solo el archivo firmado y la clave pública",
+    "Ampliar indefinidamente el certificado del firmante",
+    "Conservar marcas de tiempo de confianza y datos de revocación junto al registro"
    ],
-   "explanation": "Retener las pruebas necesarias por el enfoque de validación a largo plazo, como el tiempo de confianza y el estado de certificado. Un cheque de hoy por sí solo no planea la validación futura."
+   "explanation": "Conserva las pruebas necesarias para la validación a largo plazo, como marcas de tiempo de confianza y el estado de los certificados. Una comprobación actual por sí sola no planifica la validación futura."
   },
   "SSCP-NETWORK-001": {
-   "stem": "Un dispositivo elige el siguiente salto hacia un subnet IP de destino. ¿Cuál es la decisión?",
+   "stem": "Un dispositivo elige el siguiente salto hacia una subred IP de destino. ¿Qué decisión es esta?",
    "options": [
-    "Layer 3 (rededor) routing",
-    "Interruptor de capa 2 (enlace de datos)",
-    "Filtro portuario de capa 4 (transporto)",
-    "Inspección de la capa 7 (aplicación)"
+    "Enrutamiento de capa 3 (red)",
+    "Conmutación de capa 2 (enlace de datos)",
+    "Filtrado de puertos de capa 4 (transporte)",
+    "Inspección de capa 7 (aplicación)"
    ],
-   "explanation": "El enrutamiento hacia un destino IP es una función de transmisión de red."
+   "explanation": "El enrutamiento hacia un destino IP es una función de la capa de red."
   },
   "SSCP-NETWORK-002": {
-   "stem": "Una regla permite el puerto TCP 443 y niega el puerto TCP 23. ¿Qué tipo de cheque es este?",
+   "stem": "Una regla permite el puerto TCP 443 y deniega el puerto TCP 23. ¿Qué tipo de comprobación es esta?",
    "options": [
-    "Filtro de enlace de datos (Capa 2)",
-    "Filtro para transporte (Layer 4)",
-    "Redes de capas (Capítulo 3)",
-    "Inspección de la capa de aplicación (capítulo 7)"
+    "Filtro de la capa de enlace de datos (capa 2)",
+    "Filtro de la capa de transporte (capa 4)",
+    "Ruta de la capa de red (capa 3)",
+    "Inspección de la capa de aplicación (capa 7)"
    ],
-   "explanation": "Los puertos TCP son identificadores de capas de transporte. Un número de puerto por sí solo no prueba que el contenido de la aplicación es seguro."
+   "explanation": "Los puertos TCP son identificadores de la capa de transporte. El número de puerto por sí solo no demuestra que el contenido de la aplicación sea seguro."
   },
   "SSCP-NETWORK-003": {
-   "stem": "Una puerta de entrada examina la estructura de una solicitud HTTP antes de permitirla. ¿Qué tipo de cheque es este?",
+   "stem": "Una puerta de enlace examina la estructura de una solicitud HTTP antes de permitirla. ¿Qué tipo de comprobación es esta?",
    "options": [
-    "Filtro de dirección de red",
-    "Filtro MAC de capa de enlace",
-    "Inspección de la capa de aplicación",
-    "Filtro portuaria de transporte-capa"
+    "Filtrado de direcciones de capa de red",
+    "Filtrado MAC de capa de enlace",
+    "Inspección de capa de aplicación",
+    "Filtrado de puertos de capa de transporte"
    ],
-   "explanation": "HTTP solicita semantics son información de capa de aplicaciones en lugar de simplemente un puerto o dirección IP."
+   "explanation": "La semántica de las solicitudes HTTP es información de la capa de aplicación, no simplemente un puerto o una dirección IP."
   },
   "SSCP-NETWORK-004": {
    "stem": "Un puente utiliza una dirección MAC de destino para elegir una interfaz de reenvío. ¿Cuál es la decisión?",
    "options": [
-    "Capa 3 enrutado",
-    "Filtro de capa 4",
-    "Repetición de la señal de capa 1",
-    "Cambio de capa 2"
+    "Enrutamiento de capa 3",
+    "Filtrado de capa 4",
+    "Repetición de señales de capa 1",
+    "Conmutación de capa 2"
    ],
-   "explanation": "El reenvío Ethernet basado en MAC es una función de enlace de datos."
+   "explanation": "El reenvío Ethernet basado en direcciones MAC es una función de la capa de enlace de datos."
   },
   "SSCP-NETWORK-005": {
-   "stem": "Un dispositivo perímetro rastrea el estado de conexión y lo usa para juzgar el tráfico de retorno. ¿Qué control es este?",
+   "stem": "Un dispositivo perimetral realiza un seguimiento del estado de las conexiones y lo utiliza para evaluar el tráfico de retorno. ¿Qué control es este?",
    "options": [
-    "Patrulla de fuego estatal",
-    "Filtro de paquete sin nombre",
+    "Firewall con estado",
+    "Filtro de paquetes sin estado",
     "Firewall de aplicaciones web",
-    "Sensor de detección de intrusión de red"
+    "Sensor de detección de intrusiones de red"
    ],
-   "explanation": "Un firewall apátrico evalúa el tráfico en el contexto de conexiones rastreadas. Un filtro apátrico juzga cada paquete por sí mismo."
+   "explanation": "Un firewall con estado evalúa el tráfico en el contexto de las conexiones que sigue. Un filtro sin estado evalúa cada paquete por separado."
   },
   "SSCP-NETWORK-006": {
    "stem": "Un equipo necesita un control para patrones sospechosos de solicitud HTTP dirigidos a una aplicación web pública. ¿Qué control cabe?",
    "options": [
-    "Proxy de aplicación-consciente de avance",
+    "Proxy directo con reconocimiento de aplicaciones",
     "Firewall de aplicaciones web",
-    "Patrulla de red estatal",
-    "Sensor de detección de intrusión de red"
+    "Firewall de red con estado",
+    "Sensor de detección de intrusiones de red"
    ],
-   "explanation": "Un firewall de aplicaciones web se centra en el tráfico a aplicaciones web. Complementa en lugar de sustituir el código de aplicación seguro. Un proxy de avanzada sirve usuarios externos."
+   "explanation": "Un firewall de aplicaciones web se centra en el tráfico dirigido a aplicaciones web. Complementa el código seguro de la aplicación, no lo sustituye. Un proxy directo atiende a los usuarios que acceden a servicios externos."
   },
   "SSCP-NETWORK-007": {
-   "stem": "Un sensor se refleja el tráfico y eleva alertas pero se sienta fuera del camino de reenvío y no puede soltar paquetes. ¿Qué control es esto?",
+   "stem": "Un sensor recibe una copia del tráfico y genera alertas, pero está fuera de la ruta de reenvío y no puede descartar paquetes. ¿Qué control es este?",
    "options": [
-    "Patrulla de fuego estatal",
-    "Aplicación de control de acceso a la red",
-    "Sistema de detección de intrusiones en red",
-    "Sistema de prevención de intrusiones en red"
+    "Firewall con estado",
+    "Dispositivo de control de acceso a la red",
+    "Sistema de detección de intrusiones de red",
+    "Sistema de prevención de intrusiones de red"
    ],
-   "explanation": "Un sensor de detección pasivo observa y alerta. Un sistema de prevención de la intrusión se sienta en línea para que pueda bloquear."
+   "explanation": "Un sensor de detección pasivo observa y alerta. Un sistema de prevención de intrusiones se sitúa en línea, de modo que puede bloquear el tráfico."
   },
   "SSCP-NETWORK-008": {
-   "stem": "Un punto final de unión se revisa contra la política de dispositivo e identidad antes de obtener acceso a la red. ¿Qué control es este?",
+   "stem": "Se comprueba un dispositivo final que intenta conectarse respecto a las políticas de dispositivos e identidad antes de permitirle acceder a la red. ¿Qué control es este?",
    "options": [
-    "Patrulla de fuego estatal",
-    "Sensor de detección de intrusión de red",
+    "Firewall con estado",
+    "Sensor de detección de intrusiones de red",
     "Concentrador VPN",
-    "802.1X con cheques de postura NAC"
+    "802.1X con comprobaciones del estado de seguridad mediante NAC"
    ],
-   "explanation": "El control de acceso a la red evalúa la admisión o colocación de acuerdo con la política de acceso de la organización."
+   "explanation": "El control de acceso a la red evalúa la admisión o ubicación en función de la política de acceso de la organización."
   },
   "SSCP-NETWORK-009": {
    "stem": "Los portátiles de visitantes comparten una red sin restricciones con estaciones de trabajo internas. ¿Qué cambio primero los separa?",
    "options": [
-    "VLAN de invitados separados o SSID",
-    "Encriptación WPA3 en la red compartida",
-    "Filtro MAC de los portátiles visitantes",
-    "Más larga contraseña para el Wi-Fi compartido"
+    "VLAN o SSID separados para invitados",
+    "Cifrado WPA3 en la red compartida",
+    "Filtrado MAC de los portátiles de visitantes",
+    "Frase de contraseña más larga para la red Wi-Fi compartida"
    ],
-   "explanation": "Separar a los huéspedes en una zona controlada apropiadamente en lugar de tratar a los visitantes como pares internos. Encriptación y contraseñas no los separan."
+   "explanation": "Separa a los invitados en una zona debidamente controlada en lugar de tratarlos como equipos internos. El cifrado y las contraseñas no los separan."
   },
   "SSCP-NETWORK-010": {
-   "stem": "Existen dos VLAN, pero el router pasa todo el tráfico entre ellos. ¿Qué cambio hace real la separación?",
+   "stem": "Existen dos VLAN, pero el router permite todo el tráfico entre ellas. ¿Qué cambio hace efectiva la separación?",
    "options": [
-    "Seguridad portuaria en los interruptores de acceso",
-    "LCA que permite sólo los flujos requeridos",
-    "Tercer VLAN para los servidores",
-    "Nuevos números de identificación VLAN en ambos segmentos"
+    "Seguridad de puertos en los switches de acceso",
+    "ACL que permiten solo los flujos requeridos",
+    "Una tercera VLAN para los servidores",
+    "Nuevos identificadores de VLAN en ambos segmentos"
    ],
-   "explanation": "Forzar la política de intersección en el límite de enrutamiento o filtrado. La separación VLAN no limita el tráfico enrutado."
+   "explanation": "Aplica la política entre segmentos en el límite de enrutamiento o filtrado. La separación por VLAN por sí sola no restringe el tráfico enrutado."
   },
   "SSCP-NETWORK-011": {
    "stem": "Un dispositivo expone su servicio de administración a todos los subredes de usuario. ¿Qué cambio reduce esta exposición?",
    "options": [
-    "Renombrar la cuenta de administración predeterminada",
-    "Mostrar una bandera de advertencia legal en el inicio de sesión",
-    "Permitir la gestión sólo de una red de administración",
-    "Mueva el servicio de administración a un puerto diferente"
+    "Renombrar la cuenta de administrador predeterminada",
+    "Mostrar un aviso legal al iniciar sesión",
+    "Permitir la administración solo desde una red administrativa",
+    "Mover el servicio de administración a otro puerto"
    ],
-   "explanation": "Restringir y proteger el acceso de gestión mediante caminos administrativos aprobados y autenticación. Un puerto diferente sigue siendo accesible desde cada subred."
+   "explanation": "Restringe y protege el acceso de administración mediante rutas autorizadas y autenticación. Un puerto diferente sigue siendo accesible desde todas las subredes."
   },
   "SSCP-NETWORK-012": {
    "stem": "Un sensor observa la entrada de Internet, pero el tráfico sospechoso se mueve sólo entre segmentos internos del servidor. ¿Qué cambio ayuda?",
    "options": [
     "Aumentar la sensibilidad del sensor de Internet",
     "Añadir más firmas al sensor de Internet",
-    "Mueva el sensor de Internet en el DMZ",
-    "Añada un toque donde el tráfico este-oeste fluye"
+    "Trasladar el sensor de Internet a la DMZ",
+    "Añadir un punto de captura (tap) donde fluye ese tráfico este-oeste"
    ],
-   "explanation": "Observa el camino que lleva el tráfico interno pertinente; un sensor no puede inspeccionar el tráfico que nunca lo alcanza, sin embargo, está sintonizado."
+   "explanation": "Observa la ruta por la que circula el tráfico interno pertinente. Un sensor no puede inspeccionar el tráfico que nunca le llega, independientemente de cómo se configure."
   },
   "SSCP-NETWORK-013": {
-   "stem": "Dos portales de oficina mantienen un túnel protegido entre sus redes privadas. ¿Qué patrón es este?",
+   "stem": "Dos puertas de enlace de oficinas mantienen un túnel protegido entre sus redes privadas. ¿Qué patrón es este?",
    "options": [
     "VPN de sitio a sitio",
     "VPN de acceso remoto",
     "Proxy inverso",
     "Servicio de escritorio virtual"
    ],
-   "explanation": "Un sitio a sitio VPN conecta redes a través de sus portales."
+   "explanation": "Una VPN de sitio a sitio conecta redes mediante sus puertas de enlace."
   },
   "SSCP-NETWORK-014": {
    "stem": "Un portátil gestionado abre un túnel autenticado a la organización desde fuera de la oficina. ¿Qué patrón es este?",
@@ -1938,14 +1938,14 @@
     "VPN de sitio a sitio",
     "Servidor de salto (jump server)"
    ],
-   "explanation": "Un VPN de acceso remoto conecta un punto de extremo remoto individual a los recursos de organización permitidos."
+   "explanation": "Una VPN de acceso remoto conecta un dispositivo final remoto individual con los recursos autorizados de la organización."
   },
   "SSCP-NETWORK-015": {
    "stem": "Un usuario trabaja en una sesión de escritorio centralizada donde se hospedan aplicaciones y datos. ¿Qué patrón es este?",
    "options": [
     "VPN de sitio a sitio",
-    "Acceso VPN de dos canales",
-    "Servicio de VDI",
+    "Acceso VPN con túnel dividido (split tunnel)",
+    "Servicio VDI",
     "VPN de acceso remoto"
    ],
    "explanation": "El acceso virtual a escritorio presenta una sesión remota de escritorio; todavía se necesitan controles para las transferencias de datos permitidas."

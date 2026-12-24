@@ -600,52 +600,52 @@
   "explanation": "La búsqueda semántica busca coincidencias de significado e intención y funciona junto con la búsqueda por palabras clave. El orden cronológico, los títulos exactos y los tipos de archivo no tienen en cuenta el significado."
  },
  "GAL-APP-016": {
-  "question": "¿Qué se adjunta Agent Search a una respuesta fundamentada para mostrar de dónde vino?",
-  "optionA": "Resultado para lo probable es que sea verdad",
-  "optionB": "Sello de aprobación del revisor",
-  "optionC": "Cuestiones de seguimiento sugeridas",
-  "optionD": "Fuentes citadas",
-  "explanation": "Las respuestas fundamentadas pueden citar los documentos fuente detrás de ellos. Una cita apunta a la evidencia; no es una puntuación de la verdad o un signo humano."
+  "question": "¿Qué adjunta Agent Search a una respuesta fundamentada para mostrar de dónde procede?",
+  "optionA": "Una puntuación de probabilidad de que sea verdadera",
+  "optionB": "Un sello de aprobación de un revisor",
+  "optionC": "Preguntas de seguimiento sugeridas",
+  "optionD": "Citas de documentos de origen",
+  "explanation": "Las respuestas fundamentadas pueden citar los documentos que las sustentan. Una cita apunta a evidencia; no es una puntuación de veracidad ni una aprobación humana."
  },
  "GAL-APP-017": {
-  "question": "¿Qué mantiene un perfil de conversación de Agent Assist?",
-  "optionA": "Ajustes para sugerencias en vivo",
-  "optionB": "Cada mensaje enviado en el chat hasta ahora",
-  "optionC": "Resumen el agente escribe en la envoltura",
-  "optionD": "Una línea de un altavoz",
-  "explanation": "Un perfil de conversación mantiene la configuración que controla las sugerencias. Mensajes, líneas individuales y resúmenes de envolvimiento son contenidos de la llamada, no ajustes."
+  "question": "¿Qué contiene un perfil de conversación de Agent Assist?",
+  "optionA": "Configuración de sugerencias en tiempo real",
+  "optionB": "Todos los mensajes enviados en el chat hasta el momento",
+  "optionC": "El resumen que redacta el agente al cierre",
+  "optionD": "Una frase de un interlocutor",
+  "explanation": "Un perfil de conversación contiene la configuración que controla las sugerencias. Mensajes, frases individuales y resúmenes de cierre son contenido de la llamada, no ajustes."
  },
  "GAL-APP-018": {
-  "question": "Dos agentes humanos cada uno maneja parte de una llamada. ¿Qué resumen cada uno consigue envolver?",
-  "optionA": "Llamar a todos los agentes",
-  "optionB": "Sólo la parte que manejaban",
-  "optionC": "Sólo la parte antes de la entrega",
-  "optionD": "Sólo la parte después del último despido",
-  "explanation": "Con más de un agente humano, Agent Assist divide la sesión en segmentos. Cada agente ve un resumen del segmento en el que participaron."
+  "question": "Dos agentes humanos atienden cada uno parte de una llamada. ¿Qué resumen recibe cada uno al finalizar?",
+  "optionA": "Toda la llamada de ambos agentes",
+  "optionB": "Solo la parte que atendió",
+  "optionC": "Solo la parte anterior al traspaso",
+  "optionD": "Solo la parte posterior al último traspaso",
+  "explanation": "Con más de un agente humano, Agent Assist divide la sesión en segmentos. Cada agente ve un resumen del segmento en el que participó."
  },
  "GAL-APP-019": {
-  "question": "Durante una llamada, un representante de apoyo necesita recordatorios de los pasos necesarios. ¿Qué característica encaja?",
-  "optionA": "Sugerencias de documentos de conocimiento",
-  "optionB": "Análisis de sentimientos de conversación",
-  "optionC": "Agentes de cartas de entrenador",
-  "optionD": "Resúmenes de la sesión",
-  "explanation": "El coaching del agente muestra recordatorios de procedimiento y consejos de próximo paso durante una conversación. Las sugerencias de documentos, sentimientos y resúmenes ayudan de otras maneras."
+  "question": "Durante una llamada, un representante de soporte necesita recordatorios de los pasos obligatorios. ¿Qué función corresponde?",
+  "optionA": "Sugerencias de documentos de Knowledge Assist",
+  "optionB": "Análisis de sentimiento de la conversación",
+  "optionC": "Tarjetas de orientación para agentes (agent coaching cards)",
+  "optionD": "Resúmenes generativos de sesión",
+  "explanation": "Agent coaching muestra recordatorios de procedimientos y sugerencias de siguientes pasos durante una conversación. Las sugerencias de documentos, el sentimiento y los resúmenes ayudan de otras formas."
  },
  "GAL-APP-020": {
-  "question": "Los gerentes quieren que los clientes se pongan en contacto con las razones más comunes, a través de miles de conversaciones. ¿Qué producto encaja?",
+  "question": "Los responsables quieren conocer los motivos más comunes por los que los clientes contactan, a partir de miles de conversaciones. ¿Qué producto corresponde?",
   "optionA": "Agent Assist",
   "optionB": "Cloud Text-to-Speech",
   "optionC": "Cloud Translation",
   "optionD": "Customer Experience Insights",
-  "explanation": "Customer Experience Insights analiza conversaciones para encontrar patrones y temas. Agent Assist ayuda a los agentes durante llamadas en vivo, y herramientas de expresión y traducción hacen más estrecho trabajos."
+  "explanation": "Customer Experience Insights analiza conversaciones para identificar patrones y temas. Agent Assist ayuda a los agentes durante llamadas en directo; las herramientas de voz y traducción realizan tareas más específicas."
  },
  "GAL-APP-021": {
-  "question": "Una conversación tiene un resultado positivo. ¿Qué es lo que te dice ese resultado?",
-  "optionA": "Su lenguaje sonaba positivo",
-  "optionB": "El problema del cliente se resolvió completamente",
-  "optionC": "Los hechos del agente eran correctos",
-  "optionD": "Se siguieron los pasos necesarios",
-  "explanation": "El análisis de sensibilidad mide el tono emocional. Por sí solo no muestra el problema fue resuelto, los hechos fueron correctos o el procedimiento fue seguido."
+  "question": "Una conversación obtiene un resultado de sentimiento positivo. ¿Qué indica ese resultado por sí solo?",
+  "optionA": "El lenguaje tenía un tono positivo",
+  "optionB": "El problema del cliente se resolvió por completo",
+  "optionC": "Los datos del agente eran correctos",
+  "optionD": "Se siguieron los pasos obligatorios",
+  "explanation": "El análisis de sentimiento mide el tono emocional. Por sí solo no indica si se resolvió el problema, si los datos eran correctos o si se siguió el procedimiento."
  },
  "GAL-APP-022": {
   "question": "Los clientes deben recibir respuestas automatizadas antes de llegar a una persona. ¿Qué maneja esa primera parte de la conversación?",
@@ -664,20 +664,20 @@
   "explanation": "Contact Center as a Service (CCaaS) es la plataforma en la que se construyen las características de experiencia de cliente. Agent Assist, Insights y Natural Language son características únicas, no la plataforma."
  },
  "GAL-APP-024": {
-  "question": "Speech-to-Text sigue mal recibiendo nombres de productos raros. ¿Qué característica ayuda a que se hagan bien?",
-  "optionA": "Diarización de los oradores",
-  "optionB": "Puntación automática",
-  "optionC": "Gráficos de nivel de palabras",
+  "question": "Speech-to-Text sigue interpretando mal nombres de productos poco frecuentes. ¿Qué función ayuda a reconocerlos correctamente?",
+  "optionA": "Diarización de hablantes",
+  "optionB": "Puntuación automática",
+  "optionC": "Marcas de tiempo por palabra",
   "optionD": "Adaptación del modelo",
-  "explanation": "Adaptación modelo le permite dar palabras y frases Speech-to-Text a favor, como nombres raros o términos de la industria. Diarization, puntuación y tiempos de los tiempos cambian otras partes de la transcripción."
+  "explanation": "La adaptación del modelo permite proporcionar a Speech-to-Text palabras y frases que debe favorecer, como nombres poco frecuentes o términos del sector. La diarización, puntuación y marcas de tiempo modifican otros aspectos de la transcripción."
  },
  "GAL-APP-025": {
-  "question": "Una transcripción diarizada etiqueta palabras con números de altavoces. ¿Qué significan los números?",
-  "optionA": "Diferentes voces en la grabación",
-  "optionB": "Empleado verificado IDs de un directorio",
-  "optionC": "La puntuación de confianza para cada palabra",
-  "optionD": "Cada altavoz de estado de ánimo ranking",
-  "explanation": "La diarización de altavoces dice voces separadas y los números. No confirma quién es una persona, y los números no son confianza o puntajes de humor."
+  "question": "Una transcripción con diarización etiqueta las palabras con números de hablante. ¿Qué significan esos números?",
+  "optionA": "Voces distintas en la grabación",
+  "optionB": "ID de empleados verificados en un directorio",
+  "optionC": "La puntuación de confianza de cada palabra",
+  "optionD": "Una clasificación del estado de ánimo de cada hablante",
+  "explanation": "La diarización distingue voces y las numera. No confirma la identidad de una persona y los números no son puntuaciones de confianza ni de estado de ánimo."
  },
  "GAL-APP-026": {
   "question": "¿Qué puede elegir un equipo eligiendo una voz de texto a voz?",
@@ -688,28 +688,28 @@
   "explanation": "Las voces difieren por idioma y, para algunos idiomas, por acento regional. La codificación, frecuencia de muestra y volumen son configuraciones de salida de audio separadas."
  },
  "GAL-APP-027": {
-  "question": "Un equipo necesita una pausa en un punto de juego en un anuncio hablado. ¿Qué control lo añade?",
-  "optionA": "Tasa de muestra de audio superior",
-  "optionB": "Diferente voz locale",
-  "optionC": "Elemento de ruptura SSML",
-  "optionD": "Diferente codificación de audio",
-  "explanation": "El elemento de ruptura SSML inserta una pausa donde la coloca. Locale, tasa de muestra y codificación cambian otras partes del audio."
+  "question": "Un equipo necesita una pausa en un punto determinado de un anuncio hablado. ¿Qué control la añade?",
+  "optionA": "Una frecuencia de muestreo de audio más alta",
+  "optionB": "Una configuración regional de voz diferente",
+  "optionC": "El elemento break de SSML",
+  "optionD": "Una codificación de audio distinta",
+  "explanation": "El elemento break de SSML inserta una pausa donde se coloca. La configuración regional, frecuencia de muestreo y codificación modifican otros aspectos del audio."
  },
  "GAL-APP-028": {
-  "question": "Un equipo financiero necesita campos nombrados sacados de formularios de proveedores escaneados. ¿Qué característica de Document AI hace esto?",
+  "question": "Un equipo financiero necesita extraer campos identificados de formularios escaneados de proveedores. ¿Qué función de Document AI realiza esta tarea?",
   "optionA": "Clasificación del tipo de documento",
-  "optionB": "Dividir archivos en documentos",
-  "optionC": "Verificación de la legibilidad de imagen",
-  "optionD": "Extracción de pares de valor clave",
-  "explanation": "Document AI puede extraer pares de valor clave en campos estructurados. Clasificación nombres del tipo de documento, dividir documentos separados, y el control de legibilidad mira la calidad de imagen."
+  "optionB": "División de archivos en documentos",
+  "optionC": "Comprobación de legibilidad de imagen",
+  "optionD": "Extracción de pares clave-valor",
+  "explanation": "Document AI puede extraer pares clave-valor en campos estructurados. La clasificación identifica el tipo de documento, la división separa documentos y la comprobación de legibilidad examina la calidad de imagen."
  },
  "GAL-APP-029": {
-  "question": "OCR procesa una foto de un signo. ¿Qué produce?",
+  "question": "OCR procesa una fotografía de un cartel. ¿Qué produce?",
   "optionA": "Texto leído de la imagen",
-  "optionB": "Mismo texto en otro idioma",
-  "optionC": "Versión por escrito del mensaje",
-  "optionD": "La puntuación de actitud del escritor",
-  "explanation": "OCR lee el texto en una imagen. Traducción, discurso y sentimiento son pasos adicionales, no lo que hace la OCR en sí."
+  "optionB": "El mismo texto en otro idioma",
+  "optionC": "Una versión hablada del mensaje",
+  "optionD": "Una puntuación de actitud de quien escribió",
+  "explanation": "OCR lee el texto de una imagen. La traducción, la voz y el análisis de sentimiento son pasos adicionales, no lo que hace OCR por sí mismo."
  },
  "GAL-APP-030": {
   "question": "Un catálogo de fotos necesita etiquetas como muebles o vehículos. ¿Qué función de Visión se ajusta?",
@@ -720,60 +720,60 @@
   "explanation": "La detección de etiquetas nombra los objetos y conceptos en una imagen. La detección de textos lee escritura, y la detección de rostros y la traducción no dan etiquetas generales."
  },
  "GAL-APP-031": {
-  "question": "¿Qué resultado Natural Language elige las empresas y lugares nombrados en un mensaje de cliente?",
-  "optionA": "El mensaje es tono emocional",
-  "optionB": "Categoría de contenidos del mensaje",
+  "question": "¿Qué resultado de Natural Language identifica las empresas y lugares mencionados en un mensaje de cliente?",
+  "optionA": "Tono emocional del mensaje",
+  "optionB": "Categoría de contenido del mensaje",
   "optionC": "Entidades reconocidas",
-  "optionD": "Enlaces de gramática entre palabras",
-  "explanation": "El análisis de la Entidad encuentra a las personas, lugares, organizaciones y otras cosas llamadas en texto. Sentencia, clasificación y sintaxis responden a otras preguntas sobre el mensaje."
+  "optionD": "Relaciones gramaticales entre palabras",
+  "explanation": "El análisis de entidades identifica personas, lugares, organizaciones y otros elementos mencionados en el texto. El sentimiento, la clasificación y la sintaxis responden a otras preguntas sobre el mensaje."
  },
  "GAL-APP-032": {
-  "question": "Una opinión nombra un hotel, y el analista quiere la sensación del escritor sobre ese hotel. ¿Qué análisis encaja?",
-  "optionA": "Análisis de sintaxis",
-  "optionB": "Extracción de la Entidad por su cuenta",
-  "optionC": "Clasificación de contenidos",
-  "optionD": "Análisis de sentimientos en la entidad",
-  "explanation": "El sentimiento de la Entidad encuentra cada cosa llamada y el sentimiento expresado al respecto. Encontrar el nombre del hotel por sí solo no le dice la actitud del escritor."
+  "question": "Una reseña menciona un hotel y el analista quiere conocer el sentimiento del autor hacia ese hotel. ¿Qué análisis corresponde?",
+  "optionA": "Análisis sintáctico",
+  "optionB": "Extracción de entidades por sí sola",
+  "optionC": "Clasificación de contenido",
+  "optionD": "Análisis de sentimiento de entidades",
+  "explanation": "El análisis de sentimiento de entidades identifica cada entidad mencionada y el sentimiento expresado respecto de ella. Detectar solo el nombre del hotel no indica la actitud del autor."
  },
  "GAL-PLT-001": {
-  "question": "Un equipo quiere comparar modelos de Google y sus socios. ¿Dónde debe comenzar?",
+  "question": "Un equipo quiere comparar modelos de Google y sus socios. ¿Dónde debería empezar?",
   "optionA": "Model Registry",
   "optionB": "Model Garden",
   "optionC": "Feature Store",
   "optionD": "Cloud Monitoring",
-  "explanation": "Model Garden es una biblioteca para encontrar, probar e implementar modelos. Model Registry pistas modelo versiones; no es el lugar para descubrir modelos."
+  "explanation": "Model Garden es una biblioteca para descubrir, probar y desplegar modelos. Model Registry realiza un seguimiento de las versiones de modelos; no es el lugar para descubrirlos."
  },
  "GAL-PLT-002": {
-  "question": "Con la función llamando, ¿qué vuelve el modelo cuando quiere utilizar una herramienta?",
-  "optionA": "Código fuente para la función",
-  "optionB": "Respuesta del servicio remoto",
-  "optionC": "Nombre de la función y argumentos",
-  "optionD": "Registro completo de la herramienta de funcionamiento",
-  "explanation": "El modelo devuelve datos estructurados nombrando la herramienta y sus argumentos. Su aplicación ejecuta la herramienta y envía el resultado de vuelta; el modelo no la ejecuta o devuelve su salida en sí mismo."
+  "question": "Con function calling, ¿qué devuelve el modelo cuando quiere utilizar una herramienta?",
+  "optionA": "El código fuente de la función",
+  "optionB": "La respuesta del servicio remoto",
+  "optionC": "El nombre de la función y sus argumentos",
+  "optionD": "El registro completo de ejecución de la herramienta",
+  "explanation": "El modelo devuelve datos estructurados que identifican la herramienta y sus argumentos. La aplicación ejecuta la herramienta y envía de vuelta el resultado; el modelo no la ejecuta ni devuelve su salida por sí mismo."
  },
  "GAL-PLT-003": {
-  "question": "En Conversational Agents, ¿qué le da a un LLM sus instrucciones de tarea y puede dar la conversación?",
-  "optionA": "Definición de las intención",
+  "question": "En Conversational Agents, ¿qué da al LLM las instrucciones de su tarea y puede transferir la conversación?",
+  "optionA": "Definición de intención",
   "optionB": "Esquema de entidades",
   "optionC": "Parámetro de sesión",
   "optionD": "Playbook",
-  "explanation": "Un libro de juegos da las instrucciones de tarea de LLM y puede entregar la conversación a un flujo u otro libro de juegos. Un esquema de entidad describe la información para reconocer, no qué hacer."
+  "explanation": "Un playbook proporciona al LLM las instrucciones de su tarea y puede transferir la conversación a un flujo o a otro playbook. Un esquema de entidades describe la información que debe reconocerse, no qué hacer."
  },
  "GAL-PLT-004": {
-  "question": "Un administrador debe bloquear los modelos Model Garden no aprobados en cada proyecto. ¿Qué política encaja?",
-  "optionA": "Limitación de los modelos permitidos",
-  "optionB": "Función de los espectadores en cada proyecto",
-  "optionC": "Invocar permiso en un punto final",
-  "optionD": "Perímetro de servicio de red",
-  "explanation": "La limitación de políticas de organización de modelos permitidos puede permitir o negar modelos específicos. Un control de permiso de invocador de punta final que puede llamar un punto final, no qué modelos se aprueban."
+  "question": "Un administrador debe bloquear modelos de Model Garden que no estén aprobados en todos los proyectos. ¿Qué política corresponde?",
+  "optionA": "Restricción de organización de modelos permitidos",
+  "optionB": "Rol Viewer en cada proyecto",
+  "optionC": "Permiso de invocador en un endpoint",
+  "optionD": "Perímetro de servicios de red",
+  "explanation": "La restricción de política de organización de modelos permitidos puede permitir o denegar modelos concretos. Un permiso de invocador controla quién puede llamar a un endpoint, no qué modelos están aprobados."
  },
  "GAL-PLT-005": {
-  "question": "¿Qué herramientas de plataforma ayudan a los equipos a trabajar juntos, monitorear y mejorar modelos después del lanzamiento?",
+  "question": "¿Qué herramientas de plataforma ayudan a los equipos a colaborar, supervisar y mejorar modelos después del lanzamiento?",
   "optionA": "Herramientas de MLOps",
-  "optionB": "Model Garden catálogo",
+  "optionB": "Catálogo de Model Garden",
   "optionC": "Feature Store",
   "optionD": "Agent Search",
-  "explanation": "Herramientas MLOps soporte el trabajo en equipo más monitoreo y mejora continua. Un catálogo modelo, cuenta con servicio o aplicación de búsqueda cada uno hace un trabajo más estrecho."
+  "explanation": "Las herramientas de MLOps apoyan el trabajo en equipo, así como la supervisión y mejora continuas. Un catálogo de modelos, un servicio de características o una aplicación de búsqueda tienen funciones más específicas."
  },
  "GAL-PLT-006": {
   "question": "Un equipo ha etiquetado datos pero poca experiencia escribiendo código de entrenamiento. ¿Cuál opción toma el menor esfuerzo de construcción de modelos?",
@@ -784,36 +784,36 @@
   "explanation": "AutoML permite a los equipos construir y entrenar modelos con menos trabajo técnico. La formación personalizada es más flexible, pero el equipo debe escribir más del código de entrenamiento."
  },
  "GAL-PLT-007": {
-  "question": "¿Qué forma de construir un modelo permite que un equipo traiga su propio código de entrenamiento y marco ML?",
+  "question": "¿Qué forma de crear un modelo permite a un equipo aportar su propio código de entrenamiento y framework de ML?",
   "optionA": "Entrenamiento con AutoML",
-  "optionB": "Ajuste de API supervisado",
-  "optionC": "Capacitación personalizada",
-  "optionD": "Optimización de prompta",
-  "explanation": "El entrenamiento personalizado funciona su propio código en el marco ML que usted elige. AutoML y la sintonización gestionada siguen las rutas de configuración, y la optimización rápida sólo cambia la entrada."
+  "optionB": "Ajuste supervisado mediante API",
+  "optionC": "Entrenamiento personalizado",
+  "optionD": "Optimización de prompts",
+  "explanation": "El entrenamiento personalizado ejecuta el propio código del equipo en el framework de ML que elija. AutoML y el ajuste administrado siguen rutas establecidas, y la optimización de prompts solo modifica la entrada."
  },
  "GAL-PLT-008": {
-  "question": "Antes de elegir a Gemma, un equipo quiere sus usos y límites previstos. ¿Dónde debe mirar?",
-  "optionA": "Resumen de la facturación",
+  "question": "Antes de elegir Gemma, un equipo quiere conocer sus usos previstos y limitaciones. ¿Dónde debería consultar?",
+  "optionA": "Resumen de facturación",
   "optionB": "Registro de actividad de despliegue",
-  "optionC": "Esquema de solicitud de la API",
-  "optionD": "Tarjeta modelo",
-  "explanation": "La tarjeta modelo Gemma lista usos y limitaciones. Solicite esquemas describir entradas API, y facturación y registro de actividad rastrean el uso de recursos."
+  "optionC": "Esquema de solicitud de API",
+  "optionD": "Ficha del modelo (model card)",
+  "explanation": "La ficha de Gemma enumera los usos previstos y limitaciones. Los esquemas de solicitud describen entradas de API; los registros de actividad y facturación siguen el uso de recursos."
  },
  "GAL-PLT-009": {
-  "question": "Un equipo quiere controlar dónde funciona un modelo, dentro de su propio proyecto de Google Cloud. ¿Qué enfoque se ajusta?",
-  "optionA": "Implementación automática del modelo",
-  "optionB": "API de modelo sin servidor como servicio",
-  "optionC": "Solo asistente de navegador",
-  "optionD": "API de traducción gestionada",
-  "explanation": "Los modelos autodeplorados funcionan en su propio proyecto Google Cloud y en la red VPC. Las API modelo como servicio saltan el despliegue manual y trabajan de una manera diferente."
+  "question": "Un equipo quiere controlar dónde se ejecuta un modelo, dentro de su propio proyecto de Google Cloud. ¿Qué enfoque corresponde?",
+  "optionA": "Desplegar el modelo por su cuenta",
+  "optionB": "API de modelo como servicio sin servidor",
+  "optionC": "Asistente solo en navegador",
+  "optionD": "API administrada de traducción",
+  "explanation": "Los modelos desplegados por el propio equipo se ejecutan en su proyecto de Google Cloud y red VPC. Las APIs de modelo como servicio evitan el despliegue manual y operan de otro modo."
  },
  "GAL-PLT-010": {
-  "question": "Los pesos de un modelo abierto se pueden descargar. ¿Qué debe ser verdad antes de que un equipo publique sus salidas comercialmente?",
-  "optionA": "Alojamiento en la nube elimina todos los límites",
-  "optionB": "La licencia permite el uso planificado",
-  "optionC": "Los pesos vienen con propiedad de datos",
-  "optionD": "La línea de crédito reemplaza la licencia",
-  "explanation": "Los pesos descargables no eliminan los términos de licencia; Google le permite publicar salidas de modelo abierto sujetas a esos términos. La apropiación o atribución no los reemplaza."
+  "question": "Se pueden descargar los pesos de un modelo abierto. ¿Qué debe cumplirse antes de que un equipo publique comercialmente sus resultados?",
+  "optionA": "El alojamiento en la nube elimina todos los límites",
+  "optionB": "La licencia permite el uso previsto",
+  "optionC": "Los pesos incluyen la propiedad de los datos",
+  "optionD": "La atribución sustituye a la licencia",
+  "explanation": "Que se puedan descargar los pesos no elimina las condiciones de licencia. Google permite publicar resultados de modelos abiertos con sujeción a esas condiciones. Ni el alojamiento ni la atribución sustituyen la licencia."
  },
  "GAL-PLT-011": {
   "question": "Un desarrollador quiere probar Gemini instrucciones rápidamente antes de planificar la producción. ¿Qué herramienta encaja?",
@@ -824,20 +824,20 @@
   "explanation": "Google AI Studio es para el prototipado rápido con el Gemini API. Model Registry gestiona versiones, y los servicios de almacenamiento no ofrecen instrucción área de trabajo."
  },
  "GAL-PLT-012": {
-  "question": "¿Qué estudio sugiere la guía de estudio para construir e implementar aplicaciones de producción de IA a escala?",
+  "question": "¿Qué estudio recomienda la guía de estudio para crear y desplegar aplicaciones de IA de producción a escala?",
   "optionA": "Google AI Studio",
-  "optionB": "Mirador Studio",
+  "optionB": "Looker Studio",
   "optionC": "Android Studio",
   "optionD": "Agent Studio",
   "explanation": "La guía apunta a Agent Studio para aplicaciones de producción y a Google AI Studio para prototipos rápidos."
  },
  "GAL-PLT-013": {
-  "question": "Una herramienta le dice a un agente el recuento de acciones actual. ¿Qué es ese paso en el circuito de razonamiento?",
+  "question": "Una herramienta comunica a un agente el inventario actual. ¿Cómo se denomina este paso del bucle de razonamiento?",
   "optionA": "Observación",
-  "optionB": "Selección de actividades",
-  "optionC": "Definición de los objetivos",
+  "optionB": "Selección de acción",
+  "optionC": "Definición del objetivo",
   "optionD": "Plan propuesto",
-  "explanation": "El recuento devuelto es una observación que el agente utiliza en su próximo paso de razonamiento. Elegir o planificar una acción ocurre por separado de obtener el resultado de la herramienta."
+  "explanation": "La cantidad devuelta es una observación que el agente utiliza en su siguiente paso de razonamiento. Elegir o planificar una acción ocurre por separado de obtener el resultado de una herramienta."
  },
  "GAL-PLT-014": {
   "question": "Un agente debe escoger su próximo paso de las herramientas que tiene. ¿Cuál parte toma esa decisión?",
@@ -848,44 +848,44 @@
   "explanation": "El modelo hace el razonamiento aprendido y elige el siguiente paso. Las herramientas alcanzan sistemas externos, mientras que el almacenamiento y los registros apoyan al agente sin decidir nada."
  },
  "GAL-PLT-015": {
-  "question": "¿Cómo puedes decir que una herramienta de reserva realmente hizo la reserva?",
-  "optionA": "Modelo escribió un mensaje de confirmación",
-  "optionB": "Modelo elegido la función de reserva",
-  "optionC": "App confirma que la reserva pasó por",
-  "optionD": "Declaración describe una acción de reserva",
-  "explanation": "Una declaración o llamada elegida sólo describe una acción, y el texto modelo no es prueba de que se realizó. Sólo el informe de la aplicación que se hizo la reserva muestra el cambio ocurrido."
+  "question": "¿Cómo puedes saber que una herramienta de reservas realmente realizó la reserva?",
+  "optionA": "El modelo escribió un mensaje de confirmación",
+  "optionB": "El modelo eligió la función de reserva",
+  "optionC": "La aplicación confirma que la reserva se completó",
+  "optionD": "La declaración describe una acción de reserva",
+  "explanation": "Una declaración o llamada elegida solo describe una acción y el texto del modelo no demuestra que se ejecutara. Solo el informe de la aplicación de que la reserva se hizo indica que se produjo el cambio."
  },
  "GAL-PLT-016": {
-  "question": "Un proceso de apoyo debe seguir pasos de conversación fijos y predefinidos. ¿Qué diseño de agente encaja mejor?",
-  "optionA": "Chat generativo de composición abierta",
-  "optionB": "Auxiliar de recuperación de documentos",
-  "optionC": "Enseñanza de forma libre única",
-  "optionD": "Flujo de determinación",
-  "explanation": "Los agentes determinados siguen caminos y acciones establecidas, por lo que cada paso sucede como definido. Los diseños de forma abierta o libre no dan ese control."
+  "question": "Un proceso de soporte debe seguir pasos de conversación fijos y predefinidos. ¿Qué diseño de agente es más adecuado?",
+  "optionA": "Chat generativo abierto",
+  "optionB": "Asistente limitado a recuperar documentos",
+  "optionC": "Una instrucción única de formato libre",
+  "optionD": "Flujo determinista",
+  "explanation": "Los agentes deterministas siguen rutas y acciones establecidas, de modo que cada paso sucede como se ha definido. Los diseños abiertos o de formato libre no ofrecen ese control."
  },
  "GAL-PLT-017": {
-  "question": "¿Qué tipo de agente utiliza tanto las vías de conversación fijas como las respuestas escritas por LLM?",
+  "question": "¿Qué tipo de agente utiliza tanto rutas fijas de conversación como respuestas generadas por un LLM?",
   "optionA": "Agente híbrido",
-  "optionB": "Agente definitivo",
-  "optionC": "Agente generador",
-  "optionD": "Agente de recuperación",
-  "explanation": "Los agentes híbridos mezclan caminos deterministas con respuestas generativas. Un agente puramente determinista o puramente generativo tiene sólo uno de los dos."
+  "optionB": "Agente determinista",
+  "optionC": "Agente generativo",
+  "optionD": "Agente limitado a recuperación de información",
+  "explanation": "Los agentes híbridos combinan rutas deterministas con respuestas generativas. Un agente puramente determinista o puramente generativo solo tiene uno de los dos."
  },
  "GAL-PLT-018": {
-  "question": "¿Qué parte de un libro de juegos mantiene conversaciones de muestra que muestran cómo debe responder?",
+  "question": "¿Qué parte de un playbook contiene conversaciones de ejemplo que muestran cómo debería responder?",
   "optionA": "Objetivos",
   "optionB": "Ejemplos",
   "optionC": "Instrucciones",
   "optionD": "Herramientas",
-  "explanation": "Ejemplos muestran el comportamiento deseado a través de conversaciones de muestra. Objetivos declaran el objetivo, las instrucciones dan los pasos y las herramientas se conectan a otras capacidades."
+  "explanation": "Los ejemplos muestran el comportamiento deseado mediante conversaciones de muestra. Los objetivos indican el fin, las instrucciones proporcionan los pasos y las herramientas conectan otras capacidades."
  },
  "GAL-PLT-019": {
-  "question": "¿Qué recurso de herramienta le da a un agente un conjunto de documentos de negocios para buscar?",
-  "optionA": "Declaración de funciones",
-  "optionB": "Ejemplo de libro de juegos",
-  "optionC": "Almacen de datos",
-  "optionD": "Punto de control modelo",
-  "explanation": "Una tienda de datos proporciona al agente información de referencia para recuperar. Las declaraciones de funciones describen operaciones, ejemplos muestran interacciones y puntos de control mantienen parámetros modelo."
+  "question": "¿Qué recurso de herramienta proporciona a un agente un conjunto de documentos empresariales en los que buscar?",
+  "optionA": "Declaración de función",
+  "optionB": "Ejemplo de playbook",
+  "optionC": "Almacén de datos",
+  "optionD": "Punto de control del modelo",
+  "explanation": "Un almacén de datos proporciona al agente información de referencia que puede recuperar. Las declaraciones de funciones describen operaciones, los ejemplos muestran interacciones y los puntos de control contienen los parámetros de un modelo."
  },
  "GAL-PLT-020": {
   "question": "¿Qué dice una declaración de función al modelo?",
@@ -896,12 +896,12 @@
   "explanation": "Una declaración describe una función que el modelo puede llamar y los parámetros que acepta. La llamada del modelo llena en argumentos reales, y la respuesta de la función tiene los resultados."
  },
  "GAL-PLT-021": {
-  "question": "Un gestor de liberación necesita seguir cada versión de un modelo. ¿Qué servicio hace esto?",
+  "question": "Un gestor de versiones necesita seguir cada versión de un modelo. ¿Qué servicio lo hace?",
   "optionA": "Model Registry",
   "optionB": "Model Monitoring",
   "optionC": "Agent Search",
   "optionD": "Feature Store",
-  "explanation": "Model Registry rastrea versiones modelo. Monitoreo de relojes rendimiento, Agent Search encuentra información y Feature Store administra características."
+  "explanation": "Model Registry realiza el seguimiento de versiones de modelos. Model Monitoring supervisa el rendimiento, Agent Search encuentra información y Feature Store gestiona características."
  },
  "GAL-PLT-022": {
   "question": "¿Qué tipo de herramienta conecta un agente a un servicio externo a través de una API?",
@@ -913,11 +913,11 @@
  },
  "GAL-PLT-023": {
   "question": "En la lista de tipos de herramientas de la guía de estudio, ¿qué hace un plugin?",
-  "optionA": "Sostenga ejemplos para pruebas finales",
-  "optionB": "Limita el número de entrada tokens",
-  "optionC": "Añade una habilidad o integración",
-  "optionD": "Almacenes aprendidas parámetros de modelo",
-  "explanation": "La guía dice que los plugins añaden habilidades e integraciones. Ejemplos de prueba, los límites token y los parámetros de modelo se manejan en otro lugar."
+  "optionA": "Contiene ejemplos para la prueba final",
+  "optionB": "Limita el número de tokens de entrada",
+  "optionC": "Añade una capacidad o integración",
+  "optionD": "Almacena parámetros aprendidos del modelo",
+  "explanation": "La guía indica que los plugins añaden capacidades e integraciones. Los ejemplos de prueba, límites de tokens y parámetros del modelo se gestionan en otros lugares."
  },
  "GAL-PLT-024": {
   "question": "Un equipo necesita un punto de conexión HTTPS que se adapte automáticamente a la demanda de su aplicación. ¿Qué recurso de Cloud Run lo permite?",
@@ -928,12 +928,12 @@
   "explanation": "Un servicio de Cloud Run ofrece un punto de conexión HTTPS que escala con la cantidad de solicitudes. Una instancia es una sola copia de la aplicación en ejecución."
  },
  "GAL-PLT-025": {
-  "question": "Una tarea programada Cloud Run debe procesar un lote de archivos y luego detenerse. ¿Qué recurso encaja?",
-  "optionA": "Trabajo",
-  "optionB": "Servicio",
-  "optionC": "Grupo de trabajo",
+  "question": "Una tarea programada de Cloud Run debe procesar un lote de archivos y luego detenerse. ¿Qué recurso corresponde?",
+  "optionA": "Trabajo (Job)",
+  "optionB": "Servicio (Service)",
+  "optionC": "Grupo de trabajadores (Worker pool)",
   "optionD": "Instancia",
-  "explanation": "Cloud Run trabajos ejecuta trabajo y para cuando se hace, y pueden ejecutar en un horario. Los servicios y los grupos de trabajadores siguen funcionando para servir o procesar trabajo."
+  "explanation": "Los trabajos de Cloud Run ejecutan una tarea y se detienen al terminarla, y pueden ejecutarse de forma programada. Los servicios y grupos de trabajadores siguen funcionando para atender o procesar trabajo."
  },
  "GAL-PLT-026": {
   "question": "Un desarrollador quiere automatizar Gmail y Calendario con JavaScript y bibliotecas incorporadas. ¿Qué herramienta se adapta?",
@@ -944,12 +944,12 @@
   "explanation": "Apps Script utiliza JavaScript con bibliotecas integradas para aplicaciones Workspace. AppSheet es un constructor de aplicaciones sin código, y los otros administran modelos o bases de datos."
  },
  "GAL-PLT-027": {
-  "question": "Un equipo de negocios quiere formas y flujos de trabajo sin código de escritura. ¿Qué herramienta se ajusta mejor?",
+  "question": "Un equipo de negocio quiere formularios y flujos de trabajo sin escribir código. ¿Qué herramienta es más adecuada?",
   "optionA": "Apps Script",
   "optionB": "Cloud Run",
   "optionC": "AppSheet",
-  "optionD": "Capacitación personalizada",
-  "explanation": "AppSheet construye aplicaciones y automatizaciones sin código, incluyendo formas y lógica de flujo de trabajo. Apps Script y Cloud Run necesitan código."
+  "optionD": "Entrenamiento personalizado",
+  "explanation": "AppSheet crea aplicaciones y automatizaciones sin código, incluidos formularios y lógica de flujo de trabajo. Apps Script y Cloud Run requieren código."
  },
  "GAL-PLT-028": {
   "question": "Una canalización de recuperación necesita un bucket para mantener los archivos PDF originales. ¿Qué producto se ajusta?",
@@ -968,12 +968,12 @@
   "explanation": "Cloud SQL es una base de datos gestionada para PostgreSQL, MySQL y SQL Server. Cloud Storage contiene archivos como objetos, no tablas de bases de datos."
  },
  "GAL-PLT-030": {
-  "question": "Una fábrica realiza inspección visual en un servidor junto a su línea de producción. ¿Qué tipo de implementación es este?",
-  "optionA": "Despliegue de viviendas híbridas",
-  "optionB": "Despliegue de edificios",
-  "optionC": "Implementación en varias nubes",
-  "optionD": "Implementación sin servidores",
-  "explanation": "El despliegue de bordes se procesa cerca de donde se hacen los datos. Un servidor al lado de la línea no significa múltiples nubes o código de servidor de gestión de proveedores."
+  "question": "Una fábrica realiza inspección visual en un servidor próximo a su línea de producción. ¿Qué tipo de despliegue es?",
+  "optionA": "Despliegue en nube híbrida",
+  "optionB": "Despliegue en el borde (edge)",
+  "optionC": "Despliegue multinube",
+  "optionD": "Despliegue sin servidor",
+  "explanation": "El despliegue en el borde ejecuta el procesamiento cerca de donde se generan los datos. Un servidor junto a la línea no implica varias nubes ni código sin servidor operado por un proveedor."
  },
  "GAL-PLT-031": {
   "question": "¿Qué modelo de Google ejecuta la IA generativa en los dispositivos Android a través del servicio AICore?",
@@ -984,36 +984,36 @@
   "explanation": "Gemini Nano funciona en el dispositivo a través de AICore. Imagen, Veo y Gemini Pro son imágenes de nube, vídeo y ofertas de modelos más grandes."
  },
  "GAL-PLT-032": {
-  "question": "Un equipo tiene un modelo compatible y necesita un tiempo de funcionamiento rápido en dispositivos móviles y de borde. ¿Qué herramienta encaja?",
+  "question": "Un equipo tiene un modelo compatible y necesita un entorno de ejecución rápido en dispositivos móviles y de borde. ¿Qué herramienta corresponde?",
   "optionA": "Model Registry",
   "optionB": "Agent Search",
   "optionC": "Cloud SQL",
   "optionD": "LiteRT",
-  "explanation": "LiteRT convierte, optimiza y ejecuta modelos en dispositivos en plataformas de bordes. Los otros productos no funcionan localmente."
+  "explanation": "LiteRT convierte, optimiza y ejecuta modelos directamente en dispositivos en distintas plataformas de borde. Los otros productos no ejecutan modelos localmente."
  },
  "GAL-PLT-033": {
-  "question": "¿Qué clase de matemáticas están construidas TPUs para acelerar?",
-  "optionA": "Operaciones de matriz",
-  "optionB": "Red paquete de reenvío",
-  "optionC": "Busqueciones de índices de base de datos",
-  "optionD": "Compresión de archivos generales",
-  "explanation": "TPUs se construyen para las grandes operaciones de matriz en el corazón del aprendizaje automático. Otras tareas pesadas no son para lo que fueron diseñados."
+  "question": "¿Qué tipo de operaciones matemáticas están diseñadas las TPU para acelerar?",
+  "optionA": "Operaciones con matrices grandes",
+  "optionB": "Reenvío de paquetes de red",
+  "optionC": "Consultas a índices de bases de datos",
+  "optionD": "Compresión general de archivos",
+  "explanation": "Las TPU están diseñadas para las operaciones con matrices grandes que son fundamentales en el aprendizaje automático. Otras tareas intensivas no son su finalidad de diseño."
  },
  "GAL-PLT-034": {
-  "question": "¿Qué es la medida de buena calidad AI Hypercomputer?",
-  "optionA": "Peak anuncia aceleración velocidad",
-  "optionB": "Trabajo útil ML hecho",
-  "optionC": "Total de almacenamiento previsto",
-  "optionD": "Tiempo perdido para el sistema de sobrecabeza",
-  "explanation": "Goodput es el trabajo útil de aprendizaje automático hecho. Mejor programación y tiempos de ejecución pretenden pasar más tiempo acelerado en el trabajo real y menos en la sobrecarga."
+  "question": "¿Qué mide el goodput (rendimiento útil) de AI Hypercomputer?",
+  "optionA": "La velocidad máxima anunciada del acelerador",
+  "optionB": "El trabajo útil de ML realmente realizado",
+  "optionC": "El almacenamiento total aprovisionado",
+  "optionD": "El tiempo perdido en sobrecarga del sistema",
+  "explanation": "Goodput es el trabajo útil de aprendizaje automático realmente realizado. Una mejor planificación y entornos de ejecución buscan dedicar más tiempo del acelerador al trabajo real y menos a tareas de sobrecarga."
  },
  "GAL-PLT-035": {
-  "question": "Con el despliegue de fuentes Cloud Run, ¿qué pasa con el código que envías?",
-  "optionA": "Se construye en una imagen VM",
-  "optionB": "Cada punto final se convierte en una función",
-  "optionC": "Se construye en una imagen de contenedor",
-  "optionD": "Kubernetes cluster está establecido para ello",
-  "explanation": "Para los idiomas compatibles, Cloud Run construye una imagen de contenedor de su fuente y la despliega, por lo que no necesita una imagen preconstruida. No hace un VM o necesita un clúster de Kubernetes."
+  "question": "Con el despliegue desde código fuente de Cloud Run, ¿qué ocurre con el código que envías?",
+  "optionA": "Se construye una imagen de VM con él",
+  "optionB": "Cada endpoint se convierte en una función",
+  "optionC": "Se construye una imagen de contenedor con él",
+  "optionD": "Se configura un clúster de Kubernetes para él",
+  "explanation": "Para los lenguajes compatibles, Cloud Run construye una imagen de contenedor a partir del código fuente y la despliega, por lo que no hace falta una imagen preconstruida. No crea una VM ni necesita un clúster de Kubernetes."
  },
  "GAL-PLT-036": {
   "question": "¿Qué trabajo se desplaza principalmente al proveedor cuando un equipo utiliza infraestructura en la nube?",
@@ -1024,12 +1024,12 @@
   "explanation": "El proveedor de nube administra el hardware físico. El equipo sigue teniendo sus objetivos, calidad de salida y decisiones de acceso."
  },
  "GAL-PLT-037": {
-  "question": "Una organización bloquea un modelo, y su proyecto no tiene una política modelo propia. ¿Qué aplica?",
-  "optionA": "El bloque de la organización sigue vigente",
-  "optionB": "El proyecto lo permite por defecto",
-  "optionC": "El bloque cubre sólo usuarios de la organización",
-  "optionD": "El proyecto debe repetir el bloque",
-  "explanation": "Las políticas de organización descienden la jerarquía de recursos. El incumplimiento de todos los requisitos se aplica sólo cuando no se establece ni hereda ninguna política, por lo que el bloque heredado sigue siendo aplicable."
+  "question": "Una organización bloquea un modelo y su proyecto no tiene una política de modelos propia. ¿Qué se aplica?",
+  "optionA": "Sigue aplicándose el bloqueo de la organización",
+  "optionB": "El proyecto lo permite de forma predeterminada",
+  "optionC": "El bloqueo solo cubre a usuarios de la organización",
+  "optionD": "El proyecto debe repetir el bloqueo",
+  "explanation": "Las políticas de organización se heredan a lo largo de la jerarquía de recursos. El valor predeterminado que permite todos los modelos solo se aplica cuando no se configura ni hereda política alguna, por lo que sigue aplicándose el bloqueo heredado."
  },
  "GAL-PLT-038": {
   "question": "Un equipo ejecuta el mismo flujo de trabajo multi-paso ML para cada lanzamiento. ¿Qué plataforma cuenta con automatizarlo?",
@@ -1040,44 +1040,44 @@
   "explanation": "Agent Platform Pipelines automatiza tareas ML y flujos de trabajo. Model Registry registra versiones, y búsqueda y traducción hacen otros trabajos."
  },
  "GAL-PLT-039": {
-  "question": "Una política modelo debe permitir predicciones pero bloquear más entrenamiento. ¿Qué acción debería bloquear?",
+  "question": "Una política de modelos debe permitir predicciones, pero bloquear entrenamiento adicional. ¿Qué acción debería bloquear?",
   "optionA": "predict",
   "optionB": "deploy",
   "optionC": "tune",
   "optionD": "search",
-  "explanation": "La acción sintonizada controla si los usuarios pueden sintonizar un modelo. Predict cubre la inferencia y cubre el despliegue de modelos sin una API gestionada."
+  "explanation": "La acción tune controla si los usuarios pueden ajustar un modelo. predict corresponde a la inferencia y deploy al despliegue de modelos sin una API administrada."
  },
  "GAL-PLT-040": {
-  "question": "¿Quién proporciona soporte específico para un modelo auto-desplegado con licencia a través de Cloud Marketplace?",
-  "optionA": "Soporte de plataforma Google Cloud",
-  "optionB": "Apoyo a Cloud Marketplace",
-  "optionC": "Model Garden foro comunitario",
-  "optionD": "Publisher nombrado en su tarjeta modelo",
-  "explanation": "Para problemas específicos para el modelo, Google envía clientes al socio, cuyo contacto de soporte está en la tarjeta Model Garden. Plataforma y soporte de compra cubren otros problemas."
+  "question": "¿Quién proporciona soporte específico de un modelo desplegado por el propio cliente y licenciado mediante Cloud Marketplace?",
+  "optionA": "Soporte de plataforma de Google Cloud",
+  "optionB": "Soporte de Cloud Marketplace",
+  "optionC": "Foro comunitario de Model Garden",
+  "optionD": "Proveedor identificado en su ficha de modelo",
+  "explanation": "Para problemas específicos del modelo, Google dirige al cliente al socio cuyo contacto de soporte figura en la ficha de Model Garden. El soporte de plataforma y compras cubre otros asuntos."
  },
  "GAL-PRM-001": {
-  "question": "En pocas imágenes, ¿dónde van los ejemplos?",
+  "question": "En el prompting con pocos ejemplos (few-shot), ¿dónde se colocan los ejemplos?",
   "optionA": "En los pesos del modelo",
-  "optionB": "En el aviso que envías",
-  "optionC": "Datos de capacitación",
-  "optionD": "En la configuración de salida",
-  "explanation": "Pocos ejemplos son escritos en el aviso que envía al modelo. No cambian los pesos del modelo ni se convierten en datos de entrenamiento."
+  "optionB": "En el prompt que se envía",
+  "optionC": "En los datos de entrenamiento",
+  "optionD": "En los ajustes de salida",
+  "explanation": "Los ejemplos few-shot se escriben en el prompt enviado al modelo. No modifican los pesos del modelo ni se convierten en datos de entrenamiento."
  },
  "GAL-PRM-002": {
-  "question": "Las probabilidades de Token son 0.45, 0.30, 0.15 y 0.10. Con la puntuación superior a 0.90, ¿cuántos tokens se pueden elegir?",
-  "optionA": "Una señal",
+  "question": "Las probabilidades de los tokens son 0,45; 0,30; 0,15 y 0,10. Si top-p es 0,90, ¿cuántos tokens pueden seleccionarse?",
+  "optionA": "Un token",
   "optionB": "Dos tokens",
   "optionC": "Tres tokens",
   "optionD": "Cuatro tokens",
-  "explanation": "Top-p mantiene el tokens más probable hasta que sus probabilidades se suman al cutoff. Aquí 0.45 + 0.30 + 0.15 = 0.90, por lo que tres tokens permanecen en; top-p no establece un número fijo."
+  "explanation": "Top-p conserva los tokens más probables hasta que sus probabilidades suman el umbral. Aquí 0,45 + 0,30 + 0,15 = 0,90, así que se conservan tres tokens. Top-p no establece un número fijo."
  },
  "GAL-PRM-003": {
-  "question": "¿Qué parte de un aviso le dice al modelo qué trabajo hacer?",
-  "optionA": "Antecedentes",
-  "optionB": "Ejemplo trabajado",
-  "optionC": "Instrucciones de tareas",
-  "optionD": "Nombre de la versión modelo",
-  "explanation": "Las instrucciones de la tarea dicen lo que el modelo debe hacer y cómo hacerlo. Contexto y ejemplos ayudan también, pero juegan otros roles en el impulso."
+  "question": "¿Qué parte del prompt indica al modelo qué tarea debe realizar?",
+  "optionA": "Contexto de fondo",
+  "optionB": "Ejemplo resuelto",
+  "optionC": "Instrucciones de la tarea",
+  "optionD": "Nombre de versión del modelo",
+  "explanation": "Las instrucciones de la tarea indican qué debe hacer el modelo y cómo abordarlo. El contexto y los ejemplos también ayudan, pero cumplen otras funciones en el prompt."
  },
  "GAL-PRM-004": {
   "question": "Un impulso incluye la política de retorno de la empresa antes de pedir una respuesta. ¿Qué papel juega la política?",

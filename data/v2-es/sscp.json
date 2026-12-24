@@ -1,14 +1,14 @@
 {
  "questions": {
   "SSCP-CONCEPTS-001": {
-   "stem": "Un contratista sin derechos de nómina puede leer los registros de sueldos, que permanecen exactos y en línea. ¿Qué propiedad se ha violado?",
+   "stem": "Un contratista sin funciones de nómina puede leer los registros salariales, que siguen siendo correctos y están disponibles. ¿Qué propiedad se ha vulnerado?",
    "options": [
     "Confidencialidad, mediante la divulgación no autorizada",
     "Integridad, a través de modificaciones no autorizadas",
     "Disponibilidad, por pérdida de acceso oportuno",
     "No repudio, por medio de un origen controvertido"
    ],
-   "explanation": "La cuestión es la divulgación no autorizada. La integridad y la disponibilidad pueden permanecer intactas mientras la confidencialidad no lo hace."
+   "explanation": "El problema es la divulgación no autorizada. La integridad y la disponibilidad pueden permanecer intactas aunque falle la confidencialidad."
   },
   "SSCP-CONCEPTS-002": {
    "stem": "La cuenta de destino de una instrucción de transferencia fue alterada pero nunca revelada. ¿Qué propiedad ha fallado?",
@@ -18,117 +18,117 @@
     "Confidencialidad de la instrucción de pago",
     "Disponibilidad del servicio de pago"
    ],
-   "explanation": "La modificación no autorizada compromete la integridad. El secreto no garantiza que una transacción siga siendo correcta."
+   "explanation": "La modificación no autorizada compromete la integridad. La confidencialidad por sí sola no garantiza que una transacción siga siendo correcta."
   },
   "SSCP-CONCEPTS-003": {
-   "stem": "Los registros de una plataforma de reservas son exactos y protegidos, pero un servicio de salida detiene. ¿Qué propiedad está afectada?",
+   "stem": "Los registros de una plataforma de reservas son exactos y están protegidos, pero una interrupción impide prestar el servicio. ¿Qué propiedad se ve afectada?",
    "options": [
     "Confidencialidad de los datos del cliente",
     "Rendición de cuentas del personal de reserva",
     "Disponibilidad del servicio a los clientes",
     "Integridad de las reservas almacenadas"
    ],
-   "explanation": "La disponibilidad se refiere al acceso útil oportuno. Los registros correctos y confidenciales no ayudan a los usuarios si el servicio es inaccesible."
+   "explanation": "La disponibilidad se refiere al acceso oportuno y utilizable. Los registros correctos y confidenciales no ayudan a los usuarios si no pueden acceder al servicio."
   },
   "SSCP-CONCEPTS-004": {
    "stem": "Los técnicos comparten una cuenta de administración, así que nadie puede decir quién hizo un cambio en disputa. ¿Qué propiedad es más débil?",
    "options": [
     "Confidencialidad de la contraseña de la cuenta compartida",
-    "Disponibilidad de acceso administrativo",
-    "Integridad de la historia del cambio",
+    "Disponibilidad del acceso administrativo",
+    "Integridad del historial de cambios",
     "Rendición de cuentas"
    ],
-   "explanation": "La responsabilidad individual requiere acciones atribuibles. Una identidad compartida obsesiona al actor incluso cuando la acción está permitida de otra manera y la historia está intacta."
+   "explanation": "La responsabilidad individual requiere que las acciones puedan atribuirse a una persona. Una identidad compartida oculta quién actuó, aun cuando la acción esté permitida y el historial permanezca intacto."
   },
   "SSCP-CONCEPTS-005": {
-   "stem": "Un evaluador que anota ofertas privadamente posee una participación en un licitador. ¿Qué acción aborda la preocupación ética?",
+   "stem": "Un evaluador que puntúa ofertas posee en privado una participación financiera en uno de los licitadores. ¿Qué acción aborda el problema ético?",
    "options": [
-    "Discuta la estaca para que pueda ser gestionada",
-    "Continúe, ya que el trabajo está dentro de la experiencia del evaluador",
-    "Resultado de ese pujador más duro para compensar cualquier sesgo",
-    "Mantenga la estaca privada y documente el método de puntuación"
+    "Declarar la participación para que se pueda gestionar",
+    "Continuar, porque el trabajo se encuentra dentro de su ámbito de competencia",
+    "Puntuar a ese licitador con mayor severidad para compensar cualquier sesgo",
+    "Mantener la participación en secreto y documentar el método de puntuación"
    ],
-   "explanation": "La divulgación del conflicto permite una gestión adecuada de la imparcialidad. La competencia técnica o un método documentado no elimina un conflicto financiero."
+   "explanation": "Declarar el conflicto permite gestionar correctamente la imparcialidad. La competencia técnica o un método documentado no eliminan un conflicto financiero."
   },
   "SSCP-CONCEPTS-006": {
-   "stem": "Un patrocinador pide a un semestre que deje caer una debilidad material confirmada del informe para evitar retrasos. ¿Qué deber se aplica?",
+   "stem": "Un patrocinador pide a un evaluador que omita una debilidad significativa confirmada del informe para evitar retrasos. ¿Qué deber se aplica?",
    "options": [
-    "Mueva la debilidad a una nota informal para el patrocinador",
-    "Mantener el hallazgo y declararlo honestamente y con precisión",
-    "Retire si el patrocinador acepta la debilidad por escrito",
-    "Reduzca la debilidad a baja para que el lanzamiento pueda continuar"
+    "Trasladar la debilidad a una nota informal para el patrocinador",
+    "Mantener el hallazgo y comunicarlo con honestidad y precisión",
+    "Eliminarlo si el patrocinador acepta la debilidad por escrito",
+    "Rebajar su gravedad a baja para permitir el lanzamiento"
    ],
-   "explanation": "La información honesta debe preservar las conclusiones materiales respaldadas. Un patrocinador puede aceptar un riesgo, pero eso no justifica la eliminación del registro."
+   "explanation": "Los informes honestos deben conservar los hallazgos significativos respaldados por pruebas. El patrocinador puede aceptar un riesgo, pero eso no justifica eliminarlo del registro."
   },
   "SSCP-CONCEPTS-007": {
-   "stem": "Un administrador recibe trabajo forense más allá de su competencia, y un experto puede ser traído. ¿Qué deben hacer?",
+   "stem": "Un administrador recibe un trabajo forense que excede su competencia y se puede incorporar a un experto. ¿Qué debe hacer?",
    "options": [
-    "Practicar sobre la evidencia original para aprender rápidamente las herramientas",
-    "Deducir la asignación sin organizar ninguna otra ayuda",
-    "Arregle para un examinador calificado para realizar o guiar el trabajo",
-    "Hacer el trabajo forense y mencionar la experiencia limitada en el informe"
+    "Practicar con las pruebas originales para aprender rápidamente las herramientas",
+    "Rechazar el encargo sin buscar ninguna otra ayuda",
+    "Conseguir que un examinador cualificado realice o supervise el trabajo",
+    "Realizar el trabajo forense y mencionar su experiencia limitada en el informe"
    ],
-   "explanation": "Obtener apoyo calificado en lugar de reclamar experiencia que carecen. El servicio diligente incluye reconocer los límites profesionales y todavía conseguir el trabajo realizado correctamente."
+   "explanation": "Obtener apoyo cualificado en vez de atribuirse una experiencia de la que carece. El servicio diligente incluye reconocer los límites profesionales y procurar que el trabajo se realice correctamente."
   },
   "SSCP-CONCEPTS-008": {
    "stem": "Un profesional que cambia de empleo todavía tiene documentos confidenciales de diseño de un antiguo empleador. ¿Qué deber se aplica?",
    "options": [
-    "Mantenlos, ya que el antiguo empleador les dio legítimamente",
-    "Úsalos internamente si nada deja la nueva empresa",
-    "Compartir sólo las secciones no técnicas con el nuevo empleador",
-    "Regresar o disponer de ellos de forma segura como se instruyó"
+    "Conservarlos, pues el anterior empleador se los entregó legítimamente",
+    "Utilizarlos internamente si nada sale de la nueva empresa",
+    "Compartir solo las secciones no técnicas con el nuevo empleador",
+    "Devolverlos o eliminarlos de forma segura según las instrucciones"
    ],
-   "explanation": "Protege la información confiada y sigue los requisitos autorizados de devolución o eliminación. El cambio de empleo no otorga permiso para conservarla o divulgarlo."
+   "explanation": "Proteger la información confiada y seguir los requisitos autorizados de devolución o eliminación. Cambiar de empleo no otorga permiso para conservarla o divulgarla."
   },
   "SSCP-CONCEPTS-009": {
-   "stem": "Se pide a un técnico que evalúe un sistema de proveedores fuera de la autorización firmada, sin el consentimiento del proveedor. ¿Qué es necesario primero?",
+   "stem": "Se pide a un técnico que evalúe un sistema de un proveedor fuera del alcance de la autorización firmada y sin el consentimiento del proveedor. ¿Qué se necesita primero?",
    "options": [
-    "Señal escrito del dueño de terceros para probarlo",
-    "Verbal go-ahead del colega interno que preguntó",
-    "Calendario de escáner acordado con el mostrador de ayuda interna",
-    "Acuerdo de no divulgación firmado por el equipo"
+    "Autorización escrita del propietario externo para probarlo",
+    "Autorización verbal del colega interno que lo solicitó",
+    "Calendario de análisis acordado con la mesa de ayuda interna",
+    "Acuerdo de confidencialidad firmado por el evaluador"
    ],
-   "explanation": "Confirme autoridad y alcance para el sistema de proveedores. Una solicitud de un colega interno no establece autorización sobre los activos de otra parte."
+   "explanation": "Confirma la autoridad y el alcance respecto del sistema del proveedor. Una solicitud de un colega interno no establece autorización sobre los activos de otra parte."
   },
   "SSCP-CONCEPTS-010": {
-   "stem": "Un operador sospecha que un colega de una violación de políticas y que existe un proceso confidencial de presentación de informes. ¿Cuál es la ruta apropiada?",
+   "stem": "Un operador sospecha que un colega ha infringido una política y existe un proceso confidencial de notificación. ¿Cuál es la vía adecuada?",
    "options": [
-    "Advierta al equipo en un chat de grupo sobre el comportamiento",
-    "Dar observaciones fácticas a través del canal designado",
-    "Confrontar al colega en privado y pedir una explicación",
-    "Copia los archivos del colega para construir un caso antes de informar"
+    "Advertir al equipo en un chat de grupo acerca de la conducta",
+    "Comunicar observaciones objetivas mediante el canal designado",
+    "Confrontar al colega en privado y pedirle una explicación",
+    "Copiar los archivos del colega para preparar un caso antes de notificarlo"
    ],
-   "explanation": "Use el canal de escalada designado con observaciones fácticas. Las acusaciones públicas o una investigación privada más allá de la autoridad del operador no son parte del papel."
+   "explanation": "Utiliza el canal de escalamiento designado y comunica observaciones objetivas. Las acusaciones públicas o una investigación privada fuera de la autoridad del operador no forman parte de su función."
   },
   "SSCP-CONCEPTS-011": {
-   "stem": "Un cheque de copia de seguridad documentado se asigna a un administrador, dentro del acceso aprobado, sin ningún riesgo inusual. ¿Qué deben hacer?",
+   "stem": "Se asigna a un administrador una comprobación documentada de copias de seguridad, dentro del acceso aprobado y sin riesgos inusuales. ¿Qué debe hacer?",
    "options": [
-    "Solicitar una excepción de política antes de comenzar la tarea",
-    "Sostener la tarea de la próxima reunión de la junta de cambio",
-    "Carízalo como escrito",
-    "Escalar la tarea de verificación para el registro de los administradores"
+    "Solicitar una excepción a la política antes de iniciar la tarea",
+    "Aplazar la tarea hasta la próxima reunión de la junta de cambios",
+    "Realizarla según lo documentado",
+    "Escalar la tarea de verificación para obtener la aprobación de un responsable"
    ],
-   "explanation": "Realizar el procedimiento autorizado. La escalada de cada tarea asignada ordinaria no mejoraría la rendición de cuentas ni la ejecución."
+   "explanation": "Realiza el procedimiento autorizado. Escalar todas las tareas ordinarias asignadas no mejoraría la rendición de cuentas ni la ejecución."
   },
   "SSCP-CONCEPTS-012": {
-   "stem": "Un equipo tiene una necesidad legítima de que la política de acceso prohíba, y la política tiene una ruta oficial de excepción. ¿Cómo debe proceder?",
+   "stem": "Un equipo tiene una necesidad legítima que prohíbe la política de acceso, y esta contempla una vía formal de excepción. ¿Cómo debe proceder?",
    "options": [
     "Proceder y registrar la justificación del negocio después",
     "Pedir a un administrador que conceda el acceso informalmente",
     "Editar el texto de política para que coincida con la necesidad del equipo",
-    "Solicitar al responsable del riesgo de una excepción documentada"
+    "Pedir al responsable del riesgo una excepción documentada"
    ],
-   "explanation": "Solicitar una excepción autorizada documentada en lugar de una política de desestimación silenciosa. Una necesidad de negocio no otorga autoridad de excepción."
+   "explanation": "Solicitar una excepción autorizada y documentada en lugar de eludir la política en silencio. Una necesidad empresarial no otorga por sí sola autoridad para conceder excepciones."
   },
   "SSCP-CONCEPTS-013": {
-   "stem": "Un servicio rechaza las conexiones que fallan en una regla de red de fuerza automática. ¿Qué categoría de control es esta?",
+   "stem": "Un servicio rechaza las conexiones que no cumplen una regla de red aplicada automáticamente. ¿A qué categoría pertenece este control?",
    "options": [
     "Control lógico (técnico)",
     "Control administrativo",
     "Control físico",
     "Control operacional"
    ],
-   "explanation": "La aplicación automática de las normas es técnica, la política que autoriza la norma es administrativa, pero la pregunta se pregunta sobre su aplicación."
+   "explanation": "La aplicación automatizada de reglas es técnica. La política que autoriza la regla es administrativa, pero la pregunta se refiere a su implementación."
   },
   "SSCP-CONCEPTS-014": {
    "stem": "Una puerta asegurada restringe la entrada a una sala de registros confidenciales de papel. ¿Cuál categoría de control es la puerta?",
@@ -144,11 +144,11 @@
    "stem": "La administración emite una norma vinculante sobre quién puede aprobar excepciones de acceso. ¿Cuál categoría es la regla?",
    "options": [
     "Control físico",
-    "Control correccional",
+    "Control correctivo",
     "Control administrativo",
     "Control técnico"
    ],
-   "explanation": "La política define la autoridad organizativa y es administrativa, no actúa directamente como barrera física o punto de aplicación de la máquina."
+   "explanation": "La política define la autoridad organizativa y es administrativa. No actúa directamente como barrera física ni como mecanismo automatizado de aplicación."
   },
   "SSCP-CONCEPTS-016": {
    "stem": "Los operadores obtienen práctica específica para el papel y se evalúan en tareas de recuperación seguras. ¿Qué tipo de control es este?",

@@ -1341,34 +1341,34 @@
    "explanation": "El sistema debe confirmar primero quién es el usuario. Sólo entonces puede decidir qué pueden hacer y registrar lo que hicieron."
   },
   "CCST-D-047": {
-   "stem": "Un portátil muestra barras Wi-Fi completas pero velocidades lentas junto a las redes de muchos vecinos. ¿Cuál es la causa probable?",
+   "stem": "Un portátil muestra todas las barras de señal Wi-Fi, pero la velocidad es baja cerca de muchas redes vecinas. ¿Cuál es la causa probable?",
    "options": [
-    "Mal RJ-45 pins en el gato",
-    "Máscara subnet incorrecta en la computadora portátil",
+    "Pines RJ-45 dañados en la toma",
+    "Máscara de subred incorrecta en el portátil",
     "Congestión de canales",
-    "Certificado de gastos"
+    "Certificado caducado"
    ],
-   "explanation": "La fuerza de la señal puede ser buena mientras que muchas redes comparten el mismo canal. Moviéndose a un canal menos concurrido o a 5 GHz ayuda."
+   "explanation": "La intensidad de señal puede ser buena aunque muchas redes compartan el mismo canal. Cambiar a un canal menos congestionado o a 5 GHz ayuda."
   },
   "CCST-D-048": {
-   "stem": "Un trazado muestra asteriscos para un hop medio pero el objetivo sigue respondiendo. ¿Qué sugiere?",
+   "stem": "Un traceroute muestra asteriscos en un salto intermedio, pero el destino sigue respondiendo. ¿Qué sugiere esto?",
    "options": [
-    "Ese hop ignora las sondas",
-    "El anfitrión del objetivo cayó",
+    "Ese salto ignora las sondas",
+    "El host de destino dejó de funcionar",
     "El cable está suelto",
-    "DNS está roto"
+    "DNS no funciona"
    ],
-   "explanation": "Muchos routers se establecen para no responder sondas de trazarute. Más tarde los saltos que responden muestran el camino que aún funciona."
+   "explanation": "Muchos routers se configuran para no responder a las sondas de traceroute. Las respuestas de los saltos posteriores demuestran que el trayecto sigue funcionando."
   },
   "CCST-D-049": {
-   "stem": "¿Qué tipo de puerto vincula los routers sobre líneas alquiladas más antiguas como T1?",
+   "stem": "¿Qué tipo de puerto conecta routers mediante líneas arrendadas antiguas, como T1?",
    "options": [
     "Serie",
     "SFP",
     "Consola",
     "PoE"
    ],
-   "explanation": "Interfaz de WAN serie llevó circuitos alquilados de punto a punto. Las transmisiones de Ethernet y fibra han reemplazado principalmente a ellos."
+   "explanation": "Las interfaces WAN serie transportaban circuitos arrendados punto a punto. Las conexiones Ethernet y de fibra las han sustituido en gran medida."
   },
   "CCST-D-050": {
    "stem": "¿Qué topología le da a cada dispositivo un enlace directo a cada otro dispositivo?",
@@ -1376,9 +1376,9 @@
     "Malla completa",
     "Malla parcial",
     "Estrella",
-    "Autobús"
+    "Bus"
    ],
-   "explanation": "Una malla completa tiene la más redundancia y la más col. Una malla parcial conecta sólo algunos pares directamente."
+   "explanation": "Una malla completa ofrece la mayor redundancia y requiere la mayor cantidad de cableado. Una malla parcial conecta directamente solo algunos pares."
   },
   "CCST-D-051": {
    "stem": "¿Cuál es el prefijo más largo que todavía da al menos 100 hosts utilizables?",
@@ -1388,27 +1388,27 @@
     "/26",
     "/25"
    ],
-   "explanation": "Un /25 tiene 7 bits de host, por lo que 128 - 2 = 126 hosts. A /26 da sólo 62."
+   "explanation": "Una /25 tiene 7 bits para hosts, por lo que 128 - 2 = 126 hosts. Una /26 solo ofrece 62."
   },
   "CCST-D-052": {
-   "stem": "¿Qué signo mejor muestra que ransomware, no un disco fallido, ha alcanzado una unidad compartida?",
+   "stem": "¿Qué señal indica mejor que una unidad compartida ha sufrido ransomware y no un fallo de disco?",
    "options": [
-    "Copias de archivo lentas en los momentos ocupados",
+    "Copias de archivos lentas en horas de mucha actividad",
     "Un ruido de clic en el servidor",
-    "Un archivo que no se abrirá",
-    "Archivo renombrado y una nota de pago"
+    "Un archivo que no se abre",
+    "Archivos renombrados y una nota que exige un pago"
    ],
-   "explanation": "Ransomware encripta archivos, a menudo añade una nueva extensión y deja una nota pidiendo el pago. Un disco fallido da errores de lectura y ruidos, no una demanda de rescate."
+   "explanation": "El ransomware cifra archivos, a menudo añade una nueva extensión y deja una nota que solicita un pago. Un disco averiado produce errores de lectura y ruidos, no una exigencia de rescate."
   },
   "CCST-D-053": {
-   "stem": "¿Qué conexión ofrece un Internet telefónico sin conexión Wi-Fi cerca?",
+   "stem": "¿Qué conexión da acceso a Internet a un teléfono cuando no hay Wi-Fi cerca?",
    "options": [
     "Bluetooth",
     "Ethernet",
     "NFC",
-    "Datos celulares"
+    "Datos móviles"
    ],
-   "explanation": "Los datos celulares utilizan la red de licencia del transportista. Bluetooth y NFC alcanzan sólo centímetros a metros."
+   "explanation": "Los datos móviles utilizan la red con licencia del operador. Bluetooth y NFC solo alcanzan de centímetros a metros."
   },
   "CCST-D-054": {
    "stem": "¿Qué comando de Windows imprime la tabla de enrutamiento del PC?",
@@ -1418,30 +1418,30 @@
     "$\\texttt{arp -a}$",
     "$\\texttt{route print}$"
    ],
-   "explanation": "la impresión de ruta (o netstat -r) enumera las rutas que el PC sabe, incluyendo la ruta predeterminada a su puerta de entrada. arp -a muestra el caché IP-to-MAC."
+   "explanation": "route print (o netstat -r) enumera las rutas que conoce el PC, incluida la ruta predeterminada a su puerta de enlace. arp -a muestra la caché de correspondencias IP-MAC."
   },
   "CCST-D-055": {
    "stem": "En un router Cisco, ¿para qué se puede utilizar un puerto USB además de la consola?",
    "options": [
-    "Potenciar un punto de acceso sobre PoE",
-    "Unirse a VLANs",
-    "Carga de archivos de una unidad flash",
-    "Tráfico de rutina"
+    "Alimentar un punto de acceso mediante PoE",
+    "Unir VLAN",
+    "Cargar archivos desde una unidad flash",
+    "Enrutar tráfico"
    ],
-   "explanation": "Muchos dispositivos Cisco aceptan una unidad flash USB para copiar imágenes o configuraciones IOS, y algunos ofrecen una consola USB."
+   "explanation": "Muchos dispositivos Cisco aceptan una unidad flash USB para copiar imágenes de IOS o configuraciones, y algunos ofrecen una consola USB."
   },
   "CCST-D-056": {
-   "stem": "¿Qué dibujo muestra cómo se abordan los flujos de datos y cómo se abordan las redes, no dónde funcionan los cables?",
+   "stem": "¿Qué dibujo muestra cómo fluyen los datos y cómo se direccionan las redes, en lugar de por dónde pasan los cables?",
    "options": [
     "Diagrama físico",
     "Plano de planta",
-    "Altura de la cubierta",
+    "Diagrama de elevación del rack",
     "Diagrama lógico"
    ],
-   "explanation": "Un diagrama lógico muestra subnets, VLANs y caminos de tráfico. Un diagrama físico muestra dispositivos, puertos y cables."
+   "explanation": "Un diagrama lógico muestra subredes, VLAN y rutas del tráfico. Un diagrama físico muestra dispositivos, puertos y recorridos del cableado."
   },
   "CCST-D-057": {
-   "stem": "¿Qué dirección de red se encuentra en 192.168.33.150/25?",
+   "stem": "¿A qué dirección de red pertenece 192.168.33.150/25?",
    "options": [
     "192.168.33.192",
     "192.168.33.144",
@@ -1461,98 +1461,98 @@
    "explanation": "Una vulnerabilidad es una debilidad, como un servicio sin parches. Una amenaza es alguien o algo que podría explotarlo."
   },
   "CCST-D-059": {
-   "stem": "¿Por qué un escritorio cableado generalmente consigue velocidades más estables que el mismo PC en Wi-Fi?",
+   "stem": "¿Por qué un PC de escritorio conectado por cable suele tener velocidades más estables que el mismo PC por Wi-Fi?",
    "options": [
-    "Copper siempre es 10 Gbps",
-    "El cable salta el router",
-    "Wi-Fi no utiliza encriptación",
-    "Su propio enlace dúplex"
+    "El cobre siempre proporciona 10 Gbps",
+    "La conexión cableada evita el router",
+    "Wi-Fi no utiliza cifrado",
+    "Tiene su propio enlace dúplex completo"
    ],
-   "explanation": "Un puerto de conmutación da a un host un enlace dúplex completo. Los clientes de Wi-Fi comparten tiempo de aire y interferencia facial y pérdida de distancia."
+   "explanation": "Un puerto de switch proporciona a un host un enlace dúplex completo. Los clientes Wi-Fi comparten el tiempo de transmisión y sufren interferencias y pérdidas por la distancia."
   },
   "CCST-D-060": {
-   "stem": "¿Qué herramienta alcanza el escritorio completo de un servidor de Windows remotamente?",
+   "stem": "¿Qué herramienta permite acceder remotamente al escritorio completo de un servidor Windows?",
    "options": [
     "Telnet",
     "SNMP",
     "SSH",
     "RDP"
    ],
-   "explanation": "Protocolo de escritorio remoto, TCP 3389, lleva una sesión gráfica. SSH y Telnet dan sesiones de texto."
+   "explanation": "El protocolo de escritorio remoto (RDP), TCP 3389, transporta una sesión gráfica. SSH y Telnet proporcionan sesiones de texto."
   },
   "CCST-D-061": {
-   "stem": "Una red de estrellas necesita un PC más. ¿Qué se añade?",
+   "stem": "Una red en estrella necesita incorporar otro PC. ¿Qué se necesita para añadirlo?",
    "options": [
-    "Derribando a todos los otros anfitriones",
-    "Un cable a un puerto de conmutación libre",
+    "Apagar todos los demás hosts",
+    "Un cable a un puerto libre del switch",
     "Un segundo router para el nuevo PC",
-    "Cortar en el cable principal de la columna vertebral"
+    "Cortar el cable principal de la red troncal"
    ],
-   "explanation": "En una estrella cada host tiene su propio cable al interruptor central, por lo que un nuevo PC sólo necesita una carrera a un puerto de repuesto. Otros hosts siguen trabajando mientras se añade."
+   "explanation": "En una estrella, cada host tiene su propio cable al switch central, por lo que el nuevo PC solo necesita un cable hasta un puerto libre. Los demás hosts siguen funcionando mientras se añade."
   },
   "CCST-D-062": {
-   "stem": "¿Cuál es la dirección de radio para 10.9.16.40/22?",
+   "stem": "¿Cuál es la dirección de difusión de 10.9.16.40/22?",
    "options": [
     "10.9.17.255",
     "10.9.16.255",
     "10.9.19.255",
     "10.9.23.255"
    ],
-   "explanation": "Un /22 abarca cuatro valores de terceros en bloques de 4: 16 a 19. La última dirección de ese bloque es 10.9.19.255."
+   "explanation": "Una /22 abarca cuatro valores del tercer octeto en bloques de 4: del 16 al 19. La última dirección de ese bloque es 10.9.19.255."
   },
   "CCST-D-063": {
    "stem": "¿Cómo difiere un correo electrónico de phishing del spam ordinario?",
    "options": [
-    "Siempre lleva un apego",
-    "Sólo llega por teléfono",
-    "Viene de un solo remitente",
-    "Intenta robar entradas o datos"
+    "Siempre lleva un archivo adjunto",
+    "Solo llega por teléfono",
+    "Procede de un único remitente",
+    "Intenta robar credenciales o datos"
    ],
-   "explanation": "El Spam es correo masivo no deseado, generalmente anuncios. Phishing pretende ser un remitente de confianza para engañar al lector a renunciar a contraseñas o datos, con o sin un accesorio."
+   "explanation": "El spam es correo masivo no deseado, normalmente publicidad. El phishing suplanta a un remitente de confianza para engañar al lector y conseguir que revele contraseñas o datos, con o sin archivo adjunto."
   },
   "CCST-D-064": {
-   "stem": "Coincide cada puerto con su uso típico:",
+   "stem": "Relaciona cada puerto con su uso habitual:",
    "rows": [
     "Consola",
     "SFP",
     "PoE"
    ],
    "columns": [
-    "Fibra de enlace",
-    "Potenciar un teléfono",
-    "Gestión local"
+    "Enlace ascendente de fibra",
+    "Alimentar un teléfono",
+    "Administración local"
    ],
-   "explanation": "El puerto de consola es para gestión directa, las ranuras SFP toman módulos de fibra o cobre para los enlaces, y los puertos PoE teléfonos de potencia y puntos de acceso."
+   "explanation": "El puerto de consola sirve para la administración directa; las ranuras SFP admiten módulos de fibra o cobre para enlaces ascendentes; los puertos PoE alimentan teléfonos y puntos de acceso."
   },
   "CCST-D-065": {
-   "stem": "¿Qué funciona en un portátil para abrir una sesión de SSH o consola a un interruptor?",
+   "stem": "¿Qué se ejecuta en un portátil para abrir una sesión SSH o de consola con un switch?",
    "options": [
-    "emulador de la terminal",
+    "Emulador de terminal",
     "Hoja de cálculo",
     "Analizador de captura de paquetes",
-    "Navegación web"
+    "Navegador web"
    ],
-   "explanation": "Empuladores terminales como PuTTY o las sesiones de consolas abiertas de terminales integradas SSH, Telnet o serie."
+   "explanation": "Los emuladores de terminal, como PuTTY o el terminal integrado, abren sesiones SSH, Telnet o de consola serie."
   },
   "CCST-D-066": {
-   "stem": "Un teléfono de escritorio obtiene energía y datos a través de un cable de red. ¿Qué hace posible?",
+   "stem": "Un teléfono de escritorio recibe energía y datos por un solo cable de red. ¿Qué lo hace posible?",
    "options": [
     "Cableado cruzado",
     "PoE",
     "QoS",
     "NAT"
    ],
-   "explanation": "Power over Ethernet envía la potencia DC en el mismo cable desde un interruptor de PoE o un inyector, por lo que el teléfono no necesita adaptador de pared."
+   "explanation": "Power over Ethernet suministra corriente continua por el mismo cable desde un switch PoE o un inyector, de modo que el teléfono no necesita un adaptador de corriente."
   },
   "CCST-D-067": {
-   "stem": "Un miembro del personal utiliza un procesador de palabras basado en el navegador que el proveedor acoge y actualiza. ¿Qué modelo de servicio es este?",
+   "stem": "Un empleado utiliza un procesador de texto en el navegador que el proveedor aloja y actualiza. ¿Qué modelo de servicio es este?",
    "options": [
     "SaaS",
-    "IaaaS",
+    "IaaS",
     "PaaS",
-    "híbrido"
+    "Híbrido"
    ],
-   "explanation": "Software como Servicio es una aplicación terminada utilizada en Internet. El usuario administra sólo sus archivos y configuraciones."
+   "explanation": "El software como servicio es una aplicación lista para usar por Internet. El usuario administra únicamente sus archivos y ajustes."
   },
   "CCST-D-068": {
    "stem": "¿Qué máscara coincide con /18?",
@@ -1562,21 +1562,21 @@
     "255.255.255.192",
     "255.255.192.0"
    ],
-   "explanation": "18 bits es 16 en los dos primeros octets más 2 en el tercero: 128 + 64 = 192, por lo que 255.255.192.0. Un /26 colocaría .192 en el último octeto en lugar."
+   "explanation": "Los 18 bits corresponden a 16 en los dos primeros octetos y 2 en el tercero: 128 + 64 = 192, es decir, 255.255.192.0. Una /26 situaría .192 en el último octeto."
   },
   "CCST-D-069": {
-   "stem": "Coincide cada factor MFA con su tipo:",
+   "stem": "Relaciona cada factor de MFA con su tipo:",
    "rows": [
     "PIN",
     "Token de hardware",
-    "Marcado"
+    "Huella dactilar"
    ],
    "columns": [
     "Algo que eres",
     "Algo que tienes",
     "Algo que sabes"
    ],
-   "explanation": "Un PIN es conocimiento, una señal es posesión y una huella dactilar es la herencia, una biometría."
+   "explanation": "Un PIN es conocimiento, un token es posesión y una huella dactilar es inherencia, un factor biométrico."
   },
   "CCST-D-070": {
    "stem": "¿Qué compara un host para decidir si un destino es local o remoto?",
@@ -1586,15 +1586,15 @@
     "Su dirección MAC y su puerto",
     "Su nombre de host"
    ],
-   "explanation": "Aplicar su máscara de subnet a ambas direcciones le dice al host si comparten una red. Si no, utiliza la puerta de entrada predeterminada."
+   "explanation": "Aplicar la máscara de subred a ambas direcciones permite al host saber si comparten una red. Si no, utiliza la puerta de enlace predeterminada."
   },
   "CCST-D-071": {
-   "stem": "¿Qué tipo de sistema encuesta muchos dispositivos de red y muestra alertas en una pantalla?",
+   "stem": "¿Qué tipo de sistema consulta muchos dispositivos de red y muestra las alertas en una pantalla?",
    "options": [
-    "servidor DHCP",
-    "Sistema de gestión de redes",
-    "Traductor de dirección de red",
-    "emulador de terminales en un portátil"
+    "Servidor DHCP",
+    "Sistema de gestión de red",
+    "Traductor de direcciones de red",
+    "Emulador de terminal en un portátil"
    ],
    "explanation": "Un sistema de gestión de red recopila el estado, a menudo por SNMP, y alerta cuando un dispositivo o enlace falla."
   },
@@ -1602,71 +1602,71 @@
    "stem": "El navegador de un portátil solicita una página web. ¿Qué papel juega el portátil?",
    "options": [
     "Cliente",
-    "Rutero",
+    "Router",
     "Servidor",
     "Punto de acceso"
    ],
-   "explanation": "El dispositivo que pide un servicio es el cliente; el que responde es el servidor. Un portátil puede ser, dependiendo de lo que se ejecute."
+   "explanation": "El dispositivo que solicita un servicio es el cliente y el que responde es el servidor. Un portátil puede desempeñar cualquiera de los dos roles, según lo que ejecute."
   },
   "CCST-D-073": {
-   "stem": "¿Qué es un inconveniente de ejecutar servicios en locales en lugar de en una nube pública?",
+   "stem": "¿Qué inconveniente tiene ejecutar servicios en las instalaciones propias en lugar de en una nube pública?",
    "options": [
-    "Necesita Internet para trabajar",
-    "Compartido con otros inquilinos",
-    "No control de datos",
-    "Comprando hardware en el frente"
+    "Necesitar Internet para funcionar",
+    "Compartir recursos con otros inquilinos",
+    "No tener control de los datos",
+    "Comprar hardware por adelantado"
    ],
-   "explanation": "En locales, la empresa paga por servidores, energía y espacio en sí mismo. Mantiene el control completo de los datos, que es un beneficio, no un inconveniente."
+   "explanation": "En sus propias instalaciones, la empresa paga directamente los servidores, la electricidad y el espacio. Conserva el control total de los datos, lo cual es una ventaja, no un inconveniente."
   },
   "CCST-D-074": {
-   "stem": "¿Qué longitud prefijo coincide con 255.255.252.0?",
+   "stem": "¿Qué longitud de prefijo corresponde a 255.255.252.0?",
    "options": [
     "/22",
     "/21",
     "/24",
     "/23"
    ],
-   "explanation": "252 es 11111100, seis, añadido a 16 da 22 bits."
+   "explanation": "252 es 11111100, seis bits a uno que, sumados a los 16 anteriores, dan 22 bits."
   },
   "CCST-D-075": {
-   "stem": "Un servidor está herido durante horas después de un corte de energía. ¿Cuál es el objetivo de la CIA?",
+   "stem": "Un servidor permanece inactivo durante horas después de un corte eléctrico. ¿Qué objetivo de la tríada CIA se ve afectado?",
    "options": [
     "Autorización",
     "Disponibilidad",
     "Integridad",
     "Confidencialidad"
    ],
-   "explanation": "Disponibilidad significa que los sistemas y los datos son accesibles cuando sea necesario. Unidades UPS y redundancia lo protegen."
+   "explanation": "La disponibilidad significa que los sistemas y los datos están accesibles cuando se necesitan. Los SAI (UPS) y la redundancia la protegen."
   },
   "CCST-D-076": {
-   "stem": "Un PC puede llegar a los anfitriones en su propia subred pero nada más allá de ella. ¿Qué es lo más probable que está mal?",
+   "stem": "Un PC puede alcanzar hosts de su propia subred, pero ninguno fuera de ella. ¿Cuál es el problema más probable?",
    "options": [
-    "Mesa de conmutación MAC",
-    "Banda de canal Wi-Fi",
-    "Puerta de entrada predeterminada",
-    "Categoría de cables"
+    "Tabla de direcciones MAC del switch",
+    "Banda del canal Wi-Fi",
+    "Puerta de enlace predeterminada",
+    "Categoría del cable"
    ],
-   "explanation": "El tráfico local funciona sin una puerta de entrada. Una puerta de entrada predeterminada perdida o incorrecta para sólo el tráfico remoto."
+   "explanation": "El tráfico local funciona sin puerta de enlace. Una puerta de enlace predeterminada ausente o incorrecta impide solamente el tráfico remoto."
   },
   "CCST-D-077": {
    "stem": "¿Por qué un ingeniero podría utilizar un script para recopilar datos de dispositivos?",
    "options": [
-    "Para conseguir alrededor de la encriptación del dispositivo",
-    "Para reemplazar un cable de consola",
-    "Ejecute comandos en muchos dispositivos",
-    "Para saltar la sesión en"
+    "Para eludir el cifrado del dispositivo",
+    "Para sustituir un cable de consola",
+    "Ejecutar comandos en muchos dispositivos",
+    "Para omitir el inicio de sesión"
    ],
-   "explanation": "Los scripts ejecutan los mismos comandos de espectáculos en muchos dispositivos y ahorran la salida, que es más rápida y repetible."
+   "explanation": "Los scripts ejecutan los mismos comandos show en varios dispositivos y guardan los resultados, lo que es más rápido y repetible."
   },
   "CCST-D-078": {
    "stem": "¿Por qué las cámaras IoT suelen colocarse en su propio segmento de red?",
    "options": [
-    "Son difíciles de parche",
-    "Necesitan más ancho de banda que PCs",
-    "No pueden usar DHCP",
-    "Ellos bloquean impresoras"
+    "Son difíciles de actualizar con parches",
+    "Necesitan más ancho de banda que los PC",
+    "No pueden utilizar DHCP",
+    "Bloquean las impresoras"
    ],
-   "explanation": "Muchos dispositivos IoT obtienen pocas actualizaciones de seguridad y envían con defectos débiles. Un segmento separado limita lo que un atacante alcanza si uno se toma sobre."
+   "explanation": "Muchos dispositivos IoT reciben pocas actualizaciones de seguridad y se entregan con medidas de seguridad predeterminadas débiles. Un segmento separado limita los recursos que puede alcanzar un atacante si compromete uno de los dispositivos."
   },
   "CCST-D-079": {
    "stem": "Un trabajador remoto llega a servidores de oficina a través de un túnel cifrado en Internet. ¿Qué lo proporciona?",
@@ -1676,47 +1676,47 @@
     "VPN",
     "NAT"
    ],
-   "explanation": "Una red privada virtual cifra el tráfico entre el trabajador y la oficina. Un VLAN divide un cambio en LANs separadas."
+   "explanation": "Una red privada virtual cifra el tráfico entre el trabajador y la oficina. Una VLAN divide un switch en LAN separadas."
   },
   "CCST-D-080": {
-   "stem": "¿Qué te dice el golpe en 10.4.0.0/16?",
+   "stem": "¿Qué indica la barra en 10.4.0.0/16?",
    "options": [
     "Número de direcciones de host utilizables",
-    "Número de anfitriones",
+    "Número de hosts",
     "Número de bits de red",
     "Clase de dirección de red"
    ],
-   "explanation": "La notación de Slash, o notación CIDR, cuenta los que están en la máscara de subred. /16 significa 255.255.0.0."
+   "explanation": "La notación con barra, o notación CIDR, indica el número de bits a uno en la máscara de subred. /16 significa 255.255.0.0."
   },
   "CCST-D-081": {
-   "stem": "¿Por qué debería apagarse WPS en un router de casa?",
+   "stem": "¿Por qué debe desactivarse WPS en un router doméstico?",
    "options": [
-    "Escondiendo al SSID",
-    "Su PIN puede ser adivinado",
-    "Bloquea el acceso de los huéspedes",
-    "Reduce la Wi-Fi"
+    "Oculta el SSID",
+    "Se puede adivinar su PIN",
+    "Bloquea el acceso de invitados",
+    "Reduce la velocidad Wi-Fi"
    ],
-   "explanation": "El PIN de ocho dígitos de la configuración protegida Wi-Fi se comprueba en dos mitades, por lo que puede ser forzada por bruta. Apagar WPS elimina de esa manera."
+   "explanation": "El PIN de ocho dígitos de Wi-Fi Protected Setup se comprueba en dos partes, de modo que es susceptible a ataques de fuerza bruta. Desactivar WPS elimina esa vía de entrada."
   },
   "CCST-D-082": {
-   "stem": "¿Qué comando muestra el lanzamiento del software y el tiempo de funcionamiento?",
+   "stem": "¿Qué comando muestra la versión del software y el tiempo de actividad?",
    "options": [
     "$\\texttt{show interfaces}$",
     "$\\texttt{show inventory}$",
     "$\\texttt{show version}$",
     "$\\texttt{show cdp neighbors}$"
    ],
-   "explanation": "Mostrar versión da la versión de software, tiempo de actualización, modelo y memoria. mostrar listas de inventarios partes de hardware y números de serie."
+   "explanation": "show version muestra la versión del software, el tiempo de actividad, el modelo y la memoria. show inventory enumera los componentes de hardware y los números de serie."
   },
   "CCST-D-083": {
-   "stem": "¿Qué ruta utiliza un router cuando nada más coincide?",
+   "stem": "¿Qué ruta utiliza un router cuando no coincide ninguna más específica?",
    "options": [
     "Ruta predeterminada",
     "Ruta conectada",
     "Ruta de loopback",
-    "Ruta de acogida"
+    "Ruta de host"
    ],
-   "explanation": "La ruta predeterminada, 0.0.0.0/0, captura todo el tráfico sin ningún mejor partido, generalmente hacia el Internet."
+   "explanation": "La ruta predeterminada, 0.0.0.0/0, recoge todo el tráfico para el que no hay una coincidencia mejor, normalmente hacia Internet."
   },
   "CCST-D-084": {
    "stem": "En macOS, ¿dónde ve un usuario la dirección IP Wi-Fi sin terminal?",
@@ -1729,74 +1729,74 @@
    "explanation": "Configuración de sistema, red, luego los detalles Wi-Fi muestran la dirección IP, router y DNS. Los usuarios de terminal pueden ejecutar ifconfig."
   },
   "CCST-D-085": {
-   "stem": "¿Qué protocolo le da a un host su dirección IP, máscara y puerta de entrada predeterminada automáticamente?",
+   "stem": "¿Qué protocolo asigna automáticamente a un host su dirección IP, máscara y puerta de enlace predeterminada?",
    "options": [
     "NTP",
     "DHCP",
     "ICMP",
     "DNS"
    ],
-   "explanation": "Configuración dinámica del protocolo de configuración de hosts Ajustes IP. DNS sólo resuelve nombres."
+   "explanation": "El protocolo de configuración dinámica de hosts (DHCP) concede la configuración IP. DNS solo resuelve nombres."
   },
   "CCST-D-086": {
-   "stem": "Dos anfitriones en un interruptor tienen la misma máscara pero diferentes direcciones de subred. ¿Qué necesitan para hablar?",
+   "stem": "Dos hosts conectados a un switch tienen la misma máscara, pero distintas direcciones de subred. ¿Qué necesitan para comunicarse?",
    "options": [
     "Un cable cruzado",
-    "Un segundo interruptor",
+    "Un segundo switch",
     "Una máscara más larga",
     "Un router"
    ],
-   "explanation": "Los huéspedes en diferentes subredes envían tráfico a su puerta predeterminada, que lo recorre. El mismo interruptor por sí solo no se une a dos subredes."
+   "explanation": "Los hosts de distintas subredes envían el tráfico a su puerta de enlace predeterminada, que lo enruta. El mismo switch por sí solo no conecta las dos subredes."
   },
   "CCST-D-087": {
    "stem": "Un router de casa ofrece modo mixto WPA2/WPA3. ¿Por qué elegirlo?",
    "options": [
     "Elimina la necesidad de una contraseña",
-    "Los dispositivos más antiguos todavía pueden unirse",
+    "Los dispositivos más antiguos aún pueden conectarse",
     "Duplica la velocidad",
-    "Escondiendo al SSID"
+    "Oculta el SSID"
    ],
-   "explanation": "El modo transición permite a los clientes de WPA3 utilizar WPA3 mientras que los dispositivos más antiguos de WPA2 solo siguen funcionando. Pure WPA3 los bloquearía."
+   "explanation": "El modo de transición permite que los clientes WPA3 utilicen WPA3 y que los dispositivos antiguos compatibles solo con WPA2 sigan funcionando. WPA3 puro impediría su acceso."
   },
   "CCST-D-088": {
-   "stem": "¿Qué comandos enumeran las direcciones del MAC aprendió un interruptor y sus puertos?",
+   "stem": "¿Qué comando enumera las direcciones MAC que ha aprendido un switch y sus respectivos puertos?",
    "options": [
     "$\\texttt{show mac address-table}$",
     "$\\texttt{show ip route}$",
     "$\\texttt{show version}$",
     "$\\texttt{show running-config}$"
    ],
-   "explanation": "mostrar listas de direcciones de mac cada MAC aprendido con su VLAN y puerto."
+   "explanation": "show mac address-table enumera cada dirección MAC aprendida, junto con su VLAN y puerto."
   },
   "CCST-D-089": {
    "stem": "Un router tiene rutas a 10.1.0.0/16 y 10.1.5.0/24. ¿Qué utiliza para 10.1.5.9?",
    "options": [
     "10.1.0.0/16",
-    "Ambos a su vez",
+    "Ambas por turnos",
     "10.1.5.0/24",
-    "Ni tampoco"
+    "Ninguna"
    ],
-   "explanation": "Los routers prefieren el prefijo más largo que coincide. El /24 es más específico que el /16, por lo que gana."
+   "explanation": "Los routers prefieren la coincidencia de prefijo más largo. La /24 es más específica que la /16, por lo que se elige."
   },
   "CCST-D-090": {
    "stem": "En un teléfono Android, ¿dónde se muestra la dirección IP Wi-Fi?",
    "options": [
-    "Detalles de la red unida",
-    "Ajustes de uso de redes",
-    "Configuración de visualización",
+    "Detalles de la red conectada",
+    "Ajustes de uso de red",
+    "Ajustes de pantalla",
     "Ajustes de batería y ahorro de energía"
    ],
-   "explanation": "Pulse la red Wi-Fi conectada en Ajustes para ver su dirección IP, puerta de entrada y señal. Los iPhones muestran lo mismo bajo el icono de información de la red."
+   "explanation": "Toca la red Wi-Fi conectada en Ajustes para ver su dirección IP, puerta de enlace y señal. Los iPhone muestran lo mismo en el icono de información de la red."
   },
   "CCST-D-091": {
    "stem": "¿Por qué el vídeo en vivo usa UDP a menudo en lugar de TCP?",
    "options": [
-    "UDP cifra el flujo",
-    "TCP no puede llevar vídeo",
-    "Los reenviamientos tardíos son inútiles",
-    "UDP comprueba errores más"
+    "UDP cifra la transmisión",
+    "TCP no puede transportar vídeo",
+    "Las retransmisiones tardías son inútiles",
+    "UDP comprueba más errores"
    ],
-   "explanation": "Un marco de resentimiento llega demasiado tarde para mostrar, por lo que el UDP más ligero, sin conexión se adapta a los medios en vivo. UDP no encripta nada."
+   "explanation": "Una trama retransmitida llega demasiado tarde para mostrarla, por lo que UDP, más ligero y sin conexión, es apropiado para los medios en directo. UDP no cifra nada."
   },
   "CCST-D-092": {
    "stem": "¿Qué prefijo IPv6 cubre direcciones multicast?",
@@ -1806,17 +1806,17 @@
     "FE80::/10",
     "FF00::/8"
    ],
-   "explanation": "Cada dirección multicast IPv6 comienza con FF, por lo que FF00:/8 los mantiene todos. IPv6 no tiene transmisión; grupos multicast como FF02::1 hacer ese trabajo."
+   "explanation": "Todas las direcciones multicast IPv6 empiezan por FF, de modo que FF00::/8 las contiene. IPv6 no tiene difusión (broadcast); los grupos multicast como FF02::1 cumplen esa función."
   },
   "CCST-D-093": {
    "stem": "¿Qué debería cambiar primero en un nuevo router de casa?",
    "options": [
-    "DHCP tiempo de arrendamiento para clientes",
-    "Brillo del estado LED",
-    "Ancho de ancho de canal Wi-Fi",
-    "Contraseña de administración predeterminada"
+    "Duración de la concesión DHCP para clientes",
+    "Brillo del LED de estado",
+    "Configuración del ancho de canal Wi-Fi",
+    "Contraseña de administrador predeterminada"
    ],
-   "explanation": "Las credenciales de administración predeterminadas se publican en línea. Cambiarlas impide que cualquiera de la red se haga cargo del router."
+   "explanation": "Las credenciales de administrador predeterminadas se publican en Internet. Cambiarlas evita que cualquiera en la red tome el control del router."
   },
   "CCST-D-094": {
    "stem": "¿Qué comando muestra las redes conocidas de un router y dónde envía tráfico para cada uno?",
@@ -1826,30 +1826,30 @@
     "$\\texttt{show ip route}$",
     "$\\texttt{show mac address-table}$"
    ],
-   "explanation": "Mostrar ruta ip imprime la tabla de enrutamiento, con códigos como C para conexiones y S para rutas estáticas."
+   "explanation": "show ip route muestra la tabla de enrutamiento con códigos como C para rutas conectadas y S para rutas estáticas."
   },
   "CCST-D-095": {
-   "stem": "Un puerto de conmutación es un puerto de acceso en VLAN 30. ¿Qué tráfico lleva?",
+   "stem": "Un puerto de un switch es un puerto de acceso en la VLAN 30. ¿Qué tráfico transporta?",
    "options": [
     "VLAN 1 y VLAN 30",
-    "Cada VLAN",
-    "Sólo VLAN 30",
-    "Sólo marcos etiquetados"
+    "Todas las VLAN",
+    "Solo VLAN 30",
+    "Solo tramas etiquetadas"
    ],
-   "explanation": "Un puerto de acceso pertenece a un VLAN y lleva marcos sin etiqueta para él. Llevar varios VLANs es lo que hace un tronco."
+   "explanation": "Un puerto de acceso pertenece a una VLAN y transporta sus tramas sin etiqueta. Un enlace troncal transporta varias VLAN."
   },
   "CCST-D-096": {
-   "stem": "¿Qué comando Windows deja la dirección DHCP actual para que se pueda solicitar una nueva?",
+   "stem": "¿Qué comando de Windows libera la dirección DHCP actual para poder solicitar otra?",
    "options": [
     "$\\texttt{ipconfig /release}$",
     "$\\texttt{ipconfig /displaydns}$",
     "$\\texttt{ipconfig /flushdns}$",
     "$\\texttt{ping -t}$"
    ],
-   "explanation": "ipconfig / liberación deja caer el arrendamiento actual y ipconfig/renew pide una nueva. /flushdns sólo aclara búsquedas de nombre caché."
+   "explanation": "ipconfig /release libera la concesión actual e ipconfig /renew solicita otra. /flushdns solo borra las consultas de nombres almacenadas en caché."
   },
   "CCST-D-097": {
-   "stem": "¿Qué puerto TCP no utiliza tráfico web por defecto?",
+   "stem": "¿Qué puerto TCP utiliza de forma predeterminada el tráfico web sin cifrar?",
    "options": [
     "80",
     "110",
@@ -1859,14 +1859,14 @@
    "explanation": "HTTP utiliza TCP 80 y HTTPS utiliza TCP 443. Los puertos 110 y 143 pertenecen a los protocolos de correo POP3 e IMAP."
   },
   "CCST-D-098": {
-   "stem": "¿Qué rango tiene las direcciones unicast globales ahora asignadas a los anfitriones de Internet?",
+   "stem": "¿Qué intervalo contiene las direcciones unicast globales que se asignan actualmente a hosts de Internet?",
    "options": [
     "FE80::/10",
     "FD00::/8",
     "2000::/3",
     "FF00::/8"
    ],
-   "explanation": "Las direcciones globales unicast en uso comienzan hoy con 2 o 3, el 2000:/3 bloque. FD00::/8 es único local, como el espacio privado IPv4."
+   "explanation": "Las direcciones unicast globales en uso actualmente empiezan por 2 o 3, el bloque 2000::/3. FD00::/8 es local única, similar al espacio privado IPv4."
   },
   "CCST-D-099": {
    "stem": "¿Qué cifrado utiliza WPA2 cuando se establece correctamente?",
@@ -1876,7 +1876,7 @@
     "DES",
     "TKIP"
    ],
-   "explanation": "WPA2 utiliza AES con CCMP. TKIP fue el stopgap para WPA original y debe ser evitado."
+   "explanation": "WPA2 utiliza AES con CCMP. TKIP fue una solución provisional para el WPA original y debe evitarse."
   },
   "CCST-D-100": {
    "stem": "¿Qué comando muestra contadores de errores por puerto como CRCs?",
@@ -1886,72 +1886,72 @@
     "$\\texttt{show interfaces}$",
     "$\\texttt{show ip route}$"
    ],
-   "explanation": "Mostrar interfaces da contadores detallados, incluyendo errores de entrada y CRCs, que apuntan a problemas de cableado o dúplex."
+   "explanation": "show interfaces muestra contadores detallados, incluidos los errores de entrada y de CRC, que señalan problemas de cableado o dúplex."
   },
   "CCST-D-101": {
-   "stem": "¿Qué tipo de enlace lleva tráfico para varios VLAN entre dos interruptores?",
+   "stem": "¿Qué tipo de enlace transporta tráfico de varias VLAN entre dos switches?",
    "options": [
-    "Enlace en serie",
+    "Enlace serie",
     "Enlace de consola",
     "Puerto de acceso",
-    "Trunk"
+    "Enlace troncal (trunk)"
    ],
-   "explanation": "Un troquelado cada marco con su VLAN, utilizando 802.1Q, tantos VLAN comparten un enlace. Un puerto de acceso lleva un VLAN."
+   "explanation": "Un enlace troncal etiqueta cada trama con su VLAN mediante 802.1Q, de modo que varias VLAN comparten un enlace. Un puerto de acceso transporta una VLAN."
   },
   "CCST-D-102": {
-   "stem": "Un iPhone se une a Wi-Fi pero muestra una dirección 169.254.x.x.x. ¿Qué debe ser comprobado primero?",
+   "stem": "Un iPhone se conecta a Wi-Fi, pero muestra una dirección 169.254.x.x. ¿Qué debe comprobarse primero?",
    "options": [
-    "El ajuste de la cerradura de pantalla",
-    "El sufijo de búsqueda DNS",
-    "El servidor DHCP",
-    "La tarjeta SIM celular"
+    "Ajuste de bloqueo de pantalla",
+    "Sufijo de búsqueda DNS",
+    "Servidor DHCP",
+    "Tarjeta SIM móvil"
    ],
-   "explanation": "Una dirección autoasignada 169.254 significa que no llegó la oferta DHCP. El teléfono tiene un enlace pero no hay ajustes utilizables."
+   "explanation": "Una dirección 169.254 autoasignada indica que no llegó ninguna oferta DHCP. El teléfono tiene enlace, pero no dispone de una configuración utilizable."
   },
   "CCST-D-103": {
-   "stem": "¿En qué puerto UDP se escucha un servidor DHCP? Introduzca el número solamente.",
-   "explanation": "Los servidores DHCP escuchan en UDP 67 y los clientes usan UDP 68. El cliente comienza con una emisión porque todavía no tiene dirección."
+   "stem": "¿En qué puerto UDP escucha un servidor DHCP? Introduce solo el número.",
+   "explanation": "Los servidores DHCP escuchan en el puerto UDP 67 y los clientes usan el UDP 68. El cliente empieza con tráfico de difusión porque aún no tiene una dirección."
   },
   "CCST-D-104": {
-   "stem": "¿Qué es fe80:0000:0000:0000:00:0204:00ff:0000:0012 en forma más corta?",
+   "stem": "¿Cuál es la forma abreviada de fe80:0000:0000:0000:0204:00ff:0000:0012?",
    "options": [
     "fe80::204:ff:0:12",
-    "8: 204:ff:0:12",
-    "F.80::204:ff::12",
-    "fe80:0:204:sí:0:12"
+    "fe8::204:ff:0:12",
+    "fe80::204:ff::12",
+    "fe80:0:204:ff:0:12"
    ],
-   "explanation": "Los tres grupos cero después del colapso de fe80 a ::, y los ceros líderes bajan en cada grupo. Sólo uno :: se permite, por lo que el cero simple posterior se queda como 0."
+   "explanation": "Los tres grupos de ceros después de fe80 se sustituyen por :: y se eliminan los ceros iniciales de cada grupo. Solo se permite un ::, por lo que el cero aislado posterior se mantiene como 0."
   },
   "CCST-D-105": {
-   "stem": "¿Qué dos pasos hacen que una red de Wi-Fi casera sea más difícil de entrar? (Elija dos.)",
+   "stem": "¿Qué dos pasos dificultan el acceso no autorizado a una red Wi-Fi doméstica? (Elige dos opciones).",
    "options": [
-    "Utilice WEP",
-    "Mantener la fábrica de inicio",
-    "Actualizar firmware router",
-    "Usar una larga contraseña",
-    "Compartir la clave públicamente"
+    "Utilizar WEP",
+    "Mantener las credenciales de fábrica",
+    "Actualizar el firmware del router",
+    "Usar una frase de contraseña larga",
+    "Compartir públicamente la clave"
    ],
-   "explanation": "Una larga y insospechada frase resiste a adivinar, y actualizaciones de firmware cierran agujeros conocidos en el router. WEP está roto y el login de fábrica se publica en línea."
+   "explanation": "Una frase de contraseña larga y difícil de adivinar resiste los intentos de adivinación. Las actualizaciones de firmware cierran vulnerabilidades conocidas del router. WEP está comprometido y las credenciales de fábrica se publican en Internet."
   },
   "CCST-D-106": {
-   "stem": "¿Qué hace la mecanografía en un aviso de Cisco?",
+   "stem": "¿Qué ocurre al escribir ? en el indicador de línea de comandos de un dispositivo Cisco?",
    "options": [
-    "Listas de comandos disponibles",
-    "Reinicie el dispositivo de forma segura",
-    "Extinguido el período de sesiones",
-    "Guarda el config"
+    "Enumera los comandos disponibles",
+    "Reinicia el dispositivo de forma segura",
+    "Sale de la sesión",
+    "Guarda la configuración"
    ],
-   "explanation": "La marca de preguntas da ayuda contextual. La pestaña de prensa completa un comando parcialmente escrito."
+   "explanation": "El signo de interrogación proporciona ayuda contextual. Pulsar Tab completa un comando escrito parcialmente."
   },
   "CCST-D-107": {
-   "stem": "Un portátil se mueve del puerto 4 al puerto 9 en el mismo interruptor. ¿Qué pasa con su entrada de la mesa MAC?",
+   "stem": "Un portátil pasa del puerto 4 al puerto 9 del mismo switch. ¿Qué sucede con su entrada en la tabla MAC?",
    "options": [
-    "Se queda en el puerto 4",
-    "El puerto de bloqueos de interruptor 9",
-    "Se mueve al puerto 9",
-    "Ambos puertos lo mantienen"
+    "Permanece en el puerto 4",
+    "El switch bloquea el puerto 9",
+    "Pasa al puerto 9",
+    "Ambos puertos la conservan"
    ],
-   "explanation": "Cuando los marcos de la computadora portátil llegan al puerto 9, el interruptor releerne su MAC en el nuevo puerto y reemplaza la entrada antigua."
+   "explanation": "Cuando las tramas del portátil llegan por el puerto 9, el switch vuelve a aprender su dirección MAC en el nuevo puerto y sustituye la entrada anterior."
   },
   "CCST-D-108": {
    "stem": "¿Cuáles dos comandos muestran las direcciones de interfaz de un host Linux? (Elija dos.)",
@@ -1962,88 +1962,88 @@
     "$\\texttt{ip addr}$",
     "$\\texttt{tracert}$"
    ],
-   "explanation": "ip addr es la herramienta actual y siconfig el más antiguo. ipconfig y traza son los nombres de Windows, y pruebas de nslookup DNS."
+   "explanation": "ip addr es la herramienta actual e ifconfig es la anterior. ipconfig y tracert son los nombres de Windows; nslookup comprueba DNS."
   },
   "CCST-D-109": {
-   "stem": "Un interruptor debe respaldar su configuración a un servidor sin login de usuario. ¿Qué protocolo se construye para eso?",
+   "stem": "Un switch debe realizar una copia de seguridad de su configuración en un servidor sin inicio de sesión de usuario. ¿Qué protocolo está diseñado para ello?",
    "options": [
     "TFTP",
     "SFTP",
     "SSH",
     "HTTPS"
    ],
-   "explanation": "Trivial FTP se ejecuta sobre UDP 69 sin autenticación, por lo que los dispositivos de red a menudo lo utilizan para archivos de configuración e imagen. SFTP necesita un login."
+   "explanation": "Trivial FTP funciona sobre UDP 69 sin autenticación, por eso los dispositivos de red suelen utilizarlo para archivos de configuración e imágenes. SFTP requiere iniciar sesión."
   },
   "CCST-D-110": {
-   "stem": "¿Qué dos declaraciones sobre prefijos IPv6 son verdaderas? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones acerca de los prefijos IPv6 son verdaderas? (Elige dos opciones).",
    "options": [
-    "Las máscaras IPv6 son decimales",
-    "Los huéspedes nunca necesitan un prefijo",
-    "Cada prefijo es /48",
-    "El prefijo está escrito después de un corte",
-    "A /64 es el subred de LAN habitual"
+    "Las máscaras IPv6 se expresan en decimal con puntos",
+    "Los hosts nunca necesitan un prefijo",
+    "Todos los prefijos son /48",
+    "El prefijo se escribe después de una barra",
+    "Una /64 es la subred LAN habitual"
    ],
-   "explanation": "IPv6 utiliza notación de barras solamente, y los subredes LAN son normalmente /64, dejando 64 bits para el ID de interfaz. No hay máscaras decimales puntados en IPv6."
+   "explanation": "IPv6 utiliza solo la notación con barra, y las subredes LAN son normalmente /64, dejando 64 bits para el identificador de interfaz. No existen máscaras en decimal con puntos en IPv6."
   },
   "CCST-D-111": {
    "stem": "¿Cuál es el SSID de una red inalámbrica?",
    "options": [
-    "Su nombre de transmisión",
-    "Su clave de encriptación",
+    "Su nombre difundido",
+    "Su clave de cifrado",
     "Su dirección MAC",
-    "Su rango IP"
+    "Su intervalo de direcciones IP"
    ],
-   "explanation": "El identificador de los servicios es el nombre de red que los clientes ven. Hiding añade poca seguridad."
+   "explanation": "El identificador de conjunto de servicios (SSID) es el nombre de red que ven los clientes. Ocultarlo aporta poca seguridad."
   },
   "CCST-D-112": {
-   "stem": "Coincide cada comando a lo que muestra:",
+   "stem": "Relaciona cada comando con lo que muestra:",
    "rows": [
     "show running-config",
-    "Mostrar inventario",
-    "Mostrar el estado de las interfaces"
+    "show inventory",
+    "show interfaces status"
    ],
    "columns": [
-    "Velocidad de puerto y VLAN",
+    "Velocidad del puerto y VLAN",
     "Configuración activa",
-    "Hardware y serie"
+    "Hardware y números de serie"
    ],
-   "explanation": "mostrar el archivo de ejecución imprime la configuración en uso, mostrar los módulos de listas de inventario y los números de serie, y mostrar el estado de las interfaces da una línea por puerto con VLAN, dúplex y velocidad."
+   "explanation": "show running-config muestra la configuración en uso; show inventory enumera los módulos y números de serie; show interfaces status muestra una línea por puerto con VLAN, dúplex y velocidad."
   },
   "CCST-D-113": {
-   "stem": "¿Cuáles son dos de un interruptor de capa 2? (Elija dos.)",
+   "stem": "¿Qué dos afirmaciones son verdaderas acerca de un switch de capa 2? (Elige dos opciones).",
    "options": [
-    "Marcos de avance por dirección MAC",
-    "Difusión de inundaciones en un VLAN",
-    "Rutas entre subnetes",
-    "Bloquea todas las emisiones",
+    "Reenvía tramas según la dirección MAC",
+    "Difunde el tráfico de broadcast dentro de una VLAN",
+    "Enruta entre subredes",
+    "Bloquea todo el tráfico de difusión",
     "Necesita una IP por puerto"
    ],
-   "explanation": "Un interruptor de capa 2 de MAC y las emisiones de inundaciones dentro del VLAN. El enrutamiento y la interrupción de las emisiones entre redes son de capa 3 puestos de trabajo."
+   "explanation": "Un switch de capa 2 reenvía según la MAC y difunde el tráfico de broadcast dentro de la VLAN. El enrutamiento y detener la difusión entre redes son funciones de la capa 3."
   },
   "CCST-D-114": {
-   "stem": "Por teléfono, ¿qué hace Olvidar esta red para una red Wi-Fi guardada?",
+   "stem": "En un teléfono, ¿qué hace la opción Olvidar esta red con una red Wi-Fi guardada?",
    "options": [
     "Bloquea la red para todos",
     "Elimina su configuración guardada y la clave",
-    "Cambia la red SSID",
-    "Reinicie el punto de acceso"
+    "Cambia el SSID de la red",
+    "Restablece el punto de acceso"
    ],
-   "explanation": "Olvidar elimina la contraseña almacenada y la configuración en ese dispositivo sólo, por lo que el próximo ensambla pide la llave de nuevo. Es una solución común después de un cambio de contraseña."
+   "explanation": "Olvidar la red elimina la contraseña y los ajustes guardados solo en ese dispositivo, por lo que solicita la clave al volver a conectarse. Es una solución frecuente después de cambiar la contraseña."
   },
   "CCST-D-115": {
-   "stem": "¿Está cada protocolo orientado o sin conexión?",
+   "stem": "¿Es cada protocolo orientado a conexión o sin conexión?",
    "rows": [
     "TCP",
     "UDP"
    ],
    "columns": [
-    "Orientación en conexión",
+    "Orientado a conexión",
     "Sin conexión"
    ],
-   "explanation": "TCP establece una sesión con un apretón de manos de tres vías antes de los flujos de datos. UDP envía cada datagrama por sí solo sin sesión."
+   "explanation": "TCP establece una sesión mediante un intercambio de tres pasos antes de que fluyan los datos. UDP envía cada datagrama independientemente, sin sesión."
   },
   "CCST-D-116": {
-   "stem": "Coincide cada dirección IPv6 a su tipo:",
+   "stem": "Relaciona cada dirección IPv6 con su tipo:",
    "rows": [
     "FE80::9C1",
     "FF02::2",
@@ -2054,28 +2054,28 @@
     "Unicast de enlace local",
     "No especificada"
    ],
-   "explanation": "FE80::/10 es enlace-local, FF00::/8 es multicast (FF02::2 es todos los routers), y :: con nada más es la dirección no especificada."
+   "explanation": "FE80::/10 es de enlace local; FF00::/8 es multicast (FF02::2 corresponde a todos los routers); y :: sin más datos es la dirección no especificada."
   },
   "CCST-D-117": {
    "stem": "¿Dónde suele colocar una pequeña oficina su cortafuegos?",
    "options": [
-    "Entre LAN y internet",
+    "Entre la LAN e Internet",
     "Después de la impresora",
-    "Dentro del caso de cada PC",
-    "Entre dos paneles de parche"
+    "Dentro de la carcasa de cada PC",
+    "Entre dos paneles de conexiones"
    ],
-   "explanation": "Un cortafuegos de borde se encuentra entre la red interna y el Internet para que cada flujo dentro o fuera pase sus reglas."
+   "explanation": "Un firewall perimetral está entre la red interna e Internet, de modo que todo flujo entrante o saliente pasa por sus reglas."
   },
   "CCST-D-118": {
-   "stem": "¿Qué dos pertenecen a las notas de un billete? (Elija dos.)",
+   "stem": "¿Qué dos elementos deben incluirse en las notas de un ticket? (Elige dos opciones).",
    "options": [
     "Contraseña del usuario",
-    "Mensaje de error de salida",
-    "Quien más se ve afectado",
-    "Opiniones sobre el usuario",
-    "Chat no relacionado"
+    "Mensaje de error exacto",
+    "Quién más está afectado",
+    "Opiniones acerca del usuario",
+    "Conversación no relacionada"
    ],
-   "explanation": "Las buenas notas registran el texto exacto del error y hasta dónde llega el problema, que establece su prioridad.Las contraseñas nunca van en un billete."
+   "explanation": "Las buenas notas registran el texto exacto del error y el alcance del problema, que determina su prioridad. Las contraseñas nunca se incluyen en un ticket."
   }
  },
  "stimuli": {}

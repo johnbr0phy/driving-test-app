@@ -301,7 +301,7 @@
       "optionD": "Waive any further claims",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "The insured may choose to take the property back and must then return the amount paid for it. The insurer pays the recovery expenses.",
+      "explanation": "Taking the stock back means giving back the amount paid for it. The insurer pays the recovery expenses.",
       "sourceQuestionId": "ADJGA-PRV-102"
     }
   },
@@ -998,7 +998,7 @@
       "optionD": "Five years",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "Homeowners Coverage F pays necessary medical expenses incurred within three years of the accident. The general liability form uses one year.",
+      "explanation": "Homeowners Coverage F pays necessary medical expenses incurred within three years of the accident.",
       "sourceQuestionId": "ADJ-HOM-020"
     }
   },
@@ -1697,6 +1697,94 @@
       "correctIndex": 1,
       "explanation": "For disease, the employee's last day of last exposure to the harmful conditions must occur during the policy period.",
       "sourceQuestionId": "ADJGA-LIA-105"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-016",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WAUT-685",
+      "category": "gaAdjAuto",
+      "question": "An insured borrows a friend's car. Under the Personal Auto Policy, it is a \"covered auto\" if:",
+      "optionA": "The loan is under 14 days",
+      "optionB": "The friend has no insurance",
+      "optionC": "The friend gave clear permission",
+      "optionD": "The insured's car is being serviced",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A car the insured does not own is a covered auto while it substitutes for a covered vehicle that is out of use for breakdown, repair, servicing, loss or destruction. Permission alone does not make it one.",
+      "sourceQuestionId": "ADJ-AUT-016"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-001",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WCAW-295",
+      "category": "gaAdjAuto",
+      "sourceQuestionId": "ADJ-CAW-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-002",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WCAW-297",
+      "category": "gaAdjAuto",
+      "sourceQuestionId": "ADJ-CAW-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-005",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WCAW-298",
+      "category": "gaAdjAuto",
+      "sourceQuestionId": "ADJ-CAW-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-008",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WCAW-700",
+      "category": "gaAdjLiability",
+      "question": "A workers compensation policy lists a state in Item 3.C, and the employer later begins work there. The policy applies there:",
+      "optionA": "For the first 30 days only",
+      "optionB": "For employers liability only",
+      "optionC": "As if Item 3.A listed the state",
+      "optionD": "Once an endorsement adds it",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Once work begins in a state shown in Item 3.C, all provisions apply as though that state were listed in Item 3.A. No new endorsement is needed.",
+      "sourceQuestionId": "ADJ-CAW-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-009",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WCON-627",
+      "category": "gaAdjTerms",
+      "question": "Fire ruins a 1920s house's antique plaster, and the insurer pays only for standard drywall. Which valuation basis is this?",
+      "optionA": "Actual cash value",
+      "optionB": "Functional replacement cost",
+      "optionC": "Replacement cost",
+      "optionD": "Agreed value",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Functional replacement cost pays for common materials that are functionally equivalent to antique ones and cost less. Replacement cost would pay for material of like kind and quality.",
+      "sourceQuestionId": "ADJ-CON-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-005",
+    "overrides": {
+      "state": "GA",
+      "questionId": "ADJGA-WLIA-309",
+      "category": "gaAdjLiability",
+      "explanation": "Coverage B insures listed offenses such as libel, slander and malicious prosecution. Bodily injury belongs to Coverage A.",
+      "sourceQuestionId": "ADJ-LIA-005"
     }
   }
 ]

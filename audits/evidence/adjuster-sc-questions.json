@@ -2321,32 +2321,9 @@
           "edition": "ISO Personal Auto Policy, PP 00 01 01 05",
           "locator": "Part B, Medical Payments Coverage, Insuring Agreement A, PDF page 4",
           "quote": "We will pay only those expenses incurred for services rendered within 3 years from the date of the accident."
-        },
-        {
-          "claim": "CGL medical expenses must be incurred and reported within one year.",
-          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
-          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
-          "locator": "Section I, Coverage C, paragraph 1a, PDF page 5",
-          "quote": "The expenses are incurred and reported to us within one year of the date of the accident"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "8edea91f647417654164d55f690f072d39e1fe77dbefc727dfa753daeff028ed",
-        "reviewer": "reader-adjuster-sc",
-        "reason": "Part B pays for services rendered within 3 years from the accident. The one-year contrast in the explanation is accurate because CGL Coverage C requires expenses incurred and reported within one year.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-22",
-      "documents": {
-        "https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf": "db8f3dc5b2623afe7f687fe8ae9d4849860d41814ece4514716b5e7f0e6a0184",
-        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
-      }
+      "calculations": []
     },
     "ADJSC-AUT-014": {
       "author": "builder-adjuster-sc",
@@ -3245,22 +3222,7 @@
           "target": "answer",
           "format": "grouped-en"
         }
-      ],
-      "review": {
-        "revision": "6af19e519f61cf1ef3c3f8ea3d3d34b3cff6ec9f19cafc2facdbefdd8ae4cb10",
-        "reviewer": "reader-adjuster-sc",
-        "reason": "Section 15.3 has the primary pay its limit and then the umbrella, with the retention used only where no underlying coverage exists. The CGL covers this judgment, so $1,200,000 - $1,000,000 = $200,000.",
-        "math": "checked",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-22",
-      "documents": {
-        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html": "8db472faaf45015cd9987f19ed21e92d1396f5af5dd075217f0670b56e393a28"
-      }
+      ]
     },
     "ADJSC-LIA-041": {
       "author": "builder-adjuster-sc",
@@ -3741,22 +3703,7 @@
           "quote": "At your option, the property will be returned to you. You must then return to us the amount we paid to you for the property."
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "35578eb0f7a96e80c57ee06ef4a2e74593345bb2207804f5f85268163869844a",
-        "reviewer": "reader-adjuster-sc",
-        "reason": "Loss Condition 5 returns recovered property at your option, and you means the insured, who then repays the claim money. The insurer, police and appraisers have no choice in the clause.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-22",
-      "documents": {
-        "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf": "7dc5c489fd5946b9cd31195e0e29b6ddb750b9735b52878c5404a28983eaee60"
-      }
+      "calculations": []
     },
     "ADJSC-ADJ-046": {
       "author": "builder-adjuster-sc",
@@ -3822,6 +3769,33 @@
         "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html": "2bd73787f2cb480e837c792192b96c1dd80cabc0efc59f42c8f867b577872573",
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }
+    },
+    "ADJSC-WCPR-332": {
+      "author": "builder-adjuster-sc",
+      "citations": [
+        {
+          "claim": "Inland marine insurance serves businesses that move property between locations or have specialized property.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        },
+        {
+          "claim": "It covers inland transportation and specialized equipment.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "The protection IM provides is for inland transportation and specialized equipment."
+        },
+        {
+          "claim": "The building and personal property form is tied to the described premises.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22",
+          "locator": "Section 15.2, Other Property Coverages",
+          "quote": "the BPP covers personal property while it is located at the described premises"
+        }
+      ],
+      "calculations": []
     }
   }
 }

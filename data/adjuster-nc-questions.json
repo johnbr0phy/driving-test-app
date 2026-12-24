@@ -701,7 +701,7 @@
     "optionD": "Three years",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The ISO homeowners form pays necessary medical expenses incurred or medically ascertained within three years of the accident. The CGL medical payments period is one year.",
+    "explanation": "The ISO homeowners form pays necessary medical expenses incurred or medically ascertained within three years of the accident.",
     "sourceQuestionId": "ADJ-HOM-020"
   },
   {
@@ -1498,5 +1498,20 @@
     "correctIndex": 0,
     "explanation": "General damages compensate for losses with no fixed price, such as pain and suffering. Special damages are measurable costs like medical bills and lost wages.",
     "sourceQuestionId": "ADJ-ADJ-021"
+  },
+  {
+    "type": "ADJUSTER",
+    "state": "NC",
+    "questionId": "ADJNC-WTRM-439",
+    "category": "ncAdjValue",
+    "question": "A store's $600 sofa, sold for $1,000 but undelivered, burns. Delivery would have cost $50. The commercial property form values it at:",
+    "optionA": "$600",
+    "optionB": "$550",
+    "optionC": "$950",
+    "optionD": "$1,000",
+    "correctAnswer": "C",
+    "correctIndex": 2,
+    "explanation": "Stock sold but not delivered is valued at the selling price less discounts and expenses the insured otherwise would have had. That is $1,000 less the $50 delivery cost.",
+    "sourceQuestionId": "ADJGA-TRM-112"
   }
 ]

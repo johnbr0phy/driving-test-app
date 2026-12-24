@@ -233,7 +233,7 @@
       "optionD": "One against the employer as product maker",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "Part Two excludes liability assumed under a contract. It covers loss of services, third-party suits and suits in a capacity other than employer.",
+      "explanation": "Part Two covers what the employer owes by law for the injury. It excludes liability the employer took on under a contract.",
       "sourceQuestionId": "ADJKY-CAW-007"
     }
   },
@@ -603,7 +603,7 @@
       "optionD": "A guest's fall above the homeowners limit",
       "correctAnswer": "C",
       "correctIndex": 2,
-      "explanation": "Umbrellas typically exclude damage to property in the insured's care, custody or control. They often add personal injury liability such as slander.",
+      "explanation": "Umbrellas typically exclude damage to property in the insured's care, custody or control.",
       "sourceQuestionId": "ADJKY-UMB-001"
     }
   },
@@ -838,6 +838,721 @@
       "correctIndex": 3,
       "explanation": "The CGL excludes property damage to the insured's own work. The furniture is other property.",
       "sourceQuestionId": "ADJ-LIA-015"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WADJ-317",
+      "category": "adjPractice",
+      "sourceQuestionId": "ADJ-ADJ-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WADJ-321",
+      "category": "adjPractice",
+      "sourceQuestionId": "ADJ-ADJ-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-019",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WADJ-325",
+      "category": "adjPractice",
+      "sourceQuestionId": "ADJ-ADJ-019"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WADJ-720",
+      "category": "adjPractice",
+      "question": "Wind opens a hole in a roof. Before the adjuster comes, the owner pays $300 for a tarp. Under HO-3, the $300 is:",
+      "optionA": "Covered as a protective measure",
+      "optionB": "Not covered, as upkeep is the owner's job",
+      "optionC": "Not covered, as no one had inspected",
+      "optionD": "Covered if the insurer approved it first",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The insurer pays the reasonable cost of necessary measures taken solely to protect covered property. The insured has a duty to protect the property from further damage and does not have to wait for the adjuster.",
+      "sourceQuestionId": "ADJ-ADJ-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-273",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-274",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-275",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-276",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-004",
+      "explanation": "Under Part A an insured includes any person using the covered auto. A friend driving it with permission fits that definition."
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-280",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-015",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-284",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-015"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-678",
+      "category": "adjPersonalAuto",
+      "question": "An insured drives coworkers to the office, and they share the gas cost. Personal Auto Policy liability coverage for these trips is:",
+      "optionA": "Cut to the state's minimum limits",
+      "optionB": "Barred by the livery exclusion",
+      "optionC": "Barred by a business use exclusion",
+      "optionD": "Unaffected by the livery exclusion",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Liability is excluded while a vehicle is used as a public or livery conveyance. That exclusion does not apply to a share-the-expense car pool.",
+      "sourceQuestionId": "ADJ-AUT-007"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WAUT-682",
+      "category": "adjPersonalAuto",
+      "question": "The driver who injured an insured had liability insurance, but that insurer has become insolvent. The damages that driver owes are paid under the insured's:",
+      "optionA": "Medical payments coverage",
+      "optionB": "Part A liability coverage",
+      "optionC": "Underinsured motorists coverage",
+      "optionD": "Uninsured motorists coverage",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A vehicle counts as uninsured when its liability insurer is or becomes insolvent. Uninsured motorists coverage then pays the damages the insured is legally entitled to recover from the driver.",
+      "sourceQuestionId": "ADJ-AUT-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCAW-303",
+      "category": "adjCommAutoWc",
+      "sourceQuestionId": "ADJ-CAW-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCAW-701",
+      "category": "adjCommAutoWc",
+      "question": "An employer's negligence injures a worker covered by workers compensation. Against the employer, the worker generally has:",
+      "optionA": "A negligence suit only",
+      "optionB": "A choice of one or the other",
+      "optionC": "Workers compensation only",
+      "optionD": "Both compensation and a suit",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Workers compensation is the employee's sole remedy against the employer. The employee cannot also sue the employer for damages.",
+      "sourceQuestionId": "ADJ-CAW-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-225",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-007"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-008",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-226",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-017",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-230",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-CON-017"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-021",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-233",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-021"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-025",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-235",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-025"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-026",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-236",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-026"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-622",
+      "category": "adjConcepts",
+      "question": "Fireworks stored in a building ignite, and fire destroys it. In insurance terms, the fire is the:",
+      "optionA": "Peril",
+      "optionB": "Indirect loss",
+      "optionC": "Morale hazard",
+      "optionD": "Physical hazard",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A peril is the event that causes the loss, here the fire. The stored fireworks are the physical hazard, because they made a fire more probable.",
+      "sourceQuestionId": "ADJ-CON-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-623",
+      "category": "adjContracts",
+      "question": "A bank lends money secured by a mortgage on an office building. The bank has an insurable interest in the building from:",
+      "optionA": "Being named in a policy",
+      "optionB": "The borrower's default",
+      "optionC": "The start of foreclosure",
+      "optionD": "The making of the loan",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A lender with a mortgage on a building would suffer a loss if it were damaged, so it has an insurable interest. It does not have to wait for a default.",
+      "sourceQuestionId": "ADJ-CON-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCON-727",
+      "category": "adjConcepts",
+      "question": "What makes a risk a pure risk?",
+      "optionA": "It can bring either loss or gain",
+      "optionB": "It is certain to cause a loss",
+      "optionC": "It affects many people at once",
+      "optionD": "It can bring loss but no gain",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A pure risk features some chance of loss and no chance of gain, such as fire or flood. A speculative risk can bring either a gain or a loss.",
+      "sourceQuestionId": "ADJ-CON-003"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "KY",
+      "questionId": "ADJKY-WCPR-601",
+      "category": "adjCommProperty",
+      "question": "Evidence shows that an employee stole cash, but not which employee. ISO crime policy employee theft coverage:",
+      "optionA": "Applies after a conviction",
+      "optionB": "Waits until the thief is identified",
+      "optionC": "Applies without a name",
+      "optionD": "Excludes the loss as unexplained",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The coverage applies to theft committed by an employee, whether identified or not. The insured does not have to name the thief.",
+      "sourceQuestionId": "ADJSC-CPR-047"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCPR-690",
+      "category": "adjCommProperty",
+      "question": "Posing as a courier, a thief tricks a clerk into releasing stock. Under the special causes of loss form, the loss is:",
+      "optionA": "Excluded as employee dishonesty",
+      "optionB": "Covered as mysterious disappearance",
+      "optionC": "Excluded as voluntary parting",
+      "optionD": "Covered as theft",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The special form excludes voluntary parting with property by anyone entrusted with it, if a trick or false pretense induced it. The loss is therefore not paid as an ordinary theft.",
+      "sourceQuestionId": "ADJ-CPR-013"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-014",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCPR-691",
+      "category": "adjCommProperty",
+      "question": "In its second month closed by fire, a cafe loses $10,000 of net income. Rent and payroll of $6,000 continue; $4,000 of food costs stop. Its business income loss is:",
+      "optionA": "$14,000",
+      "optionB": "$10,000",
+      "optionC": "$20,000",
+      "optionD": "$16,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Business income is the net income that would have been earned plus continuing normal operating expenses, including payroll. That is $10,000 plus $6,000; the food costs that stopped are left out.",
+      "sourceQuestionId": "ADJ-CPR-014"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-021",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCPR-733",
+      "category": "adjCommProperty",
+      "question": "Over two years, a clerk steals stock from an employer. Under the commercial property special form, the loss is:",
+      "optionA": "Covered as theft",
+      "optionB": "Excluded as employee dishonesty",
+      "optionC": "Excluded as voluntary parting",
+      "optionD": "Covered up to a theft limit",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The special form does not cover employee dishonesty, so this is not paid as an ordinary theft. Employee theft is typically insured separately, under crime coverage.",
+      "sourceQuestionId": "ADJ-CPR-021"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-253",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-254",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-255",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-005",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-256",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-006",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-257",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-006"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-007",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-258",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-007"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-260",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-012",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-261",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-012"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-015",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-264",
+      "category": "adjHomeowners",
+      "explanation": "The HO-3 excludes earth movement. Earthquake coverage is added by endorsement or a separate policy.",
+      "sourceQuestionId": "ADJ-HOM-015"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-584",
+      "category": "adjHomeowners",
+      "question": "Wind drops an insured's oak across the driveway, blocking it but hitting no structure. The most HO-3 pays to remove it is:",
+      "optionA": "$500",
+      "optionB": "$1,000",
+      "optionC": "5% of Coverage A",
+      "optionD": "$0",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Removal is paid when a tree blocks a driveway, even if it damages no covered structure. No more than $500 is paid for any one tree.",
+      "sourceQuestionId": "ADJSC-HOM-044"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-662",
+      "category": "adjHomeowners",
+      "question": "Pipes freeze in an empty home. The insured took reasonable care to keep the heat on but left the water on. HO-3 treats the loss as:",
+      "optionA": "Excluded, as the home was empty",
+      "optionB": "Covered, as heat alone is enough",
+      "optionC": "Excluded, as the water stayed on",
+      "optionD": "Covered, less a 15% vacancy cut",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The freezing exclusion does not apply if the insured used reasonable care to maintain heat or to shut off and drain the water. Either step is enough.",
+      "sourceQuestionId": "ADJ-HOM-013"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-018",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-667",
+      "category": "adjHomeowners",
+      "question": "A guest sues an insured over a fall at home, and the claim is plainly false. Under homeowners Coverage E, the insurer:",
+      "optionA": "Defends after a judgment",
+      "optionB": "Repays costs if the suit fails",
+      "optionC": "Pays for the defense",
+      "optionD": "Owes no defense",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Coverage E provides a defense at the insurer's expense even if the suit is groundless, false or fraudulent. The insured does not have to win first.",
+      "sourceQuestionId": "ADJ-HOM-018"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-022",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WHOM-669",
+      "category": "adjHomeowners",
+      "question": "Fire burns part of a house, and local law requires tearing down the rest. Homeowners ordinance or law coverage reaches:",
+      "optionA": "Damaged and undamaged parts",
+      "optionB": "The damaged part alone",
+      "optionC": "Demolition, but no rebuilding",
+      "optionD": "The undamaged part alone",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The coverage pays increased costs to repair or demolish the damaged part. It also includes demolition and reconstruction of the undamaged part.",
+      "sourceQuestionId": "ADJ-HOM-022"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-011",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-311",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-313",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-013"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-018",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-315",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-018"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-707",
+      "category": "adjLiability",
+      "question": "A 2023 injury leads to a first claim in 2026. The business had a one-year occurrence CGL policy each year. Which policy responds?",
+      "optionA": "Neither, as 2023 has expired",
+      "optionB": "The 2023 policy",
+      "optionC": "The 2026 policy",
+      "optionD": "Both, in equal shares",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The occurrence form applies to injury that occurs during the policy period. The date of the claim does not matter.",
+      "sourceQuestionId": "ADJ-LIA-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-004",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-708",
+      "category": "adjLiability",
+      "question": "A claims-made policy for 2026, with no reporting extension, has a January 1, 2024 retroactive date. Which claim can it cover?",
+      "optionA": "2026 injury, claim made in 2027",
+      "optionB": "2023 injury, claim made in 2026",
+      "optionC": "2025 injury, claim made in 2027",
+      "optionD": "2025 injury, claim made in 2026",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The claim must be made during the coverage period, for injury in that period or back to the retroactive date. A 2023 injury falls before that date, and a 2027 claim comes after the policy period.",
+      "sourceQuestionId": "ADJ-LIA-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-012",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-712",
+      "category": "adjLiability",
+      "question": "A furniture maker serves free alcohol at its party, and a drunken guest causes a crash. Its CGL liquor exclusion:",
+      "optionA": "Does not apply, given its business",
+      "optionB": "Applies, as the guest was overserved",
+      "optionC": "Applies, as alcohol caused the crash",
+      "optionD": "Does not apply, as the crash was elsewhere",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The exclusion applies only if the insured is in the business of manufacturing, distributing, selling, serving or furnishing alcoholic beverages. A furniture maker is not, wherever the crash took place.",
+      "sourceQuestionId": "ADJ-LIA-012"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-017",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WLIA-714",
+      "category": "adjLiability",
+      "question": "A client sues an accountant over tax penalties from a late filing. Why does the accountant's CGL policy not respond?",
+      "optionA": "The harm occurred away from the office",
+      "optionB": "The claim comes from a paying client",
+      "optionC": "No one was hurt and nothing was damaged",
+      "optionD": "The filing was a completed operation",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The CGL pays damages because of bodily injury or property damage, and a tax penalty is neither. Errors and omissions coverage is the protection for professionals' mistakes.",
+      "sourceQuestionId": "ADJ-LIA-017"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-001",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-237",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-242",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-010"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-012",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-243",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-012"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-020",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-250",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-020"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-408",
+      "category": "adjCommProperty",
+      "question": "Stolen goods turn up damaged after a commercial property claim was paid. If the insured takes them back, who pays for repairs?",
+      "optionA": "The insured",
+      "optionB": "Both, in equal shares",
+      "optionC": "Both, by share of the loss",
+      "optionD": "The insurer",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The insured returns the claim payment to get the goods back. The insurer pays the recovery expenses and the expenses to repair the recovered property.",
+      "sourceQuestionId": "ADJGA-PRV-102"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-002",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-638",
+      "category": "adjContracts",
+      "question": "Which part of a policy sets out the insured's duties, such as those after a loss?",
+      "optionA": "Conditions",
+      "optionB": "Exclusions",
+      "optionC": "Declarations",
+      "optionD": "Insuring agreement",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The conditions list the duties of the parties to the contract. The insuring agreement states the insurer's general promise to pay.",
+      "sourceQuestionId": "ADJ-PRV-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-003",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-639",
+      "category": "adjContracts",
+      "question": "An insurance policy is called a contract of adhesion because the buyer:",
+      "optionA": "Takes or leaves the insurer's wording",
+      "optionB": "Owes the insurer utmost good faith",
+      "optionC": "May collect far more than the premium",
+      "optionD": "Needs consent to assign the policy",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Most policies are prepared by the insurer and then accepted or rejected by the buyer. That is why courts read ambiguous terms in the insured's favor.",
+      "sourceQuestionId": "ADJ-PRV-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-009",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-641",
+      "category": "adjContracts",
+      "question": "To decide whether a misstatement on an application was material, a court looks at its effect on:",
+      "optionA": "The claim investigation",
+      "optionB": "The underwriting decision",
+      "optionC": "The amount of the claim",
+      "optionD": "The cause of the loss",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "A misstatement is material if, had the truth been known, the underwriter would have refused the contract or offered different terms.",
+      "sourceQuestionId": "ADJ-PRV-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-013",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WPRV-644",
+      "category": "adjContracts",
+      "question": "A homeowner signs the policy over to the buyer at closing and tells the insurer that day. The transfer is:",
+      "optionA": "Invalid without written consent",
+      "optionB": "Valid once notice is received",
+      "optionC": "Valid unless the insurer objects",
+      "optionD": "Valid from the closing date",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Assignment of the policy is not valid unless the insurer gives its written consent. Notice alone is not enough.",
+      "sourceQuestionId": "ADJ-PRV-013"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-010",
+    "overrides": {
+      "state": "KY",
+      "questionId": "ADJKY-WCAW-702",
+      "category": "adjCommAutoWc",
+      "question": "A worker's own carelessness causes an injury on the job. Workers compensation benefits are generally:",
+      "optionA": "Reduced by the worker's fault",
+      "optionB": "Owed if the employer shares the fault",
+      "optionC": "Barred by the worker's fault",
+      "optionD": "Owed without regard to fault",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Employers cover employees' injuries regardless of cause, if they arise out of and in the course of employment. Ordinary carelessness by the worker does not reduce or bar the benefits.",
+      "sourceQuestionId": "ADJ-CAW-010"
     }
   }
 ]

@@ -113,3 +113,80 @@ Each document was opened on 2026-12-22. The quoted passages of the 39 new questi
 | ADJKY-CRP-002 | 27-BR, Section 3(j). |
 | ADJKY-LIA-009 | Shared item ADJ-LIA-009. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section III, Limits of Insurance. |
 | ADJKY-LIA-015 | Shared item ADJ-LIA-015. ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, paragraph 1.a; ISO Commercial General Liability Coverage Form, CG 00 01 07 98: Section I, Coverage A, Exclusion l. |
+
+## General questions added 2026-12-24
+
+This bank is the home of 57 general questions (ids with a W segment) that the other adjuster states list by ID. Each one is a
+question of the [national bank](../../national.json), reworded where a beginner could guess it. None rests on Kentucky law. The passages
+were read 2026-12-22 for the [shared sources](../../sources.md).
+
+- NAIC Public Adjuster Licensing Model Act, Model 228. <https://content.naic.org/sites/default/files/model-law-228.pdf> , fetched 2026-12-22.
+  ADJKY-WADJ-317.
+- ISO Homeowners 3 Special Form, HO 00 03 05 11. <https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf> , fetched 2026-12-22.
+  ADJKY-WADJ-321, ADJKY-WADJ-720, ADJKY-WHOM-253, ADJKY-WHOM-255, ADJKY-WHOM-256, ADJKY-WHOM-257, ADJKY-WHOM-258, ADJKY-WHOM-260, ADJKY-WHOM-261, ADJKY-WHOM-264, ADJKY-WHOM-584, ADJKY-WHOM-662, ADJKY-WHOM-667, ADJKY-WHOM-669, ADJKY-WPRV-644.
+- 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition. <https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf> , fetched 2026-12-22.
+  ADJKY-WADJ-321.
+- Cornell Legal Information Institute, Wex, read 2026-12-22. <https://www.law.cornell.edu/wex/mediation> , fetched 2026-12-22.
+  ADJKY-WADJ-325.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s06-08-alternative-means-of-resolving.html> , fetched 2026-12-22.
+  ADJKY-WADJ-325.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s18-03-types-of-automobile-policies-a.html> , fetched 2026-12-22.
+  ADJKY-WAUT-273.
+- ISO Personal Auto Policy, PP 00 01 01 05. <https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf> , fetched 2026-12-22.
+  ADJKY-WAUT-274, ADJKY-WAUT-275, ADJKY-WAUT-276, ADJKY-WAUT-280, ADJKY-WAUT-284, ADJKY-WAUT-678, ADJKY-WAUT-682.
+- NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15). <https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf> , fetched 2026-12-22.
+  ADJKY-WCAW-303.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s20-01-workers-compensation-laws-and-.html> , fetched 2026-12-22.
+  ADJKY-WCAW-701, ADJKY-WCAW-702.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html> , fetched 2026-12-22.
+  ADJKY-WCON-225, ADJKY-WCON-226, ADJKY-WCON-623, ADJKY-WPRV-243, ADJKY-WPRV-639, ADJKY-WPRV-641, ADJKY-WPRV-644.
+- NAIC, A Consumer's Guide to Home Insurance, 2022. <https://content.naic.org/sites/default/files/publication-hoi-pp-consumer-homeowners.pdf> , fetched 2026-12-22.
+  ADJKY-WCON-226, ADJKY-WHOM-261.
+- ISO Building and Personal Property Coverage Form, CP 00 10 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf> , fetched 2026-12-22.
+  ADJKY-WCON-226, ADJKY-WPRV-408.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s14-01-entering-into-the-contract.html> , fetched 2026-12-22.
+  ADJKY-WCON-230.
+- Cornell Legal Information Institute, Wex, read 2026-12-22. <https://www.law.cornell.edu/wex/binder> , fetched 2026-12-22.
+  ADJKY-WCON-230.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-01-nature-of-the-liability-exposu.html> , fetched 2026-12-22.
+  ADJKY-WCON-233.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html> , fetched 2026-12-22.
+  ADJKY-WCON-233.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s24-01-introduction-to-bailment-law.html> , fetched 2026-12-22.
+  ADJKY-WCON-235.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s11-03-insurance-operations-reinsuran.html> , fetched 2026-12-22.
+  ADJKY-WCON-236.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html> , fetched 2026-12-22.
+  ADJKY-WCON-622.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s14-02-the-contract.html> , fetched 2026-12-22.
+  ADJKY-WCON-622, ADJKY-WHOM-264, ADJKY-WPRV-237, ADJKY-WPRV-250, ADJKY-WPRV-638.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html> , fetched 2026-12-22.
+  ADJKY-WCON-727.
+- ISO Commercial Crime Policy (Discovery Form), CR 00 22 06 22. <https://amtrustfinancial.com/getmedia/bfbc3d1a-eec5-49d0-b55e-4b86d345a7b5/Commercial-Crime-Policy-Loss-Discovered-%28Specimen%29.pdf> , fetched 2026-12-22.
+  ADJKY-WCPR-601.
+- ISO Causes of Loss Special Form, CP 10 30 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf> , fetched 2026-12-22.
+  ADJKY-WCPR-690.
+- ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 95. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00300695.pdf> , fetched 2026-12-22.
+  ADJKY-WCPR-691.
+- ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf> , fetched 2026-12-22.
+  ADJKY-WCPR-691.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html> , fetched 2026-12-22.
+  ADJKY-WCPR-733.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html> , fetched 2026-12-22.
+  ADJKY-WCPR-733.
+- ISO Homeowners 5 Comprehensive Form, HO 00 05 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf> , fetched 2026-12-22.
+  ADJKY-WHOM-253.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html> , fetched 2026-12-22.
+  ADJKY-WHOM-253, ADJKY-WHOM-254, ADJKY-WHOM-258, ADJKY-WHOM-261, ADJKY-WHOM-662.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-02-endorsements.html> , fetched 2026-12-22.
+  ADJKY-WHOM-260.
+- ISO Commercial General Liability Coverage Form, CG 00 01 07 98. <https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf> , fetched 2026-12-22.
+  ADJKY-WLIA-311, ADJKY-WLIA-313, ADJKY-WLIA-707, ADJKY-WLIA-712, ADJKY-WLIA-714.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-04-other-liability-risks.html> , fetched 2026-12-22.
+  ADJKY-WLIA-315.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html> , fetched 2026-12-22.
+  ADJKY-WLIA-708.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-02-major-sources-of-liability.html> , fetched 2026-12-22.
+  ADJKY-WLIA-714.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html> , fetched 2026-12-22.
+  ADJKY-WPRV-242.

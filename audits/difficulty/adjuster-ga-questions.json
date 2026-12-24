@@ -1,8 +1,8 @@
 {
-  "author": "builder-adjuster-ga",
-  "novice": "novice-adjuster-ga",
-  "choices": "choices-adjuster-ga",
-  "reviewer": "reader-adjuster-ga",
+  "author": "builder-adjuster-ga and shared-rewriter-adjuster-2026-12-24",
+  "novice": "novice-adjuster-ga and shared-novice-adjuster-2026-12-24",
+  "choices": "choices-adjuster-ga and shared-choices-adjuster-2026-12-24",
+  "reviewer": "reader-adjuster-ga and shared-subject-adjuster-2026-12-24",
   "items": {
     "ADJGA-LAW-001": {
       "mistakes": {
@@ -1301,6 +1301,97 @@
       "revision": "6a475d9a917c4e2cde1f49a80ae752337bcd3b9dcb691eb0762cc1865f5a45ad",
       "novice": "knowledge",
       "rule": "Must know disease claims are triggered by last exposure in the policy period.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJGA-WAUT-685": {
+      "mistakes": {
+        "0": "The learner applies the 14-day period for newly acquired autos to a borrowed one.",
+        "1": "The learner confuses the definition of a covered auto with the question of which insurance pays first.",
+        "2": "The learner thinks permission makes the car a covered auto, when permission only affects whether the driver is protected."
+      },
+      "defence": "Clear permission is the most natural condition for a borrowed car, so the learner must know the temporary substitute part of the definition.",
+      "revision": "193978eea0bca8f2e583cf903abc49d219d6618d75d1a7343fde4316a7227611",
+      "novice": "knowledge",
+      "rule": "Must know the 'covered auto' definition includes a temporary substitute for a vehicle out of use for servicing, not any borrowed car with permission.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ADJGA-WCAW-295": {
+      "mistakes": {
+        "1": "The learner thinks the first symbol is for the first and most basic group, the owned autos.",
+        "2": "The learner confuses symbol 1 with symbol 8.",
+        "3": "The learner confuses symbol 1 with symbol 7, which ties coverage to listed autos."
+      },
+      "defence": "The word fleet suggests owned or scheduled vehicles, and nothing in the number 1 shows its meaning, so the symbol table must be known.",
+      "revision": "a530798ca25d7c95b887bfff557abc70a2d856859ac2485bdb25ddefb7c2bd27",
+      "novice": "knowledge",
+      "rule": "Must know symbol 1 means any auto.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJGA-WCAW-297": {
+      "mistakes": {
+        "0": "The learner remembers symbol 1 as the first and main choice, but it means any auto.",
+        "2": "The learner thinks all owned autos and listed autos mean the same thing.",
+        "3": "The learner mixes up the listed-vehicles symbol with the one for nonowned autos."
+      },
+      "defence": "",
+      "revision": "85d0d92cd570943f15e44e55e7ff12d5ccd3ba07283c1dba4161340d778afc22",
+      "novice": "knowledge",
+      "rule": "Must know symbol 7 means specifically described autos.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJGA-WCAW-298": {
+      "mistakes": {
+        "1": "The learner thinks that any car the company does not own is a non-owned auto in the form's sense.",
+        "2": "The learner thinks that control during the rental makes the car the company's own auto.",
+        "3": "The learner thinks mobile equipment means any vehicle used away from the business."
+      },
+      "defence": "",
+      "revision": "8604787ce870fe05d10be86028f06458e3665add1c243f492ba8fde772fb9c99",
+      "novice": "knowledge",
+      "rule": "Must know a rented car is a hired auto; non-owned auto also seems to fit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJGA-WCAW-700": {
+      "mistakes": {
+        "0": "Misreads the 30-day notice rule for work already under way in an unlisted state on the effective date as a 30-day limit on Item 3.C cover.",
+        "1": "Thinks other states insurance extends only Part Two, employers liability, and leaves the state's compensation benefits out.",
+        "3": "Believes the state must first be moved to Item 3.A by endorsement before the policy responds to work there."
+      },
+      "defence": "Thirty days, employers liability only and a later endorsement all echo real workers compensation policy terms, so the candidate must know how Item 3.C works once operations begin.",
+      "revision": "5cccfe1ab89e84aec7504a434c6d17885f4bfbcc7ac2f930c0bd986908838f28",
+      "novice": "knowledge",
+      "rule": "Must know Item 3.C other states insurance works as though the state were listed in Item 3.A once work begins there.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJGA-WCON-627": {
+      "mistakes": {
+        "0": "Sees a payment smaller than full restoration on an old house and assumes depreciation was taken, though swapping in a cheaper material is not a depreciation deduction.",
+        "2": "Assumes that any payment for new material is replacement cost, and misses that replacement cost calls for plaster of like kind and quality.",
+        "3": "Links antique or unusual property with agreed value, though that basis pays a sum fixed in advance and does not choose a cheaper material."
+      },
+      "defence": "",
+      "revision": "83ac6acaf3511b98305a3f909c45e3104694c642799c8af8cd7bea1ba727fa91",
+      "novice": "knowledge",
+      "rule": "Must know functional replacement cost means a cheaper modern equivalent, as against actual cash value (depreciation) and replacement cost (like kind).",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJGA-WLIA-309": {
+      "mistakes": {
+        "1": "The learner thinks any injury to a customer is a personal injury offence.",
+        "2": "The learner thinks harm to rented space belongs with the listed offences.",
+        "3": "The learner mixes up a recall's cost with the harm a business does to someone's name."
+      },
+      "defence": "The options name four ordinary business losses, so nothing but the list of offences in the form marks slander as the Coverage B one.",
+      "revision": "640190fcb745e513b5fc183ae83cf258d9aa12e65bea695b1447c425601c4288",
+      "novice": "knowledge",
+      "rule": "Must know Coverage B lists offenses such as slander; the broken arm tempts as a \"personal\" injury.",
       "pick": 0,
       "why": "G"
     }

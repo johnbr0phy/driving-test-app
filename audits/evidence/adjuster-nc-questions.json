@@ -1523,32 +1523,9 @@
           "edition": "ISO Homeowners 3 Special Form, HO 00 03 05 11",
           "locator": "Section II, Coverage F, Medical Payments to Others",
           "quote": "We will pay the necessary medical expenses that are incurred or medically ascertained within three years from the date of an accident causing \"bodily injury\"."
-        },
-        {
-          "claim": "The commercial general liability medical payments period is one year.",
-          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf",
-          "edition": "ISO Commercial General Liability Coverage Form, CG 00 01 07 98",
-          "locator": "Section I, Coverage C, Medical Payments",
-          "quote": "The expenses are incurred and reported to us within one year of the date of the accident"
         }
       ],
-      "calculations": [],
-      "review": {
-        "revision": "c13a17d1adca38f12d46206ea0ae41739fa42e5e55b927e3ad920ff32a38acaf",
-        "reviewer": "reader-adjuster-nc",
-        "reason": "Coverage F pays expenses incurred or medically ascertained within three years of the accident. One year is the CGL Coverage C period, which I confirmed in CG 00 01, and two and five years are in neither form.",
-        "math": "none",
-        "official": true,
-        "question": true,
-        "answer": true,
-        "alternatives": true,
-        "explanation": true
-      },
-      "verified_on": "2026-12-22",
-      "documents": {
-        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
-        "https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf": "68152c213d5bd81d09d73d0cc30588691ef5e0309d6cffec4e852ce121ba5e51"
-      }
+      "calculations": []
     },
     "ADJNC-HOF-003": {
       "author": "builder-adjuster-nc",
@@ -3533,6 +3510,26 @@
       "documents": {
         "https://www.law.cornell.edu/wex/special_damages": "eff6d1029921764acc9b207c306fbdf30537e234e8eaf5977dcdb8cdc099ee67"
       }
+    },
+    "ADJNC-WTRM-439": {
+      "author": "builder-adjuster-nc",
+      "citations": [
+        {
+          "claim": "Sold but undelivered stock is valued at selling price less discounts and expenses otherwise incurred.",
+          "url": "https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf",
+          "edition": "ISO Building and Personal Property Coverage Form, CP 00 10 10 00",
+          "locator": "Section E, Loss Condition 7, Valuation",
+          "quote": "you have sold but not delivered at the selling price less discounts and expenses you otherwise would have had"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1000-50",
+          "result": "950",
+          "unit": "$",
+          "target": "answer"
+        }
+      ]
     }
   }
 }

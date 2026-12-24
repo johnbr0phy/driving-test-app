@@ -1,8 +1,8 @@
 {
-  "author": "adjuster-nc-author",
-  "novice": "adjuster-nc-novice-reader",
-  "choices": "adjuster-nc-choices-reader",
-  "reviewer": "adjuster-nc-subject-reviewer",
+  "author": "adjuster-nc-author and shared-rewriter-adjuster-2026-12-24",
+  "novice": "adjuster-nc-novice-reader and shared-novice-adjuster-2026-12-24",
+  "choices": "adjuster-nc-choices-reader and shared-choices-adjuster-2026-12-24",
+  "reviewer": "adjuster-nc-subject-reviewer and shared-subject-adjuster-2026-12-24",
   "items": {
     "ADJNC-LAW-001": {
       "mistakes": {
@@ -1301,6 +1301,19 @@
       "revision": "c3d568bd0ade9227af99b520d88f5e78d4a49d13749cc89856ba284851480f76",
       "novice": "knowledge",
       "rule": "Must know pain and suffering are general damages, as opposed to special damages.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJNC-WTRM-439": {
+      "mistakes": {
+        "0": "The learner values the sofa at the store's cost, as for stock that has not been sold.",
+        "1": "The learner takes the delivery cost off the store's cost instead of off the selling price.",
+        "3": "The learner uses the full selling price and forgets the delivery expense that was never spent."
+      },
+      "defence": "",
+      "revision": "e29a7f70889d0eb53bc55d17d37454110fd9d77cddf67c3341470feeccfcde21",
+      "novice": "knowledge",
+      "rule": "Must know stock sold but not delivered is valued at selling price less unincurred expenses (1,000 - 50), not at the 600 cost.",
       "pick": 1,
       "why": "G"
     }

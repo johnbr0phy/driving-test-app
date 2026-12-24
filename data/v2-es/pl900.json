@@ -1022,55 +1022,55 @@
    "explanation": "Las instrucciones y respuestas no se comparten con otros clientes ni se usan para entrenar los modelos de OpenAI, y Copilot respeta los permisos existentes. Según la región, es posible que los administradores deban permitir el movimiento de datos para algunas características."
   },
   "PL900-T2-046": {
-   "stem": "Coincide cada necesidad al componente Dataverse que lo cumple.",
+   "stem": "Relaciona cada necesidad con el componente de Dataverse que la satisface.",
    "rows": [
-    "Mostrar una lista filtrada, clasificada de proyectos activos",
-    "Guía al personal a través de las mismas etapas cada vez que a bordo de un cliente",
-    "Editar cada detalle de una fila de proyecto",
-    "Permita que los usuarios cambien entre 'Mis casos abiertos' y 'Todos los casos abiertos'"
+    "Mostrar una lista filtrada y ordenada de proyectos activos",
+    "Guiar al personal por las mismas etapas cada vez que incorpora un cliente",
+    "Editar todos los detalles de una fila de proyecto",
+    "Permitir que los usuarios alternen entre «Mis casos abiertos» y «Todos los casos abiertos»"
    ],
    "columns": [
-    "Forma principal",
-    "Ver",
-    "Flujo de proceso de negocios"
+    "Formulario principal",
+    "Vista",
+    "Flujo de proceso de negocio"
    ],
-   "explanation": "Las vistas definen las columnas, clasifican y filtran de una lista de filas, las formas principales son la interfaz completa para una fila, y los flujos de proceso de negocios guían a los usuarios a través de etapas."
+   "explanation": "Las vistas definen las columnas, el orden y los filtros de una lista de filas; los formularios principales son la interfaz completa de una fila y los flujos de proceso de negocio guían a los usuarios por etapas."
   },
   "PL900-T2-047": {
-   "stem": "Wide World Importers quiere cada email de un cliente clave enviado a un canal de Equipo automáticamente. ¿Qué disparador debe comenzar el flujo con?",
+   "stem": "Wide World Importers quiere publicar automáticamente todos los correos electrónicos de un cliente clave en un canal de Teams. ¿Con qué desencadenador debe comenzar el flujo?",
    "options": [
-    "Activar manualmente un flujo",
-    "Cuando un nuevo correo electrónico llega (V3)",
+    "Desencadenar manualmente un flujo",
+    "Cuando llega un correo electrónico nuevo (V3)",
     "Recurrencia",
-    "Cuando se presenta una nueva respuesta"
+    "Cuando se envía una nueva respuesta"
    ],
-   "explanation": "El disparador de Outlook Office 365 Cuando un nuevo correo electrónico llega (V3) comienza un flujo automatizado; una acción de los equipos luego publica el mensaje."
+   "explanation": "El desencadenador de Office 365 Outlook Cuando llega un correo electrónico nuevo (V3) inicia un flujo automatizado; después, una acción de Teams publica el mensaje."
   },
   "PL900-T2-048": {
-   "stem": "¿Qué habilidad Copilot en Power Automate para el escritorio añade acciones a un flujo que ya existe?",
+   "stem": "¿Qué habilidad de Copilot en Power Automate para escritorio agrega acciones a un flujo existente?",
    "options": [
-    "Agregue un paso que",
-    "Summarizar acciones y subflujos",
+    "Agregar un paso que (Add a step that)",
+    "Resumir acciones y subflujos",
     "Crear flujos",
-    "Ayúdame a entender"
+    "Ayudarme a entender"
    ],
-   "explanation": "La Agrega un paso que la habilidad añade acciones al final del flujo o bajo una acción seleccionada. Ayúdame a entender respuestas preguntas de producto."
+   "explanation": "La habilidad Add a step that agrega acciones al final del flujo o debajo de una acción seleccionada. Help me understand responde preguntas sobre el producto."
   },
   "PL900-T2-049": {
-   "stem": "Un fabricante editó varios temas después de que el agente fuera publicado. ¿Qué debe pasar antes de que los usuarios en cada canal obtengan los cambios?",
+   "stem": "Un creador editó varios temas después de publicar el agente. ¿Qué debe hacer antes de que los usuarios de todos los canales reciban los cambios?",
    "options": [
-    "Añadir cada canal de nuevo",
-    "Publica de nuevo el agente",
-    "Enciende la orquestación generativa",
-    "Ejecute una evaluación de agente"
+    "Agregar cada canal nuevamente",
+    "Volver a publicar el agente",
+    "Activar la orquestación generativa",
+    "Ejecutar una evaluación del agente"
    ],
    "explanation": "La publicación se aplica a todos los canales conectados. Si cambia el agente y no publica, los clientes siguen recibiendo el contenido antiguo."
   },
   "PL900-T2-050": {
-   "stem": "En el diseñador de aplicaciones basado en modelos, ¿qué añade un fabricante para dar la navegación de la aplicación a una tabla o página personalizada?",
+   "stem": "En el diseñador de aplicaciones basadas en modelos, ¿qué agrega un creador para permitir la navegación de la aplicación a una tabla o página personalizada?",
    "options": [
-    "Una regla de negocios",
-    "Una columna de elección",
+    "Una regla de negocio",
+    "Una columna de opción",
     "Un formulario de vista rápida",
     "Una página"
    ],
@@ -1084,7 +1084,7 @@
     "Formulario",
     "Mapa del sitio"
    ],
-   "explanation": "Las aplicaciones basadas en modelos se construyen a partir de componentes como formularios, vistas, gráficos y paneles."
+   "explanation": "Las aplicaciones basadas en modelos se crean a partir de componentes como formularios, vistas, gráficos y paneles. Los gráficos muestran los datos visualmente."
   },
   "PL900-D-002": {
    "stem": "Los empleados rellenan hoy un formulario de gastos de papel. ¿Qué producto permite que el negocio lo sustituya con una aplicación personalizada en teléfonos y tabletas, con poco o ningún código?",
@@ -1097,37 +1097,37 @@
    "explanation": "Power Apps crea aplicaciones de negocios personalizadas con poco o ningún código que funciona en un navegador y en dispositivos iOS y Android."
   },
   "PL900-D-003": {
-   "stem": "En términos actuales Dataverse, ¿cuál es el nombre para lo que se llamaba un conjunto de opciones?",
+   "stem": "En la terminología actual de Dataverse, ¿cómo se denomina lo que antes se llamaba conjunto de opciones?",
    "options": [
-    "Remo",
+    "Fila",
     "Columna",
-    "Elección",
-    "Buscando"
+    "Opción (Choice)",
+    "Búsqueda (Lookup)"
    ],
-   "explanation": "Desde noviembre 2020 Dataverse utiliza tabla, columna, fila y elección en lugar de entidad, campo, registro y conjunto de opciones."
+   "explanation": "Desde noviembre de 2020, Dataverse usa tabla, columna, fila y opción en lugar de entidad, campo, registro y conjunto de opciones."
   },
   "PL900-D-004": {
    "stem": "¿Cuántas bases de datos Dataverse pueden tener un entorno de Power Platform?",
    "options": [
     "Una para cada aplicación",
     "Exactamente dos",
-    "Cero o uno",
+    "Cero o una",
     "Hasta cinco"
    ],
    "explanation": "Cada entorno puede tener cero o una base de datos Dataverse."
   },
   "PL900-D-005": {
-   "stem": "¿Qué tipo de flujo Power Automate permite que un fabricante sólo diga la intención de un paso y tiene AI elegir las acciones?",
+   "stem": "¿Qué tipo de flujo de Power Automate permite que un creador indique solo la intención de un paso y que la IA elija las acciones?",
    "options": [
-    "Corrientes de escritorio",
-    "Corrientes de nube programadas",
-    "Acciones generadoras",
-    "Corrientes de procesos institucionales"
+    "Flujos de escritorio",
+    "Flujos de nube programados",
+    "Acciones generativas",
+    "Flujos de proceso de negocio"
    ],
-   "explanation": "Las acciones generativas, en vista previa, tomen una intención y dejen que AI elija el conjunto correcto de acciones en el orden correcto."
+   "explanation": "Las acciones generativas, en versión preliminar, reciben una intención y permiten que la IA elija el conjunto de acciones adecuado en el orden correcto."
   },
   "PL900-D-006": {
-   "stem": "¿Qué parte de un flujo corre después del gatillo y hace el trabajo, como enviar un correo electrónico?",
+   "stem": "¿Qué parte de un flujo se ejecuta después del desencadenador y realiza el trabajo, como enviar un correo electrónico?",
    "options": [
     "Un entorno",
     "Una acción",
@@ -1137,21 +1137,21 @@
    "explanation": "Las acciones son los pasos que el flujo realiza después de que el evento del desencadenante suceda."
   },
   "PL900-D-007": {
-   "stem": "En un agente que utiliza orquestación clásica, ¿qué coincide el agente con el mensaje del usuario para elegir un tema?",
+   "stem": "En un agente que usa orquestación clásica, ¿con qué compara el agente el mensaje del usuario para elegir un tema?",
    "options": [
-    "URLs de fuente de conocimiento",
-    "Descripción de la herramienta",
-    "Frases de desencadenante",
-    "Nombres de los canales"
+    "URL de orígenes de conocimiento",
+    "Descripciones de herramientas",
+    "Frases desencadenadoras",
+    "Nombres de canales"
    ],
-   "explanation": "Con orquestación clásica cada tema tiene frases de disparador, y el entendimiento del lenguaje natural encuentra el mejor partido; las palabras no tienen que coincidir exactamente."
+   "explanation": "Con orquestación clásica, cada tema tiene frases desencadenadoras y la comprensión del lenguaje natural encuentra la mejor coincidencia; las palabras no tienen que coincidir exactamente."
   },
   "PL900-D-008": {
    "stem": "Si un agente se ve arriesgado, ¿qué puede hacer un administrador en el Agente 365 mientras la seguridad investiga?",
    "options": [
     "Bloquear el agente de inmediato",
     "Quitar sus temas",
-    "Muévete a un entorno de caja de arena",
+    "Moverlo a un entorno de espacio aislado",
     "Convertirlo en un flujo de agente"
    ],
    "explanation": "El agente 365 permite que los administradores bloqueen un agente arriesgado inmediatamente mientras el equipo de seguridad investiga."
@@ -1159,32 +1159,32 @@
   "PL900-D-009": {
    "stem": "¿Por qué Microsoft recomienda construir una aplicación basada en modelos dentro de una solución?",
    "options": [
-    "Para moverlo entre entornos de desarrollo, ensayo y producción",
-    "Compartirlo sin funciones de seguridad",
-    "Para conectarlo a fuentes de datos fuera de Dataverse a través de conectores",
-    "Para controlar el diseño de cada pantalla"
+    "Moverla entre entornos de desarrollo, prueba y producción",
+    "Compartirla sin roles de seguridad",
+    "Conectarla a orígenes de datos fuera de Dataverse mediante conectores",
+    "Controlar el diseño de cada pantalla"
    ],
    "explanation": "Las soluciones empaquetan la aplicación, tablas, formularios y vistas para que puedan moverse entre entornos, lo cual es central para la gestión del ciclo de vida de aplicaciones."
   },
   "PL900-D-010": {
-   "stem": "Contoso ya funciona Dynamics 365 Sales. ¿Dónde está almacenado ese dato de ventas, por lo que los fabricantes pueden construir Power Apps en él sin un proyecto de integración?",
+   "stem": "Contoso ya usa Dynamics 365 Sales. ¿Dónde se almacenan los datos de ventas para que los creadores puedan usarlos en Power Apps sin un proyecto de integración?",
    "options": [
     "Microsoft Dataverse",
-    "Excel Libros de trabajo en línea",
-    "Listas SharePoint",
-    "OneDrive para negocios"
+    "Libros de Excel Online",
+    "Listas de SharePoint",
+    "OneDrive para la Empresa"
    ],
-   "explanation": "Dynamics 365 aplicaciones almacenan y aseguran sus datos en Dataverse, por lo que Power Apps puede utilizar las mismas tablas directamente."
+   "explanation": "Las aplicaciones de Dynamics 365 almacenan y protegen sus datos en Dataverse, por lo que Power Apps puede usar directamente las mismas tablas."
   },
   "PL900-D-011": {
-   "stem": "¿Qué poderes de servicio de datos Azure Tablas elásticas Dataverse?",
+   "stem": "¿Qué servicio de datos de Azure da soporte a las tablas elásticas de Dataverse?",
    "options": [
     "Azure Data Lake Storage",
     "Azure Blob Storage",
     "Azure SQL Database",
     "Azure Cosmos DB"
    ],
-   "explanation": "Las tablas elásticas funcionan en Azure Cosmos DB, que se adapta a conjuntos de datos muy grandes con alta rentabilidad."
+   "explanation": "Las tablas elásticas se ejecutan en Azure Cosmos DB, que es adecuado para conjuntos de datos muy grandes con alta capacidad de procesamiento."
   },
   "PL900-D-012": {
    "stem": "¿Qué tipo de entorno expira después de 30 días y se limita a uno por usuario?",
@@ -1192,9 +1192,9 @@
     "Espacio aislado",
     "Prueba",
     "Producción",
-    "Developer"
+    "Desarrollador"
    ],
-   "explanation": "Los entornos de prueba soportan pruebas a corto plazo y se limpian automáticamente después de 30 días."
+   "explanation": "Los entornos de prueba permiten realizar pruebas a corto plazo y se eliminan automáticamente después de 30 días."
   },
   "PL900-D-013": {
    "stem": "Los cinco revisores deben dar su propia respuesta a un conjunto de opciones personalizadas antes de que el flujo continúe. ¿Qué tipo de aprobación encaja?",
@@ -1207,24 +1207,24 @@
    "explanation": "Respuestas personalizadas - Esperar todas las respuestas le permite definir las opciones, y cada aprobador debe responder para completar el proceso."
   },
   "PL900-D-014": {
-   "stem": "¿Qué conector proporciona el gatillo Cuando un nuevo correo electrónico llega (V3)?",
+   "stem": "¿Qué conector proporciona el desencadenador Cuando llega un correo electrónico nuevo (V3)?",
    "options": [
     "SharePoint",
     "Office 365 Outlook",
-    "Equipos Microsoft",
-    "Aprobaciones"
+    "Microsoft Teams",
+    "Approvals"
    ],
-   "explanation": "Cuando un nuevo correo electrónico llega (V3) es uno de los desencadenantes del conector Office 365 Outlook."
+   "explanation": "Cuando llega un correo electrónico nuevo (V3) es uno de los desencadenadores del conector de Office 365 Outlook."
   },
   "PL900-D-015": {
-   "stem": "¿Redirigir a qué tema del sistema termina toda la conversación en lugar de regresar al tema original?",
+   "stem": "¿Redirigir a qué tema del sistema termina toda la conversación en lugar de volver al tema original?",
    "options": [
-    "Escalada",
-    "Múltiples temas emparejados",
-    "Comienzan las conversaciones",
-    "Retroceso"
+    "Escalar (Escalate)",
+    "Varios temas coincidentes (Multiple Topics Matched)",
+    "Inicio de la conversación (Conversation Start)",
+    "Reserva (Fallback)"
    ],
-   "explanation": "Redirección al fin de la conversación, el éxito confirmado, el fracaso confirmado, el adiós, el escalado o el inicio termina la conversación."
+   "explanation": "Redirigir a Fin de conversación, Éxito confirmado, Error confirmado, Despedida, Escalar o Empezar de nuevo termina la conversación."
   },
   "PL900-D-016": {
    "stem": "¿Qué vista del agente 365 muestra a agentes en un mapa visual agrupado por la plataforma en la que fueron construidos?",

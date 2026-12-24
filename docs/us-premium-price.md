@@ -14,7 +14,7 @@ Only visitors on eligible US web pages with analytics permitted can join. The pr
 
 Open [Admin > Ops > A/B tests](https://www.tigertest.io/admin?tab=ops&view=ab) and look under Running. The US Premium price card uses the same report as the command below. The $16.99 comparison has its own version (`usPriceSplit2`) so it cannot pick up offers from earlier versions or the $9.99 baseline. The page gets aggregate numbers only. Refresh requests a fresh report.
 
-The first rows show browsers, purchases, refunds and net revenue so far. They include purchases during windows that are still open. The comparison below them counts only complete seven-day windows. A pending rate means there are no complete windows yet. Check any warnings about unmatched payments or different prices before comparing groups. After enrollment stops, the report moves to Ended A/B tests if anyone saw a price. Refunds and open windows can still change the results.
+The first rows show browsers, purchases, refunds and net revenue so far. They include purchases during windows that are still open. Net per 1,000 browsers so far is preliminary: browsers still inside their seven days are in the denominator. The comparison below them counts only complete seven-day windows. A pending rate means there are no complete windows yet. The card says "Too early to call" until each price has 100 buyers in completed windows. Check any warnings about unmatched payments or different prices before comparing groups. After enrollment stops, the report moves to Ended A/B tests if anyone saw a price. Refunds and open windows can still change the results.
 
 ## How to check the baseline
 
@@ -37,9 +37,16 @@ The history dates are inclusive UTC. The country series began on November 12, 20
 
 ## Reading the result
 
-Use **net USD cents per 1,000 exposed browsers** for the split decision. Each arm shows all exposed browsers and the subset with seven complete days since first exposure. Conversion and revenue use only that mature subset. Count payments settled within the first seven days. A fully refunded payment contributes zero revenue and does not count toward paying browsers. Net means after refunds, before payment processing fees. A null rate means there are no mature browsers yet.
+Use **net USD cents per 1,000 exposed browsers** for the split decision. Each arm shows all exposed browsers and the subset with seven complete days since first exposure. Conversion and revenue use only that mature subset. Count payments settled within the first seven days. A fully refunded payment contributes zero revenue, but its browser still counts as a buyer and in conversion. Net means after refunds, before payment processing fees. A null rate means there are no mature browsers yet.
 
 Choose a sample size and end date before evaluating the split, using the baseline conversion rate. Compare the concurrent arms. Check conversion, refund share, sample balance, unmatched payments and mismatched prices before interpreting any lift. At equal refund rates, the higher price breaks even if conversion stays above 9.99 / 16.99, or about 58.8% of control. Recheck after the 14-day refund period. Missing exposures or session links can lower attributed results. The report flags unmatched purchases and price discrepancies.
+
+## Checking the split
+
+Assignments are not stored, only shown offers. The arm is a pure hash of the browser ID, so the report recomputes it for every US guest in `learnerDays` (guests who answered a question) from the first to the last offer day. The card shows how many of those guests belong to each price and how many of them saw it. Signed-in learners are left out because `learnerDays` stores their account ID, not the browser ID. The same guests are eligible either way, so a few who never qualified for the test sit in both arms.
+
+- Similar shown shares: an uneven number of shown browsers is most likely chance in the hash.
+- Different shown shares: one arm is losing offers between the quote and the paywall. Look there before trusting the comparison.
 
 ## Verification and rollback
 

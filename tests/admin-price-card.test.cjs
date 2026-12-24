@@ -47,7 +47,9 @@ test("Ops shows the split above the archive, including early sales without a pre
   const html = render(report(1));
   assert.match(html, /Running US Premium price .*\$9.99 Control \$16.99 Higher/);
   assert.match(html, /Purchases so far 0 1 Refunds so far \$0.00 \$3.00 Net revenue so far \$0.00 \$13.99/);
+  assert.match(html, /Net per 1,000 browsers so far \(preliminary\) \$0.00 \$13,990.00/);
   assert.match(html, /Net per 1,000 browsers Pending Pending/);
+  assert.match(html, /Too early to call/);
   assert.match(html, /Conversion Pending Pending/);
   assert.doesNotMatch(html, /No test is running|NaN|Infinity|earned/);
   const tab = ABTestsTab();
@@ -58,11 +60,22 @@ test("Ops shows the split above the archive, including early sales without a pre
 test("only completed windows enter the comparison, including a zero control and excluded payments", () => {
   const data = report(7);
   const html = render({ ...data, unmatchedPurchases: 2, priceMismatches: 1 });
+  const withBuyers = (control, higher) => render({
+    ...data, control: { ...data.control, payingBrowsers: control }, higher: { ...data.higher, payingBrowsers: higher },
+  });
   assert.match(html, /Net per 1,000 browsers \$0.00 \$13,990.00/);
   assert.match(html, /Conversion 0.00% 100.00%/);
-  assert.match(html, /\$16.99 earned \$13,990.00 more per 1,000 browsers than \$9.99/);
+  assert.match(html, /Too early to call. Each price needs 100 buyers in completed windows. \$9.99 has 0 and \$16.99 has 1\./);
+  for (const early of [html, withBuyers(99, 100), withBuyers(100, 99)]) assert.doesNotMatch(early, /earned/);
+  assert.match(withBuyers(100, 100), /\$16.99 earned \$13,990.00 more per 1,000 browsers than \$9.99/);
   assert.match(html, /2 without a matching offer and 1 with a different price/);
   assert.doesNotMatch(html, /NaN|Infinity/);
+});
+
+test("the split check shows assigned and shown browsers for each price", () => {
+  const data = report(1);
+  const html = render({ ...data, control: { ...data.control, assignedGuests: 400, assignedGuestsShown: 100 } });
+  assert.match(html, /Assigned to price 400 0 Of those, shown price 100 \(25.0%\) 0/);
 });
 
 test("a new split stays visible before traffic and a stopped split is archived only after traffic", () => {

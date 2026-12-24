@@ -1,10 +1,13 @@
+import { isBotUserAgent } from "@/lib/botUserAgent";
 import { isInternalEmail } from "@/lib/internal";
 import { paymentNetUsdCents, stripeUnitAmount, USD_PRICE, US_TEST_PRICE } from "@/lib/pricing";
-import { PRICE_TESTS, type PriceTest } from "@/lib/server/usPremiumPrice";
+import { priceAssignment, PRICE_TESTS, type PriceTest } from "@/lib/server/usPremiumPrice";
 
 const WINDOW = 7 * 86_400_000;
 type Row = Record<string, unknown>;
 type Entry = Row & { key: string };
+/** One learnerDays document: guest browser IDs that answered a question, with country and user agent. */
+type AnswerDay = { guests?: unknown; guestMeta?: unknown };
 
 function sales() {
   return { settledPurchases: 0, fullyRefunded: 0, grossCents: 0, refundsCents: 0, netCents: 0 };
@@ -52,9 +55,10 @@ export function historicalPriceSummary(
 
 export function priceReport(
   test: PriceTest, exposures: Entry[], checkouts: Entry[], payments: Entry[], internal: Set<string>, now = Date.now(),
+  answerDays: AnswerDay[] = [],
 ) {
   const cohort = (priceCents: number) => ({
-    priceCents, exposedBrowsers: 0, matureBrowsers: 0, buyers: new Set<string>(), ...sales(),
+    priceCents, assignedGuests: 0, assignedGuestsShown: 0, exposedBrowsers: 0, matureBrowsers: 0, buyers: new Set<string>(), ...sales(),
     pendingPurchases: 0, pendingNetCents: 0, pendingRefundsCents: 0,
   });
   const control = cohort(stripeUnitAmount(USD_PRICE));
@@ -78,6 +82,22 @@ export function priceReport(
     exposed.set(row.key, { group, at });
     group.exposedBrowsers++;
     if (at + WINDOW <= now) group.matureBrowsers++;
+  }
+  // Split check. The arm is a pure hash of the browser ID, so it can be worked out for US guests
+  // who never saw a price. Comparing the arms shows whether one loses more browsers before the offer.
+  const guests = new Set<string>();
+  for (const day of answerDays) {
+    const meta = (day.guestMeta ?? {}) as Record<string, { c?: unknown; ua?: unknown } | undefined>;
+    for (const browserId of Array.isArray(day.guests) ? day.guests : []) {
+      const { c, ua } = meta[browserId] ?? {};
+      if (c !== "US" || (typeof ua === "string" && isBotUserAgent(ua, now))) continue;
+      const assignment = priceAssignment(test, browserId);
+      if (!assignment || guests.has(assignment.id) || internalBrowsers.has(assignment.id)) continue;
+      guests.add(assignment.id);
+      const group = assignment.arm === "higher" ? higher : control;
+      group.assignedGuests++;
+      if (exposed.has(assignment.id)) group.assignedGuestsShown++;
+    }
   }
   const seen = new Set<string>();
   let unmatchedPurchases = 0;
@@ -103,7 +123,8 @@ export function priceReport(
       continue;
     }
     add(group, paid);
-    if (paid.net > 0) group.buyers.add(id);
+    // A refunded buyer still chose this price. Refunds only reduce net revenue.
+    group.buyers.add(id);
   }
   function summary({ buyers, ...group }: typeof control) {
     const n = group.matureBrowsers;

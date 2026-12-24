@@ -1,0 +1,162 @@
+{
+  "exam": "realestatebroker-fl",
+  "bank": [
+    "data/realestatebroker-al-questions.json",
+    "data/realestatebroker-ar-questions.json",
+    "data/realestatebroker-ca-questions.json",
+    "data/realestatebroker-ct-questions.json",
+    "data/realestatebroker-de-questions.json",
+    "data/realestatebroker-hi-questions.json",
+    "data/realestatebroker-ia-questions.json",
+    "data/realestatebroker-id-questions.json",
+    "data/realestatebroker-ky-questions.json",
+    "data/realestatebroker-la-questions.json",
+    "data/realestatebroker-md-questions.json",
+    "data/realestatebroker-mi-questions.json",
+    "data/realestatebroker-mn-questions.json",
+    "data/realestatebroker-ne-questions.json",
+    "data/realestatebroker-ny-questions.json",
+    "data/realestatebroker-oh-questions.json",
+    "data/realestatebroker-pa-questions.json",
+    "data/realestatebroker-sc-questions.json",
+    "data/realestatebroker-tx-questions.json",
+    "data/realestatebroker-va-questions.json",
+    "data/realestatebroker-wa-questions.json"
+  ],
+  "categories": {
+    "rebValue": [
+      "REBRAL-VALUE-021",
+      "REBRAL-VALUE-041",
+      "REBRAL-VALUE-042",
+      "REBRCA-VAL-006",
+      "REBRCA-VAL-010",
+      "REBRCA-VAL-013",
+      "REBRCT-VALUE-020",
+      "REBRDE-VALUE-041",
+      "REBRIA-VALUE-044",
+      "REBRID-VALUE-001",
+      "REBRID-VALUE-041",
+      "REBRID-VALUE-044",
+      "REBRLA-VALUE-041",
+      "REBRLA-VALUE-046",
+      "REBRMD-VALUE-043",
+      "REBRMN-VALUE-006",
+      "REBRNE-VALUE-001",
+      "REBRNY-VAL-003",
+      "REBRNY-VALUE-001",
+      "REBRNY-VALUE-020",
+      "REBRPA-VALUE-043",
+      "REBRWA-VALUE-043"
+    ],
+    "rebAgency": [
+      "REBRAL-AGENCY-021",
+      "REBRAR-AGENCY-007",
+      "REBRCT-AGENCY-046",
+      "REBRDE-AGENCY-028",
+      "REBRDE-AGENCY-046",
+      "REBRHI-AGENCY-044",
+      "REBRHI-AGENCY-051",
+      "REBRLA-AGENCY-048",
+      "REBRMD-AGENCY-048",
+      "REBRMI-AGENCY-011",
+      "REBRMN-AGENCY-053",
+      "REBRMN-AGENCY-054",
+      "REBRMN-AGENCY-055",
+      "REBRNE-AGENCY-041",
+      "REBRNE-AGENCY-047",
+      "REBROH-AGENCY-003",
+      "REBRSC-AGENCY-108",
+      "REBRTX-AGENCY-030",
+      "REBRVA-AGENCY-024",
+      "REBRVA-AGENCY-025"
+    ],
+    "rebFinance": [
+      "REBRAL-FIN-002",
+      "REBRAR-FIN-101",
+      "REBRCA-MATH-016",
+      "REBRCT-FIN-042",
+      "REBRCT-FIN-046",
+      "REBRDE-FIN-041",
+      "REBRDE-FIN-045",
+      "REBRIA-FIN-042",
+      "REBRID-FIN-041",
+      "REBRID-FIN-042",
+      "REBRID-FIN-046",
+      "REBRKY-FIN-043",
+      "REBRLA-FIN-041",
+      "REBRLA-FIN-047",
+      "REBRNY-FIN-004",
+      "REBRNY-FIN-020",
+      "REBRSC-FIN-106",
+      "REBRVA-FIN-042"
+    ],
+    "rebEnvironment": [
+      "REBRAL-ENV-008",
+      "REBRAL-ENV-014",
+      "REBRAR-ENV-103",
+      "REBRHI-ENV-006",
+      "REBRHI-ENV-041",
+      "REBRLA-ENV-045",
+      "REBROH-ENV-012",
+      "REBRPA-ENV-045",
+      "REBRSC-ENV-101"
+    ],
+    "rebPractice": [
+      "REBRAL-PRACT-023",
+      "REBRCT-PRACT-041",
+      "REBRDE-PRACT-046",
+      "REBRDE-PRACT-050",
+      "REBRHI-PRACT-049",
+      "REBRHI-PRACT-051",
+      "REBRID-PRACT-042",
+      "REBRLA-PRACT-005",
+      "REBRMD-PRACT-018",
+      "REBRMI-PRAC-001",
+      "REBRMN-PRACT-042",
+      "REBRMN-PRACT-048",
+      "REBRMN-PRACT-050",
+      "REBRNE-PRACT-047",
+      "REBRWA-PRAC-002"
+    ],
+    "rebProperty": [
+      "REBRAL-PROP-024",
+      "REBRAL-PROP-044",
+      "REBRAL-PROP-048",
+      "REBRCA-ENV-010",
+      "REBRCA-PROP-010",
+      "REBRCA-PROP-017",
+      "REBRCA-PROP-019",
+      "REBRHI-PROP-042",
+      "REBRHI-PROP-046",
+      "REBRIA-PROP-018",
+      "REBRLA-PROP-044",
+      "REBRLA-PROP-045",
+      "REBRMI-PROP-042",
+      "REBRMN-PROP-020",
+      "REBRMN-PROP-041",
+      "REBRMN-PROP-044"
+    ]
+  },
+  "left_out": {
+    "Giveaway: another question in this state explains that depreciation comes off the building and land is added in full": [
+      "REBRAL-VALUE-015"
+    ],
+    "State law: Florida presumes the broker is a transaction broker who may assist both sides with no brokerage disclosure, and bans dual agency even with consent (s. 475.278). Acting for both without saying so does not by itself let either side rescind, and the explanation wrongly suggests disclosure is what matters. Also sits badly with own FL-AGY-004": [
+      "REBRHI-AGENCY-052"
+    ],
+    "Giveaway: SC-AGENCY-108, also added, says a tenant sublets a store for one year of a five year lease, which names this same partial term transfer and hands over the key, a sublease": [
+      "REBRMN-AGENCY-047"
+    ],
+    "Law: this state's statute replaces the common law duties of a licensee": [
+      "REBROH-AGENCY-018"
+    ],
+    "Giveaway: VA-AGENCY-025, also added, says an owner ratifies an unauthorized lease and explains that ratifying gives it full authority, which hands over this key, Ratification of the act": [
+      "REBRTX-AGENCY-025"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-broker-3",
+    "date": "2026-12-24",
+    "list": "a1497f0564054a954a0ffd874e9f8463e1324c55cbe13b0d5e9635bb29302c0e"
+  }
+}

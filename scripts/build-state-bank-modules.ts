@@ -87,11 +87,9 @@ for (const v of EXAM_VARIANTS) {
   }
   const overlay = `i18n/${v.id}/es.json`;
   const spanish = existsSync(join(root, overlay));
-  // A Spanish state version needs its listed questions in Spanish too, and no source bank has them yet.
-  if (spanish && listed) throw new Error(`${v.id}: the questions in ${listPath} have no Spanish text`);
   if (spanish) {
-    // The picker and landing must never advertise an unfinished bank.
-    translatedQuestions(JSON.parse(readFileSync(join(root, bank), "utf8")),
+    // The picker and landing must never advertise an unfinished bank: the overlay needs every listed question too, under its ID here.
+    translatedQuestions(questions,
       JSON.parse(readFileSync(join(root, overlay), "utf8")), `${v.id}/es`);
     stateSpanishLanding({ ...v, translations: { es: stateSpanishTranslation(v) } });
     spanishIds.push(v.id);

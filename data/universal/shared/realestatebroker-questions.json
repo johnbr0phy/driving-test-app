@@ -332,6 +332,21 @@
  {
   "type": "REBROKER",
   "state": "CA",
+  "questionId": "REBRCA-ENV-010",
+  "category": "rebProperty",
+  "question": "Up to about what size of moldy area does EPA say a homeowner can usually clean without a contractor?",
+  "optionA": "3 square feet",
+  "optionB": "10 square feet",
+  "optionC": "50 square feet",
+  "optionD": "100 square feet",
+  "correctAnswer": "B",
+  "correctIndex": 1,
+  "explanation": "If the moldy area is less than about 10 square feet, roughly a 3 by 3 foot patch, most people can do the cleanup themselves.",
+  "sourceQuestionId": "REBRCA-ENV-010"
+ },
+ {
+  "type": "REBROKER",
+  "state": "CA",
   "questionId": "REBRCA-FIN-020",
   "category": "rebFinance",
   "question": "At closing a buyer pays the first year's homeowner's insurance premium. Under which Loan Estimate heading does it go?",
@@ -1382,6 +1397,21 @@
  {
   "type": "REBROKER",
   "state": "ID",
+  "questionId": "REBRID-VALUE-001",
+  "category": "rebValue",
+  "question": "Without other instructions, what is generally taken as an appraisal's effective date of value?",
+  "optionA": "Date the report was signed",
+  "optionB": "Date the sale contract was signed",
+  "optionC": "Date the property was inspected",
+  "optionD": "Date the loan is to close",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "The effective date of value is generally the date of inspection unless the appraiser is told otherwise. It is not the date the report is finished.",
+  "sourceQuestionId": "REBRID-VALUE-001"
+ },
+ {
+  "type": "REBROKER",
+  "state": "ID",
   "questionId": "REBRID-VALUE-041",
   "category": "rebValue",
   "question": "A home appraises at $420,000 and sells for $400,000. Which value do federal guidelines use for loan-to-value?",
@@ -1408,6 +1438,21 @@
   "correctIndex": 2,
   "explanation": "Land value is generally developed from comparable land sales. It is then added to the depreciated cost of the improvements.",
   "sourceQuestionId": "REBRID-VALUE-044"
+ },
+ {
+  "type": "REBROKER",
+  "state": "KY",
+  "questionId": "REBRKY-FIN-043",
+  "category": "rebFinance",
+  "question": "By when must a home buyer's Loan Estimate be delivered or mailed, ahead of consummation?",
+  "optionA": "Three business days before",
+  "optionB": "Ten business days before",
+  "optionC": "Seven business days before",
+  "optionD": "One business day before",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "The creditor must deliver or mail the Loan Estimate no later than the seventh business day before consummation.",
+  "sourceQuestionId": "REBRKY-FIN-043"
  },
  {
   "type": "REBROKER",
@@ -2308,6 +2353,36 @@
   "correctIndex": 2,
   "explanation": "Expenses are deducted to reach net operating income, so income rises by $9,000. Dividing that by 6% gives $150,000.",
   "sourceQuestionId": "REBRNY-VAL-003"
+ },
+ {
+  "type": "REBROKER",
+  "state": "NY",
+  "questionId": "REBRNY-VALUE-001",
+  "category": "rebValue",
+  "question": "A new $80,000 pool adds only $15,000 to a home's market price. What causes the lost value?",
+  "optionA": "Functional obsolescence",
+  "optionB": "External obsolescence",
+  "optionC": "Physical deterioration",
+  "optionD": "Principle of progression",
+  "correctAnswer": "A",
+  "correctIndex": 0,
+  "explanation": "A pool costing more than the market will pay is a superadequacy, or over-improvement, which is a form of functional obsolescence.",
+  "sourceQuestionId": "REBRNY-VALUE-001"
+ },
+ {
+  "type": "REBROKER",
+  "state": "NY",
+  "questionId": "REBRNY-VALUE-020",
+  "category": "rebValue",
+  "question": "A comparable sold while rented below market. Which rent should an appraiser use for its gross rent multiplier?",
+  "optionA": "Actual rent for the comparable",
+  "optionB": "Actual rent for the subject property",
+  "optionC": "Average of its actual and market rents",
+  "optionD": "Market rent for the comparable",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "When a comparable sold with rents not at market rates, its multiplier should be calculated from market rent instead of actual rent.",
+  "sourceQuestionId": "REBRNY-VALUE-020"
  },
  {
   "type": "REBROKER",

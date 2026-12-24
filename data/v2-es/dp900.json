@@ -128,40 +128,40 @@
     "Azure SQL Database",
     "Azure Database for MySQL"
    ],
-   "explanation": "SQL Managed Instance es PaaS con compatibilidad SQL Server casi completa y varias bases de datos por ejemplo, por lo que se adapta a la mayoría de las migraciones. SQL Database es compatible con la mayoría, pero no con todas las funciones de instancia."
+   "explanation": "SQL Managed Instance es PaaS con compatibilidad casi total con SQL Server y varias bases de datos por instancia, por lo que se adapta a la mayoría de las migraciones. SQL Database admite la mayoría de las características de instancia, pero no todas."
   },
   "DP900-T1-014": {
-   "stem": "Un informe debe mostrar cómo se levantó la pisada semanal de una tienda y cayó durante un año. ¿Qué visual encaja mejor?",
+   "stem": "Un informe debe mostrar cómo aumentó y disminuyó la afluencia semanal de clientes a una tienda durante un año. ¿Qué objeto visual es el más adecuado?",
    "options": [
     "Tarjeta",
-    "Mapa lleno",
-    "Gráfico de piezas",
-    "Gráfico de línea"
+    "Mapa relleno",
+    "Gráfico circular",
+    "Gráfico de líneas"
    ],
-   "explanation": "Los gráficos muestran las tendencias a lo largo del tiempo. Los gráficos de los pedazos muestran partes de un todo, y una tarjeta muestra una sola figura clave."
+   "explanation": "Los gráficos de líneas muestran tendencias a lo largo del tiempo. Los gráficos circulares muestran partes de un total y las tarjetas muestran una sola cifra clave."
   },
   "DP900-T1-015": {
    "stem": "Un equipo quiere que Fabric lea archivos en Amazon S3 sin copiarlos en OneLake. ¿Qué debe usar?",
    "options": [
-    "Espejo de Fabric",
-    "Ataque OneLake",
-    "Un flujo de eventos",
-    "Un flujo de datos Gen2"
+    "Creación de reflejos de Fabric (mirroring)",
+    "Un acceso directo de OneLake",
+    "Un Eventstream",
+    "Un Dataflow Gen2"
    ],
    "explanation": "Un acceso directo a OneLake es una referencia en directo a los datos en Data Lake Storage Gen2, Amazon S3, Google Cloud Storage u otra ubicación OneLake, sin copia."
   },
   "DP900-T1-016": {
-   "stem": "¿Qué nivel de acceso de bloque mantiene los datos fuera de línea, por lo que un bloque no puede ser leído hasta que se mueve a otro nivel?",
+   "stem": "¿Qué nivel de acceso de blobs mantiene los datos sin conexión, de modo que no se puede leer un blob hasta moverlo a otro nivel?",
    "options": [
     "Cold",
     "Cool",
     "Archive",
     "Hot"
    ],
-   "explanation": "Archivo es el único nivel sin conexión: tiene el menor costo de almacenamiento, y un bloque debe ser rehidratado a caliente, fresco o frío, que puede tomar hasta 15 horas, antes de que pueda ser leído."
+   "explanation": "Archive es el único nivel sin conexión: tiene el menor costo de almacenamiento y el blob debe rehidratarse al nivel Hot, Cool o Cold antes de poder leerse, lo que puede tardar hasta 15 horas."
   },
   "DP900-T1-017": {
-   "stem": "Coincide cada elemento con el tipo de datos que es:",
+   "stem": "Relaciona cada elemento con su tipo de datos:",
    "rows": [
     "Un video de una demostración de producto",
     "Una fila de pedidos en una tabla de ventas",
@@ -182,30 +182,30 @@
     "Azure Files",
     "Azure SQL Managed Instance"
    ],
-   "explanation": "Cosmos DB es una base de datos NoSQL distribuida a nivel mundial: puede agregar regiones en cualquier momento, escribir en varias regiones y obtener lecturas y escritos de un solo dígito milisegundos."
+   "explanation": "Cosmos DB es una base de datos NoSQL distribuida globalmente: se pueden agregar regiones en cualquier momento, escribir datos en varias regiones y obtener lecturas y escrituras con latencia de milisegundos de un solo dígito."
   },
   "DP900-T1-019": {
-   "stem": "¿Qué motor de código abierto es Azure Databricks construidos en?",
+   "stem": "¿En qué motor de código abierto se basa Azure Databricks?",
    "options": [
     "Apache Spark",
     "Apache Kafka",
     "Apache Cassandra",
     "Apache Gremlin"
    ],
-   "explanation": "Azure Databricks está construido en Apache Spark para ingeniería de datos a gran escala, ciencia de datos y analítica SQL sobre formatos de la casa de lagos, principalmente Delta Lake."
+   "explanation": "Azure Databricks se basa en Apache Spark para ingeniería de datos a gran escala, ciencia de datos y análisis SQL en formatos de lakehouse, principalmente Delta Lake."
   },
   "DP900-T1-020": {
-   "stem": "Después de que una transacción se compromete, el servidor pierde energía. En reiniciar el cambio sigue ahí. ¿Qué propiedad es esta?",
+   "stem": "Después de confirmar una transacción, el servidor se queda sin energía. Al reiniciar, el cambio sigue presente. ¿Qué propiedad es esta?",
    "options": [
     "Durabilidad",
     "Consistencia",
     "Aislamiento",
     "Atomicidad"
    ],
-   "explanation": "La durabilidad significa que una transacción comprometida permanece comprometida y se persiste, incluso si el sistema se apaga."
+   "explanation": "La durabilidad significa que una transacción confirmada permanece confirmada y sus cambios persisten, incluso si se apaga el sistema."
   },
   "DP900-T1-021": {
-   "stem": "Coincide cada declaración a su grupo de SQL:",
+   "stem": "Relaciona cada instrucción con su categoría de SQL:",
    "rows": [
     "CREATE TABLE",
     "GRANT",
@@ -219,84 +219,84 @@
    "explanation": "El lenguaje de definición de datos (CREATE, ALTER, DROP, RENAME) define objetos; el lenguaje de control de datos (GRANT, DENY, REVOKE) administra permisos; el lenguaje de manipulación de datos (SELECT, INSERT, UPDATE, DELETE) funciona con filas."
   },
   "DP900-T1-022": {
-   "stem": "Varias bases de datos pequeñas alcanzan su pico en diferentes épocas del mes. ¿Qué opción Azure SQL Database les permite compartir recursos?",
+   "stem": "Varias bases de datos pequeñas alcanzan su pico de actividad en diferentes momentos del mes. ¿Qué opción de Azure SQL Database les permite compartir recursos?",
    "options": [
     "Base de datos única sin servidor",
-    "réplica de lectura",
-    "Hiperescala",
-    "Grupo elástica"
+    "Réplica de lectura",
+    "Hyperscale",
+    "Grupo elástico"
    ],
-   "explanation": "Un grupo elástico permite que múltiples bases de datos compartan un conjunto de recursos, que se adapta a bases de datos cuyos períodos ocupados no superponen."
+   "explanation": "Un grupo elástico permite que varias bases de datos compartan un conjunto de recursos, algo adecuado para bases de datos cuyos períodos de actividad máxima no se superponen."
   },
   "DP900-T1-023": {
-   "stem": "En un modelo semántico, ¿qué es una tabla de valores numéricos registrada para cada venta llamada?",
+   "stem": "En un modelo semántico, ¿cómo se denomina una tabla de valores numéricos registrados para cada venta?",
    "options": [
     "Una tabla de dimensiones",
     "Una jerarquía",
-    "Una rodaja",
+    "Una segmentación de datos",
     "Una tabla de hechos"
    ],
-   "explanation": "Las tablas de datos contienen medidas numéricas, típicamente una fila por evento. Las tablas de dimensión describen las entidades que agrega, como el producto o la fecha."
+   "explanation": "Las tablas de hechos contienen medidas numéricas, normalmente una fila por evento. Las tablas de dimensiones describen las entidades según las cuales se agregan los datos, como el producto o la fecha."
   },
   "DP900-T1-024": {
-   "stem": "¿Qué formato de archivo almacena datos por columna y es ampliamente utilizado en lagos de datos y lagos?",
+   "stem": "¿Qué formato de archivo almacena datos por columna y se usa ampliamente en lagos de datos y lakehouses?",
    "options": [
     "XML",
     "Avro",
     "CSV",
     "Parquet"
    ],
-   "explanation": "El Parquet es un formato columnar: los valores de cada columna se almacenan juntos en grupos de filas, que se adapta a las consultas analíticas. Avro almacena datos por fila con un encabezado JSON."
+   "explanation": "Parquet es un formato columnar: los valores de cada columna se almacenan juntos en grupos de filas, lo que resulta adecuado para consultas analíticas. Avro almacena datos por fila con un encabezado JSON."
   },
   "DP900-T1-025": {
-   "stem": "¿Qué protocolo permite a los clientes de Windows, Linux y macOS montar un archivo compartido de Azure?",
+   "stem": "¿Qué protocolo permite que los clientes de Windows, Linux y macOS monten un recurso compartido de archivos de Azure?",
    "options": [
     "NFS",
     "Rango HTTP",
     "SMB",
     "FTP"
    ],
-   "explanation": "Server Message Block (SMB) comparte trabajo de Windows, Linux y macOS. Las acciones de NFS son para clientes de Linux y necesitan el nivel SSD."
+   "explanation": "Los recursos compartidos Server Message Block (SMB) funcionan desde Windows, Linux y macOS. Los recursos compartidos NFS están destinados a clientes Linux y requieren el nivel SSD."
   },
   "DP900-T1-026": {
    "stem": "Una señal de alarma de humo debe desencadenar acción en segundos. ¿Qué enfoque de procesamiento encaja?",
    "options": [
-    "Proceso de tramitación de la corriente",
+    "Procesamiento de flujos",
     "Exportación manual",
-    "Presentación de informes mensuales",
-    "Procesamiento de lotes"
+    "Generación de informes mensuales",
+    "Procesamiento por lotes"
    ],
-   "explanation": "El procesamiento de corriente maneja cada evento cuando llega, con latencia de segundos o milisegundos, que las alertas críticos de tiempo necesitan. El procesamiento de lotes espera para procesar datos juntos."
+   "explanation": "El procesamiento de flujos gestiona cada evento a medida que llega, con latencia de segundos o milisegundos, como requieren las alertas críticas en el tiempo. El procesamiento por lotes espera para procesar datos conjuntamente."
   },
   "DP900-T1-027": {
-   "stem": "Una aplicación AI encuentra documentos con un significado similar a una pregunta. ¿Qué tipo de datos compara?",
+   "stem": "Una aplicación de IA encuentra documentos con un significado similar al de una pregunta. ¿Qué tipo de datos compara?",
    "options": [
-    "Claves de relacion",
+    "Claves relacionales",
     "Texto delimitado",
-    "Objetos grandes binarios",
-    "Incrustaciones vectoriales"
+    "Objetos binarios grandes",
+    "Representaciones vectoriales (embeddings)"
    ],
-   "explanation": "Los datos vectoriales, también llamados embeddings, son una representación numérica de contenidos como texto o imágenes, que las aplicaciones AI comparan con encontrar contenido semánticamente similar."
+   "explanation": "Los datos vectoriales, también llamados embeddings, son representaciones numéricas de contenidos como texto o imágenes que las aplicaciones de IA comparan para encontrar contenido semánticamente similar."
   },
   "DP900-T1-028": {
    "stem": "¿Qué describe una carga de trabajo analítica?",
    "options": [
-    "Muchas pequeñas entradas y actualizaciones",
-    "CRUD de fila por hoja de una aplicación web",
-    "Consultas más históricas",
-    "Filas de bloqueo durante cada venta"
+    "Muchas inserciones y actualizaciones pequeñas",
+    "Operaciones CRUD fila por fila desde una aplicación web",
+    "Consultas principalmente de lectura sobre datos históricos",
+    "Bloqueo de filas durante cada venta"
    ],
-   "explanation": "Los sistemas analíticos son sólo lectura o lectura-en su mayoría y contienen grandes volúmenes de datos históricos para la presentación de informes. Los escritos pequeños frecuentes son típicos de la OLTP."
+   "explanation": "Los sistemas analíticos son de solo lectura o principalmente de lectura y contienen grandes volúmenes de datos históricos para informes. Las escrituras pequeñas y frecuentes son típicas de OLTP."
   },
   "DP900-T1-029": {
    "stem": "¿Qué objeto de base de datos es una tabla virtual basada en el resultado de una consulta SELECT?",
    "options": [
-    "Un disparador",
-    "Procedimiento almacenado",
+    "Un registro de desencadenadores",
+    "Un procedimiento almacenado",
     "Una vista",
     "Un índice"
    ],
-   "explanation": "Una vista es una tabla virtual definida por una consulta; puede seleccionarla y filtrarla como una tabla. Un procedimiento almacenado ejecuta las declaraciones SQL en el comando."
+   "explanation": "Una vista es una tabla virtual definida por una consulta; es posible seleccionar sus datos y filtrarlos como en una tabla. Un procedimiento almacenado ejecuta instrucciones SQL cuando se invoca."
   },
   "DP900-T1-030": {
    "stem": "Un equipo ejecuta una aplicación web de la pila LAMP y quiere una base de datos gestionada sin cambiar la aplicación. ¿Qué servicio es adecuado?",
@@ -309,14 +309,14 @@
    "explanation": "LAMP es Linux, Apache, MySQL y PHP, por lo que Azure Database for MySQL permite que la aplicación se mueva sin cambios significativos."
   },
   "DP900-T1-031": {
-   "stem": "Los usuarios quieren perforar de año a mes en un informe. ¿Qué debe definir el modelo?",
+   "stem": "Los usuarios quieren explorar un informe con mayor detalle pasando del año al mes y al día. ¿Qué debe definir el modelo?",
    "options": [
     "Una jerarquía",
     "Un marcador",
-    "Medida",
+    "Una medida",
     "Una relación"
    ],
-   "explanation": "Una jerarquía, como el año, el mes y el día, permite a los usuarios perforar y bajar entre niveles de una dimensión."
+   "explanation": "Una jerarquía, como año, mes y día, permite a los usuarios subir y bajar entre niveles de una dimensión."
   },
   "DP900-T1-032": {
    "stem": "¿Qué servicio Azure ingiere grandes volúmenes de eventos y los mantiene en orden dentro de cada partición?",

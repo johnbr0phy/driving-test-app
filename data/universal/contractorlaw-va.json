@@ -1,6 +1,7 @@
 {
   "exam": "contractorlaw-va",
   "bank": [
+    "data/contractor-business-law-questions.json",
     "data/contractor-business-law-fl-questions.json",
     "data/contractor-business-law-ga-questions.json",
     "data/contractor-business-law-ms-questions.json",
@@ -8,25 +9,67 @@
   ],
   "categories": {
     "cblOrg": [
+      "CBL-ORG-001",
       "CBLGA-ORG-003"
     ],
+    "cblEstimate": [
+      "CBL-EST-001",
+      "CBL-EST-002",
+      "CBL-EST-003",
+      "CBL-EST-004",
+      "CBL-EST-005",
+      "CBL-EST-007",
+      "CBL-EST-009",
+      "CBL-EST-010",
+      "CBL-EST-019",
+      "CBL-EST-021"
+    ],
     "cblContract": [
+      "CBL-CON-001",
+      "CBL-CON-002",
+      "CBL-CON-005",
+      "CBL-CON-006",
+      "CBL-CON-008",
+      "CBL-CON-009",
+      "CBL-CON-011",
+      "CBL-CON-013",
+      "CBL-CON-016",
+      "CBL-CON-017",
+      "CBL-CON-018",
+      "CBL-CON-021",
       "CBLMS-CON-004"
     ],
     "cblProject": [
+      "CBL-PRJ-005",
+      "CBL-PRJ-007",
+      "CBL-PRJ-008",
+      "CBL-PRJ-009",
+      "CBL-PRJ-012",
+      "CBL-PRJ-018",
       "CBLFL-CON-001",
       "CBLUT-UTPRJ-003"
     ],
     "cblRisk": [
+      "CBL-PRJ-014",
+      "CBL-RSK-008",
+      "CBL-RSK-013",
       "CBLGA-RSK-011",
       "CBLMS-RSK-002"
     ],
     "cblSafety": [
+      "CBL-SAF-008",
+      "CBL-SAF-011",
+      "CBL-SAF-012",
+      "CBL-SAF-015",
       "CBLFL-TRD-003",
       "CBLFL-TRD-004",
       "CBLFL-TRD-006"
     ],
     "cblLabor": [
+      "CBL-LAB-004",
+      "CBL-LAB-005",
+      "CBL-LAB-012",
+      "CBL-LAB-015",
       "CBLFL-STF-001",
       "CBLFL-STF-007",
       "CBLMS-LAB-017"
@@ -50,6 +93,9 @@
       "CBLFL-TRD-012"
     ],
     "cblTax": [
+      "CBL-TAX-003",
+      "CBL-TAX-004",
+      "CBL-TAX-009",
       "CBLFL-TAX-002",
       "CBLFL-TAX-003",
       "CBLFL-TAX-007",

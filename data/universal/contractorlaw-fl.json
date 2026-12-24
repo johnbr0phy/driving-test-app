@@ -1,6 +1,7 @@
 {
   "exam": "contractorlaw-fl",
   "bank": [
+    "data/contractor-business-law-questions.json",
     "data/contractor-business-law-ga-questions.json",
     "data/contractor-business-law-ms-questions.json",
     "data/contractor-business-law-sc-questions.json",
@@ -9,9 +10,23 @@
   ],
   "categories": {
     "cblFLBusiness": [
+      "CBL-ORG-001",
+      "CBL-ORG-002",
+      "CBL-ORG-005",
+      "CBL-ORG-009",
+      "CBL-ORG-010",
+      "CBL-ORG-011",
+      "CBL-ORG-012",
+      "CBL-ORG-016",
       "CBLGA-ORG-003"
     ],
     "cblFLRules": [
+      "CBL-SAF-007",
+      "CBL-SAF-008",
+      "CBL-SAF-014",
+      "CBL-SAF-015",
+      "CBL-SAF-016",
+      "CBL-SAF-019",
       "CBLGA-SAF-018",
       "CBLSC-SAF-004",
       "CBLUT-SAF-005",
@@ -20,12 +35,21 @@
       "CBLVA-SAF-045"
     ],
     "cblFLBids": [
+      "CBL-EST-001",
+      "CBL-EST-002",
+      "CBL-EST-004",
+      "CBL-EST-005",
+      "CBL-EST-009",
+      "CBL-EST-010",
+      "CBL-EST-019",
+      "CBL-EST-021",
       "CBLVA-EST-044",
       "CBLVA-EST-045",
       "CBLVA-EST-046",
       "CBLVA-EST-050"
     ],
     "cblFLContracts": [
+      "CBL-CON-001",
       "CBLGA-CON-003",
       "CBLUT-UTPRJ-003",
       "CBLVA-CON-019",
@@ -38,17 +62,40 @@
       "CBLVA-RSK-043"
     ],
     "cblFLTrade": [
+      "CBL-PRJ-005",
+      "CBL-PRJ-007",
+      "CBL-PRJ-008",
+      "CBL-PRJ-009",
       "CBLGA-SAF-006",
       "CBLVA-PRJ-043",
       "CBLVA-PRJ-046",
       "CBLVA-SAF-043"
     ],
     "cblFLAccount": [
+      "CBL-FIN-006",
+      "CBL-FIN-017",
+      "CBL-FIN-018",
+      "CBL-FIN-019",
+      "CBL-FIN-021",
+      "CBL-FIN-022",
+      "CBL-FIN-025",
+      "CBL-FIN-026",
+      "CBL-FIN-027",
+      "CBL-FIN-028",
       "CBLUT-FIN-014",
       "CBLVA-FIN-004",
       "CBLVA-FIN-012"
     ],
     "cblFLTaxes": [
+      "CBL-TAX-003",
+      "CBL-TAX-004",
+      "CBL-TAX-010",
+      "CBL-TAX-012",
+      "CBL-TAX-015",
+      "CBL-TAX-017",
+      "CBL-TAX-020",
+      "CBL-TAX-021",
+      "CBL-TAX-023",
       "CBLVA-TAX-044"
     ],
     "cblFLStaff": [

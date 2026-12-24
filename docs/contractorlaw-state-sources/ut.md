@@ -54,12 +54,14 @@ Main Utah sources: Utah Code [Title 58, Chapter 55](https://le.utah.gov/xcode/Ti
 - After the 2027 General Session: any amendment to the chapters cited.
 - Social Security, Medicare and FUTA rates for 2027.
 
-## Questions added from other state banks
+## Questions added from other banks
 
-`data/universal/contractorlaw-ut.json` lists 54 general questions of 4 other contractor state banks by ID, which
-bring the practice bank to 114. The counts above are for the 60 questions of the full-length
-practice exam, which stays as it was: the added questions (IDs `CBLUT-X...`) are in the training
-sets and in the three short tests, which split all 114. Each one keeps the evidence and
+`data/universal/contractorlaw-ut.json` lists 54 general questions of 4 other contractor state banks and 57 of the
+national bank by ID, which bring the practice bank to 171. The counts above are for the 60 questions of
+the full-length practice exam, which stays as it was: the added questions (IDs `CBLUT-X...`) are in
+the training sets and in the three short tests, which split all 171. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
 payment rules are never shared. The independent state-fit review of the list is recorded in its
 `review` field; while that is null the list is unreviewed.
+
+Still needed for 200, each a new state-law question: Licensing 22 and Lien Laws 7.

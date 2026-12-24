@@ -1,6 +1,7 @@
 {
   "exam": "contractorlaw-ga",
   "bank": [
+    "data/contractor-business-law-questions.json",
     "data/contractor-business-law-fl-questions.json",
     "data/contractor-business-law-ms-questions.json",
     "data/contractor-business-law-sc-questions.json",
@@ -9,6 +10,22 @@
   ],
   "categories": {
     "gaCblEstimate": [
+      "CBL-EST-001",
+      "CBL-EST-002",
+      "CBL-EST-003",
+      "CBL-EST-004",
+      "CBL-EST-005",
+      "CBL-EST-007",
+      "CBL-EST-008",
+      "CBL-EST-009",
+      "CBL-EST-010",
+      "CBL-EST-012",
+      "CBL-EST-013",
+      "CBL-EST-014",
+      "CBL-EST-015",
+      "CBL-EST-016",
+      "CBL-EST-019",
+      "CBL-EST-021",
       "CBLFL-BID-002",
       "CBLVA-EST-044",
       "CBLVA-EST-045",
@@ -16,6 +33,8 @@
       "CBLVA-EST-050"
     ],
     "gaCblFinance": [
+      "CBL-FIN-006",
+      "CBL-ORG-001",
       "CBLFL-ACC-004",
       "CBLFL-ACC-009",
       "CBLFL-ACC-010",
@@ -38,6 +57,13 @@
       "CBLVA-FIN-012"
     ],
     "gaCblTax": [
+      "CBL-TAX-003",
+      "CBL-TAX-004",
+      "CBL-TAX-009",
+      "CBL-TAX-010",
+      "CBL-TAX-012",
+      "CBL-TAX-015",
+      "CBL-TAX-017",
       "CBLFL-TAX-002",
       "CBLFL-TAX-003",
       "CBLFL-TAX-007",
@@ -48,6 +74,15 @@
       "CBLVA-TAX-044"
     ],
     "gaCblLabor": [
+      "CBL-LAB-004",
+      "CBL-LAB-005",
+      "CBL-LAB-012",
+      "CBL-LAB-015",
+      "CBL-LAB-019",
+      "CBL-LAB-020",
+      "CBL-LAB-021",
+      "CBL-LAB-022",
+      "CBL-LAB-023",
       "CBLFL-STF-007",
       "CBLMS-LAB-014",
       "CBLMS-LAB-017",
@@ -56,6 +91,14 @@
       "CBLVA-LAB-042"
     ],
     "gaCblProject": [
+      "CBL-PRJ-005",
+      "CBL-PRJ-007",
+      "CBL-PRJ-008",
+      "CBL-PRJ-009",
+      "CBL-PRJ-010",
+      "CBL-PRJ-012",
+      "CBL-PRJ-018",
+      "CBL-PRJ-019",
       "CBLFL-CON-001",
       "CBLUT-PRJ-003",
       "CBLUT-UTPRJ-003",
@@ -64,6 +107,17 @@
       "CBLVA-PRJ-046"
     ],
     "gaCblContract": [
+      "CBL-CON-001",
+      "CBL-CON-002",
+      "CBL-CON-005",
+      "CBL-CON-006",
+      "CBL-CON-008",
+      "CBL-CON-009",
+      "CBL-CON-011",
+      "CBL-CON-013",
+      "CBL-CON-016",
+      "CBL-CON-017",
+      "CBL-CON-018",
       "CBLMS-CON-004",
       "CBLMS-CON-022",
       "CBLVA-CON-019",
@@ -74,10 +128,24 @@
       "CBLVA-CON-051"
     ],
     "gaCblRisk": [
+      "CBL-PRJ-014",
+      "CBL-RSK-003",
+      "CBL-RSK-008",
+      "CBL-RSK-012",
+      "CBL-RSK-013",
+      "CBL-RSK-014",
+      "CBL-RSK-015",
+      "CBL-RSK-016",
       "CBLMS-RSK-002",
       "CBLVA-RSK-043"
     ],
     "gaCblSafety": [
+      "CBL-SAF-007",
+      "CBL-SAF-008",
+      "CBL-SAF-009",
+      "CBL-SAF-010",
+      "CBL-SAF-011",
+      "CBL-SAF-012",
       "CBLFL-TRD-003",
       "CBLFL-TRD-004",
       "CBLFL-TRD-006",

@@ -49,12 +49,14 @@ Main Mississippi sources: the board's [commercial law and rules](https://www.msb
 - Acts of the 2027 session on Titles 31, 71, 73, 77 and 85.
 - Amendments to the board's rules (30 Miss. Admin. Code Parts 802 and 803) and any new PSI bulletin.
 
-## Questions added from other state banks
+## Questions added from other banks
 
-`data/universal/contractorlaw-ms.json` lists 64 general questions of 5 other contractor state banks by ID, which
-bring the practice bank to 114. The counts above are for the 50 questions of the full-length
-practice exam, which stays as it was: the added questions (IDs `CBLMS-X...`) are in the training
-sets and in the three short tests, which split all 114. Each one keeps the evidence and
+`data/universal/contractorlaw-ms.json` lists 64 general questions of 5 other contractor state banks and 68 of the
+national bank by ID, which bring the practice bank to 182. The counts above are for the 50 questions of
+the full-length practice exam, which stays as it was: the added questions (IDs `CBLMS-X...`) are in
+the training sets and in the three short tests, which split all 182. Each one keeps the evidence and
 difficulty record of the bank it comes from. State license, lien, bid, workers' compensation and
 payment rules are never shared. The independent state-fit review of the list is recorded in its
 `review` field; while that is null the list is unreviewed.
+
+Still needed for 200, each a new state-law question: Licensing 15 and Lien Law 3.

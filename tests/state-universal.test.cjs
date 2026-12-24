@@ -28,17 +28,12 @@ const ownRows = (exam) => json(`data/${STATE_FAMILY_REGISTRY.find((f) => f.id ==
 const BEAUTY = ['cosmetology', 'esthetician', 'nailtech', 'barber'];
 const related = (a, b) => a === b || (BEAUTY.includes(a) && BEAUTY.includes(b));
 
-// These families' lists stop where the shared questions with a source record run out, so their banks may hold fewer than 200.
-const BELOW_200 = ['contractorlaw'];
-
 test('every list belongs to a state version with a larger bank, and brings it to 200', () => {
   assert.ok(filled.length > 0);
   assert.deepEqual(lists.sort(), filled.map((e) => e.id).sort());
   for (const exam of filled) {
-    const total = stateBankTotal(exam);
-    if (BELOW_200.includes(exam.variantOf)) assert.ok(total > exam.questionsPerTest && total <= 200, exam.id);
-    else assert.equal(total, 200, exam.id);
-    assert.equal(new Set(ids(getExamQuestions(exam.id))).size, total, exam.id);
+    assert.equal(stateBankTotal(exam), 200, exam.id);
+    assert.equal(new Set(ids(getExamQuestions(exam.id))).size, 200, exam.id);
     const listed = getExamQuestions(exam.id).filter(isListed(exam));
     for (const [category, n] of Object.entries(exam.stateBank)) {
       const added = listOf(exam).categories[category]?.length ?? 0;
@@ -116,6 +111,13 @@ test('a list over sibling banks loads only the rows it needs, and its IDs lead b
       const siblings = EXAM_VARIANTS.filter((v) => related(family, v.variantOf) && v.id !== exam.id);
       for (const q of listed) {
         const home = siblings.filter((v) => q.sourceQuestionId.startsWith(v.questionIdPrefix));
+        // A list over several banks may name the family's national bank as one of them.
+        const national = `data/${stem}-questions.json`;
+        if (!home.length && listOf(exam).bank.includes(national)) {
+          assert.ok(json(national).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
+          assert.equal(q.questionId, `${exam.questionIdPrefix}X${q.sourceQuestionId.slice(getExamById(family).questionIdPrefix.length)}`);
+          continue;
+        }
         assert.equal(home.length, 1, q.questionId);
         assert.ok(ownRows(home[0]).some((row) => row.questionId === q.sourceQuestionId), q.questionId);
         // A sibling's ID keeps its state code, another family's its whole ID.
@@ -145,6 +147,10 @@ test('a bad list or row is refused', () => {
   assert.throws(() => from(['TGA-A-001', 'TVA-A-004']), /listed twice/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-A-009', 'NATIONAL-A-001')]), /already in the state bank/);
   assert.throws(() => from(['TGA-A-001'], [q('TPA-XZ-001', 'TPA-XZ-001')]), /must sort after/);
+  // From sibling banks and the national one together: a national question and a sibling's adaptation of it never meet.
+  const both = (list) => withUniversal([], [...rows, q('NATIONAL-A-001'), q('NATIONAL-A-002')], { exam: 't', bank: ['national', 'ga', 'va'], categories: { a: list }, review: null }, 'PA', prefixes);
+  assert.deepEqual(both(['NATIONAL-A-002', 'TGA-A-001']).map((r) => r.questionId), ['TPA-XA-002', 'TPA-XGA-A-001']);
+  assert.throws(() => both(['TGA-A-001', 'NATIONAL-A-001']), /listed twice/);
   // From a related family's banks: the ID keeps the whole home ID.
   const beauty = { state: 'NAILTX-', national: 'NAIL-' };
   const mixed = withUniversal([], [q('NAILAL-INF-002', 'NAILAL-INF-002'), q('COSMOAL-INF-002', 'COSMOAL-INF-002')], { exam: 't', bank: ['a', 'b'], categories: { a: ['COSMOAL-INF-002', 'NAILAL-INF-002'] }, review: null }, 'TX', beauty);

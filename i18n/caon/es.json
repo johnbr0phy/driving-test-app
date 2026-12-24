@@ -364,7 +364,7 @@
   "optionA": "Cerrado a todo el tráfico en esas horas",
   "optionB": "Sólo para ese tipo de vehículo",
   "optionC": "Reservado solo para parar autobuses",
-  "optionD": "Para los autobuses que pasan sólo",
+  "optionD": "Solo para adelantar autobuses",
   "explanation": "Las señales de carriles reservados indican que solo pueden utilizarlos vehículos específicos, como autobuses, taxis, bicicletas o vehículos con cierta cantidad de ocupantes, siempre o durante el horario mostrado."
  },
  "CAON-SGN-047": {
@@ -397,7 +397,7 @@
   "optionB": "Las luces rojas y el brazo de alto",
   "optionC": "El carril junto al bordillo",
   "optionD": "Sus señales de giro",
-  "explanation": "En una zona de subida y bajada de autobuses escolares, recogen y dejan pasajeros sin usar las luces rojas alternadas ni el brazo de alto. Presta atención a los niños."
+  "explanation": "En una zona de subida y bajada de pasajeros de autobuses escolares, los autobuses recogen y dejan pasajeros sin usar las luces rojas alternadas ni la señal de alto desplegable. Presta atención a los niños."
  },
  "CAON-SGN-051": {
   "question": "Un cartel en la parte trasera de un camión dice LCV. Ese vehículo puede tener hasta:",
@@ -469,7 +469,7 @@
   "optionB": "Junto al poste del semáforo",
   "optionC": "En el borde de la intersección",
   "optionD": "En el lado lejano de la carretera",
-  "explanation": "Detente en la línea de alto; si no existe, en el paso peatonal esté marcado o no; si tampoco existe, en el borde de la acera; y si no hay acera, en el borde de la intersección."
+  "explanation": "Detente en la línea de alto; si no existe, en el límite del paso peatonal, esté marcado o no; si tampoco existe, en el borde de la acera; y si no hay acera, en el borde de la intersección."
  },
  "CAON-SIG-004": {
   "question": "Salvo que una señal lo prohíba, puedes girar a la derecha con luz roja después de:",
@@ -585,7 +585,7 @@
  },
  "CAON-SIG-018": {
   "question": "Un símbolo de mano naranja intermitente o fija indica a los peatones que deben:",
-  "optionA": "Date prisa",
+  "optionA": "Cruza deprisa ahora",
   "optionB": "No empieces a cruzar",
   "optionC": "Cruzar solo si la vía está libre",
   "optionD": "Espera a que los coches detengan",
@@ -619,7 +619,7 @@
   "question": "En un cruce con pulsadores peatonales, un peatón que quiere cruzar debe:",
   "optionA": "Espera la siguiente luz verde",
   "optionB": "Pulsar el botón para activar la señal de paso",
-  "optionC": "Cruz cuando el tráfico parece claro",
+  "optionC": "Cruzar cuando parezca que la vía está libre",
   "optionD": "Hacer una señal a los conductores y luego cruzar",
   "explanation": "Cuando hay pulsadores peatonales, deben utilizarse para activar la señal de paso. Los semáforos peatonales dan más tiempo para cruzar que los semáforos normales."
  },
@@ -641,7 +641,7 @@
  },
  "CAON-SIG-025": {
   "question": "Líneas discontinuas anchas y poco espaciadas (líneas de continuidad) a tu izquierda suelen indicar:",
-  "optionA": "Su carril está terminando o saliendo",
+  "optionA": "Tu carril termina o se convierte en una salida",
   "optionB": "Tu carril sigue sin cambiar",
   "optionC": "Puede pasar a la izquierda",
   "optionD": "Un carril de bicicleta está a tu lado",
@@ -698,7 +698,7 @@
  "CAON-SIG-032": {
   "question": "Una baliza amarilla intermitente está montada sobre un obstáculo de la vía. Indica que debes:",
   "optionA": "Pare antes de pasar",
-  "optionB": "Cambiar las carriles a la vez",
+  "optionB": "Cambiar de carril de inmediato",
   "optionC": "Encender las luces de emergencia",
   "optionD": "Conduzca con precaución",
   "explanation": "Una baliza amarilla intermitente sobre una intersección, señal preventiva u obstáculo advierte que debes conducir con precaución. Una baliza roja intermitente indica detenerse."
@@ -843,8 +843,8 @@
   "question": "¿Cuánto tiempo permanecen los puntos de demérito en tu historial?",
   "optionA": "1 año desde la infracción",
   "optionB": "2 años desde la infracción",
-  "optionC": "3 años de condena",
-  "optionD": "5 años de condena",
+  "optionC": "3 años desde la condena",
+  "optionD": "5 años desde la condena",
   "explanation": "Los puntos de demérito permanecen en tu historial dos años desde la fecha de la infracción."
  },
  "CAON-LIC-019": {
@@ -904,20 +904,20 @@
   "explanation": "Los conductores que no se abrochan el cinturón pueden recibir una multa y dos puntos de demérito. No asegurarse de que los pasajeros menores de 16 años lo lleven abrochado supone también dos puntos."
  },
  "CAON-LIC-026": {
-  "question": "Un conductor con nivel de alcohol en sangre superior a 0,08 recibe una suspensión inmediata de la licencia en carretera de:",
+  "question": "Un conductor con concentración de alcohol en sangre superior al 0,08 % recibe una suspensión inmediata de la licencia en carretera de:",
   "optionA": "3 días",
   "optionB": "90 días",
   "optionC": "30 días",
   "optionD": "7 días",
-  "explanation": "Se aplica de inmediato una suspensión administrativa de 90 días de la licencia por un BAC superior a 0,08, o por no superar o negarse a una prueba de aliento, sangre, fluido oral u orina."
+  "explanation": "Se aplica de inmediato una suspensión administrativa de 90 días de la licencia por una concentración de alcohol en sangre (BAC) superior al 0,08 %, o por no superar o negarse a una prueba de aliento, sangre, fluido oral u orina."
  },
  "CAON-LIC-027": {
-  "question": "Un conductor con licencia completa registra por primera vez un nivel de alcohol en sangre entre 0,05 y 0,08. La suspensión en carretera es:",
+  "question": "Un conductor con licencia completa registra por primera vez un nivel de alcohol en sangre entre el 0,05 % y el 0,08 %. La suspensión en carretera es:",
   "optionA": "7 días",
   "optionB": "30 días",
   "optionC": "3 días",
   "optionD": "90 días",
-  "explanation": "Un BAC en el rango de advertencia de 0,05 a 0,08 conlleva suspensión inmediata de 3 días la primera vez y 7 días la segunda, junto con un programa de educación sobre alcohol."
+  "explanation": "Un BAC en el rango de advertencia del 0,05 % al 0,08 % conlleva suspensión inmediata de 3 días la primera vez y 7 días la segunda, junto con un programa de educación sobre alcohol."
  },
  "CAON-LIC-028": {
   "question": "¿En qué plazo debes notificar al Ministerio de Transporte un cambio de nombre o dirección?",
@@ -969,10 +969,10 @@
  },
  "CAON-ROW-006": {
   "question": "Señalizas que quieres cambiar de carril. Los conductores que ya circulan por él:",
-  "optionA": "Debe dejarte entrar",
+  "optionA": "Deben dejarte entrar",
   "optionB": "Conservan la prioridad de paso",
-  "optionC": "Debe ser lento para ti",
-  "optionD": "Debe moverse para ti",
+  "optionC": "Deben reducir la velocidad para dejarte entrar",
+  "optionD": "Deben cambiarse de carril para dejarte entrar",
   "explanation": "Señalizar no te da prioridad. Los demás esperan que permanezcas en tu carril y les cedas el paso, así que comprueba que la vía esté libre antes de cambiarte."
  },
  "CAON-ROW-007": {
@@ -1001,9 +1001,9 @@
  },
  "CAON-ROW-010": {
   "question": "Mientras estás detenido en una intersección esperando girar a la izquierda, ¿hacia dónde deben apuntar tus ruedas delanteras?",
-  "optionA": "Giró a la izquierda",
+  "optionA": "Giradas a la izquierda",
   "optionB": "Rectas hacia delante",
-  "optionC": "Giró a la derecha",
+  "optionC": "Giradas a la derecha",
   "optionD": "Hacia el borde",
   "explanation": "No gires el volante hacia la izquierda hasta que puedas completar el giro. Con las ruedas giradas a la izquierda, un choque por detrás podría empujarte contra el tráfico contrario."
  },
@@ -1072,7 +1072,7 @@
   "explanation": "Detente en la línea de alto si existe. De lo contrario, detente en el paso peatonal, marcado o no; luego en el borde de la acera o, si no hay, en el borde de la intersección."
  },
  "CAON-ROW-019": {
-  "question": "Usted está haciendo un giro a la derecha y no ha visto ningún ciclista por delante. Antes de girar, también comprobar:",
+  "question": "Estás girando a la derecha y no has visto ciclistas delante. Antes de girar, comprueba también:",
   "optionA": "Su punto ciego trasero izquierdo",
   "optionB": "Su lectura de velocímetro",
   "optionC": "Su punto ciego trasero derecho",
@@ -1106,7 +1106,7 @@
  "CAON-SHR-003": {
   "question": "Un autobús escolar adelante tiene luces ámbar superiores intermitentes. Debes:",
   "optionA": "Pásalo antes de que pare",
-  "optionB": "Deténgase de inmediato, 20 m de vuelta",
+  "optionB": "Detenerte de inmediato, a 20 m por detrás del autobús",
   "optionC": "Reducir la velocidad y prepararte para detenerte",
   "optionD": "Siga a velocidad normal",
   "explanation": "Las luces ámbar intermitentes indican que el autobús está a punto de parar para recoger o dejar pasajeros. Reduce la velocidad y prepárate para detenerte si te aproximas por detrás o de frente."
@@ -1147,7 +1147,7 @@
   "question": "Tu sentido de circulación tiene dos carriles. Te aproximas a una grúa detenida con luces ámbar intermitentes. Debes:",
   "optionA": "Mantenga la velocidad en el mismo carril",
   "optionB": "Deténgase detrás del camión de remolque",
-  "optionC": "Sonará la bocina mientras pases",
+  "optionC": "Tocar la bocina al pasar",
   "optionD": "Reducir la velocidad y cambiar de carril si es seguro",
   "explanation": "Ante un vehículo de emergencia o grúa detenidos con luces intermitentes, reduce la velocidad y continúa con precaución. Si hay dos o más carriles en tu sentido, cambia también a un carril alejado si es seguro."
  },
@@ -1432,7 +1432,7 @@
   "explanation": "Cuesta arriba con bordillo, gire el volante a la izquierda para que las ruedas apunten hacia la calzada; si el automóvil retrocede, los neumáticos se apoyarán contra el bordillo."
  },
  "CAON-DRV-020": {
-  "question": "Para entrar en una autopista segura desde un carril de aceleración, usted debe:",
+  "question": "Para incorporarte de forma segura a una autopista desde un carril de aceleración, debes:",
   "optionA": "Pare y espere un hueco",
   "optionB": "Incorpore a la velocidad de la rampa",
   "optionC": "Conduzca sobre el arcén",
@@ -1509,7 +1509,7 @@
   "optionB": "Usar las luces altas en la ciudad",
   "optionC": "Conducir con un faro apagado",
   "optionD": "Dejar las luces encendidas al estacionar",
-  "explanation": "Se conduce demasiado rápido para los faros cuando la distancia de frenado supera la distancia visible gracias a ellos. Reduzca la velocidad de noche, sobre todo en vías sin iluminación."
+  "explanation": "Se conduce demasiado rápido para el alcance de los faros cuando la distancia necesaria para detenerse supera la distancia visible gracias a ellos. Reduce la velocidad de noche, sobre todo en vías sin iluminación."
  },
  "CAON-CON-006": {
   "question": "Un automóvil viene de frente por la noche con faros intensos. ¿Dónde debe mirar?",
@@ -1576,7 +1576,7 @@
   "explanation": "Por ley, informe a la policía de cualquier colisión con lesiones o daños a vehículos o bienes por más de $5,000. Por debajo de ese importe, debe intercambiar la información igualmente."
  },
  "CAON-CON-014": {
-  "question": "Estás varado en tu coche en una tormenta de nieve.",
+  "question": "Estás varado en tu coche en una tormenta de nieve. Debes:",
   "optionA": "Camina para encontrar ayuda",
   "optionB": "Quédate con tu vehículo",
   "optionC": "Mantener el motor en marcha continuamente",

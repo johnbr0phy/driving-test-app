@@ -1285,7 +1285,7 @@
       "optionD": "$200,000",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "The umbrella pays the full excess over the underlying limit. The retention applies only when the umbrella covers a loss that no underlying policy covers.",
+      "explanation": "The umbrella pays the excess over the underlying limit, up to its own limit. The retention applies only when the umbrella covers a loss that no underlying policy covers.",
       "sourceQuestionId": "ADJSC-LIA-020"
     }
   },
@@ -1551,6 +1551,1378 @@
       "correctIndex": 2,
       "explanation": "A quarter of the roof's life is used, so its actual cash value is $12,000 - $3,000 = $9,000. Subtracting the $1,000 deductible leaves $8,000.",
       "sourceQuestionId": "ADJSC-ADJ-046"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-008",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-140",
+      "category": "adjCommProperty",
+      "explanation": "With agreed value, coinsurance does not apply to that property. Replacement cost changes the valuation but keeps coinsurance.",
+      "sourceQuestionId": "ADJ-CPR-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-001",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-041",
+      "category": "adjHomeowners",
+      "question": "Which homeowners form insures personal property on an open perils basis?",
+      "optionA": "HO-3",
+      "optionB": "HO-5",
+      "optionC": "HO-2",
+      "optionD": "HO-8",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The HO-5 insures the dwelling and personal property on an open perils basis. The HO-3 insures personal property only for listed perils.",
+      "sourceQuestionId": "ADJ-HOM-001"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCON-027",
+      "category": "adjConcepts",
+      "question": "A driver with $50,000 in damages is 60% at fault. Under modified (partial) comparative negligence, the driver recovers:",
+      "optionA": "$20,000",
+      "optionB": "Nothing",
+      "optionC": "$30,000",
+      "optionD": "$50,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under the modified, or partial, rule a driver who is mostly at fault recovers nothing. The pure, or complete, rule would pay for the share that others caused.",
+      "sourceQuestionId": "ADJGA-CON-021"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-015",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-006",
+      "category": "adjContracts",
+      "question": "A store owner commits arson, so the claim is denied. Before paying the named mortgageholder, the commercial property insurer may require:",
+      "optionA": "The owner's conviction",
+      "optionB": "A completed foreclosure",
+      "optionC": "A release of the mortgage debt",
+      "optionD": "Payment of overdue premium",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A mortgageholder can still be paid when the owner's acts defeat the owner's claim. At the insurer's request, it must first pay any premium the owner failed to pay. It must also file a proof of loss if the owner does not, and it does not have to foreclose.",
+      "sourceQuestionId": "ADJ-PRV-015"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-014",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-142",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-014"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XRPT-002",
+      "category": "adjPractice",
+      "question": "How soon after assignment must a National Flood Insurance Program adjuster contact the policyholder?",
+      "optionA": "48 hours",
+      "optionB": "24 hours",
+      "optionC": "72 hours",
+      "optionD": "5 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The adjuster must contact the policyholder or a chosen representative within 48 hours of receiving the assignment.",
+      "sourceQuestionId": "ADJGA-RPT-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-006",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-138",
+      "category": "adjCommProperty",
+      "sourceQuestionId": "ADJ-CPR-006"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-003",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-060",
+      "category": "adjCommAutoWc",
+      "question": "A bakery's driver delivers orders in his own van. Which business auto symbol covers the bakery's liability?",
+      "optionA": "Symbol 8",
+      "optionB": "Symbol 2",
+      "optionC": "Symbol 9",
+      "optionD": "Symbol 7",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Symbol 9 is for non-owned autos used in the business, including employees' autos. Symbol 8, hired autos, leaves out autos borrowed from employees.",
+      "sourceQuestionId": "ADJ-CAW-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-013",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-058",
+      "category": "adjPersonalAuto",
+      "question": "A covered auto hits a deer. Which coverage pays for the damage to the car?",
+      "optionA": "Collision",
+      "optionB": "Property damage liability",
+      "optionC": "Uninsured motorists",
+      "optionD": "Other than collision",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The policy lists contact with a bird or animal as other than collision.",
+      "sourceQuestionId": "ADJ-AUT-013"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWL-053",
+      "category": "adjHomeowners",
+      "question": "Goods are carried out of a house as fire approaches. How long does the homeowners form cover them against any cause?",
+      "optionA": "5 days",
+      "optionB": "14 days",
+      "optionC": "30 days",
+      "optionD": "45 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Property removed from premises endangered by an insured peril is covered against loss from any cause for no more than 30 days.",
+      "sourceQuestionId": "ADJGA-DWL-103"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-011",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-023",
+      "category": "adjConcepts",
+      "question": "One earring of a pair is stolen. If the homeowners insurer does not restore the set, it may pay:",
+      "optionA": "The whole pair's value",
+      "optionB": "Half of the pair's value",
+      "optionC": "The drop in the pair's value",
+      "optionD": "The one earring's price",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The insurer may restore the set or pay the difference between its actual cash value before and after the loss.",
+      "sourceQuestionId": "ADJ-CON-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-012",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-067",
+      "category": "adjCommProperty",
+      "question": "Which commercial property causes of loss form covers theft?",
+      "optionA": "Broad form only",
+      "optionB": "Special form only",
+      "optionC": "Broad and special forms",
+      "optionD": "All three forms",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Theft is not a listed peril in the basic or broad form. The special form covers causes of loss not specifically excluded, with some limits on theft.",
+      "sourceQuestionId": "ADJ-CPR-012"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-094",
+      "category": "adjContracts",
+      "question": "An insured never files a proof of loss. Under the HO-3 mortgage clause, the notified lender may file within:",
+      "optionA": "60 days",
+      "optionB": "10 days",
+      "optionC": "30 days",
+      "optionD": "90 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The lender keeps its claim by sending a signed, sworn statement of loss within 60 days after the insurer's notice.",
+      "sourceQuestionId": "ADJKY-PRV-015"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-008",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-147",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-008"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XRPT-001",
+      "category": "adjPractice",
+      "question": "When is the adjuster's Preliminary Report due on a National Flood Insurance Program claim?",
+      "optionA": "7 days after inspection",
+      "optionB": "30 days after the flood",
+      "optionC": "60 days after the loss",
+      "optionD": "15 days after assignment",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The Preliminary Report is due within 15 calendar days after the adjuster receives the loss assignment.",
+      "sourceQuestionId": "ADJGA-RPT-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-029",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-128",
+      "category": "adjHomeowners",
+      "optionA": "Two acres of normally dry land",
+      "optionB": "One acre of normally dry land",
+      "optionC": "Five acres of normally dry land",
+      "optionD": "Ten acres of normally dry land",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "sourceQuestionId": "ADJ-HOM-029"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCOM-137",
+      "category": "adjCommProperty",
+      "question": "Under the ISO business income form, how long after direct damage does business income coverage begin?",
+      "optionA": "12 hours",
+      "optionB": "24 hours",
+      "optionC": "72 hours",
+      "optionD": "48 hours",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "For business income, the period of restoration begins 72 hours after the direct damage. For extra expense it begins immediately.",
+      "sourceQuestionId": "ADJNC-COM-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-005",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-021",
+      "category": "adjConcepts",
+      "question": "Hail breaks a store's skylight, and rain then ruins the stock. The ruined stock is:",
+      "optionA": "An indirect loss",
+      "optionB": "A direct loss",
+      "optionC": "A consequential loss",
+      "optionD": "A liability loss",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The cost of replacing damaged inventory is a direct loss. Lost business is an indirect, or consequential, loss.",
+      "sourceQuestionId": "ADJ-CON-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-005",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-136",
+      "category": "adjCommProperty",
+      "sourceQuestionId": "ADJ-CPR-005"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XHOF-129",
+      "category": "adjHomeowners",
+      "question": "A homeowner has an $80,000 Coverage C limit. The most payable for furniture usually kept at her vacation cabin is:",
+      "optionA": "$1,000",
+      "optionB": "$8,000",
+      "optionC": "$40,000",
+      "optionD": "$80,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Property usually kept at another residence is limited to the greater of $1,000 or 10% of Coverage C: 10% of $80,000 is $8,000.",
+      "sourceQuestionId": "ADJNC-HOF-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-007",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-084",
+      "category": "adjCommAutoWc",
+      "question": "An injured worker's spouse sues the employer for loss of services. Which part of the workers compensation policy responds?",
+      "optionA": "Part One",
+      "optionB": "Part Three",
+      "optionC": "Part Four",
+      "optionD": "Part Two",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Part Two, employers liability, pays damages the employer legally owes, including care and loss of services.",
+      "sourceQuestionId": "ADJ-CAW-007"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-063",
+      "category": "adjPersonalAuto",
+      "question": "An employer gives an insured a company car for daily use. The insured's own Personal Auto Policy liability coverage for that car is:",
+      "optionA": "Excess",
+      "optionB": "Primary",
+      "optionC": "Excluded",
+      "optionD": "Shared pro rata",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Liability coverage is excluded for a vehicle, other than a covered auto, that is furnished or available for the insured's regular use.",
+      "sourceQuestionId": "ADJGA-AUT-103"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-014",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-005",
+      "category": "adjContracts",
+      "question": "An insurer broadens its homeowners form at no charge. How does the change reach policies in force?",
+      "optionA": "By signed endorsement",
+      "optionB": "Automatically",
+      "optionC": "At the next renewal",
+      "optionD": "On the insured's request",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under the liberalization clause, a broadening change made without added premium applies automatically to insurance under the same edition of the policy.",
+      "sourceQuestionId": "ADJ-PRV-014"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-006",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-146",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-006"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-028",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-010",
+      "category": "adjPractice",
+      "question": "In a homeowners appraisal, the two appraisers disagree. Whose agreement then sets the amount of loss?",
+      "optionA": "Both appraisers and the umpire",
+      "optionB": "Any two of appraisers and umpire",
+      "optionC": "The insurer and the insured",
+      "optionD": "The umpire acting alone",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The appraisers submit their differences to the umpire. A decision agreed to by any two sets the amount of loss.",
+      "sourceQuestionId": "ADJ-HOM-028"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-023",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-093",
+      "category": "adjConcepts",
+      "question": "A delivery driver negligently causes a crash on the route. Which doctrine imputes that negligence to the employer?",
+      "optionA": "Vicarious liability",
+      "optionB": "Assumption of risk",
+      "optionC": "Negligent entrustment",
+      "optionD": "Res ipsa loquitur",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Under vicarious liability, an employer is responsible for an employee's negligence within the scope of employment.",
+      "sourceQuestionId": "ADJ-CON-023"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-003",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-064",
+      "category": "adjCommProperty",
+      "question": "A tenant installs built-in shelves it cannot legally remove. Which part of the tenant's commercial property form insures them?",
+      "optionA": "Business personal property",
+      "optionB": "Building",
+      "optionC": "Property of others",
+      "optionD": "Leasehold interest",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A tenant's use interest in improvements and betterments is part of its business personal property.",
+      "sourceQuestionId": "ADJ-CPR-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-014",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-125",
+      "category": "adjHomeowners",
+      "optionA": "Covered as vandalism",
+      "optionB": "Not covered",
+      "optionC": "Covered under Coverage E",
+      "optionD": "Paid less depreciation",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "sourceQuestionId": "ADJ-HOM-014"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCOM-075",
+      "category": "adjCommProperty",
+      "question": "A covered fire closes a store, and its policy expires during repairs. The business income period of restoration ends when:",
+      "optionA": "Repairs should be finished",
+      "optionB": "The policy expires",
+      "optionC": "Sales return to their prior level",
+      "optionD": "The insurer pays the claim",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The period runs until the property should be repaired with reasonable speed, or until business resumes at a new permanent location if that is earlier. Policy expiration does not cut it short. Extended business income is a separate coverage for lost income after operations resume.",
+      "sourceQuestionId": "ADJGA-COM-103"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-020",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-153",
+      "category": "adjConcepts",
+      "question": "Injury from months of repeated exposure is covered when a liability policy is written on:",
+      "sourceQuestionId": "ADJ-CON-020"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-009",
+      "category": "adjContracts",
+      "question": "An appraisal award sets the amount of a commercial property loss. What may the insurer still do?",
+      "optionA": "Replace the umpire",
+      "optionB": "Order a second appraisal",
+      "optionC": "Reduce the award",
+      "optionD": "Deny the claim",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Appraisal settles the value or amount of loss. The form lets the insurer keep its right to deny the claim.",
+      "sourceQuestionId": "ADJGA-PRV-103"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-013",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-313",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-013"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-019",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XADJ-325",
+      "category": "adjPractice",
+      "sourceQuestionId": "ADJ-ADJ-019"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-016",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-126",
+      "category": "adjHomeowners",
+      "question": "A loss uses up the whole homeowners dwelling limit. What extra share of the limit is available for debris removal?",
+      "sourceQuestionId": "ADJ-HOM-016"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCOM-077",
+      "category": "adjCommProperty",
+      "question": "A building has a $300,000 limit and the replacement cost option. The commercial property form's built-in code upgrade coverage pays at most:",
+      "optionA": "$15,000",
+      "optionB": "$30,000",
+      "optionC": "$75,000",
+      "optionD": "$10,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Increased cost of construction pays $10,000 or 5% of the building limit, whichever is less. Here 5% is $15,000, so $10,000 is the cap. It applies only to buildings insured under the replacement cost option.",
+      "sourceQuestionId": "ADJGA-COM-105"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-001",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-295",
+      "category": "adjCommAutoWc",
+      "sourceQuestionId": "ADJ-CAW-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-021",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-233",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-021"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-004",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-276",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-004"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XTRM-035",
+      "category": "adjCommProperty",
+      "question": "A yearly stock count comes up short, and nothing shows how the goods left. The commercial special form pays:",
+      "optionA": "The stock's full value",
+      "optionB": "Half of the shortage",
+      "optionC": "Nothing",
+      "optionD": "The loss less 15%",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The special form does not pay for missing property when the only evidence of loss is a shortage found on taking inventory.",
+      "sourceQuestionId": "ADJGA-TRM-108"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWEL-123",
+      "category": "adjHomeowners",
+      "question": "A detached shed burns. Under which dwelling form does paying for it reduce the Coverage A limit?",
+      "optionA": "DP-2 only",
+      "optionB": "DP-3 only",
+      "optionC": "DP-1 only",
+      "optionD": "DP-2 and DP-3",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "DP-1 payments for other structures reduce the Coverage A limit for the same loss. DP-2 and DP-3 treat this coverage as additional insurance.",
+      "sourceQuestionId": "ADJNC-DWEL-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-012",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-243",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-012"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-011",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-311",
+      "category": "adjLiability",
+      "sourceQuestionId": "ADJ-LIA-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-ADJ-009",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XADJ-321",
+      "category": "adjPractice",
+      "sourceQuestionId": "ADJ-ADJ-009"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XTRM-038",
+      "category": "adjConcepts",
+      "question": "A cargo policy has a $1,000 franchise deductible. What does it pay on a covered $1,500 loss?",
+      "optionA": "$500",
+      "optionB": "$1,000",
+      "optionC": "$1,500",
+      "optionD": "$750",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Once the loss equals a franchise deductible, the entire loss is paid in full. A straight deductible would leave the insured to bear the first $1,000.",
+      "sourceQuestionId": "ADJGA-TRM-111"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCOM-134",
+      "category": "adjCommProperty",
+      "question": "A $200,000 business income policy has a 1/4 monthly limit of indemnity. For a $70,000 loss in the first 30 days, it pays:",
+      "optionA": "$17,500",
+      "optionB": "$70,000",
+      "optionC": "$200,000",
+      "optionD": "$50,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The most payable in each 30-day period is the limit times the fraction shown: $200,000 x 1/4 = $50,000.",
+      "sourceQuestionId": "ADJNC-COM-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-020",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-127",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-020"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-018",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-332",
+      "category": "adjCommProperty",
+      "sourceQuestionId": "ADJ-CPR-018"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-017",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-230",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-017"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWL-054",
+      "category": "adjContracts",
+      "question": "Under the HO-3, which value must the insured's inventory show for each damaged belonging?",
+      "optionA": "Actual cash value",
+      "optionB": "Replacement cost",
+      "optionC": "Original purchase price",
+      "optionD": "Resale value",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The HO-3 inventory shows the quantity, description, actual cash value and amount of loss. Bills and receipts are attached to support the figures.",
+      "sourceQuestionId": "ADJGA-DWL-104"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XUMB-103",
+      "category": "adjLiability",
+      "question": "Which claim against the insured does a typical personal umbrella policy exclude?",
+      "optionA": "Slander of a neighbor at a public meeting",
+      "optionB": "A car crash judgment above the auto limit",
+      "optionC": "Damage to a trailer borrowed from a neighbor",
+      "optionD": "A guest's fall above the homeowners limit",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Umbrellas typically exclude damage to property in the insured's care, custody or control. They often add personal injury liability such as slander.",
+      "sourceQuestionId": "ADJKY-UMB-001"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCLM-090",
+      "category": "adjPractice",
+      "question": "An NFIP policyholder who reported late refuses to sign a nonwaiver agreement. What may the insurer send?",
+      "optionA": "A reservation of rights",
+      "optionB": "A subrogation notice",
+      "optionC": "A demand for appraisal",
+      "optionD": "A notice of rescission",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "FEMA's claims manual lets the insurer send a reservation of rights when the policyholder will not sign.",
+      "sourceQuestionId": "ADJKY-CLM-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-011",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-303",
+      "category": "adjCommAutoWc",
+      "sourceQuestionId": "ADJ-CAW-011"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-017",
+      "category": "adjPersonalAuto",
+      "question": "A friend wrecks a car borrowed with permission. After paying collision, the Personal Auto Policy insurer may recover from the friend:",
+      "optionA": "The full payment",
+      "optionB": "Only the deductible",
+      "optionC": "Nothing",
+      "optionD": "Half of the payment",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The insurer's recovery rights do not apply under Part D against someone using the covered auto with a reasonable belief of being entitled to do so.",
+      "sourceQuestionId": "ADJGA-PRV-106"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-007",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-258",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-007"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-086",
+      "category": "adjCommProperty",
+      "question": "Against which loss does a fidelity bond protect a business?",
+      "optionA": "Theft by an employee",
+      "optionB": "Robbery by a stranger",
+      "optionC": "Default by a contractor",
+      "optionD": "Fraud by a customer",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A fidelity bond protects an employer if an employee breaks the promise of loyalty and faithfulness. Employee dishonesty coverage began as this kind of bond.",
+      "sourceQuestionId": "ADJGA-LIA-103"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-025",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-235",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-025"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XTRM-036",
+      "category": "adjCommProperty",
+      "question": "A building has a $200,000 limit, a $5,000 deductible and a $230,000 loss. With coinsurance met, the commercial property form pays:",
+      "optionA": "$195,000",
+      "optionB": "$200,000",
+      "optionC": "$225,000",
+      "optionD": "$230,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The form subtracts the deductible from the loss, not from the limit. That leaves $225,000, so the limit is paid.",
+      "sourceQuestionId": "ADJGA-TRM-109"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-015",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-264",
+      "category": "adjHomeowners",
+      "explanation": "The HO-3 excludes earth movement. Earthquake coverage is added by endorsement or a separate policy.",
+      "sourceQuestionId": "ADJ-HOM-015"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-014",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-024",
+      "category": "adjContracts",
+      "question": "After a fire, a store owner offers the insurer the damaged building in return for the limit. The commercial property form:",
+      "optionA": "Bars abandonment",
+      "optionB": "Allows it in a total loss",
+      "optionC": "Allows it with sworn proof",
+      "optionD": "Bars it for 60 days only",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The form says there can be no abandonment of property to the insurer. Taking the property is the insurer's option.",
+      "sourceQuestionId": "ADJ-CON-014"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-012",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-261",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-012"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-002",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-297",
+      "category": "adjCommAutoWc",
+      "sourceQuestionId": "ADJ-CAW-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-015",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-284",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-015"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XTRM-032",
+      "category": "adjCommProperty",
+      "question": "Which commercial property additional coverage is paid with no deductible?",
+      "optionA": "Debris removal",
+      "optionB": "Pollutant cleanup and removal",
+      "optionC": "Fire department service charge",
+      "optionD": "Increased cost of construction",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The form pays up to $1,000 for fire department service charges, and no deductible applies.",
+      "sourceQuestionId": "ADJGA-TRM-105"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XTRM-034",
+      "category": "adjHomeowners",
+      "question": "How recently must a student have been at the college residence for the 2011 ISO homeowners form to cover theft there?",
+      "optionA": "Within 90 days",
+      "optionB": "Within 30 days",
+      "optionC": "Within 45 days",
+      "optionD": "Within 60 days",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A student's property is covered at the school residence if the student was there at any time in the 90 days before the loss.",
+      "sourceQuestionId": "ADJGA-TRM-107"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCOM-076",
+      "category": "adjCommProperty",
+      "question": "A firm's only drawings burn. What is the commercial property form's built-in limit for restoring the information?",
+      "optionA": "$1,000",
+      "optionB": "$5,000",
+      "optionC": "$2,500",
+      "optionD": "$10,000",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The valuable papers extension pays up to $2,500 at each described premises unless the declarations show a higher limit.",
+      "sourceQuestionId": "ADJGA-COM-104"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-011",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-260",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-011"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-021",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-014",
+      "category": "adjContracts",
+      "question": "An insured cancels midterm, and the insurer keeps more than the pro rata premium. This is a:",
+      "optionA": "Flat cancellation",
+      "optionB": "Retrospective cancellation",
+      "optionC": "Short-rate cancellation",
+      "optionD": "Pro rata cancellation",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "When the insured cancels, a short-rate table can leave the insurer with more than the pro rata premium. A refund is pro rata when the insurer cancels.",
+      "sourceQuestionId": "ADJ-PRV-021"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-089",
+      "category": "adjCommAutoWc",
+      "question": "Which suit over an employee's injury does Part Two of the standard workers' compensation policy exclude?",
+      "optionA": "One by the worker's spouse for lost services",
+      "optionB": "One based on liability assumed by contract",
+      "optionC": "One by a third party the worker has sued",
+      "optionD": "One against the employer as product maker",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Part Two excludes liability assumed under a contract. It covers loss of services, third-party suits and suits in a capacity other than employer.",
+      "sourceQuestionId": "ADJKY-CAW-007"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-002",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-274",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-002"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWEL-121",
+      "category": "adjHomeowners",
+      "question": "How does the basic DP-1 dwelling form settle a covered building loss?",
+      "optionA": "At actual cash value",
+      "optionB": "At replacement cost",
+      "optionC": "At replacement cost, if insured to 80%",
+      "optionD": "At functional replacement cost",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "DP-1 settles covered property losses at actual cash value, but not more than the amount needed to repair or replace the property.",
+      "sourceQuestionId": "ADJNC-DWEL-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-001",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-237",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-001"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWEL-124",
+      "category": "adjHomeowners",
+      "question": "Burglars steal a television from a house insured on an unendorsed DP-3. The stolen television is:",
+      "optionA": "Covered at actual cash value",
+      "optionB": "Covered at replacement cost",
+      "optionC": "Covered up to a $1,500 limit",
+      "optionD": "Not covered",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The DP-3 burglary peril covers damage caused by burglars, but it does not include theft of property.",
+      "sourceQuestionId": "ADJNC-DWEL-003"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-098",
+      "category": "adjHomeowners",
+      "question": "HO-3 Damage to Property of Others excludes intentional damage by an insured who is at least age:",
+      "optionA": "10",
+      "optionB": "16",
+      "optionC": "13",
+      "optionD": "18",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The coverage excludes property damage caused intentionally by an insured who is 13 or older.",
+      "sourceQuestionId": "ADJKY-HOM-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-005",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-298",
+      "category": "adjCommAutoWc",
+      "sourceQuestionId": "ADJ-CAW-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-008",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-057",
+      "category": "adjPersonalAuto",
+      "question": "The Personal Auto Policy excludes liability for off-road vehicles. Which golf carts are an exception?",
+      "optionA": "Carts registered for street use",
+      "optionB": "Carts the insured does not own",
+      "optionC": "Carts driven only on a golf course",
+      "optionD": "Carts that go 25 mph or less",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Liability coverage excludes vehicles designed mainly for use off public roads, but that exclusion does not apply to any golf cart the insured does not own. The exception does not turn on registration, speed or where the cart is driven.",
+      "sourceQuestionId": "ADJ-AUT-008"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-020",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-250",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-020"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XBOAT-131",
+      "category": "adjHomeowners",
+      "question": "An insured has owned an unreported outboard boat for years. Unendorsed homeowners liability covers its use up to what horsepower?",
+      "optionA": "25",
+      "optionB": "10",
+      "optionC": "50",
+      "optionD": "75",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Outboard motors of 25 total horsepower or less are covered. A larger one owned before the policy period must be declared to the insurer.",
+      "sourceQuestionId": "ADJNC-BOAT-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-007",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-015",
+      "category": "adjContracts",
+      "question": "A restaurant policy says the kitchen fire system must work at all times. If this must be strictly met, it is a:",
+      "optionA": "Representation",
+      "optionB": "Declaration",
+      "optionC": "Liberalization",
+      "optionD": "Warranty",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A warranty is part of the contract and must be strictly complied with.",
+      "sourceQuestionId": "ADJ-PRV-007"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-061",
+      "category": "adjCommAutoWc",
+      "question": "A business with symbol 7 coverage replaces a listed truck. How soon must it ask for coverage?",
+      "optionA": "10 days",
+      "optionB": "14 days",
+      "optionC": "90 days",
+      "optionD": "30 days",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Under symbol 7, a replacement auto is covered only if the insured asks for coverage within 30 days after acquiring it.",
+      "sourceQuestionId": "ADJGA-AUT-101"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-009",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-280",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-009"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XDWL-052",
+      "category": "adjHomeowners",
+      "question": "What is the special limit for stolen cash in the 2011 ISO homeowners form?",
+      "optionA": "$100",
+      "optionB": "$500",
+      "optionC": "$1,500",
+      "optionD": "$200",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The form pays no more than $200 on money, bank notes and coins. The $1,500 limit applies to classes such as securities.",
+      "sourceQuestionId": "ADJGA-DWL-102"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-010",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-242",
+      "category": "adjContracts",
+      "sourceQuestionId": "ADJ-PRV-010"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-003",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-119",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-003",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-275",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-002",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-254",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-005",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-256",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-005"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-001",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-273",
+      "category": "adjPersonalAuto",
+      "sourceQuestionId": "ADJ-AUT-001"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-004",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-255",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-006",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-257",
+      "category": "adjHomeowners",
+      "sourceQuestionId": "ADJ-HOM-006"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-009",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-157",
+      "category": "adjHomeowners",
+      "question": "An HO-8 insured repairs fire-damaged antique plaster walls within 180 days. Payment is limited to the cost of:",
+      "optionA": "Common materials that work the same",
+      "optionB": "New materials of like kind and quality",
+      "optionC": "Original materials, less depreciation",
+      "optionD": "The cheapest materials code allows",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The HO-8 pays no more than the cost of common materials that are functionally equivalent. Like kind and quality is the broader HO-3 basis, and depreciation applies when an HO-8 loss is not repaired.",
+      "sourceQuestionId": "ADJ-CON-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-024",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-156",
+      "category": "adjConcepts",
+      "sourceQuestionId": "ADJ-CON-024"
+    }
+  },
+  {
+    "item": {
+      "type": "ADJUSTER",
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-100",
+      "category": "adjHomeowners",
+      "question": "Wind topples a $400 ornamental tree in the yard and hits nothing else. For the tree itself, the HO-3 pays:",
+      "optionA": "$200",
+      "optionB": "$0",
+      "optionC": "$400",
+      "optionD": "$500",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Trees are covered for listed perils such as fire, theft and vandalism. Windstorm is not on that list.",
+      "sourceQuestionId": "ADJKY-HOM-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-LIA-004",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XLIA-708",
+      "category": "adjLiability",
+      "question": "A claims-made policy for 2026, with no reporting extension, has a January 1, 2024 retroactive date. Which claim can it cover?",
+      "optionA": "2026 injury, claim made in 2027",
+      "optionB": "2023 injury, claim made in 2026",
+      "optionC": "2025 injury, claim made in 2027",
+      "optionD": "2025 injury, claim made in 2026",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The claim must be made during the coverage period, for injury in that period or back to the retroactive date. A 2023 injury falls before that date, and a 2027 claim comes after the policy period.",
+      "sourceQuestionId": "ADJ-LIA-004"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-014",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-691",
+      "category": "adjCommProperty",
+      "question": "In its second month closed by fire, a cafe loses $10,000 of net income. Rent and payroll of $6,000 continue; $4,000 of food costs stop. Its business income loss is:",
+      "optionA": "$14,000",
+      "optionB": "$10,000",
+      "optionC": "$20,000",
+      "optionD": "$16,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Business income is the net income that would have been earned plus continuing normal operating expenses, including payroll. That is $10,000 plus $6,000; the food costs that stopped are left out.",
+      "sourceQuestionId": "ADJ-CPR-014"
+    }
+  },
+  {
+    "nationalId": "ADJ-HOM-018",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XHOM-667",
+      "category": "adjHomeowners",
+      "question": "A guest sues an insured over a fall at home, and the claim is plainly false. Under homeowners Coverage E, the insurer:",
+      "optionA": "Defends after a judgment",
+      "optionB": "Repays costs if the suit fails",
+      "optionC": "Pays for the defense",
+      "optionD": "Owes no defense",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Coverage E provides a defense at the insurer's expense even if the suit is groundless, false or fraudulent. The insured does not have to win first.",
+      "sourceQuestionId": "ADJ-HOM-018"
+    }
+  },
+  {
+    "nationalId": "ADJ-CON-003",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCON-727",
+      "category": "adjConcepts",
+      "question": "What makes a risk a pure risk?",
+      "optionA": "It can bring either loss or gain",
+      "optionB": "It is certain to cause a loss",
+      "optionC": "It affects many people at once",
+      "optionD": "It can bring loss but no gain",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A pure risk features some chance of loss and no chance of gain, such as fire or flood. A speculative risk can bring either a gain or a loss.",
+      "sourceQuestionId": "ADJ-CON-003"
+    }
+  },
+  {
+    "nationalId": "ADJ-PRV-002",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XPRV-638",
+      "category": "adjContracts",
+      "question": "Which part of a policy sets out the insured's duties, such as those after a loss?",
+      "optionA": "Conditions",
+      "optionB": "Exclusions",
+      "optionC": "Declarations",
+      "optionD": "Insuring agreement",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The conditions list the duties of the parties to the contract. The insuring agreement states the insurer's general promise to pay.",
+      "sourceQuestionId": "ADJ-PRV-002"
+    }
+  },
+  {
+    "nationalId": "ADJ-AUT-007",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XAUT-678",
+      "category": "adjPersonalAuto",
+      "question": "An insured drives coworkers to the office, and they share the gas cost. Personal Auto Policy liability coverage for these trips is:",
+      "optionA": "Cut to the state's minimum limits",
+      "optionB": "Barred by the livery exclusion",
+      "optionC": "Barred by a business use exclusion",
+      "optionD": "Unaffected by the livery exclusion",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Liability is excluded while a vehicle is used as a public or livery conveyance. That exclusion does not apply to a share-the-expense car pool.",
+      "sourceQuestionId": "ADJ-AUT-007"
+    }
+  },
+  {
+    "nationalId": "ADJ-CAW-009",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCAW-701",
+      "category": "adjCommAutoWc",
+      "question": "An employer's negligence injures a worker covered by workers compensation. Against the employer, the worker generally has:",
+      "optionA": "A negligence suit only",
+      "optionB": "A choice of one or the other",
+      "optionC": "Workers compensation only",
+      "optionD": "Both compensation and a suit",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Workers compensation is the employee's sole remedy against the employer. The employee cannot also sue the employer for damages.",
+      "sourceQuestionId": "ADJ-CAW-009"
+    }
+  },
+  {
+    "nationalId": "ADJ-CPR-013",
+    "overrides": {
+      "state": "SC",
+      "questionId": "ADJSC-XCPR-690",
+      "category": "adjCommProperty",
+      "question": "Posing as a courier, a thief tricks a clerk into releasing stock. Under the special causes of loss form, the loss is:",
+      "optionA": "Excluded as employee dishonesty",
+      "optionB": "Covered as mysterious disappearance",
+      "optionC": "Excluded as voluntary parting",
+      "optionD": "Covered as theft",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The special form excludes voluntary parting with property by anyone entrusted with it, if a trick or false pretense induced it. The loss is therefore not paid as an ordinary theft.",
+      "sourceQuestionId": "ADJ-CPR-013"
     }
   }
 ]

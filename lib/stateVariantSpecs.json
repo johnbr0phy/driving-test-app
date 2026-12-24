@@ -7508,6 +7508,16 @@
         "gaAdjCommercial": 14,
         "gaAdjLiability": 11
       },
+      "bank": {
+        "gaAdjLaw": 5,
+        "gaAdjReport": 12,
+        "gaAdjProvisions": 25,
+        "gaAdjTerms": 39,
+        "gaAdjDwelling": 36,
+        "gaAdjAuto": 23,
+        "gaAdjCommercial": 26,
+        "gaAdjLiability": 34
+      },
       "categoryLabels": {
         "gaAdjLaw": "Georgia Laws, Rules & Regulations",
         "gaAdjReport": "Adjuster Duties & Reports",
@@ -7548,7 +7558,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 scored questions, adds 5 unscored ones and allows 2 hours.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "Georgia Adjuster, Pearson VUE exam 12-GA-24: 100 scored plus 5 pretest items, 2 hours, 70% correct (content outlines #121102 effective October 22, 2024; candidate handbook #121100, November 2026). Outline sections: I terms 23, II products 48, III contract provisions 15, IV adjuster duties and report 9, V Georgia law 5. The outline gives section II one count; Tigertest splits it 14, 9, 14 and 11. 48 shared items and 52 separate items, 12 resting on Georgia law or rules. Public Adjuster (12-GA-20) and Workers' Compensation Adjuster are other licenses and are not modelled. Dashboard: four training sets (29, 23, 23 and 25 questions), three short tests and the full exam, eight steps."
+      "note": "Georgia Adjuster, Pearson VUE exam 12-GA-24: 100 scored plus 5 pretest items, 2 hours, 70% correct (content outlines #121102 effective October 22, 2024; candidate handbook #121100, November 2026). Outline sections: I terms 23, II products 48, III contract provisions 15, IV adjuster duties and report 9, V Georgia law 5. The outline gives section II one count; Tigertest splits it 14, 9, 14 and 11. 48 shared items and 52 separate items, 12 resting on Georgia law or rules. Public Adjuster (12-GA-20) and Workers' Compensation Adjuster are other licenses and are not modelled. Dashboard: four training sets (29, 23, 23 and 25 questions), three short tests and the full exam, eight steps. The bank holds 200 questions since Dec 24 2026: the form plus 100 general ones shared with the national bank or another state's (ids with X), so the three short tests and the training sets go past the free full-length form."
     },
     {
       "code": "NC",
@@ -7568,6 +7578,15 @@
         "ncAdjTerms": 7,
         "ncAdjLoss": 8,
         "ncAdjValue": 7
+      },
+      "bank": {
+        "ncAdjLaw": 15,
+        "ncAdjAuto": 21,
+        "ncAdjPersonal": 46,
+        "ncAdjCommercial": 64,
+        "ncAdjTerms": 21,
+        "ncAdjLoss": 15,
+        "ncAdjValue": 18
       },
       "vendor": "Pearson VUE",
       "sourceLine": "Based on the Pearson VUE North Carolina adjuster outline (#123415, March 2026), North Carolina statutes and rules, Rate Bureau forms and open sources. Not affiliated with NCDOI or Pearson VUE; confirm rules in official NCDOI materials.",
@@ -7598,7 +7617,7 @@
       },
       "heroLead": "Study by topic or take a 100-question practice exam. The real exam has 100 scored questions and allows 2 hours 15 minutes.",
       "testsHeading": "Full practice exam with 100 questions",
-      "note": "North Carolina Adjusters (exam 26, company, independent or self-employed), Pearson VUE outline #123415 effective March 2, 2026: 100 scored plus up to 20 pretest questions in 2 hours 15 minutes, one part, scaled score of 70 to pass (not a percentage). Outline counts are 7/30/15/18/7-8/7-8/15; the form uses 8 loss report and 7 valuation items. 35 adapted national items and 65 separate items. Public Adjuster and Hail Adjuster are other exams and are not modelled. 4 sets (30, 30, 18, 22), 3 short tests and the full exam make 8 dashboard steps. Recheck homeowners items when the 2027 Rate Bureau homeowners program starts on June 1, 2027.",
+      "note": "North Carolina Adjusters (exam 26, company, independent or self-employed), Pearson VUE outline #123415 effective March 2, 2026: 100 scored plus up to 20 pretest questions in 2 hours 15 minutes, one part, scaled score of 70 to pass (not a percentage). Outline counts are 7/30/15/18/7-8/7-8/15; the form uses 8 loss report and 7 valuation items. 35 adapted national items and 65 separate items. Public Adjuster and Hail Adjuster are other exams and are not modelled. 4 sets (30, 30, 18, 22), 3 short tests and the full exam make 8 dashboard steps. Recheck homeowners items when the 2027 Rate Bureau homeowners program starts on June 1, 2027. The bank holds 200 questions since Dec 24 2026: the form plus 100 general ones shared with the national bank or another state's (ids with X), so the three short tests and the training sets go past the free full-length form.",
       "categoryLabels": {
         "ncAdjLaw": "North Carolina: Statutes & Regulations",
         "ncAdjAuto": "North Carolina: Personal Auto Policy",
@@ -7633,6 +7652,20 @@
         "adjCommAutoWc": 5,
         "adjPractice": 8
       },
+      "bank": {
+        "adjSCLicense": 7,
+        "adjSCClaims": 5,
+        "adjSCAuto": 7,
+        "adjSCComp": 8,
+        "adjConcepts": 22,
+        "adjContracts": 21,
+        "adjHomeowners": 38,
+        "adjPersonalAuto": 16,
+        "adjCommProperty": 33,
+        "adjLiability": 15,
+        "adjCommAutoWc": 14,
+        "adjPractice": 14
+      },
       "vendor": "Pearson VUE",
       "sourceLine": "Source-checked practice on the Pearson VUE South Carolina Property, Casualty, Surety and Marine Insurance Adjuster outline (effective September 15, 2026) and the adjuster law in force since May 19, 2026. Not affiliated with the South Carolina Department of Insurance or Pearson VUE; confirm rules in official department materials.",
       "passLine": "Aim for 70% in practice.",
@@ -7665,7 +7698,7 @@
           "adjCommAutoWc"
         ]
       },
-      "note": "Pearson VUE InsSC-PCSMAdj11: 100 scored and 5 pretest items, 120 minutes, reported scaled score of 70 (not a percent correct, so 70% is a practice target). Outline effective September 15, 2026: 12 state law, 11 terms, 8 provisions, 61 policy knowledge, 8 duties. The 61 policy items include 7 on South Carolina auto law and 8 on its workers' compensation law, kept in set 1. The outline still cites repealed Chapter 47; licensing questions use Title 38, Chapter 91 (2026 Act No. 209). 20 national items and 80 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "note": "Pearson VUE InsSC-PCSMAdj11: 100 scored and 5 pretest items, 120 minutes, reported scaled score of 70 (not a percent correct, so 70% is a practice target). Outline effective September 15, 2026: 12 state law, 11 terms, 8 provisions, 61 policy knowledge, 8 duties. The 61 policy items include 7 on South Carolina auto law and 8 on its workers' compensation law, kept in set 1. The outline still cites repealed Chapter 47; licensing questions use Title 38, Chapter 91 (2026 Act No. 209). 20 national items and 80 new items. 4 sets, 3 short tests and the full exam make 8 dashboard steps. The bank holds 200 questions since Dec 24 2026: the form plus 100 general ones shared with the national bank or another state's (ids with X), so the three short tests and the training sets go past the free full-length form.",
       "categoryLabels": {
         "adjSCLicense": "South Carolina: Licensing & Discipline",
         "adjSCClaims": "South Carolina: Claims & Insurance Law",
@@ -7700,6 +7733,17 @@
         "adjPersonalAuto": 5,
         "adjCommProperty": 7,
         "adjLiability": 2
+      },
+      "bank": {
+        "adjRegulation": 8,
+        "adjCommAutoWc": 12,
+        "adjPractice": 20,
+        "adjConcepts": 15,
+        "adjContracts": 21,
+        "adjHomeowners": 45,
+        "adjPersonalAuto": 20,
+        "adjCommProperty": 42,
+        "adjLiability": 17
       },
       "categoryLabels": {
         "adjRegulation": "Kentucky Insurance Law",
@@ -7743,7 +7787,7 @@
       },
       "heroLead": "Kentucky adjuster law, workers' comp, claims and policy forms.",
       "testsHeading": "Full-length practice exam · 50 questions in the Kentucky outline's proportions",
-      "note": "Kentucky DOI property and casualty adjuster exam (independent or staff), given by the department itself, no vendor. Adjuster Examination Study Outline, March 2012, 50 items, still the file the department links in December 2026; 70% to pass (806 KAR 9:025, Section 3(4)). No exam time is published. The 20 outline areas are grouped into nine categories with their question counts kept. Kentucky law is 8 items and KRS 342 is 5, using the law in force in December 2026. 11 shared items and 39 written for this form. 4 sets (14, 13, 14 and 9 questions), 3 short tests and the full exam make 8 dashboard steps."
+      "note": "Kentucky DOI property and casualty adjuster exam (independent or staff), given by the department itself, no vendor. Adjuster Examination Study Outline, March 2012, 50 items, still the file the department links in December 2026; 70% to pass (806 KAR 9:025, Section 3(4)). No exam time is published. The 20 outline areas are grouped into nine categories with their question counts kept. Kentucky law is 8 items and KRS 342 is 5, using the law in force in December 2026. 11 shared items and 39 written for this form. 4 sets (14, 13, 14 and 9 questions), 3 short tests and the full exam make 8 dashboard steps. The bank holds 200 questions since Dec 24 2026: the form plus 150 general ones shared with the national bank or another state's (ids with X), so the three short tests and the training sets go past the free full-length form."
     }
   ],
   "_order": [

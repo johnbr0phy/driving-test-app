@@ -3,8 +3,8 @@
 This is the North Carolina row, `adjuster-nc`, of `adjuster`. It covers the state's Adjuster exam
 (number 26), for company, independent and self-employed adjusters. The Public Adjuster (36) and Hail
 Adjuster (41) exams have their own outlines and are not modelled. The practice form has the real
-exam's 100 scored questions at its published topic counts, and three shorter tests divide the same
-questions. All questions are original.
+exam's 100 scored questions at its published topic counts, and three shorter tests divide the
+whole bank. All questions are original.
 
 ## Official exam facts
 
@@ -130,3 +130,11 @@ with `python3 -I tools/statefamily/build.py adjuster`.
 | CON-011, HOM-010 | ISO Homeowners 3 Special Form, HO 00 03 05 11 (Loss & Damage Valuation) |
 | VAL-003 | Saylor Academy, Risk Management for Enterprises and Individuals (Loss & Damage Valuation) |
 | ADJ-021 | Cornell Legal Information Institute, Wex (Loss & Damage Valuation) |
+
+## The bank behind the form
+
+The full-length exam is the 100 questions above. The bank adds 100 general questions (ids `ADJNC-X...`), so it holds
+200. They come from the national bank, or are general questions first written for another state's adjuster
+bank. Some national questions a beginner could guess were reworded first, on the same source passage. They
+feed the three short tests and the training sets, and never the full-length exam. `bank` in
+`lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.

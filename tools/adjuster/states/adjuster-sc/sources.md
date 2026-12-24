@@ -159,3 +159,89 @@ IDs follow `ADJSC-`.
 | ADJ-044 | `adjPractice` | new | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Loss Condition 4c, Loss Payment, PDF page 9 |
 | ADJ-045 | `adjPractice` | new | ISO Building and Personal Property Coverage Form, CP 00 10 10 00: Loss Condition 5, Recovered Property, PDF page 9 |
 | ADJ-046 | `adjPractice` | new | Saylor Academy, Risk Management for Enterprises and Individuals: Section 9.3, Actual Cash Value; ISO Homeowners 3 Special Form, HO 00 03 05 11: Section I, Condition B1, Deductible, PDF page 13 |
+
+## General questions added 2026-12-24
+
+The bank adds 100 general questions (ids with an X segment) to the South Carolina form. Each one is a question of the
+[national bank](../../national.json), or a general question of another state's bank in this family, reworded where a beginner could
+guess it. None rests on South Carolina law. The passages were read 2026-12-22 for the [shared sources](../../sources.md) and the other state
+lists.
+
+- ISO Building and Personal Property Coverage Form, CP 00 10 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00101000.pdf> , fetched 2026-12-22.
+  ADJSC-XCOM-076, ADJSC-XCOM-077, ADJSC-XCON-024, ADJSC-XCPR-064, ADJSC-XCPR-136, ADJSC-XCPR-138, ADJSC-XCPR-140, ADJSC-XPRV-006, ADJSC-XPRV-009, ADJSC-XTRM-032, ADJSC-XTRM-036.
+- ISO Homeowners 5 Comprehensive Form, HO 00 05 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/HO00051000.pdf> , fetched 2026-12-22.
+  ADJSC-XHOM-041.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-01-packaging-coverage-homeowners-.html> , fetched 2026-12-22.
+  ADJSC-XHOM-041, ADJSC-XHOM-119, ADJSC-XHOM-254, ADJSC-XHOM-258, ADJSC-XHOM-261.
+- ISO Homeowners 3 Special Form, HO 00 03 05 11. <https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf> , fetched 2026-12-22.
+  ADJSC-XADJ-321, ADJSC-XBOAT-131, ADJSC-XCON-023, ADJSC-XCON-157, ADJSC-XDWL-052, ADJSC-XDWL-053, ADJSC-XDWL-054, ADJSC-XHOF-129, ADJSC-XHOM-010, ADJSC-XHOM-041, ADJSC-XHOM-098, ADJSC-XHOM-100, ADJSC-XHOM-125, ADJSC-XHOM-126, ADJSC-XHOM-127, ADJSC-XHOM-255, ADJSC-XHOM-256, ADJSC-XHOM-257, ADJSC-XHOM-258, ADJSC-XHOM-260, ADJSC-XHOM-261, ADJSC-XHOM-264, ADJSC-XHOM-667, ADJSC-XPRV-005, ADJSC-XPRV-094, ADJSC-XTRM-034.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s16-01-nature-of-the-liability-exposu.html> , fetched 2026-12-22.
+  ADJSC-XCON-027, ADJSC-XCON-233.
+- Cornell Legal Information Institute, Wex, last reviewed July 2022, read 2026-12-22. <https://www.law.cornell.edu/wex/comparative_negligence> , fetched 2026-12-22.
+  ADJSC-XCON-027.
+- ISO Commercial General Liability Coverage Form, CG 00 01 07 98. <https://www.independentagent.com/wp-content/uploads/2024/04/CG00010798.pdf> , fetched 2026-12-22.
+  ADJSC-XCON-153, ADJSC-XHOM-127, ADJSC-XLIA-142, ADJSC-XLIA-146, ADJSC-XLIA-147, ADJSC-XLIA-311, ADJSC-XLIA-313, ADJSC-XUMB-103.
+- NAIC Nationwide Inland Marine Definition, Model 701. <https://content.naic.org/sites/default/files/model-law-701.pdf> , fetched 2026-12-22.
+  ADJSC-XLIA-142.
+- FEMA, NFIP Claims Manual, June 2025. <https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip-ClaimsManual-June2025-508c.pdf> , fetched 2026-12-22.
+  ADJSC-XCLM-090, ADJSC-XRPT-001, ADJSC-XRPT-002.
+- ISO Business Auto Coverage Form, CA 00 01 10 13. <https://nationalgeneral.com/forms_catalog/CA0001_10012013.pdf> , fetched 2026-12-22.
+  ADJSC-XAUT-061, ADJSC-XCAW-060, ADJSC-XCAW-295, ADJSC-XCAW-297, ADJSC-XCAW-298.
+- ISO Personal Auto Policy, PP 00 01 01 05. <https://www.independentagent.com/wp-content/uploads/2024/04/PP00010105.pdf> , fetched 2026-12-22.
+  ADJSC-XAUT-057, ADJSC-XAUT-058, ADJSC-XAUT-063, ADJSC-XAUT-274, ADJSC-XAUT-275, ADJSC-XAUT-276, ADJSC-XAUT-280, ADJSC-XAUT-284, ADJSC-XAUT-678, ADJSC-XPRV-017.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-01-commercial-package-policy-and-.html> , fetched 2026-12-22.
+  ADJSC-XCPR-067.
+- 44 CFR Part 61, Appendix A(1), Standard Flood Insurance Policy Dwelling Form, October 1, 2024 edition. <https://www.govinfo.gov/content/pkg/CFR-2024-title44-vol1/pdf/CFR-2024-title44-vol1-part61.pdf> , fetched 2026-12-22.
+  ADJSC-XADJ-321, ADJSC-XHOM-128.
+- ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 07. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00300607.pdf> , fetched 2026-12-22.
+  ADJSC-XCOM-075, ADJSC-XCOM-134, ADJSC-XCOM-137, ADJSC-XCPR-691.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html> , fetched 2026-12-22.
+  ADJSC-XCON-021, ADJSC-XCON-727.
+- NCCI Workers Compensation and Employers Liability Insurance Policy, WC 00 00 00 C (Ed. 1-15). <https://webha.ncrb.org/Portals/0/ncrb/workers%20comp%20services/WC%20Endorsements/WC_00_00_00_C.pdf> , fetched 2026-12-22.
+  ADJSC-XCAW-084, ADJSC-XCAW-089, ADJSC-XCAW-303, ADJSC-XPRV-014.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s10-03-negligence.html> , fetched 2026-12-22.
+  ADJSC-XCON-093, ADJSC-XCON-156, ADJSC-XCON-233.
+- Cornell Legal Information Institute, Wex, read 2026-12-22. <https://www.law.cornell.edu/wex/mediation> , fetched 2026-12-22.
+  ADJSC-XADJ-325.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s06-08-alternative-means-of-resolving.html> , fetched 2026-12-22.
+  ADJSC-XADJ-325.
+- ISO Causes of Loss Special Form, CP 10 30 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/CP10301000.pdf> , fetched 2026-12-22.
+  ADJSC-XCPR-690, ADJSC-XTRM-035.
+- ISO Dwelling Policy Program Forms Filing DP-2013-OFR13, 07 14 editions. <https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf> , fetched 2026-12-22.
+  ADJSC-XDWEL-121, ADJSC-XDWEL-123, ADJSC-XDWEL-124.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-03-distinguishing-characteristics.html> , fetched 2026-12-22.
+  ADJSC-XPRV-015, ADJSC-XPRV-243.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s15-01-property-risks.html> , fetched 2026-12-22.
+  ADJSC-XTRM-038.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html> , fetched 2026-12-22.
+  ADJSC-XCPR-332, ADJSC-XLIA-086.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s14-01-entering-into-the-contract.html> , fetched 2026-12-22.
+  ADJSC-XCON-230.
+- Cornell Legal Information Institute, Wex, read 2026-12-22. <https://www.law.cornell.edu/wex/binder> , fetched 2026-12-22.
+  ADJSC-XCON-230.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-04-personal-umbrella-liability-po.html> , fetched 2026-12-22.
+  ADJSC-XUMB-103.
+- Saylor Academy, Business Law and the Legal Environment, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s24-01-introduction-to-bailment-law.html> , fetched 2026-12-22.
+  ADJSC-XCON-235.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s14-02-the-contract.html> , fetched 2026-12-22.
+  ADJSC-XHOM-264, ADJSC-XPRV-237, ADJSC-XPRV-250, ADJSC-XPRV-638.
+- NAIC, A Consumer's Guide to Home Insurance, 2022. <https://content.naic.org/sites/default/files/publication-hoi-pp-consumer-homeowners.pdf> , fetched 2026-12-22.
+  ADJSC-XHOM-261.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s17-02-endorsements.html> , fetched 2026-12-22.
+  ADJSC-XHOM-260.
+- ISO Common Policy Conditions, IL 00 17 11 98. <https://www.independentagent.com/wp-content/uploads/2024/04/IL00171198.pdf> , fetched 2026-12-22.
+  ADJSC-XPRV-014.
+- Cornell Legal Information Institute, Wex, read 2026-12-22. <https://www.law.cornell.edu/wex/warranty> , fetched 2026-12-22.
+  ADJSC-XPRV-015.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html> , fetched 2026-12-22.
+  ADJSC-XPRV-242.
+- ISO Homeowners 8 Modified Coverage Form, HO 00 08 10 00. <https://www.independentagent.com/wp-content/uploads/2024/04/HO00081000.pdf> , fetched 2026-12-22.
+  ADJSC-XCON-157, ADJSC-XHOM-119.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s18-03-types-of-automobile-policies-a.html> , fetched 2026-12-22.
+  ADJSC-XAUT-273.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-03-commercial-general-liability-p.html> , fetched 2026-12-22.
+  ADJSC-XLIA-708.
+- ISO Business Income (and Extra Expense) Coverage Form, CP 00 30 06 95. <https://www.independentagent.com/wp-content/uploads/2024/04/CP00300695.pdf> , fetched 2026-12-22.
+  ADJSC-XCPR-691.
+- Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s20-01-workers-compensation-laws-and-.html> , fetched 2026-12-22.
+  ADJSC-XCAW-701.

@@ -1,8 +1,8 @@
 {
-  "author": "adjuster-sc-author",
-  "novice": "adjuster-sc-novice-reader",
-  "choices": "adjuster-sc-choices-reader",
-  "reviewer": "adjuster-sc-subject-reviewer",
+  "author": "adjuster-sc-author and shared-rewriter-adjuster-2026-12-24",
+  "novice": "adjuster-sc-novice-reader and shared-novice-adjuster-2026-12-24",
+  "choices": "adjuster-sc-choices-reader and shared-choices-adjuster-2026-12-24",
+  "reviewer": "adjuster-sc-subject-reviewer and shared-subject-adjuster-2026-12-24",
   "items": {
     "ADJSC-LIC-001": {
       "mistakes": {
@@ -153,7 +153,7 @@
         "1": "The learner confuses the limit with the $250,000 bank deposit insurance limit.",
         "2": "The learner recalls a higher $500,000 guaranty limit used elsewhere."
       },
-      "defence": "",
+      "defence": "All four figures are round caps used by real guaranty or deposit schemes, so only someone who knows South Carolina's $300,000 figure can pick it.",
       "revision": "769a6e6656d9c5e448b13f9da1a4004072f7a08838d8b7c85c969108e7b568bd",
       "novice": "knowledge",
       "rule": "One has to know the South Carolina guaranty association cap of $300,000.",
@@ -192,7 +192,7 @@
         "1": "The learner believes only injury liability is compulsory.",
         "3": "The learner believes only property damage liability is compulsory."
       },
-      "defence": "",
+      "defence": "Three of the four coverages are compulsory in South Carolina, and the learner must know which one the statute leaves to the insured's choice.",
       "revision": "46dcee925e0a5779e2b45b0cbe465c220a0fd709bc50a64d3798da7c1265aac8",
       "novice": "knowledge",
       "rule": "One has to know South Carolina makes basic UM compulsory and UIM an optional offer.",
@@ -205,7 +205,7 @@
         "1": "The learner thinks insurers get extra time beyond the statute's period.",
         "2": "The learner confuses the appearance deadline with a 60-day claims period."
       },
-      "defence": "",
+      "defence": "Every choice is a believable time to answer a suit, and nothing in the stem hints at the thirty days set by section 38-77-150.",
       "revision": "005d8d9eba21271abbede2ae3d5d4d9b207bda6079cf020867a35178f06b54d3",
       "novice": "knowledge",
       "rule": "Must know South Carolina's specific time for an uninsured motorist insurer to appear after service; 20, 30, 45 and 60 days are all believable and the familiar 30-day guess is not settled by the stem.",
@@ -335,7 +335,7 @@
         "2": "The learner uses the usual time to sue for personal injury.",
         "3": "The learner uses a limit associated with written contracts."
       },
-      "defence": "",
+      "defence": "The choices are the usual ladder of limitation periods, so the learner must know that compensation claims run two years rather than the three years for a South Carolina injury suit.",
       "revision": "a4ceff25607cc4916c479f473e95a59a21943ac61cfafb318d125f9049f55b36",
       "novice": "knowledge",
       "rule": "One has to know the two-year claim filing limit with the Commission.",
@@ -348,7 +348,7 @@
         "1": "The learner confuses the state's own insurer with the regulator of private pools.",
         "3": "The learner assumes the workplace agency handles injury funding."
       },
-      "defence": "",
+      "defence": "The natural lay answer to who regulates a risk pool is the insurance department, so the learner must know that the statute expressly takes these groups away from it.",
       "revision": "fde644a0b4abd9817b584a27a2afdbaaef3d78d6cec6c9ffbd787f823a3a23e4",
       "novice": "knowledge",
       "rule": "One has to know which agency regulates group self-insurance; the Commission and the Insurance Department are both plausible.",
@@ -465,7 +465,7 @@
         "1": "The learner shares by limits instead of equal shares.",
         "2": "The learner uses the difference between the two policy limits."
       },
-      "defence": "",
+      "defence": "Each distractor is the result of a different sharing method or slip, so the learner has to know that equal shares stop at the smaller policy's limit.",
       "revision": "6b33f6d956d1ecfcdace50c86f7d66fb560cd723379a2a9eb51989c961d8651d",
       "novice": "knowledge",
       "rule": "Must know contribution by equal shares runs equally until the smaller limit is used up, then the larger pays the rest; the obvious half split and pro rata by limits are both offered.",
@@ -517,7 +517,7 @@
         "2": "The learner divides by the other policy's limit instead of the total insurance.",
         "3": "The learner calculates Policy B's share."
       },
-      "defence": "",
+      "defence": "The arithmetic only leads to $10,000 if the learner knows that the denominator is the total of both limits, and each other figure follows from another method.",
       "revision": "679804ac8160785579c637a0a003cc75337418fdfe306259382c704cd70e0f97",
       "novice": "knowledge",
       "rule": "One has to know pro rata sharing goes by limits, giving one quarter of $40,000, not an equal split.",
@@ -569,7 +569,7 @@
         "2": "The learner uses the 20-day appraiser period.",
         "3": "The learner uses a statutory notice from another setting."
       },
-      "defence": "",
+      "defence": "The form has both a 10-day and a 30-day mortgageholder notice, and only knowledge of which reason triggers which one separates them.",
       "revision": "79cf88faa94dc3c1e051cfe9593a2afa3d3b0cbdac3251b188d68d2fd63b7305",
       "novice": "knowledge",
       "rule": "One has to know the mortgageholder gets 10 days only for nonpayment and 30 days for other reasons, including increased hazard.",
@@ -595,7 +595,7 @@
         "1": "The learner recalls a lower daily limit from an earlier edition.",
         "3": "The learner confuses the daily figure with a $500 sublimit elsewhere in the form."
       },
-      "defence": "",
+      "defence": "The four daily amounts are evenly plausible, and two of them were limits in older liability forms, so the current HO-3 figure must be known.",
       "revision": "3d73f6a09ae37cf12583183f411a98bbba47101e6ba7d9eeccd71403339f2496",
       "novice": "knowledge",
       "rule": "One has to know the HO-3 limit of $250 a day for loss of earnings.",
@@ -699,7 +699,7 @@
         "2": "The learner recalls the loss of use percentage in some forms.",
         "3": "The learner recalls the personal property percentage of an owner's form."
       },
-      "defence": "",
+      "defence": "All four percentages are used somewhere in homeowners forms, so the learner must tie ten percent to the tenant's additions and alterations coverage.",
       "revision": "166fd71908cf225e8ffd2bc10308b288f32dedafd7b9fcda8a7c3024c58d6e33",
       "novice": "knowledge",
       "rule": "One has to know the HO-4 additions limit of 10% of Coverage C.",
@@ -738,7 +738,7 @@
         "1": "The learner believes theft needs forced entry.",
         "2": "The learner believes property taken on a trip needs an endorsement."
       },
-      "defence": "",
+      "defence": "Common sense says that an unlocked garage or an off-premises theft loses coverage, so the learner must know that the form's real exclusion is for a dwelling under construction.",
       "revision": "2a7977b692435d6be14d9a5456d82496136daf5d683e95086e9b3d0e9c274244",
       "novice": "knowledge",
       "rule": "One has to know HO-3 excludes theft in or to a dwelling under construction, including materials; the unlocked garage is the tempting beginner pick.",
@@ -894,7 +894,7 @@
         "2": "The learner uses the two years already used instead of the three left.",
         "3": "The learner believes unrepaired improvements are never paid."
       },
-      "defence": "",
+      "defence": "The figures cover full cost, the used share and nothing at all, so the learner needs the form's unexpired-lease formula to reach three fifths.",
       "revision": "881a5abde9e0a06dba4717d8b713cfbc78cbb4b63c44db7453b1d43cb588c778",
       "novice": "knowledge",
       "rule": "Must know unrepaired tenant improvements are prorated by remaining lease time over time from installation to lease end (3/5), not paid in full, as nothing, or by the elapsed fraction.",
@@ -907,7 +907,7 @@
         "2": "The learner believes damage to the building is paid even without robbery or safe burglary.",
         "3": "The learner believes the coverage is for any theft inside the premises."
       },
-      "defence": "",
+      "defence": "Everyday speech calls an overnight break-in a robbery, so the learner must know the policy definitions, which need a person present or a locked safe or vault.",
       "revision": "73a4cd2362409b0ffa1ff7fcc513434e961612417be1ee237c6817b607c88437",
       "novice": "knowledge",
       "rule": "One has to know robbery needs a person confronted and safe burglary needs a safe, so desk theft meets neither.",
@@ -933,7 +933,7 @@
         "1": "The learner recalls a 90-day period from other conditions.",
         "2": "The learner uses the period for ERISA plans."
       },
-      "defence": "",
+      "defence": "The form contains both a sixty-day and a one-year discovery period, and the learner must know that the longer one belongs only to ERISA plans.",
       "revision": "a5554aab4aa58a3b648c964795ef6c00e94234a0bbd15ae3a260407bbcfb21fa",
       "novice": "knowledge",
       "rule": "Must know the discovery period length after cancellation under the crime discovery form; 30, 60, 90 days and one year are all plausible.",
@@ -1011,7 +1011,7 @@
         "2": "The learner thinks store property is inland marine because goods move through a store.",
         "3": "The learner confuses crop insurance with marine insurance."
       },
-      "defence": "",
+      "defence": "A learner thinking of marine insurance as cargo has no reason to pick any stationary property, so the answer rests on knowing the statute's wider inland marine classes.",
       "revision": "c3af81802b9dc934303e7239c406a9781156bda9c5b84890b72b571438592d27",
       "novice": "knowledge",
       "rule": "One has to know South Carolina's marine definition reaches jewelry whether or not in transit.",
@@ -1050,7 +1050,7 @@
         "2": "The learner thinks Coverage B has its own aggregate.",
         "3": "The learner thinks only the occurrence limit applies to premises claims."
       },
-      "defence": "",
+      "defence": "All four are ordinary CGL claims, and only knowledge of how the limits section splits its two aggregates shows which one sits outside the general aggregate.",
       "revision": "ea1c97dff70563fae5aa3c50d14ad48bb63f8755eeb506b58f15d7ff73a53932",
       "novice": "knowledge",
       "rule": "One has to know products-completed operations claims have their own aggregate.",
@@ -1089,7 +1089,7 @@
         "1": "The learner adds the retention to the excess.",
         "2": "The learner thinks the umbrella pays the retention amount."
       },
-      "defence": "",
+      "defence": "The stem supplies a $25,000 retention that tempts the learner to subtract it, and only knowing when a retention applies leads to $200,000.",
       "revision": "5f5b43c0d05ebca26d741a20a79963af93b2ef3f62379476761e67a4a5c22f71",
       "novice": "knowledge",
       "rule": "Must know the retention does not apply when the underlying CGL covers the loss, so the umbrella pays the full excess; a beginner would likely subtract the $25,000.",
@@ -1128,7 +1128,7 @@
         "2": "The learner believes a nonadmitted insurer cannot be sued in the state.",
         "3": "The learner believes the warning is about cancellation terms."
       },
-      "defence": "",
+      "defence": "Each choice is a protection a buyer might fear losing with a nonadmitted insurer, so the learner must know which one the statutory stamp names.",
       "revision": "40efd78c4054865e6acde9bb87549967898b1f14d05232bc34f607c636eb4ac3",
       "novice": "knowledge",
       "rule": "One has to know surplus lines policies lack guaranty fund protection and that the stamp must say so.",
@@ -1141,7 +1141,7 @@
         "1": "The learner doubles the limit, thinking of a 60-day period.",
         "3": "The learner uses the $900 total found in some personal auto wording."
       },
-      "defence": "",
+      "defence": "Every amount is a plausible total for a month or two of car rental, so the learner must know the form's $20 a day and its $600 maximum.",
       "revision": "c124569da63db4f4cd0477c95fd1288340b4b72872112b4f2c93923c70cec2fe",
       "novice": "knowledge",
       "rule": "Must know the 2013 ISO Business Auto transportation expense limit for a total theft (the per-day amount capped at $600); $300, $600, $900 and $1,200 are all plausible and neither the stem nor the order of values points to one.",
@@ -1271,7 +1271,7 @@
         "2": "The learner uses a 15-day reply period from claims rules.",
         "3": "The learner uses the homeowners payment period."
       },
-      "defence": "",
+      "defence": "Ten, fifteen, thirty and sixty days all occur as claim deadlines, so recognising thirty depends on having learned this form's loss payment condition.",
       "revision": "2516a22c23ebab973da437a4dfd4583f6fbf462ce4d3fbe3d948370afc4151bb",
       "novice": "knowledge",
       "rule": "One has to know the building form gives the insurer 30 days after the sworn proof to state its intentions; all four day counts are plausible.",
@@ -1302,6 +1302,1306 @@
       "novice": "knowledge",
       "rule": "One has to apply straight-line depreciation (three quarters of $12,000) and then subtract the deductible.",
       "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCPR-140": {
+      "mistakes": {
+        "0": "The learner thinks automatic limit increases guarantee enough insurance, so the coinsurance test falls away.",
+        "1": "The learner thinks a replacement cost valuation replaces the insurance-to-value test too.",
+        "2": "The learner thinks a limit that rises for busy months switches off coinsurance."
+      },
+      "defence": "",
+      "revision": "17123f851a55688f1360a4385fa1577a6405a71d0569f66044453e267fe4b7a8",
+      "novice": "knowledge",
+      "rule": "Must know agreed value suspends coinsurance.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XHOM-041": {
+      "mistakes": {
+        "0": "The learner remembers that the HO-3 is open perils on the dwelling and extends that to personal property.",
+        "2": "The learner takes the broad form's longer peril list for open perils coverage.",
+        "3": "The learner thinks the highest form number gives the widest coverage, though the HO-8 is a limited form."
+      },
+      "defence": "",
+      "revision": "d92240c4e4839965eb626dfdc2e2e9d4223f14410d7111a7ec3f4d667160add0",
+      "novice": "knowledge",
+      "rule": "Must know HO-5 is the open perils contents form.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCON-027": {
+      "mistakes": {
+        "0": "The learner reduces the award by 60% as the pure rule does, and misses that this driver is past the modified rule's cutoff.",
+        "2": "The learner pays the driver the 60% share the driver caused instead of the share caused by others.",
+        "3": "The learner thinks fault does not affect damages at all under a comparative rule."
+      },
+      "defence": "",
+      "revision": "0e0000830a25a5b41c9094d75b70b29ad5f5700d7adcebae01ded0231f4bf85a",
+      "novice": "knowledge",
+      "rule": "Must know the modified rule bars recovery above half fault; $20,000 is the pure comparative answer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XPRV-006": {
+      "mistakes": {
+        "0": "The learner believes arson must be proved by a criminal conviction before the mortgageholder's separate right to payment starts.",
+        "1": "The learner thinks a lender has no loss to be paid for until it has taken the building through foreclosure.",
+        "2": "The learner thinks insurance payment wipes out the borrower's debt, when the insurer instead takes over the mortgage rights it paid for."
+      },
+      "defence": "",
+      "revision": "11483cbc2636ea59addd34c949e487f6c8b198768df14447ba59a2a6eebbd1ff",
+      "novice": "knowledge",
+      "rule": "Must know the mortgageholder keeps its rights by paying premium due; a debt release is a plausible rival.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XLIA-142": {
+      "mistakes": {
+        "0": "The learner sees negligent damage to someone else's property and stops at the insuring agreement.",
+        "2": "The learner thinks handling a customer's goods is finished work, though the move is still under way.",
+        "3": "The learner thinks medical payments is a no-fault fund that also pays small property claims."
+      },
+      "defence": "An ordinary reader expects liability insurance to pay when a business damages a customer's property, so spotting the exclusion for goods in the insured's hands needs form knowledge.",
+      "revision": "26bc821af0a69e80a41116854b59a75d1c7371acfe5ed9cf52a8edd0474614e4",
+      "novice": "knowledge",
+      "rule": "Must know the care, custody or control exclusion bars damage to property being handled.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ADJSC-XRPT-002": {
+      "mistakes": {
+        "1": "The learner assumes a one-day contact rule, as many insurers set for their own catastrophe claims, also binds NFIP adjusters.",
+        "2": "The learner allows three days because 72 hours is a familiar waiting period in other property coverages.",
+        "3": "The learner thinks first contact may wait about a working week, as if it were a written report."
+      },
+      "defence": "All four options are ordinary short deadlines, so only knowing the FEMA manual's first-contact rule separates 48 hours from 24 or 72.",
+      "revision": "d564e6279e81958e65fc1f1c99916bb0a2864983228b8c2013468f5c8676e2b3",
+      "novice": "knowledge",
+      "rule": "Must know the 24 hour contact rule for flood adjusters.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCPR-138": {
+      "mistakes": {
+        "0": "The learner thinks the value agreed when the policy was written fixes the coinsurance test.",
+        "2": "The learner thinks the insurer must rely on a formal appraisal, however old it is.",
+        "3": "The learner thinks the test is reset only when the policy renews."
+      },
+      "defence": "Inception, renewal and the last appraisal are all moments when values are looked at, so the learner must know which one the condition uses.",
+      "revision": "3428745f10301d913423d36083fe5fe3d3c8e4e87e180ab13f3823b9bf9ad1e1",
+      "novice": "knowledge",
+      "rule": "Must know coinsurance is tested on value at the time of loss, not inception.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XCAW-060": {
+      "mistakes": {
+        "0": "The learner treats the employee's van as an auto the bakery hired or borrowed, which symbol 8 leaves out for employees.",
+        "1": "The learner thinks symbol 2, owned autos only, reaches any vehicle doing the bakery's work.",
+        "3": "The learner thinks the driver's van counts as a specifically described auto without being listed."
+      },
+      "defence": "",
+      "revision": "cea675a1fb981a45338e80d81dd2a38557112b3e2d3a0953138fbd0958da5de7",
+      "novice": "knowledge",
+      "rule": "Must know symbol 9 is non-owned autos; the bare numbers give no clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XAUT-058": {
+      "mistakes": {
+        "0": "The learner reads any impact with an object while driving as collision and misses that animals are on the other list.",
+        "1": "The learner confuses damage to the insured's own car with damage the insured does to someone else's property.",
+        "2": "The learner treats the deer like an at-fault driver with no insurance."
+      },
+      "defence": "The stem says the car hits something, which pulls toward collision, so the learner must know that the policy lists animal contact elsewhere.",
+      "revision": "2ae87a692b91cc6dd428edd3402bec1e6d0d87ad6b1d96a4d6adfdcc7be82790",
+      "novice": "knowledge",
+      "rule": "Must know animal contact is other than collision; \"hits\" points to collision.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XDWL-053": {
+      "mistakes": {
+        "0": "The learner recalls a very short removal period from older fire forms and thinks it is still five days.",
+        "1": "The learner uses the 14 days that apply to newly acquired autos under a personal auto policy.",
+        "3": "The learner uses the 45 days that the federal flood policy gives property removed to safety."
+      },
+      "defence": "",
+      "revision": "54780e09b1da5e55cc5c5c5b6afe553aed096fcc8f9afcc0aba30a9a5ef0e300",
+      "novice": "knowledge",
+      "rule": "Must know the 30 day limit for property removed from danger.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCON-023": {
+      "mistakes": {
+        "0": "The learner thinks losing one earring makes the pair a total loss, though the remaining earring still has value.",
+        "1": "The learner divides the pair's value by two and ignores that the set is worth more than its separate pieces.",
+        "3": "The learner values the missing item on its own instead of measuring the change in the value of the set."
+      },
+      "defence": "Half the pair, the whole pair and one earring's price are each natural ways to value the loss, so the learner has to know the pair-or-set clause.",
+      "revision": "cf6b9bcfb85c2c6634ada42a934fcf1ebded774fd76d3cf8e4a248e7ebd188c7",
+      "novice": "knowledge",
+      "rule": "Must know pair and set pays the loss in value; half value is a natural guess.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XCPR-067": {
+      "mistakes": {
+        "0": "The learner thinks the added perils in the broad form include theft.",
+        "2": "The learner knows theft is missing from the basic form and assumes both higher forms add it.",
+        "3": "The learner thinks theft is such a common business loss that every form must insure it."
+      },
+      "defence": "",
+      "revision": "b41a8114ca22bebcc5c34fb59136634e2cb8e0a712e7696ccf92e30be03a5f63",
+      "novice": "knowledge",
+      "rule": "Must know theft is covered only by the special form; \"broad\" sounds like it could include theft.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XPRV-094": {
+      "mistakes": {
+        "1": "The learner picks the 10 days that the same mortgage clause uses for notice of cancellation.",
+        "2": "The learner assumes a 30-day period, as in several loss payment provisions.",
+        "3": "The learner assumes a lender gets a longer period than the insured because it was not at the property."
+      },
+      "defence": "The other periods all appear in property insurance conditions, so the learner must know that the lender's sworn statement has its own 60-day period.",
+      "revision": "fa531edd58c3eb8fc8c04df074d176c5ae01251c4d4286b69c28565f0dd6121e",
+      "novice": "knowledge",
+      "rule": "Must know the 60 days the mortgagee has after notice to file proof of loss.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XLIA-147": {
+      "mistakes": {
+        "0": "The learner thinks defense costs erode the limit, as in many professional liability policies.",
+        "1": "The learner thinks every payment under the policy counts toward the aggregate.",
+        "2": "The learner thinks the insured must fund a retention before the insurer defends."
+      },
+      "defence": "Many professional policies do pay defense inside the limits, so the candidate must know that the CGL treats these as supplementary payments.",
+      "revision": "ac2cdf402ab22d23e123b09819bdedf99d72dbb2d563234bb2df2f6c2968d899",
+      "novice": "knowledge",
+      "rule": "Must know supplementary payments are outside the limits.",
+      "pick": 3,
+      "why": "K"
+    },
+    "ADJSC-XRPT-001": {
+      "mistakes": {
+        "0": "The learner thinks the reporting clock starts at the inspection visit, not at receipt of the assignment.",
+        "1": "The learner ties the adjuster's report to the flood event and borrows a familiar 30-day figure.",
+        "2": "The learner confuses the adjuster's report with the policyholder's proof of loss, which is due 60 days after the loss."
+      },
+      "defence": "",
+      "revision": "993d7939143cdd564ee9797889f85ca8934f7db605151f19530fc18e24ea1811",
+      "novice": "knowledge",
+      "rule": "Must know the report is due 15 days from assignment; the other day counts look possible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XHOM-128": {
+      "mistakes": {
+        "1": "The learner thinks one flooded acre is enough because a typical house lot is smaller than that.",
+        "2": "The learner thinks a general condition of flooding must cover a wider area than the policy requires.",
+        "3": "The learner reads flood as a regional disaster and sets the area far too high."
+      },
+      "defence": "The options differ only in the number of acres, so the learner must recall the policy's area test, which is separate from its two-property test.",
+      "revision": "1406c5697f0d483261debc3cca32e794a38f12c35ef05c9434926a4b263a18e8",
+      "novice": "knowledge",
+      "rule": "Must know the two acre figure; the four options differ only in the number.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XCOM-137": {
+      "mistakes": {
+        "0": "The learner recalls a 12-hour waiting period used in equipment breakdown or service interruption cover.",
+        "1": "The learner assumes one lost business day is the waiting period.",
+        "3": "The learner recalls 48 hours from other waiting periods and undercounts by one day."
+      },
+      "defence": "",
+      "revision": "d76dc9da87959d6ad010cc5aa6e829b0d39a18516ab3e20ed7f98f91e24a368c",
+      "novice": "knowledge",
+      "rule": "Must know the 72 hour business income waiting period.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XCON-021": {
+      "mistakes": {
+        "0": "The learner sees the rain damage as a knock-on result of the hail and so calls it indirect.",
+        "2": "The learner uses the everyday sense of consequence, not the insurance sense of lost income or use.",
+        "3": "The learner confuses damage to the store's own goods with a legal claim by someone else."
+      },
+      "defence": "",
+      "revision": "4037d03684db00b422d4f7ad4a5cebcfc15dc8cfd21558f1fddfb652e1c5f2b9",
+      "novice": "knowledge",
+      "rule": "Must know damage to stock in the chain from hail is still direct; \"indirect\" and \"consequential\" tempt.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XCPR-136": {
+      "mistakes": {
+        "1": "The learner thinks clean-up costs must be reported within a month, like the first steps after a loss.",
+        "2": "The learner ties the deadline to the proof of loss, as the homeowners loss payment clause does, instead of the date of damage.",
+        "3": "The learner confuses the reporting deadline with a longer period to sue or settle."
+      },
+      "defence": "The options mix different lengths and different starting points, so the learner must know the additional coverage's own reporting rule.",
+      "revision": "3ceb96e54b9f85eee2bdaf8b0b4ac7c56b39befc05fc01c40ed35d602922e85c",
+      "novice": "knowledge",
+      "rule": "Must know debris removal must be reported within 180 days of loss.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XHOF-129": {
+      "mistakes": {
+        "0": "The learner takes the smaller of the two amounts instead of the greater, and stops at $1,000.",
+        "2": "The learner applies 50%, the usual ratio of Coverage C to Coverage A, instead of 10%.",
+        "3": "The learner thinks off-premises property is always covered to the full Coverage C limit."
+      },
+      "defence": "The number $8,000 appears nowhere in the stem, and choosing it needs both the 10% rule and the greater-of test against $1,000.",
+      "revision": "84b81b540e4c98bdb005baf9ab0e5acc51700dd25fffc689d0db6ae952f47803",
+      "novice": "knowledge",
+      "rule": "Must know the 10% limit at another residence: $8,000.",
+      "pick": 1,
+      "why": "S"
+    },
+    "ADJSC-XCAW-084": {
+      "mistakes": {
+        "0": "The learner sees an injured worker and sends every claim to the statutory benefits part.",
+        "1": "The learner thinks a suit by someone other than the employee is handled as other insurance under Part Three.",
+        "2": "The learner confuses Part Four, which sets the employer's duties after an injury, with a coverage that pays suits."
+      },
+      "defence": "The options are bare part numbers, so the learner must know that Part One pays benefits while Part Two pays damages owed to a spouse.",
+      "revision": "e888824eba330e130162d80b38c0947ecf40813c1a176be72cef2a6ff2e2d0e6",
+      "novice": "knowledge",
+      "rule": "Must know Part Two is employers liability and takes spouse suits; the part numbers give no clue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XAUT-063": {
+      "mistakes": {
+        "0": "The learner applies the general rule that a personal policy is excess over a non-owned car, missing regular use.",
+        "1": "The learner thinks the policy follows the driver first whatever car is driven.",
+        "3": "The learner assumes that the employer's and the driver's policies split the loss by limits."
+      },
+      "defence": "",
+      "revision": "3cf2465d4478058c44b642a88efbd37e2abe73838983e78ebe679831a20d5364",
+      "novice": "knowledge",
+      "rule": "Must know the exclusion for vehicles furnished for regular use; excess is a tempting rival.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ADJSC-XPRV-005": {
+      "mistakes": {
+        "0": "The learner assumes every change to an existing policy needs a signed or issued endorsement.",
+        "2": "The learner thinks new form language binds only when the next policy term is written.",
+        "3": "The learner thinks extra coverage is a benefit that the insured must ask for."
+      },
+      "defence": "The candidate must know the liberalization clause exists, because ordinary contract sense says that a changed form needs an endorsement or waits for renewal.",
+      "revision": "142891ffdb4961b50e205d3bd0a32f7d6937f18c3f5feb993fdab83f0f579808",
+      "novice": "knowledge",
+      "rule": "Must know the liberalization rule applies the change at once; next renewal is a natural guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XLIA-146": {
+      "mistakes": {
+        "0": "The learner treats being held as bodily injury caused by an occurrence.",
+        "2": "The learner thinks a small claim by a customer on the premises goes to medical payments.",
+        "3": "The learner thinks supplementary payments, which cover defence costs and similar items, include the damages themselves."
+      },
+      "defence": "The option labels say nothing about what each coverage does, so the learner must know that false arrest is a listed Coverage B offense.",
+      "revision": "2b4223d43ae3eac0560a67c7b80daae046ee4131251440e26a3f6bed5d83c2e7",
+      "novice": "knowledge",
+      "rule": "Must know false arrest is a Coverage B offense; the letters give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-010": {
+      "mistakes": {
+        "0": "The learner thinks the panel must be unanimous, so that all three have to sign the award.",
+        "2": "The learner confuses appraisal with an ordinary settlement, where the two parties themselves agree the figure.",
+        "3": "The learner treats the umpire as an arbitrator who decides alone once the appraisers differ."
+      },
+      "defence": "Unanimity, the umpire's sole ruling and party agreement are all believable ways to end a deadlock, so the learner must know the appraisal clause's two-of-three rule.",
+      "revision": "f3f6fe1b2aad444cd5a3e7632143bae82041afadd844fa1adc8240d727a82d17",
+      "novice": "knowledge",
+      "rule": "Must know agreement by any two of the three sets the amount.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XCON-093": {
+      "mistakes": {
+        "1": "The learner confuses a defense against an injured person who took a known risk with a rule that shifts liability.",
+        "2": "The learner thinks any crash in an employer's vehicle is entrustment, which needs the employer's own fault in choosing the driver.",
+        "3": "The learner thinks the Latin inference of negligence is the rule that passes negligence to the employer."
+      },
+      "defence": "Negligent entrustment also reaches employers of bad drivers, so the candidate must know which doctrine needs no fault by the employer.",
+      "revision": "76abfefc9e4b8a47f513dae6ee00f47e506e56fef11a29b2128802fd19b389a8",
+      "novice": "knowledge",
+      "rule": "Must know vicarious liability is the imputing doctrine; negligent entrustment also sounds employer related.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCPR-064": {
+      "mistakes": {
+        "1": "The learner reasons that built-in items become part of the building, and misses that a tenant insures its use interest as its own property.",
+        "2": "The learner notes that the landlord now owns the shelves and so files them under property belonging to others.",
+        "3": "The learner confuses the value of the improvements with loss of a favourable lease, which is a separate coverage."
+      },
+      "defence": "",
+      "revision": "0493595bcabc64b0f3158b813f24808804f61c978fdea9147dfddc372925b408",
+      "novice": "knowledge",
+      "rule": "Must know that a tenant's use interest in improvements is insured under business personal property, not building.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-125": {
+      "mistakes": {
+        "0": "The learner treats destructive chewing as malicious mischief, though a pet has no malice.",
+        "2": "The learner thinks damage done by the insured's own dog to the insured's own house is a liability claim.",
+        "3": "The learner thinks open perils coverage applies and only the settlement basis is in question."
+      },
+      "defence": "Open perils coverage pays for causes not excluded, so the candidate must know the specific exclusion for animals that an insured owns or keeps.",
+      "revision": "b4e6cd32e6172b33f9fb4e7a179214b5153b7439a6b5af3c521d68084b673cd0",
+      "novice": "knowledge",
+      "rule": "Must know damage by the insured's pets is excluded; three options say it is paid.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCOM-075": {
+      "mistakes": {
+        "1": "The learner thinks a coverage period cannot run past the policy's own expiration date.",
+        "2": "The learner confuses the period of restoration with extended business income, which looks at sales after reopening.",
+        "3": "The learner thinks the insurer's settlement of the property claim closes the income claim."
+      },
+      "defence": "Policy expiry is put in the stem as a natural stopping point, so the learner must know the definition that says expiry does not end the period.",
+      "revision": "ab0eda1d8b814a97ee5b482a5f7da07c31e42ee712111aa925f12242b806312e",
+      "novice": "knowledge",
+      "rule": "Must know the period runs to when repairs should end, past policy expiry; sales recovery is a real rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XCON-153": {
+      "mistakes": {
+        "0": "The learner thinks any unintended injury is an accident, though that term calls for a sudden event at a definite time.",
+        "1": "The learner applies a property insurance term for listed causes of loss to liability cover.",
+        "2": "The learner confuses how a loss is triggered with a property valuation method."
+      },
+      "defence": "Accident basis is a real older liability wording, so the candidate must know that occurrence is the term that adds continuous exposure.",
+      "revision": "8529a9c73d39b7e2e8dae10d685ee86bff814f329c0d8ca99d7c24db7ef2e095",
+      "novice": "knowledge",
+      "rule": "Must know occurrence includes repeated exposure while accident basis means a sudden event.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XPRV-009": {
+      "mistakes": {
+        "0": "The learner thinks a party unhappy with an award may swap out the umpire after the fact.",
+        "1": "The learner treats appraisal like an appealable ruling that either party can have redone.",
+        "2": "The learner thinks the insurer can adjust the figure, though the award binds both sides on amount."
+      },
+      "defence": "Many candidates believe an appraisal award also settles coverage, so choosing denial needs knowledge that appraisal fixes only the amount.",
+      "revision": "94fe8d5119e1443b53a60fdf2a51ef5eeee7dfa2c76fd5d36e64d4d17ecd30c5",
+      "novice": "knowledge",
+      "rule": "Must know the insurer keeps the right to deny coverage after an award.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XLIA-313": {
+      "mistakes": {
+        "1": "The learner thinks a policy bought by the owner protects only the owner.",
+        "2": "The learner confuses the person being sued with the injured person who makes the claim.",
+        "3": "The learner thinks the rule for executive officers of a corporation applies to all staff."
+      },
+      "defence": "The officer and owner options reflect real categories in the who-is-an-insured section, so the learner must know that employees also qualify for job acts.",
+      "revision": "9e311ed91e7ab9ffb1e9fdc048700127d5b484cdfe9626bb0be9d895d184cd01",
+      "novice": "knowledge",
+      "rule": "Must know employees are insureds under the CGL for acts in the scope of their work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XADJ-325": {
+      "mistakes": {
+        "0": "The learner confuses a neutral who helps with a neutral who hears evidence and decides.",
+        "1": "The learner thinks of the policy process that sets the amount of a loss through chosen appraisers and an umpire.",
+        "3": "The learner thinks any formal help with a dispute is a court case."
+      },
+      "defence": "",
+      "revision": "6b7cde8f8ca57e286d7f1d15feb873eaf06fb70ea43b60e9e07917a666132349",
+      "novice": "knowledge",
+      "rule": "Must know mediation from arbitration by who imposes the outcome.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-126": {
+      "mistakes": {
+        "0": "The learner uses the 10% figure that applies to other structures in the homeowners form.",
+        "1": "The learner uses the 25% figure from the commercial property debris removal provision.",
+        "2": "The learner borrows the 15% figure from the commercial vacancy condition."
+      },
+      "defence": "",
+      "revision": "4d5af3feb5d9efbe5c694de5d6677c1dc7a50644614c21a0c42748e06e1ca943",
+      "novice": "knowledge",
+      "rule": "Must know the extra debris removal amount is 5% of the limit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCOM-077": {
+      "mistakes": {
+        "0": "The learner works out 5% of $300,000 but forgets that the lesser of the two figures applies.",
+        "1": "The learner uses 10% of the building limit, a share used for ordinance or law coverage in homeowners forms.",
+        "2": "The learner uses the 25% share that belongs to the debris removal provision."
+      },
+      "defence": "",
+      "revision": "141ee2d19ecc4755f0de243744a786acbcea24c55ad4576e8868fcf1dfb3f2c4",
+      "novice": "knowledge",
+      "rule": "Must know the $10,000 cap on built-in increased cost of construction.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCAW-295": {
+      "mistakes": {
+        "1": "The learner thinks the first symbol is for the first and most basic group, the owned autos.",
+        "2": "The learner confuses symbol 1 with symbol 8.",
+        "3": "The learner confuses symbol 1 with symbol 7, which ties coverage to listed autos."
+      },
+      "defence": "The word fleet suggests owned or scheduled vehicles, and nothing in the number 1 shows its meaning, so the symbol table must be known.",
+      "revision": "adf82c0f5c0efba03bdff99421fc00675a160ffd22231a79c7c96ba3eae82bd5",
+      "novice": "knowledge",
+      "rule": "Must know symbol 1 means any auto.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCON-233": {
+      "mistakes": {
+        "1": "The learner confuses negligence with intentional torts, where a purpose to harm or touch is needed.",
+        "2": "The learner thinks the parties must have a contract with each other before one can owe a duty.",
+        "3": "The learner mixes in an element of a valid contract."
+      },
+      "defence": "Intent, privity and consideration are real elements of other legal claims, so the learner must know which one completes negligence.",
+      "revision": "7a68ded6b9d6b5359b54cd784606d76a92f4781b994a93b0aad31b85668f5438",
+      "novice": "knowledge",
+      "rule": "Must know damages is the fourth element of negligence; intent is a tempting rival.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XAUT-276": {
+      "mistakes": {
+        "0": "The learner thinks only named drivers are covered and everyone else is excluded.",
+        "1": "The learner thinks a person outside the household can only make a claim against the policy.",
+        "2": "The learner thinks permission protects the car but does not extend liability coverage to the borrower."
+      },
+      "defence": "The collision-only and excluded-driver options reflect common beliefs about lending a car, so the learner must know the definition of insured in Part A.",
+      "revision": "60a4b42439d8138ea025d002305cbfd539cf737ab77f2cf60e8891d1f4953bc2",
+      "novice": "knowledge",
+      "rule": "Must know a permissive driver is an insured under the owner's policy.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XTRM-035": {
+      "mistakes": {
+        "0": "The learner assumes an open perils form must pay for any missing stock because theft is not excluded.",
+        "1": "The learner thinks an unexplained shortage is split as a compromise between insurer and insured.",
+        "3": "The learner borrows the 15% reduction that applies to vacant buildings and applies it to missing stock."
+      },
+      "defence": "A learner who knows only that the special form covers theft would choose full value, so the inventory shortage limitation has to be known.",
+      "revision": "c0709029c8cd470608ca666d8284d1fecab6c42eee99d1097dec48f1ed27f9ea",
+      "novice": "knowledge",
+      "rule": "Must know the inventory shortage exclusion in the special form.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XDWEL-123": {
+      "mistakes": {
+        "0": "The learner thinks the broad form, as the middle form, still shares one limit between structures.",
+        "1": "The learner reverses the rule and thinks the special form folds other structures into Coverage A.",
+        "3": "The learner has the additional insurance rule backwards, giving the reduction to the two broader forms."
+      },
+      "defence": "",
+      "revision": "749f674875f83a9aeb37bb9c5b67915c4276d0e941e31e6a13bb221628124cf2",
+      "novice": "knowledge",
+      "rule": "Must know only DP-1 other structures payment reduces Coverage A.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XPRV-243": {
+      "mistakes": {
+        "0": "The learner confuses recovery from a wrongdoer with taking title to damaged property.",
+        "1": "The learner confuses recovery with the process that settles a disputed amount of loss.",
+        "2": "The learner thinks the wrongdoer shares the loss as a second insurer or joint wrongdoer would."
+      },
+      "defence": "Salvage and contribution are also ways for an insurer to get money back, so the candidate must tell the three rights apart.",
+      "revision": "4d05ce47e88eafc0a625b1a64dfa10bb42b570b04258c319a838a503529a0205",
+      "novice": "knowledge",
+      "rule": "Must know the term subrogation from contribution and salvage.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XLIA-311": {
+      "mistakes": {
+        "0": "The learner applies the exclusion to every deliberate act and misses its exception.",
+        "1": "The learner thinks that using force on a person is a crime, and that this exclusion turns on crime.",
+        "3": "The learner knows some payment is due but thinks the no-fault medical coverage is what responds."
+      },
+      "defence": "The owner meant to use force, so the plain exclusion points to option A, and the candidate must know the reasonable force exception.",
+      "revision": "0366384132a99c03ef33de6c21e5129187bc01390efbc49708ef18a6c4cb9e97",
+      "novice": "knowledge",
+      "rule": "Must know the reasonable force exception; \"excluded as intended injury\" echoes the exclusion named in the stem.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XADJ-321": {
+      "mistakes": {
+        "1": "The learner thinks the first report of the loss is the formal statement of the claim.",
+        "2": "The learner thinks an interview recorded by the adjuster is the insured's sworn statement.",
+        "3": "The learner confuses the adjuster's own report with a document signed by the insured."
+      },
+      "defence": "A recorded statement also gives the facts of the damage, so the candidate must know which document is sworn and states the amount.",
+      "revision": "2973cc8da61362eca705d0f0199249dffc1b39af6ce3f1e84e460f0165d40a92",
+      "novice": "knowledge",
+      "rule": "Must know the document name proof of loss; recorded statement and notice of claim are near rivals.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XTRM-038": {
+      "mistakes": {
+        "0": "The learner subtracts the $1,000 as if it were a straight deductible.",
+        "1": "The learner treats the franchise figure as the most the policy pays instead of the threshold that triggers full payment.",
+        "3": "The learner thinks the insurer and insured split the loss equally once the franchise is reached."
+      },
+      "defence": "",
+      "revision": "260ff43389d6d33b0cbb924cb76efb3183b5832f7ac988e7d839431a7d116613",
+      "novice": "knowledge",
+      "rule": "Must know a franchise deductible pays the full loss once passed; a beginner would subtract to $500.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCOM-134": {
+      "mistakes": {
+        "0": "The learner applies the 1/4 fraction to the loss instead of to the limit.",
+        "1": "The learner sees that the loss is under the full limit and ignores the monthly cap.",
+        "2": "The learner thinks the whole limit is payable once a covered shutdown occurs."
+      },
+      "defence": "",
+      "revision": "85722d655479fcfa2f413ab3afa86619311966c9b2e3de7f45d6db0289b4422f",
+      "novice": "knowledge",
+      "rule": "Must know the monthly fraction applies to the limit, not the loss: $50,000 and not $17,500.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-127": {
+      "mistakes": {
+        "0": "The learner uses the one-year period from general liability medical payments.",
+        "1": "The learner confuses the payment period with the two years allowed for a suit in many policies.",
+        "2": "The learner overestimates the period, thinking of long-running injury treatment."
+      },
+      "defence": "",
+      "revision": "e549cd3aeec7d1b9e5571ac7e379acbf1155976acd25619fa82e25caa39e22f7",
+      "novice": "knowledge",
+      "rule": "Must know the three year limit for Coverage F.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCPR-332": {
+      "mistakes": {
+        "0": "The learner thinks a contractor's property is insured with the contractor's building.",
+        "2": "The learner hears the word marine and thinks that moving property needs the ocean form.",
+        "3": "The learner takes boiler and machinery to cover any machine, not breakdown of fixed equipment."
+      },
+      "defence": "Nothing about a bulldozer on land suggests a marine line to a layperson, so the candidate must know what inland marine floaters are for.",
+      "revision": "efe2029f9ff0cb1c3f020842ee4a671392c26f920ef13a801d0c6ba0aa76df31",
+      "novice": "knowledge",
+      "rule": "Must know mobile equipment falls under inland marine, whose name does not suggest land equipment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCON-230": {
+      "mistakes": {
+        "1": "The learner thinks any short insurance paper is a rider, which in fact amends a policy already written.",
+        "2": "The learner confuses proof of coverage with the state license that lets an insurer do business.",
+        "3": "The learner thinks the summary page comes first, though it is part of the issued policy."
+      },
+      "defence": "Certificate of authority sounds like formal evidence of cover, so the candidate must know the trade meaning of binder.",
+      "revision": "d9ae26e0f4087d984a6396609d126caee3ac7c95d4bd818127047837d590e65a",
+      "novice": "knowledge",
+      "rule": "Must know the term binder; certificate of authority and rider are unfamiliar rivals.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XDWL-054": {
+      "mistakes": {
+        "1": "The learner thinks the inventory lists what the settlement may finally pay under a replacement cost option.",
+        "2": "The learner thinks attaching receipts means the inventory must state the price first paid.",
+        "3": "The learner equates the value of used goods with what they would fetch in a sale."
+      },
+      "defence": "Receipts and replacement endorsements make purchase price and replacement cost attractive, so the candidate must know the duty names actual cash value.",
+      "revision": "256e0216a67b529ecda7a4df7d2c44786d8d9119e0bdf9484037db59bd2d4992",
+      "novice": "knowledge",
+      "rule": "Must know the inventory must show actual cash value; purchase price and replacement cost tempt.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XUMB-103": {
+      "mistakes": {
+        "0": "The learner thinks an umbrella follows only bodily injury and property damage and leaves out personal injury such as slander.",
+        "1": "The learner thinks auto claims are left entirely to the auto policy, when paying above that limit is the umbrella's main job.",
+        "3": "The learner thinks the homeowners limit is the end of coverage for a fall at home."
+      },
+      "defence": "",
+      "revision": "1dff901eb8ba358244c9271c4cb82970edbb22b8cae175f1b371f4cbc34a8aa3",
+      "novice": "knowledge",
+      "rule": "Must know the umbrella excludes property in the insured's care; slander also sounds excluded.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCLM-090": {
+      "mistakes": {
+        "1": "The learner confuses protecting the insurer's defenses with notifying a liable third party of recovery rights.",
+        "2": "The learner thinks a late notice dispute is about the amount of loss, which is all that appraisal settles.",
+        "3": "The learner thinks a refusal to sign lets the insurer undo the whole policy."
+      },
+      "defence": "The candidate must know that a reservation of rights is the one-sided substitute for a nonwaiver agreement, since the other notices are also real insurer documents.",
+      "revision": "56b2e2af7c206ed439500b4757153484fa51c4e6997b37348f07c9101a8465c1",
+      "novice": "knowledge",
+      "rule": "Must know a reservation of rights letter is the one-sided substitute for a nonwaiver agreement.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCAW-303": {
+      "mistakes": {
+        "0": "The learner uses the premium basis that general liability policies often use for stores.",
+        "1": "The learner thinks premium follows the number of workplaces and not the pay of the workers exposed.",
+        "3": "The learner thinks premium depends on the size of the business shown on its balance sheet."
+      },
+      "defence": "Gross sales is a real premium basis for general liability, so the learner must know that workers compensation is rated on pay.",
+      "revision": "016ab7bf1cc57fe51c207077e193ab4876f4e892abbad0bc7ff28758a627dfa3",
+      "novice": "knowledge",
+      "rule": "Must know remuneration (payroll) is the rating basis; gross sales is a plausible rival.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XPRV-017": {
+      "mistakes": {
+        "0": "The learner applies ordinary subrogation against an at-fault driver and misses the policy's exception for permitted users under Part D.",
+        "1": "The learner thinks only the owner's deductible can be recovered from the friend, confusing the owner's uninsured share with the insurer's rights.",
+        "3": "The learner imagines the owner and the borrower share the loss equally because both took part in the loan of the car."
+      },
+      "defence": "",
+      "revision": "ffb71fe24971ef870f15d51d0976f1ce04af66e75584c7de693755036251a9e9",
+      "novice": "knowledge",
+      "rule": "Must know a permissive user of the car is protected from the insurer's right to recover.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-258": {
+      "mistakes": {
+        "0": "The learner thinks the insurer pays the whole food bill while the family is displaced.",
+        "1": "The learner pays the family's normal cost, which it would have had without the fire.",
+        "3": "The learner adds the normal and the displaced food costs together."
+      },
+      "defence": "",
+      "revision": "11dcba833c6a1a09ca18eadf21526fcf70bdadb6942de7d4c2ea61dbb14ea4b6",
+      "novice": "knowledge",
+      "rule": "Must know additional living expense pays only the increase over normal cost, $300.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XLIA-086": {
+      "mistakes": {
+        "1": "The learner thinks a fidelity bond is general crime coverage that includes outsiders' robbery.",
+        "2": "The learner confuses a fidelity bond with a surety bond that guarantees a contractor's performance.",
+        "3": "The learner thinks fidelity covers any dishonest dealing with the business, a customer's included."
+      },
+      "defence": "Contractor default is also a bond loss and the others are crime losses, so the candidate must separate fidelity from surety and from outside crime.",
+      "revision": "e526550f98d83c2d950a9d9b115695bebc9f8244eb049c42cec6f92f1c8391a4",
+      "novice": "knowledge",
+      "rule": "Must know fidelity bonds cover employee dishonesty, not robbery, customer fraud or contractor default.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XCON-235": {
+      "mistakes": {
+        "1": "The learner reverses the pair and names the person who hands over the goods.",
+        "2": "The learner thinks that holding property for another is like holding a mortgage interest in it.",
+        "3": "The learner thinks the cleaner is the party paid if the coat is lost."
+      },
+      "defence": "Bailee and bailor differ only by an ending, and the stem gives no hint which term names the party holding the goods.",
+      "revision": "4ca05375d66048b813b7448c2bdee2463fb234b5e470565cab59002f0259f116",
+      "novice": "knowledge",
+      "rule": "Must know bailee from bailor for the party holding the goods.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XTRM-036": {
+      "mistakes": {
+        "0": "The learner subtracts the deductible from the limit instead of from the loss.",
+        "2": "The learner subtracts the deductible from the loss correctly but forgets to compare the result with the limit.",
+        "3": "The learner pays the whole loss, ignoring both the deductible and the limit."
+      },
+      "defence": "The candidate must know the order of steps, because $195,000 is the natural answer for anyone who takes the deductible off the limit.",
+      "revision": "d035039a122432e75abab9edfd3822a68e13e2e1799fb059a5d45896b9fae385",
+      "novice": "knowledge",
+      "rule": "Must know the deductible comes off the loss before the limit applies, so the full $200,000 is paid.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-264": {
+      "mistakes": {
+        "0": "The learner thinks the broad form list of perils takes in earthquake as it does windstorm.",
+        "1": "The learner thinks a building that falls in an earthquake is paid as a collapse.",
+        "3": "The learner thinks loss of use pays even when the damage comes from an excluded peril."
+      },
+      "defence": "",
+      "revision": "906a3bddcf2ab78cff8f9080ecef70aa397bce0aca6c3fd217c033651abd2a1d",
+      "novice": "knowledge",
+      "rule": "Must know earthquake is excluded unless endorsed; collapse or broad form could look right.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XCON-024": {
+      "mistakes": {
+        "1": "The learner imports the marine idea of abandonment after a constructive total loss.",
+        "2": "The learner thinks a sworn proof of loss can carry the transfer of the property with it.",
+        "3": "The learner confuses the abandonment bar with a time limit such as the 60-day vacancy period."
+      },
+      "defence": "Marine insurance does permit abandonment and insurers do take salvage, so the candidate must know that this property form forbids it outright.",
+      "revision": "c36fe0c2e8856ee81fddf01288f9684b04a382eba4328d5b9003de059319e5c8",
+      "novice": "knowledge",
+      "rule": "Must know abandonment is barred; allowing it in a total loss sounds sensible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XHOM-261": {
+      "mistakes": {
+        "0": "The learner treats the backup like water escaping from a household plumbing system.",
+        "1": "The learner thinks an unusable basement turns the damage into a loss of use claim.",
+        "2": "The learner thinks water backup is covered but settled with depreciation."
+      },
+      "defence": "Accidental discharge of water is covered under the same form, so the learner must know that backup through a drain is excluded instead.",
+      "revision": "0a13066602242744a82969735683039f9b2ce80dfff8efd8c658e708011a56cb",
+      "novice": "knowledge",
+      "rule": "Must know drain backup is excluded without an endorsement; accidental discharge is a real rival.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XCAW-297": {
+      "mistakes": {
+        "0": "The learner remembers symbol 1 as the first and main choice, but it means any auto.",
+        "2": "The learner thinks all owned autos and listed autos mean the same thing.",
+        "3": "The learner mixes up the listed-vehicles symbol with the one for nonowned autos."
+      },
+      "defence": "",
+      "revision": "5a1eadddeee48d1cc4f5593d2be93b0a8fca002ae8ff6d4193cf3820e7077edb",
+      "novice": "knowledge",
+      "rule": "Must know symbol 7 means specifically described autos.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XAUT-284": {
+      "mistakes": {
+        "0": "The learner thinks both countries that border the United States are treated the same way.",
+        "1": "The learner thinks the policy follows the insured wherever a car is rented.",
+        "3": "The learner thinks nearby countries that can be reached by road are included."
+      },
+      "defence": "",
+      "revision": "98f0acf7b2f7a04f3e9adf67f361e78ee959cfb345d9b48d037f9ace1ba165aa",
+      "novice": "knowledge",
+      "rule": "Must know the policy territory adds Canada and not Mexico.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XTRM-032": {
+      "mistakes": {
+        "0": "The learner thinks debris removal is a bonus paid in full, but it is figured with the deductible.",
+        "1": "The learner thinks the separate annual cleanup amount means the deductible is waived too.",
+        "3": "The learner thinks code-upgrade cost sits outside the loss adjustment because it is additional insurance."
+      },
+      "defence": "",
+      "revision": "88c3192302544de35ae16753327dd1ca6e604877f1edc832cf44fd3aac921b8d",
+      "novice": "knowledge",
+      "rule": "Must know the deductible exception for fire department service charge.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XTRM-034": {
+      "mistakes": {
+        "1": "The learner falls back on a 30-day period that is common elsewhere in policies.",
+        "2": "The learner recalls the 45-day student rule from an older homeowners edition.",
+        "3": "The learner recalls the 60-day student rule from the edition before 2011."
+      },
+      "defence": "",
+      "revision": "15a3581848173fdfe3dc52a3131b60d9aeaa004a41f279bf729f55084e8d863a",
+      "novice": "knowledge",
+      "rule": "Must know the 2011 student theft limit is 90 days; all four day counts look possible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XCOM-076": {
+      "mistakes": {
+        "0": "The learner confuses this extension with the $1,000 fire department service charge limit.",
+        "1": "The learner assumes a rounder $5,000 because drawings are costly to recreate.",
+        "3": "The learner confuses it with the $10,000 limit used for pollutant cleanup or for construction cost."
+      },
+      "defence": "",
+      "revision": "e10ae55c502302bdd0e28149cca54cfa54a14ed2cdba8929561852686b241158",
+      "novice": "knowledge",
+      "rule": "Must know the $2,500 limit for valuable papers in the commercial property form.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-260": {
+      "mistakes": {
+        "0": "The learner carries the dwelling's replacement cost settlement over to contents.",
+        "1": "The learner thinks contents are insured for scheduled amounts agreed at the start.",
+        "3": "The learner thinks the receipts used to prove a claim also set the amount paid."
+      },
+      "defence": "The dwelling in the same policy is settled at replacement cost, which makes option A tempting, so the candidate must know that contents differ.",
+      "revision": "f4b8fbd7b16f452fbf8c78adb31ae748abca803409c4847e8bdf945220085d45",
+      "novice": "knowledge",
+      "rule": "Must know unendorsed homeowners contents settle at actual cash value, not replacement cost.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XPRV-014": {
+      "mistakes": {
+        "0": "The learner thinks flat means a flat charge is kept, when a flat cancellation voids the policy from inception with a full refund.",
+        "1": "The learner mixes up cancellation with retrospective rating or with a cancellation backdated to an earlier date.",
+        "3": "The learner thinks pro rata describes any midterm refund, though it keeps only the exact earned premium."
+      },
+      "defence": "The stem rules out only pro rata by name; telling short-rate from flat cancellation still needs the definition of each term.",
+      "revision": "8f661bac8f09b9bc02d57e6b55e530b179fc0331ebc24e613b4f36e38135acab",
+      "novice": "knowledge",
+      "rule": "Must know the term short-rate for a cancellation with a penalty.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XCAW-089": {
+      "mistakes": {
+        "0": "The learner thinks only the worker can bring a covered claim and that a spouse's claim is outside the policy.",
+        "2": "The learner thinks a third party's action to recover what it owes the worker is a general liability claim only.",
+        "3": "The learner thinks a claim in a second capacity falls outside a policy written for employers."
+      },
+      "defence": "All four suits sound unusual for an employer's policy, so the learner must know which three the insuring agreement lists and which one is excluded.",
+      "revision": "2a3d788d710c47f5c53935370dada464d1371b0c82a7accefc6d9abcb177363d",
+      "novice": "knowledge",
+      "rule": "Must know the contract-assumed liability exclusion in Part Two; the other suits also look excludable.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XAUT-274": {
+      "mistakes": {
+        "0": "The learner thinks any collision is paid under the coverage called collision, whoever owns the damaged car.",
+        "2": "The learner thinks Part B covers all bills owed to other people after a crash.",
+        "3": "The learner looks at the crash from the other driver's side and reaches for coverage used when the at-fault driver has none."
+      },
+      "defence": "A rear-end crash suggests the word collision, so the learner must know that the other driver's car is a liability claim.",
+      "revision": "97e5f6c02fdd688780d4ffdf87997d4cccb5e3cbb1addd419b195d17cafc9f89",
+      "novice": "knowledge",
+      "rule": "Must know liability, not the insured's collision cover, pays the other driver's repairs.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XDWEL-121": {
+      "mistakes": {
+        "1": "The learner gives DP-1 the replacement cost settlement of the broader DP-2 and DP-3 forms.",
+        "2": "The learner applies the 80% insurance-to-value rule from DP-2, DP-3 and homeowners forms to the basic form.",
+        "3": "The learner confuses the basic form with the functional basis used for older homes in the HO-8."
+      },
+      "defence": "",
+      "revision": "68018f2cd6a75c17a0d337729b1358217964c43c79432bf5bef3f234fa10fffb",
+      "novice": "knowledge",
+      "rule": "Must know DP-1 settles buildings at actual cash value rather than replacement cost.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XPRV-237": {
+      "mistakes": {
+        "1": "The learner thinks the promise to pay also carries the specific names, dates and amounts.",
+        "2": "The learner thinks the premium and policy period are terms, so they must be in the conditions.",
+        "3": "The learner thinks individual details are attached by endorsement to a standard form."
+      },
+      "defence": "Each option is a real part of a policy, and limits or premium could sound like conditions, so the candidate must know the layout.",
+      "revision": "0783f442eb9866a85efb895a0163364f2e542e3dc0cb663c421ca7546528b6b4",
+      "novice": "knowledge",
+      "rule": "Must know which policy section is the declarations page.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XDWEL-124": {
+      "mistakes": {
+        "0": "The learner knows contents are settled at actual cash value and misses that theft is not an insured peril at all.",
+        "1": "The learner extends the DP-3's replacement cost settlement for the dwelling to stolen contents.",
+        "2": "The learner thinks a special theft limit applies, as homeowners forms have for jewelry and similar items."
+      },
+      "defence": "The form does list damage by burglars, so a learner who stops there would pick a payment and must know that the peril leaves out theft.",
+      "revision": "7cfaa7fed2eed25683b76897c9898fd7f20a5ef889e57577f5b847ff137cdb9b",
+      "novice": "knowledge",
+      "rule": "Must know the DP-3 has no theft coverage without an endorsement.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XHOM-098": {
+      "mistakes": {
+        "0": "The learner thinks children become answerable for intended damage as soon as they reach double figures.",
+        "1": "The learner links the cutoff to the usual driving age.",
+        "3": "The learner thinks the exclusion begins only at legal adulthood."
+      },
+      "defence": "",
+      "revision": "55f184443971cf3c0ac3379d4f64c6b1eeff40917df15f4237a09937e4d842ae",
+      "novice": "knowledge",
+      "rule": "Must know the age 13 cut-off; 16 and 18 sound more natural.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XCAW-298": {
+      "mistakes": {
+        "1": "The learner thinks that any car the company does not own is a non-owned auto in the form's sense.",
+        "2": "The learner thinks that control during the rental makes the car the company's own auto.",
+        "3": "The learner thinks mobile equipment means any vehicle used away from the business."
+      },
+      "defence": "",
+      "revision": "720813c9efbe49829b57396d451d011b01d08d1bad2794f86e52158999b56302",
+      "novice": "knowledge",
+      "rule": "Must know a rented car is a hired auto; non-owned auto also seems to fit.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XAUT-057": {
+      "mistakes": {
+        "0": "The learner thinks street registration turns a golf cart into a covered auto.",
+        "2": "The learner thinks use on a golf course is the safe use that the exception protects.",
+        "3": "The learner borrows the low-speed limit of 25 mph from other golf cart rules."
+      },
+      "defence": "",
+      "revision": "8a645fda77dea41e84ca62c00f781d26dbc5df3b5171a04765a61db2dc4690db",
+      "novice": "knowledge",
+      "rule": "Must know the non-owned golf cart exception; speed, registration and course use all sound sensible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XPRV-250": {
+      "mistakes": {
+        "0": "The learner confuses a change to a policy with temporary proof of coverage before the policy is issued.",
+        "1": "The learner thinks the page that lists limits and names is also the form that alters coverage.",
+        "2": "The learner thinks a certificate given to a third party as evidence of insurance can change the policy."
+      },
+      "defence": "",
+      "revision": "d00b9e03c82614097213c51e5837cba76ec9fed8439af4baaa277a6ad44e2616",
+      "novice": "knowledge",
+      "rule": "Must know the term endorsement from binder, declaration and certificate.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XBOAT-131": {
+      "mistakes": {
+        "1": "The learner thinks only a small trolling-size motor escapes the watercraft exclusion.",
+        "2": "The learner confuses the outboard threshold with the 50 horsepower limit that the form sets for inboard boats the insured does not own.",
+        "3": "The learner assumes ordinary family boats of any common size are included."
+      },
+      "defence": "All four are common outboard sizes, and 50 horsepower is a real limit for another type of boat in the form, so the figure must be known.",
+      "revision": "eafb668beed0ecb5957abd3e1722c9fc14097ace1690cb643c47ab41798609b3",
+      "novice": "knowledge",
+      "rule": "Must know the 25 horsepower cut-off for owned outboard boats.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XPRV-015": {
+      "mistakes": {
+        "0": "The learner confuses a pre-contract statement, which need only be substantially true, with a promise that must be strictly met.",
+        "1": "The learner thinks any operating condition in a policy belongs to the declarations, which only list facts such as names and limits.",
+        "2": "The learner mixes up a safety requirement with the clause that gives insureds later broadened coverage for free."
+      },
+      "defence": "Representation is also a statement about the risk, so the learner must know that strict compliance is what marks a warranty.",
+      "revision": "0750a1a6f1604d087bd7478fbf4ab69d3501f2f01c3b46f68cbd3e185e745a74",
+      "novice": "knowledge",
+      "rule": "Must know a strictly enforced condition is a warranty and not a representation.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XAUT-061": {
+      "mistakes": {
+        "0": "The learner thinks the replacement must be reported almost at once and picks a short 10-day notice.",
+        "1": "The learner carries over the 14-day period from the personal auto policy's newly acquired auto definition.",
+        "2": "The learner uses the 90-day period that the CGL gives to newly acquired organizations."
+      },
+      "defence": "",
+      "revision": "1bd5538a003ab8d7e4926a3a7ebb943d1b6fbdce071c525a257bf00a469e475d",
+      "novice": "knowledge",
+      "rule": "Must know the 30 day request period under symbol 7.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XAUT-280": {
+      "mistakes": {
+        "1": "The learner thinks medical payments also replaces income, as no-fault benefits can.",
+        "2": "The learner thinks the coverage follows the named insured in every driving activity.",
+        "3": "The learner thinks any motor vehicle counts, missing the exclusion for fewer than four wheels."
+      },
+      "defence": "A pedestrian is not in a car at all, so a layperson could easily reject the right answer; the candidate must know who is covered on foot.",
+      "revision": "ab95b86019848734e5a313ba41431da158ac10527f44b3741cae331f2016ca24",
+      "novice": "knowledge",
+      "rule": "Must know Part B follows the named insured as a pedestrian; an auto policy seems to need a car.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XDWL-052": {
+      "mistakes": {
+        "0": "The learner remembers that the cash limit is very small but recalls the old $100 figure.",
+        "1": "The learner confuses cash with another small sublimit, such as the $500 used for trees or cards.",
+        "2": "The learner uses the $1,500 limit for securities and similar papers for cash."
+      },
+      "defence": "",
+      "revision": "dc255b2abbfbb15b11d1bc3ad0401d2ed460bad54cb3d0ffdd3a1bcca3cd737c",
+      "novice": "knowledge",
+      "rule": "Must know the $200 special limit on money.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XPRV-242": {
+      "mistakes": {
+        "0": "The learner thinks every contract must be signed in writing, though many oral contracts are valid.",
+        "2": "The learner thinks a formal witness is needed to make an agreement binding.",
+        "3": "The learner takes the special requirement for insurance policies as a requirement for contracts in general."
+      },
+      "defence": "Insurable interest is a true insurance requirement and signatures feel necessary, so the learner must know the general contract elements.",
+      "revision": "81d2661edaefc27ae655683d2f06089a469cbb7e78f6c213126e58a1fe264cb3",
+      "novice": "knowledge",
+      "rule": "Must know competent parties is the contract element; written signatures sounds just as likely.",
+      "pick": 1,
+      "why": "K"
+    },
+    "ADJSC-XHOM-119": {
+      "mistakes": {
+        "0": "The learner thinks an expensive older house needs the form with the widest perils.",
+        "1": "The learner picks the most common owner form and misses that its replacement cost settlement does not suit this house.",
+        "3": "The learner confuses the modified form with the tenants' contents form, which has no dwelling coverage."
+      },
+      "defence": "The options are bare form numbers with no description, so the learner has to know which form drops full replacement cost for obsolete construction.",
+      "revision": "9d4c0dd19cb21edee241e01e80c0fcfee61e3f18605319952a752d0e1022ab7b",
+      "novice": "knowledge",
+      "rule": "Must know the HO-8 form number is the one for older homes with high replacement cost.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XAUT-275": {
+      "mistakes": {
+        "0": "The learner reads the start of the insurer's duty as its end.",
+        "1": "The learner thinks defense costs use up the limit, though they are paid in addition to it.",
+        "3": "The learner thinks that a breach or admission by the insured releases the insurer at once."
+      },
+      "defence": "Option B also uses the limit as the end point, so the candidate must know that payments, not defense costs, exhaust it.",
+      "revision": "afa474b5dbbfbfd6099323c2a16a7e0128a29db64fb88e89de7a0de4f8c0e93e",
+      "novice": "knowledge",
+      "rule": "Must know the duty to defend ends when payment uses up the limit, not when defense costs reach it.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XHOM-254": {
+      "mistakes": {
+        "0": "The learner mixes up the condominium unit owner's form with the tenant's form because both insure contents.",
+        "2": "The learner thinks the broad form is for contents because its perils match those used for renters, but it insures a dwelling.",
+        "3": "The learner picks the most common homeowners form and overlooks that it insures the building."
+      },
+      "defence": "",
+      "revision": "210ec9aaf9d491495b21d67a360d7f652b09ffda6f90cf7a2990a3530bc17633",
+      "novice": "knowledge",
+      "rule": "Must know HO-4 is the renter's form number.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XHOM-256": {
+      "mistakes": {
+        "1": "The learner picks the 5% limit that applies to trees, shrubs and plants.",
+        "2": "The learner thinks garages and sheds get a larger share, like the percentage some programs use for loss of use.",
+        "3": "The learner picks the 50% share commonly used for personal property under Coverage C."
+      },
+      "defence": "Each percentage belongs to some homeowners coverage, so the learner must match the right one to other structures.",
+      "revision": "c8999dee3fc33705959ba16a133794312f0078a50d16d538a445f2a2d70c71c7",
+      "novice": "knowledge",
+      "rule": "Must know Coverage B is 10% of Coverage A.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XAUT-273": {
+      "mistakes": {
+        "1": "The learner sees one set of numbers and thinks it is one limit for the whole accident.",
+        "2": "The learner thinks that numbers written in a row are added together, as with stacked policies.",
+        "3": "The learner thinks the middle number caps all claims in the policy period, not one accident."
+      },
+      "defence": "",
+      "revision": "416f7a4ca9187f75f8e6a10396bd7699edf9336439576db3f5c6271bddc3b85c",
+      "novice": "knowledge",
+      "rule": "Must know the term split limits; stacked limits also seems to fit three numbers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-255": {
+      "mistakes": {
+        "0": "The learner thinks that every building on the lot is part of the dwelling.",
+        "1": "The learner groups the garage with the personal property that is stored in it.",
+        "2": "The learner mixes up the letters and gives other structures the loss of use coverage."
+      },
+      "defence": "",
+      "revision": "81b86f89d6f1f0403dd8bab78dd742ffed8e694708c06a1c40a8e5aeac8dcdce",
+      "novice": "knowledge",
+      "rule": "Must know Coverage B is other structures; the letters give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "ADJSC-XHOM-257": {
+      "mistakes": {
+        "0": "The learner thinks that living costs are personal losses and so go under personal property.",
+        "2": "The learner confuses payments to the insured family with medical payments to others.",
+        "3": "The learner misremembers the order of the coverages and gives loss of use the letter for other structures."
+      },
+      "defence": "",
+      "revision": "6e1d766e316177a7e33e0f12bf7138efa125780faab2bed0f044f0e403872d91",
+      "novice": "knowledge",
+      "rule": "Must know Coverage D is loss of use; the coverage letters give no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XCON-157": {
+      "mistakes": {
+        "1": "The learner applies the HO-3 replacement cost basis of like kind and quality.",
+        "2": "The learner applies the depreciated basis, which is for an HO-8 loss that is not repaired in time.",
+        "3": "The learner thinks that a modified form lets the insurer pay only for minimum code compliance."
+      },
+      "defence": "The options track three real settlement bases, and the 180-day repair fact matters only to someone who knows how the HO-8 uses it.",
+      "revision": "1d5e5f2cac231685bd0d7727ba3e11e56ed721c16fbbe9002e8b1bb6496a436a",
+      "novice": "knowledge",
+      "rule": "Must know HO-8 pays for common functional materials; like kind and quality is tempting.",
+      "pick": 0,
+      "why": "K"
+    },
+    "ADJSC-XCON-156": {
+      "mistakes": {
+        "0": "The learner applies comparative negligence and only reduces the award by the claimant's 10%.",
+        "1": "The learner thinks two careless parties split the loss equally under this rule.",
+        "2": "The learner thinks a small share of fault is ignored when the other side is mainly to blame."
+      },
+      "defence": "",
+      "revision": "f6cc117baf41606bae38ca4062f9e4f18effb8fc8a0e4bb3eb1688a93fcf58fb",
+      "novice": "knowledge",
+      "rule": "Must know any fault bars recovery under pure contributory negligence; 90% is the intuitive answer.",
+      "pick": 0,
+      "why": "S"
+    },
+    "ADJSC-XHOM-100": {
+      "mistakes": {
+        "0": "The learner thinks the tree is covered but depreciated by half.",
+        "2": "The learner thinks an open perils policy pays the tree's full value after wind damage.",
+        "3": "The learner applies the $500 per-tree limit as though it were a fixed payment for any cause."
+      },
+      "defence": "",
+      "revision": "8c47b85305ae317f91e7625f45e865045a47f78de4e52dd7c79b0e522cea9a73",
+      "novice": "knowledge",
+      "rule": "Must know wind is not a covered peril for trees; $400 and $500 both look sensible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "ADJSC-XLIA-708": {
+      "mistakes": {
+        "0": "The learner uses the occurrence rule, in which an injury during the policy is enough whenever the claim comes.",
+        "1": "The learner checks only that the claim came in 2026 and ignores the retroactive date.",
+        "2": "The learner checks the retroactive date but not that the claim came after the policy ended."
+      },
+      "defence": "Three date pairs look alike and each fails or passes on a different test, so the candidate must apply both the claim date and the retroactive date.",
+      "revision": "42b0edd5abc8cba59f27cd523bc7d87a2dc26fbf69c227daec21d990f699a9e8",
+      "novice": "knowledge",
+      "rule": "Must know the two claims-made tests: claim made in the policy period, and injury on or after the retroactive date.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XCPR-691": {
+      "mistakes": {
+        "0": "The learner adds the food costs that stopped instead of the rent and payroll that continued.",
+        "1": "The learner counts only the lost net income and leaves out continuing expenses.",
+        "2": "The learner adds every expense to net income, including the food costs that stopped."
+      },
+      "defence": "Each wrong figure comes from adding a different set of the stem's numbers, so the learner must know that only continuing expenses are included.",
+      "revision": "7cf2f1eef01f7f13b678d5cb8b3eae4dc01fbfa89766ac9f9b9bcd07dab44378",
+      "novice": "knowledge",
+      "rule": "Must know business income = lost net income plus continuing expenses (10,000 + 6,000), leaving out the food costs that stopped.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XHOM-667": {
+      "mistakes": {
+        "0": "The learner thinks the insurer steps in only when the insured has lost and owes money.",
+        "1": "The learner thinks the insured must win first and is then repaid.",
+        "3": "The learner thinks a false claim is not a covered claim and so brings no duty to defend."
+      },
+      "defence": "The plain falsity of the claim makes refusal look right, so the learner must know that the duty covers groundless and fraudulent suits.",
+      "revision": "c4dd688dd45491c20e383c761aa84d6e07ef1161df536b9048de8e61366838de",
+      "novice": "knowledge",
+      "rule": "Must know Coverage E includes a duty to defend suits even if groundless, false or fraudulent.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XCON-727": {
+      "mistakes": {
+        "0": "The learner gives the definition of speculative risk instead of pure risk.",
+        "1": "The learner thinks pure means certain, though a sure loss is not a risk.",
+        "2": "The learner confuses pure risk with fundamental risk, which affects large groups."
+      },
+      "defence": "Options A and D are mirror images, and the plain word pure does not show which one it names, so the term must be known.",
+      "revision": "18392f7ce267bbd6d23d2056c937d8cb57c4e1d57fe22a125d1b63dc06935eb7",
+      "novice": "knowledge",
+      "rule": "Must know the definition of pure risk (loss or no loss, never gain) as against speculative risk, which can bring gain.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XPRV-638": {
+      "mistakes": {
+        "1": "The learner thinks failing a duty removes coverage, so the duties must be among the exclusions.",
+        "2": "The learner thinks the page that names the insured also lists what the insured must do.",
+        "3": "The learner thinks both sides' promises sit together in the insuring agreement."
+      },
+      "defence": "Breach of a duty can defeat a claim just as an exclusion does, so the candidate must know which section holds the duties.",
+      "revision": "a71dd31806bced2a46fd04b94e2bcb1df8840d7149fc1633a9ed6608d79d8d11",
+      "novice": "knowledge",
+      "rule": "Must know the policy parts: duties after a loss sit in the Conditions, not in the insuring agreement or declarations.",
+      "pick": 0,
+      "why": "G"
+    },
+    "ADJSC-XAUT-678": {
+      "mistakes": {
+        "0": "The learner thinks carrying paying passengers cuts coverage back to the amount the law requires.",
+        "1": "The learner treats a share of the gas cost as a fare for carrying the public.",
+        "2": "The learner thinks travelling to work with coworkers is business use of the car."
+      },
+      "defence": "Money changes hands for the rides, which points to the livery exclusion, so the learner must know its car pool exception.",
+      "revision": "91bb2ebda281289665be38502b91c2a0a39966ec5e0b43afc2804097e16ad771",
+      "novice": "knowledge",
+      "rule": "Must know the public or livery conveyance exclusion has an exception for share-the-expense car pools.",
+      "pick": 3,
+      "why": "G"
+    },
+    "ADJSC-XCAW-701": {
+      "mistakes": {
+        "0": "The learner thinks the employer's negligence takes the injury out of the compensation system.",
+        "1": "The learner thinks the worker may elect between benefits and a suit after the injury.",
+        "3": "The learner thinks the worker can collect benefits and also sue the employer for the rest."
+      },
+      "defence": "The stem stresses the employer's negligence, which makes a suit look right, so the learner must know the exclusive remedy rule.",
+      "revision": "6653097b8082afbeb6886b048882c5d2297ed5524c26146a21f61f3f260d47bd",
+      "novice": "knowledge",
+      "rule": "Must know workers compensation is the exclusive remedy against the employer, so negligence gives no added suit.",
+      "pick": 2,
+      "why": "K"
+    },
+    "ADJSC-XCPR-690": {
+      "mistakes": {
+        "0": "The learner blames the clerk, though a clerk who is tricked is not dishonest.",
+        "1": "The learner treats goods that left with an unknown person as an unexplained disappearance.",
+        "3": "The learner thinks taking by a trick is still theft and stops there, missing the exclusion."
+      },
+      "defence": "",
+      "revision": "e64f8c40704070cc648751326b455383769b442370ed8b254a6479a737a4cc77",
+      "novice": "knowledge",
+      "rule": "Must know the voluntary parting exclusion covers property handed over because of a trick, although ordinary theft is covered.",
+      "pick": 3,
       "why": "G"
     }
   }

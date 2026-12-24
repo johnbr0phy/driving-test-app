@@ -140,10 +140,12 @@ test('Pennsylvania Manicurist uses its own outline and 10 law questions', () => 
   assert.ok(bank.every(q => exam.categoryLabels[q.category]?.trim()));
 });
 
-test('a title agent state bank is larger than its full exam, so Premium steps add questions the free full exam lacks', () => {
+test('a grown state bank is larger than its full exam, so Premium steps add questions the free full exam lacks', () => {
   const { getExamVariants, examDashboardTestIds } = require('../lib/exams.ts');
   const { lockedTestIds } = require('../lib/examLocks.ts');
-  for (const exam of getExamVariants('titleagent')) {
+  for (const exam of ['titleagent', 'adjuster'].flatMap((family) => getExamVariants(family))) {
+    assert.ok(exam.stateBank, exam.id);
+    if (exam.variantOf !== 'titleagent') assert.equal(Object.values(exam.stateBank).reduce((a, b) => a + b, 0), 200, exam.id);
     const full = new Set(ids(examTestQuestions(exam, 1)));
     assert.equal(full.size, exam.questionsPerTest, exam.id);
     // The full-length form keeps the questions it launched with; added ones have an X segment.

@@ -658,18 +658,18 @@
    ]
   },
   "AWSDVA-T2-001": {
-   "stem": "Una API de checkout debe responder rápidamente mientras un chequeo de fraude lento corre. ¿Qué debe hacer?",
-   "explanation": "Aceptar la solicitud y procesar el cheque mantiene la API de forma sincronizada; 202 Aceptado dice que el trabajo del cliente continúa. Ejecutarlo inline mantiene el callador esperando.",
+   "stem": "Una API de pago debe responder rápidamente mientras se ejecuta una comprobación de fraude lenta. ¿Qué debe hacer?",
+   "explanation": "Aceptar la solicitud y procesar la comprobación de forma asíncrona mantiene la API rápida; 202 Accepted informa al cliente de que el trabajo continúa. Hacerlo de forma síncrona mantiene al solicitante a la espera.",
    "options": [
-    "Cachea cada resultado de fraude",
-    "Ejecute la línea de verificación de fraude antes de responder",
-    "Realizar el cheque y devolver 202",
-    "Aumentar el tiempo de integración al máximo"
+    "Almacenar en caché cada resultado de fraude",
+    "Ejecutar la comprobación de fraude de forma síncrona antes de responder",
+    "Poner la comprobación en una cola y devolver 202",
+    "Aumentar el tiempo de espera de integración al máximo"
    ]
   },
   "AWSDVA-T2-002": {
    "stem": "¿Qué configuración CodeDeploy mueve 10% del tráfico de Lambda cada dos minutos?",
-   "explanation": "Las configuraciones lineales cambian las rebanadas iguales a intervalos fijos hasta que todo el tráfico se haya movido. Un canario mueve una rebanada y luego el resto.",
+   "explanation": "Las configuraciones lineales trasladan porciones iguales de tráfico a intervalos constantes hasta haberlo trasladado todo. Un despliegue canario traslada una porción y luego el resto.",
    "options": [
     "LambdaAllAtOnce",
     "LambdaCanary10Percent5Minutes",
@@ -678,18 +678,18 @@
    ]
   },
   "AWSDVA-T2-003": {
-   "stem": "Un Application Load Balancer mantiene el tráfico de enrutamiento a un caso cuya aplicación ha colgado. ¿Qué ayuda?",
-   "explanation": "Un cheque de salud que llama a la aplicación en sí marca un caso colgado poco saludable para que el tráfico se detenga. Sesiones pegajosas mantienen a los usuarios en él.",
+   "stem": "Un Application Load Balancer sigue dirigiendo tráfico a una instancia cuya aplicación está bloqueada. ¿Qué ayuda?",
+   "explanation": "Una comprobación de estado que llama a la propia aplicación marca la instancia bloqueada como no saludable y deja de enviarle tráfico. Las sesiones persistentes mantienen a los usuarios en ella.",
    "options": [
     "Un tipo de instancia más grande para la aplicación",
-    "Sesiones pegajosas",
-    "Un tiempo más largo en el balanceador de carga",
-    "Control de salud en una ruta de aplicación"
+    "Sesiones persistentes",
+    "Un tiempo de espera de inactividad más largo en el balanceador de carga",
+    "Comprobación de estado en una ruta de la aplicación"
    ]
   },
   "AWSDVA-T2-004": {
-   "stem": "El personal ingresa a través de la empresa proveedor de identidad SAML y necesita acceso AWS API desde un script. ¿Qué llamada STS encaja?",
-   "explanation": "AssumeRoleWithSAML negocia una afirmación SAML para credenciales temporales. AssumeRoleWithWebIdentity es para tokens OIDC como las de proveedores de identidad web.",
+   "stem": "El personal inicia sesión mediante el proveedor de identidad SAML de la empresa y necesita acceso a las API de AWS desde un script. ¿Qué llamada de STS es adecuada?",
+   "explanation": "AssumeRoleWithSAML intercambia una aserción SAML por credenciales temporales de un rol. AssumeRoleWithWebIdentity se usa con tokens OIDC, como los de proveedores de identidad web.",
    "options": [
     "GetCallerIdentity",
     "AssumeRoleWithWebIdentity",
@@ -698,18 +698,18 @@
    ]
   },
   "AWSDVA-T2-005": {
-   "stem": "El manipulador de la función Node.js se fija en app.process. ¿Qué llama Lambda a cada invocación?",
-   "explanation": "La cadena de manipulador nombra el archivo o el módulo primero y la función exportada segundo. Así que app.process llama la exportación de proceso de aplicación.",
+   "stem": "El controlador de una función Node.js está configurado como app.process. ¿A qué llama Lambda en cada invocación?",
+   "explanation": "La cadena del controlador indica primero el archivo o módulo y luego la función exportada. Así, app.process llama a la función exportada process del módulo app.",
    "options": [
-    "Aplicación de funciones en el proceso de módulos",
-    "Proceso de módulos en la aplicación de carpetas",
+    "Función app del módulo process",
+    "Módulo process de la carpeta app",
     "Función principal de index.js",
-    "Proceso de funcionamiento en la aplicación del módulo"
+    "Función process del módulo app"
    ]
   },
   "AWSDVA-T2-006": {
-   "stem": "Los microservicios internos necesitan certificados TLS que sólo confían los clientes de la empresa. ¿Qué servicio les emite?",
-   "explanation": "AWS Private CA administra una autoridad de certificado privado cuyos certificados confían sus propios clientes. Los certificados públicos necesitan validación de dominio público.",
+   "stem": "Los microservicios internos necesitan certificados TLS en los que solo confíen los clientes de la empresa. ¿Qué servicio los emite?",
+   "explanation": "AWS Private CA administra una autoridad de certificación privada en cuyos certificados confían tus propios clientes. Los certificados públicos requieren validar un dominio público.",
    "options": [
     "Certificados públicos de ACM",
     "AWS Secrets Manager",
@@ -719,7 +719,7 @@
   },
   "AWSDVA-T2-007": {
    "stem": "Los clientes llaman una ruta v2 de REST API mientras que v1 sigue trabajando en su propia URL. ¿Qué los separa?",
-   "explanation": "Cada etapa es una instantánea llamada de un despliegue con su propia URL invocada. Los planes de uso y los autorizadores controlan el acceso, no las versiones.",
+   "explanation": "Cada etapa es una instantánea con nombre de un despliegue, con su propia URL de invocación. Los planes de uso y los autorizadores controlan el acceso, no las versiones.",
    "options": [
     "Dos etapas de despliegue",
     "Dos autorizadores",
@@ -738,18 +738,18 @@
    ]
   },
   "AWSDVA-T2-009": {
-   "stem": "Los artículos son 6 KB. ¿Cuántas unidades de capacidad de lectura utiliza una lectura sólidamente consistente?",
-   "explanation": "Las lecturas se completan hasta los 4 KB siguientes, por lo que 6 KB cuenta como 8 KB, y cada 4 KB de una lectura muy consistente es 1 RCU: 2 RCUs. 1.5 olvida el redondeo.",
+   "stem": "Los elementos ocupan 6 KB. ¿Cuántas unidades de capacidad de lectura utiliza una lectura con coherencia fuerte?",
+   "explanation": "Las lecturas se redondean al múltiplo superior de 4 KB, por lo que 6 KB cuentan como 8 KB. Cada 4 KB de una lectura con coherencia fuerte consumen 1 RCU: 2 RCU en total. La opción 1,5 no tiene en cuenta el redondeo.",
    "options": [
-    "6 UCR",
-    "2 UCR",
+    "6 RCU",
+    "2 RCU",
     "1 RCU",
-    "1.5 UCR"
+    "1,5 RCU"
    ]
   },
   "AWSDVA-T2-010": {
    "stem": "¿Qué capacidad de AgentCore comprueba cada llamada de herramienta contra reglas antes de que la herramienta funcione?",
-   "explanation": "La política trabaja con AgentCore Gateway para interceptar cada llamada de herramienta y permitir o negarlo por reglas deterministas. La observabilidad registra lo que sucedió pero no lo bloquea.",
+   "explanation": "AgentCore Policy trabaja con AgentCore Gateway para interceptar cada llamada a una herramienta y permitirla o denegarla según reglas deterministas. Observability registra lo ocurrido, pero no bloquea las llamadas.",
    "options": [
     "AgentCore Observability",
     "AgentCore Browser",
@@ -758,18 +758,18 @@
    ]
   },
   "AWSDVA-T2-011": {
-   "stem": "Una página de producto llama un servicio de recomendación que es a menudo lento. ¿Qué mantiene la página usable cuando ese servicio falla?",
-   "explanation": "La degradación graciosa sirve una página reducida pero de trabajo, como artículos populares, cuando una dependencia falla. Las retículas sin fin o bloqueo convierten un servicio lento en un sitio de salida.",
+   "stem": "Una página de producto llama a un servicio de recomendaciones que suele ser lento. ¿Qué mantiene utilizable la página cuando ese servicio falla?",
+   "explanation": "La degradación controlada ofrece una página con funcionalidad reducida pero operativa, por ejemplo con productos populares, cuando falla una dependencia. Los reintentos interminables o el bloqueo convierten un servicio lento en una interrupción del sitio.",
    "options": [
-    "Regresar hasta que el servicio responda",
-    "Sostenga la página hasta que el servicio se recupere",
-    "Artículos predeterminados después de un corto tiempo",
+    "Reintentar hasta que responda el servicio",
+    "Retener la página hasta que se recupere el servicio",
+    "Productos predeterminados tras un tiempo de espera breve",
     "Más memoria para el servidor web"
    ]
   },
   "AWSDVA-T2-012": {
-   "stem": "En un despliegue en el lugar EC2, ¿qué gancho debe comenzar el servicio web de nuevo?",
-   "explanation": "ApplicationStart es el gancho scriptable para servicios de reiniciación detenido en ApplicationStop. DownloadBundle, Install y BlockTraffic están reservados para el agente.",
+   "stem": "En un despliegue en el mismo entorno de EC2, ¿qué hook debe reiniciar el servicio web?",
+   "explanation": "ApplicationStart permite escribir scripts para reiniciar los servicios detenidos en ApplicationStop. DownloadBundle, Install y BlockTraffic están reservados para el agente.",
    "options": [
     "BlockTraffic",
     "Install",
@@ -778,28 +778,28 @@
    ]
   },
   "AWSDVA-T2-013": {
-   "stem": "Un pod en EKS necesita un minuto para cargar datos antes de que pueda tomar tráfico. ¿Qué sonda debe de tráfico de puerta?",
-   "explanation": "Una sonda de preparación mantiene la pod fuera de los puntos finales del servicio hasta que reporta listo. Una sonda de la vida que falla reinicia el contenedor en su lugar.",
+   "stem": "Un pod de EKS necesita un minuto para cargar datos antes de poder recibir tráfico. ¿Qué sonda debe controlar el acceso del tráfico?",
+   "explanation": "Una sonda de preparación mantiene al pod fuera de los puntos de conexión del servicio hasta que informa que está listo. Una sonda de actividad que falla reinicia el contenedor.",
    "options": [
-    "Sonda de vida",
-    "Contenedor de entrada",
-    "Probe de leucemia",
-    "Regla de antiafinidad de Pod"
+    "Sonda de actividad (liveness)",
+    "Contenedor de inicialización",
+    "Sonda de preparación (readiness)",
+    "Regla de antiafinidad de pods"
    ]
   },
   "AWSDVA-T2-014": {
    "stem": "Un flujo de trabajo de GitHub Actions debe desplegarse en AWS sin claves de acceso almacenadas. ¿Qué cabe?",
-   "explanation": "Registrar el sistema CI como proveedor de identidad OIDC permite a cada ejecución asumir un papel con identidad web y obtener credenciales de corta duración. Las claves almacenadas son secretos a largo plazo.",
+   "explanation": "Registrar el sistema de CI como proveedor de identidad OIDC permite que cada ejecución asuma un rol con identidad web y obtenga credenciales de corta duración. Las claves almacenadas son secretos de larga duración.",
    "options": [
     "Perfil de instancia en GitHub",
-    "OIDC proveedor y un papel",
-    "Llaves de raíz en el corredor",
-    "Llaves de usuario de IAM como secretos"
+    "Proveedor OIDC y un rol",
+    "Claves del usuario raíz en el ejecutor",
+    "Claves de usuario de IAM como secretos"
    ]
   },
   "AWSDVA-T2-015": {
    "stem": "Una función necesita un nombre de tabla diferente en dev y prod sin cambios de código. ¿Qué debe leer?",
-   "explanation": "Las variables de medio ambiente mantienen configuraciones que cambian entre entornos mientras el código permanece igual. Las capas llevan código y bibliotecas.",
+   "explanation": "Las variables de entorno contienen configuraciones que cambian entre entornos mientras el código permanece igual. Las capas contienen código y bibliotecas.",
    "options": [
     "Una variable de entorno",
     "Su concurrencia reservada",
@@ -809,43 +809,43 @@
   },
   "AWSDVA-T2-016": {
    "stem": "EC2 crea un nuevo par de claves para la instancia de prueba de un desarrollador. ¿Qué parte recibe el desarrollador?",
-   "explanation": "EC2 mantiene la clave pública y da la clave privada para descargar sólo en la creación, por lo que debe ser guardado entonces. No puede ser traída otra vez más tarde.",
+   "explanation": "EC2 conserva la clave pública y permite descargar la clave privada solo al crearla, así que hay que guardarla en ese momento. No se puede recuperar más adelante.",
    "options": [
-    "Una vez llave privada",
-    "Ambas llaves en cualquier momento",
-    "La clave pública sólo",
+    "Clave privada, una sola vez",
+    "Ambas claves en cualquier momento",
+    "Solo la clave pública",
     "Una clave de datos de KMS"
    ]
   },
   "AWSDVA-T2-017": {
-   "stem": "Un equipo escribe CDK en TypeScript y quiere pruebas de unidad que comprueban la plantilla sintetizada. ¿Qué encaja?",
-   "explanation": "El módulo de afirmaciones CDK prueba la plantilla generada de CloudFormation, por ejemplo que un bucket está encriptado. El cambio establece una actualización en vivo en su lugar.",
+   "stem": "Un equipo escribe CDK en TypeScript y quiere pruebas unitarias que comprueben la plantilla sintetizada. ¿Qué opción es adecuada?",
+   "explanation": "El módulo de aserciones de CDK comprueba la plantilla de CloudFormation generada, por ejemplo si un bucket está cifrado. Los conjuntos de cambios ofrecen una vista previa de una actualización real.",
    "options": [
     "sam local start-api",
-    "CodeDeploy lifecycle hooks",
-    "Afirmaciones de CDK sobre la plantilla",
-    "El cambio de CloudFormation se establece en cada despliegue"
+    "Hooks del ciclo de vida de CodeDeploy",
+    "Aserciones de CDK sobre la plantilla",
+    "Conjuntos de cambios de CloudFormation en cada despliegue"
    ]
   },
   "AWSDVA-T2-018": {
-   "stem": "Los servidores web EC2 disminuyen cada vez que la CPU está alta en el pico. ¿Qué agrega las instancias automáticamente?",
-   "explanation": "El seguimiento de objetivos ajusta el grupo de escalado automático para mantener una métrica como la CPU promedio cerca de un objetivo. Los discos más grandes no añaden compute.",
+   "stem": "Los servidores web de EC2 se ralentizan cuando el uso de CPU es alto en horas punta. ¿Qué añade instancias automáticamente?",
+   "explanation": "El seguimiento de destino ajusta el grupo de Auto Scaling para mantener una métrica, como el uso medio de CPU, cerca de un valor objetivo. Los discos más grandes no añaden capacidad de cómputo.",
    "options": [
-    "Política de escala de objetivos",
+    "Política de escalado de seguimiento de destino",
     "Un volumen de EBS más grande",
     "Un grupo de colocación en clúster",
-    "reinicios programados de cada instancia por la noche"
+    "Reinicios programados de cada instancia por la noche"
    ]
   },
   "AWSDVA-T2-019": {
-   "stem": "¿Qué dos respuestas HTTP de una API de AWS debería un cliente generalmente volver a entrar con backoff? (Elija dos.)",
-   "explanation": "La inestabilidad y la falta de disponibilidad temporal pueden tener éxito en un intento posterior. Una solicitud malformada, una llamada negada o un recurso perdido falla de la misma manera cada vez.",
+   "stem": "¿Qué dos respuestas HTTP de una API de AWS debería reintentar normalmente un cliente con tiempos de espera crecientes (backoff)? (Elige dos).",
+   "explanation": "La limitación de solicitudes y la falta de disponibilidad temporal pueden permitir que un intento posterior tenga éxito. Una solicitud malformada, una llamada denegada o un recurso inexistente fallan de la misma manera cada vez.",
    "options": [
-    "429 demasiadas solicitudes",
-    "404 No se encontró",
+    "429 Demasiadas solicitudes",
+    "404 No encontrado",
     "403 Prohibido",
-    "503 Servicio disponible",
-    "400 Bad Request"
+    "503 Servicio no disponible",
+    "400 Solicitud incorrecta"
    ]
   },
   "AWSDVA-T2-020": {
@@ -853,53 +853,53 @@
    "explanation": "Un GSI puede utilizar cualquier clave de partición y se puede añadir a una tabla existente. Un LSI mantiene la clave de partición de la tabla y debe ser creado con la tabla.",
    "options": [
     "Más capacidad de lectura",
-    "Una segunda tabla de la llave",
-    "Índice mundial de secundaria",
+    "Una segunda clave de ordenación de la tabla",
+    "Índice secundario global",
     "Índice secundario local sobre la nueva clave"
    ]
   },
   "AWSDVA-T2-021": {
-   "stem": "¿Por qué el gancho de ApplicationStop no se ejecuta en la primera implementación de un caso?",
-   "explanation": "ApplicationStop ejecuta scripts de la última revisión exitosa, y una nueva instancia no tiene todavía. Funciona desde la segunda implementación en.",
+   "stem": "¿Por qué no se ejecutó el hook ApplicationStop en el primer despliegue de una instancia?",
+   "explanation": "ApplicationStop ejecuta los scripts de la última revisión correcta, y una instancia nueva aún no tiene ninguna. Funciona a partir del segundo despliegue.",
    "options": [
-    "Sólo funciona en rebobinados",
-    "No hay revisión previa",
-    "Funciona después de ValidateService",
+    "Solo se ejecuta en reversiones",
+    "No hay una revisión anterior",
+    "Se ejecuta después de ValidateService",
     "Necesita un balanceador de carga"
    ]
   },
   "AWSDVA-T2-022": {
    "stem": "Las métricas EMF usan requestId como dimensión, y los costes CloudWatch saltan. ¿Por qué?",
-   "explanation": "Cada combinación de dimensión única crea una métrica personalizada separada, por lo que un ID de búsqueda por cada llamada crea uno. Mantenga tales IDs como campos de registro.",
+   "explanation": "Cada combinación única de dimensiones crea una métrica personalizada independiente, así que un ID distinto por solicitud crea una métrica por llamada. Conserva esos ID como campos de registro.",
    "options": [
     "Los registros se almacenan dos veces",
-    "Cada ID hace una nueva métrica",
-    "X-Ray muestra cada llamada",
-    "EMF también llama PutMetricData"
+    "Cada ID crea una métrica nueva",
+    "X-Ray toma una muestra de cada llamada",
+    "EMF también llama a PutMetricData"
    ]
   },
   "AWSDVA-T2-023": {
    "stem": "Un desarrollador llama directamente a la API HTTP de un servicio AWS sin un SDK. ¿Qué debe llevar cada solicitud?",
-   "explanation": "APIs AWS autentican las solicitudes firmadas con SigV4 utilizando las credenciales del callador. SDKs y las solicitudes de firma CLI automáticamente.",
+   "explanation": "Las API de AWS autentican las solicitudes firmadas con SigV4 mediante las credenciales de quien llama. Los SDK y la CLI firman las solicitudes automáticamente.",
    "options": [
-    "El correo electrónico raíz de la cuenta",
-    "Un código MFA en un campo de cabecera personalizado",
-    "Una firma de la versión 4",
-    "Un encabezado clave de identificación de KMS"
+    "Correo electrónico del usuario raíz de la cuenta",
+    "Código MFA en un encabezado personalizado",
+    "Firma de Signature Version 4",
+    "Encabezado con el ID de una clave de KMS"
    ]
   },
   "AWSDVA-T2-024": {
    "stem": "La sesión de agente de un usuario nunca debe ver los datos de otro usuario en memoria o archivos. ¿Qué proporciona esto?",
-   "explanation": "AgentCore Runtime se ejecuta cada sesión en su propio entorno aislado. Una carpeta compartida o un contexto más grande mezclaría los datos de los usuarios.",
+   "explanation": "AgentCore Runtime ejecuta cada sesión en su propio entorno aislado. Una carpeta compartida o un contexto mayor mezclarían los datos de los usuarios.",
    "options": [
     "Un usuario de IAM por cliente",
-    "AgentCore Tiempo de ejecución de sesión de aislamiento",
-    "Una ventana de contexto modelo más grande",
-    "Una carpeta compartida /tmp en una función Lambda"
+    "Aislamiento de sesiones de AgentCore Runtime",
+    "Una ventana de contexto del modelo más grande",
+    "Una carpeta /tmp compartida en una función Lambda"
    ]
   },
   "AWSDVA-T2-025": {
-   "stem": "Una aplicación de Python debe enumerar cada objeto en un bucket con millones de llaves. ¿Qué debe usar el código SDK?",
+   "stem": "Una aplicación de Python debe enumerar todos los objetos de un bucket con millones de claves. ¿Qué debe usar el código del SDK?",
    "explanation": "ListObjectsV2 devuelve como máximo una página de claves por llamada, por lo que un paginador usa los tokens de continuación. MaxKeys no permite ampliar el tamaño de la página más allá de su límite.",
    "options": [
     "Una sola llamada ListBuckets con filtro",
@@ -909,53 +909,53 @@
    ]
   },
   "AWSDVA-T2-026": {
-   "stem": "El agente de monitoreo de un proveedor debe funcionar junto a una función sin cambios en su manejador. ¿Cómo se entrega?",
+   "stem": "El agente de monitorización de un proveedor debe ejecutarse junto a una función sin cambiar su controlador. ¿Cómo se proporciona?",
    "explanation": "Las extensiones funcionan como procesos de acompañamiento en el entorno de ejecución, por ejemplo para recoger la telemetría. Generalmente se agregan a través de una capa, pero la extensión es lo que se ejecuta.",
    "options": [
-    "Como alias de la función",
-    "Como una fuente de eventos",
+    "Como alias de función",
+    "Como asignación de origen de eventos",
     "Como variable de entorno",
-    "Como extensión Lambda"
+    "Como extensión de Lambda"
    ]
   },
   "AWSDVA-T2-027": {
    "stem": "Los auditores deben ver cada uso de la llave que protege objetos en S3. ¿Qué cifrado encaja?",
-   "explanation": "Con SSE-KMS cada uso de la tecla KMS se ha conectado a CloudTrail y se rige por la política clave. SSE-S3 utiliza claves que S3 gestiona sin registros de auditoría por uso.",
+   "explanation": "Con SSE-KMS cada uso de la clave KMS se registra en CloudTrail y se rige por la política de claves. SSE-S3 utiliza claves que S3 administra sin registros de auditoría por uso.",
    "options": [
-    "SSE-KMS, clave gestionada por el cliente",
+    "SSE-KMS, clave administrada por el cliente",
     "SSE-C",
-    "No encriptación predeterminada",
+    "Sin cifrado predeterminado",
     "SSE-S3"
    ]
   },
   "AWSDVA-T2-028": {
    "stem": "Un desarrollador quiere probar una función en la consola con una carga útil proxy de API Gateway. ¿Qué se debe crear?",
-   "explanation": "Los eventos de prueba de consola almacenan cargas de pago JSON, como una solicitud de API Gateway proxy, para invocar la función a la demanda. Aliases y asignaciones cambian de enrutamiento, no de entrada de prueba.",
+   "explanation": "Los eventos de prueba de la consola almacenan cargas útiles JSON, como una solicitud proxy de API Gateway, para invocar la función cuando sea necesario. Los alias y las asignaciones cambian el enrutamiento, no los datos de prueba.",
    "options": [
     "Un nuevo alias de función",
-    "Un destino en el éxito",
-    "Un evento de prueba JSON salvado",
-    "Una asignación de origen de evento"
+    "Un destino en caso de éxito",
+    "Un evento de prueba JSON guardado",
+    "Una asignación de origen de eventos"
    ]
   },
   "AWSDVA-T2-029": {
-   "stem": "Las sesiones encamadas en ElastiCache deben sobrevivir a la pérdida de un nodo de caché. ¿Qué debe configurarse?",
-   "explanation": "Con una réplica en otra Zona de Disponibilidad y una failover automática, se promueve una réplica cuando la primario falla y los datos se quedan disponibles. Memcached no replica, por lo que un nodo perdido pierde sus llaves.",
+   "stem": "Las sesiones almacenadas en caché en ElastiCache deben sobrevivir a la pérdida de un nodo de caché. ¿Qué se debe configurar?",
+   "explanation": "Con una réplica en otra zona de disponibilidad y conmutación por error automática, se promueve una réplica cuando falla el nodo principal y los datos siguen disponibles. Memcached no replica los datos, por lo que la pérdida de un nodo implica perder sus claves.",
    "options": [
     "Memcached con más nodos",
-    "Una réplica con la falla automática",
-    "Un TTL más largo en cada clave",
-    "Un nodo más grande la misma cuenta"
+    "Una réplica con conmutación por error automática",
+    "Un TTL más largo para cada clave",
+    "Nodos más grandes sin cambiar su cantidad"
    ]
   },
   "AWSDVA-T2-030": {
-   "stem": "Un proceso debe comenzar cada vez que el código se empuja a la centralización en un repositorio GitHub. ¿Qué utiliza?",
-   "explanation": "Una acción fuente CodePipeline que utiliza una conexión con GitHub inicia el proceso en los empujes a la rama elegida. Un calendario añade retraso.",
+   "stem": "Una canalización debe comenzar cada vez que se suben cambios de código a main en un repositorio de GitHub. ¿Qué utiliza?",
+   "explanation": "Una acción de origen de CodePipeline que usa una conexión a GitHub inicia la canalización cuando se suben cambios a la rama elegida. Una programación añade retraso.",
    "options": [
-    "Un grupo de implementación de CodeDeploy con un desencadenador",
-    "Medidas de aprobación manual en la primera etapa",
-    "Acción de origen con conexión",
-    "alarma programada CloudWatch"
+    "Un grupo de despliegue de CodeDeploy con un desencadenador",
+    "Acción de aprobación manual en la primera etapa",
+    "Acción de origen con una conexión",
+    "Alarma programada de CloudWatch"
    ]
   },
   "AWSDVA-T2-031": {

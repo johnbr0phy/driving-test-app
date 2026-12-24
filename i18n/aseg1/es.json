@@ -173,7 +173,7 @@
   "optionB": "Vapor de gasolina\nGasoline vapor",
   "optionC": "Hollín del escape\nExhaust soot",
   "optionD": "Desbordamiento de combustible líquido\nLiquid fuel overflow",
-  "explanation": "El carbón del depósito absorbe vapor del tanque. Cuando las condiciones lo permiten, la válvula de purga deja que el vacío de admisión aspire el vapor hacia el motor."
+  "explanation": "El carbón del depósito adsorbe vapor del tanque. Cuando las condiciones lo permiten, la válvula de purga deja que el vacío de admisión aspire el vapor hacia el motor."
  },
  "ASEG1-ENG-023": {
   "question": "¿Qué suele provocar la entrada de aire no medido en el conducto de admisión después del sensor MAF?\nUnmetered air leaking into the intake duct after the MAF sensor most often causes:",
@@ -274,7 +274,7 @@
  "ASEG1-ENG-035": {
   "question": "¿Qué ocurre en un diésel con SCR si se agota el DEF del depósito?\nWhat happens on a diesel with SCR if the DEF tank is allowed to run dry?",
   "optionA": "No hay cambio en absoluto\nNo change at all",
-  "optionB": "Desactivación del motor inmediato\nImmediate engine shutdown",
+  "optionB": "Apagado inmediato del motor\nImmediate engine shutdown",
   "optionC": "Advertencias, luego potencia limitada\nWarnings, then limited power",
   "optionD": "Agua inyectada en su lugar\nWater injected instead",
   "explanation": "La guía de la EPA sobre SCR describe advertencias cada vez más intensas al bajar el DEF y luego medidas como reducción del par o límites de velocidad baja cuando se agota el depósito."
@@ -345,7 +345,7 @@
  },
  "ASEG1-AT-008": {
   "question": "¿Por qué se debe utilizar el ATF exacto indicado por el fabricante?\nWhy must the exact ATF named by the manufacturer be used?",
-  "optionA": "Colores fluidos deben coincidir\nFluid colors must match",
+  "optionA": "Los colores de los líquidos deben coincidir\nFluid colors must match",
   "optionB": "El líquido más viscoso siempre dura más\nThicker fluid always lasts longer",
   "optionC": "Los colores de los retenes están codificados según el líquido\nSeal colors are coded to it",
   "optionD": "Las necesidades de fricción de embrague difieren\nClutch friction needs differ",
@@ -353,14 +353,14 @@
  },
  "ASEG1-AT-009": {
   "question": "Durante un cambio de filtro, la junta tórica usada no está en el cuello del filtro. ¿Qué debe hacerse?\nDuring a filter change, the old filter's O-ring is not on the filter neck. What should be done?",
-  "optionA": "Retirarlo del alojamiento\nRemove it from the bore",
+  "optionA": "Retirarla del alojamiento\nRemove it from the bore",
   "optionB": "Dejarla en el alojamiento\nLeave it in the bore",
   "optionC": "Utilice sólo el nuevo filtro\nUse only the new filter",
   "optionD": "Añadir una segunda junta tórica\nAdd a second O-ring",
   "explanation": "La junta tórica usada suele quedar adherida al alojamiento de la bomba o del cuerpo de válvulas. Dejarla allí impide que el nuevo filtro se asiente, lo que puede hacer que la bomba aspire aire y disminuya la presión."
  },
  "ASEG1-AT-010": {
-  "question": "Una sección de goma de una línea de refrigeración de transmisión es húmeda y suave. ¿Qué debe reemplazarla?\nA rubber section of a transmission cooler line is wet and soft. What should replace it?",
+  "question": "Una sección de goma del conducto del enfriador de la transmisión está húmeda y blanda. ¿Con qué debe sustituirse?\nA rubber section of a transmission cooler line is wet and soft. What should replace it?",
   "optionA": "Manguera de inyección de combustible\nFuel injection hose",
   "optionB": "Manguera apta para ATF\nHose rated for ATF",
   "optionC": "Manguera de calefacción estándar\nStandard heater hose",
@@ -424,7 +424,7 @@
   "explanation": "Una vez descartadas las ruedas, una vibración ligada a la velocidad apunta al árbol de transmisión. Se comprueba el descentramiento con un reloj comparador, la falta de contrapesos de equilibrado y las abolladuras."
  },
  "ASEG1-MD-002": {
-  "question": "El líquido de caja de transferencia es lácteo después de un cruce de agua profunda. ¿Qué muestra esto?\nTransfer case fluid is milky after a deep water crossing. What does this show?",
+  "question": "El líquido de la caja de transferencia presenta un aspecto lechoso tras atravesar una zona de agua profunda. ¿Qué indica?\nTransfer case fluid is milky after a deep water crossing. What does this show?",
   "optionA": "El fluido es nuevo\nThe fluid is new",
   "optionB": "El agua ha entrado\nWater has gotten in",
   "optionC": "La cadena se ha estirado\nThe chain has stretched",
@@ -523,7 +523,7 @@
   "question": "Un neumático en un vehículo AWD está arruinado y los otros tres están medio usados. ¿Qué piden muchos fabricantes?\nOne tire on an AWD vehicle is ruined and the other three are half worn. What do many makers call for?",
   "optionA": "Cualquier nuevo neumático del mismo tamaño\nAny new tire of the same size",
   "optionB": "Un neumático de repuesto rebajado para igualar el desgaste\nA replacement shaved to match",
-  "optionC": "Un repuesto temporal en esa esquina\nA temporary spare on that corner",
+  "optionC": "Una rueda de repuesto temporal en esa posición\nA temporary spare on that corner",
   "optionD": "Dos neumáticos nuevos en ese eje sólo\nTwo new tires on that axle only",
   "explanation": "Un neumático nuevo de dibujo completo tiene un diámetro de rodadura mayor que tres desgastados. En muchos sistemas AWD esa diferencia mantiene el acoplamiento central trabajando continuamente. Muchos fabricantes permiten solo una diferencia pequeña de profundidad de dibujo, así que el neumático nuevo se rebaja para igualarla o se sustituyen los cuatro, según la información de servicio."
  },
@@ -533,7 +533,7 @@
   "optionB": "Anillos de sincronización\nSynchronizer rings",
   "optionC": "Aisladores de la palanca de cambios\nShifter isolators",
   "optionD": "Corona dentada del volante motor\nFlywheel ring gear",
-  "explanation": "Los aisladores y pasacables de goma impiden que la vibración del motor llegue a la palanca. Cuando se endurecen o rompen, la palanca resuena a ciertos regímenes."
+  "explanation": "Los aisladores y casquillos de goma impiden que la vibración del motor llegue a la palanca. Cuando se endurecen o rompen, la palanca resuena a ciertos regímenes."
  },
  "ASEG1-MD-016": {
   "question": "Un espárrago de una rueda trasera tiene la rosca barrida. ¿Cuál es la reparación?\nOne rear wheel stud has stripped threads. What is the repair?",
@@ -595,7 +595,7 @@
   "question": "Un cubo de rueda con rodamiento produce un ruido grave que aumenta con la velocidad. ¿Cómo se confirma el problema del rodamiento en un elevador?\nA wheel bearing hub has a growl that gets louder as speed rises. How is a bearing confirmed on a lift?",
   "optionA": "Revise su par con una llave inglesa\nCheck its torque with a wrench",
   "optionB": "Golpear el cubo con un martillo\nTap the hub with a hammer",
-  "optionC": "Girar la rueda y comprobar el tacto\nSpin the wheel and feel it",
+  "optionC": "Girar la rueda y detectar aspereza al tacto\nSpin the wheel and feel it",
   "optionD": "Medir su caída de tensión\nMeasure its voltage drop",
   "explanation": "Con la rueda elevada, hazla girar a mano mientras tocas el resorte o el puntal para detectar la vibración de un rodamiento áspero. Mueve también la rueda para comprobar si hay juego."
  },
@@ -632,7 +632,7 @@
   "explanation": "Se comprueba si los bujes presentan grietas, goma separada del casquillo y movimiento al hacer palanca. Los bujes desgastados permiten que el brazo se mueva y cambie la alineación."
  },
  "ASEG1-SS-004": {
-  "question": "Un coche va lentamente a un lado en una carretera plana y recta. ¿Qué se revisa primero?\nA car drifts slowly to one side on a flat, straight road. What is checked first?",
+  "question": "Un coche se desvía lentamente hacia un lado en una carretera plana y recta. ¿Qué se revisa primero?\nA car drifts slowly to one side on a flat, straight road. What is checked first?",
   "optionA": "Soportes de amortiguadores traseros\nRear shock mounts",
   "optionB": "Nivel de líquido freno\nBrake fluid level",
   "optionC": "Posición del volante\nSteering wheel position",
@@ -794,7 +794,7 @@
  "ASEG1-SS-024": {
   "question": "Una varilla de dirección asistida tiene marcas HOT y COLD. ¿Qué determina cuál debe leerse?\nA power steering dipstick has HOT and COLD marks. What decides which mark to read?",
   "optionA": "Temperatura exterior\nThe outdoor temperature",
-  "optionB": "Ya sea que las ruedas sean rectas\nWhether the wheels are straight",
+  "optionB": "Si las ruedas están en línea recta\nWhether the wheels are straight",
   "optionC": "El año modelo del vehículo\nThe vehicle's model year",
   "optionD": "Temperatura del fluido\nThe fluid's temperature",
   "explanation": "El líquido de la dirección asistida se expande al calentarse, de modo que se compara el nivel con la marca correspondiente a su temperatura real. Rellenar hasta HOT en frío provoca sobrellenado."
@@ -809,7 +809,7 @@
  },
  "ASEG1-SS-026": {
   "question": "¿Qué se debe comprobar en una barra estabilizadora delantera?\nWhat should be checked on a front stabilizer bar?",
-  "optionA": "Su longitud contra la especificaciones\nIts length against spec",
+  "optionA": "Comparar su longitud con la especificación\nIts length against spec",
   "optionB": "Bujes y bieletas\nBushings and links",
   "optionC": "Su llave de barra de torsión\nIts torsion bar key",
   "optionD": "Su conjunto de calces de caída\nIts camber shim stack",
@@ -1012,14 +1012,14 @@
   "optionA": "Asistencia de dirección débil\nWeak steering assist",
   "optionB": "Pulsación de pedal freno\nBrake pedal pulsation",
   "optionC": "Una esquina del vehículo queda demasiado alta o baja\nA corner set too high or low",
-  "optionD": "Una advertencia de presión de neumático bajo\nA low tire pressure warning",
+  "optionD": "Un aviso de presión baja de un neumático\nA low tire pressure warning",
   "explanation": "El módulo fija la altura a partir del ángulo del sensor. Una bieleta deformada hace que lea mal; esa esquina queda demasiado alta o baja y puede registrarse un código."
  },
  "ASEG1-SS-052": {
   "question": "Tras rotar los neumáticos de muchos vehículos con TPMS directo, ¿qué se necesita?\nAfter the tires are rotated on many direct TPMS vehicles, what is needed?",
   "optionA": "Vástagos de válvula nuevos\nNew valve stems",
   "optionB": "Pilas nuevas en los sensores\nFresh sensor batteries",
-  "optionC": "Presiones frías inferiores\nLower cold pressures",
+  "optionC": "Presiones de inflado en frío más bajas\nLower cold pressures",
   "optionD": "Reaprendizaje del sensor\nA sensor relearn",
   "explanation": "El módulo debe aprender qué sensor está en cada rueda. La información de servicio indica el método de reaprendizaje: conducir, usar una herramienta de diagnóstico o seguir una secuencia de botones."
  },
@@ -1112,10 +1112,10 @@
   "explanation": "El líquido viejo contiene humedad y productos de corrosión por toda la tubería. La renovación sustituye todo el líquido por el nuevo especificado, rueda por rueda."
  },
  "ASEG1-BR-012": {
-  "question": "¿Por qué los tambores en un eje se mantienen cerca de diámetro después del mecanizado?\nWhy are drums on one axle kept close in diameter after machining?",
-  "optionA": "Así que los zapatas duran más\nSo the shoes last longer",
-  "optionB": "Así que los tambores se enfrían más rápido\nSo the drums cool faster",
-  "optionC": "Así que los ajustadores funcionan\nSo the adjusters work",
+  "question": "¿Por qué deben mantenerse similares los diámetros de los tambores de un mismo eje después del mecanizado?\nWhy are drums on one axle kept close in diameter after machining?",
+  "optionA": "Para que las zapatas duren más\nSo the shoes last longer",
+  "optionB": "Para que los tambores se enfríen más rápido\nSo the drums cool faster",
+  "optionC": "Para que funcionen los ajustadores\nSo the adjusters work",
   "optionD": "Para lograr un frenado uniforme\nFor even braking",
   "explanation": "Los tambores de diámetros muy diferentes hacen que un lado frene con más fuerza, desviando el vehículo. La información de servicio indica la diferencia permitida."
  },
@@ -1188,7 +1188,7 @@
   "optionA": "Levantar el guardapolvo\nPeel back its dust boot",
   "optionB": "Medir su diámetro interior con un calibrador\nMeasure its bore with a gauge",
   "optionC": "Aplicar 20 psi de aire\nApply 20 psi of air",
-  "optionD": "Pesa en una escala\nWeigh it on a scale",
+  "optionD": "Pesarlo en una balanza\nWeigh it on a scale",
   "explanation": "Un poco de humedad detrás del guardapolvo es común, pero si sale líquido al levantarlo, las copas de sellado tienen fugas y se sustituye el cilindro."
  },
  "ASEG1-BR-022": {
@@ -1241,7 +1241,7 @@
  },
  "ASEG1-BR-028": {
   "question": "El nivel de fluido de freno ha bajado lentamente durante un año, y no se puede encontrar ninguna fuga. ¿Cuál es la razón habitual?\nThe brake fluid level has dropped slowly over a year, and no leak can be found. What is the usual reason?",
-  "optionA": "Evaporación fluida\nFluid evaporation",
+  "optionA": "Evaporación del líquido\nFluid evaporation",
   "optionB": "Ventilación del cilindro maestro\nMaster cylinder venting",
   "optionC": "Consumo del servofreno\nBooster consumption",
   "optionD": "Desgaste de las pastillas y los forros\nPad and lining wear",
@@ -1251,7 +1251,7 @@
   "question": "En un freno de tambor dúo-servo, ¿qué zapata queda orientada hacia la parte delantera del vehículo?\nOn a duo-servo drum brake, which shoe faces the front of the vehicle?",
   "optionA": "Primaria, con el forro más corto\nPrimary (shorter lining)",
   "optionB": "Secundaria, con el forro más largo\nSecondary (longer lining)",
-  "optionC": "O bien, no importa\nEither, it does not matter",
+  "optionC": "Cualquiera de las dos, no importa\nEither, it does not matter",
   "optionD": "El que tiene el cable\nThe one with the cable",
   "explanation": "La zapata primaria, con forro más corto, va hacia delante. La secundaria, con forro más largo, realiza la mayor parte del trabajo y va hacia atrás."
  },
@@ -1421,7 +1421,7 @@
   "optionB": "Carga de superficie\nSurface charge",
   "optionC": "Los tapones de ventilación\nThe vent caps",
   "optionD": "La sujeción de la batería\nThe hold-down",
-  "explanation": "Justo después de la carga, las placas sostienen una carga superficial que hace que el voltaje lea alto. Una carga breve, como los faros, o un período de descanso lo elimina."
+  "explanation": "Justo después de la carga, las placas conservan una carga superficial que da una lectura de tensión demasiado alta. Una carga breve, como encender los faros, o un período de reposo la elimina."
  },
  "ASEG1-EL-007": {
   "question": "¿Por qué una bombilla halógena no se toca con los dedos desnudos?\nWhy is a halogen bulb not touched with bare fingers?",
@@ -1485,7 +1485,7 @@
   "optionB": "Agua destilada\nDistilled water",
   "optionC": "Agua corriente\nTap water",
   "optionD": "Agua con bicarbonato\nBaking soda water",
-  "explanation": "Sólo el agua se pierde en el uso normal, por lo que el agua destilada se añade al nivel correcto. Añadiendo ácido altera el electrolito y el agua del grifo añade minerales."
+  "explanation": "Solo se pierde agua durante el uso normal, por lo que se añade agua destilada hasta el nivel correcto. Añadir ácido altera el electrolito y el agua del grifo aporta minerales."
  },
  "ASEG1-EL-015": {
   "question": "Hay gotas de agua dentro de la carcasa de una luz trasera. ¿Qué se revisa?\nWater droplets are inside a tail lamp housing. What is checked?",
@@ -1548,7 +1548,7 @@
   "optionA": "Los ohmímetros necesitan corriente intensa\nOhmmeters need high current",
   "optionB": "La tensión distorsiona la lectura\nVoltage skews the reading",
   "optionC": "El fusible se restablecerá\nThe fuse will reset",
-  "optionD": "La resistencia se duplica cuando el frío\nResistance doubles when cold",
+  "optionD": "La resistencia se duplica con el frío\nResistance doubles when cold",
   "explanation": "Un ohmímetro envía su propia pequeña corriente y lee el resultado. El voltaje del circuito altera esa lectura y puede dañar el medidor."
  },
  "ASEG1-EL-023": {
@@ -1721,7 +1721,7 @@
  },
  "ASEG1-AC-012": {
   "question": "¿Por qué se revisa la correa de transmisión al inspeccionar el aire acondicionado?\nWhy is the drive belt checked during an A/C inspection?",
-  "optionA": "Se establece el tipo de refrigerante\nIt sets refrigerant type",
+  "optionA": "Determina el tipo de refrigerante\nIt sets refrigerant type",
   "optionB": "Acciona el ventilador\nIt drives the blower",
   "optionC": "Acciona la compuerta de mezcla\nIt powers the blend door",
   "optionD": "El patinamiento reduce el enfriamiento\nSlip cuts cooling",

@@ -474,8 +474,8 @@
    "explanation": "El plan de gestión de beneficios describe cómo y cuándo se entregarán los beneficios del proyecto y cómo se medirán. Los beneficios laborales, registros de aceptación y holgura del cronograma se abordan en otros documentos."
   },
   "CAPM-T1-050": {
-   "stem": "Un proyecto tiene un valor ganado (EV) de \\$40,000 y un coste real (AC) de \\$46,000. ¿Cuál es la variación de costos (CV)? Escriba el número solamente, sin comas o signo de moneda, y utilice un signo menos para un valor negativo.",
-   "explanation": "CV = EV - AC = 40.000 - 46.000 = -6.000. Una diferencia de costo negativo significa que el trabajo realizado hasta ahora tiene más costo que el presupuestado para él."
+   "stem": "Un proyecto tiene un valor ganado (EV) de 40 000 dólares y un costo real (AC) de 46 000 dólares. ¿Cuál es la variación de costos (CV)? Introduce solo el número, sin separadores de miles ni símbolo de moneda; usa el signo menos si es negativo.",
+   "explanation": "CV = EV - AC = 40 000 - 46 000 = -6 000 dólares. Una variación de costo negativa significa que el trabajo realizado hasta ahora ha costado más de lo presupuestado."
   },
   "CAPM-T1-051": {
    "stem": "¿Qué es la elaboración progresiva?",
@@ -1039,7 +1039,7 @@
    "options": [
     "Para demostrar que lo han leído, aunque no tiene ningún propósito más",
     "Transferencia de todos los riesgos de proyecto de la empresa a los interesados",
-    "Aprobar una base de referencia que los cambios posteriores se controlan",
+    "Aprobar una línea base respecto de la cual se controlarán los cambios posteriores",
     "Para dar permiso al equipo para saltar las pruebas de cada característica"
    ],
    "explanation": "La aprobación formal confirma el acuerdo y crea la línea base de requisitos, por lo que cualquier cambio posterior se evalúa mediante control de cambios. No transfiere el riesgo ni elimina la necesidad de pruebas."
@@ -1180,8 +1180,8 @@
    "explanation": "Una reunión de inicio comunica los objetivos del proyecto, gana el compromiso y explica las funciones y responsabilidades al comienzo del proyecto o una fase. La aceptación y el cierre llegan al final, y las decisiones de financiación vienen antes."
   },
   "CAPM-T2-044": {
-   "stem": "Un proyecto tiene un valor ganado (EV) de \\$25,000 y un valor planificado (PV) de \\$30,000. ¿Cuál es la variación del cronograma (SV)? Introduce solo el número, sin comas ni símbolo de moneda; usa el signo menos si es negativo.",
-   "explanation": "SV = EV - PV = 25.000 - 30.000 = -5.000. Una variación negativa del cronograma indica que se ha completado menos trabajo del previsto para esta fecha."
+   "stem": "Un proyecto tiene un valor ganado (EV) de 25 000 dólares y un valor planificado (PV) de 30 000 dólares. ¿Cuál es la variación del cronograma (SV)? Introduce solo el número, sin separadores de miles ni símbolo de moneda; usa el signo menos si es negativo.",
+   "explanation": "SV = EV - PV = 25 000 - 30 000 = -5 000 dólares. Una variación negativa del cronograma indica que se ha completado menos trabajo del previsto para esta fecha."
   },
   "CAPM-T2-045": {
    "stem": "¿Qué modelo muestra el límite del sistema y las personas y sistemas que interactúan con él?",
@@ -1224,12 +1224,12 @@
    "explanation": "SAFe es un marco para aplicar prácticas ágiles y lean a escala empresarial, alineando a muchos equipos mediante eventos como la planificación del incremento de programa (PI). No se diseñó para equipos individuales sin estructura."
   },
   "CAPM-T2-049": {
-   "stem": "Un nuevo sistema cuesta a \\$120,000 construir y se espera que ahorre \\$30,000 al año. ¿Cuál es el período de amortización en años? Escriba el número solamente.",
-   "explanation": "Período de devolución = inversión inicial / ahorro anual = 120,000 / 30,000 = 4 años. Es una medición de beneficio simple utilizada al seleccionar proyectos, aunque ignora el valor de tiempo del dinero."
+   "stem": "Construir un nuevo sistema cuesta 120 000 dólares y se espera que ahorre 30 000 dólares al año. ¿Cuál es el período de amortización en años? Introduce solo el número.",
+   "explanation": "Período de amortización = inversión inicial / ahorro anual = 120 000 / 30 000 = 4 años. Es una medida sencilla de beneficios utilizada para seleccionar proyectos, aunque no considera el valor del dinero en el tiempo."
   },
   "CAPM-T2-050": {
-   "stem": "Un proyecto tiene un valor ganado (EV) de \\$50,000 y un costo real (AC) de \\$40,000. ¿Cuál es el índice de desempeño del costo (CPI)? Introduce solo el número, con dos decimales.",
-   "explanation": "CPI = EV / AC = 50,000 / 40,000 = 1.25. Un CPI superior a 1,0 significa que el proyecto obtiene más valor del que gasta, por lo que está por debajo del presupuesto para el trabajo realizado."
+   "stem": "Un proyecto tiene un valor ganado (EV) de 50 000 dólares y un costo real (AC) de 40 000 dólares. ¿Cuál es el índice de desempeño del costo (CPI)? Introduce solo el número, con dos decimales; usa un punto como separador decimal.",
+   "explanation": "CPI = EV / AC = 50 000 / 40 000 = 1.25. Un CPI superior a 1.0 significa que el proyecto obtiene más valor del que gasta, por lo que está por debajo del presupuesto para el trabajo realizado."
   },
   "CAPM-T2-051": {
    "stem": "¿Qué tres líneas base forman parte del plan de dirección de un proyecto predictivo?",
@@ -1479,7 +1479,7 @@
    "rows": [
     "El equipo espera que el ayuntamiento apruebe la señalización sin demora",
     "El proveedor podría entregar el equipo de cocina dos semanas tarde",
-    "El presupuesto para la apertura no puede superar los \\$250,000",
+    "El presupuesto para la apertura no puede superar los 250 000 dólares",
     "El permiso de construcción fue rechazado ayer y el trabajo se ha detenido"
    ],
    "columns": [
@@ -1521,7 +1521,7 @@
    "explanation": "En el modelo emisor-receptor, el receptor decodifica el mensaje y el emisor comprueba su comprensión mediante confirmación y retroalimentación. Pedir un resumen permite obtener esa retroalimentación."
   },
   "CAPM-D-003": {
-   "stem": "Un equipo planea los próximos tres meses en detalle pero deja trabajar más tarde a un nivel alto hasta que se conozca más. ¿Cómo se llama esta técnica?",
+   "stem": "Un equipo planifica con detalle los próximos tres meses, pero mantiene el trabajo posterior a un nivel general hasta disponer de más información. ¿Cómo se llama esta técnica?",
    "options": [
     "Ejecución rápida (fast tracking)",
     "Intensificación (crashing)",
@@ -1761,8 +1761,8 @@
    "explanation": "La técnica Delphi utiliza rondas anónimas y repetidas de insumos expertos con un facilitador resumiendo resultados, lo que reduce el sesgo y la influencia indebida. Grupos focales, técnica de grupo nominal y talleres son cara a cara y no anónimos."
   },
   "CAPM-D-027": {
-   "stem": "Un proyecto tiene un valor ganado (EV) de \\$36,000 y un valor planificado (PV) de \\$40,000. ¿Cuál es el índice de desempeño del cronograma (SPI)? Introduce solo el número, con un decimal.",
-   "explanation": "SPI = EV / PV = 36,000 / 40,000 = 0.9. El proyecto ha completado el 90 % del trabajo que tenía previsto terminar hasta este momento, por lo que está retrasado."
+   "stem": "Un proyecto tiene un valor ganado (EV) de 36 000 dólares y un valor planificado (PV) de 40 000 dólares. ¿Cuál es el índice de desempeño del cronograma (SPI)? Introduce solo el número, con un decimal; usa un punto como separador decimal.",
+   "explanation": "SPI = EV / PV = 36 000 / 40 000 = 0.9. El proyecto ha completado el 90 % del trabajo que tenía previsto terminar hasta este momento, por lo que está retrasado."
   },
   "CAPM-D-028": {
    "stem": "A mitad de un sprint, la empresa cancela el producto que el objetivo del sprint debía apoyar. En Scrum, ¿quién tiene autoridad para cancelar el sprint?",
